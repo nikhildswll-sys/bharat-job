@@ -46,12 +46,24 @@ for p in master:
     is_trend = bool(p.get('is_trending'))
     is_close = bool(p.get('is_closing')) or ('last date' in title.lower())
 
+    # Extract clean last date for closing countdown
+    last_date = None
+    for k, v in p.get('important_dates', {}).items():
+        if any(term in k.lower() for term in ['last date', 'apply online', 'closing']):
+            last_date = str(v).strip()
+            # Clean up extra remarks like '(Date Extended)' or 'Upto 05:00 PM'
+            last_date = re.sub(r'\(.*?\)', '', last_date).strip()
+            break
+    if not last_date:
+        last_date = date
+
     item = {
         'id': slug,
         'title': title,
         'org': org,
         'cat': cat,
         'date': date,
+        'last_date': last_date,
         'vac': vac,
         'status': status,
         'pdf': pdf,

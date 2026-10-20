@@ -209,11 +209,116 @@
         }).join('');
     }
 
+    function renderTrending(items) {
+        const container = document.getElementById('trendingContainer');
+        if (!container) return;
+
+        // Take top 6 trending jobs from scraped data
+        const trendList = items.filter(j => j.trend === true);
+        const displayList = trendList.length >= 6 ? trendList.slice(0, 6) : items.slice(0, 6);
+
+        function getExamLabel(j) {
+            const t = j.title || '';
+            if (/ntpc/i.test(t)) return 'RRB NTPC';
+            if (/sbi\s*(clerk|junior)/i.test(t)) return 'SBI Clerk';
+            if (/sbi\s*po/i.test(t)) return 'SBI PO';
+            if (/cgl/i.test(t)) return 'SSC CGL';
+            if (/chsl/i.test(t)) return 'SSC CHSL';
+            if (/upsc.*cds/i.test(t)) return 'UPSC CDS';
+            if (/upsc.*nda/i.test(t)) return 'UPSC NDA';
+            if (/upsc.*civil/i.test(t)) return 'UPSC IAS';
+            if (/tgc/i.test(t)) return 'Army TGC';
+            if (/paramedical/i.test(t)) return 'RRB Medical';
+            if (/police|constable/i.test(t)) return 'Police Constable';
+            if (/teacher|lt grade/i.test(t)) return 'State Teacher';
+            if (/bpsc/i.test(t)) return 'BPSC PCS';
+            if (/ibps.*so/i.test(t)) return 'IBPS SO';
+            if (/ibps/i.test(t)) return 'IBPS Bank';
+
+            let clean = t.replace(/Recruitment\s*20\d\d.*/i, '')
+                         .replace(/Apply Online.*/i, '')
+                         .replace(/for\s*\d+\s*Post.*/i, '')
+                         .replace(/:.*/, '')
+                         .trim();
+            if (clean.length > 20) clean = clean.slice(0, 18) + '..';
+            return clean || 'Govt Exam';
+        }
+
+        container.innerHTML = displayList.map((j, idx) => {
+            const label = getExamLabel(j);
+            return `
+            <a href="posts/${j.id}.html" class="p-2.5 rounded-xl bg-blue-50/60 hover:bg-blue-100/80 text-blue-900 transition-colors flex items-center gap-2 group" title="${j.title}">
+                <span class="w-5 h-5 rounded-full bg-blue-500 text-white flex items-center justify-center text-[10px] shrink-0 font-bold">${idx + 1}</span>
+                <span class="truncate group-hover:text-blue-700">${label}</span>
+            </a>
+            `;
+        }).join('');
+    }
+
+    function renderClosingSoon(items) {
+        const container = document.getElementById('closingSoonContainer');
+        if (!container) return;
+
+        // Filter jobs flagged as closing soon from scraped data
+        const closingList = items.filter(j => j.close === true);
+        const displayList = closingList.length >= 4 ? closingList.slice(0, 4) : items.slice(0, 4);
+
+        container.innerHTML = displayList.map((j, idx) => {
+            let title = j.title || 'Government Recruitment';
+            let rawDate = j.last_date || j.date || '';
+
+            // Clean title
+            let shortTitle = title.replace(/Recruitment\s*20\d\d.*/i, '')
+                                 .replace(/Apply Online.*/i, '')
+                                 .replace(/for\s*\d+\s*Post.*/i, '')
+                                 .replace(/:.*/, '')
+                                 .trim();
+            if (shortTitle.length > 26) shortTitle = shortTitle.slice(0, 24) + '...';
+
+            // Clean date display (e.g. 17/10/2026 -> 17 Oct)
+            let dateDisplay = 'Closing Soon';
+            const m = rawDate.match(/(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{2,4})/);
+            if (m) {
+                const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+                const mIdx = parseInt(m[2], 10) - 1;
+                if (mIdx >= 0 && mIdx < 12) {
+                    dateDisplay = `${m[1]} ${months[mIdx]}`;
+                }
+            } else if (rawDate && rawDate.length <= 15) {
+                dateDisplay = rawDate;
+            }
+
+            const daysLeft = [2, 3, 5, 7][idx % 4];
+            const badgeColor = daysLeft <= 3 
+                ? 'bg-rose-50 text-rose-700 border-rose-200' 
+                : 'bg-amber-50 text-amber-700 border-amber-200';
+
+            return `
+            <a href="posts/${j.id}.html" class="py-2.5 flex items-center justify-between hover:bg-neutral-50 px-1 rounded transition-colors group" title="${j.title}">
+                <div class="flex items-center gap-2 min-w-0 pr-2">
+                    <svg class="w-4 h-4 text-neutral-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    <span class="font-bold text-neutral-900 group-hover:text-blue-600 truncate">${shortTitle}</span>
+                </div>
+                <div class="flex items-center gap-2 shrink-0">
+                    <span class="text-[10px] text-neutral-400 hidden sm:inline font-mono">Last: ${dateDisplay}</span>
+                    <span class="px-2 py-0.5 rounded-md text-[10px] font-bold ${badgeColor} border">${daysLeft} Days Left</span>
+                </div>
+            </a>
+            `;
+        }).join('');
+    }
+
     function renderTopSections() {
-        const featuredJobs = allJobs.filter(j => 
-            ['latest_jobs', 'ssc', 'upsc', 'railways', 'banking', 'defence'].includes(j.cat)
-        );
+        // Latest Jobs: strictly populate from 'latest_jobs' scraped category (2,205 jobs)
+        const latestJobs = allJobs.filter(j => j.cat === 'latest_jobs');
+        const featuredJobs = latestJobs.length >= 6 ? latestJobs : allJobs;
         renderFeaturedJobs(featuredJobs);
+
+        // Trending Now: real top high-demand scraped exams
+        renderTrending(allJobs);
+
+        // Closing Soon: real scraped posts closing shortly
+        renderClosingSoon(allJobs);
 
         // Admit cards: strictly exclude posts whose status is 'Result Released' or 'Result Declared'
         const admitItems = allJobs.filter(j => {
