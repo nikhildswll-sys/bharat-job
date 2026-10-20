@@ -61,42 +61,53 @@
         const t = (title || '').toLowerCase();
         const full = `${c} ${t}`;
 
-        // 1. Railways FIRST (Never misclassified by 'po' in Popular or Post)
+        // 1. Railways FIRST
         if (full.includes('railway') || full.includes('rrb') || full.includes('rrc') || full.includes('ntpc') || full.includes('alp') || full.includes('loco pilot')) {
             return 'assets/logo-railway.png';
         }
 
-        // 2. Police
+        // 2. India Post / Postal Dept
+        if (full.includes('post office') || full.includes('india post') || full.includes('dak sevak') || full.includes('gds') || full.includes('postal')) {
+            return 'assets/logo-post.svg';
+        }
+
+        // 3. Police
         if (full.includes('police') || full.includes('constable') || full.includes('sub inspector') || full.includes('daroga') || full.includes('cisf') || full.includes('crpf') || full.includes('bsf') || full.includes('itbp') || full.includes('ssb')) {
             return 'assets/logo-police.png';
         }
 
-        // 3. Defence
-        if (full.includes('defence') || full.includes('army') || full.includes('navy') || full.includes('airforce') || full.includes('air force') || full.includes('agniveer') || full.includes('nda') || full.includes('cds') || full.includes('afcat') || full.includes('coast guard')) {
+        // 4. Defence & Paramilitary
+        if (full.includes('defence') || full.includes('army') || full.includes('navy') || full.includes('airforce') || full.includes('air force') || full.includes('agniveer') || full.includes('nda') || full.includes('cds') || full.includes('afcat') || full.includes('coast guard') || full.includes('assam rifles')) {
             return 'assets/logo-defence.svg';
         }
 
-        // 4. SSC
+        // 5. Teaching & Education
+        if (c === 'teaching' || full.includes('teacher') || full.includes('teaching') || full.includes('tet') || full.includes('ctet') || full.includes('pgt') || full.includes('tgt') || full.includes('prt') || full.includes('professor') || full.includes('lecturer') || full.includes('school')) {
+            return 'assets/logo-teaching.svg';
+        }
+
+        // 6. SSC
         if (c === 'ssc' || /\b(ssc|cgl|chsl|mts|stenographer)\b/.test(full)) {
             return 'assets/logo-ssc.png';
         }
 
-        // 5. UPSC
+        // 7. UPSC
         if (c === 'upsc' || /\b(upsc|civil service|civil services|ias|ips|ifs)\b/.test(full)) {
             return 'assets/logo-upsc.png';
         }
 
-        // 6. Banking (Only whole words like 'bank', 'ibps', 'sbi', 'pnb' or word boundary '\bpo\b', NEVER substring 'po'!)
+        // 8. Banking
         if (c.includes('bank') || /\b(bank|banking|ibps|sbi|pnb|rbi|nabard|sebi|bob|canara|uco)\b/.test(full) || /\bpo\b/.test(t) || /\bclerk\b/.test(t)) {
             if (full.includes('sbi')) return 'assets/logo-sbi.svg';
             return 'assets/logo-ibps.png';
         }
 
-        // 7. Court / Judiciary
+        // 9. Court / Judiciary
         if (full.includes('court') || full.includes('judiciary') || full.includes('sci') || full.includes('high court') || full.includes('district court') || full.includes('judge')) {
             return 'assets/logo-court.svg';
         }
 
+        // 10. Default: Authentic National Emblem of India (Ashoka Stambh)
         return 'assets/logo-default.svg';
     }
 
