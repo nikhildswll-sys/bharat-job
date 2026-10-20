@@ -19,12 +19,12 @@
 
     <!-- Top Navigation Bar (Matching Screenshot) -->
     <header class="bg-white border-b border-neutral-200 sticky top-0 z-50">
-        <div class="max-w-[1400px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+        <div class="max-w-[1400px] mx-auto px-3 sm:px-6 h-14 sm:h-16 flex items-center justify-between">
             
             <!-- Left Logo & Navigation Links -->
             <div class="flex items-center gap-3 sm:gap-4">
                 <!-- Classical Building Logo Icon -->
-                <a href="index.html" class="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center font-bold text-lg shadow-sm hover:bg-blue-700 transition-colors">
+                <a href="index.html" class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center font-bold text-base sm:text-lg shadow-sm hover:bg-blue-700 transition-colors shrink-0">
                     <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
                         <path d="M12 3L2 9v2h20V9L12 3zm0 3.84L16.27 9H7.73L12 6.84zM4 13h3v6H4v-6zm6 0h4v6h-4v-6zm7 0h3v6h-3v-6zM2 20v2h20v-2H2z"/>
                     </svg>
@@ -32,13 +32,13 @@
 
                 <!-- Navigation Tabs -->
                 <nav class="flex items-center gap-1 sm:gap-2 text-xs sm:text-sm font-semibold">
-                    <a href="index.html" class="bg-blue-600 text-white rounded-lg px-3.5 py-2 flex items-center gap-1.5 shadow-sm">
+                    <a href="index.html" class="bg-blue-600 text-white rounded-lg px-2.5 sm:px-3.5 py-1.5 sm:py-2 text-xs sm:text-sm flex items-center gap-1 sm:gap-1.5 shadow-sm">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
                         </svg>
                         <span>Jobs</span>
                     </a>
-                    <a href="javascript:void(0)" onclick="scrollToNewspaper()" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors flex items-center gap-1.5 cursor-pointer">
+                    <a href="javascript:void(0)" onclick="scrollToNewspaper()" class="text-neutral-600 hover:text-neutral-900 px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-lg text-xs sm:text-sm hover:bg-neutral-100 transition-colors flex items-center gap-1 sm:gap-1.5 cursor-pointer">
                         <svg class="w-4 h-4 text-neutral-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"/>
                         </svg>
@@ -60,15 +60,15 @@
             </div>
 
             <!-- Right Controls (Search, Bell with red dot, User Avatar) -->
-            <div class="flex items-center gap-3">
-                <button onclick="document.getElementById('mainSearchInput').focus()" class="w-9 h-9 rounded-full hover:bg-neutral-100 flex items-center justify-center text-neutral-600 transition-colors" title="Search">
+            <div class="flex items-center gap-1.5 sm:gap-3">
+                <button onclick="document.getElementById('mainSearchInput').focus()" class="w-8 h-8 sm:w-9 sm:h-9 rounded-full hover:bg-neutral-100 flex items-center justify-center text-neutral-600 transition-colors" title="Search">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
                     </svg>
                 </button>
 
                 <!-- Notification Bell with Red Dot -->
-                <button onclick="alert('Notification: 194 Application Forms are closing this week! Check Closing Soon.')" class="relative w-9 h-9 rounded-full hover:bg-neutral-100 flex items-center justify-center text-neutral-600 transition-colors" title="Notifications">
+                <button onclick="alert('Notification: 194 Application Forms are closing this week! Check Closing Soon.')" class="relative w-8 h-8 sm:w-9 sm:h-9 rounded-full hover:bg-neutral-100 flex items-center justify-center text-neutral-600 transition-colors" title="Notifications">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/>
                     </svg>
@@ -76,7 +76,7 @@
                 </button>
 
                 <!-- User Profile Avatar Circle -->
-                <div class="w-9 h-9 rounded-full bg-neutral-200 text-neutral-600 flex items-center justify-center font-bold text-sm cursor-pointer hover:ring-2 hover:ring-blue-600 transition-all">
+                <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-neutral-200 text-neutral-600 flex items-center justify-center font-bold text-sm cursor-pointer hover:ring-2 hover:ring-blue-600 transition-all">
                     <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
                         <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C9.238 2 7 4.238 7 7c0 2.761 2.238 5 5 5s5-2.239 5-5c0-2.762-2.238-5-5-5zm-7 17c0-2.761 3.134-5 7-5s7 2.239 7 5v1H5v-1z"/>
                     </svg>
@@ -86,27 +86,27 @@
     </header>
 
     <!-- Main Container Grid (Left Main + Right Newspaper) -->
-    <main class="max-w-[1400px] mx-auto px-4 sm:px-6 py-6 w-full">
+    <main class="max-w-[1400px] mx-auto px-3 sm:px-6 py-4 sm:py-6 w-full">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
             
             <!-- LEFT COLUMN (Span 8 out of 12) -->
             <div class="lg:col-span-8 flex flex-col gap-6">
                 
                 <!-- 1. HERO BANNER CARD (Clean 2-Column: Left Search + Right Standalone Artwork) -->
-                <div class="bg-white border border-neutral-200/90 rounded-3xl p-6 sm:p-8 shadow-sm relative overflow-hidden">
+                <div class="bg-white border border-neutral-200/90 rounded-2xl sm:rounded-3xl p-4 sm:p-6 lg:p-8 shadow-sm relative overflow-hidden">
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
                         
                         <!-- Left Content (7 Cols) -->
                         <div class="lg:col-span-7 flex flex-col justify-center">
-                            <h1 class="text-3xl sm:text-4xl lg:text-[40px] font-black text-slate-900 tracking-tight leading-[1.15] mb-2">
+                            <h1 class="text-2xl sm:text-3xl lg:text-[40px] font-black text-slate-900 tracking-tight leading-[1.15] mb-1.5 sm:mb-2">
                                 Find Your <br/>Government Job
                             </h1>
-                            <p class="text-slate-600 text-xs sm:text-sm font-medium mb-6">
+                            <p class="text-slate-600 text-xs sm:text-sm font-medium mb-4 sm:mb-6">
                                 Latest Government Jobs, Admit Cards, Results, News and Updates &ndash; All in One Place
                             </p>
 
                             <!-- Large Floating Search Bar -->
-                            <div class="bg-white rounded-2xl p-1.5 shadow-sm border border-neutral-200 flex items-center gap-2 mb-6 max-w-lg focus-within:ring-2 focus-within:ring-blue-600 transition-all">
+                            <div class="bg-white rounded-2xl p-1 sm:p-1.5 shadow-sm border border-neutral-200 flex items-center gap-1.5 sm:gap-2 mb-4 sm:mb-6 max-w-lg focus-within:ring-2 focus-within:ring-blue-600 transition-all">
                                 <div class="pl-3 text-neutral-400">
                                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
@@ -115,7 +115,7 @@
                                 <input type="text" id="mainSearchInput" 
                                        placeholder="Search for jobs, exams, organizations..." 
                                        class="w-full text-xs sm:text-sm text-neutral-900 placeholder-neutral-400 focus:outline-none bg-transparent">
-                                <button onclick="triggerSearch()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-6 py-2.5 rounded-xl text-xs sm:text-sm transition-colors shadow-sm shrink-0">
+                                <button onclick="triggerSearch()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-4 sm:px-6 py-2 sm:py-2.5 rounded-xl text-xs sm:text-sm transition-colors shadow-sm shrink-0">
                                     Search
                                 </button>
                             </div>
@@ -160,19 +160,19 @@
                 </div>
 
                 <!-- 2. TOP 4 METRIC SUMMARY CARDS (GRID-COLS-4) -->
-                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3.5">
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3.5">
                     
                     <!-- Card 1: Latest Jobs (Blue) -->
-                    <div onclick="filterByTab('latest_jobs')" class="bg-white border border-neutral-200/90 hover:border-blue-400 rounded-2xl p-4 flex items-center justify-between cursor-pointer transition-all hover:shadow-sm group">
-                        <div class="flex items-center gap-3">
-                            <div class="w-10 h-10 rounded-xl bg-blue-500 text-white flex items-center justify-center font-bold shadow-sm">
+                    <div onclick="filterByTab('latest_jobs')" class="bg-white border border-neutral-200/90 hover:border-blue-400 rounded-xl sm:rounded-2xl p-3 sm:p-4 flex items-center justify-between cursor-pointer transition-all hover:shadow-sm group">
+                        <div class="flex items-center gap-1.5 sm:gap-3">
+                            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-blue-500 text-white flex items-center justify-center font-bold shadow-sm shrink-0">
                                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
                                 </svg>
                             </div>
                             <div>
                                 <span class="text-[11px] font-semibold text-neutral-500 block">Total Govt Jobs</span>
-                                <span class="text-xl font-extrabold text-neutral-900 leading-tight block" id="heroTotalJobsMetric">4,453</span>
+                                <span class="text-base sm:text-xl font-extrabold text-neutral-900 leading-tight block" id="heroTotalJobsMetric">4,453</span>
                                 <span class="text-[10px] text-neutral-400 hidden sm:block">Verified active posts</span>
                             </div>
                         </div>
@@ -182,16 +182,16 @@
                     </div>
 
                     <!-- Card 2: Admit Cards (Green) -->
-                    <div onclick="filterByTab('admit_cards')" class="bg-white border border-neutral-200/90 hover:border-emerald-400 rounded-2xl p-4 flex items-center justify-between cursor-pointer transition-all hover:shadow-sm group">
-                        <div class="flex items-center gap-3">
-                            <div class="w-10 h-10 rounded-xl bg-emerald-500 text-white flex items-center justify-center font-bold shadow-sm">
+                    <div onclick="filterByTab('admit_cards')" class="bg-white border border-neutral-200/90 hover:border-emerald-400 rounded-xl sm:rounded-2xl p-3 sm:p-4 flex items-center justify-between cursor-pointer transition-all hover:shadow-sm group">
+                        <div class="flex items-center gap-1.5 sm:gap-3">
+                            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-emerald-500 text-white flex items-center justify-center font-bold shadow-sm shrink-0">
                                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0m-5 8a2 2 0 100-4 2 2 0 000 4zm0 0c1.306 0 2.417.835 2.83 2M9 14a3.001 3.001 0 00-2.83 2M15 11h3m-3 4h2"/>
                                 </svg>
                             </div>
                             <div>
                                 <span class="text-[11px] font-semibold text-neutral-500 block">Admit Cards</span>
-                                <span class="text-xl font-extrabold text-neutral-900 leading-tight block">118</span>
+                                <span class="text-base sm:text-xl font-extrabold text-neutral-900 leading-tight block">118</span>
                                 <span class="text-[10px] text-neutral-400 hidden sm:block">Now available</span>
                             </div>
                         </div>
@@ -201,16 +201,16 @@
                     </div>
 
                     <!-- Card 3: Results (Purple) -->
-                    <div onclick="filterByTab('results')" class="bg-white border border-neutral-200/90 hover:border-purple-400 rounded-2xl p-4 flex items-center justify-between cursor-pointer transition-all hover:shadow-sm group">
-                        <div class="flex items-center gap-3">
-                            <div class="w-10 h-10 rounded-xl bg-purple-600 text-white flex items-center justify-center font-bold shadow-sm">
+                    <div onclick="filterByTab('results')" class="bg-white border border-neutral-200/90 hover:border-purple-400 rounded-xl sm:rounded-2xl p-3 sm:p-4 flex items-center justify-between cursor-pointer transition-all hover:shadow-sm group">
+                        <div class="flex items-center gap-1.5 sm:gap-3">
+                            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-purple-600 text-white flex items-center justify-center font-bold shadow-sm shrink-0">
                                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
                                 </svg>
                             </div>
                             <div>
                                 <span class="text-[11px] font-semibold text-neutral-500 block">Results</span>
-                                <span class="text-xl font-extrabold text-neutral-900 leading-tight block">71</span>
+                                <span class="text-base sm:text-xl font-extrabold text-neutral-900 leading-tight block">71</span>
                                 <span class="text-[10px] text-neutral-400 hidden sm:block">Recently declared</span>
                             </div>
                         </div>
@@ -220,16 +220,16 @@
                     </div>
 
                     <!-- Card 4: Closing Soon (Red) -->
-                    <div onclick="window.location.href='closing-soon.html'" class="bg-white border border-neutral-200/90 hover:border-rose-400 rounded-2xl p-4 flex items-center justify-between cursor-pointer transition-all hover:shadow-sm group">
-                        <div class="flex items-center gap-3">
-                            <div class="w-10 h-10 rounded-xl bg-rose-500 text-white flex items-center justify-center font-bold shadow-sm">
+                    <div onclick="window.location.href='closing-soon.html'" class="bg-white border border-neutral-200/90 hover:border-rose-400 rounded-xl sm:rounded-2xl p-3 sm:p-4 flex items-center justify-between cursor-pointer transition-all hover:shadow-sm group">
+                        <div class="flex items-center gap-1.5 sm:gap-3">
+                            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-rose-500 text-white flex items-center justify-center font-bold shadow-sm shrink-0">
                                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
                                 </svg>
                             </div>
                             <div>
                                 <span class="text-[11px] font-semibold text-neutral-500 block">Closing Soon</span>
-                                <span class="text-xl font-extrabold text-neutral-900 leading-tight block">194</span>
+                                <span class="text-base sm:text-xl font-extrabold text-neutral-900 leading-tight block">194</span>
                                 <span class="text-[10px] text-neutral-400 hidden sm:block">Applications ending soon</span>
                             </div>
                         </div>
@@ -241,7 +241,7 @@
                 </div>
 
                 <!-- 3. "LATEST GOVERNMENT JOBS" CARD (MATCHING SCREENSHOT) -->
-                <div class="bg-white border border-neutral-200/90 rounded-2xl p-5 sm:p-6 shadow-sm">
+                <div class="bg-white border border-neutral-200/90 rounded-2xl p-4 sm:p-6 shadow-sm">
                     <div class="flex items-center justify-between pb-4 mb-4 border-b border-neutral-100">
                         <div class="flex items-center gap-2.5">
                             <div class="w-7 h-7 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center">
@@ -369,7 +369,7 @@
             </div>
 
             <!-- RIGHT COLUMN: NEWSPAPER SECTION (Span 4 out of 12) -->
-            <div id="newspaperSection" class="lg:col-span-4 bg-white border border-neutral-200/90 rounded-2xl p-5 sm:p-6 shadow-sm sticky top-20">
+            <div id="newspaperSection" class="lg:col-span-4 bg-white border border-neutral-200/90 rounded-2xl p-4 sm:p-6 shadow-sm lg:sticky lg:top-20">
                 <div class="flex items-center justify-between pb-3.5 mb-3.5 border-b border-neutral-100">
                     <div class="flex items-center gap-2">
                         <div class="w-7 h-7 rounded-lg bg-neutral-100 text-neutral-700 flex items-center justify-center">
@@ -403,7 +403,7 @@
         <!-- ========================================== -->
         <!-- FULL ALL-JOBS DIRECTORY & EXPLORER (4,453 JOBS) -->
         <!-- ========================================== -->
-        <section id="allJobsExplorerSection" class="mt-12 pt-8 border-t border-neutral-200">
+        <section id="allJobsExplorerSection" class="mt-8 sm:mt-12 pt-6 sm:pt-8 border-t border-neutral-200">
             <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
                 <div>
                     <div class="flex items-center gap-2 mb-1">
