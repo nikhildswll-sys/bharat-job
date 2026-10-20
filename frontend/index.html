@@ -439,7 +439,7 @@
                     
                     <!-- News Item 1 -->
                     <a href="posts/rrb-ntpc-graduate-cen-06-2026.html" class="py-3 flex items-start gap-3 hover:bg-neutral-50/80 p-1 rounded-xl transition-all group">
-                        <img src="assets/news-1.jpg" alt="Cabinet" class="w-20 h-14 rounded-lg object-cover shrink-0 border border-neutral-100">
+                        <img src="assets/news-1.svg" alt="Cabinet" class="w-20 h-14 rounded-lg object-cover shrink-0 border border-neutral-100">
                         <div class="flex-1">
                             <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 line-clamp-2 leading-snug">
                                 Cabinet approves new jobs infrastructure scheme
@@ -450,7 +450,7 @@
 
                     <!-- News Item 2 -->
                     <a href="posts/ssc-cgl-2026.html" class="py-3 flex items-start gap-3 hover:bg-neutral-50/80 p-1 rounded-xl transition-all group">
-                        <img src="assets/news-2.jpg" alt="Parliament" class="w-20 h-14 rounded-lg object-cover shrink-0 border border-neutral-100">
+                        <img src="assets/news-2.svg" alt="Parliament" class="w-20 h-14 rounded-lg object-cover shrink-0 border border-neutral-100">
                         <div class="flex-1">
                             <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 line-clamp-2 leading-snug">
                                 Government announces new recruitment drive for youth
@@ -461,7 +461,7 @@
 
                     <!-- News Item 3 -->
                     <a href="posts/upsc-cds-ii-exam-2026.html" class="py-3 flex items-start gap-3 hover:bg-neutral-50/80 p-1 rounded-xl transition-all group">
-                        <img src="assets/news-3.jpg" alt="Youth" class="w-20 h-14 rounded-lg object-cover shrink-0 border border-neutral-100">
+                        <img src="assets/news-3.svg" alt="Youth" class="w-20 h-14 rounded-lg object-cover shrink-0 border border-neutral-100">
                         <div class="flex-1">
                             <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 line-clamp-2 leading-snug">
                                 Unemployment rate shows decline in latest survey
@@ -472,7 +472,7 @@
 
                     <!-- News Item 4 -->
                     <a href="posts/up-police-constable-jan26.html" class="py-3 flex items-start gap-3 hover:bg-neutral-50/80 p-1 rounded-xl transition-all group">
-                        <img src="assets/news-4.jpg" alt="Flag" class="w-20 h-14 rounded-lg object-cover shrink-0 border border-neutral-100">
+                        <img src="assets/news-4.svg" alt="Flag" class="w-20 h-14 rounded-lg object-cover shrink-0 border border-neutral-100">
                         <div class="flex-1">
                             <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 line-clamp-2 leading-snug">
                                 Important decisions from today's cabinet meeting
@@ -483,7 +483,7 @@
 
                     <!-- News Item 5 -->
                     <a href="posts/sbi-po-june26.html" class="py-3 flex items-start gap-3 hover:bg-neutral-50/80 p-1 rounded-xl transition-all group">
-                        <img src="assets/news-5.jpg" alt="Editorial" class="w-20 h-14 rounded-lg object-cover shrink-0 border border-neutral-100">
+                        <img src="assets/news-5.svg" alt="Editorial" class="w-20 h-14 rounded-lg object-cover shrink-0 border border-neutral-100">
                         <div class="flex-1">
                             <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 line-clamp-2 leading-snug">
                                 Daily Editorial: India's growth and employment opportunities
@@ -496,6 +496,68 @@
             </div>
 
         </div>
+    
+        <!-- ========================================== -->
+        <!-- FULL ALL-JOBS DIRECTORY & EXPLORER (4,453 JOBS) -->
+        <!-- ========================================== -->
+        <section id="allJobsExplorerSection" class="mt-12 pt-8 border-t border-neutral-200">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+                <div>
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="w-2.5 h-5 rounded bg-blue-600 inline-block"></span>
+                        <h2 class="text-xl sm:text-2xl font-black text-neutral-900 tracking-tight">
+                            Explore All Government Jobs &amp; Opportunities
+                        </h2>
+                    </div>
+                    <p class="text-xs sm:text-sm text-neutral-500 font-medium">
+                        Browse across all <strong class="text-neutral-900 font-bold" id="totalJobsCounter">4,453</strong> active &amp; historical notifications with direct official PDF links.
+                    </p>
+                </div>
+
+                <!-- Instant Filter Search Input -->
+                <div class="relative w-full md:w-80">
+                    <svg class="w-4 h-4 text-neutral-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                    <input type="text" id="explorerSearchInput" placeholder="Filter 4,453 jobs, exams, board..." 
+                           class="w-full pl-10 pr-4 py-2.5 text-xs bg-white border border-neutral-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all shadow-xs">
+                </div>
+            </div>
+
+            <!-- Categories Tabs Filter Bar -->
+            <div class="flex items-center gap-2 overflow-x-auto pb-3 mb-6 no-scrollbar text-xs font-bold" id="explorerCategoryPills">
+                <button onclick="setExplorerCategory('all')" class="exp-cat-btn active bg-blue-600 text-white px-3.5 py-2 rounded-xl transition-all shadow-xs" data-cat="all">All (4,453)</button>
+                <button onclick="setExplorerCategory('latest_jobs')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="latest_jobs">Latest Jobs</button>
+                <button onclick="setExplorerCategory('ssc')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="ssc">SSC</button>
+                <button onclick="setExplorerCategory('railways')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="railways">Railways</button>
+                <button onclick="setExplorerCategory('banking')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="banking">Banking</button>
+                <button onclick="setExplorerCategory('upsc')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="upsc">UPSC</button>
+                <button onclick="setExplorerCategory('defence')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="defence">Defence</button>
+                <button onclick="setExplorerCategory('police')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="police">Police</button>
+                <button onclick="setExplorerCategory('teaching')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="teaching">Teaching</button>
+                <button onclick="setExplorerCategory('state_psc')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="state_psc">State PSC</button>
+                <button onclick="setExplorerCategory('admit_cards')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="admit_cards">Admit Cards</button>
+                <button onclick="setExplorerCategory('results')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="results">Results</button>
+                <button onclick="setExplorerCategory('admissions')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="admissions">Admission</button>
+            </div>
+
+            <!-- Jobs Grid / Directory (24 cards per page) -->
+            <div id="explorerJobsContainer" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
+                <!-- Dynamically populated -->
+            </div>
+
+            <!-- Pagination Bar -->
+            <div id="explorerPagination" class="flex flex-col sm:flex-row items-center justify-between gap-4 bg-white border border-neutral-200 rounded-2xl p-4 shadow-xs">
+                <!-- Status text -->
+                <div class="text-xs text-neutral-500 font-medium" id="paginationStatusText">
+                    Showing <span class="font-bold text-neutral-900" id="pageRangeText">1-24</span> of <span class="font-bold text-neutral-900" id="totalCountText">4,453</span> jobs
+                </div>
+
+                <!-- Page Navigation Buttons -->
+                <div class="flex items-center gap-1.5" id="paginationButtons">
+                    <!-- Dynamic buttons -->
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <!-- Footer -->

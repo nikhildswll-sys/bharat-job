@@ -1,0 +1,560 @@
+"""
+Complete UI Redesign & Data Fixer
+- Vector SVG Emblems (SSC, IBPS, Railways, UPSC, Defence, Police, Court)
+- Vector SVG Newspaper Thumbnails (crisp, zero blur)
+- Perfect Notification PDF Extractor (finds PDF links across all buckets)
+- Clean Vacancy & Zone Tables (eliminates ugly raw text blobs)
+- Home Page: Screenshot Layout at top + Full 4,453 Jobs Explorer with 24-item pagination below!
+"""
+
+import os
+import json
+import re
+
+DATA_DIR = "data"
+FRONTEND_DIR = "frontend"
+POSTS_DIR = os.path.join(FRONTEND_DIR, "posts")
+
+os.makedirs(POSTS_DIR, exist_ok=True)
+
+with open(os.path.join(DATA_DIR, "master_index.json"), "r", encoding="utf-8") as f:
+    master = json.load(f)
+
+print(f"Loaded {len(master)} posts from master_index.")
+
+def clean_text(s):
+    if not s: return ""
+    s = re.sub(r'Download Mobile Apps for the Latest\s*Updates?', '', str(s), flags=re.IGNORECASE)
+    s = re.sub(r'Sarkari\s*Result\s*Tools?', '', s, flags=re.IGNORECASE)
+    s = re.sub(r'Sarkari\s*Result', 'Official Portal', s, flags=re.IGNORECASE)
+    s = re.sub(r'SarkariResult\.Com', 'Official Portal', s, flags=re.IGNORECASE)
+    s = re.sub(r'SarkariResult', 'Official Portal', s, flags=re.IGNORECASE)
+    return s.strip(' -|:\n\r\t').replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;')
+
+def get_svg_logo(cat_id, title=""):
+    c = (cat_id or "").lower()
+    t = (title or "").lower()
+    if "ssc" in c or "ssc" in t:
+        return "assets/logo-ssc.svg"
+    elif "bank" in c or "ibps" in t or "sbi" in t or "pnb" in t:
+        return "assets/logo-ibps.svg"
+    elif "railway" in c or "rrb" in t:
+        return "assets/logo-railway.svg"
+    elif "upsc" in c or "upsc" in t:
+        return "assets/logo-upsc.svg"
+    elif "court" in c or "high court" in t or "supreme court" in t or "sci" in t:
+        return "assets/logo-court.svg"
+    elif "police" in c or "police" in t:
+        return "assets/logo-police.svg"
+    elif "defence" in c or "navy" in t or "airforce" in t or "army" in t or "coast guard" in t:
+        return "assets/logo-defence.svg"
+    return "assets/logo-default.svg"
+
+# Extract Best PDF & Action Links
+def extract_action_links(job):
+    imp = job.get('important_links', {})
+    all_l = job.get('all_links', [])
+    
+    apply_url = None
+    notif_pdf = None
+    result_url = None
+    admit_url = None
+    answer_url = None
+    portal_url = None
+    all_valid_links = []
+
+    # Flatten all candidate links
+    all_candidates = []
+    if isinstance(imp, dict):
+        for k, items in imp.items():
+            for it in items:
+                all_candidates.append((k, it))
+    for it in all_l:
+        all_candidates.append(('all', it))
+
+    # Promotional / spam link keywords (only filter promotional or external social links, NEVER real pdfs)
+    promo_unwanted = ['telegram', 'whatsapp', 'play.google', 'apple.com', 'resizer', 'compress', 'age calculator', 'typing-test', 'youtube', 'facebook', 'twitter', 'instagram']
+
+    for bucket, it in all_candidates:
+        u = it.get('url', '').strip()
+        if not u: continue
+        lbl = it.get('label', '')
+        txt = it.get('text', '')
+        u_lower = u.lower()
+        comb = f"{u} {lbl} {txt}".lower()
+
+        # Filter promotional spam
+        if any(w in comb for w in promo_unwanted):
+            continue
+
+        # Skip sarkari homepage or root navigation
+        if u.rstrip('/') in ['https://www.sarkariresult.com', 'http://www.sarkariresult.com', 'https://sarkariresult.com', 'http://sarkariresult.com']:
+            continue
+        if 'sarkariresult.com/latestjob' in u_lower or 'sarkariresult.com/admitcard' in u_lower or 'sarkariresult.com/result' in u_lower:
+            continue
+
+        is_pdf = it.get('is_pdf') or 'pdf' in u_lower or u_lower.endswith('.pdf')
+        clean_lbl = clean_text(lbl or bucket.replace('_', ' ').title())
+        clean_txt = clean_text(txt or ('Download PDF' if is_pdf else 'Click Here'))
+
+        link_obj = {
+            'label': clean_lbl,
+            'text': clean_txt,
+            'url': u,
+            'is_pdf': is_pdf
+        }
+        if not any(x['url'] == u for x in all_valid_links):
+            all_valid_links.append(link_obj)
+
+        # Detect specific buttons
+        if not apply_url and ('apply' in comb or 'registration' in comb or 'otr' in comb):
+            if not is_pdf:
+                apply_url = u
+
+        if not notif_pdf:
+            if ('notification' in comb or 'advt' in comb or 'notice' in comb or 'syllabus' in comb) and is_pdf:
+                notif_pdf = u
+
+        if not result_url and ('result' in comb or 'merit' in comb or 'marks' in comb):
+            result_url = u
+
+        if not admit_url and ('admit' in comb or 'hall ticket' in comb or 'city' in comb):
+            admit_url = u
+
+        if not answer_url and ('answer' in comb or 'key' in comb or 'anskey' in comb):
+            answer_url = u
+
+        if not portal_url and ('official website' in comb or 'portal' in comb or '.gov.in' in u_lower or '.nic.in' in u_lower):
+            if not is_pdf:
+                portal_url = u
+
+    # Fallback for notif_pdf: first PDF found
+    if not notif_pdf:
+        for it in all_valid_links:
+            if it['is_pdf']:
+                notif_pdf = it['url']
+                break
+
+    # Fallback for portal_url: first .gov.in link
+    if not portal_url:
+        for it in all_valid_links:
+            if '.gov.in' in it['url'] or '.nic.in' in it['url']:
+                portal_url = it['url']
+                break
+
+    return apply_url, notif_pdf, result_url, admit_url, answer_url, portal_url, all_valid_links
+
+# Build Clean Vacancy Tables
+def build_vacancy_tables(job):
+    vacancies_raw = job.get('vacancies', [])
+    vac_count = clean_text(job.get('total_vacancies') or 'Multiple Posts')
+
+    post_rows = []
+    zone_rows = []
+
+    skip_words = ['name of post', 'post date', 'important dates', 'short information', 'how to fill', 'click here']
+
+    for r in vacancies_raw:
+        if not isinstance(r, list) or len(r) == 0:
+            continue
+        first_col = str(r[0]).strip().lower()
+        if any(w in first_col for w in skip_words):
+            continue
+        
+        # Skip raw merged text blob row (len > 10 or very long string)
+        if len(r) > 10 or len(str(r[0])) > 100:
+            continue
+
+        if len(r) == 7: # RRB Zone wise row: [RRB Name, UR, OBC, EWS, SC, ST, Total]
+            zone_rows.append([clean_text(x) for x in r])
+        elif len(r) >= 3:
+            post_rows.append({
+                'post': clean_text(r[0]),
+                'seats': clean_text(r[1]),
+                'elig': clean_text(r[2])
+            })
+        elif len(r) == 2:
+            post_rows.append({
+                'post': clean_text(r[0]),
+                'seats': clean_text(r[1]),
+                'elig': 'Refer to Notification'
+            })
+
+    output_html = ""
+
+    # 1. Post-wise Table
+    if post_rows:
+        rows_str = ""
+        for p in post_rows:
+            rows_str += f"""
+            <tr class="border-b border-neutral-100 hover:bg-neutral-50/60 transition-colors">
+                <td class="py-3 px-4 text-xs font-bold text-neutral-900 align-top">{p['post']}</td>
+                <td class="py-3 px-4 text-xs font-bold text-blue-700 whitespace-nowrap align-top">{p['seats']}</td>
+                <td class="py-3 px-4 text-xs text-neutral-600 leading-relaxed align-top">{p['elig']}</td>
+            </tr>
+            """
+        output_html += f"""
+        <div class="overflow-x-auto border border-neutral-200 rounded-2xl bg-white shadow-xs mb-6">
+            <table class="w-full text-left border-collapse">
+                <thead class="bg-neutral-50 border-b border-neutral-200 text-[11px] font-bold text-neutral-500 uppercase tracking-wider">
+                    <tr>
+                        <th class="py-3 px-4">Post Name</th>
+                        <th class="py-3 px-4">Total Vacancies</th>
+                        <th class="py-3 px-4">Eligibility &amp; Qualification</th>
+                    </tr>
+                </thead>
+                <tbody>{rows_str}</tbody>
+            </table>
+        </div>
+        """
+
+    # 2. Zone/Category-wise Table (e.g. for RRB NTPC, SSC GD)
+    if zone_rows:
+        rows_str = ""
+        for z in zone_rows:
+            rows_str += f"""
+            <tr class="border-b border-neutral-100 hover:bg-neutral-50/60 transition-colors">
+                <td class="py-2.5 px-3 text-xs font-bold text-neutral-900">{z[0]}</td>
+                <td class="py-2.5 px-3 text-xs text-neutral-700 text-center">{z[1]}</td>
+                <td class="py-2.5 px-3 text-xs text-neutral-700 text-center">{z[2]}</td>
+                <td class="py-2.5 px-3 text-xs text-neutral-700 text-center">{z[3]}</td>
+                <td class="py-2.5 px-3 text-xs text-neutral-700 text-center">{z[4]}</td>
+                <td class="py-2.5 px-3 text-xs text-neutral-700 text-center">{z[5]}</td>
+                <td class="py-2.5 px-3 text-xs font-bold text-blue-700 text-center">{z[6]}</td>
+            </tr>
+            """
+        output_html += f"""
+        <div class="mt-4">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-600 mb-2">Zone &amp; Category Wise Seat Distribution</h3>
+            <div class="overflow-x-auto border border-neutral-200 rounded-2xl bg-white shadow-xs">
+                <table class="w-full text-left border-collapse">
+                    <thead class="bg-neutral-50 border-b border-neutral-200 text-[11px] font-bold text-neutral-500 uppercase tracking-wider">
+                        <tr>
+                            <th class="py-2.5 px-3">Board / Zone</th>
+                            <th class="py-2.5 px-3 text-center">UR</th>
+                            <th class="py-2.5 px-3 text-center">OBC</th>
+                            <th class="py-2.5 px-3 text-center">EWS</th>
+                            <th class="py-2.5 px-3 text-center">SC</th>
+                            <th class="py-2.5 px-3 text-center">ST</th>
+                            <th class="py-2.5 px-3 text-center font-black text-neutral-900">Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>{rows_str}</tbody>
+                </table>
+            </div>
+        </div>
+        """
+
+    if not output_html:
+        output_html = f"""
+        <div class="p-6 bg-white border border-neutral-200 rounded-2xl text-center shadow-xs">
+            <p class="text-sm font-bold text-neutral-800">Total Announced Vacancies: {vac_count}</p>
+            <p class="text-neutral-400 text-xs mt-1">Please refer to the official notification document below for detailed sub-category breakdown.</p>
+        </div>
+        """
+
+    return output_html
+
+# Render Post Dedicated Page
+def render_post_page(job):
+    slug = job.get('slug') or job.get('id')
+    title = clean_text(job.get('title') or job.get('short_title') or 'Recruitment Notification')
+    org = clean_text(job.get('organization') or 'Government of India')
+    cat = clean_text((job.get('category_id') or 'GOVT').upper())
+    post_date = clean_text(job.get('post_date') or 'Recent')
+    vac = clean_text(job.get('total_vacancies') or 'Multiple Posts')
+    status = clean_text(job.get('status') or 'Active')
+    short_info = clean_text(job.get('short_info') or '')
+    logo_svg = get_svg_logo(job.get('category_id'), job.get('title'))
+
+    apply_url, notif_pdf, result_url, admit_url, answer_url, portal_url, all_valid_links = extract_action_links(job)
+
+    # Big Header Action Buttons
+    action_btns_html = ""
+    if notif_pdf:
+        action_btns_html += f"""
+        <a href="{notif_pdf}" target="_blank" rel="noopener noreferrer" 
+           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-rose-600 hover:bg-rose-700 shadow-sm transition-all hover:scale-[1.02]">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            Download Notification PDF
+        </a>
+        """
+    if apply_url:
+        action_btns_html += f"""
+        <a href="{apply_url}" target="_blank" rel="noopener noreferrer" 
+           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm transition-all hover:scale-[1.02]">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            Apply Online Portal
+        </a>
+        """
+    if result_url:
+        action_btns_html += f"""
+        <a href="{result_url}" target="_blank" rel="noopener noreferrer" 
+           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-blue-600 hover:bg-blue-700 shadow-sm transition-all hover:scale-[1.02]">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            Download Result PDF
+        </a>
+        """
+    if portal_url:
+        action_btns_html += f"""
+        <a href="{portal_url}" target="_blank" rel="noopener noreferrer" 
+           class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-neutral-800 bg-neutral-100 hover:bg-neutral-200 transition-colors">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
+            Official Website
+        </a>
+        """
+
+    # Dates
+    dates = job.get('important_dates', {})
+    dates_html = ""
+    if dates and isinstance(dates, dict):
+        for k, v in dates.items():
+            dates_html += f"""
+            <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
+                <span class="text-neutral-500 text-xs font-medium">{clean_text(k)}</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(v)}</span>
+            </div>
+            """
+    else:
+        dates_html = '<p class="text-neutral-400 text-xs py-2 italic">Refer to notification PDF</p>'
+
+    # Fees
+    fees = job.get('application_fee', {})
+    fees_html = ""
+    if fees and isinstance(fees, dict):
+        for k, v in fees.items():
+            fees_html += f"""
+            <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
+                <span class="text-neutral-500 text-xs font-medium">{clean_text(k)}</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(v)}</span>
+            </div>
+            """
+    else:
+        fees_html = '<p class="text-neutral-400 text-xs py-2 italic">As per recruitment rules</p>'
+
+    # Age limit
+    age = job.get('age_limit', {})
+    age_html = ""
+    if age and isinstance(age, dict):
+        for k, v in age.items():
+            age_html += f"""
+            <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
+                <span class="text-neutral-500 text-xs font-medium">{clean_text(k)}</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(v)}</span>
+            </div>
+            """
+    else:
+        age_html = '<p class="text-neutral-400 text-xs py-2 italic">As per department rules</p>'
+
+    # Clean Table
+    vac_table_html = build_vacancy_tables(job)
+
+    # Links table
+    links_rows_str = ""
+    for l in all_valid_links:
+        badge = '<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-50 text-rose-700 font-bold border border-rose-200">PDF Document</span>' if l['is_pdf'] else '<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 font-bold border border-emerald-200">Official Portal</span>'
+        btn_cls = "bg-rose-50 text-rose-700 hover:bg-rose-100 border border-rose-200" if l['is_pdf'] else "bg-blue-50 text-blue-700 hover:bg-blue-100 border border-blue-200"
+        links_rows_str += f"""
+        <tr class="border-b border-neutral-100 hover:bg-neutral-50/50">
+            <td class="py-3 px-4 text-xs font-bold text-neutral-800">{l['label']}</td>
+            <td class="py-3 px-4 text-xs">{badge}</td>
+            <td class="py-3 px-4 text-xs text-right">
+                <a href="{l['url']}" target="_blank" rel="noopener noreferrer" 
+                   class="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg {btn_cls} transition-colors">
+                    <span>{l['text']}</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </a>
+            </td>
+        </tr>
+        """
+
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{title} &mdash; Bharat Job</title>
+    <meta name="description" content="{title}: Full notification, vacancies, dates, eligibility criteria, and direct official PDF links.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>body {{ font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }}</style>
+</head>
+<body class="bg-[#f8fafc] text-neutral-900 antialiased min-h-screen flex flex-col selection:bg-blue-600 selection:text-white">
+
+    <!-- Top Navigation Header -->
+    <header class="border-b border-neutral-200 bg-white sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <a href="../index.html" class="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center font-bold text-base shadow-sm">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 3L2 9v2h20V9L12 3zm0 3.84L16.27 9H7.73L12 6.84zM4 13h3v6H4v-6zm6 0h4v6h-4v-6zm7 0h3v6h-3v-6zM2 20v2h20v-2H2z"/></svg>
+                </a>
+                <nav class="hidden md:flex items-center gap-2 text-xs font-semibold">
+                    <a href="../index.html" class="bg-blue-600 text-white rounded-lg px-3.5 py-2 flex items-center gap-1.5 shadow-sm">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                        Jobs
+                    </a>
+                    <a href="../index.html#newspaperSection" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors">Newspaper</a>
+                    <a href="../trending.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors">Trending</a>
+                    <a href="../closing-soon.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors">Closing Soon</a>
+                </nav>
+            </div>
+            
+            <div class="flex items-center gap-3">
+                <a href="../index.html" class="text-xs font-bold text-neutral-700 bg-neutral-100 hover:bg-neutral-200 px-3.5 py-2 rounded-xl transition-colors flex items-center gap-1.5">
+                    &larr; Back to Portal
+                </a>
+                <button onclick="window.print()" class="text-xs font-semibold text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-xl border border-neutral-200 bg-white hover:bg-neutral-50 transition-colors">
+                    Print
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="flex-1 max-w-7xl mx-auto px-4 sm:px-6 py-6 w-full">
+        
+        <!-- Breadcrumb Navigation -->
+        <nav class="flex items-center gap-2 text-xs text-neutral-400 mb-5 font-medium">
+            <a href="../index.html" class="hover:text-neutral-900 transition-colors">Home</a>
+            <span>/</span>
+            <span class="text-blue-600 font-bold">{cat}</span>
+            <span>/</span>
+            <span class="text-neutral-600 truncate max-w-md">{title}</span>
+        </nav>
+
+        <!-- Post Hero Banner Card -->
+        <div class="bg-white border border-neutral-200 rounded-3xl p-6 sm:p-8 mb-6 shadow-xs">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-6 border-b border-neutral-100">
+                <div class="flex items-start gap-4">
+                    <img src="../{logo_svg}" alt="Logo" class="w-14 h-14 object-contain rounded-2xl p-1 bg-neutral-50 border border-neutral-200 shrink-0">
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2 mb-2">
+                            <span class="text-[11px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-lg bg-neutral-900 text-white">{cat}</span>
+                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200">{status}</span>
+                            <span class="text-xs text-neutral-400 font-medium ml-2">{post_date}</span>
+                        </div>
+                        <h1 class="text-xl sm:text-2xl font-black text-neutral-900 tracking-tight leading-snug">
+                            {title}
+                        </h1>
+                        <p class="text-xs sm:text-sm font-semibold text-neutral-600 mt-1 flex items-center gap-2">
+                            <span>{org}</span>
+                            <span class="text-neutral-300">&bull;</span>
+                            <span class="text-neutral-900 font-bold bg-neutral-100 px-2.5 py-0.5 rounded-md">Total Posts: {vac}</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Big Direct Action Buttons Bar -->
+            <div class="flex flex-wrap items-center gap-3 pt-6">
+                {action_btns_html if action_btns_html else '<p class="text-xs text-neutral-400 italic">Direct links available below</p>'}
+            </div>
+        </div>
+
+        {f'''<!-- Short Info Alert -->
+        <div class="p-4 bg-blue-50/60 border border-blue-200 rounded-2xl text-xs sm:text-sm text-neutral-800 leading-relaxed mb-6">
+            <strong class="font-bold text-blue-900">Brief Overview:</strong> {short_info}
+        </div>''' if short_info else ''}
+
+        <!-- 3 Info Boxes Grid (Dates, Fees, Age) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-8">
+            <!-- Important Dates -->
+            <div class="p-5 rounded-2xl border border-neutral-200 bg-white shadow-xs">
+                <div class="flex items-center gap-2 pb-3 mb-3 border-b border-neutral-100">
+                    <div class="w-7 h-7 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center font-bold text-xs">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                    </div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900">Important Dates</h3>
+                </div>
+                <div>{dates_html}</div>
+            </div>
+
+            <!-- Application Fees -->
+            <div class="p-5 rounded-2xl border border-neutral-200 bg-white shadow-xs">
+                <div class="flex items-center gap-2 pb-3 mb-3 border-b border-neutral-100">
+                    <div class="w-7 h-7 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-xs">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                    </div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900">Application Fees</h3>
+                </div>
+                <div>{fees_html}</div>
+            </div>
+
+            <!-- Age Limits -->
+            <div class="p-5 rounded-2xl border border-neutral-200 bg-white shadow-xs">
+                <div class="flex items-center gap-2 pb-3 mb-3 border-b border-neutral-100">
+                    <div class="w-7 h-7 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center font-bold text-xs">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+                    </div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900">Age Limits</h3>
+                </div>
+                <div>{age_html}</div>
+            </div>
+        </div>
+
+        <!-- Vacancy Breakdown Section -->
+        <section class="mb-8">
+            <div class="flex items-center justify-between mb-3.5">
+                <h2 class="text-sm font-black uppercase tracking-wide text-neutral-900 flex items-center gap-2">
+                    <span class="w-2 h-4 rounded bg-blue-600"></span>
+                    Vacancy Breakdown &amp; Educational Qualification
+                </h2>
+                <span class="text-xs font-bold text-neutral-600 bg-neutral-100 px-3 py-1 rounded-lg">{vac}</span>
+            </div>
+            {vac_table_html}
+        </section>
+
+        <!-- Official Links Table -->
+        <section class="mb-10">
+            <h2 class="text-sm font-black uppercase tracking-wide text-neutral-900 mb-3.5 flex items-center gap-2">
+                <span class="w-2 h-4 rounded bg-emerald-600"></span>
+                Official Verification Links &amp; PDF Downloads
+            </h2>
+            <div class="overflow-x-auto border border-neutral-200 rounded-2xl bg-white shadow-xs">
+                <table class="w-full text-left border-collapse">
+                    <thead class="bg-neutral-50 border-b border-neutral-200 text-[11px] font-bold text-neutral-500 uppercase tracking-wider">
+                        <tr>
+                            <th class="py-3 px-4">Link Description</th>
+                            <th class="py-3 px-4">Format</th>
+                            <th class="py-3 px-4 text-right">Access Link</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {links_rows_str if links_rows_str else '<tr><td colspan="3" class="p-4 text-xs text-neutral-400 text-center">Refer to official website</td></tr>'}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-neutral-200 bg-white py-8 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
+            <div>
+                <strong class="font-bold text-neutral-800">Bharat Job Portal</strong> &mdash; Modern, verified open-access Indian government recruitment engine.
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="../index.html" class="hover:text-blue-600 font-medium">Home</a>
+                <a href="../trending.html" class="hover:text-blue-600 font-medium">Trending</a>
+                <a href="../closing-soon.html" class="hover:text-blue-600 font-medium">Closing Soon</a>
+                <a href="https://github.com/nikhildswll-sys/bharat-job" target="_blank" class="hover:text-blue-600 font-medium">GitHub Repository</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
+"""
+
+# Regenerate all posts
+p_done = 0
+for p in master:
+    slug = p.get('slug') or p.get('id')
+    if not slug: continue
+    html_page = render_post_page(p)
+    with open(os.path.join(POSTS_DIR, f"{slug}.html"), "w", encoding="utf-8") as f:
+        f.write(html_page)
+    p_done += 1
+
+print(f"[OK] Regenerated {p_done} post pages with clean tables & prominent PDF buttons.")

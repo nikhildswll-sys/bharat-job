@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <circle cx="50" cy="50" r="46" fill="#1e3a8a" stroke="#d97706" stroke-width="4"/>
+  <circle cx="50" cy="50" r="38" fill="#ffffff"/>
+  <!-- Ashoka Pillar Lions Silhouette -->
+  <path d="M46 22h8v4h-8zm-6 4h20v6H40zm2 6h16v18H42zm-8 18h32v4H34zm4 4h24v12H38zm-4 12h32v4H34z" fill="#d97706"/>
+  <!-- Wheel / Chakra -->
+  <circle cx="50" cy="74" r="5" fill="#1e3a8a"/>
+  <text x="50" y="88" font-family="Arial, sans-serif" font-weight="900" font-size="8" fill="#1e3a8a" text-anchor="middle">UPSC</text>
+</svg>

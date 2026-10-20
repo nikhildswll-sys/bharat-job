@@ -1,78 +1,87 @@
 /**
- * Bharat Job Portal — Interactive App Script
- * Powers Real-Time Filtering, Search, and Clickable Rows matching User's UI
+ * Bharat Job Portal — High Performance Interactive Application Script
+ * - Uses Vector SVG Emblems & Sharp Thumbnails
+ * - Renders Top Featured Jobs, Admit Cards, and Results
+ * - Powers Full 4,453 Government Jobs Explorer with 24-item pagination & real-time search
  */
 
 (function () {
     let allJobs = [];
+    let explorerFilteredJobs = [];
+    let currentExplorerPage = 1;
+    const ITEMS_PER_PAGE = 24;
     let currentCategory = 'all';
+    let currentSearchTerm = '';
 
     function init() {
         if (window.BHARAT_JOBS && Array.isArray(window.BHARAT_JOBS)) {
             allJobs = window.BHARAT_JOBS;
-            renderAllSections();
-            bindSearch();
+            startApp();
         } else {
             fetch('data.js')
                 .catch(() => fetch('../data/master_index.json'))
                 .then(r => r.json())
                 .then(data => {
                     allJobs = data;
-                    renderAllSections();
-                    bindSearch();
+                    startApp();
                 })
                 .catch(err => console.error("Data load error:", err));
         }
     }
 
-    function getLogoAndPay(job) {
-        const title = (job.title || '').toLowerCase();
-        const cat = (job.cat || '').toLowerCase();
-
-        let logo = 'assets/logo-ssc.png';
-        let pay = '₹ 25,500 – 81,100';
-        let qual = 'Graduate';
-
-        if (title.includes('cgl') || cat === 'ssc') {
-            logo = 'assets/logo-ssc.png';
-            pay = '₹ 25,500 – 81,100';
-            qual = 'Graduate';
-        } else if (title.includes('po') || title.includes('clerk') || cat.includes('bank')) {
-            logo = 'assets/logo-ibps.png';
-            pay = '₹ 36,000 – 63,800';
-            qual = 'Graduate / Any Degree';
-        } else if (title.includes('ntpc') || title.includes('alp') || cat === 'railways') {
-            logo = 'assets/logo-railway.png';
-            pay = '₹ 19,900 – 63,200';
-            qual = '12th / Graduate';
-        } else if (title.includes('upsc') || title.includes('civil') || cat === 'upsc') {
-            logo = 'assets/logo-upsc.png';
-            pay = '₹ 56,100 – 2,50,000';
-            qual = 'Graduate';
-        } else if (cat === 'defence' || title.includes('army') || title.includes('navy') || title.includes('airforce')) {
-            logo = 'assets/logo-upsc.png';
-            pay = '₹ 21,700 – 69,100';
-            qual = '10th / 12th / Degree';
-        }
-
-        return { logo, pay, qual };
+    function startApp() {
+        renderTopSections();
+        initExplorer();
+        bindSearch();
     }
 
-    function renderLatestJobs(items) {
+    function getSvgLogo(cat, title) {
+        const c = (cat || '').toLowerCase();
+        const t = (title || '').toLowerCase();
+
+        if (c.includes('ssc') || t.includes('ssc') || t.includes('cgl') || t.includes('chsl') || t.includes('mts')) {
+            return 'assets/logo-ssc.svg';
+        } else if (c.includes('bank') || t.includes('ibps') || t.includes('sbi') || t.includes('pnb') || t.includes('po') || t.includes('clerk')) {
+            return 'assets/logo-ibps.svg';
+        } else if (c.includes('railway') || t.includes('railway') || t.includes('rrb') || t.includes('ntpc') || t.includes('alp')) {
+            return 'assets/logo-railway.svg';
+        } else if (c.includes('upsc') || t.includes('upsc') || t.includes('ias') || t.includes('ips') || t.includes('cds') || t.includes('nda')) {
+            return 'assets/logo-upsc.svg';
+        } else if (c.includes('court') || t.includes('court') || t.includes('judiciary') || t.includes('sci')) {
+            return 'assets/logo-court.svg';
+        } else if (c.includes('police') || t.includes('police') || t.includes('constable') || t.includes('si')) {
+            return 'assets/logo-police.svg';
+        } else if (c.includes('defence') || t.includes('army') || t.includes('navy') || t.includes('airforce') || t.includes('agniveer')) {
+            return 'assets/logo-defence.svg';
+        }
+        return 'assets/logo-default.svg';
+    }
+
+    function getPayAndQual(job) {
+        const t = (job.title || '').toLowerCase();
+        const c = (job.cat || '').toLowerCase();
+
+        if (t.includes('cgl') || c === 'ssc') return { pay: '₹ 25,500 – 81,100', qual: 'Graduate' };
+        if (t.includes('po') || c.includes('bank')) return { pay: '₹ 36,000 – 63,800', qual: 'Graduate / Any Degree' };
+        if (t.includes('ntpc') || c === 'railways') return { pay: '₹ 19,900 – 63,200', qual: '12th / Graduate' };
+        if (t.includes('upsc') || c === 'upsc') return { pay: '₹ 56,100 – 2,50,000', qual: 'Graduate' };
+        if (c === 'defence' || t.includes('army')) return { pay: '₹ 21,700 – 69,100', qual: '10th / 12th / Degree' };
+        return { pay: 'As Per Rules', qual: '10th / 12th / Degree' };
+    }
+
+    // Top Featured 6 Jobs
+    function renderFeaturedJobs(items) {
         const container = document.getElementById('latestJobsContainer');
         if (!container) return;
 
         if (!items || items.length === 0) {
-            container.innerHTML = `
-                <div class="py-8 text-center text-neutral-400 text-xs">
-                    No matching government jobs found for this filter.
-                </div>
-            `;
+            container.innerHTML = '<div class="py-8 text-center text-neutral-400 text-xs">No matching jobs found.</div>';
             return;
         }
 
         container.innerHTML = items.slice(0, 6).map(j => {
-            const { logo, pay, qual } = getLogoAndPay(j);
+            const logo = getSvgLogo(j.cat, j.title);
+            const { pay, qual } = getPayAndQual(j);
             const slug = j.id;
             const title = j.title || 'Government Recruitment';
             const org = j.org || 'Official Conducting Body';
@@ -170,64 +179,243 @@
         }).join('');
     }
 
-    function renderAllSections() {
-        // Featured list for Latest Government Jobs
+    function renderTopSections() {
         const featuredJobs = allJobs.filter(j => 
             ['latest_jobs', 'ssc', 'upsc', 'railways', 'banking', 'defence'].includes(j.cat)
         );
-        renderLatestJobs(featuredJobs);
+        renderFeaturedJobs(featuredJobs);
 
-        // Admit cards
         const admitItems = allJobs.filter(j => j.cat === 'admit_cards' || (j.status || '').toLowerCase().includes('admit'));
         renderAdmitCards(admitItems);
 
-        // Results
         const resultItems = allJobs.filter(j => j.cat === 'results' || (j.status || '').toLowerCase().includes('result'));
         renderResults(resultItems);
     }
 
-    window.filterByTab = function (category) {
-        currentCategory = category;
-        if (category === 'all') {
-            renderAllSections();
+    // ==========================================
+    // ALL JOBS EXPLORER & PAGINATION ENGINE
+    // ==========================================
+    function initExplorer() {
+        explorerFilteredJobs = allJobs;
+        currentExplorerPage = 1;
+        updateExplorerView();
+        bindExplorerSearch();
+    }
+
+    function filterExplorerData() {
+        explorerFilteredJobs = allJobs.filter(j => {
+            // Category check
+            if (currentCategory !== 'all') {
+                const c = (j.cat || '').toLowerCase();
+                if (currentCategory === 'banking' && !(c === 'banking' || c === 'banking_ibps')) return false;
+                if (currentCategory === 'defence' && !['army', 'navy', 'airforce', 'coast_guard', 'defence'].includes(c)) return false;
+                if (currentCategory === 'police' && !(c.includes('police') || (j.title || '').toLowerCase().includes('police'))) return false;
+                if (currentCategory !== 'banking' && currentCategory !== 'defence' && currentCategory !== 'police' && c !== currentCategory.toLowerCase()) {
+                    return false;
+                }
+            }
+
+            // Search term check
+            if (currentSearchTerm) {
+                const title = (j.title || '').toLowerCase();
+                const org = (j.org || '').toLowerCase();
+                const cat = (j.cat || '').toLowerCase();
+                if (!title.includes(currentSearchTerm) && !org.includes(currentSearchTerm) && !cat.includes(currentSearchTerm)) {
+                    return false;
+                }
+            }
+
+            return true;
+        });
+
+        currentExplorerPage = 1;
+        updateExplorerView();
+    }
+
+    function updateExplorerView() {
+        const container = document.getElementById('explorerJobsContainer');
+        const counter = document.getElementById('totalJobsCounter');
+        const rangeText = document.getElementById('pageRangeText');
+        const totalText = document.getElementById('totalCountText');
+        const paginationContainer = document.getElementById('paginationButtons');
+
+        if (counter) counter.innerText = allJobs.length.toLocaleString();
+
+        const totalItems = explorerFilteredJobs.length;
+        const totalPages = Math.ceil(totalItems / ITEMS_PER_PAGE) || 1;
+
+        if (currentExplorerPage > totalPages) currentExplorerPage = totalPages;
+        if (currentExplorerPage < 1) currentExplorerPage = 1;
+
+        const startIdx = (currentExplorerPage - 1) * ITEMS_PER_PAGE;
+        const endIdx = Math.min(startIdx + ITEMS_PER_PAGE, totalItems);
+        const currentSlice = explorerFilteredJobs.slice(startIdx, endIdx);
+
+        if (rangeText) rangeText.innerText = totalItems > 0 ? `${(startIdx + 1).toLocaleString()}–${endIdx.toLocaleString()}` : '0';
+        if (totalText) totalText.innerText = totalItems.toLocaleString();
+
+        if (!container) return;
+
+        if (totalItems === 0) {
+            container.innerHTML = `
+                <div class="col-span-full py-12 text-center bg-white rounded-2xl border border-neutral-200 p-8 shadow-xs">
+                    <p class="text-sm font-bold text-neutral-800">No recruitment notices match your search criteria</p>
+                    <p class="text-xs text-neutral-400 mt-1">Try clearing filters or search for another board or exam.</p>
+                </div>
+            `;
+            if (paginationContainer) paginationContainer.innerHTML = '';
             return;
         }
 
-        const filtered = allJobs.filter(j => {
-            const c = (j.cat || '').toLowerCase();
-            if (category === 'banking') return c === 'banking' || c === 'banking_ibps';
-            if (category === 'defence') return ['army', 'navy', 'airforce', 'coast_guard', 'defence'].includes(c);
-            return c === category.toLowerCase();
-        });
+        // Render Cards
+        container.innerHTML = currentSlice.map(j => {
+            const logo = getSvgLogo(j.cat, j.title);
+            const slug = j.id;
+            const title = j.title || 'Government Notification';
+            const org = j.org || 'Official Conducting Body';
+            const cat = (j.cat || 'GOVT').toUpperCase();
+            const dateStr = j.date || 'Recent';
 
-        renderLatestJobs(filtered);
+            return `
+            <div class="bg-white border border-neutral-200/90 hover:border-blue-500 rounded-2xl p-4 flex flex-col justify-between transition-all hover:shadow-md group">
+                <div>
+                    <div class="flex items-start justify-between gap-3 mb-2.5">
+                        <span class="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-md bg-neutral-100 text-neutral-700">
+                            ${cat}
+                        </span>
+                        <span class="text-[10px] text-neutral-400 font-medium">
+                            ${dateStr}
+                        </span>
+                    </div>
 
-        // Smooth scroll to jobs card
-        const el = document.getElementById('latestJobsContainer');
-        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                    <div class="flex items-start gap-3 mb-3">
+                        <img src="${logo}" alt="Logo" class="w-9 h-9 rounded-xl p-1 bg-neutral-50 border border-neutral-200 object-contain shrink-0">
+                        <div class="min-w-0 flex-1">
+                            <h3 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-blue-600 transition-colors line-clamp-2 leading-snug">
+                                <a href="posts/${slug}.html">${title}</a>
+                            </h3>
+                            <p class="text-[11px] text-neutral-500 font-medium truncate mt-0.5">${org}</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-3 border-t border-neutral-100 flex items-center justify-between mt-auto">
+                    <a href="posts/${slug}.html" class="text-xs font-bold text-blue-600 hover:text-blue-800 flex items-center gap-1 transition-colors">
+                        <span>View Details</span>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="posts/${slug}.html" class="bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-bold text-[11px] px-3 py-1.5 rounded-lg border border-emerald-200 transition-colors">
+                        Apply / PDF
+                    </a>
+                </div>
+            </div>
+            `;
+        }).join('');
+
+        // Render Pagination Buttons
+        if (paginationContainer) {
+            let btnsHtml = '';
+
+            // Prev Button
+            btnsHtml += `
+                <button onclick="changeExplorerPage(${currentExplorerPage - 1})" 
+                        class="px-3 py-1.5 rounded-xl border border-neutral-200 text-xs font-bold text-neutral-700 hover:bg-neutral-50 transition-colors ${currentExplorerPage <= 1 ? 'opacity-40 cursor-not-allowed' : ''}" 
+                        ${currentExplorerPage <= 1 ? 'disabled' : ''}>
+                    &larr; Prev
+                </button>
+            `;
+
+            // Smart page buttons window (current +/- 2)
+            let startP = Math.max(1, currentExplorerPage - 2);
+            let endP = Math.min(totalPages, currentExplorerPage + 2);
+
+            if (startP > 1) {
+                btnsHtml += `<button onclick="changeExplorerPage(1)" class="w-8 h-8 rounded-xl border border-neutral-200 text-xs font-bold hover:bg-neutral-50">1</button>`;
+                if (startP > 2) btnsHtml += `<span class="text-neutral-400 text-xs px-1">...</span>`;
+            }
+
+            for (let p = startP; p <= endP; p++) {
+                if (p === currentExplorerPage) {
+                    btnsHtml += `<button class="w-8 h-8 rounded-xl bg-blue-600 text-white text-xs font-bold shadow-xs">${p}</button>`;
+                } else {
+                    btnsHtml += `<button onclick="changeExplorerPage(${p})" class="w-8 h-8 rounded-xl border border-neutral-200 text-xs font-bold text-neutral-700 hover:bg-neutral-50">${p}</button>`;
+                }
+            }
+
+            if (endP < totalPages) {
+                if (endP < totalPages - 1) btnsHtml += `<span class="text-neutral-400 text-xs px-1">...</span>`;
+                btnsHtml += `<button onclick="changeExplorerPage(${totalPages})" class="w-8 h-8 rounded-xl border border-neutral-200 text-xs font-bold hover:bg-neutral-50">${totalPages}</button>`;
+            }
+
+            // Next Button
+            btnsHtml += `
+                <button onclick="changeExplorerPage(${currentExplorerPage + 1})" 
+                        class="px-3 py-1.5 rounded-xl border border-neutral-200 text-xs font-bold text-neutral-700 hover:bg-neutral-50 transition-colors ${currentExplorerPage >= totalPages ? 'opacity-40 cursor-not-allowed' : ''}" 
+                        ${currentExplorerPage >= totalPages ? 'disabled' : ''}>
+                    Next &rarr;
+                </button>
+            `;
+
+            paginationContainer.innerHTML = btnsHtml;
+        }
+    }
+
+    window.changeExplorerPage = function (page) {
+        const totalPages = Math.ceil(explorerFilteredJobs.length / ITEMS_PER_PAGE) || 1;
+        if (page < 1 || page > totalPages) return;
+        currentExplorerPage = page;
+        updateExplorerView();
+
+        const el = document.getElementById('allJobsExplorerSection');
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
     };
 
+    window.setExplorerCategory = function (cat) {
+        currentCategory = cat;
+
+        // Update Pill UI
+        document.querySelectorAll('.exp-cat-btn').forEach(btn => {
+            if (btn.getAttribute('data-cat') === cat) {
+                btn.className = 'exp-cat-btn active bg-blue-600 text-white px-3.5 py-2 rounded-xl transition-all shadow-xs';
+            } else {
+                btn.className = 'exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all';
+            }
+        });
+
+        filterExplorerData();
+    };
+
+    function bindExplorerSearch() {
+        const inp = document.getElementById('explorerSearchInput');
+        if (inp) {
+            inp.addEventListener('input', (e) => {
+                currentSearchTerm = e.target.value.toLowerCase().trim();
+                filterExplorerData();
+            });
+        }
+    }
+
+    // Top Navigation Filter by tab
+    window.filterByTab = function (category) {
+        setExplorerCategory(category);
+        const el = document.getElementById('allJobsExplorerSection');
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+
+    // Hero search trigger
     window.triggerSearch = function () {
         const input = document.getElementById('mainSearchInput');
         if (!input) return;
         const q = input.value.toLowerCase().trim();
+        currentSearchTerm = q;
 
-        if (!q) {
-            renderAllSections();
-            return;
-        }
+        const expInput = document.getElementById('explorerSearchInput');
+        if (expInput) expInput.value = q;
 
-        const matched = allJobs.filter(j => {
-            const title = (j.title || '').toLowerCase();
-            const org = (j.org || '').toLowerCase();
-            const cat = (j.cat || '').toLowerCase();
-            return title.includes(q) || org.includes(q) || cat.includes(q);
-        });
+        filterExplorerData();
 
-        renderLatestJobs(matched);
-
-        const el = document.getElementById('latestJobsContainer');
-        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        const el = document.getElementById('allJobsExplorerSection');
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
     };
 
     function bindSearch() {
