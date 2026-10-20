@@ -3,15 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bharat Job — Official Recruitment, Vacancies & Direct PDF Portal</title>
-    
-    <!-- Meta SEO -->
-    <meta name="description" content="Minimalist, verified Indian government recruitment portal. Direct notification PDFs, vacancies, eligibility, and apply links for UPSC, SSC, Defence, Railways, Police, Results, Admit Cards, and Answer Keys.">
+    <title>Bharat Job &mdash; Official Recruitment, Vacancies & Direct PDF Portal</title>
+    <meta name="description" content="Minimalist, verified Indian government recruitment portal. Direct notification PDFs, vacancies, eligibility, and apply links for UPSC, SSC, Defence, Railways, Police, School Boards, and University Admissions.">
     
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
@@ -24,7 +20,7 @@
 </head>
 <body class="bg-white text-neutral-900 min-h-screen flex flex-col antialiased selection:bg-neutral-900 selection:text-white">
 
-    <!-- Top Minimalist Navigation -->
+    <!-- Top Minimalist Navigation Header -->
     <header class="border-b border-neutral-200 bg-white/95 backdrop-blur sticky top-0 z-40">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
             <a href="index.html" class="flex items-center gap-2.5">
@@ -39,11 +35,16 @@
             
             <div class="flex items-center gap-3">
                 <span id="header-stats" class="hidden sm:inline-flex text-xs font-semibold px-2.5 py-1 rounded bg-neutral-100 text-neutral-600">
-                    4,450+ Notifications • 14,860+ Official PDFs
+                    4,450+ Notifications &bull; 14,860+ Official PDFs
                 </span>
+                <a href="trending.html" class="text-xs font-semibold text-amber-700 hover:text-amber-900 px-2.5 py-1.5 rounded bg-amber-50 border border-amber-200 transition-colors">
+                    🔥 Trending
+                </a>
+                <a href="closing-soon.html" class="text-xs font-semibold text-rose-700 hover:text-rose-900 px-2.5 py-1.5 rounded bg-rose-50 border border-rose-200 transition-colors">
+                    ⏰ Closing Soon
+                </a>
                 <a href="https://github.com/nikhildswll-sys/bharat-job" target="_blank" rel="noopener noreferrer" 
                    class="text-xs font-semibold text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded border border-neutral-200 hover:bg-neutral-50 transition-colors flex items-center gap-1.5">
-                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
                     GitHub
                 </a>
             </div>
@@ -53,121 +54,451 @@
     <!-- Main Container -->
     <main class="flex-1 max-w-6xl mx-auto px-4 sm:px-6 py-8 w-full">
         
-        <!-- Minimalist Hero Header -->
+        <!-- Hero Header -->
         <div class="mb-8 text-center sm:text-left">
             <h1 class="text-3xl sm:text-4xl font-extrabold text-neutral-900 tracking-tight">
-                Government Recruitment & Official Notifications
+                Government Recruitment, Admissions & Boards
             </h1>
             <p class="text-neutral-500 text-sm mt-2 font-medium max-w-3xl">
-                Direct access to verified official recruitment PDFs, vacancies, admit cards, answer keys, and online application links for UPSC, SSC, Defence, Railways, Police, and 50+ boards.
+                Direct access to official recruitment notifications, university admissions (CUET, NEET, JEE), state school boards (HBSE, CBSE, UP Board), admit cards, and verified PDFs.
             </p>
         </div>
 
-        <!-- Search & Control Bar -->
-        <div class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-between mb-6">
-            <!-- Search Input -->
-            <div class="relative flex-1">
-                <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-neutral-400">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+        <!-- 1. Dedicated Showcase: 🔥 Trending Section -->
+        <section class="mb-10 p-5 rounded-2xl bg-neutral-50/70 border border-neutral-200">
+            <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-2">
+                    <span class="text-base font-bold text-neutral-900 flex items-center gap-1.5">
+                        <span>🔥</span> Trending Notifications
+                    </span>
+                    <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">Hot Right Now</span>
                 </div>
-                <input type="text" id="searchInput" 
-                       placeholder="Search by exam name, department, post, or category (e.g. UPSC CDS, NDA, SSC CGL, Agniveer)..." 
-                       class="w-full pl-10 pr-4 py-2.5 text-xs sm:text-sm bg-white border border-neutral-200 rounded-lg focus:outline-none focus:border-neutral-900 transition-colors">
+                <a href="trending.html" class="text-xs font-bold text-neutral-900 hover:text-neutral-600 transition-colors flex items-center gap-1">
+                    <span>View All Trending (25)</span>
+                    <span>&rarr;</span>
+                </a>
             </div>
-
-            <!-- Status Filter Dropdown -->
-            <div class="flex items-center gap-2">
-                <select id="statusFilter" class="px-3 py-2.5 text-xs font-semibold bg-white border border-neutral-200 rounded-lg focus:outline-none focus:border-neutral-900 transition-colors">
-                    <option value="all">All Statuses</option>
-                    <option value="Result Released">Result Released</option>
-                    <option value="Admit Card">Admit Card</option>
-                    <option value="Answer Key">Answer Key</option>
-                    <option value="Apply">Apply Online</option>
-                </select>
-
-                <select id="sortFilter" class="px-3 py-2.5 text-xs font-semibold bg-white border border-neutral-200 rounded-lg focus:outline-none focus:border-neutral-900 transition-colors">
-                    <option value="default">Default Order</option>
-                    <option value="title-asc">Title (A - Z)</option>
-                    <option value="category">By Category</option>
-                </select>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
+                
+    <div class="bg-white border border-neutral-200 hover:border-neutral-400 rounded-xl p-4 flex flex-col justify-between transition-all hover:shadow-[0_2px_12px_rgba(0,0,0,0.03)] group">
+        <div>
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-neutral-900 text-white">RAILWAYS</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200">🔥 Trending</span>
             </div>
-        </div>
-
-        <!-- Category Filter Pills -->
-        <div class="flex items-center gap-2 overflow-x-auto pb-3 mb-6 no-scrollbar text-xs font-semibold">
-            <button class="pill-btn active px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="all">
-                All (<span id="count-all">4453</span>)
-            </button>
-            <button class="pill-btn px-3.5 py-1.5 rounded-full border border-amber-200 bg-amber-50/50 text-amber-800 whitespace-nowrap hover:border-amber-400 transition-colors" data-category="trending">
-                🔥 Trending (<span id="count-trending">25</span>)
-            </button>
-            <button class="pill-btn px-3.5 py-1.5 rounded-full border border-rose-200 bg-rose-50/50 text-rose-800 whitespace-nowrap hover:border-rose-400 transition-colors" data-category="closing">
-                ⏰ Closing Soon (<span id="count-closing">100+</span>)
-            </button>
-            <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="admission">
-                🏫 University Admissions (<span id="count-admission">472</span>)
-            </button>
-            <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="school_board">
-                🎓 School Boards & HBSE/CBSE (<span id="count-school_board">162</span>)
-            </button>
-            <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="banking">
-                🏦 Banking & IBPS (<span id="count-banking">296</span>)
-            </button>
-            <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="outsourcing">
-                🏢 Outsourcing & Anganwadi (<span id="count-outsourcing">26</span>)
-            </button>
-            <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="syllabus">
-                📜 Exam Syllabus (<span id="count-syllabus">55</span>)
-            </button>
-            <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="important">
-                📑 Scholarships & CCC (<span id="count-important">31</span>)
-            </button>
-            <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="upsc">
-                UPSC (<span id="count-upsc">131</span>)
-            </button>
-            <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="ssc">
-                SSC (<span id="count-ssc">425</span>)
-            </button>
-            <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="railways">
-                Railways (<span id="count-railways">175</span>)
-            </button>
-            <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="defence">
-                Defence (<span id="count-defence">272</span>)
-            </button>
-            <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="police">
-                Police (<span id="count-police">35</span>)
-            </button>
-            <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="results">
-                Results (<span id="count-results">71</span>)
-            </button>
-            <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="admit_cards">
-                Admit Cards (<span id="count-admit_cards">118</span>)
-            </button>
-            <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="answer_keys">
-                Answer Keys (<span id="count-answer_keys">13</span>)
-            </button>
-        </div>
-
-        <!-- Result Status Counter -->
-        <div class="flex items-center justify-between text-xs text-neutral-500 font-medium mb-4">
-            <span id="results-count">Showing 145 notifications</span>
-            <span class="text-neutral-400">Click any card to open its dedicated page</span>
-        </div>
-
-        <!-- Job Cards Grid -->
-        <div id="jobsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-            <!-- Dynamic Job Cards injected by JavaScript -->
-            <div class="col-span-full py-16 text-center text-neutral-400 text-sm">
-                Loading notifications...
+            <h4 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-snug mb-2">
+                <a href="posts/rrb-ntpc-graduate-cen-06-2026.html">Railway RRB Non Technical Popular Categories NTPC Graduate Level CEN 06/2026 Recruitment 2026 for 3548 Post</a>
+            </h4>
+            <div class="text-[11px] text-neutral-500 flex items-center gap-1.5 mb-3">
+                <span class="truncate max-w-[160px]">Indian Railways (RRB/RRC)</span>
+                <span class="text-neutral-300">•</span>
+                <span class="text-neutral-400 font-mono text-[10px]">12 October 2026</span>
             </div>
         </div>
-
-        <!-- No Results Found State -->
-        <div id="noResults" class="hidden py-16 text-center">
-            <svg class="w-12 h-12 text-neutral-300 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-            <h3 class="text-sm font-bold text-neutral-900 mb-1">No matching notifications found</h3>
-            <p class="text-xs text-neutral-500">Try modifying your search query or selecting a different category filter.</p>
+        <div class="pt-3 border-t border-neutral-100 flex items-center justify-between gap-2">
+            <span class="text-[10px] font-semibold text-neutral-700 bg-neutral-50 border border-neutral-200 px-2 py-0.5 rounded truncate max-w-[120px]">3548 Post</span>
+            <div class="flex items-center gap-1.5">
+                <a href="https://doc.sarkariresults.org.in/RRB_NTPC_06_2026_Exam_Date.pdf" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold px-2 py-1 rounded bg-neutral-100 hover:bg-neutral-200 text-neutral-700 transition-colors">PDF</a>
+                <a href="posts/rrb-ntpc-graduate-cen-06-2026.html" class="text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-900 hover:text-white px-2.5 py-1 rounded transition-colors">Details &rarr;</a>
+            </div>
         </div>
+    </div>
+    
+    <div class="bg-white border border-neutral-200 hover:border-neutral-400 rounded-xl p-4 flex flex-col justify-between transition-all hover:shadow-[0_2px_12px_rgba(0,0,0,0.03)] group">
+        <div>
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-neutral-900 text-white">BANKING_IBPS</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200">🔥 Trending</span>
+            </div>
+            <h4 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-snug mb-2">
+                <a href="posts/sbi-clerk-backlog-aug26.html">State Bank of India SBI Junior Associates Clerk Recruitment 2026 : Pre Result, Mains Admit Card for 1538 Backlog Post</a>
+            </h4>
+            <div class="text-[11px] text-neutral-500 flex items-center gap-1.5 mb-3">
+                <span class="truncate max-w-[160px]">Banking Sector (IBPS / SBI / RBI)</span>
+                <span class="text-neutral-300">•</span>
+                <span class="text-neutral-400 font-mono text-[10px]">19 October 2026</span>
+            </div>
+        </div>
+        <div class="pt-3 border-t border-neutral-100 flex items-center justify-between gap-2">
+            <span class="text-[10px] font-semibold text-neutral-700 bg-neutral-50 border border-neutral-200 px-2 py-0.5 rounded truncate max-w-[120px]">1538 Post</span>
+            <div class="flex items-center gap-1.5">
+                <a href="https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Backlog_Detailed_Advt_ENG.pdf" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold px-2 py-1 rounded bg-neutral-100 hover:bg-neutral-200 text-neutral-700 transition-colors">PDF</a>
+                <a href="posts/sbi-clerk-backlog-aug26.html" class="text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-900 hover:text-white px-2.5 py-1 rounded transition-colors">Details &rarr;</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="bg-white border border-neutral-200 hover:border-neutral-400 rounded-xl p-4 flex flex-col justify-between transition-all hover:shadow-[0_2px_12px_rgba(0,0,0,0.03)] group">
+        <div>
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-neutral-900 text-white">RAILWAYS</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200">🔥 Trending</span>
+            </div>
+            <h4 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-snug mb-2">
+                <a href="posts/railway-rrb-paramedical-cen-05-2026.html">Railway RRB Paramedical Categories CEN 05/2026 Recruitment 2026 Apply Online for 590 Post</a>
+            </h4>
+            <div class="text-[11px] text-neutral-500 flex items-center gap-1.5 mb-3">
+                <span class="truncate max-w-[160px]">Indian Railways (RRB/RRC)</span>
+                <span class="text-neutral-300">•</span>
+                <span class="text-neutral-400 font-mono text-[10px]">14 September 2026</span>
+            </div>
+        </div>
+        <div class="pt-3 border-t border-neutral-100 flex items-center justify-between gap-2">
+            <span class="text-[10px] font-semibold text-neutral-700 bg-neutral-50 border border-neutral-200 px-2 py-0.5 rounded truncate max-w-[120px]">590 Post</span>
+            <div class="flex items-center gap-1.5">
+                <a href="https://doc.sarkariresults.org.in/Railway_Paramedical_CEN_05_2026_Notification.pdf" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold px-2 py-1 rounded bg-neutral-100 hover:bg-neutral-200 text-neutral-700 transition-colors">PDF</a>
+                <a href="posts/railway-rrb-paramedical-cen-05-2026.html" class="text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-900 hover:text-white px-2.5 py-1 rounded transition-colors">Details &rarr;</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="bg-white border border-neutral-200 hover:border-neutral-400 rounded-xl p-4 flex flex-col justify-between transition-all hover:shadow-[0_2px_12px_rgba(0,0,0,0.03)] group">
+        <div>
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-neutral-900 text-white">ARMY</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200">🔥 Trending</span>
+            </div>
+            <h4 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-snug mb-2">
+                <a href="posts/army-tgc-145-sep26.html">Army Technical Graduate Courses TGC 145 July 2027 Batch Apply Online Form 2026</a>
+            </h4>
+            <div class="text-[11px] text-neutral-500 flex items-center gap-1.5 mb-3">
+                <span class="truncate max-w-[160px]">Indian Army</span>
+                <span class="text-neutral-300">•</span>
+                <span class="text-neutral-400 font-mono text-[10px]">07 October 2026</span>
+            </div>
+        </div>
+        <div class="pt-3 border-t border-neutral-100 flex items-center justify-between gap-2">
+            <span class="text-[10px] font-semibold text-neutral-700 bg-neutral-50 border border-neutral-200 px-2 py-0.5 rounded truncate max-w-[120px]">Multiple Posts</span>
+            <div class="flex items-center gap-1.5">
+                <a href="https://doc.sarkariresults.org.in/Army_TGC_145_Notification.pdf" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold px-2 py-1 rounded bg-neutral-100 hover:bg-neutral-200 text-neutral-700 transition-colors">PDF</a>
+                <a href="posts/army-tgc-145-sep26.html" class="text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-900 hover:text-white px-2.5 py-1 rounded transition-colors">Details &rarr;</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="bg-white border border-neutral-200 hover:border-neutral-400 rounded-xl p-4 flex flex-col justify-between transition-all hover:shadow-[0_2px_12px_rgba(0,0,0,0.03)] group">
+        <div>
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-neutral-900 text-white">UPSC</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200">🔥 Trending</span>
+            </div>
+            <h4 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-snug mb-2">
+                <a href="posts/upsc-cds-ii-exam-2026.html">UPSC Combined Defence Service CDS II Recruitment 2026 Result</a>
+            </h4>
+            <div class="text-[11px] text-neutral-500 flex items-center gap-1.5 mb-3">
+                <span class="truncate max-w-[160px]">Union Public Service Commission (UPSC)</span>
+                <span class="text-neutral-300">•</span>
+                <span class="text-neutral-400 font-mono text-[10px]">19 October 2026</span>
+            </div>
+        </div>
+        <div class="pt-3 border-t border-neutral-100 flex items-center justify-between gap-2">
+            <span class="text-[10px] font-semibold text-neutral-700 bg-neutral-50 border border-neutral-200 px-2 py-0.5 rounded truncate max-w-[120px]">451 Post</span>
+            <div class="flex items-center gap-1.5">
+                <a href="https://upsc.gov.in/sites/default/files/Notif-CDS-II-2026-Engl-200526.pdf" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold px-2 py-1 rounded bg-neutral-100 hover:bg-neutral-200 text-neutral-700 transition-colors">PDF</a>
+                <a href="posts/upsc-cds-ii-exam-2026.html" class="text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-900 hover:text-white px-2.5 py-1 rounded transition-colors">Details &rarr;</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="bg-white border border-neutral-200 hover:border-neutral-400 rounded-xl p-4 flex flex-col justify-between transition-all hover:shadow-[0_2px_12px_rgba(0,0,0,0.03)] group">
+        <div>
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-neutral-900 text-white">RESULTS</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200">🔥 Trending</span>
+            </div>
+            <h4 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-snug mb-2">
+                <a href="posts/uppsc-lt-grade-teacher-2025.html">UPPSC Assistant Grade LT Grade Teacher Recruitment 2025 Mains Result 2026</a>
+            </h4>
+            <div class="text-[11px] text-neutral-500 flex items-center gap-1.5 mb-3">
+                <span class="truncate max-w-[160px]">UPPSC Assistant Grade LT Grade Teacher</span>
+                <span class="text-neutral-300">•</span>
+                <span class="text-neutral-400 font-mono text-[10px]">Download Mobile Apps for Latest Updates</span>
+            </div>
+        </div>
+        <div class="pt-3 border-t border-neutral-100 flex items-center justify-between gap-2">
+            <span class="text-[10px] font-semibold text-neutral-700 bg-neutral-50 border border-neutral-200 px-2 py-0.5 rounded truncate max-w-[120px]">7466 Post</span>
+            <div class="flex items-center gap-1.5">
+                <a href="https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagmtuZKZH/Den5mpgVQnK5yB" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold px-2 py-1 rounded bg-neutral-100 hover:bg-neutral-200 text-neutral-700 transition-colors">PDF</a>
+                <a href="posts/uppsc-lt-grade-teacher-2025.html" class="text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-900 hover:text-white px-2.5 py-1 rounded transition-colors">Details &rarr;</a>
+            </div>
+        </div>
+    </div>
+    
+            </div>
+        </section>
+
+        <!-- 2. Dedicated Showcase: ⏰ Closing Soon Section -->
+        <section class="mb-12 p-5 rounded-2xl bg-neutral-50/70 border border-neutral-200">
+            <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-2">
+                    <span class="text-base font-bold text-neutral-900 flex items-center gap-1.5">
+                        <span>⏰</span> Closing Soon &bull; Last Date Reminder
+                    </span>
+                    <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-rose-100 text-rose-800">Ending Soon</span>
+                </div>
+                <a href="closing-soon.html" class="text-xs font-bold text-neutral-900 hover:text-neutral-600 transition-colors flex items-center gap-1">
+                    <span>View All Closing Soon (194)</span>
+                    <span>&rarr;</span>
+                </a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
+                
+    <div class="bg-white border border-neutral-200 hover:border-neutral-400 rounded-xl p-4 flex flex-col justify-between transition-all hover:shadow-[0_2px_12px_rgba(0,0,0,0.03)] group">
+        <div>
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-neutral-900 text-white">BANKING_IBPS</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-rose-50 text-rose-700 border border-rose-200">⏰ Closing Soon</span>
+            </div>
+            <h4 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-snug mb-2">
+                <a href="posts/canara-bank-apprentices-sep26.html">Canara Bank Apprentice Recruitment 2026 Apply Online for 3500 Post</a>
+            </h4>
+            <div class="text-[11px] text-neutral-500 flex items-center gap-1.5 mb-3">
+                <span class="truncate max-w-[160px]">Canara Bank Apprentice</span>
+                <span class="text-neutral-300">•</span>
+                <span class="text-neutral-400 font-mono text-[10px]">01 October  2026</span>
+            </div>
+        </div>
+        <div class="pt-3 border-t border-neutral-100 flex items-center justify-between gap-2">
+            <span class="text-[10px] font-semibold text-neutral-700 bg-neutral-50 border border-neutral-200 px-2 py-0.5 rounded truncate max-w-[120px]">3500 Post</span>
+            <div class="flex items-center gap-1.5">
+                <a href="https://doc.sarkariresults.org.in/Canara_Bank_Apprentices_Notification_28092026.pdf" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold px-2 py-1 rounded bg-neutral-100 hover:bg-neutral-200 text-neutral-700 transition-colors">PDF</a>
+                <a href="posts/canara-bank-apprentices-sep26.html" class="text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-900 hover:text-white px-2.5 py-1 rounded transition-colors">Details &rarr;</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="bg-white border border-neutral-200 hover:border-neutral-400 rounded-xl p-4 flex flex-col justify-between transition-all hover:shadow-[0_2px_12px_rgba(0,0,0,0.03)] group">
+        <div>
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-neutral-900 text-white">BANKING_IBPS</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-rose-50 text-rose-700 border border-rose-200">⏰ Closing Soon</span>
+            </div>
+            <h4 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-snug mb-2">
+                <a href="posts/sbi-sco-sep26.html">State Bank of India SBI Specialist Cadre Officer SCO Recruitment 2026 Apply Online for 207 Post</a>
+            </h4>
+            <div class="text-[11px] text-neutral-500 flex items-center gap-1.5 mb-3">
+                <span class="truncate max-w-[160px]">Banking Sector (IBPS / SBI / RBI)</span>
+                <span class="text-neutral-300">•</span>
+                <span class="text-neutral-400 font-mono text-[10px]">25 September 2026</span>
+            </div>
+        </div>
+        <div class="pt-3 border-t border-neutral-100 flex items-center justify-between gap-2">
+            <span class="text-[10px] font-semibold text-neutral-700 bg-neutral-50 border border-neutral-200 px-2 py-0.5 rounded truncate max-w-[120px]">207 Post</span>
+            <div class="flex items-center gap-1.5">
+                <a href="https://sbi.bank.in/documents/77530/57941334/03092026_1_Advt+_Wealth+MGMT_04.09.2026.pdf/d2fd7bab-0791-b62b-61d3-8f46c2cb3ec6?t=1788439145915" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold px-2 py-1 rounded bg-neutral-100 hover:bg-neutral-200 text-neutral-700 transition-colors">PDF</a>
+                <a href="posts/sbi-sco-sep26.html" class="text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-900 hover:text-white px-2.5 py-1 rounded transition-colors">Details &rarr;</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="bg-white border border-neutral-200 hover:border-neutral-400 rounded-xl p-4 flex flex-col justify-between transition-all hover:shadow-[0_2px_12px_rgba(0,0,0,0.03)] group">
+        <div>
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-neutral-900 text-white">BANKING_IBPS</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-rose-50 text-rose-700 border border-rose-200">⏰ Closing Soon</span>
+            </div>
+            <h4 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-snug mb-2">
+                <a href="posts/ibps-rrb-15th-august26.html">IBPS Rural Regional Bank (Gramin Bank) RRB 15th Recruitment 2026 : Office Assistant, Officer Scale I, II, III Correction / Edit Form for 13706 Post</a>
+            </h4>
+            <div class="text-[11px] text-neutral-500 flex items-center gap-1.5 mb-3">
+                <span class="truncate max-w-[160px]">Indian Railways (RRB/RRC)</span>
+                <span class="text-neutral-300">•</span>
+                <span class="text-neutral-400 font-mono text-[10px]">Download Updated Vacancy Details Click Here</span>
+            </div>
+        </div>
+        <div class="pt-3 border-t border-neutral-100 flex items-center justify-between gap-2">
+            <span class="text-[10px] font-semibold text-neutral-700 bg-neutral-50 border border-neutral-200 px-2 py-0.5 rounded truncate max-w-[120px]">13706 Post</span>
+            <div class="flex items-center gap-1.5">
+                <a href="https://doc.sarkariresults.org.in/IBPS_SarkariResult.Com_CRP-RRBs-XV-notification%20(1).pdf" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold px-2 py-1 rounded bg-neutral-100 hover:bg-neutral-200 text-neutral-700 transition-colors">PDF</a>
+                <a href="posts/ibps-rrb-15th-august26.html" class="text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-900 hover:text-white px-2.5 py-1 rounded transition-colors">Details &rarr;</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="bg-white border border-neutral-200 hover:border-neutral-400 rounded-xl p-4 flex flex-col justify-between transition-all hover:shadow-[0_2px_12px_rgba(0,0,0,0.03)] group">
+        <div>
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-neutral-900 text-white">LATEST_JOBS</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-rose-50 text-rose-700 border border-rose-200">⏰ Closing Soon</span>
+            </div>
+            <h4 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-snug mb-2">
+                <a href="posts/bank-of-india-so-sep26.html">Bank of India BOI Specialist Officers SO Recruitment 2026 Apply Online for 205 Post</a>
+            </h4>
+            <div class="text-[11px] text-neutral-500 flex items-center gap-1.5 mb-3">
+                <span class="truncate max-w-[160px]">Bank of India BOI Specialist Officers SO</span>
+                <span class="text-neutral-300">•</span>
+                <span class="text-neutral-400 font-mono text-[10px]">25 September 2026</span>
+            </div>
+        </div>
+        <div class="pt-3 border-t border-neutral-100 flex items-center justify-between gap-2">
+            <span class="text-[10px] font-semibold text-neutral-700 bg-neutral-50 border border-neutral-200 px-2 py-0.5 rounded truncate max-w-[120px]">205 Post</span>
+            <div class="flex items-center gap-1.5">
+                <a href="https://bankofindia.bank.in/documents/20121/28761619/FINAL_NOTICE_SPECIALIST_OFFICER-01082026.pdf" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold px-2 py-1 rounded bg-neutral-100 hover:bg-neutral-200 text-neutral-700 transition-colors">PDF</a>
+                <a href="posts/bank-of-india-so-sep26.html" class="text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-900 hover:text-white px-2.5 py-1 rounded transition-colors">Details &rarr;</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="bg-white border border-neutral-200 hover:border-neutral-400 rounded-xl p-4 flex flex-col justify-between transition-all hover:shadow-[0_2px_12px_rgba(0,0,0,0.03)] group">
+        <div>
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-neutral-900 text-white">LATEST_JOBS</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-rose-50 text-rose-700 border border-rose-200">⏰ Closing Soon</span>
+            </div>
+            <h4 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-snug mb-2">
+                <a href="posts/dav-staff-teaching-non-teaching-oct26.html">DAV Staff Recruitment 2026 Apply Online for Teaching and Non Teaching Post</a>
+            </h4>
+            <div class="text-[11px] text-neutral-500 flex items-center gap-1.5 mb-3">
+                <span class="truncate max-w-[160px]">DAV Staff</span>
+                <span class="text-neutral-300">•</span>
+                <span class="text-neutral-400 font-mono text-[10px]">09 October 2026</span>
+            </div>
+        </div>
+        <div class="pt-3 border-t border-neutral-100 flex items-center justify-between gap-2">
+            <span class="text-[10px] font-semibold text-neutral-700 bg-neutral-50 border border-neutral-200 px-2 py-0.5 rounded truncate max-w-[120px]">Multiple Posts</span>
+            <div class="flex items-center gap-1.5">
+                
+                <a href="posts/dav-staff-teaching-non-teaching-oct26.html" class="text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-900 hover:text-white px-2.5 py-1 rounded transition-colors">Details &rarr;</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="bg-white border border-neutral-200 hover:border-neutral-400 rounded-xl p-4 flex flex-col justify-between transition-all hover:shadow-[0_2px_12px_rgba(0,0,0,0.03)] group">
+        <div>
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-neutral-900 text-white">LATEST_JOBS</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-rose-50 text-rose-700 border border-rose-200">⏰ Closing Soon</span>
+            </div>
+            <h4 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-snug mb-2">
+                <a href="posts/btsc-touring-veterinary-sep26.html">Bihar BTSC Touring Veterinary Officer Recruitment 2026 Apply Online for 787 Post</a>
+            </h4>
+            <div class="text-[11px] text-neutral-500 flex items-center gap-1.5 mb-3">
+                <span class="truncate max-w-[160px]">Bihar BTSC Touring Veterinary Officer</span>
+                <span class="text-neutral-300">•</span>
+                <span class="text-neutral-400 font-mono text-[10px]">25 September 2026</span>
+            </div>
+        </div>
+        <div class="pt-3 border-t border-neutral-100 flex items-center justify-between gap-2">
+            <span class="text-[10px] font-semibold text-neutral-700 bg-neutral-50 border border-neutral-200 px-2 py-0.5 rounded truncate max-w-[120px]">787 Post</span>
+            <div class="flex items-center gap-1.5">
+                <a href="https://jobjhalak.com/wp-content/uploads/2026/09/BTSC-Touring-Veterinary-Officer-Notification-2026.pdf" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold px-2 py-1 rounded bg-neutral-100 hover:bg-neutral-200 text-neutral-700 transition-colors">PDF</a>
+                <a href="posts/btsc-touring-veterinary-sep26.html" class="text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-900 hover:text-white px-2.5 py-1 rounded transition-colors">Details &rarr;</a>
+            </div>
+        </div>
+    </div>
+    
+            </div>
+        </section>
+
+        <!-- 3. All Notifications Explorer with Pagination -->
+        <section id="exploreSection" class="border-t border-neutral-200 pt-8">
+            <div class="flex items-center justify-between mb-6">
+                <div>
+                    <h2 class="text-xl font-extrabold text-neutral-900 tracking-tight">Browse All Notifications</h2>
+                    <p class="text-xs text-neutral-500 mt-0.5">Showing 24 recruitments per page for lightning fast performance</p>
+                </div>
+            </div>
+
+            <!-- Search & Filter Controls -->
+            <div class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-between mb-6">
+                <!-- Search Input -->
+                <div class="relative flex-1">
+                    <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-neutral-400">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                    </div>
+                    <input type="text" id="searchInput" 
+                           placeholder="Search by exam name, department, state board (e.g. UPSC, SSC, CUET, HBSE, Army)..." 
+                           class="w-full pl-10 pr-4 py-2.5 text-xs sm:text-sm bg-white border border-neutral-200 rounded-lg focus:outline-none focus:border-neutral-900 transition-colors">
+                </div>
+
+                <!-- Dropdowns -->
+                <div class="flex items-center gap-2">
+                    <select id="statusFilter" class="px-3 py-2.5 text-xs font-semibold bg-white border border-neutral-200 rounded-lg focus:outline-none focus:border-neutral-900 transition-colors">
+                        <option value="all">All Statuses</option>
+                        <option value="Result Released">Result Released</option>
+                        <option value="Admit Card">Admit Card</option>
+                        <option value="Answer Key">Answer Key</option>
+                        <option value="Apply">Apply Online</option>
+                    </select>
+
+                    <select id="sortFilter" class="px-3 py-2.5 text-xs font-semibold bg-white border border-neutral-200 rounded-lg focus:outline-none focus:border-neutral-900 transition-colors">
+                        <option value="default">Default Order</option>
+                        <option value="title-asc">Title (A &rarr; Z)</option>
+                        <option value="category">By Category</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Category Filter Pills -->
+            <div class="flex items-center gap-2 overflow-x-auto pb-3 mb-6 no-scrollbar text-xs font-semibold">
+                <button class="pill-btn active px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="all">
+                    All (<span id="count-all">4453</span>)
+                </button>
+                <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="admission">
+                    🏫 University Admissions (<span id="count-admission">472</span>)
+                </button>
+                <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="school_board">
+                    🎓 School Boards &bull; HBSE/CBSE (<span id="count-school_board">162</span>)
+                </button>
+                <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="banking">
+                    🏦 Banking &bull; SBI/IBPS (<span id="count-banking">296</span>)
+                </button>
+                <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="upsc">
+                    🏛️ UPSC (<span id="count-upsc">131</span>)
+                </button>
+                <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="ssc">
+                    🏢 SSC (<span id="count-ssc">425</span>)
+                </button>
+                <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="railways">
+                    🚆 Railways (<span id="count-railways">175</span>)
+                </button>
+                <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="defence">
+                    🎖️ Defence &bull; Army/Navy/IAF (<span id="count-defence">272</span>)
+                </button>
+                <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="outsourcing">
+                    🏢 Outsourcing &bull; Anganwadi (<span id="count-outsourcing">26</span>)
+                </button>
+                <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="syllabus">
+                    📜 Exam Syllabus (<span id="count-syllabus">55</span>)
+                </button>
+                <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="important">
+                    📑 Scholarships &bull; CCC (<span id="count-important">31</span>)
+                </button>
+                <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="results">
+                    📊 Results (<span id="count-results">71</span>)
+                </button>
+                <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="admit_cards">
+                    🎟️ Admit Cards (<span id="count-admit_cards">118</span>)
+                </button>
+                <button class="pill-btn px-3.5 py-1.5 rounded-full border border-neutral-200 bg-white text-neutral-700 whitespace-nowrap hover:border-neutral-400 transition-colors" data-category="answer_keys">
+                    🔑 Answer Keys (<span id="count-answer_keys">13</span>)
+                </button>
+            </div>
+
+            <!-- Result Count & Pagination Summary -->
+            <div class="flex items-center justify-between text-xs text-neutral-500 font-medium mb-4">
+                <span id="results-count">Showing 1&ndash;24 of 4,453 notifications</span>
+                <span class="text-neutral-400">Click any card to open its dedicated page</span>
+            </div>
+
+            <!-- Job Cards Grid (24 items max per page) -->
+            <div id="jobsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="col-span-full py-12 text-center text-neutral-400 text-sm">
+                    Loading notifications...
+                </div>
+            </div>
+
+            <!-- Pagination Bar -->
+            <div id="paginationBar" class="flex flex-wrap items-center justify-center gap-2 mt-8 pt-6 border-t border-neutral-100">
+                <!-- Injected via JavaScript -->
+            </div>
+
+            <!-- No Results State -->
+            <div id="noResults" class="hidden py-16 text-center">
+                <h3 class="text-sm font-bold text-neutral-900 mb-1">No matching notifications found</h3>
+                <p class="text-xs text-neutral-500">Try modifying your search query or selecting a different category filter.</p>
+            </div>
+        </section>
 
     </main>
 
@@ -175,16 +506,18 @@
     <footer class="border-t border-neutral-200 bg-neutral-50 py-8 mt-auto">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
             <div>
-                <span class="font-bold text-neutral-800">Bharat Job Portal</span> — Minimalist open-access recruitment index with 145+ job posts and 854+ direct verified PDF links.
+                <span class="font-bold text-neutral-800">Bharat Job Portal</span> &mdash; Minimalist open-access recruitment index with 4,453 posts and 14,860+ verified PDF links.
             </div>
             <div class="flex items-center gap-4">
                 <a href="index.html" class="hover:text-neutral-900 transition-colors font-medium">Home</a>
+                <a href="trending.html" class="hover:text-neutral-900 transition-colors font-medium">Trending</a>
+                <a href="closing-soon.html" class="hover:text-neutral-900 transition-colors font-medium">Closing Soon</a>
                 <a href="https://github.com/nikhildswll-sys/bharat-job" target="_blank" class="hover:text-neutral-900 transition-colors font-medium">GitHub Repository</a>
             </div>
         </div>
     </footer>
 
-    <!-- Data & App Scripts -->
+    <!-- Scripts -->
     <script src="data.js"></script>
     <script src="app.js"></script>
 </body>
