@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "rozgarone",
     "public": "frontend",
     "ignore": [
       "firebase.json",
@@ -7,6 +8,26 @@
       "**/node_modules/**"
     ],
     "cleanUrls": true,
-    "trailingSlash": false
+    "trailingSlash": false,
+    "headers": [
+      {
+        "source": "**/*.@(jpg|jpeg|gif|png|svg|webp|js|css|woff2)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "max-age=604800, public"
+          }
+        ]
+      },
+      {
+        "source": "**/*.@(html|json)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "max-age=300, public, must-revalidate"
+          }
+        ]
+      }
+    ]
   }
 }

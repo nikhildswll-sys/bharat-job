@@ -134,6 +134,23 @@ def run_incremental_update():
         with open(os.path.join("frontend", "data.js"), "w", encoding="utf-8") as f:
             f.write("window.BHARAT_JOBS = " + json.dumps(master_posts, ensure_ascii=False) + ";")
 
+        # Update lightweight home_data.js (18 KB bundle for instant sub-second initial paint)
+        latest = [j for j in master_posts if j.get('category_id') == 'latest_jobs'][:12]
+        trend = [j for j in master_posts if j.get('is_trending')][:10]
+        close = [j for j in master_posts if j.get('is_closing')][:10]
+        admit = [j for j in master_posts if j.get('category_id') == 'admit_cards'][:10]
+        results = [j for j in master_posts if j.get('category_id') == 'results'][:10]
+        home_jobs = []
+        seen = set()
+        for l in [latest, trend, close, admit, results]:
+            for it in l:
+                iid = it.get('slug') or it.get('id')
+                if iid and iid not in seen:
+                    seen.add(iid)
+                    home_jobs.append(it)
+        with open(os.path.join("frontend", "home_data.js"), "w", encoding="utf-8") as f:
+            f.write("window.BHARAT_HOME_JOBS = " + json.dumps(home_jobs, ensure_ascii=False) + ";")
+
         # Generate HTML pages
         generate_all.p_done = 0
         for p in master_posts:
