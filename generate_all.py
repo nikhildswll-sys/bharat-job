@@ -573,6 +573,8 @@ def render_post_page(job):
         </div>
     </footer>
 
+    <script type="module" src="../firebase-init.js"></script>
+    <script src="../bulletin-bar.js?v=1"></script>
     <script src="../playzora-promo.js?v=1"></script>
 </body>
 </html>

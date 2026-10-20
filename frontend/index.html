@@ -99,7 +99,7 @@
             <!-- Desktop Navigation Tabs (Hidden on mobile) -->
             <nav class="hidden md:flex items-center gap-1 sm:gap-2 text-xs sm:text-sm font-semibold">
                 <a href="index.html" class="bg-blue-600 text-white rounded-lg px-3 py-1.5 shadow-sm">Jobs</a>
-                <a href="javascript:void(0)" href="news.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Newspaper</a>
+                <a href="news.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Newspaper</a>
                 <a href="javascript:void(0)" onclick="filterByTab('admit_cards')" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Admit Card</a>
                 <a href="javascript:void(0)" onclick="filterByTab('results')" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Results</a>
                 <a href="trending.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Trending</a>
@@ -124,7 +124,7 @@
         <!-- Mobile Quick Sub-Bar -->
         <div class="md:hidden flex items-center gap-2 px-3 py-1.5 bg-neutral-50/90 border-t border-neutral-100 overflow-x-auto no-scrollbar text-xs font-bold text-neutral-600">
             <a href="index.html" class="text-blue-600 bg-white px-3 py-1 rounded-lg shadow-2xs border border-neutral-200/80 whitespace-nowrap">📋 Jobs</a>
-            <a href="javascript:void(0)" href="news.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">📰 Newspaper</a>
+            <a href="news.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">📰 Newspaper</a>
             <a href="javascript:void(0)" onclick="filterByTab('admit_cards')" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">🎫 Admit Card</a>
             <a href="javascript:void(0)" onclick="filterByTab('results')" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">🏆 Results</a>
             <a href="trending.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">🔥 Trending</a>
@@ -584,5 +584,8 @@
     <script src="news_data.js?v=20261020_7"></script>
     <script src="app.js?v=20261020_7"></script>
     <script src="playzora-promo.js?v=1"></script>
+    <!-- Firebase SDK & Dynamic 3-Hour Bulletins Bar -->
+    <script type="module" src="firebase-init.js"></script>
+    <script src="bulletin-bar.js?v=1"></script>
 </body>
 </html>
