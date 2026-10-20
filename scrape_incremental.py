@@ -1,0 +1,152 @@
+"""
+Fast Incremental Scraper for Bharat Job Portal
+Runs periodically (via GitHub Actions or locally) to:
+1. Check for any brand new recruitment postings, admit cards, or results.
+2. If new postings found: parses them, updates data/master_index.json and frontend/data.js.
+3. Generates dedicated HTML post pages for new jobs.
+4. Refreshes real-time news via scrape_real_news.py.
+"""
+
+import os
+import re
+import json
+import requests
+from bs4 import BeautifulSoup
+from urllib.parse import urlparse
+
+from scraper.parser import parse_post_details
+import scrape_real_news
+import generate_all
+
+BASE_DIR = os.path.abspath(os.path.dirname(__file__))
+DATA_DIR = os.path.join(BASE_DIR, "data")
+MASTER_INDEX_FILE = os.path.join(DATA_DIR, "master_index.json")
+
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+}
+
+def clean_text_field(s):
+    if not s: return ""
+    s = re.sub(r'Download Mobile Apps for the Latest\s*Updates?', '', str(s), flags=re.IGNORECASE)
+    s = re.sub(r'Sarkari\s*Result\s*Tools?', '', s, flags=re.IGNORECASE)
+    s = re.sub(r'Sarkari\s*Result', 'Official Portal', s, flags=re.IGNORECASE)
+    s = re.sub(r'SarkariResult\.Com', 'Official Portal', s, flags=re.IGNORECASE)
+    s = re.sub(r'SarkariResult', 'Official Portal', s, flags=re.IGNORECASE)
+    return s.strip(' -|:\n\r\t')
+
+def run_incremental_update():
+    print("[*] Running Incremental Scraper Check...")
+
+    # Load existing master index
+    existing_slugs = set()
+    master_posts = []
+    if os.path.exists(MASTER_INDEX_FILE):
+        with open(MASTER_INDEX_FILE, "r", encoding="utf-8") as f:
+            master_posts = json.load(f)
+            existing_slugs = {p.get("slug") or p.get("id") for p in master_posts if p.get("slug") or p.get("id")}
+
+    print(f"[*] Current indexed posts: {len(existing_slugs)}")
+
+    # Fetch homepage to find latest job links
+    try:
+        resp = requests.get("https://www.sarkariresult.com", headers=HEADERS, timeout=12)
+        resp.raise_for_status()
+    except Exception as e:
+        print(f"[-] Could not reach source portal: {e}")
+        return False
+
+    soup = BeautifulSoup(resp.text, "html.parser")
+    found_links = []
+
+    # Find candidate links from tables and lists
+    for a in soup.find_all("a", href=True):
+        href = a["href"].strip()
+        text = a.get_text(strip=True)
+        if not href or len(text) < 4:
+            continue
+
+        # Skip irrelevant pages
+        if any(w in href.lower() for w in ["contactus", "disclaimer", "privacy", "about-us", "tools."]):
+            continue
+
+        parsed = urlparse(href)
+        path = parsed.path.strip("/")
+        if not path or path.endswith((".php", ".aspx", ".asp")):
+            continue
+
+        slug = re.sub(r'\.html?$', '', os.path.basename(path))
+        if not slug or len(slug) < 3:
+            continue
+
+        if slug not in existing_slugs and not any(x["slug"] == slug for x in found_links):
+            # Form complete URL
+            full_url = href if href.startswith("http") else f"https://www.sarkariresult.com/{path}"
+            found_links.append({
+                "slug": slug,
+                "url": full_url,
+                "title": text
+            })
+
+    print(f"[*] Found {len(found_links)} potential new recruitment postings.")
+
+    if not found_links:
+        print("[OK] No new postings found. All jobs are up-to-date!")
+        # Still refresh live news
+        scrape_real_news.scrape_all_real_news()
+        return False
+
+    # Scrape each new posting
+    newly_added = 0
+    for it in found_links[:30]: # Cap to top 30 newest
+        slug = it["slug"]
+        url = it["url"]
+        try:
+            print(f"  [+] Scraping new post: {slug}...")
+            post_resp = requests.get(url, headers=HEADERS, timeout=10)
+            if post_resp.status_code == 200:
+                parsed_data = parse_post_details(post_resp.text, url, "latest_jobs")
+                if parsed_data and parsed_data.get("title"):
+                    parsed_data["id"] = slug
+                    parsed_data["slug"] = slug
+                    parsed_data["title"] = clean_text_field(parsed_data["title"])
+                    parsed_data["short_title"] = clean_text_field(parsed_data.get("short_title", ""))
+
+                    # Save post JSON
+                    post_dir = os.path.join(DATA_DIR, "latest_jobs", "posts")
+                    os.makedirs(post_dir, exist_ok=True)
+                    with open(os.path.join(post_dir, f"{slug}.json"), "w", encoding="utf-8") as f:
+                        json.dump(parsed_data, f, indent=2, ensure_ascii=False)
+
+                    master_posts.insert(0, parsed_data)
+                    existing_slugs.add(slug)
+                    newly_added += 1
+        except Exception as e:
+            print(f"  [-] Failed scraping {slug}: {e}")
+
+    if newly_added > 0:
+        print(f"[OK] Added {newly_added} new posts! Updating master index & generating HTML...")
+        with open(MASTER_INDEX_FILE, "w", encoding="utf-8") as f:
+            json.dump(master_posts, f, indent=2, ensure_ascii=False)
+
+        # Update data.js
+        with open(os.path.join("frontend", "data.js"), "w", encoding="utf-8") as f:
+            f.write("window.BHARAT_JOBS = " + json.dumps(master_posts, ensure_ascii=False) + ";")
+
+        # Generate HTML pages
+        generate_all.p_done = 0
+        for p in master_posts:
+            pslug = p.get('slug') or p.get('id')
+            if not pslug: continue
+            html_p = generate_all.render_post_page(p)
+            with open(os.path.join("frontend", "posts", f"{pslug}.html"), "w", encoding="utf-8") as f:
+                f.write(html_p)
+
+    # Refresh news
+    scrape_real_news.scrape_all_real_news()
+    print("[OK] Incremental update complete!")
+    return newly_added > 0
+
+if __name__ == "__main__":
+    run_incremental_update()
