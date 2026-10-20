@@ -1,6 +1,81 @@
 window.ROZGAR_PREP_DATA = {
   "pdfs": [
     {
+      "id": "ssc-reasoning-200-questions",
+      "title": "SSC Reasoning & General Intelligence: 200 Mega Practice Questions with Master Answer Key",
+      "category": "SSC",
+      "tags": [
+        "Reasoning",
+        "General Intelligence",
+        "SSC CGL",
+        "CHSL",
+        "CPO",
+        "MTS"
+      ],
+      "date": "October 2026",
+      "pages": 6,
+      "file_size": "224 KB",
+      "downloads": 5890,
+      "featured": true,
+      "pdf_url": "assets/pdfs/ssc_reasoning_200_questions.pdf",
+      "highlights": [
+        "Analogy & Related Pairs (Words, Letters & Numbers)",
+        "Number Series, Alphabet Series & Mixed Alpha-Numeric Sequences",
+        "Mathematical Operations (Sign Interchange & Symbol Coding)",
+        "Blood Relations, Direction Sense & Dictionary Word Arrangement",
+        "Logical Syllogisms, Ranking, Missing Terms & Venn Diagrams",
+        "Complete Official 200-Question Answer Key on Page 6"
+      ]
+    },
+    {
+      "id": "multiplication-tables-1-to-50",
+      "title": "Multiplication Tables (1 to 50): Complete SSC & Bank Quick Tables Reference",
+      "category": "Maths",
+      "tags": [
+        "Tables 1 to 50",
+        "Maths Tables",
+        "Speed Calculation",
+        "SSC",
+        "Railways"
+      ],
+      "date": "October 2026",
+      "pages": 5,
+      "file_size": "97 KB",
+      "downloads": 7180,
+      "featured": true,
+      "pdf_url": "assets/pdfs/multiplication_tables_1_to_50.pdf",
+      "highlights": [
+        "Tables 1 to 10 (Page 1), Tables 11 to 20 (Page 2), Tables 21 to 30 (Page 3)",
+        "Advanced Tables 31 to 40 (Page 4), Tables 41 to 50 (Page 5)",
+        "Structured high-contrast tabular reference for fast arithmetic & simplification",
+        "Compact 97 KB printable document"
+      ]
+    },
+    {
+      "id": "cubes-reference-1-to-100",
+      "title": "Cubes Reference (1 to 100): High-Speed Math Calculation Cheat Sheet",
+      "category": "Maths",
+      "tags": [
+        "Cubes 1 to 100",
+        "Maths Tables",
+        "Vedic Math",
+        "SSC CGL",
+        "Banking"
+      ],
+      "date": "October 2026",
+      "pages": 2,
+      "file_size": "45 KB",
+      "downloads": 6430,
+      "featured": true,
+      "pdf_url": "assets/pdfs/cubes_reference_1_to_100.pdf",
+      "highlights": [
+        "Complete Cubes Reference from 1³ = 1 to 50³ = 125,000 (Page 1)",
+        "Extended Advanced Cubes Reference from 51³ = 132,651 to 100³ = 1,000,000 (Page 2)",
+        "Instant mental calculation aid for compound interest, volume and algebra sums",
+        "Ultra-compact 45 KB print-ready PDF"
+      ]
+    },
+    {
       "id": "ssc-cgl-current-affairs-200",
       "title": "SSC CGL / CHSL 2025–2026: 200 High-Yield Expected Current Affairs MCQs",
       "category": "SSC",
@@ -1178,6 +1253,621 @@ window.ROZGAR_PREP_DATA = {
       ]
     },
     {
+      "id": "ssc-reasoning-mock-50",
+      "title": "SSC Reasoning & General Intelligence: 50-Question Practice CBT Mock Test",
+      "category": "SSC",
+      "exam_name": "SSC CGL / CHSL / MTS / CPO",
+      "duration_minutes": 45,
+      "total_marks": 100,
+      "marks_per_question": 2,
+      "negative_marking": 0.5,
+      "attempts": 5120,
+      "difficulty": "Moderate",
+      "instructions": "50 High-Yield Questions from Official RozgarOne Reasoning Practice Set. 2 marks per correct response, 0.50 negative marking.",
+      "questions": [
+        {
+          "id": 1,
+          "q": "Book : Publisher :: Film : ?",
+          "options": [
+            "Writer",
+            "Editor",
+            "Director",
+            "Producer"
+          ],
+          "ans": 3,
+          "explanation": "Official RozgarOne Answer: Option (D) — Producer"
+        },
+        {
+          "id": 2,
+          "q": "Menu : Food :: Catalogue : ?",
+          "options": [
+            "Rack",
+            "Newspaper",
+            "Library",
+            "Books"
+          ],
+          "ans": 3,
+          "explanation": "Official RozgarOne Answer: Option (D) — Books"
+        },
+        {
+          "id": 3,
+          "q": "Moon : Satellite :: Earth : ?",
+          "options": [
+            "Sun",
+            "Planet",
+            "Solar System",
+            "Asteroid"
+          ],
+          "ans": 1,
+          "explanation": "Official RozgarOne Answer: Option (B) — Planet"
+        },
+        {
+          "id": 4,
+          "q": "Clock : Time :: Thermometer : ?",
+          "options": [
+            "Heat",
+            "Radiation",
+            "Energy",
+            "Temperature"
+          ],
+          "ans": 3,
+          "explanation": "Official RozgarOne Answer: Option (D) — Temperature"
+        },
+        {
+          "id": 5,
+          "q": "Disease : Pathology :: Planet : ?",
+          "options": [
+            "Astrology",
+            "Geology",
+            "Astronomy",
+            "Paleontology"
+          ],
+          "ans": 2,
+          "explanation": "Official RozgarOne Answer: Option (C) — Astronomy"
+        },
+        {
+          "id": 6,
+          "q": "BDFH : SUWY :: CEGI : ?",
+          "options": [
+            "QTWZ",
+            "RTZX",
+            "JLNP",
+            "TVXZ"
+          ],
+          "ans": 3,
+          "explanation": "Official RozgarOne Answer: Option (D) — TVXZ"
+        },
+        {
+          "id": 7,
+          "q": "ABC : ZYX :: DEF : ?",
+          "options": [
+            "WVU",
+            "UVW",
+            "XYZ",
+            "VUW"
+          ],
+          "ans": 0,
+          "explanation": "Official RozgarOne Answer: Option (A) — WVU"
+        },
+        {
+          "id": 8,
+          "q": "CDE : ZXY :: EDC : ?",
+          "options": [
+            "YXZ",
+            "ZXY",
+            "XYZ",
+            "YZX"
+          ],
+          "ans": 0,
+          "explanation": "Official RozgarOne Answer: Option (A) — YXZ"
+        },
+        {
+          "id": 9,
+          "q": "FILM : ADGH :: MILK : ?",
+          "options": [
+            "ADGF",
+            "HDGE",
+            "HDGF",
+            "HEGF"
+          ],
+          "ans": 2,
+          "explanation": "Official RozgarOne Answer: Option (C) — HDGF"
+        },
+        {
+          "id": 10,
+          "q": "ROPE : SQPF :: POST : ?",
+          "options": [
+            "QPTU",
+            "QPUS",
+            "QPTT",
+            "QPTU"
+          ],
+          "ans": 3,
+          "explanation": "Official RozgarOne Answer: Option (D) — QPTU"
+        },
+        {
+          "id": 11,
+          "q": "5 : 36 :: 6 : ?",
+          "options": [
+            "48",
+            "49",
+            "50",
+            "56"
+          ],
+          "ans": 1,
+          "explanation": "Official RozgarOne Answer: Option (B) — 49"
+        },
+        {
+          "id": 12,
+          "q": "8 : 256 :: 10 : ?",
+          "options": [
+            "500",
+            "1000",
+            "800",
+            "1200"
+          ],
+          "ans": 0,
+          "explanation": "Official RozgarOne Answer: Option (A) — 500"
+        },
+        {
+          "id": 13,
+          "q": "9 : 80 :: 100 : ?",
+          "options": [
+            "901",
+            "1009",
+            "9999",
+            "1099"
+          ],
+          "ans": 2,
+          "explanation": "Official RozgarOne Answer: Option (C) — 9999"
+        },
+        {
+          "id": 14,
+          "q": "Dog : Rabies :: Mosquito : ?",
+          "options": [
+            "Plague",
+            "Death",
+            "Malaria",
+            "Sting"
+          ],
+          "ans": 2,
+          "explanation": "Official RozgarOne Answer: Option (C) — Malaria"
+        },
+        {
+          "id": 15,
+          "q": "Man : Biography :: Nation : ?",
+          "options": [
+            "People",
+            "Population",
+            "Geography",
+            "History"
+          ],
+          "ans": 3,
+          "explanation": "Official RozgarOne Answer: Option (D) — History"
+        },
+        {
+          "id": 16,
+          "q": "Safe : Secure :: Protect : ?",
+          "options": [
+            "Lock",
+            "Sure",
+            "Guard",
+            "Conserve"
+          ],
+          "ans": 2,
+          "explanation": "Official RozgarOne Answer: Option (C) — Guard"
+        },
+        {
+          "id": 17,
+          "q": "Master : Servant :: Monarch : ?",
+          "options": [
+            "Subject",
+            "Queen",
+            "Empire",
+            "Palace"
+          ],
+          "ans": 0,
+          "explanation": "Official RozgarOne Answer: Option (A) — Subject"
+        },
+        {
+          "id": 18,
+          "q": "12 : 144 :: ? : 169",
+          "options": [
+            "11",
+            "13",
+            "14",
+            "15"
+          ],
+          "ans": 1,
+          "explanation": "Official RozgarOne Answer: Option (B) — 13"
+        },
+        {
+          "id": 19,
+          "q": "Pen : Author :: Sword : ?",
+          "options": [
+            "Carpenter",
+            "Warrior",
+            "Tailor",
+            "Farmer"
+          ],
+          "ans": 1,
+          "explanation": "Official RozgarOne Answer: Option (B) — Warrior"
+        },
+        {
+          "id": 20,
+          "q": "A : Z :: C : ?",
+          "options": [
+            "X",
+            "Y",
+            "W",
+            "V"
+          ],
+          "ans": 0,
+          "explanation": "Official RozgarOne Answer: Option (A) — X"
+        },
+        {
+          "id": 21,
+          "q": "3 : 27 :: 5 : ?",
+          "options": [
+            "25",
+            "125",
+            "250",
+            "625"
+          ],
+          "ans": 1,
+          "explanation": "Official RozgarOne Answer: Option (B) — 125"
+        },
+        {
+          "id": 22,
+          "q": "Lion : Den :: Rabbit : ?",
+          "options": [
+            "Hole",
+            "Pit",
+            "Burrow",
+            "Trench"
+          ],
+          "ans": 2,
+          "explanation": "Official RozgarOne Answer: Option (C) — Burrow"
+        },
+        {
+          "id": 23,
+          "q": "2, 5, 10, 17, ?",
+          "options": [
+            "24",
+            "25",
+            "26",
+            "27"
+          ],
+          "ans": 2,
+          "explanation": "Official RozgarOne Answer: Option (C) — 26"
+        },
+        {
+          "id": 24,
+          "q": "3, 9, 27, 81, ?",
+          "options": [
+            "243",
+            "162",
+            "210",
+            "324"
+          ],
+          "ans": 0,
+          "explanation": "Official RozgarOne Answer: Option (A) — 243"
+        },
+        {
+          "id": 25,
+          "q": "1, 8, 27, 64, ?",
+          "options": [
+            "100",
+            "121",
+            "125",
+            "216"
+          ],
+          "ans": 2,
+          "explanation": "Official RozgarOne Answer: Option (C) — 125"
+        },
+        {
+          "id": 26,
+          "q": "5, 11, 23, 47, ?",
+          "options": [
+            "93",
+            "94",
+            "95",
+            "96"
+          ],
+          "ans": 2,
+          "explanation": "Official RozgarOne Answer: Option (C) — 95"
+        },
+        {
+          "id": 27,
+          "q": "8, 24, 12, 36, 18, 54, ?",
+          "options": [
+            "27",
+            "108",
+            "68",
+            "72"
+          ],
+          "ans": 1,
+          "explanation": "Official RozgarOne Answer: Option (B) — 108"
+        },
+        {
+          "id": 28,
+          "q": "71, 59, 48, 38, 29, ?",
+          "options": [
+            "18",
+            "21",
+            "20",
+            "38"
+          ],
+          "ans": 1,
+          "explanation": "Official RozgarOne Answer: Option (B) — 21"
+        },
+        {
+          "id": 29,
+          "q": "1, 4, 9, 16, 25, ?",
+          "options": [
+            "35",
+            "36",
+            "49",
+            "48"
+          ],
+          "ans": 1,
+          "explanation": "Official RozgarOne Answer: Option (B) — 36"
+        },
+        {
+          "id": 30,
+          "q": "A, C, F, J, ?",
+          "options": [
+            "L",
+            "M",
+            "O",
+            "N"
+          ],
+          "ans": 2,
+          "explanation": "Official RozgarOne Answer: Option (C) — O"
+        },
+        {
+          "id": 31,
+          "q": "Z, W, S, P, L, I, ?",
+          "options": [
+            "E",
+            "D",
+            "F",
+            "G"
+          ],
+          "ans": 0,
+          "explanation": "Official RozgarOne Answer: Option (A) — E"
+        },
+        {
+          "id": 32,
+          "q": "C4X, F9U, I16R, ?",
+          "options": [
+            "L25P",
+            "L25O",
+            "K25P",
+            "L27P"
+          ],
+          "ans": 0,
+          "explanation": "Official RozgarOne Answer: Option (A) — L25P"
+        },
+        {
+          "id": 33,
+          "q": "ZA, YB, XC, WD, ?",
+          "options": [
+            "VE",
+            "UE",
+            "VF",
+            "UF"
+          ],
+          "ans": 0,
+          "explanation": "Official RozgarOne Answer: Option (A) — VE"
+        },
+        {
+          "id": 34,
+          "q": "2, 3, 5, 7, 11, ?",
+          "options": [
+            "12",
+            "13",
+            "14",
+            "15"
+          ],
+          "ans": 1,
+          "explanation": "Official RozgarOne Answer: Option (B) — 13"
+        },
+        {
+          "id": 35,
+          "q": "KM5, IP8, GS11, EV14, ?",
+          "options": [
+            "BX17",
+            "BY17",
+            "CY17",
+            "CY18"
+          ],
+          "ans": 2,
+          "explanation": "Official RozgarOne Answer: Option (C) — CY17"
+        },
+        {
+          "id": 36,
+          "q": "11, 121, 1331, ?",
+          "options": [
+            "14641",
+            "14411",
+            "14141",
+            "11441"
+          ],
+          "ans": 0,
+          "explanation": "Official RozgarOne Answer: Option (A) — 14641"
+        },
+        {
+          "id": 37,
+          "q": "3, 4, 7, 11, 18, 29, ?",
+          "options": [
+            "41",
+            "43",
+            "47",
+            "49"
+          ],
+          "ans": 2,
+          "explanation": "Official RozgarOne Answer: Option (C) — 47"
+        },
+        {
+          "id": 38,
+          "q": "8, 15, 28, 53, ?",
+          "options": [
+            "106",
+            "98",
+            "100",
+            "102"
+          ],
+          "ans": 3,
+          "explanation": "Official RozgarOne Answer: Option (D) — 102"
+        },
+        {
+          "id": 39,
+          "q": "20, 19, 17, 14, 10, ?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "ans": 1,
+          "explanation": "Official RozgarOne Answer: Option (B) — 5"
+        },
+        {
+          "id": 40,
+          "q": "a_b_ba_b_ba",
+          "options": [
+            "b a a b",
+            "a b a b",
+            "b b a b",
+            "b a b a"
+          ],
+          "ans": 2,
+          "explanation": "Official RozgarOne Answer: Option (C) — b b a b"
+        },
+        {
+          "id": 41,
+          "q": "_ _ aba _ _ ba _ ab",
+          "options": [
+            "abbba",
+            "abbab",
+            "baabb",
+            "bbaba"
+          ],
+          "ans": 1,
+          "explanation": "Official RozgarOne Answer: Option (B) — abbab"
+        },
+        {
+          "id": 42,
+          "q": "13, 32, 24, 43, 35, ? , 46, 65",
+          "options": [
+            "45",
+            "52",
+            "54",
+            "55"
+          ],
+          "ans": 2,
+          "explanation": "Official RozgarOne Answer: Option (C) — 54"
+        },
+        {
+          "id": 43,
+          "q": "If BAT = YZG, then SICK is:",
+          "options": [
+            "HRXP",
+            "HRPX",
+            "HRXO",
+            "RHXP"
+          ],
+          "ans": 1,
+          "explanation": "Official RozgarOne Answer: Option (B) — HRPX"
+        },
+        {
+          "id": 44,
+          "q": "ACNE is 3,7,29,11, BOIL will be:",
+          "options": [
+            "5,29,19,25",
+            "5,31,21,25",
+            "5,31,19,25",
+            "5,29,19,27"
+          ],
+          "ans": 2,
+          "explanation": "Official RozgarOne Answer: Option (C) — 5,31,19,25"
+        },
+        {
+          "id": 45,
+          "q": "DELHI is CCIDD, BOMBAY is:",
+          "options": [
+            "AMJXVS",
+            "AMJXUS",
+            "AMJXVT",
+            "AMJXUR"
+          ],
+          "ans": 1,
+          "explanation": "Official RozgarOne Answer: Option (B) — AMJXUS"
+        },
+        {
+          "id": 46,
+          "q": "If Z=52 and ACT=48, then BAT=?",
+          "options": [
+            "39",
+            "41",
+            "44",
+            "46"
+          ],
+          "ans": 3,
+          "explanation": "Official RozgarOne Answer: Option (D) — 46"
+        },
+        {
+          "id": 47,
+          "q": "If + means -, - means x, x means ÷, and ÷ means +, then 15 - 3 + 10 x 5 ÷ 5 = ?",
+          "options": [
+            "48",
+            "52",
+            "5",
+            "12"
+          ],
+          "ans": 0,
+          "explanation": "Official RozgarOne Answer: Option (A) — 48"
+        },
+        {
+          "id": 48,
+          "q": "If x means +, y means -, z means ÷, p means *, then 7 p 3 y 6 x 5 = ?",
+          "options": [
+            "20",
+            "10",
+            "21",
+            "22"
+          ],
+          "ans": 3,
+          "explanation": "Official RozgarOne Answer: Option (D) — 22"
+        },
+        {
+          "id": 49,
+          "q": "If L means +, M means -, N means *, P means ÷, then 14 N 10 L 42 P 2 M 8 = ?",
+          "options": [
+            "153",
+            "149",
+            "150",
+            "160"
+          ],
+          "ans": 0,
+          "explanation": "Official RozgarOne Answer: Option (A) — 153"
+        },
+        {
+          "id": 50,
+          "q": "If A=+, B=-, C=x, D=÷, then 18 C 14 A 6 B 16 D 4 = ?",
+          "options": [
+            "254",
+            "238",
+            "268",
+            "258"
+          ],
+          "ans": 3,
+          "explanation": "Official RozgarOne Answer: Option (D) — 258"
+        }
+      ]
+    },
+    {
       "id": "ssc-ca-speed-20",
       "title": "SSC Tier-1 Rapid Fire: Top 20 High-Frequency Current Affairs",
       "category": "SSC",
@@ -1574,6 +2264,286 @@ window.ROZGAR_PREP_DATA = {
       {
         "n": 30,
         "val": 27000
+      },
+      {
+        "n": 31,
+        "val": 29791
+      },
+      {
+        "n": 32,
+        "val": 32768
+      },
+      {
+        "n": 33,
+        "val": 35937
+      },
+      {
+        "n": 34,
+        "val": 39304
+      },
+      {
+        "n": 35,
+        "val": 42875
+      },
+      {
+        "n": 36,
+        "val": 46656
+      },
+      {
+        "n": 37,
+        "val": 50653
+      },
+      {
+        "n": 38,
+        "val": 54872
+      },
+      {
+        "n": 39,
+        "val": 59319
+      },
+      {
+        "n": 40,
+        "val": 64000
+      },
+      {
+        "n": 41,
+        "val": 68921
+      },
+      {
+        "n": 42,
+        "val": 74088
+      },
+      {
+        "n": 43,
+        "val": 79507
+      },
+      {
+        "n": 44,
+        "val": 85184
+      },
+      {
+        "n": 45,
+        "val": 91125
+      },
+      {
+        "n": 46,
+        "val": 97336
+      },
+      {
+        "n": 47,
+        "val": 103823
+      },
+      {
+        "n": 48,
+        "val": 110592
+      },
+      {
+        "n": 49,
+        "val": 117649
+      },
+      {
+        "n": 50,
+        "val": 125000
+      },
+      {
+        "n": 51,
+        "val": 132651
+      },
+      {
+        "n": 52,
+        "val": 140608
+      },
+      {
+        "n": 53,
+        "val": 148877
+      },
+      {
+        "n": 54,
+        "val": 157464
+      },
+      {
+        "n": 55,
+        "val": 166375
+      },
+      {
+        "n": 56,
+        "val": 175616
+      },
+      {
+        "n": 57,
+        "val": 185193
+      },
+      {
+        "n": 58,
+        "val": 195112
+      },
+      {
+        "n": 59,
+        "val": 205379
+      },
+      {
+        "n": 60,
+        "val": 216000
+      },
+      {
+        "n": 61,
+        "val": 226981
+      },
+      {
+        "n": 62,
+        "val": 238328
+      },
+      {
+        "n": 63,
+        "val": 250047
+      },
+      {
+        "n": 64,
+        "val": 262144
+      },
+      {
+        "n": 65,
+        "val": 274625
+      },
+      {
+        "n": 66,
+        "val": 287496
+      },
+      {
+        "n": 67,
+        "val": 300763
+      },
+      {
+        "n": 68,
+        "val": 314432
+      },
+      {
+        "n": 69,
+        "val": 328509
+      },
+      {
+        "n": 70,
+        "val": 343000
+      },
+      {
+        "n": 71,
+        "val": 357911
+      },
+      {
+        "n": 72,
+        "val": 373248
+      },
+      {
+        "n": 73,
+        "val": 389017
+      },
+      {
+        "n": 74,
+        "val": 405224
+      },
+      {
+        "n": 75,
+        "val": 421875
+      },
+      {
+        "n": 76,
+        "val": 438976
+      },
+      {
+        "n": 77,
+        "val": 456533
+      },
+      {
+        "n": 78,
+        "val": 474552
+      },
+      {
+        "n": 79,
+        "val": 493039
+      },
+      {
+        "n": 80,
+        "val": 512000
+      },
+      {
+        "n": 81,
+        "val": 531441
+      },
+      {
+        "n": 82,
+        "val": 551368
+      },
+      {
+        "n": 83,
+        "val": 571787
+      },
+      {
+        "n": 84,
+        "val": 592704
+      },
+      {
+        "n": 85,
+        "val": 614125
+      },
+      {
+        "n": 86,
+        "val": 636056
+      },
+      {
+        "n": 87,
+        "val": 658503
+      },
+      {
+        "n": 88,
+        "val": 681472
+      },
+      {
+        "n": 89,
+        "val": 704969
+      },
+      {
+        "n": 90,
+        "val": 729000
+      },
+      {
+        "n": 91,
+        "val": 753571
+      },
+      {
+        "n": 92,
+        "val": 778688
+      },
+      {
+        "n": 93,
+        "val": 804357
+      },
+      {
+        "n": 94,
+        "val": 830584
+      },
+      {
+        "n": 95,
+        "val": 857375
+      },
+      {
+        "n": 96,
+        "val": 884736
+      },
+      {
+        "n": 97,
+        "val": 912673
+      },
+      {
+        "n": 98,
+        "val": 941192
+      },
+      {
+        "n": 99,
+        "val": 970299
+      },
+      {
+        "n": 100,
+        "val": 1000000
       }
     ],
     "squares": [
@@ -1779,6 +2749,156 @@ window.ROZGAR_PREP_DATA = {
       }
     ],
     "tables": [
+      {
+        "n": 1,
+        "multiples": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "n": 2,
+        "multiples": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ]
+      },
+      {
+        "n": 3,
+        "multiples": [
+          3,
+          6,
+          9,
+          12,
+          15,
+          18,
+          21,
+          24,
+          27,
+          30
+        ]
+      },
+      {
+        "n": 4,
+        "multiples": [
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          40
+        ]
+      },
+      {
+        "n": 5,
+        "multiples": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      },
+      {
+        "n": 6,
+        "multiples": [
+          6,
+          12,
+          18,
+          24,
+          30,
+          36,
+          42,
+          48,
+          54,
+          60
+        ]
+      },
+      {
+        "n": 7,
+        "multiples": [
+          7,
+          14,
+          21,
+          28,
+          35,
+          42,
+          49,
+          56,
+          63,
+          70
+        ]
+      },
+      {
+        "n": 8,
+        "multiples": [
+          8,
+          16,
+          24,
+          32,
+          40,
+          48,
+          56,
+          64,
+          72,
+          80
+        ]
+      },
+      {
+        "n": 9,
+        "multiples": [
+          9,
+          18,
+          27,
+          36,
+          45,
+          54,
+          63,
+          72,
+          81,
+          90
+        ]
+      },
+      {
+        "n": 10,
+        "multiples": [
+          10,
+          20,
+          30,
+          40,
+          50,
+          60,
+          70,
+          80,
+          90,
+          100
+        ]
+      },
       {
         "n": 11,
         "multiples": [
@@ -2077,6 +3197,306 @@ window.ROZGAR_PREP_DATA = {
           240,
           270,
           300
+        ]
+      },
+      {
+        "n": 31,
+        "multiples": [
+          31,
+          62,
+          93,
+          124,
+          155,
+          186,
+          217,
+          248,
+          279,
+          310
+        ]
+      },
+      {
+        "n": 32,
+        "multiples": [
+          32,
+          64,
+          96,
+          128,
+          160,
+          192,
+          224,
+          256,
+          288,
+          320
+        ]
+      },
+      {
+        "n": 33,
+        "multiples": [
+          33,
+          66,
+          99,
+          132,
+          165,
+          198,
+          231,
+          264,
+          297,
+          330
+        ]
+      },
+      {
+        "n": 34,
+        "multiples": [
+          34,
+          68,
+          102,
+          136,
+          170,
+          204,
+          238,
+          272,
+          306,
+          340
+        ]
+      },
+      {
+        "n": 35,
+        "multiples": [
+          35,
+          70,
+          105,
+          140,
+          175,
+          210,
+          245,
+          280,
+          315,
+          350
+        ]
+      },
+      {
+        "n": 36,
+        "multiples": [
+          36,
+          72,
+          108,
+          144,
+          180,
+          216,
+          252,
+          288,
+          324,
+          360
+        ]
+      },
+      {
+        "n": 37,
+        "multiples": [
+          37,
+          74,
+          111,
+          148,
+          185,
+          222,
+          259,
+          296,
+          333,
+          370
+        ]
+      },
+      {
+        "n": 38,
+        "multiples": [
+          38,
+          76,
+          114,
+          152,
+          190,
+          228,
+          266,
+          304,
+          342,
+          380
+        ]
+      },
+      {
+        "n": 39,
+        "multiples": [
+          39,
+          78,
+          117,
+          156,
+          195,
+          234,
+          273,
+          312,
+          351,
+          390
+        ]
+      },
+      {
+        "n": 40,
+        "multiples": [
+          40,
+          80,
+          120,
+          160,
+          200,
+          240,
+          280,
+          320,
+          360,
+          400
+        ]
+      },
+      {
+        "n": 41,
+        "multiples": [
+          41,
+          82,
+          123,
+          164,
+          205,
+          246,
+          287,
+          328,
+          369,
+          410
+        ]
+      },
+      {
+        "n": 42,
+        "multiples": [
+          42,
+          84,
+          126,
+          168,
+          210,
+          252,
+          294,
+          336,
+          378,
+          420
+        ]
+      },
+      {
+        "n": 43,
+        "multiples": [
+          43,
+          86,
+          129,
+          172,
+          215,
+          258,
+          301,
+          344,
+          387,
+          430
+        ]
+      },
+      {
+        "n": 44,
+        "multiples": [
+          44,
+          88,
+          132,
+          176,
+          220,
+          264,
+          308,
+          352,
+          396,
+          440
+        ]
+      },
+      {
+        "n": 45,
+        "multiples": [
+          45,
+          90,
+          135,
+          180,
+          225,
+          270,
+          315,
+          360,
+          405,
+          450
+        ]
+      },
+      {
+        "n": 46,
+        "multiples": [
+          46,
+          92,
+          138,
+          184,
+          230,
+          276,
+          322,
+          368,
+          414,
+          460
+        ]
+      },
+      {
+        "n": 47,
+        "multiples": [
+          47,
+          94,
+          141,
+          188,
+          235,
+          282,
+          329,
+          376,
+          423,
+          470
+        ]
+      },
+      {
+        "n": 48,
+        "multiples": [
+          48,
+          96,
+          144,
+          192,
+          240,
+          288,
+          336,
+          384,
+          432,
+          480
+        ]
+      },
+      {
+        "n": 49,
+        "multiples": [
+          49,
+          98,
+          147,
+          196,
+          245,
+          294,
+          343,
+          392,
+          441,
+          490
+        ]
+      },
+      {
+        "n": 50,
+        "multiples": [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450,
+          500
         ]
       }
     ],
