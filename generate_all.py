@@ -34,22 +34,30 @@ def clean_text(s):
 def get_svg_logo(cat_id, title=""):
     c = (cat_id or "").lower()
     t = (title or "").lower()
-    if "ssc" in c or "ssc" in t or "cgl" in t or "chsl" in t:
-        return "assets/logo-ssc.png"
-    elif "bank" in c or "ibps" in t or "po" in t or "clerk" in t:
-        return "assets/logo-ibps.png"
-    elif "sbi" in t:
-        return "assets/logo-sbi.svg"
-    elif "railway" in c or "rrb" in t or "rrc" in t:
+    full = f"{c} {t}"
+
+    # 1. Railways FIRST (Never misclassified by 'po' in Popular or Post)
+    if any(w in full for w in ["railway", "rrb", "rrc", "ntpc", "alp", "loco pilot"]):
         return "assets/logo-railway.png"
-    elif "upsc" in c or "upsc" in t or "civil service" in t or "ias" in t:
-        return "assets/logo-upsc.png"
-    elif "court" in c or "high court" in t or "supreme court" in t or "sci" in t:
-        return "assets/logo-court.svg"
-    elif "police" in c or "police" in t or "constable" in t:
+    # 2. Police
+    if any(w in full for w in ["police", "constable", "sub inspector", "daroga", "cisf", "crpf", "bsf", "itbp", "ssb"]):
         return "assets/logo-police.png"
-    elif "defence" in c or "navy" in t or "airforce" in t or "army" in t or "coast guard" in t:
+    # 3. Defence
+    if any(w in full for w in ["defence", "army", "navy", "airforce", "air force", "agniveer", "nda", "cds", "afcat", "coast guard"]):
         return "assets/logo-defence.svg"
+    # 4. SSC
+    if c == "ssc" or re.search(r"\b(ssc|cgl|chsl|mts|stenographer)\b", full):
+        return "assets/logo-ssc.png"
+    # 5. UPSC
+    if c == "upsc" or re.search(r"\b(upsc|civil service|civil services|ias|ips|ifs)\b", full):
+        return "assets/logo-upsc.png"
+    # 6. Banking (word boundary only)
+    if "bank" in c or re.search(r"\b(bank|banking|ibps|sbi|pnb|rbi|nabard|sebi|bob)\b", full) or re.search(r"\bpo\b", t) or re.search(r"\bclerk\b", t):
+        if "sbi" in full: return "assets/logo-sbi.svg"
+        return "assets/logo-ibps.png"
+    # 7. Court
+    if any(w in full for w in ["court", "judiciary", "sci", "high court"]):
+        return "assets/logo-court.svg"
     return "assets/logo-default.svg"
 
 # Extract Best PDF & Action Links

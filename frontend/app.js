@@ -46,24 +46,44 @@
     function getRealLogo(cat, title) {
         const c = (cat || '').toLowerCase();
         const t = (title || '').toLowerCase();
+        const full = `${c} ${t}`;
 
-        if (c.includes('ssc') || t.includes('ssc') || t.includes('cgl') || t.includes('chsl') || t.includes('mts')) {
-            return 'assets/logo-ssc.png';
-        } else if (c.includes('bank') || t.includes('ibps') || t.includes('po') || t.includes('clerk') || t.includes('pnb')) {
-            return 'assets/logo-ibps.png';
-        } else if (t.includes('sbi')) {
-            return 'assets/logo-sbi.svg';
-        } else if (c.includes('railway') || t.includes('railway') || t.includes('rrb') || t.includes('rrc') || t.includes('ntpc') || t.includes('alp')) {
+        // 1. Railways FIRST (Never misclassified by 'po' in Popular or Post)
+        if (full.includes('railway') || full.includes('rrb') || full.includes('rrc') || full.includes('ntpc') || full.includes('alp') || full.includes('loco pilot')) {
             return 'assets/logo-railway.png';
-        } else if (c.includes('upsc') || t.includes('upsc') || t.includes('civil service') || t.includes('ias') || t.includes('ips') || t.includes('nda') || t.includes('cds')) {
-            return 'assets/logo-upsc.png';
-        } else if (c.includes('court') || t.includes('court') || t.includes('judiciary') || t.includes('sci') || t.includes('high court')) {
-            return 'assets/logo-court.svg';
-        } else if (c.includes('police') || t.includes('police') || t.includes('constable') || t.includes('sub inspector') || t.includes('daroga')) {
+        }
+
+        // 2. Police
+        if (full.includes('police') || full.includes('constable') || full.includes('sub inspector') || full.includes('daroga') || full.includes('cisf') || full.includes('crpf') || full.includes('bsf') || full.includes('itbp') || full.includes('ssb')) {
             return 'assets/logo-police.png';
-        } else if (c.includes('defence') || t.includes('army') || t.includes('navy') || t.includes('airforce') || t.includes('agniveer') || t.includes('afcat') || t.includes('coast guard')) {
+        }
+
+        // 3. Defence
+        if (full.includes('defence') || full.includes('army') || full.includes('navy') || full.includes('airforce') || full.includes('air force') || full.includes('agniveer') || full.includes('nda') || full.includes('cds') || full.includes('afcat') || full.includes('coast guard')) {
             return 'assets/logo-defence.svg';
         }
+
+        // 4. SSC
+        if (c === 'ssc' || /\b(ssc|cgl|chsl|mts|stenographer)\b/.test(full)) {
+            return 'assets/logo-ssc.png';
+        }
+
+        // 5. UPSC
+        if (c === 'upsc' || /\b(upsc|civil service|civil services|ias|ips|ifs)\b/.test(full)) {
+            return 'assets/logo-upsc.png';
+        }
+
+        // 6. Banking (Only whole words like 'bank', 'ibps', 'sbi', 'pnb' or word boundary '\bpo\b', NEVER substring 'po'!)
+        if (c.includes('bank') || /\b(bank|banking|ibps|sbi|pnb|rbi|nabard|sebi|bob|canara|uco)\b/.test(full) || /\bpo\b/.test(t) || /\bclerk\b/.test(t)) {
+            if (full.includes('sbi')) return 'assets/logo-sbi.svg';
+            return 'assets/logo-ibps.png';
+        }
+
+        // 7. Court / Judiciary
+        if (full.includes('court') || full.includes('judiciary') || full.includes('sci') || full.includes('high court') || full.includes('district court') || full.includes('judge')) {
+            return 'assets/logo-court.svg';
+        }
+
         return 'assets/logo-default.svg';
     }
 
@@ -195,10 +215,23 @@
         );
         renderFeaturedJobs(featuredJobs);
 
-        const admitItems = allJobs.filter(j => j.cat === 'admit_cards' || (j.status || '').toLowerCase().includes('admit'));
+        // Admit cards: strictly exclude posts whose status is 'Result Released' or 'Result Declared'
+        const admitItems = allJobs.filter(j => {
+            const c = (j.cat || '').toLowerCase();
+            const t = (j.title || '').toLowerCase();
+            const s = (j.status || '').toLowerCase();
+            if (s.includes('result released') || s.includes('result declared') || t.includes('final result')) return false;
+            return c === 'admit_cards' || t.includes('admit card') || t.includes('hall ticket') || s.includes('admit');
+        });
         renderAdmitCards(admitItems);
 
-        const resultItems = allJobs.filter(j => j.cat === 'results' || (j.status || '').toLowerCase().includes('result'));
+        // Results: items whose status or title declares a result
+        const resultItems = allJobs.filter(j => {
+            const c = (j.cat || '').toLowerCase();
+            const t = (j.title || '').toLowerCase();
+            const s = (j.status || '').toLowerCase();
+            return s.includes('result') || t.includes('result') || c === 'results';
+        });
         renderResults(resultItems);
     }
 
@@ -340,7 +373,11 @@
                         return false;
                     }
                 } else if (currentCategory === 'admit_cards') {
-                    if (!(c === 'admit_cards' || title.includes('admit') || status.includes('admit'))) {
+                    // Strictly exclude any results
+                    if (status.includes('result released') || status.includes('result declared') || title.includes('final result')) {
+                        return false;
+                    }
+                    if (!(c === 'admit_cards' || title.includes('admit card') || title.includes('hall ticket') || status.includes('admit'))) {
                         return false;
                     }
                 } else if (currentCategory === 'results') {
