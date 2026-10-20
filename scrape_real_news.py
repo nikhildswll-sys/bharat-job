@@ -203,7 +203,7 @@ def scrape_all_real_news():
 
     # Save to news_data.js
     with open('frontend/news_data.js', 'w', encoding='utf-8') as f:
-        f.write('window.BHARAT_NEWS = ' + json.dumps(output_payload, ensure_ascii=False) + ';')
+        f.write('window.BHARAT_NEWS = ' + json.dumps(output_payload, ensure_ascii=False) + ';\nwindow.BHARAT_NEWS_DATA = window.BHARAT_NEWS;\n')
 
     print(f"[OK] Done! Scraped {len(all_articles)} real news articles with authentic photos!")
 
