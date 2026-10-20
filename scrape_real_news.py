@@ -19,13 +19,18 @@ os.makedirs(NEWS_DIR, exist_ok=True)
 FEEDS = [
     {
         'category': 'top_news',
-        'source': 'The Indian Express',
+        'source': 'The Indian Express Jobs',
         'url': 'https://indianexpress.com/section/jobs/feed/'
     },
     {
         'category': 'top_news',
-        'source': 'Times of India',
+        'source': 'Times of India Jobs',
         'url': 'https://timesofindia.indiatimes.com/rssfeeds/913168846.cms'
+    },
+    {
+        'category': 'top_news',
+        'source': 'Economic Times',
+        'url': 'https://economictimes.indiatimes.com/jobs/rssfeeds/107115.cms'
     },
     {
         'category': 'editorial',
@@ -34,8 +39,18 @@ FEEDS = [
     },
     {
         'category': 'economy',
-        'source': 'LiveMint',
+        'source': 'LiveMint Education',
         'url': 'https://www.livemint.com/rss/education'
+    },
+    {
+        'category': 'economy',
+        'source': 'Indian Express Education',
+        'url': 'https://indianexpress.com/section/education/feed/'
+    },
+    {
+        'category': 'government',
+        'source': 'The Hindu National',
+        'url': 'https://www.thehindu.com/news/national/feeder/default.rss'
     },
     {
         'category': 'government',
@@ -115,7 +130,7 @@ def scrape_all_real_news():
             items = root.findall('.//item')
             print(f"  [+] Found {len(items)} items in feed")
 
-            for it in items[:12]:
+            for it in items[:30]:
                 title = it.find('title').text if it.find('title') is not None else ''
                 link = it.find('link').text if it.find('link') is not None else ''
                 pub_date = it.find('pubDate').text if it.find('pubDate') is not None else ''

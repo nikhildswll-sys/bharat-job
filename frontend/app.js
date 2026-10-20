@@ -343,6 +343,8 @@
     // ==========================================
     // LIVE NEWSPAPER SECTION WITH REAL PHOTOS & REDIRECT
     // ==========================================
+    let newsDisplayCount = 10;
+
     function initNewspaper() {
         if (window.BHARAT_NEWS && window.BHARAT_NEWS.categories) {
             newsData = window.BHARAT_NEWS;
@@ -368,23 +370,24 @@
             return;
         }
 
-        const items = newsData.categories[category].slice(0, 5);
+        const allItems = newsData.categories[category];
+        const items = allItems.slice(0, newsDisplayCount);
         if (items.length === 0) {
             container.innerHTML = '<div class="py-6 text-center text-xs text-neutral-400">No news articles found in this category.</div>';
             return;
         }
 
-        container.innerHTML = items.map(item => {
+        const listHtml = items.map(item => {
             const img = item.image || 'assets/news-1.svg';
             return `
             <a href="${item.url}" target="_blank" rel="noopener noreferrer" 
                class="py-3 flex items-start gap-3 hover:bg-neutral-50/90 p-1.5 rounded-xl transition-all group">
-                <img src="${img}" alt="News Photo" class="w-16 h-14 rounded-xl object-cover bg-neutral-100 shrink-0 border border-neutral-200 shadow-2xs">
+                <img src="${img}" alt="News Photo" class="w-16 h-14 sm:w-20 sm:h-16 rounded-xl object-cover bg-neutral-100 shrink-0 border border-neutral-200 shadow-2xs" onerror="this.src='assets/news-1.svg'">
                 <div class="flex-1 min-w-0">
-                    <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 line-clamp-2 leading-snug transition-colors">
+                    <h4 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-blue-600 line-clamp-2 leading-snug transition-colors">
                         ${item.title}
                     </h4>
-                    <div class="flex items-center gap-2 mt-2 text-[10px] text-neutral-400 font-medium">
+                    <div class="flex items-center gap-2 mt-1.5 text-[10px] text-neutral-400 font-medium">
                         <span class="text-blue-600 font-bold bg-blue-50 border border-blue-100 px-2 py-0.5 rounded-md text-[9px] truncate max-w-[120px]">${item.source}</span>
                         <span>&bull;</span>
                         <span>${item.time_ago}</span>
@@ -394,9 +397,27 @@
             </a>
             `;
         }).join('');
+
+        const remaining = allItems.length - items.length;
+        const loadMoreHtml = remaining > 0 ? `
+            <div class="pt-3 pb-1">
+                <button onclick="loadMoreNews()" class="w-full py-2.5 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 font-bold text-xs border border-blue-200 transition-all flex items-center justify-center gap-1.5 shadow-2xs">
+                    <span>Load More News (${remaining} more available)</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                </button>
+            </div>
+        ` : '';
+
+        container.innerHTML = listHtml + loadMoreHtml;
     }
 
+    window.loadMoreNews = function () {
+        newsDisplayCount += 10;
+        renderNewspaper(currentNewsCategory);
+    };
+
     window.filterNews = function (cat) {
+        newsDisplayCount = 10;
         document.querySelectorAll('.news-cat-btn').forEach(btn => {
             if (btn.id === `newsBtn_${cat}`) {
                 btn.className = 'news-cat-btn active bg-blue-600 text-white rounded-lg px-3 py-1 text-xs shrink-0 shadow-sm';
