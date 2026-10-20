@@ -13,8 +13,8 @@ from datetime import datetime
 # ==========================================
 # CONFIGURATION (Enter your details here)
 # ==========================================
-BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "YOUR_BOT_TOKEN_HERE")
-CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "@YOUR_CHANNEL_USERNAME")  # e.g. @rozgarone_alerts
+BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "8436024834:AAEcIv31LaCxAPEqAMRHxMKQ6gSiF0ZhfY4")
+CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "@rozgarone")
 
 HISTORY_FILE = os.path.join(os.path.dirname(__file__), "posted_telegram.json")
 BASE_URL = "https://rozgarone.web.app"
