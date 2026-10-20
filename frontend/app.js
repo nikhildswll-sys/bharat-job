@@ -368,7 +368,7 @@
     // ==========================================
     // LIVE NEWSPAPER SECTION WITH REAL PHOTOS & REDIRECT
     // ==========================================
-    let newsDisplayCount = 10;
+    let newsDisplayCount = 6;
 
     function initNewspaper() {
         if (window.BHARAT_NEWS && window.BHARAT_NEWS.categories) {
@@ -424,14 +424,13 @@
         }).join('');
 
         const remaining = allItems.length - items.length;
-        const loadMoreHtml = remaining > 0 ? `
+        const loadMoreHtml = `
             <div class="pt-3 pb-1">
-                <button onclick="loadMoreNews()" class="w-full py-2.5 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 font-bold text-xs border border-blue-200 transition-all flex items-center justify-center gap-1.5 shadow-2xs">
-                    <span>Load More News (${remaining} more available)</span>
-                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-                </button>
+                <a href="news.html" class="w-full py-2.5 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 font-bold text-xs border border-blue-200 transition-all flex items-center justify-center gap-1.5 shadow-2xs group">
+                    <span>Read All 230+ Articles on Newspaper Page &rarr;</span>
+                </a>
             </div>
-        ` : '';
+        `;
 
         container.innerHTML = listHtml + loadMoreHtml;
     }

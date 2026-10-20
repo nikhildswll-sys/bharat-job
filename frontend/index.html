@@ -99,7 +99,7 @@
             <!-- Desktop Navigation Tabs (Hidden on mobile) -->
             <nav class="hidden md:flex items-center gap-1 sm:gap-2 text-xs sm:text-sm font-semibold">
                 <a href="index.html" class="bg-blue-600 text-white rounded-lg px-3 py-1.5 shadow-sm">Jobs</a>
-                <a href="javascript:void(0)" onclick="scrollToNewspaper()" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Newspaper</a>
+                <a href="javascript:void(0)" href="news.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Newspaper</a>
                 <a href="javascript:void(0)" onclick="filterByTab('admit_cards')" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Admit Card</a>
                 <a href="javascript:void(0)" onclick="filterByTab('results')" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Results</a>
                 <a href="trending.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Trending</a>
@@ -124,7 +124,7 @@
         <!-- Mobile Quick Sub-Bar -->
         <div class="md:hidden flex items-center gap-2 px-3 py-1.5 bg-neutral-50/90 border-t border-neutral-100 overflow-x-auto no-scrollbar text-xs font-bold text-neutral-600">
             <a href="index.html" class="text-blue-600 bg-white px-3 py-1 rounded-lg shadow-2xs border border-neutral-200/80 whitespace-nowrap">📋 Jobs</a>
-            <a href="javascript:void(0)" onclick="scrollToNewspaper()" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">📰 Newspaper</a>
+            <a href="javascript:void(0)" href="news.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">📰 Newspaper</a>
             <a href="javascript:void(0)" onclick="filterByTab('admit_cards')" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">🎫 Admit Card</a>
             <a href="javascript:void(0)" onclick="filterByTab('results')" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">🏆 Results</a>
             <a href="trending.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">🔥 Trending</a>
@@ -425,9 +425,7 @@
                         </div>
                         <h2 class="text-base font-extrabold text-neutral-900 tracking-tight">Newspaper</h2>
                     </div>
-                    <a href="javascript:void(0)" onclick="alert('Viewing All Daily Employment & Cabinet News')" class="text-xs font-bold text-blue-600 hover:text-blue-800 transition-colors">
-                        View All &rarr;
-                    </a>
+                    <a href="news.html" class="text-xs font-bold text-blue-600 hover:text-blue-800 transition-colors">View All 230+ &rarr;</a>
                 </div>
 
                 <!-- Category Filter Tags Row -->
@@ -570,10 +568,13 @@
             </div>
             <div class="flex flex-wrap items-center gap-3 sm:gap-4 font-medium">
                 <a href="index.html" class="hover:text-blue-600">Home</a>
-                <a href="trending.html" class="hover:text-blue-600">Trending</a>
-                <a href="closing-soon.html" class="hover:text-blue-600">Closing Soon</a>
-                <a href="https://playzoragame.online" target="_blank" rel="noopener noreferrer" class="text-amber-600 hover:text-amber-700 font-bold flex items-center gap-1">🎮 Playzora Game Zone</a>
-                <a href="https://github.com/nikhildswll-sys/bharat-job" target="_blank" class="hover:text-blue-600">GitHub</a>
+                <a href="news.html" class="hover:text-blue-600">Newspaper</a>
+                <a href="privacy.html" class="hover:text-blue-600">Privacy Policy</a>
+                <a href="terms.html" class="hover:text-blue-600">Terms of Use</a>
+                <a href="faq.html" class="hover:text-blue-600">FAQ</a>
+                <a href="disclaimer.html" class="hover:text-blue-600">Disclaimer</a>
+                <a href="contact.html" class="hover:text-blue-600">Contact Us</a>
+                <a href="https://playzoragame.online" target="_blank" rel="noopener noreferrer" class="text-amber-600 hover:text-amber-700 font-bold flex items-center gap-1">🎮 Playzora Games</a>
             </div>
         </div>
     </footer>
@@ -582,5 +583,6 @@
     <script src="home_data.js?v=20261020_7"></script>
     <script src="news_data.js?v=20261020_7"></script>
     <script src="app.js?v=20261020_7"></script>
+    <script src="playzora-promo.js?v=1"></script>
 </body>
 </html>
