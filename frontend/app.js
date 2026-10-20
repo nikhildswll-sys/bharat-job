@@ -371,11 +371,12 @@
     let newsDisplayCount = 6;
 
     function initNewspaper() {
-        if (window.BHARAT_NEWS && window.BHARAT_NEWS.categories) {
-            newsData = window.BHARAT_NEWS;
+        const candidateNews = window.BHARAT_NEWS || window.BHARAT_NEWS_DATA;
+        if (candidateNews && candidateNews.categories) {
+            newsData = candidateNews;
             renderNewspaper(currentNewsCategory);
         } else {
-            fetch('news.json')
+            fetch('news.json?v=20261020_9')
                 .then(r => r.json())
                 .then(data => {
                     newsData = data;

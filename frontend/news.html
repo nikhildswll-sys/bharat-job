@@ -178,16 +178,17 @@
     </footer>
 
     <!-- Scripts -->
-    <script src="news_data.js?v=20261020_7"></script>
+    <script src="news_data.js?v=20261020_9"></script>
     <script>
         let currentCat = 'all';
         let currentQuery = '';
         let displayLimit = 24;
 
         function getAllArticles() {
-            if (!window.BHARAT_NEWS || !window.BHARAT_NEWS.categories) return [];
+            const candidate = window.BHARAT_NEWS || window.BHARAT_NEWS_DATA;
+            if (!candidate || !candidate.categories) return [];
             let all = [];
-            const cats = window.BHARAT_NEWS.categories;
+            const cats = candidate.categories;
             if (currentCat === 'all') {
                 for (let k in cats) {
                     all = all.concat(cats[k]);
@@ -254,6 +255,16 @@
                 }
             });
             renderArticles();
+        if (getAllArticles().length === 0) {
+            fetch('news.json?v=20261020_9')
+                .then(r => r.json())
+                .then(data => {
+                    window.BHARAT_NEWS = data;
+                    window.BHARAT_NEWS_DATA = data;
+                    renderArticles();
+                })
+                .catch(e => console.error('News fallback fetch failed:', e));
+        }
         }
 
         function loadMoreArticles() {
