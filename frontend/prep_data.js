@@ -1,241 +1,1430 @@
-/**
- * RozgarOne - Prep Zone (Study Hub) Data
- * Contains Current Affairs PDF Capsules and Interactive CBT Mock Tests
- */
-
 window.ROZGAR_PREP_DATA = {
-    pdfs: [
+  "pdfs": [
+    {
+      "id": "ssc-cgl-current-affairs-200",
+      "title": "SSC CGL / CHSL 2025–2026: 200 High-Yield Expected Current Affairs MCQs",
+      "category": "SSC",
+      "tags": [
+        "SSC CGL",
+        "SSC CHSL",
+        "Current Affairs 200 MCQs",
+        "Tier 1 & Tier 2"
+      ],
+      "date": "October 2026",
+      "pages": 6,
+      "file_size": "266 KB",
+      "downloads": 4890,
+      "featured": true,
+      "pdf_url": "assets/pdfs/ssc_cgl_current_affairs_200_mcqs.pdf",
+      "highlights": [
+        "Module 1: Constitutional Appointments, Governance & Summits (Q1 - Q40)",
+        "Module 2: Sports Championships, Medals, Records & Honours (Q41 - Q80)",
+        "Module 3: Awards, Civilian Honours, Literature & Cultural Heritage (Q81 - Q120)",
+        "Module 4: Science, Space Technology, Defence & Military Exercises (Q121 - Q160)",
+        "Module 5: Global Affairs, Economy, Environment & Indexes (Q161 - Q200)",
+        "Complete 200-Question Official Master Answer Key included on Page 6"
+      ]
+    },
+    {
+      "id": "ssc-static-gk-200",
+      "title": "SSC CGL / CHSL / MTS / CPO: 200 High-Yield Static GK & General Studies Practice Questions",
+      "category": "SSC",
+      "tags": [
+        "Static GK",
+        "Indian History",
+        "Polity",
+        "Geography",
+        "Science"
+      ],
+      "date": "October 2026",
+      "pages": 6,
+      "file_size": "255 KB",
+      "downloads": 3950,
+      "featured": true,
+      "pdf_url": "assets/pdfs/ssc_static_gk_200_questions.pdf",
+      "highlights": [
+        "Module 1: Indian History & National Freedom Movement (Q1 - Q40)",
+        "Module 2: Indian Polity & Constitution (Q41 - Q80)",
+        "Module 3: Physical, Indian & World Geography (Q81 - Q120)",
+        "Module 4: General Science — Physics, Chemistry & Biology (Q121 - Q160)",
+        "Module 5: Indian Economy, Art, Culture, Classical Dances & Heritage (Q161 - Q200)",
+        "Complete 200-Question Official Master Answer Key included on Page 6"
+      ]
+    },
+    {
+      "id": "rrb-ca-speedy-2026",
+      "title": "Railway RRB NTPC & Group D: 6 Months Current Affairs Booster",
+      "category": "Railway",
+      "tags": [
+        "RRB NTPC",
+        "Railway Group D",
+        "Current Affairs"
+      ],
+      "date": "October 2026",
+      "pages": 44,
+      "file_size": "3.8 MB",
+      "downloads": 3150,
+      "featured": false,
+      "pdf_url": "assets/pdfs/rrb_current_affairs_booster.pdf",
+      "highlights": [
+        "Indian Railways Mega Projects, Vande Bharat & Bullet Train updates",
+        "Science & Technology, ISRO Launches & Defense Exercises",
+        "Brand Ambassadors, Books & Authors (2026 Edition)"
+      ]
+    },
+    {
+      "id": "bank-ca-economy-2026",
+      "title": "Banking & Financial Awareness: SBI Clerk & PO Special Capsule",
+      "category": "Banking",
+      "tags": [
+        "SBI Clerk",
+        "IBPS PO",
+        "Banking Awareness",
+        "RBI Policies"
+      ],
+      "date": "October 2026",
+      "pages": 36,
+      "file_size": "2.9 MB",
+      "downloads": 1940,
+      "featured": false,
+      "pdf_url": "assets/pdfs/banking_awareness_capsule.pdf",
+      "highlights": [
+        "RBI Bi-Monthly Monetary Policy Rates & Guidelines",
+        "Important Mergers, Banking Abbreviations & Tech Initiatives",
+        "GDP Growth Projections (IMF, World Bank, RBI, CRISIL)"
+      ]
+    }
+  ],
+  "mock_tests": [
+    {
+      "id": "ssc-cgl-mega-80",
+      "title": "SSC CGL / CHSL 2026: Official 80-Question Mega CBT Mock Test",
+      "category": "SSC",
+      "exam_name": "Staff Selection Commission (SSC Tier 1 & Tier 2)",
+      "duration_minutes": 60,
+      "total_marks": 160,
+      "marks_per_question": 2,
+      "negative_marking": 0.5,
+      "attempts": 6840,
+      "difficulty": "Exam Standard",
+      "instructions": "80 Questions selected from Official RozgarOne 200 High-Yield Practice Module. Each question carries 2 marks. Penalty of 0.50 marks for each incorrect response.",
+      "questions": [
         {
-            id: "ssc-ca-oct-2026",
-            title: "SSC CGL & CHSL 2026: October Monthly Current Affairs Capsule",
-            category: "SSC",
-            tags: ["SSC CGL", "SSC CHSL", "Current Affairs", "October 2026"],
-            date: "October 2026",
-            pages: 38,
-            file_size: "3.2 MB",
-            downloads: 2480,
-            featured: true,
-            pdf_url: "assets/pdfs/ssc_current_affairs_oct_2026.pdf",
-            highlights: [
-                "Complete National & International Summits of October 2026",
-                "New Government Appointments & Constitutional Portfolios",
-                "Awards, Honors & Sports Milestones (Cricket, Chess, Athletics)",
-                "Union Budget & Economic Indices revision for SSC exams",
-                "150+ High-Yield One-Liner Practice Questions with Solutions"
-            ]
+          "id": 1,
+          "q": "Who was appointed as the Governor of the Reserve Bank of India in late 2024?",
+          "options": [
+            "T. Rabi Sankar",
+            "Sanjay Malhotra",
+            "Urjit Patel",
+            "Rajiv Gauba"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Sanjay Malhotra",
+          "original_id": 1
         },
         {
-            id: "ssc-gk-static-2026",
-            title: "SSC Tier-1 General Awareness: Most Repeated 500 MCQs & Formulas",
-            category: "SSC",
-            tags: ["SSC CGL", "SSC GD", "Static GK", "Revision Notes"],
-            date: "October 2026",
-            pages: 52,
-            file_size: "4.5 MB",
-            downloads: 3820,
-            featured: false,
-            pdf_url: "assets/pdfs/ssc_gk_booster_500.pdf",
-            highlights: [
-                "Indian Polity: Articles, Amendments & Fundamental Rights",
-                "Modern Indian History: Freedom Movement & Timeline Tables",
-                "Physical & Indian Geography: Rivers, National Parks, Biospheres",
-                "General Science: High-frequency Physics, Chemistry & Biology points"
-            ]
+          "id": 2,
+          "q": "Who assumed the constitutional charge of the Chief Justice of India after D.Y. Chandrachud?",
+          "options": [
+            "Sanjiv Khanna",
+            "B.R. Gavai",
+            "Surya Kant",
+            "U.U. Lalit"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — Sanjiv Khanna",
+          "original_id": 2
         },
         {
-            id: "rrb-ca-speedy-2026",
-            title: "Railway RRB NTPC & Group D: 6 Months Current Affairs Booster",
-            category: "Railway",
-            tags: ["RRB NTPC", "Railway Group D", "Current Affairs"],
-            date: "October 2026",
-            pages: 44,
-            file_size: "3.8 MB",
-            downloads: 3150,
-            featured: true,
-            pdf_url: "assets/pdfs/rrb_current_affairs_booster.pdf",
-            highlights: [
-                "Indian Railways Mega Projects, Vande Bharat & Bullet Train updates",
-                "Science & Technology, ISRO Launches & Defense Exercises",
-                "Brand Ambassadors, Books & Authors (2026 Edition)",
-                "State Government Schemes & Welfare Portals"
-            ]
+          "id": 3,
+          "q": "Who was appointed as the Comptroller and Auditor General (CAG) of India in November 2024?",
+          "options": [
+            "Girish Chandra Murmu",
+            "K. Sanjay Murthy",
+            "T.V. Somanathan",
+            "S.S. Dubey"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — K. Sanjay Murthy",
+          "original_id": 3
         },
         {
-            id: "bank-ca-economy-2026",
-            title: "Banking & Financial Awareness: SBI Clerk & PO Special Capsule",
-            category: "Banking",
-            tags: ["SBI Clerk", "IBPS PO", "Banking Awareness", "RBI Policies"],
-            date: "October 2026",
-            pages: 36,
-            file_size: "2.9 MB",
-            downloads: 1940,
-            featured: false,
-            pdf_url: "assets/pdfs/banking_awareness_capsule.pdf",
-            highlights: [
-                "RBI Bi-Monthly Monetary Policy Rates & Guidelines",
-                "Important Mergers, Banking Abbreviations & Tech Initiatives",
-                "GDP Growth Projections (IMF, World Bank, RBI, CRISIL)",
-                "Government Financial Inclusion Schemes (PMJDY, PMSBY, PMJJBY)"
-            ]
+          "id": 4,
+          "q": "Which city hosted the 16th BRICS Summit in October 2024, the ﬁrst after historic expansion?",
+          "options": [
+            "Johannesburg, SA",
+            "Kazan, Russia",
+            "Brasilia, Brazil",
+            "Beijing, China"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Kazan, Russia",
+          "original_id": 4
+        },
+        {
+          "id": 5,
+          "q": "Which country was formally inducted as the 10th full member of the SCO at the Astana Summit?",
+          "options": [
+            "Iran",
+            "Belarus",
+            "Mongolia",
+            "Turkey"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Belarus",
+          "original_id": 5
+        },
+        {
+          "id": 6,
+          "q": "India's ﬁrst petroglyph conservation park was inaugurated in which state/UT?",
+          "options": [
+            "Ladakh",
+            "Himachal Pradesh",
+            "Uttarakhand",
+            "Jammu & Kashmir"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — Ladakh",
+          "original_id": 6
+        },
+        {
+          "id": 7,
+          "q": "What is the targeted terminal completion year for the modiﬁed Jal Jeevan Mission rural coverage?",
+          "options": [
+            "2025",
+            "2026",
+            "2028",
+            "2030"
+          ],
+          "ans": 2,
+          "explanation": "Correct Answer: Option [C] — 2028",
+          "original_id": 7
+        },
+        {
+          "id": 8,
+          "q": "Which nation hosted the 29th UN Climate Change Conference (COP29) in late 2024?",
+          "options": [
+            "Baku, Azerbaijan",
+            "Belém, Brazil",
+            "Dubai, UAE",
+            "Sharm El Sheikh"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — Baku, Azerbaijan",
+          "original_id": 8
+        },
+        {
+          "id": 9,
+          "q": "Who was named Chief of the Army Staff (COAS) of India succeeding Gen Manoj Pande?",
+          "options": [
+            "Upendra Dwivedi",
+            "Anil Chauhan",
+            "Manoj Mukund",
+            "R. Hari Kumar"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — Upendra Dwivedi",
+          "original_id": 9
+        },
+        {
+          "id": 10,
+          "q": "Which state launched the MIWAS system alongside e-Budget and 100% DBT implementation?",
+          "options": [
+            "Tripura",
+            "Assam",
+            "Meghalaya",
+            "Odisha"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — Tripura",
+          "original_id": 10
+        },
+        {
+          "id": 11,
+          "q": "What rank did India achieve in the Global Innovation Index (GII) published by WIPO?",
+          "options": [
+            "42nd",
+            "39th",
+            "48th",
+            "36th"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — 39th",
+          "original_id": 11
+        },
+        {
+          "id": 12,
+          "q": "The 2024 Bilateral Investment Treaty (BIT) was executed by India with which partner?",
+          "options": [
+            "UAE",
+            "Saudi Arabia",
+            "Singapore",
+            "Japan"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — UAE",
+          "original_id": 12
+        },
+        {
+          "id": 13,
+          "q": "Who took oath as the Chief Election Commissioner (CEC) following Rajiv Kumar's tenure?",
+          "options": [
+            "Gyanesh Kumar",
+            "Sukhbir Singh Sandhu",
+            "Arun Goel",
+            "Anup Chandra"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — Gyanesh Kumar",
+          "original_id": 13
+        },
+        {
+          "id": 14,
+          "q": "Who succeeded Harsh Vardhan Shringla as India's Foreign Secretary in July 2024?",
+          "options": [
+            "Vikram Misri",
+            "Vinay Mohan Kwatra",
+            "Ruchira Kamboj",
+            "Parvathaneni Harish"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — Vikram Misri",
+          "original_id": 21
+        },
+        {
+          "id": 15,
+          "q": "What is the capital outlay allocated for capital expenditure in Union Budget FY 2024-25?",
+          "options": [
+            "₹10.0 lakh Cr",
+            "₹11.11 lakh Cr",
+            "₹12.5 lakh Cr",
+            "₹9.8 lakh Cr"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — ₹11.11 lakh Cr",
+          "original_id": 22
+        },
+        {
+          "id": 16,
+          "q": "Which sanctuary recorded a healthy resident pride of 17 Asiatic lions in October 2024?",
+          "options": [
+            "Kuno NP",
+            "Barda WLS",
+            "Kumbhalgarh WLS",
+            "Madhav NP"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Barda WLS",
+          "original_id": 23
+        },
+        {
+          "id": 17,
+          "q": "Which nation emerged victorious in the ICC Men's T20 World Cup 2024 played in the West Indies?",
+          "options": [
+            "South Africa",
+            "India",
+            "Australia",
+            "England"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — India",
+          "original_id": 41
+        },
+        {
+          "id": 18,
+          "q": "How many total medals did India secure at the Paris Summer Olympic Games 2024?",
+          "options": [
+            "7 medals",
+            "6 medals",
+            "8 medals",
+            "5 medals"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — 6 medals",
+          "original_id": 42
+        },
+        {
+          "id": 19,
+          "q": "Who became the ﬁrst Indian track and ﬁeld athlete to win Olympic Gold and Silver across two editions?",
+          "options": [
+            "Neeraj Chopra",
+            "Avinash Sable",
+            "Arshad Nadeem",
+            "Kishore Jena"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — Neeraj Chopra",
+          "original_id": 43
+        },
+        {
+          "id": 20,
+          "q": "Manu Bhaker created history at Paris 2024 by becoming the ﬁrst Indian in post-independence era to:",
+          "options": [
+            "Win 2 medals in single games",
+            "Break world record",
+            "Win 3 medals",
+            "Win dual golds"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — Win 2 medals in single games",
+          "original_id": 44
+        },
+        {
+          "id": 21,
+          "q": "How many total medals did the Indian contingent win at the Paris Paralympics 2024?",
+          "options": [
+            "19 medals",
+            "24 medals",
+            "29 medals",
+            "32 medals"
+          ],
+          "ans": 2,
+          "explanation": "Correct Answer: Option [C] — 29 medals",
+          "original_id": 45
+        },
+        {
+          "id": 22,
+          "q": "Which armless archer from Jammu & Kashmir won global acclaim and bronze at the Paris Paralympics?",
+          "options": [
+            "Sheetal Devi",
+            "Harvinder Singh",
+            "Avani Lekhara",
+            "Deepa Malik"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — Sheetal Devi",
+          "original_id": 46
+        },
+        {
+          "id": 23,
+          "q": "Who became the ﬁrst Indian shooter to win two Paralympic Gold medals across consecutive Games?",
+          "options": [
+            "Manish Narwal",
+            "Avani Lekhara",
+            "Mona Agarwal",
+            "Rubina Francis"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Avani Lekhara",
+          "original_id": 47
+        },
+        {
+          "id": 24,
+          "q": "Which nation secured the UEFA European Championship (Euro 2024) title held in Germany?",
+          "options": [
+            "England",
+            "Spain",
+            "France",
+            "Netherlands"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Spain",
+          "original_id": 48
+        },
+        {
+          "id": 25,
+          "q": "Who won the prestigious Ballon d'Or 2024 in the Men's category?",
+          "options": [
+            "Vinicius Jr",
+            "Rodri (Rodrigo Hernández)",
+            "Jude Bellingham",
+            "Erling Haaland"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Rodri (Rodrigo Hernández)",
+          "original_id": 49
+        },
+        {
+          "id": 26,
+          "q": "Which country hosted the 45th Chess Olympiad 2024 where India clinched historic double Gold medals?",
+          "options": [
+            "Chennai, India",
+            "Budapest, Hungary",
+            "Baku, Azerbaijan",
+            "Batumi, Georgia"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Budapest, Hungary",
+          "original_id": 50
+        },
+        {
+          "id": 27,
+          "q": "Who became the youngest challenger in world chess history by winning the FIDE Candidates Tournament?",
+          "options": [
+            "Praggnanandhaa",
+            "D. Gukesh",
+            "Arjun Erigaisi",
+            "Nihal Sarin"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — D. Gukesh",
+          "original_id": 51
+        },
+        {
+          "id": 28,
+          "q": "Which franchise captured the Indian Premier League (IPL) 2024 trophy?",
+          "options": [
+            "Sunrisers Hyderabad",
+            "Kolkata Knight Riders",
+            "Rajasthan Royals",
+            "CSK"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Kolkata Knight Riders",
+          "original_id": 52
+        },
+        {
+          "id": 29,
+          "q": "Which club won the Women's Premier League (WPL) 2024 title?",
+          "options": [
+            "Delhi Capitals",
+            "Royal Challengers Bengaluru",
+            "Mumbai Indians",
+            "UP Warriorz"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Royal Challengers Bengaluru",
+          "original_id": 53
+        },
+        {
+          "id": 30,
+          "q": "Carlos Alcaraz defeated Novak Djokovic to clinch the Men's Singles trophy at which 2024 Grand Slam?",
+          "options": [
+            "Australian Open",
+            "Wimbledon 2024",
+            "US Open",
+            "French Open"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Wimbledon 2024",
+          "original_id": 54
+        },
+        {
+          "id": 31,
+          "q": "What was the oﬃcial mascot for the Paris Olympic and Paralympic Games 2024?",
+          "options": [
+            "The Olympic Phryge",
+            "Miraitowa",
+            "Bing Dwen Dwen",
+            "Vinicius"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — The Olympic Phryge",
+          "original_id": 61
+        },
+        {
+          "id": 32,
+          "q": "Who was named Player of the Tournament in the ICC Men's T20 World Cup 2024?",
+          "options": [
+            "Virat Kohli",
+            "Jasprit Bumrah",
+            "Rohit Sharma",
+            "Hardik Pandya"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Jasprit Bumrah",
+          "original_id": 62
+        },
+        {
+          "id": 33,
+          "q": "How many personalities were conferred India's highest civilian honour, Bharat Ratna, in 2024?",
+          "options": [
+            "3",
+            "5",
+            "4",
+            "2"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — 5",
+          "original_id": 81
+        },
+        {
+          "id": 34,
+          "q": "Who among the following socialist leaders was conferred the Bharat Ratna posthumously in 2024?",
+          "options": [
+            "Ram Manohar Lohia",
+            "Karpoori Thakur",
+            "Jayaprakash Narayan",
+            "Biju Patnaik"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Karpoori Thakur",
+          "original_id": 82
+        },
+        {
+          "id": 35,
+          "q": "The legendary architect of India's Green Revolution conferred the Bharat Ratna in 2024 was:",
+          "options": [
+            "Verghese Kurien",
+            "M.S. Swaminathan",
+            "Norman Borlaug",
+            "K. Kasturirangan"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — M.S. Swaminathan",
+          "original_id": 83
+        },
+        {
+          "id": 36,
+          "q": "Which former Prime Minister who spearheaded India's 1991 economic reforms received the Bharat Ratna?",
+          "options": [
+            "Morarji Desai",
+            "P.V. Narasimha Rao",
+            "V.P. Singh",
+            "I.K. Gujral"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — P.V. Narasimha Rao",
+          "original_id": 84
+        },
+        {
+          "id": 37,
+          "q": "Who was honoured with the prestigious 58th Jnanpith Award alongside Sanskrit scholar Rambhadracharya?",
+          "options": [
+            "Javed Akhtar",
+            "Gulzar (Sampooran Singh)",
+            "Rahat Indori",
+            "Kaiﬁ Azmi"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Gulzar (Sampooran Singh)",
+          "original_id": 85
+        },
+        {
+          "id": 38,
+          "q": "Who won the prestigious 33rd Vyas Samman for the memoir 'Yaadein, Yaadein aur Yaadein'?",
+          "options": [
+            "Asghar Wajahat",
+            "Pushpa Bharati",
+            "Gyan Chaturvedi",
+            "Nasira Sharma"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Pushpa Bharati",
+          "original_id": 86
+        },
+        {
+          "id": 39,
+          "q": "Who was awarded the 33rd Saraswati Samman for the poetry collection 'Roudra Sathvikam'?",
+          "options": [
+            "Sivasankari",
+            "Prabha Varma",
+            "Ramdarash Mishra",
+            "Sitanshu Yashaschandra"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Prabha Varma",
+          "original_id": 87
+        },
+        {
+          "id": 40,
+          "q": "Who was conferred the 54th Dadasaheb Phalke Lifetime Achievement Award for year 2022?",
+          "options": [
+            "Waheeda Rehman",
+            "Mithun Chakraborty",
+            "Asha Parekh",
+            "Rajinikanth"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Mithun Chakraborty",
+          "original_id": 88
+        },
+        {
+          "id": 41,
+          "q": "Which feature ﬁlm won the Best Feature Film award at the 70th National Film Awards?",
+          "options": [
+            "Rocketry",
+            "Aattam (Malayalam)",
+            "Kantara",
+            "Brahmastra"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Aattam (Malayalam)",
+          "original_id": 89
+        },
+        {
+          "id": 42,
+          "q": "Rishab Shetty won the National Film Award for Best Actor at the 70th edition for which ﬁlm?",
+          "options": [
+            "RRR",
+            "Kantara",
+            "Pushpa",
+            "KGF Chapter 2"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Kantara",
+          "original_id": 90
+        },
+        {
+          "id": 43,
+          "q": "Who won the International Booker Prize 2024 for the novel 'Kairos'?",
+          "options": [
+            "Geetanjali Shree",
+            "Jenny Erpenbeck",
+            "Han Kang",
+            "Olga Tokarczuk"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Jenny Erpenbeck",
+          "original_id": 91
+        },
+        {
+          "id": 44,
+          "q": "Who was awarded the Nobel Prize in Literature 2024 for her intense poetic prose?",
+          "options": [
+            "Jon Fosse",
+            "Han Kang (South Korea)",
+            "Annie Ernaux",
+            "Haruki Murakami"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Han Kang (South Korea)",
+          "original_id": 92
+        },
+        {
+          "id": 45,
+          "q": "The Nobel Peace Prize 2024 was awarded to which grassroots Japanese anti-nuclear organisation?",
+          "options": [
+            "Memorial",
+            "Nihon Hidankyo",
+            "Narges Mohammadi",
+            "ICAN"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Nihon Hidankyo",
+          "original_id": 93
+        },
+        {
+          "id": 46,
+          "q": "John Hopﬁeld and Geoffrey Hinton were awarded the Nobel Prize in Physics 2024 for discoveries in:",
+          "options": [
+            "Quantum dots",
+            "Artiﬁcial Neural Networks",
+            "Gravitational waves",
+            "Neutrinos"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Artiﬁcial Neural Networks",
+          "original_id": 94
+        },
+        {
+          "id": 47,
+          "q": "Which traditional musical instrument player was awarded the Padma Vibhushan 2024 posthumously?",
+          "options": [
+            "Bismillah Khan",
+            "Bindeshwar Pathak",
+            "Shivkumar Sharma",
+            "Ram Narayan"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Bindeshwar Pathak",
+          "original_id": 101
+        },
+        {
+          "id": 48,
+          "q": "Former Vice President awarded the Padma Vibhushan in the public affairs category in 2024 was:",
+          "options": [
+            "Hamid Ansari",
+            "M. Venkaiah Naidu",
+            "Bhairon Singh Shekhawat",
+            "Jagdeep Dhankhar"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — M. Venkaiah Naidu",
+          "original_id": 102
+        },
+        {
+          "id": 49,
+          "q": "Which rocket vehicle launched India's solar observatory Aditya-L1 to the Lagrange 1 point?",
+          "options": [
+            "LVM3-M4",
+            "PSLV-C57",
+            "GSLV-F12",
+            "SSLV-D2"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — PSLV-C57",
+          "original_id": 121
+        },
+        {
+          "id": 50,
+          "q": "What is the designated date declared by the Government of India as 'National Space Day'?",
+          "options": [
+            "August 15",
+            "August 23",
+            "October 22",
+            "July 14"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — August 23",
+          "original_id": 122
+        },
+        {
+          "id": 51,
+          "q": "What is the oﬃcial name of the landing spot of Chandrayaan-3's Vikram lander on the Moon?",
+          "options": [
+            "Tiranga Point",
+            "Shiv Shakti Point",
+            "Jawahar Point",
+            "Vikram Point"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Shiv Shakti Point",
+          "original_id": 123
+        },
+        {
+          "id": 52,
+          "q": "Which joint radar satellite mission is developed in partnership between ISRO and NASA?",
+          "options": [
+            "TRISHNA",
+            "NISAR",
+            "SARAL",
+            "Megha-Tropiques"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — NISAR",
+          "original_id": 124
+        },
+        {
+          "id": 53,
+          "q": "In the Gaganyaan manned mission program, how many Indian astronaut-designates were unveiled?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — 4",
+          "original_id": 125
+        },
+        {
+          "id": 54,
+          "q": "The humanoid female robot developed by ISRO for uncrewed Gaganyaan test missions is:",
+          "options": [
+            "Rashmi",
+            "Vyommitra",
+            "Shalu",
+            "Mitra"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Vyommitra",
+          "original_id": 126
+        },
+        {
+          "id": 55,
+          "q": "Which multi-barrel rocket launcher system is developed indigenously by DRDO?",
+          "options": [
+            "Smerch",
+            "Pinaka",
+            "Grad",
+            "HIMARS"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Pinaka",
+          "original_id": 127
+        },
+        {
+          "id": 56,
+          "q": "What is the operational interception range of the Agni-5 intercontinental ballistic missile?",
+          "options": [
+            "2,500 km",
+            "Over 5,000 km",
+            "1,500 km",
+            "3,500 km"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Over 5,000 km",
+          "original_id": 128
+        },
+        {
+          "id": 57,
+          "q": "What technology was successfully demonstrated during the 'Mission Divyastra' ﬂight test of Agni-5?",
+          "options": [
+            "Scramjet",
+            "MIRV Technology",
+            "Cryogenic upper stage",
+            "Stealth coating"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — MIRV Technology",
+          "original_id": 129
+        },
+        {
+          "id": 58,
+          "q": "Which indigenous nuclear-powered ballistic missile submarine (SSBN) was commissioned in 2024?",
+          "options": [
+            "INS Arihant",
+            "INS Arighaat",
+            "INS Kalvari",
+            "INS Vikrant"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — INS Arighaat",
+          "original_id": 130
+        },
+        {
+          "id": 59,
+          "q": "'Exercise Tarang Shakti 2024', India's largest multilateral air exercise, was hosted by:",
+          "options": [
+            "Indian Navy",
+            "Indian Air Force",
+            "Indian Army",
+            "Coast Guard"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Indian Air Force",
+          "original_id": 131
+        },
+        {
+          "id": 60,
+          "q": "Joint military exercise 'Mitra Shakti' is held annually between India and which neighbour?",
+          "options": [
+            "Bangladesh",
+            "Sri Lanka",
+            "Nepal",
+            "Maldives"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Sri Lanka",
+          "original_id": 132
+        },
+        {
+          "id": 61,
+          "q": "Bilateral military combat exercise 'Surya Kiran' is conducted between India and:",
+          "options": [
+            "Bhutan",
+            "Nepal",
+            "Myanmar",
+            "Thailand"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Nepal",
+          "original_id": 133
+        },
+        {
+          "id": 62,
+          "q": "Joint army exercise 'DUSTLIK' is held bilaterally between the armed forces of India and:",
+          "options": [
+            "Kazakhstan",
+            "Uzbekistan",
+            "Kyrgyzstan",
+            "Tajikistan"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Uzbekistan",
+          "original_id": 134
+        },
+        {
+          "id": 63,
+          "q": "Which satellite launched by ISRO in January 2024 studies polarization of cosmic X-rays?",
+          "options": [
+            "Astrosat-2",
+            "XPoSat",
+            "Cartosat-3",
+            "Oceansat-3"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — XPoSat",
+          "original_id": 141
+        },
+        {
+          "id": 64,
+          "q": "World's highest ﬁghter airﬁeld is being constructed by the Border Roads Organisation at:",
+          "options": [
+            "Nyoma, Ladakh",
+            "Daulat Beg Oldi",
+            "Thoise",
+            "Kargil"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — Nyoma, Ladakh",
+          "original_id": 142
+        },
+        {
+          "id": 65,
+          "q": "What is India's GDP growth rate estimated by the National Statistical Oﬃce (NSO) for FY24?",
+          "options": [
+            "7.2%",
+            "8.2%",
+            "6.8%",
+            "7.6%"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — 8.2%",
+          "original_id": 161
+        },
+        {
+          "id": 66,
+          "q": "Which country hosted the 6th BIMSTEC Summit in 2024?",
+          "options": [
+            "Sri Lanka",
+            "Thailand",
+            "Bangladesh",
+            "Bhutan"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Thailand",
+          "original_id": 162
+        },
+        {
+          "id": 67,
+          "q": "Which country became the 32nd member to formally join the NATO military alliance in 2024?",
+          "options": [
+            "Finland",
+            "Sweden",
+            "Ukraine",
+            "Georgia"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Sweden",
+          "original_id": 163
+        },
+        {
+          "id": 68,
+          "q": "What was the oﬃcial theme of International Yoga Day celebrated on June 21, 2024?",
+          "options": [
+            "Yoga for Peace",
+            "Yoga for Self and Society",
+            "Yoga for Vasudhaiva",
+            "One World"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Yoga for Self and Society",
+          "original_id": 164
+        },
+        {
+          "id": 69,
+          "q": "Who was elected Prime Minister of the United Kingdom in July 2024?",
+          "options": [
+            "Rishi Sunak",
+            "Keir Starmer",
+            "Boris Johnson",
+            "David Cameron"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Keir Starmer",
+          "original_id": 165
+        },
+        {
+          "id": 70,
+          "q": "Which city hosted the World Telecommunication Standardization Assembly (WTSA) 2024 in India?",
+          "options": [
+            "Bengaluru",
+            "New Delhi",
+            "Hyderabad",
+            "Gandhinagar"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — New Delhi",
+          "original_id": 166
+        },
+        {
+          "id": 71,
+          "q": "What is India's sovereign rank on the World Press Freedom Index 2024 by Reporters Without Borders?",
+          "options": [
+            "161st",
+            "159th",
+            "150th",
+            "142nd"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — 159th",
+          "original_id": 167
+        },
+        {
+          "id": 72,
+          "q": "Which nation topped the United Nations World Happiness Report 2024 for the 7th consecutive year?",
+          "options": [
+            "Denmark",
+            "Finland",
+            "Iceland",
+            "Norway"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Finland",
+          "original_id": 168
+        },
+        {
+          "id": 73,
+          "q": "What was India's rank on the UN World Happiness Report 2024?",
+          "options": [
+            "126th",
+            "118th",
+            "136th",
+            "107th"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — 126th",
+          "original_id": 169
+        },
+        {
+          "id": 74,
+          "q": "Which country chaired and hosted the 44th and 45th ASEAN Summits in October 2024?",
+          "options": [
+            "Indonesia",
+            "Laos",
+            "Malaysia",
+            "Vietnam"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Laos",
+          "original_id": 170
+        },
+        {
+          "id": 75,
+          "q": "Who was sworn in as the President of Indonesia in October 2024?",
+          "options": [
+            "Joko Widodo",
+            "Prabowo Subianto",
+            "Megawati",
+            "Gibran Rakabuming"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Prabowo Subianto",
+          "original_id": 171
+        },
+        {
+          "id": 76,
+          "q": "Who assumed oﬃce as the newly elected Prime Minister of Japan in October 2024?",
+          "options": [
+            "Fumio Kishida",
+            "Shigeru Ishiba",
+            "Taro Aso",
+            "Yoshihide Suga"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Shigeru Ishiba",
+          "original_id": 172
+        },
+        {
+          "id": 77,
+          "q": "The United Nations Climate Conference COP30 in 2025 will be hosted by which nation?",
+          "options": [
+            "Australia",
+            "Brazil (Belém)",
+            "Egypt",
+            "South Africa"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Brazil (Belém)",
+          "original_id": 173
+        },
+        {
+          "id": 78,
+          "q": "Which nation was admitted as the newest member of the International Monetary Fund (IMF) in 2024?",
+          "options": [
+            "Andorra",
+            "Liechtenstein (191st)",
+            "Nauru",
+            "South Sudan"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Liechtenstein (191st)",
+          "original_id": 174
+        },
+        {
+          "id": 79,
+          "q": "In the Global Gender Gap Index 2024 by WEF, what was India's overall ranking?",
+          "options": [
+            "127th",
+            "129th",
+            "135th",
+            "112th"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — 129th",
+          "original_id": 175
+        },
+        {
+          "id": 80,
+          "q": "Which state has the highest forest cover by total geographical area as per ISFR report?",
+          "options": [
+            "Arunachal Pradesh",
+            "Madhya Pradesh",
+            "Chhattisgarh",
+            "Odisha"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Madhya Pradesh",
+          "original_id": 181
         }
-    ],
-
-    mock_tests: [
+      ]
+    },
+    {
+      "id": "ssc-ca-speed-20",
+      "title": "SSC Tier-1 Rapid Fire: Top 20 High-Frequency Current Affairs",
+      "category": "SSC",
+      "exam_name": "SSC CGL / CHSL / GD",
+      "duration_minutes": 15,
+      "total_marks": 40,
+      "marks_per_question": 2,
+      "negative_marking": 0.5,
+      "attempts": 4210,
+      "difficulty": "Moderate",
+      "instructions": "20 Questions fast-track sprint test. 2 marks per correct, -0.50 for wrong answer.",
+      "questions": [
         {
-            id: "ssc-ca-test-1",
-            title: "SSC CGL / CHSL 2026: Live Current Affairs Mock Test #01",
-            category: "SSC",
-            exam_name: "Staff Selection Commission (SSC)",
-            duration_minutes: 15,
-            total_marks: 30,
-            marks_per_question: 2,
-            negative_marking: 0.5,
-            attempts: 5420,
-            difficulty: "Moderate",
-            instructions: "Each question carries 2 marks. There is a penalty of 0.50 marks for every wrong answer. You can mark questions for review and review answers before final submission.",
-            questions: [
-                {
-                    id: 1,
-                    q: "Who was appointed as the Chairperson and Chief Executive Officer (CEO) of the Railway Board in 2026?",
-                    options: ["Satish Kumar", "Anil Kumar Lahoti", "Suneet Sharma", "Vinod Kumar Yadav"],
-                    ans: 0,
-                    explanation: "Satish Kumar was appointed as the Chairman and CEO of the Railway Board, succeeding Jaya Varma Sinha."
-                },
-                {
-                    id: 2,
-                    q: "Which state government launched the 'Mukhyamantri Yuva Sambal Yojana' for competitive exam aspirants in 2026?",
-                    options: ["Uttar Pradesh", "Rajasthan", "Madhya Pradesh", "Bihar"],
-                    ans: 1,
-                    explanation: "Rajasthan Government expanded and renewed the Mukhyamantri Yuva Sambal Yojana to provide monthly unemployment allowance and free coaching access to unemployed youth."
-                },
-                {
-                    id: 3,
-                    q: "In which city was the Global AI & Digital Governance Summit 2026 hosted in India?",
-                    options: ["Bengaluru", "New Delhi", "Hyderabad", "Pune"],
-                    ans: 1,
-                    explanation: "The summit was organized at the Bharat Mandapam in New Delhi, focusing on safe AI deployment and public digital infrastructure."
-                },
-                {
-                    id: 4,
-                    q: "Which Indian Naval Ship (INS) successfully completed the historic maritime deployment under 'Operation Samudra Setu 2026'?",
-                    options: ["INS Vikrant", "INS Tabar", "INS Kolkata", "INS Mormugao"],
-                    ans: 1,
-                    explanation: "INS Tabar returned to Indian waters after conducting goodwill visits and maritime security drills across Mediterranean and European nations."
-                },
-                {
-                    id: 5,
-                    q: "What is the primary objective of the PM Surya Ghar: Muft Bijli Yojana?",
-                    options: ["Subsidized EV charging stations", "Free rooftop solar systems for up to 300 units free electricity", "Free LPG gas cylinder refills", "Solar pump subsidies for large corporate farming"],
-                    ans: 1,
-                    explanation: "PM Surya Ghar Muft Bijli Yojana aims to provide free electricity up to 300 units every month for 1 crore households by installing rooftop solar systems."
-                },
-                {
-                    id: 6,
-                    q: "Who won the Men's Singles title at the US Open 2026 Tennis Championship?",
-                    options: ["Jannik Sinner", "Carlos Alcaraz", "Novak Djokovic", "Alexander Zverev"],
-                    ans: 0,
-                    explanation: "Jannik Sinner defeated Taylor Fritz in straight sets to clinch the US Open Men's Singles Grand Slam title."
-                },
-                {
-                    id: 7,
-                    q: "Which Indian airport was awarded the 'Best Regional Airport in South Asia' by Skytrax World Airport Awards?",
-                    options: ["GMR Hyderabad International Airport", "Kempegowda International Airport Bengaluru", "Indira Gandhi International Airport Delhi", "Cochin International Airport"],
-                    ans: 0,
-                    explanation: "GMR Hyderabad International Airport (RGIA) received the prestigious Skytrax award for best regional airport and passenger service excellence."
-                },
-                {
-                    id: 8,
-                    q: "What is India's GDP growth rate projected at by the Reserve Bank of India (RBI) for Fiscal Year 2026-27?",
-                    options: ["6.2%", "7.0%", "7.2%", "8.1%"],
-                    ans: 2,
-                    explanation: "The RBI Monetary Policy Committee retained India's real GDP growth projection at 7.2% citing resilient domestic consumption and robust capital expenditure."
-                },
-                {
-                    id: 9,
-                    q: "Which organization launched the 'NIRYAT MITRA 2.0' mobile app to support Indian MSME exporters?",
-                    options: ["NITI Aayog", "Federation of Indian Export Organisations (FIEO)", "Ministry of Finance", "Reserve Bank of India"],
-                    ans: 1,
-                    explanation: "FIEO launched the upgraded Niryat Mitra app to provide digital trade data, tariff rates, and export-import compliance for Indian small enterprises."
-                },
-                {
-                    id: 10,
-                    q: "Which Indian wildlife sanctuary was officially declared as the 57th Tiger Reserve of India?",
-                    options: ["Ratapani Tiger Reserve (Madhya Pradesh)", "Ramgarh Vishdhari (Rajasthan)", "Guru Ghasidas (Chhattisgarh)", "Dholpur-Karauli (Rajasthan)"],
-                    ans: 0,
-                    explanation: "The National Tiger Conservation Authority (NTCA) approved the declaration of Ratapani Wildlife Sanctuary in MP as a dedicated Tiger Reserve."
-                },
-                {
-                    id: 11,
-                    q: "Under which Article of the Indian Constitution is the Union Public Service Commission (UPSC) established?",
-                    options: ["Article 280", "Article 315", "Article 324", "Article 352"],
-                    ans: 1,
-                    explanation: "Article 315 of the Constitution of India provides for the establishment of a Public Service Commission for the Union and a Public Service Commission for each State."
-                },
-                {
-                    id: 12,
-                    q: "Who was awarded the 58th Jnanpith Award for lifetime contribution to Indian literature?",
-                    options: ["Gulzar and Jagadguru Rambhadracharya", "Damodar Mauzo", "Amitav Ghosh", "Akkitham Achuthan Namboothiri"],
-                    ans: 0,
-                    explanation: "Renowned Urdu poet and lyricist Gulzar and Sanskrit scholar Jagadguru Rambhadracharya were jointly named recipients of the 58th Jnanpith Award."
-                },
-                {
-                    id: 13,
-                    q: "Which Indian state launched the 'Arogya Maitri' Disaster Management Health Cubes in tribal districts?",
-                    options: ["Odisha", "Jharkhand", "Chhattisgarh", "Gujarat"],
-                    ans: 0,
-                    explanation: "Odisha deployed the indigenous portable emergency hospital cubes developed under Project BHISHM for fast medical aid during disasters."
-                },
-                {
-                    id: 14,
-                    q: "Which country hosted the 16th BRICS Summit in October 2026?",
-                    options: ["Russia", "Brazil", "South Africa", "India"],
-                    ans: 0,
-                    explanation: "The 16th BRICS Summit was hosted in Kazan, Russia, focusing on global multi-polarity and non-dollar trade settlements."
-                },
-                {
-                    id: 15,
-                    q: "What is the theme of World Mental Health Day observed on 10th October?",
-                    options: ["Mental Health at Work", "Mental Health is a Universal Human Right", "Make Mental Health a Global Priority", "Healthy Minds, Strong Nations"],
-                    ans: 0,
-                    explanation: "The official theme designated by the World Federation for Mental Health was 'Mental Health at Work', highlighting workplace wellbeing."
-                }
-            ]
+          "id": 1,
+          "q": "Who was appointed as the Governor of the Reserve Bank of India in late 2024?",
+          "options": [
+            "T. Rabi Sankar",
+            "Sanjay Malhotra",
+            "Urjit Patel",
+            "Rajiv Gauba"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Sanjay Malhotra",
+          "original_id": 1
         },
         {
-            id: "ssc-static-gk-test-2",
-            title: "SSC CGL / CHSL: Top 15 Indian Polity & Constitutional MCQs",
-            category: "SSC",
-            exam_name: "Staff Selection Commission (SSC)",
-            duration_minutes: 12,
-            total_marks: 30,
-            marks_per_question: 2,
-            negative_marking: 0.5,
-            attempts: 3890,
-            difficulty: "Easy to Moderate",
-            instructions: "Standard SSC CBT rules apply. 2 marks per correct response, 0.5 marks deduction for wrong response.",
-            questions: [
-                {
-                    id: 1,
-                    q: "Which Schedule of the Indian Constitution contains the list of 22 Official Languages recognized by India?",
-                    options: ["Seventh Schedule", "Eighth Schedule", "Ninth Schedule", "Tenth Schedule"],
-                    ans: 1,
-                    explanation: "The Eighth Schedule contains the list of 22 recognized official languages of the Republic of India."
-                },
-                {
-                    id: 2,
-                    q: "Which Fundamental Right cannot be suspended even during a National Emergency proclaimed under Article 352?",
-                    options: ["Right to Freedom of Speech (Article 19)", "Right to Life and Personal Liberty (Article 20 & 21)", "Right to Equality (Article 14)", "Right to Constitutional Remedies (Article 32)"],
-                    ans: 1,
-                    explanation: "Following the 44th Constitutional Amendment Act 1978, Articles 20 and 21 cannot be suspended under any emergency."
-                },
-                {
-                    id: 3,
-                    q: "Who presides over the Joint Sitting of both Houses of Parliament in India?",
-                    options: ["President of India", "Vice President (Chairman of Rajya Sabha)", "Speaker of the Lok Sabha", "Chief Justice of India"],
-                    ans: 2,
-                    explanation: "Article 118(4) stipulates that the Speaker of the Lok Sabha presides over a joint sitting summoned by the President."
-                }
-            ]
+          "id": 2,
+          "q": "Who assumed the constitutional charge of the Chief Justice of India after D.Y. Chandrachud?",
+          "options": [
+            "Sanjiv Khanna",
+            "B.R. Gavai",
+            "Surya Kant",
+            "U.U. Lalit"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — Sanjiv Khanna",
+          "original_id": 2
+        },
+        {
+          "id": 3,
+          "q": "Who was appointed as the Comptroller and Auditor General (CAG) of India in November 2024?",
+          "options": [
+            "Girish Chandra Murmu",
+            "K. Sanjay Murthy",
+            "T.V. Somanathan",
+            "S.S. Dubey"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — K. Sanjay Murthy",
+          "original_id": 3
+        },
+        {
+          "id": 4,
+          "q": "Which city hosted the 16th BRICS Summit in October 2024, the ﬁrst after historic expansion?",
+          "options": [
+            "Johannesburg, SA",
+            "Kazan, Russia",
+            "Brasilia, Brazil",
+            "Beijing, China"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Kazan, Russia",
+          "original_id": 4
+        },
+        {
+          "id": 5,
+          "q": "Which country was formally inducted as the 10th full member of the SCO at the Astana Summit?",
+          "options": [
+            "Iran",
+            "Belarus",
+            "Mongolia",
+            "Turkey"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Belarus",
+          "original_id": 5
+        },
+        {
+          "id": 6,
+          "q": "India's ﬁrst petroglyph conservation park was inaugurated in which state/UT?",
+          "options": [
+            "Ladakh",
+            "Himachal Pradesh",
+            "Uttarakhand",
+            "Jammu & Kashmir"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — Ladakh",
+          "original_id": 6
+        },
+        {
+          "id": 7,
+          "q": "What is the targeted terminal completion year for the modiﬁed Jal Jeevan Mission rural coverage?",
+          "options": [
+            "2025",
+            "2026",
+            "2028",
+            "2030"
+          ],
+          "ans": 2,
+          "explanation": "Correct Answer: Option [C] — 2028",
+          "original_id": 7
+        },
+        {
+          "id": 8,
+          "q": "Which nation hosted the 29th UN Climate Change Conference (COP29) in late 2024?",
+          "options": [
+            "Baku, Azerbaijan",
+            "Belém, Brazil",
+            "Dubai, UAE",
+            "Sharm El Sheikh"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — Baku, Azerbaijan",
+          "original_id": 8
+        },
+        {
+          "id": 9,
+          "q": "Who was named Chief of the Army Staff (COAS) of India succeeding Gen Manoj Pande?",
+          "options": [
+            "Upendra Dwivedi",
+            "Anil Chauhan",
+            "Manoj Mukund",
+            "R. Hari Kumar"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — Upendra Dwivedi",
+          "original_id": 9
+        },
+        {
+          "id": 10,
+          "q": "Which state launched the MIWAS system alongside e-Budget and 100% DBT implementation?",
+          "options": [
+            "Tripura",
+            "Assam",
+            "Meghalaya",
+            "Odisha"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — Tripura",
+          "original_id": 10
+        },
+        {
+          "id": 11,
+          "q": "What rank did India achieve in the Global Innovation Index (GII) published by WIPO?",
+          "options": [
+            "42nd",
+            "39th",
+            "48th",
+            "36th"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — 39th",
+          "original_id": 11
+        },
+        {
+          "id": 12,
+          "q": "The 2024 Bilateral Investment Treaty (BIT) was executed by India with which partner?",
+          "options": [
+            "UAE",
+            "Saudi Arabia",
+            "Singapore",
+            "Japan"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — UAE",
+          "original_id": 12
+        },
+        {
+          "id": 13,
+          "q": "Who took oath as the Chief Election Commissioner (CEC) following Rajiv Kumar's tenure?",
+          "options": [
+            "Gyanesh Kumar",
+            "Sukhbir Singh Sandhu",
+            "Arun Goel",
+            "Anup Chandra"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — Gyanesh Kumar",
+          "original_id": 13
+        },
+        {
+          "id": 14,
+          "q": "Who succeeded Harsh Vardhan Shringla as India's Foreign Secretary in July 2024?",
+          "options": [
+            "Vikram Misri",
+            "Vinay Mohan Kwatra",
+            "Ruchira Kamboj",
+            "Parvathaneni Harish"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — Vikram Misri",
+          "original_id": 21
+        },
+        {
+          "id": 15,
+          "q": "What is the capital outlay allocated for capital expenditure in Union Budget FY 2024-25?",
+          "options": [
+            "₹10.0 lakh Cr",
+            "₹11.11 lakh Cr",
+            "₹12.5 lakh Cr",
+            "₹9.8 lakh Cr"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — ₹11.11 lakh Cr",
+          "original_id": 22
+        },
+        {
+          "id": 16,
+          "q": "Which sanctuary recorded a healthy resident pride of 17 Asiatic lions in October 2024?",
+          "options": [
+            "Kuno NP",
+            "Barda WLS",
+            "Kumbhalgarh WLS",
+            "Madhav NP"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — Barda WLS",
+          "original_id": 23
+        },
+        {
+          "id": 17,
+          "q": "Which nation emerged victorious in the ICC Men's T20 World Cup 2024 played in the West Indies?",
+          "options": [
+            "South Africa",
+            "India",
+            "Australia",
+            "England"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — India",
+          "original_id": 41
+        },
+        {
+          "id": 18,
+          "q": "How many total medals did India secure at the Paris Summer Olympic Games 2024?",
+          "options": [
+            "7 medals",
+            "6 medals",
+            "8 medals",
+            "5 medals"
+          ],
+          "ans": 1,
+          "explanation": "Correct Answer: Option [B] — 6 medals",
+          "original_id": 42
+        },
+        {
+          "id": 19,
+          "q": "Who became the ﬁrst Indian track and ﬁeld athlete to win Olympic Gold and Silver across two editions?",
+          "options": [
+            "Neeraj Chopra",
+            "Avinash Sable",
+            "Arshad Nadeem",
+            "Kishore Jena"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — Neeraj Chopra",
+          "original_id": 43
+        },
+        {
+          "id": 20,
+          "q": "Manu Bhaker created history at Paris 2024 by becoming the ﬁrst Indian in post-independence era to:",
+          "options": [
+            "Win 2 medals in single games",
+            "Break world record",
+            "Win 3 medals",
+            "Win dual golds"
+          ],
+          "ans": 0,
+          "explanation": "Correct Answer: Option [A] — Win 2 medals in single games",
+          "original_id": 44
         }
-    ]
+      ]
+    }
+  ]
 };
