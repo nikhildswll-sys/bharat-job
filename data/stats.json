@@ -1,20 +1,34 @@
 {
-  "total_jobs": 145,
+  "total_jobs": 598,
   "total_categories": 22,
   "categories": {
-    "admit_cards": 15,
-    "answer_keys": 15,
-    "airforce": 15,
-    "navy": 15,
-    "police": 15,
-    "railways": 15,
-    "results": 15,
-    "ssc": 15,
-    "upsc": 25
+    "admit_cards": 35,
+    "answer_keys": 35,
+    "banking_ibps": 35,
+    "airforce": 30,
+    "navy": 26,
+    "army": 30,
+    "paramilitary": 25,
+    "coast_guard": 20,
+    "police": 35,
+    "railways": 40,
+    "results": 35,
+    "ssc": 40,
+    "bpsc": 30,
+    "delhi_dsssb": 30,
+    "haryana_hssc": 25,
+    "rpsc": 30,
+    "upsssc": 22,
+    "teaching": 35,
+    "upsc": 40
   },
   "status_counts": {
-    "Result Released": 145
+    "Admit Card Out": 22,
+    "Result Released": 485,
+    "Answer Key Out": 16,
+    "Application Open": 70,
+    "Notification Active": 5
   },
-  "total_pdf_links": 854,
-  "updated_at": "2026-10-20 12:59:37"
+  "total_pdf_links": 3342,
+  "updated_at": "2026-10-20 13:20:09"
 }

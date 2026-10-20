@@ -158,13 +158,6 @@
       "is_official_portal": false
     },
     {
-      "label": "How to Profile Registration (Video Hindi)",
-      "text": "Click Here",
-      "url": "https://www.youtube.com/watch?v=X5381BDIswk",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
       "label": "Download Revised Notice",
       "text": "Click Here",
       "url": "https://esb.mp.gov.in/Rulebooks/RB_2026/PCRT_2026_Rulebook_Revised_Page_01_15092026.pdf",
@@ -186,5 +179,5 @@
       "is_official_portal": true
     }
   ],
-  "status": "Result Released"
+  "status": "Application Open"
 }

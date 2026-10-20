@@ -143,13 +143,6 @@
         "is_official_portal": false
       },
       {
-        "label": "How to Check Answer Key (Video Hindi)",
-        "text": "Click Here",
-        "url": "https://www.youtube.com/watch?v=uyJyJ-LV8TQ",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
         "label": "Download Answer Key",
         "text": "Server I",
         "url": "https://rrb.digialm.com//EForms/configuredHtml/33128/100181/login.html",
@@ -160,13 +153,6 @@
         "label": "Download Answer Key",
         "text": "Server II",
         "url": "https://rrb.digialm.com/EForms/loginAction.do?subAction=ViewLoginPage&formId=100181&orgId=33128",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "How to Check Answer Key (Video Hindi)",
-        "text": "Click Here",
-        "url": "https://www.youtube.com/watch?v=uyJyJ-LV8TQ&pp=0gcJCUELAYcqIYzv",
         "is_pdf": false,
         "is_official_portal": false
       }
@@ -530,13 +516,6 @@
       "is_official_portal": false
     },
     {
-      "label": "How to Check Answer Key (Video Hindi)",
-      "text": "Click Here",
-      "url": "https://www.youtube.com/watch?v=uyJyJ-LV8TQ",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
       "label": "Download Answer Key Notice",
       "text": "Click Here",
       "url": "https://doc.sarkariresults.org.in/rb_ntpc_aNSWERKEY.pdf",
@@ -855,13 +834,6 @@
       "label": "Download Answer Key",
       "text": "Server II",
       "url": "https://rrb.digialm.com/EForms/loginAction.do?subAction=ViewLoginPage&formId=100181&orgId=33128",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
-      "label": "How to Check Answer Key (Video Hindi)",
-      "text": "Click Here",
-      "url": "https://www.youtube.com/watch?v=uyJyJ-LV8TQ&pp=0gcJCUELAYcqIYzv",
       "is_pdf": false,
       "is_official_portal": false
     },

@@ -128,13 +128,6 @@
         "url": "https://agnipathvayu.cdac.in/avreg/candidate/login",
         "is_pdf": false,
         "is_official_portal": false
-      },
-      {
-        "label": "How to Download Admit Card / Check Exam City (Video Hindi)",
-        "text": "Click Here",
-        "url": "https://www.youtube.com/watch?v=0Tyulp0XUr0",
-        "is_pdf": false,
-        "is_official_portal": false
       }
     ],
     "download_answer_key": [],
@@ -177,13 +170,6 @@
       "label": "Download Admit Card",
       "text": "Click Here",
       "url": "https://agnipathvayu.cdac.in/avreg/candidate/login",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
-      "label": "How to Download Admit Card / Check Exam City (Video Hindi)",
-      "text": "Click Here",
-      "url": "https://www.youtube.com/watch?v=0Tyulp0XUr0",
       "is_pdf": false,
       "is_official_portal": false
     },
