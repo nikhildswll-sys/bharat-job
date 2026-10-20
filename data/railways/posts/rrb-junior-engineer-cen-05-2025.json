@@ -304,27 +304,6 @@
         "url": "https://www.rrbcdg.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
-      },
-      {
-        "label": "Sarkari Result PDF Tools Portal | Remove Background",
-        "text": "Sarkari Result Portal",
-        "url": "https://sarkariresultportal.com/",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Join Sarkari Result Channel",
-        "text": "Telegram",
-        "url": "https://t.me/SarkariResult2012",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Join Sarkari Result Channel",
-        "text": "WhatsApp",
-        "url": "https://www.whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18",
-        "is_pdf": false,
-        "is_official_portal": false
       }
     ],
     "download_syllabus": [
@@ -661,27 +640,6 @@
       "url": "https://rrbranchi.gov.in/upload/files/pdf/04_15_29pmb80b78a4db29157a5587b5488c62b498.pdf",
       "is_pdf": true,
       "is_official_portal": true
-    },
-    {
-      "label": "Sarkari Result PDF Tools Portal | Remove Background",
-      "text": "Sarkari Result Portal",
-      "url": "https://sarkariresultportal.com/",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
-      "label": "Join Sarkari Result Channel",
-      "text": "Telegram",
-      "url": "https://t.me/SarkariResult2012",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
-      "label": "Join Sarkari Result Channel",
-      "text": "WhatsApp",
-      "url": "https://www.whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18",
-      "is_pdf": false,
-      "is_official_portal": false
     },
     {
       "label": "Official Website",

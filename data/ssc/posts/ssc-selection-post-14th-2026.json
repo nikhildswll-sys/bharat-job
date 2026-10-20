@@ -127,20 +127,6 @@
         "url": "https://www.sarkariresult.com/ssc/ssc-one-time-registration-otr/",
         "is_pdf": false,
         "is_official_portal": false
-      },
-      {
-        "label": "Join Sarkari Result Channel",
-        "text": "Telegram",
-        "url": "https://t.me/SarkariResult2012",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Join Sarkari Result Channel",
-        "text": "WhatsApp",
-        "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18",
-        "is_pdf": false,
-        "is_official_portal": false
       }
     ],
     "download_syllabus": [],
@@ -264,20 +250,6 @@
       "label": "For SSC OTR Registration",
       "text": "Click Here",
       "url": "https://www.sarkariresult.com/ssc/ssc-one-time-registration-otr/",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
-      "label": "Join Sarkari Result Channel",
-      "text": "Telegram",
-      "url": "https://t.me/SarkariResult2012",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
-      "label": "Join Sarkari Result Channel",
-      "text": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18",
       "is_pdf": false,
       "is_official_portal": false
     },

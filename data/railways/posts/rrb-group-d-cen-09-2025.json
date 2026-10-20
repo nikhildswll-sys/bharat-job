@@ -164,27 +164,6 @@
         "url": "https://doc.sarkariresults.org.in/RRB%20CEN%20092025%20SarkariResult_Com.pdf",
         "is_pdf": true,
         "is_official_portal": true
-      },
-      {
-        "label": "Join Sarkari Result Channel",
-        "text": "Telegram",
-        "url": "https://t.me/SarkariResult2012",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Join Sarkari Result Channel",
-        "text": "WhatsApp",
-        "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "PDF Tools and Remove Background",
-        "text": "Sarkari Result Portal",
-        "url": "https://sarkariresultportal.com/",
-        "is_pdf": false,
-        "is_official_portal": false
       }
     ],
     "download_syllabus": [],
@@ -387,27 +366,6 @@
       "url": "https://doc.sarkariresults.org.in/RRB%20CEN%20092025%20SarkariResult_Com.pdf",
       "is_pdf": true,
       "is_official_portal": true
-    },
-    {
-      "label": "Join Sarkari Result Channel",
-      "text": "Telegram",
-      "url": "https://t.me/SarkariResult2012",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
-      "label": "Join Sarkari Result Channel",
-      "text": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
-      "label": "PDF Tools and Remove Background",
-      "text": "Sarkari Result Portal",
-      "url": "https://sarkariresultportal.com/",
-      "is_pdf": false,
-      "is_official_portal": false
     },
     {
       "label": "Official Website",

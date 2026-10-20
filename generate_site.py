@@ -266,24 +266,41 @@ def render_post_html(job, all_jobs):
     <p class="text-xs text-neutral-400 italic">Direct links available in the verification section below.</p>
     """
 
-    # All links list
+    # All links list (Strictly Official Only - Zero Third-Party/Tools Links)
     links_rows = ""
+    unwanted_keywords = [
+        'sarkari', 'tools', 'tool', 'telegram', 't.me/', 'whatsapp', 
+        'play.google', 'apple.com', 'signature resizer', 'age calculator', 
+        'pdf compress', 'channel', 'download mobile app'
+    ]
     if isinstance(imp_links, dict):
         for k, link_items in imp_links.items():
             k_name = k.replace('_', ' ').title()
             for it in link_items:
                 u = it.get('url', '')
-                lbl = clean_text(it.get('label') or k_name)
-                txt = clean_text(it.get('text') or 'Click Here')
+                lbl = it.get('label') or k_name
+                txt = it.get('text') or 'Click Here'
+                
+                # Filter out any third party or tool links
+                combined_str = f"{u} {lbl} {txt}".lower()
+                if any(w in combined_str for w in unwanted_keywords):
+                    continue
+                if u.strip('/') in ['https://www.sarkariresult.com', 'http://www.sarkariresult.com']:
+                    continue
+
+                clean_lbl = clean_text(re.sub(r'Sarkari\s*Result', 'Official', lbl, flags=re.IGNORECASE))
+                clean_lbl = clean_text(re.sub(r'SarkariResult\.Com', 'Official Portal', clean_lbl, flags=re.IGNORECASE))
+                clean_txt = clean_text(re.sub(r'Sarkari\s*Result', 'Official', txt, flags=re.IGNORECASE))
+
                 is_pdf = it.get('is_pdf') or 'pdf' in u.lower()
                 badge_type = '<span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-neutral-100 text-neutral-600">PDF Document</span>' if is_pdf else '<span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span>'
                 links_rows += f"""
                 <tr class="border-b border-neutral-100 hover:bg-neutral-50/50">
-                    <td class="py-2.5 px-4 text-xs font-medium text-neutral-800">{lbl}</td>
+                    <td class="py-2.5 px-4 text-xs font-medium text-neutral-800">{clean_lbl}</td>
                     <td class="py-2.5 px-4 text-xs">{badge_type}</td>
                     <td class="py-2.5 px-4 text-xs text-right">
                         <a href="{u}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-200 px-2.5 py-1 rounded transition-colors">
-                            <span>{txt}</span>
+                            <span>{clean_txt}</span>
                             <svg class="w-3 h-3 text-neutral-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                         </a>
                     </td>

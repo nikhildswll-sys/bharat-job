@@ -163,13 +163,29 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
                 href = a.get('href', '').strip()
                 link_text = clean_text(a.get_text(' ', strip=True))
                 
-                # Filter out advertising / social app links
-                if not href or any(bad in href.lower() for bad in ['play.google.com', 'itunes.apple.com', 'sarkariresult.tools', 'instagram.com/sarkari', 'twitter.com/srofficial', 'facebook.com/sarkari']):
+                # Filter out advertising / promotional / third-party app links
+                unwanted_domains = [
+                    'play.google.com', 'itunes.apple.com', 'apps.apple.com',
+                    'sarkariresultportal.com', 'sarkariresult.com/app', 'sarkariresult.tools',
+                    't.me/', 'telegram.me', 'whatsapp.com',
+                    'instagram.com', 'twitter.com', 'facebook.com', 'youtube.com'
+                ]
+                if not href or any(bad in href.lower() for bad in unwanted_domains):
                     continue
                 
+                # Filter out utility tools or social channel links
+                lbl_lower_raw = (label + " " + link_text).lower()
+                if any(bad in lbl_lower_raw for bad in ['signature resizer', 'pdf compress', 'age calculator', 'join channel', 'join telegram', 'join whatsapp', 'download mobile app']):
+                    continue
+                if href.strip('/') in ['https://www.sarkariresult.com', 'http://www.sarkariresult.com']:
+                    continue
+
+                clean_lbl = re.sub(r'Sarkari\s*Result', 'Official', label, flags=re.IGNORECASE).strip()
+                clean_txt = re.sub(r'Sarkari\s*Result', 'Official', link_text, flags=re.IGNORECASE).strip()
+
                 link_item = {
-                    "label": label,
-                    "text": link_text or "Click Here",
+                    "label": clean_lbl or "Official Link",
+                    "text": clean_txt or "Click Here",
                     "url": href,
                     "is_pdf": href.lower().endswith('.pdf') or 'pdf' in href.lower(),
                     "is_official_portal": any(gov in href.lower() for gov in ['.gov.in', '.nic.in', '.ac.in', '.edu.in', '.org.in', '.mil.in'])

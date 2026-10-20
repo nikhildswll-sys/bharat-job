@@ -296,27 +296,6 @@
         "url": "https://doc.sarkariresults.org.in/UPP%20Exam%20Date.pdf",
         "is_pdf": true,
         "is_official_portal": true
-      },
-      {
-        "label": "Image Resizer, Age Calculator, Resume CV Maker and More Tools",
-        "text": "Sarkari Result Tools",
-        "url": "https://sarkariresultportal.com/",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Join Sarkari Result Channel",
-        "text": "Telegram",
-        "url": "https://t.me/SarkariResult2012",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Join Sarkari Result Channel",
-        "text": "WhatsApp",
-        "url": "https://www.whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18",
-        "is_pdf": false,
-        "is_official_portal": false
       }
     ],
     "download_syllabus": [
@@ -567,27 +546,6 @@
       "label": "Download Syllabus",
       "text": "Click Here",
       "url": "https://tinyurl.com/32bm8m57",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
-      "label": "Image Resizer, Age Calculator, Resume CV Maker and More Tools",
-      "text": "Sarkari Result Tools",
-      "url": "https://sarkariresultportal.com/",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
-      "label": "Join Sarkari Result Channel",
-      "text": "Telegram",
-      "url": "https://t.me/SarkariResult2012",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
-      "label": "Join Sarkari Result Channel",
-      "text": "WhatsApp",
-      "url": "https://www.whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18",
       "is_pdf": false,
       "is_official_portal": false
     },

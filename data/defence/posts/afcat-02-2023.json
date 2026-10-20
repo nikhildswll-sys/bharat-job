@@ -238,13 +238,6 @@
       "is_official_portal": true
     },
     {
-      "label": "Join Us Telegram Page",
-      "text": "Click Here",
-      "url": "https://t.me/sarkari",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
       "label": "Official Website",
       "text": "AFCAT Official Website",
       "url": "https://afcat.cdac.in/AFCAT/",

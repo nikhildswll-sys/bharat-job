@@ -225,27 +225,6 @@
         "url": "https://doc.sarkariresults.org.in/UP_Police_Home_Guard_Sample_OMR_Sheet.pdf",
         "is_pdf": true,
         "is_official_portal": true
-      },
-      {
-        "label": "Sarkari Result PDF Tool Portal | Remove Background",
-        "text": "Sarkari Result Portal",
-        "url": "https://sarkariresultportal.com/",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Join Sarkari Result Channel",
-        "text": "Telegram",
-        "url": "https://t.me/SarkariResult2012",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Join Sarkari Result Channel",
-        "text": "WhatsApp",
-        "url": "https://www.whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18",
-        "is_pdf": false,
-        "is_official_portal": false
       }
     ],
     "download_syllabus": [
@@ -587,27 +566,6 @@
       "label": "Download GO",
       "text": "Click Here",
       "url": "https://tinyurl.com/3bytsrm8",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
-      "label": "Sarkari Result PDF Tool Portal | Remove Background",
-      "text": "Sarkari Result Portal",
-      "url": "https://sarkariresultportal.com/",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
-      "label": "Join Sarkari Result Channel",
-      "text": "Telegram",
-      "url": "https://t.me/SarkariResult2012",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
-      "label": "Join Sarkari Result Channel",
-      "text": "WhatsApp",
-      "url": "https://www.whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18",
       "is_pdf": false,
       "is_official_portal": false
     },

@@ -120,27 +120,6 @@
         "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/97524/login.html",
         "is_pdf": false,
         "is_official_portal": false
-      },
-      {
-        "label": "Sarkari Result PDF Tool Portal | Remove Background",
-        "text": "Sarkari Result Portal",
-        "url": "https://sarkariresultportal.com/",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Join Sarkari Result Channel",
-        "text": "Telegram",
-        "url": "https://t.me/SarkariResult2012",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Join Sarkari Result Channel",
-        "text": "WhatsApp",
-        "url": "https://www.whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18",
-        "is_pdf": false,
-        "is_official_portal": false
       }
     ],
     "download_syllabus": [],
@@ -195,27 +174,6 @@
       "text": "Click Here",
       "url": "https://iafrecruitment.edcil.co.in/airmen/pdfforms/Advt%20Airmen%20Med%20Asst%2001%20of%202027.pdf",
       "is_pdf": true,
-      "is_official_portal": false
-    },
-    {
-      "label": "Sarkari Result PDF Tool Portal | Remove Background",
-      "text": "Sarkari Result Portal",
-      "url": "https://sarkariresultportal.com/",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
-      "label": "Join Sarkari Result Channel",
-      "text": "Telegram",
-      "url": "https://t.me/SarkariResult2012",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
-      "label": "Join Sarkari Result Channel",
-      "text": "WhatsApp",
-      "url": "https://www.whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18",
-      "is_pdf": false,
       "is_official_portal": false
     },
     {

@@ -173,13 +173,6 @@
   },
   "all_links": [
     {
-      "label": "Android Apps",
-      "text": "WhatsApp Channel",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
       "label": "Download Marks (Marks of Recommended Candidates)",
       "text": "Click Here",
       "url": "https://doc.sarkariresults.org.in/MarksRecmndCndt-CDSE-II-2024-Engl-050625.pdf",
@@ -255,13 +248,6 @@
       "url": "https://upsc.gov.in/sites/default/files/Notif-CDS-II-2024-engl-150524.pdf",
       "is_pdf": true,
       "is_official_portal": true
-    },
-    {
-      "label": "Join Our Telegram Page",
-      "text": "Click Here",
-      "url": "https://t.me/sarkari",
-      "is_pdf": false,
-      "is_official_portal": false
     },
     {
       "label": "Official Website",

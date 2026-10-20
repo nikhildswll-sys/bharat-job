@@ -259,20 +259,6 @@
       "is_official_portal": false
     },
     {
-      "label": "Join Us Our Channel",
-      "text": "Telegram",
-      "url": "https://t.me/sarkari",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
-      "label": "Join Us Our Channel",
-      "text": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
       "label": "Official Website",
       "text": "AFCAT Official Website",
       "url": "https://afcat.cdac.in/AFCAT/",
