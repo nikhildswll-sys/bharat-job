@@ -12,6 +12,7 @@ def generate_sitemap():
         (f'{base_url}/trending.html', '0.9', 'daily'),
         (f'{base_url}/closing-soon.html', '0.9', 'daily'),
         (f'{base_url}/tools.html', '0.9', 'weekly'),
+        (f'{base_url}/api.html', '0.8', 'weekly'),
         (f'{base_url}/faq.html', '0.8', 'monthly'),
         (f'{base_url}/privacy.html', '0.7', 'monthly'),
         (f'{base_url}/terms.html', '0.7', 'monthly'),

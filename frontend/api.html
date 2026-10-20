@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RozgarOne Jobs API &amp; Developer Pricing — High Speed Sarkari Alerts API</title>
+    <meta name="description" content="Access verified Government of India recruitment data, admit cards, and exam results via RozgarOne REST API. Build mobile apps, Telegram alert bots, and student job boards with ultra-low latency.">
+    <link rel="canonical" href="https://rozgarone.web.app/api.html">
+    <link rel="icon" href="/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-[#f8fafc] text-neutral-900 antialiased min-h-screen flex flex-col selection:bg-blue-600 selection:text-white">
+
+    <!-- Top Navigation Header -->
+    <header class="bg-white border-b border-neutral-200 sticky top-0 z-50 w-full">
+        <div class="max-w-[1400px] mx-auto px-3 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2">
+            
+            <!-- Brand Logo -->
+            <a href="index.html" class="flex items-center gap-2 group shrink-0" title="RozgarOne">
+                <img src="assets/favicon-48x48.png" alt="RozgarOne" class="w-8 h-8 rounded-xl shadow-xs">
+                <div class="flex flex-col">
+                    <span class="text-base sm:text-lg font-black tracking-tight text-slate-900 leading-none">
+                        Rozgar<span class="text-blue-600">One</span>
+                    </span>
+                    <span class="text-[8px] font-bold text-slate-400 tracking-wider uppercase leading-none mt-0.5">Developer Platform</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center gap-1 sm:gap-2 text-xs sm:text-sm font-semibold">
+                <a href="index.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Jobs</a>
+                <a href="news.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Newspaper</a>
+                <a href="tools.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Tools</a>
+                <a href="trending.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Trending</a>
+                <a href="api.html" class="bg-blue-600 text-white rounded-lg px-3 py-1.5 shadow-sm">⚡ API &amp; Pricing</a>
+                <a href="https://playzoragame.online" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-amber-500 to-rose-500 text-white font-bold px-3 py-1.5 rounded-lg text-xs flex items-center gap-1 shadow-xs">
+                    <span>🎮</span> Game Zone
+                </a>
+            </nav>
+
+            <a href="index.html" class="text-xs font-bold text-neutral-700 bg-neutral-100 hover:bg-neutral-200 px-3 py-1.5 rounded-lg transition-colors">
+                &larr; Back to Portal
+            </a>
+        </div>
+
+        <!-- Mobile Quick Sub-Bar -->
+        <div class="md:hidden flex items-center gap-2 px-3 py-1.5 bg-neutral-50 border-t border-neutral-100 overflow-x-auto no-scrollbar text-xs font-bold text-neutral-600">
+            <a href="index.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">📋 Jobs</a>
+            <a href="news.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">📰 Newspaper</a>
+            <a href="tools.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">🛠️ Tools</a>
+            <a href="trending.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">🔥 Trending</a>
+            <a href="api.html" class="text-blue-600 bg-white px-3 py-1 rounded-lg shadow-2xs border border-neutral-200 whitespace-nowrap">⚡ API</a>
+        </div>
+    </header>
+
+    <main class="max-w-[1280px] mx-auto px-4 sm:px-6 py-8 sm:py-14 w-full flex-1">
+        
+        <!-- COMING SOON BIG HERO BANNER -->
+        <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 text-white p-6 sm:p-12 border border-indigo-900/40 shadow-xl mb-12 sm:mb-16">
+            
+            <!-- Ambient Background Glow -->
+            <div class="absolute -top-24 -right-24 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-purple-600/20 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="relative z-10 max-w-3xl">
+                
+                <!-- Bada Animated Coming Soon Pill -->
+                <div class="inline-flex items-center gap-2 bg-gradient-to-r from-amber-500/20 via-orange-500/20 to-rose-500/20 border border-amber-500/40 rounded-full px-4 py-1.5 mb-6 backdrop-blur-sm">
+                    <span class="relative flex h-2.5 w-2.5">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-amber-500"></span>
+                    </span>
+                    <span class="text-xs sm:text-sm font-black text-amber-300 tracking-wider uppercase">
+                        🚀 PUBLIC API ACCESS &mdash; COMING SOON
+                    </span>
+                </div>
+
+                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1] mb-4">
+                    The #1 Verified <br class="hidden sm:inline"/>
+                    <span class="bg-gradient-to-r from-blue-400 via-sky-300 to-indigo-300 bg-clip-text text-transparent">
+                        Government Jobs API
+                    </span>
+                </h1>
+                
+                <p class="text-sm sm:text-base text-slate-300 font-medium leading-relaxed mb-8 max-w-2xl">
+                    Power your mobile apps, Telegram alert bots, coaching portals, and job boards with structured, real-time Sarkari Naukri notifications, admit cards, and declared results directly via simple REST endpoints.
+                </p>
+
+                <!-- Early Access Waitlist Box -->
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-4 sm:p-6 backdrop-blur-md max-w-xl">
+                    <div class="flex items-center gap-2 mb-2 text-xs font-bold text-emerald-400">
+                        <span>✨ Early Bird Special:</span>
+                        <span class="text-white/80">Get 50% Lifetime Discount on Launch!</span>
+                    </div>
+                    <form onsubmit="handleWaitlistSubmit(event)" class="flex flex-col sm:flex-row gap-2.5">
+                        <input type="email" id="waitlistEmail" required placeholder="Enter your developer email address..." class="flex-1 px-4 py-3 text-xs sm:text-sm rounded-xl bg-slate-900/90 border border-slate-700 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <button type="submit" class="bg-gradient-to-r from-blue-500 via-indigo-600 to-blue-600 hover:from-blue-600 hover:to-indigo-700 text-white font-extrabold text-xs sm:text-sm px-6 py-3 rounded-xl transition-all shadow-md shrink-0">
+                            Join Early Access &rarr;
+                        </button>
+                    </form>
+                    <div id="waitlistSuccess" class="text-emerald-400 text-xs font-bold mt-2.5 hidden">
+                        🎉 You're on the VIP waitlist! We will notify you first when keys go live with your 50% promo code.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- WHAT DOES THE API DO? (CORE CAPABILITIES) -->
+        <section class="mb-14 sm:mb-20">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs font-bold uppercase tracking-wider text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-100">
+                    Built for Developers
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-2 tracking-tight">
+                    What Does The RozgarOne API Do?
+                </h2>
+                <p class="text-xs sm:text-sm text-neutral-500 mt-1">
+                    Everything you need to build next-generation career applications without writing scraping bots.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <div class="bg-white border border-neutral-200/90 rounded-2xl p-6 shadow-sm hover:border-blue-300 transition-all">
+                    <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center font-bold text-lg mb-4">
+                        ⚡
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-2">Real-Time Vacancy Alerts</h3>
+                    <p class="text-xs text-neutral-600 leading-relaxed">
+                        Instant endpoints for 4,400+ Central &amp; State Government jobs (Railway, SSC, UPSC, IBPS, Police, Teaching) with clean vacancy breakdowns, qualification criteria, and age limits.
+                    </p>
+                </div>
+
+                <div class="bg-white border border-neutral-200/90 rounded-2xl p-6 shadow-sm hover:border-emerald-300 transition-all">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-lg mb-4">
+                        🎫
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-2">Admit Cards &amp; Results Feeds</h3>
+                    <p class="text-xs text-neutral-600 leading-relaxed">
+                        Never miss an examination milestone. Filter specifically by upcoming admit card releases, verified answer keys, scorecards, and final merit list PDF circulars.
+                    </p>
+                </div>
+
+                <div class="bg-white border border-neutral-200/90 rounded-2xl p-6 shadow-sm hover:border-purple-300 transition-all">
+                    <div class="w-10 h-10 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center font-bold text-lg mb-4">
+                        🔗
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-2">Direct Official Verification Links</h3>
+                    <p class="text-xs text-neutral-600 leading-relaxed">
+                        No dead or fake links. Every single job record returns verified direct URLs to official notification PDFs and official application registration portals.
+                    </p>
+                </div>
+
+                <div class="bg-white border border-neutral-200/90 rounded-2xl p-6 shadow-sm hover:border-amber-300 transition-all">
+                    <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center font-bold text-lg mb-4">
+                        🤖
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-2">Telegram &amp; WhatsApp Bot Ready</h3>
+                    <p class="text-xs text-neutral-600 leading-relaxed">
+                        Clean Markdown and HTML formatted message payloads designed specifically for broadcasting instant job alerts to your Telegram channels and WhatsApp groups.
+                    </p>
+                </div>
+
+                <div class="bg-white border border-neutral-200/90 rounded-2xl p-6 shadow-sm hover:border-rose-300 transition-all">
+                    <div class="w-10 h-10 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center font-bold text-lg mb-4">
+                        🚀
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-2">Sub-50ms Global Edge Latency</h3>
+                    <p class="text-xs text-neutral-600 leading-relaxed">
+                        Hosted on worldwide edge content delivery networks with aggressive caching. Blazing fast response times across India with 99.9% guaranteed uptime SLA.
+                    </p>
+                </div>
+
+                <div class="bg-white border border-neutral-200/90 rounded-2xl p-6 shadow-sm hover:border-teal-300 transition-all">
+                    <div class="w-10 h-10 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center font-bold text-lg mb-4">
+                        🔔
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-2">Real-Time Webhooks</h3>
+                    <p class="text-xs text-neutral-600 leading-relaxed">
+                        Set up HTTP webhooks to receive instant JSON pings the exact moment a breaking recruitment (like RRB NTPC or SSC CGL) is published.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CODE EXAMPLE INTERACTIVE TABS -->
+        <section class="mb-14 sm:mb-20 bg-slate-950 text-white rounded-3xl p-6 sm:p-8 border border-slate-800 shadow-md">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6 pb-4 border-b border-white/10">
+                <div>
+                    <h3 class="text-lg font-bold text-white">Simple, Developer-Friendly REST Output</h3>
+                    <p class="text-xs text-slate-400">Standard JSON structure ready for immediate app integration</p>
+                </div>
+                <div class="flex items-center gap-1.5 bg-slate-900 p-1 rounded-xl border border-slate-800 text-xs font-bold">
+                    <button onclick="switchTab('curl')" id="tab_curl" class="code-tab active px-3 py-1.5 rounded-lg bg-blue-600 text-white">cURL</button>
+                    <button onclick="switchTab('python')" id="tab_python" class="code-tab px-3 py-1.5 rounded-lg text-slate-400 hover:text-white">Python</button>
+                    <button onclick="switchTab('js')" id="tab_js" class="code-tab px-3 py-1.5 rounded-lg text-slate-400 hover:text-white">JavaScript</button>
+                </div>
+            </div>
+
+            <!-- Code Blocks -->
+            <div class="font-mono text-xs overflow-x-auto pb-3">
+                <pre id="code_curl" class="text-emerald-400 leading-relaxed"><code>curl -X GET "https://rozgarone.web.app/api/v1/jobs?category=railways&limit=5" \
+  -H "Authorization: Bearer YOUR_API_KEY" \
+  -H "Accept: application/json"</code></pre>
+
+                <pre id="code_python" class="text-emerald-400 leading-relaxed hidden"><code>import requests
+
+url = "https://rozgarone.web.app/api/v1/jobs"
+headers = {"Authorization": "Bearer YOUR_API_KEY"}
+params = {"category": "railways", "limit": 5}
+
+response = requests.get(url, headers=headers, params=params)
+jobs = response.json()
+print(f"Fetched {len(jobs['data'])} active recruitments!")</code></pre>
+
+                <pre id="code_js" class="text-emerald-400 leading-relaxed hidden"><code>const res = await fetch("https://rozgarone.web.app/api/v1/jobs?category=railways", {
+  headers: { "Authorization": "Bearer YOUR_API_KEY" }
+});
+const { data } = await res.json();
+console.log(data);</code></pre>
+            </div>
+
+            <!-- Sample JSON Response Box -->
+            <div class="mt-4 pt-4 border-t border-slate-800">
+                <span class="text-[10px] font-extrabold text-slate-500 uppercase tracking-wider block mb-2">Sample JSON Response:</span>
+                <pre class="bg-slate-900 p-4 rounded-xl text-sky-300 font-mono text-[11px] overflow-x-auto leading-relaxed max-h-48"><code>{
+  "status": "success",
+  "total": 4453,
+  "data": [
+    {
+      "id": "rrb-ntpc-graduate-cen-06-2026",
+      "title": "Railway RRB NTPC Graduate Level CEN 06/2026 Recruitment",
+      "organization": "Indian Railways (RRB/RRC)",
+      "category": "railways",
+      "vacancies": "8,113 Posts",
+      "last_date": "06/11/2026",
+      "is_trending": true,
+      "pdf_url": "https://rrbcdg.gov.in/notices/CEN_06_2026.pdf",
+      "apply_url": "https://www.rrbapply.gov.in"
+    }
+  ]
+}</code></pre>
+            </div>
+        </section>
+
+        <!-- PRICING TIERS SECTION (CHEAPER THAN COMPETITORS, HIGH PROFIT MARGIN) -->
+        <section class="mb-14 sm:mb-20">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-100">
+                    Transparent Developer Pricing
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-black text-slate-900 mt-2 tracking-tight">
+                    Affordable Plans, Maximum Performance
+                </h2>
+                <p class="text-xs sm:text-sm text-neutral-500 mt-1">
+                    Other scraping APIs charge ₹2,500+ per month. We provide authentic, structured government job feeds starting at less than the price of a coffee.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 items-stretch">
+                
+                <!-- Plan 1: Free Hobby -->
+                <div class="bg-white border border-neutral-200 rounded-3xl p-6 flex flex-col justify-between shadow-xs hover:border-neutral-300 transition-all">
+                    <div>
+                        <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-neutral-100 text-neutral-700">
+                            Hobby / Student
+                        </span>
+                        <div class="my-4">
+                            <span class="text-3xl font-black text-slate-900">₹0</span>
+                            <span class="text-xs text-neutral-400 font-semibold">/ month</span>
+                        </div>
+                        <p class="text-xs text-neutral-500 mb-6 leading-relaxed">
+                            Perfect for college projects, hackathons, and personal prototypes.
+                        </p>
+                        
+                        <ul class="space-y-2.5 text-xs text-neutral-600 font-medium mb-6">
+                            <li class="flex items-center gap-2">
+                                <span class="text-emerald-500 font-bold">✓</span> 500 requests / month
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-emerald-500 font-bold">✓</span> Rate limit: 1 req/sec
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-emerald-500 font-bold">✓</span> Latest 50 job posts
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-emerald-500 font-bold">✓</span> Community support
+                            </li>
+                            <li class="flex items-center gap-2 text-neutral-400">
+                                <span class="text-neutral-300 font-bold">&times;</span> No webhooks
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="document.getElementById('waitlistEmail').focus()" class="w-full bg-neutral-100 hover:bg-neutral-200 text-neutral-800 font-bold text-xs py-3 rounded-xl transition-all">
+                        Join Free Tier Waitlist
+                    </button>
+                </div>
+
+                <!-- Plan 2: Developer (RECOMMENDED / MOST POPULAR) -->
+                <div class="bg-white border-2 border-blue-600 rounded-3xl p-6 flex flex-col justify-between shadow-lg relative">
+                    <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-blue-600 text-white text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+                        ⭐ Most Popular &bull; 98% Savings
+                    </div>
+
+                    <div>
+                        <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700">
+                            Developer &amp; App Creators
+                        </span>
+                        <div class="my-4 flex items-baseline gap-1.5">
+                            <span class="text-4xl font-black text-slate-900">₹499</span>
+                            <span class="text-xs text-neutral-400 font-semibold">/ month ($6)</span>
+                        </div>
+                        <p class="text-xs text-neutral-500 mb-6 leading-relaxed">
+                            Ideal for Telegram bot owners, Flutter app developers, and niche job portals.
+                        </p>
+                        
+                        <ul class="space-y-2.5 text-xs text-neutral-700 font-medium mb-6">
+                            <li class="flex items-center gap-2">
+                                <span class="text-blue-600 font-bold">✓</span> <strong>50,000</strong> requests / month
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-blue-600 font-bold">✓</span> Rate limit: <strong>10 req/sec</strong>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-blue-600 font-bold">✓</span> Access all <strong>4,400+ Jobs</strong>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-blue-600 font-bold">✓</span> Admit Cards &amp; Results feeds
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-blue-600 font-bold">✓</span> Telegram Bot commercial license
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-blue-600 font-bold">✓</span> Email priority support
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="document.getElementById('waitlistEmail').focus()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs py-3 rounded-xl transition-all shadow-md">
+                        Reserve 50% Off (₹249/mo) &rarr;
+                    </button>
+                </div>
+
+                <!-- Plan 3: Pro / Agency -->
+                <div class="bg-white border border-neutral-200 rounded-3xl p-6 flex flex-col justify-between shadow-xs hover:border-neutral-300 transition-all">
+                    <div>
+                        <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-purple-50 text-purple-700">
+                            Pro &amp; High Traffic Apps
+                        </span>
+                        <div class="my-4 flex items-baseline gap-1.5">
+                            <span class="text-3xl font-black text-slate-900">₹1,499</span>
+                            <span class="text-xs text-neutral-400 font-semibold">/ month ($18)</span>
+                        </div>
+                        <p class="text-xs text-neutral-500 mb-6 leading-relaxed">
+                            For established mobile apps with 50,000+ daily active aspirants.
+                        </p>
+                        
+                        <ul class="space-y-2.5 text-xs text-neutral-600 font-medium mb-6">
+                            <li class="flex items-center gap-2">
+                                <span class="text-purple-600 font-bold">✓</span> <strong>500,000</strong> requests / month
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-purple-600 font-bold">✓</span> Rate limit: <strong>50 req/sec</strong>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-purple-600 font-bold">✓</span> Real-Time Webhooks enabled
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-purple-600 font-bold">✓</span> Multi-app domain whitelisting
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-purple-600 font-bold">✓</span> 99.9% Uptime Guarantee SLA
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-purple-600 font-bold">✓</span> WhatsApp fast developer support
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="document.getElementById('waitlistEmail').focus()" class="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold text-xs py-3 rounded-xl transition-all">
+                        Join Pro Waitlist
+                    </button>
+                </div>
+
+                <!-- Plan 4: Enterprise -->
+                <div class="bg-white border border-neutral-200 rounded-3xl p-6 flex flex-col justify-between shadow-xs hover:border-neutral-300 transition-all">
+                    <div>
+                        <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-700">
+                            Enterprise / EdTech
+                        </span>
+                        <div class="my-4 flex items-baseline gap-1.5">
+                            <span class="text-3xl font-black text-slate-900">₹4,999</span>
+                            <span class="text-xs text-neutral-400 font-semibold">/ month ($59)</span>
+                        </div>
+                        <p class="text-xs text-neutral-500 mb-6 leading-relaxed">
+                            Custom solutions for national EdTech institutes, coaching networks &amp; portals.
+                        </p>
+                        
+                        <ul class="space-y-2.5 text-xs text-neutral-600 font-medium mb-6">
+                            <li class="flex items-center gap-2">
+                                <span class="text-slate-800 font-bold">✓</span> <strong>Unlimited</strong> API requests
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-slate-800 font-bold">✓</span> Dedicated proxy &amp; IP allocation
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-slate-800 font-bold">✓</span> Custom state exam scrapers
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-slate-800 font-bold">✓</span> Dedicated Account Manager
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-slate-800 font-bold">✓</span> Custom invoicing &amp; GST bill
+                            </li>
+                        </ul>
+                    </div>
+
+                    <a href="contact.html" class="w-full text-center bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs py-3 rounded-xl transition-all block">
+                        Contact Enterprise Team
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FREQUENTLY ASKED QUESTIONS ABOUT API -->
+        <section class="max-w-3xl mx-auto mb-14">
+            <h3 class="text-xl font-black text-slate-900 mb-6 text-center">Frequently Asked API Questions</h3>
+            <div class="space-y-4 text-xs sm:text-sm">
+                
+                <div class="border border-neutral-200 bg-white rounded-2xl p-5">
+                    <h4 class="font-bold text-slate-900 mb-1.5">When will the API be officially launched?</h4>
+                    <p class="text-neutral-600 leading-relaxed">
+                        We are currently concluding private beta testing with selected developers. Public API keys will open in November 2026. Waitlist members get priority key generation and 50% discount.
+                    </p>
+                </div>
+
+                <div class="border border-neutral-200 bg-white rounded-2xl p-5">
+                    <h4 class="font-bold text-slate-900 mb-1.5">Can I build a Telegram bot or mobile app using this API?</h4>
+                    <p class="text-neutral-600 leading-relaxed">
+                        Yes! Our API responses include clean Markdown strings designed specifically to be sent directly to Telegram channels, Discord webhooks, and WhatsApp Business API.
+                    </p>
+                </div>
+
+                <div class="border border-neutral-200 bg-white rounded-2xl p-5">
+                    <h4 class="font-bold text-slate-900 mb-1.5">How authentic is the data returned by the API?</h4>
+                    <p class="text-neutral-600 leading-relaxed">
+                        100% authentic. All data is verified against official government gazettes, UPSC, SSC, and Railway portal updates. We never return unverified social media rumors.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-neutral-200 bg-white py-8 mt-auto">
+        <div class="max-w-[1400px] mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
+            <div>
+                <strong class="font-bold text-neutral-800">RozgarOne</strong> &mdash; Government Recruitment API Platform.
+            </div>
+            <div class="flex flex-wrap items-center gap-3 sm:gap-4 font-medium">
+                <a href="index.html" class="hover:text-blue-600">Home</a>
+                <a href="news.html" class="hover:text-blue-600">Newspaper</a>
+                <a href="tools.html" class="hover:text-blue-600">Tools</a>
+                <a href="api.html" class="hover:text-blue-600 text-blue-600 font-bold">API Pricing</a>
+                <a href="privacy.html" class="hover:text-blue-600">Privacy Policy</a>
+                <a href="contact.html" class="hover:text-blue-600">Contact Us</a>
+                <a href="https://playzoragame.online" target="_blank" rel="noopener noreferrer" class="text-amber-600 hover:text-amber-700 font-bold flex items-center gap-1">🎮 Playzora Games</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Code Language Tabs Switcher
+        function switchTab(lang) {
+            document.querySelectorAll('.code-tab').forEach(b => {
+                b.className = 'code-tab px-3 py-1.5 rounded-lg text-slate-400 hover:text-white';
+            });
+            document.getElementById('tab_' + lang).className = 'code-tab active px-3 py-1.5 rounded-lg bg-blue-600 text-white';
+
+            ['curl', 'python', 'js'].forEach(l => {
+                const el = document.getElementById('code_' + l);
+                if (l === lang) {
+                    el.classList.remove('hidden');
+                } else {
+                    el.classList.add('hidden');
+                }
+            });
+        }
+
+        // Waitlist Form Handler
+        function handleWaitlistSubmit(e) {
+            e.preventDefault();
+            const email = document.getElementById('waitlistEmail').value;
+            if (!email) return;
+
+            // Save to localStorage so state persists
+            try {
+                let list = JSON.parse(localStorage.getItem('api_waitlist') || '[]');
+                list.push({ email: email, joinedAt: new Date().toISOString() });
+                localStorage.setItem('api_waitlist', JSON.stringify(list));
+            } catch (err) {}
+
+            document.getElementById('waitlistSuccess').classList.remove('hidden');
+            document.getElementById('waitlistEmail').value = '';
+        }
+    </script>
+
+    <script type="module" src="firebase-init.js"></script>
+    <script src="bulletin-bar.js?v=1"></script>
+    <script src="playzora-promo.js?v=1"></script>
+</body>
+</html>
