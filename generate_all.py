@@ -34,18 +34,20 @@ def clean_text(s):
 def get_svg_logo(cat_id, title=""):
     c = (cat_id or "").lower()
     t = (title or "").lower()
-    if "ssc" in c or "ssc" in t:
-        return "assets/logo-ssc.svg"
-    elif "bank" in c or "ibps" in t or "sbi" in t or "pnb" in t:
-        return "assets/logo-ibps.svg"
-    elif "railway" in c or "rrb" in t:
-        return "assets/logo-railway.svg"
-    elif "upsc" in c or "upsc" in t:
-        return "assets/logo-upsc.svg"
+    if "ssc" in c or "ssc" in t or "cgl" in t or "chsl" in t:
+        return "assets/logo-ssc.png"
+    elif "bank" in c or "ibps" in t or "po" in t or "clerk" in t:
+        return "assets/logo-ibps.png"
+    elif "sbi" in t:
+        return "assets/logo-sbi.svg"
+    elif "railway" in c or "rrb" in t or "rrc" in t:
+        return "assets/logo-railway.png"
+    elif "upsc" in c or "upsc" in t or "civil service" in t or "ias" in t:
+        return "assets/logo-upsc.png"
     elif "court" in c or "high court" in t or "supreme court" in t or "sci" in t:
         return "assets/logo-court.svg"
-    elif "police" in c or "police" in t:
-        return "assets/logo-police.svg"
+    elif "police" in c or "police" in t or "constable" in t:
+        return "assets/logo-police.png"
     elif "defence" in c or "navy" in t or "airforce" in t or "army" in t or "coast guard" in t:
         return "assets/logo-defence.svg"
     return "assets/logo-default.svg"

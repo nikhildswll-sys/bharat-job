@@ -1,9 +1,9 @@
 /**
  * Bharat Job Portal — High Performance Interactive Application Script
- * - Uses Vector SVG Emblems & Sharp Thumbnails
+ * - Uses Authentic Official Government Emblems (SSC, UPSC, Railways, IBPS, Defence, Police, Court)
  * - Renders Top Featured Jobs, Admit Cards, and Results
- * - Powers Full 4,453 Government Jobs Explorer with 24-item pagination & real-time search
- * - Live Newspaper Section with Real Scraped News & Direct Publisher Redirect
+ * - Powers Full 4,453 Government Jobs Explorer with Smart Multi-Field Category Matching
+ * - Live Newspaper Section with Real Photos & Direct Publisher Redirect
  */
 
 (function () {
@@ -34,7 +34,6 @@
     }
 
     function startApp() {
-        // Set dynamic metric counts for total jobs
         const totalMetric = document.getElementById('heroTotalJobsMetric');
         if (totalMetric) totalMetric.innerText = allJobs.length.toLocaleString();
 
@@ -44,23 +43,25 @@
         bindSearch();
     }
 
-    function getSvgLogo(cat, title) {
+    function getRealLogo(cat, title) {
         const c = (cat || '').toLowerCase();
         const t = (title || '').toLowerCase();
 
         if (c.includes('ssc') || t.includes('ssc') || t.includes('cgl') || t.includes('chsl') || t.includes('mts')) {
-            return 'assets/logo-ssc.svg';
-        } else if (c.includes('bank') || t.includes('ibps') || t.includes('sbi') || t.includes('pnb') || t.includes('po') || t.includes('clerk')) {
-            return 'assets/logo-ibps.svg';
-        } else if (c.includes('railway') || t.includes('railway') || t.includes('rrb') || t.includes('ntpc') || t.includes('alp')) {
-            return 'assets/logo-railway.svg';
-        } else if (c.includes('upsc') || t.includes('upsc') || t.includes('ias') || t.includes('ips') || t.includes('cds') || t.includes('nda')) {
-            return 'assets/logo-upsc.svg';
-        } else if (c.includes('court') || t.includes('court') || t.includes('judiciary') || t.includes('sci')) {
+            return 'assets/logo-ssc.png';
+        } else if (c.includes('bank') || t.includes('ibps') || t.includes('po') || t.includes('clerk') || t.includes('pnb')) {
+            return 'assets/logo-ibps.png';
+        } else if (t.includes('sbi')) {
+            return 'assets/logo-sbi.svg';
+        } else if (c.includes('railway') || t.includes('railway') || t.includes('rrb') || t.includes('rrc') || t.includes('ntpc') || t.includes('alp')) {
+            return 'assets/logo-railway.png';
+        } else if (c.includes('upsc') || t.includes('upsc') || t.includes('civil service') || t.includes('ias') || t.includes('ips') || t.includes('nda') || t.includes('cds')) {
+            return 'assets/logo-upsc.png';
+        } else if (c.includes('court') || t.includes('court') || t.includes('judiciary') || t.includes('sci') || t.includes('high court')) {
             return 'assets/logo-court.svg';
-        } else if (c.includes('police') || t.includes('police') || t.includes('constable') || t.includes('si')) {
-            return 'assets/logo-police.svg';
-        } else if (c.includes('defence') || t.includes('army') || t.includes('navy') || t.includes('airforce') || t.includes('agniveer')) {
+        } else if (c.includes('police') || t.includes('police') || t.includes('constable') || t.includes('sub inspector') || t.includes('daroga')) {
+            return 'assets/logo-police.png';
+        } else if (c.includes('defence') || t.includes('army') || t.includes('navy') || t.includes('airforce') || t.includes('agniveer') || t.includes('afcat') || t.includes('coast guard')) {
             return 'assets/logo-defence.svg';
         }
         return 'assets/logo-default.svg';
@@ -89,7 +90,7 @@
         }
 
         container.innerHTML = items.slice(0, 6).map(j => {
-            const logo = getSvgLogo(j.cat, j.title);
+            const logo = getRealLogo(j.cat, j.title);
             const { pay, qual } = getPayAndQual(j);
             const slug = j.id;
             const title = j.title || 'Government Recruitment';
@@ -202,7 +203,7 @@
     }
 
     // ==========================================
-    // LIVE NEWSPAPER SECTION WITH REDIRECT
+    // LIVE NEWSPAPER SECTION WITH REAL PHOTOS & REDIRECT
     // ==========================================
     function initNewspaper() {
         if (window.BHARAT_NEWS && window.BHARAT_NEWS.categories) {
@@ -215,9 +216,7 @@
                     newsData = data;
                     renderNewspaper(currentNewsCategory);
                 })
-                .catch(err => {
-                    console.log('News fetch fallback:', err);
-                });
+                .catch(err => console.log('News fetch fallback:', err));
         }
     }
 
@@ -270,8 +269,17 @@
         renderNewspaper(cat);
     };
 
+    window.scrollToNewspaper = function () {
+        const el = document.getElementById('newspaperSection');
+        if (el) {
+            el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            el.classList.add('ring-2', 'ring-blue-500', 'transition-all');
+            setTimeout(() => el.classList.remove('ring-2', 'ring-blue-500'), 1500);
+        }
+    };
+
     // ==========================================
-    // ALL JOBS EXPLORER & PAGINATION ENGINE
+    // ALL JOBS EXPLORER & SMART CATEGORY FILTER
     // ==========================================
     function initExplorer() {
         explorerFilteredJobs = allJobs;
@@ -282,23 +290,75 @@
 
     function filterExplorerData() {
         explorerFilteredJobs = allJobs.filter(j => {
-            // Category check
+            const c = (j.cat || '').toLowerCase();
+            const title = (j.title || '').toLowerCase();
+            const org = (j.org || '').toLowerCase();
+            const status = (j.status || '').toLowerCase();
+
+            // Smart Category check
             if (currentCategory !== 'all') {
-                const c = (j.cat || '').toLowerCase();
-                if (currentCategory === 'banking' && !(c === 'banking' || c === 'banking_ibps')) return false;
-                if (currentCategory === 'defence' && !['army', 'navy', 'airforce', 'coast_guard', 'defence'].includes(c)) return false;
-                if (currentCategory === 'police' && !(c.includes('police') || (j.title || '').toLowerCase().includes('police'))) return false;
-                if (currentCategory !== 'banking' && currentCategory !== 'defence' && currentCategory !== 'police' && c !== currentCategory.toLowerCase()) {
+                if (currentCategory === 'admission' || currentCategory === 'admissions') {
+                    if (!(c === 'admission' || c === 'school_board' || title.includes('admission') || title.includes('entrance') || title.includes('neet') || title.includes('cuet') || title.includes('cet') || title.includes('jee'))) {
+                        return false;
+                    }
+                } else if (currentCategory === 'state_psc' || currentCategory === 'psc') {
+                    const pscKeywords = ['psc', 'bpsc', 'uppsc', 'mppsc', 'rpsc', 'ukpsc', 'jpsc', 'hpsc', 'gpsc', 'wbpsc', 'appsc', 'tspsc', 'kpsc', 'state'];
+                    if (!pscKeywords.some(w => title.includes(w) || org.includes(w))) {
+                        return false;
+                    }
+                } else if (currentCategory === 'teaching') {
+                    const teachKeywords = ['teach', 'tet', 'ctet', 'uptet', 'stet', 'pgt', 'tgt', 'prt', 'professor', 'kvs', 'nvs', 'faculty'];
+                    if (!teachKeywords.some(w => title.includes(w) || org.includes(w))) {
+                        return false;
+                    }
+                } else if (currentCategory === 'police') {
+                    const policeKeywords = ['police', 'constable', 'sub inspector', 'daroga', 'cisf', 'crpf', 'bsf', 'itbp', 'ssb'];
+                    if (!(c.includes('police') || policeKeywords.some(w => title.includes(w) || org.includes(w)))) {
+                        return false;
+                    }
+                } else if (currentCategory === 'banking') {
+                    const bankKeywords = ['bank', 'ibps', 'sbi', 'pnb', 'rbi', 'nabard', 'sebi', 'baroda'];
+                    if (!(c === 'banking' || c === 'banking_ibps' || bankKeywords.some(w => title.includes(w) || org.includes(w)))) {
+                        return false;
+                    }
+                } else if (currentCategory === 'railways') {
+                    const rlyKeywords = ['railway', 'rrb', 'rrc', 'ntpc', 'alp'];
+                    if (!(c === 'railways' || rlyKeywords.some(w => title.includes(w) || org.includes(w)))) {
+                        return false;
+                    }
+                } else if (currentCategory === 'defence') {
+                    const defKeywords = ['defence', 'army', 'navy', 'airforce', 'agniveer', 'nda', 'cds', 'afcat', 'coast guard', 'paramilitary'];
+                    if (!(['defence', 'army', 'navy', 'airforce', 'coast_guard', 'paramilitary'].includes(c) || defKeywords.some(w => title.includes(w) || org.includes(w)))) {
+                        return false;
+                    }
+                } else if (currentCategory === 'ssc') {
+                    if (!(c === 'ssc' || title.includes('ssc') || title.includes('cgl') || title.includes('chsl') || title.includes('mts'))) {
+                        return false;
+                    }
+                } else if (currentCategory === 'upsc') {
+                    if (!(c === 'upsc' || title.includes('upsc') || title.includes('civil service') || title.includes('ias') || title.includes('ips'))) {
+                        return false;
+                    }
+                } else if (currentCategory === 'admit_cards') {
+                    if (!(c === 'admit_cards' || title.includes('admit') || status.includes('admit'))) {
+                        return false;
+                    }
+                } else if (currentCategory === 'results') {
+                    if (!(c === 'results' || title.includes('result') || status.includes('result'))) {
+                        return false;
+                    }
+                } else if (currentCategory === 'latest_jobs') {
+                    if (c !== 'latest_jobs') {
+                        return false;
+                    }
+                } else if (c !== currentCategory.toLowerCase()) {
                     return false;
                 }
             }
 
             // Search term check
             if (currentSearchTerm) {
-                const title = (j.title || '').toLowerCase();
-                const org = (j.org || '').toLowerCase();
-                const cat = (j.cat || '').toLowerCase();
-                if (!title.includes(currentSearchTerm) && !org.includes(currentSearchTerm) && !cat.includes(currentSearchTerm)) {
+                if (!title.includes(currentSearchTerm) && !org.includes(currentSearchTerm) && !c.includes(currentSearchTerm)) {
                     return false;
                 }
             }
@@ -345,9 +405,9 @@
             return;
         }
 
-        // Render Cards
+        // Render Cards with Authentic Official Government Logos
         container.innerHTML = currentSlice.map(j => {
-            const logo = getSvgLogo(j.cat, j.title);
+            const logo = getRealLogo(j.cat, j.title);
             const slug = j.id;
             const title = j.title || 'Government Notification';
             const org = j.org || 'Official Conducting Body';
@@ -367,7 +427,7 @@
                     </div>
 
                     <div class="flex items-start gap-3 mb-3">
-                        <img src="${logo}" alt="Logo" class="w-9 h-9 rounded-xl p-1 bg-neutral-50 border border-neutral-200 object-contain shrink-0">
+                        <img src="${logo}" alt="Logo" class="w-10 h-10 rounded-xl p-1 bg-neutral-50 border border-neutral-200 object-contain shrink-0">
                         <div class="min-w-0 flex-1">
                             <h3 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-blue-600 transition-colors line-clamp-2 leading-snug">
                                 <a href="posts/${slug}.html">${title}</a>
@@ -394,7 +454,6 @@
         if (paginationContainer) {
             let btnsHtml = '';
 
-            // Prev Button
             btnsHtml += `
                 <button onclick="changeExplorerPage(${currentExplorerPage - 1})" 
                         class="px-3 py-1.5 rounded-xl border border-neutral-200 text-xs font-bold text-neutral-700 hover:bg-neutral-50 transition-colors ${currentExplorerPage <= 1 ? 'opacity-40 cursor-not-allowed' : ''}" 
@@ -403,7 +462,6 @@
                 </button>
             `;
 
-            // Smart page buttons window (current +/- 2)
             let startP = Math.max(1, currentExplorerPage - 2);
             let endP = Math.min(totalPages, currentExplorerPage + 2);
 
@@ -425,7 +483,6 @@
                 btnsHtml += `<button onclick="changeExplorerPage(${totalPages})" class="w-8 h-8 rounded-xl border border-neutral-200 text-xs font-bold hover:bg-neutral-50">${totalPages}</button>`;
             }
 
-            // Next Button
             btnsHtml += `
                 <button onclick="changeExplorerPage(${currentExplorerPage + 1})" 
                         class="px-3 py-1.5 rounded-xl border border-neutral-200 text-xs font-bold text-neutral-700 hover:bg-neutral-50 transition-colors ${currentExplorerPage >= totalPages ? 'opacity-40 cursor-not-allowed' : ''}" 
@@ -451,7 +508,6 @@
     window.setExplorerCategory = function (cat) {
         currentCategory = cat;
 
-        // Update Pill UI
         document.querySelectorAll('.exp-cat-btn').forEach(btn => {
             if (btn.getAttribute('data-cat') === cat) {
                 btn.className = 'exp-cat-btn active bg-blue-600 text-white px-3.5 py-2 rounded-xl transition-all shadow-xs';
@@ -473,14 +529,12 @@
         }
     }
 
-    // Top Navigation Filter by tab
     window.filterByTab = function (category) {
         setExplorerCategory(category);
         const el = document.getElementById('allJobsExplorerSection');
         if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
     };
 
-    // Hero search trigger
     window.triggerSearch = function () {
         const input = document.getElementById('mainSearchInput');
         if (!input) return;

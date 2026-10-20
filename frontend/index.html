@@ -49,7 +49,7 @@
                         </svg>
                         <span>Jobs</span>
                     </a>
-                    <a href="#newspaperSection" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors flex items-center gap-1.5">
+                    <a href="javascript:void(0)" onclick="scrollToNewspaper()" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors flex items-center gap-1.5 cursor-pointer">
                         <svg class="w-4 h-4 text-neutral-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"/>
                         </svg>
@@ -473,19 +473,19 @@
 
             <!-- Categories Tabs Filter Bar -->
             <div class="flex items-center gap-2 overflow-x-auto pb-3 mb-6 no-scrollbar text-xs font-bold" id="explorerCategoryPills">
-                <button onclick="setExplorerCategory('all')" class="exp-cat-btn active bg-blue-600 text-white px-3.5 py-2 rounded-xl transition-all shadow-xs" data-cat="all">All (4,453)</button>
-                <button onclick="setExplorerCategory('latest_jobs')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="latest_jobs">Latest Jobs</button>
-                <button onclick="setExplorerCategory('ssc')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="ssc">SSC</button>
-                <button onclick="setExplorerCategory('railways')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="railways">Railways</button>
-                <button onclick="setExplorerCategory('banking')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="banking">Banking</button>
-                <button onclick="setExplorerCategory('upsc')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="upsc">UPSC</button>
-                <button onclick="setExplorerCategory('defence')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="defence">Defence</button>
-                <button onclick="setExplorerCategory('police')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="police">Police</button>
-                <button onclick="setExplorerCategory('teaching')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="teaching">Teaching</button>
-                <button onclick="setExplorerCategory('state_psc')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="state_psc">State PSC</button>
-                <button onclick="setExplorerCategory('admit_cards')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="admit_cards">Admit Cards</button>
-                <button onclick="setExplorerCategory('results')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="results">Results</button>
-                <button onclick="setExplorerCategory('admissions')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all" data-cat="admissions">Admission</button>
+                <button onclick="setExplorerCategory('all')" class="exp-cat-btn active bg-blue-600 text-white px-3.5 py-2 rounded-xl transition-all shadow-xs shrink-0" data-cat="all">All (4,453)</button>
+                <button onclick="setExplorerCategory('latest_jobs')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="latest_jobs">Latest Jobs (2,205)</button>
+                <button onclick="setExplorerCategory('admissions')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="admissions">Admission (837)</button>
+                <button onclick="setExplorerCategory('state_psc')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="state_psc">State PSC (513)</button>
+                <button onclick="setExplorerCategory('ssc')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="ssc">SSC (528)</button>
+                <button onclick="setExplorerCategory('banking')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="banking">Banking (470)</button>
+                <button onclick="setExplorerCategory('defence')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="defence">Defence (446)</button>
+                <button onclick="setExplorerCategory('railways')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="railways">Railways (221)</button>
+                <button onclick="setExplorerCategory('police')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="police">Police (296)</button>
+                <button onclick="setExplorerCategory('teaching')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="teaching">Teaching (328)</button>
+                <button onclick="setExplorerCategory('upsc')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="upsc">UPSC (139)</button>
+                <button onclick="setExplorerCategory('admit_cards')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="admit_cards">Admit Cards (737)</button>
+                <button onclick="setExplorerCategory('results')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="results">Results (3,212)</button>
             </div>
 
             <!-- Jobs Grid / Directory (24 cards per page) -->
