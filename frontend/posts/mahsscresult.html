@@ -15,231 +15,260 @@
         }
     </style>
 </head>
-<body class="bg-white text-neutral-900 antialiased min-h-screen flex flex-col selection:bg-neutral-900 selection:text-white">
+<body class="bg-[#f8fafc] text-neutral-900 antialiased min-h-screen flex flex-col selection:bg-blue-600 selection:text-white">
 
-    <!-- Minimalist Clean Top Header -->
-    <header class="border-b border-neutral-200 bg-white/95 backdrop-blur sticky top-0 z-40">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between">
-            <a href="../index.html" class="flex items-center gap-2 group">
-                <div class="w-7 h-7 rounded bg-neutral-900 text-white flex items-center justify-center font-bold text-xs tracking-tight">BJ</div>
-                <span class="text-sm font-bold text-neutral-900 group-hover:text-neutral-600 transition-colors tracking-tight">Bharat Job</span>
-            </a>
-            <div class="flex items-center gap-2">
-                <a href="../index.html" class="text-xs font-semibold text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded hover:bg-neutral-100 transition-colors flex items-center gap-1.5">
-                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
-                    All Notifications
+    <!-- Top Navigation Header (Matching screenshot style) -->
+    <header class="border-b border-neutral-200 bg-white sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <a href="../index.html" class="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center font-bold text-base shadow-sm">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 3L2 9v2h20V9L12 3zm0 3.84L16.27 9H7.73L12 6.84zM4 13h3v6H4v-6zm6 0h4v6h-4v-6zm7 0h3v6h-3v-6zM2 20v2h20v-2H2z"/></svg>
                 </a>
-                <button onclick="window.print()" class="no-print text-xs font-semibold text-neutral-600 hover:text-neutral-900 px-2.5 py-1.5 rounded border border-neutral-200 hover:bg-neutral-50 transition-colors">
+                <nav class="hidden md:flex items-center gap-2 text-xs font-semibold">
+                    <a href="../index.html" class="bg-blue-600 text-white rounded-lg px-3.5 py-2 flex items-center gap-1.5 shadow-sm">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                        Jobs
+                    </a>
+                    <a href="../index.html#newspaperSection" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors">Newspaper</a>
+                    <a href="../index.html?cat=admit_cards" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors">Admit Card</a>
+                    <a href="../index.html?cat=results" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors">Results</a>
+                    <a href="../trending.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors">Trending</a>
+                    <a href="../closing-soon.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors">Closing Soon</a>
+                </nav>
+            </div>
+            
+            <div class="flex items-center gap-3">
+                <a href="../index.html" class="text-xs font-bold text-neutral-700 bg-neutral-100 hover:bg-neutral-200 px-3 py-1.5 rounded-lg transition-colors flex items-center gap-1.5">
+                    &larr; Back to Portal
+                </a>
+                <button onclick="window.print()" class="no-print text-xs font-semibold text-neutral-600 hover:text-neutral-900 px-2.5 py-1.5 rounded-lg border border-neutral-200 bg-white hover:bg-neutral-50 transition-colors">
                     Print
                 </button>
             </div>
         </div>
     </header>
 
-    <!-- Main Content Area -->
-    <main class="flex-1 max-w-4xl mx-auto px-4 sm:px-6 py-6 w-full">
+    <!-- Main Container -->
+    <main class="flex-1 max-w-7xl mx-auto px-4 sm:px-6 py-6 w-full">
         
         <!-- Breadcrumb Navigation -->
-        <nav class="flex items-center gap-1.5 text-xs text-neutral-400 mb-5 font-medium">
+        <nav class="flex items-center gap-2 text-xs text-neutral-400 mb-5 font-medium">
             <a href="../index.html" class="hover:text-neutral-900 transition-colors">Home</a>
             <span>/</span>
-            <span class="text-neutral-700 font-semibold">SCHOOL_BOARD</span>
+            <span class="text-blue-600 font-bold">SCHOOL_BOARD</span>
             <span>/</span>
-            <span class="text-neutral-400 truncate max-w-xs">Maharashtra Board MSBSE HSC Class 12th and Class 10th SSC Direct Link Official Portal 2024</span>
+            <span class="text-neutral-600 truncate max-w-md">Maharashtra Board MSBSE HSC Class 12th and Class 10th SSC Direct Link Official Portal 2024</span>
         </nav>
 
-        <!-- Post Title Header -->
-        <div class="border-b border-neutral-200 pb-5 mb-6">
-            <div class="flex flex-wrap items-center gap-2 mb-2.5">
-                <span class="text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-neutral-900 text-white">SCHOOL_BOARD</span>
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded border bg-rose-50 text-rose-700 border-rose-200">Result Released</span>
-                <span class="text-xs text-neutral-400 ml-auto">Recent</span>
-            </div>
-            
-            <h1 class="text-xl sm:text-2xl font-bold text-neutral-900 tracking-tight leading-snug mb-2">
-                Maharashtra Board MSBSE HSC Class 12th and Class 10th SSC Direct Link Official Portal 2024
-            </h1>
-            
-            <div class="flex items-center gap-2 text-xs text-neutral-600">
-                <span class="font-medium">Staff Selection Commission (SSC)</span>
-                <span class="text-neutral-300">•</span>
-                <span class="font-semibold text-neutral-900">Total Posts: Multiple Posts</span>
+        <!-- Post Hero Banner Card -->
+        <div class="bg-white border border-neutral-200 rounded-2xl p-6 sm:p-8 mb-6 shadow-sm">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-6 border-b border-neutral-100">
+                <div class="flex items-start gap-4">
+                    <img src="../assets/logo-ssc.png" alt="Emblem" class="w-14 h-14 object-contain rounded-xl p-1 bg-neutral-50 border border-neutral-200 shrink-0">
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2 mb-2">
+                            <span class="text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-lg bg-neutral-900 text-white">SCHOOL_BOARD</span>
+                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200">Result Released</span>
+                            <span class="text-xs text-neutral-400 font-medium ml-2">Recent</span>
+                        </div>
+                        <h1 class="text-xl sm:text-2xl font-extrabold text-neutral-900 tracking-tight leading-snug">
+                            Maharashtra Board MSBSE HSC Class 12th and Class 10th SSC Direct Link Official Portal 2024
+                        </h1>
+                        <p class="text-xs sm:text-sm font-semibold text-neutral-600 mt-1 flex items-center gap-2">
+                            <span>Staff Selection Commission (SSC)</span>
+                            <span class="text-neutral-300">&bull;</span>
+                            <span class="text-neutral-900 font-bold bg-neutral-100 px-2.5 py-0.5 rounded-md">Total Posts: Multiple Posts</span>
+                        </p>
+                    </div>
+                </div>
             </div>
 
-            <!-- Action Buttons -->
-            <div class="flex flex-wrap items-center gap-2.5 mt-5 pt-4 border-t border-neutral-100">
+            <!-- Action Buttons Bar -->
+            <div class="flex flex-wrap items-center gap-3 pt-6">
                 
         <a href="https://mahresult.nic.in/" target="_blank" rel="noopener noreferrer" 
-           class="inline-flex items-center gap-2 px-4 py-2 rounded-md text-xs font-semibold text-rose-700 bg-rose-50 border border-rose-200 hover:bg-rose-100 transition-colors">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-            Download Result
+           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-blue-600 hover:bg-blue-700 shadow-sm transition-all">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            Check Result / Merit List
         </a>
         
             </div>
         </div>
 
-        <!-- Short Overview -->
-        <div class="p-3.5 bg-neutral-50 border border-neutral-200 rounded-lg text-xs text-neutral-700 leading-relaxed mb-6">
-            <span class="font-bold text-neutral-900">Overview:</span> MAH Board 2024 Maharashtra State Board of Secondary Education MSBSE will release the result of Maharashtra Board MSBSE Class 10th Examination 2024 on 27 May 2024 Along with the release of the results, the percentage of total passed candidates and the list of toppers will also be released, This Year 15+ Lack Candidates Are Enrolled in Maharashtra Board Class 10th Examination 2024.
+        <!-- Short Info Alert -->
+        <div class="p-4 bg-blue-50/60 border border-blue-200 rounded-2xl text-xs sm:text-sm text-neutral-800 leading-relaxed mb-6">
+            <strong class="font-bold text-blue-900">Brief Overview:</strong> MAH Board 2024 Maharashtra State Board of Secondary Education MSBSE will release the result of Maharashtra Board MSBSE Class 10th Examination 2024 on 27 May 2024 Along with the release of the results, the percentage of total passed candidates and the list of toppers will also be released, This Year 15+ Lack Candidates Are Enrolled in Maharashtra Board Class 10th Examination 2024.
         </div>
 
-        <!-- 3 Info Boxes Grid -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
-            <!-- Dates -->
-            <div class="p-4 rounded-lg border border-neutral-200 bg-white">
-                <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900 pb-2.5 mb-2.5 border-b border-neutral-100 flex items-center gap-1.5">
-                    <svg class="w-3.5 h-3.5 text-neutral-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-                    Important Dates
-                </h3>
+        <!-- 3 Info Boxes Grid (Dates, Fees, Age) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-8">
+            <!-- Important Dates -->
+            <div class="p-5 rounded-2xl border border-neutral-200 bg-white shadow-sm">
+                <div class="flex items-center gap-2 pb-3 mb-3 border-b border-neutral-100">
+                    <div class="w-7 h-7 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center font-bold text-xs">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                    </div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900">Important Dates</h3>
+                </div>
                 <div>
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">SSC Class Xth Result Declared</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">27/05/2024 at 01 PM</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">27/05/2024 at 01 PM</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">MSBSE 10th Result 2024</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">Maharashtra State Board of Secondary and Higher Secondary Education, Pune, Nagpur, Aurangabbad, Mumbai, Kolhapur, Amravati, Nashik, Latur and Konkan Nice Division Board Are Conducted the Class 10 SSC Examination 2024.</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">Maharashtra State Board of Secondary and Higher Secondary Education, Pune, Nagpur, Aurangabbad, Mumbai, Kolhapur, Amravati, Nashik, Latur and Konkan Nice Division Board Are Conducted the Class 10 SSC Examination 2024.</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Follow 3 Easy to Step to Check Maharashtra Board Xth Exam Result 2024</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right"></span>
+                <span class="text-neutral-900 text-xs font-bold text-right"></span>
             </div>
             </div>
             </div>
 
-            <!-- Fees -->
-            <div class="p-4 rounded-lg border border-neutral-200 bg-white">
-                <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900 pb-2.5 mb-2.5 border-b border-neutral-100 flex items-center gap-1.5">
-                    <svg class="w-3.5 h-3.5 text-neutral-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
-                    Application Fees
-                </h3>
+            <!-- Application Fees -->
+            <div class="p-5 rounded-2xl border border-neutral-200 bg-white shadow-sm">
+                <div class="flex items-center gap-2 pb-3 mb-3 border-b border-neutral-100">
+                    <div class="w-7 h-7 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-xs">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                    </div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900">Application Fees</h3>
+                </div>
                 <div>
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">SSC Toppers List Available</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">27/05/2024</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">27/05/2024</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Maharashtra Board 10th SSC Exam 2018 Percentage</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">89.41% Total Results.</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">89.41% Total Results.</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Maharashtra Board 10th SSC Exam 2019 Percentage</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">77.10% Total Results.</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">77.10% Total Results.</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Maharahstra Board SSC 10th Exam 2020 Percentage</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">95.30% Over All Results.</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">95.30% Over All Results.</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Maharahstra Board SSC Exam 2021 Percentage</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">99.95 Total Results.</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">99.95 Total Results.</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Maharahstra Board SSC Exam 2022 Percentage</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">96.94% Total Results.</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">96.94% Total Results.</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Maharahstra Board SSC Exam 2023 Percentage</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">93.83% Total Results</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">93.83% Total Results</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Maharahstra Board SSC Exam 2024 Percentage</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">Available Today</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">Available Today</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Step 1</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">Directly go to Some Useful Important Link Section and Click to Download Result.</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">Directly go to Some Useful Important Link Section and Click to Download Result.</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Step 2</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">After the new page opens, you have to select your Exam and put the roll number with Mother First Name together and click on the button with the check Maharashtra SSC Results High School Class 10th Exam 2024 result.</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">After the new page opens, you have to select your Exam and put the roll number with Mother First Name together and click on the button with the check Maharashtra SSC Results High School Class 10th Exam 2024 result.</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Step 3</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">Now your Maresults / Result 2024 will open, now you can print it out or you can keep a photo of the result..</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">Now your Maresults / Result 2024 will open, now you can print it out or you can keep a photo of the result..</span>
             </div>
             </div>
             </div>
 
-            <!-- Age -->
-            <div class="p-4 rounded-lg border border-neutral-200 bg-white">
-                <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900 pb-2.5 mb-2.5 border-b border-neutral-100 flex items-center gap-1.5">
-                    <svg class="w-3.5 h-3.5 text-neutral-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
-                    Age Limits
-                </h3>
+            <!-- Age Limits -->
+            <div class="p-5 rounded-2xl border border-neutral-200 bg-white shadow-sm">
+                <div class="flex items-center gap-2 pb-3 mb-3 border-b border-neutral-100">
+                    <div class="w-7 h-7 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center font-bold text-xs">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+                    </div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900">Age Limits</h3>
+                </div>
                 <div><p class="text-neutral-400 text-xs py-2 italic">As per department notification</p></div>
             </div>
         </div>
 
-        <!-- Vacancy Details Table Section -->
+        <!-- Vacancy Breakdown Section -->
         <section class="mb-8">
-            <div class="flex items-center justify-between mb-3">
-                <h2 class="text-sm font-bold text-neutral-900 uppercase tracking-wide">Vacancy Details & Eligibility</h2>
-                <span class="text-xs text-neutral-500 font-medium">Multiple Posts</span>
+            <div class="flex items-center justify-between mb-3.5">
+                <h2 class="text-sm font-extrabold uppercase tracking-wide text-neutral-900 flex items-center gap-2">
+                    <span class="w-2 h-4 rounded bg-blue-600"></span>
+                    Vacancy Breakdown &amp; Educational Qualification
+                </h2>
+                <span class="text-xs font-bold text-neutral-600 bg-neutral-100 px-3 py-1 rounded-lg">Multiple Posts</span>
             </div>
             
-        <div class="p-5 bg-neutral-50 border border-neutral-200 rounded-lg text-center">
-            <p class="text-xs font-semibold text-neutral-800">Total Advertised Posts: Multiple Posts</p>
-            <p class="text-neutral-400 text-[11px] mt-1">Detailed department & category eligibility details are provided in the official notification document.</p>
+        <div class="p-6 bg-white border border-neutral-200 rounded-xl text-center">
+            <p class="text-sm font-bold text-neutral-800">Total Advertised Posts: Multiple Posts</p>
+            <p class="text-neutral-400 text-xs mt-1">Detailed department & category eligibility details are provided in the official notification document.</p>
         </div>
         
         </section>
 
         <!-- Official Links Table -->
         <section class="mb-10">
-            <h2 class="text-sm font-bold text-neutral-900 uppercase tracking-wide mb-3">Official Verification & Download Links</h2>
-            <div class="overflow-x-auto border border-neutral-200 rounded-lg">
+            <h2 class="text-sm font-extrabold uppercase tracking-wide text-neutral-900 mb-3.5 flex items-center gap-2">
+                <span class="w-2 h-4 rounded bg-emerald-600"></span>
+                Official Verification Links &amp; PDF Downloads
+            </h2>
+            <div class="overflow-x-auto border border-neutral-200 rounded-xl bg-white shadow-sm">
                 <table class="w-full text-left border-collapse">
-                    <thead class="bg-neutral-50 border-b border-neutral-200 text-[11px] font-semibold text-neutral-500 uppercase tracking-wider">
+                    <thead class="bg-neutral-50 border-b border-neutral-200 text-[11px] font-bold text-neutral-500 uppercase tracking-wider">
                         <tr>
-                            <th class="py-2.5 px-4">Link Description</th>
-                            <th class="py-2.5 px-4">Format</th>
-                            <th class="py-2.5 px-4 text-right">Access</th>
+                            <th class="py-3 px-4">Link Description</th>
+                            <th class="py-3 px-4">Format</th>
+                            <th class="py-3 px-4 text-right">Access Link</th>
                         </tr>
                     </thead>
                     <tbody>
                         
                 <tr class="border-b border-neutral-100 hover:bg-neutral-50/50">
-                    <td class="py-2.5 px-4 text-xs font-medium text-neutral-800">Download MSBSE SSC Result</td>
-                    <td class="py-2.5 px-4 text-xs"><span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
-                    <td class="py-2.5 px-4 text-xs text-right">
-                        <a href="https://mahresult.nic.in/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-200 px-2.5 py-1 rounded transition-colors">
+                    <td class="py-3 px-4 text-xs font-semibold text-neutral-800">Download MSBSE SSC Result</td>
+                    <td class="py-3 px-4 text-xs"><span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
+                    <td class="py-3 px-4 text-xs text-right">
+                        <a href="https://mahresult.nic.in/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-blue-600 hover:text-blue-800 bg-blue-50 hover:bg-blue-100 px-3 py-1.5 rounded-lg transition-colors">
                             <span>Click Here</span>
-                            <svg class="w-3 h-3 text-neutral-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                         </a>
                     </td>
                 </tr>
                 
                 <tr class="border-b border-neutral-100 hover:bg-neutral-50/50">
-                    <td class="py-2.5 px-4 text-xs font-medium text-neutral-800">Download MSBSE HSC Result</td>
-                    <td class="py-2.5 px-4 text-xs"><span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
-                    <td class="py-2.5 px-4 text-xs text-right">
-                        <a href="https://mahresult.nic.in/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-200 px-2.5 py-1 rounded transition-colors">
+                    <td class="py-3 px-4 text-xs font-semibold text-neutral-800">Download MSBSE HSC Result</td>
+                    <td class="py-3 px-4 text-xs"><span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
+                    <td class="py-3 px-4 text-xs text-right">
+                        <a href="https://mahresult.nic.in/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-blue-600 hover:text-blue-800 bg-blue-50 hover:bg-blue-100 px-3 py-1.5 rounded-lg transition-colors">
                             <span>Click Here</span>
-                            <svg class="w-3 h-3 text-neutral-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                         </a>
                     </td>
                 </tr>
                 
                 <tr class="border-b border-neutral-100 hover:bg-neutral-50/50">
-                    <td class="py-2.5 px-4 text-xs font-medium text-neutral-800">Official Website</td>
-                    <td class="py-2.5 px-4 text-xs"><span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
-                    <td class="py-2.5 px-4 text-xs text-right">
-                        <a href="http://mahresult.nic.in/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-200 px-2.5 py-1 rounded transition-colors">
+                    <td class="py-3 px-4 text-xs font-semibold text-neutral-800">Official Website</td>
+                    <td class="py-3 px-4 text-xs"><span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
+                    <td class="py-3 px-4 text-xs text-right">
+                        <a href="http://mahresult.nic.in/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-blue-600 hover:text-blue-800 bg-blue-50 hover:bg-blue-100 px-3 py-1.5 rounded-lg transition-colors">
                             <span>MSBSE Result Official Website</span>
-                            <svg class="w-3 h-3 text-neutral-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                         </a>
                     </td>
                 </tr>
@@ -249,43 +278,19 @@
             </div>
         </section>
 
-        <!-- Related Notifications -->
-        <section class="border-t border-neutral-200 pt-6 mb-8">
-            <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900 mb-3">Related SCHOOL_BOARD Notifications</h3>
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                
-        <a href="up-board-exam-2027.html" class="block p-4 rounded-lg border border-neutral-200 hover:border-neutral-400 bg-white hover:shadow-[0_2px_12px_rgba(0,0,0,0.04)] transition-all group">
-            <span class="text-[10px] font-bold uppercase tracking-wider text-neutral-400 block mb-1">SCHOOL_BOARD</span>
-            <h4 class="text-xs font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-relaxed">Uttar Pradesh Madhyamic Shiksha Parishad UPMSP High School 10th and Intermediate 12th Exam Time Table / Date Sheet 2027</h4>
-            <p class="text-[11px] text-neutral-500 mt-2 font-medium">Details Inside</p>
-        </a>
-        
-        <a href="aiims-norcet-10th.html" class="block p-4 rounded-lg border border-neutral-200 hover:border-neutral-400 bg-white hover:shadow-[0_2px_12px_rgba(0,0,0,0.04)] transition-all group">
-            <span class="text-[10px] font-bold uppercase tracking-wider text-neutral-400 block mb-1">SCHOOL_BOARD</span>
-            <h4 class="text-xs font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-relaxed">AIIMS Nursing Officer Recruitment 2026 Phase 10th Seat Allotment Result 2026</h4>
-            <p class="text-[11px] text-neutral-500 mt-2 font-medium">2551 Post</p>
-        </a>
-        
-        <a href="bseb-sakshamta-phase3.html" class="block p-4 rounded-lg border border-neutral-200 hover:border-neutral-400 bg-white hover:shadow-[0_2px_12px_rgba(0,0,0,0.04)] transition-all group">
-            <span class="text-[10px] font-bold uppercase tracking-wider text-neutral-400 block mb-1">SCHOOL_BOARD</span>
-            <h4 class="text-xs font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-relaxed">BSEB Bihar Sakshamta Pariksha III Exam 2025 Apply Online Form</h4>
-            <p class="text-[11px] text-neutral-500 mt-2 font-medium">Details Inside</p>
-        </a>
-        
-            </div>
-        </section>
-
     </main>
 
     <!-- Footer -->
-    <footer class="border-t border-neutral-200 bg-neutral-50 py-6 mt-auto">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-neutral-500">
+    <footer class="border-t border-neutral-200 bg-white py-8 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
             <div>
-                <strong class="font-semibold text-neutral-700">Bharat Job Portal</strong> — Minimalist, direct access to verified Indian government recruitment data.
+                <strong class="font-bold text-neutral-800">Bharat Job Portal</strong> &mdash; Modern, verified open-access Indian government recruitment engine.
             </div>
-            <div class="flex items-center gap-3">
-                <a href="../index.html" class="hover:text-neutral-900 transition-colors">Home</a>
-                <a href="https://github.com/nikhildswll-sys/bharat-job" target="_blank" class="hover:text-neutral-900 transition-colors">GitHub</a>
+            <div class="flex items-center gap-4">
+                <a href="../index.html" class="hover:text-blue-600 font-medium">Home</a>
+                <a href="../trending.html" class="hover:text-blue-600 font-medium">Trending</a>
+                <a href="../closing-soon.html" class="hover:text-blue-600 font-medium">Closing Soon</a>
+                <a href="https://github.com/nikhildswll-sys/bharat-job" target="_blank" class="hover:text-blue-600 font-medium">GitHub Repository</a>
             </div>
         </div>
     </footer>

@@ -15,203 +15,215 @@
         }
     </style>
 </head>
-<body class="bg-white text-neutral-900 antialiased min-h-screen flex flex-col selection:bg-neutral-900 selection:text-white">
+<body class="bg-[#f8fafc] text-neutral-900 antialiased min-h-screen flex flex-col selection:bg-blue-600 selection:text-white">
 
-    <!-- Minimalist Clean Top Header -->
-    <header class="border-b border-neutral-200 bg-white/95 backdrop-blur sticky top-0 z-40">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between">
-            <a href="../index.html" class="flex items-center gap-2 group">
-                <div class="w-7 h-7 rounded bg-neutral-900 text-white flex items-center justify-center font-bold text-xs tracking-tight">BJ</div>
-                <span class="text-sm font-bold text-neutral-900 group-hover:text-neutral-600 transition-colors tracking-tight">Bharat Job</span>
-            </a>
-            <div class="flex items-center gap-2">
-                <a href="../index.html" class="text-xs font-semibold text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded hover:bg-neutral-100 transition-colors flex items-center gap-1.5">
-                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
-                    All Notifications
+    <!-- Top Navigation Header (Matching screenshot style) -->
+    <header class="border-b border-neutral-200 bg-white sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <a href="../index.html" class="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center font-bold text-base shadow-sm">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 3L2 9v2h20V9L12 3zm0 3.84L16.27 9H7.73L12 6.84zM4 13h3v6H4v-6zm6 0h4v6h-4v-6zm7 0h3v6h-3v-6zM2 20v2h20v-2H2z"/></svg>
                 </a>
-                <button onclick="window.print()" class="no-print text-xs font-semibold text-neutral-600 hover:text-neutral-900 px-2.5 py-1.5 rounded border border-neutral-200 hover:bg-neutral-50 transition-colors">
+                <nav class="hidden md:flex items-center gap-2 text-xs font-semibold">
+                    <a href="../index.html" class="bg-blue-600 text-white rounded-lg px-3.5 py-2 flex items-center gap-1.5 shadow-sm">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                        Jobs
+                    </a>
+                    <a href="../index.html#newspaperSection" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors">Newspaper</a>
+                    <a href="../index.html?cat=admit_cards" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors">Admit Card</a>
+                    <a href="../index.html?cat=results" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors">Results</a>
+                    <a href="../trending.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors">Trending</a>
+                    <a href="../closing-soon.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors">Closing Soon</a>
+                </nav>
+            </div>
+            
+            <div class="flex items-center gap-3">
+                <a href="../index.html" class="text-xs font-bold text-neutral-700 bg-neutral-100 hover:bg-neutral-200 px-3 py-1.5 rounded-lg transition-colors flex items-center gap-1.5">
+                    &larr; Back to Portal
+                </a>
+                <button onclick="window.print()" class="no-print text-xs font-semibold text-neutral-600 hover:text-neutral-900 px-2.5 py-1.5 rounded-lg border border-neutral-200 bg-white hover:bg-neutral-50 transition-colors">
                     Print
                 </button>
             </div>
         </div>
     </header>
 
-    <!-- Main Content Area -->
-    <main class="flex-1 max-w-4xl mx-auto px-4 sm:px-6 py-6 w-full">
+    <!-- Main Container -->
+    <main class="flex-1 max-w-7xl mx-auto px-4 sm:px-6 py-6 w-full">
         
         <!-- Breadcrumb Navigation -->
-        <nav class="flex items-center gap-1.5 text-xs text-neutral-400 mb-5 font-medium">
+        <nav class="flex items-center gap-2 text-xs text-neutral-400 mb-5 font-medium">
             <a href="../index.html" class="hover:text-neutral-900 transition-colors">Home</a>
             <span>/</span>
-            <span class="text-neutral-700 font-semibold">LATEST_JOBS</span>
+            <span class="text-blue-600 font-bold">LATEST_JOBS</span>
             <span>/</span>
-            <span class="text-neutral-400 truncate max-w-xs">IDBI Bank Assistant Manager Post Recruitment Interview Result, Waiting List, Merit List 2018</span>
+            <span class="text-neutral-600 truncate max-w-md">IDBI Bank Assistant Manager Post Recruitment Interview Result, Waiting List, Merit List 2018</span>
         </nav>
 
-        <!-- Post Title Header -->
-        <div class="border-b border-neutral-200 pb-5 mb-6">
-            <div class="flex flex-wrap items-center gap-2 mb-2.5">
-                <span class="text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-neutral-900 text-white">LATEST_JOBS</span>
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded border bg-rose-50 text-rose-700 border-rose-200">Result Released</span>
-                <span class="text-xs text-neutral-400 ml-auto">09 March 2018</span>
-            </div>
-            
-            <h1 class="text-xl sm:text-2xl font-bold text-neutral-900 tracking-tight leading-snug mb-2">
-                IDBI Bank Assistant Manager Post Recruitment Interview Result, Waiting List, Merit List 2018
-            </h1>
-            
-            <div class="flex items-center gap-2 text-xs text-neutral-600">
-                <span class="font-medium">IDBI Bank Assistant Manager Post</span>
-                <span class="text-neutral-300">•</span>
-                <span class="font-semibold text-neutral-900">Total Posts: 1000 Post</span>
+        <!-- Post Hero Banner Card -->
+        <div class="bg-white border border-neutral-200 rounded-2xl p-6 sm:p-8 mb-6 shadow-sm">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-6 border-b border-neutral-100">
+                <div class="flex items-start gap-4">
+                    <img src="../assets/logo-ssc.png" alt="Emblem" class="w-14 h-14 object-contain rounded-xl p-1 bg-neutral-50 border border-neutral-200 shrink-0">
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2 mb-2">
+                            <span class="text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-lg bg-neutral-900 text-white">LATEST_JOBS</span>
+                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200">Result Released</span>
+                            <span class="text-xs text-neutral-400 font-medium ml-2">09 March 2018</span>
+                        </div>
+                        <h1 class="text-xl sm:text-2xl font-extrabold text-neutral-900 tracking-tight leading-snug">
+                            IDBI Bank Assistant Manager Post Recruitment Interview Result, Waiting List, Merit List 2018
+                        </h1>
+                        <p class="text-xs sm:text-sm font-semibold text-neutral-600 mt-1 flex items-center gap-2">
+                            <span>IDBI Bank Assistant Manager Post</span>
+                            <span class="text-neutral-300">&bull;</span>
+                            <span class="text-neutral-900 font-bold bg-neutral-100 px-2.5 py-0.5 rounded-md">Total Posts: 1000 Post</span>
+                        </p>
+                    </div>
+                </div>
             </div>
 
-            <!-- Action Buttons -->
-            <div class="flex flex-wrap items-center gap-2.5 mt-5 pt-4 border-t border-neutral-100">
+            <!-- Action Buttons Bar -->
+            <div class="flex flex-wrap items-center gap-3 pt-6">
                 
-        <a href="http://www.idbi.com/pdf/careers/Detailed-Advertisment-MGES-2016-17.pdf" target="_blank" rel="noopener noreferrer" 
-           class="inline-flex items-center gap-2 px-4 py-2 rounded-md text-xs font-semibold text-white bg-neutral-900 hover:bg-neutral-800 transition-colors shadow-sm">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-            Notification PDF
-        </a>
-        
         <a href="http://ibps.sifyitest.com/idbimsbnov16/basic_details.php" target="_blank" rel="noopener noreferrer" 
-           class="inline-flex items-center gap-2 px-4 py-2 rounded-md text-xs font-semibold text-neutral-900 bg-white border border-neutral-300 hover:bg-neutral-50 transition-colors">
-            <svg class="w-3.5 h-3.5 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-            Apply Online
+           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm transition-all hover:scale-[1.02]">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            Apply Online Now
         </a>
         
-        <a href="https://www.idbi.com/pdf/careers/Candidates-shotlisted-in-the-Online-Test.pdf" target="_blank" rel="noopener noreferrer" 
-           class="inline-flex items-center gap-2 px-4 py-2 rounded-md text-xs font-semibold text-rose-700 bg-rose-50 border border-rose-200 hover:bg-rose-100 transition-colors">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-            Download Result
+        <a href="http://www.idbi.com/pdf/careers/Detailed-Advertisment-MGES-2016-17.pdf" target="_blank" rel="noopener noreferrer" 
+           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-neutral-800 bg-white border border-neutral-300 hover:bg-neutral-50 shadow-sm transition-all">
+            <svg class="w-4 h-4 text-rose-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            Official Notification PDF
         </a>
         
-        <a href="http://ibps.sifyitest.com/idbimsbnov16/cloea_jan17/login.php?appid=ee605a80680846ee60ab9d50a71852e1" target="_blank" rel="noopener noreferrer" 
-           class="inline-flex items-center gap-2 px-4 py-2 rounded-md text-xs font-semibold text-amber-700 bg-amber-50 border border-amber-200 hover:bg-amber-100 transition-colors">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 5v2m0 4v2m0 4v2M5 5a2 2 0 00-2 2v3a2 2 0 110 4v3a2 2 0 002 2h14a2 2 0 002-2v-3a2 2 0 110-4V7a2 2 0 00-2-2H5z"/></svg>
-            Admit Card
-        </a>
-        
-        <a href="http://www.idbi.com/index.asp" target="_blank" rel="noopener noreferrer" 
-           class="inline-flex items-center gap-2 px-4 py-2 rounded-md text-xs font-medium text-neutral-600 bg-neutral-100 hover:bg-neutral-200 transition-colors">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
-            Official Website
+        <a href="https://www.idbi.com/rs-idbi-manipal-interview-2016-17.asp" target="_blank" rel="noopener noreferrer" 
+           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-blue-600 hover:bg-blue-700 shadow-sm transition-all">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            Check Result / Merit List
         </a>
         
             </div>
         </div>
 
-        <!-- Short Overview -->
-        <div class="p-3.5 bg-neutral-50 border border-neutral-200 rounded-lg text-xs text-neutral-700 leading-relaxed mb-6">
-            <span class="font-bold text-neutral-900">Overview:</span> IDBI Bank Are Invited to Online Application Form for the Recruitment 100 Post of Assistant Manager AM in IDBI bank Vacancy 2016 Those Bachelor Degree Candidates Are Interested to the Following Admission in Manipal School of Banking and Completed the All Eligibility Criteria Can Read the Full Notification of AM Post Before Apply Online.
+        <!-- Short Info Alert -->
+        <div class="p-4 bg-blue-50/60 border border-blue-200 rounded-2xl text-xs sm:text-sm text-neutral-800 leading-relaxed mb-6">
+            <strong class="font-bold text-blue-900">Brief Overview:</strong> IDBI Bank Are Invited to Online Application Form for the Recruitment 100 Post of Assistant Manager AM in IDBI bank Vacancy 2016 Those Bachelor Degree Candidates Are Interested to the Following Admission in Manipal School of Banking and Completed the All Eligibility Criteria Can Read the Full Notification of AM Post Before Apply Online.
         </div>
 
-        <!-- 3 Info Boxes Grid -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
-            <!-- Dates -->
-            <div class="p-4 rounded-lg border border-neutral-200 bg-white">
-                <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900 pb-2.5 mb-2.5 border-b border-neutral-100 flex items-center gap-1.5">
-                    <svg class="w-3.5 h-3.5 text-neutral-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-                    Important Dates
-                </h3>
+        <!-- 3 Info Boxes Grid (Dates, Fees, Age) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-8">
+            <!-- Important Dates -->
+            <div class="p-5 rounded-2xl border border-neutral-200 bg-white shadow-sm">
+                <div class="flex items-center gap-2 pb-3 mb-3 border-b border-neutral-100">
+                    <div class="w-7 h-7 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center font-bold text-xs">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                    </div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900">Important Dates</h3>
+                </div>
                 <div>
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Application Begin</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">25/11/2016</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">25/11/2016</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Last Date for Apply Online</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">09/12/2016</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">09/12/2016</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Last Date Fee Payment</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">09/12/2016</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">09/12/2016</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Last Date Re Print Form</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">24/12/2016</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">24/12/2016</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Exam Date</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">03/02/2017</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">03/02/2017</span>
             </div>
             </div>
             </div>
 
-            <!-- Fees -->
-            <div class="p-4 rounded-lg border border-neutral-200 bg-white">
-                <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900 pb-2.5 mb-2.5 border-b border-neutral-100 flex items-center gap-1.5">
-                    <svg class="w-3.5 h-3.5 text-neutral-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
-                    Application Fees
-                </h3>
+            <!-- Application Fees -->
+            <div class="p-5 rounded-2xl border border-neutral-200 bg-white shadow-sm">
+                <div class="flex items-center gap-2 pb-3 mb-3 border-b border-neutral-100">
+                    <div class="w-7 h-7 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-xs">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                    </div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900">Application Fees</h3>
+                </div>
                 <div>
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">General / OBC</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">700/-</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">700/</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">SC / ST / PH</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">150/-</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">150/</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">For SC / ST PH Candidates</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">55% Marks</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">55% Marks</span>
             </div>
             </div>
             </div>
 
-            <!-- Age -->
-            <div class="p-4 rounded-lg border border-neutral-200 bg-white">
-                <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900 pb-2.5 mb-2.5 border-b border-neutral-100 flex items-center gap-1.5">
-                    <svg class="w-3.5 h-3.5 text-neutral-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
-                    Age Limits
-                </h3>
+            <!-- Age Limits -->
+            <div class="p-5 rounded-2xl border border-neutral-200 bg-white shadow-sm">
+                <div class="flex items-center gap-2 pb-3 mb-3 border-b border-neutral-100">
+                    <div class="w-7 h-7 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center font-bold text-xs">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+                    </div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900">Age Limits</h3>
+                </div>
                 <div>
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Minimum Age</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">NA</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">NA</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Maximum Age</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">28 Years</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">28 Years</span>
             </div>
             </div>
             </div>
         </div>
 
-        <!-- Vacancy Details Table Section -->
+        <!-- Vacancy Breakdown Section -->
         <section class="mb-8">
-            <div class="flex items-center justify-between mb-3">
-                <h2 class="text-sm font-bold text-neutral-900 uppercase tracking-wide">Vacancy Details & Eligibility</h2>
-                <span class="text-xs text-neutral-500 font-medium">1000 Post</span>
+            <div class="flex items-center justify-between mb-3.5">
+                <h2 class="text-sm font-extrabold uppercase tracking-wide text-neutral-900 flex items-center gap-2">
+                    <span class="w-2 h-4 rounded bg-blue-600"></span>
+                    Vacancy Breakdown &amp; Educational Qualification
+                </h2>
+                <span class="text-xs font-bold text-neutral-600 bg-neutral-100 px-3 py-1 rounded-lg">1000 Post</span>
             </div>
             
-        <div class="overflow-x-auto border border-neutral-200 rounded-lg">
+        <div class="overflow-x-auto border border-neutral-200 rounded-xl bg-white">
             <table class="w-full text-left border-collapse">
-                <thead class="bg-neutral-50/80 border-b border-neutral-200 text-[11px] font-semibold text-neutral-500 uppercase tracking-wider">
+                <thead class="bg-neutral-50 border-b border-neutral-200 text-[11px] font-bold text-neutral-500 uppercase tracking-wider">
                     <tr>
-                        <th class="py-2.5 px-4">Post Name</th>
-                        <th class="py-2.5 px-4">Total Vacancies</th>
-                        <th class="py-2.5 px-4">Eligibility & Qualification</th>
+                        <th class="py-3 px-4">Post Name</th>
+                        <th class="py-3 px-4">Total Vacancies</th>
+                        <th class="py-3 px-4">Eligibility & Qualification</th>
                     </tr>
                 </thead>
                 <tbody>
-                    
             <tr class="border-b border-neutral-100 hover:bg-neutral-50/60 transition-colors">
                 <td class="py-3 px-4 text-xs font-semibold text-neutral-900 align-top">Eligibility Bachelor Degree in Any Stream with At Least Minimum 60% Marks. For SC / ST PH Candidates : 55% Marks</td>
-                <td class="py-3 px-4 text-xs font-bold text-neutral-800 whitespace-nowrap align-top">-</td>
+                <td class="py-3 px-4 text-xs font-bold text-neutral-800 whitespace-nowrap align-top"></td>
                 <td class="py-3 px-4 text-xs text-neutral-600 leading-relaxed align-top">Age Limit as on 01/10/2016 Minimum Age : NA Maximum Age : 28 Years Age Relaxation Extra as per Rules</td>
             </tr>
-            
-                </tbody>
+            </tbody>
             </table>
         </div>
         
@@ -219,102 +231,105 @@
 
         <!-- Official Links Table -->
         <section class="mb-10">
-            <h2 class="text-sm font-bold text-neutral-900 uppercase tracking-wide mb-3">Official Verification & Download Links</h2>
-            <div class="overflow-x-auto border border-neutral-200 rounded-lg">
+            <h2 class="text-sm font-extrabold uppercase tracking-wide text-neutral-900 mb-3.5 flex items-center gap-2">
+                <span class="w-2 h-4 rounded bg-emerald-600"></span>
+                Official Verification Links &amp; PDF Downloads
+            </h2>
+            <div class="overflow-x-auto border border-neutral-200 rounded-xl bg-white shadow-sm">
                 <table class="w-full text-left border-collapse">
-                    <thead class="bg-neutral-50 border-b border-neutral-200 text-[11px] font-semibold text-neutral-500 uppercase tracking-wider">
+                    <thead class="bg-neutral-50 border-b border-neutral-200 text-[11px] font-bold text-neutral-500 uppercase tracking-wider">
                         <tr>
-                            <th class="py-2.5 px-4">Link Description</th>
-                            <th class="py-2.5 px-4">Format</th>
-                            <th class="py-2.5 px-4 text-right">Access</th>
+                            <th class="py-3 px-4">Link Description</th>
+                            <th class="py-3 px-4">Format</th>
+                            <th class="py-3 px-4 text-right">Access Link</th>
                         </tr>
                     </thead>
                     <tbody>
                         
                 <tr class="border-b border-neutral-100 hover:bg-neutral-50/50">
-                    <td class="py-2.5 px-4 text-xs font-medium text-neutral-800">Apply Online</td>
-                    <td class="py-2.5 px-4 text-xs"><span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
-                    <td class="py-2.5 px-4 text-xs text-right">
-                        <a href="http://ibps.sifyitest.com/idbimsbnov16/basic_details.php" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-200 px-2.5 py-1 rounded transition-colors">
+                    <td class="py-3 px-4 text-xs font-semibold text-neutral-800">Apply Online</td>
+                    <td class="py-3 px-4 text-xs"><span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
+                    <td class="py-3 px-4 text-xs text-right">
+                        <a href="http://ibps.sifyitest.com/idbimsbnov16/basic_details.php" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-blue-600 hover:text-blue-800 bg-blue-50 hover:bg-blue-100 px-3 py-1.5 rounded-lg transition-colors">
                             <span>Registration</span>
-                            <svg class="w-3 h-3 text-neutral-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                         </a>
                     </td>
                 </tr>
                 
                 <tr class="border-b border-neutral-100 hover:bg-neutral-50/50">
-                    <td class="py-2.5 px-4 text-xs font-medium text-neutral-800">Apply Online</td>
-                    <td class="py-2.5 px-4 text-xs"><span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
-                    <td class="py-2.5 px-4 text-xs text-right">
-                        <a href="http://ibps.sifyitest.com/idbimsbnov16/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-200 px-2.5 py-1 rounded transition-colors">
+                    <td class="py-3 px-4 text-xs font-semibold text-neutral-800">Apply Online</td>
+                    <td class="py-3 px-4 text-xs"><span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
+                    <td class="py-3 px-4 text-xs text-right">
+                        <a href="http://ibps.sifyitest.com/idbimsbnov16/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-blue-600 hover:text-blue-800 bg-blue-50 hover:bg-blue-100 px-3 py-1.5 rounded-lg transition-colors">
                             <span>Login</span>
-                            <svg class="w-3 h-3 text-neutral-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                         </a>
                     </td>
                 </tr>
                 
                 <tr class="border-b border-neutral-100 hover:bg-neutral-50/50">
-                    <td class="py-2.5 px-4 text-xs font-medium text-neutral-800">Download Notification</td>
-                    <td class="py-2.5 px-4 text-xs"><span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-neutral-100 text-neutral-600">PDF Document</span></td>
-                    <td class="py-2.5 px-4 text-xs text-right">
-                        <a href="http://www.idbi.com/pdf/careers/Detailed-Advertisment-MGES-2016-17.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-200 px-2.5 py-1 rounded transition-colors">
+                    <td class="py-3 px-4 text-xs font-semibold text-neutral-800">Download Notification</td>
+                    <td class="py-3 px-4 text-xs"><span class="text-[10px] font-mono px-2 py-0.5 rounded bg-neutral-100 text-neutral-600">PDF</span></td>
+                    <td class="py-3 px-4 text-xs text-right">
+                        <a href="http://www.idbi.com/pdf/careers/Detailed-Advertisment-MGES-2016-17.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-blue-600 hover:text-blue-800 bg-blue-50 hover:bg-blue-100 px-3 py-1.5 rounded-lg transition-colors">
                             <span>Click Here</span>
-                            <svg class="w-3 h-3 text-neutral-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                         </a>
                     </td>
                 </tr>
                 
                 <tr class="border-b border-neutral-100 hover:bg-neutral-50/50">
-                    <td class="py-2.5 px-4 text-xs font-medium text-neutral-800">Download Online Exam Admit Card</td>
-                    <td class="py-2.5 px-4 text-xs"><span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
-                    <td class="py-2.5 px-4 text-xs text-right">
-                        <a href="http://ibps.sifyitest.com/idbimsbnov16/cloea_jan17/login.php?appid=ee605a80680846ee60ab9d50a71852e1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-200 px-2.5 py-1 rounded transition-colors">
+                    <td class="py-3 px-4 text-xs font-semibold text-neutral-800">Download Online Exam Admit Card</td>
+                    <td class="py-3 px-4 text-xs"><span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
+                    <td class="py-3 px-4 text-xs text-right">
+                        <a href="http://ibps.sifyitest.com/idbimsbnov16/cloea_jan17/login.php?appid=ee605a80680846ee60ab9d50a71852e1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-blue-600 hover:text-blue-800 bg-blue-50 hover:bg-blue-100 px-3 py-1.5 rounded-lg transition-colors">
                             <span>Click Here Link Activate Till 03/02/2017</span>
-                            <svg class="w-3 h-3 text-neutral-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                         </a>
                     </td>
                 </tr>
                 
                 <tr class="border-b border-neutral-100 hover:bg-neutral-50/50">
-                    <td class="py-2.5 px-4 text-xs font-medium text-neutral-800">Download Pre Exam Training Admit Card</td>
-                    <td class="py-2.5 px-4 text-xs"><span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
-                    <td class="py-2.5 px-4 text-xs text-right">
-                        <a href="http://ibps.sifyitest.com/idbimsbnov16/clpeta_dec16/login.php?appid=4f460c92f0b42673c8982e73647ba583" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-200 px-2.5 py-1 rounded transition-colors">
+                    <td class="py-3 px-4 text-xs font-semibold text-neutral-800">Download Pre Exam Training Admit Card</td>
+                    <td class="py-3 px-4 text-xs"><span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
+                    <td class="py-3 px-4 text-xs text-right">
+                        <a href="http://ibps.sifyitest.com/idbimsbnov16/clpeta_dec16/login.php?appid=4f460c92f0b42673c8982e73647ba583" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-blue-600 hover:text-blue-800 bg-blue-50 hover:bg-blue-100 px-3 py-1.5 rounded-lg transition-colors">
                             <span>Click Here Link Activate Till 29/01/2017</span>
-                            <svg class="w-3 h-3 text-neutral-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                         </a>
                     </td>
                 </tr>
                 
                 <tr class="border-b border-neutral-100 hover:bg-neutral-50/50">
-                    <td class="py-2.5 px-4 text-xs font-medium text-neutral-800">Download Interview Result</td>
-                    <td class="py-2.5 px-4 text-xs"><span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
-                    <td class="py-2.5 px-4 text-xs text-right">
-                        <a href="https://www.idbi.com/rs-idbi-manipal-interview-2016-17.asp" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-200 px-2.5 py-1 rounded transition-colors">
+                    <td class="py-3 px-4 text-xs font-semibold text-neutral-800">Download Interview Result</td>
+                    <td class="py-3 px-4 text-xs"><span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
+                    <td class="py-3 px-4 text-xs text-right">
+                        <a href="https://www.idbi.com/rs-idbi-manipal-interview-2016-17.asp" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-blue-600 hover:text-blue-800 bg-blue-50 hover:bg-blue-100 px-3 py-1.5 rounded-lg transition-colors">
                             <span>Click Here</span>
-                            <svg class="w-3 h-3 text-neutral-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                         </a>
                     </td>
                 </tr>
                 
                 <tr class="border-b border-neutral-100 hover:bg-neutral-50/50">
-                    <td class="py-2.5 px-4 text-xs font-medium text-neutral-800">Download Result</td>
-                    <td class="py-2.5 px-4 text-xs"><span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-neutral-100 text-neutral-600">PDF Document</span></td>
-                    <td class="py-2.5 px-4 text-xs text-right">
-                        <a href="https://www.idbi.com/pdf/careers/Candidates-shotlisted-in-the-Online-Test.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-200 px-2.5 py-1 rounded transition-colors">
+                    <td class="py-3 px-4 text-xs font-semibold text-neutral-800">Download Result</td>
+                    <td class="py-3 px-4 text-xs"><span class="text-[10px] font-mono px-2 py-0.5 rounded bg-neutral-100 text-neutral-600">PDF</span></td>
+                    <td class="py-3 px-4 text-xs text-right">
+                        <a href="https://www.idbi.com/pdf/careers/Candidates-shotlisted-in-the-Online-Test.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-blue-600 hover:text-blue-800 bg-blue-50 hover:bg-blue-100 px-3 py-1.5 rounded-lg transition-colors">
                             <span>Click Here</span>
-                            <svg class="w-3 h-3 text-neutral-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                         </a>
                     </td>
                 </tr>
                 
                 <tr class="border-b border-neutral-100 hover:bg-neutral-50/50">
-                    <td class="py-2.5 px-4 text-xs font-medium text-neutral-800">Official Website</td>
-                    <td class="py-2.5 px-4 text-xs"><span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
-                    <td class="py-2.5 px-4 text-xs text-right">
-                        <a href="http://www.idbi.com/index.asp" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-200 px-2.5 py-1 rounded transition-colors">
+                    <td class="py-3 px-4 text-xs font-semibold text-neutral-800">Official Website</td>
+                    <td class="py-3 px-4 text-xs"><span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
+                    <td class="py-3 px-4 text-xs text-right">
+                        <a href="http://www.idbi.com/index.asp" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-blue-600 hover:text-blue-800 bg-blue-50 hover:bg-blue-100 px-3 py-1.5 rounded-lg transition-colors">
                             <span>Click Here</span>
-                            <svg class="w-3 h-3 text-neutral-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                         </a>
                     </td>
                 </tr>
@@ -324,43 +339,19 @@
             </div>
         </section>
 
-        <!-- Related Notifications -->
-        <section class="border-t border-neutral-200 pt-6 mb-8">
-            <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900 mb-3">Related LATEST_JOBS Notifications</h3>
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                
-        <a href="mpesb-group-3-sub-engineer-august26.html" class="block p-4 rounded-lg border border-neutral-200 hover:border-neutral-400 bg-white hover:shadow-[0_2px_12px_rgba(0,0,0,0.04)] transition-all group">
-            <span class="text-[10px] font-bold uppercase tracking-wider text-neutral-400 block mb-1">LATEST_JOBS</span>
-            <h4 class="text-xs font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-relaxed">MPESB Group 3 Sub Engineer ,Sahayak Manchitrakar, Technician and Other Equivalent Combined Recruitment Test 2026 Online Form for 1700 Post Re Open</h4>
-            <p class="text-[11px] text-neutral-500 mt-2 font-medium">1700 Post</p>
-        </a>
-        
-        <a href="bpsc-tre-4-2026.html" class="block p-4 rounded-lg border border-neutral-200 hover:border-neutral-400 bg-white hover:shadow-[0_2px_12px_rgba(0,0,0,0.04)] transition-all group">
-            <span class="text-[10px] font-bold uppercase tracking-wider text-neutral-400 block mb-1">LATEST_JOBS</span>
-            <h4 class="text-xs font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-relaxed">Bihar School Teacher TRE 4.0 Recruitment 2026 Online Form for 32388 Post</h4>
-            <p class="text-[11px] text-neutral-500 mt-2 font-medium">33320 Post</p>
-        </a>
-        
-        <a href="india-post-gds-july2026.html" class="block p-4 rounded-lg border border-neutral-200 hover:border-neutral-400 bg-white hover:shadow-[0_2px_12px_rgba(0,0,0,0.04)] transition-all group">
-            <span class="text-[10px] font-bold uppercase tracking-wider text-neutral-400 block mb-1">LATEST_JOBS</span>
-            <h4 class="text-xs font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-relaxed">India Post Gramin Dak Sevaks GDS Recruitment Schedule II July 2026 Merit List / Result for 23757 Post</h4>
-            <p class="text-[11px] text-neutral-500 mt-2 font-medium">23757 Post</p>
-        </a>
-        
-            </div>
-        </section>
-
     </main>
 
     <!-- Footer -->
-    <footer class="border-t border-neutral-200 bg-neutral-50 py-6 mt-auto">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-neutral-500">
+    <footer class="border-t border-neutral-200 bg-white py-8 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
             <div>
-                <strong class="font-semibold text-neutral-700">Bharat Job Portal</strong> — Minimalist, direct access to verified Indian government recruitment data.
+                <strong class="font-bold text-neutral-800">Bharat Job Portal</strong> &mdash; Modern, verified open-access Indian government recruitment engine.
             </div>
-            <div class="flex items-center gap-3">
-                <a href="../index.html" class="hover:text-neutral-900 transition-colors">Home</a>
-                <a href="https://github.com/nikhildswll-sys/bharat-job" target="_blank" class="hover:text-neutral-900 transition-colors">GitHub</a>
+            <div class="flex items-center gap-4">
+                <a href="../index.html" class="hover:text-blue-600 font-medium">Home</a>
+                <a href="../trending.html" class="hover:text-blue-600 font-medium">Trending</a>
+                <a href="../closing-soon.html" class="hover:text-blue-600 font-medium">Closing Soon</a>
+                <a href="https://github.com/nikhildswll-sys/bharat-job" target="_blank" class="hover:text-blue-600 font-medium">GitHub Repository</a>
             </div>
         </div>
     </footer>

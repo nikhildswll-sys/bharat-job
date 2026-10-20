@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UP Assembly Election 2022 - Results &mdash; Bharat Job</title>
-    <meta name="description" content="UP Assembly Election 2022 - Results: Full notification, vacancies, dates, eligibility criteria, and direct official PDF links.">
+    <title>UP Assembly Election 2022 – Results &mdash; Bharat Job</title>
+    <meta name="description" content="UP Assembly Election 2022 – Results: Full notification, vacancies, dates, eligibility criteria, and direct official PDF links.">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
@@ -15,199 +15,217 @@
         }
     </style>
 </head>
-<body class="bg-white text-neutral-900 antialiased min-h-screen flex flex-col selection:bg-neutral-900 selection:text-white">
+<body class="bg-[#f8fafc] text-neutral-900 antialiased min-h-screen flex flex-col selection:bg-blue-600 selection:text-white">
 
-    <!-- Minimalist Clean Top Header -->
-    <header class="border-b border-neutral-200 bg-white/95 backdrop-blur sticky top-0 z-40">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between">
-            <a href="../index.html" class="flex items-center gap-2 group">
-                <div class="w-7 h-7 rounded bg-neutral-900 text-white flex items-center justify-center font-bold text-xs tracking-tight">BJ</div>
-                <span class="text-sm font-bold text-neutral-900 group-hover:text-neutral-600 transition-colors tracking-tight">Bharat Job</span>
-            </a>
-            <div class="flex items-center gap-2">
-                <a href="../index.html" class="text-xs font-semibold text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded hover:bg-neutral-100 transition-colors flex items-center gap-1.5">
-                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
-                    All Notifications
+    <!-- Top Navigation Header (Matching screenshot style) -->
+    <header class="border-b border-neutral-200 bg-white sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <a href="../index.html" class="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center font-bold text-base shadow-sm">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 3L2 9v2h20V9L12 3zm0 3.84L16.27 9H7.73L12 6.84zM4 13h3v6H4v-6zm6 0h4v6h-4v-6zm7 0h3v6h-3v-6zM2 20v2h20v-2H2z"/></svg>
                 </a>
-                <button onclick="window.print()" class="no-print text-xs font-semibold text-neutral-600 hover:text-neutral-900 px-2.5 py-1.5 rounded border border-neutral-200 hover:bg-neutral-50 transition-colors">
+                <nav class="hidden md:flex items-center gap-2 text-xs font-semibold">
+                    <a href="../index.html" class="bg-blue-600 text-white rounded-lg px-3.5 py-2 flex items-center gap-1.5 shadow-sm">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                        Jobs
+                    </a>
+                    <a href="../index.html#newspaperSection" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors">Newspaper</a>
+                    <a href="../index.html?cat=admit_cards" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors">Admit Card</a>
+                    <a href="../index.html?cat=results" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors">Results</a>
+                    <a href="../trending.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors">Trending</a>
+                    <a href="../closing-soon.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-2 rounded-lg hover:bg-neutral-100 transition-colors">Closing Soon</a>
+                </nav>
+            </div>
+            
+            <div class="flex items-center gap-3">
+                <a href="../index.html" class="text-xs font-bold text-neutral-700 bg-neutral-100 hover:bg-neutral-200 px-3 py-1.5 rounded-lg transition-colors flex items-center gap-1.5">
+                    &larr; Back to Portal
+                </a>
+                <button onclick="window.print()" class="no-print text-xs font-semibold text-neutral-600 hover:text-neutral-900 px-2.5 py-1.5 rounded-lg border border-neutral-200 bg-white hover:bg-neutral-50 transition-colors">
                     Print
                 </button>
             </div>
         </div>
     </header>
 
-    <!-- Main Content Area -->
-    <main class="flex-1 max-w-4xl mx-auto px-4 sm:px-6 py-6 w-full">
+    <!-- Main Container -->
+    <main class="flex-1 max-w-7xl mx-auto px-4 sm:px-6 py-6 w-full">
         
         <!-- Breadcrumb Navigation -->
-        <nav class="flex items-center gap-1.5 text-xs text-neutral-400 mb-5 font-medium">
+        <nav class="flex items-center gap-2 text-xs text-neutral-400 mb-5 font-medium">
             <a href="../index.html" class="hover:text-neutral-900 transition-colors">Home</a>
             <span>/</span>
-            <span class="text-neutral-700 font-semibold">IMPORTANT</span>
+            <span class="text-blue-600 font-bold">IMPORTANT</span>
             <span>/</span>
-            <span class="text-neutral-400 truncate max-w-xs">UP Assembly Election 2022 - Results</span>
+            <span class="text-neutral-600 truncate max-w-md">UP Assembly Election 2022 – Results</span>
         </nav>
 
-        <!-- Post Title Header -->
-        <div class="border-b border-neutral-200 pb-5 mb-6">
-            <div class="flex flex-wrap items-center gap-2 mb-2.5">
-                <span class="text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-neutral-900 text-white">IMPORTANT</span>
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded border bg-rose-50 text-rose-700 border-rose-200">Result Released</span>
-                <span class="text-xs text-neutral-400 ml-auto">09 March 2022</span>
-            </div>
-            
-            <h1 class="text-xl sm:text-2xl font-bold text-neutral-900 tracking-tight leading-snug mb-2">
-                UP Assembly Election 2022 - Results
-            </h1>
-            
-            <div class="flex items-center gap-2 text-xs text-neutral-600">
-                <span class="font-medium">UP Assembly Election 2022 - Results</span>
-                <span class="text-neutral-300">•</span>
-                <span class="font-semibold text-neutral-900">Total Posts: Multiple Posts</span>
+        <!-- Post Hero Banner Card -->
+        <div class="bg-white border border-neutral-200 rounded-2xl p-6 sm:p-8 mb-6 shadow-sm">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-6 border-b border-neutral-100">
+                <div class="flex items-start gap-4">
+                    <img src="../assets/logo-ssc.png" alt="Emblem" class="w-14 h-14 object-contain rounded-xl p-1 bg-neutral-50 border border-neutral-200 shrink-0">
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2 mb-2">
+                            <span class="text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-lg bg-neutral-900 text-white">IMPORTANT</span>
+                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200">Result Released</span>
+                            <span class="text-xs text-neutral-400 font-medium ml-2">09 March 2022</span>
+                        </div>
+                        <h1 class="text-xl sm:text-2xl font-extrabold text-neutral-900 tracking-tight leading-snug">
+                            UP Assembly Election 2022 – Results
+                        </h1>
+                        <p class="text-xs sm:text-sm font-semibold text-neutral-600 mt-1 flex items-center gap-2">
+                            <span>UP Assembly Election 2022 – Results</span>
+                            <span class="text-neutral-300">&bull;</span>
+                            <span class="text-neutral-900 font-bold bg-neutral-100 px-2.5 py-0.5 rounded-md">Total Posts: Multiple Posts</span>
+                        </p>
+                    </div>
+                </div>
             </div>
 
-            <!-- Action Buttons -->
-            <div class="flex flex-wrap items-center gap-2.5 mt-5 pt-4 border-t border-neutral-100">
+            <!-- Action Buttons Bar -->
+            <div class="flex flex-wrap items-center gap-3 pt-6">
                 
         <a href="https://eci.gov.in/files/file/13931-press-note-for-the-general-election-to-legislative-assemblies-of-goa-manipur-punjab-uttarakhand-and-uttar-pradesh-2022-reg/" target="_blank" rel="noopener noreferrer" 
-           class="inline-flex items-center gap-2 px-4 py-2 rounded-md text-xs font-semibold text-white bg-neutral-900 hover:bg-neutral-800 transition-colors shadow-sm">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-            Notification PDF
+           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-neutral-800 bg-white border border-neutral-300 hover:bg-neutral-50 shadow-sm transition-all">
+            <svg class="w-4 h-4 text-rose-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            Official Notification PDF
         </a>
         
         <a href="https://results.eci.gov.in/#" target="_blank" rel="noopener noreferrer" 
-           class="inline-flex items-center gap-2 px-4 py-2 rounded-md text-xs font-semibold text-rose-700 bg-rose-50 border border-rose-200 hover:bg-rose-100 transition-colors">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-            Download Result
-        </a>
-        
-        <a href="http://ceouttarpradesh.nic.in/Default.aspx" target="_blank" rel="noopener noreferrer" 
-           class="inline-flex items-center gap-2 px-4 py-2 rounded-md text-xs font-medium text-neutral-600 bg-neutral-100 hover:bg-neutral-200 transition-colors">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
-            Official Website
+           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-blue-600 hover:bg-blue-700 shadow-sm transition-all">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            Check Result / Merit List
         </a>
         
             </div>
         </div>
 
-        <!-- Short Overview -->
-        <div class="p-3.5 bg-neutral-50 border border-neutral-200 rounded-lg text-xs text-neutral-700 leading-relaxed mb-6">
-            <span class="font-bold text-neutral-900">Overview:</span> Election Commission of India has released the notification of the 2022 assembly elections to be held in Uttar Pradesh, this year the assembly elections of Uttar Pradesh will be held in 07 phases and the results of all phases will be released on March 10. Citizens of Uttar Pradesh can also check their election roll online and download voter slip.
+        <!-- Short Info Alert -->
+        <div class="p-4 bg-blue-50/60 border border-blue-200 rounded-2xl text-xs sm:text-sm text-neutral-800 leading-relaxed mb-6">
+            <strong class="font-bold text-blue-900">Brief Overview:</strong> Election Commission of India has released the notification of the 2022 assembly elections to be held in Uttar Pradesh, this year the assembly elections of Uttar Pradesh will be held in 07 phases and the results of all phases will be released on March 10. Citizens of Uttar Pradesh can also check their election roll online and download voter slip.
         </div>
 
-        <!-- 3 Info Boxes Grid -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
-            <!-- Dates -->
-            <div class="p-4 rounded-lg border border-neutral-200 bg-white">
-                <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900 pb-2.5 mb-2.5 border-b border-neutral-100 flex items-center gap-1.5">
-                    <svg class="w-3.5 h-3.5 text-neutral-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-                    Important Dates
-                </h3>
+        <!-- 3 Info Boxes Grid (Dates, Fees, Age) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-8">
+            <!-- Important Dates -->
+            <div class="p-5 rounded-2xl border border-neutral-200 bg-white shadow-sm">
+                <div class="flex items-center gap-2 pb-3 mb-3 border-b border-neutral-100">
+                    <div class="w-7 h-7 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center font-bold text-xs">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                    </div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900">Important Dates</h3>
+                </div>
                 <div>
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Result Declared</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">10/03/2022</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">10/03/2022</span>
             </div>
             </div>
             </div>
 
-            <!-- Fees -->
-            <div class="p-4 rounded-lg border border-neutral-200 bg-white">
-                <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900 pb-2.5 mb-2.5 border-b border-neutral-100 flex items-center gap-1.5">
-                    <svg class="w-3.5 h-3.5 text-neutral-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
-                    Application Fees
-                </h3>
+            <!-- Application Fees -->
+            <div class="p-5 rounded-2xl border border-neutral-200 bg-white shadow-sm">
+                <div class="flex items-center gap-2 pb-3 mb-3 border-b border-neutral-100">
+                    <div class="w-7 h-7 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-xs">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                    </div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900">Application Fees</h3>
+                </div>
                 <div>
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Phase I</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">10/02/2022</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">10/02/2022</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Phase II</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">14/02/2022</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">14/02/2022</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Phase III</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">20/02/2022</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">20/02/2022</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Phase IV</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">23/02/2022</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">23/02/2022</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Phase V</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">27/02/2022</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">27/02/2022</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Phase VI</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">03/03/2022</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">03/03/2022</span>
             </div>
             
             <div class="flex items-center justify-between py-2.5 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">Phase VII</span>
-                <span class="text-neutral-900 text-xs font-semibold text-right">07/03/2022</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">07/03/2022</span>
             </div>
             </div>
             </div>
 
-            <!-- Age -->
-            <div class="p-4 rounded-lg border border-neutral-200 bg-white">
-                <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900 pb-2.5 mb-2.5 border-b border-neutral-100 flex items-center gap-1.5">
-                    <svg class="w-3.5 h-3.5 text-neutral-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
-                    Age Limits
-                </h3>
+            <!-- Age Limits -->
+            <div class="p-5 rounded-2xl border border-neutral-200 bg-white shadow-sm">
+                <div class="flex items-center gap-2 pb-3 mb-3 border-b border-neutral-100">
+                    <div class="w-7 h-7 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center font-bold text-xs">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+                    </div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900">Age Limits</h3>
+                </div>
                 <div><p class="text-neutral-400 text-xs py-2 italic">As per department notification</p></div>
             </div>
         </div>
 
-        <!-- Vacancy Details Table Section -->
+        <!-- Vacancy Breakdown Section -->
         <section class="mb-8">
-            <div class="flex items-center justify-between mb-3">
-                <h2 class="text-sm font-bold text-neutral-900 uppercase tracking-wide">Vacancy Details & Eligibility</h2>
-                <span class="text-xs text-neutral-500 font-medium">Multiple Posts</span>
+            <div class="flex items-center justify-between mb-3.5">
+                <h2 class="text-sm font-extrabold uppercase tracking-wide text-neutral-900 flex items-center gap-2">
+                    <span class="w-2 h-4 rounded bg-blue-600"></span>
+                    Vacancy Breakdown &amp; Educational Qualification
+                </h2>
+                <span class="text-xs font-bold text-neutral-600 bg-neutral-100 px-3 py-1 rounded-lg">Multiple Posts</span>
             </div>
             
-        <div class="overflow-x-auto border border-neutral-200 rounded-lg">
+        <div class="overflow-x-auto border border-neutral-200 rounded-xl bg-white">
             <table class="w-full text-left border-collapse">
-                <thead class="bg-neutral-50/80 border-b border-neutral-200 text-[11px] font-semibold text-neutral-500 uppercase tracking-wider">
+                <thead class="bg-neutral-50 border-b border-neutral-200 text-[11px] font-bold text-neutral-500 uppercase tracking-wider">
                     <tr>
-                        <th class="py-2.5 px-4">Post Name</th>
-                        <th class="py-2.5 px-4">Total Vacancies</th>
-                        <th class="py-2.5 px-4">Eligibility & Qualification</th>
+                        <th class="py-3 px-4">Post Name</th>
+                        <th class="py-3 px-4">Total Vacancies</th>
+                        <th class="py-3 px-4">Eligibility & Qualification</th>
                     </tr>
                 </thead>
                 <tbody>
-                    
             <tr class="border-b border-neutral-100 hover:bg-neutral-50/60 transition-colors">
-                <td class="py-3 px-4 text-xs font-semibold text-neutral-900 align-top">Phase 1 - 10/02/2022</td>
-                <td class="py-3 px-4 text-xs font-bold text-neutral-800 whitespace-nowrap align-top">Phase 2 - 14/02/2022</td>
-                <td class="py-3 px-4 text-xs text-neutral-600 leading-relaxed align-top">Phase 3 - 20/02/2022</td>
+                <td class="py-3 px-4 text-xs font-semibold text-neutral-900 align-top">Phase 1 – 10/02/2022</td>
+                <td class="py-3 px-4 text-xs font-bold text-neutral-800 whitespace-nowrap align-top">Phase 2 – 14/02/2022</td>
+                <td class="py-3 px-4 text-xs text-neutral-600 leading-relaxed align-top">Phase 3 – 20/02/2022</td>
             </tr>
             
             <tr class="border-b border-neutral-100 hover:bg-neutral-50/60 transition-colors">
-                <td class="py-3 px-4 text-xs font-semibold text-neutral-900 align-top">8- kairana 9 - Thana Bhawan 10 - Shamli 11 - Budhana 12 - Charthawal 13 - Purqazi (SC) 14 - Muzaffar Nagar 15 - Khatauli 16 - Meerapur 43 - Siwalkhas 44 - Sardhana 45 - Hastinapur (SC) 46 - Kithore 47 - Meerut Cantt. 48 - Meerut 49 - Meerut South 50 - Chhaprauli 51 - Baraut 52 - Baghpat 53 - Loni 54 - Muradnagar 55 - Sahibabad 56 - Ghaziabad 57 - Modi Nagar 58 - Dhaulana 59 - Hapur (SC) 60 - Garhmukteshwar 61 - Noida 62 - Dadri 63 - Jewar 64 - Sikandrabad 65 - Bulandshahr 66 - Syana 67 - Anupshahr 68 - Debai 69 - Shikarpur 70 - Khurja (SC) 71 - Khair (SC) 72 - Barauli 73 - Atrauli 74 - Chharra 75 - Koil 76 - Aligarh 77 - Iglas (SC) 81 - Chhata 82 - Mant 83 - Goverdhan 84 - Mathura 85 - Baldev (SC) 86 - Etmadpur 87 - Agra Cantt. (SC) 88 - Agra South 89 - Agra North 90 - Agra Rural (SC) 91 - Fatehpur Sikri 92 - Kheragarh 93 - Fatehabad 94 - Bah</td>
-                <td class="py-3 px-4 text-xs font-bold text-neutral-800 whitespace-nowrap align-top">1 - Behat 2 - Nakur 3 - Saharanpur Nagar 4 - Saharanpur 5 - Deoband 6 - Rampur Maniharan (SC) 7 - Gangoh 17 - Najibabad 18 - Nagina (SC) 19 - Barhapur 20 - Dhampur 21 - Nehtaur (SC) 22 - Bijnor 23 - Chandpur 24 - Noorpur 25 - Kanth 26 - Thakurdwara 27 - Moradabad Rural 28 - Moradabad Nagar 29 - Kundarki 30 - Bilari 31 - Chandausi (SC) 32 - Asmoli 33 - Sambhal 34 - Suar 35 - Chamraua 36 - Bilaspur 37 - Rampur 38 - Milak (SC) 39 - Dhanaura (SC) 40 - Naugawan Sadat 41 - Amroha 42 - Hasanpur 111 - Gunnaur 112 - Bisauli (SC) 113 - Sahaswan 114 - Bilsi 115 - Badaun 116 - Shekhupur 117 - Dataganj 118 - Baheri 119 - Meerganj 120 - Bhojipura 121 - Nawabganj 122 - Faridpur (SC) 123 - Bithari Chainpur 124 - Bareilly 125 - Bareilly Cantt. 126 - Aonla 131 - Katra 132 - Jalalabad 133 - Tilhar 134 - Powayan (SC) 135 - Shahjahanpur 136 - Dadraul</td>
-                <td class="py-3 px-4 text-xs text-neutral-600 leading-relaxed align-top">78 - Hathras (SC) 79 - Sadabad 80 - Sikandra Rao 95 - Tundla (SC) 96 - Jasrana 97 - Firozabad 98 - Shikohabad 99 - Sirsaganj 100 - Kasganj 101 - Amanpur 102 - Patiyali 103 - Aliganj 104 - Etah 105 - Marhara 106 - Jalesar (SC) 107 - Mainpuri 108 - Bhongaon 109 - Kishni (SC) 110 - Karhal 192 - Kaimganj (SC) 193 - Amritpur 194 - Farrukhabad 195 - Bhojpur 196 - Chhibramau 197 - Tirwa 198 - Kannauj (SC) 199 - Jaswantnagar 200 - Etawah 201 - Bharthana (SC) 202 - Bidhuna 203 - Dibiyapur 204 - Auraiya (SC) 205 - Rasulabad (SC) 206 - Akbarpur-Raniya 207 - Sikandra 208 - Bhognipur 209 - Bilhaur (SC) 210 - Bithoor 211 - Kalyanpur 212 - Govindnagar 213 - Sishamau 214 - Arya Nagar 215 - Kidwai Nagar 216 - Kanpur Cantt. 217 - Maharajpur 218 - Ghatampur (SC) 219 - Madhaugarh 220 - Kalpi 221 - Orai (SC) 222 - Babina 223 - Jhansi Nagar 224 - Mauranipur (SC) 225 - Garautha 226 - Lalitpur 227 - Mehroni (SC) 228 - Hamirpur 229 - Rath (SC) 230 - Mahoba 231 - Charkhari</td>
+                <td class="py-3 px-4 text-xs font-semibold text-neutral-900 align-top">8- kairana 9 – Thana Bhawan 10 – Shamli 11 – Budhana 12 – Charthawal 13 – Purqazi (SC) 14 – Muzaffar Nagar 15 – Khatauli 16 – Meerapur 43 – Siwalkhas 44 – Sardhana 45 – Hastinapur (SC) 46 – Kithore 47 – Meerut Cantt. 48 – Meerut 49 – Meerut South 50 – Chhaprauli 51 – Baraut 52 – Baghpat 53 – Loni 54 – Muradnagar 55 – Sahibabad 56 – Ghaziabad 57 – Modi Nagar 58 – Dhaulana 59 – Hapur (SC) 60 – Garhmukteshwar 61 – Noida 62 – Dadri 63 – Jewar 64 – Sikandrabad 65 – Bulandshahr 66 – Syana 67 – Anupshahr 68 – Debai 69 – Shikarpur 70 – Khurja (SC) 71 – Khair (SC) 72 – Barauli 73 – Atrauli 74 – Chharra 75 – Koil 76 – Aligarh 77 – Iglas (SC) 81 – Chhata 82 – Mant 83 – Goverdhan 84 – Mathura 85 – Baldev (SC) 86 – Etmadpur 87 – Agra Cantt. (SC) 88 – Agra South 89 – Agra North 90 – Agra Rural (SC) 91 – Fatehpur Sikri 92 – Kheragarh 93 – Fatehabad 94 – Bah</td>
+                <td class="py-3 px-4 text-xs font-bold text-neutral-800 whitespace-nowrap align-top">1 – Behat 2 – Nakur 3 – Saharanpur Nagar 4 – Saharanpur 5 – Deoband 6 – Rampur Maniharan (SC) 7 – Gangoh 17 – Najibabad 18 – Nagina (SC) 19 – Barhapur 20 – Dhampur 21 – Nehtaur (SC) 22 – Bijnor 23 – Chandpur 24 – Noorpur 25 – Kanth 26 – Thakurdwara 27 – Moradabad Rural 28 – Moradabad Nagar 29 – Kundarki 30 – Bilari 31 – Chandausi (SC) 32 – Asmoli 33 – Sambhal 34 – Suar 35 – Chamraua 36 – Bilaspur 37 – Rampur 38 – Milak (SC) 39 – Dhanaura (SC) 40 – Naugawan Sadat 41 – Amroha 42 – Hasanpur 111 – Gunnaur 112 – Bisauli (SC) 113 – Sahaswan 114 – Bilsi 115 – Badaun 116 – Shekhupur 117 – Dataganj 118 – Baheri 119 – Meerganj 120 – Bhojipura 121 – Nawabganj 122 – Faridpur (SC) 123 – Bithari Chainpur 124 – Bareilly 125 – Bareilly Cantt. 126 – Aonla 131 – Katra 132 – Jalalabad 133 – Tilhar 134 – Powayan (SC) 135 – Shahjahanpur 136 – Dadraul</td>
+                <td class="py-3 px-4 text-xs text-neutral-600 leading-relaxed align-top">78 – Hathras (SC) 79 – Sadabad 80 – Sikandra Rao 95 – Tundla (SC) 96 – Jasrana 97 – Firozabad 98 – Shikohabad 99 – Sirsaganj 100 – Kasganj 101 – Amanpur 102 – Patiyali 103 – Aliganj 104 – Etah 105 – Marhara 106 – Jalesar (SC) 107 – Mainpuri 108 – Bhongaon 109 – Kishni (SC) 110 – Karhal 192 – Kaimganj (SC) 193 – Amritpur 194 – Farrukhabad 195 – Bhojpur 196 – Chhibramau 197 – Tirwa 198 – Kannauj (SC) 199 – Jaswantnagar 200 – Etawah 201 – Bharthana (SC) 202 – Bidhuna 203 – Dibiyapur 204 – Auraiya (SC) 205 – Rasulabad (SC) 206 – Akbarpur-Raniya 207 – Sikandra 208 – Bhognipur 209 – Bilhaur (SC) 210 – Bithoor 211 – Kalyanpur 212 – Govindnagar 213 – Sishamau 214 – Arya Nagar 215 – Kidwai Nagar 216 – Kanpur Cantt. 217 – Maharajpur 218 – Ghatampur (SC) 219 – Madhaugarh 220 – Kalpi 221 – Orai (SC) 222 – Babina 223 – Jhansi Nagar 224 – Mauranipur (SC) 225 – Garautha 226 – Lalitpur 227 – Mehroni (SC) 228 – Hamirpur 229 – Rath (SC) 230 – Mahoba 231 – Charkhari</td>
             </tr>
             
             <tr class="border-b border-neutral-100 hover:bg-neutral-50/60 transition-colors">
-                <td class="py-3 px-4 text-xs font-semibold text-neutral-900 align-top">Phase 4 - 23/02/2022</td>
-                <td class="py-3 px-4 text-xs font-bold text-neutral-800 whitespace-nowrap align-top">Phase 5 - 27/02/2022</td>
-                <td class="py-3 px-4 text-xs text-neutral-600 leading-relaxed align-top">Phase 6 - 03/03/2022</td>
+                <td class="py-3 px-4 text-xs font-semibold text-neutral-900 align-top">Phase 4 – 23/02/2022</td>
+                <td class="py-3 px-4 text-xs font-bold text-neutral-800 whitespace-nowrap align-top">Phase 5 – 27/02/2022</td>
+                <td class="py-3 px-4 text-xs text-neutral-600 leading-relaxed align-top">Phase 6 – 03/03/2022</td>
             </tr>
             
             <tr class="border-b border-neutral-100 hover:bg-neutral-50/60 transition-colors">
-                <td class="py-3 px-4 text-xs font-semibold text-neutral-900 align-top">127 - Pilibhit 128 - Barkhera 129 - Puranpur (SC) 130 - Bisalpur 137 - Palia 138 - Nighasan 139 - Gola Gokrannath 140 - Sri Nagar (SC) 141 - Dhaurahra 142 - Lakhimpur 143 - Kasta (SC) 144 - Mohammdi 145 - Maholi 146 - Sitapur 147 - Hargaon (SC) 148 - Laharpur 149 - Biswan 150 - Sevata 151 - Mahmoodabad 152 - Sidhauli (SC) 153 - Misrikh (SC) 154 - Sawayazpur 155 - Shahabad 156 - Hardoi 157 - Gopamau (SC) 158 - Sandi (SC) 159 - Bilgram-Mallanwan 160 - Balamau (SC) 161 - Sandila 162 - Bangermau 163 - Safipur (SC) 164 - Mohan (SC) 165 - Unnao 166 - Bhagwantnagar 167 - Purwa 168 - Malihabad (SC) 169 - Bakshi Kaa Talab 170 - Sarojini Nagar 171 - Lucknow West 172 - Lucknow North 173 - Lucknow East 174 - Lucknow Central 175 - Lucknow Cantt. 176 - Mohanlalganj (SC) 177 - Bachhrawan (SC) 179 - Harchandpur 180 - Rae Bareli 182 - Sareni 183 - Unchahar 232 - Tindwari 233 - Baberu 234 - Naraini (SC) 235 - Banda 238 - Jahanabad 239 - Bindki 240 - Fatehpur 241 - Ayah Shah 242 - Husainganj 243 - Khaga (SC)</td>
-                <td class="py-3 px-4 text-xs font-bold text-neutral-800 whitespace-nowrap align-top">178 - Tiloi 181 - Salon (SC) 184 - Jagdishpur (SC) 185 - Gauriganj 186 - Amethi 187 - Isauli 188 - Sultanpur 189 - Sadar 190 - Lambhua 191 - Kadipur (SC) 236 - Chitrakoot 237 - Manikpur 244 - Rampur Khas 245 - Babaganj (SC) 246 - Kunda 247 - Vishwanath Ganj 248 - Pratapgarh 249 - Patti 250 - Raniganj 251 - Sirathu 252 - Manjhanpur (SC) 253 - Chail 254 - Phaphamau 255 - Soraon (SC) 256 - Phulpur 257 - Pratappur 258 - Handia 259 - Meja 260 - Karachhana 261 - Allahabad West 262 - Allahabad North 263 - Allahabad South 264 - Bara (SC) 265 - Koraon (SC) 266 - Kursi 267 - Ram Nagar 268 - Barabanki 269 - Zaidpur (SC) 270 - Dariyabad 271 - Rudauli 272 - Haidergarh (SC) 273 - Milkipur (SC) 274 - Bikapur 275 - Ayodhya 276 - Goshainganj 282 - Balha (SC) 283 - Nanpara 284 - Matera 285 - Mahasi 286 - Bahraich 287 - Payagpur 288 - Kaiserganj 289 - Bhinga 290 - Shrawasti 295 - Mehnaun 296 - Gonda 297 - Katra Bazar 298 - Colonelganj 299 - Tarabganj 300 - Mankapur (SC) 301 - Gaura</td>
-                <td class="py-3 px-4 text-xs text-neutral-600 leading-relaxed align-top">277 - Katehari 278 - Tanda 279 - Alapur (SC) 280 - Jalalpur 281 - Akbarpur 291 - Tulsipur 292 - Gainsari 293 - Utraula 294 - Balrampur (SC) 302 - Shohratgarh 303 - Kapilvastu (SC) 304 - Bansi 305 - Itwa 306 - Domariyaganj 307 - Harraiya 308 - Kaptanganj 309 - Rudhauli 310 - Basti Sadar 311 - Mahadewa (SC) 312 - Menhdawal 313 - Khalilabad 314 - Dhanghata (SC) 315 - Pharenda 316 - Nautanwa 317 - Siswa 318 - Maharajganj (SC) 319 - Paniyra 320 - Caimpiyarganj 321 - Pipraich 322 - Gorakhpur Urban 323 - Gorakhpur Rural 324 - Sahajanwa 325 - Khajani (SC) 326 - Chauri-Chaura 327 - Bansgaon (SC) 328 - Chillupar 329 - Khadda 330 - Padrauna 331 - Tamkuhi Raj 332 - Fazilnagar 333 - Kushinagar 334 - Hata 335 - Ramkola (SC) 336 - Rudrapur 337 - Deoria 338 - Pathardeva 339 - Rampur Karkhana 340 - Bhatpar Rani 341 - Salempur (SC) 342 - Barhaj 357 - Belthara Road (SC) 358 - Rasara 359 - Sikanderpur 360 - Phephana 361 - Ballia Nagar 362 - Bansdih 363 - Bairia</td>
+                <td class="py-3 px-4 text-xs font-semibold text-neutral-900 align-top">127 – Pilibhit 128 – Barkhera 129 – Puranpur (SC) 130 – Bisalpur 137 – Palia 138 – Nighasan 139 – Gola Gokrannath 140 – Sri Nagar (SC) 141 – Dhaurahra 142 – Lakhimpur 143 – Kasta (SC) 144 – Mohammdi 145 – Maholi 146 – Sitapur 147 – Hargaon (SC) 148 – Laharpur 149 – Biswan 150 – Sevata 151 – Mahmoodabad 152 – Sidhauli (SC) 153 – Misrikh (SC) 154 – Sawayazpur 155 – Shahabad 156 – Hardoi 157 – Gopamau (SC) 158 – Sandi (SC) 159 – Bilgram-Mallanwan 160 – Balamau (SC) 161 – Sandila 162 – Bangermau 163 – Safipur (SC) 164 – Mohan (SC) 165 – Unnao 166 – Bhagwantnagar 167 – Purwa 168 – Malihabad (SC) 169 – Bakshi Kaa Talab 170 – Sarojini Nagar 171 – Lucknow West 172 – Lucknow North 173 – Lucknow East 174 – Lucknow Central 175 – Lucknow Cantt. 176 – Mohanlalganj (SC) 177 – Bachhrawan (SC) 179 – Harchandpur 180 – Rae Bareli 182 – Sareni 183 – Unchahar 232 – Tindwari 233 – Baberu 234 – Naraini (SC) 235 – Banda 238 – Jahanabad 239 – Bindki 240 – Fatehpur 241 – Ayah Shah 242 – Husainganj 243 – Khaga (SC)</td>
+                <td class="py-3 px-4 text-xs font-bold text-neutral-800 whitespace-nowrap align-top">178 – Tiloi 181 – Salon (SC) 184 – Jagdishpur (SC) 185 – Gauriganj 186 – Amethi 187 – Isauli 188 – Sultanpur 189 – Sadar 190 – Lambhua 191 – Kadipur (SC) 236 – Chitrakoot 237 – Manikpur 244 – Rampur Khas 245 – Babaganj (SC) 246 – Kunda 247 – Vishwanath Ganj 248 – Pratapgarh 249 – Patti 250 – Raniganj 251 – Sirathu 252 – Manjhanpur (SC) 253 – Chail 254 – Phaphamau 255 – Soraon (SC) 256 – Phulpur 257 – Pratappur 258 – Handia 259 – Meja 260 – Karachhana 261 – Allahabad West 262 – Allahabad North 263 – Allahabad South 264 – Bara (SC) 265 – Koraon (SC) 266 – Kursi 267 – Ram Nagar 268 – Barabanki 269 – Zaidpur (SC) 270 – Dariyabad 271 – Rudauli 272 – Haidergarh (SC) 273 – Milkipur (SC) 274 – Bikapur 275 – Ayodhya 276 – Goshainganj 282 – Balha (SC) 283 – Nanpara 284 – Matera 285 – Mahasi 286 – Bahraich 287 – Payagpur 288 – Kaiserganj 289 – Bhinga 290 – Shrawasti 295 – Mehnaun 296 – Gonda 297 – Katra Bazar 298 – Colonelganj 299 – Tarabganj 300 – Mankapur (SC) 301 – Gaura</td>
+                <td class="py-3 px-4 text-xs text-neutral-600 leading-relaxed align-top">277 – Katehari 278 – Tanda 279 – Alapur (SC) 280 – Jalalpur 281 – Akbarpur 291 – Tulsipur 292 – Gainsari 293 – Utraula 294 – Balrampur (SC) 302 – Shohratgarh 303 – Kapilvastu (SC) 304 – Bansi 305 – Itwa 306 – Domariyaganj 307 – Harraiya 308 – Kaptanganj 309 – Rudhauli 310 – Basti Sadar 311 – Mahadewa (SC) 312 – Menhdawal 313 – Khalilabad 314 – Dhanghata (SC) 315 – Pharenda 316 – Nautanwa 317 – Siswa 318 – Maharajganj (SC) 319 – Paniyra 320 – Caimpiyarganj 321 – Pipraich 322 – Gorakhpur Urban 323 – Gorakhpur Rural 324 – Sahajanwa 325 – Khajani (SC) 326 – Chauri-Chaura 327 – Bansgaon (SC) 328 – Chillupar 329 – Khadda 330 – Padrauna 331 – Tamkuhi Raj 332 – Fazilnagar 333 – Kushinagar 334 – Hata 335 – Ramkola (SC) 336 – Rudrapur 337 – Deoria 338 – Pathardeva 339 – Rampur Karkhana 340 – Bhatpar Rani 341 – Salempur (SC) 342 – Barhaj 357 – Belthara Road (SC) 358 – Rasara 359 – Sikanderpur 360 – Phephana 361 – Ballia Nagar 362 – Bansdih 363 – Bairia</td>
             </tr>
-            
-                </tbody>
+            </tbody>
             </table>
         </div>
         
@@ -215,47 +233,50 @@
 
         <!-- Official Links Table -->
         <section class="mb-10">
-            <h2 class="text-sm font-bold text-neutral-900 uppercase tracking-wide mb-3">Official Verification & Download Links</h2>
-            <div class="overflow-x-auto border border-neutral-200 rounded-lg">
+            <h2 class="text-sm font-extrabold uppercase tracking-wide text-neutral-900 mb-3.5 flex items-center gap-2">
+                <span class="w-2 h-4 rounded bg-emerald-600"></span>
+                Official Verification Links &amp; PDF Downloads
+            </h2>
+            <div class="overflow-x-auto border border-neutral-200 rounded-xl bg-white shadow-sm">
                 <table class="w-full text-left border-collapse">
-                    <thead class="bg-neutral-50 border-b border-neutral-200 text-[11px] font-semibold text-neutral-500 uppercase tracking-wider">
+                    <thead class="bg-neutral-50 border-b border-neutral-200 text-[11px] font-bold text-neutral-500 uppercase tracking-wider">
                         <tr>
-                            <th class="py-2.5 px-4">Link Description</th>
-                            <th class="py-2.5 px-4">Format</th>
-                            <th class="py-2.5 px-4 text-right">Access</th>
+                            <th class="py-3 px-4">Link Description</th>
+                            <th class="py-3 px-4">Format</th>
+                            <th class="py-3 px-4 text-right">Access Link</th>
                         </tr>
                     </thead>
                     <tbody>
                         
                 <tr class="border-b border-neutral-100 hover:bg-neutral-50/50">
-                    <td class="py-2.5 px-4 text-xs font-medium text-neutral-800">Download Election Notification</td>
-                    <td class="py-2.5 px-4 text-xs"><span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
-                    <td class="py-2.5 px-4 text-xs text-right">
-                        <a href="https://eci.gov.in/files/file/13931-press-note-for-the-general-election-to-legislative-assemblies-of-goa-manipur-punjab-uttarakhand-and-uttar-pradesh-2022-reg/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-200 px-2.5 py-1 rounded transition-colors">
+                    <td class="py-3 px-4 text-xs font-semibold text-neutral-800">Download Election Notification</td>
+                    <td class="py-3 px-4 text-xs"><span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
+                    <td class="py-3 px-4 text-xs text-right">
+                        <a href="https://eci.gov.in/files/file/13931-press-note-for-the-general-election-to-legislative-assemblies-of-goa-manipur-punjab-uttarakhand-and-uttar-pradesh-2022-reg/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-blue-600 hover:text-blue-800 bg-blue-50 hover:bg-blue-100 px-3 py-1.5 rounded-lg transition-colors">
                             <span>Click Here</span>
-                            <svg class="w-3 h-3 text-neutral-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                         </a>
                     </td>
                 </tr>
                 
                 <tr class="border-b border-neutral-100 hover:bg-neutral-50/50">
-                    <td class="py-2.5 px-4 text-xs font-medium text-neutral-800">Download Results</td>
-                    <td class="py-2.5 px-4 text-xs"><span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
-                    <td class="py-2.5 px-4 text-xs text-right">
-                        <a href="https://results.eci.gov.in/#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-200 px-2.5 py-1 rounded transition-colors">
+                    <td class="py-3 px-4 text-xs font-semibold text-neutral-800">Download Results</td>
+                    <td class="py-3 px-4 text-xs"><span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
+                    <td class="py-3 px-4 text-xs text-right">
+                        <a href="https://results.eci.gov.in/#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-blue-600 hover:text-blue-800 bg-blue-50 hover:bg-blue-100 px-3 py-1.5 rounded-lg transition-colors">
                             <span>Click Here</span>
-                            <svg class="w-3 h-3 text-neutral-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                         </a>
                     </td>
                 </tr>
                 
                 <tr class="border-b border-neutral-100 hover:bg-neutral-50/50">
-                    <td class="py-2.5 px-4 text-xs font-medium text-neutral-800">ESIC UP Official Website</td>
-                    <td class="py-2.5 px-4 text-xs"><span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
-                    <td class="py-2.5 px-4 text-xs text-right">
-                        <a href="http://ceouttarpradesh.nic.in/Default.aspx" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-neutral-900 bg-neutral-100 hover:bg-neutral-200 px-2.5 py-1 rounded transition-colors">
+                    <td class="py-3 px-4 text-xs font-semibold text-neutral-800">ESIC UP Official Website</td>
+                    <td class="py-3 px-4 text-xs"><span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Official Portal</span></td>
+                    <td class="py-3 px-4 text-xs text-right">
+                        <a href="http://ceouttarpradesh.nic.in/Default.aspx" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-blue-600 hover:text-blue-800 bg-blue-50 hover:bg-blue-100 px-3 py-1.5 rounded-lg transition-colors">
                             <span>Click Here</span>
-                            <svg class="w-3 h-3 text-neutral-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                         </a>
                     </td>
                 </tr>
@@ -265,43 +286,19 @@
             </div>
         </section>
 
-        <!-- Related Notifications -->
-        <section class="border-t border-neutral-200 pt-6 mb-8">
-            <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900 mb-3">Related IMPORTANT Notifications</h3>
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                
-        <a href="up-scholarship-postmatric-jul26.html" class="block p-4 rounded-lg border border-neutral-200 hover:border-neutral-400 bg-white hover:shadow-[0_2px_12px_rgba(0,0,0,0.04)] transition-all group">
-            <span class="text-[10px] font-bold uppercase tracking-wider text-neutral-400 block mb-1">IMPORTANT</span>
-            <h4 class="text-xs font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-relaxed">UP SCHOLARSHIP 2026-2027 Apply Online For Pre Matric, Post Matric, Dashmottar Courses BA, BSC, MSC, BED, BTC &amp; Other UG, PG, Diploma Courses Form 2026</h4>
-            <p class="text-[11px] text-neutral-500 mt-2 font-medium">Details Inside</p>
-        </a>
-        
-        <a href="nielit-ccc-july26.html" class="block p-4 rounded-lg border border-neutral-200 hover:border-neutral-400 bg-white hover:shadow-[0_2px_12px_rgba(0,0,0,0.04)] transition-all group">
-            <span class="text-[10px] font-bold uppercase tracking-wider text-neutral-400 block mb-1">IMPORTANT</span>
-            <h4 class="text-xs font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-relaxed">NIELIT CCC Exam 2026 Apply Online Form for Course on Computer Concepts CCC</h4>
-            <p class="text-[11px] text-neutral-500 mt-2 font-medium">Details Inside</p>
-        </a>
-        
-        <a href="nielit-ccc-online-form.html" class="block p-4 rounded-lg border border-neutral-200 hover:border-neutral-400 bg-white hover:shadow-[0_2px_12px_rgba(0,0,0,0.04)] transition-all group">
-            <span class="text-[10px] font-bold uppercase tracking-wider text-neutral-400 block mb-1">IMPORTANT</span>
-            <h4 class="text-xs font-bold text-neutral-900 group-hover:text-neutral-600 line-clamp-2 leading-relaxed">NIELIT CCC Exam 2026 Apply Online Form for Course on Computer Concepts CCC</h4>
-            <p class="text-[11px] text-neutral-500 mt-2 font-medium">Details Inside</p>
-        </a>
-        
-            </div>
-        </section>
-
     </main>
 
     <!-- Footer -->
-    <footer class="border-t border-neutral-200 bg-neutral-50 py-6 mt-auto">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-neutral-500">
+    <footer class="border-t border-neutral-200 bg-white py-8 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
             <div>
-                <strong class="font-semibold text-neutral-700">Bharat Job Portal</strong> — Minimalist, direct access to verified Indian government recruitment data.
+                <strong class="font-bold text-neutral-800">Bharat Job Portal</strong> &mdash; Modern, verified open-access Indian government recruitment engine.
             </div>
-            <div class="flex items-center gap-3">
-                <a href="../index.html" class="hover:text-neutral-900 transition-colors">Home</a>
-                <a href="https://github.com/nikhildswll-sys/bharat-job" target="_blank" class="hover:text-neutral-900 transition-colors">GitHub</a>
+            <div class="flex items-center gap-4">
+                <a href="../index.html" class="hover:text-blue-600 font-medium">Home</a>
+                <a href="../trending.html" class="hover:text-blue-600 font-medium">Trending</a>
+                <a href="../closing-soon.html" class="hover:text-blue-600 font-medium">Closing Soon</a>
+                <a href="https://github.com/nikhildswll-sys/bharat-job" target="_blank" class="hover:text-blue-600 font-medium">GitHub Repository</a>
             </div>
         </div>
     </footer>
