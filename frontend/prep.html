@@ -126,29 +126,25 @@
                     <span class="text-emerald-400">100% Free For All Aspirants</span>
                 </div>
                 <h1 class="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight mb-3">
-                    Ace SSC, Railway & Banking with <span class="bg-gradient-to-r from-amber-400 to-orange-300 bg-clip-text text-transparent">Targeted Prep</span>
+                    Master Speed Calculation with <span class="bg-gradient-to-r from-amber-400 to-orange-300 bg-clip-text text-transparent">Tables, Cubes & Formula Prep</span>
                 </h1>
                 <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-6 font-medium">
-                    Download verified Monthly Current Affairs PDF capsules and challenge yourself with real-time CBT mock tests with instant score analysis & detailed answer explanations.
+                    Download verified Tables (1-50) & Cubes (1-100) reference PDFs, practice interactive calculation shortcuts, and check official exam syllabus & patterns.
                 </p>
 
                 <!-- Primary Tab Switcher -->
                 <div class="inline-flex flex-wrap p-1.5 bg-white/10 backdrop-blur-md rounded-2xl border border-white/15 gap-1.5 shadow-lg">
-                    <button id="tabBtnPdfs" onclick="switchPrepTab('pdfs')" class="px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 bg-white text-blue-950 shadow-md cursor-pointer">
-                        <span>📑</span>
-                        <span>Current Affairs & PDFs</span>
-                    </button>
-                    <button id="tabBtnMath" onclick="switchPrepTab('math')" class="px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 text-white/80 hover:text-white hover:bg-white/10 cursor-pointer">
+                    <button id="tabBtnMath" onclick="switchPrepTab('math')" class="px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 bg-white text-blue-950 shadow-md cursor-pointer">
                         <span>📐</span>
                         <span>Speed Maths, Cubes & Tables</span>
+                    </button>
+                    <button id="tabBtnPdfs" onclick="switchPrepTab('pdfs')" class="px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 text-white/80 hover:text-white hover:bg-white/10 cursor-pointer">
+                        <span>📑</span>
+                        <span>Tables & Cubes PDFs</span>
                     </button>
                     <button id="tabBtnSyllabus" onclick="switchPrepTab('syllabus')" class="px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 text-white/80 hover:text-white hover:bg-white/10 cursor-pointer">
                         <span>📚</span>
                         <span>Syllabus & Pattern</span>
-                    </button>
-                    <button id="tabBtnTests" onclick="switchPrepTab('tests')" class="px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 text-white/80 hover:text-white hover:bg-white/10 cursor-pointer">
-                        <span>🎯</span>
-                        <span>Online CBT Mock Tests</span>
                     </button>
                 </div>
             </div>
@@ -161,17 +157,16 @@
         <!-- ========================================== -->
         <!-- SECTION 1: CURRENT AFFAIRS & PDF CAPSULES  -->
         <!-- ========================================== -->
-        <section id="sectionPdfs" class="block">
+        <section id="sectionPdfs" class="hidden">
             
             <!-- Controls Bar: Exam Filters & Search -->
             <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 mb-6">
                 <!-- Exam Filter Pills -->
                 <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 sm:pb-0">
-                    <button onclick="filterPdfs('all')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap" data-filter="all">All Capsules</button>
-                    <button onclick="filterPdfs('SSC')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-filter="SSC">SSC Exams (CGL, CHSL, GD)</button>
-                    <button onclick="filterPdfs('Railway')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-filter="Railway">Railways (NTPC, Group D)</button>
-                    <button onclick="filterPdfs('Maths')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-filter="Maths">📐 Maths & Formulas</button>
-                    <button onclick="filterPdfs('Banking')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-filter="Banking">Banking (SBI, IBPS)</button>
+                    <button onclick="filterPdfs('all')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap cursor-pointer" data-filter="all">All Calculation PDFs</button>
+                    <button onclick="filterPdfs('tables')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer" data-filter="tables">🔢 Tables (1 to 50)</button>
+                    <button onclick="filterPdfs('cubes')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer" data-filter="cubes">🧊 Cubes (1 to 100)</button>
+                    <button onclick="filterPdfs('chart')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer" data-filter="chart">📐 Master Speed Chart</button>
                 </div>
 
                 <!-- PDF Search Input -->
@@ -208,7 +203,7 @@
                 <!-- ================================================= -->
         <!-- SECTION 3: SPEED MATHS, CUBES, SQUARES & TABLES   -->
         <!-- ================================================= -->
-        <section id="sectionMath" class="hidden">
+        <section id="sectionMath" class="block">
             
             <!-- Header bar with download CTA -->
             <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 mb-6">
@@ -332,205 +327,6 @@
         </section>
 
         <!-- ========================================== -->
-        <!-- SECTION 2: ONLINE CBT MOCK TESTS & QUIZZES -->
-        <!-- ========================================== -->
-        <section id="sectionTests" class="hidden">
-            
-            <!-- Controls Bar: Exam Filter -->
-            <div class="flex items-center justify-between gap-4 mb-6">
-                <div class="flex items-center gap-2 overflow-x-auto no-scrollbar">
-                    <button onclick="filterTests('all')" class="test-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap" data-filter="all">All Mock Tests</button>
-                    <button onclick="filterTests('SSC')" class="test-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-filter="SSC">SSC Exams</button>
-                    <button onclick="filterTests('Railway')" class="test-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-filter="Railway">Railways</button>
-                </div>
-                <span class="text-xs font-bold text-neutral-500">Live Free CBT Series</span>
-            </div>
-
-            <!-- Mock Test Cards Grid -->
-            <div id="testsGridContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-5 mb-10">
-                <!-- Rendered dynamically -->
-            </div>
-        </section>
-
-        <!-- ========================================== -->
-        <!-- CBT MOCK TEST ENGINE SCREEN (OVERLAY)      -->
-        <!-- ========================================== -->
-        <div id="cbtExamContainer" class="hidden fixed inset-0 z-50 bg-[#0f172a] text-slate-100 flex flex-col">
-            
-            <!-- CBT Exam Header -->
-            <header class="bg-[#1e293b] border-b border-slate-700/80 px-3 sm:px-6 py-2.5 sm:py-3 flex items-center justify-between shrink-0 shadow-md">
-                <div class="flex items-center gap-2 sm:gap-3 min-w-0">
-                    <img src="assets/favicon-48x48.png" alt="Logo" class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg shrink-0">
-                    <div class="min-w-0">
-                        <h2 id="cbtExamTitle" class="text-xs sm:text-sm font-black text-white truncate max-w-[150px] sm:max-w-md">SSC CGL Mock Test</h2>
-                        <span class="text-[9px] sm:text-[10px] text-slate-400 hidden xs:inline truncate">RozgarOne CBT Online Engine &bull; Roll: ROZ-2026-ASPIRANT</span>
-                    </div>
-                </div>
-
-                <!-- Live Timer, Mobile Palette Toggle & Submit -->
-                <div class="flex items-center gap-2 sm:gap-3 shrink-0">
-                    <!-- Mobile Palette Toggle Button -->
-                    <button onclick="toggleMobilePalette()" class="md:hidden px-2.5 py-1.5 rounded-xl bg-slate-800 border border-slate-700 text-blue-400 font-bold text-xs flex items-center gap-1 shadow-inner cursor-pointer" title="Open Question Palette">
-                        <span>📊</span>
-                        <span id="mobilePaletteBadge">1/80</span>
-                    </button>
-
-                    <div class="flex items-center gap-1 sm:gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-700 text-amber-400 font-mono font-bold text-xs sm:text-sm shadow-inner">
-                        <span>⏱️</span>
-                        <span id="cbtTimerDisplay">60:00</span>
-                    </div>
-                    
-                    <button onclick="promptSubmitTest()" class="px-3 sm:px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs shadow-md transition-colors cursor-pointer whitespace-nowrap">
-                        Submit
-                    </button>
-                </div>
-            </header>
-
-            <!-- CBT Exam Body: Question Pane (Full width on Mobile) & Question Palette (Sidebar on Desktop, Drawer on Mobile) -->
-            <div class="flex-1 overflow-hidden flex flex-col md:flex-row relative">
-                
-                <!-- Left: Question & Options View (Takes FULL screen on mobile so options are never blocked!) -->
-                <div class="flex-1 overflow-y-auto p-4 sm:p-6 lg:p-8 flex flex-col justify-between">
-                    <div>
-                        <!-- Question Header Meta -->
-                        <div class="flex items-center justify-between pb-3 border-b border-slate-800 mb-4">
-                            <span id="cbtQuestionNumberBadge" class="text-xs font-black uppercase text-blue-400 tracking-wider">Question 1 of 80</span>
-                            <div class="text-[11px] font-bold text-slate-400 flex items-center gap-2">
-                                <span class="text-emerald-400">+2.00 Mark</span>
-                                <span>&bull;</span>
-                                <span class="text-rose-400">-0.50 Mark</span>
-                            </div>
-                        </div>
-
-                        <!-- Question Text -->
-                        <div class="mb-5">
-                            <h3 id="cbtQuestionText" class="text-sm sm:text-base md:text-lg font-bold text-slate-100 leading-relaxed">
-                                Loading question...
-                            </h3>
-                        </div>
-
-                        <!-- 4 Options Container -->
-                        <div id="cbtOptionsContainer" class="space-y-2.5 sm:space-y-3 max-w-2xl pb-4">
-                            <!-- Radio options rendered here -->
-                        </div>
-                    </div>
-
-                    <!-- Bottom Nav Controls -->
-                    <div class="pt-4 pb-2 border-t border-slate-800 mt-4 flex items-center justify-between gap-2 shrink-0 bg-[#0f172a]">
-                        <div class="flex items-center gap-1.5 sm:gap-2">
-                            <button onclick="clearCurrentResponse()" class="px-2.5 sm:px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold text-xs transition-colors cursor-pointer">
-                                Clear
-                            </button>
-                            <button onclick="markForReviewAndNext()" class="px-2.5 sm:px-3.5 py-2 rounded-xl bg-purple-900/50 border border-purple-500/50 hover:bg-purple-900/80 text-purple-200 font-bold text-xs transition-colors cursor-pointer">
-                                🟣 <span class="hidden sm:inline">Mark for </span>Review
-                            </button>
-                            <button onclick="toggleMobilePalette(true)" class="md:hidden px-2.5 py-2 rounded-xl bg-blue-950 border border-blue-600/50 text-blue-300 font-bold text-xs transition-colors cursor-pointer flex items-center gap-1">
-                                <span>📊</span>
-                                <span>Palette</span>
-                            </button>
-                        </div>
-                        <div class="flex items-center gap-1.5 sm:gap-2">
-                            <button id="cbtBtnPrev" onclick="navigateQuestion(-1)" class="px-3 sm:px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold text-xs transition-colors cursor-pointer">
-                                &larr; Prev
-                            </button>
-                            <button id="cbtBtnNext" onclick="navigateQuestion(1)" class="px-4 sm:px-5 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-extrabold text-xs shadow-md transition-colors cursor-pointer">
-                                Save & Next &rarr;
-                            </button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right / Mobile Drawer: Question Palette -->
-                <div id="cbtPaletteDrawer" class="hidden md:flex flex-col justify-between w-full md:w-80 bg-[#162032] border-t md:border-t-0 md:border-l border-slate-800 p-4 shrink-0 absolute md:relative inset-x-0 bottom-0 top-0 z-40 md:z-auto overflow-y-auto">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <h4 class="text-xs font-black text-slate-300 uppercase tracking-wider">Question Palette</h4>
-                            <!-- Mobile Close Button -->
-                            <button onclick="toggleMobilePalette(false)" class="md:hidden px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-bold flex items-center gap-1 cursor-pointer">
-                                <span>✕</span> <span>Close</span>
-                            </button>
-                        </div>
-                        
-                        <!-- Legend -->
-                        <div class="grid grid-cols-2 gap-2 text-[10px] text-slate-400 font-semibold mb-4 bg-slate-900/60 p-2.5 rounded-xl border border-slate-800">
-                            <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500 shrink-0"></span> Answered (<span id="countAnswered">0</span>)</div>
-                            <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-rose-500 shrink-0"></span> Not Answered (<span id="countNotAnswered">0</span>)</div>
-                            <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-purple-500 shrink-0"></span> Marked (<span id="countMarked">0</span>)</div>
-                            <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-slate-700 shrink-0"></span> Not Visited (<span id="countNotVisited">80</span>)</div>
-                        </div>
-
-                        <!-- Number Buttons Grid -->
-                        <div id="cbtPaletteGrid" class="grid grid-cols-5 gap-2 max-h-[50vh] md:max-h-72 overflow-y-auto no-scrollbar p-1">
-                            <!-- Palette buttons injected here -->
-                        </div>
-                    </div>
-
-                    <!-- Finish Section -->
-                    <div class="pt-4 border-t border-slate-800 mt-4 text-center">
-                        <button onclick="promptSubmitTest()" class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-black text-xs uppercase tracking-wider shadow-lg transition-colors cursor-pointer">
-                            Submit Final Examination
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- ========================================== -->
-        <!-- TEST RESULT & PERFORMANCE ANALYSIS MODAL   -->
-        <!-- ========================================== -->
-        <div id="testResultModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6 overflow-y-auto">
-            <div class="bg-white dark:bg-[#131b2e] rounded-3xl border border-neutral-200 dark:border-slate-800 shadow-2xl max-w-3xl w-full p-6 sm:p-8 overflow-hidden my-auto">
-                
-                <div class="text-center mb-6">
-                    <span class="inline-block p-3 rounded-2xl bg-emerald-500/10 text-emerald-600 text-3xl mb-2">🏆</span>
-                    <h3 class="text-xl sm:text-2xl font-black text-neutral-900 dark:text-neutral-100">Test Completed Successfully!</h3>
-                    <p class="text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 mt-1">Here is your detailed performance scorecard and verified answer key.</p>
-                </div>
-
-                <!-- Metrics Scoreboard -->
-                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
-                    <div class="p-4 rounded-2xl bg-blue-50/60 dark:bg-blue-950/30 border border-blue-100 dark:border-blue-900/50 text-center">
-                        <span class="text-[10px] font-bold text-neutral-500 dark:text-neutral-400 uppercase">Total Score</span>
-                        <div id="resultScore" class="text-xl sm:text-2xl font-black text-blue-600 dark:text-blue-400 mt-0.5">0 / 30</div>
-                    </div>
-                    <div class="p-4 rounded-2xl bg-emerald-50/60 dark:bg-emerald-950/30 border border-emerald-100 dark:border-emerald-900/50 text-center">
-                        <span class="text-[10px] font-bold text-neutral-500 dark:text-neutral-400 uppercase">Accuracy</span>
-                        <div id="resultAccuracy" class="text-xl sm:text-2xl font-black text-emerald-600 dark:text-emerald-400 mt-0.5">0%</div>
-                    </div>
-                    <div class="p-4 rounded-2xl bg-emerald-50/60 dark:bg-emerald-950/30 border border-emerald-100 dark:border-emerald-900/50 text-center">
-                        <span class="text-[10px] font-bold text-neutral-500 dark:text-neutral-400 uppercase">Correct</span>
-                        <div id="resultCorrect" class="text-xl sm:text-2xl font-black text-emerald-600 dark:text-emerald-400 mt-0.5">0</div>
-                    </div>
-                    <div class="p-4 rounded-2xl bg-rose-50/60 dark:bg-rose-950/30 border border-rose-100 dark:border-rose-900/50 text-center">
-                        <span class="text-[10px] font-bold text-neutral-500 dark:text-neutral-400 uppercase">Incorrect</span>
-                        <div id="resultWrong" class="text-xl sm:text-2xl font-black text-rose-600 dark:text-rose-400 mt-0.5">0</div>
-                    </div>
-                </div>
-
-                <!-- Detailed Solutions Accordion -->
-                <div class="mb-6">
-                    <h4 class="text-xs font-black uppercase tracking-wider text-neutral-600 dark:text-neutral-300 mb-3 flex items-center justify-between">
-                        <span>📝 Detailed Solution Key & Explanations</span>
-                        <span id="solutionTotalBadge" class="text-[11px] font-bold text-blue-600">15 Questions</span>
-                    </h4>
-                    <div id="solutionsListContainer" class="space-y-3 max-h-80 overflow-y-auto pr-1">
-                        <!-- Solution items rendered here -->
-                    </div>
-                </div>
-
-                <!-- Modal Actions -->
-                <div class="flex items-center justify-end gap-3 pt-4 border-t border-neutral-100 dark:border-slate-800">
-                    <button onclick="reAttemptCurrentTest()" class="px-4 py-2.5 rounded-xl bg-neutral-100 dark:bg-slate-800 hover:bg-neutral-200 dark:hover:bg-slate-700 text-neutral-800 dark:text-neutral-200 font-bold text-xs transition-colors">
-                        🔄 Retake Test
-                    </button>
-                    <button onclick="closeResultModal()" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-black text-xs shadow-md transition-colors">
-                        ✅ Done & Back to Prep Zone
-                    </button>
-                </div>
-            </div>
-        </div>
-
-        <!-- ========================================== -->
         <!-- PDF DETAILS & SUMMARY MODAL                -->
         <!-- ========================================== -->
         <div id="pdfSummaryModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
@@ -580,67 +376,50 @@
 
     <!-- Logic Controller Script -->
     <script>
-        let currentPrepTab = 'pdfs';
+        let currentPrepTab = 'math';
         let currentPdfFilter = 'all';
-        let currentTestFilter = 'all';
-
-        // CBT State
-        let activeTest = null;
-        let currentQIndex = 0;
-        let userResponses = {}; // { qIndex: selectedOptionIndex }
-        let reviewFlags = {}; // { qIndex: true/false }
-        let timerInterval = null;
-        let secondsRemaining = 0;
 
         document.addEventListener('DOMContentLoaded', function () {
             const urlParams = new URLSearchParams(window.location.search);
             const tabParam = urlParams.get('tab') || localStorage.getItem('openPrepTab');
             renderPdfs();
-            renderTests();
-            if (tabParam === 'tests') {
-                switchPrepTab('tests');
-                localStorage.removeItem('openPrepTab');
-            } else if (tabParam === 'syllabus') {
+            if (tabParam === 'syllabus') {
                 switchPrepTab('syllabus');
                 localStorage.removeItem('openPrepTab');
-            } else if (tabParam === 'math' || tabParam === 'tables' || tabParam === 'cubes') {
+            } else if (tabParam === 'pdfs') {
+                switchPrepTab('pdfs');
+                localStorage.removeItem('openPrepTab');
+            } else {
                 switchPrepTab('math');
                 if (tabParam === 'tables' || tabParam === 'cubes') switchMathSubTab(tabParam);
                 localStorage.removeItem('openPrepTab');
             }
         });
 
-        // Tab Switching (PDFs, Math, Tests)
+                // Tab Switching (Math, PDFs, Syllabus)
         let currentMathSubTab = 'cubes';
 
         function switchPrepTab(tab) {
             currentPrepTab = tab;
-            const btnPdfs = document.getElementById('tabBtnPdfs');
             const btnMath = document.getElementById('tabBtnMath');
+            const btnPdfs = document.getElementById('tabBtnPdfs');
             const btnSyllabus = document.getElementById('tabBtnSyllabus');
-            const btnTests = document.getElementById('tabBtnTests');
 
-            const secSyllabus = document.getElementById('sectionSyllabus');
-
-            const secPdfs = document.getElementById('sectionPdfs');
             const secMath = document.getElementById('sectionMath');
-            const secTests = document.getElementById('sectionTests');
+            const secPdfs = document.getElementById('sectionPdfs');
+            const secSyllabus = document.getElementById('sectionSyllabus');
 
             // Reset buttons
             const activeStyle = "px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 bg-white text-blue-950 shadow-md cursor-pointer";
             const inactiveStyle = "px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 text-white/80 hover:text-white hover:bg-white/10 cursor-pointer";
 
-            btnPdfs.className = tab === 'pdfs' ? activeStyle : inactiveStyle;
             if (btnMath) btnMath.className = tab === 'math' ? activeStyle : inactiveStyle;
+            if (btnPdfs) btnPdfs.className = tab === 'pdfs' ? activeStyle : inactiveStyle;
             if (btnSyllabus) btnSyllabus.className = tab === 'syllabus' ? activeStyle : inactiveStyle;
-            btnTests.className = tab === 'tests' ? activeStyle : inactiveStyle;
 
-            if (secSyllabus) secSyllabus.classList.toggle('hidden', tab !== 'syllabus');
-
-            // Toggle sections
-            secPdfs.classList.toggle('hidden', tab !== 'pdfs');
             if (secMath) secMath.classList.toggle('hidden', tab !== 'math');
-            secTests.classList.toggle('hidden', tab !== 'tests');
+            if (secPdfs) secPdfs.classList.toggle('hidden', tab !== 'pdfs');
+            if (secSyllabus) secSyllabus.classList.toggle('hidden', tab !== 'syllabus');
 
             if (tab === 'math') {
                 renderMathSubTab(currentMathSubTab);
@@ -648,10 +427,12 @@
             if (tab === 'syllabus') {
                 renderSyllabus();
             }
+            if (tab === 'pdfs') {
+                renderPdfs();
+            }
         }
 
-        // Speed Maths Sub-Tabs
-                // Syllabus Functions
+        // Syllabus Functions
         let currentSylCat = 'all';
 
         function filterSyllabus(cat) {
@@ -679,45 +460,46 @@
             });
 
             if (filtered.length === 0) {
-                container.innerHTML = '<div class="col-span-full py-12 text-center text-xs text-neutral-400">No syllabus entries found matching your query.</div>';
+                container.innerHTML = '<div class="col-span-full py-12 text-center text-xs text-neutral-400">No syllabus entries found matching your filter.</div>';
                 return;
             }
 
             container.innerHTML = filtered.map(item => `
-                <div class="bg-white dark:bg-[#131b2e] border border-neutral-200 dark:border-slate-800 rounded-3xl p-5 sm:p-6 flex flex-col justify-between hover:shadow-lg transition-all">
+                <div class="bg-white dark:bg-[#131b2e] border border-neutral-200 dark:border-slate-800 rounded-3xl p-5 sm:p-6 flex flex-col justify-between hover:shadow-lg transition-all group">
                     <div>
                         <div class="flex items-center justify-between gap-2 mb-3">
-                            <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-lg bg-purple-50 dark:bg-purple-950/50 text-purple-600 dark:text-purple-400 border border-purple-100 dark:border-purple-900/50">${item.category} Syllabus</span>
-                            <span class="text-[10px] font-bold text-neutral-400 uppercase tracking-wider">${item.pattern}</span>
+                            <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-950/50 text-indigo-600 dark:text-indigo-400 border border-indigo-100 dark:border-indigo-900/50">${item.category} Exam</span>
+                            <span class="text-[11px] font-bold text-neutral-400">${item.posts_covered || 'Official Scheme'}</span>
                         </div>
-                        <h4 class="text-base font-black text-neutral-900 dark:text-neutral-100 leading-snug mb-3">
+                        <h3 class="text-base sm:text-lg font-black text-neutral-900 dark:text-neutral-100 group-hover:text-blue-600 transition-colors leading-snug mb-3">
                             ${item.title}
-                        </h4>
-                        <div class="space-y-1 mb-4 text-xs text-neutral-600 dark:text-neutral-400">
-                            <div class="font-bold text-[11px] text-neutral-500 uppercase">Core Subjects Included:</div>
-                            <div class="flex flex-wrap gap-1.5 mt-1">
-                                ${(item.subjects || []).map(s => `<span class="px-2 py-0.5 rounded-md bg-neutral-100 dark:bg-slate-800 text-[10px] font-semibold">${s}</span>`).join('')}
-                            </div>
+                        </h3>
+                        <div class="p-3 rounded-2xl bg-neutral-50 dark:bg-slate-900/60 border border-neutral-100 dark:border-slate-800 mb-4">
+                            <span class="text-[10px] font-black uppercase text-blue-600 dark:text-blue-400 tracking-wider">Exam Pattern:</span>
+                            <p class="text-xs font-bold text-neutral-800 dark:text-neutral-200 mt-0.5">${item.exam_pattern || 'Tier-1 CBT & Written Test'}</p>
+                        </div>
+                        <div class="flex flex-wrap gap-1.5 mb-4">
+                            ${(item.subjects || []).map(s => `<span class="text-[10px] font-bold px-2 py-0.5 rounded-md bg-neutral-100 dark:bg-slate-800 text-neutral-600 dark:text-neutral-300">${s}</span>`).join('')}
                         </div>
                     </div>
-                    <div class="pt-4 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between">
-                        <span class="text-[11px] font-semibold text-neutral-400">Official Exam Scheme</span>
-                        <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs shadow-xs transition-all flex items-center gap-1 active:scale-95">
-                            <span>📄</span>
-                            <span>View Detailed Syllabus &rarr;</span>
+                    <div class="pt-4 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between gap-2">
+                        <span class="text-[11px] font-semibold text-neutral-400">📄 ${item.pages || 'Official PDF'}</span>
+                        <a href="${item.pdf_url}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs shadow-xs transition-all flex items-center gap-1 active:scale-95">
+                            <span>📖</span>
+                            <span>View Scheme</span>
                         </a>
                     </div>
                 </div>
             `).join('');
         }
-        
+
         function switchMathSubTab(sub) {
             currentMathSubTab = sub;
-            document.querySelectorAll('.math-sub-tab').forEach(b => {
-                if (b.dataset.subtab === sub) {
-                    b.className = "math-sub-tab px-4 py-2 rounded-xl text-xs font-black bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap";
+            document.querySelectorAll('.math-sub-tab').forEach(btn => {
+                if (btn.dataset.subtab === sub) {
+                    btn.className = "math-sub-tab px-4 py-2 rounded-xl text-xs font-black bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap cursor-pointer";
                 } else {
-                    b.className = "math-sub-tab px-4 py-2 rounded-xl text-xs font-black bg-white dark:bg-slate-800 text-neutral-600 dark:text-neutral-300 border border-neutral-200 dark:border-slate-700 hover:border-blue-400 transition-colors whitespace-nowrap";
+                    btn.className = "math-sub-tab px-4 py-2 rounded-xl text-xs font-black bg-white dark:bg-slate-800 text-neutral-600 dark:text-neutral-300 border border-neutral-200 dark:border-slate-700 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer";
                 }
             });
             renderMathSubTab(sub);
@@ -733,7 +515,7 @@
                 container.innerHTML = `
                     <div class="flex items-center justify-between mb-4 pb-3 border-b border-neutral-100 dark:border-slate-800">
                         <h4 class="text-sm font-black text-neutral-900 dark:text-neutral-100">🧊 Cubes Table (1³ to 30³)</h4>
-                        <span class="text-xs text-neutral-400 font-semibold">Tip: Learn up to 25³ for SSC Tier 1 & 2</span>
+                        <span class="text-xs text-neutral-400 font-semibold">Essential for Number Series & Maths Simplification</span>
                     </div>
                     <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-6 gap-2.5">
                         ${cubes.map(c => `
@@ -821,17 +603,29 @@
         // Render PDFs
         function renderPdfs() {
             const container = document.getElementById('pdfGridContainer');
+            if (!container) return;
             const data = (window.ROZGAR_PREP_DATA && window.ROZGAR_PREP_DATA.pdfs) ? window.ROZGAR_PREP_DATA.pdfs : [];
             const query = (document.getElementById('pdfSearchInput')?.value || '').toLowerCase();
 
             const filtered = data.filter(item => {
-                const matchCategory = currentPdfFilter === 'all' || item.category === currentPdfFilter;
-                const matchQuery = !query || item.title.toLowerCase().includes(query) || (item.tags || []).some(t => t.toLowerCase().includes(query));
+                const itemTitle = item.title.toLowerCase();
+                const itemTags = (item.tags || []).map(t => t.toLowerCase());
+                
+                let matchCategory = true;
+                if (currentPdfFilter === 'tables') {
+                    matchCategory = itemTitle.includes('table') || itemTags.some(t => t.includes('table'));
+                } else if (currentPdfFilter === 'cubes') {
+                    matchCategory = itemTitle.includes('cube') || itemTags.some(t => t.includes('cube'));
+                } else if (currentPdfFilter === 'chart') {
+                    matchCategory = itemTitle.includes('chart') || itemTitle.includes('master');
+                }
+
+                const matchQuery = !query || itemTitle.includes(query) || itemTags.some(t => t.includes(query));
                 return matchCategory && matchQuery;
             });
 
             if (filtered.length === 0) {
-                container.innerHTML = '<div class="col-span-full py-12 text-center text-xs text-neutral-400">No PDF capsules found matching your filter.</div>';
+                container.innerHTML = '<div class="col-span-full py-12 text-center text-xs text-neutral-400">No calculation PDFs found matching your search.</div>';
                 return;
             }
 
@@ -855,8 +649,8 @@
                             <span>📄 ${item.pages} Pages</span> &bull; <span>${item.file_size}</span>
                         </div>
                         <div class="flex items-center gap-2">
-                            <button onclick="openPdfModal('${item.id}')" class="px-3 py-1.5 rounded-xl text-neutral-600 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-slate-800 font-bold text-xs transition-colors">
-                                👁️ Highlights
+                            <button onclick="openPdfModal('${item.id}')" class="px-3 py-1.5 rounded-xl text-neutral-600 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-slate-800 font-bold text-xs transition-colors cursor-pointer">
+                                👁️ Details
                             </button>
                             <a href="${item.pdf_url}" target="_blank" download class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs shadow-xs transition-all flex items-center gap-1 active:scale-95">
                                 <span>📥</span>
@@ -872,9 +666,9 @@
             currentPdfFilter = cat;
             document.querySelectorAll('.pdf-filter-btn').forEach(btn => {
                 if (btn.dataset.filter === cat) {
-                    btn.className = "pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap";
+                    btn.className = "pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap cursor-pointer";
                 } else {
-                    btn.className = "pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap";
+                    btn.className = "pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer";
                 }
             });
             renderPdfs();
@@ -889,7 +683,7 @@
             const item = data.find(p => p.id === id);
             if (!item) return;
 
-            document.getElementById('modalPdfTag').innerText = item.category + ' Special Capsule';
+            document.getElementById('modalPdfTag').innerText = item.category + ' Special PDF';
             document.getElementById('modalPdfTitle').innerText = item.title;
             document.getElementById('modalPdfMeta').innerText = `${item.pages} Pages • ${item.file_size} • ${item.date}`;
             document.getElementById('modalPdfHighlights').innerHTML = (item.highlights || []).map(h => `<li class="flex items-start gap-2"><span class="text-emerald-500 font-bold">✓</span> <span>${h}</span></li>`).join('');
@@ -899,324 +693,6 @@
 
         function closePdfModal() {
             document.getElementById('pdfSummaryModal').classList.add('hidden');
-        }
-
-        // Render Mock Tests
-        function renderTests() {
-            const container = document.getElementById('testsGridContainer');
-            const tests = (window.ROZGAR_PREP_DATA && window.ROZGAR_PREP_DATA.mock_tests) ? window.ROZGAR_PREP_DATA.mock_tests : [];
-
-            const filtered = tests.filter(t => currentTestFilter === 'all' || t.category === currentTestFilter);
-
-            container.innerHTML = filtered.map(t => `
-                <div class="bg-white dark:bg-[#131b2e] border border-neutral-200 dark:border-slate-800 rounded-3xl p-5 sm:p-6 flex flex-col justify-between hover:shadow-lg transition-all">
-                    <div>
-                        <div class="flex items-center justify-between gap-2 mb-3">
-                            <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 text-emerald-600 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-900/50">${t.category} CBT Mock</span>
-                            <span class="text-[11px] font-bold text-neutral-400">🔥 ${t.attempts}+ Candidates Attempted</span>
-                        </div>
-                        <h3 class="text-base sm:text-lg font-black text-neutral-900 dark:text-neutral-100 leading-snug mb-3">
-                            ${t.title}
-                        </h3>
-                        
-                        <div class="grid grid-cols-3 gap-2 p-3 rounded-2xl bg-neutral-50 dark:bg-slate-900/60 border border-neutral-100 dark:border-slate-800 text-center mb-5">
-                            <div>
-                                <span class="text-[9px] font-bold text-neutral-400 uppercase">Questions</span>
-                                <div class="text-sm font-black text-neutral-900 dark:text-neutral-100">${t.questions.length} MCQs</div>
-                            </div>
-                            <div>
-                                <span class="text-[9px] font-bold text-neutral-400 uppercase">Duration</span>
-                                <div class="text-sm font-black text-blue-600">${t.duration_minutes} Mins</div>
-                            </div>
-                            <div>
-                                <span class="text-[9px] font-bold text-neutral-400 uppercase">Max Marks</span>
-                                <div class="text-sm font-black text-emerald-600">${t.total_marks} Marks</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="pt-4 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between gap-2">
-                        <span class="text-[11px] font-bold text-neutral-400">Marking: +${t.marks_per_question}, -${t.negative_marking}</span>
-                        <button onclick="startCbtMockTest('${t.id}')" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-black text-xs shadow-md transition-all active:scale-95 flex items-center gap-1.5 cursor-pointer">
-                            <span>🚀</span>
-                            <span>Start Free Test</span>
-                        </button>
-                    </div>
-                </div>
-            `).join('');
-        }
-
-        function filterTests(cat) {
-            currentTestFilter = cat;
-            document.querySelectorAll('.test-filter-btn').forEach(btn => {
-                if (btn.dataset.filter === cat) {
-                    btn.className = "test-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap";
-                } else {
-                    btn.className = "test-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap";
-                }
-            });
-            renderTests();
-        }
-
-        // ==========================================
-        // CBT ENGINE LOGIC
-        // ==========================================
-        function startCbtMockTest(testId) {
-            const tests = (window.ROZGAR_PREP_DATA && window.ROZGAR_PREP_DATA.mock_tests) ? window.ROZGAR_PREP_DATA.mock_tests : [];
-            activeTest = tests.find(t => t.id === testId);
-            if (!activeTest) return;
-
-            currentQIndex = 0;
-            userResponses = {};
-            reviewFlags = {};
-            secondsRemaining = activeTest.duration_minutes * 60;
-
-            document.getElementById('cbtExamTitle').innerText = activeTest.title;
-            document.getElementById('cbtExamContainer').classList.remove('hidden');
-            document.body.style.overflow = 'hidden';
-
-            startTimer();
-            renderCbtQuestion();
-            renderPalette();
-        }
-
-        function startTimer() {
-            if (timerInterval) clearInterval(timerInterval);
-            updateTimerDisplay();
-
-            timerInterval = setInterval(() => {
-                secondsRemaining--;
-                updateTimerDisplay();
-
-                if (secondsRemaining <= 0) {
-                    clearInterval(timerInterval);
-                    alert('Time is up! Your mock test is being submitted automatically.');
-                    finishAndEvaluateTest();
-                }
-            }, 1000);
-        }
-
-        function updateTimerDisplay() {
-            const m = Math.floor(secondsRemaining / 60);
-            const s = secondsRemaining % 60;
-            const str = `${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
-            const display = document.getElementById('cbtTimerDisplay');
-            if (display) {
-                display.innerText = str;
-                if (secondsRemaining < 120) {
-                    display.className = "text-rose-400 animate-pulse font-mono font-black";
-                }
-            }
-        }
-
-        function renderCbtQuestion() {
-            const q = activeTest.questions[currentQIndex];
-            if (!q) return;
-
-            document.getElementById('cbtQuestionNumberBadge').innerText = `Question ${currentQIndex + 1} of ${activeTest.questions.length}`;
-            const badge = document.getElementById('mobilePaletteBadge'); if (badge) badge.innerText = `${currentQIndex + 1}/${activeTest.questions.length}`;
-            document.getElementById('cbtQuestionText').innerText = q.q;
-
-            const selectedOption = userResponses[currentQIndex];
-
-            const optsContainer = document.getElementById('cbtOptionsContainer');
-            optsContainer.innerHTML = q.options.map((opt, idx) => {
-                const isSelected = selectedOption === idx;
-                return `
-                <label onclick="selectOption(${idx})" class="p-3.5 rounded-2xl border ${isSelected ? 'border-blue-500 bg-blue-500/20 text-white shadow-sm' : 'border-slate-800 bg-slate-900/60 text-slate-300 hover:bg-slate-800/80'} flex items-center gap-3.5 cursor-pointer transition-all">
-                    <div class="w-5 h-5 rounded-full border-2 ${isSelected ? 'border-blue-400 bg-blue-500' : 'border-slate-600'} flex items-center justify-center shrink-0">
-                        ${isSelected ? '<div class="w-2 h-2 rounded-full bg-white"></div>' : ''}
-                    </div>
-                    <span class="text-xs sm:text-sm font-semibold">${String.fromCharCode(65 + idx)}. ${opt}</span>
-                </label>
-                `;
-            }).join('');
-
-            // Prev / Next button state
-            document.getElementById('cbtBtnPrev').disabled = currentQIndex === 0;
-            document.getElementById('cbtBtnPrev').style.opacity = currentQIndex === 0 ? '0.4' : '1';
-
-            renderPalette();
-        }
-
-        function selectOption(idx) {
-            userResponses[currentQIndex] = idx;
-            // Unset review flag on answer if preferred, or keep
-            renderCbtQuestion();
-        }
-
-        function clearCurrentResponse() {
-            delete userResponses[currentQIndex];
-            delete reviewFlags[currentQIndex];
-            renderCbtQuestion();
-        }
-
-        function markForReviewAndNext() {
-            reviewFlags[currentQIndex] = true;
-            if (currentQIndex < activeTest.questions.length - 1) {
-                currentQIndex++;
-            }
-            renderCbtQuestion();
-        }
-
-        function navigateQuestion(delta) {
-            const newIndex = currentQIndex + delta;
-            if (newIndex >= 0 && newIndex < activeTest.questions.length) {
-                currentQIndex = newIndex;
-                renderCbtQuestion();
-            }
-        }
-
-                function toggleMobilePalette(open) {
-            const drawer = document.getElementById('cbtPaletteDrawer');
-            if (!drawer) return;
-            if (open === undefined) {
-                drawer.classList.toggle('hidden');
-            } else if (open) {
-                drawer.classList.remove('hidden');
-            } else {
-                drawer.classList.add('hidden');
-            }
-        }
-
-        function jumpToQuestion(idx) {
-            currentQIndex = idx;
-            renderCbtQuestion();
-            if (window.innerWidth < 768) {
-                toggleMobilePalette(false);
-            }
-        }
-
-        function renderPalette() {
-            const total = activeTest.questions.length;
-            let answered = 0;
-            let marked = 0;
-            let notAnswered = 0;
-
-            const grid = document.getElementById('cbtPaletteGrid');
-            grid.innerHTML = activeTest.questions.map((_, idx) => {
-                const isCurrent = idx === currentQIndex;
-                const hasAnswer = userResponses.hasOwnProperty(idx);
-                const isMarked = reviewFlags[idx] === true;
-
-                let bgClass = "bg-slate-800 text-slate-400 border border-slate-700";
-
-                if (isMarked) {
-                    bgClass = "bg-purple-600 text-white border-purple-400";
-                    marked++;
-                } else if (hasAnswer) {
-                    bgClass = "bg-emerald-600 text-white border-emerald-400 font-bold";
-                    answered++;
-                } else if (idx <= currentQIndex) {
-                    bgClass = "bg-rose-600 text-white border-rose-400";
-                    notAnswered++;
-                }
-
-                return `
-                <button onclick="jumpToQuestion(${idx})" class="w-9 h-9 rounded-xl text-xs font-bold flex items-center justify-center transition-all cursor-pointer ${bgClass} ${isCurrent ? 'ring-2 ring-blue-400 ring-offset-2 ring-offset-slate-900 scale-105' : 'hover:scale-105'}">
-                    ${idx + 1}
-                </button>
-                `;
-            }).join('');
-
-            const notVisited = total - (answered + notAnswered + marked);
-            document.getElementById('countAnswered').innerText = answered;
-            document.getElementById('countNotAnswered').innerText = notAnswered;
-            document.getElementById('countMarked').innerText = marked;
-            document.getElementById('countNotVisited').innerText = Math.max(0, notVisited);
-        }
-
-        function promptSubmitTest() {
-            const answered = Object.keys(userResponses).length;
-            const total = activeTest.questions.length;
-            const remaining = total - answered;
-
-            const confirmMsg = `Exam Summary:\n\n• Answered: ${answered} / ${total}\n• Unanswered: ${remaining}\n\nAre you sure you want to finalize and submit the test?`;
-            if (confirm(confirmMsg)) {
-                finishAndEvaluateTest();
-            }
-        }
-
-        function finishAndEvaluateTest() {
-            if (timerInterval) clearInterval(timerInterval);
-
-            // Compute score
-            let correctCount = 0;
-            let wrongCount = 0;
-            let unattempted = 0;
-
-            activeTest.questions.forEach((q, idx) => {
-                if (userResponses.hasOwnProperty(idx)) {
-                    if (userResponses[idx] === q.ans) {
-                        correctCount++;
-                    } else {
-                        wrongCount++;
-                    }
-                } else {
-                    unattempted++;
-                }
-            });
-
-            const marksPositive = correctCount * (activeTest.marks_per_question || 2);
-            const marksNegative = wrongCount * (activeTest.negative_marking || 0.5);
-            const netScore = Math.max(0, marksPositive - marksNegative);
-            const attemptedTotal = correctCount + wrongCount;
-            const accuracy = attemptedTotal > 0 ? Math.round((correctCount / attemptedTotal) * 100) : 0;
-
-            // Update Result Modal
-            document.getElementById('resultScore').innerText = `${netScore.toFixed(1)} / ${activeTest.total_marks}`;
-            document.getElementById('resultAccuracy').innerText = `${accuracy}%`;
-            document.getElementById('resultCorrect').innerText = correctCount;
-            document.getElementById('resultWrong').innerText = wrongCount;
-
-            // Render detailed solutions
-            const solContainer = document.getElementById('solutionsListContainer');
-            solContainer.innerHTML = activeTest.questions.map((q, idx) => {
-                const userChoice = userResponses[idx];
-                const isCorrect = userChoice === q.ans;
-                const isSkipped = userChoice === undefined;
-
-                let statusBadge = '';
-                if (isSkipped) {
-                    statusBadge = '<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-neutral-100 dark:bg-slate-800 text-neutral-500">Skipped</span>';
-                } else if (isCorrect) {
-                    statusBadge = '<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-100 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400">Correct (+2.0)</span>';
-                } else {
-                    statusBadge = '<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-rose-100 dark:bg-rose-950/60 text-rose-600 dark:text-rose-400">Incorrect (-0.5)</span>';
-                }
-
-                return `
-                <div class="p-3.5 rounded-2xl border ${isCorrect ? 'border-emerald-200 dark:border-emerald-900/60 bg-emerald-50/20' : (isSkipped ? 'border-neutral-200 dark:border-slate-800' : 'border-rose-200 dark:border-rose-900/60 bg-rose-50/20')}">
-                    <div class="flex items-center justify-between mb-1.5">
-                        <span class="text-xs font-black text-neutral-800 dark:text-neutral-200">Q${idx + 1}.</span>
-                        ${statusBadge}
-                    </div>
-                    <p class="text-xs font-bold text-neutral-800 dark:text-neutral-200 mb-2">${q.q}</p>
-                    <div class="text-[11px] space-y-1 mb-2">
-                        <div class="text-neutral-600 dark:text-neutral-400">Your Answer: <strong class="${isCorrect ? 'text-emerald-600' : (isSkipped ? 'text-neutral-500' : 'text-rose-600')}">${isSkipped ? 'Not Attempted' : q.options[userChoice]}</strong></div>
-                        <div class="text-emerald-600 dark:text-emerald-400 font-bold">Correct Answer: <strong>${q.options[q.ans]}</strong></div>
-                    </div>
-                    ${q.explanation ? `<div class="p-2 rounded-xl bg-blue-50/50 dark:bg-slate-900/50 text-[11px] text-blue-900 dark:text-blue-300 font-medium">💡 <strong>Explanation:</strong> ${q.explanation}</div>` : ''}
-                </div>
-                `;
-            }).join('');
-
-            // Show result modal
-            document.getElementById('cbtExamContainer').classList.add('hidden');
-            document.getElementById('testResultModal').classList.remove('hidden');
-        }
-
-        function reAttemptCurrentTest() {
-            document.getElementById('testResultModal').classList.add('hidden');
-            if (activeTest) {
-                startCbtMockTest(activeTest.id);
-            }
-        }
-
-        function closeResultModal() {
-            document.getElementById('testResultModal').classList.add('hidden');
-            document.body.style.overflow = 'auto';
-            switchPrepTab('tests');
         }
     </script>
 </body>
