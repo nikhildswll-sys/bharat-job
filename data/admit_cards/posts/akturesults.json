@@ -1,0 +1,137 @@
+{
+  "id": "akturesults",
+  "slug": "akturesults",
+  "source_url": "https://www.sarkariresult.com/page/akturesults/",
+  "category_id": "admit_cards",
+  "title": "Dr A.P.J. Abdul Kalam Technical University Results 2016",
+  "short_title": "Dr A.P.J. Abdul Kalam Technical University Results 2016",
+  "organization": "Dr A.P.J. Abdul Kalam Technical University Results 2016",
+  "post_date": "20 March 2016",
+  "update_date": "",
+  "short_info": "Dr A.P.J. Abdul Kalam Technical University Formerly Uttar Pradesh Technical University UPTU Lucknow Are Going to be Declared the B.Tech First, Second, Third, Fifth, Seven, Final Semester Results, MBA, MCA and Other Courses Result Will be Available on This Page All Enrolled Student Can Choose Your Course with year Name and Check Your Results",
+  "total_vacancies": "",
+  "important_dates": {
+    "B.Tech First Year Result Declared": "18/03/2016",
+    "More Year Result Declared": "Notified Soon"
+  },
+  "application_fee": {},
+  "age_limit": {},
+  "vacancies": [
+    [
+      "Name Of Post :",
+      "Dr A.P.J. Abdul Kalam Technical University Results 2016"
+    ],
+    [
+      "Post Date / Update :",
+      "20 March 2016"
+    ],
+    [
+      "Important Dates B.Tech First Year Result Declared : 18/03/2016 More Year Result Declared : Notified Soon",
+      "Exam Conducted By Dr. Abdul Kalam Technical University, Lucknow AKTU Will be Conducted the All Technical Courses Semester Exam 2016"
+    ]
+  ],
+  "category_wise_vacancies": [],
+  "eligibility_summary": [],
+  "how_to_apply": [],
+  "important_links": {
+    "apply_online": [],
+    "download_notification": [],
+    "download_admit_card": [
+      {
+        "label": "Download AKTU Admit Card",
+        "text": "Click Here",
+        "url": "https://erp.aktu.ac.in/WebPages/public/examination/printadmitcard.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "download_answer_key": [],
+    "download_result": [
+      {
+        "label": "Android Apps",
+        "text": "Window Apps",
+        "url": "https://www.microsoft.com/en-us/store/apps/sarkari-result/9nblggh6cm69",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "B.Tech First Year Result",
+        "text": "Click Here",
+        "url": "http://aktu.ac.in/results/gbturesult_11_12/OddSemester2016/frmBtech1Sem.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "B.Tech Third Year Result",
+        "text": "Click Here",
+        "url": "http://aktu.ac.in/results/gbturesult_11_12/OddSemester2016/frmBtech3Sem.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Other Course Result",
+        "text": "Click Here",
+        "url": "http://aktu.ac.in/results_odd_15_16.html",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "download_syllabus": [],
+    "official_website": [
+      {
+        "label": "Official Website",
+        "text": "Click Here",
+        "url": "http://aktu.ac.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ]
+  },
+  "all_links": [
+    {
+      "label": "Android Apps",
+      "text": "Window Apps",
+      "url": "https://www.microsoft.com/en-us/store/apps/sarkari-result/9nblggh6cm69",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Download AKTU Admit Card",
+      "text": "Click Here",
+      "url": "https://erp.aktu.ac.in/WebPages/public/examination/printadmitcard.aspx",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "B.Tech First Year Result",
+      "text": "Click Here",
+      "url": "http://aktu.ac.in/results/gbturesult_11_12/OddSemester2016/frmBtech1Sem.aspx",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "B.Tech Third Year Result",
+      "text": "Click Here",
+      "url": "http://aktu.ac.in/results/gbturesult_11_12/OddSemester2016/frmBtech3Sem.aspx",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Other Course Result",
+      "text": "Click Here",
+      "url": "http://aktu.ac.in/results_odd_15_16.html",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Official Website",
+      "text": "Click Here",
+      "url": "http://aktu.ac.in/",
+      "is_pdf": false,
+      "is_official_portal": true
+    }
+  ],
+  "status": "Result Released",
+  "is_trending": false,
+  "is_closing": false
+}

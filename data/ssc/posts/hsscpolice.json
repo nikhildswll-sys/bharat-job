@@ -1,0 +1,136 @@
+{
+  "id": "hsscpolice",
+  "slug": "hsscpolice",
+  "source_url": "https://www.sarkariresult.com/page/hsscpolice/",
+  "category_id": "ssc",
+  "title": "Haryana SSC Constable Online Form 2017",
+  "short_title": "Haryana SSC Constable Online Form 2017",
+  "organization": "Staff Selection Commission (SSC)",
+  "post_date": "01 June 2017",
+  "update_date": "",
+  "short_info": "Haryana Staff Selection Commission HSSC Are Invited Online Application Form for the Haryana Police Department Recruitment in Constable Post Vacancy Those Candidates Are Interested to the Following Vacancy and Completed the All Eligibility Criteria Can Read the Full Notification and Apply Online",
+  "total_vacancies": "5532 Post",
+  "important_dates": {
+    "Application Begin": "12/06/2017",
+    "Last Date for Apply Online": "11/07/2017",
+    "Last Date Pay Exam Fee": "13/07/2017",
+    "Exam Date": "Notified Soon",
+    "Physical Exam Dates": "Notified Soon",
+    "Admit Card Available": "Notified Soon"
+  },
+  "application_fee": {
+    "General Male / Other State": "100/-",
+    "General Female": "50/-",
+    "Other Reserve Female": "13/-",
+    "General": "298",
+    "SC": "206 | BCA : 161 | BCB : 92",
+    "ESM SC": "23 | ESM BCA : 23"
+  },
+  "age_limit": {
+    "Minimum Age": "18 Years",
+    "Maximum Age": "25 Years"
+  },
+  "vacancies": [
+    [
+      "Name Of Post :",
+      "Haryana SSC Constable Online Form 2017"
+    ],
+    [
+      "Post Date / Update :",
+      "01 June 2017 | 08:51 PM"
+    ],
+    [
+      "Important Dates Application Begin : 12/06/2017 Last Date for Apply Online : 11/07/2017 Last Date Pay Exam Fee : 13/07/2017 Exam Date : Notified Soon Physical Exam Dates : Notified Soon Admit Card Available : Notified Soon",
+      "Application Fee General Male / Other State : 100/- General Female : 50/- Other Reserve Male : 25/- Other Reserve Female : 13/- Pay the Examination Fee ThroughDebit Card, Credit Card, Net banking Only"
+    ],
+    [
+      "Eligibility Passed 10+2 Intermediate Exam in Any Recognized Board in India. Hindi / Sanskrit in Matric Level",
+      "Age Limit as on 01/06/2017 Minimum Age : 18 Years Maximum Age : 25 Years Age Relaxation Extra as per Rules"
+    ],
+    [
+      "Male Total 4500 Post General : 1300 SC : 900 | BCA : 700 | BCB : 400 EBPG : 500 | ESM GEN : 350 ESM SC : 100 | ESM BCA : 100 ESM BCB : 150",
+      "Female Total : 1032 Post General : 298 SC : 206 | BCA : 161 | BCB : 92 EBPG : 115 | ESM GEN : 80 ESM SC : 23 | ESM BCA : 23 ESM BCB : 34"
+    ]
+  ],
+  "category_wise_vacancies": [],
+  "eligibility_summary": [
+    "Short Information",
+    "Haryana Staff Selection Commission HSSC Are Invited Online Application Form for the Haryana Police Department Recruitment in Constable Post Vacancy Those Candidates Are Interested to the Following Vacancy and Completed the All Eligibility Criteria Can Read the Full Notification and Apply Online",
+    "Eligibility Passed 10+2 Intermediate Exam in Any Recognized Board in India. Hindi / Sanskrit in Matric Level",
+    "Age Limit as on 01/06/2017 Minimum Age : 18 Years Maximum Age : 25 Years Age Relaxation Extra as per Rules"
+  ],
+  "how_to_apply": [],
+  "important_links": {
+    "apply_online": [
+      {
+        "label": "Apply Online",
+        "text": "Registratione",
+        "url": "http://adv52017.hryssc.in/StaticPages/InstructionPage.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online",
+        "text": "Login",
+        "url": "http://adv52017.hryssc.in/StaticPages/login.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
+    "download_notification": [
+      {
+        "label": "Download Notification",
+        "text": "Click Here",
+        "url": "http://www.hssc.gov.in/writereaddata/Advertisements/62_1_1_Advt%205_2017.PDF",
+        "is_pdf": true,
+        "is_official_portal": true
+      }
+    ],
+    "download_admit_card": [],
+    "download_answer_key": [],
+    "download_result": [],
+    "download_syllabus": [],
+    "official_website": [
+      {
+        "label": "Official Website",
+        "text": "Click Here",
+        "url": "http://www.hssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ]
+  },
+  "all_links": [
+    {
+      "label": "Apply Online",
+      "text": "Registratione",
+      "url": "http://adv52017.hryssc.in/StaticPages/InstructionPage.aspx",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Apply Online",
+      "text": "Login",
+      "url": "http://adv52017.hryssc.in/StaticPages/login.aspx",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Download Notification",
+      "text": "Click Here",
+      "url": "http://www.hssc.gov.in/writereaddata/Advertisements/62_1_1_Advt%205_2017.PDF",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "Official Website",
+      "text": "Click Here",
+      "url": "http://www.hssc.gov.in/",
+      "is_pdf": false,
+      "is_official_portal": true
+    }
+  ],
+  "status": "Application Open",
+  "is_trending": false,
+  "is_closing": false
+}

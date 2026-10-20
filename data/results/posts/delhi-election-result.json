@@ -1,0 +1,83 @@
+{
+  "id": "delhi-election-result",
+  "slug": "delhi-election-result",
+  "source_url": "https://www.sarkariresult.com/2020/delhi-election-result/",
+  "category_id": "results",
+  "title": "Delhi Election Result 2020",
+  "short_title": "Delhi Election Result 2020",
+  "organization": "Delhi Election Result 2020",
+  "post_date": "Recent",
+  "update_date": "",
+  "short_info": "Delhi Assembly General Election 2020 Held on 08 February 2020 at Various Constituency in Delhi. People of Delhi Can Check the Result with Party Wise Constituency Wise Direct Link.",
+  "total_vacancies": "",
+  "important_dates": {
+    "Result Announced": "11/02/2020"
+  },
+  "application_fee": {},
+  "age_limit": {},
+  "vacancies": [
+    [
+      "Name Of Post :",
+      "Delhi Election Result 2020"
+    ],
+    [
+      "Post Date / Update :",
+      "11 February 2020 | 08:53 PM"
+    ],
+    [
+      "Short Information",
+      "Delhi Assembly General Election 2020 Held on 08 February 2020 at Various Constituency in Delhi. People of Delhi Can Check the Result with Party Wise Constituency Wise Direct Link."
+    ],
+    [
+      "Important Dates Delhi Election Date : 08/02/2020 Result Announced : 11/02/2020",
+      "Election Conducted By Election Commission of India ECI Will be Conducted the Delhi Assembly General Election 2020."
+    ]
+  ],
+  "category_wise_vacancies": [],
+  "eligibility_summary": [],
+  "how_to_apply": [],
+  "important_links": {
+    "apply_online": [],
+    "download_notification": [],
+    "download_admit_card": [],
+    "download_answer_key": [],
+    "download_result": [
+      {
+        "label": "Check Party Wise Result",
+        "text": "Click Here",
+        "url": "http://results.eci.gov.in/DELHITRENDS2020/ConstituencywiseU051.htm",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "download_syllabus": [],
+    "official_website": [
+      {
+        "label": "Official Website",
+        "text": "Click Here",
+        "url": "https://ceodelhi.gov.in/home.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ]
+  },
+  "all_links": [
+    {
+      "label": "Check Party Wise Result",
+      "text": "Click Here",
+      "url": "http://results.eci.gov.in/DELHITRENDS2020/ConstituencywiseU051.htm",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Official Website",
+      "text": "Click Here",
+      "url": "https://ceodelhi.gov.in/home.aspx",
+      "is_pdf": false,
+      "is_official_portal": true
+    }
+  ],
+  "status": "Result Released",
+  "is_trending": false,
+  "is_closing": false
+}

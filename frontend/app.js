@@ -63,11 +63,16 @@
     }
 
     function updateCategoryCounts() {
-        const counts = { all: allJobs.length };
+        const counts = { all: allJobs.length, trending: 0, closing: 0 };
         allJobs.forEach(j => {
             const c = j.category_id || 'other';
             counts[c] = (counts[c] || 0) + 1;
+            if (j.is_trending) counts.trending = (counts.trending || 0) + 1;
+            if (j.is_closing) counts.closing = (counts.closing || 0) + 1;
         });
+
+        // Grouped aliases
+        counts['banking'] = (counts['banking'] || 0) + (counts['banking_ibps'] || 0);
 
         for (const [key, count] of Object.entries(counts)) {
             const el = document.getElementById(`count-${key}`);
@@ -165,9 +170,24 @@
         const q = searchQuery.toLowerCase().trim();
 
         filteredJobs = allJobs.filter(job => {
-            // Category match
-            if (activeCategory !== 'all' && (job.category_id || '').toLowerCase() !== activeCategory.toLowerCase()) {
-                return false;
+            // Category & Special Section match
+            if (activeCategory === 'trending') {
+                if (!job.is_trending) return false;
+            } else if (activeCategory === 'closing') {
+                if (!job.is_closing) return false;
+            } else if (activeCategory !== 'all') {
+                const cId = (job.category_id || '').toLowerCase();
+                const act = activeCategory.toLowerCase();
+                if (cId !== act) {
+                    // Group similar categories if needed
+                    if (act === 'defence' && (cId === 'army' || cId === 'navy' || cId === 'airforce' || cId === 'coast_guard')) {
+                        // match
+                    } else if (act === 'banking' && cId === 'banking_ibps') {
+                        // match
+                    } else {
+                        return false;
+                    }
+                }
             }
 
             // Status match

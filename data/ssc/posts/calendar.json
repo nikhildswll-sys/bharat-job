@@ -1,0 +1,154 @@
+{
+  "id": "calendar",
+  "slug": "calendar",
+  "source_url": "https://www.sarkariresult.com/upsssc/calendar/",
+  "category_id": "ssc",
+  "title": "UPSSSC Upcoming Examination Dates / Calendar 2022",
+  "short_title": "UPSSSC Upcoming Examination Dates / Calendar 2022",
+  "organization": "Staff Selection Commission (SSC)",
+  "post_date": "24/07/2021",
+  "update_date": "",
+  "short_info": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC, Lucknow) Are Issued Upcoming 2021-2022 Examination Calendar for the Various Post Recruitment Written Examination for the Post of Junior Engineer, Junior Assistant, Stenographer, Forest Guard, Van Rakshak, Computer Operator and Other Examination 2017 Those Candidates Are Fill the Application Form and Waiting for the Exam Dates Can Read the Full Notice.",
+  "total_vacancies": "",
+  "important_dates": {},
+  "application_fee": {
+    "Step 1": "Click on the Download Admit Card Link",
+    "Step 2": "Enter Your Registration No. with Date of Birth",
+    "Step 3": "Download and Print Your Admit Card"
+  },
+  "age_limit": {},
+  "vacancies": [
+    [
+      "Name Of Post :",
+      "UPSSSC Upcoming Examination Dates / Calendar 2022"
+    ],
+    [
+      "Post Date / Update :",
+      "21 April 2022"
+    ],
+    [
+      "Short Information",
+      "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC, Lucknow) Are Issued Upcoming 2021-2022 Examination Calendar for the Various Post Recruitment Written Examination for the Post of Junior Engineer, Junior Assistant, Stenographer, Forest Guard, Van Rakshak, Computer Operator and Other Examination 2017 Those Candidates Are Fill the Application Form and Waiting for the Exam Dates Can Read the Full Notice."
+    ],
+    [
+      "Combined Lower 2 Exam",
+      "16/03/2017",
+      "26/03/2017"
+    ],
+    [
+      "Nalkoop Recruitment Exam",
+      "01/04/2017",
+      "09/04/2017"
+    ],
+    [
+      "Forest Guard / Assembly Guard Exam",
+      "13/04/2017",
+      "23/04/2017"
+    ],
+    [
+      "Combined Technical Assistant Exam",
+      "21/04/2017",
+      "30/04/2017"
+    ],
+    [
+      "Cane Supervisor (Ganna Pravekshak) Phase II Exam",
+      "30/04/2017",
+      "07/05/2017"
+    ],
+    [
+      "Junior Engineer Phase II Exam",
+      "12/05/2017",
+      "21/05/2017"
+    ],
+    [
+      "Junior Assistant Exam 2017",
+      "25/05/2017",
+      "04/06/2017"
+    ],
+    [
+      "Stenographer Recruitment Exam II",
+      "08/06/2017",
+      "18/06/2017"
+    ],
+    [
+      "Computer Operator Exam",
+      "08/06/2017",
+      "18/06/2017"
+    ]
+  ],
+  "category_wise_vacancies": [],
+  "eligibility_summary": [],
+  "how_to_apply": [],
+  "important_links": {
+    "apply_online": [],
+    "download_notification": [],
+    "download_admit_card": [],
+    "download_answer_key": [],
+    "download_result": [
+      {
+        "label": "Download Result Released Notice (Update Dt. 24/07/2021)",
+        "text": "Click Here",
+        "url": "https://bit.ly/3y7SNmy",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
+    "download_syllabus": [],
+    "official_website": [
+      {
+        "label": "Download Exam Calendar",
+        "text": "Click Here",
+        "url": "http://upsssc.gov.in/View_Notices.aspx?ID=news&N=522",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Official Website",
+        "text": "Click Here",
+        "url": "http://upsssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ]
+  },
+  "all_links": [
+    {
+      "label": "Download Exam Calendar (Update Dt. 21/04/2022)",
+      "text": "Click Here",
+      "url": "http://164.100.181.233/document/Files/UP005/UploadNotices/2204211753528648_C.pdf",
+      "is_pdf": true,
+      "is_official_portal": false
+    },
+    {
+      "label": "Download Exam Calendar (Update Dt. 24/07/2021)",
+      "text": "Click Here",
+      "url": "https://bit.ly/3iN0c3V",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Download Result Released Notice (Update Dt. 24/07/2021)",
+      "text": "Click Here",
+      "url": "https://bit.ly/3y7SNmy",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Download Exam Calendar",
+      "text": "Click Here",
+      "url": "http://upsssc.gov.in/View_Notices.aspx?ID=news&N=522",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Official Website",
+      "text": "Click Here",
+      "url": "http://upsssc.gov.in/",
+      "is_pdf": false,
+      "is_official_portal": true
+    }
+  ],
+  "status": "Result Released",
+  "is_trending": false,
+  "is_closing": false
+}
