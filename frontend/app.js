@@ -56,59 +56,60 @@
         bindSearch();
     }
 
-    function getRealLogo(cat, title) {
+        function getRealLogo(cat, title) {
         const c = (cat || '').toLowerCase();
         const t = (title || '').toLowerCase();
         const full = `${c} ${t}`;
+        const v = '?v=20261020_7';
 
-        // 1. Railways FIRST
+        // 1. Railways
         if (full.includes('railway') || full.includes('rrb') || full.includes('rrc') || full.includes('ntpc') || full.includes('alp') || full.includes('loco pilot')) {
-            return 'assets/logo-railway.png';
+            return 'assets/logo-railway.png' + v;
         }
 
         // 2. India Post / Postal Dept
         if (full.includes('post office') || full.includes('india post') || full.includes('dak sevak') || full.includes('gds') || full.includes('postal')) {
-            return 'assets/logo-post.svg';
+            return 'assets/logo-post.svg' + v;
         }
 
-        // 3. Police
+        // 3. Court / Law / Judiciary / Bar Exam
+        if (full.includes('court') || full.includes('judiciary') || full.includes('sci') || full.includes('high court') || full.includes('district court') || full.includes('judge') || full.includes('bar examination') || full.includes('aibe') || full.includes('bar council')) {
+            return 'assets/logo-court.svg' + v;
+        }
+
+        // 4. Police
         if (full.includes('police') || full.includes('constable') || full.includes('sub inspector') || full.includes('daroga') || full.includes('cisf') || full.includes('crpf') || full.includes('bsf') || full.includes('itbp') || full.includes('ssb')) {
-            return 'assets/logo-police.png';
+            return 'assets/logo-police.png' + v;
         }
 
-        // 4. Defence & Paramilitary
+        // 5. Defence & Paramilitary
         if (full.includes('defence') || full.includes('army') || full.includes('navy') || full.includes('airforce') || full.includes('air force') || full.includes('agniveer') || full.includes('nda') || full.includes('cds') || full.includes('afcat') || full.includes('coast guard') || full.includes('assam rifles')) {
-            return 'assets/logo-defence.svg';
+            return 'assets/logo-defence.svg' + v;
         }
 
-        // 5. Teaching & Education
-        if (c === 'teaching' || full.includes('teacher') || full.includes('teaching') || full.includes('tet') || full.includes('ctet') || full.includes('pgt') || full.includes('tgt') || full.includes('prt') || full.includes('professor') || full.includes('lecturer') || full.includes('school')) {
-            return 'assets/logo-teaching.svg';
+        // 6. Teaching & Education
+        if (c === 'teaching' || full.includes('teacher') || full.includes('teaching') || full.includes('tet') || full.includes('ctet') || full.includes('pgt') || full.includes('tgt') || full.includes('prt') || full.includes('professor') || full.includes('lecturer') || full.includes('school') || full.includes('dav')) {
+            return 'assets/logo-teaching.svg' + v;
         }
 
-        // 6. SSC
-        if (c === 'ssc' || /\b(ssc|cgl|chsl|mts|stenographer)\b/.test(full)) {
-            return 'assets/logo-ssc.png';
+        // 7. SSC
+        if (c === 'ssc' || /(ssc|cgl|chsl|mts|stenographer)/.test(full)) {
+            return 'assets/logo-ssc.png' + v;
         }
 
-        // 7. UPSC
-        if (c === 'upsc' || /\b(upsc|civil service|civil services|ias|ips|ifs)\b/.test(full)) {
-            return 'assets/logo-upsc.png';
+        // 8. UPSC
+        if (c === 'upsc' || /(upsc|civil service|civil services|ias|ips|ifs)/.test(full)) {
+            return 'assets/logo-upsc.png' + v;
         }
 
-        // 8. Banking
-        if (c.includes('bank') || /\b(bank|banking|ibps|sbi|pnb|rbi|nabard|sebi|bob|canara|uco)\b/.test(full) || /\bpo\b/.test(t) || /\bclerk\b/.test(t)) {
-            if (full.includes('sbi')) return 'assets/logo-sbi.svg';
-            return 'assets/logo-ibps.png';
-        }
-
-        // 9. Court / Judiciary
-        if (full.includes('court') || full.includes('judiciary') || full.includes('sci') || full.includes('high court') || full.includes('district court') || full.includes('judge')) {
-            return 'assets/logo-court.svg';
+        // 9. Banking
+        if (c.includes('bank') || /(bank|banking|ibps|sbi|pnb|rbi|nabard|sebi|bob|canara|uco)/.test(full) || /po/.test(t) || /clerk/.test(t)) {
+            if (full.includes('sbi')) return 'assets/logo-sbi.svg' + v;
+            return 'assets/logo-ibps.png' + v;
         }
 
         // 10. Default: Authentic National Emblem of India (Ashoka Stambh)
-        return 'assets/logo-default.svg';
+        return 'assets/logo-default.svg' + v;
     }
 
     function getPayAndQual(job) {
@@ -133,7 +134,7 @@
             return;
         }
 
-        container.innerHTML = items.slice(0, 6).map(j => {
+                container.innerHTML = items.slice(0, 6).map(j => {
             const logo = getRealLogo(j.cat, j.title);
             const { pay, qual } = getPayAndQual(j);
             const slug = j.id;
@@ -142,30 +143,30 @@
             const dateStr = j.date ? `Last Date: ${j.date}` : 'Closing Soon';
 
             return `
-            <div class="py-3 sm:py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4 hover:bg-neutral-50/70 p-2 rounded-xl transition-colors group border-b border-neutral-100 sm:border-0 last:border-0">
-                <div class="flex items-start gap-3 flex-1 min-w-0 w-full">
-                    <img src="${logo}" alt="Logo" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
+            <div class="py-3 sm:py-3.5 flex items-center justify-between gap-3 hover:bg-neutral-50/80 p-2 sm:p-2.5 rounded-2xl transition-all group border-b border-neutral-100 last:border-0">
+                <div class="flex items-start gap-3 flex-1 min-w-0">
+                    <img src="${logo}" alt="Logo" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg?v=7'">
                     <div class="min-w-0 flex-1">
-                        <h3 class="text-xs sm:text-base font-bold text-neutral-900 group-hover:text-blue-600 transition-colors leading-snug line-clamp-2">
+                        <h3 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-blue-600 transition-colors leading-snug line-clamp-2">
                             <a href="posts/${slug}.html">${title}</a>
                         </h3>
-                        <p class="text-[11px] sm:text-xs text-neutral-500 font-medium truncate mt-0.5">${org}</p>
+                        <p class="text-[11px] text-neutral-500 font-medium truncate mt-0.5">${org}</p>
                         
-                        <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 mt-2 text-[10px] sm:text-[11px] font-semibold text-neutral-600">
+                        <div class="flex flex-wrap items-center gap-1.5 mt-1.5 text-[10px] font-semibold text-neutral-600">
                             <span class="text-neutral-700 bg-neutral-100 px-2 py-0.5 rounded-md">${pay}</span>
                             <span class="bg-neutral-100 px-2 py-0.5 rounded-md text-neutral-600">${qual}</span>
-                            <span class="text-neutral-400 flex items-center gap-1 font-mono text-[10px]">
-                                <svg class="w-3 h-3 text-neutral-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            <span class="text-neutral-400 font-mono text-[10px]">
                                 ${dateStr}
                             </span>
                         </div>
                     </div>
                 </div>
 
-                <div class="flex items-center gap-2 shrink-0 w-full sm:w-auto justify-end sm:self-center">
+                <div class="shrink-0 self-center">
                     <a href="posts/${slug}.html" 
-                       class="w-full sm:w-auto text-center bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-5 py-2 sm:py-2.5 rounded-xl transition-all shadow-xs hover:shadow-sm">
-                        Apply Now
+                       class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-3.5 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
+                        <span>Apply</span>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
                     </a>
                 </div>
             </div>
