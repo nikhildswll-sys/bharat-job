@@ -519,6 +519,7 @@ console.log(data);</code></pre>
                 <a href="api.html" class="hover:text-blue-600 text-blue-600 font-bold">API Pricing</a>
                 <a href="privacy.html" class="hover:text-blue-600">Privacy Policy</a>
                 <a href="contact.html" class="hover:text-blue-600">Contact Us</a>
+                <a href="javascript:void(0)" onclick="openAdminLeadsModal()" class="text-neutral-400 hover:text-blue-600 text-xs font-semibold flex items-center gap-1">🔐 Admin Leads</a>
                 <a href="https://playzoragame.online" target="_blank" rel="noopener noreferrer" class="text-amber-600 hover:text-amber-700 font-bold flex items-center gap-1">🎮 Playzora Games</a>
             </div>
         </div>
@@ -594,26 +595,150 @@ console.log(data);</code></pre>
             });
         }
 
-        // Waitlist Form Handler
-        function handleWaitlistSubmit(e) {
+        // Waitlist Form Handler (Saves to Firebase Firestore + Analytics + Client Backup)
+        async function handleWaitlistSubmit(e) {
             e.preventDefault();
-            const email = document.getElementById('waitlistEmail').value;
+            const emailInput = document.getElementById('waitlistEmail');
+            const email = emailInput.value.trim();
             if (!email) return;
 
-            // Save to localStorage so state persists
+            // 1. Save to local storage cache
             try {
                 let list = JSON.parse(localStorage.getItem('api_waitlist') || '[]');
-                list.push({ email: email, joinedAt: new Date().toISOString() });
+                list.unshift({ email: email, joinedAt: new Date().toISOString() });
                 localStorage.setItem('api_waitlist', JSON.stringify(list));
             } catch (err) {}
 
+            // 2. Save directly to Firebase Firestore Database in project 'rozgarone-98695'
+            if (typeof window.saveWaitlistLeadToFirebase === 'function') {
+                try {
+                    await window.saveWaitlistLeadToFirebase(email);
+                } catch(e) {
+                    console.debug('Firebase lead notice:', e);
+                }
+            }
+
+            // 3. UI Success Feedback
             document.getElementById('waitlistSuccess').classList.remove('hidden');
-            document.getElementById('waitlistEmail').value = '';
+            emailInput.value = '';
         }
+
+        // Admin Leads Modal Logic & CSV Export
+        function openAdminLeadsModal() {
+            const modal = document.getElementById('adminLeadsModal');
+            renderAdminLeadsTable();
+            modal.classList.remove('hidden');
+        }
+
+        function closeAdminLeadsModal() {
+            document.getElementById('adminLeadsModal').classList.add('hidden');
+        }
+
+        function renderAdminLeadsTable() {
+            const list = JSON.parse(localStorage.getItem('api_waitlist') || '[]');
+            const countEl = document.getElementById('adminLeadsCount');
+            const tbody = document.getElementById('adminLeadsBody');
+            
+            if (countEl) countEl.innerText = list.length;
+            if (!tbody) return;
+
+            if (list.length === 0) {
+                tbody.innerHTML = '<tr><td colspan="3" class="p-6 text-center text-xs text-neutral-400">No waitlist submissions recorded yet in this browser. Submissions are synced to Firebase Firestore console.</td></tr>';
+                return;
+            }
+
+            tbody.innerHTML = list.map((item, idx) => `
+                <tr class="border-b border-neutral-100 hover:bg-neutral-50 text-xs">
+                    <td class="py-2.5 px-3 font-mono text-neutral-400 font-bold">${idx + 1}</td>
+                    <td class="py-2.5 px-3 font-semibold text-slate-900">${item.email}</td>
+                    <td class="py-2.5 px-3 text-neutral-500 font-mono text-[11px]">${new Date(item.joinedAt).toLocaleString()}</td>
+                </tr>
+            `).join('');
+        }
+
+        function exportLeadsToCSV() {
+            const list = JSON.parse(localStorage.getItem('api_waitlist') || '[]');
+            if (list.length === 0) {
+                alert('No leads to export yet!');
+                return;
+            }
+            let csv = "Index,Email,Joined_At\n";
+            list.forEach((item, idx) => {
+                csv += `${idx + 1},"${item.email}","${item.joinedAt}"\n`;
+            });
+            const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `rozgarone_api_waitlist_${new Date().toISOString().slice(0,10)}.csv`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+        }
+
+        // Auto-open admin modal if ?admin=true or #admin in URL
+        window.addEventListener('DOMContentLoaded', () => {
+            if (window.location.search.includes('admin=true') || window.location.hash === '#admin') {
+                setTimeout(openAdminLeadsModal, 300);
+            }
+        });
     </script>
 
     <script type="module" src="firebase-init.js"></script>
     <script src="bulletin-bar.js?v=1"></script>
     <script src="playzora-promo.js?v=1"></script>
+
+    <!-- Admin Waitlist Leads Manager Modal -->
+    <div id="adminLeadsModal" class="fixed inset-0 z-[100] bg-slate-950/70 backdrop-blur-xs flex items-center justify-center p-4 hidden">
+        <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-neutral-200 relative max-h-[90vh] flex flex-col">
+            <div class="flex items-center justify-between pb-4 border-b border-neutral-100">
+                <div class="flex items-center gap-2">
+                    <span class="text-xl">🔐</span>
+                    <div>
+                        <h3 class="text-lg font-black text-slate-900">Waitlist Leads Manager</h3>
+                        <p class="text-xs text-neutral-500">Submissions saved to Firebase Firestore &amp; local store</p>
+                    </div>
+                </div>
+                <button onclick="closeAdminLeadsModal()" class="w-8 h-8 rounded-full bg-neutral-100 hover:bg-neutral-200 text-neutral-600 flex items-center justify-center font-bold">&times;</button>
+            </div>
+
+            <!-- Stats & Quick Actions -->
+            <div class="my-4 flex flex-wrap items-center justify-between gap-3 bg-blue-50/70 border border-blue-200 rounded-2xl p-4">
+                <div>
+                    <span class="text-xs text-blue-700 font-bold block uppercase tracking-wider">Total Subscribed Leads</span>
+                    <span id="adminLeadsCount" class="text-2xl font-black text-blue-950">0</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button onclick="exportLeadsToCSV()" class="bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs px-4 py-2 rounded-xl transition-all shadow-xs flex items-center gap-1.5">
+                        <span>📥</span> Export to CSV (Excel)
+                    </button>
+                    <a href="https://console.firebase.google.com/project/rozgarone-98695/firestore" target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-neutral-50 border border-neutral-200 text-neutral-700 font-bold text-xs px-3.5 py-2 rounded-xl transition-all flex items-center gap-1">
+                        <span>🔥</span> Firebase Console &rarr;
+                    </a>
+                </div>
+            </div>
+
+            <!-- Leads Table Scrollable -->
+            <div class="overflow-y-auto flex-1 max-h-72 border border-neutral-200 rounded-2xl">
+                <table class="w-full text-left border-collapse">
+                    <thead class="bg-neutral-50 border-b border-neutral-200 text-[11px] font-bold text-neutral-500 uppercase sticky top-0">
+                        <tr>
+                            <th class="py-2.5 px-3">#</th>
+                            <th class="py-2.5 px-3">Email Address</th>
+                            <th class="py-2.5 px-3">Signup Timestamp</th>
+                        </tr>
+                    </thead>
+                    <tbody id="adminLeadsBody" class="divide-y divide-neutral-100">
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="pt-4 mt-3 border-t border-neutral-100 flex items-center justify-between text-xs text-neutral-400">
+                <span>Access anytime via URL: <code class="bg-neutral-100 text-neutral-700 px-2 py-0.5 rounded font-mono">api.html?admin=true</code></span>
+                <button onclick="closeAdminLeadsModal()" class="text-xs font-bold text-neutral-600 hover:text-neutral-900">Close</button>
+            </div>
+        </div>
+    </div>
+
 </body>
 </html>

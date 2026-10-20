@@ -39,7 +39,7 @@
             if (window.BHARAT_JOBS && Array.isArray(window.BHARAT_JOBS)) {
                 allJobs = window.BHARAT_JOBS;
                 const totalMetric = document.getElementById('heroTotalJobsMetric');
-                if (totalMetric) totalMetric.innerText = '4,453';
+                if (totalMetric) totalMetric.innerText = '1,080+';
                 initExplorer();
             }
         };
@@ -48,7 +48,7 @@
 
     function startApp() {
         const totalMetric = document.getElementById('heroTotalJobsMetric');
-        if (totalMetric) totalMetric.innerText = '4,453';
+        if (totalMetric) totalMetric.innerText = '1,080+';
 
         renderTopSections();
         initNewspaper();

@@ -1,6 +1,7 @@
-// Firebase v10 Modular SDK for RozgarOne
+// Firebase v10 Modular SDK for RozgarOne with Firestore & Analytics
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.13.2/firebase-app.js";
 import { getAnalytics, logEvent } from "https://www.gstatic.com/firebasejs/10.13.2/firebase-analytics.js";
+import { getFirestore, collection, addDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.13.2/firebase-firestore.js";
 
 // Web app Firebase configuration
 const firebaseConfig = {
@@ -17,8 +18,11 @@ const firebaseConfig = {
 try {
   const app = initializeApp(firebaseConfig);
   const analytics = getAnalytics(app);
+  const db = getFirestore(app);
+  
   window._firebaseApp = app;
   window._firebaseAnalytics = analytics;
+  window._firebaseDb = db;
   
   // Track page view event
   logEvent(analytics, 'page_view', {
@@ -26,7 +30,35 @@ try {
     page_location: window.location.href,
     page_path: window.location.pathname
   });
+
+  // Global helper to record Waitlist emails in Firebase Firestore & Analytics
+  window.saveWaitlistLeadToFirebase = async function(email) {
+    // 1. Log conversion in Analytics
+    try {
+      logEvent(analytics, 'generate_lead', {
+        value: 499,
+        currency: 'INR',
+        lead_type: 'api_waitlist',
+        user_email: email
+      });
+    } catch(e) {}
+
+    // 2. Save directly to Firestore database collection 'api_waitlist'
+    try {
+      await addDoc(collection(db, "api_waitlist"), {
+        email: email,
+        source: "api_pricing_page",
+        created_at: new Date().toISOString(),
+        timestamp: serverTimestamp()
+      });
+      console.log('Lead saved to Firebase Firestore successfully.');
+      return true;
+    } catch (e) {
+      console.warn('Firestore write notice:', e);
+      return false;
+    }
+  };
+
 } catch (err) {
-  // Graceful fallback if offline or blocked by ad blocker
-  console.debug('Firebase analytics initialization skipped:', err);
+  console.debug('Firebase initialization skipped:', err);
 }
