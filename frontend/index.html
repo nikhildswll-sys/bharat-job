@@ -12,18 +12,7 @@
         body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
         .no-scrollbar::-webkit-scrollbar { display: none; }
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-        .hero-banner {
-            background-color: #ffffff;
-            background-image: linear-gradient(to right, #ffffff 42%, rgba(255, 255, 255, 0.88) 65%, rgba(255, 255, 255, 0.25) 100%), url('assets/hero-banner.jpg');
-            background-size: cover;
-            background-position: right center;
-            background-repeat: no-repeat;
-        }
-        @media (max-width: 768px) {
-            .hero-banner {
-                background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.96) 60%, rgba(255, 255, 255, 0.85) 100%), url('assets/hero-banner.jpg');
-            }
-        }
+
     </style>
 </head>
 <body class="bg-[#f8fafc] text-neutral-900 antialiased min-h-screen flex flex-col selection:bg-blue-600 selection:text-white">
@@ -103,58 +92,70 @@
             <!-- LEFT COLUMN (Span 8 out of 12) -->
             <div class="lg:col-span-8 flex flex-col gap-6">
                 
-                <!-- 1. HERO BANNER CARD -->
-                <div class="hero-banner border border-neutral-200 rounded-3xl p-6 sm:p-10 shadow-sm relative overflow-hidden">
-                    <div class="max-w-xl">
-                        <h1 class="text-3xl sm:text-4xl lg:text-[42px] font-black text-slate-900 tracking-tight leading-[1.15] mb-2">
-                            Find Your <br/>Government Job
-                        </h1>
-                        <p class="text-slate-600 text-xs sm:text-sm font-medium mb-6">
-                            Latest Government Jobs, Admit Cards, Results, News and Updates &ndash; All in One Place
-                        </p>
+                <!-- 1. HERO BANNER CARD (Clean 2-Column: Left Search + Right Standalone Artwork) -->
+                <div class="bg-white border border-neutral-200/90 rounded-3xl p-6 sm:p-8 shadow-sm relative overflow-hidden">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                        
+                        <!-- Left Content (7 Cols) -->
+                        <div class="lg:col-span-7 flex flex-col justify-center">
+                            <h1 class="text-3xl sm:text-4xl lg:text-[40px] font-black text-slate-900 tracking-tight leading-[1.15] mb-2">
+                                Find Your <br/>Government Job
+                            </h1>
+                            <p class="text-slate-600 text-xs sm:text-sm font-medium mb-6">
+                                Latest Government Jobs, Admit Cards, Results, News and Updates &ndash; All in One Place
+                            </p>
 
-                        <!-- Large Floating Search Bar -->
-                        <div class="bg-white rounded-2xl p-1.5 shadow-md border border-neutral-200/80 flex items-center gap-2 mb-6 max-w-lg">
-                            <div class="pl-3 text-neutral-400">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
-                                </svg>
+                            <!-- Large Floating Search Bar -->
+                            <div class="bg-white rounded-2xl p-1.5 shadow-sm border border-neutral-200 flex items-center gap-2 mb-6 max-w-lg focus-within:ring-2 focus-within:ring-blue-600 transition-all">
+                                <div class="pl-3 text-neutral-400">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                                    </svg>
+                                </div>
+                                <input type="text" id="mainSearchInput" 
+                                       placeholder="Search for jobs, exams, organizations..." 
+                                       class="w-full text-xs sm:text-sm text-neutral-900 placeholder-neutral-400 focus:outline-none bg-transparent">
+                                <button onclick="triggerSearch()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-6 py-2.5 rounded-xl text-xs sm:text-sm transition-colors shadow-sm shrink-0">
+                                    Search
+                                </button>
                             </div>
-                            <input type="text" id="mainSearchInput" 
-                                   placeholder="Search for jobs, exams, organizations..." 
-                                   class="w-full text-xs sm:text-sm text-neutral-900 placeholder-neutral-400 focus:outline-none bg-transparent">
-                            <button onclick="triggerSearch()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-6 py-2.5 rounded-xl text-xs sm:text-sm transition-colors shadow-sm shrink-0">
-                                Search
-                            </button>
+
+                            <!-- Quick Horizontal Category Pills Bar -->
+                            <div class="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar text-xs font-bold text-neutral-700">
+                                <button onclick="filterByTab('upsc')" class="bg-neutral-50 hover:bg-neutral-100 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors">
+                                    <span class="text-sm">🏛️</span> UPSC
+                                </button>
+                                <button onclick="filterByTab('ssc')" class="bg-neutral-50 hover:bg-neutral-100 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors">
+                                    <span class="text-sm">📝</span> SSC
+                                </button>
+                                <button onclick="filterByTab('banking')" class="bg-neutral-50 hover:bg-neutral-100 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors">
+                                    <span class="text-sm">🏦</span> Bank
+                                </button>
+                                <button onclick="filterByTab('railways')" class="bg-neutral-50 hover:bg-neutral-100 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors">
+                                    <span class="text-sm">🚆</span> Railways
+                                </button>
+                                <button onclick="filterByTab('state_psc')" class="bg-neutral-50 hover:bg-neutral-100 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors">
+                                    <span class="text-sm">🏛️</span> State Govt
+                                </button>
+                                <button onclick="filterByTab('teaching')" class="bg-neutral-50 hover:bg-neutral-100 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors">
+                                    <span class="text-sm">🎓</span> Teaching
+                                </button>
+                                <button onclick="filterByTab('defence')" class="bg-neutral-50 hover:bg-neutral-100 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors">
+                                    <span class="text-sm">🛡️</span> Defence
+                                </button>
+                                <button onclick="filterByTab('all')" class="bg-blue-50 hover:bg-blue-100 text-blue-700 px-3 py-1.5 rounded-xl border border-blue-200 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors">
+                                    <span>🔲</span> All Jobs
+                                </button>
+                            </div>
                         </div>
 
-                        <!-- Quick Horizontal Category Pills Bar -->
-                        <div class="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar text-xs font-bold text-neutral-700">
-                            <button onclick="filterByTab('upsc')" class="bg-white hover:bg-neutral-50 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-sm flex items-center gap-1.5 whitespace-nowrap transition-colors">
-                                <span class="text-sm">🏛️</span> UPSC
-                            </button>
-                            <button onclick="filterByTab('ssc')" class="bg-white hover:bg-neutral-50 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-sm flex items-center gap-1.5 whitespace-nowrap transition-colors">
-                                <span class="text-sm">📝</span> SSC
-                            </button>
-                            <button onclick="filterByTab('banking')" class="bg-white hover:bg-neutral-50 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-sm flex items-center gap-1.5 whitespace-nowrap transition-colors">
-                                <span class="text-sm">🏦</span> Bank
-                            </button>
-                            <button onclick="filterByTab('railways')" class="bg-white hover:bg-neutral-50 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-sm flex items-center gap-1.5 whitespace-nowrap transition-colors">
-                                <span class="text-sm">🚆</span> Railways
-                            </button>
-                            <button onclick="filterByTab('state_psc')" class="bg-white hover:bg-neutral-50 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-sm flex items-center gap-1.5 whitespace-nowrap transition-colors">
-                                <span class="text-sm">🏛️</span> State Govt
-                            </button>
-                            <button onclick="filterByTab('teaching')" class="bg-white hover:bg-neutral-50 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-sm flex items-center gap-1.5 whitespace-nowrap transition-colors">
-                                <span class="text-sm">🎓</span> Teaching
-                            </button>
-                            <button onclick="filterByTab('defence')" class="bg-white hover:bg-neutral-50 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-sm flex items-center gap-1.5 whitespace-nowrap transition-colors">
-                                <span class="text-sm">🛡️</span> Defence
-                            </button>
-                            <button onclick="filterByTab('all')" class="bg-white hover:bg-neutral-50 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-sm flex items-center gap-1.5 whitespace-nowrap transition-colors text-blue-600">
-                                <span>🔲</span> All Jobs
-                            </button>
+                        <!-- Right Artwork (5 Cols): Standalone Crisp Graphic -->
+                        <div class="hidden lg:flex lg:col-span-5 items-center justify-center">
+                            <div class="w-full rounded-2xl overflow-hidden shadow-sm border border-neutral-200/80 bg-neutral-50">
+                                <img src="assets/hero-banner.jpg" alt="Career Aspirants" class="w-full h-auto max-h-[250px] object-cover">
+                            </div>
                         </div>
+
                     </div>
                 </div>
 
