@@ -133,7 +133,7 @@
             return `
             <div class="py-3 sm:py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4 hover:bg-neutral-50/70 p-2 rounded-xl transition-colors group border-b border-neutral-100 sm:border-0 last:border-0">
                 <div class="flex items-start gap-3 flex-1 min-w-0 w-full">
-                    <img src="${logo}" alt="Logo" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200 object-contain shrink-0 shadow-2xs">
+                    <img src="${logo}" alt="Logo" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0 flex-1">
                         <h3 class="text-xs sm:text-base font-bold text-neutral-900 group-hover:text-blue-600 transition-colors leading-snug line-clamp-2">
                             <a href="posts/${slug}.html">${title}</a>
@@ -395,7 +395,7 @@
             return `
             <a href="${item.url}" target="_blank" rel="noopener noreferrer" 
                class="py-3 flex items-start gap-3 hover:bg-neutral-50/90 p-1.5 rounded-xl transition-all group">
-                <img src="${img}" alt="News Photo" class="w-16 h-14 sm:w-20 sm:h-16 rounded-xl object-cover bg-neutral-100 shrink-0 border border-neutral-200 shadow-2xs" onerror="this.src='assets/news-1.svg'">
+                <img src="${img}" alt="News Photo" loading="lazy" decoding="async" class="w-16 h-14 sm:w-20 sm:h-16 rounded-xl object-cover bg-neutral-100 shrink-0 border border-neutral-200 shadow-2xs" onerror="this.src='assets/news-1.svg'">
                 <div class="flex-1 min-w-0">
                     <h4 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-blue-600 line-clamp-2 leading-snug transition-colors">
                         ${item.title}
@@ -603,7 +603,7 @@
                     </div>
 
                     <div class="flex items-start gap-3 mb-3">
-                        <img src="${logo}" alt="Logo" class="w-10 h-10 rounded-xl p-1 bg-neutral-50 border border-neutral-200 object-contain shrink-0">
+                        <img src="${logo}" alt="Logo" loading="lazy" decoding="async" class="w-10 h-10 rounded-xl p-1 bg-neutral-50 border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
                         <div class="min-w-0 flex-1">
                             <h3 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-blue-600 transition-colors line-clamp-2 leading-snug">
                                 <a href="posts/${slug}.html">${title}</a>

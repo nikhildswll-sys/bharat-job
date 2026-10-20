@@ -94,9 +94,17 @@ def download_image(img_url, filename):
             'Referer': 'https://www.google.com/'
         })
         dest = os.path.join(NEWS_DIR, filename)
-        with urllib.request.urlopen(req, timeout=8) as resp, open(dest, 'wb') as f:
-            f.write(resp.read())
-        if os.path.getsize(dest) > 1000:
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            data = resp.read()
+        
+        import io
+        from PIL import Image
+        with Image.open(io.BytesIO(data)) as im:
+            im = im.convert('RGB')
+            im.thumbnail((240, 180), Image.Resampling.LANCZOS)
+            im.save(dest, 'JPEG', quality=75, optimize=True)
+            
+        if os.path.exists(dest) and os.path.getsize(dest) > 500:
             return f'assets/news/{filename}'
     except Exception as e:
         print(f"    [-] Failed to download image {img_url[:40]}: {e}")
