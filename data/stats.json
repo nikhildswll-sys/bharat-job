@@ -1,0 +1,20 @@
+{
+  "total_jobs": 145,
+  "total_categories": 22,
+  "categories": {
+    "admit_cards": 15,
+    "answer_keys": 15,
+    "airforce": 15,
+    "navy": 15,
+    "police": 15,
+    "railways": 15,
+    "results": 15,
+    "ssc": 15,
+    "upsc": 25
+  },
+  "status_counts": {
+    "Result Released": 145
+  },
+  "total_pdf_links": 854,
+  "updated_at": "2026-10-20 12:59:37"
+}
