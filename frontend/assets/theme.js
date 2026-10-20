@@ -1,0 +1,107 @@
+/**
+ * RozgarOne - Unified Dark Mode Manager
+ * Handles instant anti-flicker theme init, localStorage persistence, Tailwind compatibility, and smooth UI toggling.
+ */
+
+(function () {
+    const STORAGE_KEY = 'rozgar_theme';
+
+    // 1. Configure Tailwind for class-based dark mode
+    if (window.tailwind) {
+        window.tailwind.config = window.tailwind.config || {};
+        window.tailwind.config.darkMode = 'class';
+    }
+
+    // 2. Get active theme
+    function getStoredTheme() {
+        try {
+            return localStorage.getItem(STORAGE_KEY);
+        } catch (e) {
+            return null;
+        }
+    }
+
+    function isDarkPreferred() {
+        const stored = getStoredTheme();
+        if (stored === 'dark') return true;
+        if (stored === 'light') return false;
+        return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    }
+
+    // 3. Apply theme to <html>
+    function applyTheme(isDark) {
+        if (isDark) {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+        updateToggleButtons(isDark);
+    }
+
+    // 4. Update all toggle button icons & titles on page
+    function updateToggleButtons(isDark) {
+        const buttons = document.querySelectorAll('[data-theme-toggle], #themeToggleBtn');
+        buttons.forEach(btn => {
+            btn.setAttribute('title', isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode');
+            btn.setAttribute('aria-label', isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode');
+        });
+
+        // Update SVGs/Icons
+        const suns = document.querySelectorAll('.theme-icon-sun, [data-theme-icon="sun"]');
+        const moons = document.querySelectorAll('.theme-icon-moon, [data-theme-icon="moon"]');
+        
+        suns.forEach(el => {
+            if (isDark) {
+                el.classList.remove('hidden');
+                el.classList.add('inline-block');
+            } else {
+                el.classList.add('hidden');
+                el.classList.remove('inline-block');
+            }
+        });
+
+        moons.forEach(el => {
+            if (isDark) {
+                el.classList.add('hidden');
+                el.classList.remove('inline-block');
+            } else {
+                el.classList.remove('hidden');
+                el.classList.add('inline-block');
+            }
+        });
+    }
+
+    // 5. Global Toggle function
+    window.toggleTheme = function () {
+        const currentlyDark = document.documentElement.classList.contains('dark');
+        const nextIsDark = !currentlyDark;
+        
+        try {
+            localStorage.setItem(STORAGE_KEY, nextIsDark ? 'dark' : 'light');
+        } catch (e) {}
+
+        applyTheme(nextIsDark);
+    };
+
+    // 6. Listen for system preference changes (if user hasn't explicitly set a preference)
+    if (window.matchMedia) {
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function (e) {
+            if (!getStoredTheme()) {
+                applyTheme(e.matches);
+            }
+        });
+    }
+
+    // Run on initial load immediately
+    const startDark = isDarkPreferred();
+    applyTheme(startDark);
+
+    // Run again when DOM is ready to ensure button icons reflect state
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', function () {
+            updateToggleButtons(document.documentElement.classList.contains('dark'));
+        });
+    } else {
+        updateToggleButtons(startDark);
+    }
+})();
