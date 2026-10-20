@@ -19,6 +19,7 @@ import time
 from scraper.parser import parse_post_details
 import scrape_real_news
 import generate_all
+import generate_sitemap
 
 BASE_DIR = os.path.abspath(os.path.dirname(__file__))
 DATA_DIR = os.path.join(BASE_DIR, "data")
@@ -185,6 +186,8 @@ def run_incremental_update():
             html_p = generate_all.render_post_page(p)
             with open(os.path.join("frontend", "posts", f"{pslug}.html"), "w", encoding="utf-8") as f:
                 f.write(html_p)
+
+        generate_sitemap.generate_sitemap()
 
     # Refresh news
     scrape_real_news.scrape_all_real_news()
