@@ -132,12 +132,16 @@
                 </p>
 
                 <!-- Primary Tab Switcher -->
-                <div class="inline-flex p-1.5 bg-white/10 backdrop-blur-md rounded-2xl border border-white/15 gap-1.5 shadow-lg">
-                    <button id="tabBtnPdfs" onclick="switchPrepTab('pdfs')" class="px-4 sm:px-6 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-2 bg-white text-blue-950 shadow-md">
+                <div class="inline-flex flex-wrap p-1.5 bg-white/10 backdrop-blur-md rounded-2xl border border-white/15 gap-1.5 shadow-lg">
+                    <button id="tabBtnPdfs" onclick="switchPrepTab('pdfs')" class="px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 bg-white text-blue-950 shadow-md cursor-pointer">
                         <span>📑</span>
                         <span>Current Affairs & PDFs</span>
                     </button>
-                    <button id="tabBtnTests" onclick="switchPrepTab('tests')" class="px-4 sm:px-6 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-2 text-white/80 hover:text-white hover:bg-white/10">
+                    <button id="tabBtnMath" onclick="switchPrepTab('math')" class="px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 text-white/80 hover:text-white hover:bg-white/10 cursor-pointer">
+                        <span>📐</span>
+                        <span>Speed Maths, Cubes & Tables</span>
+                    </button>
+                    <button id="tabBtnTests" onclick="switchPrepTab('tests')" class="px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 text-white/80 hover:text-white hover:bg-white/10 cursor-pointer">
                         <span>🎯</span>
                         <span>Online CBT Mock Tests</span>
                     </button>
@@ -161,6 +165,7 @@
                     <button onclick="filterPdfs('all')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap" data-filter="all">All Capsules</button>
                     <button onclick="filterPdfs('SSC')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-filter="SSC">SSC Exams (CGL, CHSL, GD)</button>
                     <button onclick="filterPdfs('Railway')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-filter="Railway">Railways (NTPC, Group D)</button>
+                    <button onclick="filterPdfs('Maths')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-filter="Maths">📐 Maths & Formulas</button>
                     <button onclick="filterPdfs('Banking')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-filter="Banking">Banking (SBI, IBPS)</button>
                 </div>
 
@@ -192,6 +197,93 @@
                 <a href="https://t.me/rozgarone" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs whitespace-nowrap shadow-xs transition-colors shrink-0">
                     ✈️ Share PDF on Telegram
                 </a>
+            </div>
+        </section>
+
+                <!-- ================================================= -->
+        <!-- SECTION 3: SPEED MATHS, CUBES, SQUARES & TABLES   -->
+        <!-- ================================================= -->
+        <section id="sectionMath" class="hidden">
+            
+            <!-- Header bar with download CTA -->
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 mb-6">
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-black text-neutral-900 dark:text-neutral-100 flex items-center gap-2">
+                        <span>📐</span> <span>Speed Maths Calculation Tables & Formula Charts</span>
+                    </h2>
+                    <p class="text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 mt-1">
+                        High-speed calculation tools for SSC CGL, CHSL, Railways & Banking. Learn Cubes (1-30), Squares (1-50), Tables & Percentages.
+                    </p>
+                </div>
+                <div class="flex items-center gap-2 shrink-0">
+                    <a href="assets/pdfs/ssc_maths_tables_squares_cubes.pdf" target="_blank" download class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs shadow-md transition-all flex items-center gap-1.5 active:scale-95">
+                        <span>📥</span>
+                        <span>Download Full Chart PDF</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Sub-Switcher: Cubes, Squares, Tables, Fractions, Triplets -->
+            <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 mb-6">
+                <button onclick="switchMathSubTab('cubes')" class="math-sub-tab px-4 py-2 rounded-xl text-xs font-black bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap" data-subtab="cubes">🧊 Cubes (1³ to 30³)</button>
+                <button onclick="switchMathSubTab('squares')" class="math-sub-tab px-4 py-2 rounded-xl text-xs font-black bg-white dark:bg-slate-800 text-neutral-600 dark:text-neutral-300 border border-neutral-200 dark:border-slate-700 hover:border-blue-400 transition-colors whitespace-nowrap" data-subtab="squares">⬛ Squares (1² to 50²)</button>
+                <button onclick="switchMathSubTab('tables')" class="math-sub-tab px-4 py-2 rounded-xl text-xs font-black bg-white dark:bg-slate-800 text-neutral-600 dark:text-neutral-300 border border-neutral-200 dark:border-slate-700 hover:border-blue-400 transition-colors whitespace-nowrap" data-subtab="tables">🔢 Tables (11 to 30)</button>
+                <button onclick="switchMathSubTab('fractions')" class="math-sub-tab px-4 py-2 rounded-xl text-xs font-black bg-white dark:bg-slate-800 text-neutral-600 dark:text-neutral-300 border border-neutral-200 dark:border-slate-700 hover:border-blue-400 transition-colors whitespace-nowrap" data-subtab="fractions">➗ Fractions to %</button>
+                <button onclick="switchMathSubTab('triplets')" class="math-sub-tab px-4 py-2 rounded-xl text-xs font-black bg-white dark:bg-slate-800 text-neutral-600 dark:text-neutral-300 border border-neutral-200 dark:border-slate-700 hover:border-blue-400 transition-colors whitespace-nowrap" data-subtab="triplets">📐 Pythagorean Triplets</button>
+            </div>
+
+            <!-- Interactive Table Display Box -->
+            <div id="mathTableContainer" class="bg-white dark:bg-[#131b2e] border border-neutral-200 dark:border-slate-800 rounded-3xl p-5 sm:p-8 shadow-sm mb-8 transition-all">
+                <!-- Rendered dynamically -->
+            </div>
+
+            <!-- Maths PDFs Download Grid -->
+            <div class="mb-8">
+                <h3 class="text-base font-black text-neutral-900 dark:text-neutral-100 mb-4 flex items-center gap-2">
+                    <span>📑</span> <span>Download Official Maths & Formula PDFs</span>
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <div class="bg-white dark:bg-[#131b2e] border border-neutral-200 dark:border-slate-800 rounded-3xl p-5 sm:p-6 flex flex-col justify-between hover:shadow-lg transition-all">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-950/50 text-indigo-600 dark:text-indigo-400 border border-indigo-100 dark:border-indigo-900/50">Speed Maths Master PDF</span>
+                                <span class="text-[11px] font-bold text-neutral-400">📥 5,620+ Downloads</span>
+                            </div>
+                            <h4 class="text-base font-black text-neutral-900 dark:text-neutral-100 leading-snug mb-2">
+                                SSC Maths Speed Calculation: Tables 1-30, Squares 1-50 & Cubes 1-30
+                            </h4>
+                            <p class="text-xs text-neutral-500 dark:text-neutral-400 mb-4">
+                                Complete high-density chart for quick revision. Contains all powers, roots, percentage conversions and geometry triplets.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between">
+                            <span class="text-[11px] font-semibold text-neutral-400">📄 4 Pages &bull; 210 KB</span>
+                            <a href="assets/pdfs/ssc_maths_tables_squares_cubes.pdf" target="_blank" download class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs shadow-xs transition-all flex items-center gap-1 active:scale-95">
+                                <span>📥</span>
+                                <span>Download PDF</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-blue-50 to-indigo-50/40 dark:from-slate-900 dark:to-blue-950/30 border border-dashed border-blue-300 dark:border-slate-700 rounded-3xl p-5 sm:p-6 flex flex-col justify-between">
+                        <div>
+                            <div class="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center text-lg mb-3">
+                                📤
+                            </div>
+                            <h4 class="text-base font-black text-neutral-900 dark:text-neutral-100 leading-snug mb-2">
+                                Upload More Maths & Formula PDFs
+                            </h4>
+                            <p class="text-xs text-neutral-600 dark:text-neutral-400 leading-relaxed mb-4">
+                                Bhai aapke paas jo bhi Maths formula, Mensuration, Geometry ya Cube tables ki PDF ho, hum use turant yahan live add kar denge!
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-blue-200/60 dark:border-slate-800">
+                            <a href="https://t.me/rozgarone" target="_blank" class="w-full py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-sm transition-all">
+                                <span>✈️</span> <span>Share PDF with RozgarOne Bot</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -464,27 +556,149 @@
             if (tabParam === 'tests') {
                 switchPrepTab('tests');
                 localStorage.removeItem('openPrepTab');
+            } else if (tabParam === 'math' || tabParam === 'tables' || tabParam === 'cubes') {
+                switchPrepTab('math');
+                if (tabParam === 'tables' || tabParam === 'cubes') switchMathSubTab(tabParam);
+                localStorage.removeItem('openPrepTab');
             }
         });
 
-        // Tab Switching
+        // Tab Switching (PDFs, Math, Tests)
+        let currentMathSubTab = 'cubes';
+
         function switchPrepTab(tab) {
             currentPrepTab = tab;
             const btnPdfs = document.getElementById('tabBtnPdfs');
+            const btnMath = document.getElementById('tabBtnMath');
             const btnTests = document.getElementById('tabBtnTests');
+
             const secPdfs = document.getElementById('sectionPdfs');
+            const secMath = document.getElementById('sectionMath');
             const secTests = document.getElementById('sectionTests');
 
-            if (tab === 'pdfs') {
-                btnPdfs.className = "px-4 sm:px-6 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-2 bg-white text-blue-950 shadow-md";
-                btnTests.className = "px-4 sm:px-6 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-2 text-white/80 hover:text-white hover:bg-white/10";
-                secPdfs.classList.remove('hidden');
-                secTests.classList.add('hidden');
-            } else {
-                btnTests.className = "px-4 sm:px-6 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-2 bg-white text-blue-950 shadow-md";
-                btnPdfs.className = "px-4 sm:px-6 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-2 text-white/80 hover:text-white hover:bg-white/10";
-                secTests.classList.remove('hidden');
-                secPdfs.classList.add('hidden');
+            // Reset buttons
+            const activeStyle = "px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 bg-white text-blue-950 shadow-md cursor-pointer";
+            const inactiveStyle = "px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 text-white/80 hover:text-white hover:bg-white/10 cursor-pointer";
+
+            btnPdfs.className = tab === 'pdfs' ? activeStyle : inactiveStyle;
+            if (btnMath) btnMath.className = tab === 'math' ? activeStyle : inactiveStyle;
+            btnTests.className = tab === 'tests' ? activeStyle : inactiveStyle;
+
+            // Toggle sections
+            secPdfs.classList.toggle('hidden', tab !== 'pdfs');
+            if (secMath) secMath.classList.toggle('hidden', tab !== 'math');
+            secTests.classList.toggle('hidden', tab !== 'tests');
+
+            if (tab === 'math') {
+                renderMathSubTab(currentMathSubTab);
+            }
+        }
+
+        // Speed Maths Sub-Tabs
+        function switchMathSubTab(sub) {
+            currentMathSubTab = sub;
+            document.querySelectorAll('.math-sub-tab').forEach(b => {
+                if (b.dataset.subtab === sub) {
+                    b.className = "math-sub-tab px-4 py-2 rounded-xl text-xs font-black bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap";
+                } else {
+                    b.className = "math-sub-tab px-4 py-2 rounded-xl text-xs font-black bg-white dark:bg-slate-800 text-neutral-600 dark:text-neutral-300 border border-neutral-200 dark:border-slate-700 hover:border-blue-400 transition-colors whitespace-nowrap";
+                }
+            });
+            renderMathSubTab(sub);
+        }
+
+        function renderMathSubTab(sub) {
+            const container = document.getElementById('mathTableContainer');
+            if (!container) return;
+            const data = (window.ROZGAR_PREP_DATA && window.ROZGAR_PREP_DATA.maths_tools) ? window.ROZGAR_PREP_DATA.maths_tools : {};
+
+            if (sub === 'cubes') {
+                const cubes = data.cubes || [];
+                container.innerHTML = `
+                    <div class="flex items-center justify-between mb-4 pb-3 border-b border-neutral-100 dark:border-slate-800">
+                        <h4 class="text-sm font-black text-neutral-900 dark:text-neutral-100">🧊 Cubes Table (1³ to 30³)</h4>
+                        <span class="text-xs text-neutral-400 font-semibold">Tip: Learn up to 25³ for SSC Tier 1 & 2</span>
+                    </div>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-6 gap-2.5">
+                        ${cubes.map(c => `
+                            <div class="p-2.5 rounded-xl border border-neutral-200 dark:border-slate-700 bg-neutral-50/60 dark:bg-slate-900/40 text-center hover:border-blue-400 transition-all">
+                                <span class="text-[10px] text-neutral-400 font-mono font-bold">${c.n}³ =</span>
+                                <div class="text-sm sm:text-base font-black text-blue-600 dark:text-blue-400 font-mono">${c.val.toLocaleString('en-IN')}</div>
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+            } else if (sub === 'squares') {
+                const squares = data.squares || [];
+                container.innerHTML = `
+                    <div class="flex items-center justify-between mb-4 pb-3 border-b border-neutral-100 dark:border-slate-800">
+                        <h4 class="text-sm font-black text-neutral-900 dark:text-neutral-100">⬛ Squares Table (1² to 50²)</h4>
+                        <span class="text-xs text-neutral-400 font-semibold">Tip: Instant square roots & calculation</span>
+                    </div>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 gap-2.5">
+                        ${squares.map(s => `
+                            <div class="p-2.5 rounded-xl border border-neutral-200 dark:border-slate-700 bg-neutral-50/60 dark:bg-slate-900/40 text-center hover:border-blue-400 transition-all">
+                                <span class="text-[10px] text-neutral-400 font-mono font-bold">${s.n}² =</span>
+                                <div class="text-sm sm:text-base font-black text-emerald-600 dark:text-emerald-400 font-mono">${s.val.toLocaleString('en-IN')}</div>
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+            } else if (sub === 'tables') {
+                const tbls = data.tables || [];
+                container.innerHTML = `
+                    <div class="flex items-center justify-between mb-4 pb-3 border-b border-neutral-100 dark:border-slate-800">
+                        <h4 class="text-sm font-black text-neutral-900 dark:text-neutral-100">🔢 Multiplication Tables (11 to 30)</h4>
+                        <span class="text-xs text-neutral-400 font-semibold">Standard Vedic Calculation Sets</span>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                        ${tbls.map(t => `
+                            <div class="p-4 rounded-2xl border border-neutral-200 dark:border-slate-700 bg-neutral-50/60 dark:bg-slate-900/40">
+                                <h5 class="text-xs font-black uppercase text-blue-600 dark:text-blue-400 mb-2">Table of ${t.n}</h5>
+                                <div class="space-y-1 font-mono text-xs text-neutral-700 dark:text-neutral-300">
+                                    ${t.multiples.map((m, idx) => `
+                                        <div class="flex justify-between py-0.5 border-b border-neutral-100 dark:border-slate-800/60 text-[11px]">
+                                            <span>${t.n} &times; ${idx + 1}</span>
+                                            <span class="font-bold text-neutral-900 dark:text-neutral-100">= ${m}</span>
+                                        </div>
+                                    `).join('')}
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+            } else if (sub === 'fractions') {
+                const fracs = data.fractions || [];
+                container.innerHTML = `
+                    <div class="flex items-center justify-between mb-4 pb-3 border-b border-neutral-100 dark:border-slate-800">
+                        <h4 class="text-sm font-black text-neutral-900 dark:text-neutral-100">➗ Fraction to Percentage Conversion Chart</h4>
+                        <span class="text-xs text-neutral-400 font-semibold">Essential for DI & Percentage Shortcuts</span>
+                    </div>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-3">
+                        ${fracs.map(f => `
+                            <div class="p-3 rounded-2xl border border-neutral-200 dark:border-slate-700 bg-neutral-50/60 dark:bg-slate-900/40 text-center hover:border-purple-400 transition-all">
+                                <span class="text-xs text-neutral-500 font-bold block">${f.f}</span>
+                                <div class="text-base sm:text-lg font-black text-purple-600 dark:text-purple-400 font-mono mt-1">${f.p}</div>
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+            } else if (sub === 'triplets') {
+                const trps = data.triplets || [];
+                container.innerHTML = `
+                    <div class="flex items-center justify-between mb-4 pb-3 border-b border-neutral-100 dark:border-slate-800">
+                        <h4 class="text-sm font-black text-neutral-900 dark:text-neutral-100">📐 Standard Pythagorean Triplets</h4>
+                        <span class="text-xs text-neutral-400 font-semibold">Geometry & Trigonometry Speed Hacks</span>
+                    </div>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
+                        ${trps.map(tr => `
+                            <div class="p-3 rounded-2xl border border-neutral-200 dark:border-slate-700 bg-neutral-50/60 dark:bg-slate-900/40 text-center hover:border-amber-400 transition-all">
+                                <span class="text-[10px] text-neutral-400 uppercase font-bold block">Base, Height, Hypotenuse</span>
+                                <div class="text-sm sm:text-base font-black text-amber-600 dark:text-amber-400 font-mono mt-1">${tr}</div>
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
             }
         }
 
