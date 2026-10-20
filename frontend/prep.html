@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prep Zone — Free Current Affairs PDFs & CBT Mock Tests | RozgarOne</title>
+    
+    <meta name="description" content="Download free Current Affairs 2026 PDF capsules and practice live CBT mock tests with instant score analysis for SSC CGL, CHSL, Railway RRB & Banking exams at RozgarOne.">
+    <meta name="keywords" content="current affairs 2026 pdf, ssc mock test, rrb ntpc test series, ssc cgl current affairs capsule, free mock tests, govt exam preparation, rozgarone prep">
+    <link rel="canonical" href="https://rozgarone.web.app/prep.html">
+    <meta name="theme-color" content="#2563eb">
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="assets/logo-icon.svg">
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48x48.png">
+
+    <!-- Dark Mode Anti-Flicker & Theme Init -->
+    <script>
+        (function() {
+            var t = localStorage.getItem('rozgar_theme');
+            if (t === 'dark' || (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        })();
+    </script>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class'
+        };
+    </script>
+    <link rel="stylesheet" href="assets/dark-mode.css">
+    <script src="assets/theme.js" defer></script>
+    <script src="prep_data.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-[#f8fafc] text-neutral-900 antialiased min-h-screen flex flex-col overflow-x-hidden selection:bg-blue-600 selection:text-white">
+
+    <!-- Top Navigation Header -->
+    <header class="bg-white border-b border-neutral-200 sticky top-0 z-50 w-full overflow-hidden">
+        <div class="max-w-[1400px] mx-auto px-3 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2 w-full">
+            
+            <!-- Brand Logo -->
+            <a href="index.html" class="flex items-center gap-2 group shrink-0 py-1" title="RozgarOne">
+                <img src="assets/favicon-48x48.png" alt="RozgarOne Logo" class="w-8 h-8 rounded-xl shadow-xs group-hover:scale-105 transition-transform">
+                <div class="flex flex-col">
+                    <span class="text-base sm:text-lg font-black tracking-tight text-slate-900 leading-none">
+                        Rozgar<span class="text-blue-600">One</span>
+                    </span>
+                    <span class="text-[8px] font-bold text-slate-400 tracking-wider uppercase leading-none mt-0.5">Govt Jobs & Prep</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Tabs -->
+            <nav class="hidden md:flex items-center gap-1 sm:gap-2 text-xs sm:text-sm font-semibold">
+                <a href="index.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Jobs</a>
+                <a href="prep.html" class="bg-blue-600 text-white rounded-lg px-3 py-1.5 shadow-sm flex items-center gap-1.5">
+                    <span>🎯</span>
+                    <span>Prep Zone</span>
+                </a>
+                <a href="news.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Newspaper</a>
+                <a href="index.html#allJobsExplorerSection" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Admit Card</a>
+                <a href="index.html#allJobsExplorerSection" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Results</a>
+                <a href="trending.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Trending</a>
+                <a href="closing-soon.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Closing Soon</a>
+                <a href="tools.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Tools</a>
+                <a href="api.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors flex items-center gap-1 font-bold text-blue-600 bg-blue-50/60">⚡ API</a>
+            </nav>
+
+            <!-- Right Controls -->
+            <div class="flex items-center gap-2 shrink-0">
+                <!-- Dark Mode Toggle Button -->
+                <button id="themeToggleBtn" onclick="toggleTheme()" data-theme-toggle class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl border border-neutral-200 dark:border-neutral-700 bg-white dark:bg-slate-800 hover:bg-neutral-100 dark:hover:bg-slate-700 flex items-center justify-center transition-colors shrink-0 shadow-2xs cursor-pointer" aria-label="Toggle Dark Mode" title="Toggle Dark/Light Mode">
+                    <svg class="theme-icon-sun w-4 h-4 sm:w-4.5 sm:h-4.5 hidden text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                    </svg>
+                    <svg class="theme-icon-moon w-4 h-4 sm:w-4.5 sm:h-4.5 inline-block text-slate-700 dark:text-neutral-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                    </svg>
+                </button>
+                <a href="https://t.me/rozgarone" target="_blank" rel="noopener noreferrer" class="bg-[#0088cc] hover:bg-[#0077b5] text-white font-extrabold px-2.5 py-1.5 rounded-xl text-xs flex items-center gap-1 shadow-xs transition-transform active:scale-95 shrink-0" title="Join RozgarOne Telegram Channel"><span>✈️</span><span class="hidden sm:inline">Telegram</span></a>
+                <a href="https://playzoragame.online" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 hover:from-amber-600 text-white font-black px-3 py-1.5 rounded-xl text-xs flex items-center gap-1.5 shadow-xs transition-transform active:scale-95 shrink-0">
+                    <span>🎮</span>
+                    <span>Game Zone</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Mobile Quick Sub-Bar -->
+        <div class="md:hidden flex items-center gap-2 px-3 py-1.5 bg-neutral-50/90 border-t border-neutral-100 overflow-x-auto no-scrollbar text-xs font-bold text-neutral-600">
+            <a href="index.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">📋 Jobs</a>
+            <a href="prep.html" class="text-blue-600 bg-white px-3 py-1 rounded-lg shadow-2xs border border-neutral-200/80 whitespace-nowrap">🎯 Prep Zone</a>
+            <a href="news.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">📰 Newspaper</a>
+            <a href="tools.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">🛠️ Tools</a>
+            <a href="trending.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">🔥 Trending</a>
+            <a href="closing-soon.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">⏰ Closing Soon</a>
+            <a href="api.html" class="px-2.5 py-1 text-blue-600 font-bold whitespace-nowrap">⚡ API</a>
+            <a href="https://t.me/rozgarone" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 text-[#0088cc] font-extrabold whitespace-nowrap">✈️ Telegram</a>
+            <button onclick="toggleTheme()" class="px-2.5 py-1 text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 whitespace-nowrap flex items-center gap-1 cursor-pointer">
+                <span class="theme-icon-moon inline-block">🌙</span>
+                <span class="theme-icon-sun hidden">☀️</span>
+                <span>Theme</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main id="prepMainContent" class="flex-1 max-w-[1400px] w-full mx-auto px-3 sm:px-6 py-6 sm:py-8">
+
+        <!-- Hero Banner -->
+        <div class="relative overflow-hidden rounded-3xl bg-gradient-to-r from-blue-900 via-indigo-900 to-slate-900 text-white p-6 sm:p-10 mb-8 shadow-xl">
+            <div class="relative z-10 max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/20 border border-blue-400/30 text-blue-200 text-xs font-bold mb-4">
+                    <span>⚡ RozgarOne Exam Preparation Hub</span>
+                    <span>&bull;</span>
+                    <span class="text-emerald-400">100% Free For All Aspirants</span>
+                </div>
+                <h1 class="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight mb-3">
+                    Ace SSC, Railway & Banking with <span class="bg-gradient-to-r from-amber-400 to-orange-300 bg-clip-text text-transparent">Targeted Prep</span>
+                </h1>
+                <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-6 font-medium">
+                    Download verified Monthly Current Affairs PDF capsules and challenge yourself with real-time CBT mock tests with instant score analysis & detailed answer explanations.
+                </p>
+
+                <!-- Primary Tab Switcher -->
+                <div class="inline-flex p-1.5 bg-white/10 backdrop-blur-md rounded-2xl border border-white/15 gap-1.5 shadow-lg">
+                    <button id="tabBtnPdfs" onclick="switchPrepTab('pdfs')" class="px-4 sm:px-6 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-2 bg-white text-blue-950 shadow-md">
+                        <span>📑</span>
+                        <span>Current Affairs & PDFs</span>
+                    </button>
+                    <button id="tabBtnTests" onclick="switchPrepTab('tests')" class="px-4 sm:px-6 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-2 text-white/80 hover:text-white hover:bg-white/10">
+                        <span>🎯</span>
+                        <span>Online CBT Mock Tests</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Decorative background accents -->
+            <div class="absolute -right-10 -bottom-10 w-72 h-72 bg-blue-500/10 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute top-0 right-10 w-60 h-60 bg-amber-500/10 rounded-full blur-2xl pointer-events-none"></div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- SECTION 1: CURRENT AFFAIRS & PDF CAPSULES  -->
+        <!-- ========================================== -->
+        <section id="sectionPdfs" class="block">
+            
+            <!-- Controls Bar: Exam Filters & Search -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 mb-6">
+                <!-- Exam Filter Pills -->
+                <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 sm:pb-0">
+                    <button onclick="filterPdfs('all')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap" data-filter="all">All Capsules</button>
+                    <button onclick="filterPdfs('SSC')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-filter="SSC">SSC Exams (CGL, CHSL, GD)</button>
+                    <button onclick="filterPdfs('Railway')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-filter="Railway">Railways (NTPC, Group D)</button>
+                    <button onclick="filterPdfs('Banking')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-filter="Banking">Banking (SBI, IBPS)</button>
+                </div>
+
+                <!-- PDF Search Input -->
+                <div class="relative w-full sm:w-72">
+                    <input type="text" id="pdfSearchInput" oninput="handlePdfSearch()" placeholder="Search PDFs by exam or topic..." class="w-full pl-9 pr-4 py-2 text-xs rounded-xl border border-neutral-200 bg-white text-neutral-800 placeholder-neutral-400 focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-all">
+                    <svg class="w-4 h-4 text-neutral-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- PDF Cards Grid -->
+            <div id="pdfGridContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-5 mb-10">
+                <!-- Rendered dynamically from prep_data.js -->
+            </div>
+
+            <!-- Upload / Contribution Banner -->
+            <div class="p-6 rounded-2xl border border-dashed border-neutral-300 dark:border-neutral-700 bg-blue-50/40 dark:bg-slate-900/40 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-3.5">
+                    <div class="w-12 h-12 rounded-xl bg-blue-600 text-white flex items-center justify-center text-xl shrink-0">
+                        📚
+                    </div>
+                    <div>
+                        <h4 class="text-sm font-extrabold text-neutral-900 dark:text-neutral-100">Want to add a custom SSC or State Exam PDF?</h4>
+                        <p class="text-xs text-neutral-600 dark:text-neutral-400">Aap apne study notes, previous year question papers ya current affairs PDF direct share kar sakte hain, hum use RozgarOne Prep Zone me add kar denge!</p>
+                    </div>
+                </div>
+                <a href="https://t.me/rozgarone" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs whitespace-nowrap shadow-xs transition-colors shrink-0">
+                    ✈️ Share PDF on Telegram
+                </a>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SECTION 2: ONLINE CBT MOCK TESTS & QUIZZES -->
+        <!-- ========================================== -->
+        <section id="sectionTests" class="hidden">
+            
+            <!-- Controls Bar: Exam Filter -->
+            <div class="flex items-center justify-between gap-4 mb-6">
+                <div class="flex items-center gap-2 overflow-x-auto no-scrollbar">
+                    <button onclick="filterTests('all')" class="test-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap" data-filter="all">All Mock Tests</button>
+                    <button onclick="filterTests('SSC')" class="test-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-filter="SSC">SSC Exams</button>
+                    <button onclick="filterTests('Railway')" class="test-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-filter="Railway">Railways</button>
+                </div>
+                <span class="text-xs font-bold text-neutral-500">Live Free CBT Series</span>
+            </div>
+
+            <!-- Mock Test Cards Grid -->
+            <div id="testsGridContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-5 mb-10">
+                <!-- Rendered dynamically -->
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- CBT MOCK TEST ENGINE SCREEN (OVERLAY)      -->
+        <!-- ========================================== -->
+        <div id="cbtExamContainer" class="hidden fixed inset-0 z-50 bg-[#0f172a] text-slate-100 flex flex-col">
+            
+            <!-- CBT Exam Header -->
+            <header class="bg-[#1e293b] border-b border-slate-700/80 px-4 py-3 flex items-center justify-between shrink-0 shadow-md">
+                <div class="flex items-center gap-3">
+                    <img src="assets/favicon-48x48.png" alt="Logo" class="w-7 h-7 rounded-lg">
+                    <div>
+                        <h2 id="cbtExamTitle" class="text-xs sm:text-sm font-black text-white line-clamp-1">SSC CGL Mock Test</h2>
+                        <span class="text-[10px] text-slate-400">RozgarOne CBT Online Engine &bull; Roll: ROZ-2026-ASPIRANT</span>
+                    </div>
+                </div>
+
+                <!-- Live Timer & Submit -->
+                <div class="flex items-center gap-3">
+                    <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-700 text-amber-400 font-mono font-bold text-xs sm:text-sm shadow-inner">
+                        <span>⏱️</span>
+                        <span id="cbtTimerDisplay">15:00</span>
+                    </div>
+                    <button onclick="promptSubmitTest()" class="px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs shadow-md transition-colors cursor-pointer">
+                        Submit Test
+                    </button>
+                </div>
+            </header>
+
+            <!-- CBT Exam Body: Question Pane (Left) & Question Palette (Right) -->
+            <div class="flex-1 overflow-hidden flex flex-col md:flex-row">
+                
+                <!-- Left: Question & Options View -->
+                <div class="flex-1 overflow-y-auto p-4 sm:p-6 lg:p-8 flex flex-col justify-between">
+                    <div>
+                        <!-- Question Header Meta -->
+                        <div class="flex items-center justify-between pb-3 border-b border-slate-800 mb-4">
+                            <span id="cbtQuestionNumberBadge" class="text-xs font-black uppercase text-blue-400 tracking-wider">Question 1 of 15</span>
+                            <div class="text-[11px] font-bold text-slate-400 flex items-center gap-2">
+                                <span class="text-emerald-400">+2.00 Mark</span>
+                                <span>&bull;</span>
+                                <span class="text-rose-400">-0.50 Mark</span>
+                            </div>
+                        </div>
+
+                        <!-- Question Text -->
+                        <div class="mb-6">
+                            <h3 id="cbtQuestionText" class="text-sm sm:text-base md:text-lg font-bold text-slate-100 leading-relaxed">
+                                Loading question...
+                            </h3>
+                        </div>
+
+                        <!-- 4 Options Container -->
+                        <div id="cbtOptionsContainer" class="space-y-3 max-w-2xl">
+                            <!-- Radio options rendered here -->
+                        </div>
+                    </div>
+
+                    <!-- Bottom Nav Controls -->
+                    <div class="pt-6 border-t border-slate-800 mt-6 flex flex-wrap items-center justify-between gap-2 shrink-0">
+                        <div class="flex items-center gap-2">
+                            <button onclick="clearCurrentResponse()" class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold text-xs transition-colors">
+                                Clear Response
+                            </button>
+                            <button onclick="markForReviewAndNext()" class="px-3.5 py-2 rounded-xl bg-purple-900/50 border border-purple-500/50 hover:bg-purple-900/80 text-purple-200 font-bold text-xs transition-colors">
+                                🟣 Mark for Review
+                            </button>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button id="cbtBtnPrev" onclick="navigateQuestion(-1)" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold text-xs transition-colors">
+                                &larr; Previous
+                            </button>
+                            <button id="cbtBtnNext" onclick="navigateQuestion(1)" class="px-5 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-extrabold text-xs shadow-md transition-colors">
+                                Save & Next &rarr;
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Question Palette (Collapsible / Sidebar) -->
+                <div class="w-full md:w-80 bg-[#162032] border-t md:border-t-0 md:border-l border-slate-800 p-4 flex flex-col justify-between shrink-0">
+                    <div>
+                        <h4 class="text-xs font-black text-slate-300 uppercase tracking-wider mb-3">Question Palette</h4>
+                        
+                        <!-- Legend -->
+                        <div class="grid grid-cols-2 gap-2 text-[10px] text-slate-400 font-semibold mb-4 bg-slate-900/50 p-2.5 rounded-xl border border-slate-800">
+                            <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span> Answered (<span id="countAnswered">0</span>)</div>
+                            <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span> Not Answered (<span id="countNotAnswered">0</span>)</div>
+                            <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-purple-500"></span> Marked (<span id="countMarked">0</span>)</div>
+                            <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-slate-700"></span> Not Visited (<span id="countNotVisited">0</span>)</div>
+                        </div>
+
+                        <!-- Number Buttons Grid -->
+                        <div id="cbtPaletteGrid" class="grid grid-cols-5 gap-2 max-h-56 md:max-h-72 overflow-y-auto no-scrollbar p-1">
+                            <!-- Palette buttons injected here -->
+                        </div>
+                    </div>
+
+                    <!-- Finish Section -->
+                    <div class="pt-4 border-t border-slate-800 mt-4 text-center">
+                        <button onclick="promptSubmitTest()" class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-black text-xs uppercase tracking-wider shadow-lg transition-colors">
+                            Submit Final Examination
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- TEST RESULT & PERFORMANCE ANALYSIS MODAL   -->
+        <!-- ========================================== -->
+        <div id="testResultModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6 overflow-y-auto">
+            <div class="bg-white dark:bg-[#131b2e] rounded-3xl border border-neutral-200 dark:border-slate-800 shadow-2xl max-w-3xl w-full p-6 sm:p-8 overflow-hidden my-auto">
+                
+                <div class="text-center mb-6">
+                    <span class="inline-block p-3 rounded-2xl bg-emerald-500/10 text-emerald-600 text-3xl mb-2">🏆</span>
+                    <h3 class="text-xl sm:text-2xl font-black text-neutral-900 dark:text-neutral-100">Test Completed Successfully!</h3>
+                    <p class="text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 mt-1">Here is your detailed performance scorecard and verified answer key.</p>
+                </div>
+
+                <!-- Metrics Scoreboard -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
+                    <div class="p-4 rounded-2xl bg-blue-50/60 dark:bg-blue-950/30 border border-blue-100 dark:border-blue-900/50 text-center">
+                        <span class="text-[10px] font-bold text-neutral-500 dark:text-neutral-400 uppercase">Total Score</span>
+                        <div id="resultScore" class="text-xl sm:text-2xl font-black text-blue-600 dark:text-blue-400 mt-0.5">0 / 30</div>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-emerald-50/60 dark:bg-emerald-950/30 border border-emerald-100 dark:border-emerald-900/50 text-center">
+                        <span class="text-[10px] font-bold text-neutral-500 dark:text-neutral-400 uppercase">Accuracy</span>
+                        <div id="resultAccuracy" class="text-xl sm:text-2xl font-black text-emerald-600 dark:text-emerald-400 mt-0.5">0%</div>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-emerald-50/60 dark:bg-emerald-950/30 border border-emerald-100 dark:border-emerald-900/50 text-center">
+                        <span class="text-[10px] font-bold text-neutral-500 dark:text-neutral-400 uppercase">Correct</span>
+                        <div id="resultCorrect" class="text-xl sm:text-2xl font-black text-emerald-600 dark:text-emerald-400 mt-0.5">0</div>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-rose-50/60 dark:bg-rose-950/30 border border-rose-100 dark:border-rose-900/50 text-center">
+                        <span class="text-[10px] font-bold text-neutral-500 dark:text-neutral-400 uppercase">Incorrect</span>
+                        <div id="resultWrong" class="text-xl sm:text-2xl font-black text-rose-600 dark:text-rose-400 mt-0.5">0</div>
+                    </div>
+                </div>
+
+                <!-- Detailed Solutions Accordion -->
+                <div class="mb-6">
+                    <h4 class="text-xs font-black uppercase tracking-wider text-neutral-600 dark:text-neutral-300 mb-3 flex items-center justify-between">
+                        <span>📝 Detailed Solution Key & Explanations</span>
+                        <span id="solutionTotalBadge" class="text-[11px] font-bold text-blue-600">15 Questions</span>
+                    </h4>
+                    <div id="solutionsListContainer" class="space-y-3 max-h-80 overflow-y-auto pr-1">
+                        <!-- Solution items rendered here -->
+                    </div>
+                </div>
+
+                <!-- Modal Actions -->
+                <div class="flex items-center justify-end gap-3 pt-4 border-t border-neutral-100 dark:border-slate-800">
+                    <button onclick="reAttemptCurrentTest()" class="px-4 py-2.5 rounded-xl bg-neutral-100 dark:bg-slate-800 hover:bg-neutral-200 dark:hover:bg-slate-700 text-neutral-800 dark:text-neutral-200 font-bold text-xs transition-colors">
+                        🔄 Retake Test
+                    </button>
+                    <button onclick="closeResultModal()" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-black text-xs shadow-md transition-colors">
+                        ✅ Done & Back to Prep Zone
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- PDF DETAILS & SUMMARY MODAL                -->
+        <!-- ========================================== -->
+        <div id="pdfSummaryModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
+            <div class="bg-white dark:bg-[#131b2e] rounded-3xl border border-neutral-200 dark:border-slate-800 max-w-xl w-full p-6 sm:p-8 shadow-2xl">
+                <div class="flex items-start justify-between gap-4 mb-4">
+                    <div>
+                        <span id="modalPdfTag" class="text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-md bg-blue-50 text-blue-600">SSC Exam</span>
+                        <h3 id="modalPdfTitle" class="text-base sm:text-lg font-black text-neutral-900 dark:text-neutral-100 mt-2">PDF Title</h3>
+                        <div id="modalPdfMeta" class="text-xs text-neutral-500 mt-1">38 Pages &bull; 3.2 MB &bull; October 2026</div>
+                    </div>
+                    <button onclick="closePdfModal()" class="p-1.5 rounded-xl text-neutral-400 hover:text-neutral-600 hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors">✕</button>
+                </div>
+
+                <div class="mb-6">
+                    <h5 class="text-xs font-black text-neutral-700 dark:text-neutral-300 uppercase tracking-wider mb-2">Key Highlights Covered:</h5>
+                    <ul id="modalPdfHighlights" class="space-y-2 text-xs text-neutral-600 dark:text-neutral-400">
+                        <!-- Points -->
+                    </ul>
+                </div>
+
+                <div class="flex items-center justify-end gap-2 pt-4 border-t border-neutral-100 dark:border-slate-800">
+                    <button onclick="closePdfModal()" class="px-4 py-2 rounded-xl text-neutral-600 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-slate-800 font-bold text-xs transition-colors">Close</button>
+                    <a id="modalDownloadLink" href="#" target="_blank" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs shadow-md transition-colors flex items-center gap-1.5">
+                        <span>📥</span>
+                        <span>Download Complete PDF</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-neutral-200 py-8 px-4 text-center text-xs text-neutral-500 mt-auto">
+        <div class="max-w-4xl mx-auto space-y-2">
+            <div class="flex items-center justify-center gap-4 font-semibold text-neutral-600">
+                <a href="index.html" class="hover:text-blue-600">Home</a>
+                <a href="prep.html" class="hover:text-blue-600 text-blue-600">Prep Zone</a>
+                <a href="news.html" class="hover:text-blue-600">Newspaper</a>
+                <a href="tools.html" class="hover:text-blue-600">Tools</a>
+                <a href="faq.html" class="hover:text-blue-600">FAQ</a>
+                <a href="https://t.me/rozgarone" target="_blank" class="text-[#0088cc] font-bold">Telegram</a>
+            </div>
+            <p>&copy; 2026 RozgarOne. All educational study material & test series provided for student welfare and competitive preparation.</p>
+        </div>
+    </footer>
+
+    <!-- Logic Controller Script -->
+    <script>
+        let currentPrepTab = 'pdfs';
+        let currentPdfFilter = 'all';
+        let currentTestFilter = 'all';
+
+        // CBT State
+        let activeTest = null;
+        let currentQIndex = 0;
+        let userResponses = {}; // { qIndex: selectedOptionIndex }
+        let reviewFlags = {}; // { qIndex: true/false }
+        let timerInterval = null;
+        let secondsRemaining = 0;
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const urlParams = new URLSearchParams(window.location.search);
+            const tabParam = urlParams.get('tab') || localStorage.getItem('openPrepTab');
+            renderPdfs();
+            renderTests();
+            if (tabParam === 'tests') {
+                switchPrepTab('tests');
+                localStorage.removeItem('openPrepTab');
+            }
+        });
+
+        // Tab Switching
+        function switchPrepTab(tab) {
+            currentPrepTab = tab;
+            const btnPdfs = document.getElementById('tabBtnPdfs');
+            const btnTests = document.getElementById('tabBtnTests');
+            const secPdfs = document.getElementById('sectionPdfs');
+            const secTests = document.getElementById('sectionTests');
+
+            if (tab === 'pdfs') {
+                btnPdfs.className = "px-4 sm:px-6 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-2 bg-white text-blue-950 shadow-md";
+                btnTests.className = "px-4 sm:px-6 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-2 text-white/80 hover:text-white hover:bg-white/10";
+                secPdfs.classList.remove('hidden');
+                secTests.classList.add('hidden');
+            } else {
+                btnTests.className = "px-4 sm:px-6 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-2 bg-white text-blue-950 shadow-md";
+                btnPdfs.className = "px-4 sm:px-6 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-2 text-white/80 hover:text-white hover:bg-white/10";
+                secTests.classList.remove('hidden');
+                secPdfs.classList.add('hidden');
+            }
+        }
+
+        // Render PDFs
+        function renderPdfs() {
+            const container = document.getElementById('pdfGridContainer');
+            const data = (window.ROZGAR_PREP_DATA && window.ROZGAR_PREP_DATA.pdfs) ? window.ROZGAR_PREP_DATA.pdfs : [];
+            const query = (document.getElementById('pdfSearchInput')?.value || '').toLowerCase();
+
+            const filtered = data.filter(item => {
+                const matchCategory = currentPdfFilter === 'all' || item.category === currentPdfFilter;
+                const matchQuery = !query || item.title.toLowerCase().includes(query) || (item.tags || []).some(t => t.toLowerCase().includes(query));
+                return matchCategory && matchQuery;
+            });
+
+            if (filtered.length === 0) {
+                container.innerHTML = '<div class="col-span-full py-12 text-center text-xs text-neutral-400">No PDF capsules found matching your filter.</div>';
+                return;
+            }
+
+            container.innerHTML = filtered.map(item => `
+                <div class="bg-white dark:bg-[#131b2e] border border-neutral-200 dark:border-slate-800 rounded-3xl p-5 sm:p-6 flex flex-col justify-between hover:shadow-lg transition-all group">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-lg bg-blue-50 dark:bg-blue-950/50 text-blue-600 dark:text-blue-400 border border-blue-100 dark:border-blue-900/50">${item.category} Special</span>
+                            <span class="text-[11px] font-bold text-neutral-400 flex items-center gap-1"><span>📥</span> ${item.downloads}+ Downloads</span>
+                        </div>
+                        <h3 class="text-base sm:text-lg font-black text-neutral-900 dark:text-neutral-100 group-hover:text-blue-600 transition-colors leading-snug mb-3">
+                            ${item.title}
+                        </h3>
+                        <ul class="space-y-1.5 mb-5 text-xs text-neutral-600 dark:text-neutral-400">
+                            ${(item.highlights || []).slice(0, 3).map(h => `<li class="flex items-start gap-2"><span class="text-emerald-500 font-bold">✓</span> <span class="line-clamp-1">${h}</span></li>`).join('')}
+                        </ul>
+                    </div>
+
+                    <div class="pt-4 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between gap-3">
+                        <div class="text-[11px] font-semibold text-neutral-400">
+                            <span>📄 ${item.pages} Pages</span> &bull; <span>${item.file_size}</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button onclick="openPdfModal('${item.id}')" class="px-3 py-1.5 rounded-xl text-neutral-600 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-slate-800 font-bold text-xs transition-colors">
+                                👁️ Highlights
+                            </button>
+                            <a href="${item.pdf_url}" target="_blank" download class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs shadow-xs transition-all flex items-center gap-1 active:scale-95">
+                                <span>📥</span>
+                                <span>Download PDF</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function filterPdfs(cat) {
+            currentPdfFilter = cat;
+            document.querySelectorAll('.pdf-filter-btn').forEach(btn => {
+                if (btn.dataset.filter === cat) {
+                    btn.className = "pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap";
+                } else {
+                    btn.className = "pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap";
+                }
+            });
+            renderPdfs();
+        }
+
+        function handlePdfSearch() {
+            renderPdfs();
+        }
+
+        function openPdfModal(id) {
+            const data = (window.ROZGAR_PREP_DATA && window.ROZGAR_PREP_DATA.pdfs) ? window.ROZGAR_PREP_DATA.pdfs : [];
+            const item = data.find(p => p.id === id);
+            if (!item) return;
+
+            document.getElementById('modalPdfTag').innerText = item.category + ' Special Capsule';
+            document.getElementById('modalPdfTitle').innerText = item.title;
+            document.getElementById('modalPdfMeta').innerText = `${item.pages} Pages • ${item.file_size} • ${item.date}`;
+            document.getElementById('modalPdfHighlights').innerHTML = (item.highlights || []).map(h => `<li class="flex items-start gap-2"><span class="text-emerald-500 font-bold">✓</span> <span>${h}</span></li>`).join('');
+            document.getElementById('modalDownloadLink').href = item.pdf_url;
+            document.getElementById('pdfSummaryModal').classList.remove('hidden');
+        }
+
+        function closePdfModal() {
+            document.getElementById('pdfSummaryModal').classList.add('hidden');
+        }
+
+        // Render Mock Tests
+        function renderTests() {
+            const container = document.getElementById('testsGridContainer');
+            const tests = (window.ROZGAR_PREP_DATA && window.ROZGAR_PREP_DATA.mock_tests) ? window.ROZGAR_PREP_DATA.mock_tests : [];
+
+            const filtered = tests.filter(t => currentTestFilter === 'all' || t.category === currentTestFilter);
+
+            container.innerHTML = filtered.map(t => `
+                <div class="bg-white dark:bg-[#131b2e] border border-neutral-200 dark:border-slate-800 rounded-3xl p-5 sm:p-6 flex flex-col justify-between hover:shadow-lg transition-all">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 text-emerald-600 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-900/50">${t.category} CBT Mock</span>
+                            <span class="text-[11px] font-bold text-neutral-400">🔥 ${t.attempts}+ Candidates Attempted</span>
+                        </div>
+                        <h3 class="text-base sm:text-lg font-black text-neutral-900 dark:text-neutral-100 leading-snug mb-3">
+                            ${t.title}
+                        </h3>
+                        
+                        <div class="grid grid-cols-3 gap-2 p-3 rounded-2xl bg-neutral-50 dark:bg-slate-900/60 border border-neutral-100 dark:border-slate-800 text-center mb-5">
+                            <div>
+                                <span class="text-[9px] font-bold text-neutral-400 uppercase">Questions</span>
+                                <div class="text-sm font-black text-neutral-900 dark:text-neutral-100">${t.questions.length} MCQs</div>
+                            </div>
+                            <div>
+                                <span class="text-[9px] font-bold text-neutral-400 uppercase">Duration</span>
+                                <div class="text-sm font-black text-blue-600">${t.duration_minutes} Mins</div>
+                            </div>
+                            <div>
+                                <span class="text-[9px] font-bold text-neutral-400 uppercase">Max Marks</span>
+                                <div class="text-sm font-black text-emerald-600">${t.total_marks} Marks</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between gap-2">
+                        <span class="text-[11px] font-bold text-neutral-400">Marking: +${t.marks_per_question}, -${t.negative_marking}</span>
+                        <button onclick="startCbtMockTest('${t.id}')" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-black text-xs shadow-md transition-all active:scale-95 flex items-center gap-1.5 cursor-pointer">
+                            <span>🚀</span>
+                            <span>Start Free Test</span>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function filterTests(cat) {
+            currentTestFilter = cat;
+            document.querySelectorAll('.test-filter-btn').forEach(btn => {
+                if (btn.dataset.filter === cat) {
+                    btn.className = "test-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap";
+                } else {
+                    btn.className = "test-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap";
+                }
+            });
+            renderTests();
+        }
+
+        // ==========================================
+        // CBT ENGINE LOGIC
+        // ==========================================
+        function startCbtMockTest(testId) {
+            const tests = (window.ROZGAR_PREP_DATA && window.ROZGAR_PREP_DATA.mock_tests) ? window.ROZGAR_PREP_DATA.mock_tests : [];
+            activeTest = tests.find(t => t.id === testId);
+            if (!activeTest) return;
+
+            currentQIndex = 0;
+            userResponses = {};
+            reviewFlags = {};
+            secondsRemaining = activeTest.duration_minutes * 60;
+
+            document.getElementById('cbtExamTitle').innerText = activeTest.title;
+            document.getElementById('cbtExamContainer').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+
+            startTimer();
+            renderCbtQuestion();
+            renderPalette();
+        }
+
+        function startTimer() {
+            if (timerInterval) clearInterval(timerInterval);
+            updateTimerDisplay();
+
+            timerInterval = setInterval(() => {
+                secondsRemaining--;
+                updateTimerDisplay();
+
+                if (secondsRemaining <= 0) {
+                    clearInterval(timerInterval);
+                    alert('Time is up! Your mock test is being submitted automatically.');
+                    finishAndEvaluateTest();
+                }
+            }, 1000);
+        }
+
+        function updateTimerDisplay() {
+            const m = Math.floor(secondsRemaining / 60);
+            const s = secondsRemaining % 60;
+            const str = `${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+            const display = document.getElementById('cbtTimerDisplay');
+            if (display) {
+                display.innerText = str;
+                if (secondsRemaining < 120) {
+                    display.className = "text-rose-400 animate-pulse font-mono font-black";
+                }
+            }
+        }
+
+        function renderCbtQuestion() {
+            const q = activeTest.questions[currentQIndex];
+            if (!q) return;
+
+            document.getElementById('cbtQuestionNumberBadge').innerText = `Question ${currentQIndex + 1} of ${activeTest.questions.length}`;
+            document.getElementById('cbtQuestionText').innerText = q.q;
+
+            const selectedOption = userResponses[currentQIndex];
+
+            const optsContainer = document.getElementById('cbtOptionsContainer');
+            optsContainer.innerHTML = q.options.map((opt, idx) => {
+                const isSelected = selectedOption === idx;
+                return `
+                <label onclick="selectOption(${idx})" class="p-3.5 rounded-2xl border ${isSelected ? 'border-blue-500 bg-blue-500/20 text-white shadow-sm' : 'border-slate-800 bg-slate-900/60 text-slate-300 hover:bg-slate-800/80'} flex items-center gap-3.5 cursor-pointer transition-all">
+                    <div class="w-5 h-5 rounded-full border-2 ${isSelected ? 'border-blue-400 bg-blue-500' : 'border-slate-600'} flex items-center justify-center shrink-0">
+                        ${isSelected ? '<div class="w-2 h-2 rounded-full bg-white"></div>' : ''}
+                    </div>
+                    <span class="text-xs sm:text-sm font-semibold">${String.fromCharCode(65 + idx)}. ${opt}</span>
+                </label>
+                `;
+            }).join('');
+
+            // Prev / Next button state
+            document.getElementById('cbtBtnPrev').disabled = currentQIndex === 0;
+            document.getElementById('cbtBtnPrev').style.opacity = currentQIndex === 0 ? '0.4' : '1';
+
+            renderPalette();
+        }
+
+        function selectOption(idx) {
+            userResponses[currentQIndex] = idx;
+            // Unset review flag on answer if preferred, or keep
+            renderCbtQuestion();
+        }
+
+        function clearCurrentResponse() {
+            delete userResponses[currentQIndex];
+            delete reviewFlags[currentQIndex];
+            renderCbtQuestion();
+        }
+
+        function markForReviewAndNext() {
+            reviewFlags[currentQIndex] = true;
+            if (currentQIndex < activeTest.questions.length - 1) {
+                currentQIndex++;
+            }
+            renderCbtQuestion();
+        }
+
+        function navigateQuestion(delta) {
+            const newIndex = currentQIndex + delta;
+            if (newIndex >= 0 && newIndex < activeTest.questions.length) {
+                currentQIndex = newIndex;
+                renderCbtQuestion();
+            }
+        }
+
+        function jumpToQuestion(idx) {
+            currentQIndex = idx;
+            renderCbtQuestion();
+        }
+
+        function renderPalette() {
+            const total = activeTest.questions.length;
+            let answered = 0;
+            let marked = 0;
+            let notAnswered = 0;
+
+            const grid = document.getElementById('cbtPaletteGrid');
+            grid.innerHTML = activeTest.questions.map((_, idx) => {
+                const isCurrent = idx === currentQIndex;
+                const hasAnswer = userResponses.hasOwnProperty(idx);
+                const isMarked = reviewFlags[idx] === true;
+
+                let bgClass = "bg-slate-800 text-slate-400 border border-slate-700";
+
+                if (isMarked) {
+                    bgClass = "bg-purple-600 text-white border-purple-400";
+                    marked++;
+                } else if (hasAnswer) {
+                    bgClass = "bg-emerald-600 text-white border-emerald-400 font-bold";
+                    answered++;
+                } else if (idx <= currentQIndex) {
+                    bgClass = "bg-rose-600 text-white border-rose-400";
+                    notAnswered++;
+                }
+
+                return `
+                <button onclick="jumpToQuestion(${idx})" class="w-9 h-9 rounded-xl text-xs font-bold flex items-center justify-center transition-all cursor-pointer ${bgClass} ${isCurrent ? 'ring-2 ring-blue-400 ring-offset-2 ring-offset-slate-900 scale-105' : 'hover:scale-105'}">
+                    ${idx + 1}
+                </button>
+                `;
+            }).join('');
+
+            const notVisited = total - (answered + notAnswered + marked);
+            document.getElementById('countAnswered').innerText = answered;
+            document.getElementById('countNotAnswered').innerText = notAnswered;
+            document.getElementById('countMarked').innerText = marked;
+            document.getElementById('countNotVisited').innerText = Math.max(0, notVisited);
+        }
+
+        function promptSubmitTest() {
+            const answered = Object.keys(userResponses).length;
+            const total = activeTest.questions.length;
+            const remaining = total - answered;
+
+            const confirmMsg = `Exam Summary:\n\n• Answered: ${answered} / ${total}\n• Unanswered: ${remaining}\n\nAre you sure you want to finalize and submit the test?`;
+            if (confirm(confirmMsg)) {
+                finishAndEvaluateTest();
+            }
+        }
+
+        function finishAndEvaluateTest() {
+            if (timerInterval) clearInterval(timerInterval);
+
+            // Compute score
+            let correctCount = 0;
+            let wrongCount = 0;
+            let unattempted = 0;
+
+            activeTest.questions.forEach((q, idx) => {
+                if (userResponses.hasOwnProperty(idx)) {
+                    if (userResponses[idx] === q.ans) {
+                        correctCount++;
+                    } else {
+                        wrongCount++;
+                    }
+                } else {
+                    unattempted++;
+                }
+            });
+
+            const marksPositive = correctCount * (activeTest.marks_per_question || 2);
+            const marksNegative = wrongCount * (activeTest.negative_marking || 0.5);
+            const netScore = Math.max(0, marksPositive - marksNegative);
+            const attemptedTotal = correctCount + wrongCount;
+            const accuracy = attemptedTotal > 0 ? Math.round((correctCount / attemptedTotal) * 100) : 0;
+
+            // Update Result Modal
+            document.getElementById('resultScore').innerText = `${netScore.toFixed(1)} / ${activeTest.total_marks}`;
+            document.getElementById('resultAccuracy').innerText = `${accuracy}%`;
+            document.getElementById('resultCorrect').innerText = correctCount;
+            document.getElementById('resultWrong').innerText = wrongCount;
+
+            // Render detailed solutions
+            const solContainer = document.getElementById('solutionsListContainer');
+            solContainer.innerHTML = activeTest.questions.map((q, idx) => {
+                const userChoice = userResponses[idx];
+                const isCorrect = userChoice === q.ans;
+                const isSkipped = userChoice === undefined;
+
+                let statusBadge = '';
+                if (isSkipped) {
+                    statusBadge = '<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-neutral-100 dark:bg-slate-800 text-neutral-500">Skipped</span>';
+                } else if (isCorrect) {
+                    statusBadge = '<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-100 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400">Correct (+2.0)</span>';
+                } else {
+                    statusBadge = '<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-rose-100 dark:bg-rose-950/60 text-rose-600 dark:text-rose-400">Incorrect (-0.5)</span>';
+                }
+
+                return `
+                <div class="p-3.5 rounded-2xl border ${isCorrect ? 'border-emerald-200 dark:border-emerald-900/60 bg-emerald-50/20' : (isSkipped ? 'border-neutral-200 dark:border-slate-800' : 'border-rose-200 dark:border-rose-900/60 bg-rose-50/20')}">
+                    <div class="flex items-center justify-between mb-1.5">
+                        <span class="text-xs font-black text-neutral-800 dark:text-neutral-200">Q${idx + 1}.</span>
+                        ${statusBadge}
+                    </div>
+                    <p class="text-xs font-bold text-neutral-800 dark:text-neutral-200 mb-2">${q.q}</p>
+                    <div class="text-[11px] space-y-1 mb-2">
+                        <div class="text-neutral-600 dark:text-neutral-400">Your Answer: <strong class="${isCorrect ? 'text-emerald-600' : (isSkipped ? 'text-neutral-500' : 'text-rose-600')}">${isSkipped ? 'Not Attempted' : q.options[userChoice]}</strong></div>
+                        <div class="text-emerald-600 dark:text-emerald-400 font-bold">Correct Answer: <strong>${q.options[q.ans]}</strong></div>
+                    </div>
+                    ${q.explanation ? `<div class="p-2 rounded-xl bg-blue-50/50 dark:bg-slate-900/50 text-[11px] text-blue-900 dark:text-blue-300 font-medium">💡 <strong>Explanation:</strong> ${q.explanation}</div>` : ''}
+                </div>
+                `;
+            }).join('');
+
+            // Show result modal
+            document.getElementById('cbtExamContainer').classList.add('hidden');
+            document.getElementById('testResultModal').classList.remove('hidden');
+        }
+
+        function reAttemptCurrentTest() {
+            document.getElementById('testResultModal').classList.add('hidden');
+            if (activeTest) {
+                startCbtMockTest(activeTest.id);
+            }
+        }
+
+        function closeResultModal() {
+            document.getElementById('testResultModal').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+            switchPrepTab('tests');
+        }
+    </script>
+</body>
+</html>
