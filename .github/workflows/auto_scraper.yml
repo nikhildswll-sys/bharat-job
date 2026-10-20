@@ -4,6 +4,9 @@ on:
   schedule:
     # Runs automatically every 2 hours (00:00, 02:00, 04:00, etc. UTC)
     - cron: '0 */2 * * *'
+  push:
+    branches:
+      - main
   workflow_dispatch:
     # Allows you to manually trigger the scraper anytime with one click in GitHub Actions tab
 
@@ -44,3 +47,15 @@ jobs:
             git commit -m "Auto-update: New recruitment notices, admit cards, and live news [skip ci]"
             git push
           fi
+
+      - name: Deploy to Firebase Hosting
+        if: ${{ env.FIREBASE_KEY != '' }}
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: '${{ secrets.GITHUB_TOKEN }}'
+          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_ROZGARONE }}'
+          channelId: live
+          projectId: rozgarone
+        env:
+          FIREBASE_KEY: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_ROZGARONE }}
+
