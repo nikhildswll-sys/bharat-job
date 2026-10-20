@@ -3,6 +3,7 @@
  * - Uses Vector SVG Emblems & Sharp Thumbnails
  * - Renders Top Featured Jobs, Admit Cards, and Results
  * - Powers Full 4,453 Government Jobs Explorer with 24-item pagination & real-time search
+ * - Live Newspaper Section with Real Scraped News & Direct Publisher Redirect
  */
 
 (function () {
@@ -12,6 +13,9 @@
     const ITEMS_PER_PAGE = 24;
     let currentCategory = 'all';
     let currentSearchTerm = '';
+
+    let currentNewsCategory = 'top_news';
+    let newsData = null;
 
     function init() {
         if (window.BHARAT_JOBS && Array.isArray(window.BHARAT_JOBS)) {
@@ -30,7 +34,12 @@
     }
 
     function startApp() {
+        // Set dynamic metric counts for total jobs
+        const totalMetric = document.getElementById('heroTotalJobsMetric');
+        if (totalMetric) totalMetric.innerText = allJobs.length.toLocaleString();
+
         renderTopSections();
+        initNewspaper();
         initExplorer();
         bindSearch();
     }
@@ -191,6 +200,75 @@
         const resultItems = allJobs.filter(j => j.cat === 'results' || (j.status || '').toLowerCase().includes('result'));
         renderResults(resultItems);
     }
+
+    // ==========================================
+    // LIVE NEWSPAPER SECTION WITH REDIRECT
+    // ==========================================
+    function initNewspaper() {
+        if (window.BHARAT_NEWS && window.BHARAT_NEWS.categories) {
+            newsData = window.BHARAT_NEWS;
+            renderNewspaper(currentNewsCategory);
+        } else {
+            fetch('news.json')
+                .then(r => r.json())
+                .then(data => {
+                    newsData = data;
+                    renderNewspaper(currentNewsCategory);
+                })
+                .catch(err => {
+                    console.log('News fetch fallback:', err);
+                });
+        }
+    }
+
+    function renderNewspaper(category) {
+        currentNewsCategory = category;
+        const container = document.getElementById('newspaperListContainer');
+        if (!container) return;
+
+        if (!newsData || !newsData.categories || !newsData.categories[category]) {
+            container.innerHTML = '<div class="py-6 text-center text-xs text-neutral-400">Loading verified news articles...</div>';
+            return;
+        }
+
+        const items = newsData.categories[category].slice(0, 5);
+        if (items.length === 0) {
+            container.innerHTML = '<div class="py-6 text-center text-xs text-neutral-400">No news articles found in this category.</div>';
+            return;
+        }
+
+        container.innerHTML = items.map(item => {
+            const img = item.image || 'assets/news-1.svg';
+            return `
+            <a href="${item.url}" target="_blank" rel="noopener noreferrer" 
+               class="py-3 flex items-start gap-3 hover:bg-neutral-50/90 p-1.5 rounded-xl transition-all group">
+                <img src="${img}" alt="News" class="w-20 h-14 rounded-lg object-contain bg-neutral-50 shrink-0 border border-neutral-100 p-1">
+                <div class="flex-1 min-w-0">
+                    <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 line-clamp-2 leading-snug transition-colors">
+                        ${item.title}
+                    </h4>
+                    <div class="flex items-center gap-2 mt-1.5 text-[10px] text-neutral-400 font-medium">
+                        <span class="text-blue-600 font-bold bg-blue-50 px-1.5 py-0.5 rounded text-[9px] truncate max-w-[120px]">${item.source}</span>
+                        <span>&bull;</span>
+                        <span>${item.time_ago}</span>
+                        <svg class="w-3 h-3 text-neutral-300 group-hover:text-blue-600 ml-auto shrink-0 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                    </div>
+                </div>
+            </a>
+            `;
+        }).join('');
+    }
+
+    window.filterNews = function (cat) {
+        document.querySelectorAll('.news-cat-btn').forEach(btn => {
+            if (btn.id === `newsBtn_${cat}`) {
+                btn.className = 'news-cat-btn active bg-blue-600 text-white rounded-lg px-3 py-1 text-xs shrink-0 shadow-sm';
+            } else {
+                btn.className = 'news-cat-btn bg-neutral-100 text-neutral-600 hover:bg-neutral-200 rounded-lg px-2.5 py-1 text-xs shrink-0 transition-colors';
+            }
+        });
+        renderNewspaper(cat);
+    };
 
     // ==========================================
     // ALL JOBS EXPLORER & PAGINATION ENGINE
