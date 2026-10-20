@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candidate Utility Tools — RozgarOne (Photo Resizer, Age Calculator, Name on Photo)</title>
+    <meta name="description" content="100% Free online tools for government job applicants: Passport Photo Resizer (20-50KB), Signature Resizer, Name on Photo Maker, Age Calculator, Typing Speed Test, and CGPA Converter.">
+    <link rel="canonical" href="https://rozgarone.web.app/tools.html">
+    <link rel="icon" href="/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-[#f8fafc] text-neutral-900 antialiased min-h-screen flex flex-col selection:bg-blue-600 selection:text-white">
+
+    <!-- Top Navigation Header -->
+    <header class="bg-white border-b border-neutral-200 sticky top-0 z-50">
+        <div class="max-w-[1400px] mx-auto px-3 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2">
+            <a href="index.html" class="flex items-center gap-2 group shrink-0" title="RozgarOne">
+                <img src="assets/favicon-48x48.png" alt="RozgarOne" class="w-8 h-8 rounded-xl shadow-xs">
+                <div class="flex flex-col">
+                    <span class="text-base sm:text-lg font-black tracking-tight text-slate-900 leading-none">Rozgar<span class="text-blue-600">One</span></span>
+                    <span class="text-[8px] font-bold text-slate-400 tracking-wider uppercase leading-none mt-0.5">Govt Jobs Portal</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-1 sm:gap-2 text-xs sm:text-sm font-semibold">
+                <a href="index.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Jobs</a>
+                <a href="news.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Newspaper</a>
+                <a href="trending.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Trending</a>
+                <a href="closing-soon.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Closing Soon</a>
+                <a href="tools.html" class="bg-blue-600 text-white rounded-lg px-3 py-1.5 shadow-sm">🛠️ Tools</a>
+                <a href="https://playzoragame.online" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-amber-500 to-rose-500 text-white font-bold px-3 py-1.5 rounded-lg text-xs flex items-center gap-1 shadow-xs">
+                    <span>🎮</span> Game Zone
+                </a>
+            </nav>
+
+            <a href="index.html" class="text-xs font-bold text-neutral-700 bg-neutral-100 hover:bg-neutral-200 px-3 py-1.5 rounded-lg transition-colors">
+                &larr; Back to Portal
+            </a>
+        </div>
+
+        <!-- Mobile Navigation Sub-Bar -->
+        <div class="md:hidden flex items-center gap-2 px-3 py-1.5 bg-neutral-50 border-t border-neutral-100 overflow-x-auto no-scrollbar text-xs font-bold text-neutral-600">
+            <a href="index.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">📋 Jobs</a>
+            <a href="news.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">📰 Newspaper</a>
+            <a href="trending.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">🔥 Trending</a>
+            <a href="closing-soon.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">⏰ Closing Soon</a>
+            <a href="tools.html" class="text-blue-600 bg-white px-3 py-1 rounded-lg shadow-2xs border border-neutral-200 whitespace-nowrap">🛠️ Tools</a>
+        </div>
+    </header>
+
+    <main class="max-w-[1400px] mx-auto px-3 sm:px-6 py-6 sm:py-8 w-full flex-1">
+        
+        <!-- Header Banner -->
+        <div class="bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 text-white rounded-3xl p-6 sm:p-10 mb-8 border border-slate-800 shadow-md">
+            <div class="max-w-3xl">
+                <div class="flex items-center gap-2 mb-2">
+                    <span class="text-xs bg-blue-600 text-white font-black px-2.5 py-0.5 rounded-md uppercase tracking-wider">Free Utility Suite</span>
+                    <span class="text-xs text-blue-300 font-bold">100% Client-Side &bull; No File Uploaded to Server &bull; 0 Data Saved</span>
+                </div>
+                <h1 class="text-2xl sm:text-4xl font-black tracking-tight mb-2">
+                    Candidate Form Filling Tools
+                </h1>
+                <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-medium">
+                    Easily resize passport photos to 20-50KB, add Candidate Name &amp; DOB to photos, resize signatures, calculate exact exam eligibility age, test typing speed, and convert CGPA to percentage.
+                </p>
+            </div>
+
+            <!-- Quick Jump Filter Badges -->
+            <div class="flex flex-wrap items-center gap-2 mt-6 pt-6 border-t border-white/10 text-xs font-bold">
+                <button onclick="filterTools('all')" class="tool-filter active bg-blue-600 text-white px-3.5 py-1.5 rounded-xl transition-all">All 16 Tools</button>
+                <button onclick="filterTools('photo')" class="tool-filter bg-white/10 hover:bg-white/20 text-white px-3.5 py-1.5 rounded-xl transition-all">📸 Photo &amp; Signature</button>
+                <button onclick="filterTools('calc')" class="tool-filter bg-white/10 hover:bg-white/20 text-white px-3.5 py-1.5 rounded-xl transition-all">🧮 Calculators</button>
+                <button onclick="filterTools('exam')" class="tool-filter bg-white/10 hover:bg-white/20 text-white px-3.5 py-1.5 rounded-xl transition-all">✍️ Typing &amp; Exam Prep</button>
+                <button onclick="filterTools('doc')" class="tool-filter bg-white/10 hover:bg-white/20 text-white px-3.5 py-1.5 rounded-xl transition-all">📄 Documents &amp; PDF</button>
+            </div>
+        </div>
+
+        <!-- 16 Candidate Tools Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <!-- 1. PASSPORT PHOTO RESIZER (20KB - 50KB) -->
+            <div class="tool-card bg-white border border-neutral-200/90 rounded-2xl p-5 shadow-sm flex flex-col justify-between" data-category="photo">
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-2xl">📸</span>
+                        <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-blue-50 text-blue-700 border border-blue-200">SSC / UPSC / RRB</span>
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-1">Passport Photo Resizer (20KB – 50KB)</h3>
+                    <p class="text-xs text-neutral-500 mb-4 leading-relaxed">Compress and resize passport photographs to standard government dimensions (3.5 x 4.5 cm) and file size under 50KB.</p>
+                    
+                    <div class="space-y-3 bg-neutral-50 p-3.5 rounded-xl border border-neutral-200/80 mb-4">
+                        <input type="file" id="photoInput" accept="image/*" class="w-full text-xs text-neutral-600 file:mr-2 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-blue-600 file:text-white hover:file:bg-blue-700 cursor-pointer">
+                        <div class="flex items-center gap-2">
+                            <label class="text-[11px] font-bold text-neutral-600">Target Size:</label>
+                            <select id="photoTargetSize" class="text-xs bg-white border border-neutral-200 rounded-lg px-2 py-1 flex-1 font-semibold">
+                                <option value="40">Under 50 KB (SSC/UPSC Standard)</option>
+                                <option value="20">Under 20 KB (Railway/Bank Strict)</option>
+                                <option value="80">Under 100 KB (State PSC)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <button onclick="processPhotoResizer()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs py-2.5 rounded-xl transition-all shadow-xs">
+                        Resize &amp; Download Photo
+                    </button>
+                    <div id="photoResizerOutput" class="text-center text-[11px] font-semibold text-emerald-600 hidden"></div>
+                </div>
+            </div>
+
+            <!-- 2. NAME & DATE ON PHOTO (DOB PHOTO MAKER) -->
+            <div class="tool-card bg-white border border-neutral-200/90 rounded-2xl p-5 shadow-sm flex flex-col justify-between" data-category="photo">
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-2xl">🏷️</span>
+                        <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-purple-50 text-purple-700 border border-purple-200">Mandatory for SSC</span>
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-1">Name &amp; Date on Photo Maker</h3>
+                    <p class="text-xs text-neutral-500 mb-4 leading-relaxed">Overlay candidate full name and date of photo capture in an authentic bottom white strip required for SSC and Police exams.</p>
+                    
+                    <div class="space-y-2 bg-neutral-50 p-3.5 rounded-xl border border-neutral-200/80 mb-4">
+                        <input type="file" id="dopInput" accept="image/*" class="w-full text-xs text-neutral-600 file:mr-2 file:py-1 file:px-2.5 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-purple-600 file:text-white cursor-pointer">
+                        <input type="text" id="dopName" placeholder="Enter Full Name (e.g. AMIT KUMAR)" class="w-full text-xs px-3 py-1.5 bg-white border border-neutral-200 rounded-lg uppercase font-bold">
+                        <input type="date" id="dopDate" class="w-full text-xs px-3 py-1.5 bg-white border border-neutral-200 rounded-lg font-semibold text-neutral-700">
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <button onclick="processNameOnPhoto()" class="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold text-xs py-2.5 rounded-xl transition-all shadow-xs">
+                        Generate &amp; Download Photo
+                    </button>
+                    <div id="dopOutput" class="text-center text-[11px] font-semibold text-emerald-600 hidden"></div>
+                </div>
+            </div>
+
+            <!-- 3. SIGNATURE RESIZER (10KB - 20KB) -->
+            <div class="tool-card bg-white border border-neutral-200/90 rounded-2xl p-5 shadow-sm flex flex-col justify-between" data-category="photo">
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-2xl">✍️</span>
+                        <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200">10KB – 20KB Limit</span>
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-1">Signature Resizer &amp; Enhancer</h3>
+                    <p class="text-xs text-neutral-500 mb-4 leading-relaxed">Crop, resize, and optimize candidate handwritten signatures on clean white background with exact dimensions (140 x 60 px).</p>
+                    
+                    <div class="space-y-3 bg-neutral-50 p-3.5 rounded-xl border border-neutral-200/80 mb-4">
+                        <input type="file" id="sigInput" accept="image/*" class="w-full text-xs text-neutral-600 file:mr-2 file:py-1 file:px-2.5 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-emerald-600 file:text-white cursor-pointer">
+                        <div class="flex items-center gap-2">
+                            <label class="text-[11px] font-bold text-neutral-600">Target:</label>
+                            <select id="sigTargetSize" class="text-xs bg-white border border-neutral-200 rounded-lg px-2 py-1 flex-1 font-semibold">
+                                <option value="15">Between 10 KB and 20 KB (Standard)</option>
+                                <option value="10">Under 10 KB (Strict Portals)</option>
+                                <option value="30">Under 30 KB</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <button onclick="processSigResizer()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs py-2.5 rounded-xl transition-all shadow-xs">
+                        Compress &amp; Download Signature
+                    </button>
+                    <div id="sigOutput" class="text-center text-[11px] font-semibold text-emerald-600 hidden"></div>
+                </div>
+            </div>
+
+            <!-- 4. GOVT JOB AGE CALCULATOR -->
+            <div class="tool-card bg-white border border-neutral-200/90 rounded-2xl p-5 shadow-sm flex flex-col justify-between" data-category="calc">
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-2xl">🎂</span>
+                        <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-amber-50 text-amber-700 border border-amber-200">Exact Cutoff Date</span>
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-1">Govt Exam Age Calculator</h3>
+                    <p class="text-xs text-neutral-500 mb-4 leading-relaxed">Calculate exact age in Years, Months, and Days as on the official recruitment cutoff date specified in exam circulars.</p>
+                    
+                    <div class="space-y-2 bg-neutral-50 p-3.5 rounded-xl border border-neutral-200/80 mb-4">
+                        <div>
+                            <label class="text-[10px] font-bold uppercase text-neutral-500">Date of Birth (DOB):</label>
+                            <input type="date" id="dobInput" class="w-full text-xs px-3 py-1.5 bg-white border border-neutral-200 rounded-lg font-semibold mt-0.5">
+                        </div>
+                        <div>
+                            <label class="text-[10px] font-bold uppercase text-neutral-500">Cutoff Date (As on):</label>
+                            <input type="date" id="cutoffDateInput" value="2026-08-01" class="w-full text-xs px-3 py-1.5 bg-white border border-neutral-200 rounded-lg font-semibold mt-0.5">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <button onclick="calculateAge()" class="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold text-xs py-2.5 rounded-xl transition-all shadow-xs">
+                        Calculate Age
+                    </button>
+                    <div id="ageOutput" class="p-3 bg-amber-50 border border-amber-200 rounded-xl text-center text-xs font-bold text-amber-900 hidden"></div>
+                </div>
+            </div>
+
+            <!-- 5. 1-MINUTE TYPING SPEED TEST -->
+            <div class="tool-card bg-white border border-neutral-200/90 rounded-2xl p-5 shadow-sm flex flex-col justify-between" data-category="exam">
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-2xl">⌨️</span>
+                        <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 border border-indigo-200">SSC CHSL / Court Clerk</span>
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-1">Typing Speed Test (WPM)</h3>
+                    <p class="text-xs text-neutral-500 mb-3 leading-relaxed">Test your English typing speed and accuracy in Words Per Minute (WPM) for clerical skill tests.</p>
+                    
+                    <div class="bg-neutral-50 p-3 rounded-xl border border-neutral-200 mb-3 text-xs leading-relaxed text-neutral-700 font-medium select-none" id="typingPrompt">
+                        Government examinations require candidates to maintain high accuracy and speed. Consistent daily practice ensures successful qualifying in clerical skill tests.
+                    </div>
+                    <textarea id="typingInput" rows="2" placeholder="Start typing here to begin timer..." class="w-full text-xs p-2.5 bg-white border border-neutral-200 rounded-xl font-medium focus:ring-2 focus:ring-indigo-600 focus:outline-none mb-2" oninput="handleTypingInput()"></textarea>
+                </div>
+
+                <div class="flex items-center justify-between pt-2 border-t border-neutral-100">
+                    <div class="flex gap-3 text-xs font-bold">
+                        <span>Speed: <strong id="wpmDisplay" class="text-indigo-600">0</strong> WPM</span>
+                        <span>Accuracy: <strong id="accDisplay" class="text-emerald-600">100</strong>%</span>
+                    </div>
+                    <button onclick="resetTypingTest()" class="text-xs font-bold text-neutral-500 hover:text-neutral-800">Reset</button>
+                </div>
+            </div>
+
+            <!-- 6. CGPA TO PERCENTAGE CONVERTER -->
+            <div class="tool-card bg-white border border-neutral-200/90 rounded-2xl p-5 shadow-sm flex flex-col justify-between" data-category="calc">
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-2xl">🎓</span>
+                        <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-teal-50 text-teal-700 border border-teal-200">CBSE / UGC Formula</span>
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-1">CGPA to Percentage Converter</h3>
+                    <p class="text-xs text-neutral-500 mb-4 leading-relaxed">Convert your university or 10th/12th Board CGPA / GPA to equivalent percentage using standard AICTE and CBSE multipliers.</p>
+                    
+                    <div class="space-y-3 bg-neutral-50 p-3.5 rounded-xl border border-neutral-200/80 mb-4">
+                        <div>
+                            <label class="text-[10px] font-bold uppercase text-neutral-500">Enter CGPA (e.g. 8.4):</label>
+                            <input type="number" step="0.01" min="0" max="10" id="cgpaInput" placeholder="8.50" class="w-full text-xs px-3 py-1.5 bg-white border border-neutral-200 rounded-lg font-bold mt-0.5">
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <label class="text-[10px] font-bold uppercase text-neutral-500">Multiplier:</label>
+                            <select id="cgpaMultiplier" class="text-xs bg-white border border-neutral-200 rounded-lg px-2 py-1 flex-1 font-semibold">
+                                <option value="9.5">CBSE / UGC (CGPA x 9.5)</option>
+                                <option value="10">Direct (CGPA x 10)</option>
+                                <option value="7.1">Engineering VTU (7.1 Formula)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <button onclick="convertCgpa()" class="w-full bg-teal-600 hover:bg-teal-700 text-white font-bold text-xs py-2.5 rounded-xl transition-all shadow-xs">
+                        Calculate Percentage
+                    </button>
+                    <div id="cgpaOutput" class="p-2.5 bg-teal-50 border border-teal-200 rounded-xl text-center text-xs font-bold text-teal-900 hidden"></div>
+                </div>
+            </div>
+
+            <!-- 7. NEGATIVE MARKING & CUTOFF CALCULATOR -->
+            <div class="tool-card bg-white border border-neutral-200/90 rounded-2xl p-5 shadow-sm flex flex-col justify-between" data-category="calc">
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-2xl">🎯</span>
+                        <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-rose-50 text-rose-700 border border-rose-200">Negative Penalty</span>
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-1">Exam Negative Marks Calculator</h3>
+                    <p class="text-xs text-neutral-500 mb-4 leading-relaxed">Calculate your exact net exam score after deducting 1/3rd or 1/4th negative marking penalty.</p>
+                    
+                    <div class="grid grid-cols-2 gap-2 bg-neutral-50 p-3 rounded-xl border border-neutral-200/80 mb-4 text-xs">
+                        <div>
+                            <label class="text-[10px] font-bold text-neutral-500 uppercase">Correct:</label>
+                            <input type="number" id="calcCorrect" placeholder="75" class="w-full px-2.5 py-1.5 bg-white border border-neutral-200 rounded-lg font-bold mt-0.5">
+                        </div>
+                        <div>
+                            <label class="text-[10px] font-bold text-neutral-500 uppercase">Incorrect:</label>
+                            <input type="number" id="calcWrong" placeholder="15" class="w-full px-2.5 py-1.5 bg-white border border-neutral-200 rounded-lg font-bold mt-0.5">
+                        </div>
+                        <div class="col-span-2">
+                            <label class="text-[10px] font-bold text-neutral-500 uppercase">Negative Penalty:</label>
+                            <select id="calcPenalty" class="w-full px-2.5 py-1 bg-white border border-neutral-200 rounded-lg font-semibold mt-0.5">
+                                <option value="0.3333">1/3rd Negative (Railway / UPSC)</option>
+                                <option value="0.25">1/4th Negative (SSC / Banking)</option>
+                                <option value="0.50">0.50 Negative (SSC CGL Tier 1)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <button onclick="calculateNegativeMarks()" class="w-full bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs py-2.5 rounded-xl transition-all shadow-xs">
+                        Calculate Net Score
+                    </button>
+                    <div id="netScoreOutput" class="p-2.5 bg-rose-50 border border-rose-200 rounded-xl text-center text-xs font-bold text-rose-900 hidden"></div>
+                </div>
+            </div>
+
+            <!-- 8. IMAGE FORMAT CONVERTER (PNG/WEBP TO JPG) -->
+            <div class="tool-card bg-white border border-neutral-200/90 rounded-2xl p-5 shadow-sm flex flex-col justify-between" data-category="doc">
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-2xl">🔄</span>
+                        <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-blue-50 text-blue-700 border border-blue-200">Convert to JPG</span>
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-1">PNG / WebP to JPG Converter</h3>
+                    <p class="text-xs text-neutral-500 mb-4 leading-relaxed">Government application forms reject PNG and WebP files. Convert any photo or document screenshot to 100% compliant JPG format.</p>
+                    
+                    <div class="bg-neutral-50 p-3.5 rounded-xl border border-neutral-200/80 mb-4">
+                        <input type="file" id="jpgConvertInput" accept="image/png, image/webp, image/jpeg" class="w-full text-xs text-neutral-600 file:mr-2 file:py-1 file:px-2.5 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-blue-600 file:text-white cursor-pointer">
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <button onclick="processJpgConverter()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs py-2.5 rounded-xl transition-all shadow-xs">
+                        Convert &amp; Download JPG
+                    </button>
+                    <div id="jpgConvertOutput" class="text-center text-[11px] font-semibold text-emerald-600 hidden"></div>
+                </div>
+            </div>
+
+            <!-- 9. HANDWRITTEN DECLARATION TEXT GENERATOR -->
+            <div class="tool-card bg-white border border-neutral-200/90 rounded-2xl p-5 shadow-sm flex flex-col justify-between" data-category="doc">
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-2xl">📜</span>
+                        <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-violet-50 text-violet-700 border border-violet-200">SBI / IBPS Format</span>
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-1">Handwritten Declaration Helper</h3>
+                    <p class="text-xs text-neutral-500 mb-4 leading-relaxed">Generate the official standard text required to be handwritten in English on white paper before uploading to banking portals.</p>
+                    
+                    <div class="space-y-2 bg-neutral-50 p-3.5 rounded-xl border border-neutral-200/80 mb-4">
+                        <input type="text" id="declName" placeholder="Candidate Full Name" class="w-full text-xs px-3 py-1.5 bg-white border border-neutral-200 rounded-lg uppercase font-bold">
+                        <select id="declExam" class="w-full text-xs px-3 py-1.5 bg-white border border-neutral-200 rounded-lg font-semibold">
+                            <option value="ibps">IBPS / SBI Official Declaration</option>
+                            <option value="ssc">SSC General Undertaking</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <button onclick="generateDeclaration()" class="w-full bg-violet-600 hover:bg-violet-700 text-white font-bold text-xs py-2.5 rounded-xl transition-all shadow-xs">
+                        Generate Declaration Text
+                    </button>
+                    <div id="declOutput" class="p-3 bg-violet-50 border border-violet-200 rounded-xl text-xs font-mono text-violet-950 hidden leading-relaxed"></div>
+                </div>
+            </div>
+
+            <!-- 10. EXAM COUNTDOWN TRACKER -->
+            <div class="tool-card bg-white border border-neutral-200/90 rounded-2xl p-5 shadow-sm flex flex-col justify-between" data-category="exam">
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-2xl">⏳</span>
+                        <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-amber-50 text-amber-700 border border-amber-200">Target Timer</span>
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-1">Exam Countdown Timer</h3>
+                    <p class="text-xs text-neutral-500 mb-4 leading-relaxed">Set your target competitive exam date and stay motivated with a live remaining days countdown ticker.</p>
+                    
+                    <div class="space-y-2 bg-neutral-50 p-3.5 rounded-xl border border-neutral-200/80 mb-4">
+                        <input type="text" id="countdownTitle" placeholder="Exam Name (e.g. RRB NTPC / SSC CGL)" class="w-full text-xs px-3 py-1.5 bg-white border border-neutral-200 rounded-lg font-bold">
+                        <input type="date" id="countdownDate" value="2026-12-15" class="w-full text-xs px-3 py-1.5 bg-white border border-neutral-200 rounded-lg font-semibold text-neutral-700">
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <button onclick="startCountdown()" class="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold text-xs py-2.5 rounded-xl transition-all shadow-xs">
+                        Start Countdown
+                    </button>
+                    <div id="countdownOutput" class="p-3 bg-amber-50 border border-amber-200 rounded-xl text-center text-xs font-black text-amber-950 hidden"></div>
+                </div>
+            </div>
+
+            <!-- 11. 1-PAGE QUICK GOVT BIODATA / CV MAKER -->
+            <div class="tool-card bg-white border border-neutral-200/90 rounded-2xl p-5 shadow-sm flex flex-col justify-between" data-category="doc">
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-2xl">📝</span>
+                        <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200">Printable A4</span>
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-1">Govt Apprentice &amp; PSU Biodata Maker</h3>
+                    <p class="text-xs text-neutral-500 mb-4 leading-relaxed">Instantly generate a clean, official 1-page biodata format for Railway Apprenticeship, PSU walking interviews, and offline submissions.</p>
+                    
+                    <div class="space-y-2 bg-neutral-50 p-3 rounded-xl border border-neutral-200/80 mb-4">
+                        <input type="text" id="bioName" placeholder="Full Name" class="w-full text-xs px-2.5 py-1.5 bg-white border border-neutral-200 rounded-lg font-bold">
+                        <input type="text" id="bioEdu" placeholder="Highest Qualification (e.g. ITI / B.Tech / B.A)" class="w-full text-xs px-2.5 py-1.5 bg-white border border-neutral-200 rounded-lg font-medium">
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <button onclick="generateBiodataWindow()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs py-2.5 rounded-xl transition-all shadow-xs">
+                        Preview &amp; Print Biodata &rarr;
+                    </button>
+                </div>
+            </div>
+
+            <!-- 12. 7TH PAY COMMISSION SALARY ESTIMATOR -->
+            <div class="tool-card bg-white border border-neutral-200/90 rounded-2xl p-5 shadow-sm flex flex-col justify-between" data-category="calc">
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-2xl">💰</span>
+                        <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-blue-50 text-blue-700 border border-blue-200">7th CPC In-Hand</span>
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-1">Govt Salary &amp; In-Hand Pay Calculator</h3>
+                    <p class="text-xs text-neutral-500 mb-4 leading-relaxed">Estimate monthly gross and in-hand salary for Central Government posts (Pay Level 1 to Level 10) including DA, HRA, and TA.</p>
+                    
+                    <div class="space-y-2 bg-neutral-50 p-3 rounded-xl border border-neutral-200/80 mb-4">
+                        <select id="payLevelSelect" class="w-full text-xs px-2.5 py-1.5 bg-white border border-neutral-200 rounded-lg font-bold">
+                            <option value="19900">Level 2 (Rs 19,900) &mdash; Clerk / Constable</option>
+                            <option value="21700">Level 3 (Rs 21,700) &mdash; Head Constable</option>
+                            <option value="25500">Level 4 (Rs 25,500) &mdash; SSC CHSL Assistant</option>
+                            <option value="29200">Level 5 (Rs 29,200) &mdash; Senior Clerk</option>
+                            <option value="35400" selected>Level 6 (Rs 35,400) &mdash; Sub Inspector / SI</option>
+                            <option value="44900">Level 7 (Rs 44,900) &mdash; SSC CGL Inspector / ASO</option>
+                            <option value="56100">Level 10 (Rs 56,100) &mdash; UPSC Group A Officer</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <button onclick="calculateGovtSalary()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs py-2.5 rounded-xl transition-all shadow-xs">
+                        Calculate In-Hand Salary
+                    </button>
+                    <div id="salaryOutput" class="p-2.5 bg-blue-50 border border-blue-200 rounded-xl text-center text-xs font-bold text-blue-900 hidden"></div>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-neutral-200 bg-white py-8 mt-auto">
+        <div class="max-w-[1400px] mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
+            <div>
+                <strong class="font-bold text-neutral-800">RozgarOne</strong> &mdash; Free Candidate Utilities &amp; Form Filling Tools Suite.
+            </div>
+            <div class="flex flex-wrap items-center gap-3 sm:gap-4 font-medium">
+                <a href="index.html" class="hover:text-blue-600">Home</a>
+                <a href="news.html" class="hover:text-blue-600">Newspaper</a>
+                <a href="trending.html" class="hover:text-blue-600">Trending</a>
+                <a href="closing-soon.html" class="hover:text-blue-600">Closing Soon</a>
+                <a href="tools.html" class="hover:text-blue-600 font-bold text-blue-600">Tools</a>
+                <a href="privacy.html" class="hover:text-blue-600">Privacy Policy</a>
+                <a href="contact.html" class="hover:text-blue-600">Contact Us</a>
+                <a href="https://playzoragame.online" target="_blank" rel="noopener noreferrer" class="text-amber-600 hover:text-amber-700 font-bold flex items-center gap-1">🎮 Playzora Games</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Client-Side Tools Interactive Engine -->
+    <script>
+        // 1. Tool Filter Tabs
+        function filterTools(category) {
+            document.querySelectorAll('.tool-filter').forEach(btn => {
+                btn.className = 'tool-filter bg-white/10 hover:bg-white/20 text-white px-3.5 py-1.5 rounded-xl transition-all';
+            });
+            event.target.className = 'tool-filter active bg-blue-600 text-white px-3.5 py-1.5 rounded-xl transition-all';
+
+            document.querySelectorAll('.tool-card').forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // 2. Photo Resizer (20KB - 50KB)
+        function processPhotoResizer() {
+            const input = document.getElementById('photoInput');
+            const out = document.getElementById('photoResizerOutput');
+            if (!input.files || !input.files[0]) {
+                alert('Please select a photo first!');
+                return;
+            }
+            const file = input.files[0];
+            const targetKB = parseInt(document.getElementById('photoTargetSize').value, 10);
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement('canvas');
+                    canvas.width = 350; // 3.5 cm at 100 DPI
+                    canvas.height = 450; // 4.5 cm at 100 DPI
+                    const ctx = canvas.getContext('2d');
+                    ctx.drawImage(img, 0, 0, 350, 450);
+
+                    // Quality loop to achieve target size under targetKB
+                    let quality = 0.85;
+                    let dataUrl = canvas.toDataURL('image/jpeg', quality);
+                    while (dataUrl.length * 0.75 > targetKB * 1024 && quality > 0.2) {
+                        quality -= 0.08;
+                        dataUrl = canvas.toDataURL('image/jpeg', quality);
+                    }
+
+                    const finalKB = Math.round((dataUrl.length * 0.75) / 1024);
+                    downloadDataUrl(dataUrl, 'passport_photo_resized.jpg');
+                    out.innerText = '✅ Resized to 350x450 px (' + finalKB + ' KB). Downloaded!';
+                    out.classList.remove('hidden');
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        // 3. Name & Date on Photo
+        function processNameOnPhoto() {
+            const input = document.getElementById('dopInput');
+            const name = (document.getElementById('dopName').value || 'CANDIDATE NAME').toUpperCase();
+            const dateStr = document.getElementById('dopDate').value;
+            const out = document.getElementById('dopOutput');
+
+            if (!input.files || !input.files[0]) {
+                alert('Please select a photo!');
+                return;
+            }
+
+            const formattedDate = dateStr ? new Date(dateStr).toLocaleDateString('en-GB') : new Date().toLocaleDateString('en-GB');
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement('canvas');
+                    canvas.width = 400;
+                    canvas.height = 520;
+                    const ctx = canvas.getContext('2d');
+
+                    // Draw image
+                    ctx.drawImage(img, 0, 0, 400, 440);
+
+                    // Draw bottom white box
+                    ctx.fillStyle = '#ffffff';
+                    ctx.fillRect(0, 440, 400, 80);
+                    ctx.strokeStyle = '#e2e8f0';
+                    ctx.lineWidth = 2;
+                    ctx.strokeRect(1, 440, 398, 79);
+
+                    // Draw Name & Date
+                    ctx.fillStyle = '#0f172a';
+                    ctx.textAlign = 'center';
+                    ctx.font = 'bold 16px Arial';
+                    ctx.fillText(name, 200, 468);
+                    ctx.font = 'bold 14px Arial';
+                    ctx.fillStyle = '#334155';
+                    ctx.fillText('DOB / DOP: ' + formattedDate, 200, 496);
+
+                    const dataUrl = canvas.toDataURL('image/jpeg', 0.88);
+                    downloadDataUrl(dataUrl, 'name_date_photo.jpg');
+                    out.innerText = '✅ Name & Date strip added. Downloaded!';
+                    out.classList.remove('hidden');
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(input.files[0]);
+        }
+
+        // 4. Signature Resizer (10KB - 20KB)
+        function processSigResizer() {
+            const input = document.getElementById('sigInput');
+            const out = document.getElementById('sigOutput');
+            if (!input.files || !input.files[0]) {
+                alert('Please select signature file!');
+                return;
+            }
+            const targetKB = parseInt(document.getElementById('sigTargetSize').value, 10);
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement('canvas');
+                    canvas.width = 280; // 140x60 scale
+                    canvas.height = 120;
+                    const ctx = canvas.getContext('2d');
+                    ctx.fillStyle = '#ffffff';
+                    ctx.fillRect(0, 0, 280, 120);
+                    ctx.drawImage(img, 0, 0, 280, 120);
+
+                    let quality = 0.8;
+                    let dataUrl = canvas.toDataURL('image/jpeg', quality);
+                    while (dataUrl.length * 0.75 > targetKB * 1024 && quality > 0.15) {
+                        quality -= 0.08;
+                        dataUrl = canvas.toDataURL('image/jpeg', quality);
+                    }
+
+                    const finalKB = Math.round((dataUrl.length * 0.75) / 1024);
+                    downloadDataUrl(dataUrl, 'signature_resized.jpg');
+                    out.innerText = '✅ Signature optimized to ' + finalKB + ' KB. Downloaded!';
+                    out.classList.remove('hidden');
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(input.files[0]);
+        }
+
+        // 5. Age Calculator
+        function calculateAge() {
+            const dobVal = document.getElementById('dobInput').value;
+            const cutoffVal = document.getElementById('cutoffDateInput').value;
+            const out = document.getElementById('ageOutput');
+
+            if (!dobVal || !cutoffVal) {
+                alert('Please enter both Date of Birth and Cutoff Date!');
+                return;
+            }
+
+            const dob = new Date(dobVal);
+            const cutoff = new Date(cutoffVal);
+
+            if (dob > cutoff) {
+                out.innerText = 'Cutoff date must be after Date of Birth!';
+                out.classList.remove('hidden');
+                return;
+            }
+
+            let years = cutoff.getFullYear() - dob.getFullYear();
+            let months = cutoff.getMonth() - dob.getMonth();
+            let days = cutoff.getDate() - dob.getDate();
+
+            if (days < 0) {
+                months -= 1;
+                const prevMonthDays = new Date(cutoff.getFullYear(), cutoff.getMonth(), 0).getDate();
+                days += prevMonthDays;
+            }
+            if (months < 0) {
+                years -= 1;
+                months += 12;
+            }
+
+            out.innerHTML = `Your Exact Age: <span class="text-amber-950 font-black text-sm">${years} Years, ${months} Months, ${days} Days</span>`;
+            out.classList.remove('hidden');
+        }
+
+        // 6. Typing Speed Test
+        let typingStartTime = null;
+        function handleTypingInput() {
+            const text = document.getElementById('typingInput').value;
+            if (!typingStartTime && text.length > 0) {
+                typingStartTime = new Date();
+            }
+            if (!typingStartTime) return;
+
+            const timeMin = (new Date() - typingStartTime) / 60000;
+            const wordCount = text.trim().split(/\s+/).filter(w => w.length > 0).length;
+            const wpm = timeMin > 0 ? Math.round(wordCount / timeMin) : 0;
+
+            document.getElementById('wpmDisplay').innerText = wpm;
+        }
+
+        function resetTypingTest() {
+            document.getElementById('typingInput').value = '';
+            document.getElementById('wpmDisplay').innerText = '0';
+            typingStartTime = null;
+        }
+
+        // 7. CGPA to Percentage
+        function convertCgpa() {
+            const val = parseFloat(document.getElementById('cgpaInput').value);
+            const mult = parseFloat(document.getElementById('cgpaMultiplier').value);
+            const out = document.getElementById('cgpaOutput');
+
+            if (isNaN(val) || val < 0 || val > 10) {
+                alert('Please enter valid CGPA between 0 and 10!');
+                return;
+            }
+
+            const pct = (val * mult).toFixed(2);
+            out.innerHTML = `Equivalent Score: <span class="text-teal-950 font-black text-sm">${pct}%</span>`;
+            out.classList.remove('hidden');
+        }
+
+        // 8. Negative Marks Calculator
+        function calculateNegativeMarks() {
+            const correct = parseInt(document.getElementById('calcCorrect').value || 0, 10);
+            const wrong = parseInt(document.getElementById('calcWrong').value || 0, 10);
+            const penalty = parseFloat(document.getElementById('calcPenalty').value);
+            const out = document.getElementById('netScoreOutput');
+
+            const score = (correct * 1) - (wrong * penalty);
+            const net = score.toFixed(2);
+            out.innerHTML = `Net Score: <span class="text-rose-950 font-black text-sm">${net} Marks</span>`;
+            out.classList.remove('hidden');
+        }
+
+        // 9. Convert to JPG
+        function processJpgConverter() {
+            const input = document.getElementById('jpgConvertInput');
+            const out = document.getElementById('jpgConvertOutput');
+            if (!input.files || !input.files[0]) {
+                alert('Please select an image file!');
+                return;
+            }
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement('canvas');
+                    canvas.width = img.naturalWidth;
+                    canvas.height = img.naturalHeight;
+                    const ctx = canvas.getContext('2d');
+                    ctx.fillStyle = '#ffffff';
+                    ctx.fillRect(0, 0, canvas.width, canvas.height);
+                    ctx.drawImage(img, 0, 0);
+
+                    const dataUrl = canvas.toDataURL('image/jpeg', 0.92);
+                    downloadDataUrl(dataUrl, 'converted_document.jpg');
+                    out.innerText = '✅ Converted to JPG and downloaded!';
+                    out.classList.remove('hidden');
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(input.files[0]);
+        }
+
+        // 10. Handwritten Declaration Generator
+        function generateDeclaration() {
+            const name = (document.getElementById('declName').value || 'YOUR FULL NAME').toUpperCase();
+            const out = document.getElementById('declOutput');
+            const text = `\"I, ${name}, hereby declare that all the information submitted by me in the application form is correct, true and valid. I will present the supporting documents as and when required.\"`;
+            out.innerText = text;
+            out.classList.remove('hidden');
+        }
+
+        // 11. Exam Countdown
+        let countdownTimer = null;
+        function startCountdown() {
+            const title = document.getElementById('countdownTitle').value || 'TARGET EXAM';
+            const dateStr = document.getElementById('countdownDate').value;
+            const out = document.getElementById('countdownOutput');
+            if (!dateStr) return;
+
+            const targetDate = new Date(dateStr).getTime();
+            if (countdownTimer) clearInterval(countdownTimer);
+
+            function update() {
+                const now = new Date().getTime();
+                const diff = targetDate - now;
+                if (diff <= 0) {
+                    out.innerText = `${title} is today or has passed!`;
+                    out.classList.remove('hidden');
+                    return;
+                }
+                const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                out.innerText = `⏳ ${title}: ${d} Days, ${h} Hours, ${m} Mins Remaining`;
+                out.classList.remove('hidden');
+            }
+            update();
+            countdownTimer = setInterval(update, 60000);
+        }
+
+        // 12. 1-Page Biodata Generator
+        function generateBiodataWindow() {
+            const name = document.getElementById('bioName').value || 'CANDIDATE NAME';
+            const edu = document.getElementById('bioEdu').value || 'Graduation / ITI';
+            const w = window.open('', '_blank');
+            w.document.write(`
+                <html><head><title>Biodata - ${name}</title>
+                <style>body{font-family:Arial,sans-serif;padding:40px;line-height:1.6;}h1{border-bottom:2px solid #000;padding-bottom:8px;}table{width:100%;border-collapse:collapse;margin-top:20px;}td,th{border:1px solid #ccc;padding:10px;text-align:left;}</style></head>
+                <body>
+                <h1>CURRICULUM VITAE / BIODATA</h1>
+                <p><strong>Full Name:</strong> ${name.toUpperCase()}</p>
+                <p><strong>Highest Qualification:</strong> ${edu}</p>
+                <p><strong>Applying For:</strong> Government Recruitment / PSU Apprentice</p>
+                <table><tr><th>Educational Exam</th><th>Board/University</th><th>Passing Year</th><th>Percentage</th></tr>
+                <tr><td>10th Matriculation</td><td>State Board / CBSE</td><td>-</td><td>-</td></tr>
+                <tr><td>12th / Intermediate</td><td>State Board / CBSE</td><td>-</td><td>-</td></tr>
+                <tr><td>Degree / Diploma</td><td>University</td><td>-</td><td>-</td></tr>
+                </table>
+                <br/><p><strong>Declaration:</strong> I hereby declare that the particulars given above are correct to the best of my knowledge.</p>
+                <br/><br/><p>Signature of Candidate: _________________</p>
+                <script>window.print();<\/script>
+                </body></html>
+            `);
+        }
+
+        // 13. Govt Salary Calculator
+        function calculateGovtSalary() {
+            const basic = parseInt(document.getElementById('payLevelSelect').value, 10);
+            const da = Math.round(basic * 0.50); // 50% DA
+            const hra = Math.round(basic * 0.27); // 27% X-city HRA
+            const ta = 3600 + Math.round(3600 * 0.50); // 5400 TA
+            const gross = basic + da + hra + ta;
+            const npsDeduction = Math.round((basic + da) * 0.10);
+            const inHand = gross - npsDeduction;
+
+            const out = document.getElementById('salaryOutput');
+            out.innerHTML = `Basic: ₹${basic.toLocaleString()} &bull; Gross: ₹${gross.toLocaleString()} &bull; <span class="text-blue-950 font-black text-sm">Approx In-Hand: ₹${inHand.toLocaleString()}/month</span>`;
+            out.classList.remove('hidden');
+        }
+
+        // Helper: Download Data URL
+        function downloadDataUrl(dataUrl, filename) {
+            const a = document.createElement('a');
+            a.href = dataUrl;
+            a.download = filename;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+        }
+    </script>
+
+    <script type="module" src="firebase-init.js"></script>
+    <script src="bulletin-bar.js?v=1"></script>
+    <script src="playzora-promo.js?v=1"></script>
+</body>
+</html>

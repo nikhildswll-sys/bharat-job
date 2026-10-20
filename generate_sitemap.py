@@ -8,9 +8,16 @@ def generate_sitemap():
 
     urls = [
         (f'{base_url}/', '1.0', 'hourly'),
+        (f'{base_url}/news.html', '0.9', 'hourly'),
         (f'{base_url}/trending.html', '0.9', 'daily'),
         (f'{base_url}/closing-soon.html', '0.9', 'daily'),
-        (f'{base_url}/mobile-preview.html', '0.8', 'weekly'),
+        (f'{base_url}/tools.html', '0.9', 'weekly'),
+        (f'{base_url}/faq.html', '0.8', 'monthly'),
+        (f'{base_url}/privacy.html', '0.7', 'monthly'),
+        (f'{base_url}/terms.html', '0.7', 'monthly'),
+        (f'{base_url}/disclaimer.html', '0.7', 'monthly'),
+        (f'{base_url}/contact.html', '0.7', 'monthly'),
+        (f'{base_url}/mobile-preview.html', '0.6', 'monthly'),
     ]
 
     post_files = glob.glob('frontend/posts/*.html')
