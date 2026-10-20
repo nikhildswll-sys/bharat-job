@@ -38,6 +38,13 @@ jobs:
         run: |
           python scrape_incremental.py
 
+      - name: Broadcast New Jobs to Telegram Channel
+        run: |
+          python telegram_poster.py
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+
       - name: Commit and Push Changes If Any
         run: |
           git config --global user.name "github-actions[bot]"
