@@ -179,7 +179,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script src="news_data.js?v=20261020_9"></script>
+    <script src="news_data.js?v=20261020_11"></script>
     <script>
         let currentCat = 'all';
         let currentQuery = '';
@@ -257,7 +257,7 @@
             });
             renderArticles();
         if (getAllArticles().length === 0) {
-            fetch('news.json?v=20261020_9')
+            fetch('news.json?v=20261020_11')
                 .then(r => r.json())
                 .then(data => {
                     window.BHARAT_NEWS = data;
