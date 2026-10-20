@@ -10,14 +10,18 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
         body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
         .hero-banner {
-            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.95) 45%, rgba(255, 255, 255, 0.4) 75%, rgba(255, 255, 255, 0.1) 100%), url('assets/hero-banner.jpg');
+            background-color: #ffffff;
+            background-image: linear-gradient(to right, #ffffff 42%, rgba(255, 255, 255, 0.88) 65%, rgba(255, 255, 255, 0.25) 100%), url('assets/hero-banner.jpg');
             background-size: cover;
             background-position: right center;
+            background-repeat: no-repeat;
         }
         @media (max-width: 768px) {
             .hero-banner {
-                background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.96) 60%, rgba(255, 255, 255, 0.8) 100%), url('assets/hero-banner.jpg');
+                background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.96) 60%, rgba(255, 255, 255, 0.85) 100%), url('assets/hero-banner.jpg');
             }
         }
     </style>
@@ -122,19 +126,6 @@
                             <button onclick="triggerSearch()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-6 py-2.5 rounded-xl text-xs sm:text-sm transition-colors shadow-sm shrink-0">
                                 Search
                             </button>
-                        </div>
-                        <!-- Custom Hero Graphic Banner (Placed right below search bar) -->
-                        <div class="my-4 max-w-lg overflow-hidden rounded-2xl border border-neutral-200/90 shadow-sm relative group bg-gradient-to-r from-blue-50 to-indigo-50">
-                            <img src="assets/hero-illustration.jpg" alt="Government Recruitment Portal" class="w-full h-36 sm:h-44 object-cover object-center group-hover:scale-[1.01] transition-transform duration-300">
-                            <div class="absolute inset-0 bg-gradient-to-t from-black/65 via-black/15 to-transparent flex items-end p-3.5">
-                                <div class="text-white">
-                                    <div class="flex items-center gap-1.5">
-                                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                                        <span class="text-[10px] font-black uppercase tracking-wider bg-blue-600/90 px-2 py-0.5 rounded-md shadow-xs">Official &amp; Verified Portal</span>
-                                    </div>
-                                    <p class="text-xs sm:text-sm font-bold mt-1 drop-shadow text-white">4,453+ Active Recruitment Notifications &amp; Direct Official PDF Links</p>
-                                </div>
-                            </div>
                         </div>
 
                         <!-- Quick Horizontal Category Pills Bar -->

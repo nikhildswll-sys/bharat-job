@@ -242,16 +242,16 @@
             return `
             <a href="${item.url}" target="_blank" rel="noopener noreferrer" 
                class="py-3 flex items-start gap-3 hover:bg-neutral-50/90 p-1.5 rounded-xl transition-all group">
-                <img src="${img}" alt="News" class="w-20 h-14 rounded-lg object-contain bg-neutral-50 shrink-0 border border-neutral-100 p-1">
+                <img src="${img}" alt="News" class="w-14 h-14 rounded-xl object-contain bg-neutral-50 shrink-0 border border-neutral-200/80 p-2">
                 <div class="flex-1 min-w-0">
                     <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 line-clamp-2 leading-snug transition-colors">
                         ${item.title}
                     </h4>
-                    <div class="flex items-center gap-2 mt-1.5 text-[10px] text-neutral-400 font-medium">
-                        <span class="text-blue-600 font-bold bg-blue-50 px-1.5 py-0.5 rounded text-[9px] truncate max-w-[120px]">${item.source}</span>
+                    <div class="flex items-center gap-2 mt-2 text-[10px] text-neutral-400 font-medium">
+                        <span class="text-blue-600 font-bold bg-blue-50 border border-blue-100 px-2 py-0.5 rounded-md text-[9px] truncate max-w-[120px]">${item.source}</span>
                         <span>&bull;</span>
                         <span>${item.time_ago}</span>
-                        <svg class="w-3 h-3 text-neutral-300 group-hover:text-blue-600 ml-auto shrink-0 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        <svg class="w-3.5 h-3.5 text-neutral-300 group-hover:text-blue-600 ml-auto shrink-0 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                     </div>
                 </div>
             </a>
