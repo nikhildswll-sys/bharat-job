@@ -4,9 +4,6 @@ on:
   schedule:
     # Runs automatically every 2 hours (00:00, 02:00, 04:00, etc. UTC)
     - cron: '0 */2 * * *'
-  push:
-    branches:
-      - main
   workflow_dispatch:
     # Allows you to manually trigger the scraper anytime with one click in GitHub Actions tab
 
@@ -26,6 +23,11 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
 
       - name: Install Dependencies
         run: |
@@ -49,13 +51,6 @@ jobs:
           fi
 
       - name: Deploy to Firebase Hosting
-        if: ${{ env.FIREBASE_KEY != '' }}
-        uses: FirebaseExtended/action-hosting-deploy@v0
-        with:
-          repoToken: '${{ secrets.GITHUB_TOKEN }}'
-          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_ROZGARONE }}'
-          channelId: live
-          projectId: rozgarone
+        run: npx --yes firebase-tools deploy --only hosting --project rozgarone-98695 --token "$FIREBASE_TOKEN"
         env:
-          FIREBASE_KEY: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_ROZGARONE }}
-
+          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
