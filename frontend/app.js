@@ -242,7 +242,7 @@
             return `
             <a href="${item.url}" target="_blank" rel="noopener noreferrer" 
                class="py-3 flex items-start gap-3 hover:bg-neutral-50/90 p-1.5 rounded-xl transition-all group">
-                <img src="${img}" alt="News" class="w-14 h-14 rounded-xl object-contain bg-neutral-50 shrink-0 border border-neutral-200/80 p-2">
+                <img src="${img}" alt="News Photo" class="w-16 h-14 rounded-xl object-cover bg-neutral-100 shrink-0 border border-neutral-200 shadow-2xs">
                 <div class="flex-1 min-w-0">
                     <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 line-clamp-2 leading-snug transition-colors">
                         ${item.title}
