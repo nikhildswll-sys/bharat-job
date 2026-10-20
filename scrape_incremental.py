@@ -18,6 +18,8 @@ import time
 
 from scraper.parser import parse_post_details
 import scrape_real_news
+import scrape_answer_keys
+import scrape_syllabus
 import generate_all
 import generate_sitemap
 
@@ -118,8 +120,19 @@ def run_incremental_update():
 
     if not found_links:
         print("[OK] No new postings found. All jobs are up-to-date!")
-        # Still refresh live news
-        scrape_real_news.scrape_all_real_news()
+        # Still refresh live news, answer keys & syllabus
+        try:
+            scrape_real_news.scrape_all_real_news()
+        except Exception as e:
+            print("[-] News error:", e)
+        try:
+            scrape_answer_keys.scrape_answer_keys()
+        except Exception as e:
+            print("[-] Answer keys error:", e)
+        try:
+            scrape_syllabus.scrape_syllabus()
+        except Exception as e:
+            print("[-] Syllabus error:", e)
         return False
 
     # Scrape each new posting
@@ -189,8 +202,19 @@ def run_incremental_update():
 
         generate_sitemap.generate_sitemap()
 
-    # Refresh news
-    scrape_real_news.scrape_all_real_news()
+    # Refresh news, answer keys & syllabus
+    try:
+        scrape_real_news.scrape_all_real_news()
+    except Exception as e:
+        print("[-] News error:", e)
+    try:
+        scrape_answer_keys.scrape_answer_keys()
+    except Exception as e:
+        print("[-] Answer keys error:", e)
+    try:
+        scrape_syllabus.scrape_syllabus()
+    except Exception as e:
+        print("[-] Syllabus error:", e)
     print("[OK] Incremental update complete!")
     return newly_added > 0
 

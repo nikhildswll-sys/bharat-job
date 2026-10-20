@@ -490,6 +490,14 @@
                     if (!pscKeywords.some(w => title.includes(w) || org.includes(w))) {
                         return false;
                     }
+                } else if (currentCategory === 'answer_keys' || currentCategory === 'answer_key') {
+                    if (!(c === 'answer_keys' || title.includes('answer key') || title.includes('response sheet') || title.includes('objection'))) {
+                        return false;
+                    }
+                } else if (currentCategory === 'syllabus') {
+                    if (!(c === 'syllabus' || title.includes('syllabus') || title.includes('exam pattern'))) {
+                        return false;
+                    }
                 } else if (currentCategory === 'teaching') {
                     const teachKeywords = ['teach', 'tet', 'ctet', 'uptet', 'stet', 'pgt', 'tgt', 'prt', 'professor', 'kvs', 'nvs', 'faculty'];
                     if (!teachKeywords.some(w => title.includes(w) || org.includes(w))) {
