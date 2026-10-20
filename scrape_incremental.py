@@ -13,6 +13,8 @@ import json
 import requests
 from bs4 import BeautifulSoup
 from urllib.parse import urlparse
+import random
+import time
 
 from scraper.parser import parse_post_details
 import scrape_real_news
@@ -22,10 +24,32 @@ BASE_DIR = os.path.abspath(os.path.dirname(__file__))
 DATA_DIR = os.path.join(BASE_DIR, "data")
 MASTER_INDEX_FILE = os.path.join(DATA_DIR, "master_index.json")
 
-HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
-}
+# Rotating pool of modern realistic browser User-Agents
+USER_AGENTS = [
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36 Edg/127.0.0.0",
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.15",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:129.0) Gecko/20100101 Firefox/129.0",
+    "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1",
+    "Mozilla/5.0 (Linux; Android 14; SM-S918B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.6533.103 Mobile Safari/537.36"
+]
+
+def get_stealth_headers():
+    return {
+        "User-Agent": random.choice(USER_AGENTS),
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9,hi;q=0.8",
+        "Accept-Encoding": "gzip, deflate, br",
+        "Referer": "https://www.google.com/",
+        "Sec-Ch-Ua": '"Not/A)Brand";v="8", "Chromium";v="128", "Google Chrome";v="128"',
+        "Sec-Ch-Ua-Mobile": "?0",
+        "Sec-Ch-Ua-Platform": '"Windows"',
+        "Sec-Fetch-Dest": "document",
+        "Sec-Fetch-Mode": "navigate",
+        "Sec-Fetch-Site": "cross-site",
+        "Sec-Fetch-User": "?1",
+        "Upgrade-Insecure-Requests": "1"
+    }
 
 def clean_text_field(s):
     if not s: return ""
@@ -51,7 +75,7 @@ def run_incremental_update():
 
     # Fetch homepage to find latest job links
     try:
-        resp = requests.get("https://www.sarkariresult.com", headers=HEADERS, timeout=12)
+        resp = requests.get("https://www.sarkariresult.com", headers=get_stealth_headers(), timeout=12)
         resp.raise_for_status()
     except Exception as e:
         print(f"[-] Could not reach source portal: {e}")
@@ -104,7 +128,9 @@ def run_incremental_update():
         url = it["url"]
         try:
             print(f"  [+] Scraping new post: {slug}...")
-            post_resp = requests.get(url, headers=HEADERS, timeout=10)
+            # Human jitter delay to avoid triggering anti-bot rate limits
+            time.sleep(random.uniform(1.2, 2.8))
+            post_resp = requests.get(url, headers=get_stealth_headers(), timeout=10)
             if post_resp.status_code == 200:
                 parsed_data = parse_post_details(post_resp.text, url, "latest_jobs")
                 if parsed_data and parsed_data.get("title"):
