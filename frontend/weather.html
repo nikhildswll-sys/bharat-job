@@ -1,0 +1,1285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India Live Weather &amp; Air Quality Index (AQI) Portal — State &amp; District Wise | RozgarOne</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Check real-time Weather Forecast and Air Quality Index (AQI, PM2.5, PM10) across all Indian States and Districts (Delhi, UP, Bihar, Rajasthan, MP, Maharashtra). Live GPS auto-detect, 7-day forecast & candidate exam travel advisories.">
+    <meta name="keywords" content="live aqi india, air quality index delhi, weather today lucknow, patna aqi today, pm2.5 pm10 live, exam travel weather advisory, rozgarone weather">
+    <link rel="canonical" href="https://rozgarone.web.app/weather.html">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0284c7">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="India Live Weather &amp; Air Quality Index (AQI) Hub — RozgarOne">
+    <meta property="og:description" content="Real-time Air Quality & Weather for 28 States & 750+ Districts. 1-Click GPS detect, PM2.5 meter, 7-day forecast & physical test advisories.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rozgarone.web.app/weather.html">
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="assets/logo-icon.svg">
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48x48.png">
+
+    <!-- Dark Mode Anti-Flicker & Theme Init -->
+    <script>
+        (function() {
+            var t = localStorage.getItem('rozgar_theme');
+            if (t === 'dark' || (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        })();
+    </script>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { darkMode: 'class' };
+    </script>
+    <link rel="stylesheet" href="assets/dark-mode.css">
+    <script src="assets/theme.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-[#f8fafc] dark:bg-[#0b1120] text-slate-900 dark:text-slate-100 antialiased min-h-screen flex flex-col selection:bg-sky-500 selection:text-white">
+
+    <!-- Include 3-Slide Top Bar -->
+    <script src="market_data.js" defer></script>
+    <script src="assets/market-ticker.js" defer></script>
+
+    <!-- Top Navigation Header -->
+    <header class="bg-white dark:bg-[#0f172a] border-b border-slate-200 dark:border-slate-800 sticky top-0 z-40 w-full transition-colors shadow-xs">
+        <div class="max-w-[1400px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+            
+            <!-- Logo -->
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="flex items-center gap-2.5 group shrink-0" title="RozgarOne">
+                    <img src="assets/favicon-48x48.png" alt="RozgarOne Logo" class="w-8 h-8 rounded-xl shadow-xs group-hover:scale-105 transition-transform">
+                    <div class="flex flex-col">
+                        <span class="text-lg font-black tracking-tight text-slate-900 dark:text-white leading-none">
+                            Rozgar<span class="text-sky-500">One</span>
+                        </span>
+                        <span class="text-[8px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider leading-none mt-0.5">Live Weather &amp; AQI</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex items-center gap-1.5 ml-4 text-xs font-semibold">
+                    <a href="index.html" class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Jobs</a>
+                    <a href="state-jobs.html" class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">🏛️ State Jobs</a>
+                    <a href="weather.html" class="bg-sky-500 text-white px-3 py-1.5 rounded-lg font-bold shadow-xs">🌦️ Weather &amp; AQI</a>
+                    <a href="market.html" class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">📈 Stock Market</a>
+                    <a href="fuel.html" class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">⛽ Petrol &amp; Diesel</a>
+                    <a href="gold-silver.html" class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">🪙 Gold &amp; Silver</a>
+                    <a href="prep.html" class="text-indigo-600 dark:text-indigo-400 font-bold px-3 py-1.5 rounded-lg hover:bg-indigo-50 dark:hover:bg-indigo-950/40 transition-colors flex items-center gap-1">⚡ Prep</a>
+                    <a href="news.html" class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">News</a>
+                </nav>
+            </div>
+
+            <!-- Header Actions -->
+            <div class="flex items-center gap-2">
+                <!-- Theme Toggle -->
+                <button id="themeToggleBtn" type="button" class="p-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors border border-slate-200 dark:border-slate-800" title="Toggle Theme" aria-label="Toggle Theme">
+                    <svg class="w-4 h-4 hidden dark:block text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z"/></svg>
+                    <svg class="w-4 h-4 block dark:hidden text-slate-700" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Scrollable Bar -->
+        <div class="md:hidden flex items-center gap-2 px-3 py-2 border-t border-slate-100 dark:border-slate-800/60 overflow-x-auto no-scrollbar text-xs font-semibold bg-slate-50/80 dark:bg-slate-900/40">
+            <a href="index.html" class="px-2.5 py-1 rounded-md text-slate-600 dark:text-slate-300 shrink-0">Jobs</a>
+            <a href="weather.html" class="px-2.5 py-1 rounded-md bg-sky-500 text-white shrink-0 font-bold">🌦️ Weather</a>
+            <a href="market.html" class="px-2.5 py-1 rounded-md text-slate-600 dark:text-slate-300 shrink-0">📈 Market</a>
+            <a href="fuel.html" class="px-2.5 py-1 rounded-md text-slate-600 dark:text-slate-300 shrink-0">⛽ Petrol</a>
+            <a href="gold-silver.html" class="px-2.5 py-1 rounded-md text-slate-600 dark:text-slate-300 shrink-0">🪙 Gold</a>
+            <a href="state-jobs.html" class="px-2.5 py-1 rounded-md text-slate-600 dark:text-slate-300 shrink-0">🏛️ State</a>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-[1400px] mx-auto px-4 sm:px-6 py-6 sm:py-8 flex-1 w-full space-y-8">
+        
+        <!-- Hero Header -->
+        <div class="relative overflow-hidden rounded-3xl bg-gradient-to-r from-sky-950 via-slate-900 to-indigo-950 text-white p-6 sm:p-10 shadow-xl border border-sky-900/40">
+            <div class="relative z-10 max-w-3xl">
+                
+                <div class="flex items-center gap-3 mb-4 flex-wrap">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-500/20 text-xs font-bold text-sky-400 border border-sky-500/30 backdrop-blur-md">
+                        <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+                        <span>Satellite &amp; Ground Station Live Sync</span>
+                    </div>
+                    <span class="text-xs font-mono text-slate-400">
+                        All 28 States &amp; 750+ Districts
+                    </span>
+                </div>
+
+                <h1 class="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight mb-3">
+                    India Live Weather &amp; <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-teal-300 to-emerald-400">Air Quality Index (AQI)</span>
+                </h1>
+                
+                <p class="text-slate-300 text-xs sm:text-sm font-medium leading-relaxed max-w-2xl mb-6">
+                    Real-time Air Quality (PM2.5, PM10), temperature, 7-day forecast &amp; student physical fitness &amp; exam travel advisories. 100% free, automated updates.
+                </p>
+
+                <!-- Search & GPS Toolbar -->
+                <div class="space-y-3">
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 bg-slate-900/90 p-2 sm:p-2.5 rounded-2xl border border-slate-700/60 shadow-lg">
+                        
+                        <!-- GPS 1-Click Detect -->
+                        <button id="btnGpsDetect" type="button" class="flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-sky-600 to-blue-600 hover:from-sky-500 hover:to-blue-500 text-white font-black text-xs transition-all active:scale-95 shrink-0 shadow-md">
+                            <span>📍</span>
+                            <span>Detect My GPS</span>
+                        </button>
+
+                        <div class="h-6 w-px bg-slate-700 hidden sm:block"></div>
+
+                        <!-- State Select Dropdown -->
+                        <select id="stateSelect" class="bg-slate-800 text-slate-100 text-xs font-bold px-3 py-2.5 rounded-xl border border-slate-700 focus:outline-none focus:border-sky-500 shrink-0 cursor-pointer">
+                            <option value="">-- Choose State / UT --</option>
+                        </select>
+
+                        <!-- District / City Select Dropdown -->
+                        <select id="districtSelect" class="bg-slate-800 text-slate-100 text-xs font-bold px-3 py-2.5 rounded-xl border border-slate-700 focus:outline-none focus:border-sky-500 shrink-0 cursor-pointer flex-1">
+                            <option value="">-- Select City / District --</option>
+                        </select>
+
+                        <!-- Refresh Button -->
+                        <button id="btnRefresh" type="button" class="p-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700 transition-colors flex items-center justify-center shrink-0" title="Refresh Live Data">
+                            <svg id="refreshSpinner" class="w-4 h-4 transition-transform duration-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                        </button>
+                    </div>
+
+                    <!-- Instant Search Bar for any custom village / town -->
+                    <div class="relative">
+                        <div class="flex items-center bg-slate-900/60 rounded-xl border border-slate-800 px-3 py-1.5 text-xs">
+                            <span class="text-slate-400 mr-2">🔍</span>
+                            <input id="citySearchInput" type="text" placeholder="Or type any Indian city, town, or pin code (e.g. Prayagraj, Muzaffarpur, Kota, Ayodhya, Siliguri)..." class="bg-transparent text-white placeholder-slate-400 focus:outline-none w-full text-xs font-semibold">
+                            <div id="searchLoading" class="hidden text-[10px] text-sky-400 font-bold shrink-0">Searching...</div>
+                        </div>
+                        <!-- Search Suggestions Dropdown -->
+                        <div id="searchResultsDropdown" class="hidden absolute left-0 right-0 top-full mt-1 bg-slate-900 border border-slate-700 rounded-xl shadow-2xl p-1 z-50 max-h-60 overflow-y-auto"></div>
+                    </div>
+                </div>
+
+                <!-- Popular Quick Hubs -->
+                <div class="mt-4 flex items-center gap-1.5 flex-wrap text-[11px] font-bold">
+                    <span class="text-slate-400">Quick Exam Hubs:</span>
+                    <button type="button" class="quick-city-pill px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-sky-600 text-slate-200 hover:text-white transition-colors" data-lat="28.6139" data-lon="77.2090" data-name="New Delhi" data-state="Delhi">New Delhi</button>
+                    <button type="button" class="quick-city-pill px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-sky-600 text-slate-200 hover:text-white transition-colors" data-lat="26.8467" data-lon="80.9462" data-name="Lucknow" data-state="Uttar Pradesh">Lucknow</button>
+                    <button type="button" class="quick-city-pill px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-sky-600 text-slate-200 hover:text-white transition-colors" data-lat="25.5941" data-lon="85.1376" data-name="Patna" data-state="Bihar">Patna</button>
+                    <button type="button" class="quick-city-pill px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-sky-600 text-slate-200 hover:text-white transition-colors" data-lat="26.9124" data-lon="75.7873" data-name="Jaipur" data-state="Rajasthan">Jaipur</button>
+                    <button type="button" class="quick-city-pill px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-sky-600 text-slate-200 hover:text-white transition-colors" data-lat="25.4358" data-lon="81.8463" data-name="Prayagraj" data-state="Uttar Pradesh">Prayagraj</button>
+                    <button type="button" class="quick-city-pill px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-sky-600 text-slate-200 hover:text-white transition-colors" data-lat="23.2599" data-lon="77.4126" data-name="Bhopal" data-state="Madhya Pradesh">Bhopal</button>
+                    <button type="button" class="quick-city-pill px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-sky-600 text-slate-200 hover:text-white transition-colors" data-lat="19.0760" data-lon="72.8777" data-name="Mumbai" data-state="Maharashtra">Mumbai</button>
+                    <button type="button" class="quick-city-pill px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-sky-600 text-slate-200 hover:text-white transition-colors" data-lat="22.5726" data-lon="88.3639" data-name="Kolkata" data-state="West Bengal">Kolkata</button>
+                    <button type="button" class="quick-city-pill px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-sky-600 text-slate-200 hover:text-white transition-colors" data-lat="30.7333" data-lon="76.7794" data-name="Chandigarh" data-state="Punjab/Haryana">Chandigarh</button>
+                    <button type="button" class="quick-city-pill px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-sky-600 text-slate-200 hover:text-white transition-colors" data-lat="12.9716" data-lon="77.5946" data-name="Bengaluru" data-state="Karnataka">Bengaluru</button>
+                </div>
+
+            </div>
+            
+            <!-- Atmospheric Gradient Ambient Decoration -->
+            <div class="absolute -right-16 -top-16 w-80 h-80 rounded-full bg-sky-500/10 blur-3xl pointer-events-none"></div>
+            <div class="absolute right-32 bottom-0 w-64 h-64 rounded-full bg-indigo-500/10 blur-2xl pointer-events-none"></div>
+        </div>
+
+        <!-- Location & Status Ribbon -->
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 p-4 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 shadow-xs">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-sky-50 dark:bg-sky-950/40 text-sky-600 dark:text-sky-400 flex items-center justify-center font-black text-lg border border-sky-200 dark:border-sky-800/40 shrink-0">
+                    📍
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <h2 id="activeCityName" class="text-base sm:text-lg font-black text-slate-900 dark:text-white leading-none">New Delhi</h2>
+                        <span id="activeStateName" class="text-xs font-bold text-slate-500 dark:text-slate-400">National Capital Territory</span>
+                        <span id="gpsActiveBadge" class="hidden text-[9px] font-black uppercase px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30">GPS Auto-Detected</span>
+                    </div>
+                    <div class="flex items-center gap-2 mt-1 text-[11px] text-slate-400">
+                        <span id="activeCoords">Lat: 28.61° N, Lon: 77.21° E</span>
+                        <span>•</span>
+                        <span id="lastUpdatedTime">Updated: Just now</span>
+                    </div>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 w-full sm:w-auto justify-end">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-[11px] font-bold text-slate-700 dark:text-slate-300">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                    <span>Live Satellite Stream Active</span>
+                </span>
+            </div>
+        </div>
+
+        <!-- MAIN 3-CARD DASHBOARD -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            
+            <!-- CARD 1: Air Quality Index (AQI) Meter (Span 6) -->
+            <div class="lg:col-span-6 rounded-3xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 p-6 shadow-sm flex flex-col justify-between">
+                <div>
+                    <!-- Header -->
+                    <div class="flex items-center justify-between pb-4 border-b border-slate-100 dark:border-slate-800/80 mb-5">
+                        <div class="flex items-center gap-2.5">
+                            <span class="text-xl">🫁</span>
+                            <div>
+                                <h3 class="font-black text-slate-900 dark:text-white text-base">Air Quality Index (AQI)</h3>
+                                <p class="text-[11px] text-slate-500 dark:text-slate-400">Real-time National Ambient Air Quality Standard</p>
+                            </div>
+                        </div>
+                        <span id="aqiStatusBadge" class="px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-amber-500/20 text-amber-600 dark:text-amber-400 border border-amber-500/30">
+                            Loading...
+                        </span>
+                    </div>
+
+                    <!-- AQI Number & Meter Gauge -->
+                    <div class="flex flex-col sm:flex-row items-center justify-between gap-6 py-2">
+                        <div class="text-center sm:text-left">
+                            <div class="flex items-baseline gap-2 justify-center sm:justify-start">
+                                <span id="aqiValue" class="text-5xl sm:text-6xl font-black text-slate-900 dark:text-white tracking-tight">--</span>
+                                <span class="text-xs font-bold text-slate-400 uppercase">US AQI</span>
+                            </div>
+                            <p id="aqiCategoryDesc" class="text-xs font-bold text-slate-600 dark:text-slate-300 mt-1 max-w-xs">
+                                Calculating air quality level...
+                            </p>
+                        </div>
+
+                        <!-- Visual Gauge Bar Strip -->
+                        <div class="w-full sm:w-56 space-y-2">
+                            <div class="flex justify-between text-[10px] font-bold text-slate-400">
+                                <span>0 Good</span>
+                                <span>100</span>
+                                <span>200</span>
+                                <span>300+ Severe</span>
+                            </div>
+                            <div class="w-full h-3 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden relative">
+                                <div class="absolute inset-0 bg-gradient-to-r from-emerald-500 via-amber-400 via-orange-500 via-red-500 to-purple-800 opacity-60"></div>
+                                <div id="aqiPointerBar" class="h-full bg-white dark:bg-slate-900 border-2 border-slate-900 dark:border-white rounded-full transition-all duration-700 w-2 absolute top-0" style="left: 40%;"></div>
+                            </div>
+                            <div id="aqiRecommendation" class="text-[10px] font-semibold text-slate-500 dark:text-slate-400 text-center">
+                                Fetching health guidance...
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pollutants Grid -->
+                    <div class="mt-6 pt-5 border-t border-slate-100 dark:border-slate-800/80">
+                        <span class="text-[10px] font-black uppercase tracking-wider text-slate-400 block mb-3">Key Air Pollutants Breakdown</span>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-center">
+                            
+                            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
+                                <div class="text-[10px] font-bold text-slate-400">PM2.5</div>
+                                <div id="valPm25" class="text-base font-black text-slate-900 dark:text-white mt-0.5">--</div>
+                                <div class="text-[9px] text-slate-500">µg/m³</div>
+                            </div>
+
+                            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
+                                <div class="text-[10px] font-bold text-slate-400">PM10</div>
+                                <div id="valPm10" class="text-base font-black text-slate-900 dark:text-white mt-0.5">--</div>
+                                <div class="text-[9px] text-slate-500">µg/m³</div>
+                            </div>
+
+                            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
+                                <div class="text-[10px] font-bold text-slate-400">NO₂ (Nitrogen)</div>
+                                <div id="valNo2" class="text-base font-black text-slate-900 dark:text-white mt-0.5">--</div>
+                                <div class="text-[9px] text-slate-500">µg/m³</div>
+                            </div>
+
+                            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
+                                <div class="text-[10px] font-bold text-slate-400">CO (Carbon)</div>
+                                <div id="valCo" class="text-base font-black text-slate-900 dark:text-white mt-0.5">--</div>
+                                <div class="text-[9px] text-slate-500">µg/m³</div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer Pill -->
+                <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between text-[11px] text-slate-400">
+                    <span>Standard: Central Pollution Control Board (CPCB)</span>
+                    <span class="text-sky-500 font-bold">100% Real-time</span>
+                </div>
+            </div>
+
+            <!-- CARD 2: Current Weather & Temperature (Span 6) -->
+            <div class="lg:col-span-6 rounded-3xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 p-6 shadow-sm flex flex-col justify-between">
+                <div>
+                    <!-- Header -->
+                    <div class="flex items-center justify-between pb-4 border-b border-slate-100 dark:border-slate-800/80 mb-5">
+                        <div class="flex items-center gap-2.5">
+                            <span class="text-xl">🌡️</span>
+                            <div>
+                                <h3 class="font-black text-slate-900 dark:text-white text-base">Current Weather Condition</h3>
+                                <p class="text-[11px] text-slate-500 dark:text-slate-400">Live Temperature, Wind &amp; Humidity</p>
+                            </div>
+                        </div>
+                        <span id="weatherConditionPill" class="px-3 py-1 rounded-xl text-xs font-black bg-sky-50 dark:bg-sky-950/40 text-sky-600 dark:text-sky-400 border border-sky-200 dark:border-sky-800/40">
+                            Loading...
+                        </span>
+                    </div>
+
+                    <!-- Temp & Weather Icon -->
+                    <div class="flex flex-col sm:flex-row items-center justify-between gap-6 py-2">
+                        <div class="flex items-center gap-4">
+                            <div id="weatherIconLarge" class="text-5xl sm:text-6xl animate-bounce" style="animation-duration: 3s;">
+                                ☀️
+                            </div>
+                            <div>
+                                <div class="flex items-baseline gap-1">
+                                    <span id="currentTemp" class="text-5xl sm:text-6xl font-black text-slate-900 dark:text-white tracking-tight">--</span>
+                                    <span class="text-2xl font-bold text-slate-500">°C</span>
+                                </div>
+                                <p id="weatherTextDesc" class="text-xs font-bold text-slate-600 dark:text-slate-300 mt-1">
+                                    Fetching current climate...
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="text-center sm:text-right space-y-1">
+                            <div class="text-xs text-slate-400 font-semibold">Feels Like: <b id="valFeelsLike" class="text-slate-900 dark:text-white font-black text-sm">--°C</b></div>
+                            <div class="text-xs text-slate-400 font-semibold">Today Range: <b id="valTempRange" class="text-slate-900 dark:text-white font-black text-sm">-- / --°C</b></div>
+                            <div class="text-xs text-slate-400 font-semibold">Rain Chance: <b id="valRainProb" class="text-blue-500 font-black text-sm">--%</b></div>
+                        </div>
+                    </div>
+
+                    <!-- Weather Metrics Grid -->
+                    <div class="mt-6 pt-5 border-t border-slate-100 dark:border-slate-800/80">
+                        <span class="text-[10px] font-black uppercase tracking-wider text-slate-400 block mb-3">Atmospheric Parameters</span>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-center">
+                            
+                            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
+                                <div class="text-[10px] font-bold text-slate-400">💧 Humidity</div>
+                                <div id="valHumidity" class="text-base font-black text-slate-900 dark:text-white mt-0.5">--</div>
+                                <div class="text-[9px] text-slate-500">Relative %</div>
+                            </div>
+
+                            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
+                                <div class="text-[10px] font-bold text-slate-400">💨 Wind Speed</div>
+                                <div id="valWind" class="text-base font-black text-slate-900 dark:text-white mt-0.5">--</div>
+                                <div class="text-[9px] text-slate-500">km/h</div>
+                            </div>
+
+                            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
+                                <div class="text-[10px] font-bold text-slate-400">🌧️ Rainfall</div>
+                                <div id="valPrecip" class="text-base font-black text-slate-900 dark:text-white mt-0.5">--</div>
+                                <div class="text-[9px] text-slate-500">mm</div>
+                            </div>
+
+                            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
+                                <div class="text-[10px] font-bold text-slate-400">🧭 Visibility/Condition</div>
+                                <div id="valConditionSummary" class="text-base font-black text-slate-900 dark:text-white mt-0.5">Clear</div>
+                                <div class="text-[9px] text-slate-500">Normal</div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer Pill -->
+                <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between text-[11px] text-slate-400">
+                    <span>Source: Open-Meteo High-Resolution Model</span>
+                    <span class="text-emerald-500 font-bold">Updated Hourly</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- CARD 3: Candidate Exam Travel & Physical Fitness Advisory (Span 12) -->
+        <section class="rounded-3xl bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-950 border border-indigo-900/40 p-6 sm:p-8 text-white shadow-xl">
+            <div class="flex items-center gap-2.5 mb-5 pb-3 border-b border-indigo-900/60">
+                <span class="text-2xl">📋</span>
+                <div>
+                    <h3 class="text-lg sm:text-xl font-black tracking-tight">
+                        RozgarOne Candidate &amp; Exam Travel Advisory
+                    </h3>
+                    <p class="text-xs text-indigo-300">
+                        Tailored health and commute guidance for competitive exam aspirants, morning physical test runners, and long-distance travelers.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                
+                <!-- Fitness Advisory -->
+                <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-2 text-xs font-black text-amber-400 mb-2">
+                            <span>🏃</span>
+                            <span>Morning Physical PST / PET Running</span>
+                        </div>
+                        <p id="advPhysicalRunning" class="text-xs text-slate-300 leading-relaxed font-medium">
+                            Assessing air quality for morning 1600m / 5km runs.
+                        </p>
+                    </div>
+                    <div id="advPhysicalBadge" class="mt-3 text-[10px] font-black uppercase px-2.5 py-1 rounded-lg bg-slate-800 text-slate-400 w-fit">
+                        Status Pending
+                    </div>
+                </div>
+
+                <!-- Travel & Fog Advisory -->
+                <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-2 text-xs font-black text-sky-400 mb-2">
+                            <span>🚆</span>
+                            <span>Exam Center Commute &amp; Visibility</span>
+                        </div>
+                        <p id="advExamTravel" class="text-xs text-slate-300 leading-relaxed font-medium">
+                            Evaluating travel delay risks due to fog, mist or rain for train &amp; bus travel to examination centres.
+                        </p>
+                    </div>
+                    <div id="advTravelBadge" class="mt-3 text-[10px] font-black uppercase px-2.5 py-1 rounded-lg bg-slate-800 text-slate-400 w-fit">
+                        Status Pending
+                    </div>
+                </div>
+
+                <!-- General Public Mask & Health -->
+                <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-2 text-xs font-black text-rose-400 mb-2">
+                            <span>😷</span>
+                            <span>Mask &amp; Health Protection Protocol</span>
+                        </div>
+                        <p id="advHealthMask" class="text-xs text-slate-300 leading-relaxed font-medium">
+                            Determining whether an N95 protective mask is needed for outdoor study, coaching commutes, or travel.
+                        </p>
+                    </div>
+                    <div id="advMaskBadge" class="mt-3 text-[10px] font-black uppercase px-2.5 py-1 rounded-lg bg-slate-800 text-slate-400 w-fit">
+                        Status Pending
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 7-DAY EXTENDED FORECAST STRIP -->
+        <section class="space-y-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <span class="w-2.5 h-5 rounded bg-sky-500 inline-block"></span>
+                    <h2 class="text-lg sm:text-xl font-black text-slate-900 dark:text-white tracking-tight">
+                        7-Day Weather Forecast (साप्ताहिक मौसम पूर्वानुमान)
+                    </h2>
+                </div>
+                <span class="text-xs font-bold text-slate-400">High / Low Temperature &amp; Rain Probability</span>
+            </div>
+
+            <div id="forecastGrid" class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-7 gap-3">
+                <!-- Populated dynamically -->
+                <div class="col-span-full py-8 text-center text-slate-400 text-xs font-bold">
+                    Loading 7-Day Forecast...
+                </div>
+            </div>
+        </section>
+
+        <!-- LIVE STATE CAPITALS COMPARISON TABLE -->
+        <section class="space-y-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <span class="w-2.5 h-5 rounded bg-teal-500 inline-block"></span>
+                    <h2 class="text-lg sm:text-xl font-black text-slate-900 dark:text-white tracking-tight">
+                        Major Indian State Capitals Live Air Quality &amp; Climate Comparison
+                    </h2>
+                </div>
+                <span class="text-xs font-bold text-slate-400">Live Ground Comparison</span>
+            </div>
+
+            <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827]">
+                <table class="w-full text-left text-xs text-slate-700 dark:text-slate-300">
+                    <thead class="bg-slate-50 dark:bg-slate-800/80 text-slate-500 uppercase text-[10px] font-bold border-b border-slate-200 dark:border-slate-800">
+                        <tr>
+                            <th class="py-3 px-4">City &amp; State</th>
+                            <th class="py-3 px-4">Live Temperature</th>
+                            <th class="py-3 px-4">Current Weather</th>
+                            <th class="py-3 px-4">US AQI Level</th>
+                            <th class="py-3 px-4">Air Quality Category</th>
+                            <th class="py-3 px-4 text-right">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="comparisonTableBody" class="divide-y divide-slate-100 dark:divide-slate-800/60 font-semibold">
+                        <!-- Populated dynamically -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- EDUCATIONAL AQI SCALE GUIDE -->
+        <section class="p-6 rounded-3xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 space-y-4">
+            <div class="flex items-center gap-2">
+                <span class="w-2.5 h-5 rounded bg-amber-500 inline-block"></span>
+                <h3 class="text-base sm:text-lg font-black text-slate-900 dark:text-white tracking-tight">
+                    Understanding National Air Quality Index (NAQI / CPCB Standards)
+                </h3>
+            </div>
+
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                The Air Quality Index (AQI) transforms complex air quality data of multiple pollutants into a single number (index value), nomenclature, and color code. Here is how CPCB and US-EPA categorize air quality:
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 text-xs">
+                
+                <div class="p-3 rounded-2xl bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800/50">
+                    <div class="font-black text-emerald-600 dark:text-emerald-400 text-sm">0 – 50</div>
+                    <div class="font-bold text-slate-900 dark:text-white mt-1">Good (अच्छा)</div>
+                    <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-1">Minimal impact. Ideal for running and outdoor physical sports.</div>
+                </div>
+
+                <div class="p-3 rounded-2xl bg-yellow-50 dark:bg-yellow-950/30 border border-yellow-200 dark:border-yellow-800/50">
+                    <div class="font-black text-yellow-600 dark:text-yellow-400 text-sm">51 – 100</div>
+                    <div class="font-bold text-slate-900 dark:text-white mt-1">Moderate (संतोषजनक)</div>
+                    <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-1">Minor breathing discomfort to unusually sensitive people.</div>
+                </div>
+
+                <div class="p-3 rounded-2xl bg-orange-50 dark:bg-orange-950/30 border border-orange-200 dark:border-orange-800/50">
+                    <div class="font-black text-orange-600 dark:text-orange-400 text-sm">101 – 200</div>
+                    <div class="font-bold text-slate-900 dark:text-white mt-1">Poor (मध्यम)</div>
+                    <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-1">Breathing discomfort to people with asthma, heart disease.</div>
+                </div>
+
+                <div class="p-3 rounded-2xl bg-red-50 dark:bg-red-950/30 border border-red-200 dark:border-red-800/50">
+                    <div class="font-black text-red-600 dark:text-red-400 text-sm">201 – 300</div>
+                    <div class="font-bold text-slate-900 dark:text-white mt-1">Very Poor (खराब)</div>
+                    <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-1">Respiratory illness on prolonged exposure. Avoid strenuous cardio.</div>
+                </div>
+
+                <div class="p-3 rounded-2xl bg-purple-50 dark:bg-purple-950/30 border border-purple-200 dark:border-purple-800/50">
+                    <div class="font-black text-purple-600 dark:text-purple-400 text-sm">301 – 400</div>
+                    <div class="font-bold text-slate-900 dark:text-white mt-1">Severe (बहुत खराब)</div>
+                    <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-1">Affects healthy people and seriously impacts those with existing diseases.</div>
+                </div>
+
+                <div class="p-3 rounded-2xl bg-rose-50 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-800/50">
+                    <div class="font-black text-rose-700 dark:text-rose-400 text-sm">401 – 500+</div>
+                    <div class="font-bold text-slate-900 dark:text-white mt-1">Hazardous (गंभीर)</div>
+                    <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-1">Emergency warning. Entire population is likely to be affected. Wear N95.</div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white dark:bg-[#0f172a] border-t border-slate-200 dark:border-slate-800 py-8 transition-colors mt-auto">
+        <div class="max-w-[1400px] mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
+            <div class="flex items-center gap-2">
+                <span class="font-bold text-slate-900 dark:text-white">RozgarOne</span>
+                <span>• Live India Weather &amp; AQI Hub</span>
+            </div>
+            <div class="flex items-center gap-4 font-semibold flex-wrap">
+                <a href="index.html" class="hover:text-sky-500">Jobs</a>
+                <a href="state-jobs.html" class="hover:text-sky-500">State Jobs</a>
+                <a href="weather.html" class="text-sky-500 font-bold">Weather &amp; AQI</a>
+                <a href="market.html" class="hover:text-sky-500">Stock Market</a>
+                <a href="fuel.html" class="hover:text-sky-500">Petrol &amp; Diesel</a>
+                <a href="gold-silver.html" class="hover:text-sky-500">Gold &amp; Silver</a>
+                <a href="news.html" class="hover:text-sky-500">News</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Comprehensive Weather & AQI Client Script -->
+    <script>
+        (function() {
+            // Master Database of Indian States & Districts
+            const INDIA_STATES_DATA = {
+                "Delhi / NCR": [
+                    { name: "New Delhi", lat: 28.6139, lon: 77.2090 },
+                    { name: "North Delhi", lat: 28.7041, lon: 77.1025 },
+                    { name: "South Delhi", lat: 28.4817, lon: 77.1873 },
+                    { name: "Noida", lat: 28.5355, lon: 77.3910 },
+                    { name: "Greater Noida", lat: 28.4744, lon: 77.5040 },
+                    { name: "Ghaziabad", lat: 28.6692, lon: 77.4538 },
+                    { name: "Gurugram", lat: 28.4595, lon: 77.0266 },
+                    { name: "Faridabad", lat: 28.4089, lon: 77.3178 }
+                ],
+                "Uttar Pradesh": [
+                    { name: "Lucknow", lat: 26.8467, lon: 80.9462 },
+                    { name: "Kanpur", lat: 26.4499, lon: 80.3319 },
+                    { name: "Prayagraj (Allahabad)", lat: 25.4358, lon: 81.8463 },
+                    { name: "Varanasi", lat: 25.3176, lon: 82.9739 },
+                    { name: "Agra", lat: 27.1767, lon: 78.0081 },
+                    { name: "Meerut", lat: 28.9845, lon: 77.7064 },
+                    { name: "Gorakhpur", lat: 26.7606, lon: 83.3732 },
+                    { name: "Bareilly", lat: 28.3670, lon: 79.4304 },
+                    { name: "Aligarh", lat: 27.8974, lon: 78.0880 },
+                    { name: "Moradabad", lat: 28.8386, lon: 78.7733 },
+                    { name: "Jhansi", lat: 25.4484, lon: 78.5685 },
+                    { name: "Ayodhya", lat: 26.7922, lon: 82.1998 },
+                    { name: "Mathura", lat: 27.4924, lon: 77.6737 },
+                    { name: "Saharanpur", lat: 29.9678, lon: 77.5457 }
+                ],
+                "Bihar": [
+                    { name: "Patna", lat: 25.5941, lon: 85.1376 },
+                    { name: "Gaya", lat: 24.7914, lon: 85.0002 },
+                    { name: "Bhagalpur", lat: 25.2425, lon: 86.9842 },
+                    { name: "Muzaffarpur", lat: 26.1209, lon: 85.3647 },
+                    { name: "Darbhanga", lat: 26.1542, lon: 85.8918 },
+                    { name: "Purnia", lat: 25.7771, lon: 87.4753 },
+                    { name: "Begusarai", lat: 25.4182, lon: 86.1272 },
+                    { name: "Arrah (Bhojpur)", lat: 25.5560, lon: 84.6603 },
+                    { name: "Chapra (Saran)", lat: 25.7848, lon: 84.7274 },
+                    { name: "Nalanda (Bihar Sharif)", lat: 25.1982, lon: 85.5149 },
+                    { name: "Motihari (Champaran)", lat: 26.6469, lon: 84.9089 }
+                ],
+                "Rajasthan": [
+                    { name: "Jaipur", lat: 26.9124, lon: 75.7873 },
+                    { name: "Jodhpur", lat: 26.2389, lon: 73.0243 },
+                    { name: "Kota", lat: 25.2138, lon: 75.8648 },
+                    { name: "Udaipur", lat: 24.5854, lon: 73.7125 },
+                    { name: "Bikaner", lat: 28.0229, lon: 73.3119 },
+                    { name: "Ajmer", lat: 26.4499, lon: 74.6399 },
+                    { name: "Alwar", lat: 27.5530, lon: 76.6346 },
+                    { name: "Sikar", lat: 27.6094, lon: 75.1398 },
+                    { name: "Bharatpur", lat: 27.2152, lon: 77.5030 }
+                ],
+                "Madhya Pradesh": [
+                    { name: "Bhopal", lat: 23.2599, lon: 77.4126 },
+                    { name: "Indore", lat: 22.7196, lon: 75.8577 },
+                    { name: "Gwalior", lat: 26.2183, lon: 78.1828 },
+                    { name: "Jabalpur", lat: 23.1815, lon: 79.9864 },
+                    { name: "Ujjain", lat: 23.1765, lon: 75.7885 },
+                    { name: "Sagar", lat: 23.8388, lon: 78.7378 },
+                    { name: "Rewa", lat: 24.5362, lon: 81.3037 }
+                ],
+                "Maharashtra": [
+                    { name: "Mumbai", lat: 19.0760, lon: 72.8777 },
+                    { name: "Pune", lat: 18.5204, lon: 73.8567 },
+                    { name: "Nagpur", lat: 21.1458, lon: 79.0882 },
+                    { name: "Nashik", lat: 19.9975, lon: 73.7898 },
+                    { name: "Chhatrapati Sambhajinagar", lat: 19.8762, lon: 75.3433 },
+                    { name: "Thane", lat: 19.2183, lon: 72.9781 },
+                    { name: "Kolhapur", lat: 16.7050, lon: 74.2433 }
+                ],
+                "Haryana": [
+                    { name: "Gurugram", lat: 28.4595, lon: 77.0266 },
+                    { name: "Faridabad", lat: 28.4089, lon: 77.3178 },
+                    { name: "Panipat", lat: 29.3909, lon: 76.9635 },
+                    { name: "Ambala", lat: 30.3782, lon: 76.7767 },
+                    { name: "Hisar", lat: 29.1492, lon: 75.7217 },
+                    { name: "Rohtak", lat: 28.8955, lon: 76.6066 },
+                    { name: "Karnal", lat: 29.6857, lon: 76.9905 },
+                    { name: "Sonipat", lat: 28.9931, lon: 77.0151 }
+                ],
+                "Punjab": [
+                    { name: "Chandigarh", lat: 30.7333, lon: 76.7794 },
+                    { name: "Ludhiana", lat: 30.9010, lon: 75.8573 },
+                    { name: "Amritsar", lat: 31.6340, lon: 74.8723 },
+                    { name: "Jalandhar", lat: 31.3260, lon: 75.5762 },
+                    { name: "Patiala", lat: 30.3398, lon: 76.3869 },
+                    { name: "Bathinda", lat: 30.2110, lon: 74.9455 }
+                ],
+                "West Bengal": [
+                    { name: "Kolkata", lat: 22.5726, lon: 88.3639 },
+                    { name: "Howrah", lat: 22.5958, lon: 88.2636 },
+                    { name: "Siliguri", lat: 26.7271, lon: 88.3953 },
+                    { name: "Asansol", lat: 23.6739, lon: 86.9524 },
+                    { name: "Durgapur", lat: 23.5204, lon: 87.3119 }
+                ],
+                "Jharkhand": [
+                    { name: "Ranchi", lat: 23.3441, lon: 85.3096 },
+                    { name: "Jamshedpur", lat: 22.8046, lon: 86.2029 },
+                    { name: "Dhanbad", lat: 23.7957, lon: 86.4304 },
+                    { name: "Bokaro", lat: 23.6693, lon: 86.1511 },
+                    { name: "Deoghar", lat: 24.4826, lon: 86.6997 }
+                ],
+                "Uttarakhand": [
+                    { name: "Dehradun", lat: 30.3165, lon: 78.0322 },
+                    { name: "Haridwar", lat: 29.9457, lon: 78.1642 },
+                    { name: "Roorkee", lat: 29.8543, lon: 77.8880 },
+                    { name: "Haldwani", lat: 29.2183, lon: 79.5130 },
+                    { name: "Rishikesh", lat: 30.0869, lon: 78.2676 }
+                ],
+                "Himachal Pradesh": [
+                    { name: "Shimla", lat: 31.1048, lon: 77.1734 },
+                    { name: "Dharamshala", lat: 32.2190, lon: 76.3234 },
+                    { name: "Solan", lat: 30.9045, lon: 77.0967 },
+                    { name: "Mandi", lat: 31.5892, lon: 76.9182 }
+                ],
+                "Jammu & Kashmir": [
+                    { name: "Srinagar", lat: 34.0837, lon: 74.7973 },
+                    { name: "Jammu", lat: 32.7266, lon: 74.8570 },
+                    { name: "Anantnag", lat: 33.7311, lon: 75.1522 }
+                ],
+                "Gujarat": [
+                    { name: "Ahmedabad", lat: 23.0225, lon: 72.5714 },
+                    { name: "Surat", lat: 21.1702, lon: 72.8311 },
+                    { name: "Vadodara", lat: 22.3072, lon: 73.1812 },
+                    { name: "Rajkot", lat: 22.3039, lon: 70.8022 },
+                    { name: "Gandhinagar", lat: 23.2156, lon: 72.6369 }
+                ],
+                "Karnataka": [
+                    { name: "Bengaluru", lat: 12.9716, lon: 77.5946 },
+                    { name: "Mysuru", lat: 12.2958, lon: 76.6394 },
+                    { name: "Hubballi", lat: 15.3647, lon: 75.1240 },
+                    { name: "Mangaluru", lat: 12.9141, lon: 74.8560 }
+                ],
+                "Telangana": [
+                    { name: "Hyderabad", lat: 17.3850, lon: 78.4867 },
+                    { name: "Warangal", lat: 17.9689, lon: 79.5941 },
+                    { name: "Nizamabad", lat: 18.6725, lon: 78.0941 }
+                ],
+                "Andhra Pradesh": [
+                    { name: "Visakhapatnam", lat: 17.6868, lon: 83.2185 },
+                    { name: "Vijayawada", lat: 16.5062, lon: 80.6480 },
+                    { name: "Guntur", lat: 16.3067, lon: 80.4365 },
+                    { name: "Tirupati", lat: 13.6288, lon: 79.4192 }
+                ],
+                "Tamil Nadu": [
+                    { name: "Chennai", lat: 13.0827, lon: 80.2707 },
+                    { name: "Coimbatore", lat: 11.0168, lon: 76.9558 },
+                    { name: "Madurai", lat: 9.9252, lon: 78.1198 }
+                ],
+                "Kerala": [
+                    { name: "Thiruvananthapuram", lat: 8.5241, lon: 76.9366 },
+                    { name: "Kochi", lat: 9.9312, lon: 76.2673 },
+                    { name: "Kozhikode", lat: 11.2588, lon: 75.7804 }
+                ],
+                "Odisha": [
+                    { name: "Bhubaneswar", lat: 20.2961, lon: 85.8245 },
+                    { name: "Cuttack", lat: 20.4625, lon: 85.8830 },
+                    { name: "Rourkela", lat: 22.2604, lon: 84.8536 }
+                ],
+                "Chhattisgarh": [
+                    { name: "Raipur", lat: 21.2514, lon: 81.6296 },
+                    { name: "Bilaspur", lat: 22.0797, lon: 82.1409 },
+                    { name: "Durg-Bhilai", lat: 21.1904, lon: 81.2849 }
+                ],
+                "Assam": [
+                    { name: "Guwahati", lat: 26.1445, lon: 91.7362 },
+                    { name: "Dibrugarh", lat: 27.4728, lon: 94.9120 },
+                    { name: "Silchar", lat: 24.8333, lon: 92.7789 }
+                ],
+                "Goa": [
+                    { name: "Panaji", lat: 15.4909, lon: 73.8278 },
+                    { name: "Margao", lat: 15.2832, lon: 73.9862 }
+                ]
+            };
+
+            // Comparison capitals table list
+            const COMPARISON_CITIES = [
+                { name: "New Delhi", state: "Delhi NCR", lat: 28.6139, lon: 77.2090 },
+                { name: "Lucknow", state: "Uttar Pradesh", lat: 26.8467, lon: 80.9462 },
+                { name: "Patna", state: "Bihar", lat: 25.5941, lon: 85.1376 },
+                { name: "Jaipur", state: "Rajasthan", lat: 26.9124, lon: 75.7873 },
+                { name: "Bhopal", state: "Madhya Pradesh", lat: 23.2599, lon: 77.4126 },
+                { name: "Mumbai", state: "Maharashtra", lat: 19.0760, lon: 72.8777 },
+                { name: "Kolkata", state: "West Bengal", lat: 22.5726, lon: 88.3639 },
+                { name: "Chandigarh", state: "Punjab/Haryana", lat: 30.7333, lon: 76.7794 },
+                { name: "Bengaluru", state: "Karnataka", lat: 12.9716, lon: 77.5946 },
+                { name: "Ranchi", state: "Jharkhand", lat: 23.3441, lon: 85.3096 },
+                { name: "Dehradun", state: "Uttarakhand", lat: 30.3165, lon: 78.0322 }
+            ];
+
+            // WMO Weather interpretation codes
+            const WMO_CODES = {
+                0: { text: "Clear Sky (साफ आसमान)", icon: "☀️", travel: "Optimal for travel" },
+                1: { text: "Mainly Clear (हल्के बादल)", icon: "🌤️", travel: "Good visibility" },
+                2: { text: "Partly Cloudy (आंशिक बादल)", icon: "⛅", travel: "Smooth travel" },
+                3: { text: "Overcast (बादल छाए रहेंगे)", icon: "☁️", travel: "Normal visibility" },
+                45: { text: "Foggy (कोहरा)", icon: "🌫️", travel: "Morning fog hazard: Plan extra 45 mins travel time" },
+                48: { text: "Depositing Rime Fog (घना कोहरा)", icon: "🌫️", travel: "Dense fog: Trains & buses may face severe delays" },
+                51: { text: "Light Drizzle (हल्की बूंदाबांदी)", icon: "🌦️", travel: "Carry umbrella / rain protection" },
+                53: { text: "Moderate Drizzle (बूंदाबांदी)", icon: "🌦️", travel: "Slippery roads, carry raincoat" },
+                55: { text: "Dense Drizzle (तेज बूंदाबांदी)", icon: "🌧️", travel: "Slow transit anticipated" },
+                61: { text: "Slight Rain (हल्की बारिश)", icon: "🌧️", travel: "Wet roads, carry rain protection" },
+                63: { text: "Moderate Rain (बारिश)", icon: "🌧️", travel: "Expect waterlogging in low exam centers" },
+                65: { text: "Heavy Rain (तेज भारी बारिश)", icon: "⛈️", travel: "Severe rain warning: Leave 2 hours early for exam" },
+                71: { text: "Slight Snow fall (बर्फबारी)", icon: "🌨️", travel: "Hill terrain cold alert" },
+                73: { text: "Moderate Snow fall (बर्फबारी)", icon: "❄️", travel: "Hill routes closed" },
+                80: { text: "Rain Showers (झमाझम बारिश)", icon: "🌦️", travel: "Sudden downpour warning" },
+                95: { text: "Thunderstorm (आंधी-तूफान)", icon: "⚡", travel: "Lightning alert: Stay indoors before departure" }
+            };
+
+            // State management
+            let currentLat = 28.6139;
+            let currentLon = 77.2090;
+            let currentCity = "New Delhi";
+            let currentState = "Delhi / NCR";
+            let isGps = false;
+
+            // DOM Elements
+            const stateSelect = document.getElementById('stateSelect');
+            const districtSelect = document.getElementById('districtSelect');
+            const btnGpsDetect = document.getElementById('btnGpsDetect');
+            const btnRefresh = document.getElementById('btnRefresh');
+            const refreshSpinner = document.getElementById('refreshSpinner');
+            const citySearchInput = document.getElementById('citySearchInput');
+            const searchResultsDropdown = document.getElementById('searchResultsDropdown');
+            const searchLoading = document.getElementById('searchLoading');
+
+            // Populate States
+            function initDropdowns() {
+                const states = Object.keys(INDIA_STATES_DATA);
+                stateSelect.innerHTML = '<option value="">-- Choose State / UT --</option>' + 
+                    states.map(st => `<option value="${st}">${st}</option>`).join('');
+
+                stateSelect.value = "Delhi / NCR";
+                populateDistricts("Delhi / NCR");
+                districtSelect.value = "New Delhi";
+            }
+
+            function populateDistricts(stName) {
+                const list = INDIA_STATES_DATA[stName] || [];
+                districtSelect.innerHTML = '<option value="">-- Select City / District --</option>' + 
+                    list.map(d => `<option value="${d.name}">${d.name}</option>`).join('');
+            }
+
+            // Event Listeners for Selects
+            stateSelect.addEventListener('change', function() {
+                const selectedState = this.value;
+                if (!selectedState) return;
+                populateDistricts(selectedState);
+                const first = INDIA_STATES_DATA[selectedState][0];
+                if (first) {
+                    districtSelect.value = first.name;
+                    selectCity(first.name, selectedState, first.lat, first.lon, false);
+                }
+            });
+
+            districtSelect.addEventListener('change', function() {
+                const distName = this.value;
+                const stName = stateSelect.value;
+                if (!distName || !stName) return;
+                const found = (INDIA_STATES_DATA[stName] || []).find(d => d.name === distName);
+                if (found) {
+                    selectCity(found.name, stName, found.lat, found.lon, false);
+                }
+            });
+
+            // Quick City Pills
+            document.querySelectorAll('.quick-city-pill').forEach(pill => {
+                pill.addEventListener('click', function() {
+                    const lat = parseFloat(this.getAttribute('data-lat'));
+                    const lon = parseFloat(this.getAttribute('data-lon'));
+                    const name = this.getAttribute('data-name');
+                    const st = this.getAttribute('data-state');
+                    selectCity(name, st, lat, lon, false);
+                });
+            });
+
+            // GPS Location
+            btnGpsDetect.addEventListener('click', function() {
+                if (!navigator.geolocation) {
+                    alert('Geolocation is not supported by your browser.');
+                    return;
+                }
+                btnGpsDetect.classList.add('opacity-50');
+                btnGpsDetect.innerHTML = '<span>⏳</span><span>Locating...</span>';
+
+                navigator.geolocation.getCurrentPosition(
+                    function(position) {
+                        btnGpsDetect.classList.remove('opacity-50');
+                        btnGpsDetect.innerHTML = '<span>📍</span><span>Detect My GPS</span>';
+                        
+                        const lat = position.coords.latitude;
+                        const lon = position.coords.longitude;
+                        selectCity('My Current Location (GPS)', 'India', lat, lon, true);
+                    },
+                    function(err) {
+                        btnGpsDetect.classList.remove('opacity-50');
+                        btnGpsDetect.innerHTML = '<span>📍</span><span>Detect My GPS</span>';
+                        alert('Could not retrieve your location: ' + err.message + '. Please pick your city from the dropdown.');
+                    },
+                    { timeout: 10000, enableHighAccuracy: true }
+                );
+            });
+
+            // Manual Refresh
+            btnRefresh.addEventListener('click', function() {
+                refreshSpinner.classList.add('rotate-180');
+                setTimeout(() => refreshSpinner.classList.remove('rotate-180'), 600);
+                loadWeatherAndAqi(currentLat, currentLon);
+            });
+
+            // Search Autocomplete
+            let searchTimeout = null;
+            citySearchInput.addEventListener('input', function() {
+                const query = this.value.trim();
+                clearTimeout(searchTimeout);
+                if (query.length < 2) {
+                    searchResultsDropdown.classList.add('hidden');
+                    return;
+                }
+
+                searchLoading.classList.remove('hidden');
+                searchTimeout = setTimeout(async () => {
+                    try {
+                        const res = await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(query)}&count=6&language=en&format=json`);
+                        const data = await res.json();
+                        searchLoading.classList.add('hidden');
+                        
+                        if (data && data.results && data.results.length > 0) {
+                            searchResultsDropdown.innerHTML = data.results.map(r => `
+                                <div class="search-item px-3 py-2 rounded-lg hover:bg-slate-800 cursor-pointer flex items-center justify-between text-xs text-white" data-lat="${r.latitude}" data-lon="${r.longitude}" data-name="${r.name}" data-state="${r.admin1 || r.country || 'India'}">
+                                    <div class="font-bold">📍 ${r.name}</div>
+                                    <div class="text-[10px] text-slate-400">${r.admin1 || ''}, ${r.country || ''}</div>
+                                </div>
+                            `).join('');
+                            searchResultsDropdown.classList.remove('hidden');
+
+                            // Bind clicks
+                            searchResultsDropdown.querySelectorAll('.search-item').forEach(item => {
+                                item.addEventListener('click', function() {
+                                    const lat = parseFloat(this.getAttribute('data-lat'));
+                                    const lon = parseFloat(this.getAttribute('data-lon'));
+                                    const name = this.getAttribute('data-name');
+                                    const st = this.getAttribute('data-state');
+                                    searchResultsDropdown.classList.add('hidden');
+                                    citySearchInput.value = '';
+                                    selectCity(name, st, lat, lon, false);
+                                });
+                            });
+                        } else {
+                            searchResultsDropdown.innerHTML = '<div class="p-3 text-center text-slate-400 text-xs">No city found. Try another spelling.</div>';
+                            searchResultsDropdown.classList.remove('hidden');
+                        }
+                    } catch (e) {
+                        searchLoading.classList.add('hidden');
+                    }
+                }, 350);
+            });
+
+            // Close search dropdown on click outside
+            document.addEventListener('click', function(e) {
+                if (!citySearchInput.contains(e.target) && !searchResultsDropdown.contains(e.target)) {
+                    searchResultsDropdown.classList.add('hidden');
+                }
+            });
+
+            function selectCity(name, state, lat, lon, gpsMode) {
+                currentCity = name;
+                currentState = state;
+                currentLat = lat;
+                currentLon = lon;
+                isGps = gpsMode;
+
+                document.getElementById('activeCityName').textContent = name;
+                document.getElementById('activeStateName').textContent = state;
+                document.getElementById('activeCoords').textContent = `Lat: ${lat.toFixed(2)}° N, Lon: ${lon.toFixed(2)}° E`;
+
+                const gpsBadge = document.getElementById('gpsActiveBadge');
+                if (gpsMode) {
+                    gpsBadge.classList.remove('hidden');
+                } else {
+                    gpsBadge.classList.add('hidden');
+                }
+
+                loadWeatherAndAqi(lat, lon);
+            }
+
+            // Main API Fetch Controller
+            async function loadWeatherAndAqi(lat, lon) {
+                document.getElementById('lastUpdatedTime').textContent = 'Fetching satellite data...';
+
+                try {
+                    // Parallel fetch weather & air quality
+                    const [weatherRes, aqiRes] = await Promise.all([
+                        fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FKolkata`),
+                        fetch(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lat}&longitude=${lon}&current=us_aqi,pm2_5,pm10,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&timezone=Asia%2FKolkata`)
+                    ]);
+
+                    const weatherData = await weatherRes.json();
+                    const aqiData = await aqiRes.json();
+
+                    renderWeather(weatherData);
+                    renderAqi(aqiData);
+                    renderAdvisories(weatherData, aqiData);
+                    renderForecast(weatherData);
+
+                    const now = new Date();
+                    document.getElementById('lastUpdatedTime').textContent = 'Updated: ' + now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) + ' IST';
+                } catch (err) {
+                    console.error('Weather/AQI API error:', err);
+                    document.getElementById('lastUpdatedTime').textContent = 'Offline / Cached display';
+                }
+            }
+
+            function renderWeather(data) {
+                if (!data || !data.current) return;
+                const c = data.current;
+                const d = data.daily;
+
+                const codeInfo = WMO_CODES[c.weather_code] || { text: "Fair Weather", icon: "🌤️", travel: "Normal travel" };
+
+                document.getElementById('currentTemp').textContent = Math.round(c.temperature_2m);
+                document.getElementById('weatherTextDesc').textContent = codeInfo.text;
+                document.getElementById('weatherIconLarge').textContent = codeInfo.icon;
+                document.getElementById('weatherConditionPill').textContent = codeInfo.text;
+
+                document.getElementById('valFeelsLike').textContent = Math.round(c.apparent_temperature) + '°C';
+                document.getElementById('valHumidity').textContent = c.relative_humidity_2m + '%';
+                document.getElementById('valWind').textContent = c.wind_speed_10m + ' km/h';
+                document.getElementById('valPrecip').textContent = c.precipitation + ' mm';
+                document.getElementById('valConditionSummary').textContent = codeInfo.text.split('(')[0].trim();
+
+                if (d && d.temperature_2m_max && d.temperature_2m_max[0] !== undefined) {
+                    const maxT = Math.round(d.temperature_2m_max[0]);
+                    const minT = Math.round(d.temperature_2m_min[0]);
+                    document.getElementById('valTempRange').textContent = `${maxT}° / ${minT}°C`;
+                }
+
+                if (d && d.precipitation_probability_max && d.precipitation_probability_max[0] !== undefined) {
+                    document.getElementById('valRainProb').textContent = d.precipitation_probability_max[0] + '%';
+                }
+            }
+
+            function renderAqi(data) {
+                if (!data || !data.current) return;
+                const c = data.current;
+
+                const aqi = Math.round(c.us_aqi) || 0;
+                document.getElementById('aqiValue').textContent = aqi;
+
+                document.getElementById('valPm25').textContent = c.pm2_5 ? c.pm2_5.toFixed(1) : '--';
+                document.getElementById('valPm10').textContent = c.pm10 ? c.pm10.toFixed(1) : '--';
+                document.getElementById('valNo2').textContent = c.nitrogen_dioxide ? c.nitrogen_dioxide.toFixed(1) : '--';
+                document.getElementById('valCo').textContent = c.carbon_monoxide ? Math.round(c.carbon_monoxide) : '--';
+
+                const badge = document.getElementById('aqiStatusBadge');
+                const desc = document.getElementById('aqiCategoryDesc');
+                const rec = document.getElementById('aqiRecommendation');
+                const pointer = document.getElementById('aqiPointerBar');
+
+                // Percentage calculation for 0-400 scale
+                const pct = Math.min(100, Math.max(0, (aqi / 350) * 100));
+                pointer.style.left = `${pct}%`;
+
+                if (aqi <= 50) {
+                    badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30';
+                    badge.textContent = 'Good (अच्छा)';
+                    desc.textContent = 'Air quality is satisfactory and poses little or no health risk.';
+                    rec.textContent = '✅ Perfect for outdoor running, PET physical tests & sports!';
+                } else if (aqi <= 100) {
+                    badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-yellow-500/20 text-yellow-600 dark:text-yellow-400 border border-yellow-500/30';
+                    badge.textContent = 'Moderate (संतोषजनक)';
+                    desc.textContent = 'Acceptable air quality. Minor sensitivity for asthma patients.';
+                    rec.textContent = '🏃 Outdoor physical exercises safe for majority of candidates.';
+                } else if (aqi <= 150) {
+                    badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-orange-500/20 text-orange-600 dark:text-orange-400 border border-orange-500/30';
+                    badge.textContent = 'Sensitive (मध्यम खराब)';
+                    desc.textContent = 'Sensitive groups may experience health effects. General public not likely affected.';
+                    rec.textContent = '⚠️ Asthmatic aspirants should warm up gently and carry inhaler.';
+                } else if (aqi <= 200) {
+                    badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-red-500/20 text-red-600 dark:text-red-400 border border-red-500/30';
+                    badge.textContent = 'Poor (खराब)';
+                    desc.textContent = 'Everyone may begin to experience health effects. Breathing discomfort.';
+                    rec.textContent = '😷 Wear N95 mask outdoors. Shift long cardio to indoor spaces.';
+                } else if (aqi <= 300) {
+                    badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-purple-500/20 text-purple-600 dark:text-purple-400 border border-purple-500/30';
+                    badge.textContent = 'Very Poor (बहुत खराब)';
+                    desc.textContent = 'Health alert: increased aggravation of heart and lung diseases.';
+                    rec.textContent = '🚫 Avoid intense morning 5km running in open smog. Wear N95.';
+                } else {
+                    badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-rose-900/30 text-rose-500 border border-rose-800';
+                    badge.textContent = 'Hazardous (गंभीर)';
+                    desc.textContent = 'Health warning of emergency conditions. Severe respiratory impact.';
+                    rec.textContent = '🚨 Strict N95 mask required outdoors. Keep doors and windows shut.';
+                }
+            }
+
+            function renderAdvisories(wData, aData) {
+                const aqi = (aData && aData.current && aData.current.us_aqi) ? aData.current.us_aqi : 100;
+                const wCode = (wData && wData.current && wData.current.weather_code) ? wData.current.weather_code : 0;
+                const temp = (wData && wData.current && wData.current.temperature_2m) ? wData.current.temperature_2m : 25;
+                const rainProb = (wData && wData.daily && wData.daily.precipitation_probability_max && wData.daily.precipitation_probability_max[0]) || 0;
+
+                // 1. Running advisory
+                const runAdv = document.getElementById('advPhysicalRunning');
+                const runBadge = document.getElementById('advPhysicalBadge');
+                if (aqi <= 100) {
+                    runAdv.textContent = `Clean air detected (AQI ${Math.round(aqi)}). Ideal conditions for 1600m / 5km morning physical test running & sprints in outdoor grounds.`;
+                    runBadge.className = 'mt-3 text-[10px] font-black uppercase px-2.5 py-1 rounded-lg bg-emerald-500/20 text-emerald-400 border border-emerald-500/30';
+                    runBadge.textContent = 'Safe for Sprinting & Running';
+                } else if (aqi <= 180) {
+                    runAdv.textContent = `Moderate smog (AQI ${Math.round(aqi)}). Suitable for regular training, but avoid early morning pre-dawn runs when pollutants settle near the ground. Run post sunrise.`;
+                    runBadge.className = 'mt-3 text-[10px] font-black uppercase px-2.5 py-1 rounded-lg bg-yellow-500/20 text-yellow-400 border border-yellow-500/30';
+                    runBadge.textContent = 'Post-Sunrise Running Advised';
+                } else {
+                    runAdv.textContent = `Severe pollution alert (AQI ${Math.round(aqi)}). Strenuous outdoor running can trigger lung irritation and coughing. Do push-ups, squats, and indoor core workouts today.`;
+                    runBadge.className = 'mt-3 text-[10px] font-black uppercase px-2.5 py-1 rounded-lg bg-rose-500/20 text-rose-400 border border-rose-500/30';
+                    runBadge.textContent = 'Shift Cardio Indoors';
+                }
+
+                // 2. Travel advisory
+                const travAdv = document.getElementById('advExamTravel');
+                const travBadge = document.getElementById('advTravelBadge');
+                if (wCode === 45 || wCode === 48) {
+                    travAdv.textContent = 'Dense fog alert on highways and railway routes. Expect train and bus delays of 1-3 hours. Candidates must reach examination center 2 hours before gate closure.';
+                    travBadge.className = 'mt-3 text-[10px] font-black uppercase px-2.5 py-1 rounded-lg bg-amber-500/20 text-amber-400 border border-amber-500/30';
+                    travBadge.textContent = 'Fog Hazard: Leave 2h Early';
+                } else if (rainProb > 40 || wCode >= 61) {
+                    travAdv.textContent = `Rain anticipated (${rainProb}% probability). Pack admit card and photo IDs in waterproof ziplock bags. Keep umbrella ready for transit.`;
+                    travBadge.className = 'mt-3 text-[10px] font-black uppercase px-2.5 py-1 rounded-lg bg-blue-500/20 text-blue-400 border border-blue-500/30';
+                    travBadge.textContent = 'Rain Protection Needed';
+                } else {
+                    travAdv.textContent = 'Favorable weather and clear roads. Normal transit speeds expected. Reach center 45 minutes before reporting time.';
+                    travBadge.className = 'mt-3 text-[10px] font-black uppercase px-2.5 py-1 rounded-lg bg-emerald-500/20 text-emerald-400 border border-emerald-500/30';
+                    travBadge.textContent = 'Normal Commute Clear';
+                }
+
+                // 3. Mask advisory
+                const maskAdv = document.getElementById('advHealthMask');
+                const maskBadge = document.getElementById('advMaskBadge');
+                if (aqi > 200) {
+                    maskAdv.textContent = 'High PM2.5 concentrations require certified N95 or KN95 particulate masks during outdoor commute to avoid throat irritation.';
+                    maskBadge.className = 'mt-3 text-[10px] font-black uppercase px-2.5 py-1 rounded-lg bg-red-500/20 text-red-400 border border-red-500/30';
+                    maskBadge.textContent = 'N95 Mask Strictly Advised';
+                } else if (aqi > 100) {
+                    maskAdv.textContent = 'Standard surgical mask or cloth cover recommended in busy traffic junctions and railway stations.';
+                    maskBadge.className = 'mt-3 text-[10px] font-black uppercase px-2.5 py-1 rounded-lg bg-amber-500/20 text-amber-400 border border-amber-500/30';
+                    maskBadge.textContent = 'Precautionary Mask';
+                } else {
+                    maskAdv.textContent = 'Ambient air is breathable. No special mask required for healthy candidates in outdoor spaces.';
+                    maskBadge.className = 'mt-3 text-[10px] font-black uppercase px-2.5 py-1 rounded-lg bg-emerald-500/20 text-emerald-400 border border-emerald-500/30';
+                    maskBadge.textContent = 'No Mask Needed';
+                }
+            }
+
+            function renderForecast(data) {
+                const grid = document.getElementById('forecastGrid');
+                if (!grid || !data || !data.daily) return;
+                const d = data.daily;
+
+                const days = d.time || [];
+                grid.innerHTML = days.map((dateStr, idx) => {
+                    const dateObj = new Date(dateStr);
+                    const dayName = idx === 0 ? 'Today' : dateObj.toLocaleDateString('en-US', { weekday: 'short' });
+                    const formattedDate = dateObj.toLocaleDateString('en-US', { day: 'numeric', month: 'short' });
+                    const wCode = d.weather_code[idx] || 0;
+                    const codeInfo = WMO_CODES[wCode] || { text: "Clear", icon: "☀️" };
+                    const maxT = Math.round(d.temperature_2m_max[idx]);
+                    const minT = Math.round(d.temperature_2m_min[idx]);
+                    const rain = d.precipitation_probability_max[idx] || 0;
+
+                    return `
+                        <div class="p-3.5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 text-center flex flex-col justify-between shadow-xs hover:border-sky-400 transition-all ${idx === 0 ? 'ring-2 ring-sky-500/50' : ''}">
+                            <div>
+                                <div class="text-xs font-black text-slate-900 dark:text-white">${dayName}</div>
+                                <div class="text-[10px] text-slate-400 font-semibold">${formattedDate}</div>
+                                <div class="text-3xl my-2.5">${codeInfo.icon}</div>
+                                <div class="text-[10px] font-bold text-slate-600 dark:text-slate-300 line-clamp-1" title="${codeInfo.text}">${codeInfo.text.split('(')[0].trim()}</div>
+                            </div>
+                            <div class="mt-3 pt-2 border-t border-slate-100 dark:border-slate-800">
+                                <div class="flex items-center justify-center gap-1.5 text-xs font-black">
+                                    <span class="text-slate-900 dark:text-white">${maxT}°</span>
+                                    <span class="text-slate-400 text-[10px]">/</span>
+                                    <span class="text-slate-400 text-[10px]">${minT}°C</span>
+                                </div>
+                                <div class="text-[10px] font-bold text-blue-500 mt-1 flex items-center justify-center gap-0.5">
+                                    <span>💧</span>
+                                    <span>${rain}%</span>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            // Populate Capital Comparison Table
+            async function initComparisonTable() {
+                const tbody = document.getElementById('comparisonTableBody');
+                if (!tbody) return;
+
+                // Render initial placeholders
+                tbody.innerHTML = COMPARISON_CITIES.map(c => `
+                    <tr id="comp-row-${c.name.replace(/\s+/g, '')}" class="hover:bg-slate-50 dark:hover:bg-slate-800/40 transition-colors">
+                        <td class="py-3 px-4">
+                            <div class="font-black text-slate-900 dark:text-white">${c.name}</div>
+                            <div class="text-[10px] text-slate-400">${c.state}</div>
+                        </td>
+                        <td class="py-3 px-4 font-black comp-temp">--°C</td>
+                        <td class="py-3 px-4 comp-cond">Loading...</td>
+                        <td class="py-3 px-4 font-black comp-aqi">--</td>
+                        <td class="py-3 px-4 comp-badge"><span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-500">Checking</span></td>
+                        <td class="py-3 px-4 text-right">
+                            <button type="button" class="btn-switch-comp px-3 py-1 rounded-lg bg-sky-50 dark:bg-sky-950/40 hover:bg-sky-500 text-sky-600 dark:text-sky-400 hover:text-white border border-sky-200 dark:border-sky-800 text-[11px] font-bold transition-all" data-lat="${c.lat}" data-lon="${c.lon}" data-name="${c.name}" data-state="${c.state}">
+                                View Live →
+                            </button>
+                        </td>
+                    </tr>
+                `).join('');
+
+                // Bind switch buttons
+                tbody.querySelectorAll('.btn-switch-comp').forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const lat = parseFloat(this.getAttribute('data-lat'));
+                        const lon = parseFloat(this.getAttribute('data-lon'));
+                        const name = this.getAttribute('data-name');
+                        const st = this.getAttribute('data-state');
+                        selectCity(name, st, lat, lon, false);
+                        window.scrollTo({ top: 0, behavior: 'smooth' });
+                    });
+                });
+
+                // Batch fetch key cities
+                const lats = COMPARISON_CITIES.map(c => c.lat).join(',');
+                const lons = COMPARISON_CITIES.map(c => c.lon).join(',');
+
+                try {
+                    // Open-Meteo supports comma-separated coordinates!
+                    const [wBatchRes, aBatchRes] = await Promise.all([
+                        fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lats}&longitude=${lons}&current=temperature_2m,weather_code&timezone=Asia%2FKolkata`),
+                        fetch(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lats}&longitude=${lons}&current=us_aqi&timezone=Asia%2FKolkata`)
+                    ]);
+
+                    const wBatch = await wBatchRes.json();
+                    const aBatch = await aBatchRes.json();
+
+                    const wList = Array.isArray(wBatch) ? wBatch : [wBatch];
+                    const aList = Array.isArray(aBatch) ? aBatch : [aBatch];
+
+                    COMPARISON_CITIES.forEach((c, idx) => {
+                        const row = document.getElementById(`comp-row-${c.name.replace(/\s+/g, '')}`);
+                        if (!row) return;
+
+                        const w = (wList[idx] && wList[idx].current) ? wList[idx].current : null;
+                        const a = (aList[idx] && aList[idx].current) ? aList[idx].current : null;
+
+                        if (w) {
+                            const codeInfo = WMO_CODES[w.weather_code] || { text: "Fair", icon: "🌤️" };
+                            row.querySelector('.comp-temp').textContent = `${Math.round(w.temperature_2m)}°C`;
+                            row.querySelector('.comp-cond').innerHTML = `<span>${codeInfo.icon}</span> <span>${codeInfo.text.split('(')[0]}</span>`;
+                        }
+
+                        if (a) {
+                            const aqi = Math.round(a.us_aqi);
+                            row.querySelector('.comp-aqi').textContent = aqi;
+                            const badge = row.querySelector('.comp-badge');
+                            if (aqi <= 50) {
+                                badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30">Good</span>';
+                            } else if (aqi <= 100) {
+                                badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-yellow-500/20 text-yellow-600 dark:text-yellow-400 border border-yellow-500/30">Moderate</span>';
+                            } else if (aqi <= 200) {
+                                badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-orange-500/20 text-orange-600 dark:text-orange-400 border border-orange-500/30">Poor</span>';
+                            } else {
+                                badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-red-500/20 text-red-600 dark:text-red-400 border border-red-500/30">Severe</span>';
+                            }
+                        }
+                    });
+                } catch (e) {
+                    console.log('Error fetching capital comparison batch:', e);
+                }
+            }
+
+            // Init on load
+            document.addEventListener('DOMContentLoaded', function() {
+                initDropdowns();
+                loadWeatherAndAqi(currentLat, currentLon);
+                initComparisonTable();
+
+                // Auto-refresh every 15 minutes
+                setInterval(() => {
+                    loadWeatherAndAqi(currentLat, currentLon);
+                }, 15 * 60 * 1000);
+            });
+        })();
+    </script>
+</body>
+</html>

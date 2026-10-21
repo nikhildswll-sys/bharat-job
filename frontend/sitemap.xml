@@ -37,12 +37,13 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://rozgarone.web.app/gold-silver.html</loc>
+      <url>
+    <loc>https://rozgarone.web.app/weather.html</loc>
     <lastmod>2026-10-21</lastmod>
-    <changefreq>daily</changefreq>
+    <changefreq>hourly</changefreq>
     <priority>0.9</priority>
   </url>
-  <url>
+<url>
     <loc>https://rozgarone.web.app/trending.html</loc>
     <lastmod>2026-10-21</lastmod>
     <changefreq>daily</changefreq>

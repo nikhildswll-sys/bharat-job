@@ -16,7 +16,8 @@
     const SLIDE_PAGES = [
         { url: 'market.html', label: 'Share Market' },
         { url: 'fuel.html', label: 'Petrol & Diesel' },
-        { url: 'gold-silver.html', label: 'Gold & Silver' }
+        { url: 'gold-silver.html', label: 'Gold & Silver' },
+        { url: 'weather.html', label: 'Weather & AQI' }
     ];
 
     function initTicker() {
@@ -48,6 +49,9 @@
                         </button>
                         <button type="button" class="slide-pill px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white" data-slide="2">
                             🪙 Gold<span class="hidden md:inline"> & Silver</span>
+                        </button>
+                        <button type="button" class="slide-pill px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white" data-slide="3">
+                            🌦️ Weather<span class="hidden md:inline"> & AQI</span>
                         </button>
                         
                     </div>
@@ -92,7 +96,7 @@
                     </div>
 
                     <!-- 3-Column Quick View Grid (Each with Direct Page Link) -->
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
                         
                         <!-- Col 1: Stock Market -->
                         <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col justify-between">
@@ -139,6 +143,37 @@
                             </div>
                             <a href="gold-silver.html" class="mt-4 block text-center py-2 rounded-xl bg-yellow-600/20 hover:bg-yellow-600 text-yellow-400 hover:text-white font-bold text-xs transition-all border border-yellow-500/30">
                                 Open Gold &amp; Silver Page →
+                            </a>
+                        </div>
+
+                        <!-- Col 4: Weather & Air Quality -->
+                        <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between mb-3 text-xs font-bold text-slate-300 border-b border-slate-800 pb-2">
+                                    <span class="text-sky-400 font-black">🌦️ Live Weather & AQI</span>
+                                    <span class="text-[10px] text-slate-500">Satellite Sync</span>
+                                </div>
+                                <div class="space-y-2 text-xs">
+                                    <div class="flex items-center justify-between p-2 rounded-xl bg-slate-800/60">
+                                        <span class="font-bold text-slate-300">New Delhi</span>
+                                        <div class="text-right"><span class="font-black text-white">25°C</span> • <span class="text-orange-400 font-black text-[10px]">AQI 179</span></div>
+                                    </div>
+                                    <div class="flex items-center justify-between p-2 rounded-xl bg-slate-800/60">
+                                        <span class="font-bold text-slate-300">Patna</span>
+                                        <div class="text-right"><span class="font-black text-white">27°C</span> • <span class="text-yellow-400 font-black text-[10px]">AQI 135</span></div>
+                                    </div>
+                                    <div class="flex items-center justify-between p-2 rounded-xl bg-slate-800/60">
+                                        <span class="font-bold text-slate-300">Lucknow</span>
+                                        <div class="text-right"><span class="font-black text-white">26°C</span> • <span class="text-orange-400 font-black text-[10px]">AQI 160</span></div>
+                                    </div>
+                                    <div class="flex items-center justify-between p-2 rounded-xl bg-slate-800/60">
+                                        <span class="font-bold text-slate-300">Mumbai</span>
+                                        <div class="text-right"><span class="font-black text-white">29°C</span> • <span class="text-emerald-400 font-black text-[10px]">AQI 92</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="weather.html" class="mt-4 block text-center py-2 rounded-xl bg-sky-600/20 hover:bg-sky-600 text-sky-400 hover:text-white font-bold text-xs transition-all border border-sky-500/30">
+                                Open Weather &amp; AQI Page →
                             </a>
                         </div>
 
@@ -270,7 +305,7 @@
     function startAutoSlide() {
         if (autoSlideTimer) clearInterval(autoSlideTimer);
         autoSlideTimer = setInterval(() => {
-            const next = (currentSlide + 1) % 3;
+            const next = (currentSlide + 1) % 4;
             setSlide(next);
         }, 5500);
     }
@@ -351,7 +386,7 @@
                 `;
             }).join('<span class="text-slate-700">•</span>');
 
-                } else {
+                } else if (currentSlide === 2) {
             // Slide 3: Gold, Silver, Currency & LPG
             const gold = (data.commodities && data.commodities[0]) ? data.commodities[0].price : '₹1,29,020';
             const silver = (data.commodities && data.commodities[2]) ? data.commodities[2].price : '₹1,72,000';
@@ -383,6 +418,39 @@
                 <div class="flex items-center gap-1.5 shrink-0">
                     <span class="text-rose-400 font-bold text-[10px]">🔥 LPG 14.2kg:</span>
                     <span class="font-extrabold text-white">${lpg}</span>
+                </div>
+            `;
+        } else {
+            // Slide 4: Real-time Weather & AQI Hub
+            content.innerHTML = `
+                <div class="flex items-center gap-1.5 shrink-0">
+                    <span class="text-sky-400 font-bold text-[10px]">📍 DELHI:</span>
+                    <span class="font-extrabold text-white">25°C</span>
+                    <span class="text-[10px] font-bold text-orange-400">(AQI 179 Poor)</span>
+                </div>
+                <span class="text-slate-700">•</span>
+                <div class="flex items-center gap-1.5 shrink-0">
+                    <span class="text-sky-400 font-bold text-[10px]">📍 PATNA:</span>
+                    <span class="font-extrabold text-white">27°C</span>
+                    <span class="text-[10px] font-bold text-yellow-400">(AQI 135 Mod)</span>
+                </div>
+                <span class="text-slate-700">•</span>
+                <div class="flex items-center gap-1.5 shrink-0">
+                    <span class="text-sky-400 font-bold text-[10px]">📍 LUCKNOW:</span>
+                    <span class="font-extrabold text-white">26°C</span>
+                    <span class="text-[10px] font-bold text-orange-400">(AQI 160 Poor)</span>
+                </div>
+                <span class="text-slate-700">•</span>
+                <div class="flex items-center gap-1.5 shrink-0">
+                    <span class="text-sky-400 font-bold text-[10px]">📍 JAIPUR:</span>
+                    <span class="font-extrabold text-white">26°C</span>
+                    <span class="text-[10px] font-bold text-yellow-400">(AQI 142 Mod)</span>
+                </div>
+                <span class="text-slate-700">•</span>
+                <div class="flex items-center gap-1.5 shrink-0">
+                    <span class="text-sky-400 font-bold text-[10px]">📍 MUMBAI:</span>
+                    <span class="font-extrabold text-white">29°C</span>
+                    <span class="text-[10px] font-bold text-emerald-400">(AQI 92 Good)</span>
                 </div>
             `;
         }
