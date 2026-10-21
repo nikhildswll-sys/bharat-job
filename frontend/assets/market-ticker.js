@@ -1,12 +1,11 @@
 /**
- * RozgarOne 4-Slide Real-Time Financial, Sports & Utility Ticker Bar
+ * RozgarOne 3-Slide Real-Time Financial & Utility Ticker Bar
  * Dedicated Pages:
  *   1. 📈 Share Market -> market.html
  *   2. ⛽ Petrol & Diesel Rates -> fuel.html
  *   3. 🪙 Gold & Silver Rates -> gold-silver.html
- *   4. 🏏 Live Cricket Scores -> cricket.html
  * 
- * Includes interactive 4 slide pills, auto-slide rotation, direct page links, and click-to-expand drawer!
+ * Includes interactive 3 slide pills, auto-slide rotation, direct page links, and click-to-expand drawer!
  */
 
 (function() {
@@ -33,25 +32,25 @@
             <!-- Top Compact Ticker Row -->
             <div class="max-w-[1440px] mx-auto px-3 sm:px-6 h-9 flex items-center justify-between gap-2 sm:gap-4">
                 
-                <!-- Left: Live Badge & 4 Slide Pills -->
+                <!-- Left: Live Badge & 3 Slide Pills -->
                 <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
                     <div class="flex items-center gap-1 bg-emerald-950/60 text-emerald-400 border border-emerald-800/80 px-2 py-0.5 rounded-full text-[9px] font-black uppercase tracking-wider">
                         <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
                         <span class="hidden sm:inline">LIVE</span>
                     </div>
 
-                    <!-- 4 Slide Pills -->
+                    <!-- 3 Slide Pills -->
                     <div class="flex items-center bg-slate-900/90 p-0.5 rounded-lg border border-slate-800 text-[10px]">
                         <button type="button" class="slide-pill px-2 py-0.5 rounded-md font-bold transition-all text-slate-300 hover:text-white" data-slide="0">
                             📈 <span class="hidden md:inline">Share </span>Market
                         </button>
                         <button type="button" class="slide-pill px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white" data-slide="1">
-                            ⛽ Petrol<span class="hidden md:inline"> &amp; Diesel</span>
+                            ⛽ Petrol<span class="hidden md:inline"> & Diesel</span>
                         </button>
                         <button type="button" class="slide-pill px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white" data-slide="2">
-                            🪙 Gold<span class="hidden md:inline"> &amp; Silver</span>
+                            🪙 Gold<span class="hidden md:inline"> & Silver</span>
                         </button>
-                        <button type="button" class="slide-pill px-2 py-0.5 rounded-md font-bold transition-all text-rose-400 hover:text-white" data-slide="3">
+                        <button type="button" class="slide-pill px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white text-rose-400" data-slide="3">
                             🏏 Cricket<span class="hidden md:inline"> Live</span>
                         </button>
                     </div>
@@ -85,7 +84,7 @@
                         <div class="flex items-center gap-2">
                             <span class="w-2 h-4 rounded bg-blue-500"></span>
                             <h3 class="text-xs sm:text-sm font-black text-white uppercase tracking-wider">
-                                Live Bharat Market, Fuel, Gold &amp; Sports Portals
+                                Live Bharat Market, Fuel & Commodity Portals
                             </h3>
                         </div>
                         <div class="flex items-center gap-2">
@@ -95,7 +94,7 @@
                         </div>
                     </div>
 
-                    <!-- 4-Column Quick View Grid (Each with Direct Page Link) -->
+                    <!-- 3-Column Quick View Grid (Each with Direct Page Link) -->
                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                         
                         <!-- Col 1: Stock Market -->
@@ -118,7 +117,7 @@
                         <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col justify-between">
                             <div>
                                 <div class="flex items-center justify-between mb-3 text-xs font-bold text-slate-300 border-b border-slate-800 pb-2">
-                                    <span class="text-amber-400 font-black">⛽ Petrol &amp; Diesel</span>
+                                    <span class="text-amber-400 font-black">⛽ City-Wise Petrol & Diesel</span>
                                     <span class="text-[10px] text-slate-500">Daily 6 AM</span>
                                 </div>
                                 <div id="drawerFuelList" class="space-y-2 text-xs">
@@ -126,15 +125,15 @@
                                 </div>
                             </div>
                             <a href="fuel.html" class="mt-4 block text-center py-2 rounded-xl bg-amber-600/20 hover:bg-amber-600 text-amber-400 hover:text-white font-bold text-xs transition-all border border-amber-500/30">
-                                Open Fuel Rates Page →
+                                Open Petrol &amp; Diesel Page →
                             </a>
                         </div>
 
-                        <!-- Col 3: Gold, Silver & Commodities -->
+                        <!-- Col 3: Gold, Silver, Currency & LPG -->
                         <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col justify-between">
                             <div>
                                 <div class="flex items-center justify-between mb-3 text-xs font-bold text-slate-300 border-b border-slate-800 pb-2">
-                                    <span class="text-yellow-400 font-black">🪙 Gold &amp; Silver Bhav</span>
+                                    <span class="text-yellow-400 font-black">🪙 Gold, Silver & Bullion</span>
                                     <span class="text-[10px] text-slate-500">IBJA / MCX</span>
                                 </div>
                                 <div id="drawerCommoditiesList" class="space-y-2 text-xs">
@@ -146,52 +145,32 @@
                             </a>
                         </div>
 
-                        <!-- Col 4: Live Cricket Hub -->
-                        <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col justify-between">
-                            <div>
-                                <div class="flex items-center justify-between mb-3 text-xs font-bold text-slate-300 border-b border-slate-800 pb-2">
-                                    <span class="text-rose-400 font-black flex items-center gap-1.5">
-                                        <span>🏏</span> Live Cricket Scores
-                                    </span>
-                                    <span class="text-[9px] font-black bg-rose-500 text-white px-1.5 py-0.5 rounded-full animate-pulse">LIVE</span>
-                                </div>
-                                <div class="space-y-2 text-xs" id="drawerCricketPreview">
-                                    <div class="p-2.5 rounded-xl bg-slate-800/60 border border-slate-700/60">
-                                        <div class="flex items-center justify-between font-bold text-white mb-1">
-                                            <span>🇧🇩 BAN vs AFG 🇦🇫</span>
-                                            <span class="text-rose-400 font-mono">28/4 (7.0)</span>
-                                        </div>
-                                        <p class="text-[10px] text-amber-400 font-semibold truncate">Sharjah ODI • Bangladesh opt to bat</p>
-                                    </div>
-                                    <div class="p-2.5 rounded-xl bg-slate-800/60 border border-slate-700/60">
-                                        <div class="flex items-center justify-between font-bold text-slate-300 mb-1">
-                                            <span>🇿🇦 RSA vs AUS 🇦🇺</span>
-                                            <span class="text-blue-400 font-mono">425/9d &amp; 15/1</span>
-                                        </div>
-                                        <p class="text-[10px] text-slate-400 truncate">2nd Test Day 4 • AUS trail by 311</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <a href="cricket.html" class="mt-4 block text-center py-2 rounded-xl bg-rose-600/20 hover:bg-rose-600 text-rose-400 hover:text-white font-bold text-xs transition-all border border-rose-500/30">
-                                Open Live Cricket Hub →
-                            </a>
-                        </div>
-
                     </div>
                 </div>
             </div>
         `;
 
+        // Prepend before header or body start
         document.body.insertBefore(container, document.body.firstChild);
 
-        // Render initial content
-        setSlide(0);
+        // Bind events
+        bindEvents();
+
+        // Render current data
+        renderSlideContent();
         renderDrawerContent();
+
+        // Start auto-rotation (every 5.5 seconds)
         startAutoSlide();
 
-        // Attach event listeners
+        // Auto-refresh market data every 60s
+        setInterval(fetchLatestMarketData, 60000);
+    }
+
+    function bindEvents() {
+        // Slide Pill clicks
         const pills = document.querySelectorAll('.slide-pill');
-        pills.forEach((pill) => {
+        pills.forEach(pill => {
             pill.addEventListener('click', (e) => {
                 e.stopPropagation();
                 const idx = parseInt(pill.getAttribute('data-slide'), 10);
@@ -409,8 +388,12 @@
                     <span class="font-extrabold text-white">${lpg}</span>
                 </div>
             `;
+        }
+    }
+
+
         } else {
-            // Slide 4: Real Cricbuzz Cricket Live Feed
+            // Slide 4: Real Cricbuzz Cricket Feed
             content.innerHTML = `
                 <div class="flex items-center gap-2 shrink-0">
                     <span class="px-1.5 py-0.5 rounded-full text-[9px] font-black bg-rose-500 text-white animate-pulse">● LIVE</span>
@@ -424,7 +407,6 @@
                 </div>
             `;
         }
-    }
 
     function renderDrawerContent() {
         const data = getMarketData();
@@ -496,6 +478,46 @@
             `;
         }
     }
+
+    function fetchLatestMarketData() {
+        const s = document.createElement('script');
+        s.src = 'market_data.js?v=' + Date.now();
+        s.onload = function() {
+            renderSlideContent();
+            renderDrawerContent();
+            document.body.removeChild(s);
+        };
+        document.body.appendChild(s);
+    }
+
+    // Global More Dropdown Toggle Controller
+    window.toggleNavMore = function(e) {
+        if (e) {
+            e.preventDefault();
+            e.stopPropagation();
+        }
+        const menu = document.getElementById('moreDropdownMenu');
+        const arrow = document.getElementById('moreNavArrowSvg');
+        if (!menu) return;
+        const isHidden = menu.classList.contains('hidden');
+        if (isHidden) {
+            menu.classList.remove('hidden');
+            if (arrow) arrow.classList.add('rotate-180');
+        } else {
+            menu.classList.add('hidden');
+            if (arrow) arrow.classList.remove('rotate-180');
+        }
+    };
+
+    document.addEventListener('click', function(e) {
+        const container = document.getElementById('moreDropdownContainer');
+        const menu = document.getElementById('moreDropdownMenu');
+        const arrow = document.getElementById('moreNavArrowSvg');
+        if (container && menu && !container.contains(e.target)) {
+            menu.classList.add('hidden');
+            if (arrow) arrow.classList.remove('rotate-180');
+        }
+    });
 
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', initTicker);
