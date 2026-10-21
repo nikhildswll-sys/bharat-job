@@ -342,8 +342,14 @@
     }
 
     function renderTopSections() {
-        // Latest Jobs: strictly populate from 'latest_jobs' scraped category (2,205 jobs)
-        const latestJobs = allJobs.filter(j => j.cat === 'latest_jobs');
+        // Latest Jobs: strictly populate from active recruitment notices
+        const latestJobs = allJobs.filter(j => {
+            const s = (j.status || '').toLowerCase();
+            const t = (j.title || '').toLowerCase();
+            const c = (j.cat || '').toLowerCase();
+            if (s.includes('result') || t.includes('result') || s.includes('admit') || t.includes('admit card') || s.includes('answer key')) return false;
+            return s.includes('application open') || c === 'latest_jobs';
+        });
         const featuredJobs = latestJobs.length >= 6 ? latestJobs : allJobs;
         renderFeaturedJobs(featuredJobs);
 
@@ -358,7 +364,7 @@
             const c = (j.cat || '').toLowerCase();
             const t = (j.title || '').toLowerCase();
             const s = (j.status || '').toLowerCase();
-            if (s.includes('result released') || s.includes('result declared') || t.includes('final result')) return false;
+            if (s.includes('result') || t.includes('result') || t.includes('final result')) return false;
             return c === 'admit_cards' || t.includes('admit card') || t.includes('hall ticket') || s.includes('admit');
         });
         renderAdmitCards(admitItems);
@@ -368,7 +374,8 @@
             const c = (j.cat || '').toLowerCase();
             const t = (j.title || '').toLowerCase();
             const s = (j.status || '').toLowerCase();
-            return s.includes('result') || t.includes('result') || c === 'results';
+            if (s.includes('application open') && !t.includes('result') && !t.includes('marks') && !t.includes('scorecard') && !t.includes('merit list')) return false;
+            return s.includes('result') || t.includes('result') || c === 'results' || t.includes('marks') || t.includes('scorecard');
         });
         renderResults(resultItems);
     }
@@ -541,18 +548,29 @@
                     }
                 } else if (currentCategory === 'admit_cards') {
                     // Strictly exclude any results
-                    if (status.includes('result released') || status.includes('result declared') || title.includes('final result')) {
+                    if (status.includes('result') || title.includes('result') || title.includes('final result')) {
                         return false;
                     }
-                    if (!(c === 'admit_cards' || title.includes('admit card') || title.includes('hall ticket') || status.includes('admit'))) {
+                    if (!(c === 'admit_cards' || status.includes('admit') || title.includes('admit card') || title.includes('hall ticket') || title.includes('call letter'))) {
                         return false;
                     }
                 } else if (currentCategory === 'results') {
-                    if (!(c === 'results' || title.includes('result') || status.includes('result'))) {
+                    // Strictly results
+                    if (status.includes('application open') && !title.includes('result') && !title.includes('marks') && !title.includes('scorecard') && !title.includes('merit list')) {
+                        return false;
+                    }
+                    if (!(c === 'results' || status.includes('result') || title.includes('result') || title.includes('marks') || title.includes('scorecard') || title.includes('merit list') || title.includes('cut off'))) {
                         return false;
                     }
                 } else if (currentCategory === 'latest_jobs') {
-                    if (c !== 'latest_jobs') {
+                    // True active job recruitment
+                    const isResult = status.includes('result') || title.includes('result');
+                    const isAdmit = status.includes('admit') || title.includes('admit card') || title.includes('hall ticket');
+                    const isAns = status.includes('answer key') || title.includes('answer key');
+                    if (isResult || isAdmit || isAns) {
+                        return false;
+                    }
+                    if (!(status.includes('application open') || c === 'latest_jobs' || ['ssc', 'upsc', 'banking', 'railways', 'defence', 'police', 'teaching'].includes(c))) {
                         return false;
                     }
                 } else if (c !== currentCategory.toLowerCase()) {

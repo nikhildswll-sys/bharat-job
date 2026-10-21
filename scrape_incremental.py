@@ -102,7 +102,14 @@ def run_incremental_update():
         if not href or len(text) < 4:
             continue
 
-        # Skip irrelevant pages
+        # Skip irrelevant pages & top-level section pages
+        section_slugs = {
+            "contactus", "disclaimer", "privacy", "about-us", "tools",
+            "result", "latestjob", "admitcard", "syllabus", "answerkey", "admission",
+            "terms-and-conditions", "details", "certificate", "important", "outsourcing",
+            "sscall", "railwayall", "policeall", "ibpsall", "upscall", "srofficial2012",
+            "bpsc", "upsssc", "up-scholarship", "index"
+        }
         if any(w in href.lower() for w in ["contactus", "disclaimer", "privacy", "about-us", "tools."]):
             continue
 
@@ -111,8 +118,8 @@ def run_incremental_update():
         if not path or path.endswith((".php", ".aspx", ".asp")):
             continue
 
-        slug = re.sub(r'\.html?$', '', os.path.basename(path))
-        if not slug or len(slug) < 3:
+        slug = re.sub(r'\.html?$', '', os.path.basename(path)).lower()
+        if not slug or len(slug) < 3 or slug in section_slugs:
             continue
 
         if slug not in existing_slugs and not any(x["slug"] == slug for x in found_links):
@@ -178,11 +185,45 @@ def run_incremental_update():
         with open(MASTER_INDEX_FILE, "w", encoding="utf-8") as f:
             json.dump(master_posts, f, indent=2, ensure_ascii=False)
 
-        # Update data.js
-        with open(os.path.join("frontend", "data.js"), "w", encoding="utf-8") as f:
-            f.write("window.BHARAT_JOBS = " + json.dumps(master_posts, ensure_ascii=False) + ";")
+        # Generate clean, optimized frontend/data.js
+        optimized = []
+        for p in master_posts:
+            slug = p.get('slug') or p.get('id')
+            title = p.get('title') or p.get('short_title') or 'Recruitment Notification'
+            org = p.get('organization') or p.get('org') or 'Government of India'
+            cat = p.get('category_id') or p.get('cat') or 'general'
+            date = p.get('post_date') or 'Recent'
+            vac = p.get('total_vacancies') or p.get('vac') or 'Multiple Posts'
+            status = p.get('status') or 'Application Open'
 
-        # Update lightweight home_data.js (18 KB bundle for instant sub-second initial paint)
+            apply_url = p.get('apply_url') or p.get('official_url')
+            if not apply_url:
+                for l_list in p.get('important_links', {}).values():
+                    for l in l_list:
+                        if l.get('url'):
+                            apply_url = l['url']
+                            break
+                    if apply_url: break
+            if not apply_url:
+                apply_url = f"posts/{slug}.html"
+
+            optimized.append({
+                'id': slug,
+                'title': title,
+                'org': org,
+                'cat': cat,
+                'date': date,
+                'vac': vac,
+                'status': status,
+                'apply_url': apply_url,
+                'is_trending': bool(p.get('is_trending')),
+                'is_closing': bool(p.get('is_closing'))
+            })
+
+        with open(os.path.join("frontend", "data.js"), "w", encoding="utf-8") as f:
+            f.write("window.BHARAT_JOBS = " + json.dumps(optimized, ensure_ascii=False) + ";\n")
+
+        # Update lightweight home_data.js
         latest = [j for j in master_posts if j.get('category_id') == 'latest_jobs'][:12]
         trend = [j for j in master_posts if j.get('is_trending')][:10]
         close = [j for j in master_posts if j.get('is_closing')][:10]
@@ -197,16 +238,20 @@ def run_incremental_update():
                     seen.add(iid)
                     home_jobs.append(it)
         with open(os.path.join("frontend", "home_data.js"), "w", encoding="utf-8") as f:
-            f.write("window.BHARAT_HOME_JOBS = " + json.dumps(home_jobs, ensure_ascii=False) + ";")
+            f.write("window.BHARAT_HOME_JOBS = " + json.dumps(home_jobs, ensure_ascii=False) + ";\n")
 
-        # Generate HTML pages
-        generate_all.p_done = 0
+        # Generate HTML pages for newly added posts
         for p in master_posts:
             pslug = p.get('slug') or p.get('id')
             if not pslug: continue
-            html_p = generate_all.render_post_page(p)
-            with open(os.path.join("frontend", "posts", f"{pslug}.html"), "w", encoding="utf-8") as f:
-                f.write(html_p)
+            post_html_path = os.path.join("frontend", "posts", f"{pslug}.html")
+            if not os.path.exists(post_html_path):
+                try:
+                    html_p = generate_all.render_post_page(p)
+                    with open(post_html_path, "w", encoding="utf-8") as f:
+                        f.write(html_p)
+                except Exception as ex:
+                    print(f"Error rendering {pslug}: {ex}")
 
         generate_sitemap.generate_sitemap()
 

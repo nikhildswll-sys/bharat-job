@@ -196,32 +196,45 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
                 # Categorize links into specific buckets
                 lbl_lower = (label + " " + link_text).lower()
                 href_lower = href.lower()
+                # Parse URL path only (to avoid matching domain names like sarkariresult.com)
+                parsed_href_path = urlparse(href_lower).path
                 
-                if 'apply online' in lbl_lower or 'apply online' in href_lower:
+                if 'apply online' in lbl_lower or 'apply' in lbl_lower or 'registration' in lbl_lower:
                     post["important_links"]["apply_online"].append(link_item)
-                elif 'result' in lbl_lower or 'result' in href_lower:
+                elif re.search(r'\b(result|marks|scorecard|score card|merit list|cut off)\b', lbl_lower) or re.search(r'/(result|marks|scorecard)/', parsed_href_path):
                     post["important_links"]["download_result"].append(link_item)
-                elif 'answer key' in lbl_lower or 'anskey' in href_lower:
+                elif re.search(r'\b(answer key|ans key|response sheet|objection)\b', lbl_lower) or 'anskey' in parsed_href_path:
                     post["important_links"]["download_answer_key"].append(link_item)
-                elif 'admit card' in lbl_lower or 'hall ticket' in lbl_lower:
+                elif re.search(r'\b(admit card|hall ticket|call letter|exam city)\b', lbl_lower) or 'admit' in parsed_href_path:
                     post["important_links"]["download_admit_card"].append(link_item)
-                elif 'notification' in lbl_lower or 'notif' in href_lower:
+                elif re.search(r'\b(notification|advt|advertisement)\b', lbl_lower) or 'notif' in parsed_href_path:
                     post["important_links"]["download_notification"].append(link_item)
-                elif 'syllabus' in lbl_lower or 'pattern' in lbl_lower:
+                elif re.search(r'\b(syllabus|exam pattern)\b', lbl_lower) or 'syllabus' in parsed_href_path:
                     post["important_links"]["download_syllabus"].append(link_item)
-                elif 'official website' in lbl_lower or '.gov.in' in href_lower:
+                elif 'official website' in lbl_lower or '.gov.in' in href_lower or '.nic.in' in href_lower:
                     post["important_links"]["official_website"].append(link_item)
 
     # 6. Status Determination
-    if post["important_links"]["download_result"]:
-        post["status"] = "Result Released"
-    elif post["important_links"]["download_answer_key"]:
+    cat_id = (post.get("category_id") or "").lower()
+    title_lower = (post.get("title") or "").lower()
+    
+    if cat_id == 'results' or re.search(r'\b(result|marks|scorecard|merit list)\b', title_lower):
+        post["status"] = "Result Declared"
+    elif cat_id == 'admit_cards' or re.search(r'\b(admit card|hall ticket|call letter)\b', title_lower):
+        post["status"] = "Admit Card Out"
+    elif cat_id == 'answer_keys' or re.search(r'\b(answer key|response sheet)\b', title_lower):
         post["status"] = "Answer Key Out"
+    elif cat_id in ['admission', 'admissions'] or 'admission' in title_lower or 'entrance' in title_lower:
+        post["status"] = "Admission Open"
+    elif post["important_links"]["download_result"]:
+        post["status"] = "Result Declared"
     elif post["important_links"]["download_admit_card"]:
         post["status"] = "Admit Card Out"
+    elif post["important_links"]["download_answer_key"]:
+        post["status"] = "Answer Key Out"
     elif post["important_links"]["apply_online"]:
         post["status"] = "Application Open"
     else:
-        post["status"] = "Notification Active"
+        post["status"] = "Application Open"
 
     return post

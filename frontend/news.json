@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-10-21T04:20:13.543976+00:00",
+  "updated_at": "2026-10-21T04:59:27.361560+00:00",
   "total_count": 230,
   "categories": {
     "top_news": [
@@ -649,7 +649,7 @@
         "title": "Involve people, focus on what ails Yamuna",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/opinion/editorials/involve-people-focus-on-what-ails-yamuna-10929956/",
-        "time_ago": "3 hours ago",
+        "time_ago": "4 hours ago",
         "category": "editorial",
         "image": "assets/news/real_news_81.jpg"
       },
@@ -657,7 +657,7 @@
         "title": "To mop (the sauce) or not to mop? The answer is clear",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/opinion/editorials/italian-dining-etiquette-scarpetta-10929958/",
-        "time_ago": "3 hours ago",
+        "time_ago": "4 hours ago",
         "category": "editorial",
         "image": "assets/news/real_news_82.jpg"
       },
@@ -665,7 +665,7 @@
         "title": "On right to internet, Supreme Court ruling isn’t enough",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/opinion/editorials/supreme-court-internet-fundamental-right-10929953/",
-        "time_ago": "3 hours ago",
+        "time_ago": "4 hours ago",
         "category": "editorial",
         "image": "assets/news/real_news_83.jpg"
       },
@@ -1139,7 +1139,7 @@
         "title": "Centre relaxes rules for Ladakh’s first medical college in Leh: 103 posts approved ahead of 2027 opening",
         "source": "Indian Express Education",
         "url": "https://indianexpress.com/article/education/ladakh-first-medical-college-leh-launch-2027-recruitment-approval-10929448/",
-        "time_ago": "15 hours ago",
+        "time_ago": "16 hours ago",
         "category": "economy",
         "image": "assets/news/real_news_142.jpg"
       },
@@ -1147,7 +1147,7 @@
         "title": "DRDO offers 6-month paid internship opportunities for undergraduate, graduate students",
         "source": "Indian Express Education",
         "url": "https://indianexpress.com/article/education/drdo-offers-6-month-paid-internship-opportunities-undergraduate-graduate-students-drdo-gov-in-10929493/",
-        "time_ago": "16 hours ago",
+        "time_ago": "17 hours ago",
         "category": "economy",
         "image": "assets/news/real_news_143.jpg"
       },
@@ -1155,7 +1155,7 @@
         "title": "42 days after written assurance, J&K medical interns resume strike over unfulfilled stipend hike",
         "source": "Indian Express Education",
         "url": "https://indianexpress.com/article/education/jammu-kashmir-medical-interns-resume-strike-stipend-hike-demand-10929566/",
-        "time_ago": "16 hours ago",
+        "time_ago": "17 hours ago",
         "category": "economy",
         "image": "assets/news/real_news_144.jpg"
       },
@@ -1163,7 +1163,7 @@
         "title": "Today News Headlines for School Assembly, October 21, 2026: Jaishankar meets UAE counterpart amid West Asia crisis",
         "source": "Indian Express Education",
         "url": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-october-21-2026-chhattisgarhs-sirpur-in-unescos-heritage-list-us-secretary-marco-rubio-visits-india-10929374/",
-        "time_ago": "16 hours ago",
+        "time_ago": "17 hours ago",
         "category": "economy",
         "image": "assets/news/real_news_145.jpg"
       },
@@ -1187,7 +1187,7 @@
         "title": "FMGE October 2026 city intimation slip released at natboard.edu.in; admit cards on Oct 27",
         "source": "Indian Express Education",
         "url": "https://indianexpress.com/article/education/fmge-october-2026-city-intimation-slip-out-download-link-natboard-edu-in-admit-cards-nbems-10929212/",
-        "time_ago": "20 hours ago",
+        "time_ago": "21 hours ago",
         "category": "economy",
         "image": "assets/news/real_news_148.jpg"
       },
@@ -1195,7 +1195,7 @@
         "title": "IMF data shows hiring trends across Asia fell 10% in AI-exposed roles",
         "source": "Indian Express Education",
         "url": "https://indianexpress.com/article/education/imf-report-ai-hiring-trends-asia-engineering-jobs-skills-10929074/",
-        "time_ago": "21 hours ago",
+        "time_ago": "22 hours ago",
         "category": "economy",
         "image": "assets/news/real_news_149.jpg"
       },
@@ -1370,60 +1370,76 @@
     ],
     "government": [
       {
+        "title": "Tamil Nadu rains LIVE: Schools declare holiday in Chennai, four other districts",
+        "source": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-rains-live-updates-chennai-school-holiday-october-21-2026/article71606190.ece",
+        "time_ago": "10 minutes ago",
+        "category": "government",
+        "image": "assets/news-1.svg"
+      },
+      {
+        "title": "Speed up utilisation of SC and ST Sub-Plan Funds: Bhatti",
+        "source": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/telangana/telangana-fm-bhatti-urges-rapid-utilization-of-scst-sub-plan-funds/article71604584.ece",
+        "time_ago": "43 minutes ago",
+        "category": "government",
+        "image": "assets/news/real_news_171.jpg"
+      },
+      {
         "title": "T.N. Health Minister directs officials to ensure hospital preparedness, uninterrupted health services during monsoon",
         "source": "The Hindu National",
         "url": "https://www.thehindu.com/news/cities/chennai/health-minister-directs-officials-to-ensure-hospital-preparedness-uninterrupted-health-services-during-monsoon/article71605153.ece",
-        "time_ago": "11 minutes ago",
+        "time_ago": "50 minutes ago",
         "category": "government",
-        "image": "assets/news/real_news_171.jpg"
+        "image": "assets/news/real_news_172.jpg"
       },
       {
         "title": "Keralam seeks FSSAI clarity on high fat, sugar, salt food",
         "source": "The Hindu National",
         "url": "https://www.thehindu.com/news/national/kerala/keralam-seeks-fssai-clarity-on-high-fat-sugar-salt-food/article71604523.ece",
-        "time_ago": "14 minutes ago",
+        "time_ago": "53 minutes ago",
         "category": "government",
-        "image": "assets/news/real_news_172.jpg"
+        "image": "assets/news/real_news_173.jpg"
       },
       {
         "title": "Disability group urges Centre to classify communication aids as essential products",
         "source": "The Hindu National",
         "url": "https://www.thehindu.com/news/national/disability-group-urges-centre-to-classify-communication-aids-as-essential-products/article71603955.ece",
-        "time_ago": "15 minutes ago",
+        "time_ago": "54 minutes ago",
         "category": "government",
-        "image": "assets/news/real_news_173.jpg"
+        "image": "assets/news/real_news_174.jpg"
       },
       {
         "title": "Motorcycle stunts, horse riding shows await spectators at Mysuru Torchlight Parade",
         "source": "The Hindu National",
         "url": "https://www.thehindu.com/news/national/karnataka/spectacular-torchlight-parade-in-mysuru/article71604368.ece",
-        "time_ago": "15 minutes ago",
+        "time_ago": "54 minutes ago",
         "category": "government",
-        "image": "assets/news/real_news_174.jpg"
+        "image": "assets/news/real_news_175.jpg"
       },
       {
         "title": "U.S.-India perfectly aligned on core issues: Marco Rubio",
         "source": "The Hindu National",
         "url": "https://www.thehindu.com/news/national/marco-rubio-mumbai-visit-october-20-2026/article71603994.ece",
-        "time_ago": "45 minutes ago",
+        "time_ago": "1 hour ago",
         "category": "government",
-        "image": "assets/news/real_news_175.jpg"
+        "image": "assets/news/real_news_176.jpg"
       },
       {
         "title": "30-foot-high cockroach effigy triggers AAP-BJP war of words",
         "source": "The Hindu National",
         "url": "https://www.thehindu.com/news/cities/Delhi/30-foot-high-cockroach-effigy-triggers-aap-bjp-war-of-words/article71605225.ece",
-        "time_ago": "52 minutes ago",
+        "time_ago": "1 hour ago",
         "category": "government",
-        "image": "assets/news/real_news_176.jpg"
+        "image": "assets/news/real_news_177.jpg"
       },
       {
         "title": "India, U.S. trade deal to be much different: Donald Trump",
         "source": "The Hindu National",
         "url": "https://www.thehindu.com/news/international/india-us-trade-deal-to-be-much-different-donald-trump/article71606121.ece",
-        "time_ago": "57 minutes ago",
+        "time_ago": "1 hour ago",
         "category": "government",
-        "image": "assets/news/real_news_177.jpg"
+        "image": "assets/news/real_news_178.jpg"
       },
       {
         "title": "Can India turn retrofitment into the next mobility revolution?",
@@ -1431,7 +1447,7 @@
         "url": "https://www.thehindu.com/news/national/can-india-turn-retrofitment-into-the-next-mobility-revolution/article71605340.ece",
         "time_ago": "1 hour ago",
         "category": "government",
-        "image": "assets/news/real_news_178.jpg"
+        "image": "assets/news/real_news_179.jpg"
       },
       {
         "title": "Tamil Nadu rain: Schools in Chennai, four other districts declare holiday",
@@ -1439,15 +1455,15 @@
         "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-rain-schools-in-chennai-four-other-districts-declare-holiday/article71606049.ece",
         "time_ago": "1 hour ago",
         "category": "government",
-        "image": "assets/news/real_news_179.jpg"
+        "image": "assets/news/real_news_180.jpg"
       },
       {
         "title": "T.N. government should construct new Secretariat complex outside Chennai, says Anbumani",
         "source": "The Hindu National",
         "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-government-should-construct-new-secretariat-complex-outside-chennai-says-anbumani/article71604935.ece",
-        "time_ago": "1 hour ago",
+        "time_ago": "2 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_180.jpg"
+        "image": "assets/news/real_news_181.jpg"
       },
       {
         "title": "Delhi Police transfers second case against Das, Ranka to Crime Branch",
@@ -1455,7 +1471,7 @@
         "url": "https://www.thehindu.com/news/national/delhi-police-transfers-second-case-against-das-ranka-to-crime-branch/article71606050.ece",
         "time_ago": "2 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_181.jpg"
+        "image": "assets/news/real_news_182.jpg"
       },
       {
         "title": "West Bengal CM meets families of deceased in Kolkata puja pandal stampede",
@@ -1463,47 +1479,47 @@
         "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-cm-meets-families-of-deceased-in-kolkata-puja-pandal-stampede/article71605079.ece",
         "time_ago": "2 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_182.jpg"
+        "image": "assets/news/real_news_183.jpg"
       },
       {
         "title": "Uddhav Thackeray backs youth agitation over voter deletions, slams police crackdown at Dussehra rally",
         "source": "The Hindu National",
         "url": "https://www.thehindu.com/news/national/maharashtra/at-dussehra-rally-uddhav-bats-for-regime-change-promises-acche-din-after-ousting-bjp/article71605421.ece",
-        "time_ago": "2 hours ago",
+        "time_ago": "3 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_183.jpg"
+        "image": "assets/news/real_news_184.jpg"
       },
       {
         "title": "J&K government announces annual shifting of capital from Srinagar to Jammu",
         "source": "The Hindu National",
         "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-government-announces-annual-shifting-of-capital-from-srinagar-to-jammu/article71604076.ece",
-        "time_ago": "2 hours ago",
+        "time_ago": "3 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_184.jpg"
+        "image": "assets/news/real_news_185.jpg"
       },
       {
         "title": "Dussehra 2026: Traffic curbs in Dwarka, security tightened in Delhi-NCR and more",
         "source": "The Hindu National",
         "url": "https://www.thehindu.com/news/national/dussehra2026-trafficcurbs-in-dwarka-security-tightened-delhi-ncr/article71604249.ece",
-        "time_ago": "2 hours ago",
+        "time_ago": "3 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_185.jpg"
+        "image": "assets/news/real_news_186.jpg"
       },
       {
         "title": "Tiger Shroff firing case: Four arrested for allegedly transporting firearm to Mumbai, helping coordinate operation",
         "source": "The Hindu National",
         "url": "https://www.thehindu.com/news/national/maharashtra/tiger-shroff-firing-case-four-arrested-for-allegedly-transporting-firearm-to-mumbai-helping-coordinate-operation/article71605447.ece",
-        "time_ago": "2 hours ago",
+        "time_ago": "3 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_186.jpg"
+        "image": "assets/news/real_news_187.jpg"
       },
       {
         "title": "Rising Crimes And Farmer’s Plight Dominate Conversations at 60th Shiv Sena (UBT) Dussera Rally",
         "source": "The Hindu National",
         "url": "https://www.thehindu.com/news/national/maharashtra/rising-crimes-and-farmers-plight-dominate-conversations-at-60th-shiv-sena-ubt-dussera-rally/article71605414.ece",
-        "time_ago": "4 hours ago",
+        "time_ago": "5 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_187.jpg"
+        "image": "assets/news/real_news_188.jpg"
       },
       {
         "title": "Left parties should sell books from party offices, not at Durga Puja pandals, says West Bengal CM",
@@ -1511,7 +1527,7 @@
         "url": "https://www.thehindu.com/news/national/west-bengal/left-parties-should-sell-books-from-party-offices-not-at-durga-puja-pandals-says-west-bengal-cm/article71605199.ece",
         "time_ago": "5 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_188.jpg"
+        "image": "assets/news/real_news_189.jpg"
       },
       {
         "title": "Dasara gift for Singareni officers, Dy CM fulfils long-pending demand",
@@ -1519,15 +1535,15 @@
         "url": "https://www.thehindu.com/news/national/telangana/dasara-gift-for-singareni-officers-dy-cm-fulfils-long-pending-demand/article71604614.ece",
         "time_ago": "5 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_189.jpg"
+        "image": "assets/news/real_news_190.jpg"
       },
       {
         "title": "Rubio pushes for India to buy more U.S., Venezuelan oil",
         "source": "The Hindu National",
         "url": "https://www.thehindu.com/business/Economy/marco-rubio-oil-purchases-india-mumbai-october-20-2026/article71604269.ece",
-        "time_ago": "5 hours ago",
+        "time_ago": "6 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_190.jpg"
+        "image": "assets/news/real_news_191.jpg"
       },
       {
         "title": "Bengal CM defends decision to shift stampede injured to private hospital, cites better care",
@@ -1535,23 +1551,23 @@
         "url": "https://www.thehindu.com/news/national/west-bengal/bengal-cm-defends-decision-to-shift-stampede-injured-to-private-hospital-cites-better-care/article71605499.ece",
         "time_ago": "8 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_191.jpg"
+        "image": "assets/news/real_news_192.jpg"
       },
       {
         "title": "Chennai Mayor alleges online harassment; lodges complaint with police",
         "source": "The Hindu National",
         "url": "https://www.thehindu.com/news/cities/chennai/chennai-mayor-alleges-online-harassment-lodges-complaint-with-police/article71605434.ece",
-        "time_ago": "8 hours ago",
+        "time_ago": "9 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_192.jpg"
+        "image": "assets/news/real_news_193.jpg"
       },
       {
         "title": "Haryana power staff call 3-day strike against giving licence to private discom",
         "source": "The Hindu National",
         "url": "https://www.thehindu.com/news/national/haryana/haryana-power-staff-call-3-day-strike-against-giving-licence-to-private-discom/article71605055.ece",
-        "time_ago": "8 hours ago",
+        "time_ago": "9 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_193.jpg"
+        "image": "assets/news/real_news_194.jpg"
       },
       {
         "title": "One dead, few injured in firing inside SGNP",
@@ -1559,7 +1575,7 @@
         "url": "https://www.thehindu.com/news/cities/mumbai/one-dead-few-injured-in-firing-inside-sgnp/article71605463.ece",
         "time_ago": "9 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_194.jpg"
+        "image": "assets/news/real_news_195.jpg"
       },
       {
         "title": "Guest lecturers yet to get hike in honorarium announced in the budget",
@@ -1567,7 +1583,7 @@
         "url": "https://www.thehindu.com/news/national/tamil-nadu/guest-lecturers-yet-to-get-hike-in-honorarium-announced-in-the-budget/article71604876.ece",
         "time_ago": "9 hours ago",
         "category": "government",
-        "image": "assets/news-5.svg"
+        "image": "assets/news-1.svg"
       },
       {
         "title": "Thermal power plants must undergo annual fly ash audits, CPCB submits before NGT",
@@ -1575,7 +1591,7 @@
         "url": "https://www.thehindu.com/news/national/tamil-nadu/thermal-power-plants-must-undergo-annual-fly-ash-audits-cpcb-submits-before-ngt/article71604788.ece",
         "time_ago": "9 hours ago",
         "category": "government",
-        "image": "assets/news-5.svg"
+        "image": "assets/news-1.svg"
       },
       {
         "title": "Kashmir clerics, including Mirwaiz, say eviction of Delhi’s historic Race Course mosque ‘deeply disturbing’",
@@ -1583,87 +1599,71 @@
         "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/kashmir-clerics-including-mirwaiz-say-eviction-of-delhis-historic-race-course-mosque-deeply-disturbing/article71605010.ece",
         "time_ago": "9 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_195.jpg"
+        "image": "assets/news/real_news_196.jpg"
       },
       {
         "title": "The ECI’s unfinished lessons",
         "source": "The Hindu National",
         "url": "https://www.thehindu.com/opinion/op-ed/the-ecis-unfinished-lessons/article71605299.ece",
-        "time_ago": "9 hours ago",
-        "category": "government",
-        "image": "assets/news/real_news_196.jpg"
-      },
-      {
-        "title": "On paddy field conservation in Keralam",
-        "source": "The Hindu National",
-        "url": "https://www.thehindu.com/opinion/op-ed/on-paddy-field-conservation-in-keralam/article71605301.ece",
-        "time_ago": "9 hours ago",
-        "category": "government",
-        "image": "assets/news/real_news_197.jpg"
-      },
-      {
-        "title": "Fresh weather system likely to sustain heavy rainfall in Tamil Nadu till October 26",
-        "source": "The Hindu National",
-        "url": "https://www.thehindu.com/news/cities/chennai/fresh-weather-system-likely-to-sustain-heavy-rainfall-in-tamil-nadu-till-october-26/article71604868.ece",
         "time_ago": "10 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_198.jpg"
+        "image": "assets/news/real_news_197.jpg"
       },
       {
         "title": "Finance influencer V Harish dies in Chennai, police examine family’s cyberbullying claims",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/india/finance-influencer-v-harish-dead-chennai-cyberbullying-10930162/",
-        "time_ago": "43 minutes ago",
+        "time_ago": "1 hour ago",
         "category": "government",
-        "image": "assets/news/real_news_199.jpg"
+        "image": "assets/news/real_news_198.jpg"
       },
       {
         "title": "Punjab CM Bhagwant Mann detained for 3 hours at Delhi airport, fined Rs 50,000, claims AAP",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/india/punjab-cm-bhagwant-mann-detained-for-3-hours-at-delhi-airport-fined-rs-50000-claims-aap-10930141/",
-        "time_ago": "1 hour ago",
+        "time_ago": "2 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_200.jpg"
+        "image": "assets/news/real_news_199.jpg"
       },
       {
         "title": "India News Live Updates, 21 October 2026: Rajasthan boat tragedy during Durga idol immersion, 4 youths feared drowned",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/india/breaking-news-india-live-updates-21-october-2026-cjp-protest-jhota-punjab-weather-congress-delhi-navratri-10930120/",
-        "time_ago": "1 hour ago",
+        "time_ago": "2 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_201.jpg"
+        "image": "assets/news/real_news_200.jpg"
       },
       {
         "title": "Chhattisgarh seeks expert help for ‘surgery’ to save over 500 damaged trees",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/india/chhattisgarh-seeks-expert-help-for-surgery-to-save-over-500-damaged-trees-10930043/",
-        "time_ago": "2 hours ago",
+        "time_ago": "3 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_202.jpg"
+        "image": "assets/news/real_news_201.jpg"
       },
       {
         "title": "Tiger Shroff shooter joined ‘Lawrence Bishnoi gang’ a year ago. Then came the job to attack an actor",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/india/tiger-shroff-attack-lawrence-bishnoi-gang-shooter-hrithik-mahto-10930021/",
-        "time_ago": "2 hours ago",
+        "time_ago": "3 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_203.jpg"
+        "image": "assets/news/real_news_202.jpg"
       },
       {
         "title": "Tiger Shroff attack: Who was guiding the shooters before and after firing? Cops trace calls",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/india/tiger-shroff-attack-news-mumbai-crime-branch-trace-calls-to-identify-shooters-handler-10930019/",
-        "time_ago": "2 hours ago",
+        "time_ago": "3 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_204.jpg"
+        "image": "assets/news/real_news_203.jpg"
       },
       {
         "title": "99% work done on trade deal, tariffs and visa curbs not targeted at India: US Secretary of State Marco Rubio",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/india/marco-rubio-india-us-trade-deal-visa-curbs-10929992/",
-        "time_ago": "2 hours ago",
+        "time_ago": "3 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_205.jpg"
+        "image": "assets/news/real_news_204.jpg"
       },
       {
         "title": "Trade deal ‘weeks away’, says Marco Rubio, asks India to scale up purchase of US tech, energy",
@@ -1671,47 +1671,47 @@
         "url": "https://indianexpress.com/article/india/secretary-of-state-marco-rubio-india-visit-us-trade-deal-jaishankar-meeting-10929988/",
         "time_ago": "3 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_206.jpg"
+        "image": "assets/news/real_news_205.jpg"
       },
       {
         "title": "Those undermining India’s honor, dignity her enemies: PM Narendra Modi",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/india/pm-narendra-modi-vijayadashami-speech-ramlila-maidan-10930036/",
-        "time_ago": "3 hours ago",
+        "time_ago": "4 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_207.jpg"
+        "image": "assets/news/real_news_206.jpg"
       },
       {
         "title": "Tiger Shroff attack case: 2 women among four held in Delhi for supplying weapon",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/india/tiger-shroff-firing-case-2-women-among-four-arested-in-delhi-for-supplying-weapon-10930015/",
-        "time_ago": "3 hours ago",
+        "time_ago": "4 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_208.jpg"
+        "image": "assets/news/real_news_207.jpg"
       },
       {
         "title": "Behind Congress protest at Jaipur police headquarters, a call from Rahul Gandhi",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/india/behind-congress-protest-at-jaipur-police-headquarters-a-call-from-rahul-gandhi-10929979/",
-        "time_ago": "3 hours ago",
+        "time_ago": "4 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_209.jpg"
+        "image": "assets/news/real_news_208.jpg"
       },
       {
         "title": "Jaishankar, Al Nahyan discuss West Asia crisis, peace initiatives, ways to enhance ties",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/india/jaishankar-uae-fm-al-nahyan-meet-west-asia-crisis-energy-cooperation-10930008/",
-        "time_ago": "3 hours ago",
+        "time_ago": "4 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_210.jpg"
+        "image": "assets/news/real_news_209.jpg"
       },
       {
         "title": "Goa’s Mandovi river full of faecal coliform, study warns",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/india/goa-mandovi-river-faecal-coliform-pollution-control-10929984/",
-        "time_ago": "3 hours ago",
+        "time_ago": "4 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_211.jpg"
+        "image": "assets/news/real_news_210.jpg"
       },
       {
         "title": "India, US weeks away from finalising trade deal, 99% of the work is done: Marco Rubio | Full interview",
@@ -1719,15 +1719,15 @@
         "url": "https://indianexpress.com/article/india/marco-rubio-interview-express-exclusive-10929924/",
         "time_ago": "10 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_212.jpg"
+        "image": "assets/news/real_news_211.jpg"
       },
       {
         "title": "‘Shouldn’t have come if unwell’: Uttarakhand Minister hits back as Daler Mehndi row escalates",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/india/daler-mehndi-subodh-uniyal-kunjapuri-fair-tehri-controversy-stage-confrontation-drunk-allegation-mika-singh-10929854/",
-        "time_ago": "11 hours ago",
+        "time_ago": "12 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_213.jpg"
+        "image": "assets/news/real_news_212.jpg"
       },
       {
         "title": "Darbar Move: Kashmir government staff gear up for annual journey to plains of Jammu",
@@ -1735,7 +1735,7 @@
         "url": "https://indianexpress.com/article/india/jk-darbar-move-jammu-kashmir-srinagar-civil-secretariat-allowance-details-10929692/",
         "time_ago": "15 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_214.jpg"
+        "image": "assets/news/real_news_213.jpg"
       },
       {
         "title": "Day after 3 Meiteis were gunned down, Kuki-Zo man killed in Manipur",
@@ -1743,7 +1743,7 @@
         "url": "https://indianexpress.com/article/india/manipur-violence-kuki-zo-man-shot-dead-kangpokpi-imphal-east-attack-10929686/",
         "time_ago": "15 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_215.jpg"
+        "image": "assets/news/real_news_214.jpg"
       },
       {
         "title": "Vijay under fire over parole for Coimbatore blast convicts who targeted LK Advani, killed 58",
@@ -1751,15 +1751,15 @@
         "url": "https://indianexpress.com/article/india/coimbatore-blast-accused-parole-bjp-tvk-vijay-advani-tamil-nadu-10929585/",
         "time_ago": "16 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_216.jpg"
+        "image": "assets/news/real_news_215.jpg"
       },
       {
         "title": "No toilets, ID cards or safety gear: Survey flags plight of 8,000 sanitation workers in Raipur",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/india/chhattisgarh-shrc-law-interns-survey-raipur-sanitation-workers-10929529/",
-        "time_ago": "16 hours ago",
+        "time_ago": "17 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_217.jpg"
+        "image": "assets/news/real_news_216.jpg"
       },
       {
         "title": "Abhijeet Dipke’s ‘fighter’ message with colleagues Saurav Das, Ashutosh Ranka behind bars",
@@ -1767,7 +1767,7 @@
         "url": "https://indianexpress.com/article/india/cjp-abhijeet-dipke-saurav-das-ashutosh-ranka-tihar-jail-jantar-mantar-protest-10929447/",
         "time_ago": "17 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_218.jpg"
+        "image": "assets/news/real_news_217.jpg"
       },
       {
         "title": "Rajnath Singh’s ‘no double standards on terrorism’ message at SCO in Pak Deputy PM’s presence",
@@ -1775,15 +1775,15 @@
         "url": "https://indianexpress.com/article/india/rajnath-singh-sco-summit-terrorism-ecosystem-india-pakistan-relations-10929362/",
         "time_ago": "18 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_219.jpg"
+        "image": "assets/news/real_news_218.jpg"
       },
       {
         "title": "Tiger Shroff shooting, explained in graphics: How the attack unfolded",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/india/tiger-shroff-shooting-reconstructed-lawrence-bishnoi-link-kota-arrests-10929302/",
-        "time_ago": "18 hours ago",
+        "time_ago": "19 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_220.jpg"
+        "image": "assets/news/real_news_219.jpg"
       },
       {
         "title": "Ahead of Bihar MLC polls, colleges flag ‘fake’ entries in Patna Teachers’ constituency",
@@ -1791,39 +1791,39 @@
         "url": "https://indianexpress.com/article/india/patna-teachers-constituency-colleges-mlc-polls-fake-voters-10929247/",
         "time_ago": "20 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_221.jpg"
+        "image": "assets/news/real_news_220.jpg"
       },
       {
         "title": "Tiger Shroff’s attackers on 16-hour road journey to Mumbai, day after cops flagged ‘being followed’ fears",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/india/tiger-shroff-firing-news-attackers-16-hour-train-mumbai-escort-team-10929051/",
-        "time_ago": "22 hours ago",
+        "time_ago": "23 hours ago",
         "category": "government",
-        "image": "assets/news/real_news_222.jpg"
+        "image": "assets/news/real_news_221.jpg"
       },
       {
         "title": "Gold Rate Today, October 20: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/india/gold-rate-today-october-20-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-10928966/",
-        "time_ago": "23 hours ago",
+        "time_ago": "Yesterday",
         "category": "government",
-        "image": "assets/news/real_news_223.jpg"
+        "image": "assets/news/real_news_222.jpg"
       },
       {
         "title": "‘Storm from West’: Mohan Bhagwat says regime change will not happen in India",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/india/rss-mohan-bhagwat-101-anniversary-event-speech-regime-change-india-mumbai-10928968/",
-        "time_ago": "23 hours ago",
+        "time_ago": "Yesterday",
         "category": "government",
-        "image": "assets/news/real_news_224.jpg"
+        "image": "assets/news/real_news_223.jpg"
       },
       {
         "title": "What Smit Machchhar did was ‘Hindu’ consciousness: RSS chief Mohan Bhagwat",
         "source": "The Indian Express",
         "url": "https://indianexpress.com/article/india/what-smit-machchhar-did-was-hindu-consciousness-rss-chief-mohan-bhagwat-10928969/",
-        "time_ago": "23 hours ago",
+        "time_ago": "Yesterday",
         "category": "government",
-        "image": "assets/news/real_news_225.jpg"
+        "image": "assets/news/real_news_224.jpg"
       },
       {
         "title": "India News Highlights, 20 October 2026: PM Modi extends Vijayadashami greetings, says Ramlila symbolises triumph of truth over falsehood",
@@ -1831,7 +1831,7 @@
         "url": "https://indianexpress.com/article/india/breaking-india-news-live-updates-20-october-2026-cjp-delhi-police-protest-crime-branch-accident-weather-rain-gyanesh-kumar-rss-tiger-shroff-shooting-10928827/",
         "time_ago": "Yesterday",
         "category": "government",
-        "image": "assets/news/real_news_226.jpg"
+        "image": "assets/news/real_news_225.jpg"
       },
       {
         "title": "Mohan Bhagwat Speech Live Updates: India respected in world today, RSS being trusted globally, says Bhagwat",
@@ -1839,7 +1839,7 @@
         "url": "https://indianexpress.com/article/india/mohan-bhagwat-speech-live-updates-rss-chief-vijayadashami-speech-nagpur-10928834/",
         "time_ago": "Yesterday",
         "category": "government",
-        "image": "assets/news/real_news_227.jpg"
+        "image": "assets/news/real_news_226.jpg"
       },
       {
         "title": "After Tiger Shroff firing, Mumbai Police step up security at Salman, Aamir, Rohit Shetty homes",
@@ -1847,7 +1847,7 @@
         "url": "https://indianexpress.com/article/india/after-tiger-shroff-firing-mumbai-police-step-up-security-at-salman-khan-aamir-khan-rohit-shetty-homes-10928738/",
         "time_ago": "Yesterday",
         "category": "government",
-        "image": "assets/news/real_news_228.jpg"
+        "image": "assets/news/real_news_227.jpg"
       }
     ]
   },
@@ -2496,7 +2496,7 @@
       "title": "Involve people, focus on what ails Yamuna",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/opinion/editorials/involve-people-focus-on-what-ails-yamuna-10929956/",
-      "time_ago": "3 hours ago",
+      "time_ago": "4 hours ago",
       "category": "editorial",
       "image": "assets/news/real_news_81.jpg"
     },
@@ -2504,7 +2504,7 @@
       "title": "To mop (the sauce) or not to mop? The answer is clear",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/opinion/editorials/italian-dining-etiquette-scarpetta-10929958/",
-      "time_ago": "3 hours ago",
+      "time_ago": "4 hours ago",
       "category": "editorial",
       "image": "assets/news/real_news_82.jpg"
     },
@@ -2512,7 +2512,7 @@
       "title": "On right to internet, Supreme Court ruling isn’t enough",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/opinion/editorials/supreme-court-internet-fundamental-right-10929953/",
-      "time_ago": "3 hours ago",
+      "time_ago": "4 hours ago",
       "category": "editorial",
       "image": "assets/news/real_news_83.jpg"
     },
@@ -2984,7 +2984,7 @@
       "title": "Centre relaxes rules for Ladakh’s first medical college in Leh: 103 posts approved ahead of 2027 opening",
       "source": "Indian Express Education",
       "url": "https://indianexpress.com/article/education/ladakh-first-medical-college-leh-launch-2027-recruitment-approval-10929448/",
-      "time_ago": "15 hours ago",
+      "time_ago": "16 hours ago",
       "category": "economy",
       "image": "assets/news/real_news_142.jpg"
     },
@@ -2992,7 +2992,7 @@
       "title": "DRDO offers 6-month paid internship opportunities for undergraduate, graduate students",
       "source": "Indian Express Education",
       "url": "https://indianexpress.com/article/education/drdo-offers-6-month-paid-internship-opportunities-undergraduate-graduate-students-drdo-gov-in-10929493/",
-      "time_ago": "16 hours ago",
+      "time_ago": "17 hours ago",
       "category": "economy",
       "image": "assets/news/real_news_143.jpg"
     },
@@ -3000,7 +3000,7 @@
       "title": "42 days after written assurance, J&K medical interns resume strike over unfulfilled stipend hike",
       "source": "Indian Express Education",
       "url": "https://indianexpress.com/article/education/jammu-kashmir-medical-interns-resume-strike-stipend-hike-demand-10929566/",
-      "time_ago": "16 hours ago",
+      "time_ago": "17 hours ago",
       "category": "economy",
       "image": "assets/news/real_news_144.jpg"
     },
@@ -3008,7 +3008,7 @@
       "title": "Today News Headlines for School Assembly, October 21, 2026: Jaishankar meets UAE counterpart amid West Asia crisis",
       "source": "Indian Express Education",
       "url": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-october-21-2026-chhattisgarhs-sirpur-in-unescos-heritage-list-us-secretary-marco-rubio-visits-india-10929374/",
-      "time_ago": "16 hours ago",
+      "time_ago": "17 hours ago",
       "category": "economy",
       "image": "assets/news/real_news_145.jpg"
     },
@@ -3032,7 +3032,7 @@
       "title": "FMGE October 2026 city intimation slip released at natboard.edu.in; admit cards on Oct 27",
       "source": "Indian Express Education",
       "url": "https://indianexpress.com/article/education/fmge-october-2026-city-intimation-slip-out-download-link-natboard-edu-in-admit-cards-nbems-10929212/",
-      "time_ago": "20 hours ago",
+      "time_ago": "21 hours ago",
       "category": "economy",
       "image": "assets/news/real_news_148.jpg"
     },
@@ -3040,7 +3040,7 @@
       "title": "IMF data shows hiring trends across Asia fell 10% in AI-exposed roles",
       "source": "Indian Express Education",
       "url": "https://indianexpress.com/article/education/imf-report-ai-hiring-trends-asia-engineering-jobs-skills-10929074/",
-      "time_ago": "21 hours ago",
+      "time_ago": "22 hours ago",
       "category": "economy",
       "image": "assets/news/real_news_149.jpg"
     },
@@ -3213,60 +3213,76 @@
       "image": "assets/news/real_news_170.jpg"
     },
     {
+      "title": "Tamil Nadu rains LIVE: Schools declare holiday in Chennai, four other districts",
+      "source": "The Hindu National",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-rains-live-updates-chennai-school-holiday-october-21-2026/article71606190.ece",
+      "time_ago": "10 minutes ago",
+      "category": "government",
+      "image": "assets/news-1.svg"
+    },
+    {
+      "title": "Speed up utilisation of SC and ST Sub-Plan Funds: Bhatti",
+      "source": "The Hindu National",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-fm-bhatti-urges-rapid-utilization-of-scst-sub-plan-funds/article71604584.ece",
+      "time_ago": "43 minutes ago",
+      "category": "government",
+      "image": "assets/news/real_news_171.jpg"
+    },
+    {
       "title": "T.N. Health Minister directs officials to ensure hospital preparedness, uninterrupted health services during monsoon",
       "source": "The Hindu National",
       "url": "https://www.thehindu.com/news/cities/chennai/health-minister-directs-officials-to-ensure-hospital-preparedness-uninterrupted-health-services-during-monsoon/article71605153.ece",
-      "time_ago": "11 minutes ago",
+      "time_ago": "50 minutes ago",
       "category": "government",
-      "image": "assets/news/real_news_171.jpg"
+      "image": "assets/news/real_news_172.jpg"
     },
     {
       "title": "Keralam seeks FSSAI clarity on high fat, sugar, salt food",
       "source": "The Hindu National",
       "url": "https://www.thehindu.com/news/national/kerala/keralam-seeks-fssai-clarity-on-high-fat-sugar-salt-food/article71604523.ece",
-      "time_ago": "14 minutes ago",
+      "time_ago": "53 minutes ago",
       "category": "government",
-      "image": "assets/news/real_news_172.jpg"
+      "image": "assets/news/real_news_173.jpg"
     },
     {
       "title": "Disability group urges Centre to classify communication aids as essential products",
       "source": "The Hindu National",
       "url": "https://www.thehindu.com/news/national/disability-group-urges-centre-to-classify-communication-aids-as-essential-products/article71603955.ece",
-      "time_ago": "15 minutes ago",
+      "time_ago": "54 minutes ago",
       "category": "government",
-      "image": "assets/news/real_news_173.jpg"
+      "image": "assets/news/real_news_174.jpg"
     },
     {
       "title": "Motorcycle stunts, horse riding shows await spectators at Mysuru Torchlight Parade",
       "source": "The Hindu National",
       "url": "https://www.thehindu.com/news/national/karnataka/spectacular-torchlight-parade-in-mysuru/article71604368.ece",
-      "time_ago": "15 minutes ago",
+      "time_ago": "54 minutes ago",
       "category": "government",
-      "image": "assets/news/real_news_174.jpg"
+      "image": "assets/news/real_news_175.jpg"
     },
     {
       "title": "U.S.-India perfectly aligned on core issues: Marco Rubio",
       "source": "The Hindu National",
       "url": "https://www.thehindu.com/news/national/marco-rubio-mumbai-visit-october-20-2026/article71603994.ece",
-      "time_ago": "45 minutes ago",
+      "time_ago": "1 hour ago",
       "category": "government",
-      "image": "assets/news/real_news_175.jpg"
+      "image": "assets/news/real_news_176.jpg"
     },
     {
       "title": "30-foot-high cockroach effigy triggers AAP-BJP war of words",
       "source": "The Hindu National",
       "url": "https://www.thehindu.com/news/cities/Delhi/30-foot-high-cockroach-effigy-triggers-aap-bjp-war-of-words/article71605225.ece",
-      "time_ago": "52 minutes ago",
+      "time_ago": "1 hour ago",
       "category": "government",
-      "image": "assets/news/real_news_176.jpg"
+      "image": "assets/news/real_news_177.jpg"
     },
     {
       "title": "India, U.S. trade deal to be much different: Donald Trump",
       "source": "The Hindu National",
       "url": "https://www.thehindu.com/news/international/india-us-trade-deal-to-be-much-different-donald-trump/article71606121.ece",
-      "time_ago": "57 minutes ago",
+      "time_ago": "1 hour ago",
       "category": "government",
-      "image": "assets/news/real_news_177.jpg"
+      "image": "assets/news/real_news_178.jpg"
     },
     {
       "title": "Can India turn retrofitment into the next mobility revolution?",
@@ -3274,7 +3290,7 @@
       "url": "https://www.thehindu.com/news/national/can-india-turn-retrofitment-into-the-next-mobility-revolution/article71605340.ece",
       "time_ago": "1 hour ago",
       "category": "government",
-      "image": "assets/news/real_news_178.jpg"
+      "image": "assets/news/real_news_179.jpg"
     },
     {
       "title": "Tamil Nadu rain: Schools in Chennai, four other districts declare holiday",
@@ -3282,15 +3298,15 @@
       "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-rain-schools-in-chennai-four-other-districts-declare-holiday/article71606049.ece",
       "time_ago": "1 hour ago",
       "category": "government",
-      "image": "assets/news/real_news_179.jpg"
+      "image": "assets/news/real_news_180.jpg"
     },
     {
       "title": "T.N. government should construct new Secretariat complex outside Chennai, says Anbumani",
       "source": "The Hindu National",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-government-should-construct-new-secretariat-complex-outside-chennai-says-anbumani/article71604935.ece",
-      "time_ago": "1 hour ago",
+      "time_ago": "2 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_180.jpg"
+      "image": "assets/news/real_news_181.jpg"
     },
     {
       "title": "Delhi Police transfers second case against Das, Ranka to Crime Branch",
@@ -3298,7 +3314,7 @@
       "url": "https://www.thehindu.com/news/national/delhi-police-transfers-second-case-against-das-ranka-to-crime-branch/article71606050.ece",
       "time_ago": "2 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_181.jpg"
+      "image": "assets/news/real_news_182.jpg"
     },
     {
       "title": "West Bengal CM meets families of deceased in Kolkata puja pandal stampede",
@@ -3306,47 +3322,47 @@
       "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-cm-meets-families-of-deceased-in-kolkata-puja-pandal-stampede/article71605079.ece",
       "time_ago": "2 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_182.jpg"
+      "image": "assets/news/real_news_183.jpg"
     },
     {
       "title": "Uddhav Thackeray backs youth agitation over voter deletions, slams police crackdown at Dussehra rally",
       "source": "The Hindu National",
       "url": "https://www.thehindu.com/news/national/maharashtra/at-dussehra-rally-uddhav-bats-for-regime-change-promises-acche-din-after-ousting-bjp/article71605421.ece",
-      "time_ago": "2 hours ago",
+      "time_ago": "3 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_183.jpg"
+      "image": "assets/news/real_news_184.jpg"
     },
     {
       "title": "J&K government announces annual shifting of capital from Srinagar to Jammu",
       "source": "The Hindu National",
       "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-government-announces-annual-shifting-of-capital-from-srinagar-to-jammu/article71604076.ece",
-      "time_ago": "2 hours ago",
+      "time_ago": "3 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_184.jpg"
+      "image": "assets/news/real_news_185.jpg"
     },
     {
       "title": "Dussehra 2026: Traffic curbs in Dwarka, security tightened in Delhi-NCR and more",
       "source": "The Hindu National",
       "url": "https://www.thehindu.com/news/national/dussehra2026-trafficcurbs-in-dwarka-security-tightened-delhi-ncr/article71604249.ece",
-      "time_ago": "2 hours ago",
+      "time_ago": "3 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_185.jpg"
+      "image": "assets/news/real_news_186.jpg"
     },
     {
       "title": "Tiger Shroff firing case: Four arrested for allegedly transporting firearm to Mumbai, helping coordinate operation",
       "source": "The Hindu National",
       "url": "https://www.thehindu.com/news/national/maharashtra/tiger-shroff-firing-case-four-arrested-for-allegedly-transporting-firearm-to-mumbai-helping-coordinate-operation/article71605447.ece",
-      "time_ago": "2 hours ago",
+      "time_ago": "3 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_186.jpg"
+      "image": "assets/news/real_news_187.jpg"
     },
     {
       "title": "Rising Crimes And Farmer’s Plight Dominate Conversations at 60th Shiv Sena (UBT) Dussera Rally",
       "source": "The Hindu National",
       "url": "https://www.thehindu.com/news/national/maharashtra/rising-crimes-and-farmers-plight-dominate-conversations-at-60th-shiv-sena-ubt-dussera-rally/article71605414.ece",
-      "time_ago": "4 hours ago",
+      "time_ago": "5 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_187.jpg"
+      "image": "assets/news/real_news_188.jpg"
     },
     {
       "title": "Left parties should sell books from party offices, not at Durga Puja pandals, says West Bengal CM",
@@ -3354,7 +3370,7 @@
       "url": "https://www.thehindu.com/news/national/west-bengal/left-parties-should-sell-books-from-party-offices-not-at-durga-puja-pandals-says-west-bengal-cm/article71605199.ece",
       "time_ago": "5 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_188.jpg"
+      "image": "assets/news/real_news_189.jpg"
     },
     {
       "title": "Dasara gift for Singareni officers, Dy CM fulfils long-pending demand",
@@ -3362,15 +3378,15 @@
       "url": "https://www.thehindu.com/news/national/telangana/dasara-gift-for-singareni-officers-dy-cm-fulfils-long-pending-demand/article71604614.ece",
       "time_ago": "5 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_189.jpg"
+      "image": "assets/news/real_news_190.jpg"
     },
     {
       "title": "Rubio pushes for India to buy more U.S., Venezuelan oil",
       "source": "The Hindu National",
       "url": "https://www.thehindu.com/business/Economy/marco-rubio-oil-purchases-india-mumbai-october-20-2026/article71604269.ece",
-      "time_ago": "5 hours ago",
+      "time_ago": "6 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_190.jpg"
+      "image": "assets/news/real_news_191.jpg"
     },
     {
       "title": "Bengal CM defends decision to shift stampede injured to private hospital, cites better care",
@@ -3378,23 +3394,23 @@
       "url": "https://www.thehindu.com/news/national/west-bengal/bengal-cm-defends-decision-to-shift-stampede-injured-to-private-hospital-cites-better-care/article71605499.ece",
       "time_ago": "8 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_191.jpg"
+      "image": "assets/news/real_news_192.jpg"
     },
     {
       "title": "Chennai Mayor alleges online harassment; lodges complaint with police",
       "source": "The Hindu National",
       "url": "https://www.thehindu.com/news/cities/chennai/chennai-mayor-alleges-online-harassment-lodges-complaint-with-police/article71605434.ece",
-      "time_ago": "8 hours ago",
+      "time_ago": "9 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_192.jpg"
+      "image": "assets/news/real_news_193.jpg"
     },
     {
       "title": "Haryana power staff call 3-day strike against giving licence to private discom",
       "source": "The Hindu National",
       "url": "https://www.thehindu.com/news/national/haryana/haryana-power-staff-call-3-day-strike-against-giving-licence-to-private-discom/article71605055.ece",
-      "time_ago": "8 hours ago",
+      "time_ago": "9 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_193.jpg"
+      "image": "assets/news/real_news_194.jpg"
     },
     {
       "title": "One dead, few injured in firing inside SGNP",
@@ -3402,7 +3418,7 @@
       "url": "https://www.thehindu.com/news/cities/mumbai/one-dead-few-injured-in-firing-inside-sgnp/article71605463.ece",
       "time_ago": "9 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_194.jpg"
+      "image": "assets/news/real_news_195.jpg"
     },
     {
       "title": "Guest lecturers yet to get hike in honorarium announced in the budget",
@@ -3410,7 +3426,7 @@
       "url": "https://www.thehindu.com/news/national/tamil-nadu/guest-lecturers-yet-to-get-hike-in-honorarium-announced-in-the-budget/article71604876.ece",
       "time_ago": "9 hours ago",
       "category": "government",
-      "image": "assets/news-5.svg"
+      "image": "assets/news-1.svg"
     },
     {
       "title": "Thermal power plants must undergo annual fly ash audits, CPCB submits before NGT",
@@ -3418,7 +3434,7 @@
       "url": "https://www.thehindu.com/news/national/tamil-nadu/thermal-power-plants-must-undergo-annual-fly-ash-audits-cpcb-submits-before-ngt/article71604788.ece",
       "time_ago": "9 hours ago",
       "category": "government",
-      "image": "assets/news-5.svg"
+      "image": "assets/news-1.svg"
     },
     {
       "title": "Kashmir clerics, including Mirwaiz, say eviction of Delhi’s historic Race Course mosque ‘deeply disturbing’",
@@ -3426,87 +3442,71 @@
       "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/kashmir-clerics-including-mirwaiz-say-eviction-of-delhis-historic-race-course-mosque-deeply-disturbing/article71605010.ece",
       "time_ago": "9 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_195.jpg"
+      "image": "assets/news/real_news_196.jpg"
     },
     {
       "title": "The ECI’s unfinished lessons",
       "source": "The Hindu National",
       "url": "https://www.thehindu.com/opinion/op-ed/the-ecis-unfinished-lessons/article71605299.ece",
-      "time_ago": "9 hours ago",
-      "category": "government",
-      "image": "assets/news/real_news_196.jpg"
-    },
-    {
-      "title": "On paddy field conservation in Keralam",
-      "source": "The Hindu National",
-      "url": "https://www.thehindu.com/opinion/op-ed/on-paddy-field-conservation-in-keralam/article71605301.ece",
-      "time_ago": "9 hours ago",
-      "category": "government",
-      "image": "assets/news/real_news_197.jpg"
-    },
-    {
-      "title": "Fresh weather system likely to sustain heavy rainfall in Tamil Nadu till October 26",
-      "source": "The Hindu National",
-      "url": "https://www.thehindu.com/news/cities/chennai/fresh-weather-system-likely-to-sustain-heavy-rainfall-in-tamil-nadu-till-october-26/article71604868.ece",
       "time_ago": "10 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_198.jpg"
+      "image": "assets/news/real_news_197.jpg"
     },
     {
       "title": "Finance influencer V Harish dies in Chennai, police examine family’s cyberbullying claims",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/india/finance-influencer-v-harish-dead-chennai-cyberbullying-10930162/",
-      "time_ago": "43 minutes ago",
+      "time_ago": "1 hour ago",
       "category": "government",
-      "image": "assets/news/real_news_199.jpg"
+      "image": "assets/news/real_news_198.jpg"
     },
     {
       "title": "Punjab CM Bhagwant Mann detained for 3 hours at Delhi airport, fined Rs 50,000, claims AAP",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/india/punjab-cm-bhagwant-mann-detained-for-3-hours-at-delhi-airport-fined-rs-50000-claims-aap-10930141/",
-      "time_ago": "1 hour ago",
+      "time_ago": "2 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_200.jpg"
+      "image": "assets/news/real_news_199.jpg"
     },
     {
       "title": "India News Live Updates, 21 October 2026: Rajasthan boat tragedy during Durga idol immersion, 4 youths feared drowned",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/india/breaking-news-india-live-updates-21-october-2026-cjp-protest-jhota-punjab-weather-congress-delhi-navratri-10930120/",
-      "time_ago": "1 hour ago",
+      "time_ago": "2 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_201.jpg"
+      "image": "assets/news/real_news_200.jpg"
     },
     {
       "title": "Chhattisgarh seeks expert help for ‘surgery’ to save over 500 damaged trees",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/india/chhattisgarh-seeks-expert-help-for-surgery-to-save-over-500-damaged-trees-10930043/",
-      "time_ago": "2 hours ago",
+      "time_ago": "3 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_202.jpg"
+      "image": "assets/news/real_news_201.jpg"
     },
     {
       "title": "Tiger Shroff shooter joined ‘Lawrence Bishnoi gang’ a year ago. Then came the job to attack an actor",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/india/tiger-shroff-attack-lawrence-bishnoi-gang-shooter-hrithik-mahto-10930021/",
-      "time_ago": "2 hours ago",
+      "time_ago": "3 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_203.jpg"
+      "image": "assets/news/real_news_202.jpg"
     },
     {
       "title": "Tiger Shroff attack: Who was guiding the shooters before and after firing? Cops trace calls",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/india/tiger-shroff-attack-news-mumbai-crime-branch-trace-calls-to-identify-shooters-handler-10930019/",
-      "time_ago": "2 hours ago",
+      "time_ago": "3 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_204.jpg"
+      "image": "assets/news/real_news_203.jpg"
     },
     {
       "title": "99% work done on trade deal, tariffs and visa curbs not targeted at India: US Secretary of State Marco Rubio",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/india/marco-rubio-india-us-trade-deal-visa-curbs-10929992/",
-      "time_ago": "2 hours ago",
+      "time_ago": "3 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_205.jpg"
+      "image": "assets/news/real_news_204.jpg"
     },
     {
       "title": "Trade deal ‘weeks away’, says Marco Rubio, asks India to scale up purchase of US tech, energy",
@@ -3514,47 +3514,47 @@
       "url": "https://indianexpress.com/article/india/secretary-of-state-marco-rubio-india-visit-us-trade-deal-jaishankar-meeting-10929988/",
       "time_ago": "3 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_206.jpg"
+      "image": "assets/news/real_news_205.jpg"
     },
     {
       "title": "Those undermining India’s honor, dignity her enemies: PM Narendra Modi",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/india/pm-narendra-modi-vijayadashami-speech-ramlila-maidan-10930036/",
-      "time_ago": "3 hours ago",
+      "time_ago": "4 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_207.jpg"
+      "image": "assets/news/real_news_206.jpg"
     },
     {
       "title": "Tiger Shroff attack case: 2 women among four held in Delhi for supplying weapon",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/india/tiger-shroff-firing-case-2-women-among-four-arested-in-delhi-for-supplying-weapon-10930015/",
-      "time_ago": "3 hours ago",
+      "time_ago": "4 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_208.jpg"
+      "image": "assets/news/real_news_207.jpg"
     },
     {
       "title": "Behind Congress protest at Jaipur police headquarters, a call from Rahul Gandhi",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/india/behind-congress-protest-at-jaipur-police-headquarters-a-call-from-rahul-gandhi-10929979/",
-      "time_ago": "3 hours ago",
+      "time_ago": "4 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_209.jpg"
+      "image": "assets/news/real_news_208.jpg"
     },
     {
       "title": "Jaishankar, Al Nahyan discuss West Asia crisis, peace initiatives, ways to enhance ties",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/india/jaishankar-uae-fm-al-nahyan-meet-west-asia-crisis-energy-cooperation-10930008/",
-      "time_ago": "3 hours ago",
+      "time_ago": "4 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_210.jpg"
+      "image": "assets/news/real_news_209.jpg"
     },
     {
       "title": "Goa’s Mandovi river full of faecal coliform, study warns",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/india/goa-mandovi-river-faecal-coliform-pollution-control-10929984/",
-      "time_ago": "3 hours ago",
+      "time_ago": "4 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_211.jpg"
+      "image": "assets/news/real_news_210.jpg"
     },
     {
       "title": "India, US weeks away from finalising trade deal, 99% of the work is done: Marco Rubio | Full interview",
@@ -3562,15 +3562,15 @@
       "url": "https://indianexpress.com/article/india/marco-rubio-interview-express-exclusive-10929924/",
       "time_ago": "10 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_212.jpg"
+      "image": "assets/news/real_news_211.jpg"
     },
     {
       "title": "‘Shouldn’t have come if unwell’: Uttarakhand Minister hits back as Daler Mehndi row escalates",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/india/daler-mehndi-subodh-uniyal-kunjapuri-fair-tehri-controversy-stage-confrontation-drunk-allegation-mika-singh-10929854/",
-      "time_ago": "11 hours ago",
+      "time_ago": "12 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_213.jpg"
+      "image": "assets/news/real_news_212.jpg"
     },
     {
       "title": "Darbar Move: Kashmir government staff gear up for annual journey to plains of Jammu",
@@ -3578,7 +3578,7 @@
       "url": "https://indianexpress.com/article/india/jk-darbar-move-jammu-kashmir-srinagar-civil-secretariat-allowance-details-10929692/",
       "time_ago": "15 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_214.jpg"
+      "image": "assets/news/real_news_213.jpg"
     },
     {
       "title": "Day after 3 Meiteis were gunned down, Kuki-Zo man killed in Manipur",
@@ -3586,7 +3586,7 @@
       "url": "https://indianexpress.com/article/india/manipur-violence-kuki-zo-man-shot-dead-kangpokpi-imphal-east-attack-10929686/",
       "time_ago": "15 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_215.jpg"
+      "image": "assets/news/real_news_214.jpg"
     },
     {
       "title": "Vijay under fire over parole for Coimbatore blast convicts who targeted LK Advani, killed 58",
@@ -3594,15 +3594,15 @@
       "url": "https://indianexpress.com/article/india/coimbatore-blast-accused-parole-bjp-tvk-vijay-advani-tamil-nadu-10929585/",
       "time_ago": "16 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_216.jpg"
+      "image": "assets/news/real_news_215.jpg"
     },
     {
       "title": "No toilets, ID cards or safety gear: Survey flags plight of 8,000 sanitation workers in Raipur",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/india/chhattisgarh-shrc-law-interns-survey-raipur-sanitation-workers-10929529/",
-      "time_ago": "16 hours ago",
+      "time_ago": "17 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_217.jpg"
+      "image": "assets/news/real_news_216.jpg"
     },
     {
       "title": "Abhijeet Dipke’s ‘fighter’ message with colleagues Saurav Das, Ashutosh Ranka behind bars",
@@ -3610,7 +3610,7 @@
       "url": "https://indianexpress.com/article/india/cjp-abhijeet-dipke-saurav-das-ashutosh-ranka-tihar-jail-jantar-mantar-protest-10929447/",
       "time_ago": "17 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_218.jpg"
+      "image": "assets/news/real_news_217.jpg"
     },
     {
       "title": "Rajnath Singh’s ‘no double standards on terrorism’ message at SCO in Pak Deputy PM’s presence",
@@ -3618,15 +3618,15 @@
       "url": "https://indianexpress.com/article/india/rajnath-singh-sco-summit-terrorism-ecosystem-india-pakistan-relations-10929362/",
       "time_ago": "18 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_219.jpg"
+      "image": "assets/news/real_news_218.jpg"
     },
     {
       "title": "Tiger Shroff shooting, explained in graphics: How the attack unfolded",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/india/tiger-shroff-shooting-reconstructed-lawrence-bishnoi-link-kota-arrests-10929302/",
-      "time_ago": "18 hours ago",
+      "time_ago": "19 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_220.jpg"
+      "image": "assets/news/real_news_219.jpg"
     },
     {
       "title": "Ahead of Bihar MLC polls, colleges flag ‘fake’ entries in Patna Teachers’ constituency",
@@ -3634,39 +3634,39 @@
       "url": "https://indianexpress.com/article/india/patna-teachers-constituency-colleges-mlc-polls-fake-voters-10929247/",
       "time_ago": "20 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_221.jpg"
+      "image": "assets/news/real_news_220.jpg"
     },
     {
       "title": "Tiger Shroff’s attackers on 16-hour road journey to Mumbai, day after cops flagged ‘being followed’ fears",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/india/tiger-shroff-firing-news-attackers-16-hour-train-mumbai-escort-team-10929051/",
-      "time_ago": "22 hours ago",
+      "time_ago": "23 hours ago",
       "category": "government",
-      "image": "assets/news/real_news_222.jpg"
+      "image": "assets/news/real_news_221.jpg"
     },
     {
       "title": "Gold Rate Today, October 20: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/india/gold-rate-today-october-20-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-10928966/",
-      "time_ago": "23 hours ago",
+      "time_ago": "Yesterday",
       "category": "government",
-      "image": "assets/news/real_news_223.jpg"
+      "image": "assets/news/real_news_222.jpg"
     },
     {
       "title": "‘Storm from West’: Mohan Bhagwat says regime change will not happen in India",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/india/rss-mohan-bhagwat-101-anniversary-event-speech-regime-change-india-mumbai-10928968/",
-      "time_ago": "23 hours ago",
+      "time_ago": "Yesterday",
       "category": "government",
-      "image": "assets/news/real_news_224.jpg"
+      "image": "assets/news/real_news_223.jpg"
     },
     {
       "title": "What Smit Machchhar did was ‘Hindu’ consciousness: RSS chief Mohan Bhagwat",
       "source": "The Indian Express",
       "url": "https://indianexpress.com/article/india/what-smit-machchhar-did-was-hindu-consciousness-rss-chief-mohan-bhagwat-10928969/",
-      "time_ago": "23 hours ago",
+      "time_ago": "Yesterday",
       "category": "government",
-      "image": "assets/news/real_news_225.jpg"
+      "image": "assets/news/real_news_224.jpg"
     },
     {
       "title": "India News Highlights, 20 October 2026: PM Modi extends Vijayadashami greetings, says Ramlila symbolises triumph of truth over falsehood",
@@ -3674,7 +3674,7 @@
       "url": "https://indianexpress.com/article/india/breaking-india-news-live-updates-20-october-2026-cjp-delhi-police-protest-crime-branch-accident-weather-rain-gyanesh-kumar-rss-tiger-shroff-shooting-10928827/",
       "time_ago": "Yesterday",
       "category": "government",
-      "image": "assets/news/real_news_226.jpg"
+      "image": "assets/news/real_news_225.jpg"
     },
     {
       "title": "Mohan Bhagwat Speech Live Updates: India respected in world today, RSS being trusted globally, says Bhagwat",
@@ -3682,7 +3682,7 @@
       "url": "https://indianexpress.com/article/india/mohan-bhagwat-speech-live-updates-rss-chief-vijayadashami-speech-nagpur-10928834/",
       "time_ago": "Yesterday",
       "category": "government",
-      "image": "assets/news/real_news_227.jpg"
+      "image": "assets/news/real_news_226.jpg"
     },
     {
       "title": "After Tiger Shroff firing, Mumbai Police step up security at Salman, Aamir, Rohit Shetty homes",
@@ -3690,7 +3690,7 @@
       "url": "https://indianexpress.com/article/india/after-tiger-shroff-firing-mumbai-police-step-up-security-at-salman-khan-aamir-khan-rohit-shetty-homes-10928738/",
       "time_ago": "Yesterday",
       "category": "government",
-      "image": "assets/news/real_news_228.jpg"
+      "image": "assets/news/real_news_227.jpg"
     }
   ]
 }
