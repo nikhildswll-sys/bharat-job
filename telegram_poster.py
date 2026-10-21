@@ -45,14 +45,18 @@ def load_posted_history():
 
 def sync_git_pull():
     try:
-        os.system("git pull origin main --quiet")
+        import subprocess
+        subprocess.run("git pull origin main --quiet", cwd=BASE_DIR, shell=True, timeout=30)
     except Exception:
         pass
 
 
 def sync_git_push():
     try:
-        os.system("git add posted_telegram.json && git commit -m \"Auto update posted_telegram.json [skip ci]\" && git push origin main --quiet")
+        import subprocess
+        subprocess.run("git add posted_telegram.json", cwd=BASE_DIR, shell=True, timeout=20)
+        subprocess.run('git commit -m "Auto update posted_telegram.json [skip ci]"', cwd=BASE_DIR, shell=True, timeout=20)
+        subprocess.run("git push origin main --quiet", cwd=BASE_DIR, shell=True, timeout=30)
     except Exception:
         pass
 
