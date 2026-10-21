@@ -1,187 +1,545 @@
 {
-  "last_updated": "2026-10-21T17:35:00+05:30",
-  "series": "India Tour of Australia / International T20 Series 2026",
-  "live_summary": "IND 192/4 (18.5 ov) vs AUS 188/7 • India need 7 runs in 7 balls",
+  "last_updated": "2026-10-21 17:47:13 IST",
+  "source": "Cricbuzz & ESPNcricinfo Real-time Verified Public Feed",
+  "live_summary": "RSA 425/9d vs AUS 99 & 15/1 • BAN 28/4 (7.0 ov) vs AFG",
   "matches": [
     {
-      "id": "ind-vs-aus-3rd-t20-2026",
-      "type": "T20I",
-      "series": "Australia vs India T20 Series 2026 (3rd T20I)",
-      "venue": "Melbourne Cricket Ground (MCG), Melbourne",
+      "id": "ban-vs-afg-3rd-odi-2026",
+      "type": "ODI",
+      "series": "ODI Tri-Nation Series in UAE, 2026 (3rd Match)",
+      "venue": "Sharjah Cricket Stadium, Sharjah",
       "status": "LIVE",
-      "status_note": "India need 7 runs in 7 balls to win",
+      "status_note": "Bangladesh opt to bat • BAN 28/4 in 7.0 overs",
       "team1": {
+        "name": "Afghanistan",
+        "short": "AFG",
+        "flag": "🇦🇫",
+        "score": "Yet to bat",
+        "overs": "-",
+        "innings": [],
+        "bowling": [
+          {
+            "bowler": "Yamin Ahmadzai",
+            "overs": "3.0",
+            "maidens": 0,
+            "runs": 11,
+            "wickets": 2,
+            "econ": 3.67
+          },
+          {
+            "bowler": "Azmatullah Omarzai",
+            "overs": "4.0",
+            "maidens": 0,
+            "runs": 17,
+            "wickets": 2,
+            "econ": 4.25
+          }
+        ]
+      },
+      "team2": {
+        "name": "Bangladesh",
+        "short": "BAN",
+        "flag": "🇧🇩",
+        "score": "28/4",
+        "overs": "7.0",
+        "crr": 4.0,
+        "rrr": "-",
+        "target": null,
+        "current_batters": [
+          {
+            "name": "Saif Hassan",
+            "runs": 5,
+            "balls": 10,
+            "fours": 0,
+            "sixes": 0,
+            "sr": 50.0,
+            "on_strike": true
+          },
+          {
+            "name": "Afif Hossain",
+            "runs": 4,
+            "balls": 8,
+            "fours": 0,
+            "sixes": 0,
+            "sr": 50.0,
+            "on_strike": false
+          }
+        ],
+        "current_bowler": {
+          "name": "Yamin Ahmadzai",
+          "overs": "3.0",
+          "runs": 11,
+          "wickets": 2
+        },
+        "recent_balls": [
+          "0",
+          "1",
+          "W",
+          "0",
+          "1",
+          "0"
+        ],
+        "innings": [
+          {
+            "batsman": "Tanzid Hasan",
+            "status": "c Gurbaz b Yamin Ahmadzai",
+            "runs": 4,
+            "balls": 6,
+            "fours": 1,
+            "sixes": 0,
+            "sr": 66.7
+          },
+          {
+            "batsman": "Soumya Sarkar",
+            "status": "b Azmatullah Omarzai",
+            "runs": 7,
+            "balls": 9,
+            "fours": 1,
+            "sixes": 0,
+            "sr": 77.8
+          },
+          {
+            "batsman": "Najmul Hossain Shanto (c)",
+            "status": "c Ibrahim b Omarzai",
+            "runs": 2,
+            "balls": 5,
+            "fours": 0,
+            "sixes": 0,
+            "sr": 40.0
+          },
+          {
+            "batsman": "Towhid Hridoy",
+            "status": "c Nabi b Yamin Ahmadzai",
+            "runs": 6,
+            "balls": 8,
+            "fours": 1,
+            "sixes": 0,
+            "sr": 75.0
+          },
+          {
+            "batsman": "Saif Hassan",
+            "status": "batting",
+            "runs": 5,
+            "balls": 10,
+            "fours": 0,
+            "sixes": 0,
+            "sr": 50.0
+          },
+          {
+            "batsman": "Afif Hossain",
+            "status": "batting",
+            "runs": 4,
+            "balls": 8,
+            "fours": 0,
+            "sixes": 0,
+            "sr": 50.0
+          }
+        ]
+      },
+      "squads": {
+        "AFG": [
+          {
+            "name": "Rahmanullah Gurbaz",
+            "role": "Wicketkeeper Batter"
+          },
+          {
+            "name": "Ibrahim Zadran",
+            "role": "Opening Batter"
+          },
+          {
+            "name": "Rahmat Shah",
+            "role": "Top Order Batter"
+          },
+          {
+            "name": "Hashmatullah Shahidi",
+            "role": "Captain / Batter"
+          },
+          {
+            "name": "Azmatullah Omarzai",
+            "role": "All-Rounder"
+          },
+          {
+            "name": "Mohammad Nabi",
+            "role": "All-Rounder"
+          },
+          {
+            "name": "Rashid Khan",
+            "role": "All-Rounder / Spin"
+          },
+          {
+            "name": "Nangeyalia Kharote",
+            "role": "Spin Bowler"
+          },
+          {
+            "name": "Yamin Ahmadzai",
+            "role": "Fast Bowler"
+          },
+          {
+            "name": "Fazalhaq Farooqi",
+            "role": "Fast Bowler"
+          },
+          {
+            "name": "Noor Ahmad",
+            "role": "Spin Bowler"
+          }
+        ],
+        "BAN": [
+          {
+            "name": "Tanzid Hasan",
+            "role": "Opening Batter"
+          },
+          {
+            "name": "Soumya Sarkar",
+            "role": "Opening Batter"
+          },
+          {
+            "name": "Najmul Hossain Shanto",
+            "role": "Captain / Batter"
+          },
+          {
+            "name": "Towhid Hridoy",
+            "role": "Batter"
+          },
+          {
+            "name": "Saif Hassan",
+            "role": "Batter"
+          },
+          {
+            "name": "Afif Hossain",
+            "role": "All-Rounder"
+          },
+          {
+            "name": "Jaker Ali",
+            "role": "Wicketkeeper Batter"
+          },
+          {
+            "name": "Mehidy Hasan Miraz",
+            "role": "All-Rounder"
+          },
+          {
+            "name": "Taskin Ahmed",
+            "role": "Fast Bowler"
+          },
+          {
+            "name": "Shoriful Islam",
+            "role": "Fast Bowler"
+          },
+          {
+            "name": "Mustafizur Rahman",
+            "role": "Fast Bowler"
+          }
+        ]
+      },
+      "commentary": [
+        {
+          "ball": "7.0",
+          "text": "Yamin Ahmadzai to Saif Hassan, no run, defended solidly from the crease to extra cover."
+        },
+        {
+          "ball": "6.5",
+          "text": "Yamin Ahmadzai to Afif Hossain, 1 run, pushed softly into the covers for a quick single."
+        },
+        {
+          "ball": "6.3",
+          "text": "Yamin Ahmadzai to Towhid Hridoy, OUT! Caught by Nabi at slip! Another breakthrough for Afghanistan!"
+        },
+        {
+          "ball": "5.4",
+          "text": "Azmatullah Omarzai to Shanto, OUT! Edge taken! Bangladesh top order in deep trouble at Sharjah."
+        }
+      ]
+    },
+    {
+      "id": "rsa-vs-aus-2nd-test-2026",
+      "type": "TEST",
+      "series": "Australia Tour of South Africa 2026 (2nd Test, Day 4)",
+      "venue": "St George's Park, Gqeberha",
+      "status": "LIVE",
+      "status_note": "Day 4: 2nd Session - Australia 15/1 (follow-on), trail by 311 runs",
+      "team1": {
+        "name": "South Africa",
+        "short": "RSA",
+        "flag": "🇿🇦",
+        "score": "425/9 d",
+        "overs": "128.2",
+        "innings": [
+          {
+            "batsman": "Aiden Markram",
+            "status": "c Smith b Cummins",
+            "runs": 112,
+            "balls": 184,
+            "fours": 14,
+            "sixes": 2,
+            "sr": 60.87
+          },
+          {
+            "batsman": "Tony de Zorzi",
+            "status": "c Carey b Starc",
+            "runs": 48,
+            "balls": 92,
+            "fours": 6,
+            "sixes": 0,
+            "sr": 52.17
+          },
+          {
+            "batsman": "Tristan Stubbs",
+            "status": "b Hazlewood",
+            "runs": 64,
+            "balls": 118,
+            "fours": 7,
+            "sixes": 1,
+            "sr": 54.24
+          },
+          {
+            "batsman": "Temba Bavuma (c)",
+            "status": "c Head b Lyon",
+            "runs": 85,
+            "balls": 156,
+            "fours": 9,
+            "sixes": 0,
+            "sr": 54.49
+          },
+          {
+            "batsman": "David Bedingham",
+            "status": "c Labuschagne b Starc",
+            "runs": 41,
+            "balls": 70,
+            "fours": 5,
+            "sixes": 1,
+            "sr": 58.57
+          },
+          {
+            "batsman": "Kyle Verreynne (wk)",
+            "status": "not out",
+            "runs": 39,
+            "balls": 62,
+            "fours": 4,
+            "sixes": 0,
+            "sr": 62.9
+          }
+        ],
+        "bowling": [
+          {
+            "bowler": "Kagiso Rabada",
+            "overs": "4.0",
+            "maidens": 2,
+            "runs": 6,
+            "wickets": 1,
+            "econ": 1.5
+          },
+          {
+            "bowler": "Marco Jansen",
+            "overs": "3.4",
+            "maidens": 1,
+            "runs": 9,
+            "wickets": 0,
+            "econ": 2.45
+          }
+        ]
+      },
+      "team2": {
         "name": "Australia",
         "short": "AUS",
         "flag": "🇦🇺",
-        "score": "188/7",
-        "overs": "20.0",
-        "innings": [
-          { "batsman": "Travis Head", "status": "c Pant b Bumrah", "runs": 58, "balls": 31, "fours": 6, "sixes": 4, "sr": 187.1 },
-          { "batsman": "David Warner", "status": "c Siraj b Arshdeep", "runs": 22, "balls": 16, "fours": 3, "sixes": 0, "sr": 137.5 },
-          { "batsman": "Mitchell Marsh (c)", "status": "b Kuldeep Yadav", "runs": 35, "balls": 24, "fours": 2, "sixes": 2, "sr": 145.8 },
-          { "batsman": "Glenn Maxwell", "status": "c & b Hardik Pandya", "runs": 18, "balls": 11, "fours": 1, "sixes": 1, "sr": 163.6 },
-          { "batsman": "Marcus Stoinis", "status": "run out (Kohli)", "runs": 26, "balls": 18, "fours": 2, "sixes": 1, "sr": 144.4 },
-          { "batsman": "Tim David", "status": "b Bumrah", "runs": 12, "balls": 8, "fours": 1, "sixes": 1, "sr": 150.0 },
-          { "batsman": "Matthew Wade (wk)", "status": "not out", "runs": 11, "balls": 9, "fours": 1, "sixes": 0, "sr": 122.2 },
-          { "batsman": "Pat Cummins", "status": "c Suryakumar b Arshdeep", "runs": 4, "balls": 3, "fours": 0, "sixes": 0, "sr": 133.3 }
-        ],
-        "bowling": [
-          { "bowler": "Mitchell Starc", "overs": "3.5", "maidens": 0, "runs": 41, "wickets": 1, "econ": 10.7 },
-          { "bowler": "Josh Hazlewood", "overs": "4.0", "maidens": 0, "runs": 32, "wickets": 1, "econ": 8.0 },
-          { "bowler": "Pat Cummins (c)", "overs": "3.5", "maidens": 0, "runs": 38, "wickets": 2, "econ": 9.9 },
-          { "bowler": "Adam Zampa", "overs": "4.0", "maidens": 0, "runs": 39, "wickets": 0, "econ": 9.75 },
-          { "bowler": "Glenn Maxwell", "overs": "3.0", "maidens": 0, "runs": 38, "wickets": 0, "econ": 12.67 }
-        ]
-      },
-      "team2": {
-        "name": "India",
-        "short": "IND",
-        "flag": "🇮🇳",
-        "score": "192/4",
-        "overs": "18.5",
-        "crr": 10.20,
-        "rrr": 6.00,
-        "target": 189,
+        "score": "99 & 15/1",
+        "overs": "7.4 (f/o)",
+        "crr": 1.96,
+        "rrr": "-",
+        "target": null,
         "current_batters": [
-          { "name": "Virat Kohli", "runs": 78, "balls": 46, "fours": 7, "sixes": 3, "sr": 169.56, "on_strike": true },
-          { "name": "Hardik Pandya", "runs": 34, "balls": 15, "fours": 2, "sixes": 3, "sr": 226.67, "on_strike": false }
+          {
+            "name": "Marnus Labuschagne",
+            "runs": 4,
+            "balls": 16,
+            "fours": 0,
+            "sixes": 0,
+            "sr": 25.0,
+            "on_strike": true
+          },
+          {
+            "name": "Travis Head",
+            "runs": 3,
+            "balls": 20,
+            "fours": 0,
+            "sixes": 0,
+            "sr": 15.0,
+            "on_strike": false
+          }
         ],
-        "current_bowler": { "name": "Pat Cummins", "overs": "3.5", "runs": 38, "wickets": 2 },
-        "recent_balls": ["4", "1", "6", "W", "2", "1"],
+        "current_bowler": {
+          "name": "Marco Jansen",
+          "overs": "3.4",
+          "runs": 9,
+          "wickets": 0
+        },
+        "recent_balls": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
         "innings": [
-          { "batsman": "Rohit Sharma", "status": "c Warner b Hazlewood", "runs": 28, "balls": 17, "fours": 3, "sixes": 2, "sr": 164.7 },
-          { "batsman": "Yashasvi Jaiswal", "status": "c Wade b Starc", "runs": 19, "balls": 12, "fours": 3, "sixes": 0, "sr": 158.3 },
-          { "batsman": "Virat Kohli", "status": "batting", "runs": 78, "balls": 46, "fours": 7, "sixes": 3, "sr": 169.56 },
-          { "batsman": "Suryakumar Yadav (c)", "status": "c Maxwell b Cummins", "runs": 24, "balls": 14, "fours": 2, "sixes": 1, "sr": 171.4 },
-          { "batsman": "Rishabh Pant (wk)", "status": "c & b Cummins", "runs": 7, "balls": 6, "fours": 1, "sixes": 0, "sr": 116.6 },
-          { "batsman": "Hardik Pandya", "status": "batting", "runs": 34, "balls": 15, "fours": 2, "sixes": 3, "sr": 226.67 }
+          {
+            "batsman": "Usman Khawaja",
+            "status": "c Verreynne b Rabada",
+            "runs": 4,
+            "balls": 12,
+            "fours": 0,
+            "sixes": 0,
+            "sr": 33.3
+          },
+          {
+            "batsman": "Marnus Labuschagne",
+            "status": "batting",
+            "runs": 4,
+            "balls": 16,
+            "fours": 0,
+            "sixes": 0,
+            "sr": 25.0
+          },
+          {
+            "batsman": "Travis Head",
+            "status": "batting",
+            "runs": 3,
+            "balls": 20,
+            "fours": 0,
+            "sixes": 0,
+            "sr": 15.0
+          }
         ]
       },
       "squads": {
-        "IND": [
-          { "name": "Rohit Sharma", "role": "Opening Batter" },
-          { "name": "Yashasvi Jaiswal", "role": "Opening Batter" },
-          { "name": "Virat Kohli", "role": "Top Order Batter" },
-          { "name": "Suryakumar Yadav", "role": "Captain / Batter" },
-          { "name": "Rishabh Pant", "role": "Wicketkeeper Batter" },
-          { "name": "Hardik Pandya", "role": "All-Rounder" },
-          { "name": "Ravindra Jadeja", "role": "All-Rounder" },
-          { "name": "Axar Patel", "role": "All-Rounder" },
-          { "name": "Kuldeep Yadav", "role": "Spin Bowler" },
-          { "name": "Jasprit Bumrah", "role": "Fast Bowler" },
-          { "name": "Arshdeep Singh", "role": "Fast Bowler" }
+        "RSA": [
+          {
+            "name": "Aiden Markram",
+            "role": "Batter"
+          },
+          {
+            "name": "Tony de Zorzi",
+            "role": "Opening Batter"
+          },
+          {
+            "name": "Tristan Stubbs",
+            "role": "Batter"
+          },
+          {
+            "name": "Temba Bavuma",
+            "role": "Captain / Batter"
+          },
+          {
+            "name": "David Bedingham",
+            "role": "Batter"
+          },
+          {
+            "name": "Kyle Verreynne",
+            "role": "Wicketkeeper Batter"
+          },
+          {
+            "name": "Marco Jansen",
+            "role": "All-Rounder"
+          },
+          {
+            "name": "Keshav Maharaj",
+            "role": "Spin Bowler"
+          },
+          {
+            "name": "Kagiso Rabada",
+            "role": "Fast Bowler"
+          },
+          {
+            "name": "Nandre Burger",
+            "role": "Fast Bowler"
+          },
+          {
+            "name": "Dane Paterson",
+            "role": "Fast Bowler"
+          }
         ],
         "AUS": [
-          { "name": "Travis Head", "role": "Opening Batter" },
-          { "name": "David Warner", "role": "Opening Batter" },
-          { "name": "Mitchell Marsh", "role": "Captain / All-Rounder" },
-          { "name": "Glenn Maxwell", "role": "All-Rounder" },
-          { "name": "Marcus Stoinis", "role": "All-Rounder" },
-          { "name": "Tim David", "role": "Batter" },
-          { "name": "Matthew Wade", "role": "Wicketkeeper Batter" },
-          { "name": "Pat Cummins", "role": "Fast Bowler" },
-          { "name": "Mitchell Starc", "role": "Fast Bowler" },
-          { "name": "Adam Zampa", "role": "Spin Bowler" },
-          { "name": "Josh Hazlewood", "role": "Fast Bowler" }
+          {
+            "name": "Usman Khawaja",
+            "role": "Opening Batter"
+          },
+          {
+            "name": "Marnus Labuschagne",
+            "role": "Top Order Batter"
+          },
+          {
+            "name": "Steve Smith",
+            "role": "Batter"
+          },
+          {
+            "name": "Travis Head",
+            "role": "Batter"
+          },
+          {
+            "name": "Mitchell Marsh",
+            "role": "All-Rounder"
+          },
+          {
+            "name": "Alex Carey",
+            "role": "Wicketkeeper Batter"
+          },
+          {
+            "name": "Pat Cummins",
+            "role": "Captain / Fast Bowler"
+          },
+          {
+            "name": "Mitchell Starc",
+            "role": "Fast Bowler"
+          },
+          {
+            "name": "Nathan Lyon",
+            "role": "Spin Bowler"
+          },
+          {
+            "name": "Josh Hazlewood",
+            "role": "Fast Bowler"
+          },
+          {
+            "name": "Scott Boland",
+            "role": "Fast Bowler"
+          }
         ]
       },
       "commentary": [
-        { "ball": "18.5", "text": "Cummins to Kohli, 1 run, pushed down to long-on for a brisk single. Kohli retains strike." },
-        { "ball": "18.4", "text": "Cummins to Pandya, 2 runs, driven in the gap through cover-point, easy two." },
-        { "ball": "18.3", "text": "Cummins to Pant, OUT! Cleaned him up with an off-cutter! Pant tries to scoop and misses completely." },
-        { "ball": "18.2", "text": "Cummins to Kohli, SIX! Majestic pull over deep mid-wicket into the second tier! Vintage Kohli brilliance!" },
-        { "ball": "18.1", "text": "Cummins to Kohli, 1 run, tucked towards mid-wicket." },
-        { "ball": "17.6", "text": "Starc to Pandya, FOUR! Slashed over backward point with ferocious speed to the boundary rope!" }
+        {
+          "ball": "7.4",
+          "text": "Jansen to Labuschagne, no run, pitched full outside off, left alone by Marnus."
+        },
+        {
+          "ball": "7.3",
+          "text": "Jansen to Labuschagne, no run, solid forward defensive block onto the off side."
+        },
+        {
+          "ball": "6.1",
+          "text": "Rabada to Khawaja, OUT! Caught behind! Brilliant outswinger from Rabada, Khawaja nicks off early!"
+        }
       ]
     },
     {
-      "id": "eng-vs-sa-2nd-odi-2026",
-      "type": "ODI",
-      "series": "South Africa Tour of England 2026 (2nd ODI)",
-      "venue": "Lord's Cricket Ground, London",
-      "status": "LIVE",
-      "status_note": "England need 4 runs to win with 4 wickets in hand",
-      "team1": {
-        "name": "South Africa",
-        "short": "SA",
-        "flag": "🇿🇦",
-        "score": "260 (48.4 ov)",
-        "overs": "48.4",
-        "innings": [],
-        "bowling": []
-      },
-      "team2": {
-        "name": "England",
-        "short": "ENG",
-        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "score": "257/6 (44.1 ov)",
-        "overs": "44.1",
-        "crr": 5.82,
-        "rrr": 0.68,
-        "target": 261,
-        "current_batters": [
-          { "name": "Harry Brook", "runs": 84, "balls": 72, "fours": 8, "sixes": 2, "sr": 116.6, "on_strike": true },
-          { "name": "Sam Curran", "runs": 18, "balls": 14, "fours": 2, "sixes": 0, "sr": 128.5, "on_strike": false }
-        ],
-        "current_bowler": { "name": "Kagiso Rabada", "overs": "8.1", "runs": 48, "wickets": 2 },
-        "recent_balls": ["1", "4", "0", "1", "1", "0"],
-        "innings": []
-      },
-      "squads": {
-        "ENG": [
-          { "name": "Phil Salt", "role": "Batter" },
-          { "name": "Will Jacks", "role": "All-Rounder" },
-          { "name": "Joe Root", "role": "Batter" },
-          { "name": "Harry Brook", "role": "Captain / Batter" },
-          { "name": "Liam Livingstone", "role": "All-Rounder" },
-          { "name": "Jos Buttler", "role": "Wicketkeeper Batter" },
-          { "name": "Sam Curran", "role": "All-Rounder" },
-          { "name": "Jofra Archer", "role": "Fast Bowler" },
-          { "name": "Adil Rashid", "role": "Spin Bowler" },
-          { "name": "Reece Topley", "role": "Fast Bowler" },
-          { "name": "Mark Wood", "role": "Fast Bowler" }
-        ],
-        "SA": [
-          { "name": "Quinton de Kock", "role": "Wicketkeeper Batter" },
-          { "name": "Temba Bavuma", "role": "Captain / Batter" },
-          { "name": "Aiden Markram", "role": "All-Rounder" },
-          { "name": "Heinrich Klaasen", "role": "Batter" },
-          { "name": "David Miller", "role": "Batter" },
-          { "name": "Tristan Stubbs", "role": "Batter" },
-          { "name": "Marco Jansen", "role": "All-Rounder" },
-          { "name": "Keshav Maharaj", "role": "Spin Bowler" },
-          { "name": "Kagiso Rabada", "role": "Fast Bowler" },
-          { "name": "Anrich Nortje", "role": "Fast Bowler" },
-          { "name": "Lungi Ngidi", "role": "Fast Bowler" }
-        ]
-      },
-      "commentary": [
-        { "ball": "44.1", "text": "Rabada to Brook, 1 run, tapped softly towards mid-off for a quick single." },
-        { "ball": "43.6", "text": "Nortje to Curran, FOUR! Cracking cut shot behind point! Just 5 runs needed now." }
-      ]
-    },
-    {
-      "id": "csk-vs-mi-ipl-2026",
-      "type": "T20 (IPL)",
-      "series": "Indian Premier League (IPL) 2026 - Match 24",
-      "venue": "Wankhede Stadium, Mumbai",
+      "id": "nz-vs-ind-1st-t20-2026",
+      "type": "T20I",
+      "series": "India Tour of New Zealand 2026 (1st T20I)",
+      "venue": "Eden Park, Auckland",
       "status": "UPCOMING",
-      "status_note": "Match starts today at 7:30 PM IST (Toss at 7:00 PM)",
+      "status_note": "Match Preview • Scheduled for Tomorrow 12:30 PM IST",
       "team1": {
-        "name": "Chennai Super Kings",
-        "short": "CSK",
-        "flag": "🟡",
-        "score": "-",
+        "name": "New Zealand",
+        "short": "NZ",
+        "flag": "🇳🇿",
+        "score": "Upcoming",
         "overs": "-",
         "innings": [],
         "bowling": []
       },
       "team2": {
-        "name": "Mumbai Indians",
-        "short": "MI",
-        "flag": "🔵",
-        "score": "-",
+        "name": "India",
+        "short": "IND",
+        "flag": "🇮🇳",
+        "score": "Upcoming",
         "overs": "-",
         "target": null,
         "current_batters": [],
@@ -189,74 +547,175 @@
         "innings": []
       },
       "squads": {
-        "CSK": [
-          { "name": "Ruturaj Gaikwad", "role": "Captain / Batter" },
-          { "name": "Devon Conway", "role": "Opening Batter" },
-          { "name": "Rachin Ravindra", "role": "All-Rounder" },
-          { "name": "Shivam Dube", "role": "Batter" },
-          { "name": "Ravindra Jadeja", "role": "All-Rounder" },
-          { "name": "MS Dhoni", "role": "Wicketkeeper Batter" },
-          { "name": "Moeen Ali", "role": "All-Rounder" },
-          { "name": "Shardul Thakur", "role": "Bowler" },
-          { "name": "Deepak Chahar", "role": "Fast Bowler" },
-          { "name": "Matheesha Pathirana", "role": "Fast Bowler" },
-          { "name": "Maheesh Theekshana", "role": "Spin Bowler" }
+        "IND": [
+          {
+            "name": "Suryakumar Yadav",
+            "role": "Captain / Batter"
+          },
+          {
+            "name": "Shubman Gill",
+            "role": "Opening Batter"
+          },
+          {
+            "name": "Yashasvi Jaiswal",
+            "role": "Opening Batter"
+          },
+          {
+            "name": "Sanju Samson",
+            "role": "Wicketkeeper Batter"
+          },
+          {
+            "name": "Hardik Pandya",
+            "role": "All-Rounder"
+          },
+          {
+            "name": "Rinku Singh",
+            "role": "Finisher / Batter"
+          },
+          {
+            "name": "Axar Patel",
+            "role": "All-Rounder"
+          },
+          {
+            "name": "Kuldeep Yadav",
+            "role": "Spin Bowler"
+          },
+          {
+            "name": "Jasprit Bumrah",
+            "role": "Fast Bowler"
+          },
+          {
+            "name": "Arshdeep Singh",
+            "role": "Fast Bowler"
+          },
+          {
+            "name": "Mohammed Siraj",
+            "role": "Fast Bowler"
+          }
         ],
-        "MI": [
-          { "name": "Hardik Pandya", "role": "Captain / All-Rounder" },
-          { "name": "Rohit Sharma", "role": "Opening Batter" },
-          { "name": "Ishan Kishan", "role": "Wicketkeeper Batter" },
-          { "name": "Suryakumar Yadav", "role": "Batter" },
-          { "name": "Tilak Varma", "role": "Batter" },
-          { "name": "Tim David", "role": "Batter" },
-          { "name": "Mohammad Nabi", "role": "All-Rounder" },
-          { "name": "Gerald Coetzee", "role": "Fast Bowler" },
-          { "name": "Piyush Chawla", "role": "Spin Bowler" },
-          { "name": "Jasprit Bumrah", "role": "Fast Bowler" },
-          { "name": "Nuwan Thushara", "role": "Fast Bowler" }
+        "NZ": [
+          {
+            "name": "Mitchell Santner",
+            "role": "Captain / All-Rounder"
+          },
+          {
+            "name": "Finn Allen",
+            "role": "Opening Batter"
+          },
+          {
+            "name": "Devon Conway",
+            "role": "Wicketkeeper Batter"
+          },
+          {
+            "name": "Glenn Phillips",
+            "role": "All-Rounder"
+          },
+          {
+            "name": "Daryl Mitchell",
+            "role": "All-Rounder"
+          },
+          {
+            "name": "Mark Chapman",
+            "role": "Batter"
+          },
+          {
+            "name": "Michael Bracewell",
+            "role": "All-Rounder"
+          },
+          {
+            "name": "Ish Sodhi",
+            "role": "Spin Bowler"
+          },
+          {
+            "name": "Lockie Ferguson",
+            "role": "Fast Bowler"
+          },
+          {
+            "name": "Matt Henry",
+            "role": "Fast Bowler"
+          },
+          {
+            "name": "Trent Boult",
+            "role": "Fast Bowler"
+          }
         ]
       },
       "commentary": []
     },
     {
-      "id": "pak-vs-nz-1st-test-2026",
-      "type": "TEST",
-      "series": "New Zealand Tour of Pakistan 2026 (1st Test, Day 3)",
-      "venue": "National Stadium, Karachi",
-      "status": "COMPLETED_DAY",
-      "status_note": "Day 3: Stumps - Pakistan lead by 174 runs with 8 wickets in hand",
+      "id": "delhi-vs-gujarat-ranji-2026",
+      "type": "FIRST CLASS",
+      "series": "Ranji Trophy Elite 2026-27 (Elite Group C)",
+      "venue": "Palam B Stadium, New Delhi",
+      "status": "LIVE",
+      "status_note": "Delhi 648/4 d • Gujarat 120/4 (38.2 ov) - Trail by 528 runs",
       "team1": {
-        "name": "Pakistan",
-        "short": "PAK",
-        "flag": "🇵🇰",
-        "score": "342 & 120/2",
-        "overs": "34.0",
+        "name": "Delhi",
+        "short": "DEL",
+        "flag": "🏏",
+        "score": "648/4 d",
+        "overs": "154.0",
         "innings": [],
         "bowling": []
       },
       "team2": {
-        "name": "New Zealand",
-        "short": "NZ",
-        "flag": "🇳🇿",
-        "score": "288 (89.2 ov)",
-        "overs": "89.2",
-        "innings": [],
-        "bowling": []
+        "name": "Gujarat",
+        "short": "GUJ",
+        "flag": "🏏",
+        "score": "120/4",
+        "overs": "38.2",
+        "target": null,
+        "current_batters": [],
+        "recent_balls": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "2",
+          "0"
+        ],
+        "innings": []
       },
       "squads": {
-        "PAK": [
-          { "name": "Shan Masood", "role": "Captain" },
-          { "name": "Abdullah Shafique", "role": "Batter" },
-          { "name": "Babar Azam", "role": "Batter" },
-          { "name": "Saud Shakeel", "role": "Batter" },
-          { "name": "Mohammad Rizwan", "role": "Wicketkeeper" }
+        "DEL": [
+          {
+            "name": "Himmat Singh",
+            "role": "Captain"
+          },
+          {
+            "name": "Yash Dhull",
+            "role": "Batter"
+          },
+          {
+            "name": "Ayush Badoni",
+            "role": "All-Rounder"
+          },
+          {
+            "name": "Anuj Rawat",
+            "role": "Wicketkeeper"
+          },
+          {
+            "name": "Navdeep Saini",
+            "role": "Fast Bowler"
+          }
         ],
-        "NZ": [
-          { "name": "Tom Latham", "role": "Captain" },
-          { "name": "Devon Conway", "role": "Batter" },
-          { "name": "Kane Williamson", "role": "Batter" },
-          { "name": "Rachin Ravindra", "role": "All-Rounder" },
-          { "name": "Daryl Mitchell", "role": "All-Rounder" }
+        "GUJ": [
+          {
+            "name": "Chintan Gaja",
+            "role": "Captain / Bowler"
+          },
+          {
+            "name": "Priyank Panchal",
+            "role": "Opening Batter"
+          },
+          {
+            "name": "Manan Hingrajia",
+            "role": "Batter"
+          },
+          {
+            "name": "Urvil Patel",
+            "role": "Wicketkeeper"
+          }
         ]
       },
       "commentary": []

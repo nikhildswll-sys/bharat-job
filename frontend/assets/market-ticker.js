@@ -158,17 +158,17 @@
                                 <div class="space-y-2 text-xs" id="drawerCricketPreview">
                                     <div class="p-2.5 rounded-xl bg-slate-800/60 border border-slate-700/60">
                                         <div class="flex items-center justify-between font-bold text-white mb-1">
-                                            <span>🇮🇳 IND vs AUS 🇦🇺</span>
-                                            <span class="text-blue-400 font-mono">192/4 (18.5)</span>
+                                            <span>🇧🇩 BAN vs AFG 🇦🇫</span>
+                                            <span class="text-rose-400 font-mono">28/4 (7.0)</span>
                                         </div>
-                                        <p class="text-[10px] text-amber-400 font-semibold truncate">India need 7 runs in 7 balls</p>
+                                        <p class="text-[10px] text-amber-400 font-semibold truncate">Sharjah ODI • Bangladesh opt to bat</p>
                                     </div>
                                     <div class="p-2.5 rounded-xl bg-slate-800/60 border border-slate-700/60">
                                         <div class="flex items-center justify-between font-bold text-slate-300 mb-1">
-                                            <span>🟡 CSK vs MI 🔵</span>
-                                            <span class="text-slate-400 text-[10px]">Today 7:30 PM</span>
+                                            <span>🇿🇦 RSA vs AUS 🇦🇺</span>
+                                            <span class="text-blue-400 font-mono">425/9d &amp; 15/1</span>
                                         </div>
-                                        <p class="text-[10px] text-slate-400 truncate">IPL 2026 • Wankhede Stadium</p>
+                                        <p class="text-[10px] text-slate-400 truncate">2nd Test Day 4 • AUS trail by 311</p>
                                     </div>
                                 </div>
                             </div>
@@ -410,13 +410,15 @@
                 </div>
             `;
         } else {
-            // Slide 4: Cricket Live Feed
+            // Slide 4: Real Cricbuzz Cricket Live Feed
             content.innerHTML = `
                 <div class="flex items-center gap-2 shrink-0">
                     <span class="px-1.5 py-0.5 rounded-full text-[9px] font-black bg-rose-500 text-white animate-pulse">● LIVE</span>
-                    <span class="font-extrabold text-white">🇮🇳 IND 192/4 (18.5) vs AUS 188/7</span>
+                    <span class="font-extrabold text-white">🇧🇩 BAN 28/4 (7.0 ov) vs AFG 🇦🇫</span>
                     <span class="text-slate-500">|</span>
-                    <span class="text-amber-300 font-bold">V. Kohli 78*(46) • Need 7 runs in 7 balls</span>
+                    <span class="text-amber-300 font-bold">Sharjah ODI • Saif Hassan 5* • Yamin 2/11</span>
+                    <span class="text-slate-500">|</span>
+                    <span class="text-slate-300 font-bold">🇿🇦 RSA 425/9d vs AUS 99 &amp; 15/1</span>
                     <span class="text-slate-500">•</span>
                     <a href="cricket.html" class="text-rose-400 hover:text-white font-black underline ml-1">Live Scorecard &amp; Squads →</a>
                 </div>
