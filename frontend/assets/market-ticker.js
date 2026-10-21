@@ -397,11 +397,11 @@
             content.innerHTML = `
                 <div class="flex items-center gap-2 shrink-0">
                     <span class="px-1.5 py-0.5 rounded-full text-[9px] font-black bg-rose-500 text-white animate-pulse">● LIVE</span>
-                    <span class="font-extrabold text-white">🇧🇩 BAN 28/4 (7.0 ov) vs AFG 🇦🇫</span>
+                    <span class="font-extrabold text-white">🇧🇩 AFG 8/0 (1.1 ov) • Need 153 vs BAN 160 🇦🇫</span>
                     <span class="text-slate-500">|</span>
-                    <span class="text-amber-300 font-bold">Sharjah ODI • Saif Hassan 5* • Yamin 2/11</span>
+                    <span class="text-amber-300 font-bold">Sharjah 3rd ODI • Gurbaz 4*, Zadran 4*</span>
                     <span class="text-slate-500">|</span>
-                    <span class="text-slate-300 font-bold">🇿🇦 RSA 425/9d vs AUS 99 &amp; 15/1</span>
+                    <span class="text-slate-300 font-bold">🇿🇦 AUS 150/4 (47.5 ov) • Head 83* vs RSA 425/9d</span>
                     <span class="text-slate-500">•</span>
                     <a href="cricket.html" class="text-rose-400 hover:text-white font-black underline ml-1">Live Scorecard &amp; Squads →</a>
                 </div>
