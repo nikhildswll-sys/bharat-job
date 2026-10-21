@@ -251,6 +251,8 @@ def run_incremental_update():
                 iid = it.get('slug') or it.get('id')
                 if iid and iid not in seen:
                     seen.add(iid)
+                    if 'cat' not in it and 'category_id' in it:
+                        it['cat'] = it['category_id']
                     home_jobs.append(it)
         with open(os.path.join("frontend", "home_data.js"), "w", encoding="utf-8") as f:
             f.write("window.BHARAT_HOME_JOBS = " + json.dumps(home_jobs, ensure_ascii=False) + ";\n")

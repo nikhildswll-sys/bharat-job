@@ -144,7 +144,7 @@
         }
 
                 container.innerHTML = items.slice(0, 6).map(j => {
-            const logo = getRealLogo(j.cat, j.title);
+            const logo = getRealLogo(j.category_id || j.cat, j.title);
             const { pay, qual } = getPayAndQual(j);
             const slug = j.id;
             const title = j.title || 'Government Recruitment';
@@ -347,7 +347,7 @@
         const latestJobs = allJobs.filter(j => {
             const s = (j.status || '').toLowerCase();
             const t = (j.title || '').toLowerCase();
-            const c = (j.cat || '').toLowerCase();
+            const c = (j.category_id || j.cat || '').toLowerCase();
             if (s.includes('result') || t.includes('result') || s.includes('admit') || t.includes('admit card') || s.includes('answer key')) return false;
             return s.includes('application open') || c === 'latest_jobs';
         });
@@ -362,7 +362,7 @@
 
         // Admit cards: strictly exclude posts whose status is 'Result Released' or 'Result Declared'
         const admitItems = allJobs.filter(j => {
-            const c = (j.cat || '').toLowerCase();
+            const c = (j.category_id || j.cat || '').toLowerCase();
             const t = (j.title || '').toLowerCase();
             const s = (j.status || '').toLowerCase();
             if (s.includes('result') || t.includes('result') || t.includes('final result')) return false;
@@ -372,7 +372,7 @@
 
         // Results: items whose status or title declares a result
         const resultItems = allJobs.filter(j => {
-            const c = (j.cat || '').toLowerCase();
+            const c = (j.category_id || j.cat || '').toLowerCase();
             const t = (j.title || '').toLowerCase();
             const s = (j.status || '').toLowerCase();
             if (s.includes('application open') && !t.includes('result') && !t.includes('marks') && !t.includes('scorecard') && !t.includes('merit list')) return false;
@@ -527,7 +527,7 @@
 
     function filterExplorerData() {
         explorerFilteredJobs = allJobs.filter(j => {
-            const c = (j.cat || '').toLowerCase();
+            const c = (j.category_id || j.cat || '').toLowerCase();
             const title = (j.title || '').toLowerCase();
             const org = (j.org || '').toLowerCase();
             const status = (j.status || '').toLowerCase();
@@ -667,11 +667,11 @@
 
         // Render Cards with Authentic Official Government Logos
         container.innerHTML = currentSlice.map(j => {
-            const logo = getRealLogo(j.cat, j.title);
+            const logo = getRealLogo(j.category_id || j.cat, j.title);
             const slug = j.id;
             const title = j.title || 'Government Notification';
             const org = j.org || 'Official Conducting Body';
-            const cat = (j.cat || 'GOVT').toUpperCase();
+            const cat = (j.category_id || j.cat || 'GOVT').toUpperCase();
             const dateStr = j.date || 'Recent';
 
             return `
