@@ -243,7 +243,12 @@
                         <div class="text-center sm:text-left">
                             <div class="flex items-baseline gap-2 justify-center sm:justify-start">
                                 <span id="aqiValue" class="text-5xl sm:text-6xl font-black text-slate-900 dark:text-white tracking-tight">--</span>
-                                <span class="text-xs font-bold text-slate-400 uppercase">US AQI</span>
+                                <div class="flex flex-col text-left">
+                                    <span class="text-xs font-black text-slate-900 dark:text-white uppercase flex items-center gap-1">
+                                        <span>🇮🇳</span> Indian AQI (CPCB)
+                                    </span>
+                                    <span id="valUsAqiPill" class="text-[10px] font-bold text-slate-400">US EPA: --</span>
+                                </div>
                             </div>
                             <p id="aqiCategoryDesc" class="text-xs font-bold text-slate-600 dark:text-slate-300 mt-1 max-w-xs">
                                 Calculating air quality level...
@@ -497,7 +502,7 @@
                             <th class="py-3 px-4">City &amp; State</th>
                             <th class="py-3 px-4">Live Temperature</th>
                             <th class="py-3 px-4">Current Weather</th>
-                            <th class="py-3 px-4">US AQI Level</th>
+                            <th class="py-3 px-4">🇮🇳 CPCB NAQI</th>
                             <th class="py-3 px-4">Air Quality Category</th>
                             <th class="py-3 px-4 text-right">Action</th>
                         </tr>
@@ -1030,12 +1035,78 @@
                 }
             }
 
+            
+            // Official Indian Central Pollution Control Board (CPCB / NAQI) Standard Calculator
+            function calculateIndianCPCB(pm25, pm10, no2, co, so2, o3) {
+                function getSub(val, breakpoints) {
+                    if (val == null || isNaN(val) || val < 0) return 0;
+                    for (const bp of breakpoints) {
+                        if (val >= bp.cLo && val <= bp.cHi) {
+                            return Math.round(((bp.iHi - bp.iLo) / (bp.cHi - bp.cLo)) * (val - bp.cLo) + bp.iLo);
+                        }
+                    }
+                    if (val > breakpoints[breakpoints.length - 1].cHi) return 500;
+                    return 0;
+                }
+
+                const sPm25 = getSub(pm25, [
+                    { cLo: 0, cHi: 30, iLo: 0, iHi: 50 },
+                    { cLo: 30.1, cHi: 60, iLo: 51, iHi: 100 },
+                    { cLo: 60.1, cHi: 90, iLo: 101, iHi: 200 },
+                    { cLo: 90.1, cHi: 120, iLo: 201, iHi: 300 },
+                    { cLo: 120.1, cHi: 250, iLo: 301, iHi: 400 },
+                    { cLo: 250.1, cHi: 500, iLo: 401, iHi: 500 }
+                ]);
+
+                const sPm10 = getSub(pm10, [
+                    { cLo: 0, cHi: 50, iLo: 0, iHi: 50 },
+                    { cLo: 50.1, cHi: 100, iLo: 51, iHi: 100 },
+                    { cLo: 100.1, cHi: 250, iLo: 101, iHi: 200 },
+                    { cLo: 250.1, cHi: 350, iLo: 201, iHi: 300 },
+                    { cLo: 350.1, cHi: 430, iLo: 301, iHi: 400 },
+                    { cLo: 430.1, cHi: 600, iLo: 401, iHi: 500 }
+                ]);
+
+                const sNo2 = getSub(no2, [
+                    { cLo: 0, cHi: 40, iLo: 0, iHi: 50 },
+                    { cLo: 40.1, cHi: 80, iLo: 51, iHi: 100 },
+                    { cLo: 80.1, cHi: 180, iLo: 101, iHi: 200 },
+                    { cLo: 180.1, cHi: 280, iLo: 201, iHi: 300 },
+                    { cLo: 280.1, cHi: 400, iLo: 301, iHi: 400 },
+                    { cLo: 400.1, cHi: 800, iLo: 401, iHi: 500 }
+                ]);
+
+                const coMg = (co || 0) / 1000;
+                const sCo = getSub(coMg, [
+                    { cLo: 0, cHi: 1.0, iLo: 0, iHi: 50 },
+                    { cLo: 1.01, cHi: 2.0, iLo: 51, iHi: 100 },
+                    { cLo: 2.01, cHi: 10.0, iLo: 101, iHi: 200 },
+                    { cLo: 10.01, cHi: 17.0, iLo: 201, iHi: 300 },
+                    { cLo: 17.01, cHi: 34.0, iLo: 301, iHi: 400 },
+                    { cLo: 34.01, cHi: 60.0, iLo: 401, iHi: 500 }
+                ]);
+
+                const maxAqi = Math.max(sPm25, sPm10, sNo2, sCo);
+                let prominent = 'PM2.5';
+                if (maxAqi === sPm10) prominent = 'PM10';
+                else if (maxAqi === sNo2) prominent = 'NO₂';
+                else if (maxAqi === sCo) prominent = 'CO';
+
+                return { aqi: maxAqi, prominent: prominent, sPm25, sPm10, sNo2, sCo };
+            }
+
+
             function renderAqi(data) {
                 if (!data || !data.current) return;
                 const c = data.current;
 
-                const aqi = Math.round(c.us_aqi) || 0;
+                const cpcb = calculateIndianCPCB(c.pm2_5, c.pm10, c.nitrogen_dioxide, c.carbon_monoxide, c.sulphur_dioxide, c.ozone);
+                const aqi = cpcb.aqi;
+                const usAqi = Math.round(c.us_aqi) || 0;
+
                 document.getElementById('aqiValue').textContent = aqi;
+                const usAqiPill = document.getElementById('valUsAqiPill');
+                if (usAqiPill) usAqiPill.textContent = 'US EPA: ' + usAqi + ' | Main: ' + cpcb.prominent;
 
                 document.getElementById('valPm25').textContent = c.pm2_5 ? c.pm2_5.toFixed(1) : '--';
                 document.getElementById('valPm10').textContent = c.pm10 ? c.pm10.toFixed(1) : '--';
@@ -1047,45 +1118,51 @@
                 const rec = document.getElementById('aqiRecommendation');
                 const pointer = document.getElementById('aqiPointerBar');
 
-                // Percentage calculation for 0-400 scale
-                const pct = Math.min(100, Math.max(0, (aqi / 350) * 100));
+                // Percentage calculation on official CPCB 0-500 scale
+                const pct = Math.min(100, Math.max(0, (aqi / 500) * 100));
                 pointer.style.left = `${pct}%`;
 
                 if (aqi <= 50) {
                     badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30';
                     badge.textContent = 'Good (अच्छा)';
-                    desc.textContent = 'Air quality is satisfactory and poses little or no health risk.';
+                    desc.textContent = 'Air quality is clean (0-50). Negligible particulate exposure.';
                     rec.textContent = '✅ Perfect for outdoor running, PET physical tests & sports!';
                 } else if (aqi <= 100) {
-                    badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-yellow-500/20 text-yellow-600 dark:text-yellow-400 border border-yellow-500/30';
-                    badge.textContent = 'Moderate (संतोषजनक)';
-                    desc.textContent = 'Acceptable air quality. Minor sensitivity for asthma patients.';
+                    badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30';
+                    badge.textContent = 'Satisfactory (संतोषजनक)';
+                    desc.textContent = 'Minor breathing discomfort to unusually sensitive individuals.';
                     rec.textContent = '🏃 Outdoor physical exercises safe for majority of candidates.';
-                } else if (aqi <= 150) {
-                    badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-orange-500/20 text-orange-600 dark:text-orange-400 border border-orange-500/30';
-                    badge.textContent = 'Sensitive (मध्यम खराब)';
-                    desc.textContent = 'Sensitive groups may experience health effects. General public not likely affected.';
-                    rec.textContent = '⚠️ Asthmatic aspirants should warm up gently and carry inhaler.';
                 } else if (aqi <= 200) {
-                    badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-red-500/20 text-red-600 dark:text-red-400 border border-red-500/30';
-                    badge.textContent = 'Poor (खराब)';
-                    desc.textContent = 'Everyone may begin to experience health effects. Breathing discomfort.';
-                    rec.textContent = '😷 Wear N95 mask outdoors. Shift long cardio to indoor spaces.';
+                    badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-yellow-500/20 text-yellow-600 dark:text-yellow-400 border border-yellow-500/30';
+                    badge.textContent = 'Moderate (मध्यम)';
+                    desc.textContent = 'Breathing discomfort to asthmatic and heart patients on prolonged exposure.';
+                    rec.textContent = '⚠️ Asthmatic aspirants should warm up gently and carry inhaler.';
                 } else if (aqi <= 300) {
-                    badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-purple-500/20 text-purple-600 dark:text-purple-400 border border-purple-500/30';
+                    badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-orange-500/20 text-orange-600 dark:text-orange-400 border border-orange-500/30';
+                    badge.textContent = 'Poor (खराब)';
+                    desc.textContent = 'Breathing discomfort to most people on prolonged exposure.';
+                    rec.textContent = '😷 Wear N95 mask outdoors. Shift long cardio to indoor spaces.';
+                } else if (aqi <= 400) {
+                    badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-red-500/20 text-red-600 dark:text-red-400 border border-red-500/30';
                     badge.textContent = 'Very Poor (बहुत खराब)';
-                    desc.textContent = 'Health alert: increased aggravation of heart and lung diseases.';
+                    desc.textContent = 'Respiratory illness on prolonged exposure. Severe particulate smog.';
                     rec.textContent = '🚫 Avoid intense morning 5km running in open smog. Wear N95.';
                 } else {
                     badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-rose-900/30 text-rose-500 border border-rose-800';
-                    badge.textContent = 'Hazardous (गंभीर)';
-                    desc.textContent = 'Health warning of emergency conditions. Severe respiratory impact.';
+                    badge.textContent = 'Severe (गंभीर)';
+                    desc.textContent = 'Affects healthy people and seriously impacts those with existing diseases.';
                     rec.textContent = '🚨 Strict N95 mask required outdoors. Keep doors and windows shut.';
                 }
             }
 
+
             function renderAdvisories(wData, aData) {
-                const aqi = (aData && aData.current && aData.current.us_aqi) ? aData.current.us_aqi : 100;
+                let aqi = 100;
+                if (aData && aData.current) {
+                    const c = aData.current;
+                    const cpcb = calculateIndianCPCB(c.pm2_5, c.pm10, c.nitrogen_dioxide, c.carbon_monoxide, c.sulphur_dioxide, c.ozone);
+                    aqi = cpcb.aqi;
+                }
                 const wCode = (wData && wData.current && wData.current.weather_code) ? wData.current.weather_code : 0;
                 const temp = (wData && wData.current && wData.current.temperature_2m) ? wData.current.temperature_2m : 25;
                 const rainProb = (wData && wData.daily && wData.daily.precipitation_probability_max && wData.daily.precipitation_probability_max[0]) || 0;
@@ -1226,7 +1303,7 @@
                     // Open-Meteo supports comma-separated coordinates!
                     const [wBatchRes, aBatchRes] = await Promise.all([
                         fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lats}&longitude=${lons}&current=temperature_2m,weather_code&timezone=Asia%2FKolkata`),
-                        fetch(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lats}&longitude=${lons}&current=us_aqi&timezone=Asia%2FKolkata`)
+                        fetch(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lats}&longitude=${lons}&current=us_aqi,pm2_5,pm10&timezone=Asia%2FKolkata`)
                     ]);
 
                     const wBatch = await wBatchRes.json();
@@ -1249,17 +1326,22 @@
                         }
 
                         if (a) {
-                            const aqi = Math.round(a.us_aqi);
-                            row.querySelector('.comp-aqi').textContent = aqi;
+                            const cpcb = calculateIndianCPCB(a.pm2_5, a.pm10, 0, 0, 0, 0);
+                            const aqi = cpcb.aqi;
+                            row.querySelector('.comp-aqi').innerHTML = `<span>${aqi}</span> <span class="text-[9px] text-slate-400 font-normal">(${a.pm2_5 ? a.pm2_5.toFixed(0) : '--'} µg)</span>`;
                             const badge = row.querySelector('.comp-badge');
                             if (aqi <= 50) {
                                 badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30">Good</span>';
                             } else if (aqi <= 100) {
-                                badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-yellow-500/20 text-yellow-600 dark:text-yellow-400 border border-yellow-500/30">Moderate</span>';
+                                badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30">Satisfactory</span>';
                             } else if (aqi <= 200) {
+                                badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-yellow-500/20 text-yellow-600 dark:text-yellow-400 border border-yellow-500/30">Moderate</span>';
+                            } else if (aqi <= 300) {
                                 badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-orange-500/20 text-orange-600 dark:text-orange-400 border border-orange-500/30">Poor</span>';
+                            } else if (aqi <= 400) {
+                                badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-red-500/20 text-red-600 dark:text-red-400 border border-red-500/30">Very Poor</span>';
                             } else {
-                                badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-red-500/20 text-red-600 dark:text-red-400 border border-red-500/30">Severe</span>';
+                                badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-rose-900/30 text-rose-500 border border-rose-800">Severe</span>';
                             }
                         }
                     });

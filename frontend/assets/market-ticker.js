@@ -156,19 +156,19 @@
                                 <div class="space-y-2 text-xs">
                                     <div class="flex items-center justify-between p-2 rounded-xl bg-slate-800/60">
                                         <span class="font-bold text-slate-300">New Delhi</span>
-                                        <div class="text-right"><span class="font-black text-white">25°C</span> • <span class="text-orange-400 font-black text-[10px]">AQI 179</span></div>
+                                        <div class="text-right"><span class="font-black text-white">25°C</span> • <span class="text-orange-400 font-black text-[10px]">CPCB 314</span></div>
                                     </div>
                                     <div class="flex items-center justify-between p-2 rounded-xl bg-slate-800/60">
                                         <span class="font-bold text-slate-300">Patna</span>
-                                        <div class="text-right"><span class="font-black text-white">27°C</span> • <span class="text-yellow-400 font-black text-[10px]">AQI 135</span></div>
+                                        <div class="text-right"><span class="font-black text-white">27°C</span> • <span class="text-yellow-400 font-black text-[10px]">CPCB 246</span></div>
                                     </div>
                                     <div class="flex items-center justify-between p-2 rounded-xl bg-slate-800/60">
                                         <span class="font-bold text-slate-300">Lucknow</span>
-                                        <div class="text-right"><span class="font-black text-white">26°C</span> • <span class="text-orange-400 font-black text-[10px]">AQI 160</span></div>
+                                        <div class="text-right"><span class="font-black text-white">26°C</span> • <span class="text-orange-400 font-black text-[10px]">CPCB 267</span></div>
                                     </div>
                                     <div class="flex items-center justify-between p-2 rounded-xl bg-slate-800/60">
                                         <span class="font-bold text-slate-300">Mumbai</span>
-                                        <div class="text-right"><span class="font-black text-white">29°C</span> • <span class="text-emerald-400 font-black text-[10px]">AQI 92</span></div>
+                                        <div class="text-right"><span class="font-black text-white">29°C</span> • <span class="text-emerald-400 font-black text-[10px]">CPCB 136</span></div>
                                     </div>
                                 </div>
                             </div>
@@ -426,31 +426,31 @@
                 <div class="flex items-center gap-1.5 shrink-0">
                     <span class="text-sky-400 font-bold text-[10px]">📍 DELHI:</span>
                     <span class="font-extrabold text-white">25°C</span>
-                    <span class="text-[10px] font-bold text-orange-400">(AQI 179 Poor)</span>
+                    <span class="text-[10px] font-bold text-orange-400">(CPCB AQI 314 Very Poor)</span>
                 </div>
                 <span class="text-slate-700">•</span>
                 <div class="flex items-center gap-1.5 shrink-0">
                     <span class="text-sky-400 font-bold text-[10px]">📍 PATNA:</span>
                     <span class="font-extrabold text-white">27°C</span>
-                    <span class="text-[10px] font-bold text-yellow-400">(AQI 135 Mod)</span>
+                    <span class="text-[10px] font-bold text-yellow-400">(CPCB AQI 246 Poor)</span>
                 </div>
                 <span class="text-slate-700">•</span>
                 <div class="flex items-center gap-1.5 shrink-0">
                     <span class="text-sky-400 font-bold text-[10px]">📍 LUCKNOW:</span>
                     <span class="font-extrabold text-white">26°C</span>
-                    <span class="text-[10px] font-bold text-orange-400">(AQI 160 Poor)</span>
+                    <span class="text-[10px] font-bold text-orange-400">(CPCB AQI 267 Poor)</span>
                 </div>
                 <span class="text-slate-700">•</span>
                 <div class="flex items-center gap-1.5 shrink-0">
                     <span class="text-sky-400 font-bold text-[10px]">📍 JAIPUR:</span>
                     <span class="font-extrabold text-white">26°C</span>
-                    <span class="text-[10px] font-bold text-yellow-400">(AQI 142 Mod)</span>
+                    <span class="text-[10px] font-bold text-yellow-400">(CPCB AQI 86 Good)</span>
                 </div>
                 <span class="text-slate-700">•</span>
                 <div class="flex items-center gap-1.5 shrink-0">
                     <span class="text-sky-400 font-bold text-[10px]">📍 MUMBAI:</span>
                     <span class="font-extrabold text-white">29°C</span>
-                    <span class="text-[10px] font-bold text-emerald-400">(AQI 92 Good)</span>
+                    <span class="text-[10px] font-bold text-emerald-400">(CPCB AQI 136 Moderate)</span>
                 </div>
             `;
         }
