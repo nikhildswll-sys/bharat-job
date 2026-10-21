@@ -1,3 +1,4 @@
+from urllib.parse import urlparse
 """
 Complete UI Redesign & Data Fixer
 - Vector SVG Emblems (SSC, IBPS, Railways, UPSC, Defence, Police, Court)
@@ -91,10 +92,11 @@ def extract_action_links(job):
         lbl = it.get('label', '')
         txt = it.get('text', '')
         u_lower = u.lower()
-        comb = f"{u} {lbl} {txt}".lower()
+        lbl_txt = f"{lbl} {txt}".lower()
+        parsed_path = urlparse(u_lower).path
 
         # Filter promotional spam
-        if any(w in comb for w in promo_unwanted):
+        if any(w in (lbl_txt + ' ' + u_lower) for w in promo_unwanted):
             continue
 
         # Skip sarkari homepage or root navigation
@@ -116,25 +118,25 @@ def extract_action_links(job):
         if not any(x['url'] == u for x in all_valid_links):
             all_valid_links.append(link_obj)
 
-        # Detect specific buttons
-        if not apply_url and ('apply' in comb or 'registration' in comb or 'otr' in comb):
+        # Detect specific buttons strictly from labels/paths (NEVER the domain name)
+        if not apply_url and ('apply' in lbl_txt or 'registration' in lbl_txt or 'otr' in lbl_txt or 'apply' in parsed_path):
             if not is_pdf:
                 apply_url = u
 
         if not notif_pdf:
-            if ('notification' in comb or 'advt' in comb or 'notice' in comb or 'syllabus' in comb) and is_pdf:
+            if is_pdf and (re.search(r'\b(notification|advt|advertisement|notice|vacancy|date|corrigendum)\b', lbl_txt) or any(w in parsed_path for w in ['notif', 'notice', 'advt'])):
                 notif_pdf = u
 
-        if not result_url and ('result' in comb or 'merit' in comb or 'marks' in comb):
-            result_url = u
-
-        if not admit_url and ('admit' in comb or 'hall ticket' in comb or 'city' in comb):
+        if not admit_url and (re.search(r'\b(admit card|hall ticket|call letter|exam city)\b', lbl_txt) or 'admit' in parsed_path):
             admit_url = u
 
-        if not answer_url and ('answer' in comb or 'key' in comb or 'anskey' in comb):
+        if not result_url and (re.search(r'\b(result|marks|scorecard|score card|merit list|cut off)\b', lbl_txt) or re.search(r'/(result|marks|scorecard)/', parsed_path)):
+            result_url = u
+
+        if not answer_url and (re.search(r'\b(answer key|ans key|response sheet|objection)\b', lbl_txt) or 'anskey' in parsed_path):
             answer_url = u
 
-        if not portal_url and ('official website' in comb or 'portal' in comb or '.gov.in' in u_lower or '.nic.in' in u_lower):
+        if not portal_url and ('official website' in lbl_txt or 'portal' in lbl_txt or '.gov.in' in u_lower or '.nic.in' in u_lower):
             if not is_pdf:
                 portal_url = u
 
@@ -297,10 +299,18 @@ def render_post_page(job):
             Apply Online Portal
         </a>
         """
-    if result_url:
+    if admit_url:
+        action_btns_html += f"""
+        <a href="{admit_url}" target="_blank" rel="noopener noreferrer" 
+           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-indigo-600 hover:bg-indigo-700 shadow-sm transition-all hover:scale-[1.02]">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 5v2m0 4v2m0 4v2M5 5a2 2 0 00-2 2v3a2 2 0 110 4v3a2 2 0 002 2h14a2 2 0 002-2v-3a2 2 0 110-4V7a2 2 0 00-2-2H5z"/></svg>
+            Download Admit Card
+        </a>
+        """
+    if result_url and result_url != notif_pdf:
         action_btns_html += f"""
         <a href="{result_url}" target="_blank" rel="noopener noreferrer" 
-           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-blue-600 hover:bg-blue-700 shadow-sm transition-all hover:scale-[1.02]">
+           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-purple-600 hover:bg-purple-700 shadow-sm transition-all hover:scale-[1.02]">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
             Download Result PDF
         </a>
