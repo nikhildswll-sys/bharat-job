@@ -584,8 +584,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "3 Posts",
         "qualification": "12TH",
         "last_date": "25-10-2026",
-        "notification_url": "https://uppsc.up.nic.in",
-        "apply_url": "https://uppsc.up.nic.in",
+        "notification_url": "https://icsil.in/app/uploads/advertisement/CRIH_(Firemen)_ONLINE.pdf",
+        "apply_url": "https://icsil.in/app/uploads/advertisement/CRIH_(Firemen)_ONLINE.pdf",
         "status": "Application Open"
     },
     {
@@ -720,8 +720,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Not Mentioned",
         "qualification": "Other",
         "last_date": "31-10-2026",
-        "notification_url": "https://bpsc.bih.nic.in",
-        "apply_url": "https://bpsc.bih.nic.in",
+        "notification_url": "https://cdn.s3waas.gov.in/s366808e327dc79d135ba18e051673d906/uploads/2026/10/17920548595454.pdf",
+        "apply_url": "https://arwal.nic.in/",
         "status": "Application Open"
     },
     {
@@ -827,20 +827,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-brlps-vacancy-2026-2-mis-consultant-13-10-2026",
+        "id": "bihar-aiims-patna-vacancy-2026-3-libraria-12-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
         "state_badge": "Bihar",
         "state_color": "rose",
         "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "13/10/2026",
-        "title": "BRLPS Vacancy 2026 - 2 MIS Consultant",
-        "post_name": "MIS Consultant",
-        "vacancies": "2 Posts",
-        "qualification": "B.Tech/B.E, M.Sc, MCA",
-        "last_date": "21-10-2026",
-        "notification_url": "https://brlps.in/UplodFiles/Career/Detailed%20Ad%20MIS%20Consultant%20(1).pdf",
-        "apply_url": "https://brlps.in/UplodFiles/Career/Detailed%20Ad%20MIS%20Consultant%20(1).pdf",
+        "post_date": "12/10/2026",
+        "title": "AIIMS Patna Vacancy 2026 - 3 Librarian, Laundry Manager and More",
+        "post_name": "Librarian, Laundry Manager and More",
+        "vacancies": "3 Posts",
+        "qualification": "12TH, B.Sc, B.Tech/B.E, Diploma",
+        "last_date": "24-11-2026",
+        "notification_url": "https://api.aiimspatna.edu.in/advertisement/DeputationAdvertisementPublishFTS-15070XVIIIDeputation10102026.pdf",
+        "apply_url": "https://aiimspatna.edu.in/",
         "status": "Application Open"
     },
     {
@@ -924,8 +924,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "10 Posts",
         "qualification": "B.Tech/B.E, Diploma, M.E/M.Tech, M.Phil/Ph.D, M.Sc",
         "last_date": "02-11-2026",
-        "notification_url": "https://rsmssb.rajasthan.gov.in",
-        "apply_url": "https://rsmssb.rajasthan.gov.in",
+        "notification_url": "https://www.ceeri.res.in/wp-content/uploads/2026/10/Advt_No_PF-09_2026_16102026.pdf",
+        "apply_url": "https://psrecruit.ceeri.res.in/",
         "status": "Application Open"
     },
     {
@@ -2170,23 +2170,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-jepc-vacancy-2026-56-manager-16-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "16/10/2026",
-        "title": "JEPC Vacancy 2026 - 56 Manager",
-        "post_name": "Manager",
-        "vacancies": "56 Posts",
-        "qualification": "Any Post Graduate",
-        "last_date": "21-10-2026",
-        "notification_url": "https://jepc.jharkhand.gov.in/Application/uploadDocuments/recruitmentDocs/advertisementLetter_20261003_190750.pdf",
-        "apply_url": "https://jepc.jharkhand.gov.in",
-        "status": "Application Open"
-    },
-    {
         "id": "jharkhand-department-of-agriculture-animal-hu-16-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2371,6 +2354,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "31-10-2026",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0511338326597d14a1f7c745853f4d/uploads/2026/09/2026093044.pdf",
         "apply_url": "https://chaibasa.dcourts.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "jharkhand-dlsa-seraikella-kharsawan-vacancy-2-12-10-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "12/10/2026",
+        "title": "DLSA Seraikella-Kharsawan Vacancy 2026 - 1 Member",
+        "post_name": "Member",
+        "vacancies": "1 Posts",
+        "qualification": "Other",
+        "last_date": "22-10-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0577ec6f21c85b637cc42bb997841e/uploads/2026/10/2026100144.pdf",
+        "apply_url": "https://seraikella.dcourts.gov.in/",
         "status": "Application Open"
     },
     {
@@ -2607,8 +2607,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "1 Posts",
         "qualification": "MBA/PGDM",
         "last_date": "23-10-2026",
-        "notification_url": "https://sssc.uk.gov.in",
-        "apply_url": "https://sssc.uk.gov.in",
+        "notification_url": "https://iitr.ac.in/Careers/static/Project_Jobs/SRIC/2026/adv141020265.pdf",
+        "apply_url": "https://iitr.ac.in/Careers/static/Project_Jobs/SRIC/2026/adv141020265.pdf",
         "status": "Application Open"
     },
     {
