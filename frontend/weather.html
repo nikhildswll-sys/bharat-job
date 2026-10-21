@@ -1205,7 +1205,7 @@
             let lastSuccessfulWeatherData = null;
             let lastFetchTimestamp = null;
 
-            async function loadWeatherAndAqi(lat, lon) {
+                        async function loadWeatherAndAqi(lat, lon) {
                 const updatedTimeEl = document.getElementById('lastUpdatedTime');
                 if (updatedTimeEl) updatedTimeEl.textContent = 'Connecting to satellite & model stream...';
 
@@ -1226,13 +1226,13 @@
                     lastSuccessfulAqiData = aqiData;
                     lastFetchTimestamp = new Date();
 
-                    renderWeather(weatherData);
-                    renderAqi(aqiData, lat, lon);
-                    renderAdvisories(weatherData, aqiData);
-                    renderForecast(weatherData);
+                    try { renderWeather(weatherData); } catch (e) { console.error('renderWeather error:', e); }
+                    try { renderAqi(aqiData, lat, lon); } catch (e) { console.error('renderAqi error:', e); }
+                    try { renderAdvisories(weatherData, aqiData); } catch (e) { console.error('renderAdvisories error:', e); }
+                    try { renderForecast(weatherData); } catch (e) { console.error('renderForecast error:', e); }
 
                     if (updatedTimeEl) {
-                        updatedTimeEl.textContent = 'Updated: ' + lastFetchTimestamp.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) + ' IST';
+                        updatedTimeEl.innerHTML = `<span class="text-emerald-500 font-bold">● Updated: ${lastFetchTimestamp.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })} IST</span>`;
                     }
                 } catch (err) {
                     console.error('Weather/AQI API error:', err);
@@ -1484,6 +1484,48 @@
                     maskBadge.textContent = 'No Mask Needed';
                 }
             }
+
+            
+            function renderForecast(data) {
+                const grid = document.getElementById('forecastGrid');
+                if (!grid || !data || !data.daily) return;
+                const d = data.daily;
+
+                const days = d.time || [];
+                grid.innerHTML = days.map((dateStr, idx) => {
+                    const dateObj = new Date(dateStr);
+                    const dayName = idx === 0 ? 'Today' : dateObj.toLocaleDateString('en-US', { weekday: 'short' });
+                    const formattedDate = dateObj.toLocaleDateString('en-US', { day: 'numeric', month: 'short' });
+                    const wCode = (d.weather_code && d.weather_code[idx] !== undefined) ? d.weather_code[idx] : 0;
+                    const codeInfo = WMO_CODES[wCode] || { text: "Clear Sky", icon: "☀️" };
+                    const maxT = (d.temperature_2m_max && d.temperature_2m_max[idx] !== undefined) ? Math.round(d.temperature_2m_max[idx]) : '--';
+                    const minT = (d.temperature_2m_min && d.temperature_2m_min[idx] !== undefined) ? Math.round(d.temperature_2m_min[idx]) : '--';
+                    const rain = (d.precipitation_probability_max && d.precipitation_probability_max[idx] !== undefined) ? d.precipitation_probability_max[idx] : 0;
+
+                    return `
+                        <div class="p-3.5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 text-center flex flex-col justify-between shadow-xs hover:border-sky-400 transition-all ${idx === 0 ? 'ring-2 ring-sky-500/50' : ''}">
+                            <div>
+                                <div class="text-xs font-black text-slate-900 dark:text-white">${dayName}</div>
+                                <div class="text-[10px] text-slate-400 font-semibold">${formattedDate}</div>
+                                <div class="text-3xl my-2.5">${codeInfo.icon}</div>
+                                <div class="text-[10px] font-bold text-slate-600 dark:text-slate-300 line-clamp-1" title="${codeInfo.text}">${codeInfo.text.split('(')[0].trim()}</div>
+                            </div>
+                            <div class="mt-3 pt-2 border-t border-slate-100 dark:border-slate-800">
+                                <div class="flex items-center justify-center gap-1.5 text-xs font-black">
+                                    <span class="text-slate-900 dark:text-white">${maxT}°</span>
+                                    <span class="text-slate-400 text-[10px]">/</span>
+                                    <span class="text-slate-400 text-[10px]">${minT}°C</span>
+                                </div>
+                                <div class="text-[10px] font-bold text-blue-500 mt-1 flex items-center justify-center gap-0.5">
+                                    <span>💧</span>
+                                    <span>${rain}%</span>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            }
+
 
             // Comparison table with batch CPCB calculation
             async function initComparisonTable() {
