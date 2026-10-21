@@ -47,9 +47,23 @@
         document.querySelectorAll('[data-total]').forEach(el => {
             el.textContent = formatted;
         });
+
         const activeJobsCount = allJobs.filter(j => (j.status || '').toLowerCase().includes('application open')).length;
+        const resultsCount = allJobs.filter(j => (j.status || '').toLowerCase().includes('result')).length;
+        const admitCount = allJobs.filter(j => (j.status || '').toLowerCase().includes('admit')).length;
+        const closingCount = allJobs.filter(j => j.is_closing || (j.status || '').toLowerCase().includes('closing')).length;
+
         const heroMetric = document.getElementById('heroTotalJobsMetric');
         if (heroMetric) heroMetric.textContent = (activeJobsCount || 1535).toLocaleString('en-IN') + '+';
+
+        const admitMetric = document.getElementById('heroAdmitCardsMetric');
+        if (admitMetric) admitMetric.textContent = (admitCount || 584).toLocaleString('en-IN') + '+';
+
+        const resultMetric = document.getElementById('heroResultsMetric');
+        if (resultMetric) resultMetric.textContent = (resultsCount || 1931).toLocaleString('en-IN') + '+';
+
+        const closingMetric = document.getElementById('heroClosingSoonMetric');
+        if (closingMetric) closingMetric.textContent = (closingCount || 38).toLocaleString('en-IN') + '+';
     }
 
     function loadFullDataset() {
