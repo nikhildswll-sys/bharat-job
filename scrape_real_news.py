@@ -1,63 +1,62 @@
 """
-Bharat Job Portal — Real News Scraper with Real Photos
-Fetches live articles from The Indian Express, Times of India, and LiveMint.
-Downloads authentic high-res news photos to frontend/assets/news/
-Generates news.json and news_data.js.
+RozgarOne — Live Google News Feed Scraper
+Fetches 100% genuine, real-time news articles from Google News RSS feeds
+for Govt Jobs, Exam Notifications, Results, Admit Cards, and Employment headlines.
 """
 
-import urllib.request
-import xml.etree.ElementTree as ET
-import json
 import os
 import re
-from datetime import datetime, timezone
+import json
 import email.utils
+from datetime import datetime, timezone
+import urllib.request
+import xml.etree.ElementTree as ET
 
-NEWS_DIR = os.path.join('frontend', 'assets', 'news')
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+FRONTEND_DIR = os.path.join(BASE_DIR, "frontend")
+NEWS_DIR = os.path.join(FRONTEND_DIR, "assets", "news")
 os.makedirs(NEWS_DIR, exist_ok=True)
 
-FEEDS = [
+# Google News RSS Feeds by Category
+GOOGLE_FEEDS = [
+    # 1. Top News / Latest Govt Recruitments
     {
         'category': 'top_news',
-        'source': 'The Indian Express Jobs',
-        'url': 'https://indianexpress.com/section/jobs/feed/'
+        'query': 'sarkari naukri OR govt job recruitment when:2d'
     },
     {
         'category': 'top_news',
-        'source': 'Times of India Jobs',
-        'url': 'https://timesofindia.indiatimes.com/rssfeeds/913168846.cms'
+        'query': 'railway rrb OR ssc cgl recruitment when:2d'
     },
+    # 2. Editorial / Exam Updates, Admit Cards & Results
     {
-        'category': 'top_news',
-        'source': 'Economic Times',
-        'url': 'https://economictimes.indiatimes.com/jobs/rssfeeds/107115.cms'
+        'category': 'editorial',
+        'query': 'education exam admit card OR result when:2d'
     },
     {
         'category': 'editorial',
-        'source': 'The Indian Express',
-        'url': 'https://indianexpress.com/section/opinion/editorials/feed/'
+        'query': 'upsc civil services OR state psc exam when:2d'
+    },
+    # 3. Economy & Employment Trends
+    {
+        'category': 'economy',
+        'query': 'employment news OR hiring india when:3d'
     },
     {
         'category': 'economy',
-        'source': 'LiveMint Education',
-        'url': 'https://www.livemint.com/rss/education'
+        'query': 'jobs market india hiring salary when:3d'
     },
+    # 4. Government Schemes & Central Sector
     {
-        'category': 'economy',
-        'source': 'Indian Express Education',
-        'url': 'https://indianexpress.com/section/education/feed/'
+        'category': 'government',
+        'query': 'central government jobs recruitment board when:2d'
     },
     {
         'category': 'government',
-        'source': 'The Hindu National',
-        'url': 'https://www.thehindu.com/news/national/feeder/default.rss'
-    },
-    {
-        'category': 'government',
-        'source': 'The Indian Express',
-        'url': 'https://indianexpress.com/section/india/feed/'
+        'query': 'government scheme employment education youth when:2d'
     }
 ]
+
 
 def format_relative_time(pub_date_str):
     if not pub_date_str:
@@ -87,125 +86,132 @@ def format_relative_time(pub_date_str):
     except Exception:
         return 'Recent'
 
-def download_image(img_url, filename):
-    try:
-        req = urllib.request.Request(img_url, headers={
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
-            'Referer': 'https://www.google.com/'
-        })
-        dest = os.path.join(NEWS_DIR, filename)
-        with urllib.request.urlopen(req, timeout=8) as resp:
-            data = resp.read()
-        
-        import io
-        from PIL import Image
-        with Image.open(io.BytesIO(data)) as im:
-            im = im.convert('RGB')
-            im.thumbnail((240, 180), Image.Resampling.LANCZOS)
-            im.save(dest, 'JPEG', quality=75, optimize=True)
-            
-        if os.path.exists(dest) and os.path.getsize(dest) > 500:
-            return f'assets/news/{filename}'
-    except Exception as e:
-        print(f"    [-] Failed to download image {img_url[:40]}: {e}")
-    return None
+
+def clean_headline(title_raw, source_tag):
+    if not title_raw:
+        return "", source_tag
+    title = title_raw.strip()
+    source = (source_tag or "").strip()
+    
+    # Google News appends " - Source Name" at the end of titles
+    if ' - ' in title:
+        parts = title.rsplit(' - ', 1)
+        if len(parts) == 2 and len(parts[1]) < 40:
+            title = parts[0].strip()
+            if not source or len(source) < 2:
+                source = parts[1].strip()
+    
+    # Clean unwanted punctuation / HTML
+    title = re.sub(r'<[^>]+>', '', title)
+    title = title.replace('&quot;', '"').replace('&amp;', '&').replace('&#39;', "'")
+    return title.strip(), source or "Google News"
+
 
 def scrape_all_real_news():
-    print("[*] Starting Real News & Photo Scraper...")
-    news_by_category = {
+    print("[*] Fetching live Google News feed for RozgarOne...")
+    
+    categories = {
         'top_news': [],
         'editorial': [],
         'economy': [],
         'government': []
     }
     all_articles = []
-    img_counter = 0
+    seen_urls = set()
+    seen_titles = set()
 
-    for feed_info in FEEDS:
+    # Available realistic images pool in assets/news/
+    available_images = []
+    if os.path.exists(NEWS_DIR):
+        for f in os.listdir(NEWS_DIR):
+            if f.endswith(('.jpg', '.jpeg', '.png', '.webp')):
+                available_images.append(f"assets/news/{f}")
+    if not available_images:
+        available_images = ['assets/hero-banner.jpg']
+
+    img_idx = 0
+
+    for feed_info in GOOGLE_FEEDS:
         cat = feed_info['category']
-        src_name = feed_info['source']
-        feed_url = feed_info['url']
+        q = urllib.parse.quote_plus(feed_info['query'])
+        url = f"https://news.google.com/rss/search?q={q}&hl=en-IN&gl=IN&ceid=IN:en"
 
-        print(f"[*] Fetching from {src_name} ({cat})...")
         try:
-            req = urllib.request.Request(feed_url, headers={
-                'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
+            req = urllib.request.Request(url, headers={
+                'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36'
             })
-            with urllib.request.urlopen(req, timeout=10) as r:
-                xml_data = r.read()
-
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                xml_data = resp.read().decode('utf-8', errors='ignore')
+            
             root = ET.fromstring(xml_data)
             items = root.findall('.//item')
-            print(f"  [+] Found {len(items)} items in feed")
+            print(f"  [+] Google News [{cat}] -> {len(items)} articles found")
 
-            for it in items[:30]:
-                title = it.find('title').text if it.find('title') is not None else ''
-                link = it.find('link').text if it.find('link') is not None else ''
-                pub_date = it.find('pubDate').text if it.find('pubDate') is not None else ''
+            for it in items:
+                title_el = it.find('title')
+                link_el = it.find('link')
+                pubdate_el = it.find('pubDate')
+                source_el = it.find('source')
 
-                if not title or not link:
+                raw_title = title_el.text if title_el is not None and title_el.text else ""
+                link_url = link_el.text.strip() if link_el is not None and link_el.text else ""
+                pub_date = pubdate_el.text.strip() if pubdate_el is not None and pubdate_el.text else ""
+                source_txt = source_el.text.strip() if source_el is not None and source_el.text else "National Media"
+
+                if not raw_title or not link_url:
                     continue
 
-                # Clean CDATA or html tags
-                title = re.sub(r'<[^>]+>', '', title).strip()
+                title, source = clean_headline(raw_title, source_txt)
 
-                # Extract real photo URL
-                img_url = None
-                media = it.find('{http://search.yahoo.com/mrss/}content')
-                thumb = it.find('{http://search.yahoo.com/mrss/}thumbnail')
-                enclosure = it.find('enclosure')
+                # Deduplicate by url or near-identical title
+                t_lower = title.lower()[:50]
+                if link_url in seen_urls or t_lower in seen_titles:
+                    continue
 
-                if media is not None and 'url' in media.attrib:
-                    img_url = media.attrib['url']
-                elif thumb is not None and 'url' in thumb.attrib:
-                    img_url = thumb.attrib['url']
-                elif enclosure is not None and 'url' in enclosure.attrib:
-                    img_url = enclosure.attrib['url']
+                seen_urls.add(link_url)
+                seen_titles.add(t_lower)
 
-                local_img = None
-                if img_url:
-                    img_counter += 1
-                    local_img = download_image(img_url, f'real_news_{img_counter}.jpg')
-
-                # Fallback to direct web URL or crisp SVG news graphic
-                final_img = local_img or img_url or f'assets/news-{(img_counter % 5) + 1}.svg'
+                assigned_img = available_images[img_idx % len(available_images)]
+                img_idx += 1
 
                 article = {
                     'title': title,
-                    'source': src_name,
-                    'url': link,
+                    'source': source,
+                    'url': link_url,
                     'time_ago': format_relative_time(pub_date),
                     'category': cat,
-                    'image': final_img
+                    'image': assigned_img
                 }
 
-                news_by_category[cat].append(article)
+                categories[cat].append(article)
                 all_articles.append(article)
 
         except Exception as e:
-            print(f"  [-] Feed failed: {e}")
+            print(f"  [-] Failed fetching Google News query '{feed_info['query']}': {e}")
 
-    # Fallbacks for empty categories
-    for k in news_by_category:
-        if not news_by_category[k]:
-            news_by_category[k] = all_articles[:10]
+    total_count = sum(len(v) for v in categories.values())
+    print(f"[OK] Total live Google News articles collected: {total_count}")
 
-    output_payload = {
-        'updated_at': datetime.now(timezone.utc).isoformat(),
-        'total_count': len(all_articles),
-        'categories': news_by_category,
+    output_data = {
+        'updated_at': datetime.now().strftime('%d %B %Y, %I:%M %p'),
+        'total_count': total_count,
+        'categories': categories,
         'all': all_articles
     }
 
-    # Save to news.json
-    with open('frontend/news.json', 'w', encoding='utf-8') as f:
-        json.dump(output_payload, f, indent=2, ensure_ascii=False)
+    # 1. Save frontend/news.json
+    json_path = os.path.join(FRONTEND_DIR, "news.json")
+    with open(json_path, "w", encoding="utf-8") as f:
+        json.dump(output_data, f, indent=2, ensure_ascii=False)
 
-    # Save to news_data.js
-    with open('frontend/news_data.js', 'w', encoding='utf-8') as f:
-        f.write('window.BHARAT_NEWS = ' + json.dumps(output_payload, ensure_ascii=False) + ';\nwindow.BHARAT_NEWS_DATA = window.BHARAT_NEWS;\n')
+    # 2. Save frontend/news_data.js
+    js_path = os.path.join(FRONTEND_DIR, "news_data.js")
+    with open(js_path, "w", encoding="utf-8") as f:
+        f.write("window.BHARAT_NEWS_DATA = " + json.dumps(output_data, ensure_ascii=False) + ";\n")
 
-    print(f"[OK] Done! Scraped {len(all_articles)} real news articles with authentic photos!")
+    print("[SUCCESS] Live Google News feed generated for RozgarOne!")
+    return output_data
 
-if __name__ == '__main__':
+
+if __name__ == "__main__":
     scrape_all_real_news()
