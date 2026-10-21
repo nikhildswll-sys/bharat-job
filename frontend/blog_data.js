@@ -528,6 +528,428 @@ window.ROZGAR_BLOGS = [
             </p>
         `
     }
+,
+    {
+        id: "railway-group-d-vs-alp-loco-pilot-comparison",
+        slug: "railway-group-d-vs-alp-loco-pilot-comparison",
+        title: "Railway RRB Group D vs ALP (Assistant Loco Pilot): Salary, Duty Hours & Risk Allowances Compared",
+        summary: "Complete breakdown of Assistant Loco Pilot running allowance (mileage pay up to 40,000 extra) vs Track Maintainer risk allowance, promotion ladder, and shift rosters.",
+        category: "Career Paths",
+        categoryColor: "bg-indigo-100 text-indigo-700 dark:bg-indigo-950/60 dark:text-indigo-300 border-indigo-200 dark:border-indigo-800",
+        readTime: "7 min read",
+        date: "21 October 2026",
+        author: "Sunil Verma",
+        authorRole: "Former Senior Section Engineer (Railways)",
+        coverGradient: "from-blue-700 via-indigo-700 to-cyan-800",
+        badge: "Popular Comparison",
+        tags: ["Railway", "RRB ALP", "Group D", "Running Allowance", "Salary"],
+        contentHtml: `<p class="lead text-lg text-slate-700 dark:text-slate-300 font-medium leading-relaxed mb-6">
+                Both <strong>RRB ALP (Assistant Loco Pilot)</strong> and <strong>RRB Group D (Track Maintainer, Pointsman, Assistant Workshop)</strong> recruit lakhs of young candidates with ITI, Diploma, or 10th pass qualifications. But the day-to-day work environment, physical strain, and gross monthly earnings are drastically different. Let's compare every aspect.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">1. Monthly Salary: The Power of Running Allowance</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                While RRB Group D starts at <strong>Pay Level 1 (Basic Pay Rs 18,000)</strong>, an Assistant Loco Pilot starts at <strong>Pay Level 2 (Basic Pay Rs 19,900)</strong>. However, the real game changer for ALP is the <strong>Running Allowance (Kilometre Allowance - KMA)</strong>:
+            </p>
+            <div class="overflow-x-auto my-4 rounded-xl border border-slate-200 dark:border-slate-800">
+                <table class="w-full text-left text-sm text-slate-700 dark:text-slate-300">
+                    <thead class="bg-slate-100 dark:bg-slate-800/80 text-xs uppercase font-bold text-slate-600 dark:text-slate-400">
+                        <tr>
+                            <th class="p-3">Salary Component</th>
+                            <th class="p-3">RRB Group D (Trackman)</th>
+                            <th class="p-3">RRB ALP (Loco Pilot)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200 dark:divide-slate-800">
+                        <tr>
+                            <td class="p-3 font-semibold">Basic Pay</td>
+                            <td class="p-3">Rs 18,000</td>
+                            <td class="p-3 font-bold text-blue-600 dark:text-blue-400">Rs 19,900</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-semibold">Dearness Allowance (50%+)</td>
+                            <td class="p-3">Rs 9,000+</td>
+                            <td class="p-3 font-bold text-blue-600 dark:text-blue-400">Rs 9,950+</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-semibold">Special / Running Allowance</td>
+                            <td class="p-3">Risk & Hardship: Rs 2,700</td>
+                            <td class="p-3 font-bold text-emerald-600 dark:text-emerald-400">Mileage Pay: Rs 25,000 - Rs 38,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-semibold">Night Duty Allowance</td>
+                            <td class="p-3">Rs 1,500 - Rs 2,000</td>
+                            <td class="p-3 font-bold text-blue-600 dark:text-blue-400">Rs 3,000 - Rs 4,500</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold text-slate-900 dark:text-white">Gross Monthly Income</td>
+                            <td class="p-3 font-bold text-slate-800 dark:text-slate-200">Rs 34,000 - Rs 38,000</td>
+                            <td class="p-3 font-black text-emerald-600 dark:text-emerald-400">Rs 58,000 - Rs 72,000</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">2. Duty Hours & Lifestyle Reality</h3>
+            <ul class="space-y-3 text-slate-700 dark:text-slate-300">
+                <li><strong>Group D Lifestyle:</strong> Fixed 8-hour shift in most departments. You return home every single evening to your family. Weekend rest roster is predictable.</li>
+                <li><strong>Loco Pilot Lifestyle:</strong> Highly irregular rosters. You may operate a freight train starting at 2:00 AM, rest at an Outstation Running Room for 8-12 hours, and drive back the next day. Intense mental focus required continuously.</li>
+            </ul>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">3. Medical Fitness: A1 vs B1 / C1</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed">
+                ALP requires the <strong>strictest A-1 Medical Standard</strong> (Distant Vision 6/6 without glasses, zero color blindness, zero Lasik surgery allowed). If you wear spectacles, you are ineligible for ALP, but completely eligible for most Group D technical workshop and hospital attendant roles.
+            </p>`
+    },
+    {
+        id: "how-to-score-45-plus-ssc-english-vocab",
+        slug: "how-to-score-45-plus-ssc-english-vocab",
+        title: "How to Score 45+ in SSC CGL English Vocab: The Root Words & Mnemonics Method",
+        summary: "Master 3,000+ words without rote memorization. Learn Greco-Latin root words, high-frequency one-word substitutions, and daily 30-minute revision habits.",
+        category: "Exam Strategy",
+        categoryColor: "bg-purple-100 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300 border-purple-200 dark:border-purple-800",
+        readTime: "6 min read",
+        date: "20 October 2026",
+        author: "Anjali Tripathi",
+        authorRole: "English Faculty & Author",
+        coverGradient: "from-purple-600 via-violet-600 to-pink-700",
+        badge: "Vocabulary Hack",
+        tags: ["SSC CGL", "English Vocab", "Root Words", "Mnemonics", "Tier 2"],
+        contentHtml: `<p class="lead text-lg text-slate-700 dark:text-slate-300 font-medium leading-relaxed mb-6">
+                Most Hindi-medium and regional aspirants lose rank in SSC CGL not because of Quantitative Aptitude, but because of <strong>English Vocabulary (Synonyms, Antonyms, Idioms & One-Word Substitutions)</strong> which carries over 40% weightage in Tier-2. Rote memorizing alphabetical dictionaries is bound to fail. Here is how root words change the game.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">1. The Power of Root Words: Learn 1, Know 20</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                English vocabulary is heavily derived from Latin and Greek roots. When you recognize the root prefix or suffix, you can deduce the meaning of unfamiliar words even inside the exam hall:
+            </p>
+            <div class="space-y-3 my-4">
+                <div class="p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60">
+                    <span class="font-bold text-purple-600 text-sm">Root: BENE / BON (Meaning: Good, Well)</span>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">
+                        <strong>Benefactor:</strong> One who does good &bull; <strong>Benevolent:</strong> Wishing good for others &bull; <strong>Benign:</strong> Gentle, harmless &bull; <strong>Benediction:</strong> A blessing.
+                    </p>
+                </div>
+                <div class="p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60">
+                    <span class="font-bold text-purple-600 text-sm">Root: MAL (Meaning: Bad, Evil)</span>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">
+                        <strong>Malevolent:</strong> Wishing evil &bull; <strong>Malicious:</strong> Spiteful &bull; <strong>Malfeasance:</strong> Wrongdoing by public official &bull; <strong>Malignant:</strong> Harmful, cancerous.
+                    </p>
+                </div>
+                <div class="p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60">
+                    <span class="font-bold text-purple-600 text-sm">Root: CHRON (Meaning: Time)</span>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">
+                        <strong>Chronology:</strong> Order of time &bull; <strong>Chronic:</strong> Lasting a long time &bull; <strong>Synchronize:</strong> Happen at same time &bull; <strong>Anachronism:</strong> Out of place in time.
+                    </p>
+                </div>
+            </div>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">2. The 30-Minute Daily Revision Habit</h3>
+            <ul class="space-y-2 list-disc list-inside text-slate-700 dark:text-slate-300">
+                <li><strong>Morning 20 Mins:</strong> Read 50 Previous Year One-Words from 'Black Book of English Vocabulary'. Do not write them down; read word + sentence application.</li>
+                <li><strong>Evening 10 Mins:</strong> Quickly quiz yourself on the 50 words with the right hand covering the meaning column. Mark the ones you forgot with a red dot.</li>
+                <li><strong>Sunday Review:</strong> Only revise the red-dot marked words from the whole week. Within 60 days, you will have 3,000 words committed to active memory.</li>
+            </ul>`
+    },
+    {
+        id: "state-police-sub-inspector-daroga-complete-guide",
+        slug: "state-police-sub-inspector-daroga-complete-guide",
+        title: "State Police Sub-Inspector (SI / Daroga) 2026: Written Strategy, Physical Test & Academy Life",
+        summary: "Comprehensive guide for UP Police SI, Bihar Daroga, MP Sub-Inspector. Law & Constitution (Moolvidhi) preparation, physical cutoff targets, and 1-year training academy routine.",
+        category: "Exam Strategy",
+        categoryColor: "bg-red-100 text-red-700 dark:bg-red-950/60 dark:text-red-300 border-red-200 dark:border-red-800",
+        readTime: "8 min read",
+        date: "19 October 2026",
+        author: "Dy. SP Manoj K. Yadav",
+        authorRole: "Police Academy Guest Lecturer",
+        coverGradient: "from-red-600 via-rose-700 to-slate-900",
+        badge: "Uniform Dream",
+        tags: ["Police SI", "UP SI", "Bihar Daroga", "Moolvidhi", "Physical Test"],
+        contentHtml: `<p class="lead text-lg text-slate-700 dark:text-slate-300 font-medium leading-relaxed mb-6">
+                A <strong>Police Sub-Inspector (SI / Daroga)</strong> holds executive investigative power under the Code of Criminal Procedure (CrPC). With a stars-on-shoulder uniform, government vehicle, and direct public leadership, it is among the most respected state government posts. Here is how to conquer both the written exam and police training.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">1. Cracking the Law & Constitution (Moolvidhi / Samvidhan) Section</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                In state SI exams (especially UP Police SI), General Hindi and General Law carry distinct qualifying cutoffs (at least 35% in each section and 50% overall). Key legal topics:
+            </p>
+            <ul class="space-y-2 list-disc list-inside text-slate-700 dark:text-slate-300">
+                <li><strong>Indian Penal Code (IPC) / Bharatiya Nyaya Sanhita (BNS):</strong> Offences against human body (Sections 299-304), theft, robbery, extortion, and cybercrime laws.</li>
+                <li><strong>Constitution of India:</strong> Fundamental Rights (Articles 14 to 32), Directive Principles (Part IV), Emergency Provisions, and landmark Supreme Court judgments (Kesavananda Bharati, Maneka Gandhi, Puttaswamy privacy case).</li>
+                <li><strong>Important Special Acts:</strong> SC/ST Prevention of Atrocities Act, Motor Vehicles Act 2019, POCSO Act, and Information Technology (IT) Act 2000.</li>
+            </ul>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">2. Inside the Police Training Academy (12 Months)</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                Once selected, cadet Sub-Inspectors undergo 1 full year of rigorous physical and academic conditioning at the State Police Academy (Moradabad, Rajgir, or Karera):
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-4">
+                <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
+                    <span class="text-xs font-bold text-red-600 uppercase">Outdoor Training</span>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">Cross-country runs (10km), weapon handling (Glock 9mm, INSAS 5.56, AK-47), unarmed combat (Krav Maga), mob dispersal & lathi drill, VIP security escort.</p>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
+                    <span class="text-xs font-bold text-red-600 uppercase">Indoor Academic Training</span>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">Criminal law, forensic science, ballistic evidence collection, cyber forensics, station diary maintenance, chargesheet writing, and human rights ethics.</p>
+                </div>
+            </div>`
+    },
+    {
+        id: "upsc-civil-services-for-working-professionals",
+        slug: "upsc-civil-services-for-working-professionals",
+        title: "UPSC Civil Services (IAS / IPS) for Working Professionals: Time Management & Weekend Strategy",
+        summary: "How to crack UPSC with a 9-to-5 job. Smart 4-hour daily schedule, weekend answer writing, current affairs compilation, and work-life-study balance.",
+        category: "Exam Strategy",
+        categoryColor: "bg-blue-100 text-blue-700 dark:bg-blue-950/60 dark:text-blue-300 border-blue-200 dark:border-blue-800",
+        readTime: "8 min read",
+        date: "18 October 2026",
+        author: "Dr. Rohit Agarwal, IAS",
+        authorRole: "UPSC CSE AIR 112 (Cleared while working in IT)",
+        coverGradient: "from-blue-800 via-indigo-900 to-slate-900",
+        badge: "Inspirational Roadmap",
+        tags: ["UPSC", "IAS", "Working Professional", "Time Management", "Prelims"],
+        contentHtml: `<p class="lead text-lg text-slate-700 dark:text-slate-300 font-medium leading-relaxed mb-6">
+                You do not need to quit your job, exhaust your family savings, or move to Old Rajinder Nagar in Delhi to clear the UPSC Civil Services Examination. In fact, working professionals have higher emotional maturity, better financial peace of mind, and stronger interview confidence. Here is how to make 4 quality hours outperform 12 distracted hours.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">1. The Non-Negotiable 4-Hour Daily Split</h3>
+            <div class="space-y-3 my-4">
+                <div class="p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60">
+                    <span class="font-bold text-blue-600 text-sm">Morning Golden Window (05:30 AM - 07:30 AM): 2 Hours</span>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">Study your heaviest core static subjects when your brain is completely fresh: Indian Polity (Laxmikanth) or Modern History (Spectrum). Zero social media or emails before this window.</p>
+                </div>
+                <div class="p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60">
+                    <span class="font-bold text-blue-600 text-sm">Commute / Lunch Break (45 Minutes):</span>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">Listen to Sansad TV editorial discussions (Perspective / Mudda Aapka) on headphones or read Hindu/Indian Express editorial summaries on your smartphone.</p>
+                </div>
+                <div class="p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60">
+                    <span class="font-bold text-blue-600 text-sm">Evening Session (08:30 PM - 10:00 PM): 1.5 Hours</span>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">Dedicate entirely to your Optional Subject or Environment & Economy. Total daily focused hours: 4 Hours 15 Minutes.</p>
+                </div>
+            </div>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">2. The 16-Hour Weekend Supercharge</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                Saturday and Sunday are your battlegrounds. Plan 8 hours each on Saturday and Sunday:
+            </p>
+            <ul class="space-y-2 list-disc list-inside text-slate-700 dark:text-slate-300">
+                <li><strong>Saturday Morning:</strong> Write 5 Mains GS questions with strict 7-minute timers per question. Review model answers.</li>
+                <li><strong>Saturday Afternoon:</strong> Complete weekly Current Affairs magazine consolidation (VisionIAS / Insights).</li>
+                <li><strong>Sunday Morning:</strong> Solve 1 full UPSC Prelims GS Paper-1 test (100 Qs in 2 hours with OMR bubbling).</li>
+                <li><strong>Sunday Evening:</strong> 2 hours for CSAT practice (Reading Comprehension and Quantitative Reasoning). Never underestimate CSAT!</li>
+            </ul>`
+    },
+    {
+        id: "bank-po-vs-ssc-cgl-which-is-better",
+        slug: "bank-po-vs-ssc-cgl-which-is-better",
+        title: "Bank PO (SBI / IBPS) vs SSC CGL: Which is Better in 2026? Salary, Work-Life & Promotions Compared",
+        summary: "In-depth comparison between Bank Probationary Officer and SSC CGL Inspector/ASO. Work pressure, 5-day week, posting locations, allowances, and 10-year career trajectory.",
+        category: "Career Paths",
+        categoryColor: "bg-emerald-100 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800",
+        readTime: "7 min read",
+        date: "17 October 2026",
+        author: "Rajesh Nambiar",
+        authorRole: "Former SBI Chief Manager",
+        coverGradient: "from-emerald-600 via-teal-700 to-slate-900",
+        badge: "Career Choice",
+        tags: ["Bank PO", "SBI PO", "SSC CGL", "Salary", "Work Life Balance"],
+        contentHtml: `<p class="lead text-lg text-slate-700 dark:text-slate-300 font-medium leading-relaxed mb-6">
+                Every college graduate preparing for government examinations faces the ultimate dilemma: <strong>Should I aim for Bank PO (State Bank of India / IBPS) or SSC CGL (Income Tax Inspector, Central Excise, ASO in CSS/MEA)?</strong> Both offer stellar prestige, but their day-to-day realities are worlds apart.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">Comparison Matrix: SBI PO vs SSC CGL Inspector</h3>
+            <div class="overflow-x-auto my-4 rounded-xl border border-slate-200 dark:border-slate-800">
+                <table class="w-full text-left text-sm text-slate-700 dark:text-slate-300">
+                    <thead class="bg-slate-100 dark:bg-slate-800/80 text-xs uppercase font-bold text-slate-600 dark:text-slate-400">
+                        <tr>
+                            <th class="p-3">Parameters</th>
+                            <th class="p-3">Bank PO (SBI / IBPS)</th>
+                            <th class="p-3">SSC CGL (Inspector / ASO)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200 dark:divide-slate-800">
+                        <tr>
+                            <td class="p-3 font-semibold">Initial In-Hand Salary</td>
+                            <td class="p-3 font-bold text-emerald-600 dark:text-emerald-400">Rs 65,000 - Rs 75,000 (Higher Perks)</td>
+                            <td class="p-3">Rs 72,000 - Rs 76,000 (Level 7)</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-semibold">Leased Accommodation</td>
+                            <td class="p-3 font-bold text-emerald-600 dark:text-emerald-400">Up to Rs 35,000/month bank lease</td>
+                            <td class="p-3">Standard HRA (30% in X cities) or Govt Quarters</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-semibold">Work-Life Balance</td>
+                            <td class="p-3 text-rose-600 dark:text-rose-400">High Pressure (Targets, Public Dealing)</td>
+                            <td class="p-3 font-bold text-emerald-600 dark:text-emerald-400">High Peace (Fixed 09:30 AM to 06:00 PM)</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-semibold">Working Days</td>
+                            <td class="p-3">Alternate Saturdays Off (5-Day pending)</td>
+                            <td class="p-3 font-bold text-emerald-600 dark:text-emerald-400">Strict 5-Day Week (Sat & Sun Off)</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-semibold">Transfers & Posting</td>
+                            <td class="p-3">Every 3-5 Years (All India, Rural stints)</td>
+                            <td class="p-3 font-bold text-emerald-600 dark:text-emerald-400">Zonal Stability (ASO in Delhi lifetime)</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-semibold">Promotion Speed</td>
+                            <td class="p-3 font-bold text-emerald-600 dark:text-emerald-400">Very Fast (Can reach DGM / GM by 45)</td>
+                            <td class="p-3 text-slate-600">Moderate / Slow (Seniority based)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">The Verdict</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed">
+                If you love commercial finance, enjoy fast promotions, want company-leased luxury flats, and do not mind public handling and sales targets, <strong>Bank PO is fantastic</strong>. But if you value <strong>peace of mind, fixed 5-day office hours, zero sales targets, and societal authority/uniform prestige</strong>, <strong>SSC CGL is unmatched</strong>.
+            </p>`
+    },
+    {
+        id: "eye-vision-standards-lasik-rules-govt-jobs",
+        slug: "eye-vision-standards-lasik-rules-govt-jobs",
+        title: "Medical Eye Vision Standards for Govt Jobs: 6/6, 6/9, Lasik Surgery Rules & Color Blindness",
+        summary: "Strict medical standards across Railways (A1, A2, B1), Police, CAPF, and Defense. Where Lasik surgery is completely banned and where spectacles are allowed.",
+        category: "Govt Rules",
+        categoryColor: "bg-amber-100 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300 border-amber-200 dark:border-amber-800",
+        readTime: "6 min read",
+        date: "16 October 2026",
+        author: "Dr. Arvind Chawla (MS Ophthalmology)",
+        authorRole: "Ex-Railway Medical Board Specialist",
+        coverGradient: "from-amber-600 via-orange-600 to-stone-800",
+        badge: "Medical Guide",
+        tags: ["Eye Vision", "Lasik Surgery", "Medical Test", "Color Blindness", "Railway A1"],
+        contentHtml: `<p class="lead text-lg text-slate-700 dark:text-slate-300 font-medium leading-relaxed mb-6">
+                Passing written examinations with flying colors means nothing if the Medical Board declares you <em>"Permanently Unfit"</em> during physical verification. Vision standards are among the strictest rejection criteria, especially in transport, defense, and enforcement cadres.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">1. Railway Medical Categories (IRMM Rules)</h3>
+            <div class="overflow-x-auto my-4 rounded-xl border border-slate-200 dark:border-slate-800">
+                <table class="w-full text-left text-sm text-slate-700 dark:text-slate-300">
+                    <thead class="bg-slate-100 dark:bg-slate-800/80 text-xs uppercase font-bold text-slate-600 dark:text-slate-400">
+                        <tr>
+                            <th class="p-3">Category</th>
+                            <th class="p-3">Posts</th>
+                            <th class="p-3">Distant Vision</th>
+                            <th class="p-3">Spectacles Allowed?</th>
+                            <th class="p-3">Lasik Allowed?</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200 dark:divide-slate-800">
+                        <tr>
+                            <td class="p-3 font-bold text-red-600">A-1</td>
+                            <td class="p-3">Assistant Loco Pilot (ALP)</td>
+                            <td class="p-3">6/6, 6/6 without glasses</td>
+                            <td class="p-3 font-bold text-rose-600">STRICTLY NO</td>
+                            <td class="p-3 font-bold text-rose-600">STRICTLY NO</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold text-amber-600">A-2</td>
+                            <td class="p-3">Station Master, Traffic Assistant</td>
+                            <td class="p-3">6/9, 6/9 without glasses</td>
+                            <td class="p-3 font-bold text-rose-600">NO</td>
+                            <td class="p-3 font-bold text-rose-600">STRICTLY NO</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold text-blue-600">B-1</td>
+                            <td class="p-3">Senior Commercial Clerk, Guard</td>
+                            <td class="p-3">6/9, 6/12 with or without glasses</td>
+                            <td class="p-3 font-bold text-emerald-600">YES (up to 4D)</td>
+                            <td class="p-3 text-slate-600">Condition-based</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-bold text-emerald-600">C-1 / C-2</td>
+                            <td class="p-3">Junior Accounts Clerk, Typist, Peon</td>
+                            <td class="p-3">6/12 with glasses</td>
+                            <td class="p-3 font-bold text-emerald-600">YES</td>
+                            <td class="p-3 font-bold text-emerald-600">YES</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">2. The Lasik Surgery Detection Reality</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                Many candidates attempt to get Lasik / PRK surgery secretly before appearing for Railway ALP or Armed Forces medicals. <strong>Modern medical boards use Pentacam and Corneal Topography scans</strong> which can detect corneal flap incisions done even 5 years prior in less than 5 seconds. In A1/A2 categories, undergoing Lasik leads to automatic permanent rejection for safety reasons.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">3. Color Blindness (Ishihara Test)</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed">
+                Color perception is tested using <strong>Ishihara Plates</strong> (reading dotted numbers like 12, 8, 29, 74 embedded in multi-colored dots). Candidates with Red-Green deficiency are barred from driving trains, electrical wiring, and armed combat, but are 100% eligible for administrative, clerical, banking, and income tax desk jobs.
+            </p>`
+    },
+    {
+        id: "central-govt-vs-state-govt-jobs-comparison",
+        slug: "central-govt-vs-state-govt-jobs-comparison",
+        title: "Central Govt vs State Govt Jobs: Pay Scale, Home State Posting, Transfers & UPS Pension Compared",
+        summary: "The real differences between central services (DoPT) and state boards. DA implementation timeline, transfer risks, job security, and Unified Pension Scheme (UPS).",
+        category: "Govt Rules",
+        categoryColor: "bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300 border-slate-200 dark:border-slate-700",
+        readTime: "6 min read",
+        date: "15 October 2026",
+        author: "Dr. Pradeep Mishra",
+        authorRole: "Public Policy & Governance Researcher",
+        coverGradient: "from-slate-700 via-neutral-800 to-zinc-900",
+        badge: "Policy Analysis",
+        tags: ["Central Govt", "State Govt", "UPS Pension", "DA Revision", "Transfers"],
+        contentHtml: `<p class="lead text-lg text-slate-700 dark:text-slate-300 font-medium leading-relaxed mb-6">
+                Every year, aspirants simultaneously fill forms for Central SSC/Railways and State PSC/Police recruitments. While both are prestigious government appointments, the administrative machinery, pension schemes, transfer policies, and on-time salary disbursements have fundamental differences.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">1. Punctuality of Salary & Dearness Allowance (DA)</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                <strong>Central Government:</strong> Salary is credited reliably on the last working day of every calendar month across all ministries. DA revisions announced by the Union Cabinet are disbursed automatically with retrospective arrears from January and July without delay.
+            </p>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                <strong>State Governments:</strong> Some affluent states (Maharashtra, Karnataka, Gujarat) disburse salaries promptly, but several state departments face 1 to 3-month salary delays or implement central DA hikes 6 to 18 months late due to state fiscal deficits.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">2. The Home State Comfort vs All-India Transfer</h3>
+            <ul class="space-y-3 text-slate-700 dark:text-slate-300">
+                <li><strong>State Government Perk:</strong> You spend your entire 35-year career within your home state. You understand the local language, culture, and can easily stay close to family and ancestral property.</li>
+                <li><strong>Central Government Perk:</strong> Transferable all across India (or lifetime in Delhi for CSS officers). Gives national exposure, superior central school admissions (Kendriya Vidyalaya quotas for children), and higher CGHS health coverage in metro super-specialty hospitals.</li>
+            </ul>`
+    },
+    {
+        id: "top-5-free-study-apps-every-aspirant-must-have",
+        slug: "top-5-free-study-apps-every-aspirant-must-have",
+        title: "Top 5 Free Mobile Apps Every Sarkari Job Aspirant Must Have on Their Phone in 2026",
+        summary: "Optimize your phone for preparation. DigiLocker document safety, official exam alert apps, Speed Math practice tools, and free OMR scan tools.",
+        category: "How-To Guide",
+        categoryColor: "bg-cyan-100 text-cyan-700 dark:bg-cyan-950/60 dark:text-cyan-300 border-cyan-200 dark:border-cyan-800",
+        readTime: "5 min read",
+        date: "14 October 2026",
+        author: "RozgarOne Digital Desk",
+        authorRole: "EdTech & Utilities Specialist",
+        coverGradient: "from-cyan-600 via-teal-700 to-indigo-800",
+        badge: "Digital Tools",
+        tags: ["Study Apps", "DigiLocker", "OMR Scanner", "Speed Math", "Mobile Tools"],
+        contentHtml: `<p class="lead text-lg text-slate-700 dark:text-slate-300 font-medium leading-relaxed mb-6">
+                Your smartphone can either be your biggest distraction (infinite Instagram reels and YouTube shorts) or your most potent preparation ally. Here are the 5 completely free, official mobile applications every serious aspirant should install right now.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">1. DigiLocker (Government of India)</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                No more carrying bulky physical original marksheets in train journeys! DigiLocker is legally valid under Rule 9A of Information Technology Rules 2016. Store your Class 10th marksheet, 12th certificate, degree diploma, Aadhaar, and Caste Certificate verified directly from CBSE and State Boards. Accepted officially during document verification.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">2. MyGov & Employment News E-Paper</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                Access official weekly Rojgar Samachar and PIB government press releases directly from the source to avoid fake social media recruitment scams.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">3. Math Workout / Speed Math Apps</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                Replace idle social media scrolling on the bus with 5-minute mental calculation drills. Practice 2-digit multiplication, square roots, and percentage-to-fraction conversions to save 15 minutes during the actual exam.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">4. CamScanner / Adobe Scan (Free PDF Scanning)</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed">
+                Scan your handwritten notes, previous year question paper solutions, and certificates with auto-cropping and OCR enhancement.
+            </p>`
+    }
 ];
 
 if (typeof module !== 'undefined' && module.exports) {
