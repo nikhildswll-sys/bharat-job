@@ -20,6 +20,12 @@
   </url>
   <url>
     <loc>https://rozgarone.web.app/state-jobs.html</loc>
+  <url>
+    <loc>https://rozgarone.web.app/market.html</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
     <lastmod>2026-10-21</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>

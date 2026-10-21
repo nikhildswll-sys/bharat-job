@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bharat Live Market Watch &amp; Currency Exchange — Sensex, Nifty, Forex &amp; Gold Rates | RozgarOne</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Live BSE Sensex, NSE Nifty 50, US Dollar vs Rupee (USD/INR), 24K Gold, Silver rates, and Indian stock market updates on RozgarOne Market Watch.">
+    <meta name="keywords" content="bse sensex live, nifty 50 live rate, usd inr exchange rate, gold rate today 24k, silver price, stock market today, rozgarone market">
+    <link rel="canonical" href="https://rozgarone.web.app/market.html">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#2563eb">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Bharat Live Market Watch &amp; Currency Rates — RozgarOne">
+    <meta property="og:description" content="Real-time Indian stock market indices (Sensex, Nifty), Currency exchange rates (USD, EUR, AED), Gold &amp; Silver prices.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rozgarone.web.app/market.html">
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="assets/logo-icon.svg">
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48x48.png">
+
+    <!-- Dark Mode Anti-Flicker & Theme Init -->
+    <script>
+        (function() {
+            var t = localStorage.getItem('rozgar_theme');
+            if (t === 'dark' || (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        })();
+    </script>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { darkMode: 'class' };
+    </script>
+    <link rel="stylesheet" href="assets/dark-mode.css">
+    <script src="assets/theme.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-[#f8fafc] dark:bg-[#0b1120] text-slate-900 dark:text-slate-100 antialiased min-h-screen flex flex-col selection:bg-blue-600 selection:text-white">
+
+    <!-- Top Navigation Header -->
+    <header class="bg-white dark:bg-[#0f172a] border-b border-slate-200 dark:border-slate-800 sticky top-0 z-40 w-full transition-colors shadow-xs">
+        <div class="max-w-[1400px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+            
+            <!-- Logo -->
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="flex items-center gap-2.5 group shrink-0" title="RozgarOne">
+                    <img src="assets/favicon-48x48.png" alt="RozgarOne Logo" class="w-8 h-8 rounded-xl shadow-xs group-hover:scale-105 transition-transform">
+                    <div class="flex flex-col">
+                        <span class="text-lg font-black tracking-tight text-slate-900 dark:text-white leading-none">
+                            Rozgar<span class="text-blue-600 dark:text-blue-500">One</span>
+                        </span>
+                        <span class="text-[8px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider leading-none mt-0.5">Govt Jobs &amp; Market</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex items-center gap-1.5 ml-4 text-xs font-semibold">
+                    <a href="index.html" class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Jobs</a>
+                    <a href="state-jobs.html" class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">🏛️ State Jobs</a>
+                    <a href="market.html" class="bg-blue-600 text-white px-3 py-1.5 rounded-lg font-bold shadow-xs">📈 Market &amp; Forex</a>
+                    <a href="prep.html" class="text-indigo-600 dark:text-indigo-400 font-bold px-3 py-1.5 rounded-lg hover:bg-indigo-50 dark:hover:bg-indigo-950/40 transition-colors flex items-center gap-1">⚡ Prep Zone</a>
+                    <a href="news.html" class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Newspaper</a>
+                    <a href="blog.html" class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Blog</a>
+                </nav>
+            </div>
+
+            <!-- Header Actions -->
+            <div class="flex items-center gap-2">
+                <!-- Theme Toggle -->
+                <button id="themeToggleBtn" type="button" class="p-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors border border-slate-200 dark:border-slate-800" title="Toggle Theme" aria-label="Toggle Theme">
+                    <svg class="w-4 h-4 hidden dark:block text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z"/></svg>
+                    <svg class="w-4 h-4 block dark:hidden text-slate-700" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"/></svg>
+                </button>
+
+                <!-- Telegram CTA -->
+                <a href="https://t.me/rozgarone" target="_blank" rel="noopener" class="hidden sm:flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-sky-500 hover:bg-sky-600 text-white text-xs font-bold transition-all shadow-xs">
+                    <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+                    <span>Telegram</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Mobile Scrollable Bar -->
+        <div class="md:hidden flex items-center gap-2 px-3 py-2 border-t border-slate-100 dark:border-slate-800/60 overflow-x-auto no-scrollbar text-xs font-semibold bg-slate-50/80 dark:bg-slate-900/40">
+            <a href="index.html" class="px-2.5 py-1 rounded-md text-slate-600 dark:text-slate-300 shrink-0">Jobs</a>
+            <a href="state-jobs.html" class="px-2.5 py-1 rounded-md text-slate-600 dark:text-slate-300 shrink-0">🏛️ State Jobs</a>
+            <a href="market.html" class="px-2.5 py-1 rounded-md bg-blue-600 text-white shrink-0 font-bold">📈 Market &amp; Forex</a>
+            <a href="prep.html" class="px-2.5 py-1 rounded-md text-indigo-600 dark:text-indigo-400 font-bold shrink-0">⚡ Prep</a>
+            <a href="news.html" class="px-2.5 py-1 rounded-md text-slate-600 dark:text-slate-300 shrink-0">News</a>
+            <a href="blog.html" class="px-2.5 py-1 rounded-md text-slate-600 dark:text-slate-300 shrink-0">Blog</a>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-[1400px] mx-auto px-4 sm:px-6 py-6 sm:py-8 flex-1 w-full space-y-10">
+        
+        <!-- Hero Header -->
+        <div class="relative overflow-hidden rounded-3xl bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white p-6 sm:p-10 shadow-xl border border-slate-800">
+            <div class="relative z-10 max-w-3xl">
+                
+                <!-- Status Badges -->
+                <div class="flex items-center gap-3 mb-4 flex-wrap">
+                    <div id="heroMarketStatusPill" class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 text-xs font-bold text-emerald-400 border border-emerald-500/30 backdrop-blur-md">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        <span id="heroMarketStatusText">Market Open • Live Feed Active</span>
+                    </div>
+                    <span id="heroTimestamp" class="text-xs font-mono text-slate-400">
+                        21 Oct 2026 | 03:55 PM IST
+                    </span>
+                </div>
+
+                <h1 class="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight">
+                    Bharat Live Market Watch &amp; Currency Hub
+                </h1>
+                <p class="mt-3 text-sm sm:text-base text-slate-300 font-medium leading-relaxed">
+                    Track real-time stock indices (Sensex, Nifty 50), global forex exchange rates against Indian Rupee (USD, EUR, GBP, AED), 24K Gold &amp; Silver commodities, and blue-chip company quotes.
+                </p>
+            </div>
+            
+            <div class="absolute -right-12 -bottom-12 w-80 h-80 rounded-full bg-blue-500/10 blur-3xl pointer-events-none"></div>
+            <div class="absolute right-16 top-6 w-32 h-32 rounded-full bg-emerald-500/10 blur-2xl pointer-events-none"></div>
+        </div>
+
+        <!-- SECTION 1: MAJOR INDIAN STOCK INDICES -->
+        <section>
+            <div class="flex items-center gap-2 mb-4">
+                <span class="w-2.5 h-5 rounded bg-blue-600 inline-block"></span>
+                <h2 class="text-lg sm:text-xl font-black text-slate-900 dark:text-white tracking-tight">
+                    Major Indian Stock Indices (भारतीय शेयर बाजार सूचकांक)
+                </h2>
+            </div>
+            <div id="indicesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                <!-- Dynamically populated from market_data.js -->
+            </div>
+        </section>
+
+        <!-- SECTION 2: LIVE CURRENCY CONVERTER & FOREX RATES -->
+        <section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            
+            <!-- Left 2 Cols: Global Currency Cards -->
+            <div class="lg:col-span-2 space-y-4">
+                <div class="flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-2">
+                        <span class="w-2.5 h-5 rounded bg-emerald-600 inline-block"></span>
+                        <h2 class="text-lg sm:text-xl font-black text-slate-900 dark:text-white tracking-tight">
+                            Live Forex Rates (Global Currencies vs ₹ INR)
+                        </h2>
+                    </div>
+                    <span class="text-xs font-bold text-slate-400">1 Unit = ₹ INR</span>
+                </div>
+
+                <div id="currenciesGrid" class="grid grid-cols-2 sm:grid-cols-3 gap-3.5">
+                    <!-- Dynamically populated -->
+                </div>
+            </div>
+
+            <!-- Right 1 Col: Interactive Instant Currency Converter Widget -->
+            <div class="p-6 rounded-3xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between gap-2 mb-4">
+                        <span class="text-xs font-black uppercase tracking-wider text-blue-600 dark:text-blue-400">Calculator</span>
+                        <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/40 text-blue-600">Instant</span>
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 dark:text-white">
+                        Live Currency Converter
+                    </h3>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">
+                        Convert foreign currency to Indian Rupees at real-time market rates.
+                    </p>
+
+                    <!-- Amount Input -->
+                    <div class="mt-5 space-y-3">
+                        <div>
+                            <label class="text-[11px] font-bold text-slate-500 uppercase block mb-1">Enter Amount:</label>
+                            <input type="number" id="convertAmount" value="100" min="1" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 text-sm font-bold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+
+                        <div>
+                            <label class="text-[11px] font-bold text-slate-500 uppercase block mb-1">Select Currency:</label>
+                            <select id="convertCurrency" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 text-sm font-bold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="USD">USD — US Dollar ($)</option>
+                                <option value="EUR">EUR — Euro (€)</option>
+                                <option value="GBP">GBP — British Pound (£)</option>
+                                <option value="AED">AED — UAE Dirham (د.إ)</option>
+                                <option value="CAD">CAD — Canadian Dollar (C$)</option>
+                                <option value="AUD">AUD — Australian Dollar (A$)</option>
+                                <option value="SGD">SGD — Singapore Dollar (S$)</option>
+                                <option value="SAR">SAR — Saudi Riyal (﷼)</option>
+                                <option value="KWD">KWD — Kuwaiti Dinar (KD)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Output Card -->
+                    <div class="mt-6 p-4 rounded-2xl bg-gradient-to-r from-emerald-500/10 to-teal-500/10 border border-emerald-500/20 text-center">
+                        <span class="text-[10px] uppercase font-bold text-slate-400 block mb-1">Converted Value in Indian Rupees:</span>
+                        <div id="convertResult" class="text-2xl sm:text-3xl font-black text-emerald-600 dark:text-emerald-400">
+                            ₹9,445.00
+                        </div>
+                        <span id="convertExchangeRate" class="text-[11px] text-slate-500 dark:text-slate-400 font-medium mt-1 block">
+                            1 USD = ₹94.45
+                        </span>
+                    </div>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 text-[11px] text-slate-400 text-center">
+                    Official benchmark interbank forex rates.
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: GOLD, SILVER & COMMODITIES -->
+        <section>
+            <div class="flex items-center gap-2 mb-4">
+                <span class="w-2.5 h-5 rounded bg-amber-500 inline-block"></span>
+                <h2 class="text-lg sm:text-xl font-black text-slate-900 dark:text-white tracking-tight">
+                    Precious Metals &amp; Commodities (सोना, चांदी और क्रूड ऑयल)
+                </h2>
+            </div>
+            <div id="commoditiesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <!-- Dynamically populated -->
+            </div>
+        </section>
+
+        <!-- SECTION 4: BLUE-CHIP & PSU EMPLOYMENT HEAVYWEIGHTS -->
+        <section>
+            <div class="flex items-center gap-2 mb-4">
+                <span class="w-2.5 h-5 rounded bg-purple-600 inline-block"></span>
+                <h2 class="text-lg sm:text-xl font-black text-slate-900 dark:text-white tracking-tight">
+                    Indian Blue-Chip &amp; PSU Stocks (प्रमुख सरकारी व कॉर्पोरेट शेयर)
+                </h2>
+            </div>
+            <div id="stocksGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                <!-- Dynamically populated -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white dark:bg-[#0f172a] border-t border-slate-200 dark:border-slate-800 py-8 transition-colors mt-auto">
+        <div class="max-w-[1400px] mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
+            <div class="flex items-center gap-2">
+                <span class="font-bold text-slate-900 dark:text-white">RozgarOne</span>
+                <span>• Live Bharat Market &amp; Currency Portal</span>
+            </div>
+            <div class="flex items-center gap-4 font-semibold">
+                <a href="index.html" class="hover:text-blue-600">Jobs</a>
+                <a href="state-jobs.html" class="hover:text-blue-600">State Jobs</a>
+                <a href="market.html" class="text-blue-600 font-bold">Market &amp; Forex</a>
+                <a href="prep.html" class="hover:text-blue-600">Prep Zone</a>
+                <a href="news.html" class="hover:text-blue-600">Newspaper</a>
+                <a href="blog.html" class="hover:text-blue-600">Blog</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Load Market Data & Execution Script -->
+    <script src="market_data.js"></script>
+    <script src="assets/market-ticker.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const data = window.ROZGAR_MARKET || {};
+
+            // 1. Hero Market Status
+            const heroStatusPill = document.getElementById('heroMarketStatusPill');
+            const heroStatusText = document.getElementById('heroMarketStatusText');
+            const heroTimestamp = document.getElementById('heroTimestamp');
+
+            if (data.market_status) {
+                heroStatusText.textContent = data.market_status.message || 'Market Feed Active';
+                if (data.market_status.status === 'CLOSED') {
+                    heroStatusPill.className = "inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800 text-xs font-bold text-slate-300 border border-slate-700 backdrop-blur-md";
+                }
+            }
+            if (heroTimestamp && data.timestamp) {
+                heroTimestamp.textContent = data.timestamp;
+            }
+
+            // 2. Render Indices Grid
+            const indicesGrid = document.getElementById('indicesGrid');
+            if (indicesGrid && data.indices) {
+                indicesGrid.innerHTML = data.indices.map(i => {
+                    const colorClass = i.is_up ? 'text-emerald-500 dark:text-emerald-400' : 'text-rose-500 dark:text-rose-400';
+                    const badgeBg = i.is_up ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800' : 'bg-rose-50 text-rose-700 dark:bg-rose-950/40 dark:text-rose-300 border-rose-200 dark:border-rose-800';
+                    const arrow = i.is_up ? '▲' : '▼';
+
+                    return `
+                    <div class="p-4 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 shadow-xs flex flex-col justify-between hover:shadow-md transition-all">
+                        <div class="flex items-center justify-between gap-2 mb-2">
+                            <span class="text-xs font-black uppercase text-slate-500 dark:text-slate-400 tracking-wider">${i.name}</span>
+                            <span class="text-[10px] font-bold px-2 py-0.5 rounded-md border ${badgeBg}">${arrow} ${i.percent}</span>
+                        </div>
+                        <div class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white tracking-tight mt-1">
+                            ${i.price}
+                        </div>
+                        <div class="mt-2 text-xs font-bold ${colorClass}">
+                            ${arrow} ${i.change} (${i.percent})
+                        </div>
+                    </div>
+                    `;
+                }).join('');
+            }
+
+            // 3. Render Currencies Grid
+            const currenciesGrid = document.getElementById('currenciesGrid');
+            if (currenciesGrid && data.currencies) {
+                currenciesGrid.innerHTML = data.currencies.map(c => {
+                    const colorClass = c.is_up ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400';
+                    const arrow = c.is_up ? '▲' : '▼';
+
+                    return `
+                    <div class="p-3.5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 shadow-xs flex flex-col justify-between hover:border-blue-400 transition-all">
+                        <div class="flex items-center justify-between mb-1.5">
+                            <span class="text-xs font-black text-slate-900 dark:text-white">${c.code} / INR</span>
+                            <span class="w-6 h-6 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 flex items-center justify-center text-xs font-bold">${c.symbol}</span>
+                        </div>
+                        <div class="text-lg font-black text-slate-900 dark:text-white">
+                            ₹${c.rate}
+                        </div>
+                        <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-100 dark:border-slate-800 text-[10px] text-slate-400">
+                            <span class="truncate max-w-[80px]">${c.name.split(' ')[0]}</span>
+                            <span class="font-bold ${colorClass}">${arrow} ${c.change}</span>
+                        </div>
+                    </div>
+                    `;
+                }).join('');
+            }
+
+            // 4. Currency Converter Logic
+            const amountInput = document.getElementById('convertAmount');
+            const currencySelect = document.getElementById('convertCurrency');
+            const resultDisplay = document.getElementById('convertResult');
+            const exchangeRateDisplay = document.getElementById('convertExchangeRate');
+
+            function calculateConversion() {
+                const amount = parseFloat(amountInput.value) || 0;
+                const selectedCode = currencySelect.value;
+                const match = (data.currencies || []).find(c => c.code === selectedCode);
+                const rate = match ? match.rate : (selectedCode === 'USD' ? 94.45 : 100);
+
+                const totalInr = (amount * rate).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+                resultDisplay.textContent = '₹' + totalInr;
+                exchangeRateDisplay.textContent = `1 ${selectedCode} = ₹${rate}`;
+            }
+
+            if (amountInput && currencySelect) {
+                amountInput.addEventListener('input', calculateConversion);
+                currencySelect.addEventListener('change', calculateConversion);
+                calculateConversion();
+            }
+
+            // 5. Render Commodities Grid
+            const commoditiesGrid = document.getElementById('commoditiesGrid');
+            if (commoditiesGrid && data.commodities) {
+                commoditiesGrid.innerHTML = data.commodities.map(m => {
+                    const colorClass = m.is_up ? 'text-emerald-500' : 'text-rose-500';
+                    const arrow = m.is_up ? '▲' : '▼';
+                    const icon = m.name.includes('Gold') ? '🥇' : (m.name.includes('Silver') ? '🥈' : '🛢️');
+
+                    return `
+                    <div class="p-4 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 shadow-xs flex flex-col justify-between hover:shadow-md transition-all">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xl">${icon}</span>
+                            <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${m.unit}</span>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold text-slate-500 dark:text-slate-400 block">${m.name}</span>
+                            <div class="text-xl font-black text-slate-900 dark:text-white mt-0.5">
+                                ${m.price}
+                            </div>
+                        </div>
+                        <div class="mt-3 pt-2 border-t border-slate-100 dark:border-slate-800 text-xs font-bold ${colorClass}">
+                            ${arrow} ${m.percent} Day Trend
+                        </div>
+                    </div>
+                    `;
+                }).join('');
+            }
+
+            // 6. Render Stocks Grid
+            const stocksGrid = document.getElementById('stocksGrid');
+            if (stocksGrid && data.stocks) {
+                stocksGrid.innerHTML = data.stocks.map(s => {
+                    const colorClass = s.is_up ? 'text-emerald-500' : 'text-rose-500';
+                    const arrow = s.is_up ? '▲' : '▼';
+
+                    return `
+                    <div class="p-4 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 shadow-xs flex flex-col justify-between hover:shadow-md transition-all">
+                        <div class="flex items-center justify-between gap-1 mb-1">
+                            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider truncate max-w-[120px]">${s.sector}</span>
+                            <span class="text-[10px] font-bold ${colorClass}">${arrow} ${s.percent}</span>
+                        </div>
+                        <h4 class="text-xs font-bold text-slate-900 dark:text-white line-clamp-1 mt-1">${s.name}</h4>
+                        <div class="text-lg font-black text-slate-900 dark:text-white mt-1">
+                            ${s.price}
+                        </div>
+                        <div class="mt-2 text-[11px] font-bold ${colorClass}">
+                            ${arrow} ${s.change}
+                        </div>
+                    </div>
+                    `;
+                }).join('');
+            }
+        });
+    </script>
+</body>
+</html>
