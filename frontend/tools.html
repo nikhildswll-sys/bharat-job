@@ -37,50 +37,39 @@
 <body class="bg-[#f8fafc] text-neutral-900 antialiased min-h-screen flex flex-col selection:bg-blue-600 selection:text-white">
 
     <!-- Top Navigation Header -->
-    <header class="bg-white border-b border-neutral-200 sticky top-0 z-50">
-        <div class="max-w-[1400px] mx-auto px-3 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2">
-            <a href="index.html" class="flex items-center gap-2 group shrink-0" title="RozgarOne">
-                <img src="assets/favicon-48x48.png" alt="RozgarOne" class="w-8 h-8 rounded-xl shadow-xs">
-                <div class="flex flex-col">
-                    <span class="text-base sm:text-lg font-black tracking-tight text-slate-900 leading-none">Rozgar<span class="text-blue-600">One</span></span>
-                    <span class="text-[8px] font-bold text-slate-400 tracking-wider uppercase leading-none mt-0.5">Govt Jobs Portal</span>
-                </div>
-            </a>
-
-            <nav class="hidden md:flex items-center gap-1 sm:gap-2 text-xs sm:text-sm font-semibold">
-                <a href="index.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Jobs</a>
-                <a href="prep.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors flex items-center gap-1 font-bold text-indigo-600 bg-indigo-50/50">🎯 Prep Zone</a>
-                <a href="news.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Newspaper</a>
-                <a href="trending.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Trending</a>
-                <a href="closing-soon.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Closing Soon</a>
-                <a href="tools.html" class="bg-blue-600 text-white rounded-lg px-3 py-1.5 shadow-sm">🛠️ Tools</a>
-                <!-- Dark Mode Toggle Button -->
+        <header class="bg-white dark:bg-[#0f172a] border-b border-neutral-200 dark:border-slate-800 sticky top-0 z-50">
+        <div class="max-w-[1400px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="flex items-center gap-2 group shrink-0" title="RozgarOne">
+                    <img src="assets/favicon-48x48.png" alt="RozgarOne" class="w-9 h-9 rounded-xl shadow-xs">
+                    <span class="text-lg font-black tracking-tight text-slate-900 dark:text-white hidden sm:inline">Rozgar<span class="text-blue-600">One</span></span>
+                </a>
+                <nav class="hidden md:flex items-center gap-2 text-xs sm:text-sm font-semibold">
+                    <a href="index.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors">Jobs</a>
+                    <a href="prep.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors flex items-center gap-1 font-bold text-indigo-600">🎯 Prep Zone</a>
+                    <a href="news.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors">Newspaper</a>
+                    <a href="trending.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors">Trending</a>
+                    <a href="closing-soon.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors">Closing Soon</a>
+                    <a href="tools.html" class="bg-blue-600 text-white rounded-lg px-3 py-1.5">Tools</a>
+                </nav>
+            </div>
+            <div class="flex items-center gap-2">
                 <button id="themeToggleBtn" onclick="toggleTheme()" data-theme-toggle class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl border border-neutral-200 dark:border-neutral-700 bg-white dark:bg-slate-800 hover:bg-neutral-100 dark:hover:bg-slate-700 flex items-center justify-center transition-colors shrink-0 shadow-2xs cursor-pointer" aria-label="Toggle Dark Mode" title="Toggle Dark/Light Mode">
-                    <svg class="theme-icon-sun w-4 h-4 sm:w-4.5 sm:h-4.5 hidden text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
-                    </svg>
-                    <svg class="theme-icon-moon w-4 h-4 sm:w-4.5 sm:h-4.5 inline-block text-slate-700 dark:text-neutral-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
-                    </svg>
+                    <span class="theme-icon-moon inline-block">🌙</span>
+                    <span class="theme-icon-sun hidden">☀️</span>
                 </button>
                 <a href="https://t.me/rozgarone" target="_blank" rel="noopener noreferrer" class="bg-[#0088cc] hover:bg-[#0077b5] text-white font-extrabold px-2.5 py-1.5 rounded-xl text-xs flex items-center gap-1 shadow-xs transition-transform active:scale-95 shrink-0" title="Join RozgarOne Telegram Channel"><span>✈️</span><span class="hidden sm:inline">Telegram</span></a>
-                <a href="https://playzoragame.online" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-amber-500 to-rose-500 text-white font-bold px-3 py-1.5 rounded-lg text-xs flex items-center gap-1 shadow-xs">
-                    <span>🎮</span> Game Zone
-                </a>
-            </nav>
-
-            <a href="index.html" class="text-xs font-bold text-neutral-700 bg-neutral-100 hover:bg-neutral-200 px-3 py-1.5 rounded-lg transition-colors">
-                &larr; Back to Portal
-            </a>
+                <a href="index.html" class="text-xs font-bold text-neutral-700 dark:text-neutral-300 bg-neutral-100 dark:bg-slate-800 hover:bg-neutral-200 px-3 py-1.5 rounded-lg transition-colors">&larr; Back to Portal</a>
+            </div>
         </div>
-
-        <!-- Mobile Navigation Sub-Bar -->
-        <div class="md:hidden flex items-center gap-2 px-3 py-1.5 bg-neutral-50 border-t border-neutral-100 overflow-x-auto no-scrollbar text-xs font-bold text-neutral-600">
+        <!-- Mobile Quick Sub-Bar -->
+        <div class="md:hidden flex items-center gap-2 px-3 py-1.5 bg-neutral-50/90 dark:bg-slate-900 border-t border-neutral-100 dark:border-slate-800 overflow-x-auto no-scrollbar text-xs font-bold text-neutral-600 dark:text-neutral-300">
             <a href="index.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">📋 Jobs</a>
+            <a href="prep.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">🎯 Prep Zone</a>
             <a href="news.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">📰 Newspaper</a>
             <a href="trending.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">🔥 Trending</a>
             <a href="closing-soon.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">⏰ Closing Soon</a>
-            <a href="tools.html" class="text-blue-600 bg-white px-3 py-1 rounded-lg shadow-2xs border border-neutral-200 whitespace-nowrap">🛠️ Tools</a>
+            <a href="tools.html" class="text-blue-600 bg-white dark:bg-slate-800 px-3 py-1 rounded-lg shadow-2xs border border-neutral-200/80 whitespace-nowrap">🛠️ Tools</a>
         </div>
     </header>
 

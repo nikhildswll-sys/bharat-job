@@ -327,6 +327,51 @@
         </section>
 
         <!-- ========================================== -->
+        
+        <!-- ========================================== -->
+        <!-- SYLLABUS DETAILS & SCHEME MODAL            -->
+        <!-- ========================================== -->
+        <div id="syllabusDetailModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
+            <div class="bg-white dark:bg-[#131b2e] rounded-3xl border border-neutral-200 dark:border-slate-800 max-w-2xl w-full p-6 sm:p-8 shadow-2xl max-h-[90vh] overflow-y-auto">
+                <div class="flex items-start justify-between gap-4 mb-4 pb-4 border-b border-neutral-100 dark:border-slate-800">
+                    <div>
+                        <span id="modalSylCat" class="text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-md bg-indigo-50 dark:bg-indigo-950/50 text-indigo-600 dark:text-indigo-400">SSC Exam</span>
+                        <h3 id="modalSylTitle" class="text-base sm:text-xl font-black text-neutral-900 dark:text-neutral-100 mt-2">Syllabus Title</h3>
+                        <div id="modalSylMeta" class="text-xs text-neutral-500 dark:text-neutral-400 mt-1">Official Selection Scheme 2026 &bull; Verified RozgarOne Framework</div>
+                    </div>
+                    <button onclick="closeSyllabusModal()" class="p-1.5 rounded-xl text-neutral-400 hover:text-neutral-600 hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors cursor-pointer text-lg">✕</button>
+                </div>
+
+                <div class="space-y-4 mb-6">
+                    <div class="p-4 rounded-2xl bg-blue-50/50 dark:bg-slate-900/50 border border-blue-100 dark:border-slate-800">
+                        <span class="text-[10px] font-black uppercase text-blue-600 dark:text-blue-400 tracking-wider">🎯 Examination Scheme & Pattern:</span>
+                        <p id="modalSylPattern" class="text-xs sm:text-sm font-bold text-neutral-800 dark:text-neutral-200 mt-1">Tier-1 CBT (100 Questions, 200 Marks) + Tier-2 Written Exam & Skill Assessment</p>
+                    </div>
+
+                    <div>
+                        <h5 class="text-xs font-black text-neutral-800 dark:text-neutral-200 uppercase tracking-wider mb-2">Core Subject Topics & Curriculum:</h5>
+                        <div id="modalSylSubjects" class="space-y-2 text-xs">
+                            <!-- Populated dynamically -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between gap-3 pt-4 border-t border-neutral-100 dark:border-slate-800">
+                    <button onclick="window.print()" class="px-4 py-2 rounded-xl border border-neutral-200 dark:border-slate-700 hover:bg-neutral-50 dark:hover:bg-slate-800 text-neutral-700 dark:text-neutral-300 font-bold text-xs transition-colors flex items-center gap-1.5 cursor-pointer">
+                        <span>🖨️</span>
+                        <span>Print / Save PDF</span>
+                    </button>
+                    <div class="flex items-center gap-2">
+                        <button onclick="closeSyllabusModal()" class="px-4 py-2 rounded-xl text-neutral-600 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-slate-800 font-bold text-xs transition-colors cursor-pointer">Close</button>
+                        <a id="modalSylOfficialLink" href="https://ssc.gov.in" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs shadow-md transition-colors flex items-center gap-1.5">
+                            <span>🏛️</span>
+                            <span>Official Commission Portal</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
         <!-- PDF DETAILS & SUMMARY MODAL                -->
         <!-- ========================================== -->
         <div id="pdfSummaryModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
@@ -484,10 +529,10 @@
                     </div>
                     <div class="pt-4 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between gap-2">
                         <span class="text-[11px] font-semibold text-neutral-400">📄 ${item.pages || 'Official PDF'}</span>
-                        <a href="${item.pdf_url}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs shadow-xs transition-all flex items-center gap-1 active:scale-95">
+                        <button onclick="openSyllabusModal('${item.slug}')" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs shadow-xs transition-all flex items-center gap-1 active:scale-95 cursor-pointer">
                             <span>📖</span>
                             <span>View Scheme</span>
-                        </a>
+                        </button>
                     </div>
                 </div>
             `).join('');
@@ -689,6 +734,39 @@
             document.getElementById('modalPdfHighlights').innerHTML = (item.highlights || []).map(h => `<li class="flex items-start gap-2"><span class="text-emerald-500 font-bold">✓</span> <span>${h}</span></li>`).join('');
             document.getElementById('modalDownloadLink').href = item.pdf_url;
             document.getElementById('pdfSummaryModal').classList.remove('hidden');
+        }
+
+        
+        function openSyllabusModal(slug) {
+            const data = (window.ROZGAR_SYLLABUS && window.ROZGAR_SYLLABUS.syllabus) ? window.ROZGAR_SYLLABUS.syllabus : [];
+            const item = data.find(s => s.slug === slug);
+            if (!item) return;
+
+            document.getElementById('modalSylCat').innerText = (item.category || 'General') + ' Scheme';
+            document.getElementById('modalSylTitle').innerText = item.title;
+            document.getElementById('modalSylPattern').innerText = item.pattern || 'Computer Based Test (CBT) & Selection Scheme';
+            
+            const subList = item.subjects || ['General Intelligence & Reasoning', 'Quantitative Aptitude', 'General Awareness', 'Language Comprehension'];
+            const subjectDetails = {
+                'General Intelligence & Reasoning': 'Analogies, Similarities, Number Series, Coding-Decoding, Blood Relations, Syllogisms & Venn Diagrams',
+                'Quantitative Aptitude': 'Number Systems, Percentages, Ratio & Proportion, Averages, Profit & Loss, Simple/Compound Interest, Mensuration & Algebra',
+                'General Awareness': 'Current National/International Events, Indian History, Polity, Geography, Economy & General Science',
+                'Language Comprehension': 'Error Spotting, Fill in the Blanks, Vocabulary, Synonyms/Antonyms, Idioms and Reading Comprehension Passage'
+            };
+
+            document.getElementById('modalSylSubjects').innerHTML = subList.map(sub => `
+                <div class="p-3 rounded-xl bg-neutral-50 dark:bg-slate-900 border border-neutral-100 dark:border-slate-800">
+                    <div class="font-bold text-neutral-900 dark:text-neutral-100 mb-0.5">🔹 ${sub}</div>
+                    <div class="text-[11px] text-neutral-500 dark:text-neutral-400">${subjectDetails[sub] || 'Detailed curriculum as outlined in the official recruitment commission notification.'}</div>
+                </div>
+            `).join('');
+
+            document.getElementById('modalSylOfficialLink').href = item.url || 'https://ssc.gov.in';
+            document.getElementById('syllabusDetailModal').classList.remove('hidden');
+        }
+
+        function closeSyllabusModal() {
+            document.getElementById('syllabusDetailModal').classList.add('hidden');
         }
 
         function closePdfModal() {

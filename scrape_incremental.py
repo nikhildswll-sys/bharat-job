@@ -17,6 +17,7 @@ import random
 import time
 
 from scraper.parser import parse_post_details
+import scrape_live_homepage
 import scrape_real_news
 import scrape_answer_keys
 import scrape_syllabus
@@ -65,6 +66,13 @@ def clean_text_field(s):
 
 def run_incremental_update():
     print("[*] Running Incremental Scraper Check...")
+
+    # Step 0: Directly refresh live homepage columns from SarkariResult
+    try:
+        print("[*] Syncing live homepage tables (Latest Jobs, Admit Cards, Results, Answer Keys)...")
+        scrape_live_homepage.scrape_homepage_live()
+    except Exception as e:
+        print("[-] Live homepage sync error:", e)
 
     # Load existing master index
     existing_slugs = set()
