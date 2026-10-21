@@ -37,10 +37,25 @@ def load_posted_history():
     return set()
 
 
+def sync_git_pull():
+    try:
+        os.system("git pull origin main --quiet")
+    except Exception:
+        pass
+
+
+def sync_git_push():
+    try:
+        os.system("git add posted_telegram.json && git commit -m \"Auto update posted_telegram.json [skip ci]\" && git push origin main --quiet")
+    except Exception:
+        pass
+
+
 def save_posted_history(history_set):
     try:
         with open(HISTORY_FILE, "w", encoding="utf-8") as f:
             json.dump(list(history_set), f, indent=2)
+        sync_git_push()
     except Exception as e:
         print(f"[!] Warning saving history: {e}")
 
@@ -213,6 +228,7 @@ def post_next_batch(count=1):
     """
     Finds the next unposted jobs and broadcasts them to Telegram.
     """
+    sync_git_pull()
     history = load_posted_history()
     all_jobs = load_candidate_jobs()
 
