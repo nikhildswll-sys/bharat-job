@@ -732,6 +732,17 @@ let currentPrepTab = 'tests';
                 btnPrev.disabled = currentQIndex === 0;
                 btnPrev.className = currentQIndex === 0 ? "px-3 sm:px-3.5 py-2 rounded-xl bg-slate-800 text-slate-600 font-bold text-xs opacity-50 cursor-not-allowed" : "px-3 sm:px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold text-xs transition-colors cursor-pointer";
             }
+
+            const btnNext = document.getElementById('cbtBtnSaveNext');
+            if (btnNext) {
+                if (currentQIndex === activeTest.questions.length - 1) {
+                    btnNext.innerHTML = '<span>Submit Test</span> <span>✅</span>';
+                    btnNext.className = "px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs shadow-md transition-all active:scale-95 cursor-pointer flex items-center gap-1.5";
+                } else {
+                    btnNext.innerHTML = '<span>Save &amp; Next</span> <span>&rarr;</span>';
+                    btnNext.className = "px-5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs shadow-md transition-all active:scale-95 cursor-pointer flex items-center gap-1.5";
+                }
+            }
         }
 
         function selectCbtOption(idx) {
@@ -753,11 +764,43 @@ let currentPrepTab = 'tests';
         }
 
         function navigateQuestion(delta) {
+            if (!activeTest) return;
             const nextIndex = currentQIndex + delta;
             if (nextIndex >= 0 && nextIndex < activeTest.questions.length) {
                 currentQIndex = nextIndex;
                 renderCbtQuestion();
                 renderPalette();
+            }
+        }
+
+        function cbtSaveAndNext() {
+            if (!activeTest) return;
+            if (currentQIndex < activeTest.questions.length - 1) {
+                navigateQuestion(1);
+            } else {
+                promptSubmitTest();
+            }
+        }
+
+        function cbtPreviousQuestion() {
+            if (!activeTest) return;
+            navigateQuestion(-1);
+        }
+
+        function toggleMarkForReview() {
+            if (!activeTest) return;
+            reviewFlags[currentQIndex] = !reviewFlags[currentQIndex];
+            renderPalette();
+            if (currentQIndex < activeTest.questions.length - 1) {
+                navigateQuestion(1);
+            }
+        }
+
+        function confirmExitTest() {
+            if (confirm('Kya aap sure hain ki test band karke bahar aana chahte hain?')) {
+                if (timerInterval) clearInterval(timerInterval);
+                document.getElementById('cbtExamContainer').classList.add('hidden');
+                document.body.style.overflow = 'auto';
             }
         }
 
