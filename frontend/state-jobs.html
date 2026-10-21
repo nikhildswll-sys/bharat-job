@@ -6,7 +6,7 @@
     <title>State-Wise Government Jobs 2026 — UP, Bihar, Rajasthan, Delhi, MP, Haryana Recruitments | RozgarOne</title>
     
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Find latest State Government Jobs 2026 across Uttar Pradesh, Bihar, Rajasthan, Delhi NCR, Madhya Pradesh, Haryana, Maharashtra, and Punjab. Daily updated police, teacher, and court vacancies.">
+    <meta name="description" content="Find latest State Government Jobs 2026 across Uttar Pradesh, Bihar, Rajasthan, Delhi NCR, Madhya Pradesh, Haryana, Maharashtra, and Punjab. Daily updated police, teacher, and court vacancies with direct official notification PDFs.">
     <meta name="keywords" content="state government jobs 2026, up sarkari job, bihar police vacancy, rajasthan govt jobs, delhi govt jobs, mp govt jobs, haryana jobs, state wise recruitment">
     <link rel="canonical" href="https://rozgarone.web.app/state-jobs.html">
     <meta name="robots" content="index, follow">
@@ -113,13 +113,13 @@
             <div class="relative z-10 max-w-3xl">
                 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-md text-xs font-bold text-white mb-4 border border-white/20">
                     <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                    <span>10 Major States • 150+ Verified State Vacancies</span>
+                    <span>10 Major States • 150+ Native State Vacancies</span>
                 </div>
                 <h1 class="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight">
                     State-Wise Government Jobs 2026
                 </h1>
                 <p class="mt-3 text-sm sm:text-base text-blue-100 font-medium leading-relaxed">
-                    Select your home state to explore active Police, Teacher, Court, High Court, Health Department, and Municipal Corporation recruitments updated 24/7 directly from official state employment boards.
+                    Explore state-level Police, Teacher, Court, Health, and Municipal Corporation vacancies across UP, Bihar, Rajasthan, Delhi, MP, and Haryana. Check all recruitment notices and direct official PDFs right here on RozgarOne.
                 </p>
 
                 <!-- Search Input in Hero -->
@@ -225,6 +225,123 @@
 
     </main>
 
+    <!-- NATIVE ROZGARONE STATE JOB DETAIL MODAL (ZERO 3RD-PARTY REDIRECT) -->
+    <div id="stateJobModal" class="fixed inset-0 z-50 overflow-y-auto bg-slate-900/80 backdrop-blur-sm hidden flex items-center justify-center p-3 sm:p-6 transition-all" role="dialog" aria-modal="true">
+        <div class="relative w-full max-w-2xl rounded-3xl bg-white dark:bg-[#0f172a] shadow-2xl overflow-hidden my-auto max-h-[90vh] flex flex-col border border-slate-200 dark:border-slate-800 animate-in fade-in duration-200">
+            
+            <!-- Modal Header -->
+            <div class="p-5 sm:p-6 border-b border-slate-100 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900/50 flex items-start justify-between gap-4">
+                <div>
+                    <div class="flex items-center gap-2 mb-2 flex-wrap">
+                        <span id="modalStateBadge" class="text-xs font-black uppercase tracking-wider px-2.5 py-1 rounded-lg border">
+                            Delhi NCR
+                        </span>
+                        <span id="modalStatusBadge" class="text-[10px] font-bold px-2 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800">
+                            Application Open
+                        </span>
+                    </div>
+                    <h2 id="modalTitle" class="text-base sm:text-xl font-bold text-slate-900 dark:text-white leading-snug">
+                        Recruitment Notice
+                    </h2>
+                    <p id="modalPostName" class="text-xs font-semibold text-blue-600 dark:text-blue-400 mt-1">
+                        Post Name
+                    </p>
+                </div>
+                <button id="modalCloseBtn" class="p-2 rounded-xl hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-400 hover:text-slate-600 dark:hover:text-white transition-colors shrink-0 cursor-pointer" aria-label="Close modal">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+
+            <!-- Modal Body Details -->
+            <div class="p-5 sm:p-6 overflow-y-auto space-y-5 text-sm">
+                
+                <!-- Highlights Grid -->
+                <div class="grid grid-cols-2 gap-3">
+                    <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/80">
+                        <span class="text-[10px] uppercase font-bold text-slate-400 dark:text-slate-500 block mb-1">Total Vacancies</span>
+                        <span id="modalVacancies" class="text-sm sm:text-base font-black text-emerald-600 dark:text-emerald-400">12 Posts</span>
+                    </div>
+                    <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/80">
+                        <span class="text-[10px] uppercase font-bold text-slate-400 dark:text-slate-500 block mb-1">Last Date to Apply</span>
+                        <span id="modalLastDate" class="text-sm sm:text-base font-black text-rose-600 dark:text-rose-400">25-10-2026</span>
+                    </div>
+                </div>
+
+                <!-- Eligibility Card -->
+                <div class="p-4 rounded-2xl bg-blue-50/60 dark:bg-blue-950/20 border border-blue-100 dark:border-blue-900/40">
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-blue-900 dark:text-blue-300 mb-1 flex items-center gap-1.5">
+                        <svg class="w-4 h-4 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        Educational Qualification / Eligibility
+                    </h4>
+                    <p id="modalQualification" class="text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-300 mt-1 leading-relaxed">
+                        Degree / Graduate
+                    </p>
+                </div>
+
+                <!-- Important Dates Table -->
+                <div class="rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden text-xs">
+                    <div class="bg-slate-100 dark:bg-slate-800/80 px-4 py-2.5 font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider text-[10px]">
+                        Recruitment Schedule
+                    </div>
+                    <div class="divide-y divide-slate-100 dark:divide-slate-800 p-3 space-y-2">
+                        <div class="flex items-center justify-between">
+                            <span class="text-slate-500 dark:text-slate-400">Notification Released:</span>
+                            <span id="modalPostDate" class="font-bold text-slate-800 dark:text-slate-200">21/10/2026</span>
+                        </div>
+                        <div class="flex items-center justify-between pt-2">
+                            <span class="text-slate-500 dark:text-slate-400">Application Deadline:</span>
+                            <span id="modalLastDateTable" class="font-bold text-amber-600 dark:text-amber-400">Within 21 days</span>
+                        </div>
+                        <div class="flex items-center justify-between pt-2">
+                            <span class="text-slate-500 dark:text-slate-400">Recruiting State:</span>
+                            <span id="modalStateName" class="font-bold text-slate-800 dark:text-slate-200">Delhi NCR</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Official Action Links (Direct Official Government URLs) -->
+                <div class="space-y-2.5 pt-2">
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
+                        Official Government Links:
+                    </h4>
+                    
+                    <a id="modalDownloadPdfBtn" href="#" target="_blank" rel="noopener" class="w-full py-3 px-4 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs sm:text-sm flex items-center justify-between transition-all shadow-md group">
+                        <div class="flex items-center gap-2.5">
+                            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                            <span>Download Official Notification (PDF)</span>
+                        </div>
+                        <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
+                    </a>
+
+                    <a id="modalApplyPortalBtn" href="#" target="_blank" rel="noopener" class="w-full py-3 px-4 rounded-2xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-white font-bold text-xs sm:text-sm flex items-center justify-between transition-all border border-slate-200 dark:border-slate-700 group">
+                        <div class="flex items-center gap-2.5">
+                            <svg class="w-5 h-5 text-blue-600 dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
+                            <span>Official Apply Online / State Govt Portal</span>
+                        </div>
+                        <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Modal Footer Share Actions -->
+            <div class="p-4 sm:p-5 border-t border-slate-100 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 flex items-center justify-between gap-3 text-xs">
+                <span class="font-bold text-slate-500 dark:text-slate-400">Share with Friends:</span>
+                <div class="flex items-center gap-2">
+                    <a id="modalShareWhatsappBtn" href="#" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-bold flex items-center gap-1.5 transition-colors shadow-xs">
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.771.815 2.788.815 3.181 0 5.767-2.586 5.768-5.766 0-3.18-2.586-5.766-5.768-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.5-.479-4.97-1.319l-7.03 1.841 1.87-6.843c-.93-1.53-1.47-3.32-1.47-5.24 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
+                        <span>WhatsApp</span>
+                    </a>
+                    <a id="modalShareTelegramBtn" href="#" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-xl bg-sky-500 hover:bg-sky-600 text-white font-bold flex items-center gap-1.5 transition-colors shadow-xs">
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+                        <span>Telegram</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
     <!-- Footer -->
     <footer class="bg-white dark:bg-[#0f172a] border-t border-slate-200 dark:border-slate-800 py-8 transition-colors mt-auto">
         <div class="max-w-[1400px] mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
@@ -253,6 +370,24 @@
             const countBadge = document.getElementById('activeCountBadge');
             const statePills = document.querySelectorAll('.state-pill');
             const qualPills = document.querySelectorAll('.qual-pill');
+
+            // Modal elements
+            const modal = document.getElementById('stateJobModal');
+            const modalCloseBtn = document.getElementById('modalCloseBtn');
+            const modalStateBadge = document.getElementById('modalStateBadge');
+            const modalStatusBadge = document.getElementById('modalStatusBadge');
+            const modalTitle = document.getElementById('modalTitle');
+            const modalPostName = document.getElementById('modalPostName');
+            const modalVacancies = document.getElementById('modalVacancies');
+            const modalLastDate = document.getElementById('modalLastDate');
+            const modalQualification = document.getElementById('modalQualification');
+            const modalPostDate = document.getElementById('modalPostDate');
+            const modalLastDateTable = document.getElementById('modalLastDateTable');
+            const modalStateName = document.getElementById('modalStateName');
+            const modalDownloadPdfBtn = document.getElementById('modalDownloadPdfBtn');
+            const modalApplyPortalBtn = document.getElementById('modalApplyPortalBtn');
+            const modalShareWhatsappBtn = document.getElementById('modalShareWhatsappBtn');
+            const modalShareTelegramBtn = document.getElementById('modalShareTelegramBtn');
 
             let activeState = 'all';
             let activeQual = 'all';
@@ -295,6 +430,55 @@
                 });
             }
 
+            // Open Native RozgarOne Job Detail Modal (NO 3rd-party redirect!)
+            window.openStateJobModal = function(id) {
+                const j = jobs.find(item => item.id === id);
+                if (!j) return;
+
+                const badgeClass = stateBadgeColors[j.state_id] || "bg-slate-100 text-slate-800 border-slate-200";
+
+                modalStateBadge.className = `text-xs font-black uppercase tracking-wider px-2.5 py-1 rounded-lg border ${badgeClass}`;
+                modalStateBadge.textContent = j.state_name;
+                modalStatusBadge.textContent = j.status || 'Application Open';
+                modalTitle.textContent = j.title;
+                modalPostName.textContent = `📌 ${j.post_name}`;
+                modalVacancies.textContent = j.vacancies || 'Check Notification';
+                modalLastDate.textContent = j.last_date || 'Check Notification';
+                modalQualification.textContent = j.qualification || 'Check Notification';
+                modalPostDate.textContent = j.post_date || '-';
+                modalLastDateTable.textContent = j.last_date || '-';
+                modalStateName.textContent = j.state_name;
+
+                // Set direct official PDF and portal links
+                modalDownloadPdfBtn.href = j.notification_url || j.official_portal;
+                modalApplyPortalBtn.href = j.apply_url || j.official_portal;
+
+                // Share links
+                const pageUrl = window.location.origin + window.location.pathname + '#job=' + j.id;
+                const shareText = encodeURIComponent(`🏛️ ${j.state_name} Govt Job Alert:\n${j.title}\n\n• Post: ${j.post_name}\n• Vacancies: ${j.vacancies}\n• Eligibility: ${j.qualification}\n• Last Date: ${j.last_date}\n\nView details & official PDF on RozgarOne:\n${pageUrl}`);
+
+                modalShareWhatsappBtn.href = `https://api.whatsapp.com/send?text=${shareText}`;
+                modalShareTelegramBtn.href = `https://t.me/share/url?url=${encodeURIComponent(pageUrl)}&text=${encodeURIComponent(j.title)}`;
+
+                modal.classList.remove('hidden');
+                document.body.classList.add('overflow-hidden');
+                history.replaceState(null, null, '#job=' + j.id);
+            };
+
+            function closeModal() {
+                modal.classList.add('hidden');
+                document.body.classList.remove('overflow-hidden');
+                history.replaceState(null, null, window.location.pathname + (activeState !== 'all' ? '?state=' + activeState : ''));
+            }
+
+            modalCloseBtn.addEventListener('click', closeModal);
+            modal.addEventListener('click', function(e) {
+                if (e.target === modal) closeModal();
+            });
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+            });
+
             function renderCards() {
                 const list = filterJobs();
                 countBadge.textContent = `Showing ${list.length} Jobs`;
@@ -311,11 +495,8 @@
                     const badgeClass = stateBadgeColors[j.state_id] || "bg-slate-100 text-slate-800 border-slate-200";
                     const isClosingSoon = /oct|nov|within/i.test(j.last_date);
 
-                    const shareUrl = encodeURIComponent(`https://rozgarone.web.app/state-jobs.html?state=${j.state_id}`);
-                    const shareText = encodeURIComponent(`🏛️ ${j.state_name} Govt Recruitment:\n${j.title}\n\n• Post: ${j.post_name}\n• Vacancies: ${j.vacancies}\n• Qualification: ${j.qualification}\n• Last Date: ${j.last_date}\n\nCheck on RozgarOne:`);
-
                     return `
-                    <div class="bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 hover:border-blue-400 dark:hover:border-blue-600 rounded-2xl p-5 flex flex-col justify-between transition-all hover:shadow-md group">
+                    <div onclick="openStateJobModal('${j.id}')" class="bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 hover:border-blue-400 dark:hover:border-blue-600 rounded-2xl p-5 flex flex-col justify-between transition-all hover:shadow-md group cursor-pointer">
                         <div>
                             <!-- Header Meta -->
                             <div class="flex items-center justify-between gap-2 mb-3">
@@ -355,14 +536,14 @@
                             </div>
                         </div>
 
-                        <!-- Action Buttons -->
-                        <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between gap-2">
-                            <a href="${j.link}" target="_blank" rel="noopener" class="flex-1 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold text-center transition-all shadow-xs flex items-center justify-center gap-1.5">
-                                <span>Apply / Notice</span>
+                        <!-- Action Buttons (Opens Native Modal, NO 3rd-party redirect!) -->
+                        <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between gap-2" onclick="event.stopPropagation()">
+                            <button onclick="openStateJobModal('${j.id}')" class="flex-1 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold text-center transition-all shadow-xs flex items-center justify-center gap-1.5 cursor-pointer">
+                                <span>View Details &amp; Apply</span>
                                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                            </a>
-                            <a href="https://api.whatsapp.com/send?text=${shareText}%20${shareUrl}" target="_blank" rel="noopener" class="p-2 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 text-emerald-600 dark:text-emerald-400 hover:bg-emerald-100 transition-colors border border-emerald-200 dark:border-emerald-900/60" title="Share to WhatsApp">
-                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.771.815 2.788.815 3.181 0 5.767-2.586 5.768-5.766 0-3.18-2.586-5.766-5.768-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.5-.479-4.97-1.319l-7.03 1.841 1.87-6.843c-.93-1.53-1.47-3.32-1.47-5.24 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
+                            </button>
+                            <a href="${j.notification_url}" target="_blank" rel="noopener" class="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:text-blue-600 hover:bg-slate-200 transition-colors border border-slate-200 dark:border-slate-700" title="Direct Official PDF">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
                             </a>
                         </div>
                     </div>
@@ -412,6 +593,12 @@
                 if (targetPill) targetPill.click();
             } else {
                 renderCards();
+            }
+
+            // Check URL hash #job=xxx
+            if (window.location.hash.startsWith('#job=')) {
+                const jobId = window.location.hash.replace('#job=', '');
+                openStateJobModal(jobId);
             }
         });
     </script>

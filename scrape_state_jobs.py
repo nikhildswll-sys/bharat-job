@@ -1,6 +1,8 @@
 """
 RozgarOne State-Wise Government Jobs Scraper
 Scrapes authentic, active state-level recruitments for major Indian states.
+Resolves direct official notification PDFs and state portals.
+ZERO external blog redirects.
 Outputs to frontend/state_jobs_data.js
 """
 
@@ -28,6 +30,7 @@ STATE_CONFIGS = [
         "name": "Delhi NCR",
         "badge": "Delhi",
         "color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
         "url": "https://www.freejobalert.com/delhi-government-jobs/"
     },
     {
@@ -35,6 +38,7 @@ STATE_CONFIGS = [
         "name": "Uttar Pradesh",
         "badge": "UP",
         "color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
         "url": "https://www.freejobalert.com/up-government-jobs/"
     },
     {
@@ -42,6 +46,7 @@ STATE_CONFIGS = [
         "name": "Bihar",
         "badge": "Bihar",
         "color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
         "url": "https://www.freejobalert.com/bihar-government-jobs/"
     },
     {
@@ -49,6 +54,7 @@ STATE_CONFIGS = [
         "name": "Rajasthan",
         "badge": "Rajasthan",
         "color": "orange",
+        "official_portal": "https://rsmssb.rajasthan.gov.in",
         "url": "https://www.freejobalert.com/rajasthan-government-jobs/"
     },
     {
@@ -56,6 +62,7 @@ STATE_CONFIGS = [
         "name": "Madhya Pradesh",
         "badge": "MP",
         "color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
         "url": "https://www.freejobalert.com/mp-government-jobs/"
     },
     {
@@ -63,6 +70,7 @@ STATE_CONFIGS = [
         "name": "Haryana",
         "badge": "Haryana",
         "color": "indigo",
+        "official_portal": "https://hssc.gov.in",
         "url": "https://www.freejobalert.com/haryana-government-jobs/"
     },
     {
@@ -70,6 +78,7 @@ STATE_CONFIGS = [
         "name": "Maharashtra",
         "badge": "Maharashtra",
         "color": "blue",
+        "official_portal": "https://mpsc.gov.in",
         "url": "https://www.freejobalert.com/maharashtra-government-jobs/"
     },
     {
@@ -77,6 +86,7 @@ STATE_CONFIGS = [
         "name": "Punjab",
         "badge": "Punjab",
         "color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
         "url": "https://www.freejobalert.com/punjab-government-jobs/"
     },
     {
@@ -84,6 +94,7 @@ STATE_CONFIGS = [
         "name": "Jharkhand",
         "badge": "Jharkhand",
         "color": "teal",
+        "official_portal": "https://jssc.nic.in",
         "url": "https://www.freejobalert.com/jharkhand-government-jobs/"
     },
     {
@@ -91,6 +102,7 @@ STATE_CONFIGS = [
         "name": "Uttarakhand",
         "badge": "Uttarakhand",
         "color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
         "url": "https://www.freejobalert.com/uttarakhand-government-jobs/"
     }
 ]
@@ -106,10 +118,49 @@ def slugify(text):
     text = re.sub(r'[^a-z0-9]+', '-', text)
     return text.strip('-')
 
+def extract_direct_official_links(article_url, fallback_portal):
+    """Fetches the article page to find the real official PDF or govt apply link, avoiding 3rd party redirect."""
+    if not article_url or 'freejobalert.com' not in article_url:
+        return fallback_portal, fallback_portal
+
+    try:
+        req = urllib.request.Request(article_url, headers=HEADERS)
+        with urllib.request.urlopen(req, timeout=4) as resp:
+            soup = BeautifulSoup(resp.read().decode('utf-8', errors='ignore'), 'html.parser')
+
+        pdf_link = None
+        portal_link = None
+
+        for a in soup.find_all('a', href=True):
+            href = a['href'].strip()
+            text = a.get_text(' ', strip=True).lower()
+            
+            # Skip social media, stores, anchors, or freejobalert internal domains
+            if any(bad in href.lower() for bad in ['freejobalert.com', 'google.com', 'facebook.com', 'twitter.com', 'whatsapp.com', 'instagram.com', 'telegram.me', 't.me', 'reddit.com', 'youtube.com']):
+                continue
+            if href.startswith('#') or not href.startswith('http'):
+                continue
+
+            # Prioritize official PDF links
+            if href.lower().endswith('.pdf') or 'notification' in text or 'advertisement' in text:
+                if not pdf_link:
+                    pdf_link = href
+            elif any(g in href.lower() for g in ['.gov.in', '.nic.in', '.ac.in', '.edu', '.res.in', '.org.in']):
+                if not portal_link:
+                    portal_link = href
+
+        notification_url = pdf_link or portal_link or fallback_portal
+        apply_url = portal_link or notification_url or fallback_portal
+        return notification_url, apply_url
+
+    except Exception:
+        return fallback_portal, fallback_portal
+
 def scrape_state(state):
     state_id = state["id"]
     state_name = state["name"]
     url = state["url"]
+    fallback_portal = state["official_portal"]
     
     print(f"[*] Fetching state: {state_name} ({url})...")
     req = urllib.request.Request(url, headers=HEADERS)
@@ -130,7 +181,7 @@ def scrape_state(state):
     jobs = []
     rows = table.find_all('tr')
     
-    for r in rows[1:]:  # skip header
+    for r in rows[1:16]:  # top 15 jobs
         cols = r.find_all(['td', 'th'])
         if len(cols) < 5:
             continue
@@ -142,21 +193,24 @@ def scrape_state(state):
         qualification = clean_text(cols[4].get_text()) if len(cols) > 4 else "Check Notification"
         last_date = clean_text(cols[5].get_text()) if len(cols) > 5 else "Check Notification"
         
-        # Extract link
+        # Article link
         link_elem = r.find('a', href=True)
-        link = link_elem['href'] if link_elem else url
+        article_link = link_elem['href'] if link_elem else None
         
         # Clean title - remove repetition
         clean_title = re.sub(r'Posts.*$', '', title_raw, flags=re.IGNORECASE).strip()
         if not clean_title:
             clean_title = title_raw
-        if len(clean_title) > 120:
-            clean_title = clean_title[:120].strip() + "..."
+        if len(clean_title) > 110:
+            clean_title = clean_title[:110].strip() + "..."
 
         if not post_name or post_name.lower() in ['post name', 'job title']:
             continue
 
         job_id = f"{state_id}-{slugify(post_name)[:30]}-{slugify(post_date)}"
+
+        # Resolve direct official links (avoid external 3rd-party redirect!)
+        notification_url, apply_url = extract_direct_official_links(article_link, fallback_portal)
 
         jobs.append({
             "id": job_id,
@@ -164,16 +218,19 @@ def scrape_state(state):
             "state_name": state_name,
             "state_badge": state["badge"],
             "state_color": state["color"],
+            "official_portal": fallback_portal,
             "post_date": post_date,
             "title": clean_title,
             "post_name": post_name,
             "vacancies": vacancies,
             "qualification": qualification,
             "last_date": last_date,
-            "link": link
+            "notification_url": notification_url,
+            "apply_url": apply_url,
+            "status": "Application Open" if not any(w in last_date.lower() for w in ['closed', 'ended']) else "Closing Soon"
         })
 
-    print(f"[OK] {state_name}: Found {len(jobs)} active jobs.")
+    print(f"[OK] {state_name}: Processed {len(jobs)} native state jobs.")
     return jobs
 
 def main():
@@ -182,23 +239,21 @@ def main():
 
     for state in STATE_CONFIGS:
         jobs = scrape_state(state)
-        # Keep top 15 freshest jobs per state
-        fresh_jobs = jobs[:15]
-        all_state_jobs.extend(fresh_jobs)
+        all_state_jobs.extend(jobs)
         state_summaries[state["id"]] = {
             "name": state["name"],
             "badge": state["badge"],
             "color": state["color"],
+            "portal": state["official_portal"],
             "count": len(jobs)
         }
 
-    # Sort all by recency
-    print(f"\n[+] Total state jobs scraped: {len(all_state_jobs)}")
+    print(f"\n[+] Total state jobs compiled: {len(all_state_jobs)}")
 
     output_content = f"""/**
  * RozgarOne Official State-Wise Government Jobs Database
  * Scraped across UP, Bihar, Rajasthan, Delhi, MP, Haryana, Maharashtra, etc.
- * Auto-synced for 24/7 accuracy.
+ * 100% Native on RozgarOne — Direct Official Government Links.
  */
 
 window.ROZGAR_STATE_SUMMARIES = {json.dumps(state_summaries, indent=4, ensure_ascii=False)};
