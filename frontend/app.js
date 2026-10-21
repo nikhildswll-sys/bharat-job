@@ -31,6 +31,16 @@
         }
     }
 
+    function syncTotalJobCounts() {
+        const total = allJobs && allJobs.length > 0 ? allJobs.length : 4415;
+        const formatted = total.toLocaleString('en-IN');
+        document.querySelectorAll('[data-total]').forEach(el => {
+            el.textContent = formatted;
+        });
+        const heroMetric = document.getElementById('heroTotalJobsMetric');
+        if (heroMetric) heroMetric.textContent = formatted + '+';
+    }
+
     function loadFullDataset() {
         const script = document.createElement('script');
         script.src = 'data.js';
@@ -38,8 +48,7 @@
         script.onload = function () {
             if (window.BHARAT_JOBS && Array.isArray(window.BHARAT_JOBS)) {
                 allJobs = window.BHARAT_JOBS;
-                const totalMetric = document.getElementById('heroTotalJobsMetric');
-                if (totalMetric) totalMetric.innerText = '1,080+';
+                syncTotalJobCounts();
                 initExplorer();
             }
         };
@@ -47,8 +56,7 @@
     }
 
     function startApp() {
-        const totalMetric = document.getElementById('heroTotalJobsMetric');
-        if (totalMetric) totalMetric.innerText = '1,080+';
+        syncTotalJobCounts();
 
         renderTopSections();
         initNewspaper();

@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prep Zone — Free Current Affairs PDFs & CBT Mock Tests | RozgarOne</title>
+    <title>Prep Zone — Free Practice PDFs, Speed Maths & CBT Mock Tests | RozgarOne</title>
     
-    <meta name="description" content="Download free Current Affairs 2026 PDF capsules and practice live CBT mock tests with instant score analysis for SSC CGL, CHSL, Railway RRB & Banking exams at RozgarOne.">
-    <meta name="keywords" content="current affairs 2026 pdf, ssc mock test, rrb ntpc test series, ssc cgl current affairs capsule, free mock tests, govt exam preparation, rozgarone prep">
+    <meta name="description" content="Download free 200-question practice PDFs with answer keys, practice interactive SSC/Bank CBT Mock Tests with live scoring, and master Speed Maths tables & cubes at RozgarOne.">
+    <meta name="keywords" content="ssc cgl mock test, ssc english 200 questions, ssc reasoning questions pdf, ssc quant speed math, current affairs 2026, cubes 1 to 100, multiplication tables 1 to 50, rozgarone prep">
     <link rel="canonical" href="https://rozgarone.web.app/prep.html">
     <meta name="theme-color" content="#2563eb">
 
@@ -39,15 +39,15 @@
     <script src="syllabus_data.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
-        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
         .no-scrollbar::-webkit-scrollbar { display: none; }
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     </style>
 </head>
-<body class="bg-[#f8fafc] text-neutral-900 antialiased min-h-screen flex flex-col overflow-x-hidden selection:bg-blue-600 selection:text-white">
+<body class="bg-[#f8fafc] text-neutral-900 antialiased min-h-screen flex flex-col selection:bg-blue-600 selection:text-white overflow-x-hidden w-full">
 
-    <!-- Top Navigation Header -->
-    <header class="bg-white border-b border-neutral-200 sticky top-0 z-50 w-full overflow-hidden">
+    <!-- Top Navigation Bar -->
+    <header class="bg-white border-b border-neutral-200 sticky top-0 z-40 w-full overflow-hidden">
         <div class="max-w-[1400px] mx-auto px-3 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2 w-full">
             
             <!-- Brand Logo -->
@@ -57,29 +57,23 @@
                     <span class="text-base sm:text-lg font-black tracking-tight text-slate-900 leading-none">
                         Rozgar<span class="text-blue-600">One</span>
                     </span>
-                    <span class="text-[8px] font-bold text-slate-400 tracking-wider uppercase leading-none mt-0.5">Govt Jobs & Prep</span>
+                    <span class="text-[8px] font-bold text-slate-400 tracking-wider uppercase leading-none mt-0.5">Govt Jobs &amp; Prep</span>
                 </div>
             </a>
 
             <!-- Desktop Navigation Tabs -->
             <nav class="hidden md:flex items-center gap-1 sm:gap-2 text-xs sm:text-sm font-semibold">
                 <a href="index.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Jobs</a>
-                <a href="prep.html" class="bg-blue-600 text-white rounded-lg px-3 py-1.5 shadow-sm flex items-center gap-1.5">
-                    <span>🎯</span>
-                    <span>Prep Zone</span>
-                </a>
+                <a href="prep.html" class="bg-blue-600 text-white rounded-lg px-3 py-1.5 shadow-sm flex items-center gap-1.5 font-bold">🎯 Prep Zone</a>
+                <a href="admit-card.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Admit Card</a>
+                <a href="results.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Results</a>
+                <a href="answer-key.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Answer Key</a>
                 <a href="news.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Newspaper</a>
-                <a href="index.html#allJobsExplorerSection" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Admit Card</a>
-                <a href="index.html#allJobsExplorerSection" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Results</a>
-                <a href="trending.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Trending</a>
-                <a href="closing-soon.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Closing Soon</a>
                 <a href="tools.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Tools</a>
-                <a href="api.html" class="text-neutral-600 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors flex items-center gap-1 font-bold text-blue-600 bg-blue-50/60">⚡ API</a>
             </nav>
 
-            <!-- Right Controls -->
+            <!-- Right Controls: Theme Toggle + Telegram -->
             <div class="flex items-center gap-2 shrink-0">
-                <!-- Dark Mode Toggle Button -->
                 <button id="themeToggleBtn" onclick="toggleTheme()" data-theme-toggle class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl border border-neutral-200 dark:border-neutral-700 bg-white dark:bg-slate-800 hover:bg-neutral-100 dark:hover:bg-slate-700 flex items-center justify-center transition-colors shrink-0 shadow-2xs cursor-pointer" aria-label="Toggle Dark Mode" title="Toggle Dark/Light Mode">
                     <svg class="theme-icon-sun w-4 h-4 sm:w-4.5 sm:h-4.5 hidden text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
@@ -88,29 +82,20 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
                     </svg>
                 </button>
-                <a href="https://t.me/rozgarone" target="_blank" rel="noopener noreferrer" class="bg-[#0088cc] hover:bg-[#0077b5] text-white font-extrabold px-2.5 py-1.5 rounded-xl text-xs flex items-center gap-1 shadow-xs transition-transform active:scale-95 shrink-0" title="Join RozgarOne Telegram Channel"><span>✈️</span><span class="hidden sm:inline">Telegram</span></a>
-                <a href="https://playzoragame.online" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 hover:from-amber-600 text-white font-black px-3 py-1.5 rounded-xl text-xs flex items-center gap-1.5 shadow-xs transition-transform active:scale-95 shrink-0">
-                    <span>🎮</span>
-                    <span>Game Zone</span>
+                <a href="https://t.me/rozgarone" target="_blank" rel="noopener noreferrer" class="bg-[#0088cc] hover:bg-[#0077b5] text-white font-extrabold px-2.5 py-1.5 rounded-xl text-xs flex items-center gap-1 shadow-xs transition-transform active:scale-95 shrink-0" title="Join RozgarOne Telegram Channel">
+                    <span>✈️</span><span class="hidden sm:inline">Telegram</span>
                 </a>
             </div>
         </div>
 
         <!-- Mobile Quick Sub-Bar -->
-        <div class="md:hidden flex items-center gap-2 px-3 py-1.5 bg-neutral-50/90 border-t border-neutral-100 overflow-x-auto no-scrollbar text-xs font-bold text-neutral-600">
-            <a href="index.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">📋 Jobs</a>
-            <a href="prep.html" class="text-blue-600 bg-white px-3 py-1 rounded-lg shadow-2xs border border-neutral-200/80 whitespace-nowrap">🎯 Prep Zone</a>
-            <a href="news.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">📰 Newspaper</a>
-            <a href="tools.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">🛠️ Tools</a>
-            <a href="trending.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">🔥 Trending</a>
-            <a href="closing-soon.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">⏰ Closing Soon</a>
-            <a href="api.html" class="px-2.5 py-1 text-blue-600 font-bold whitespace-nowrap">⚡ API</a>
-            <a href="https://t.me/rozgarone" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 text-[#0088cc] font-extrabold whitespace-nowrap">✈️ Telegram</a>
-            <button onclick="toggleTheme()" class="px-2.5 py-1 text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 whitespace-nowrap flex items-center gap-1 cursor-pointer">
-                <span class="theme-icon-moon inline-block">🌙</span>
-                <span class="theme-icon-sun hidden">☀️</span>
-                <span>Theme</span>
-            </button>
+        <div class="md:hidden flex items-center gap-2 px-3 py-1.5 bg-neutral-50/90 border-t border-neutral-100 overflow-x-auto no-scrollbar text-xs font-semibold">
+            <a href="index.html" class="px-2.5 py-1 text-neutral-600 whitespace-nowrap">Jobs</a>
+            <a href="prep.html" class="px-2.5 py-1 text-blue-600 font-extrabold whitespace-nowrap bg-blue-50 rounded-lg">🎯 Prep Zone</a>
+            <a href="admit-card.html" class="px-2.5 py-1 text-neutral-600 whitespace-nowrap">Admit Card</a>
+            <a href="results.html" class="px-2.5 py-1 text-neutral-600 whitespace-nowrap">Results</a>
+            <a href="answer-key.html" class="px-2.5 py-1 text-neutral-600 whitespace-nowrap">Answer Key</a>
+            <a href="news.html" class="px-2.5 py-1 text-neutral-600 whitespace-nowrap">Newspaper</a>
         </div>
     </header>
 
@@ -126,25 +111,29 @@
                     <span class="text-emerald-400">100% Free For All Aspirants</span>
                 </div>
                 <h1 class="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight mb-3">
-                    Master Speed Calculation with <span class="bg-gradient-to-r from-amber-400 to-orange-300 bg-clip-text text-transparent">Tables, Cubes & Formula Prep</span>
+                    Practice SSC CBT Tests, <span class="bg-gradient-to-r from-amber-400 to-orange-300 bg-clip-text text-transparent">PDFs &amp; Speed Maths</span>
                 </h1>
                 <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-6 font-medium">
-                    Download verified Tables (1-50) & Cubes (1-100) reference PDFs, practice interactive calculation shortcuts, and check official exam syllabus & patterns.
+                    Attempt full-length 50-question CBT mock tests with instant score analysis, download 200-question practice PDFs with master keys, and master speed math tables &amp; cubes.
                 </p>
 
-                <!-- Primary Tab Switcher -->
+                <!-- Primary Tab Switcher (4 Tabs) -->
                 <div class="inline-flex flex-wrap p-1.5 bg-white/10 backdrop-blur-md rounded-2xl border border-white/15 gap-1.5 shadow-lg">
-                    <button id="tabBtnMath" onclick="switchPrepTab('math')" class="px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 bg-white text-blue-950 shadow-md cursor-pointer">
-                        <span>📐</span>
-                        <span>Speed Maths, Cubes & Tables</span>
+                    <button id="tabBtnTests" onclick="switchPrepTab('tests')" class="px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 bg-white text-blue-950 shadow-md cursor-pointer">
+                        <span>🎯</span>
+                        <span>Online CBT Mock Tests</span>
                     </button>
                     <button id="tabBtnPdfs" onclick="switchPrepTab('pdfs')" class="px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 text-white/80 hover:text-white hover:bg-white/10 cursor-pointer">
                         <span>📑</span>
-                        <span>Tables & Cubes PDFs</span>
+                        <span>Practice PDFs &amp; Capsules</span>
+                    </button>
+                    <button id="tabBtnMath" onclick="switchPrepTab('math')" class="px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 text-white/80 hover:text-white hover:bg-white/10 cursor-pointer">
+                        <span>📐</span>
+                        <span>Speed Maths &amp; Tables</span>
                     </button>
                     <button id="tabBtnSyllabus" onclick="switchPrepTab('syllabus')" class="px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 text-white/80 hover:text-white hover:bg-white/10 cursor-pointer">
                         <span>📚</span>
-                        <span>Syllabus & Pattern</span>
+                        <span>Syllabus &amp; Pattern</span>
                     </button>
                 </div>
             </div>
@@ -155,23 +144,54 @@
         </div>
 
         <!-- ========================================== -->
-        <!-- SECTION 1: CURRENT AFFAIRS & PDF CAPSULES  -->
+        <!-- SECTION 1: ONLINE CBT MOCK TESTS           -->
+        <!-- ========================================== -->
+        <section id="sectionTests" class="block">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 mb-6">
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-black text-neutral-900 dark:text-neutral-100 flex items-center gap-2">
+                        <span>🎯</span> <span>Free CBT Online Mock Tests (Instant Evaluation)</span>
+                    </h2>
+                    <p class="text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 mt-1">
+                        Authentic Computer Based Test engine with 50 MCQs, countdown timer, question palette, negative marking, and step-by-step explanations.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Subject Filters -->
+            <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 mb-6">
+                <button onclick="filterTests('all')" class="test-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap cursor-pointer" data-filter="all">All Subjects (4 Tests)</button>
+                <button onclick="filterTests('English')" class="test-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer" data-filter="English">📖 English Language</button>
+                <button onclick="filterTests('Reasoning')" class="test-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer" data-filter="Reasoning">🧩 Reasoning Intelligence</button>
+                <button onclick="filterTests('General Awareness')" class="test-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer" data-filter="General Awareness">🌍 General Awareness</button>
+                <button onclick="filterTests('Quant')" class="test-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer" data-filter="Quant">⚡ Quantitative Aptitude</button>
+            </div>
+
+            <!-- Tests Grid -->
+            <div id="testsGridContainer" class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-10">
+                <!-- Injected dynamically -->
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SECTION 2: PRACTICE PDFS & CAPSULES        -->
         <!-- ========================================== -->
         <section id="sectionPdfs" class="hidden">
-            
-            <!-- Controls Bar: Exam Filters & Search -->
             <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 mb-6">
-                <!-- Exam Filter Pills -->
+                <!-- PDF Filter Pills -->
                 <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 sm:pb-0">
-                    <button onclick="filterPdfs('all')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap cursor-pointer" data-filter="all">All Calculation PDFs</button>
-                    <button onclick="filterPdfs('tables')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer" data-filter="tables">🔢 Tables (1 to 50)</button>
-                    <button onclick="filterPdfs('cubes')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer" data-filter="cubes">🧊 Cubes (1 to 100)</button>
-                    <button onclick="filterPdfs('chart')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer" data-filter="chart">📐 Master Speed Chart</button>
+                    <button onclick="filterPdfs('all')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap cursor-pointer" data-filter="all">All PDFs (7 Available)</button>
+                    <button onclick="filterPdfs('English')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer" data-filter="English">📖 English 200 Qs</button>
+                    <button onclick="filterPdfs('Reasoning')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer" data-filter="Reasoning">🧩 Reasoning 200 Qs</button>
+                    <button onclick="filterPdfs('Awareness')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer" data-filter="Awareness">🌍 GA 200 Qs</button>
+                    <button onclick="filterPdfs('Quant')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer" data-filter="Quant">⚡ Quant 200 Qs</button>
+                    <button onclick="filterPdfs('Tables')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer" data-filter="Tables">🔢 Tables 1-50</button>
+                    <button onclick="filterPdfs('Cubes')" class="pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer" data-filter="Cubes">🧊 Cubes 1-100</button>
                 </div>
 
                 <!-- PDF Search Input -->
                 <div class="relative w-full sm:w-72">
-                    <input type="text" id="pdfSearchInput" oninput="handlePdfSearch()" placeholder="Search PDFs by exam or topic..." class="w-full pl-9 pr-4 py-2 text-xs rounded-xl border border-neutral-200 bg-white text-neutral-800 placeholder-neutral-400 focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-all">
+                    <input type="text" id="pdfSearchInput" oninput="handlePdfSearch()" placeholder="Search PDFs by title or keyword..." class="w-full pl-9 pr-4 py-2 text-xs rounded-xl border border-neutral-200 bg-white text-neutral-800 placeholder-neutral-400 focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-all">
                     <svg class="w-4 h-4 text-neutral-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
                     </svg>
@@ -179,40 +199,22 @@
             </div>
 
             <!-- PDF Cards Grid -->
-            <div id="pdfGridContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-5 mb-10">
-                <!-- Rendered dynamically from prep_data.js -->
-            </div>
-
-            <!-- Upload / Contribution Banner -->
-            <div class="p-6 rounded-2xl border border-dashed border-neutral-300 dark:border-neutral-700 bg-blue-50/40 dark:bg-slate-900/40 flex flex-col sm:flex-row items-center justify-between gap-4">
-                <div class="flex items-center gap-3.5">
-                    <div class="w-12 h-12 rounded-xl bg-blue-600 text-white flex items-center justify-center text-xl shrink-0">
-                        📚
-                    </div>
-                    <div>
-                        <h4 class="text-sm font-extrabold text-neutral-900 dark:text-neutral-100">Want to add a custom SSC or State Exam PDF?</h4>
-                        <p class="text-xs text-neutral-600 dark:text-neutral-400">Aap apne study notes, previous year question papers ya current affairs PDF direct share kar sakte hain, hum use RozgarOne Prep Zone me add kar denge!</p>
-                    </div>
-                </div>
-                <a href="https://t.me/rozgarone" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs whitespace-nowrap shadow-xs transition-colors shrink-0">
-                    ✈️ Share PDF on Telegram
-                </a>
+            <div id="pdfGridContainer" class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-10">
+                <!-- Injected dynamically -->
             </div>
         </section>
 
-                <!-- ================================================= -->
-        <!-- SECTION 3: SPEED MATHS, CUBES, SQUARES & TABLES   -->
-        <!-- ================================================= -->
-        <section id="sectionMath" class="block">
-            
-            <!-- Header bar with download CTA -->
+        <!-- ========================================== -->
+        <!-- SECTION 3: SPEED MATHS, CUBES & TABLES     -->
+        <!-- ========================================== -->
+        <section id="sectionMath" class="hidden">
             <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 mb-6">
                 <div>
                     <h2 class="text-xl sm:text-2xl font-black text-neutral-900 dark:text-neutral-100 flex items-center gap-2">
-                        <span>📐</span> <span>Speed Maths Calculation Tables & Formula Charts</span>
+                        <span>📐</span> <span>Speed Maths Calculation Tables &amp; Formula Charts</span>
                     </h2>
                     <p class="text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 mt-1">
-                        High-speed calculation tools for SSC CGL, CHSL, Railways & Banking. Learn Cubes (1-30), Squares (1-50), Tables & Percentages.
+                        High-speed calculation tools for SSC CGL, CHSL, Railways &amp; Banking. Learn Cubes (1-30), Squares (1-50), Tables &amp; Percentages.
                     </p>
                 </div>
                 <div class="flex items-center gap-2 shrink-0">
@@ -236,68 +238,19 @@
             <div id="mathTableContainer" class="bg-white dark:bg-[#131b2e] border border-neutral-200 dark:border-slate-800 rounded-3xl p-5 sm:p-8 shadow-sm mb-8 transition-all">
                 <!-- Rendered dynamically -->
             </div>
-
-            <!-- Maths PDFs Download Grid -->
-            <div class="mb-8">
-                <h3 class="text-base font-black text-neutral-900 dark:text-neutral-100 mb-4 flex items-center gap-2">
-                    <span>📑</span> <span>Download Official Maths & Formula PDFs</span>
-                </h3>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-                    <div class="bg-white dark:bg-[#131b2e] border border-neutral-200 dark:border-slate-800 rounded-3xl p-5 sm:p-6 flex flex-col justify-between hover:shadow-lg transition-all">
-                        <div>
-                            <div class="flex items-center justify-between gap-2 mb-3">
-                                <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-950/50 text-indigo-600 dark:text-indigo-400 border border-indigo-100 dark:border-indigo-900/50">Speed Maths Master PDF</span>
-                                <span class="text-[11px] font-bold text-neutral-400">📥 5,620+ Downloads</span>
-                            </div>
-                            <h4 class="text-base font-black text-neutral-900 dark:text-neutral-100 leading-snug mb-2">
-                                SSC Maths Speed Calculation: Tables 1-30, Squares 1-50 & Cubes 1-30
-                            </h4>
-                            <p class="text-xs text-neutral-500 dark:text-neutral-400 mb-4">
-                                Complete high-density chart for quick revision. Contains all powers, roots, percentage conversions and geometry triplets.
-                            </p>
-                        </div>
-                        <div class="pt-4 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between">
-                            <span class="text-[11px] font-semibold text-neutral-400">📄 4 Pages &bull; 210 KB</span>
-                            <a href="assets/pdfs/ssc_maths_tables_squares_cubes.pdf" target="_blank" download class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs shadow-xs transition-all flex items-center gap-1 active:scale-95">
-                                <span>📥</span>
-                                <span>Download PDF</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="bg-gradient-to-br from-blue-50 to-indigo-50/40 dark:from-slate-900 dark:to-blue-950/30 border border-dashed border-blue-300 dark:border-slate-700 rounded-3xl p-5 sm:p-6 flex flex-col justify-between">
-                        <div>
-                            <div class="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center text-lg mb-3">
-                                📤
-                            </div>
-                            <h4 class="text-base font-black text-neutral-900 dark:text-neutral-100 leading-snug mb-2">
-                                Upload More Maths & Formula PDFs
-                            </h4>
-                            <p class="text-xs text-neutral-600 dark:text-neutral-400 leading-relaxed mb-4">
-                                Bhai aapke paas jo bhi Maths formula, Mensuration, Geometry ya Cube tables ki PDF ho, hum use turant yahan live add kar denge!
-                            </p>
-                        </div>
-                        <div class="pt-4 border-t border-blue-200/60 dark:border-slate-800">
-                            <a href="https://t.me/rozgarone" target="_blank" class="w-full py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-sm transition-all">
-                                <span>✈️</span> <span>Share PDF with RozgarOne Bot</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
         </section>
 
-                <!-- ================================================= -->
-        <!-- SECTION 4: OFFICIAL SYLLABUS & EXAM PATTERNS     -->
-        <!-- ================================================= -->
+        <!-- ========================================== -->
+        <!-- SECTION 4: OFFICIAL SYLLABUS & SCHEMES     -->
+        <!-- ========================================== -->
         <section id="sectionSyllabus" class="hidden">
             <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 mb-6">
                 <div>
                     <h2 class="text-xl sm:text-2xl font-black text-neutral-900 dark:text-neutral-100 flex items-center gap-2">
-                        <span>📚</span> <span>Official Exam Syllabus & Selection Scheme 2026</span>
+                        <span>📚</span> <span>Official Exam Syllabus &amp; Selection Scheme 2026</span>
                     </h2>
                     <p class="text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 mt-1">
-                        Download official topic-wise syllabus, marks distribution, tier structure, and negative marking schemes for Central & State recruitment exams.
+                        Download official topic-wise syllabus, marks distribution, tier structure, and negative marking schemes for Central &amp; State recruitment exams.
                     </p>
                 </div>
             </div>
@@ -308,8 +261,8 @@
                     <button onclick="filterSyllabus('all')" class="syl-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap" data-cat="all">All Exams</button>
                     <button onclick="filterSyllabus('SSC')" class="syl-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-cat="SSC">SSC (CGL, CHSL, GD)</button>
                     <button onclick="filterSyllabus('Railway')" class="syl-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-cat="Railway">Railways (NTPC, ALP)</button>
-                    <button onclick="filterSyllabus('Teaching')" class="syl-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-cat="Teaching">Teaching & TET</button>
-                    <button onclick="filterSyllabus('Police / Defence')" class="syl-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-cat="Police / Defence">Police & Defence</button>
+                    <button onclick="filterSyllabus('Teaching')" class="syl-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-cat="Teaching">Teaching &amp; TET</button>
+                    <button onclick="filterSyllabus('Police / Defence')" class="syl-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap" data-cat="Police / Defence">Police &amp; Defence</button>
                 </div>
 
                 <div class="relative w-full sm:w-72">
@@ -321,112 +274,277 @@
             </div>
 
             <!-- Syllabus Cards Grid -->
-            <div id="syllabusGridContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-5 mb-10">
+            <div id="syllabusGridContainer" class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-10">
                 <!-- Injected dynamically -->
             </div>
         </section>
 
-        <!-- ========================================== -->
+    </main>
+
+    <!-- ========================================== -->
+    <!-- CBT EXAM CONTAINER FULLSCREEN MODAL        -->
+    <!-- ========================================== -->
+    <div id="cbtExamContainer" class="hidden fixed inset-0 z-50 bg-[#0a0f1d] text-white flex flex-col overflow-hidden">
         
-        <!-- ========================================== -->
-        <!-- SYLLABUS DETAILS & SCHEME MODAL            -->
-        <!-- ========================================== -->
-        <div id="syllabusDetailModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
-            <div class="bg-white dark:bg-[#131b2e] rounded-3xl border border-neutral-200 dark:border-slate-800 max-w-2xl w-full p-6 sm:p-8 shadow-2xl max-h-[90vh] overflow-y-auto">
-                <div class="flex items-start justify-between gap-4 mb-4 pb-4 border-b border-neutral-100 dark:border-slate-800">
-                    <div>
-                        <span id="modalSylCat" class="text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-md bg-indigo-50 dark:bg-indigo-950/50 text-indigo-600 dark:text-indigo-400">SSC Exam</span>
-                        <h3 id="modalSylTitle" class="text-base sm:text-xl font-black text-neutral-900 dark:text-neutral-100 mt-2">Syllabus Title</h3>
-                        <div id="modalSylMeta" class="text-xs text-neutral-500 dark:text-neutral-400 mt-1">Official Selection Scheme 2026 &bull; Verified RozgarOne Framework</div>
-                    </div>
-                    <button onclick="closeSyllabusModal()" class="p-1.5 rounded-xl text-neutral-400 hover:text-neutral-600 hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors cursor-pointer text-lg">✕</button>
+        <!-- Top Exam Header -->
+        <header class="bg-[#10172a] border-b border-slate-800 px-4 sm:px-6 py-3 flex items-center justify-between shrink-0">
+            <div class="flex items-center gap-3">
+                <span class="text-xl">🎯</span>
+                <div>
+                    <h3 id="cbtExamTitle" class="text-xs sm:text-sm font-black text-white leading-tight">SSC CBT Mock Test</h3>
+                    <div class="text-[10px] text-slate-400">RozgarOne Computer Based Test Engine</div>
                 </div>
+            </div>
 
-                <div class="space-y-4 mb-6">
-                    <div class="p-4 rounded-2xl bg-blue-50/50 dark:bg-slate-900/50 border border-blue-100 dark:border-slate-800">
-                        <span class="text-[10px] font-black uppercase text-blue-600 dark:text-blue-400 tracking-wider">🎯 Examination Scheme & Pattern:</span>
-                        <p id="modalSylPattern" class="text-xs sm:text-sm font-bold text-neutral-800 dark:text-neutral-200 mt-1">Tier-1 CBT (100 Questions, 200 Marks) + Tier-2 Written Exam & Skill Assessment</p>
-                    </div>
+            <!-- Timer & Actions -->
+            <div class="flex items-center gap-3">
+                <div class="px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-700 flex items-center gap-1.5 font-mono">
+                    <span class="text-amber-400 text-xs">⏱️</span>
+                    <span id="cbtTimerDisplay" class="text-sm font-black text-amber-300">60:00</span>
+                </div>
+                <button onclick="confirmExitTest()" class="px-3 py-1.5 rounded-xl bg-rose-600/20 hover:bg-rose-600/30 text-rose-300 border border-rose-500/40 text-xs font-bold transition-all cursor-pointer">
+                    Quit Test
+                </button>
+            </div>
+        </header>
 
+        <!-- Exam Workspace: Question Area (Left) + Palette (Right) -->
+        <div class="flex-1 flex flex-col md:flex-row overflow-hidden">
+            
+            <!-- Question & Options Panel -->
+            <div class="flex-1 flex flex-col overflow-y-auto p-4 sm:p-8 bg-[#0a0f1d]">
+                <div class="max-w-3xl mx-auto w-full flex-1 flex flex-col justify-between">
                     <div>
-                        <h5 class="text-xs font-black text-neutral-800 dark:text-neutral-200 uppercase tracking-wider mb-2">Core Subject Topics & Curriculum:</h5>
-                        <div id="modalSylSubjects" class="space-y-2 text-xs">
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span id="cbtQuestionNumberBadge" class="text-xs font-black uppercase tracking-wider px-3 py-1 rounded-lg bg-blue-600/20 border border-blue-500/40 text-blue-300">Question 1 of 50</span>
+                            <span id="mobilePaletteBadge" class="hidden"></span>
+                            <span class="text-xs text-slate-400">Marking: <strong class="text-emerald-400">+2.0</strong>, <strong class="text-rose-400">-0.5</strong></span>
+                        </div>
+
+                        <!-- Question Statement -->
+                        <div class="p-4 sm:p-6 rounded-2xl bg-[#131c31] border border-slate-800 text-sm sm:text-base font-bold text-white leading-relaxed mb-6">
+                            <span id="cbtQuestionText">Question text will appear here...</span>
+                        </div>
+
+                        <!-- Options Container -->
+                        <div id="cbtOptionsContainer" class="space-y-3 mb-6">
                             <!-- Populated dynamically -->
                         </div>
                     </div>
-                </div>
 
-                <div class="flex items-center justify-between gap-3 pt-4 border-t border-neutral-100 dark:border-slate-800">
-                    <button onclick="window.print()" class="px-4 py-2 rounded-xl border border-neutral-200 dark:border-slate-700 hover:bg-neutral-50 dark:hover:bg-slate-800 text-neutral-700 dark:text-neutral-300 font-bold text-xs transition-colors flex items-center gap-1.5 cursor-pointer">
-                        <span>🖨️</span>
-                        <span>Print / Save PDF</span>
-                    </button>
-                    <div class="flex items-center gap-2">
-                        <button onclick="closeSyllabusModal()" class="px-4 py-2 rounded-xl text-neutral-600 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-slate-800 font-bold text-xs transition-colors cursor-pointer">Close</button>
-                        <a id="modalSylOfficialLink" href="https://ssc.gov.in" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs shadow-md transition-colors flex items-center gap-1.5">
-                            <span>🏛️</span>
-                            <span>Official Commission Portal</span>
-                        </a>
+                    <!-- Bottom Controls: Clear, Review, Prev, Next -->
+                    <div class="pt-4 border-t border-slate-800 flex flex-wrap items-center justify-between gap-2 mt-4">
+                        <div class="flex items-center gap-2">
+                            <button onclick="clearCurrentResponse()" class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold text-xs transition-colors cursor-pointer">
+                                Clear Response
+                            </button>
+                            <button id="cbtBtnReview" onclick="toggleMarkForReview()" class="px-3.5 py-2 rounded-xl bg-purple-600/20 hover:bg-purple-600/30 text-purple-300 border border-purple-500/40 font-bold text-xs transition-colors cursor-pointer flex items-center gap-1">
+                                <span>🔖</span> <span>Mark for Review</span>
+                            </button>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button id="cbtBtnPrev" onclick="cbtPreviousQuestion()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold text-xs transition-colors cursor-pointer">
+                                &larr; Previous
+                            </button>
+                            <button id="cbtBtnSaveNext" onclick="cbtSaveAndNext()" class="px-5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs shadow-md transition-all active:scale-95 cursor-pointer">
+                                Save &amp; Next &rarr;
+                            </button>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
 
-        <!-- PDF DETAILS & SUMMARY MODAL                -->
-        <!-- ========================================== -->
-        <div id="pdfSummaryModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
-            <div class="bg-white dark:bg-[#131b2e] rounded-3xl border border-neutral-200 dark:border-slate-800 max-w-xl w-full p-6 sm:p-8 shadow-2xl">
-                <div class="flex items-start justify-between gap-4 mb-4">
-                    <div>
-                        <span id="modalPdfTag" class="text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-md bg-blue-50 text-blue-600">SSC Exam</span>
-                        <h3 id="modalPdfTitle" class="text-base sm:text-lg font-black text-neutral-900 dark:text-neutral-100 mt-2">PDF Title</h3>
-                        <div id="modalPdfMeta" class="text-xs text-neutral-500 mt-1">38 Pages &bull; 3.2 MB &bull; October 2026</div>
-                    </div>
-                    <button onclick="closePdfModal()" class="p-1.5 rounded-xl text-neutral-400 hover:text-neutral-600 hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors">✕</button>
+            <!-- Question Palette Sidebar (Right) -->
+            <div id="cbtPaletteDrawer" class="w-full md:w-80 border-t md:border-t-0 md:border-l border-slate-800 bg-[#10172a] p-4 flex flex-col shrink-0">
+                <div class="flex items-center justify-between pb-3 border-b border-slate-800 mb-3">
+                    <h4 class="text-xs font-black text-white uppercase tracking-wider">Question Palette</h4>
+                    <span id="paletteTotalBadge" class="text-[10px] font-bold px-2 py-0.5 rounded bg-blue-600/20 text-blue-300 border border-blue-500/30">50 Questions</span>
                 </div>
 
-                <div class="mb-6">
-                    <h5 class="text-xs font-black text-neutral-700 dark:text-neutral-300 uppercase tracking-wider mb-2">Key Highlights Covered:</h5>
-                    <ul id="modalPdfHighlights" class="space-y-2 text-xs text-neutral-600 dark:text-neutral-400">
-                        <!-- Points -->
+                <!-- Palette Legend -->
+                <div class="grid grid-cols-2 gap-2 text-[10px] text-slate-300 mb-3 pb-3 border-b border-slate-800">
+                    <div class="flex items-center gap-1.5"><span class="w-3.5 h-3.5 rounded bg-emerald-600 shrink-0"></span> Answered</div>
+                    <div class="flex items-center gap-1.5"><span class="w-3.5 h-3.5 rounded bg-purple-600 shrink-0"></span> Marked Review</div>
+                    <div class="flex items-center gap-1.5"><span class="w-3.5 h-3.5 rounded bg-slate-800 border border-slate-700 shrink-0"></span> Not Attempted</div>
+                    <div class="flex items-center gap-1.5"><span class="w-3.5 h-3.5 rounded bg-blue-600 shrink-0"></span> Current</div>
+                </div>
+
+                <!-- 50-Grid Buttons -->
+                <div id="cbtPaletteGrid" class="flex-1 overflow-y-auto grid grid-cols-5 gap-2 content-start pr-1 no-scrollbar mb-4">
+                    <!-- Populated dynamically -->
+                </div>
+
+                <!-- Submit Button -->
+                <button onclick="finishAndEvaluateTest()" class="w-full py-3 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-black text-xs shadow-lg transition-transform active:scale-95 cursor-pointer flex items-center justify-center gap-1.5">
+                    <span>✅ Submit Test &amp; View Result</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- TEST RESULT & SCORECARD MODAL              -->
+    <!-- ========================================== -->
+    <div id="testResultModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4">
+        <div class="bg-white dark:bg-[#131b2e] rounded-3xl border border-neutral-200 dark:border-slate-800 max-w-2xl w-full p-6 sm:p-8 shadow-2xl max-h-[92vh] overflow-y-auto">
+            
+            <div class="text-center pb-6 border-b border-neutral-100 dark:border-slate-800">
+                <span class="text-3xl mb-2 inline-block">🏆</span>
+                <h3 class="text-xl sm:text-2xl font-black text-neutral-900 dark:text-neutral-100">Test Evaluation &amp; Scorecard</h3>
+                <p id="resultTestTitle" class="text-xs text-neutral-500 dark:text-neutral-400 mt-1">SSC Mock Test</p>
+            </div>
+
+            <!-- Score Summary Cards -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 my-6">
+                <div class="p-3.5 rounded-2xl bg-blue-50 dark:bg-slate-900 border border-blue-100 dark:border-slate-800 text-center">
+                    <span class="text-[10px] font-bold text-neutral-400 uppercase">Score</span>
+                    <div id="resultScore" class="text-xl font-black text-blue-600 mt-0.5">0 / 100</div>
+                </div>
+                <div class="p-3.5 rounded-2xl bg-emerald-50 dark:bg-slate-900 border border-emerald-100 dark:border-slate-800 text-center">
+                    <span class="text-[10px] font-bold text-neutral-400 uppercase">Correct</span>
+                    <div id="resultCorrect" class="text-xl font-black text-emerald-600 mt-0.5">0</div>
+                </div>
+                <div class="p-3.5 rounded-2xl bg-rose-50 dark:bg-slate-900 border border-rose-100 dark:border-slate-800 text-center">
+                    <span class="text-[10px] font-bold text-neutral-400 uppercase">Incorrect</span>
+                    <div id="resultWrong" class="text-xl font-black text-rose-600 mt-0.5">0</div>
+                </div>
+                <div class="p-3.5 rounded-2xl bg-purple-50 dark:bg-slate-900 border border-purple-100 dark:border-slate-800 text-center">
+                    <span class="text-[10px] font-bold text-neutral-400 uppercase">Accuracy</span>
+                    <div id="resultAccuracy" class="text-xl font-black text-purple-600 mt-0.5">0%</div>
+                </div>
+            </div>
+
+            <!-- Step by Step Solutions & Explanations -->
+            <div class="mb-6">
+                <h4 class="text-xs font-black uppercase tracking-wider text-neutral-800 dark:text-neutral-200 mb-3">Detailed Solutions &amp; Explanations</h4>
+                <div id="solutionsListContainer" class="space-y-3 max-h-72 overflow-y-auto pr-1">
+                    <!-- Populated dynamically -->
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex items-center justify-between gap-3 pt-4 border-t border-neutral-100 dark:border-slate-800">
+                <button onclick="reAttemptCurrentTest()" class="px-5 py-2.5 rounded-xl border border-neutral-200 dark:border-slate-700 hover:bg-neutral-50 dark:hover:bg-slate-800 text-neutral-800 dark:text-neutral-200 font-extrabold text-xs transition-colors cursor-pointer">
+                    🔄 Re-attempt Test
+                </button>
+                <button onclick="closeResultModal()" class="px-6 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-black text-xs shadow-md transition-all active:scale-95 cursor-pointer">
+                    Done &amp; Exit
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- PDF SUMMARY & HIGHLIGHTS MODAL             -->
+    <!-- ========================================== -->
+    <div id="pdfSummaryModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="bg-white dark:bg-[#131b2e] rounded-3xl border border-neutral-200 dark:border-slate-800 max-w-xl w-full p-6 sm:p-8 shadow-2xl">
+            <div class="flex items-start justify-between gap-4 mb-4 pb-4 border-b border-neutral-100 dark:border-slate-800">
+                <div>
+                    <span id="modalPdfTag" class="text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-950/50 text-blue-600 dark:text-blue-400">PDF Capsule</span>
+                    <h3 id="modalPdfTitle" class="text-base sm:text-lg font-black text-neutral-900 dark:text-neutral-100 mt-2">PDF Title</h3>
+                    <div id="modalPdfMeta" class="text-xs text-neutral-500 dark:text-neutral-400 mt-1">10 Pages &bull; 34 KB</div>
+                </div>
+                <button onclick="closePdfModal()" class="p-1.5 rounded-xl text-neutral-400 hover:text-neutral-600 hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors cursor-pointer text-lg">✕</button>
+            </div>
+
+            <div class="space-y-4 mb-6">
+                <div>
+                    <h5 class="text-xs font-black text-neutral-800 dark:text-neutral-200 uppercase tracking-wider mb-2">Included Chapters &amp; Highlights:</h5>
+                    <ul id="modalPdfHighlights" class="space-y-2 text-xs text-neutral-600 dark:text-neutral-300">
+                        <!-- Populated dynamically -->
                     </ul>
                 </div>
+            </div>
 
-                <div class="flex items-center justify-end gap-2 pt-4 border-t border-neutral-100 dark:border-slate-800">
-                    <button onclick="closePdfModal()" class="px-4 py-2 rounded-xl text-neutral-600 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-slate-800 font-bold text-xs transition-colors">Close</button>
-                    <a id="modalDownloadLink" href="#" target="_blank" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs shadow-md transition-colors flex items-center gap-1.5">
-                        <span>📥</span>
-                        <span>Download Complete PDF</span>
-                    </a>
-                </div>
+            <div class="flex items-center justify-between gap-3 pt-4 border-t border-neutral-100 dark:border-slate-800">
+                <button onclick="closePdfModal()" class="px-4 py-2 rounded-xl border border-neutral-200 dark:border-slate-700 hover:bg-neutral-50 dark:hover:bg-slate-800 text-neutral-700 dark:text-neutral-300 font-bold text-xs transition-colors cursor-pointer">
+                    Close
+                </button>
+                <a id="modalDownloadLink" href="#" target="_blank" download class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-black text-xs shadow-md transition-all flex items-center gap-1.5 active:scale-95">
+                    <span>📥</span>
+                    <span>Download PDF Now</span>
+                </a>
             </div>
         </div>
+    </div>
 
-    </main>
+    <!-- ========================================== -->
+    <!-- SYLLABUS DETAILS & SCHEME MODAL            -->
+    <!-- ========================================== -->
+    <div id="syllabusDetailModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="bg-white dark:bg-[#131b2e] rounded-3xl border border-neutral-200 dark:border-slate-800 max-w-2xl w-full p-6 sm:p-8 shadow-2xl max-h-[90vh] overflow-y-auto">
+            <div class="flex items-start justify-between gap-4 mb-4 pb-4 border-b border-neutral-100 dark:border-slate-800">
+                <div>
+                    <span id="modalSylCat" class="text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-md bg-indigo-50 dark:bg-indigo-950/50 text-indigo-600 dark:text-indigo-400">SSC Exam</span>
+                    <h3 id="modalSylTitle" class="text-base sm:text-xl font-black text-neutral-900 dark:text-neutral-100 mt-2">Syllabus Title</h3>
+                    <div id="modalSylMeta" class="text-xs text-neutral-500 dark:text-neutral-400 mt-1">Official Selection Scheme 2026 &bull; Verified RozgarOne Framework</div>
+                </div>
+                <button onclick="closeSyllabusModal()" class="p-1.5 rounded-xl text-neutral-400 hover:text-neutral-600 hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors cursor-pointer text-lg">✕</button>
+            </div>
+
+            <div class="space-y-4 mb-6">
+                <div class="p-4 rounded-2xl bg-blue-50/50 dark:bg-slate-900/50 border border-blue-100 dark:border-slate-800">
+                    <span class="text-[10px] font-black uppercase text-blue-600 dark:text-blue-400 tracking-wider">🎯 Examination Scheme &amp; Pattern:</span>
+                    <p id="modalSylPattern" class="text-xs sm:text-sm font-bold text-neutral-800 dark:text-neutral-200 mt-1">Tier-1 CBT (100 Questions, 200 Marks) + Tier-2 Written Exam &amp; Skill Assessment</p>
+                </div>
+
+                <div>
+                    <h5 class="text-xs font-black text-neutral-800 dark:text-neutral-200 uppercase tracking-wider mb-2">Core Subject Topics &amp; Curriculum:</h5>
+                    <div id="modalSylSubjects" class="space-y-2 text-xs">
+                        <!-- Populated dynamically -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center justify-between gap-3 pt-4 border-t border-neutral-100 dark:border-slate-800">
+                <button onclick="window.print()" class="px-4 py-2 rounded-xl border border-neutral-200 dark:border-slate-700 hover:bg-neutral-50 dark:hover:bg-slate-800 text-neutral-700 dark:text-neutral-300 font-bold text-xs transition-colors flex items-center gap-1.5 cursor-pointer">
+                    <span>🖨️</span> <span>Print Syllabus</span>
+                </button>
+                <a id="modalSylOfficialLink" href="https://ssc.gov.in" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-black text-xs shadow-md transition-all flex items-center gap-1.5 active:scale-95">
+                    <span>🌐</span>
+                    <span>Official Portal</span>
+                </a>
+            </div>
+        </div>
+    </div>
 
     <!-- Footer -->
-    <footer class="bg-white border-t border-neutral-200 py-8 px-4 text-center text-xs text-neutral-500 mt-auto">
-        <div class="max-w-4xl mx-auto space-y-2">
-            <div class="flex items-center justify-center gap-4 font-semibold text-neutral-600">
-                <a href="index.html" class="hover:text-blue-600">Home</a>
-                <a href="prep.html" class="hover:text-blue-600 text-blue-600">Prep Zone</a>
-                <a href="news.html" class="hover:text-blue-600">Newspaper</a>
-                <a href="tools.html" class="hover:text-blue-600">Tools</a>
-                <a href="faq.html" class="hover:text-blue-600">FAQ</a>
-                <a href="https://t.me/rozgarone" target="_blank" class="text-[#0088cc] font-bold">Telegram</a>
+    <footer class="border-t border-neutral-200 bg-white py-8 mt-auto">
+        <div class="max-w-[1400px] mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
+            <div>
+                <strong class="font-bold text-neutral-800">RozgarOne</strong> &mdash; Latest Govt Jobs, Admit Cards, Results &amp; Free Exam Prep.
             </div>
-            <p>&copy; 2026 RozgarOne. All educational study material & test series provided for student welfare and competitive preparation.</p>
+            <div class="flex flex-wrap items-center gap-3 sm:gap-4 font-medium">
+                <a href="index.html" class="hover:text-blue-600">Home</a>
+                <a href="prep.html" class="hover:text-blue-600 text-blue-600 font-bold">Prep Zone</a>
+                <a href="admit-card.html" class="hover:text-blue-600">Admit Card</a>
+                <a href="results.html" class="hover:text-blue-600">Results</a>
+                <a href="answer-key.html" class="hover:text-blue-600">Answer Key</a>
+                <a href="news.html" class="hover:text-blue-600">Newspaper</a>
+                <a href="https://t.me/rozgarone" target="_blank" rel="noopener noreferrer" class="text-[#0088cc] hover:underline font-bold flex items-center gap-1">✈️ Telegram Channel</a>
+            </div>
         </div>
     </footer>
 
-    <!-- Logic Controller Script -->
+    <!-- App Prep Logic -->
     <script>
-        let currentPrepTab = 'math';
+let currentPrepTab = 'tests';
         let currentPdfFilter = 'all';
+        let currentTestFilter = 'all';
+
+        // CBT State
+        let activeTest = null;
+        let currentQIndex = 0;
+        let userResponses = {}; // { qIndex: selectedOptionIndex }
+        let reviewFlags = {}; // { qIndex: true/false }
+        let timerInterval = null;
+        let secondsRemaining = 0;
 
         document.addEventListener('DOMContentLoaded', function () {
             const urlParams = new URLSearchParams(window.location.search);
             const tabParam = urlParams.get('tab') || localStorage.getItem('openPrepTab');
+            renderTests();
             renderPdfs();
             if (tabParam === 'syllabus') {
                 switchPrepTab('syllabus');
@@ -434,78 +552,375 @@
             } else if (tabParam === 'pdfs') {
                 switchPrepTab('pdfs');
                 localStorage.removeItem('openPrepTab');
-            } else {
+            } else if (tabParam === 'math' || tabParam === 'tables' || tabParam === 'cubes') {
                 switchPrepTab('math');
                 if (tabParam === 'tables' || tabParam === 'cubes') switchMathSubTab(tabParam);
                 localStorage.removeItem('openPrepTab');
+            } else {
+                switchPrepTab('tests');
             }
         });
 
-                // Tab Switching (Math, PDFs, Syllabus)
+        // Tab Switching (Tests, PDFs, Math, Syllabus)
         let currentMathSubTab = 'cubes';
 
         function switchPrepTab(tab) {
             currentPrepTab = tab;
-            const btnMath = document.getElementById('tabBtnMath');
+            const btnTests = document.getElementById('tabBtnTests');
             const btnPdfs = document.getElementById('tabBtnPdfs');
+            const btnMath = document.getElementById('tabBtnMath');
             const btnSyllabus = document.getElementById('tabBtnSyllabus');
 
-            const secMath = document.getElementById('sectionMath');
+            const secTests = document.getElementById('sectionTests');
             const secPdfs = document.getElementById('sectionPdfs');
+            const secMath = document.getElementById('sectionMath');
             const secSyllabus = document.getElementById('sectionSyllabus');
 
-            // Reset buttons
             const activeStyle = "px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 bg-white text-blue-950 shadow-md cursor-pointer";
             const inactiveStyle = "px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 text-white/80 hover:text-white hover:bg-white/10 cursor-pointer";
 
-            if (btnMath) btnMath.className = tab === 'math' ? activeStyle : inactiveStyle;
+            if (btnTests) btnTests.className = tab === 'tests' ? activeStyle : inactiveStyle;
             if (btnPdfs) btnPdfs.className = tab === 'pdfs' ? activeStyle : inactiveStyle;
+            if (btnMath) btnMath.className = tab === 'math' ? activeStyle : inactiveStyle;
             if (btnSyllabus) btnSyllabus.className = tab === 'syllabus' ? activeStyle : inactiveStyle;
 
-            if (secMath) secMath.classList.toggle('hidden', tab !== 'math');
+            if (secTests) secTests.classList.toggle('hidden', tab !== 'tests');
             if (secPdfs) secPdfs.classList.toggle('hidden', tab !== 'pdfs');
+            if (secMath) secMath.classList.toggle('hidden', tab !== 'math');
             if (secSyllabus) secSyllabus.classList.toggle('hidden', tab !== 'syllabus');
 
-            if (tab === 'math') {
-                renderMathSubTab(currentMathSubTab);
-            }
-            if (tab === 'syllabus') {
-                renderSyllabus();
-            }
-            if (tab === 'pdfs') {
-                renderPdfs();
-            }
+            if (tab === 'tests') renderTests();
+            if (tab === 'pdfs') renderPdfs();
+            if (tab === 'math') renderMathSubTab(currentMathSubTab);
+            if (tab === 'syllabus') renderSyllabus();
         }
 
-        // Syllabus Functions
-        let currentSylCat = 'all';
+        // Render Mock Tests
+        function renderTests() {
+            const container = document.getElementById('testsGridContainer');
+            if (!container) return;
+            const tests = (window.ROZGAR_PREP_DATA && window.ROZGAR_PREP_DATA.mock_tests) ? window.ROZGAR_PREP_DATA.mock_tests : [];
 
-        function filterSyllabus(cat) {
-            currentSylCat = cat;
-            document.querySelectorAll('.syl-filter-btn').forEach(btn => {
-                if (btn.dataset.cat === cat) {
-                    btn.className = "syl-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap";
+            const filtered = tests.filter(t => currentTestFilter === 'all' || t.category === currentTestFilter);
+
+            container.innerHTML = filtered.map(t => `
+                <div class="bg-white dark:bg-[#131b2e] border border-neutral-200 dark:border-slate-800 rounded-3xl p-5 sm:p-6 flex flex-col justify-between hover:shadow-lg transition-all group">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 text-emerald-600 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-900/50">${t.category} CBT Mock</span>
+                            <span class="text-[11px] font-bold text-neutral-400">🔥 ${t.attempts}+ Candidates Attempted</span>
+                        </div>
+                        <h3 class="text-base sm:text-lg font-black text-neutral-900 dark:text-neutral-100 leading-snug mb-3">
+                            ${t.title}
+                        </h3>
+                        
+                        <div class="grid grid-cols-3 gap-2 p-3 rounded-2xl bg-neutral-50 dark:bg-slate-900/60 border border-neutral-100 dark:border-slate-800 text-center mb-5">
+                            <div>
+                                <span class="text-[9px] font-bold text-neutral-400 uppercase">Questions</span>
+                                <div class="text-sm font-black text-neutral-900 dark:text-neutral-100">${t.questions.length} MCQs</div>
+                            </div>
+                            <div>
+                                <span class="text-[9px] font-bold text-neutral-400 uppercase">Duration</span>
+                                <div class="text-sm font-black text-blue-600">${t.duration_minutes} Mins</div>
+                            </div>
+                            <div>
+                                <span class="text-[9px] font-bold text-neutral-400 uppercase">Max Marks</span>
+                                <div class="text-sm font-black text-emerald-600">${t.total_marks} Marks</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between gap-2">
+                        <span class="text-[11px] font-bold text-neutral-400">Marking: +${t.marks_per_question}, -${t.negative_marking}</span>
+                        <button onclick="startCbtMockTest('${t.id}')" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-black text-xs shadow-md transition-all active:scale-95 flex items-center gap-1.5 cursor-pointer">
+                            <span>🚀</span>
+                            <span>Start Free CBT Test</span>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function filterTests(cat) {
+            currentTestFilter = cat;
+            document.querySelectorAll('.test-filter-btn').forEach(btn => {
+                if (btn.dataset.filter === cat) {
+                    btn.className = "test-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap cursor-pointer";
                 } else {
-                    btn.className = "syl-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap";
+                    btn.className = "test-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer";
                 }
             });
-            renderSyllabus();
+            renderTests();
         }
 
-        function renderSyllabus() {
-            const container = document.getElementById('syllabusGridContainer');
+        // CBT Mock Engine
+        function startCbtMockTest(testId) {
+            const tests = (window.ROZGAR_PREP_DATA && window.ROZGAR_PREP_DATA.mock_tests) ? window.ROZGAR_PREP_DATA.mock_tests : [];
+            activeTest = tests.find(t => t.id === testId);
+            if (!activeTest) return;
+
+            currentQIndex = 0;
+            userResponses = {};
+            reviewFlags = {};
+            secondsRemaining = activeTest.duration_minutes * 60;
+
+            document.getElementById('cbtExamTitle').innerText = activeTest.title;
+            document.getElementById('cbtExamContainer').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+
+            startTimer();
+            renderCbtQuestion();
+            renderPalette();
+        }
+
+        function startTimer() {
+            if (timerInterval) clearInterval(timerInterval);
+            updateTimerDisplay();
+
+            timerInterval = setInterval(() => {
+                secondsRemaining--;
+                updateTimerDisplay();
+
+                if (secondsRemaining <= 0) {
+                    clearInterval(timerInterval);
+                    alert('Time is up! Your mock test is being submitted automatically.');
+                    finishAndEvaluateTest();
+                }
+            }, 1000);
+        }
+
+        function updateTimerDisplay() {
+            const m = Math.floor(secondsRemaining / 60);
+            const s = secondsRemaining % 60;
+            const str = `${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+            const display = document.getElementById('cbtTimerDisplay');
+            if (display) {
+                display.innerText = str;
+                if (secondsRemaining < 120) {
+                    display.className = "text-rose-400 animate-pulse font-mono font-black";
+                }
+            }
+        }
+
+        function renderCbtQuestion() {
+            const q = activeTest.questions[currentQIndex];
+            if (!q) return;
+
+            document.getElementById('cbtQuestionNumberBadge').innerText = `Question ${currentQIndex + 1} of ${activeTest.questions.length}`;
+            const badge = document.getElementById('mobilePaletteBadge'); if (badge) badge.innerText = `${currentQIndex + 1}/${activeTest.questions.length}`;
+            document.getElementById('cbtQuestionText').innerText = q.q;
+
+            const selectedOption = userResponses[currentQIndex];
+
+            const optContainer = document.getElementById('cbtOptionsContainer');
+            optContainer.innerHTML = q.options.map((opt, idx) => {
+                const isSelected = selectedOption === idx;
+                const letter = ['A', 'B', 'C', 'D'][idx];
+                return `
+                <div onclick="selectCbtOption(${idx})" class="p-3.5 sm:p-4 rounded-2xl border ${isSelected ? 'border-blue-500 bg-blue-950/60 ring-2 ring-blue-500/50' : 'border-slate-800 bg-[#162032] hover:border-slate-700'} flex items-start gap-3 cursor-pointer transition-all">
+                    <div class="w-6 h-6 rounded-lg ${isSelected ? 'bg-blue-600 text-white' : 'bg-slate-800 text-slate-400'} font-black text-xs flex items-center justify-center shrink-0 mt-0.5">
+                        ${letter}
+                    </div>
+                    <span class="text-xs sm:text-sm font-medium ${isSelected ? 'text-white font-bold' : 'text-slate-300'} leading-relaxed">${opt}</span>
+                </div>
+                `;
+            }).join('');
+
+            // Toggle prev button disable
+            const btnPrev = document.getElementById('cbtBtnPrev');
+            if (btnPrev) {
+                btnPrev.disabled = currentQIndex === 0;
+                btnPrev.className = currentQIndex === 0 ? "px-3 sm:px-3.5 py-2 rounded-xl bg-slate-800 text-slate-600 font-bold text-xs opacity-50 cursor-not-allowed" : "px-3 sm:px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold text-xs transition-colors cursor-pointer";
+            }
+        }
+
+        function selectCbtOption(idx) {
+            userResponses[currentQIndex] = idx;
+            renderCbtQuestion();
+            renderPalette();
+        }
+
+        function clearCurrentResponse() {
+            delete userResponses[currentQIndex];
+            renderCbtQuestion();
+            renderPalette();
+        }
+
+        function markForReviewAndNext() {
+            reviewFlags[currentQIndex] = true;
+            renderPalette();
+            navigateQuestion(1);
+        }
+
+        function navigateQuestion(delta) {
+            const nextIndex = currentQIndex + delta;
+            if (nextIndex >= 0 && nextIndex < activeTest.questions.length) {
+                currentQIndex = nextIndex;
+                renderCbtQuestion();
+                renderPalette();
+            }
+        }
+
+        function jumpToQuestion(idx) {
+            currentQIndex = idx;
+            renderCbtQuestion();
+            renderPalette();
+            toggleMobilePalette(false);
+        }
+
+        function renderPalette() {
+            const grid = document.getElementById('cbtPaletteGrid');
+            if (!grid) return;
+            const total = activeTest.questions.length;
+            document.getElementById('paletteTotalBadge').innerText = total;
+
+            grid.innerHTML = activeTest.questions.map((_, idx) => {
+                const isCurrent = currentQIndex === idx;
+                const isAnswered = userResponses.hasOwnProperty(idx);
+                const isReview = reviewFlags[idx];
+
+                let bgClass = "bg-slate-800 text-slate-400";
+                if (isReview) {
+                    bgClass = "bg-purple-600 text-white";
+                } else if (isAnswered) {
+                    bgClass = "bg-emerald-600 text-white";
+                }
+
+                const ringClass = isCurrent ? "ring-2 ring-blue-400 font-black scale-105" : "";
+
+                return `
+                <button onclick="jumpToQuestion(${idx})" class="w-9 h-9 rounded-xl ${bgClass} ${ringClass} font-bold text-xs flex items-center justify-center transition-all cursor-pointer">
+                    ${idx + 1}
+                </button>
+                `;
+            }).join('');
+        }
+
+        function toggleMobilePalette(show) {
+            const drawer = document.getElementById('cbtPaletteDrawer');
+            if (show !== undefined) {
+                if (show) drawer.classList.remove('hidden');
+                else drawer.classList.add('hidden');
+            } else {
+                drawer.classList.toggle('hidden');
+            }
+        }
+
+        function promptSubmitTest() {
+            const total = activeTest.questions.length;
+            const answered = Object.keys(userResponses).length;
+            const remaining = total - answered;
+
+            const confirmMsg = `Exam Summary:
+
+• Answered: ${answered} / ${total}
+• Unanswered: ${remaining}
+
+Are you sure you want to finalize and submit the test?`;
+            if (confirm(confirmMsg)) {
+                finishAndEvaluateTest();
+            }
+        }
+
+        function finishAndEvaluateTest() {
+            if (timerInterval) clearInterval(timerInterval);
+
+            let correctCount = 0;
+            let wrongCount = 0;
+
+            activeTest.questions.forEach((q, idx) => {
+                if (userResponses.hasOwnProperty(idx)) {
+                    if (userResponses[idx] === q.ans) {
+                        correctCount++;
+                    } else {
+                        wrongCount++;
+                    }
+                }
+            });
+
+            const marksPositive = correctCount * (activeTest.marks_per_question || 2);
+            const marksNegative = wrongCount * (activeTest.negative_marking || 0.5);
+            const netScore = Math.max(0, marksPositive - marksNegative);
+            const attemptedTotal = correctCount + wrongCount;
+            const accuracy = attemptedTotal > 0 ? Math.round((correctCount / attemptedTotal) * 100) : 0;
+
+            document.getElementById('resultScore').innerText = `${netScore.toFixed(1)} / ${activeTest.total_marks}`;
+            document.getElementById('resultAccuracy').innerText = `${accuracy}%`;
+            document.getElementById('resultCorrect').innerText = correctCount;
+            document.getElementById('resultWrong').innerText = wrongCount;
+
+            const solContainer = document.getElementById('solutionsListContainer');
+            solContainer.innerHTML = activeTest.questions.map((q, idx) => {
+                const userChoice = userResponses[idx];
+                const isCorrect = userChoice === q.ans;
+                const isSkipped = userChoice === undefined;
+
+                let statusBadge = '';
+                if (isSkipped) {
+                    statusBadge = '<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-neutral-100 dark:bg-slate-800 text-neutral-500">Skipped</span>';
+                } else if (isCorrect) {
+                    statusBadge = '<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-100 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400">Correct (+2.0)</span>';
+                } else {
+                    statusBadge = '<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-rose-100 dark:bg-rose-950/60 text-rose-600 dark:text-rose-400">Incorrect (-0.5)</span>';
+                }
+
+                return `
+                <div class="p-3.5 rounded-2xl border ${isCorrect ? 'border-emerald-200 dark:border-emerald-900/60 bg-emerald-50/20' : (isSkipped ? 'border-neutral-200 dark:border-slate-800' : 'border-rose-200 dark:border-rose-900/60 bg-rose-50/20')}">
+                    <div class="flex items-center justify-between mb-1.5">
+                        <span class="text-xs font-black text-neutral-800 dark:text-neutral-200">Q${idx + 1}.</span>
+                        ${statusBadge}
+                    </div>
+                    <p class="text-xs font-bold text-neutral-800 dark:text-neutral-200 mb-2">${q.q}</p>
+                    <div class="text-[11px] space-y-1 mb-2">
+                        <div class="text-neutral-600 dark:text-neutral-400">Your Answer: <strong class="${isCorrect ? 'text-emerald-600' : (isSkipped ? 'text-neutral-500' : 'text-rose-600')}">${isSkipped ? 'Not Attempted' : q.options[userChoice]}</strong></div>
+                        <div class="text-emerald-600 dark:text-emerald-400 font-bold">Correct Answer: <strong>${q.options[q.ans]}</strong></div>
+                    </div>
+                    ${q.explanation ? `<div class="p-2 rounded-xl bg-blue-50/50 dark:bg-slate-900/50 text-[11px] text-blue-900 dark:text-blue-300 font-medium">💡 <strong>Explanation:</strong> ${q.explanation}</div>` : ''}
+                </div>
+                `;
+            }).join('');
+
+            document.getElementById('cbtExamContainer').classList.add('hidden');
+            document.getElementById('testResultModal').classList.remove('hidden');
+        }
+
+        function reAttemptCurrentTest() {
+            document.getElementById('testResultModal').classList.add('hidden');
+            if (activeTest) {
+                startCbtMockTest(activeTest.id);
+            }
+        }
+
+        function closeResultModal() {
+            document.getElementById('testResultModal').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+            switchPrepTab('tests');
+        }
+
+        // Render PDFs
+        function renderPdfs() {
+            const container = document.getElementById('pdfGridContainer');
             if (!container) return;
-            const data = (window.ROZGAR_SYLLABUS && window.ROZGAR_SYLLABUS.syllabus) ? window.ROZGAR_SYLLABUS.syllabus : [];
-            const query = (document.getElementById('sylSearchInput')?.value || '').toLowerCase();
+            const data = (window.ROZGAR_PREP_DATA && window.ROZGAR_PREP_DATA.pdfs) ? window.ROZGAR_PREP_DATA.pdfs : [];
+            const query = (document.getElementById('pdfSearchInput')?.value || '').toLowerCase();
 
             const filtered = data.filter(item => {
-                const matchCat = currentSylCat === 'all' || item.category === currentSylCat;
-                const matchQuery = !query || item.title.toLowerCase().includes(query);
-                return matchCat && matchQuery;
+                const itemCat = (item.category || '').toLowerCase();
+                const itemTitle = (item.title || '').toLowerCase();
+                const itemTags = (item.tags || []).map(t => t.toLowerCase());
+
+                let matchCategory = true;
+                if (currentPdfFilter !== 'all') {
+                    const filterLow = currentPdfFilter.toLowerCase();
+                    matchCategory = itemCat.includes(filterLow) || itemTitle.includes(filterLow) || itemTags.some(t => t.includes(filterLow));
+                }
+
+                const matchQuery = !query || itemTitle.includes(query) || itemTags.some(t => t.includes(query));
+                return matchCategory && matchQuery;
             });
 
             if (filtered.length === 0) {
-                container.innerHTML = '<div class="col-span-full py-12 text-center text-xs text-neutral-400">No syllabus entries found matching your filter.</div>';
+                container.innerHTML = '<div class="col-span-full py-12 text-center text-xs text-neutral-400">No PDFs found matching your search.</div>';
                 return;
             }
 
@@ -513,31 +928,69 @@
                 <div class="bg-white dark:bg-[#131b2e] border border-neutral-200 dark:border-slate-800 rounded-3xl p-5 sm:p-6 flex flex-col justify-between hover:shadow-lg transition-all group">
                     <div>
                         <div class="flex items-center justify-between gap-2 mb-3">
-                            <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-950/50 text-indigo-600 dark:text-indigo-400 border border-indigo-100 dark:border-indigo-900/50">${item.category} Exam</span>
-                            <span class="text-[11px] font-bold text-neutral-400">${item.posts_covered || 'Official Scheme'}</span>
+                            <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-lg bg-blue-50 dark:bg-blue-950/50 text-blue-600 dark:text-blue-400 border border-blue-100 dark:border-blue-900/50">${item.category} Special</span>
+                            <span class="text-[11px] font-bold text-neutral-400 flex items-center gap-1"><span>📥</span> ${item.downloads}+ Downloads</span>
                         </div>
                         <h3 class="text-base sm:text-lg font-black text-neutral-900 dark:text-neutral-100 group-hover:text-blue-600 transition-colors leading-snug mb-3">
                             ${item.title}
                         </h3>
-                        <div class="p-3 rounded-2xl bg-neutral-50 dark:bg-slate-900/60 border border-neutral-100 dark:border-slate-800 mb-4">
-                            <span class="text-[10px] font-black uppercase text-blue-600 dark:text-blue-400 tracking-wider">Exam Pattern:</span>
-                            <p class="text-xs font-bold text-neutral-800 dark:text-neutral-200 mt-0.5">${item.exam_pattern || 'Tier-1 CBT & Written Test'}</p>
-                        </div>
-                        <div class="flex flex-wrap gap-1.5 mb-4">
-                            ${(item.subjects || []).map(s => `<span class="text-[10px] font-bold px-2 py-0.5 rounded-md bg-neutral-100 dark:bg-slate-800 text-neutral-600 dark:text-neutral-300">${s}</span>`).join('')}
-                        </div>
+                        <ul class="space-y-1.5 mb-5 text-xs text-neutral-600 dark:text-neutral-400">
+                            ${(item.highlights || []).slice(0, 3).map(h => `<li class="flex items-start gap-2"><span class="text-emerald-500 font-bold">✓</span> <span class="line-clamp-1">${h}</span></li>`).join('')}
+                        </ul>
                     </div>
-                    <div class="pt-4 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between gap-2">
-                        <span class="text-[11px] font-semibold text-neutral-400">📄 ${item.pages || 'Official PDF'}</span>
-                        <button onclick="openSyllabusModal('${item.slug}')" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs shadow-xs transition-all flex items-center gap-1 active:scale-95 cursor-pointer">
-                            <span>📖</span>
-                            <span>View Scheme</span>
-                        </button>
+
+                    <div class="pt-4 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between gap-3">
+                        <div class="text-[11px] font-semibold text-neutral-400">
+                            <span>📄 ${item.pages} Pages</span> &bull; <span>${item.file_size}</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button onclick="openPdfModal('${item.id}')" class="px-3 py-1.5 rounded-xl text-neutral-600 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-slate-800 font-bold text-xs transition-colors cursor-pointer">
+                                👁️ Details
+                            </button>
+                            <a href="${item.pdf_url}" target="_blank" download class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs shadow-xs transition-all flex items-center gap-1 active:scale-95">
+                                <span>📥</span>
+                                <span>Download PDF</span>
+                            </a>
+                        </div>
                     </div>
                 </div>
             `).join('');
         }
 
+        function filterPdfs(cat) {
+            currentPdfFilter = cat;
+            document.querySelectorAll('.pdf-filter-btn').forEach(btn => {
+                if (btn.dataset.filter === cat) {
+                    btn.className = "pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap cursor-pointer";
+                } else {
+                    btn.className = "pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer";
+                }
+            });
+            renderPdfs();
+        }
+
+        function handlePdfSearch() {
+            renderPdfs();
+        }
+
+        function openPdfModal(id) {
+            const data = (window.ROZGAR_PREP_DATA && window.ROZGAR_PREP_DATA.pdfs) ? window.ROZGAR_PREP_DATA.pdfs : [];
+            const item = data.find(p => p.id === id);
+            if (!item) return;
+
+            document.getElementById('modalPdfTag').innerText = item.category + ' Special PDF';
+            document.getElementById('modalPdfTitle').innerText = item.title;
+            document.getElementById('modalPdfMeta').innerText = `${item.pages} Pages • ${item.file_size} • ${item.date}`;
+            document.getElementById('modalPdfHighlights').innerHTML = (item.highlights || []).map(h => `<li class="flex items-start gap-2"><span class="text-emerald-500 font-bold">✓</span> <span>${h}</span></li>`).join('');
+            document.getElementById('modalDownloadLink').href = item.pdf_url;
+            document.getElementById('pdfSummaryModal').classList.remove('hidden');
+        }
+
+        function closePdfModal() {
+            document.getElementById('pdfSummaryModal').classList.add('hidden');
+        }
+
+        // Speed Maths Sub-Tabs
         function switchMathSubTab(sub) {
             currentMathSubTab = sub;
             document.querySelectorAll('.math-sub-tab').forEach(btn => {
@@ -645,32 +1098,35 @@
             }
         }
 
-        // Render PDFs
-        function renderPdfs() {
-            const container = document.getElementById('pdfGridContainer');
+        // Syllabus Functions
+        let currentSylCat = 'all';
+
+        function filterSyllabus(cat) {
+            currentSylCat = cat;
+            document.querySelectorAll('.syl-filter-btn').forEach(btn => {
+                if (btn.dataset.cat === cat) {
+                    btn.className = "syl-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap cursor-pointer";
+                } else {
+                    btn.className = "syl-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer";
+                }
+            });
+            renderSyllabus();
+        }
+
+        function renderSyllabus() {
+            const container = document.getElementById('syllabusGridContainer');
             if (!container) return;
-            const data = (window.ROZGAR_PREP_DATA && window.ROZGAR_PREP_DATA.pdfs) ? window.ROZGAR_PREP_DATA.pdfs : [];
-            const query = (document.getElementById('pdfSearchInput')?.value || '').toLowerCase();
+            const data = (window.ROZGAR_SYLLABUS && window.ROZGAR_SYLLABUS.syllabus) ? window.ROZGAR_SYLLABUS.syllabus : [];
+            const query = (document.getElementById('sylSearchInput')?.value || '').toLowerCase();
 
             const filtered = data.filter(item => {
-                const itemTitle = item.title.toLowerCase();
-                const itemTags = (item.tags || []).map(t => t.toLowerCase());
-                
-                let matchCategory = true;
-                if (currentPdfFilter === 'tables') {
-                    matchCategory = itemTitle.includes('table') || itemTags.some(t => t.includes('table'));
-                } else if (currentPdfFilter === 'cubes') {
-                    matchCategory = itemTitle.includes('cube') || itemTags.some(t => t.includes('cube'));
-                } else if (currentPdfFilter === 'chart') {
-                    matchCategory = itemTitle.includes('chart') || itemTitle.includes('master');
-                }
-
-                const matchQuery = !query || itemTitle.includes(query) || itemTags.some(t => t.includes(query));
-                return matchCategory && matchQuery;
+                const matchCat = currentSylCat === 'all' || item.category === currentSylCat;
+                const matchQuery = !query || item.title.toLowerCase().includes(query);
+                return matchCat && matchQuery;
             });
 
             if (filtered.length === 0) {
-                container.innerHTML = '<div class="col-span-full py-12 text-center text-xs text-neutral-400">No calculation PDFs found matching your search.</div>';
+                container.innerHTML = '<div class="col-span-full py-12 text-center text-xs text-neutral-400">No syllabus entries found matching your filter.</div>';
                 return;
             }
 
@@ -678,65 +1134,31 @@
                 <div class="bg-white dark:bg-[#131b2e] border border-neutral-200 dark:border-slate-800 rounded-3xl p-5 sm:p-6 flex flex-col justify-between hover:shadow-lg transition-all group">
                     <div>
                         <div class="flex items-center justify-between gap-2 mb-3">
-                            <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-lg bg-blue-50 dark:bg-blue-950/50 text-blue-600 dark:text-blue-400 border border-blue-100 dark:border-blue-900/50">${item.category} Special</span>
-                            <span class="text-[11px] font-bold text-neutral-400 flex items-center gap-1"><span>📥</span> ${item.downloads}+ Downloads</span>
+                            <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-950/50 text-indigo-600 dark:text-indigo-400 border border-indigo-100 dark:border-indigo-900/50">${item.category} Exam</span>
+                            <span class="text-[11px] font-bold text-neutral-400">${item.posts_covered || 'Official Scheme'}</span>
                         </div>
                         <h3 class="text-base sm:text-lg font-black text-neutral-900 dark:text-neutral-100 group-hover:text-blue-600 transition-colors leading-snug mb-3">
                             ${item.title}
                         </h3>
-                        <ul class="space-y-1.5 mb-5 text-xs text-neutral-600 dark:text-neutral-400">
-                            ${(item.highlights || []).slice(0, 3).map(h => `<li class="flex items-start gap-2"><span class="text-emerald-500 font-bold">✓</span> <span class="line-clamp-1">${h}</span></li>`).join('')}
-                        </ul>
+                        <div class="p-3 rounded-2xl bg-neutral-50 dark:bg-slate-900/60 border border-neutral-100 dark:border-slate-800 mb-4">
+                            <span class="text-[10px] font-black uppercase text-blue-600 dark:text-blue-400 tracking-wider">Exam Pattern:</span>
+                            <p class="text-xs font-bold text-neutral-800 dark:text-neutral-200 mt-0.5">${item.pattern || 'Tier-1 CBT & Written Test'}</p>
+                        </div>
+                        <div class="flex flex-wrap gap-1.5 mb-4">
+                            ${(item.subjects || []).map(s => `<span class="text-[10px] font-bold px-2 py-0.5 rounded-md bg-neutral-100 dark:bg-slate-800 text-neutral-600 dark:text-neutral-300">${s}</span>`).join('')}
+                        </div>
                     </div>
-
-                    <div class="pt-4 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between gap-3">
-                        <div class="text-[11px] font-semibold text-neutral-400">
-                            <span>📄 ${item.pages} Pages</span> &bull; <span>${item.file_size}</span>
-                        </div>
-                        <div class="flex items-center gap-2">
-                            <button onclick="openPdfModal('${item.id}')" class="px-3 py-1.5 rounded-xl text-neutral-600 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-slate-800 font-bold text-xs transition-colors cursor-pointer">
-                                👁️ Details
-                            </button>
-                            <a href="${item.pdf_url}" target="_blank" download class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs shadow-xs transition-all flex items-center gap-1 active:scale-95">
-                                <span>📥</span>
-                                <span>Download PDF</span>
-                            </a>
-                        </div>
+                    <div class="pt-4 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between gap-2">
+                        <span class="text-[11px] font-semibold text-neutral-400">📄 Official Scheme PDF</span>
+                        <button onclick="openSyllabusModal('${item.slug}')" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs shadow-xs transition-all flex items-center gap-1 active:scale-95 cursor-pointer">
+                            <span>📖</span>
+                            <span>View Scheme</span>
+                        </button>
                     </div>
                 </div>
             `).join('');
         }
 
-        function filterPdfs(cat) {
-            currentPdfFilter = cat;
-            document.querySelectorAll('.pdf-filter-btn').forEach(btn => {
-                if (btn.dataset.filter === cat) {
-                    btn.className = "pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap cursor-pointer";
-                } else {
-                    btn.className = "pdf-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white text-neutral-600 border border-neutral-200 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer";
-                }
-            });
-            renderPdfs();
-        }
-
-        function handlePdfSearch() {
-            renderPdfs();
-        }
-
-        function openPdfModal(id) {
-            const data = (window.ROZGAR_PREP_DATA && window.ROZGAR_PREP_DATA.pdfs) ? window.ROZGAR_PREP_DATA.pdfs : [];
-            const item = data.find(p => p.id === id);
-            if (!item) return;
-
-            document.getElementById('modalPdfTag').innerText = item.category + ' Special PDF';
-            document.getElementById('modalPdfTitle').innerText = item.title;
-            document.getElementById('modalPdfMeta').innerText = `${item.pages} Pages • ${item.file_size} • ${item.date}`;
-            document.getElementById('modalPdfHighlights').innerHTML = (item.highlights || []).map(h => `<li class="flex items-start gap-2"><span class="text-emerald-500 font-bold">✓</span> <span>${h}</span></li>`).join('');
-            document.getElementById('modalDownloadLink').href = item.pdf_url;
-            document.getElementById('pdfSummaryModal').classList.remove('hidden');
-        }
-
-        
         function openSyllabusModal(slug) {
             const data = (window.ROZGAR_SYLLABUS && window.ROZGAR_SYLLABUS.syllabus) ? window.ROZGAR_SYLLABUS.syllabus : [];
             const item = data.find(s => s.slug === slug);
@@ -767,10 +1189,6 @@
 
         function closeSyllabusModal() {
             document.getElementById('syllabusDetailModal').classList.add('hidden');
-        }
-
-        function closePdfModal() {
-            document.getElementById('pdfSummaryModal').classList.add('hidden');
         }
     </script>
 </body>
