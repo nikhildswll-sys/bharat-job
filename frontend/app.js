@@ -44,7 +44,7 @@
 
     function loadFullDataset() {
         const script = document.createElement('script');
-        script.src = 'data.js';
+        script.src = 'data.js?v=' + Date.now();
         script.async = true;
         script.onload = function () {
             if (window.BHARAT_JOBS && Array.isArray(window.BHARAT_JOBS)) {

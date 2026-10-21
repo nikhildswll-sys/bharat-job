@@ -1180,12 +1180,24 @@
         </div>
     </footer>
 
-    <!-- App Scripts -->
-    <script src="home_data.js?v=20261020_11"></script>
-    <script src="news_data.js?v=20261020_11"></script>
-    <script src="answer_keys_data.js"></script>
-    <script src="syllabus_data.js"></script>
-    <script src="app.js?v=20261020_11"></script>
+    <!-- App Scripts (Always Load Live Fresh Data) -->
+    <script>
+        (function() {
+            var v = Date.now();
+            [
+                'home_data.js?v=' + v,
+                'news_data.js?v=' + v,
+                'answer_keys_data.js?v=' + v,
+                'syllabus_data.js?v=' + v,
+                'app.js?v=' + v
+            ].forEach(function(src) {
+                var s = document.createElement('script');
+                s.src = src;
+                s.async = false;
+                document.body.appendChild(s);
+            });
+        })();
+    </script>
     <script src="playzora-promo.js?v=1"></script>
     <!-- Firebase SDK & Dynamic 3-Hour Bulletins Bar -->
     <script type="module" src="firebase-init.js"></script>
