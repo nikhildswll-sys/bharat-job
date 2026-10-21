@@ -96,10 +96,10 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
         post["organization"] = "Indian Navy"
     elif "indian air force" in t_lower or "iaf" in t_lower or "afcat" in t_lower:
         post["organization"] = "Indian Air Force (IAF)"
-    elif "railway" in t_lower or "rrb" in t_lower or "rrc" in t_lower:
+    elif "ibps" in t_lower or "sbi" in t_lower or "rbi" in t_lower or ("rrb" in t_lower and "bank" in t_lower):
+        post["organization"] = "Banking Sector (IBPS / Regional Rural Banks)"
+    elif "railway" in t_lower or ("rrb" in t_lower and "ibps" not in t_lower) or "rrc" in t_lower:
         post["organization"] = "Indian Railways (RRB/RRC)"
-    elif "ibps" in t_lower or "sbi" in t_lower or "rbi" in t_lower:
-        post["organization"] = "Banking Sector (IBPS / SBI / RBI)"
     elif "police" in t_lower:
         post["organization"] = "State Police Recruitment Board"
     elif "bpsc" in t_lower:

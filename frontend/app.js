@@ -2,7 +2,7 @@
  * Bharat Job Portal — High Performance Interactive Application Script
  * - Uses Authentic Official Government Emblems (SSC, UPSC, Railways, IBPS, Defence, Police, Court)
  * - Renders Top Featured Jobs, Admit Cards, and Results
- * - Powers Full 4,453 Government Jobs Explorer with Smart Multi-Field Category Matching
+ * - Powers Full 4,378 Government Jobs Explorer with Smart Multi-Field Category Matching
  * - Live Newspaper Section with Real Photos & Direct Publisher Redirect
  */
 
