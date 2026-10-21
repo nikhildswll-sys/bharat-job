@@ -1,5 +1,5 @@
 {
-  "timestamp": "21 Oct 2026 | 04:06 PM IST",
+  "timestamp": "21 Oct 2026 | 04:19 PM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -129,33 +129,33 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹144,480",
-      "raw_price": 144480.0,
-      "percent": "-0.13%",
+      "price": "₹144,640",
+      "raw_price": 144640.0,
+      "percent": "-0.01%",
       "is_up": false
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹132,340",
-      "raw_price": 132340.0,
-      "percent": "-0.13%",
+      "price": "₹132,490",
+      "raw_price": 132490.0,
+      "percent": "-0.01%",
       "is_up": false
     },
     {
       "name": "Silver (99.9% Fine)",
       "unit": "1 Kilogram",
-      "price": "₹195,490",
-      "raw_price": 195490.0,
-      "percent": "-0.90%",
+      "price": "₹195,950",
+      "raw_price": 195950.0,
+      "percent": "-0.66%",
       "is_up": false
     },
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
-      "price": "$110.93 (₹10,477)",
-      "raw_price": 110.93,
-      "percent": "+1.97%",
+      "price": "$111.00 (₹10,484)",
+      "raw_price": 111.0,
+      "percent": "+2.03%",
       "is_up": true
     }
   ],
@@ -199,6 +199,115 @@
       "change": "-4.95",
       "percent": "-1.09%",
       "is_up": false
+    }
+  ],
+  "fuel_rates": [
+    {
+      "city": "New Delhi",
+      "state": "Delhi",
+      "petrol": 94.72,
+      "diesel": 87.62,
+      "cng": 75.09,
+      "change": "0.00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "petrol": 103.44,
+      "diesel": 89.97,
+      "cng": 75.0,
+      "change": "0.00"
+    },
+    {
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "petrol": 94.65,
+      "diesel": 87.76,
+      "cng": 87.0,
+      "change": "0.00"
+    },
+    {
+      "city": "Patna",
+      "state": "Bihar",
+      "petrol": 105.18,
+      "diesel": 92.04,
+      "cng": 84.54,
+      "change": "0.00"
+    },
+    {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "petrol": 104.88,
+      "diesel": 90.36,
+      "cng": 86.5,
+      "change": "0.00"
+    },
+    {
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "petrol": 106.47,
+      "diesel": 91.84,
+      "cng": 88.0,
+      "change": "0.00"
+    },
+    {
+      "city": "Chandigarh",
+      "state": "Punjab / Haryana",
+      "petrol": 94.24,
+      "diesel": 82.4,
+      "cng": 84.0,
+      "change": "0.00"
+    },
+    {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "petrol": 102.86,
+      "diesel": 88.94,
+      "cng": 82.0,
+      "change": "0.00"
+    },
+    {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "petrol": 103.94,
+      "diesel": 90.76,
+      "cng": 86.0,
+      "change": "0.00"
+    },
+    {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "petrol": 107.41,
+      "diesel": 95.65,
+      "cng": 91.0,
+      "change": "0.00"
+    }
+  ],
+  "lpg_rates": [
+    {
+      "type": "Domestic LPG (14.2 kg)",
+      "price": "₹803.00",
+      "city": "Delhi / NCR"
+    },
+    {
+      "type": "Domestic LPG (14.2 kg)",
+      "price": "₹802.50",
+      "city": "Mumbai"
+    },
+    {
+      "type": "Domestic LPG (14.2 kg)",
+      "price": "₹840.50",
+      "city": "Lucknow (UP)"
+    },
+    {
+      "type": "Domestic LPG (14.2 kg)",
+      "price": "₹892.00",
+      "city": "Patna (Bihar)"
+    },
+    {
+      "type": "Commercial LPG (19 kg)",
+      "price": "₹1,740.00",
+      "city": "Delhi Benchmark"
     }
   ]
 }

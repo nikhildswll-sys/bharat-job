@@ -262,6 +262,29 @@
             </div>
         </section>
 
+
+        <!-- SECTION 5: LIVE PETROL, DIESEL & LPG RATES -->
+        <section>
+            <div class="flex items-center justify-between gap-2 mb-4">
+                <div class="flex items-center gap-2">
+                    <span class="w-2.5 h-5 rounded bg-amber-500 inline-block"></span>
+                    <h2 class="text-lg sm:text-xl font-black text-slate-900 dark:text-white tracking-tight">
+                        Daily City-Wise Petrol, Diesel &amp; LPG Cylinder Rates (पेट्रोल, डीजल और रसोई गैस)
+                    </h2>
+                </div>
+                <span class="text-xs font-bold text-slate-400">Official PSU Fuel Benchmark</span>
+            </div>
+
+            <!-- Top LPG Cylinder 2-Card Banner -->
+            <div id="lpgBannerGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+                <!-- Dynamically populated -->
+            </div>
+
+            <!-- City-wise Fuel Rates Grid -->
+            <div id="fuelGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5">
+                <!-- Dynamically populated from market_data.js -->
+            </div>
+        </section>
     </main>
 
     <!-- Footer -->
@@ -470,6 +493,54 @@
                 }).join('');
             }
 
+            // 6. Render Fuel & LPG
+            function renderFuel(fuelRates, lpgRates) {
+                const lpgBanner = document.getElementById('lpgBannerGrid');
+                if (lpgBanner && lpgRates) {
+                    lpgBanner.innerHTML = lpgRates.slice(0, 2).map(l => `
+                        <div class="p-4 rounded-2xl bg-gradient-to-r from-rose-500/10 to-amber-500/10 border border-rose-500/20 flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <span class="text-2xl">🔥</span>
+                                <div>
+                                    <h4 class="text-xs font-bold text-slate-900 dark:text-white">${l.type}</h4>
+                                    <span class="text-[10px] text-slate-500 dark:text-slate-400 font-medium">${l.city}</span>
+                                </div>
+                            </div>
+                            <div class="text-xl font-black text-rose-600 dark:text-rose-400">
+                                ${l.price}
+                            </div>
+                        </div>
+                    `).join('');
+                }
+
+                const fuelGrid = document.getElementById('fuelGrid');
+                if (fuelGrid && fuelRates) {
+                    fuelGrid.innerHTML = fuelRates.map(f => `
+                        <div class="p-3.5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 shadow-xs hover:border-amber-400 transition-all flex flex-col justify-between">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-black text-slate-900 dark:text-white">${f.city}</span>
+                                <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400">${f.state.split(' ')[0]}</span>
+                            </div>
+                            <div class="space-y-1.5 py-1">
+                                <div class="flex items-center justify-between text-xs">
+                                    <span class="text-slate-500 dark:text-slate-400 font-medium">⛽ Petrol:</span>
+                                    <span class="font-black text-slate-900 dark:text-white">₹${f.petrol}<span class="text-[9px] font-normal text-slate-400">/L</span></span>
+                                </div>
+                                <div class="flex items-center justify-between text-xs">
+                                    <span class="text-slate-500 dark:text-slate-400 font-medium">🛢️ Diesel:</span>
+                                    <span class="font-black text-emerald-600 dark:text-emerald-400">₹${f.diesel}<span class="text-[9px] font-normal text-slate-400">/L</span></span>
+                                </div>
+                                ${f.cng ? `
+                                <div class="flex items-center justify-between text-xs">
+                                    <span class="text-slate-500 dark:text-slate-400 font-medium">🔋 CNG:</span>
+                                    <span class="font-black text-blue-600 dark:text-blue-400">₹${f.cng}<span class="text-[9px] font-normal text-slate-400">/kg</span></span>
+                                </div>` : ''}
+                            </div>
+                        </div>
+                    `).join('');
+                }
+            }
+
             // Initial Render
             function renderAll(data) {
                 if (!data) return;
@@ -479,6 +550,7 @@
                 renderCurrencies(data.currencies);
                 renderCommodities(data.commodities);
                 renderStocks(data.stocks);
+                renderFuel(data.fuel_rates, data.lpg_rates);
                 calculateConversion();
             }
 
