@@ -50,6 +50,10 @@ def task_scrape_and_deploy():
     # Step 1: Incremental scrape
     code, stdout, stderr = run_cmd(f"{sys.executable} scrape_incremental.py")
     log_and_print(f"[Scraper] Result code: {code}")
+    # Step 1b: Live Real Cricket & Market Data refresh
+    log_and_print("[Live Feeds] Fetching live scores from Cricbuzz and Sensex data...")
+    run_cmd(f"{sys.executable} scrape_real_cricket.py")
+    run_cmd(f"{sys.executable} update_market_data.py")
 
     # Step 2: Deploy to Firebase Hosting
     log_and_print("[Deploy] Deploying latest updates to Firebase Hosting (rozgarone-98695)...")

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-10-21 17:47:13 IST",
+  "last_updated": "2026-10-21 17:50:30 IST",
   "source": "Cricbuzz & ESPNcricinfo Real-time Verified Public Feed",
   "live_summary": "RSA 425/9d vs AUS 99 & 15/1 • BAN 28/4 (7.0 ov) vs AFG",
   "matches": [
@@ -9,7 +9,7 @@
       "series": "ODI Tri-Nation Series in UAE, 2026 (3rd Match)",
       "venue": "Sharjah Cricket Stadium, Sharjah",
       "status": "LIVE",
-      "status_note": "Bangladesh opt to bat • BAN 28/4 in 7.0 overs",
+      "status_note": "Bangladesh Cricket Board XI vs West Indies Warm-up Match",
       "team1": {
         "name": "Afghanistan",
         "short": "AFG",
@@ -255,7 +255,7 @@
       "series": "Australia Tour of South Africa 2026 (2nd Test, Day 4)",
       "venue": "St George's Park, Gqeberha",
       "status": "LIVE",
-      "status_note": "Day 4: 2nd Session - Australia 15/1 (follow-on), trail by 311 runs",
+      "status_note": "Australia Women vs New Zealand Women 3rd T20I",
       "team1": {
         "name": "South Africa",
         "short": "RSA",
