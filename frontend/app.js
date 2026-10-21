@@ -32,13 +32,14 @@
     }
 
     function syncTotalJobCounts() {
-        const total = allJobs && allJobs.length > 0 ? allJobs.length : 4415;
+        const total = allJobs && allJobs.length > 0 ? allJobs.length : 4453;
         const formatted = total.toLocaleString('en-IN');
         document.querySelectorAll('[data-total]').forEach(el => {
             el.textContent = formatted;
         });
+        const activeJobsCount = allJobs.filter(j => (j.status || '').toLowerCase().includes('application open')).length;
         const heroMetric = document.getElementById('heroTotalJobsMetric');
-        if (heroMetric) heroMetric.textContent = formatted + '+';
+        if (heroMetric) heroMetric.textContent = (activeJobsCount || 1622).toLocaleString('en-IN') + '+';
     }
 
     function loadFullDataset() {
@@ -483,7 +484,44 @@
     function initExplorer() {
         explorerFilteredJobs = allJobs;
         currentExplorerPage = 1;
-        updateExplorerView();
+
+        // URL Parameters support (e.g. ?cat=railways or ?q=ntpc)
+        const urlParams = new URLSearchParams(window.location.search);
+        const catParam = urlParams.get('cat');
+        const qParam = urlParams.get('q');
+        if (catParam) {
+            currentCategory = catParam.toLowerCase();
+            document.querySelectorAll('.exp-cat-btn').forEach(b => {
+                const bCat = (b.getAttribute('data-cat') || '').toLowerCase();
+                const isActive = bCat === currentCategory;
+                b.classList.toggle('active', isActive);
+                b.classList.toggle('bg-blue-600', isActive);
+                b.classList.toggle('text-white', isActive);
+                if (!isActive) {
+                    b.classList.add('bg-white', 'text-neutral-700', 'border', 'border-neutral-200');
+                } else {
+                    b.classList.remove('bg-white', 'text-neutral-700', 'border', 'border-neutral-200');
+                }
+            });
+        }
+        if (qParam) {
+            currentSearchTerm = qParam.toLowerCase().trim();
+            const expInp = document.getElementById('explorerSearchInput');
+            if (expInp) expInp.value = qParam;
+            const mainInp = document.getElementById('mainSearchInput');
+            if (mainInp) mainInp.value = qParam;
+        }
+
+        if (catParam || qParam) {
+            filterExplorerData();
+            setTimeout(() => {
+                const el = document.getElementById('allJobsExplorerSection');
+                if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }, 300);
+        } else {
+            updateExplorerView();
+        }
+
         bindExplorerSearch();
     }
 

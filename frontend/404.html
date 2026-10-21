@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 — Page Not Found &mdash; RozgarOne</title>
+    <meta name="description" content="The page or recruitment post you are looking for might have been updated, relocated, or concluded. Search 4,400+ live Government jobs on RozgarOne.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48x48.png">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }</style>
+</head>
+<body class="bg-[#f8fafc] text-neutral-900 antialiased min-h-screen flex flex-col">
+
+    <!-- Header Navigation -->
+    <header class="border-b border-neutral-200 bg-white sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2.5">
+                <img src="assets/favicon-48x48.png" alt="RozgarOne" class="w-8 h-8 rounded-xl shadow-xs">
+                <span class="text-base sm:text-lg font-black tracking-tight text-neutral-900">Rozgar<span class="text-blue-600">One</span></span>
+            </a>
+            <div class="flex items-center gap-2">
+                <a href="index.html" class="text-xs font-bold text-neutral-700 bg-neutral-100 hover:bg-neutral-200 px-3.5 py-2 rounded-xl transition-colors">
+                    🏠 Back to Portal
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 404 Hero Container -->
+    <main class="flex-1 flex items-center justify-center px-4 py-12 sm:py-16">
+        <div class="max-w-xl w-full text-center">
+            
+            <div class="inline-flex items-center justify-center w-20 h-20 rounded-3xl bg-blue-50 text-blue-600 mb-6 border border-blue-100 shadow-xs">
+                <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+            </div>
+
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-blue-600 bg-blue-50 border border-blue-200/60 px-3 py-1 rounded-full mb-3">
+                Error 404 &bull; Page Not Found
+            </span>
+
+            <h1 class="text-2xl sm:text-4xl font-black text-neutral-900 tracking-tight mb-3">
+                Yeh Page Available Nahi Hai
+            </h1>
+
+            <p class="text-neutral-500 text-sm sm:text-base leading-relaxed mb-8 max-w-md mx-auto">
+                Aap jis job notification ya link ko dhoondh rahe hain vo update ho chuka hai ya uska URL badal gaya hai. Aap direct portal par 4,400+ verified jobs dhoondh sakte hain:
+            </p>
+
+            <!-- Search Bar on 404 -->
+            <form action="index.html" method="GET" class="mb-8 max-w-md mx-auto flex items-center gap-2 bg-white border border-neutral-300 rounded-2xl p-1.5 shadow-sm focus-within:border-blue-500 focus-within:ring-2 focus-within:ring-blue-100">
+                <input type="text" name="q" placeholder="Job ka naam likhein (e.g. Railway, SSC, Police)..." 
+                       class="w-full px-3 py-2 text-xs sm:text-sm bg-transparent outline-none text-neutral-900 placeholder:text-neutral-400">
+                <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-4 py-2.5 rounded-xl shrink-0 transition-colors">
+                    Search
+                </button>
+            </form>
+
+            <!-- Quick Category Shortcut Cards -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 max-w-lg mx-auto mb-8 text-xs font-bold">
+                <a href="index.html?cat=latest_jobs" class="p-3 rounded-xl bg-white border border-neutral-200 hover:border-blue-500 hover:text-blue-600 transition-all shadow-2xs">
+                    💼 Latest Jobs
+                </a>
+                <a href="admit-cards.html" class="p-3 rounded-xl bg-white border border-neutral-200 hover:border-emerald-500 hover:text-emerald-600 transition-all shadow-2xs">
+                    🎫 Admit Cards
+                </a>
+                <a href="results.html" class="p-3 rounded-xl bg-white border border-neutral-200 hover:border-purple-500 hover:text-purple-600 transition-all shadow-2xs">
+                    🏆 Exam Results
+                </a>
+                <a href="prep.html" class="p-3 rounded-xl bg-white border border-neutral-200 hover:border-amber-500 hover:text-amber-600 transition-all shadow-2xs">
+                    📝 Mock Test
+                </a>
+            </div>
+
+            <div>
+                <a href="index.html" class="inline-flex items-center gap-2 text-xs font-bold text-neutral-600 hover:text-neutral-900 transition-colors">
+                    <span>&larr; Back to RozgarOne Homepage</span>
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-neutral-200 bg-white py-4 text-center text-xs text-neutral-500">
+        &copy; 2026 RozgarOne &bull; India's Trusted Government Job Portal
+    </footer>
+
+</body>
+</html>
