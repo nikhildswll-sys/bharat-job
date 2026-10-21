@@ -950,6 +950,486 @@ window.ROZGAR_BLOGS = [
                 Scan your handwritten notes, previous year question paper solutions, and certificates with auto-cropping and OCR enhancement.
             </p>`
     }
+,
+    {
+        id: "obc-ews-certificate-central-format-rules",
+        slug: "obc-ews-certificate-central-format-rules",
+        title: "Caste & EWS Certificate Validity 2026: State vs Central Format, Crucial Date & Assessment Year Rules",
+        summary: "Avoid rejection during Document Verification (DV)! Learn the exact differences between State and Central OBC-NCL, EWS financial year rules, and crucial date guidelines for SSC, Railway & UPSC.",
+        category: "Govt Rules",
+        categoryColor: "bg-red-100 text-red-700 dark:bg-red-950/60 dark:text-red-300 border-red-200 dark:border-red-800",
+        readTime: "8 min read",
+        date: "21 October 2026",
+        author: "RozgarOne Legal & Policy Desk",
+        authorRole: "Document Verification Expert",
+        coverGradient: "from-rose-600 via-pink-600 to-red-700",
+        badge: "Crucial DV Rule",
+        tags: ["OBC NCL", "EWS Certificate", "Caste Certificate", "Document Verification", "Central Govt Format"],
+        contentHtml: `<p class="lead text-lg text-slate-700 dark:text-slate-300 font-medium leading-relaxed mb-6">
+                Every year, thousands of deserving candidates score top marks in written exams but get summarily disqualified or converted to the Unreserved (General) category during <strong>Document Verification (DV)</strong> simply because their caste or income certificate is either expired, issued in a state format, or dated after the official crucial cutoff date. Here is everything you must know to safeguard your candidature.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">1. State vs Central OBC-NCL Certificate: The Big Difference</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                Many communities are recognized under OBC in their respective states (e.g., UP, Bihar, Rajasthan, Maharashtra) but are <strong>NOT included in the Central List of OBCs</strong> maintained by the National Commission for Backward Classes (NCBC). For Central recruitment bodies like <strong>SSC, UPSC, Railway RRB, and IBPS</strong>, your sub-caste must be clearly listed in the Central OBC Gazette notification, and the certificate must explicitly state that you do not belong to the Creamy Layer.
+            </p>
+            <div class="p-4 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800 text-amber-900 dark:text-amber-200 mb-6 text-sm">
+                <strong>Key Rule:</strong> A State government OBC certificate specifying reservation under State Civil Services Acts is completely invalid for Central Government appointments. Always request Form Annexure-VII/VIII (Central format) from your Tehsildar or Sub-Divisional Magistrate (SDM).
+            </div>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">2. EWS Certificate: Assessment Year vs Financial Year</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                Economically Weaker Section (EWS) reservation certificates carry a validity of exactly <strong>one financial year</strong>. The certificate must explicitly state two years:
+            </p>
+            <ul class="list-disc pl-6 space-y-2 text-slate-700 dark:text-slate-300 mb-4">
+                <li><strong>Financial Year (FY):</strong> The preceding financial year based on whose gross family income the eligibility was evaluated (e.g., FY 2025-2026).</li>
+                <li><strong>Valid Year (Assessment Year):</strong> The current recruitment financial year in which the certificate can be legally utilized (e.g., Valid for year 2026-2027).</li>
+            </ul>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">3. The 'Crucial Date' Rule</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                Unless specified otherwise in the official notification, the <em>Crucial Date</em> for claiming reservation benefits (OBC-NCL, EWS, SC, ST, PwBD) is the <strong>closing date for receipt of online applications</strong>. While courts have frequently directed authorities to accept certificates issued before DV, obtaining your fresh certificate prior to form submission ensures zero friction.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">4. SC & ST Certificate Validity</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed">
+                Scheduled Caste (SC) and Scheduled Tribe (ST) certificates have <strong>lifetime validity</strong>. However, ensure the certificate contains your digital signature, 16-digit revenue application number, and matches the spelling of your father's and mother's names exactly as shown on your 10th matriculation marksheet.
+            </p>`
+    },
+    {
+        id: "ups-vs-nps-pension-scheme-comparison",
+        slug: "ups-vs-nps-pension-scheme-comparison",
+        title: "NPS vs Unified Pension Scheme (UPS): What Every New Govt Employee Gets in 2026",
+        summary: "Detailed breakdown of the Unified Pension Scheme (UPS) approved by the Union Cabinet. Compare assured 50% pension, Dearness Relief (DR), minimum \u20b910,000 guarantee vs NPS market returns.",
+        category: "Salary & Perks",
+        categoryColor: "bg-emerald-100 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800",
+        readTime: "6 min read",
+        date: "21 October 2026",
+        author: "RozgarOne Policy Analysis Wing",
+        authorRole: "Finance & Service Rules Specialist",
+        coverGradient: "from-emerald-600 via-teal-600 to-green-700",
+        badge: "New Pension Reform",
+        tags: ["Unified Pension Scheme", "UPS vs NPS", "Govt Pension", "Salary Benefits", "7th Pay Commission"],
+        contentHtml: `<p class="lead text-lg text-slate-700 dark:text-slate-300 font-medium leading-relaxed mb-6">
+                The Union Cabinet's introduction of the <strong>Unified Pension Scheme (UPS)</strong> marks the biggest social security overhaul for Central Government employees in over two decades. If you are preparing for SSC, Railways, Defence Civilian, or Bank exams, here is a complete comparison of how your retirement benefits compare under UPS versus NPS.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">1. The Core Pillars of UPS</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+                <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
+                    <h4 class="font-bold text-emerald-600 dark:text-emerald-400 mb-2">Assured Pension of 50%</h4>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">Aspirants with at least 25 years of qualifying service get an assured pension equal to 50% of their average basic pay drawn over the last 12 months before retirement.</p>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
+                    <h4 class="font-bold text-blue-600 dark:text-blue-400 mb-2">Assured Family Pension of 60%</h4>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">In case of an employee's demise, the spouse or legal nominee receives 60% of the pension drawn by the employee immediately prior to death.</p>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
+                    <h4 class="font-bold text-amber-600 dark:text-amber-400 mb-2">Minimum ₹10,000 Guarantee</h4>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">Employees with a minimum of 10 years of service receive a baseline guaranteed minimum pension of ₹10,000 per month regardless of pay level.</p>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
+                    <h4 class="font-bold text-purple-600 dark:text-purple-400 mb-2">Inflation-Indexed Dearness Relief (DR)</h4>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">Unlike private annuities, your monthly pension increases twice a year with All India Consumer Price Index (AICPIN) Dearness Relief increases.</p>
+                </div>
+            </div>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">2. UPS vs NPS vs OPS Head-to-Head Comparison</h3>
+            <div class="overflow-x-auto my-4 rounded-xl border border-slate-200 dark:border-slate-800">
+                <table class="w-full text-left text-sm text-slate-700 dark:text-slate-300">
+                    <thead class="bg-slate-100 dark:bg-slate-800/80 text-xs uppercase font-bold text-slate-600 dark:text-slate-400">
+                        <tr>
+                            <th class="p-3">Feature</th>
+                            <th class="p-3">Old Pension (OPS)</th>
+                            <th class="p-3">National Pension (NPS)</th>
+                            <th class="p-3">Unified Pension (UPS)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200 dark:divide-slate-800">
+                        <tr>
+                            <td class="p-3 font-semibold">Employee Contribution</td>
+                            <td class="p-3">0% (No deduction)</td>
+                            <td class="p-3">10% of Basic + DA</td>
+                            <td class="p-3">10% of Basic + DA</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-semibold">Govt Contribution</td>
+                            <td class="p-3">Full Budgetary</td>
+                            <td class="p-3">14% of Basic + DA</td>
+                            <td class="p-3 font-bold text-emerald-600 dark:text-emerald-400">18.5% of Basic + DA</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-semibold">Guaranteed Monthly Pension</td>
+                            <td class="p-3">50% of Last Basic</td>
+                            <td class="p-3 text-red-500">Market Linked (No Guarantee)</td>
+                            <td class="p-3 font-bold text-emerald-600 dark:text-emerald-400">Assured 50% of Last 12m Basic</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-semibold">Dearness Relief (DR)</td>
+                            <td class="p-3">Yes, Bi-annual</td>
+                            <td class="p-3 text-red-500">None</td>
+                            <td class="p-3 font-bold text-emerald-600 dark:text-emerald-400">Yes, Bi-annual AICPIN</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mt-4">
+                With the Government increasing its contribution from 14% to 18.5%, UPS offers complete security against market crashes, making government jobs in 2026 even more attractive than private sector corporate roles.
+            </p>`
+    },
+    {
+        id: "up-super-tet-ctet-teaching-blueprint",
+        slug: "up-super-tet-ctet-teaching-blueprint",
+        title: "UP Super TET & CTET 2026: Qualifying Marks, Syllabus Breakdown & 100% Merit Calculation Formula",
+        summary: "Master the recruitment process for Primary and Upper Primary government teacher vacancies. Learn how academic merit (10th, 12th, Graduation, B.Ed/D.El.Ed) combines with written exam scores.",
+        category: "Exam Strategy",
+        categoryColor: "bg-blue-100 text-blue-700 dark:bg-blue-950/60 dark:text-blue-300 border-blue-200 dark:border-blue-800",
+        readTime: "7 min read",
+        date: "21 October 2026",
+        author: "RozgarOne Teaching Exam Cell",
+        authorRole: "Former Assistant Teacher & Educator",
+        coverGradient: "from-sky-600 via-blue-600 to-indigo-700",
+        badge: "Teaching Aspirants",
+        tags: ["CTET 2026", "UP Super TET", "PRT Teacher", "Pedagogy", "Teaching Jobs"],
+        contentHtml: `<p class="lead text-lg text-slate-700 dark:text-slate-300 font-medium leading-relaxed mb-6">
+                Becoming a Government Primary Teacher (Sahayak Adhyapak) offers phenomenal job security, standard working hours, and strong pay under Pay Matrix Level 6 (Basic ₹35,400 + DA + HRA). Here is the complete breakdown of qualifying <strong>CTET / UPTET</strong> and maximizing your score in the decisive <strong>Super TET written exam</strong>.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">1. CTET Eligibility & Passing Marks</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                Before appearing for state recruitment exams like Super TET or DSSSB, candidates must qualify either CTET or State TET. CBSE rules mandate:
+            </p>
+            <ul class="list-disc pl-6 space-y-2 text-slate-700 dark:text-slate-300 mb-4">
+                <li><strong>General Category:</strong> 60% marks (90 out of 150 marks).</li>
+                <li><strong>OBC / SC / ST / PwD:</strong> 55% marks (82 out of 150 marks).</li>
+                <li><strong>Validity:</strong> CTET Certificate is now valid for a <strong>lifetime</strong>.</li>
+            </ul>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">2. Super TET Final Selection Merit Formula</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                Super TET final selection is based on a composite 100-point merit score combining your lifelong academic performance (40%) and your Super TET written exam performance (60%):
+            </p>
+            <div class="overflow-x-auto my-4 rounded-xl border border-slate-200 dark:border-slate-800">
+                <table class="w-full text-left text-sm text-slate-700 dark:text-slate-300">
+                    <thead class="bg-slate-100 dark:bg-slate-800/80 text-xs uppercase font-bold text-slate-600 dark:text-slate-400">
+                        <tr>
+                            <th class="p-3">Component</th>
+                            <th class="p-3">Weightage</th>
+                            <th class="p-3">Calculation Example</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200 dark:divide-slate-800">
+                        <tr>
+                            <td class="p-3">High School (10th)</td>
+                            <td class="p-3 font-semibold">10% of total %</td>
+                            <td class="p-3">80% marks = 8.0 Points</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3">Intermediate (12th)</td>
+                            <td class="p-3 font-semibold">10% of total %</td>
+                            <td class="p-3">75% marks = 7.5 Points</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3">Graduation Degree</td>
+                            <td class="p-3 font-semibold">10% of total %</td>
+                            <td class="p-3">70% marks = 7.0 Points</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3">D.El.Ed / BTC / Professional</td>
+                            <td class="p-3 font-semibold">10% of total %</td>
+                            <td class="p-3">85% marks = 8.5 Points</td>
+                        </tr>
+                        <tr class="bg-blue-50/50 dark:bg-blue-950/20 font-bold">
+                            <td class="p-3">Super TET Written Exam (150 Marks)</td>
+                            <td class="p-3 text-blue-600 dark:text-blue-400">60% of obtained %</td>
+                            <td class="p-3 text-blue-600 dark:text-blue-400">120/150 (80%) = 48.0 Points</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mt-4">
+                Notice how a high score in the 150-mark written exam (worth 60 points) can comfortably offset lower high-school or college percentages! Focus your energy on Child Psychology, Teaching Methodology, Hindi grammar, and current affairs.
+            </p>`
+    },
+    {
+        id: "typing-test-ssc-chsl-court-clerk-guide",
+        slug: "typing-test-ssc-chsl-court-clerk-guide",
+        title: "Typing Test Speed & Accuracy Masterclass: SSC CHSL, CGL DEST & High Court Clerk Rules",
+        summary: "Stop failing typing skill tests on the last hurdle! Understand Net vs Gross WPM, error calculation formulas, backspace rules, and the best free typing software to reach 35+ WPM in 30 days.",
+        category: "How-To Guide",
+        categoryColor: "bg-amber-100 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300 border-amber-200 dark:border-amber-800",
+        readTime: "6 min read",
+        date: "21 October 2026",
+        author: "RozgarOne Skill Test Coaches",
+        authorRole: "Senior Steno & Typing Instructor",
+        coverGradient: "from-amber-600 via-orange-600 to-yellow-600",
+        badge: "Skill Test Guide",
+        tags: ["SSC CHSL Typing", "DEST", "Typing Speed", "WPM Calculation", "Court Clerk"],
+        contentHtml: `<p class="lead text-lg text-slate-700 dark:text-slate-300 font-medium leading-relaxed mb-6">
+                More than 35% of candidates who qualify written exams for <strong>SSC CHSL (LDC/JSA), SSC CGL (Tax Assistant), Railway RRB NTPC (Typist), and State High Court Clerks</strong> are disqualified in the 10-to-15 minute typing skill test. Here is the exact science behind how recruitment boards calculate errors and how to build unstoppable keyboard muscle memory.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">1. Speed Requirements Across Major Exams</h3>
+            <ul class="list-disc pl-6 space-y-2 text-slate-700 dark:text-slate-300 mb-6">
+                <li><strong>SSC CHSL (English):</strong> 35 Words Per Minute (WPM) or 10,500 Key Depressions Per Hour (KDPH). Allowed error: 7% (General) / 10% (Reserved).</li>
+                <li><strong>SSC CHSL (Hindi):</strong> 30 Words Per Minute (WPM) or 9,000 KDPH. Kruti Dev or Mangal Inscript keyboard.</li>
+                <li><strong>SSC CGL DEST:</strong> 2,000 Key Depressions in 15 minutes (approx 27 WPM).</li>
+                <li><strong>High Court & Civil Court Clerks:</strong> 30 to 40 WPM with strict 95%+ net accuracy.</li>
+            </ul>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">2. The Truth About the Backspace Key</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                In modern SSC and Railway CBT typing tests, <strong>the Backspace key is 100% functional and unrestricted</strong>. You can correct mistyped words at any point during your 10 or 15-minute window. However, hitting backspace repeatedly ruins typing cadence and rhythm.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">3. Full Mistakes vs Half Mistakes</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                Exam bodies penalize mistakes based on two distinct categories:
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-4">
+                <div class="p-4 rounded-xl bg-red-50 dark:bg-red-950/30 border border-red-200 dark:border-red-800 text-sm">
+                    <h4 class="font-bold text-red-700 dark:text-red-300 mb-1">Full Mistake (1 Full Error)</h4>
+                    <p class="text-slate-600 dark:text-slate-400">Omission of a word, substitution of an incorrect word, or addition of an extraneous word not found in the original passage.</p>
+                </div>
+                <div class="p-4 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800 text-sm">
+                    <h4 class="font-bold text-amber-700 dark:text-amber-300 mb-1">Half Mistake (0.5 Error)</h4>
+                    <p class="text-slate-600 dark:text-slate-400">Spelling errors within a word, capitalization mistakes (capital instead of small letter), or incorrect punctuation marks.</p>
+                </div>
+            </div>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">4. The 30-Day Typing Practice Routine</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed">
+                Never practice typing for 3 continuous hours — it causes wrist fatigue. Instead, do <strong>three 25-minute sessions daily</strong> using software like <em>TypingClub</em> (for finger discipline on home row), <em>Monkeytype</em> (for speed bursts), and <em>Sony Typing Tutor / TypingMaster</em> (for official paragraph passage simulation). Keep your eyes strictly on the screen, never on the keyboard keys!
+            </p>`
+    },
+    {
+        id: "state-pcs-uppsc-bpsc-prelims-mains-blueprint",
+        slug: "state-pcs-uppsc-bpsc-prelims-mains-blueprint",
+        title: "How to Crack State PCS (UPPSC, BPSC, MPPSC) in First Attempt: Prelims CSAT & Mains Writing",
+        summary: "Become an SDM or DSP through State Public Service Commissions. Master the high-yield static GS weightage, negative marking defense, state special GK, and analytical answer writing structure.",
+        category: "Career Paths",
+        categoryColor: "bg-purple-100 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300 border-purple-200 dark:border-purple-800",
+        readTime: "8 min read",
+        date: "21 October 2026",
+        author: "RozgarOne Administrative Mentors",
+        authorRole: "Former PCS Rankholder & Academic Mentor",
+        coverGradient: "from-purple-600 via-violet-600 to-indigo-700",
+        badge: "Officer Cadre",
+        tags: ["UPPSC", "BPSC 71st", "MPPSC", "State PCS", "SDM Salary", "Mains Answer Writing"],
+        contentHtml: `<p class="lead text-lg text-slate-700 dark:text-slate-300 font-medium leading-relaxed mb-6">
+                While UPSC Civil Services offers 800 to 1,000 national vacancies annually, State Civil Service Commissions (such as <strong>UPPSC Combined State Services, BPSC CCE, and MPPSC</strong>) provide direct entry into elite administrative posts like <em>Sub-Divisional Magistrate (SDM), Deputy Superintendent of Police (DSP), Commercial Tax Officer (CTO), and Block Development Officer (BDO)</em> with a more predictable syllabus.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">1. The 4 Static Pillars of PCS Prelims</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                Over 70% of GS Paper 1 questions in State PCS prelims consistently originate from four static subjects:
+            </p>
+            <ul class="list-disc pl-6 space-y-2 text-slate-700 dark:text-slate-300 mb-6">
+                <li><strong>Indian Polity:</strong> Fundamental Rights, Directive Principles, Parliamentary Procedures, Amendments, and Panchayati Raj (M. Laxmikanth is irreplaceable).</li>
+                <li><strong>Modern Indian History:</strong> National Movement (1885-1947), Governor Generals, Tribal/Peasant Revolts, and revolutionary literature (Spectrum Publications).</li>
+                <li><strong>Geography & Environment:</strong> River systems, biosphere reserves, tiger reserves, passes, mineral belts, and COP climate summit outcomes.</li>
+                <li><strong>General Science:</strong> Vitamins, human diseases, optical phenomena, everyday chemistry (NCERT Class 9-10 + Ghatna Chakra Purvavlokan).</li>
+            </ul>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">2. State Special GK is the Decisive Cutoff Breaker</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                In recent syllabus revisions (such as UPPSC introducing GS Paper 5 & 6 entirely dedicated to Uttar Pradesh, and BPSC emphasizing Bihar history and economic survey), national-level aspirants who ignore local state geography, budget, industrial corridors, and folk art forms face immediate elimination. Dedicate at least <strong>25% of your total study hours to State-Specific modules</strong>.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">3. The 3-Step Mains Answer Writing Template</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed">
+                In descriptive Mains papers, evaluators spend less than 3 minutes reviewing each 8-to-12 mark question. Structure every answer into: <strong>(1) Direct Definition / Context (3-4 lines)</strong>, <strong>(2) Bulleted Dimensions with Subheadings (Social, Economic, Legal, Environmental)</strong> along with a small India/State schematic map or flowchart, and <strong>(3) Forward-Looking Government Scheme Conclusion (3 lines)</strong>.
+            </p>`
+    },
+    {
+        id: "defence-ssb-interview-5-day-procedure-guide",
+        slug: "defence-ssb-interview-5-day-procedure-guide",
+        title: "SSB Interview Decoded: 5-Day Testing Procedure for CDS, NDA, AFCAT & TGC Entry",
+        summary: "Demystifying the Services Selection Board (SSB). Complete day-by-day roadmap: Screening Test (OIR + PPDT), Psychology Battery (TAT/WAT/SRT), GTO Ground Tasks, and Personal Interview.",
+        category: "Career Paths",
+        categoryColor: "bg-teal-100 text-teal-700 dark:bg-teal-950/60 dark:text-teal-300 border-teal-200 dark:border-teal-800",
+        readTime: "8 min read",
+        date: "21 October 2026",
+        author: "RozgarOne Armed Forces Cell",
+        authorRole: "Defence Career Mentor",
+        coverGradient: "from-teal-600 via-cyan-600 to-blue-700",
+        badge: "Defence Officers",
+        tags: ["SSB Interview", "NDA", "CDS", "AFCAT", "Indian Army Officer", "PPDT Test"],
+        contentHtml: `<p class="lead text-lg text-slate-700 dark:text-slate-300 font-medium leading-relaxed mb-6">
+                Clearing the written exam for <strong>CDS, AFCAT, NDA, or getting shortlisted for Army TGC / SSC-Tech</strong> is only half the battle. The ultimate gateway to donning the uniform with stars on your shoulders is the prestigious <strong>5-Day Services Selection Board (SSB) Interview</strong>. Here is the day-by-day testing protocol.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">Day 1: Stage-1 Screening (The 60% Filter)</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                Over 60% of candidates are screened out on Day 1 itself. Stage 1 consists of:
+            </p>
+            <ul class="list-disc pl-6 space-y-2 text-slate-700 dark:text-slate-300 mb-6">
+                <li><strong>OIR (Officer Intelligence Rating) Test:</strong> Verbal and non-verbal reasoning test. Aim for OIR-1 or OIR-2 rating with 90%+ accuracy.</li>
+                <li><strong>PPDT (Picture Perception & Discussion Test):</strong> A hazy picture is shown for 30 seconds. You have 4 minutes to write an action-oriented story identifying the character's age, mood, problem, and positive resolution.</li>
+                <li><strong>Individual Narration & Group Discussion:</strong> Deliver a crisp 60-second narrative without stammering, followed by a collaborative group discussion to create a consensus story.</li>
+            </ul>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">Day 2: The Psychology Battery (The Subconscious Mirror)</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                The Psychologist evaluates your 15 Officer Like Qualities (OLQs) through 4 back-to-back written tests without breaks:
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-4">
+                <div class="p-3 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900">
+                    <h5 class="font-bold text-sm text-slate-900 dark:text-white">TAT (Thematic Apperception Test)</h5>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">11 picture slides + 1 blank slide. Write realistic, courageous, problem-solving stories.</p>
+                </div>
+                <div class="p-3 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900">
+                    <h5 class="font-bold text-sm text-slate-900 dark:text-white">WAT (Word Association Test)</h5>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">60 words flashed for 15 seconds each. Write spontaneous meaningful sentences reflecting maturity.</p>
+                </div>
+                <div class="p-3 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900">
+                    <h5 class="font-bold text-sm text-slate-900 dark:text-white">SRT (Situation Reaction Test)</h5>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">60 real-life crisis situations in 30 minutes. Complete at least 45+ practical, actionable reactions.</p>
+                </div>
+                <div class="p-3 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900">
+                    <h5 class="font-bold text-sm text-slate-900 dark:text-white">SDT (Self Description Test)</h5>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">What parents, teachers, friends, and you yourself think of you, including genuine areas of improvement.</p>
+                </div>
+            </div>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">Day 3 & 4: GTO Tasks & Personal Interview</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                The Group Testing Officer assesses your teamwork, leadership, and physical courage through <em>Progressive Group Task (PGT), Half Group Task (HGT), Snake Race (Group Obstacle Race), Command Task, and Lecturette</em>. Meanwhile, the Interviewing Officer (IO) probes your PIQ (Personal Information Questionnaire) covering education, family background, hobbies, and international geopolitical awareness.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">Day 5: The Final Conference & Recommendation</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed">
+                All assessors (Psychologist, GTO, and IO) sit in full uniform to tally scores. If you achieve the threshold across all three independent techniques, your chest number is called out for <strong>Recommendation</strong>, followed by Special Medical Examination!
+            </p>`
+    },
+    {
+        id: "bank-clerk-prelims-20-minute-speed-strategy",
+        slug: "bank-clerk-prelims-20-minute-speed-strategy",
+        title: "IBPS Clerk & SBI Clerk Prelims 2026: 20-Minute Sectional Speed Strategy to Score 75+",
+        summary: "Conquer the strict 20-minute sectional timer in banking exams! Master the exact question selection hierarchy for Reasoning, Quant speed math, and English comprehension.",
+        category: "Exam Strategy",
+        categoryColor: "bg-blue-100 text-blue-700 dark:bg-blue-950/60 dark:text-blue-300 border-blue-200 dark:border-blue-800",
+        readTime: "6 min read",
+        date: "21 October 2026",
+        author: "RozgarOne Banking Team",
+        authorRole: "Former SBI / PNB Officer",
+        coverGradient: "from-blue-600 via-sky-600 to-indigo-700",
+        badge: "Banking Speed Strategy",
+        tags: ["SBI Clerk", "IBPS Clerk", "Speed Math", "Banking Reasoning", "Prelims Cutoff"],
+        contentHtml: `<p class="lead text-lg text-slate-700 dark:text-slate-300 font-medium leading-relaxed mb-6">
+                Unlike SSC or Railway exams where you have 60 to 90 minutes of free switching between subjects, banking exams (SBI Clerk, IBPS Clerk, RRB Office Assistant) enforce a ruthless <strong>20-minute sectional lock</strong> for each subject. To clear state cutoffs reaching 72-78 marks, your question-picking sequence must be mechanical and error-free.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">1. Numerical Ability (Quantitative Aptitude) - The 20-Minute Split</h3>
+            <div class="overflow-x-auto my-4 rounded-xl border border-slate-200 dark:border-slate-800">
+                <table class="w-full text-left text-sm text-slate-700 dark:text-slate-300">
+                    <thead class="bg-slate-100 dark:bg-slate-800/80 text-xs uppercase font-bold text-slate-600 dark:text-slate-400">
+                        <tr>
+                            <th class="p-3">Phase</th>
+                            <th class="p-3">Topics to Attempt First</th>
+                            <th class="p-3">Questions</th>
+                            <th class="p-3">Target Time</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200 dark:divide-slate-800">
+                        <tr class="bg-emerald-50/40 dark:bg-emerald-950/20">
+                            <td class="p-3 font-semibold text-emerald-600 dark:text-emerald-400">Round 1 (Speed Math)</td>
+                            <td class="p-3">Simplification / Approximation, Missing / Wrong Number Series, Quadratic Equations</td>
+                            <td class="p-3 font-bold">15 Questions</td>
+                            <td class="p-3 font-bold">6-7 Minutes</td>
+                        </tr>
+                        <tr class="bg-blue-50/40 dark:bg-blue-950/20">
+                            <td class="p-3 font-semibold text-blue-600 dark:text-blue-400">Round 2 (Data Interpretation)</td>
+                            <td class="p-3">Direct Tabular, Bar Graph, Line Chart or Easy Pie Chart (Skip lengthy Caselets)</td>
+                            <td class="p-3 font-bold">5-10 Questions</td>
+                            <td class="p-3 font-bold">5-6 Minutes</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-semibold text-slate-600 dark:text-slate-400">Round 3 (Arithmetic Word Problems)</td>
+                            <td class="p-3">Ages, Partnership, Percentage, Ratio, Simple Interest, Time & Work</td>
+                            <td class="p-3 font-bold">8-10 Questions</td>
+                            <td class="p-3 font-bold">7-8 Minutes</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">2. Reasoning Ability - The Zero-Trap Strategy</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                Never start the Reasoning section by diving straight into a 4-variable Floor or Circular Seating Puzzle. If you get stuck in a condition error, 7 precious minutes vanish with zero marks!
+            </p>
+            <ul class="list-disc pl-6 space-y-2 text-slate-700 dark:text-slate-300 mb-6">
+                <li><strong>First 8 Minutes:</strong> Sweep through Syllogisms (Only a Few rules), Inequalities, Chinese Coding-Decoding, Alphanumeric Series, and Direction Sense. (Target: 18-20 marks in pocket).</li>
+                <li><strong>Next 12 Minutes:</strong> Tackle 3 out of 4 standard puzzles (Box puzzle, Month-Date puzzle, Linear Row facing North/South). Create two parallel possibilities immediately to finish each puzzle within 3 minutes.</li>
+            </ul>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">3. English Language - Accuracy Over Guesswork</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed">
+                Aspirants often score negative marks in English because of intuition-based guessing. Prioritize <em>Cloze Test, Fill in the Blanks, Error Spotting, and Sentence Rearrangement</em> in the first 12 minutes, then read the Reading Comprehension (RC) passage targeting direct factual and vocabulary questions first.
+            </p>`
+    },
+    {
+        id: "current-affairs-sarkari-exams-preparation-blueprint",
+        slug: "current-affairs-sarkari-exams-preparation-blueprint",
+        title: "How to Prepare Current Affairs for Govt Exams: Monthly Compilation vs Daily Notes vs Quizzes",
+        summary: "Stop wasting 2 hours daily on uncurated YouTube news! Discover how many months of current affairs are actually asked in SSC, Railways & Defence exams, and the best revision technique.",
+        category: "How-To Guide",
+        categoryColor: "bg-amber-100 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300 border-amber-200 dark:border-amber-800",
+        readTime: "5 min read",
+        date: "21 October 2026",
+        author: "RozgarOne Editorial Staff",
+        authorRole: "Chief Current Affairs Analyst",
+        coverGradient: "from-amber-600 via-orange-600 to-yellow-600",
+        badge: "Study Smart",
+        tags: ["Current Affairs 2026", "Govt Schemes", "Sports GK", "SSC GA", "Monthly Revision"],
+        contentHtml: `<p class="lead text-lg text-slate-700 dark:text-slate-300 font-medium leading-relaxed mb-6">
+                One of the most common pitfalls of government job aspirants is spending <strong>2 to 3 hours every single morning</strong> watching sensationally hyped daily news videos on YouTube and copying 10 pages of notes. In exams like SSC CGL/CHSL or RRB NTPC, Current Affairs accounts for 5 to 7 questions out of 25. Here is how to master it in just 30 minutes a day.
+            </p>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">1. How Many Months of Current Affairs Are Really Needed?</h3>
+            <ul class="list-disc pl-6 space-y-2 text-slate-700 dark:text-slate-300 mb-6">
+                <li><strong>SSC CGL / CHSL / MTS:</strong> 6 to 8 months immediately preceding the exam date. Peak focus on the last 4 months.</li>
+                <li><strong>Railway RRB NTPC / Group D:</strong> 8 to 12 months (Railways frequently asks major government flagship schemes launched 1 to 2 years prior).</li>
+                <li><strong>Banking (IBPS/SBI Mains):</strong> Exactly 5 to 6 months with deep emphasis on RBI circulars, banking mergers, monetary policy, and digital banking innovations.</li>
+                <li><strong>Defence (CDS/AFCAT/NDA):</strong> 6 months, focusing heavily on joint military exercises, missile tests, and indigenous defence acquisitions.</li>
+            </ul>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">2. The High-Yield 8 Category Matrix</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                Examiners do not ask political speeches or celebrity gossip. Organize your revision into these 8 distinct categories:
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 my-4 text-sm">
+                <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+                    <span class="font-bold text-blue-600 dark:text-blue-400">1. Central Govt Schemes:</span> Outlay, nodal ministry, launching state, target beneficiaries.
+                </div>
+                <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+                    <span class="font-bold text-emerald-600 dark:text-emerald-400">2. Sports Tournaments:</span> Winners, runners-up, host country/city, records broken.
+                </div>
+                <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+                    <span class="font-bold text-amber-600 dark:text-amber-400">3. Joint Defence Exercises:</span> Participating nations, branch (Army/Navy/Air), venue.
+                </div>
+                <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+                    <span class="font-bold text-purple-600 dark:text-purple-400">4. Key Appointments & Heads:</span> Chief Justice, CEC, Governors, Chiefs of Defence Staff, UN ambassadors.
+                </div>
+                <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+                    <span class="font-bold text-pink-600 dark:text-pink-400">5. Prestigious Awards & Honors:</span> Bharat Ratna, Padma Awards, Nobel Prizes, Khel Ratna, Sahitya Akademi.
+                </div>
+                <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+                    <span class="font-bold text-teal-600 dark:text-teal-400">6. Science & Space Technology:</span> ISRO satellite launches, DRDO weapon systems, NASA probes.
+                </div>
+                <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+                    <span class="font-bold text-indigo-600 dark:text-indigo-400">7. National & Global Indices:</span> India's rank in Happiness, Hunger, Innovation, Ease of Doing Business.
+                </div>
+                <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+                    <span class="font-bold text-rose-600 dark:text-rose-400">8. International Summits:</span> G20, BRICS, ASEAN, SCO, COP venues and declarations.
+                </div>
+            </div>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8 mb-4">3. The 30-Minute Daily Execution Plan</h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed">
+                Stop writing lengthy daily diary notes. Instead, read a concise daily 10-point bullet summary on RozgarOne News or an app (10 minutes), take a 10-question daily quiz to test retention (10 minutes), and spend the remaining 10 minutes reviewing previous weeks' notes. At the end of each month, download a curated 50-page monthly compilation and highlight high-yield points!
+            </p>`
+    }
 ];
 
 if (typeof module !== 'undefined' && module.exports) {
