@@ -1311,39 +1311,91 @@
                 <a href="market.html" class="p-4 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 hover:border-blue-400 hover:shadow-md transition-all group flex flex-col justify-between">
                     <div class="flex items-center justify-between mb-1">
                         <span class="text-xs font-black uppercase text-slate-500 dark:text-slate-400 tracking-wider">BSE SENSEX</span>
-                        <span class="text-[10px] font-bold text-rose-500 bg-rose-50 dark:bg-rose-950/40 px-1.5 py-0.5 rounded">▼ -0.19%</span>
+                        <span id="homeSensexBadge" class="text-[10px] font-bold text-rose-500 bg-rose-50 dark:bg-rose-950/40 px-1.5 py-0.5 rounded">▼ -0.19%</span>
                     </div>
-                    <div class="text-lg sm:text-xl font-black text-slate-900 dark:text-white mt-1">73,709.69</div>
+                    <div id="homeSensexPrice" class="text-lg sm:text-xl font-black text-slate-900 dark:text-white mt-1">73,709.69</div>
                     <span class="text-[10px] text-slate-400 mt-1">BSE Sensitive 30</span>
                 </a>
 
                 <a href="market.html" class="p-4 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 hover:border-blue-400 hover:shadow-md transition-all group flex flex-col justify-between">
                     <div class="flex items-center justify-between mb-1">
                         <span class="text-xs font-black uppercase text-slate-500 dark:text-slate-400 tracking-wider">NIFTY 50</span>
-                        <span class="text-[10px] font-bold text-rose-500 bg-rose-50 dark:bg-rose-950/40 px-1.5 py-0.5 rounded">▼ -0.34%</span>
+                        <span id="homeNiftyBadge" class="text-[10px] font-bold text-rose-500 bg-rose-50 dark:bg-rose-950/40 px-1.5 py-0.5 rounded">▼ -0.34%</span>
                     </div>
-                    <div class="text-lg sm:text-xl font-black text-slate-900 dark:text-white mt-1">22,811.35</div>
+                    <div id="homeNiftyPrice" class="text-lg sm:text-xl font-black text-slate-900 dark:text-white mt-1">22,811.35</div>
                     <span class="text-[10px] text-slate-400 mt-1">NSE National 50</span>
                 </a>
 
                 <a href="market.html" class="p-4 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 hover:border-emerald-400 hover:shadow-md transition-all group flex flex-col justify-between">
                     <div class="flex items-center justify-between mb-1">
                         <span class="text-xs font-black uppercase text-slate-500 dark:text-slate-400 tracking-wider">USD / INR</span>
-                        <span class="text-[10px] font-bold text-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 px-1.5 py-0.5 rounded">▲ +0.05%</span>
+                        <span id="homeUsdBadge" class="text-[10px] font-bold text-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 px-1.5 py-0.5 rounded">▲ +0.05%</span>
                     </div>
-                    <div class="text-lg sm:text-xl font-black text-slate-900 dark:text-white mt-1">₹94.45</div>
+                    <div id="homeUsdPrice" class="text-lg sm:text-xl font-black text-slate-900 dark:text-white mt-1">₹94.45</div>
                     <span class="text-[10px] text-slate-400 mt-1">US Dollar Exchange</span>
                 </a>
 
                 <a href="market.html" class="p-4 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 hover:border-amber-400 hover:shadow-md transition-all group flex flex-col justify-between">
                     <div class="flex items-center justify-between mb-1">
                         <span class="text-xs font-black uppercase text-slate-500 dark:text-slate-400 tracking-wider">GOLD (24K)</span>
-                        <span class="text-[10px] font-bold text-amber-500 bg-amber-50 dark:bg-amber-950/40 px-1.5 py-0.5 rounded">Per 10g</span>
+                        <span id="homeGoldBadge" class="text-[10px] font-bold text-amber-500 bg-amber-50 dark:bg-amber-950/40 px-1.5 py-0.5 rounded">Per 10g</span>
                     </div>
-                    <div class="text-lg sm:text-xl font-black text-slate-900 dark:text-white mt-1">₹1,29,020</div>
+                    <div id="homeGoldPrice" class="text-lg sm:text-xl font-black text-slate-900 dark:text-white mt-1">₹1,29,020</div>
                     <span class="text-[10px] text-slate-400 mt-1">99.9% Pure Gold</span>
                 </a>
             </div>
+            <script>
+                document.addEventListener('DOMContentLoaded', function() {
+                    function updateHomeMarket(m) {
+                        if (!m) return;
+                        if (m.indices && m.indices[0]) {
+                            var s = m.indices[0];
+                            var el = document.getElementById('homeSensexPrice');
+                            var bg = document.getElementById('homeSensexBadge');
+                            if (el) el.textContent = s.price;
+                            if (bg) {
+                                bg.textContent = (s.is_up ? '▲ ' : '▼ ') + s.percent;
+                                bg.className = 'text-[10px] font-bold px-1.5 py-0.5 rounded ' + (s.is_up ? 'text-emerald-500 bg-emerald-50 dark:bg-emerald-950/40' : 'text-rose-500 bg-rose-50 dark:bg-rose-950/40');
+                            }
+                        }
+                        if (m.indices && m.indices[1]) {
+                            var n = m.indices[1];
+                            var el = document.getElementById('homeNiftyPrice');
+                            var bg = document.getElementById('homeNiftyBadge');
+                            if (el) el.textContent = n.price;
+                            if (bg) {
+                                bg.textContent = (n.is_up ? '▲ ' : '▼ ') + n.percent;
+                                bg.className = 'text-[10px] font-bold px-1.5 py-0.5 rounded ' + (n.is_up ? 'text-emerald-500 bg-emerald-50 dark:bg-emerald-950/40' : 'text-rose-500 bg-rose-50 dark:bg-rose-950/40');
+                            }
+                        }
+                        if (m.currencies) {
+                            var usd = m.currencies.find(function(c) { return c.code === 'USD'; });
+                            if (usd) {
+                                var el = document.getElementById('homeUsdPrice');
+                                var bg = document.getElementById('homeUsdBadge');
+                                if (el) el.textContent = '₹' + usd.rate;
+                                if (bg) {
+                                    bg.textContent = (usd.is_up ? '▲ ' : '▼ ') + (usd.percent || '+0.05%');
+                                    bg.className = 'text-[10px] font-bold px-1.5 py-0.5 rounded ' + (usd.is_up ? 'text-emerald-500 bg-emerald-50 dark:bg-emerald-950/40' : 'text-rose-500 bg-rose-50 dark:bg-rose-950/40');
+                                }
+                            }
+                        }
+                        if (m.commodities && m.commodities[0]) {
+                            var g = m.commodities[0];
+                            var el = document.getElementById('homeGoldPrice');
+                            var bg = document.getElementById('homeGoldBadge');
+                            if (el) el.textContent = g.price;
+                            if (bg) {
+                                bg.textContent = (g.is_up ? '▲ ' : '▼ ') + g.percent;
+                                bg.className = 'text-[10px] font-bold px-1.5 py-0.5 rounded ' + (g.is_up ? 'text-emerald-500 bg-emerald-50 dark:bg-emerald-950/40' : 'text-rose-500 bg-rose-50 dark:bg-rose-950/40');
+                            }
+                        }
+                    }
+                    if (window.ROZGAR_MARKET) {
+                        updateHomeMarket(window.ROZGAR_MARKET);
+                    }
+                });
+            </script>
         </section>
 
         <!-- FEATURED CAREER BLOG & EXAM STRATEGY SECTION -->

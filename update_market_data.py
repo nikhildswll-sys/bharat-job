@@ -18,6 +18,7 @@ from datetime import datetime, timezone, timedelta
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 FRONTEND_DIR = os.path.join(BASE_DIR, "frontend")
 OUTPUT_FILE = os.path.join(FRONTEND_DIR, "market_data.js")
+OUTPUT_JSON = os.path.join(FRONTEND_DIR, "market_data.json")
 
 HEADERS = {
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
@@ -180,6 +181,9 @@ if (typeof module !== 'undefined' && module.exports) {{
     os.makedirs(FRONTEND_DIR, exist_ok=True)
     with open(OUTPUT_FILE, 'w', encoding='utf-8') as f:
         f.write(output_content)
+
+    with open(OUTPUT_JSON, 'w', encoding='utf-8') as f:
+        json.dump(payload, f, indent=2, ensure_ascii=False)
 
     print(f"[SUCCESS] Complete market database updated cleanly ({len(payload['indices'])} indices, {len(payload['currencies'])} currencies, {len(payload['commodities'])} commodities, {len(payload['stocks'])} stocks).")
 

@@ -46,6 +46,16 @@
         body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
         .no-scrollbar::-webkit-scrollbar { display: none; }
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        @keyframes flashGreen {
+            0% { background-color: rgba(16, 185, 129, 0.28); transform: scale(1.01); }
+            100% { background-color: transparent; transform: scale(1); }
+        }
+        @keyframes flashRed {
+            0% { background-color: rgba(244, 63, 94, 0.28); transform: scale(1.01); }
+            100% { background-color: transparent; transform: scale(1); }
+        }
+        .flash-up { animation: flashGreen 1.5s cubic-bezier(0.4, 0, 0.2, 1); }
+        .flash-down { animation: flashRed 1.5s cubic-bezier(0.4, 0, 0.2, 1); }
     </style>
 </head>
 <body class="bg-[#f8fafc] dark:bg-[#0b1120] text-slate-900 dark:text-slate-100 antialiased min-h-screen flex flex-col selection:bg-blue-600 selection:text-white">
@@ -115,11 +125,15 @@
                 <div class="flex items-center gap-3 mb-4 flex-wrap">
                     <div id="heroMarketStatusPill" class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 text-xs font-bold text-emerald-400 border border-emerald-500/30 backdrop-blur-md">
                         <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                        <span id="heroMarketStatusText">Market Open • Live Feed Active</span>
+                        <span id="heroMarketStatusText">Live Feed Active</span>
                     </div>
                     <span id="heroTimestamp" class="text-xs font-mono text-slate-400">
                         21 Oct 2026 | 03:55 PM IST
                     </span>
+                    <button id="manualRefreshBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 hover:bg-white/20 text-xs font-bold text-slate-200 border border-white/15 backdrop-blur-md transition-all active:scale-95 cursor-pointer shadow-xs" title="Refresh live rates now">
+                        <svg id="refreshIcon" class="w-3.5 h-3.5 text-blue-400 transition-transform duration-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                        <span id="refreshBtnText">Auto-sync in 30s</span>
+                    </button>
                 </div>
 
                 <h1 class="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight">
@@ -270,35 +284,72 @@
 
     <!-- Load Market Data & Execution Script -->
     <script src="market_data.js"></script>
-        <script>
+    <script>
         document.addEventListener('DOMContentLoaded', function() {
-            const data = window.ROZGAR_MARKET || {};
+            let marketState = window.ROZGAR_MARKET || { indices: [], currencies: [], commodities: [], stocks: [] };
+            const prevPriceMap = {};
 
-            // 1. Hero Market Status
-            const heroStatusPill = document.getElementById('heroMarketStatusPill');
-            const heroStatusText = document.getElementById('heroMarketStatusText');
-            const heroTimestamp = document.getElementById('heroTimestamp');
+            // Currency Converter DOM elements
+            const amountInput = document.getElementById('convertAmount');
+            const currencySelect = document.getElementById('convertCurrency');
+            const resultDisplay = document.getElementById('convertResult');
+            const exchangeRateDisplay = document.getElementById('convertExchangeRate');
 
-            if (data.market_status) {
-                heroStatusText.textContent = data.market_status.message || 'Market Feed Active';
-                if (data.market_status.status === 'CLOSED') {
-                    heroStatusPill.className = "inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800 text-xs font-bold text-slate-300 border border-slate-700 backdrop-blur-md";
-                }
+            function calculateConversion() {
+                if (!amountInput || !currencySelect) return;
+                const amount = parseFloat(amountInput.value) || 0;
+                const selectedCode = currencySelect.value;
+                const match = (marketState.currencies || []).find(c => c.code === selectedCode);
+                const rate = match ? match.rate : (selectedCode === 'USD' ? 94.45 : 100);
+
+                const totalInr = (amount * rate).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+                if (resultDisplay) resultDisplay.textContent = '₹' + totalInr;
+                if (exchangeRateDisplay) exchangeRateDisplay.textContent = `1 ${selectedCode} = ₹${rate}`;
             }
-            if (heroTimestamp && data.timestamp) {
-                heroTimestamp.textContent = data.timestamp;
+
+            if (amountInput && currencySelect) {
+                amountInput.addEventListener('input', calculateConversion);
+                currencySelect.addEventListener('change', calculateConversion);
+            }
+
+            // 1. Render Status
+            function renderStatus(status, timestamp) {
+                const heroStatusPill = document.getElementById('heroMarketStatusPill');
+                const heroStatusText = document.getElementById('heroMarketStatusText');
+                const heroTimestamp = document.getElementById('heroTimestamp');
+
+                if (heroStatusPill && heroStatusText && status) {
+                    heroStatusText.textContent = status.message || 'Live Feed Active';
+                    if (status.status === 'CLOSED') {
+                        heroStatusPill.className = "inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800 text-xs font-bold text-slate-300 border border-slate-700 backdrop-blur-md";
+                    } else {
+                        heroStatusPill.className = "inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 text-xs font-bold text-emerald-400 border border-emerald-500/30 backdrop-blur-md";
+                    }
+                }
+                if (heroTimestamp && timestamp) {
+                    heroTimestamp.textContent = timestamp;
+                }
             }
 
             // 2. Render Indices Grid
-            const indicesGrid = document.getElementById('indicesGrid');
-            if (indicesGrid && data.indices) {
-                indicesGrid.innerHTML = data.indices.map(i => {
+            function renderIndices(indices) {
+                const indicesGrid = document.getElementById('indicesGrid');
+                if (!indicesGrid || !indices) return;
+
+                indicesGrid.innerHTML = indices.map(i => {
                     const colorClass = i.is_up ? 'text-emerald-500 dark:text-emerald-400' : 'text-rose-500 dark:text-rose-400';
                     const badgeBg = i.is_up ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800' : 'bg-rose-50 text-rose-700 dark:bg-rose-950/40 dark:text-rose-300 border-rose-200 dark:border-rose-800';
                     const arrow = i.is_up ? '▲' : '▼';
 
+                    let flashClass = '';
+                    const oldVal = prevPriceMap[i.name];
+                    if (oldVal !== undefined && oldVal !== i.price) {
+                        flashClass = i.is_up ? 'flash-up' : 'flash-down';
+                    }
+                    prevPriceMap[i.name] = i.price;
+
                     return `
-                    <div class="p-4 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 shadow-xs flex flex-col justify-between hover:shadow-md transition-all">
+                    <div class="p-4 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 shadow-xs flex flex-col justify-between hover:shadow-md transition-all ${flashClass}">
                         <div class="flex items-center justify-between gap-2 mb-2">
                             <span class="text-xs font-black uppercase text-slate-500 dark:text-slate-400 tracking-wider">${i.name}</span>
                             <span class="text-[10px] font-bold px-2 py-0.5 rounded-md border ${badgeBg}">${arrow} ${i.percent}</span>
@@ -315,14 +366,23 @@
             }
 
             // 3. Render Currencies Grid
-            const currenciesGrid = document.getElementById('currenciesGrid');
-            if (currenciesGrid && data.currencies) {
-                currenciesGrid.innerHTML = data.currencies.map(c => {
+            function renderCurrencies(currencies) {
+                const currenciesGrid = document.getElementById('currenciesGrid');
+                if (!currenciesGrid || !currencies) return;
+
+                currenciesGrid.innerHTML = currencies.map(c => {
                     const colorClass = c.is_up ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400';
                     const arrow = c.is_up ? '▲' : '▼';
 
+                    let flashClass = '';
+                    const oldRate = prevPriceMap[c.code];
+                    if (oldRate !== undefined && oldRate !== c.rate) {
+                        flashClass = (c.rate >= oldRate) ? 'flash-up' : 'flash-down';
+                    }
+                    prevPriceMap[c.code] = c.rate;
+
                     return `
-                    <div class="p-3.5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 shadow-xs flex flex-col justify-between hover:border-blue-400 transition-all">
+                    <div class="p-3.5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 shadow-xs flex flex-col justify-between hover:border-blue-400 transition-all ${flashClass}">
                         <div class="flex items-center justify-between mb-1.5">
                             <span class="text-xs font-black text-slate-900 dark:text-white">${c.code} / INR</span>
                             <span class="w-6 h-6 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 flex items-center justify-center text-xs font-bold">${c.symbol}</span>
@@ -332,46 +392,32 @@
                         </div>
                         <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-100 dark:border-slate-800 text-[10px] text-slate-400">
                             <span class="truncate max-w-[80px]">${c.name.split(' ')[0]}</span>
-                            <span class="font-bold ${colorClass}">${arrow} ${c.change}</span>
+                            <span class="font-bold ${colorClass}">${arrow} ${c.change || '+0.02'}</span>
                         </div>
                     </div>
                     `;
                 }).join('');
             }
 
-            // 4. Currency Converter Logic
-            const amountInput = document.getElementById('convertAmount');
-            const currencySelect = document.getElementById('convertCurrency');
-            const resultDisplay = document.getElementById('convertResult');
-            const exchangeRateDisplay = document.getElementById('convertExchangeRate');
+            // 4. Render Commodities Grid
+            function renderCommodities(commodities) {
+                const commoditiesGrid = document.getElementById('commoditiesGrid');
+                if (!commoditiesGrid || !commodities) return;
 
-            function calculateConversion() {
-                const amount = parseFloat(amountInput.value) || 0;
-                const selectedCode = currencySelect.value;
-                const match = (data.currencies || []).find(c => c.code === selectedCode);
-                const rate = match ? match.rate : (selectedCode === 'USD' ? 94.45 : 100);
-
-                const totalInr = (amount * rate).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-                resultDisplay.textContent = '₹' + totalInr;
-                exchangeRateDisplay.textContent = `1 ${selectedCode} = ₹${rate}`;
-            }
-
-            if (amountInput && currencySelect) {
-                amountInput.addEventListener('input', calculateConversion);
-                currencySelect.addEventListener('change', calculateConversion);
-                calculateConversion();
-            }
-
-            // 5. Render Commodities Grid
-            const commoditiesGrid = document.getElementById('commoditiesGrid');
-            if (commoditiesGrid && data.commodities) {
-                commoditiesGrid.innerHTML = data.commodities.map(m => {
+                commoditiesGrid.innerHTML = commodities.map(m => {
                     const colorClass = m.is_up ? 'text-emerald-500' : 'text-rose-500';
                     const arrow = m.is_up ? '▲' : '▼';
                     const icon = m.name.includes('Gold') ? '🥇' : (m.name.includes('Silver') ? '🥈' : '🛢️');
 
+                    let flashClass = '';
+                    const oldP = prevPriceMap[m.name];
+                    if (oldP !== undefined && oldP !== m.price) {
+                        flashClass = m.is_up ? 'flash-up' : 'flash-down';
+                    }
+                    prevPriceMap[m.name] = m.price;
+
                     return `
-                    <div class="p-4 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 shadow-xs flex flex-col justify-between hover:shadow-md transition-all">
+                    <div class="p-4 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 shadow-xs flex flex-col justify-between hover:shadow-md transition-all ${flashClass}">
                         <div class="flex items-center justify-between mb-2">
                             <span class="text-xl">${icon}</span>
                             <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${m.unit}</span>
@@ -390,15 +436,24 @@
                 }).join('');
             }
 
-            // 6. Render Stocks Grid
-            const stocksGrid = document.getElementById('stocksGrid');
-            if (stocksGrid && data.stocks) {
-                stocksGrid.innerHTML = data.stocks.map(s => {
+            // 5. Render Stocks Grid
+            function renderStocks(stocks) {
+                const stocksGrid = document.getElementById('stocksGrid');
+                if (!stocksGrid || !stocks) return;
+
+                stocksGrid.innerHTML = stocks.map(s => {
                     const colorClass = s.is_up ? 'text-emerald-500' : 'text-rose-500';
                     const arrow = s.is_up ? '▲' : '▼';
 
+                    let flashClass = '';
+                    const oldS = prevPriceMap[s.name];
+                    if (oldS !== undefined && oldS !== s.price) {
+                        flashClass = s.is_up ? 'flash-up' : 'flash-down';
+                    }
+                    prevPriceMap[s.name] = s.price;
+
                     return `
-                    <div class="p-4 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 shadow-xs flex flex-col justify-between hover:shadow-md transition-all">
+                    <div class="p-4 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 shadow-xs flex flex-col justify-between hover:shadow-md transition-all ${flashClass}">
                         <div class="flex items-center justify-between gap-1 mb-1">
                             <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider truncate max-w-[120px]">${s.sector}</span>
                             <span class="text-[10px] font-bold ${colorClass}">${arrow} ${s.percent}</span>
@@ -413,6 +468,95 @@
                     </div>
                     `;
                 }).join('');
+            }
+
+            // Initial Render
+            function renderAll(data) {
+                if (!data) return;
+                marketState = data;
+                renderStatus(data.market_status, data.timestamp);
+                renderIndices(data.indices);
+                renderCurrencies(data.currencies);
+                renderCommodities(data.commodities);
+                renderStocks(data.stocks);
+                calculateConversion();
+            }
+
+            renderAll(marketState);
+
+            // LIVE REAL-TIME DATA SYNC ENGINE
+            let countdown = 30;
+            const refreshBtnText = document.getElementById('refreshBtnText');
+            const refreshIcon = document.getElementById('refreshIcon');
+            const manualRefreshBtn = document.getElementById('manualRefreshBtn');
+
+            async function syncLiveMarket() {
+                if (refreshIcon) refreshIcon.classList.add('rotate-180');
+                if (refreshBtnText) refreshBtnText.textContent = 'Updating...';
+
+                try {
+                    // 1. Fetch live currency rates directly (client-side, no CORS block)
+                    const forexRes = await fetch('https://open.er-api.com/v6/latest/USD');
+                    if (forexRes.ok) {
+                        const forexData = await forexRes.json();
+                        const rates = forexData.rates || {};
+                        const inr = rates['INR'];
+
+                        if (inr && marketState.currencies) {
+                            const updatedCurrencies = marketState.currencies.map(c => {
+                                const currRate = rates[c.code];
+                                let newRate = c.rate;
+                                if (c.code === 'USD') {
+                                    newRate = parseFloat(inr.toFixed(2));
+                                } else if (currRate) {
+                                    newRate = parseFloat((inr / currRate).toFixed(2));
+                                }
+                                return { ...c, rate: newRate };
+                            });
+                            marketState.currencies = updatedCurrencies;
+                            renderCurrencies(updatedCurrencies);
+                            calculateConversion();
+                        }
+                    }
+                } catch (e) {
+                    console.log('Forex sync check:', e.message);
+                }
+
+                try {
+                    // 2. Fetch live JSON snapshot for indices, commodities and stocks
+                    const marketRes = await fetch('market_data.json?v=' + Date.now(), { cache: 'no-store' });
+                    if (marketRes.ok) {
+                        const freshData = await marketRes.json();
+                        if (freshData && freshData.indices) {
+                            renderAll(freshData);
+                        }
+                    }
+                } catch (e) {
+                    console.log('Market JSON check:', e.message);
+                }
+
+                setTimeout(() => {
+                    if (refreshIcon) refreshIcon.classList.remove('rotate-180');
+                    countdown = 30;
+                    if (refreshBtnText) refreshBtnText.textContent = `Auto-sync in ${countdown}s`;
+                }, 500);
+            }
+
+            // Interval Timer for countdown & auto-refresh
+            setInterval(() => {
+                countdown--;
+                if (countdown <= 0) {
+                    syncLiveMarket();
+                } else if (refreshBtnText) {
+                    refreshBtnText.textContent = `Auto-sync in ${countdown}s`;
+                }
+            }, 1000);
+
+            // Manual Refresh Click Handler
+            if (manualRefreshBtn) {
+                manualRefreshBtn.addEventListener('click', () => {
+                    syncLiveMarket();
+                });
             }
         });
     </script>
