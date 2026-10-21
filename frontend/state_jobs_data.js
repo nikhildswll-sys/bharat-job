@@ -79,58 +79,126 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
-        "id": "delhi-senior-residents-21-10-2026",
+        "id": "delhi-national-commission-for-homoeopathy-21-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
         "state_badge": "Delhi",
         "state_color": "sky",
         "official_portal": "https://dsssb.delhi.gov.in",
         "post_date": "21/10/2026",
-        "title": "MCD Vacancy 2026 - 33 Senior Residents",
-        "post_name": "Senior Residents",
-        "vacancies": "33 Posts",
+        "title": "National Commission for Homoeopathy Vacancy 2026 - 8 Deputy Secretary, Section Officer and More",
+        "post_name": "Deputy Secretary, Section Officer and More",
+        "vacancies": "8 Posts",
+        "qualification": "Any Graduate, LLM",
+        "last_date": "30 Days",
+        "notification_url": "https://nch.org.in/upload/Information-Recruitment-21-10-2026.pdf",
+        "apply_url": "https://nch.org.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-hurl-vacancy-2026-11-additional-chi-21-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "21/10/2026",
+        "title": "HURL Vacancy 2026 - 11 Additional Chief Manager, Manager and More",
+        "post_name": "Additional Chief Manager, Manager and More Posts",
+        "vacancies": "11 Posts",
+        "qualification": "B.Tech/B.E, MBA/PGDM, MBBS, Any Graduate",
+        "last_date": "06-11-2026",
+        "notification_url": "https://hrms.hurl.net.in/files/E-05-2026.pdf",
+        "apply_url": "https://hrms.hurl.net.in/files/E-05-2026.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-mcd-vacancy-2026-8-junior-resident--21-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "21/10/2026",
+        "title": "MCD Vacancy 2026 - 8 Junior Resident (MBBS)",
+        "post_name": "Junior Resident (MBBS)",
+        "vacancies": "8 Posts",
         "qualification": "MBBS",
-        "last_date": "29-10-2026",
-        "notification_url": "https://mcdonline.nic.in/portal/downloadFile/walk_in_interview_at_hindu_rao_hospital_and_north_delhi_municipal_corporation_medical_college_for_the_post_of_senior_resident_on_contract_basis_261021111706106.pdf",
-        "apply_url": "https://mcdonline.nic.in",
+        "last_date": "27-10-2026",
+        "notification_url": "https://mcdonline.nic.in/portal/downloadFile/interview_for_junior_resident_(mbbs)_on_regular_basis_(6_months)_in_swami_dayanand_hospital_are_going_to_be_held_on_27-10-2026._2610150318111011.pdf",
+        "apply_url": "http://www.mcdonline.nic.in",
         "status": "Application Open"
     },
     {
-        "id": "delhi-assistant-risk-officer-21-10-2026",
+        "id": "delhi-burari-hospital-vacancy-2026-7-seni-21-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
         "state_badge": "Delhi",
         "state_color": "sky",
         "official_portal": "https://dsssb.delhi.gov.in",
         "post_date": "21/10/2026",
-        "title": "GeM Vacancy 2026 - 1 Assistant Risk Officer",
-        "post_name": "Assistant Risk Officer",
-        "vacancies": "1 Posts",
-        "qualification": "Any Graduate",
-        "last_date": "18-11-2026",
-        "notification_url": "https://assets-bg.gem.gov.in/resources/upload/shared_doc/vacancy-circular-assistant-risk-officer-aro-1_1792557767.pdf",
-        "apply_url": "https://gem.gov.in",
+        "title": "Burari Hospital Vacancy 2026 - 7 Senior Resident",
+        "post_name": "Senior Resident",
+        "vacancies": "7 Posts",
+        "qualification": "DNB, M.Phil/Ph.D, MBBS, PG Diploma",
+        "last_date": "16-11-2026",
+        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wbur_29.pdf",
+        "apply_url": "https://health.delhi.gov.in/",
         "status": "Application Open"
     },
     {
-        "id": "delhi-business-development-officer-16-09-2026",
+        "id": "delhi-delhi-university-vacancy-2026-2-res-21-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
         "state_badge": "Delhi",
         "state_color": "sky",
         "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "16/09/2026",
-        "title": "Exim Bank Vacancy 2026 - 12 Business Development Officer",
-        "post_name": "Business Development Officer",
-        "vacancies": "12 Posts",
-        "qualification": "Any Post Graduate, MBA/PGDM",
-        "last_date": "25-10-2026",
-        "notification_url": "https://www.eximbankindia.in/sites/default/files/2026-10/ADDENDUM%20RECRUITMENT%20OF%20BUSINESS%20DEVELOPMENT%20OFFICERS.pdf",
-        "apply_url": "https://www.eximbankindia.in/sites/default/files/2026-10/ADDENDUM%20RECRUITMENT%20OF%20BUSINESS%20DEVELOPMENT%20OFFICERS.pdf",
+        "post_date": "21/10/2026",
+        "title": "Delhi University Vacancy 2026 - 2 Research Assistant",
+        "post_name": "Research Assistant",
+        "vacancies": "2 Posts",
+        "qualification": "M.A, M.Phil/Ph.D",
+        "last_date": "29-10-2026",
+        "notification_url": "https://www.du.ac.in/uploads/new-web/21102026-polsci-Research%20Advertisement.pdf",
+        "apply_url": "https://www.du.ac.in",
         "status": "Application Open"
     },
     {
-        "id": "delhi-station-master-21-10-2026",
+        "id": "delhi-aditi-mahavidyalaya-vacancy-2026-11-21-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "21/10/2026",
+        "title": "Aditi Mahavidyalaya Vacancy 2026 - 11 Coach",
+        "post_name": "Coach",
+        "vacancies": "11 Posts",
+        "qualification": "Diploma",
+        "last_date": "26-10-2026",
+        "notification_url": "https://www.du.ac.in/uploads/new-web/21102026-aditi-Walk-in-interview-Coaches.pdf",
+        "apply_url": "https://www.du.ac.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-nit-delhi-vacancy-2026-2-project-as-21-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "21/10/2026",
+        "title": "NIT Delhi Vacancy 2026 - 2 Project Associate, Research Associate",
+        "post_name": "Project Associate, Research Associate",
+        "vacancies": "2 Posts",
+        "qualification": "M.E/M.Tech, M.Phil/Ph.D",
+        "last_date": "30-10-2026",
+        "notification_url": "https://media.nitdelhi.ac.in/uploads/announcements/Recruitment/Advt%20of%20Project%20Associate%20and%20Research%20Associate%20NITD%20CE%20deptt@nitdelhi85ed6b9f-a018-4c8b-b3e0-92bedb135c3b.pdf",
+        "apply_url": "https://www.nitdelhi.ac.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-rrb-vacancy-2026-1250-station-maste-21-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
         "state_badge": "Delhi",
@@ -147,7 +215,75 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-technical-assistant-junior-off-21-10-2026",
+        "id": "delhi-rrb-vacancy-2026-195-various-21-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "21/10/2026",
+        "title": "RRB Vacancy 2026 - 195 Various",
+        "post_name": "Various Posts of Isolated Categories",
+        "vacancies": "195 Posts",
+        "qualification": "Any Graduate",
+        "last_date": "04-12-2026",
+        "notification_url": "https://rrb.indianrailways.gov.in",
+        "apply_url": "https://rrb.indianrailways.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-mcd-vacancy-2026-33-senior-resident-21-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "21/10/2026",
+        "title": "MCD Vacancy 2026 - 33 Senior Residents",
+        "post_name": "Senior Residents",
+        "vacancies": "33 Posts",
+        "qualification": "MBBS",
+        "last_date": "29-10-2026",
+        "notification_url": "https://mcdonline.nic.in/portal/downloadFile/walk_in_interview_at_hindu_rao_hospital_and_north_delhi_municipal_corporation_medical_college_for_the_post_of_senior_resident_on_contract_basis_261021111706106.pdf",
+        "apply_url": "https://mcdonline.nic.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-gem-vacancy-2026-1-assistant-risk-o-21-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "21/10/2026",
+        "title": "GeM Vacancy 2026 - 1 Assistant Risk Officer",
+        "post_name": "Assistant Risk Officer",
+        "vacancies": "1 Posts",
+        "qualification": "Any Graduate",
+        "last_date": "18-11-2026",
+        "notification_url": "https://assets-bg.gem.gov.in/resources/upload/shared_doc/vacancy-circular-assistant-risk-officer-aro-1_1792557767.pdf",
+        "apply_url": "https://gem.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-exim-bank-vacancy-2026-12-business--16-09-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "16/09/2026",
+        "title": "Exim Bank Vacancy 2026 - 12 Business Development Officer",
+        "post_name": "Business Development Officer",
+        "vacancies": "12 Posts",
+        "qualification": "Any Post Graduate, MBA/PGDM",
+        "last_date": "25-10-2026",
+        "notification_url": "https://www.eximbankindia.in/sites/default/files/2026-10/ADDENDUM%20RECRUITMENT%20OF%20BUSINESS%20DEVELOPMENT%20OFFICERS.pdf",
+        "apply_url": "https://www.eximbankindia.in/sites/default/files/2026-10/ADDENDUM%20RECRUITMENT%20OF%20BUSINESS%20DEVELOPMENT%20OFFICERS.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-dtu-vacancy-2026-2-technical-assist-21-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
         "state_badge": "Delhi",
@@ -164,7 +300,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-data-analyst-21-10-2026",
+        "id": "delhi-ncert-vacancy-2026-1-data-analyst-21-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
         "state_badge": "Delhi",
@@ -181,7 +317,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-assistant-professor-21-10-2026",
+        "id": "delhi-nit-delhi-vacancy-2026-1-assistant--21-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
         "state_badge": "Delhi",
@@ -198,143 +334,58 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-principal-project-scientist-21-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
+        "id": "up-aiims-gorakhpur-vacancy-2026-1-proj-21-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
         "post_date": "21/10/2026",
-        "title": "IIT Delhi Vacancy 2026 - 1 Principal Project Scientist",
-        "post_name": "Principal Project Scientist",
+        "title": "AIIMS Gorakhpur Vacancy 2026 - 1 Project Technical Support-II",
+        "post_name": "Project Technical Support-II",
         "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D",
-        "last_date": "03-11-2026",
-        "notification_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1792387642311_tes3aae.pdf",
-        "apply_url": "http://ird.iitd.ac.in/rec",
+        "qualification": "BMLT, DMLT",
+        "last_date": "25-10-2026",
+        "notification_url": "https://aiimsgorakhpur.edu.in/wp-content/uploads/2026/10/icmr-PTS-II_merged.pdf",
+        "apply_url": "https://aiimsgorakhpur.edu.in",
         "status": "Application Open"
     },
     {
-        "id": "delhi-sr-project-assistant-admin-21-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
+        "id": "up-esic-medical-college-hospital-varan-21-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
         "post_date": "21/10/2026",
-        "title": "IIT Delhi Vacancy 2026 - 1 Sr. Project Assistant (Admin.)",
-        "post_name": "Sr. Project Assistant (Admin.)",
-        "vacancies": "1 Posts",
-        "qualification": "Any Graduate",
-        "last_date": "03-11-2026",
-        "notification_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1792387924906_gg3lc2p.pdf",
-        "apply_url": "http://ird.iitd.ac.in/rec",
+        "title": "ESIC Medical College & Hospital Varanasi Vacancy 2026 - 79 Teaching Faculty, Senior Resident and More",
+        "post_name": "Teaching Faculty, Senior Resident and More",
+        "vacancies": "79 Posts",
+        "qualification": "DM, DNB, MS/MD",
+        "last_date": "04-12-2026",
+        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Recruitment_of_Teaching_Faculty_on_contract_basis_at_ESIC_Medical_College_amp_Hospital_Pandeypur_Varanasi_1792570807.pdf",
+        "apply_url": "https://esic.gov.in",
         "status": "Application Open"
     },
     {
-        "id": "delhi-senior-project-engineer-senior-21-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "21/10/2026",
-        "title": "IIT Delhi Vacancy 2026 - 3 Senior Project Engineer, Senior Project Assistant",
-        "post_name": "Senior Project Engineer, Senior Project Assistant",
-        "vacancies": "3 Posts",
-        "qualification": "Any Graduate, B.Tech/B.E, MCA",
-        "last_date": "31-10-2026",
-        "notification_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1792391834291_ogfjtck.pdf",
-        "apply_url": "http://ird.iitd.ac.in/rec",
+        "id": "up-drrmlims-vacancy-2026-74-stenograph-26-08-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "26/08/2026",
+        "title": "DRRMLIMS Vacancy 2026 - 74 Stenographer, Receptionist and More",
+        "post_name": "Stenographer, Receptionist and More",
+        "vacancies": "74 Posts",
+        "qualification": "Any Graduate, B.Tech/B.E, 10TH, M.Sc, PG Diploma",
+        "last_date": "20-11-2026",
+        "notification_url": "http://www.drrmlims.ac.in",
+        "apply_url": "http://www.drrmlims.ac.in",
         "status": "Application Open"
     },
     {
-        "id": "delhi-early-stage-researcher-21-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "21/10/2026",
-        "title": "AIIMS Delhi Vacancy 2026 - 1 Early Stage Researcher",
-        "post_name": "Early Stage Researcher",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E, M.E/M.Tech, M.Sc",
-        "last_date": "27-10-2026",
-        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/cder-13-10-26.pdf",
-        "apply_url": "https://www.aiims.edu",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-navik-yantrik-hygienist-06-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "06/10/2026",
-        "title": "Indian Coast Guard Vacancy 2026 - 365 Navik, Yantrik & Hygienist",
-        "post_name": "Navik, Yantrik & Hygienist",
-        "vacancies": "365 Posts",
-        "qualification": "Diploma, ITI, 12TH, 10TH",
-        "last_date": "21-10-2026",
-        "notification_url": "https://ssc.gov.in/login",
-        "apply_url": "https://ssc.gov.in/login",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-project-technical-support-iii-21-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "21/10/2026",
-        "title": "AIIMS Vacancy 2026 - 1 Project Technical Support-III",
-        "post_name": "Project Technical Support-III",
-        "vacancies": "1 Posts",
-        "qualification": "-",
-        "last_date": "26-10-2026",
-        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/pead-10-10-26.pdf",
-        "apply_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/pead-10-10-26.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-senior-personal-assistant-13-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "13/10/2026",
-        "title": "SCI Vacancy 2026 - 65 Senior Personal Assistant",
-        "post_name": "Senior Personal Assistant",
-        "vacancies": "65 Posts",
-        "qualification": "Any Graduate",
-        "last_date": "10-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101325.pdf",
-        "apply_url": "https://www.sci.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-junior-resident-20-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "20/10/2026",
-        "title": "ANH Delhi Vacancy 2026 - 1 Junior Resident",
-        "post_name": "Junior Resident",
-        "vacancies": "1 Posts",
-        "qualification": "MBBS",
-        "last_date": "21-10-2026",
-        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wanhj_6.pdf",
-        "apply_url": "https://anh.delhi.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-junior-research-fellow-21-10-2026",
+        "id": "up-iit-bhu-vacancy-2026-1-junior-resea-21-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
         "state_badge": "UP",
@@ -351,7 +402,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-business-development-officer-16-09-2026",
+        "id": "up-exim-bank-vacancy-2026-12-business--16-09-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
         "state_badge": "UP",
@@ -368,7 +419,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-junior-research-fellow-21-10-2026",
+        "id": "up-iit-bhu-varanasi-vacancy-2026-1-jun-21-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
         "state_badge": "UP",
@@ -385,7 +436,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-research-assistant-21-10-2026",
+        "id": "up-iim-lucknow-vacancy-2026-1-research-21-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
         "state_badge": "UP",
@@ -402,7 +453,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-medical-superintendent-20-10-2026",
+        "id": "up-gims-vacancy-2026-2-medical-superin-20-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
         "state_badge": "UP",
@@ -419,7 +470,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-advisor-20-10-2026",
+        "id": "up-becil-vacancy-2026-1-advisor-20-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
         "state_badge": "UP",
@@ -436,7 +487,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-project-associate-i-project-as-20-10-2026",
+        "id": "up-csir-nbri-vacancy-2026-7-project-as-20-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
         "state_badge": "UP",
@@ -453,7 +504,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-firemen-20-10-2026",
+        "id": "up-icsil-vacancy-2026-3-firemen-20-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
         "state_badge": "UP",
@@ -470,7 +521,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-technician-17-10-2026",
+        "id": "up-dgqa-vacancy-2026-32-technician-17-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
         "state_badge": "UP",
@@ -487,7 +538,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-project-associate-i-17-10-2026",
+        "id": "up-iit-kanpur-vacancy-2026-1-project-a-17-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
         "state_badge": "UP",
@@ -504,7 +555,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-technician-16-10-2026",
+        "id": "up-csir-cftri-vacancy-2026-28-technici-16-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
         "state_badge": "UP",
@@ -521,7 +572,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-young-professional-research-as-17-10-2026",
+        "id": "up-lucknow-university-vacancy-2026-24--17-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
         "state_badge": "UP",
@@ -538,58 +589,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-post-doctoral-fellow-16-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "16/10/2026",
-        "title": "SGPGIMS Vacancy 2026 - 10 Post Doctoral Fellow",
-        "post_name": "Post Doctoral Fellow",
-        "vacancies": "10 Posts",
-        "qualification": "M.Phil/Ph.D",
-        "last_date": "30-10-2026",
-        "notification_url": "https://sgpgims.org.in/Home/recruit/sr/2026/PDF%20Rolling%20Advt%2016.10.2026.pdf",
-        "apply_url": "https://sgpgims.org.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-store-keeper-cum-clerk-farm-cl-16-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "16/10/2026",
-        "title": "UPSSSC Vacancy 2026 - 1784 Store Keeper cum Clerk, Farm Clerk and More",
-        "post_name": "Store Keeper cum Clerk, Farm Clerk and More",
-        "vacancies": "1784 Posts",
-        "qualification": "12TH",
-        "last_date": "01-12-2026",
-        "notification_url": "https://upsssc.gov.in/ViewPdf.aspx?A1uALP5dVk8G3ajXHXgxzRj3GO5Wz2DUNIJtsUuMY2I=",
-        "apply_url": "https://upsssc.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-senior-assistant-stenographer--16-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "16/10/2026",
-        "title": "Auraiya District Court Vacancy 2026 - 52 Senior Assistant, Stenographer and More",
-        "post_name": "Senior Assistant, Stenographer and More",
-        "vacancies": "52 Posts",
-        "qualification": "Retired Staff",
-        "last_date": "30-10-2026",
-        "notification_url": "https://www.allahabadhighcourt.in/event/event_27288_16-10-2026.pdf",
-        "apply_url": "https://www.allahabadhighcourt.in/event/event_27288_16-10-2026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-project-research-scientist-21-10-2026",
+        "id": "bihar-hbchrc-muzaffarpur-vacancy-2026-1-p-21-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
         "state_badge": "Bihar",
@@ -606,7 +606,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-senior-resident-and-super-spec-20-10-2026",
+        "id": "bihar-esic-medical-college-hospital-bihta-20-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
         "state_badge": "Bihar",
@@ -623,7 +623,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-senior-resident-17-10-2026",
+        "id": "bihar-igims-vacancy-2026-8-senior-residen-17-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
         "state_badge": "Bihar",
@@ -640,7 +640,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-para-legal-volunteer-17-10-2026",
+        "id": "bihar-dlsa-sheohar-vacancy-2026-100-para--17-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
         "state_badge": "Bihar",
@@ -657,7 +657,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-senior-resident-16-10-2026",
+        "id": "bihar-igims-vacancy-2026-6-senior-residen-16-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
         "state_badge": "Bihar",
@@ -674,7 +674,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-non-faculty-and-trainee-16-10-2026",
+        "id": "bihar-iim-bodh-gaya-vacancy-2026-3-non-fa-16-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
         "state_badge": "Bihar",
@@ -691,7 +691,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-panel-lawyer-16-10-2026",
+        "id": "bihar-dlsa-gaya-vacancy-2026-55-panel-law-16-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
         "state_badge": "Bihar",
@@ -708,7 +708,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-government-pleader-assistant-g-16-10-2026",
+        "id": "bihar-collectorate-arwal-vacancy-2026-gov-16-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
         "state_badge": "Bihar",
@@ -725,7 +725,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-senior-resident-15-10-2026",
+        "id": "bihar-igims-vacancy-2026-2-senior-residen-15-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
         "state_badge": "Bihar",
@@ -742,7 +742,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-research-associate-15-10-2026",
+        "id": "bihar-cimp-vacancy-2026-1-research-associ-15-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
         "state_badge": "Bihar",
@@ -759,7 +759,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-lady-supervisor-15-10-2026",
+        "id": "bihar-icds-buxar-vacancy-2026-22-lady-sup-15-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
         "state_badge": "Bihar",
@@ -776,7 +776,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-food-safety-officer-15-10-2026",
+        "id": "bihar-btsc-vacancy-2026-105-food-safety-o-15-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
         "state_badge": "Bihar",
@@ -793,7 +793,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-senior-resident-14-10-2026",
+        "id": "bihar-igims-vacancy-2026-6-senior-residen-14-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
         "state_badge": "Bihar",
@@ -810,7 +810,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-assistant-professor-grade-ii-14-10-2026",
+        "id": "bihar-iiit-bhagalpur-vacancy-2026-assista-14-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
         "state_badge": "Bihar",
@@ -827,7 +827,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-mis-consultant-13-10-2026",
+        "id": "bihar-brlps-vacancy-2026-2-mis-consultant-13-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
         "state_badge": "Bihar",
@@ -844,7 +844,41 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "rajasthan-research-associate-21-10-2026",
+        "id": "rajasthan-sknau-vacancy-2026-2-guest-faculty-21-10-2026",
+        "state_id": "rajasthan",
+        "state_name": "Rajasthan",
+        "state_badge": "Rajasthan",
+        "state_color": "orange",
+        "official_portal": "https://rsmssb.rajasthan.gov.in",
+        "post_date": "21/10/2026",
+        "title": "SKNAU Vacancy 2026 - 2 Guest Faculty",
+        "post_name": "Guest Faculty",
+        "vacancies": "2 Posts",
+        "qualification": "Any Post Graduate, M.Phil/Ph.D",
+        "last_date": "29-10-2026",
+        "notification_url": "https://www.sknau.ac.in/uploads/tenders/13/1792576813_doc.pdf",
+        "apply_url": "https://www.sknau.ac.in/uploads/tenders/13/1792576813_doc.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "rajasthan-rrc-north-western-railway-vacancy-2-21-10-2026",
+        "state_id": "rajasthan",
+        "state_name": "Rajasthan",
+        "state_badge": "Rajasthan",
+        "state_color": "orange",
+        "official_portal": "https://rsmssb.rajasthan.gov.in",
+        "post_date": "21/10/2026",
+        "title": "RRC North Western Railway Vacancy 2026 - 2008 Act Apprentice",
+        "post_name": "Act Apprentice",
+        "vacancies": "2008 Posts",
+        "qualification": "ITI, 10TH",
+        "last_date": "22-11-2026",
+        "notification_url": "https://rrcjaipur.in/storeWebFiles/1008_11718187.PDF",
+        "apply_url": "https://rrcjaipur.in/storeWebFiles/1008_11718187.PDF",
+        "status": "Application Open"
+    },
+    {
+        "id": "rajasthan-nlu-jodhpur-vacancy-2026-1-research-21-10-2026",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
         "state_badge": "Rajasthan",
@@ -861,7 +895,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "rajasthan-project-staff-srf-jrf-18-10-2026",
+        "id": "rajasthan-curaj-vacancy-2026-1-project-staff--18-10-2026",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
         "state_badge": "Rajasthan",
@@ -878,7 +912,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "rajasthan-project-associate-project-asso-17-10-2026",
+        "id": "rajasthan-csir-ceeri-vacancy-2026-10-project--17-10-2026",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
         "state_badge": "Rajasthan",
@@ -895,7 +929,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "rajasthan-tgt-and-mess-manager-17-10-2026",
+        "id": "rajasthan-sainik-school-chittorgarh-vacancy-2-17-10-2026",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
         "state_badge": "Rajasthan",
@@ -912,7 +946,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "rajasthan-para-legal-volunteer-17-10-2026",
+        "id": "rajasthan-dlsa-jalore-vacancy-2026-26-para-le-17-10-2026",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
         "state_badge": "Rajasthan",
@@ -929,7 +963,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "rajasthan-legal-researcher-16-10-2026",
+        "id": "rajasthan-rslsa-vacancy-2026-3-legal-research-16-10-2026",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
         "state_badge": "Rajasthan",
@@ -946,7 +980,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "rajasthan-legal-researcher-16-10-2026",
+        "id": "rajasthan-rslsa-vacancy-2026-3-legal-research-16-10-2026-2",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
         "state_badge": "Rajasthan",
@@ -963,7 +997,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "rajasthan-tutor-demonstrator-13-10-2026",
+        "id": "rajasthan-aiims-jodhpur-vacancy-2026-20-tutor-13-10-2026",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
         "state_badge": "Rajasthan",
@@ -980,7 +1014,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "rajasthan-tutor-demonstrator-13-10-2026",
+        "id": "rajasthan-aiims-jodhpur-vacancy-2026-20-tutor-13-10-2026-2",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
         "state_badge": "Rajasthan",
@@ -997,7 +1031,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "rajasthan-safai-karmachari-27-07-2026",
+        "id": "rajasthan-department-of-local-self-government-27-07-2026",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
         "state_badge": "Rajasthan",
@@ -1014,7 +1048,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "rajasthan-project-nurse-iii-project-rese-12-10-2026",
+        "id": "rajasthan-aiims-jodhpur-vacancy-2026-4-projec-12-10-2026",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
         "state_badge": "Rajasthan",
@@ -1031,7 +1065,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "rajasthan-senior-resident-panchakarma-ph-12-10-2026",
+        "id": "rajasthan-esic-jaipur-vacancy-2026-27-senior--12-10-2026",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
         "state_badge": "Rajasthan",
@@ -1048,7 +1082,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "rajasthan-project-associate-i-12-10-2026",
+        "id": "rajasthan-curaj-vacancy-2026-1-project-associ-12-10-2026",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
         "state_badge": "Rajasthan",
@@ -1065,41 +1099,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "rajasthan-professor-assistant-professor--12-10-2026",
-        "state_id": "rajasthan",
-        "state_name": "Rajasthan",
-        "state_badge": "Rajasthan",
-        "state_color": "orange",
-        "official_portal": "https://rsmssb.rajasthan.gov.in",
-        "post_date": "12/10/2026",
-        "title": "ESIC Jaipur Vacancy 2026 - 25 Professor, Assistant Professor and More",
-        "post_name": "Professor, Assistant Professor and More",
-        "vacancies": "25 Posts",
-        "qualification": "Any Post Graduate, M.Phil/Ph.D",
-        "last_date": "22-10-2026",
-        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_FOR_ENGAGEMENT_OF_TEACHING_FACULTY_ON_CONTRACTUAL_BASIS_INCLUDING_ARMY_RETIRED_MEDICAL_TEACHERS_at_ESIC_Medical_College_amp_Hospital_Jaipur_Interview_on_Date_22_10_2026_From_09_00_am_onwards_1791781969.pdf",
-        "apply_url": "https://www.esic.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "rajasthan-project-research-scientist-i-12-10-2026",
-        "state_id": "rajasthan",
-        "state_name": "Rajasthan",
-        "state_badge": "Rajasthan",
-        "state_color": "orange",
-        "official_portal": "https://rsmssb.rajasthan.gov.in",
-        "post_date": "12/10/2026",
-        "title": "AIIMS Jodhpur Vacancy 2026 - 1 Project Research Scientist I",
-        "post_name": "Project Research Scientist I",
-        "vacancies": "1 Posts",
-        "qualification": "Any Post Graduate, M.Phil/Ph.D, M.Sc",
-        "last_date": "22-10-2026",
-        "notification_url": "https://aiimsjodhpur.edu.in/recruitment/Research/2026/1791612514_ICMR%20EPTS%20PROJECT-101026.pdf",
-        "apply_url": "http://www.aiimsjodhpur.edu.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-junior-research-fellow-21-10-2026",
+        "id": "mp-iit-indore-vacancy-2026-1-junior-re-21-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
         "state_badge": "MP",
@@ -1116,7 +1116,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-business-development-officer-16-09-2026",
+        "id": "mp-exim-bank-vacancy-2026-12-business--16-09-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
         "state_badge": "MP",
@@ -1133,7 +1133,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-research-associate-21-10-2026",
+        "id": "mp-iit-indore-vacancy-2026-1-research--21-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
         "state_badge": "MP",
@@ -1150,7 +1150,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-junior-research-fellow-21-10-2026",
+        "id": "mp-iiser-bhopal-vacancy-2026-1-junior--21-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
         "state_badge": "MP",
@@ -1167,7 +1167,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-visiting-faculty-20-10-2026",
+        "id": "mp-davv-vacancy-2026-visiting-faculty-20-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
         "state_badge": "MP",
@@ -1184,7 +1184,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-paid-intern-19-10-2026",
+        "id": "mp-drde-vacancy-2026-8-paid-intern-19-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
         "state_badge": "MP",
@@ -1201,7 +1201,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-agroforestry-expert-18-10-2026",
+        "id": "mp-iifm-vacancy-2026-1-agroforestry-ex-18-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
         "state_badge": "MP",
@@ -1218,7 +1218,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-d-t-p-operator-assistant-profe-17-10-2026",
+        "id": "mp-psscive-bhopal-vacancy-2026-6-d-t-p-17-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
         "state_badge": "MP",
@@ -1235,7 +1235,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-engineer-officer-and-more-19-09-2026",
+        "id": "mp-bmhrc-vacancy-2026-66-engineer-offi-19-09-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
         "state_badge": "MP",
@@ -1252,7 +1252,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-project-research-scientist-pro-15-10-2026",
+        "id": "mp-iiitdm-jabalpur-vacancy-2026-5-proj-15-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
         "state_badge": "MP",
@@ -1269,7 +1269,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-senior-research-fellow-15-10-2026",
+        "id": "mp-iit-indore-vacancy-2026-senior-rese-15-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
         "state_badge": "MP",
@@ -1286,7 +1286,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-ombudsperson-15-10-2026",
+        "id": "mp-mpbou-vacancy-2026-1-ombudsperson-15-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
         "state_badge": "MP",
@@ -1303,7 +1303,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-mbbs-doctor-15-10-2026",
+        "id": "mp-ofh-vfj-hospital-vacancy-2026-2-mbb-15-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
         "state_badge": "MP",
@@ -1320,7 +1320,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-constable-driver-07-10-2026",
+        "id": "mp-mp-police-vacancy-2026-1000-constab-07-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
         "state_badge": "MP",
@@ -1337,7 +1337,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-research-associate-15-10-2026",
+        "id": "mp-iiitdm-jabalpur-vacancy-2026-1-rese-15-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
         "state_badge": "MP",
@@ -1354,7 +1354,41 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-assistant-registrar-21-10-2026",
+        "id": "haryana-esic-medical-college-hospital-farid-21-10-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "21/10/2026",
+        "title": "ESIC Medical College & Hospital, Faridabad Vacancy 2026 - 52 Teaching Faculty",
+        "post_name": "Teaching Faculty",
+        "vacancies": "52 Posts",
+        "qualification": "MBBS, MS/MD",
+        "last_date": "30-10-2026",
+        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Walk_in_Interview_to_beheld_on30_10_2026_for_engagement_of_Teaching_Faculty_Broad_Specialty_Departments_on_a_Contract_Basis_1792575904.pdf",
+        "apply_url": "https://esic.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-mhu-vacancy-2026-1-young-profession-21-10-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "21/10/2026",
+        "title": "MHU Vacancy 2026 - 1 Young Professional-II",
+        "post_name": "Young Professional-II",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D",
+        "last_date": "30-10-2026",
+        "notification_url": "https://mhu.ac.in/downloads/nimages/SCAN_20261021_134453901.pdf",
+        "apply_url": "https://mhu.ac.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-niftem-k-vacancy-2026-1-assistant-r-21-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
         "state_badge": "Haryana",
@@ -1371,7 +1405,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-junior-research-fellow-20-10-2026",
+        "id": "haryana-nit-kurukshetra-vacancy-2026-1-juni-20-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
         "state_badge": "Haryana",
@@ -1388,7 +1422,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-special-police-officer-20-10-2026",
+        "id": "haryana-haryana-police-vacancy-2026-170-spe-20-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
         "state_badge": "Haryana",
@@ -1405,7 +1439,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-nursing-assistant-medical-offi-16-10-2026",
+        "id": "haryana-sainik-school-rewari-vacancy-2026-5-16-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
         "state_badge": "Haryana",
@@ -1422,7 +1456,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-field-staff-16-10-2026",
+        "id": "haryana-mdu-vacancy-2026-1-field-staff-16-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
         "state_badge": "Haryana",
@@ -1439,7 +1473,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-teaching-associate-15-10-2026",
+        "id": "haryana-luvas-vacancy-2026-8-teaching-assoc-15-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
         "state_badge": "Haryana",
@@ -1456,7 +1490,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-pgt-political-science-15-10-2026",
+        "id": "haryana-kvs-no-1-afs-sirsa-vacancy-2026-pgt-15-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
         "state_badge": "Haryana",
@@ -1473,7 +1507,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-clerk-03-10-2026",
+        "id": "haryana-sssc-punjab-and-haryana-high-court--03-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
         "state_badge": "Haryana",
@@ -1490,7 +1524,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-jr-engineer-assistant-and-more-14-10-2026",
+        "id": "haryana-npcc-vacancy-2026-52-jr-engineer-as-14-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
         "state_badge": "Haryana",
@@ -1507,7 +1541,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-clinical-project-manager-clini-14-10-2026",
+        "id": "haryana-thsti-vacancy-2026-2-clinical-proje-14-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
         "state_badge": "Haryana",
@@ -1524,7 +1558,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-teaching-associate-14-10-2026",
+        "id": "haryana-luvas-vacancy-2026-27-teaching-asso-14-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
         "state_badge": "Haryana",
@@ -1541,7 +1575,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-nursing-assistant-pgt-and-more-13-10-2026",
+        "id": "haryana-sainik-school-rewari-vacancy-2026-5-13-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
         "state_badge": "Haryana",
@@ -1558,7 +1592,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-sports-officer-assistant-direc-12-10-2026",
+        "id": "haryana-gug-vacancy-2026-1-sports-officer-a-12-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
         "state_badge": "Haryana",
@@ -1575,41 +1609,75 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-research-associate-i-project-a-12-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "12/10/2026",
-        "title": "THSTI Vacancy 2026 - 2 Research Associate I, Project Associate I/II",
-        "post_name": "Research Associate I, Project Associate I/II",
-        "vacancies": "2 Posts",
-        "qualification": "B.Tech/B.E, M.Phil/Ph.D, M.Sc",
-        "last_date": "22-10-2026",
-        "notification_url": "https://recruitment.thsti.in/public/upload/job_pdf/179118106722web-advt-RN-01-10-I-walkin.pdf",
-        "apply_url": "https://www.thsti.res.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-administrative-officer-12-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "12/10/2026",
-        "title": "RCB Vacancy 2026 - 1 Administrative Officer",
-        "post_name": "Administrative Officer",
+        "id": "maharashtra-pdkv-vacancy-2026-1-assistant-manag-21-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "21/10/2026",
+        "title": "PDKV Vacancy 2026 - 1 Assistant Manager",
+        "post_name": "Assistant Manager",
         "vacancies": "1 Posts",
-        "qualification": "CA, M.Com, MBA/PGDM",
-        "last_date": "28-10-2026",
-        "notification_url": "https://rcb.res.in/files/advertisement-files/advt._no._rcb_ibdc_01_2026_rectt._hr.pdf",
-        "apply_url": "https://rcb.res.in",
+        "qualification": "Any Post Graduate, CA, M.E/M.Tech, MBA/PGDM, PGDM",
+        "last_date": "29-10-2026",
+        "notification_url": "https://www.pdkv.ac.in/Recruitment/r_abi_advt_75_191026.pdf",
+        "apply_url": "https://www.pdkv.ac.in",
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-programmer-21-10-2026",
+        "id": "maharashtra-mesco-vacancy-2026-1-administration-21-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "21/10/2026",
+        "title": "MESCO Vacancy 2026 - 1 Administration Consultant",
+        "post_name": "Administration Consultant",
+        "vacancies": "1 Posts",
+        "qualification": "Retired Staff",
+        "last_date": "30-10-2026",
+        "notification_url": "https://www.mescoltd.co.in/Pages/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4%20%E0%A4%A8%E0%A4%82%20%E0%A5%A8%20-%20%E0%A4%A6%E0%A4%BF.%20%E0%A5%A7%E0%A5%AD%20%E0%A4%91%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8B%E0%A4%82%E0%A4%AC%E0%A4%B0%202026.%20%E0%A4%AA%E0%A4%A6%20-%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%20%E0%A4%B8%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%97%E0%A4%BE%E0%A4%B0.pdf",
+        "apply_url": "https://www.mescoltd.co.in/Pages/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4%20%E0%A4%A8%E0%A4%82%20%E0%A5%A8%20-%20%E0%A4%A6%E0%A4%BF.%20%E0%A5%A7%E0%A5%AD%20%E0%A4%91%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8B%E0%A4%82%E0%A4%AC%E0%A4%B0%202026.%20%E0%A4%AA%E0%A4%A6%20-%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%20%E0%A4%B8%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%97%E0%A4%BE%E0%A4%B0.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-dgma-vacancy-2026-30-management-sup-21-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "21/10/2026",
+        "title": "DGMA Vacancy 2026 - 30 Management Support Associate",
+        "post_name": "Management Support Associate",
+        "vacancies": "30 Posts",
+        "qualification": "Any Graduate",
+        "last_date": "12-11-2026",
+        "notification_url": "https://dgma.gov.in/download/1792574135_6ad882b70941b_recruitment-notice-for-management-support-associat-msu-on-contractual-basis-in-the-directorate-and-its-allied-offices-in-mumbai.pdf",
+        "apply_url": "https://dgma.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-iprcl-vacancy-2026-20-dy-general-ma-21-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "21/10/2026",
+        "title": "IPRCL Vacancy 2026 - 20 Dy. General Manager, Senior Manager and More",
+        "post_name": "Dy. General Manager, Senior Manager and More",
+        "vacancies": "20 Posts",
+        "qualification": "Other",
+        "last_date": "17-11-2026",
+        "notification_url": "https://www.iprcl.in/Site/vacancies",
+        "apply_url": "https://www.iprcl.in/Site/vacancies",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-actrec-vacancy-2026-programmer-21-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
         "state_badge": "Maharashtra",
@@ -1626,7 +1694,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-deputy-general-manager-medical-21-10-2026",
+        "id": "maharashtra-iim-mumbai-vacancy-2026-4-deputy-ge-21-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
         "state_badge": "Maharashtra",
@@ -1643,7 +1711,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-consultant-21-10-2026",
+        "id": "maharashtra-dgft-vacancy-2026-9-consultant-21-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
         "state_badge": "Maharashtra",
@@ -1660,7 +1728,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-technician-21-10-2026",
+        "id": "maharashtra-actrec-vacancy-2026-technician-21-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
         "state_badge": "Maharashtra",
@@ -1677,7 +1745,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-business-development-officer-16-09-2026",
+        "id": "maharashtra-exim-bank-vacancy-2026-12-business--16-09-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
         "state_badge": "Maharashtra",
@@ -1694,7 +1762,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-staff-nurse-21-10-2026",
+        "id": "maharashtra-actrec-vacancy-2026-staff-nurse-21-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
         "state_badge": "Maharashtra",
@@ -1711,7 +1779,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-scientific-officer-21-10-2026",
+        "id": "maharashtra-actrec-vacancy-2026-1-scientific-of-21-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
         "state_badge": "Maharashtra",
@@ -1728,7 +1796,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-research-associate-21-10-2026",
+        "id": "maharashtra-actrec-vacancy-2026-research-associ-21-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
         "state_badge": "Maharashtra",
@@ -1745,7 +1813,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-young-professional-ii-21-10-2026",
+        "id": "maharashtra-icar-cife-vacancy-2026-1-young-prof-21-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
         "state_badge": "Maharashtra",
@@ -1762,7 +1830,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-book-binder-21-10-2026",
+        "id": "maharashtra-district-court-ahmednagar-vacancy-2-21-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
         "state_badge": "Maharashtra",
@@ -1779,7 +1847,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-research-associate-junior-rese-21-10-2026",
+        "id": "maharashtra-icar-cife-vacancy-2026-2-research-a-21-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
         "state_badge": "Maharashtra",
@@ -1796,75 +1864,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-ad-hoc-consultant-pathology-21-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "21/10/2026",
-        "title": "ACTREC Vacancy 2026 - Ad-hoc Consultant (Pathology)",
-        "post_name": "Ad-hoc Consultant (Pathology)",
-        "vacancies": "Not Mentioned",
-        "qualification": "DM, MS/MD",
-        "last_date": "26-10-2026",
-        "notification_url": "https://actrec.gov.in/sites/default/files/2026-10/Advertisement%20(34).pdf",
-        "apply_url": "https://actrec.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-facility-administrator-centre--21-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "21/10/2026",
-        "title": "IIM Mumbai Vacancy 2026 - 3 Facility administrator, Centre Attendant",
-        "post_name": "Facility administrator, Centre Attendant",
-        "vacancies": "3 Posts",
-        "qualification": "10TH, Any Graduate, Diploma",
-        "last_date": "31-10-2026",
-        "notification_url": "https://iimmumbai.ac.in/storage/uploads/careers/2421/179240105972.pdf",
-        "apply_url": "https://iimmumbai.ac.in/careers",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-group-general-manager-21-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "21/10/2026",
-        "title": "RITES Vacancy 2026 - 1 Group General Manager",
-        "post_name": "Group General Manager",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E",
-        "last_date": "28-10-2026",
-        "notification_url": "https://www.rites.com/Upload/Career/21_26d_pdf-2026-Sep-14-15-4-52.pdf",
-        "apply_url": "https://www.rites.com/Upload/Career/21_26d_pdf-2026-Sep-14-15-4-52.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-management-support-associate-21-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "21/10/2026",
-        "title": "DGMA Vacancy 2026 - 30 Management Support Associate",
-        "post_name": "Management Support Associate",
-        "vacancies": "30 Posts",
-        "qualification": "Any Graduate",
-        "last_date": "12-11-2026",
-        "notification_url": "https://dgma.gov.in",
-        "apply_url": "https://dgma.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-senior-lab-field-helper-21-10-2026",
+        "id": "punjab-pau-vacancy-2026-senior-lab-field-h-21-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
         "state_badge": "Punjab",
@@ -1881,7 +1881,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-registrar-21-10-2026",
+        "id": "punjab-mrsptu-vacancy-2026-1-registrar-21-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
         "state_badge": "Punjab",
@@ -1898,7 +1898,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-tractor-operator-21-10-2026",
+        "id": "punjab-pau-vacancy-2026-1-tractor-operator-21-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
         "state_badge": "Punjab",
@@ -1915,7 +1915,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-lift-operator-worker-and-more-17-10-2026",
+        "id": "punjab-faridkot-district-court-vacancy-202-17-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
         "state_badge": "Punjab",
@@ -1932,7 +1932,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-assistant-professor-librarian--16-10-2026",
+        "id": "punjab-smce-vacancy-2026-19-assistant-prof-16-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
         "state_badge": "Punjab",
@@ -1949,7 +1949,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-project-research-scientist-i-16-10-2026",
+        "id": "punjab-iit-ropar-vacancy-2026-1-project-re-16-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
         "state_badge": "Punjab",
@@ -1966,7 +1966,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-project-research-scientist-i-15-10-2026",
+        "id": "punjab-iit-ropar-vacancy-2026-1-project-re-15-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
         "state_badge": "Punjab",
@@ -1983,7 +1983,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-clerk-03-10-2026",
+        "id": "punjab-sssc-punjab-and-haryana-high-court--03-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
         "state_badge": "Punjab",
@@ -2000,7 +2000,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-research-associate-15-10-2026",
+        "id": "punjab-iit-ropar-vacancy-2026-1-research-a-15-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
         "state_badge": "Punjab",
@@ -2017,7 +2017,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-senior-project-associate-14-10-2026",
+        "id": "punjab-iit-ropar-vacancy-2026-1-senior-pro-14-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
         "state_badge": "Punjab",
@@ -2034,7 +2034,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-research-assistant-13-10-2026",
+        "id": "punjab-hbch-rc-punjab-vacancy-2026-1-resea-13-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
         "state_badge": "Punjab",
@@ -2051,7 +2051,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-pgt-tgt-head-clerk-and-more-12-10-2026",
+        "id": "punjab-aps-beas-vacancy-2026-13-pgt-tgt-he-12-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
         "state_badge": "Punjab",
@@ -2068,7 +2068,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-junior-engineer-09-10-2026",
+        "id": "punjab-sssb-punjab-vacancy-2026-junior-eng-09-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
         "state_badge": "Punjab",
@@ -2085,7 +2085,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-postdoctoral-fellow-12-10-2026",
+        "id": "punjab-iit-ropar-vacancy-2026-1-postdoctor-12-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
         "state_badge": "Punjab",
@@ -2102,7 +2102,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-one-year-fellow-09-10-2026",
+        "id": "punjab-hbch-rc-vacancy-2026-1-one-year-fel-09-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
         "state_badge": "Punjab",
@@ -2119,7 +2119,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-doctor-17-10-2026",
+        "id": "jharkhand-iim-ranchi-vacancy-2026-01-doctor-17-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
         "state_badge": "Jharkhand",
@@ -2136,7 +2136,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-technical-expert-marketing-exp-16-10-2026",
+        "id": "jharkhand-kvic-vacancy-2026-technical-expert--16-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
         "state_badge": "Jharkhand",
@@ -2153,7 +2153,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-crop-guard-kamdar-16-10-2026",
+        "id": "jharkhand-district-agriculture-office-simdega-16-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
         "state_badge": "Jharkhand",
@@ -2170,7 +2170,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-manager-16-10-2026",
+        "id": "jharkhand-jepc-vacancy-2026-56-manager-16-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
         "state_badge": "Jharkhand",
@@ -2187,7 +2187,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-crop-guard-16-10-2026",
+        "id": "jharkhand-department-of-agriculture-animal-hu-16-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
         "state_badge": "Jharkhand",
@@ -2204,7 +2204,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-anrf-junior-research-fellow-15-10-2026",
+        "id": "jharkhand-iit-ism-dhanbad-vacancy-2026-1-anrf-15-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
         "state_badge": "Jharkhand",
@@ -2221,7 +2221,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-project-intern-15-10-2026",
+        "id": "jharkhand-nit-jamshedpur-vacancy-2026-1-proje-15-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
         "state_badge": "Jharkhand",
@@ -2238,7 +2238,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-junior-research-fellow-project-15-10-2026",
+        "id": "jharkhand-iit-ism-dhanbad-vacancy-2026-2-juni-15-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
         "state_badge": "Jharkhand",
@@ -2255,7 +2255,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-peon-orderly-13-10-2026",
+        "id": "jharkhand-civil-court-gumla-vacancy-2026-17-p-13-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
         "state_badge": "Jharkhand",
@@ -2272,7 +2272,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-assistant-professor-13-10-2026",
+        "id": "jharkhand-cuj-vacancy-2026-1-assistant-profes-13-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
         "state_badge": "Jharkhand",
@@ -2289,7 +2289,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-part-time-teacher-13-10-2026",
+        "id": "jharkhand-itda-pakur-vacancy-2026-15-part-tim-13-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
         "state_badge": "Jharkhand",
@@ -2306,7 +2306,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-outreach-worker-12-10-2026",
+        "id": "jharkhand-wcdss-jharkhand-vacancy-2026-1-outr-12-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
         "state_badge": "Jharkhand",
@@ -2323,7 +2323,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-specialist-medical-officer-12-10-2026",
+        "id": "jharkhand-dhs-godda-vacancy-2026-6-specialist-12-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
         "state_badge": "Jharkhand",
@@ -2340,7 +2340,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-manager-programmer-and-more-12-10-2026",
+        "id": "jharkhand-jepc-vacancy-2026-106-manager-progr-12-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
         "state_badge": "Jharkhand",
@@ -2357,7 +2357,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-peon-driver-12-10-2026",
+        "id": "jharkhand-civil-court-chaibasa-vacancy-2026-1-12-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
         "state_badge": "Jharkhand",
@@ -2374,7 +2374,24 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "uttarakhand-assistant-professor-21-10-2026",
+        "id": "uttarakhand-geu-vacancy-2026-1-assistant-profes-21-10-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "21/10/2026",
+        "title": "GEU Vacancy 2026 - 1 Assistant Professor",
+        "post_name": "Assistant Professor",
+        "vacancies": "1 Posts",
+        "qualification": "M.A, M.Com, M.Phil/Ph.D",
+        "last_date": "26-10-2026",
+        "notification_url": "https://geu.ac.in/careers/assistant-professor-01-one-3",
+        "apply_url": "https://geu.ac.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "uttarakhand-geu-vacancy-2026-1-assistant-profes-21-10-2026-2",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
         "state_badge": "Uttarakhand",
@@ -2391,7 +2408,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "uttarakhand-office-executive-21-10-2026",
+        "id": "uttarakhand-geu-vacancy-2026-office-executive-21-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
         "state_badge": "Uttarakhand",
@@ -2408,7 +2425,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "uttarakhand-computer-operator-senior-resea-17-10-2026",
+        "id": "uttarakhand-uttarakhand-forest-department-vacan-17-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
         "state_badge": "Uttarakhand",
@@ -2425,7 +2442,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "uttarakhand-director-17-10-2026",
+        "id": "uttarakhand-india-optel-vacancy-2026-1-director-17-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
         "state_badge": "Uttarakhand",
@@ -2442,7 +2459,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "uttarakhand-project-associate-project-asso-17-10-2026",
+        "id": "uttarakhand-wii-vacancy-2026-19-project-associa-17-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
         "state_badge": "Uttarakhand",
@@ -2459,7 +2476,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "uttarakhand-senior-research-fellow-botany-16-10-2026",
+        "id": "uttarakhand-rari-vacancy-2026-1-senior-research-16-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
         "state_badge": "Uttarakhand",
@@ -2476,7 +2493,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "uttarakhand-vice-chancellor-16-10-2026",
+        "id": "uttarakhand-uau-vacancy-2026-vice-chancellor-16-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
         "state_badge": "Uttarakhand",
@@ -2493,7 +2510,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "uttarakhand-project-assistant-16-10-2026",
+        "id": "uttarakhand-iit-roorkee-vacancy-2026-1-project--16-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
         "state_badge": "Uttarakhand",
@@ -2510,7 +2527,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "uttarakhand-casual-news-reader-cum-transla-15-10-2026",
+        "id": "uttarakhand-rnu-akashvani-dehradun-vacancy-2026-15-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
         "state_badge": "Uttarakhand",
@@ -2527,7 +2544,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "uttarakhand-post-doctoral-fellow-15-10-2026",
+        "id": "uttarakhand-iit-roorkee-vacancy-2026-1-post-doc-15-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
         "state_badge": "Uttarakhand",
@@ -2544,7 +2561,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "uttarakhand-project-assistant-15-10-2026",
+        "id": "uttarakhand-iit-roorkee-vacancy-2026-1-project--15-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
         "state_badge": "Uttarakhand",
@@ -2561,7 +2578,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "uttarakhand-project-assistant-14-10-2026",
+        "id": "uttarakhand-iit-roorkee-vacancy-2026-1-project--14-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
         "state_badge": "Uttarakhand",
@@ -2578,7 +2595,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "uttarakhand-project-officer-14-10-2026",
+        "id": "uttarakhand-iit-roorkee-vacancy-2026-1-project--14-10-2026-2",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
         "state_badge": "Uttarakhand",
@@ -2595,7 +2612,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "uttarakhand-young-professional-senior-rese-14-10-2026",
+        "id": "uttarakhand-vcsg-uuhf-vacancy-2026-2-young-prof-14-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
         "state_badge": "Uttarakhand",
@@ -2609,23 +2626,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "22-10-2026",
         "notification_url": "https://www.uuhf.ac.in/wp-content/uploads/2026/10/Adobe-Scan-13-Oct-2026.pdf",
         "apply_url": "https://www.uuhf.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-project-assistant-13-10-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "13/10/2026",
-        "title": "IIT Roorkee Vacancy 2026 - 1 Project Assistant",
-        "post_name": "Project Assistant",
-        "vacancies": "1 Posts",
-        "qualification": "Any Graduate",
-        "last_date": "25-10-2026",
-        "notification_url": "https://iitr.ac.in/Careers/static/Project_Jobs/HRE/2026/adv13102026.pdf",
-        "apply_url": "https://iitr.ac.in",
         "status": "Application Open"
     }
 ];

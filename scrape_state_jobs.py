@@ -207,7 +207,12 @@ def scrape_state(state):
         if not post_name or post_name.lower() in ['post name', 'job title']:
             continue
 
-        job_id = f"{state_id}-{slugify(post_name)[:30]}-{slugify(post_date)}"
+        base_id = f"{state_id}-{slugify(clean_title)[:35]}-{slugify(post_date)}"
+        job_id = base_id
+        counter = 2
+        while any(existing["id"] == job_id for existing in jobs):
+            job_id = f"{base_id}-{counter}"
+            counter += 1
 
         # Resolve direct official links (avoid external 3rd-party redirect!)
         notification_url, apply_url = extract_direct_official_links(article_link, fallback_portal)

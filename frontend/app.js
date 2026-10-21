@@ -17,6 +17,16 @@
     let currentNewsCategory = 'top_news';
     let newsData = null;
 
+    function escapeHTML(str) {
+        if (!str || typeof str !== 'string') return '';
+        return str
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+
     function init() {
         // Fast 50ms initial paint using 18 KB home bundle
         if (window.BHARAT_HOME_JOBS && Array.isArray(window.BHARAT_HOME_JOBS)) {
@@ -32,14 +42,14 @@
     }
 
     function syncTotalJobCounts() {
-        const total = allJobs && allJobs.length > 0 ? allJobs.length : 4453;
+        const total = allJobs && allJobs.length > 0 ? allJobs.length : 4378;
         const formatted = total.toLocaleString('en-IN');
         document.querySelectorAll('[data-total]').forEach(el => {
             el.textContent = formatted;
         });
         const activeJobsCount = allJobs.filter(j => (j.status || '').toLowerCase().includes('application open')).length;
         const heroMetric = document.getElementById('heroTotalJobsMetric');
-        if (heroMetric) heroMetric.textContent = (activeJobsCount || 1622).toLocaleString('en-IN') + '+';
+        if (heroMetric) heroMetric.textContent = (activeJobsCount || 1535).toLocaleString('en-IN') + '+';
     }
 
     function loadFullDataset() {
@@ -157,9 +167,9 @@
                     <img src="${logo}" alt="Logo" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg?v=7'">
                     <div class="min-w-0 flex-1">
                         <h3 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-blue-600 transition-colors leading-snug line-clamp-2">
-                            <a href="posts/${slug}.html">${title}</a>
+                            <a href="posts/${slug}.html">${escapeHTML(title)}</a>
                         </h3>
-                        <p class="text-[11px] text-neutral-500 font-medium truncate mt-0.5">${org}</p>
+                        <p class="text-[11px] text-neutral-500 font-medium truncate mt-0.5">${escapeHTML(org)}</p>
                         
                         <div class="flex flex-wrap items-center gap-1.5 mt-1.5 text-[10px] font-semibold text-neutral-600">
                             <span class="text-neutral-700 bg-neutral-100 px-2 py-0.5 rounded-md">${pay}</span>
@@ -690,9 +700,9 @@
                         <img src="${logo}" alt="Logo" loading="lazy" decoding="async" class="w-10 h-10 rounded-xl p-1 bg-neutral-50 border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
                         <div class="min-w-0 flex-1">
                             <h3 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-blue-600 transition-colors line-clamp-2 leading-snug">
-                                <a href="posts/${slug}.html">${title}</a>
+                                <a href="posts/${slug}.html">${escapeHTML(title)}</a>
                             </h3>
-                            <p class="text-[11px] text-neutral-500 font-medium truncate mt-0.5">${org}</p>
+                            <p class="text-[11px] text-neutral-500 font-medium truncate mt-0.5">${escapeHTML(org)}</p>
                         </div>
                     </div>
                 </div>
