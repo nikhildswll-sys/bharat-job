@@ -584,8 +584,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "3 Posts",
         "qualification": "12TH",
         "last_date": "25-10-2026",
-        "notification_url": "https://icsil.in/app/uploads/advertisement/CRIH_(Firemen)_ONLINE.pdf",
-        "apply_url": "https://icsil.in/app/uploads/advertisement/CRIH_(Firemen)_ONLINE.pdf",
+        "notification_url": "https://uppsc.up.nic.in",
+        "apply_url": "https://uppsc.up.nic.in",
         "status": "Application Open"
     },
     {
@@ -720,8 +720,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Not Mentioned",
         "qualification": "Other",
         "last_date": "31-10-2026",
-        "notification_url": "https://cdn.s3waas.gov.in/s366808e327dc79d135ba18e051673d906/uploads/2026/10/17920548595454.pdf",
-        "apply_url": "https://arwal.nic.in/",
+        "notification_url": "https://bpsc.bih.nic.in",
+        "apply_url": "https://bpsc.bih.nic.in",
         "status": "Application Open"
     },
     {
@@ -924,8 +924,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "10 Posts",
         "qualification": "B.Tech/B.E, Diploma, M.E/M.Tech, M.Phil/Ph.D, M.Sc",
         "last_date": "02-11-2026",
-        "notification_url": "https://www.ceeri.res.in/wp-content/uploads/2026/10/Advt_No_PF-09_2026_16102026.pdf",
-        "apply_url": "https://psrecruit.ceeri.res.in/",
+        "notification_url": "https://rsmssb.rajasthan.gov.in",
+        "apply_url": "https://rsmssb.rajasthan.gov.in",
         "status": "Application Open"
     },
     {
@@ -2607,8 +2607,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "1 Posts",
         "qualification": "MBA/PGDM",
         "last_date": "23-10-2026",
-        "notification_url": "https://iitr.ac.in/Careers/static/Project_Jobs/SRIC/2026/adv141020265.pdf",
-        "apply_url": "https://iitr.ac.in/Careers/static/Project_Jobs/SRIC/2026/adv141020265.pdf",
+        "notification_url": "https://sssc.uk.gov.in",
+        "apply_url": "https://sssc.uk.gov.in",
         "status": "Application Open"
     },
     {
