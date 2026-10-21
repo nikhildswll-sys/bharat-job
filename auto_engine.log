@@ -1,0 +1,12 @@
+2026-10-21 11:16:47 [INFO] =====================================================
+2026-10-21 11:16:47 [INFO]   ROZGARONE AUTONOMOUS ENGINE STARTED
+2026-10-21 11:16:47 [INFO]   Working Dir: D:\bharat-job
+2026-10-21 11:16:47 [INFO]   Python: C:\Users\NIKIL\AppData\Local\Programs\Python\Python312\python.exe
+2026-10-21 11:16:47 [INFO]   Schedule: Telegram every 15 min | Portal & News every 60 min
+2026-10-21 11:16:47 [INFO] =====================================================
+2026-10-21 11:16:47 [INFO] [Telegram] Running scheduled Telegram post (1 job)...
+2026-10-21 11:16:54 [INFO] [Telegram SUCCESS] [DONE] Posted 1 updates to Telegram channel. Total in history: 7
+2026-10-21 11:16:54 [INFO] [Scraper] Running scheduled portal scrape, Google News refresh & deploy...
+2026-10-21 11:17:53 [INFO] [Scraper] Result code: 0
+2026-10-21 11:17:53 [INFO] [Deploy] Deploying latest updates to Firebase Hosting (rozgarone-98695)...
+2026-10-21 11:18:11 [INFO] [Deploy WARNING] Firebase deploy exited 2: 
