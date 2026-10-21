@@ -81,7 +81,7 @@
         try {
             const [wRes, aRes] = await Promise.all([
                 fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lats}&longitude=${lons}&current=temperature_2m&timezone=Asia%2FKolkata`),
-                fetch(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lats}&longitude=${lons}&current=pm2_5,pm10&timezone=Asia%2FKolkata`)
+                fetch(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lats}&longitude=${lons}&current=pm2_5,pm10&hourly=pm2_5,pm10&past_days=1&timezone=Asia%2FKolkata`)
             ]);
 
             const wJson = await wRes.json();
@@ -92,8 +92,36 @@
 
             liveWeatherTickerData = cities.map((c, i) => {
                 const temp = (wList[i] && wList[i].current) ? Math.round(wList[i].current.temperature_2m) : '--';
-                const cur = (aList[i] && aList[i].current) ? aList[i].current : {};
-                const q = calcQuickCpcb(cur.pm2_5, cur.pm10);
+                const cityAqi = aList[i] || {};
+                const cur = cityAqi.current || {};
+                const h = cityAqi.hourly || {};
+
+                let pm25 = cur.pm2_5;
+                let pm10 = cur.pm10;
+
+                // 24-hour statutory CPCB rolling average for ticker
+                if (h.time && h.time.length > 0) {
+                    let nowIdx = h.time.length - 1;
+                    if (cur.time) {
+                        for (let t = h.time.length - 1; t >= 0; t--) {
+                            if (h.time[t].startsWith(cur.time.slice(0, 13))) {
+                                nowIdx = t;
+                                break;
+                            }
+                        }
+                    }
+                    const start = Math.max(0, nowIdx - 23);
+                    if (h.pm2_5) {
+                        const s25 = h.pm2_5.slice(start, nowIdx + 1).filter(v => v != null && !isNaN(v) && v >= 0);
+                        if (s25.length >= 4) pm25 = s25.reduce((a, b) => a + b, 0) / s25.length;
+                    }
+                    if (h.pm10) {
+                        const s10 = h.pm10.slice(start, nowIdx + 1).filter(v => v != null && !isNaN(v) && v >= 0);
+                        if (s10.length >= 4) pm10 = s10.reduce((a, b) => a + b, 0) / s10.length;
+                    }
+                }
+
+                const q = calcQuickCpcb(pm25, pm10);
                 return {
                     name: c.name,
                     temp: temp,

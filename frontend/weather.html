@@ -1058,8 +1058,10 @@
             }
 
             
+            
             // =========================================================================
-            // OFFICIAL INDIAN CPCB NAQI MATHEMATICAL ENGINE (MoEFCC 2014-2015 GUIDELINES)
+            // OFFICIAL INDIAN CPCB NAQI ENGINE WITH STATUTORY AVERAGING PERIODS
+            // PM2.5 (24h), PM10 (24h), NO2 (24h), SO2 (24h), CO (8h, mg/m3), O3 (8h)
             // =========================================================================
 
             const CPCB_BREAKPOINTS = {
@@ -1124,30 +1126,102 @@
                 return null;
             }
 
-            function calculateIndianCPCB(c) {
-                if (!c) return { isValid: false, aqi: null, category: 'Insufficient Data', categoryHindi: 'अपर्याप्त डेटा', validList: [] };
+            function extractCpcbAveragedPollutants(apiData) {
+                if (!apiData) return null;
+                const c = apiData.current || (apiData.pm2_5 !== undefined ? apiData : {});
+                const h = apiData.hourly || {};
 
-                const sPm25 = calculateCpcbSubIndex(c.pm2_5, CPCB_BREAKPOINTS.pm2_5);
-                const sPm10 = calculateCpcbSubIndex(c.pm10, CPCB_BREAKPOINTS.pm10);
-                const sNo2 = calculateCpcbSubIndex(c.nitrogen_dioxide, CPCB_BREAKPOINTS.no2);
+                // Default fallback to current if hourly missing
+                let pm25 = c.pm2_5;
+                let pm10 = c.pm10;
+                let no2 = c.nitrogen_dioxide;
+                let so2 = c.sulphur_dioxide;
+                let coUg = c.carbon_monoxide;
+                let o3 = c.ozone;
+                let instantPm25 = c.pm2_5;
+                let instantPm10 = c.pm10;
 
-                // CO conversion from ug/m3 to mg/m3
-                const coMg = (c.carbon_monoxide !== null && c.carbon_monoxide !== undefined && !isNaN(c.carbon_monoxide))
-                    ? c.carbon_monoxide / 1000
-                    : null;
-                const sCo = calculateCpcbSubIndex(coMg, CPCB_BREAKPOINTS.co_mg);
-                const sSo2 = calculateCpcbSubIndex(c.sulphur_dioxide, CPCB_BREAKPOINTS.so2);
-                const sO3 = calculateCpcbSubIndex(c.ozone, CPCB_BREAKPOINTS.o3);
+                // Compute statutory rolling averages if hourly array present
+                if (h.time && h.time.length > 0) {
+                    const times = h.time;
+                    let nowIdx = times.length - 1;
+                    if (c.time) {
+                        for (let i = times.length - 1; i >= 0; i--) {
+                            if (times[i].startsWith(c.time.slice(0, 13))) {
+                                nowIdx = i;
+                                break;
+                            }
+                        }
+                    }
+
+                    function getRolling(arr, hours) {
+                        if (!arr || !arr.length) return null;
+                        const start = Math.max(0, nowIdx - hours + 1);
+                        const slice = arr.slice(start, nowIdx + 1).filter(v => v !== null && v !== undefined && !isNaN(v) && v >= 0);
+                        if (slice.length < Math.min(hours, 4)) return null;
+                        return slice.reduce((a, b) => a + b, 0) / slice.length;
+                    }
+
+                    // CPCB statutory periods
+                    const avg24_pm25 = getRolling(h.pm2_5, 24);
+                    const avg24_pm10 = getRolling(h.pm10, 24);
+                    const avg24_no2 = getRolling(h.nitrogen_dioxide, 24);
+                    const avg24_so2 = getRolling(h.sulphur_dioxide, 24);
+                    const avg8_co = getRolling(h.carbon_monoxide, 8);
+                    const avg8_o3 = getRolling(h.ozone, 8);
+
+                    if (avg24_pm25 !== null) pm25 = avg24_pm25;
+                    if (avg24_pm10 !== null) pm10 = avg24_pm10;
+                    if (avg24_no2 !== null) no2 = avg24_no2;
+                    if (avg24_so2 !== null) so2 = avg24_so2;
+                    if (avg8_co !== null) coUg = avg8_co;
+                    if (avg8_o3 !== null) o3 = avg8_o3;
+
+                    if (h.pm2_5 && h.pm2_5[nowIdx] !== undefined) instantPm25 = h.pm2_5[nowIdx];
+                    if (h.pm10 && h.pm10[nowIdx] !== undefined) instantPm10 = h.pm10[nowIdx];
+                }
+
+                const coMg = (coUg !== null && coUg !== undefined && !isNaN(coUg)) ? coUg / 1000 : null;
+
+                return {
+                    pm25,
+                    pm10,
+                    no2,
+                    so2,
+                    coMg,
+                    o3,
+                    instantPm25,
+                    instantPm10
+                };
+            }
+
+            function calculateIndianCPCB(apiData) {
+                if (!apiData) return { isValid: false, aqi: null, category: 'Insufficient Data', categoryHindi: 'अपर्याप्त डेटा', validList: [] };
+
+                const avgs = extractCpcbAveragedPollutants(apiData);
+                if (!avgs) return { isValid: false, aqi: null, category: 'Insufficient Data', categoryHindi: 'अपर्याप्त डेटा', validList: [] };
+
+                const sPm25 = calculateCpcbSubIndex(avgs.pm25, CPCB_BREAKPOINTS.pm2_5);
+                const sPm10 = calculateCpcbSubIndex(avgs.pm10, CPCB_BREAKPOINTS.pm10);
+                const sNo2 = calculateCpcbSubIndex(avgs.no2, CPCB_BREAKPOINTS.no2);
+                const sCo = calculateCpcbSubIndex(avgs.coMg, CPCB_BREAKPOINTS.co_mg);
+                const sSo2 = calculateCpcbSubIndex(avgs.so2, CPCB_BREAKPOINTS.so2);
+                const sO3 = calculateCpcbSubIndex(avgs.o3, CPCB_BREAKPOINTS.o3);
+
+                // Instantaneous spike AQI calculation (for night smog / momentary comparison)
+                const sInstPm25 = calculateCpcbSubIndex(avgs.instantPm25, CPCB_BREAKPOINTS.pm2_5);
+                const sInstPm10 = calculateCpcbSubIndex(avgs.instantPm10, CPCB_BREAKPOINTS.pm10);
+                const instantSpikeAqi = Math.max(sInstPm25 || 0, sInstPm10 || 0);
 
                 const validList = [];
-                if (sPm25 !== null) validList.push({ name: 'PM2.5', sub: sPm25, conc: c.pm2_5, unit: 'µg/m³' });
-                if (sPm10 !== null) validList.push({ name: 'PM10', sub: sPm10, conc: c.pm10, unit: 'µg/m³' });
-                if (sNo2 !== null) validList.push({ name: 'NO₂', sub: sNo2, conc: c.nitrogen_dioxide, unit: 'µg/m³' });
-                if (sCo !== null) validList.push({ name: 'CO', sub: sCo, conc: coMg != null ? coMg.toFixed(2) : null, unit: 'mg/m³' });
-                if (sSo2 !== null) validList.push({ name: 'SO₂', sub: sSo2, conc: c.sulphur_dioxide, unit: 'µg/m³' });
-                if (sO3 !== null) validList.push({ name: 'O₃', sub: sO3, conc: c.ozone, unit: 'µg/m³' });
+                if (sPm25 !== null) validList.push({ name: 'PM2.5', sub: sPm25, conc: avgs.pm25, unit: 'µg/m³', period: '24h Avg' });
+                if (sPm10 !== null) validList.push({ name: 'PM10', sub: sPm10, conc: avgs.pm10, unit: 'µg/m³', period: '24h Avg' });
+                if (sNo2 !== null) validList.push({ name: 'NO₂', sub: sNo2, conc: avgs.no2, unit: 'µg/m³', period: '24h Avg' });
+                if (sCo !== null) validList.push({ name: 'CO', sub: sCo, conc: avgs.coMg, unit: 'mg/m³', period: '8h Avg' });
+                if (sSo2 !== null) validList.push({ name: 'SO₂', sub: sSo2, conc: avgs.so2, unit: 'µg/m³', period: '24h Avg' });
+                if (sO3 !== null) validList.push({ name: 'O₃', sub: sO3, conc: avgs.o3, unit: 'µg/m³', period: '8h Avg' });
 
-                // CPCB Minimum Criteria: At least 3 parameters must be monitored, with at least 1 particulate (PM2.5 or PM10)
+                // CPCB Minimum Criteria check: PM2.5 or PM10 present + at least 3 pollutants
                 const hasParticulate = sPm25 !== null || sPm10 !== null;
                 if (!hasParticulate || validList.length < 3) {
                     return {
@@ -1160,7 +1234,7 @@
                     };
                 }
 
-                // Sorting to find max sub-index
+                // Official AQI is the maximum sub-index of the averaged pollutants
                 validList.sort((a, b) => b.sub - a.sub);
                 const maxItem = validList[0];
                 const aqi = maxItem.sub;
@@ -1186,6 +1260,8 @@
                 return {
                     isValid: true,
                     aqi,
+                    instantSpikeAqi,
+                    instantPm25: avgs.instantPm25,
                     prominent: maxItem.name,
                     prominentConc: maxItem.conc,
                     prominentUnit: maxItem.unit,
@@ -1193,9 +1269,11 @@
                     categoryHindi,
                     colorClass,
                     validList,
-                    subIndices: { pm25: sPm25, pm10: sPm10, no2: sNo2, co: sCo, so2: sSo2, o3: sO3, coMg }
+                    subIndices: { pm25: sPm25, pm10: sPm10, no2: sNo2, co: sCo, so2: sSo2, o3: sO3, coMg: avgs.coMg },
+                    avgs
                 };
             }
+
 
             // =========================================================================
             // API FETCH CONTROLLER & UI POPULATION WITH COMPLETE ERROR HANDLING
@@ -1212,7 +1290,7 @@
                 try {
                     const [weatherRes, aqiRes] = await Promise.all([
                         fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FKolkata`),
-                        fetch(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lat}&longitude=${lon}&current=us_aqi,pm2_5,pm10,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&timezone=Asia%2FKolkata`)
+                        fetch(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lat}&longitude=${lon}&current=us_aqi,pm2_5,pm10,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&hourly=pm2_5,pm10,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&past_days=1&timezone=Asia%2FKolkata`)
                     ]);
 
                     if (!weatherRes.ok || !aqiRes.ok) {
@@ -1300,11 +1378,11 @@
                 }
             }
 
-            function renderAqi(data, lat, lon) {
-                if (!data || !data.current) return;
-                const c = data.current;
+                        function renderAqi(data, lat, lon) {
+                if (!data) return;
+                const c = data.current || {};
 
-                const cpcb = calculateIndianCPCB(c);
+                const cpcb = calculateIndianCPCB(data);
                 const badge = document.getElementById('aqiStatusBadge');
                 const desc = document.getElementById('aqiCategoryDesc');
                 const rec = document.getElementById('aqiRecommendation');
@@ -1327,11 +1405,13 @@
 
                 const usAqi = (c.us_aqi !== null && c.us_aqi !== undefined) ? Math.round(c.us_aqi) : 'N/A';
                 if (usAqiPill) {
-                    usAqiPill.innerHTML = `<span class="text-slate-400">US EPA Ref: ${usAqi}</span> • <span class="text-emerald-400 font-bold">Driver: ${cpcb.prominent}</span>`;
+                    usAqiPill.innerHTML = `<span class="text-slate-300 font-bold">CPCB 24h Avg</span> • <span class="text-slate-400">1h Spike: ${cpcb.instantSpikeAqi}</span> • <span class="text-emerald-400 font-bold">Main: ${cpcb.prominent}</span>`;
                 }
 
                 // Render 6 Pollutants Concentrations & Sub-indices
                 const sub = cpcb.subIndices;
+                const av = cpcb.avgs || {};
+
                 const elPm25 = document.getElementById('valPm25');
                 const elPm10 = document.getElementById('valPm10');
                 const elNo2 = document.getElementById('valNo2');
@@ -1339,12 +1419,12 @@
                 const elSo2 = document.getElementById('valSo2');
                 const elO3 = document.getElementById('valO3');
 
-                if (elPm25) elPm25.textContent = c.pm2_5 !== null ? c.pm2_5.toFixed(1) : 'N/A';
-                if (elPm10) elPm10.textContent = c.pm10 !== null ? c.pm10.toFixed(1) : 'N/A';
-                if (elNo2) elNo2.textContent = c.nitrogen_dioxide !== null ? c.nitrogen_dioxide.toFixed(1) : 'N/A';
-                if (elCo) elCo.textContent = sub.coMg !== null ? sub.coMg.toFixed(2) : 'N/A';
-                if (elSo2) elSo2.textContent = c.sulphur_dioxide !== null ? c.sulphur_dioxide.toFixed(1) : 'N/A';
-                if (elO3) elO3.textContent = c.ozone !== null ? Math.round(c.ozone) : 'N/A';
+                if (elPm25) elPm25.textContent = av.pm25 !== null ? av.pm25.toFixed(1) : 'N/A';
+                if (elPm10) elPm10.textContent = av.pm10 !== null ? av.pm10.toFixed(1) : 'N/A';
+                if (elNo2) elNo2.textContent = av.no2 !== null ? av.no2.toFixed(1) : 'N/A';
+                if (elCo) elCo.textContent = av.coMg !== null ? av.coMg.toFixed(2) : 'N/A';
+                if (elSo2) elSo2.textContent = av.so2 !== null ? av.so2.toFixed(1) : 'N/A';
+                if (elO3) elO3.textContent = av.o3 !== null ? Math.round(av.o3) : 'N/A';
 
                 const sPm25El = document.getElementById('subPm25');
                 const sPm10El = document.getElementById('subPm10');
@@ -1364,11 +1444,11 @@
                 const pct = Math.min(100, Math.max(0, (aqi / 500) * 100));
                 if (pointer) pointer.style.left = `${pct}%`;
 
-                // Category & Advisory
+                // CPCB Category Badges & Text
                 if (aqi <= 50) {
                     badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30';
                     badge.textContent = 'Good (अच्छा)';
-                    desc.textContent = 'Air quality is clean (0-50). Negligible particulate exposure.';
+                    desc.textContent = 'Minimal impact. Ideal for running, outdoor cardio and sports.';
                     rec.textContent = '✅ Perfect for outdoor running, PET physical tests & sports!';
                 } else if (aqi <= 100) {
                     badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30';
@@ -1383,12 +1463,12 @@
                 } else if (aqi <= 300) {
                     badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-orange-500/20 text-orange-600 dark:text-orange-400 border border-orange-500/30';
                     badge.textContent = 'Poor (खराब)';
-                    desc.textContent = 'Breathing discomfort to most people on prolonged exposure.';
-                    rec.textContent = '😷 Wear N95 mask outdoors. Shift long cardio to indoor spaces.';
+                    desc.textContent = 'Breathing discomfort to most people on prolonged exposure. Typical North India autumn level.';
+                    rec.textContent = '😷 Wear protective mask during traffic. Post-sunrise training advised.';
                 } else if (aqi <= 400) {
                     badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-red-500/20 text-red-600 dark:text-red-400 border border-red-500/30';
                     badge.textContent = 'Very Poor (बहुत खराब)';
-                    desc.textContent = 'Respiratory illness on prolonged exposure. Severe particulate smog.';
+                    desc.textContent = 'Respiratory illness on prolonged exposure. Heavy particulate smog.';
                     rec.textContent = '🚫 Avoid intense morning 5km running in open smog. Wear N95.';
                 } else {
                     badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-rose-900/30 text-rose-500 border border-rose-800';
@@ -1415,14 +1495,14 @@
 
                 const provDriver = document.getElementById('provenanceDriverPollutant');
                 if (provDriver) {
-                    provDriver.textContent = `Driver: ${cpcb.prominent} (Sub: ${cpcb.aqi})`;
+                    provDriver.textContent = `Driver: ${cpcb.prominent} (24h Sub: ${cpcb.aqi})`;
                 }
             }
 
             function renderAdvisories(wData, aData) {
                 let aqi = 100;
                 if (aData && aData.current) {
-                    const cpcb = calculateIndianCPCB(aData.current);
+                    const cpcb = calculateIndianCPCB(aData);
                     if (cpcb.isValid) aqi = cpcb.aqi;
                 }
 
@@ -1567,7 +1647,7 @@
                 try {
                     const [wBatchRes, aBatchRes] = await Promise.all([
                         fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lats}&longitude=${lons}&current=temperature_2m,weather_code&timezone=Asia%2FKolkata`),
-                        fetch(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lats}&longitude=${lons}&current=pm2_5,pm10,carbon_monoxide,nitrogen_dioxide&timezone=Asia%2FKolkata`)
+                        fetch(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lats}&longitude=${lons}&current=pm2_5,pm10,carbon_monoxide,nitrogen_dioxide&hourly=pm2_5,pm10&past_days=1&timezone=Asia%2FKolkata` )
                     ]);
 
                     const wBatch = await wBatchRes.json();
