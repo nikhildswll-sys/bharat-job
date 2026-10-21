@@ -123,7 +123,7 @@ def run_incremental_update():
             "result", "latestjob", "admitcard", "syllabus", "answerkey", "admission",
             "terms-and-conditions", "details", "certificate", "important", "outsourcing",
             "sscall", "railwayall", "policeall", "ibpsall", "upscall", "srofficial2012",
-            "bpsc", "upsssc", "up-scholarship", "index"
+            "bpsc", "upsssc", "up-scholarship", "index", "haryana-hssc", "delhi-dsssb", "rpsc", "indian-navy", "indian-air-force"
         }
         if any(w in href.lower() for w in ["contactus", "disclaimer", "privacy", "about-us", "tools."]):
             continue
