@@ -1,17 +1,23 @@
 /**
  * RozgarOne 3-Slide Real-Time Financial & Utility Ticker Bar
- * Slides:
- *   1. 📈 Share Market (Sensex, Nifty 50, Bank Nifty, Stocks)
- *   2. ⛽ Petrol & Diesel Rates (City-Wise Live Fuel Rates)
- *   3. 🪙 Gold, Silver, Currency & LPG Rates
+ * Dedicated Pages:
+ *   1. 📈 Share Market -> market.html
+ *   2. ⛽ Petrol & Diesel Rates -> fuel.html
+ *   3. 🪙 Gold & Silver Rates -> gold-silver.html
  * 
- * Includes interactive 3 slide pills, auto-slide rotation, and click-to-expand full details drawer!
+ * Includes interactive 3 slide pills, auto-slide rotation, direct page links, and click-to-expand drawer!
  */
 
 (function() {
     let currentSlide = 0;
     let autoSlideTimer = null;
     let isDrawerOpen = false;
+
+    const SLIDE_PAGES = [
+        { url: 'market.html', label: 'Share Market' },
+        { url: 'fuel.html', label: 'Petrol & Diesel' },
+        { url: 'gold-silver.html', label: 'Gold & Silver' }
+    ];
 
     function initTicker() {
         if (document.getElementById('rozgarTopSliderBar')) return;
@@ -41,7 +47,7 @@
                             ⛽ Petrol<span class="hidden md:inline"> & Diesel</span>
                         </button>
                         <button type="button" class="slide-pill px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white" data-slide="2">
-                            🪙 Gold<span class="hidden md:inline"> & Forex</span>
+                            🪙 Gold<span class="hidden md:inline"> & Silver</span>
                         </button>
                     </div>
                 </div>
@@ -53,8 +59,13 @@
                     </div>
                 </div>
 
-                <!-- Right: Expand Details Drawer Toggle -->
-                <div class="flex items-center gap-2 shrink-0">
+                <!-- Right: Active Page Direct Link + Expand Toggle -->
+                <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                    <a id="tickerActivePageLink" href="market.html" class="hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10px] font-bold text-slate-300 hover:text-white bg-slate-800/80 hover:bg-slate-700 transition-colors" title="Open this dedicated page">
+                        <span id="activePageName">Open Market</span>
+                        <span>↗</span>
+                    </a>
+
                     <button id="toggleMarketDrawerBtn" type="button" class="flex items-center gap-1 px-2.5 py-1 rounded-lg bg-blue-600/20 hover:bg-blue-600/30 text-blue-400 border border-blue-500/30 text-[10px] font-black uppercase tracking-wider transition-all active:scale-95 cursor-pointer">
                         <span id="drawerBtnText" class="hidden sm:inline">View Details</span>
                         <span id="drawerBtnArrow">▾</span>
@@ -69,53 +80,65 @@
                         <div class="flex items-center gap-2">
                             <span class="w-2 h-4 rounded bg-blue-500"></span>
                             <h3 class="text-xs sm:text-sm font-black text-white uppercase tracking-wider">
-                                Live Bharat Market, Fuel & Commodity Intelligence
+                                Live Bharat Market, Fuel & Commodity Portals
                             </h3>
                         </div>
                         <div class="flex items-center gap-2">
-                            <a href="market.html" class="px-3 py-1 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-[11px] font-bold shadow-xs transition-colors">
-                                Full Market Hub →
-                            </a>
-                            <button id="closeDrawerXBtn" type="button" class="p-1 rounded-md text-slate-400 hover:text-white hover:bg-slate-800 text-xs font-bold" title="Close Panel">
-                                ✕
+                            <button id="closeDrawerXBtn" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 text-xs font-bold transition-colors" title="Close Panel">
+                                ✕ Close Panel
                             </button>
                         </div>
                     </div>
 
-                    <!-- 3-Column Quick View Grid -->
+                    <!-- 3-Column Quick View Grid (Each with Direct Page Link) -->
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
                         
                         <!-- Col 1: Stock Market -->
-                        <div class="p-3.5 rounded-2xl bg-slate-900/80 border border-slate-800">
-                            <div class="flex items-center justify-between mb-3 text-xs font-bold text-slate-300 border-b border-slate-800 pb-2">
-                                <span class="text-blue-400 font-black">📈 Indian Stock Indices</span>
-                                <span class="text-[10px] text-slate-500">BSE / NSE</span>
+                        <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between mb-3 text-xs font-bold text-slate-300 border-b border-slate-800 pb-2">
+                                    <span class="text-blue-400 font-black">📈 Indian Stock Indices</span>
+                                    <span class="text-[10px] text-slate-500">BSE / NSE</span>
+                                </div>
+                                <div id="drawerIndicesList" class="space-y-2 text-xs">
+                                    <!-- Populated dynamically -->
+                                </div>
                             </div>
-                            <div id="drawerIndicesList" class="space-y-2 text-xs">
-                                <!-- Populated dynamically -->
-                            </div>
+                            <a href="market.html" class="mt-4 block text-center py-2 rounded-xl bg-blue-600/20 hover:bg-blue-600 text-blue-400 hover:text-white font-bold text-xs transition-all border border-blue-500/30">
+                                Open Share Market Page →
+                            </a>
                         </div>
 
                         <!-- Col 2: Petrol & Diesel Rates -->
-                        <div class="p-3.5 rounded-2xl bg-slate-900/80 border border-slate-800">
-                            <div class="flex items-center justify-between mb-3 text-xs font-bold text-slate-300 border-b border-slate-800 pb-2">
-                                <span class="text-amber-400 font-black">⛽ City-Wise Petrol & Diesel</span>
-                                <span class="text-[10px] text-slate-500">₹ / Litre</span>
+                        <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between mb-3 text-xs font-bold text-slate-300 border-b border-slate-800 pb-2">
+                                    <span class="text-amber-400 font-black">⛽ City-Wise Petrol & Diesel</span>
+                                    <span class="text-[10px] text-slate-500">Daily 6 AM</span>
+                                </div>
+                                <div id="drawerFuelList" class="space-y-2 text-xs">
+                                    <!-- Populated dynamically -->
+                                </div>
                             </div>
-                            <div id="drawerFuelList" class="space-y-2 text-xs">
-                                <!-- Populated dynamically -->
-                            </div>
+                            <a href="fuel.html" class="mt-4 block text-center py-2 rounded-xl bg-amber-600/20 hover:bg-amber-600 text-amber-400 hover:text-white font-bold text-xs transition-all border border-amber-500/30">
+                                Open Petrol &amp; Diesel Page →
+                            </a>
                         </div>
 
                         <!-- Col 3: Gold, Silver, Currency & LPG -->
-                        <div class="p-3.5 rounded-2xl bg-slate-900/80 border border-slate-800">
-                            <div class="flex items-center justify-between mb-3 text-xs font-bold text-slate-300 border-b border-slate-800 pb-2">
-                                <span class="text-emerald-400 font-black">🪙 Gold, Forex & LPG</span>
-                                <span class="text-[10px] text-slate-500">Spot Benchmarks</span>
+                        <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between mb-3 text-xs font-bold text-slate-300 border-b border-slate-800 pb-2">
+                                    <span class="text-yellow-400 font-black">🪙 Gold, Silver & Bullion</span>
+                                    <span class="text-[10px] text-slate-500">IBJA / MCX</span>
+                                </div>
+                                <div id="drawerCommoditiesList" class="space-y-2 text-xs">
+                                    <!-- Populated dynamically -->
+                                </div>
                             </div>
-                            <div id="drawerCommoditiesList" class="space-y-2 text-xs">
-                                <!-- Populated dynamically -->
-                            </div>
+                            <a href="gold-silver.html" class="mt-4 block text-center py-2 rounded-xl bg-yellow-600/20 hover:bg-yellow-600 text-yellow-400 hover:text-white font-bold text-xs transition-all border border-yellow-500/30">
+                                Open Gold &amp; Silver Page →
+                            </a>
                         </div>
 
                     </div>
@@ -133,7 +156,7 @@
         renderSlideContent();
         renderDrawerContent();
 
-        // Start auto-rotation (every 5 seconds)
+        // Start auto-rotation (every 5.5 seconds)
         startAutoSlide();
 
         // Auto-refresh market data every 60s
@@ -232,6 +255,15 @@
                 pill.className = 'slide-pill px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white';
             }
         });
+
+        // Update active page link
+        const pageLink = document.getElementById('tickerActivePageLink');
+        const pageName = document.getElementById('activePageName');
+        const target = SLIDE_PAGES[currentSlide];
+        if (pageLink && pageName && target) {
+            pageLink.href = target.url;
+            pageName.textContent = 'Open ' + target.label;
+        }
     }
 
     function startAutoSlide() {
@@ -382,7 +414,7 @@
             dFuel.innerHTML = data.fuel_rates.slice(0, 5).map(f => {
                 return `
                     <div class="flex items-center justify-between py-1 border-b border-slate-800/60 last:border-0">
-                        <span class="font-bold text-slate-300 text-[11px]">${f.city} (${f.state ? f.state.split(' ')[0] : ''})</span>
+                        <span class="font-bold text-slate-300 text-[11px]">${f.city}</span>
                         <div class="text-right text-[11px] space-x-2">
                             <span class="text-slate-400">P: <b class="text-white">₹${f.petrol}</b></span>
                             <span class="text-slate-400">D: <b class="text-emerald-400">₹${f.diesel}</b></span>

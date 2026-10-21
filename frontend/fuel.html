@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Today Live Petrol, Diesel &amp; CNG Price in India (City-Wise) — RozgarOne Fuel Portal</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Check today's live petrol price, diesel price, and CNG rates across all Indian states and cities (Delhi, Mumbai, UP, Bihar, Rajasthan, MP). Official daily 6 AM fuel rates with Trip Cost Calculator.">
+    <meta name="keywords" content="petrol price today, diesel rate delhi, petrol price up lucknow, petrol price patna, cng rate, lpg cylinder rate today, rozgarone fuel">
+    <link rel="canonical" href="https://rozgarone.web.app/fuel.html">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#d97706">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Today Live Petrol &amp; Diesel Rates in India — RozgarOne Fuel Portal">
+    <meta property="og:description" content="Check real-time petrol, diesel, CNG and LPG cylinder prices across 20+ major Indian cities.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rozgarone.web.app/fuel.html">
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="assets/logo-icon.svg">
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48x48.png">
+
+    <!-- Dark Mode Anti-Flicker & Theme Init -->
+    <script>
+        (function() {
+            var t = localStorage.getItem('rozgar_theme');
+            if (t === 'dark' || (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        })();
+    </script>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { darkMode: 'class' };
+    </script>
+    <link rel="stylesheet" href="assets/dark-mode.css">
+    <script src="assets/theme.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-[#f8fafc] dark:bg-[#0b1120] text-slate-900 dark:text-slate-100 antialiased min-h-screen flex flex-col selection:bg-amber-500 selection:text-white">
+
+    <!-- Include 3-Slide Top Bar -->
+    <script src="market_data.js" defer></script>
+    <script src="assets/market-ticker.js" defer></script>
+
+    <!-- Top Navigation Header -->
+    <header class="bg-white dark:bg-[#0f172a] border-b border-slate-200 dark:border-slate-800 sticky top-0 z-40 w-full transition-colors shadow-xs">
+        <div class="max-w-[1400px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+            
+            <!-- Logo -->
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="flex items-center gap-2.5 group shrink-0" title="RozgarOne">
+                    <img src="assets/favicon-48x48.png" alt="RozgarOne Logo" class="w-8 h-8 rounded-xl shadow-xs group-hover:scale-105 transition-transform">
+                    <div class="flex flex-col">
+                        <span class="text-lg font-black tracking-tight text-slate-900 dark:text-white leading-none">
+                            Rozgar<span class="text-amber-500">One</span>
+                        </span>
+                        <span class="text-[8px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider leading-none mt-0.5">Live Fuel Portal</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex items-center gap-1.5 ml-4 text-xs font-semibold">
+                    <a href="index.html" class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Jobs</a>
+                    <a href="state-jobs.html" class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">🏛️ State Jobs</a>
+                    <a href="market.html" class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">📈 Stock Market</a>
+                    <a href="fuel.html" class="bg-amber-500 text-white px-3 py-1.5 rounded-lg font-bold shadow-xs">⛽ Petrol &amp; Diesel</a>
+                    <a href="gold-silver.html" class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">🪙 Gold &amp; Silver</a>
+                    <a href="prep.html" class="text-indigo-600 dark:text-indigo-400 font-bold px-3 py-1.5 rounded-lg hover:bg-indigo-50 dark:hover:bg-indigo-950/40 transition-colors flex items-center gap-1">⚡ Prep</a>
+                    <a href="news.html" class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">News</a>
+                </nav>
+            </div>
+
+            <!-- Header Actions -->
+            <div class="flex items-center gap-2">
+                <!-- Theme Toggle -->
+                <button id="themeToggleBtn" type="button" class="p-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors border border-slate-200 dark:border-slate-800" title="Toggle Theme" aria-label="Toggle Theme">
+                    <svg class="w-4 h-4 hidden dark:block text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z"/></svg>
+                    <svg class="w-4 h-4 block dark:hidden text-slate-700" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Scrollable Bar -->
+        <div class="md:hidden flex items-center gap-2 px-3 py-2 border-t border-slate-100 dark:border-slate-800/60 overflow-x-auto no-scrollbar text-xs font-semibold bg-slate-50/80 dark:bg-slate-900/40">
+            <a href="index.html" class="px-2.5 py-1 rounded-md text-slate-600 dark:text-slate-300 shrink-0">Jobs</a>
+            <a href="market.html" class="px-2.5 py-1 rounded-md text-slate-600 dark:text-slate-300 shrink-0">📈 Market</a>
+            <a href="fuel.html" class="px-2.5 py-1 rounded-md bg-amber-500 text-white shrink-0 font-bold">⛽ Petrol &amp; Diesel</a>
+            <a href="gold-silver.html" class="px-2.5 py-1 rounded-md text-slate-600 dark:text-slate-300 shrink-0">🪙 Gold</a>
+            <a href="state-jobs.html" class="px-2.5 py-1 rounded-md text-slate-600 dark:text-slate-300 shrink-0">🏛️ State</a>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-[1400px] mx-auto px-4 sm:px-6 py-6 sm:py-8 flex-1 w-full space-y-8">
+        
+        <!-- Hero Header -->
+        <div class="relative overflow-hidden rounded-3xl bg-gradient-to-r from-amber-950 via-slate-900 to-slate-900 text-white p-6 sm:p-10 shadow-xl border border-amber-900/40">
+            <div class="relative z-10 max-w-3xl">
+                
+                <div class="flex items-center gap-3 mb-4 flex-wrap">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/20 text-xs font-bold text-amber-400 border border-amber-500/30 backdrop-blur-md">
+                        <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+                        <span>Daily 6:00 AM Revision Active</span>
+                    </div>
+                    <span class="text-xs font-mono text-slate-400">
+                        Official IOCL / BPCL / HPCL Benchmark
+                    </span>
+                </div>
+
+                <h1 class="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight">
+                    Today Live Petrol, Diesel &amp; CNG Prices in India
+                </h1>
+                <p class="mt-3 text-sm sm:text-base text-slate-300 font-medium leading-relaxed">
+                    Check state-wise and city-wise fuel prices updated daily at 6:00 AM IST. Compare petrol and diesel costs across Delhi NCR, Uttar Pradesh, Bihar, Rajasthan, MP, Maharashtra, Punjab, and more.
+                </p>
+            </div>
+            
+            <div class="absolute -right-12 -bottom-12 w-80 h-80 rounded-full bg-amber-500/10 blur-3xl pointer-events-none"></div>
+        </div>
+
+        <!-- LPG Gas Cylinder Banner -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="p-5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 shadow-xs flex items-center justify-between">
+                <div class="flex items-center gap-3.5">
+                    <div class="w-12 h-12 rounded-2xl bg-rose-50 dark:bg-rose-950/40 text-rose-500 flex items-center justify-center text-2xl font-black">
+                        🔥
+                    </div>
+                    <div>
+                        <h3 class="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase">Domestic LPG Cylinder</h3>
+                        <span class="text-sm font-black text-slate-900 dark:text-white">14.2 kg Subsidized</span>
+                    </div>
+                </div>
+                <div class="text-right">
+                    <div class="text-2xl font-black text-rose-600 dark:text-rose-400">₹803.00</div>
+                    <span class="text-[10px] text-slate-400">Delhi Benchmark</span>
+                </div>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 shadow-xs flex items-center justify-between">
+                <div class="flex items-center gap-3.5">
+                    <div class="w-12 h-12 rounded-2xl bg-blue-50 dark:bg-blue-950/40 text-blue-500 flex items-center justify-center text-2xl font-black">
+                        🏭
+                    </div>
+                    <div>
+                        <h3 class="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase">Commercial LPG Cylinder</h3>
+                        <span class="text-sm font-black text-slate-900 dark:text-white">19 kg Cylinder</span>
+                    </div>
+                </div>
+                <div class="text-right">
+                    <div class="text-2xl font-black text-blue-600 dark:text-blue-400">₹1,740.00</div>
+                    <span class="text-[10px] text-slate-400">Commercial Rate</span>
+                </div>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 shadow-xs flex items-center justify-between sm:col-span-2 lg:col-span-1">
+                <div class="flex items-center gap-3.5">
+                    <div class="w-12 h-12 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 text-emerald-500 flex items-center justify-center text-2xl font-black">
+                        🔋
+                    </div>
+                    <div>
+                        <h3 class="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase">Auto CNG Rate</h3>
+                        <span class="text-sm font-black text-slate-900 dark:text-white">Compressed Natural Gas</span>
+                    </div>
+                </div>
+                <div class="text-right">
+                    <div class="text-2xl font-black text-emerald-600 dark:text-emerald-400">₹75.09<span class="text-xs font-normal">/kg</span></div>
+                    <span class="text-[10px] text-slate-400">Delhi / IGL</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Interactive Trip Fuel Cost & Mileage Calculator -->
+        <section class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 shadow-sm">
+            <div class="max-w-4xl mx-auto">
+                <div class="flex items-center gap-2 mb-2">
+                    <span class="w-2.5 h-5 rounded bg-amber-500 inline-block"></span>
+                    <h2 class="text-lg sm:text-xl font-black text-slate-900 dark:text-white tracking-tight">
+                        🚗 Instant Trip Fuel Cost &amp; Mileage Calculator
+                    </h2>
+                </div>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mb-6">
+                    Enter your trip distance and car/bike mileage to instantly calculate required fuel and travel cost.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div>
+                        <label class="text-xs font-bold text-slate-500 block mb-1 uppercase">Trip Distance (KM):</label>
+                        <input type="number" id="calcDistance" value="250" min="1" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 text-sm font-bold text-slate-900 dark:text-white focus:ring-2 focus:ring-amber-500 outline-none">
+                    </div>
+                    <div>
+                        <label class="text-xs font-bold text-slate-500 block mb-1 uppercase">Vehicle Mileage (KM / Litre):</label>
+                        <input type="number" id="calcMileage" value="18" min="1" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 text-sm font-bold text-slate-900 dark:text-white focus:ring-2 focus:ring-amber-500 outline-none">
+                    </div>
+                    <div>
+                        <label class="text-xs font-bold text-slate-500 block mb-1 uppercase">Fuel Price (₹ / Litre):</label>
+                        <input type="number" id="calcPrice" value="94.72" step="0.01" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 text-sm font-bold text-slate-900 dark:text-white focus:ring-2 focus:ring-amber-500 outline-none">
+                    </div>
+                </div>
+
+                <div class="mt-6 p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/20 border border-amber-200 dark:border-amber-900/40 grid grid-cols-2 sm:grid-cols-3 gap-4 text-center">
+                    <div>
+                        <span class="text-[10px] uppercase font-bold text-slate-500 dark:text-slate-400">Total Fuel Needed:</span>
+                        <div id="resFuelLitres" class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white mt-0.5">13.89 Litres</div>
+                    </div>
+                    <div>
+                        <span class="text-[10px] uppercase font-bold text-slate-500 dark:text-slate-400">Total Trip Cost:</span>
+                        <div id="resTotalCost" class="text-xl sm:text-2xl font-black text-amber-600 dark:text-amber-400 mt-0.5">₹1,315.70</div>
+                    </div>
+                    <div class="col-span-2 sm:col-span-1">
+                        <span class="text-[10px] uppercase font-bold text-slate-500 dark:text-slate-400">Cost Per KM:</span>
+                        <div id="resCostPerKm" class="text-xl sm:text-2xl font-black text-emerald-600 dark:text-emerald-400 mt-0.5">₹5.26 / km</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Live City-Wise Petrol & Diesel Rates Table -->
+        <section class="space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="flex items-center gap-2">
+                    <span class="w-2.5 h-5 rounded bg-blue-600 inline-block"></span>
+                    <h2 class="text-lg sm:text-xl font-black text-slate-900 dark:text-white tracking-tight">
+                        State &amp; City-Wise Petrol &amp; Diesel Rates (आज का लाइव भाव)
+                    </h2>
+                </div>
+                <!-- Search Box -->
+                <div class="relative w-full sm:w-72">
+                    <input type="text" id="citySearchInput" placeholder="Search city or state..." class="w-full pl-9 pr-3.5 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-semibold text-slate-900 dark:text-white outline-none focus:ring-2 focus:ring-amber-500">
+                    <span class="absolute left-3 top-2.5 text-slate-400 text-xs">🔍</span>
+                </div>
+            </div>
+
+            <div id="citiesFuelCards" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+                <!-- Dynamically populated -->
+            </div>
+        </section>
+
+        <!-- Dynamic Fuel Pricing FAQ -->
+        <section class="p-6 rounded-3xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-400 space-y-3">
+            <h3 class="text-sm font-bold text-slate-900 dark:text-white">Why Do Petrol and Diesel Prices Differ by State?</h3>
+            <p>
+                In India, petrol and diesel prices are revised daily at 6:00 AM IST by state-run oil marketing companies (OMCs) like Indian Oil (IOCL), Bharat Petroleum (BPCL), and Hindustan Petroleum (HPCL). The retail selling price (RSP) includes the base price, freight charges, Central Excise Duty, dealer commission, and State Value Added Tax (VAT), which causes prices to vary from state to state.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white dark:bg-[#0f172a] border-t border-slate-200 dark:border-slate-800 py-8 transition-colors mt-auto">
+        <div class="max-w-[1400px] mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
+            <div class="flex items-center gap-2">
+                <span class="font-bold text-slate-900 dark:text-white">RozgarOne</span>
+                <span>• Live Fuel &amp; Utility Portal</span>
+            </div>
+            <div class="flex items-center gap-4 font-semibold">
+                <a href="index.html" class="hover:text-blue-600">Jobs</a>
+                <a href="state-jobs.html" class="hover:text-blue-600">State Jobs</a>
+                <a href="market.html" class="hover:text-blue-600">Stock Market</a>
+                <a href="fuel.html" class="text-amber-500 font-bold">Petrol &amp; Diesel</a>
+                <a href="gold-silver.html" class="hover:text-blue-600">Gold &amp; Silver</a>
+                <a href="news.html" class="hover:text-blue-600">News</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Execution Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const defaultFuelData = [
+                { city: "New Delhi", state: "Delhi NCR", petrol: 94.72, diesel: 87.62, cng: 75.09 },
+                { city: "Mumbai", state: "Maharashtra", petrol: 103.44, diesel: 89.97, cng: 75.00 },
+                { city: "Lucknow", state: "Uttar Pradesh", petrol: 94.65, diesel: 87.76, cng: 87.00 },
+                { city: "Kanpur", state: "Uttar Pradesh", petrol: 94.52, diesel: 87.65, cng: 86.50 },
+                { city: "Varanasi", state: "Uttar Pradesh", petrol: 95.07, diesel: 88.25, cng: 87.50 },
+                { city: "Patna", state: "Bihar", petrol: 105.18, diesel: 92.04, cng: 84.54 },
+                { city: "Gaya", state: "Bihar", petrol: 106.02, diesel: 92.83, cng: 85.00 },
+                { city: "Jaipur", state: "Rajasthan", petrol: 104.88, diesel: 90.36, cng: 86.50 },
+                { city: "Jodhpur", state: "Rajasthan", petrol: 105.22, diesel: 90.68, cng: 87.00 },
+                { city: "Bhopal", state: "Madhya Pradesh", petrol: 106.47, diesel: 91.84, cng: 88.00 },
+                { city: "Indore", state: "Madhya Pradesh", petrol: 106.50, diesel: 91.89, cng: 87.50 },
+                { city: "Chandigarh", state: "Punjab / Haryana", petrol: 94.24, diesel: 82.40, cng: 84.00 },
+                { city: "Ludhiana", state: "Punjab", petrol: 96.84, diesel: 87.12, cng: 85.00 },
+                { city: "Bengaluru", state: "Karnataka", petrol: 102.86, diesel: 88.94, cng: 82.00 },
+                { city: "Hyderabad", state: "Telangana", petrol: 107.41, diesel: 95.65, cng: 91.00 },
+                { city: "Chennai", state: "Tamil Nadu", petrol: 100.75, diesel: 92.34, cng: 84.00 },
+                { city: "Kolkata", state: "West Bengal", petrol: 103.94, diesel: 90.76, cng: 86.00 },
+                { city: "Ahmedabad", state: "Gujarat", petrol: 94.42, diesel: 90.11, cng: 78.40 },
+                { city: "Ranchi", state: "Jharkhand", petrol: 97.81, diesel: 92.56, cng: 86.00 },
+                { city: "Dehradun", state: "Uttarakhand", petrol: 93.35, diesel: 88.16, cng: 83.00 }
+            ];
+
+            const marketData = window.ROZGAR_MARKET || {};
+            const fuelList = marketData.fuel_rates && marketData.fuel_rates.length > 5 ? marketData.fuel_rates : defaultFuelData;
+
+            const grid = document.getElementById('citiesFuelCards');
+            const searchInput = document.getElementById('citySearchInput');
+
+            function renderCards(list) {
+                if (!grid) return;
+                if (!list.length) {
+                    grid.innerHTML = '<div class="col-span-full py-8 text-center text-slate-400 text-xs">No city found matching your search.</div>';
+                    return;
+                }
+
+                grid.innerHTML = list.map(f => `
+                    <div class="p-4 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 shadow-xs hover:border-amber-400 hover:shadow-md transition-all flex flex-col justify-between">
+                        <div class="flex items-center justify-between mb-3">
+                            <div>
+                                <h3 class="text-sm font-black text-slate-900 dark:text-white">${f.city}</h3>
+                                <span class="text-[10px] text-slate-400 font-semibold">${f.state}</span>
+                            </div>
+                            <span class="text-[9px] font-black uppercase px-2 py-0.5 rounded-full bg-amber-50 dark:bg-amber-950/40 text-amber-600 dark:text-amber-400 border border-amber-200 dark:border-amber-800/40">
+                                6 AM Daily
+                            </span>
+                        </div>
+                        <div class="space-y-2 py-1">
+                            <div class="flex items-center justify-between text-xs p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60">
+                                <span class="font-bold text-slate-600 dark:text-slate-300">⛽ Petrol Rate:</span>
+                                <span class="font-black text-slate-900 dark:text-white text-sm">₹${f.petrol}<span class="text-[10px] font-normal text-slate-400">/L</span></span>
+                            </div>
+                            <div class="flex items-center justify-between text-xs p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60">
+                                <span class="font-bold text-slate-600 dark:text-slate-300">🛢️ Diesel Rate:</span>
+                                <span class="font-black text-emerald-600 dark:text-emerald-400 text-sm">₹${f.diesel}<span class="text-[10px] font-normal text-slate-400">/L</span></span>
+                            </div>
+                            ${f.cng ? `
+                            <div class="flex items-center justify-between text-xs p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60">
+                                <span class="font-bold text-slate-600 dark:text-slate-300">🔋 Auto CNG:</span>
+                                <span class="font-black text-blue-600 dark:text-blue-400 text-sm">₹${f.cng}<span class="text-[10px] font-normal text-slate-400">/kg</span></span>
+                            </div>` : ''}
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            renderCards(fuelList);
+
+            if (searchInput) {
+                searchInput.addEventListener('input', function(e) {
+                    const query = e.target.value.toLowerCase().trim();
+                    const filtered = fuelList.filter(f => f.city.toLowerCase().includes(query) || f.state.toLowerCase().includes(query));
+                    renderCards(filtered);
+                });
+            }
+
+            // Trip Calculator Logic
+            const distIn = document.getElementById('calcDistance');
+            const milIn = document.getElementById('calcMileage');
+            const priceIn = document.getElementById('calcPrice');
+            const resLitres = document.getElementById('resFuelLitres');
+            const resCost = document.getElementById('resTotalCost');
+            const resPerKm = document.getElementById('resCostPerKm');
+
+            function updateCalculator() {
+                const d = parseFloat(distIn.value) || 0;
+                const m = parseFloat(milIn.value) || 1;
+                const p = parseFloat(priceIn.value) || 0;
+
+                const litres = d / m;
+                const totalCost = litres * p;
+                const perKm = d > 0 ? (totalCost / d) : 0;
+
+                resLitres.textContent = litres.toFixed(2) + ' Litres';
+                resCost.textContent = '₹' + totalCost.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+                resPerKm.textContent = '₹' + perKm.toFixed(2) + ' / km';
+            }
+
+            [distIn, milIn, priceIn].forEach(input => {
+                if (input) input.addEventListener('input', updateCalculator);
+            });
+            updateCalculator();
+        });
+    </script>
+</body>
+</html>
