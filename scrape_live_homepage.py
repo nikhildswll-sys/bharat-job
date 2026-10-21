@@ -214,9 +214,10 @@ def scrape_homepage_live():
                 'slug': path_slug
             })
 
-    # Update auxiliary data (answer keys & syllabus)
-    update_aux_data(columns['answer_keys'], columns['syllabus'])
-    print("[OK] Auxiliary answer keys and syllabus synchronized cleanly.")
+    # Update auxiliary data (answer keys & syllabus) only if non-empty
+    if len(columns.get('answer_keys', [])) > 0 or len(columns.get('syllabus', [])) > 0:
+        update_aux_data(columns['answer_keys'], columns['syllabus'])
+        print("[OK] Auxiliary answer keys and syllabus synchronized cleanly.")
     return True
 
 def update_aux_data(answer_keys, syllabus_items):
