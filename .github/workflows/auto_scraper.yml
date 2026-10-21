@@ -46,10 +46,6 @@ jobs:
         run: |
           python update_market_data.py
 
-      - name: Update Live Cricket Scores From Cricbuzz
-        run: |
-          python scrape_real_cricket.py
-
       - name: Broadcast New Jobs to Telegram Channel
         run: |
           python telegram_poster.py

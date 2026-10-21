@@ -16,8 +16,7 @@
     const SLIDE_PAGES = [
         { url: 'market.html', label: 'Share Market' },
         { url: 'fuel.html', label: 'Petrol & Diesel' },
-        { url: 'gold-silver.html', label: 'Gold & Silver' },
-        { url: 'cricket.html', label: 'Cricket Live' }
+        { url: 'gold-silver.html', label: 'Gold & Silver' }
     ];
 
     function initTicker() {
@@ -50,9 +49,7 @@
                         <button type="button" class="slide-pill px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white" data-slide="2">
                             🪙 Gold<span class="hidden md:inline"> & Silver</span>
                         </button>
-                        <button type="button" class="slide-pill px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white text-rose-400" data-slide="3">
-                            🏏 Cricket<span class="hidden md:inline"> Live</span>
-                        </button>
+                        
                     </div>
                 </div>
 
@@ -95,7 +92,7 @@
                     </div>
 
                     <!-- 3-Column Quick View Grid (Each with Direct Page Link) -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
                         
                         <!-- Col 1: Stock Market -->
                         <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col justify-between">
@@ -273,7 +270,7 @@
     function startAutoSlide() {
         if (autoSlideTimer) clearInterval(autoSlideTimer);
         autoSlideTimer = setInterval(() => {
-            const next = (currentSlide + 1) % 4;
+            const next = (currentSlide + 1) % 3;
             setSlide(next);
         }, 5500);
     }
@@ -354,7 +351,7 @@
                 `;
             }).join('<span class="text-slate-700">•</span>');
 
-        } else if (currentSlide === 2) {
+                } else {
             // Slide 3: Gold, Silver, Currency & LPG
             const gold = (data.commodities && data.commodities[0]) ? data.commodities[0].price : '₹1,29,020';
             const silver = (data.commodities && data.commodities[2]) ? data.commodities[2].price : '₹1,72,000';
@@ -386,94 +383,6 @@
                 <div class="flex items-center gap-1.5 shrink-0">
                     <span class="text-rose-400 font-bold text-[10px]">🔥 LPG 14.2kg:</span>
                     <span class="font-extrabold text-white">${lpg}</span>
-                </div>
-            `;
-        }
-    }
-
-
-        } else {
-            // Slide 4: Real Cricbuzz Cricket Feed
-            content.innerHTML = `
-                <div class="flex items-center gap-2 shrink-0">
-                    <span class="px-1.5 py-0.5 rounded-full text-[9px] font-black bg-rose-500 text-white animate-pulse">● LIVE</span>
-                    <span class="font-extrabold text-white">🇧🇩 AFG 8/0 (1.1 ov) • Need 153 vs BAN 160 🇦🇫</span>
-                    <span class="text-slate-500">|</span>
-                    <span class="text-amber-300 font-bold">Sharjah 3rd ODI • Gurbaz 4*, Zadran 4*</span>
-                    <span class="text-slate-500">|</span>
-                    <span class="text-slate-300 font-bold">🇿🇦 AUS 150/4 (47.5 ov) • Head 83* vs RSA 425/9d</span>
-                    <span class="text-slate-500">•</span>
-                    <a href="cricket.html" class="text-rose-400 hover:text-white font-black underline ml-1">Live Scorecard &amp; Squads →</a>
-                </div>
-            `;
-        }
-
-    function renderDrawerContent() {
-        const data = getMarketData();
-
-        // 1. Drawer Indices
-        const dIndices = document.getElementById('drawerIndicesList');
-        if (dIndices && data.indices) {
-            dIndices.innerHTML = data.indices.slice(0, 5).map(i => {
-                const color = i.is_up ? 'text-emerald-400' : 'text-rose-400';
-                const arrow = i.is_up ? '▲' : '▼';
-                return `
-                    <div class="flex items-center justify-between py-1 border-b border-slate-800/60 last:border-0">
-                        <span class="font-bold text-slate-300 text-[11px]">${i.name}</span>
-                        <div class="text-right">
-                            <span class="font-black text-white text-[11px]">${i.price}</span>
-                            <span class="ml-1.5 font-bold ${color} text-[10px]">${arrow} ${i.percent}</span>
-                        </div>
-                    </div>
-                `;
-            }).join('');
-        }
-
-        // 2. Drawer Fuel
-        const dFuel = document.getElementById('drawerFuelList');
-        if (dFuel && data.fuel_rates) {
-            dFuel.innerHTML = data.fuel_rates.slice(0, 5).map(f => {
-                return `
-                    <div class="flex items-center justify-between py-1 border-b border-slate-800/60 last:border-0">
-                        <span class="font-bold text-slate-300 text-[11px]">${f.city}</span>
-                        <div class="text-right text-[11px] space-x-2">
-                            <span class="text-slate-400">P: <b class="text-white">₹${f.petrol}</b></span>
-                            <span class="text-slate-400">D: <b class="text-emerald-400">₹${f.diesel}</b></span>
-                        </div>
-                    </div>
-                `;
-            }).join('');
-        }
-
-        // 3. Drawer Commodities
-        const dComm = document.getElementById('drawerCommoditiesList');
-        if (dComm) {
-            const gold = (data.commodities && data.commodities[0]) ? data.commodities[0].price : '₹1,29,020';
-            const silver = (data.commodities && data.commodities[2]) ? data.commodities[2].price : '₹1,72,000';
-            const usd = (data.currencies && data.currencies[0]) ? data.currencies[0].rate : '94.45';
-            const aed = (data.currencies && data.currencies[3]) ? data.currencies[3].rate : '25.87';
-            const lpg = (data.lpg_rates && data.lpg_rates[0]) ? data.lpg_rates[0].price : '₹803';
-
-            dComm.innerHTML = `
-                <div class="flex items-center justify-between py-1 border-b border-slate-800/60">
-                    <span class="font-bold text-slate-300 text-[11px]">Gold 24K (Per 10g)</span>
-                    <span class="font-black text-amber-400 text-[11px]">${gold}</span>
-                </div>
-                <div class="flex items-center justify-between py-1 border-b border-slate-800/60">
-                    <span class="font-bold text-slate-300 text-[11px]">Silver (Per 1 Kg)</span>
-                    <span class="font-black text-white text-[11px]">${silver}</span>
-                </div>
-                <div class="flex items-center justify-between py-1 border-b border-slate-800/60">
-                    <span class="font-bold text-slate-300 text-[11px]">US Dollar (USD / INR)</span>
-                    <span class="font-black text-emerald-400 text-[11px]">₹${usd}</span>
-                </div>
-                <div class="flex items-center justify-between py-1 border-b border-slate-800/60">
-                    <span class="font-bold text-slate-300 text-[11px]">UAE Dirham (AED / INR)</span>
-                    <span class="font-black text-sky-400 text-[11px]">₹${aed}</span>
-                </div>
-                <div class="flex items-center justify-between py-1">
-                    <span class="font-bold text-slate-300 text-[11px]">LPG Domestic (14.2kg)</span>
-                    <span class="font-black text-rose-400 text-[11px]">${lpg}</span>
                 </div>
             `;
         }
