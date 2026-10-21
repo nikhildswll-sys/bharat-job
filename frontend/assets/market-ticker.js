@@ -20,7 +20,120 @@
         { url: 'weather.html', label: 'Weather & AQI' }
     ];
 
-    function initTicker() {
+    
+
+    let liveWeatherTickerData = null;
+    let isWeatherTickerFetching = false;
+
+    function calcCpcbSubIndex(conc, bLo, bHi, iLo, iHi) {
+        return Math.round(((iHi - iLo) / (bHi - bLo)) * (conc - bLo) + iLo);
+    }
+
+    function calcQuickCpcb(pm25, pm10) {
+        let s25 = 0;
+        if (pm25 != null) {
+            if (pm25 <= 30) s25 = calcCpcbSubIndex(pm25, 0, 30, 0, 50);
+            else if (pm25 <= 60) s25 = calcCpcbSubIndex(pm25, 30.1, 60, 51, 100);
+            else if (pm25 <= 90) s25 = calcCpcbSubIndex(pm25, 60.1, 90, 101, 200);
+            else if (pm25 <= 120) s25 = calcCpcbSubIndex(pm25, 90.1, 120, 201, 300);
+            else if (pm25 <= 250) s25 = calcCpcbSubIndex(pm25, 120.1, 250, 301, 400);
+            else s25 = Math.min(500, calcCpcbSubIndex(pm25, 250.1, 500, 401, 500));
+        }
+
+        let s10 = 0;
+        if (pm10 != null) {
+            if (pm10 <= 50) s10 = calcCpcbSubIndex(pm10, 0, 50, 0, 50);
+            else if (pm10 <= 100) s10 = calcCpcbSubIndex(pm10, 50.1, 100, 51, 100);
+            else if (pm10 <= 250) s10 = calcCpcbSubIndex(pm10, 100.1, 250, 101, 200);
+            else if (pm10 <= 350) s10 = calcCpcbSubIndex(pm10, 250.1, 350, 201, 300);
+            else if (pm10 <= 430) s10 = calcCpcbSubIndex(pm10, 350.1, 430, 301, 400);
+            else s10 = Math.min(500, calcCpcbSubIndex(pm10, 430.1, 600, 401, 500));
+        }
+
+        const aqi = Math.max(s25, s10);
+        let cat = 'Good';
+        let color = 'text-emerald-400';
+        if (aqi > 400) { cat = 'Severe'; color = 'text-rose-500'; }
+        else if (aqi > 300) { cat = 'Very Poor'; color = 'text-red-400'; }
+        else if (aqi > 200) { cat = 'Poor'; color = 'text-orange-400'; }
+        else if (aqi > 100) { cat = 'Moderate'; color = 'text-yellow-400'; }
+        else if (aqi > 50) { cat = 'Satisfactory'; color = 'text-emerald-400'; }
+
+        return { aqi, cat, color };
+    }
+
+    async function fetchLiveWeatherTicker() {
+        if (isWeatherTickerFetching) return;
+        isWeatherTickerFetching = true;
+
+        const cities = [
+            { name: 'DELHI', lat: 28.6139, lon: 77.2090 },
+            { name: 'PATNA', lat: 25.5941, lon: 85.1376 },
+            { name: 'LUCKNOW', lat: 26.8467, lon: 80.9462 },
+            { name: 'ROHTAK', lat: 28.8955, lon: 76.6066 },
+            { name: 'JAIPUR', lat: 26.9124, lon: 75.7873 },
+            { name: 'MUMBAI', lat: 19.0760, lon: 72.8777 }
+        ];
+
+        const lats = cities.map(c => c.lat).join(',');
+        const lons = cities.map(c => c.lon).join(',');
+
+        try {
+            const [wRes, aRes] = await Promise.all([
+                fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lats}&longitude=${lons}&current=temperature_2m&timezone=Asia%2FKolkata`),
+                fetch(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lats}&longitude=${lons}&current=pm2_5,pm10&timezone=Asia%2FKolkata`)
+            ]);
+
+            const wJson = await wRes.json();
+            const aJson = await aRes.json();
+
+            const wList = Array.isArray(wJson) ? wJson : [wJson];
+            const aList = Array.isArray(aJson) ? aJson : [aJson];
+
+            liveWeatherTickerData = cities.map((c, i) => {
+                const temp = (wList[i] && wList[i].current) ? Math.round(wList[i].current.temperature_2m) : '--';
+                const cur = (aList[i] && aList[i].current) ? aList[i].current : {};
+                const q = calcQuickCpcb(cur.pm2_5, cur.pm10);
+                return {
+                    name: c.name,
+                    temp: temp,
+                    aqi: q.aqi,
+                    cat: q.cat,
+                    color: q.color,
+                    pm25: cur.pm2_5
+                };
+            });
+
+            if (currentSlide === 3) {
+                renderSlideContent();
+            }
+            updateDrawerWeatherLive();
+        } catch (e) {
+            console.error('Ticker weather fetch error:', e);
+        } finally {
+            isWeatherTickerFetching = false;
+        }
+    }
+
+    function updateDrawerWeatherLive() {
+        if (!liveWeatherTickerData) return;
+        const listContainer = document.querySelector('#marketDrawerPanel .text-sky-400');
+        if (!listContainer) return;
+        const box = listContainer.closest('div').parentElement.querySelector('.space-y-2');
+        if (!box) return;
+
+        box.innerHTML = liveWeatherTickerData.slice(0, 4).map(item => `
+            <div class="flex items-center justify-between p-2 rounded-xl bg-slate-800/60">
+                <span class="font-bold text-slate-300">${item.name}</span>
+                <div class="text-right">
+                    <span class="font-black text-white">${item.temp}°C</span> • 
+                    <span class="${item.color} font-black text-[10px]">CPCB ${item.aqi}</span>
+                </div>
+            </div>
+        `).join('');
+    }
+
+function initTicker() {
         if (document.getElementById('rozgarTopSliderBar')) return;
 
         // Create main container
@@ -195,7 +308,10 @@
         // Start auto-rotation (every 5.5 seconds)
         startAutoSlide();
 
-        // Auto-refresh market data every 60s
+        
+        // Fetch dynamic CPCB live weather for ticker
+        fetchLiveWeatherTicker();
+// Auto-refresh market data every 60s
         setInterval(fetchLatestMarketData, 60000);
     }
 
@@ -420,39 +536,26 @@
                     <span class="font-extrabold text-white">${lpg}</span>
                 </div>
             `;
-        } else {
-            // Slide 4: Real-time Weather & AQI Hub
-            content.innerHTML = `
-                <div class="flex items-center gap-1.5 shrink-0">
-                    <span class="text-sky-400 font-bold text-[10px]">📍 DELHI:</span>
-                    <span class="font-extrabold text-white">25°C</span>
-                    <span class="text-[10px] font-bold text-orange-400">(CPCB AQI 314 Very Poor)</span>
-                </div>
-                <span class="text-slate-700">•</span>
-                <div class="flex items-center gap-1.5 shrink-0">
-                    <span class="text-sky-400 font-bold text-[10px]">📍 PATNA:</span>
-                    <span class="font-extrabold text-white">27°C</span>
-                    <span class="text-[10px] font-bold text-yellow-400">(CPCB AQI 246 Poor)</span>
-                </div>
-                <span class="text-slate-700">•</span>
-                <div class="flex items-center gap-1.5 shrink-0">
-                    <span class="text-sky-400 font-bold text-[10px]">📍 LUCKNOW:</span>
-                    <span class="font-extrabold text-white">26°C</span>
-                    <span class="text-[10px] font-bold text-orange-400">(CPCB AQI 267 Poor)</span>
-                </div>
-                <span class="text-slate-700">•</span>
-                <div class="flex items-center gap-1.5 shrink-0">
-                    <span class="text-sky-400 font-bold text-[10px]">📍 JAIPUR:</span>
-                    <span class="font-extrabold text-white">26°C</span>
-                    <span class="text-[10px] font-bold text-yellow-400">(CPCB AQI 86 Good)</span>
-                </div>
-                <span class="text-slate-700">•</span>
-                <div class="flex items-center gap-1.5 shrink-0">
-                    <span class="text-sky-400 font-bold text-[10px]">📍 MUMBAI:</span>
-                    <span class="font-extrabold text-white">29°C</span>
-                    <span class="text-[10px] font-bold text-emerald-400">(CPCB AQI 136 Moderate)</span>
-                </div>
-            `;
+                } else {
+            // Slide 4: Real-time Weather & AQI Hub (Dynamic CPCB stream)
+            if (!liveWeatherTickerData) {
+                content.innerHTML = `
+                    <div class="flex items-center gap-2 shrink-0 text-slate-300">
+                        <span class="w-1.5 h-1.5 rounded-full bg-sky-400 animate-pulse"></span>
+                        <span class="font-bold text-[11px] text-sky-400">🌦️ LIVE CPCB AIR QUALITY:</span>
+                        <span class="text-slate-400 text-[10px]">Syncing live atmospheric stream for Indian districts...</span>
+                    </div>
+                `;
+                fetchLiveWeatherTicker();
+            } else {
+                content.innerHTML = liveWeatherTickerData.map(item => `
+                    <div class="flex items-center gap-1.5 shrink-0">
+                        <span class="text-sky-400 font-bold text-[10px]">📍 ${item.name}:</span>
+                        <span class="font-extrabold text-white">${item.temp}°C</span>
+                        <span class="text-[10px] font-bold ${item.color}">(CPCB ${item.aqi} ${item.cat})</span>
+                    </div>
+                `).join('<span class="text-slate-700">•</span>');
+            }
         }
     }
 

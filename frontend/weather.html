@@ -276,30 +276,48 @@
                     <!-- Pollutants Grid -->
                     <div class="mt-6 pt-5 border-t border-slate-100 dark:border-slate-800/80">
                         <span class="text-[10px] font-black uppercase tracking-wider text-slate-400 block mb-3">Key Air Pollutants Breakdown</span>
-                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-center">
+                        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 text-center">
                             
-                            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
+                            <div class="p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800 flex flex-col justify-between">
                                 <div class="text-[10px] font-bold text-slate-400">PM2.5</div>
-                                <div id="valPm25" class="text-base font-black text-slate-900 dark:text-white mt-0.5">--</div>
+                                <div id="valPm25" class="text-sm font-black text-slate-900 dark:text-white mt-0.5">--</div>
                                 <div class="text-[9px] text-slate-500">µg/m³</div>
+                                <div id="subPm25" class="text-[9px] font-black text-slate-400 mt-1 pt-1 border-t border-slate-200 dark:border-slate-700/60">Sub: --</div>
                             </div>
 
-                            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
+                            <div class="p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800 flex flex-col justify-between">
                                 <div class="text-[10px] font-bold text-slate-400">PM10</div>
-                                <div id="valPm10" class="text-base font-black text-slate-900 dark:text-white mt-0.5">--</div>
+                                <div id="valPm10" class="text-sm font-black text-slate-900 dark:text-white mt-0.5">--</div>
                                 <div class="text-[9px] text-slate-500">µg/m³</div>
+                                <div id="subPm10" class="text-[9px] font-black text-slate-400 mt-1 pt-1 border-t border-slate-200 dark:border-slate-700/60">Sub: --</div>
                             </div>
 
-                            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
-                                <div class="text-[10px] font-bold text-slate-400">NO₂ (Nitrogen)</div>
-                                <div id="valNo2" class="text-base font-black text-slate-900 dark:text-white mt-0.5">--</div>
+                            <div class="p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800 flex flex-col justify-between">
+                                <div class="text-[10px] font-bold text-slate-400">NO₂</div>
+                                <div id="valNo2" class="text-sm font-black text-slate-900 dark:text-white mt-0.5">--</div>
                                 <div class="text-[9px] text-slate-500">µg/m³</div>
+                                <div id="subNo2" class="text-[9px] font-black text-slate-400 mt-1 pt-1 border-t border-slate-200 dark:border-slate-700/60">Sub: --</div>
                             </div>
 
-                            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
-                                <div class="text-[10px] font-bold text-slate-400">CO (Carbon)</div>
-                                <div id="valCo" class="text-base font-black text-slate-900 dark:text-white mt-0.5">--</div>
+                            <div class="p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800 flex flex-col justify-between">
+                                <div class="text-[10px] font-bold text-slate-400">CO</div>
+                                <div id="valCo" class="text-sm font-black text-slate-900 dark:text-white mt-0.5">--</div>
+                                <div class="text-[9px] text-slate-500">mg/m³</div>
+                                <div id="subCo" class="text-[9px] font-black text-slate-400 mt-1 pt-1 border-t border-slate-200 dark:border-slate-700/60">Sub: --</div>
+                            </div>
+
+                            <div class="p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800 flex flex-col justify-between">
+                                <div class="text-[10px] font-bold text-slate-400">SO₂</div>
+                                <div id="valSo2" class="text-sm font-black text-slate-900 dark:text-white mt-0.5">--</div>
                                 <div class="text-[9px] text-slate-500">µg/m³</div>
+                                <div id="subSo2" class="text-[9px] font-black text-slate-400 mt-1 pt-1 border-t border-slate-200 dark:border-slate-700/60">Sub: --</div>
+                            </div>
+
+                            <div class="p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800 flex flex-col justify-between">
+                                <div class="text-[10px] font-bold text-slate-400">O₃ (Ozone)</div>
+                                <div id="valO3" class="text-sm font-black text-slate-900 dark:text-white mt-0.5">--</div>
+                                <div class="text-[9px] text-slate-500">µg/m³</div>
+                                <div id="subO3" class="text-[9px] font-black text-slate-400 mt-1 pt-1 border-t border-slate-200 dark:border-slate-700/60">Sub: --</div>
                             </div>
 
                         </div>
@@ -395,6 +413,66 @@
             </div>
 
         </div>
+
+        
+
+        <!-- DATA PROVENANCE & METHODOLOGY AUDIT CARD (STRICT POINT 2 & 7 COMPLIANCE) -->
+        <div class="rounded-3xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-sm text-xs space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-slate-100 dark:border-slate-800">
+                <div class="flex items-center gap-2.5">
+                    <span class="text-lg">🔬</span>
+                    <div>
+                        <h4 class="font-black text-slate-900 dark:text-white text-sm tracking-tight">
+                            Data Provenance &amp; Scientific Methodology Audit (डेटा प्रमाणन एवं गणना पद्धति)
+                        </h4>
+                        <p class="text-[11px] text-slate-500 dark:text-slate-400">
+                            Transparent technical disclosure of ambient atmospheric data sources, station types &amp; formulation standards.
+                        </p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span id="provenanceStatusTag" class="px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30">
+                        ● Verified Model Stream
+                    </span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-slate-600 dark:text-slate-400">
+                
+                <div class="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800">
+                    <div class="text-[10px] uppercase font-bold text-slate-400">Data Provider / Model</div>
+                    <div class="font-black text-slate-900 dark:text-white text-xs mt-1">Copernicus CAMS / ECMWF</div>
+                    <div class="text-[10px] text-slate-500 mt-0.5">Atmospheric Composition Chemical Transport Model</div>
+                </div>
+
+                <div class="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800">
+                    <div class="text-[10px] uppercase font-bold text-slate-400">Station Classification</div>
+                    <div class="font-black text-slate-900 dark:text-white text-xs mt-1" id="provenanceStationType">Modelled / Estimated Ambient Grid</div>
+                    <div class="text-[10px] text-slate-500 mt-0.5" id="provenanceStationCoords">Nearest Spatial Grid Point</div>
+                </div>
+
+                <div class="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800">
+                    <div class="text-[10px] uppercase font-bold text-slate-400">Observation Timestamp</div>
+                    <div class="font-black text-slate-900 dark:text-white text-xs mt-1" id="provenanceObservationTime">--</div>
+                    <div class="text-[10px] text-slate-500 mt-0.5" id="provenanceSyncTime">Last Browser Fetch: Just now</div>
+                </div>
+
+                <div class="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800">
+                    <div class="text-[10px] uppercase font-bold text-slate-400">Formulation Standard</div>
+                    <div class="font-black text-emerald-600 dark:text-emerald-400 text-xs mt-1">CPCB NAQI (India MoEFCC)</div>
+                    <div class="text-[10px] text-slate-500 mt-0.5" id="provenanceDriverPollutant">Driver: PM2.5</div>
+                </div>
+
+            </div>
+
+            <div class="p-3 rounded-2xl bg-sky-50 dark:bg-sky-950/20 border border-sky-100 dark:border-sky-900/40 text-[11px] text-slate-600 dark:text-slate-300 leading-relaxed flex items-start gap-2">
+                <span class="text-sky-500 font-bold shrink-0 text-sm">ℹ️</span>
+                <span>
+                    <strong>Technical Disclosure:</strong> This index is mathematically computed from atmospheric chemical transport model data provided by <em>Copernicus Atmosphere Monitoring Service (ECMWF)</em> via Open-Meteo at 0.1° (~11 km) resolution. It represents <em>ambient modelled concentrations</em> for this district's coordinates. In-situ physical ground stations (e.g. CPCB Sameer optical sensors) capture micro-local street-level data which may vary with localized vehicular traffic. Both follow the <strong>Indian MoEFCC/CPCB mathematical sub-index formula</strong>.
+                </span>
+            </div>
+        </div>
+
 
         <!-- CARD 3: Candidate Exam Travel & Physical Fitness Advisory (Span 12) -->
         <section class="rounded-3xl bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-950 border border-indigo-900/40 p-6 sm:p-8 text-white shadow-xl">
@@ -979,30 +1057,217 @@
                 loadWeatherAndAqi(lat, lon);
             }
 
-            // Main API Fetch Controller
+            
+            // =========================================================================
+            // OFFICIAL INDIAN CPCB NAQI MATHEMATICAL ENGINE (MoEFCC 2014-2015 GUIDELINES)
+            // =========================================================================
+
+            const CPCB_BREAKPOINTS = {
+                pm2_5: [
+                    { bLo: 0, bHi: 30, iLo: 0, iHi: 50 },
+                    { bLo: 30.1, bHi: 60, iLo: 51, iHi: 100 },
+                    { bLo: 60.1, bHi: 90, iLo: 101, iHi: 200 },
+                    { bLo: 90.1, bHi: 120, iLo: 201, iHi: 300 },
+                    { bLo: 120.1, bHi: 250, iLo: 301, iHi: 400 },
+                    { bLo: 250.1, bHi: 500, iLo: 401, iHi: 500 }
+                ],
+                pm10: [
+                    { bLo: 0, bHi: 50, iLo: 0, iHi: 50 },
+                    { bLo: 50.1, bHi: 100, iLo: 51, iHi: 100 },
+                    { bLo: 100.1, bHi: 250, iLo: 101, iHi: 200 },
+                    { bLo: 250.1, bHi: 350, iLo: 201, iHi: 300 },
+                    { bLo: 350.1, bHi: 430, iLo: 301, iHi: 400 },
+                    { bLo: 430.1, bHi: 600, iLo: 401, iHi: 500 }
+                ],
+                no2: [
+                    { bLo: 0, bHi: 40, iLo: 0, iHi: 50 },
+                    { bLo: 40.1, bHi: 80, iLo: 51, iHi: 100 },
+                    { bLo: 80.1, bHi: 180, iLo: 101, iHi: 200 },
+                    { bLo: 180.1, bHi: 280, iLo: 201, iHi: 300 },
+                    { bLo: 280.1, bHi: 400, iLo: 301, iHi: 400 },
+                    { bLo: 400.1, bHi: 800, iLo: 401, iHi: 500 }
+                ],
+                co_mg: [
+                    { bLo: 0, bHi: 1.0, iLo: 0, iHi: 50 },
+                    { bLo: 1.01, bHi: 2.0, iLo: 51, iHi: 100 },
+                    { bLo: 2.01, bHi: 10.0, iLo: 101, iHi: 200 },
+                    { bLo: 10.01, bHi: 17.0, iLo: 201, iHi: 300 },
+                    { bLo: 17.01, bHi: 34.0, iLo: 301, iHi: 400 },
+                    { bLo: 34.01, bHi: 60.0, iLo: 401, iHi: 500 }
+                ],
+                so2: [
+                    { bLo: 0, bHi: 40, iLo: 0, iHi: 50 },
+                    { bLo: 40.1, bHi: 80, iLo: 51, iHi: 100 },
+                    { bLo: 80.1, bHi: 380, iLo: 101, iHi: 200 },
+                    { bLo: 380.1, bHi: 800, iLo: 201, iHi: 300 },
+                    { bLo: 800.1, bHi: 1600, iLo: 301, iHi: 400 },
+                    { bLo: 1600.1, bHi: 2500, iLo: 401, iHi: 500 }
+                ],
+                o3: [
+                    { bLo: 0, bHi: 50, iLo: 0, iHi: 50 },
+                    { bLo: 50.1, bHi: 100, iLo: 51, iHi: 100 },
+                    { bLo: 100.1, bHi: 168, iLo: 101, iHi: 200 },
+                    { bLo: 168.1, bHi: 208, iLo: 201, iHi: 300 },
+                    { bLo: 208.1, bHi: 748, iLo: 301, iHi: 400 },
+                    { bLo: 748.1, bHi: 1000, iLo: 401, iHi: 500 }
+                ]
+            };
+
+            function calculateCpcbSubIndex(conc, breakpoints) {
+                if (conc === null || conc === undefined || isNaN(conc) || conc < 0) return null;
+                for (const bp of breakpoints) {
+                    if (conc >= bp.bLo && conc <= bp.bHi) {
+                        return Math.round(((bp.iHi - bp.iLo) / (bp.bHi - bp.bLo)) * (conc - bp.bLo) + bp.iLo);
+                    }
+                }
+                if (conc > breakpoints[breakpoints.length - 1].bHi) return 500;
+                return null;
+            }
+
+            function calculateIndianCPCB(c) {
+                if (!c) return { isValid: false, aqi: null, category: 'Insufficient Data', categoryHindi: 'अपर्याप्त डेटा', validList: [] };
+
+                const sPm25 = calculateCpcbSubIndex(c.pm2_5, CPCB_BREAKPOINTS.pm2_5);
+                const sPm10 = calculateCpcbSubIndex(c.pm10, CPCB_BREAKPOINTS.pm10);
+                const sNo2 = calculateCpcbSubIndex(c.nitrogen_dioxide, CPCB_BREAKPOINTS.no2);
+
+                // CO conversion from ug/m3 to mg/m3
+                const coMg = (c.carbon_monoxide !== null && c.carbon_monoxide !== undefined && !isNaN(c.carbon_monoxide))
+                    ? c.carbon_monoxide / 1000
+                    : null;
+                const sCo = calculateCpcbSubIndex(coMg, CPCB_BREAKPOINTS.co_mg);
+                const sSo2 = calculateCpcbSubIndex(c.sulphur_dioxide, CPCB_BREAKPOINTS.so2);
+                const sO3 = calculateCpcbSubIndex(c.ozone, CPCB_BREAKPOINTS.o3);
+
+                const validList = [];
+                if (sPm25 !== null) validList.push({ name: 'PM2.5', sub: sPm25, conc: c.pm2_5, unit: 'µg/m³' });
+                if (sPm10 !== null) validList.push({ name: 'PM10', sub: sPm10, conc: c.pm10, unit: 'µg/m³' });
+                if (sNo2 !== null) validList.push({ name: 'NO₂', sub: sNo2, conc: c.nitrogen_dioxide, unit: 'µg/m³' });
+                if (sCo !== null) validList.push({ name: 'CO', sub: sCo, conc: coMg != null ? coMg.toFixed(2) : null, unit: 'mg/m³' });
+                if (sSo2 !== null) validList.push({ name: 'SO₂', sub: sSo2, conc: c.sulphur_dioxide, unit: 'µg/m³' });
+                if (sO3 !== null) validList.push({ name: 'O₃', sub: sO3, conc: c.ozone, unit: 'µg/m³' });
+
+                // CPCB Minimum Criteria: At least 3 parameters must be monitored, with at least 1 particulate (PM2.5 or PM10)
+                const hasParticulate = sPm25 !== null || sPm10 !== null;
+                if (!hasParticulate || validList.length < 3) {
+                    return {
+                        isValid: false,
+                        aqi: null,
+                        prominent: 'N/A',
+                        category: 'Insufficient Data',
+                        categoryHindi: 'अपर्याप्त डेटा',
+                        validList
+                    };
+                }
+
+                // Sorting to find max sub-index
+                validList.sort((a, b) => b.sub - a.sub);
+                const maxItem = validList[0];
+                const aqi = maxItem.sub;
+
+                let category = 'Good';
+                let categoryHindi = 'अच्छा';
+                let colorClass = 'emerald';
+
+                if (aqi <= 50) {
+                    category = 'Good'; categoryHindi = 'अच्छा'; colorClass = 'emerald';
+                } else if (aqi <= 100) {
+                    category = 'Satisfactory'; categoryHindi = 'संतोषजनक'; colorClass = 'emerald';
+                } else if (aqi <= 200) {
+                    category = 'Moderate'; categoryHindi = 'मध्यम'; colorClass = 'yellow';
+                } else if (aqi <= 300) {
+                    category = 'Poor'; categoryHindi = 'खराब'; colorClass = 'orange';
+                } else if (aqi <= 400) {
+                    category = 'Very Poor'; categoryHindi = 'बहुत खराब'; colorClass = 'red';
+                } else {
+                    category = 'Severe'; categoryHindi = 'गंभीर'; colorClass = 'rose';
+                }
+
+                return {
+                    isValid: true,
+                    aqi,
+                    prominent: maxItem.name,
+                    prominentConc: maxItem.conc,
+                    prominentUnit: maxItem.unit,
+                    category,
+                    categoryHindi,
+                    colorClass,
+                    validList,
+                    subIndices: { pm25: sPm25, pm10: sPm10, no2: sNo2, co: sCo, so2: sSo2, o3: sO3, coMg }
+                };
+            }
+
+            // =========================================================================
+            // API FETCH CONTROLLER & UI POPULATION WITH COMPLETE ERROR HANDLING
+            // =========================================================================
+
+            let lastSuccessfulAqiData = null;
+            let lastSuccessfulWeatherData = null;
+            let lastFetchTimestamp = null;
+
             async function loadWeatherAndAqi(lat, lon) {
-                document.getElementById('lastUpdatedTime').textContent = 'Fetching satellite data...';
+                const updatedTimeEl = document.getElementById('lastUpdatedTime');
+                if (updatedTimeEl) updatedTimeEl.textContent = 'Connecting to satellite & model stream...';
 
                 try {
-                    // Parallel fetch weather & air quality
                     const [weatherRes, aqiRes] = await Promise.all([
                         fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FKolkata`),
                         fetch(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lat}&longitude=${lon}&current=us_aqi,pm2_5,pm10,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&timezone=Asia%2FKolkata`)
                     ]);
 
+                    if (!weatherRes.ok || !aqiRes.ok) {
+                        throw new Error(`Network response error: Weather ${weatherRes.status}, AQI ${aqiRes.status}`);
+                    }
+
                     const weatherData = await weatherRes.json();
                     const aqiData = await aqiRes.json();
 
+                    lastSuccessfulWeatherData = weatherData;
+                    lastSuccessfulAqiData = aqiData;
+                    lastFetchTimestamp = new Date();
+
                     renderWeather(weatherData);
-                    renderAqi(aqiData);
+                    renderAqi(aqiData, lat, lon);
                     renderAdvisories(weatherData, aqiData);
                     renderForecast(weatherData);
 
-                    const now = new Date();
-                    document.getElementById('lastUpdatedTime').textContent = 'Updated: ' + now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) + ' IST';
+                    if (updatedTimeEl) {
+                        updatedTimeEl.textContent = 'Updated: ' + lastFetchTimestamp.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) + ' IST';
+                    }
                 } catch (err) {
                     console.error('Weather/AQI API error:', err);
-                    document.getElementById('lastUpdatedTime').textContent = 'Offline / Cached display';
+                    handleApiFailure(err);
+                }
+            }
+
+            function handleApiFailure(err) {
+                const updatedTimeEl = document.getElementById('lastUpdatedTime');
+                if (updatedTimeEl) {
+                    const timeStr = lastFetchTimestamp ? lastFetchTimestamp.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) : 'Never';
+                    updatedTimeEl.innerHTML = `<span class="text-rose-500 font-bold">⚠️ Live Sync Failed (Last: ${timeStr} IST)</span>`;
+                }
+
+                if (!lastSuccessfulAqiData) {
+                    const aqiValEl = document.getElementById('aqiValue');
+                    if (aqiValEl) aqiValEl.textContent = 'N/A';
+
+                    const badge = document.getElementById('aqiStatusBadge');
+                    if (badge) {
+                        badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-rose-500/20 text-rose-500 border border-rose-500/30';
+                        badge.textContent = 'Sync Failed';
+                    }
+
+                    const desc = document.getElementById('aqiCategoryDesc');
+                    if (desc) desc.textContent = 'Data temporarily unavailable from Copernicus CAMS stream. Click Refresh to retry.';
+
+                    const rec = document.getElementById('aqiRecommendation');
+                    if (rec) rec.textContent = '⚠️ Live data stream unavailable. No fabricated data is generated.';
+
+                    const provTag = document.getElementById('provenanceStatusTag');
+                    if (provTag) {
+                        provTag.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-rose-500/20 text-rose-500 border border-rose-500/30';
+                        provTag.textContent = '● Offline / Sync Failed';
+                    }
                 }
             }
 
@@ -1035,93 +1300,71 @@
                 }
             }
 
-            
-            // Official Indian Central Pollution Control Board (CPCB / NAQI) Standard Calculator
-            function calculateIndianCPCB(pm25, pm10, no2, co, so2, o3) {
-                function getSub(val, breakpoints) {
-                    if (val == null || isNaN(val) || val < 0) return 0;
-                    for (const bp of breakpoints) {
-                        if (val >= bp.cLo && val <= bp.cHi) {
-                            return Math.round(((bp.iHi - bp.iLo) / (bp.cHi - bp.cLo)) * (val - bp.cLo) + bp.iLo);
-                        }
-                    }
-                    if (val > breakpoints[breakpoints.length - 1].cHi) return 500;
-                    return 0;
-                }
-
-                const sPm25 = getSub(pm25, [
-                    { cLo: 0, cHi: 30, iLo: 0, iHi: 50 },
-                    { cLo: 30.1, cHi: 60, iLo: 51, iHi: 100 },
-                    { cLo: 60.1, cHi: 90, iLo: 101, iHi: 200 },
-                    { cLo: 90.1, cHi: 120, iLo: 201, iHi: 300 },
-                    { cLo: 120.1, cHi: 250, iLo: 301, iHi: 400 },
-                    { cLo: 250.1, cHi: 500, iLo: 401, iHi: 500 }
-                ]);
-
-                const sPm10 = getSub(pm10, [
-                    { cLo: 0, cHi: 50, iLo: 0, iHi: 50 },
-                    { cLo: 50.1, cHi: 100, iLo: 51, iHi: 100 },
-                    { cLo: 100.1, cHi: 250, iLo: 101, iHi: 200 },
-                    { cLo: 250.1, cHi: 350, iLo: 201, iHi: 300 },
-                    { cLo: 350.1, cHi: 430, iLo: 301, iHi: 400 },
-                    { cLo: 430.1, cHi: 600, iLo: 401, iHi: 500 }
-                ]);
-
-                const sNo2 = getSub(no2, [
-                    { cLo: 0, cHi: 40, iLo: 0, iHi: 50 },
-                    { cLo: 40.1, cHi: 80, iLo: 51, iHi: 100 },
-                    { cLo: 80.1, cHi: 180, iLo: 101, iHi: 200 },
-                    { cLo: 180.1, cHi: 280, iLo: 201, iHi: 300 },
-                    { cLo: 280.1, cHi: 400, iLo: 301, iHi: 400 },
-                    { cLo: 400.1, cHi: 800, iLo: 401, iHi: 500 }
-                ]);
-
-                const coMg = (co || 0) / 1000;
-                const sCo = getSub(coMg, [
-                    { cLo: 0, cHi: 1.0, iLo: 0, iHi: 50 },
-                    { cLo: 1.01, cHi: 2.0, iLo: 51, iHi: 100 },
-                    { cLo: 2.01, cHi: 10.0, iLo: 101, iHi: 200 },
-                    { cLo: 10.01, cHi: 17.0, iLo: 201, iHi: 300 },
-                    { cLo: 17.01, cHi: 34.0, iLo: 301, iHi: 400 },
-                    { cLo: 34.01, cHi: 60.0, iLo: 401, iHi: 500 }
-                ]);
-
-                const maxAqi = Math.max(sPm25, sPm10, sNo2, sCo);
-                let prominent = 'PM2.5';
-                if (maxAqi === sPm10) prominent = 'PM10';
-                else if (maxAqi === sNo2) prominent = 'NO₂';
-                else if (maxAqi === sCo) prominent = 'CO';
-
-                return { aqi: maxAqi, prominent: prominent, sPm25, sPm10, sNo2, sCo };
-            }
-
-
-            function renderAqi(data) {
+            function renderAqi(data, lat, lon) {
                 if (!data || !data.current) return;
                 const c = data.current;
 
-                const cpcb = calculateIndianCPCB(c.pm2_5, c.pm10, c.nitrogen_dioxide, c.carbon_monoxide, c.sulphur_dioxide, c.ozone);
-                const aqi = cpcb.aqi;
-                const usAqi = Math.round(c.us_aqi) || 0;
-
-                document.getElementById('aqiValue').textContent = aqi;
-                const usAqiPill = document.getElementById('valUsAqiPill');
-                if (usAqiPill) usAqiPill.textContent = 'US EPA: ' + usAqi + ' | Main: ' + cpcb.prominent;
-
-                document.getElementById('valPm25').textContent = c.pm2_5 ? c.pm2_5.toFixed(1) : '--';
-                document.getElementById('valPm10').textContent = c.pm10 ? c.pm10.toFixed(1) : '--';
-                document.getElementById('valNo2').textContent = c.nitrogen_dioxide ? c.nitrogen_dioxide.toFixed(1) : '--';
-                document.getElementById('valCo').textContent = c.carbon_monoxide ? Math.round(c.carbon_monoxide) : '--';
-
+                const cpcb = calculateIndianCPCB(c);
                 const badge = document.getElementById('aqiStatusBadge');
                 const desc = document.getElementById('aqiCategoryDesc');
                 const rec = document.getElementById('aqiRecommendation');
                 const pointer = document.getElementById('aqiPointerBar');
+                const aqiValEl = document.getElementById('aqiValue');
+                const usAqiPill = document.getElementById('valUsAqiPill');
 
-                // Percentage calculation on official CPCB 0-500 scale
+                if (!cpcb.isValid) {
+                    if (aqiValEl) aqiValEl.textContent = 'N/A';
+                    if (badge) {
+                        badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-slate-500/20 text-slate-400 border border-slate-500/30';
+                        badge.textContent = 'Insufficient Data';
+                    }
+                    if (desc) desc.textContent = 'CPCB standard requires minimum 3 monitored pollutants with at least PM2.5 or PM10.';
+                    return;
+                }
+
+                const aqi = cpcb.aqi;
+                if (aqiValEl) aqiValEl.textContent = aqi;
+
+                const usAqi = (c.us_aqi !== null && c.us_aqi !== undefined) ? Math.round(c.us_aqi) : 'N/A';
+                if (usAqiPill) {
+                    usAqiPill.innerHTML = `<span class="text-slate-400">US EPA Ref: ${usAqi}</span> • <span class="text-emerald-400 font-bold">Driver: ${cpcb.prominent}</span>`;
+                }
+
+                // Render 6 Pollutants Concentrations & Sub-indices
+                const sub = cpcb.subIndices;
+                const elPm25 = document.getElementById('valPm25');
+                const elPm10 = document.getElementById('valPm10');
+                const elNo2 = document.getElementById('valNo2');
+                const elCo = document.getElementById('valCo');
+                const elSo2 = document.getElementById('valSo2');
+                const elO3 = document.getElementById('valO3');
+
+                if (elPm25) elPm25.textContent = c.pm2_5 !== null ? c.pm2_5.toFixed(1) : 'N/A';
+                if (elPm10) elPm10.textContent = c.pm10 !== null ? c.pm10.toFixed(1) : 'N/A';
+                if (elNo2) elNo2.textContent = c.nitrogen_dioxide !== null ? c.nitrogen_dioxide.toFixed(1) : 'N/A';
+                if (elCo) elCo.textContent = sub.coMg !== null ? sub.coMg.toFixed(2) : 'N/A';
+                if (elSo2) elSo2.textContent = c.sulphur_dioxide !== null ? c.sulphur_dioxide.toFixed(1) : 'N/A';
+                if (elO3) elO3.textContent = c.ozone !== null ? Math.round(c.ozone) : 'N/A';
+
+                const sPm25El = document.getElementById('subPm25');
+                const sPm10El = document.getElementById('subPm10');
+                const sNo2El = document.getElementById('subNo2');
+                const sCoEl = document.getElementById('subCo');
+                const sSo2El = document.getElementById('subSo2');
+                const sO3El = document.getElementById('subO3');
+
+                if (sPm25El) sPm25El.textContent = 'Sub: ' + (sub.pm25 !== null ? sub.pm25 : 'N/A');
+                if (sPm10El) sPm10El.textContent = 'Sub: ' + (sub.pm10 !== null ? sub.pm10 : 'N/A');
+                if (sNo2El) sNo2El.textContent = 'Sub: ' + (sub.no2 !== null ? sub.no2 : 'N/A');
+                if (sCoEl) sCoEl.textContent = 'Sub: ' + (sub.co !== null ? sub.co : 'N/A');
+                if (sSo2El) sSo2El.textContent = 'Sub: ' + (sub.so2 !== null ? sub.so2 : 'N/A');
+                if (sO3El) sO3El.textContent = 'Sub: ' + (sub.o3 !== null ? sub.o3 : 'N/A');
+
+                // Pointer on official CPCB 0-500 scale
                 const pct = Math.min(100, Math.max(0, (aqi / 500) * 100));
-                pointer.style.left = `${pct}%`;
+                if (pointer) pointer.style.left = `${pct}%`;
 
+                // Category & Advisory
                 if (aqi <= 50) {
                     badge.className = 'px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30';
                     badge.textContent = 'Good (अच्छा)';
@@ -1153,33 +1396,56 @@
                     desc.textContent = 'Affects healthy people and seriously impacts those with existing diseases.';
                     rec.textContent = '🚨 Strict N95 mask required outdoors. Keep doors and windows shut.';
                 }
-            }
 
+                // Update Provenance Box
+                const provStationCoords = document.getElementById('provenanceStationCoords');
+                if (provStationCoords && lat && lon) {
+                    provStationCoords.textContent = `Grid: Lat ${lat.toFixed(2)}°N, Lon ${lon.toFixed(2)}°E (~11 km resolution)`;
+                }
+
+                const provObsTime = document.getElementById('provenanceObservationTime');
+                if (provObsTime && c.time) {
+                    provObsTime.textContent = c.time.replace('T', ' ') + ' IST';
+                }
+
+                const provSyncTime = document.getElementById('provenanceSyncTime');
+                if (provSyncTime && lastFetchTimestamp) {
+                    provSyncTime.textContent = 'Last Browser Fetch: ' + lastFetchTimestamp.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) + ' IST';
+                }
+
+                const provDriver = document.getElementById('provenanceDriverPollutant');
+                if (provDriver) {
+                    provDriver.textContent = `Driver: ${cpcb.prominent} (Sub: ${cpcb.aqi})`;
+                }
+            }
 
             function renderAdvisories(wData, aData) {
                 let aqi = 100;
                 if (aData && aData.current) {
-                    const c = aData.current;
-                    const cpcb = calculateIndianCPCB(c.pm2_5, c.pm10, c.nitrogen_dioxide, c.carbon_monoxide, c.sulphur_dioxide, c.ozone);
-                    aqi = cpcb.aqi;
+                    const cpcb = calculateIndianCPCB(aData.current);
+                    if (cpcb.isValid) aqi = cpcb.aqi;
                 }
+
                 const wCode = (wData && wData.current && wData.current.weather_code) ? wData.current.weather_code : 0;
-                const temp = (wData && wData.current && wData.current.temperature_2m) ? wData.current.temperature_2m : 25;
                 const rainProb = (wData && wData.daily && wData.daily.precipitation_probability_max && wData.daily.precipitation_probability_max[0]) || 0;
 
                 // 1. Running advisory
                 const runAdv = document.getElementById('advPhysicalRunning');
                 const runBadge = document.getElementById('advPhysicalBadge');
                 if (aqi <= 100) {
-                    runAdv.textContent = `Clean air detected (AQI ${Math.round(aqi)}). Ideal conditions for 1600m / 5km morning physical test running & sprints in outdoor grounds.`;
+                    runAdv.textContent = `Clean air detected (CPCB NAQI ${Math.round(aqi)}). Ideal conditions for 1600m / 5km morning physical test running & sprints in outdoor grounds.`;
                     runBadge.className = 'mt-3 text-[10px] font-black uppercase px-2.5 py-1 rounded-lg bg-emerald-500/20 text-emerald-400 border border-emerald-500/30';
                     runBadge.textContent = 'Safe for Sprinting & Running';
-                } else if (aqi <= 180) {
-                    runAdv.textContent = `Moderate smog (AQI ${Math.round(aqi)}). Suitable for regular training, but avoid early morning pre-dawn runs when pollutants settle near the ground. Run post sunrise.`;
+                } else if (aqi <= 200) {
+                    runAdv.textContent = `Moderate air quality (CPCB NAQI ${Math.round(aqi)}). Suitable for regular training, but avoid early morning pre-dawn runs when pollutants settle near the ground. Run post sunrise.`;
                     runBadge.className = 'mt-3 text-[10px] font-black uppercase px-2.5 py-1 rounded-lg bg-yellow-500/20 text-yellow-400 border border-yellow-500/30';
                     runBadge.textContent = 'Post-Sunrise Running Advised';
+                } else if (aqi <= 300) {
+                    runAdv.textContent = `Poor air quality alert (CPCB NAQI ${Math.round(aqi)}). Heavy breathing during prolonged running can irritate lungs. Reduce sprint intensity and wear a protective mask.`;
+                    runBadge.className = 'mt-3 text-[10px] font-black uppercase px-2.5 py-1 rounded-lg bg-orange-500/20 text-orange-400 border border-orange-500/30';
+                    runBadge.textContent = 'Reduce Outdoor Intensity';
                 } else {
-                    runAdv.textContent = `Severe pollution alert (AQI ${Math.round(aqi)}). Strenuous outdoor running can trigger lung irritation and coughing. Do push-ups, squats, and indoor core workouts today.`;
+                    runAdv.textContent = `Very Poor / Severe smog alert (CPCB NAQI ${Math.round(aqi)}). Strenuous outdoor running can cause respiratory distress. Candidates are strongly advised to shift endurance and physical conditioning workouts indoors.`;
                     runBadge.className = 'mt-3 text-[10px] font-black uppercase px-2.5 py-1 rounded-lg bg-rose-500/20 text-rose-400 border border-rose-500/30';
                     runBadge.textContent = 'Shift Cardio Indoors';
                 }
@@ -1204,12 +1470,12 @@
                 // 3. Mask advisory
                 const maskAdv = document.getElementById('advHealthMask');
                 const maskBadge = document.getElementById('advMaskBadge');
-                if (aqi > 200) {
-                    maskAdv.textContent = 'High PM2.5 concentrations require certified N95 or KN95 particulate masks during outdoor commute to avoid throat irritation.';
+                if (aqi > 300) {
+                    maskAdv.textContent = `Very Poor PM2.5 concentrations (CPCB NAQI ${Math.round(aqi)}). Certified N95 or KN95 particulate respirator mask strictly recommended during coaching commutes and outdoor transit.`;
                     maskBadge.className = 'mt-3 text-[10px] font-black uppercase px-2.5 py-1 rounded-lg bg-red-500/20 text-red-400 border border-red-500/30';
                     maskBadge.textContent = 'N95 Mask Strictly Advised';
                 } else if (aqi > 100) {
-                    maskAdv.textContent = 'Standard surgical mask or cloth cover recommended in busy traffic junctions and railway stations.';
+                    maskAdv.textContent = 'Standard protective mask recommended in busy traffic junctions, bus terminals, and railway stations.';
                     maskBadge.className = 'mt-3 text-[10px] font-black uppercase px-2.5 py-1 rounded-lg bg-amber-500/20 text-amber-400 border border-amber-500/30';
                     maskBadge.textContent = 'Precautionary Mask';
                 } else {
@@ -1219,52 +1485,11 @@
                 }
             }
 
-            function renderForecast(data) {
-                const grid = document.getElementById('forecastGrid');
-                if (!grid || !data || !data.daily) return;
-                const d = data.daily;
-
-                const days = d.time || [];
-                grid.innerHTML = days.map((dateStr, idx) => {
-                    const dateObj = new Date(dateStr);
-                    const dayName = idx === 0 ? 'Today' : dateObj.toLocaleDateString('en-US', { weekday: 'short' });
-                    const formattedDate = dateObj.toLocaleDateString('en-US', { day: 'numeric', month: 'short' });
-                    const wCode = d.weather_code[idx] || 0;
-                    const codeInfo = WMO_CODES[wCode] || { text: "Clear", icon: "☀️" };
-                    const maxT = Math.round(d.temperature_2m_max[idx]);
-                    const minT = Math.round(d.temperature_2m_min[idx]);
-                    const rain = d.precipitation_probability_max[idx] || 0;
-
-                    return `
-                        <div class="p-3.5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 text-center flex flex-col justify-between shadow-xs hover:border-sky-400 transition-all ${idx === 0 ? 'ring-2 ring-sky-500/50' : ''}">
-                            <div>
-                                <div class="text-xs font-black text-slate-900 dark:text-white">${dayName}</div>
-                                <div class="text-[10px] text-slate-400 font-semibold">${formattedDate}</div>
-                                <div class="text-3xl my-2.5">${codeInfo.icon}</div>
-                                <div class="text-[10px] font-bold text-slate-600 dark:text-slate-300 line-clamp-1" title="${codeInfo.text}">${codeInfo.text.split('(')[0].trim()}</div>
-                            </div>
-                            <div class="mt-3 pt-2 border-t border-slate-100 dark:border-slate-800">
-                                <div class="flex items-center justify-center gap-1.5 text-xs font-black">
-                                    <span class="text-slate-900 dark:text-white">${maxT}°</span>
-                                    <span class="text-slate-400 text-[10px]">/</span>
-                                    <span class="text-slate-400 text-[10px]">${minT}°C</span>
-                                </div>
-                                <div class="text-[10px] font-bold text-blue-500 mt-1 flex items-center justify-center gap-0.5">
-                                    <span>💧</span>
-                                    <span>${rain}%</span>
-                                </div>
-                            </div>
-                        </div>
-                    `;
-                }).join('');
-            }
-
-            // Populate Capital Comparison Table
+            // Comparison table with batch CPCB calculation
             async function initComparisonTable() {
                 const tbody = document.getElementById('comparisonTableBody');
                 if (!tbody) return;
 
-                // Render initial placeholders
                 tbody.innerHTML = COMPARISON_CITIES.map(c => `
                     <tr id="comp-row-${c.name.replace(/\s+/g, '')}" class="hover:bg-slate-50 dark:hover:bg-slate-800/40 transition-colors">
                         <td class="py-3 px-4">
@@ -1283,7 +1508,6 @@
                     </tr>
                 `).join('');
 
-                // Bind switch buttons
                 tbody.querySelectorAll('.btn-switch-comp').forEach(btn => {
                     btn.addEventListener('click', function() {
                         const lat = parseFloat(this.getAttribute('data-lat'));
@@ -1295,15 +1519,13 @@
                     });
                 });
 
-                // Batch fetch key cities
                 const lats = COMPARISON_CITIES.map(c => c.lat).join(',');
                 const lons = COMPARISON_CITIES.map(c => c.lon).join(',');
 
                 try {
-                    // Open-Meteo supports comma-separated coordinates!
                     const [wBatchRes, aBatchRes] = await Promise.all([
                         fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lats}&longitude=${lons}&current=temperature_2m,weather_code&timezone=Asia%2FKolkata`),
-                        fetch(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lats}&longitude=${lons}&current=us_aqi,pm2_5,pm10&timezone=Asia%2FKolkata`)
+                        fetch(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lats}&longitude=${lons}&current=pm2_5,pm10,carbon_monoxide,nitrogen_dioxide&timezone=Asia%2FKolkata`)
                     ]);
 
                     const wBatch = await wBatchRes.json();
@@ -1326,22 +1548,27 @@
                         }
 
                         if (a) {
-                            const cpcb = calculateIndianCPCB(a.pm2_5, a.pm10, 0, 0, 0, 0);
-                            const aqi = cpcb.aqi;
-                            row.querySelector('.comp-aqi').innerHTML = `<span>${aqi}</span> <span class="text-[9px] text-slate-400 font-normal">(${a.pm2_5 ? a.pm2_5.toFixed(0) : '--'} µg)</span>`;
-                            const badge = row.querySelector('.comp-badge');
-                            if (aqi <= 50) {
-                                badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30">Good</span>';
-                            } else if (aqi <= 100) {
-                                badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30">Satisfactory</span>';
-                            } else if (aqi <= 200) {
-                                badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-yellow-500/20 text-yellow-600 dark:text-yellow-400 border border-yellow-500/30">Moderate</span>';
-                            } else if (aqi <= 300) {
-                                badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-orange-500/20 text-orange-600 dark:text-orange-400 border border-orange-500/30">Poor</span>';
-                            } else if (aqi <= 400) {
-                                badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-red-500/20 text-red-600 dark:text-red-400 border border-red-500/30">Very Poor</span>';
+                            const cpcb = calculateIndianCPCB(a);
+                            if (cpcb.isValid) {
+                                const aqi = cpcb.aqi;
+                                row.querySelector('.comp-aqi').innerHTML = `<span>${aqi}</span> <span class="text-[9px] text-slate-400 font-normal">(${cpcb.prominent})</span>`;
+                                const badge = row.querySelector('.comp-badge');
+                                if (aqi <= 50) {
+                                    badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30">Good</span>';
+                                } else if (aqi <= 100) {
+                                    badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30">Satisfactory</span>';
+                                } else if (aqi <= 200) {
+                                    badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-yellow-500/20 text-yellow-600 dark:text-yellow-400 border border-yellow-500/30">Moderate</span>';
+                                } else if (aqi <= 300) {
+                                    badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-orange-500/20 text-orange-600 dark:text-orange-400 border border-orange-500/30">Poor</span>';
+                                } else if (aqi <= 400) {
+                                    badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-red-500/20 text-red-600 dark:text-red-400 border border-red-500/30">Very Poor</span>';
+                                } else {
+                                    badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-rose-900/30 text-rose-500 border border-rose-800">Severe</span>';
+                                }
                             } else {
-                                badge.innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-rose-900/30 text-rose-500 border border-rose-800">Severe</span>';
+                                row.querySelector('.comp-aqi').textContent = 'N/A';
+                                row.querySelector('.comp-badge').innerHTML = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-400">Insufficient</span>';
                             }
                         }
                     });
@@ -1349,6 +1576,7 @@
                     console.log('Error fetching capital comparison batch:', e);
                 }
             }
+
 
             // Init on load
             document.addEventListener('DOMContentLoaded', function() {
