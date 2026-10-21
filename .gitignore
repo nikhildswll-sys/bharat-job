@@ -12,3 +12,6 @@ ENV/
 *.pyc
 __pycache__/
 
+
+auto_engine.log
+

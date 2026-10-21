@@ -84,15 +84,30 @@ def run_incremental_update():
 
     print(f"[*] Current indexed posts: {len(existing_slugs)}")
 
-    # Fetch homepage to find latest job links
-    try:
-        resp = requests.get("https://www.sarkariresult.com", headers=get_stealth_headers(), timeout=12)
-        resp.raise_for_status()
-    except Exception as e:
-        print(f"[-] Could not reach source portal: {e}")
-        return False
+    # Fetch homepage to find latest job links (with multi-portal fallback for cloud/GitHub Actions)
+    portal_urls = [
+        "https://www.sarkariresult.com",
+        "https://www.sarkariresults.org.in"
+    ]
+    resp = None
+    for p_url in portal_urls:
+        try:
+            print(f"[*] Trying recruitment source: {p_url}...")
+            r = requests.get(p_url, headers=get_stealth_headers(), timeout=12)
+            if r.status_code == 200 and len(r.text) > 10000:
+                resp = r
+                print(f"[OK] Successfully reached {p_url}")
+                break
+            else:
+                print(f"[-] {p_url} responded with {r.status_code}")
+        except Exception as e:
+            print(f"[-] Could not reach {p_url}: {e}")
 
-    soup = BeautifulSoup(resp.text, "html.parser")
+    if not resp:
+        print("[-] Primary recruitment portals unavailable from this network environment. Continuing to refresh Google News RSS, Answer Keys & Syllabus...")
+        soup = BeautifulSoup("", "html.parser")
+    else:
+        soup = BeautifulSoup(resp.text, "html.parser")
     found_links = []
 
     # Find candidate links from tables and lists

@@ -118,18 +118,30 @@ def get_official_link(slug, title):
     return 'https://rozgarone.web.app/'
 
 def scrape_homepage_live():
-    print("[*] Fetching SarkariResult live homepage...")
+    print("[*] Fetching live homepage...")
     headers = {
         'User-Agent': random.choice(USER_AGENTS),
         'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
         'Accept-Language': 'en-US,en;q=0.9,hi;q=0.8',
         'Referer': 'https://www.google.com/'
     }
-    try:
-        r = requests.get('https://www.sarkariresult.com', headers=headers, timeout=15)
-        r.raise_for_status()
-    except Exception as e:
-        print("[-] Could not reach SarkariResult homepage:", e)
+    portal_sources = [
+        'https://www.sarkariresult.com',
+        'https://www.sarkariresults.org.in'
+    ]
+    r = None
+    for src in portal_sources:
+        try:
+            res = requests.get(src, headers=headers, timeout=15)
+            if res.status_code == 200 and len(res.text) > 10000:
+                r = res
+                print(f"[OK] Live homepage reached from {src}")
+                break
+        except Exception:
+            continue
+
+    if not r:
+        print("[-] Could not reach primary or backup homepage sources.")
         return False
 
     soup = BeautifulSoup(r.text, 'html.parser')

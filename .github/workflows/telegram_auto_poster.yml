@@ -3,7 +3,7 @@ name: Telegram Auto Poster (Every 15 Minutes)
 on:
   schedule:
     # Runs automatically every 15 minutes around the clock
-    - cron: '*/15 * * * *'
+    - cron: '0,15,30,45 * * * *'
   workflow_dispatch:
     # Allows manual trigger anytime from GitHub Actions tab
 

@@ -17,8 +17,14 @@ from datetime import datetime
 # ==========================================
 # CONFIGURATION
 # ==========================================
-BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "8436024834:AAEcIv31LaCxAPEqAMRHxMKQ6gSiF0ZhfY4")
-CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "@rozgarone")
+_DEFAULT_BOT_TOKEN = "8436024834:AAEcIv31LaCxAPEqAMRHxMKQ6gSiF0ZhfY4"
+_DEFAULT_CHAT_ID = "@rozgarone"
+
+_env_token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+_env_chat = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+
+BOT_TOKEN = _env_token if _env_token else _DEFAULT_BOT_TOKEN
+CHAT_ID = _env_chat if _env_chat else _DEFAULT_CHAT_ID
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 HISTORY_FILE = os.path.join(BASE_DIR, "posted_telegram.json")
