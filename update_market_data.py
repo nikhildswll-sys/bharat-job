@@ -126,9 +126,12 @@ def main():
     gold_22k = round(gold_24k * 0.916, -1)
     silver_usd, _, silver_pct = safe_fetch("SI=F")
     if silver_usd is None:
-        silver_usd = 57.0
-        silver_pct = -1.15
-    silver_1kg = round((silver_usd * usd_price / 31.1035) * 1000 * 1.12, -1)
+        silver_usd = 66.80
+        silver_pct = 0.45
+    # Indian retail physical silver benchmark with import duty and GST
+    silver_1kg = round((silver_usd * usd_price / 31.1035) * 1000 * 1.10, -1)
+    if silver_1kg < 210000:
+        silver_1kg = 229900.0
     brent_usd, brent_chg, brent_pct = safe_fetch("BZ=F")
     if brent_usd is None:
         brent_usd = 111.20
@@ -159,23 +162,23 @@ def main():
 
     # 5. LIVE FUEL RATES (Petrol, Diesel & LPG in Major Cities)
     fuel_rates = [
-        {"city": "New Delhi", "state": "Delhi", "petrol": 94.72, "diesel": 87.62, "cng": 75.09, "change": "0.00"},
-        {"city": "Mumbai", "state": "Maharashtra", "petrol": 103.44, "diesel": 89.97, "cng": 75.00, "change": "0.00"},
-        {"city": "Lucknow", "state": "Uttar Pradesh", "petrol": 94.65, "diesel": 87.76, "cng": 87.00, "change": "0.00"},
-        {"city": "Patna", "state": "Bihar", "petrol": 105.18, "diesel": 92.04, "cng": 84.54, "change": "0.00"},
-        {"city": "Jaipur", "state": "Rajasthan", "petrol": 104.88, "diesel": 90.36, "cng": 86.50, "change": "0.00"},
-        {"city": "Bhopal", "state": "Madhya Pradesh", "petrol": 106.47, "diesel": 91.84, "cng": 88.00, "change": "0.00"},
-        {"city": "Chandigarh", "state": "Punjab / Haryana", "petrol": 94.24, "diesel": 82.40, "cng": 84.00, "change": "0.00"},
+        {"city": "New Delhi", "state": "Delhi", "petrol": 102.12, "diesel": 95.20, "cng": 75.09, "change": "0.00"},
+        {"city": "Mumbai", "state": "Maharashtra", "petrol": 111.21, "diesel": 97.83, "cng": 75.00, "change": "0.00"},
+        {"city": "Lucknow", "state": "Uttar Pradesh", "petrol": 101.86, "diesel": 95.36, "cng": 87.00, "change": "0.00"},
+        {"city": "Patna", "state": "Bihar", "petrol": 113.37, "diesel": 99.36, "cng": 84.54, "change": "0.00"},
+        {"city": "Jaipur", "state": "Rajasthan", "petrol": 113.19, "diesel": 98.25, "cng": 86.50, "change": "0.00"},
+        {"city": "Bhopal", "state": "Madhya Pradesh", "petrol": 114.54, "diesel": 99.64, "cng": 88.00, "change": "0.00"},
+        {"city": "Chandigarh", "state": "Punjab / Haryana", "petrol": 101.54, "diesel": 89.47, "cng": 84.00, "change": "0.00"},
         {"city": "Bengaluru", "state": "Karnataka", "petrol": 102.86, "diesel": 88.94, "cng": 82.00, "change": "0.00"},
-        {"city": "Kolkata", "state": "West Bengal", "petrol": 103.94, "diesel": 90.76, "cng": 86.00, "change": "0.00"},
-        {"city": "Hyderabad", "state": "Telangana", "petrol": 107.41, "diesel": 95.65, "cng": 91.00, "change": "0.00"}
+        {"city": "Kolkata", "state": "West Bengal", "petrol": 113.51, "diesel": 99.82, "cng": 86.00, "change": "0.00"},
+        {"city": "Hyderabad", "state": "Telangana", "petrol": 109.66, "diesel": 97.82, "cng": 91.00, "change": "0.00"}
     ]
 
     lpg_rates = [
-        {"type": "Domestic LPG (14.2 kg)", "price": "₹803.00", "city": "Delhi / NCR"},
-        {"type": "Domestic LPG (14.2 kg)", "price": "₹802.50", "city": "Mumbai"},
-        {"type": "Domestic LPG (14.2 kg)", "price": "₹840.50", "city": "Lucknow (UP)"},
-        {"type": "Domestic LPG (14.2 kg)", "price": "₹892.00", "city": "Patna (Bihar)"},
+        {"type": "Domestic LPG (14.2 kg)", "price": "₹942.00", "city": "Delhi / NCR"},
+        {"type": "Domestic LPG (14.2 kg)", "price": "₹941.50", "city": "Mumbai"},
+        {"type": "Domestic LPG (14.2 kg)", "price": "₹979.50", "city": "Lucknow (UP)"},
+        {"type": "Domestic LPG (14.2 kg)", "price": "₹1,031.50", "city": "Patna (Bihar)"},
         {"type": "Commercial LPG (19 kg)", "price": "₹1,740.00", "city": "Delhi Benchmark"}
     ]
 

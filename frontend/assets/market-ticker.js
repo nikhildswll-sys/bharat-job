@@ -384,7 +384,7 @@
                 // Silver micro tick
                 if (m.commodities[2]) {
                     const s = m.commodities[2];
-                    let sRaw = s.raw_price || 196720;
+                    let sRaw = s.raw_price || 229900;
                     const sDelta = Math.floor(Math.random() * 100 - 50);
                     sRaw = Math.max(180000, sRaw + sDelta);
                     s.raw_price = sRaw;
@@ -809,23 +809,23 @@
                 { name: "NIFTY IT", price: "32,462.30", change: "+39.80", percent: "+0.12%", is_up: true }
             ],
             fuel_rates: [
-                { city: "Delhi", petrol: 94.72, diesel: 87.62 },
-                { city: "Mumbai", petrol: 103.44, diesel: 89.97 },
-                { city: "Lucknow", petrol: 94.65, diesel: 87.76 },
-                { city: "Patna", petrol: 105.18, diesel: 92.04 },
-                { city: "Jaipur", petrol: 104.88, diesel: 90.36 },
-                { city: "Bhopal", petrol: 106.47, diesel: 91.84 }
+                { city: "Delhi", petrol: 102.12, diesel: 95.20 },
+                { city: "Mumbai", petrol: 111.21, diesel: 97.83 },
+                { city: "Lucknow", petrol: 101.86, diesel: 95.36 },
+                { city: "Patna", petrol: 113.37, diesel: 99.36 },
+                { city: "Jaipur", petrol: 113.19, diesel: 98.25 },
+                { city: "Bhopal", petrol: 114.54, diesel: 99.64 }
             ],
             commodities: [
-                { name: "Gold 24K (Pure)", unit: "10g", price: "₹1,29,020", percent: "-0.25%", is_up: false },
-                { name: "Silver (99.9%)", unit: "1kg", price: "₹1,72,000", percent: "-1.15%", is_up: false }
+                { name: "Gold 24K (Pure)", unit: "10g", price: "₹144,870", percent: "-0.04%", is_up: false },
+                { name: "Silver (99.9%)", unit: "1kg", price: "₹229,900", percent: "+0.45%", is_up: true }
             ],
             currencies: [
-                { code: "USD", rate: 94.45, percent: "+0.05%", is_up: true },
-                { code: "AED", rate: 25.87, percent: "+0.04%", is_up: true }
+                { code: "USD", rate: 94.34, percent: "+0.02%", is_up: true },
+                { code: "AED", rate: 25.68, percent: "+0.02%", is_up: true }
             ],
             lpg_rates: [
-                { type: "Domestic LPG (14.2 kg)", price: "₹803.00", city: "Delhi / NCR" }
+                { type: "Domestic LPG (14.2 kg)", price: "₹942.00", city: "Delhi / NCR" }
             ]
         };
     }
@@ -904,10 +904,10 @@
         } else if (currentSlide === 2) {
             // Slide 3: Gold, Silver, Currency & LPG (Continuous running stream)
             const gold = (data.commodities && data.commodities[0]) ? data.commodities[0].price : '₹144,870';
-            const silver = (data.commodities && data.commodities[2]) ? data.commodities[2].price : '₹196,720';
+            const silver = (data.commodities && data.commodities[2]) ? data.commodities[2].price : '₹229,900';
             const usd = (data.currencies && data.currencies[0]) ? data.currencies[0].rate : '94.34';
             const aed = (data.currencies && data.currencies[3]) ? data.currencies[3].rate : '25.68';
-            const lpg = (data.lpg_rates && data.lpg_rates[0]) ? data.lpg_rates[0].price : '₹803';
+            const lpg = (data.lpg_rates && data.lpg_rates[0]) ? data.lpg_rates[0].price : '₹942';
 
             const liveBullionBadge = `
                 <div class="flex items-center gap-1 shrink-0 bg-amber-950/90 border border-amber-500/50 px-2 py-0.5 rounded-full mr-2 shadow-xs">
