@@ -170,6 +170,30 @@ function initTicker() {
         container.className = 'w-full bg-[#070b14] text-slate-200 border-b border-slate-800 text-[11px] font-semibold select-none z-30 transition-colors shadow-sm relative';
 
         container.innerHTML = `
+            
+            <style>
+                @keyframes rozgarTickerCrawl {
+                    0% { transform: translate3d(0, 0, 0); }
+                    100% { transform: translate3d(-50%, 0, 0); }
+                }
+                .rozgar-ticker-wrap {
+                    overflow: hidden !important;
+                    position: relative;
+                    width: 100%;
+                }
+                .rozgar-ticker-stream {
+                    display: inline-flex !important;
+                    align-items: center !important;
+                    gap: 1.25rem !important;
+                    white-space: nowrap !important;
+                    animation: rozgarTickerCrawl 28s linear infinite !important;
+                    will-change: transform;
+                }
+                .rozgar-ticker-stream:hover {
+                    animation-play-state: paused !important;
+                }
+            </style>
+
             <!-- Top Compact Ticker Row -->
             <div class="max-w-[1440px] mx-auto px-3 sm:px-6 h-9 flex items-center justify-between gap-2 sm:gap-4">
                 
@@ -199,7 +223,7 @@ function initTicker() {
                 </div>
 
                 <!-- Middle: Active Slide Ticker Content -->
-                <div id="tickerSlideTrack" class="flex-1 flex items-center overflow-x-auto no-scrollbar whitespace-nowrap cursor-pointer transition-opacity duration-300 py-1" title="Click to view full details">
+                <div id="tickerSlideTrack" class="flex-1 flex items-center rozgar-ticker-wrap no-scrollbar whitespace-nowrap cursor-pointer transition-opacity duration-300 py-1" title="Click to view full details">
                     <div id="tickerSlideContent" class="flex items-center gap-4 text-[11px] font-medium text-slate-300">
                         <!-- Populated dynamically -->
                     </div>
@@ -553,6 +577,10 @@ function initTicker() {
         };
     }
 
+        function wrapRunningStream(innerHtml) {
+        return `<div class="rozgar-ticker-stream">${innerHtml}<span class="text-slate-700 mx-2">•</span>${innerHtml}</div>`;
+    }
+
     function renderSlideContent() {
         const content = document.getElementById('tickerSlideContent');
         if (!content) return;
@@ -560,9 +588,9 @@ function initTicker() {
         const data = getMarketData();
 
         if (currentSlide === 0) {
-            // Slide 1: Indian Stock Indices
+            // Slide 1: Indian Stock Indices (Continuous running stream)
             const list = data.indices || [];
-            content.innerHTML = list.map(item => {
+            const innerHtml = list.map(item => {
                 const color = item.is_up ? 'text-emerald-400' : 'text-rose-400';
                 const arrow = item.is_up ? '▲' : '▼';
                 return `
@@ -572,10 +600,12 @@ function initTicker() {
                         <span class="text-[10px] font-bold ${color}">${arrow} ${item.percent}</span>
                     </div>
                 `;
-            }).join('<span class="text-slate-700">•</span>');
+            }).join('<span class="text-slate-700 mx-2">•</span>');
+
+            content.innerHTML = wrapRunningStream(innerHtml);
 
         } else if (currentSlide === 1) {
-            // Slide 2: Petrol & Diesel Rates
+            // Slide 2: Petrol & Diesel Rates (Continuous running stream)
             const fuels = data.fuel_rates || [
                 { city: "Delhi", petrol: 94.72, diesel: 87.62 },
                 { city: "Mumbai", petrol: 103.44, diesel: 89.97 },
@@ -584,7 +614,7 @@ function initTicker() {
                 { city: "Jaipur", petrol: 104.88, diesel: 90.36 }
             ];
 
-            content.innerHTML = fuels.map(f => {
+            const innerHtml = fuels.map(f => {
                 return `
                     <div class="flex items-center gap-1.5 shrink-0">
                         <span class="text-amber-400 font-black text-[10px] uppercase">${f.city}:</span>
@@ -593,44 +623,49 @@ function initTicker() {
                         <span class="text-slate-300">Diesel <b class="text-emerald-400">₹${f.diesel}</b></span>
                     </div>
                 `;
-            }).join('<span class="text-slate-700">•</span>');
+            }).join('<span class="text-slate-700 mx-2">•</span>');
 
-                } else if (currentSlide === 2) {
-            // Slide 3: Gold, Silver, Currency & LPG
-            const gold = (data.commodities && data.commodities[0]) ? data.commodities[0].price : '₹1,29,020';
-            const silver = (data.commodities && data.commodities[2]) ? data.commodities[2].price : '₹1,72,000';
+            content.innerHTML = wrapRunningStream(innerHtml);
+
+        } else if (currentSlide === 2) {
+            // Slide 3: Gold, Silver, Currency & LPG (Continuous running stream)
+            const gold = (data.commodities && data.commodities[0]) ? data.commodities[0].price : '₹1,44,870';
+            const silver = (data.commodities && data.commodities[2]) ? data.commodities[2].price : '₹1,96,720';
             const usd = (data.currencies && data.currencies[0]) ? data.currencies[0].rate : '94.45';
             const aed = (data.currencies && data.currencies[3]) ? data.currencies[3].rate : '25.87';
             const lpg = (data.lpg_rates && data.lpg_rates[0]) ? data.lpg_rates[0].price : '₹803';
 
-            content.innerHTML = `
+            const innerHtml = `
                 <div class="flex items-center gap-1.5 shrink-0">
                     <span class="text-amber-400 font-bold text-[10px]">🥇 24K GOLD:</span>
                     <span class="font-extrabold text-white">${gold} (10g)</span>
                 </div>
-                <span class="text-slate-700">•</span>
+                <span class="text-slate-700 mx-2">•</span>
                 <div class="flex items-center gap-1.5 shrink-0">
                     <span class="text-slate-400 font-bold text-[10px]">🥈 SILVER:</span>
                     <span class="font-extrabold text-white">${silver} (1kg)</span>
                 </div>
-                <span class="text-slate-700">•</span>
+                <span class="text-slate-700 mx-2">•</span>
                 <div class="flex items-center gap-1.5 shrink-0">
                     <span class="text-emerald-400 font-bold text-[10px]">💵 USD/INR:</span>
                     <span class="font-extrabold text-white">₹${usd}</span>
                 </div>
-                <span class="text-slate-700">•</span>
+                <span class="text-slate-700 mx-2">•</span>
                 <div class="flex items-center gap-1.5 shrink-0">
                     <span class="text-sky-400 font-bold text-[10px]">🇦🇪 AED:</span>
                     <span class="font-extrabold text-white">₹${aed}</span>
                 </div>
-                <span class="text-slate-700">•</span>
+                <span class="text-slate-700 mx-2">•</span>
                 <div class="flex items-center gap-1.5 shrink-0">
                     <span class="text-rose-400 font-bold text-[10px]">🔥 LPG 14.2kg:</span>
                     <span class="font-extrabold text-white">${lpg}</span>
                 </div>
             `;
-                } else {
-            // Slide 4: Real-time Weather & AQI Hub (Dynamic CPCB stream)
+
+            content.innerHTML = wrapRunningStream(innerHtml);
+
+        } else {
+            // Slide 4: Real-time Weather & AQI Hub (Continuous running stream)
             if (!liveWeatherTickerData) {
                 content.innerHTML = `
                     <div class="flex items-center gap-2 shrink-0 text-slate-300">
@@ -641,13 +676,15 @@ function initTicker() {
                 `;
                 fetchLiveWeatherTicker();
             } else {
-                content.innerHTML = liveWeatherTickerData.map(item => `
+                const innerHtml = liveWeatherTickerData.map(item => `
                     <div class="flex items-center gap-1.5 shrink-0">
                         <span class="text-sky-400 font-bold text-[10px]">📍 ${item.name}:</span>
                         <span class="font-extrabold text-white">${item.temp}°C</span>
                         <span class="text-[10px] font-bold ${item.color}">(CPCB ${item.aqi} ${item.cat})</span>
                     </div>
-                `).join('<span class="text-slate-700">•</span>');
+                `).join('<span class="text-slate-700 mx-2">•</span>');
+
+                content.innerHTML = wrapRunningStream(innerHtml);
             }
         }
     }
