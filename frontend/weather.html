@@ -1701,7 +1701,7 @@
 
 
             // Init on load
-            document.addEventListener('DOMContentLoaded', function() {
+            function initAll() {
                 initDropdowns();
                 loadWeatherAndAqi(currentLat, currentLon);
                 initComparisonTable();
@@ -1710,7 +1710,13 @@
                 setInterval(() => {
                     loadWeatherAndAqi(currentLat, currentLon);
                 }, 15 * 60 * 1000);
-            });
+            }
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', initAll);
+            } else {
+                initAll();
+            }
         })();
     </script>
 </body>

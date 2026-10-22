@@ -8,11 +8,7 @@
 
 (function () {
     let allJobs = [];
-    let explorerFilteredJobs = [];
-    let currentExplorerPage = 1;
-    const ITEMS_PER_PAGE = 24;
-    let currentCategory = 'all';
-    let currentSearchTerm = '';
+    let hasStartedApp = false;
 
     let currentNewsCategory = 'top_news';
     let newsData = null;
@@ -28,21 +24,36 @@
     }
 
     function init() {
-        // Fast 50ms initial paint using 18 KB home bundle
-        if (window.BHARAT_HOME_JOBS && Array.isArray(window.BHARAT_HOME_JOBS)) {
-            allJobs = window.BHARAT_HOME_JOBS;
-            startApp();
-            loadFullDataset();
-        } else if (window.BHARAT_JOBS && Array.isArray(window.BHARAT_JOBS)) {
-            allJobs = window.BHARAT_JOBS;
-            startApp();
-        } else {
-            loadFullDataset();
+        function checkAndStart() {
+            if (window.BHARAT_HOME_JOBS && Array.isArray(window.BHARAT_HOME_JOBS) && window.BHARAT_HOME_JOBS.length > 0) {
+                allJobs = window.BHARAT_HOME_JOBS;
+                startApp();
+                loadFullDataset();
+                return true;
+            } else if (window.BHARAT_JOBS && Array.isArray(window.BHARAT_JOBS) && window.BHARAT_JOBS.length > 0) {
+                allJobs = window.BHARAT_JOBS;
+                startApp();
+                return true;
+            }
+            return false;
+        }
+
+        if (!checkAndStart()) {
+            let retries = 0;
+            const timer = setInterval(() => {
+                retries++;
+                if (checkAndStart() || retries > 30) {
+                    clearInterval(timer);
+                    if (!hasStartedApp) {
+                        loadFullDataset();
+                    }
+                }
+            }, 40);
         }
     }
 
     function syncTotalJobCounts() {
-        const total = allJobs && allJobs.length > 0 ? allJobs.length : 4378;
+        const total = allJobs && allJobs.length > 0 ? allJobs.length : 4379;
         const formatted = total.toLocaleString('en-IN');
         document.querySelectorAll('[data-total]').forEach(el => {
             el.textContent = formatted;
@@ -75,21 +86,27 @@
                 allJobs = window.BHARAT_JOBS;
                 syncTotalJobCounts();
                 initExplorer();
+                if (!hasStartedApp) {
+                    startApp();
+                }
             }
         };
         document.body.appendChild(script);
     }
 
     function startApp() {
-        syncTotalJobCounts();
+        if (hasStartedApp) return;
+        hasStartedApp = true;
 
+        syncTotalJobCounts();
         renderTopSections();
         initNewspaper();
         initExplorer();
         bindSearch();
+        fetchHomeWeatherLive(currentHomeLat, currentHomeLon);
     }
 
-        function getRealLogo(cat, title) {
+    function getRealLogo(cat, title) {
         const c = (cat || '').toLowerCase();
         const t = (title || '').toLowerCase();
         const full = `${c} ${t}`;
@@ -167,7 +184,7 @@
             return;
         }
 
-                container.innerHTML = items.slice(0, 6).map(j => {
+                container.innerHTML = items.slice(0, 10).map(j => {
             const logo = getRealLogo(j.category_id || j.cat, j.title);
             const { pay, qual } = getPayAndQual(j);
             const slug = j.id;
@@ -416,13 +433,27 @@
             newsData = candidateNews;
             renderNewspaper(currentNewsCategory);
         } else {
-            fetch('news.json?v=20261020_9')
-                .then(r => r.json())
-                .then(data => {
-                    newsData = data;
+            setTimeout(() => {
+                const retryNews = window.BHARAT_NEWS || window.BHARAT_NEWS_DATA;
+                if (retryNews && retryNews.categories) {
+                    newsData = retryNews;
                     renderNewspaper(currentNewsCategory);
-                })
-                .catch(err => console.log('News fetch fallback:', err));
+                } else {
+                    fetch('news.json?v=' + Date.now())
+                        .then(r => r.json())
+                        .then(data => {
+                            newsData = data;
+                            renderNewspaper(currentNewsCategory);
+                        })
+                        .catch(err => {
+                            console.error('News fetch error:', err);
+                            const container = document.getElementById('newspaperListContainer');
+                            if (container && (!container.innerHTML || container.innerHTML.includes('Loading'))) {
+                                container.innerHTML = '<div class="py-6 text-center text-xs text-neutral-400">News updates loading. Please refresh or check connection.</div>';
+                            }
+                        });
+                }
+            }, 80);
         }
     }
 
@@ -834,18 +865,215 @@
         if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
     };
 
+    // Live Homepage Weather & AQI Widget
+    let currentHomeLat = 28.6139;
+    let currentHomeLon = 77.2090;
+    let currentHomeCity = 'Delhi';
+
+    window.setHomeWeatherCity = function(city, lat, lon) {
+        currentHomeCity = city;
+        currentHomeLat = lat;
+        currentHomeLon = lon;
+
+        document.querySelectorAll('.home-city-btn').forEach(btn => {
+            if (btn.getAttribute('data-city') === city) {
+                btn.className = 'home-city-btn px-2.5 py-1 rounded-lg transition-colors bg-sky-600 text-white';
+            } else {
+                btn.className = 'home-city-btn px-2.5 py-1 rounded-lg transition-colors text-slate-300 hover:text-white';
+            }
+        });
+
+        const cityEl = document.getElementById('homeWeatherCity');
+        if (cityEl) cityEl.textContent = city;
+
+        fetchHomeWeatherLive(lat, lon);
+    };
+
+    async function fetchHomeWeatherLive(lat, lon) {
+        const syncEl = document.getElementById('homeLiveSyncStatus');
+        if (syncEl) syncEl.textContent = 'Syncing...';
+
+        try {
+            const [wRes, aRes] = await Promise.all([
+                fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weather_code&timezone=Asia%2FKolkata`),
+                fetch(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lat}&longitude=${lon}&current=pm2_5,pm10&hourly=pm2_5,pm10&past_days=1&timezone=Asia%2FKolkata`)
+            ]);
+
+            const w = await wRes.json();
+            const a = await aRes.json();
+
+            if (w && w.current) {
+                const tempEl = document.getElementById('homeWeatherTemp');
+                const condEl = document.getElementById('homeWeatherCond');
+                const iconEl = document.getElementById('homeWeatherIcon');
+
+                const t = Math.round(w.current.temperature_2m);
+                if (tempEl) tempEl.textContent = `${t}°C`;
+
+                const code = w.current.weather_code;
+                let condText = 'Fair Weather';
+                let icon = '🌤️';
+                if (code === 0) { condText = 'Clear Sky'; icon = '☀️'; }
+                else if (code <= 3) { condText = 'Partly Cloudy'; icon = '🌤️'; }
+                else if (code === 45 || code === 48) { condText = 'Fog / Mist'; icon = '🌫️'; }
+                else if (code >= 51 && code <= 67) { condText = 'Light Rain'; icon = '🌧️'; }
+                else if (code >= 71) { condText = 'Precipitation'; icon = '🌨️'; }
+
+                if (condEl) condEl.textContent = condText;
+                if (iconEl) iconEl.textContent = icon;
+            }
+
+            if (a) {
+                const cur = a.current || {};
+                const h = a.hourly || {};
+                let pm25 = cur.pm2_5;
+
+                if (h.time && h.time.length > 0 && h.pm2_5) {
+                    let nowIdx = h.time.length - 1;
+                    if (cur.time) {
+                        for (let t = h.time.length - 1; t >= 0; t--) {
+                            if (h.time[t].startsWith(cur.time.slice(0, 13))) {
+                                nowIdx = t;
+                                break;
+                            }
+                        }
+                    }
+                    const start = Math.max(0, nowIdx - 23);
+                    const s25 = h.pm2_5.slice(start, nowIdx + 1).filter(v => v != null && !isNaN(v) && v >= 0);
+                    if (s25.length >= 4) pm25 = s25.reduce((x, y) => x + y, 0) / s25.length;
+                }
+
+                // CPCB calculation
+                let aqi = 50;
+                let cat = 'Good';
+                let badgeClass = 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30';
+
+                if (pm25 != null) {
+                    if (pm25 <= 30) { aqi = Math.round((50/30) * pm25); cat = 'Good'; badgeClass = 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30'; }
+                    else if (pm25 <= 60) { aqi = Math.round(((100-51)/(60-30.1)) * (pm25-30.1) + 51); cat = 'Satisfactory'; badgeClass = 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30'; }
+                    else if (pm25 <= 90) { aqi = Math.round(((200-101)/(90-60.1)) * (pm25-60.1) + 101); cat = 'Moderate'; badgeClass = 'bg-yellow-500/20 text-yellow-400 border border-yellow-500/30'; }
+                    else if (pm25 <= 120) { aqi = Math.round(((300-201)/(120-90.1)) * (pm25-90.1) + 201); cat = 'Poor'; badgeClass = 'bg-orange-500/20 text-orange-400 border border-orange-500/30'; }
+                    else if (pm25 <= 250) { aqi = Math.round(((400-301)/(250-120.1)) * (pm25-120.1) + 301); cat = 'Very Poor'; badgeClass = 'bg-red-500/20 text-red-400 border border-red-500/30'; }
+                    else { aqi = Math.min(500, Math.round(((500-401)/(500-250.1)) * (pm25-250.1) + 401)); cat = 'Severe'; badgeClass = 'bg-rose-900/40 text-rose-400 border border-rose-800'; }
+                }
+
+                const badgeEl = document.getElementById('homeAqiBadge');
+                if (badgeEl) {
+                    badgeEl.className = `inline-flex items-center gap-1 text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full ${badgeClass}`;
+                    badgeEl.textContent = `CPCB AQI ${aqi} (${cat})`;
+                }
+            }
+
+            if (syncEl) syncEl.textContent = 'Live Sync';
+        } catch (e) {
+            console.error('Home weather fetch error:', e);
+            if (syncEl) syncEl.textContent = 'Live Sync';
+        }
+    }
+
+    window.triggerSearch = function () {
+        const input = document.getElementById('mainSearchInput');
+        const dropdown = document.getElementById('searchSuggestionsDropdown');
+        if (dropdown) dropdown.classList.add('hidden');
+        if (!input) return;
+        const q = input.value.toLowerCase().trim();
+        currentSearchTerm = q;
+
+        const expInput = document.getElementById('explorerSearchInput');
+        if (expInput) expInput.value = q;
+
+        filterExplorerData();
+
+        const el = document.getElementById('allJobsExplorerSection');
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+
     function bindSearch() {
         const input = document.getElementById('mainSearchInput');
-        if (input) {
-            input.addEventListener('keydown', (e) => {
-                if (e.key === 'Enter') triggerSearch();
-            });
-            input.addEventListener('input', (e) => {
-                if (e.target.value.length >= 2 || e.target.value.length === 0) {
-                    triggerSearch();
-                }
-            });
-        }
+        const dropdown = document.getElementById('searchSuggestionsDropdown');
+        if (!input) return;
+
+        input.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                if (dropdown) dropdown.classList.add('hidden');
+                triggerSearch();
+            } else if (e.key === 'Escape') {
+                if (dropdown) dropdown.classList.add('hidden');
+            }
+        });
+
+        // Autocomplete suggestions on input WITHOUT page jumping / glitching
+        input.addEventListener('input', (e) => {
+            const query = e.target.value.toLowerCase().trim();
+            if (!dropdown) return;
+
+            if (query.length < 2) {
+                dropdown.classList.add('hidden');
+                dropdown.innerHTML = '';
+                return;
+            }
+
+            // Search in allJobs (title, org, category)
+            const matches = (allJobs || []).filter(j => {
+                const t = (j.title || '').toLowerCase();
+                const o = (j.org || '').toLowerCase();
+                const c = (j.category_id || j.cat || '').toLowerCase();
+                return t.includes(query) || o.includes(query) || c.includes(query);
+            }).slice(0, 6);
+
+            if (matches.length === 0) {
+                dropdown.innerHTML = `
+                    <div class="p-4 text-center text-xs text-neutral-400">
+                        No matches found for "<span class="font-bold text-neutral-700">${escapeHTML(query)}</span>"
+                    </div>
+                `;
+                dropdown.classList.remove('hidden');
+                return;
+            }
+
+            dropdown.innerHTML = `
+                <div class="p-2 border-b border-neutral-100 flex items-center justify-between text-[11px] font-bold text-neutral-500 bg-neutral-50/80 px-3">
+                    <span>⚡ Quick Suggestions (${matches.length})</span>
+                    <span class="text-[10px] text-neutral-400">Click to open or Press Enter</span>
+                </div>
+                <div class="divide-y divide-neutral-100">
+                    ${matches.map(j => {
+                        const logo = getRealLogo(j.category_id || j.cat, j.title);
+                        const slug = j.id || j.slug;
+                        const dateStr = j.date ? `Last Date: ${j.date}` : '';
+                        return `
+                        <a href="posts/${slug}.html" class="flex items-center gap-3 p-3 hover:bg-blue-50/60 transition-colors group">
+                            <img src="${logo}" alt="" class="w-8 h-8 rounded-lg p-0.5 border border-neutral-200 bg-white object-contain shrink-0" onerror="this.src='assets/logo-default.svg?v=7'">
+                            <div class="flex-1 min-w-0 text-left">
+                                <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 transition-colors line-clamp-1 leading-tight">
+                                    ${escapeHTML(j.title)}
+                                </h4>
+                                <div class="flex items-center gap-2 mt-0.5 text-[10px] text-neutral-500">
+                                    <span class="truncate max-w-[140px]">${escapeHTML(j.org || 'Official Body')}</span>
+                                    ${dateStr ? `<span>&bull;</span><span class="text-rose-600 font-medium">${dateStr}</span>` : ''}
+                                </div>
+                            </div>
+                            <span class="text-xs font-bold text-blue-600 opacity-0 group-hover:opacity-100 transition-opacity shrink-0">&rarr;</span>
+                        </a>
+                        `;
+                    }).join('')}
+                </div>
+                <div class="p-2.5 bg-neutral-50 text-center border-t border-neutral-100">
+                    <button onclick="triggerSearch()" class="text-xs font-bold text-blue-600 hover:text-blue-700 flex items-center justify-center gap-1 w-full">
+                        <span>Search all notices for "<strong>${escapeHTML(query)}</strong>" in Directory</span>
+                        <span>&rarr;</span>
+                    </button>
+                </div>
+            `;
+            dropdown.classList.remove('hidden');
+        });
+
+        // Close dropdown on outside click
+        document.addEventListener('click', (e) => {
+            if (dropdown && !dropdown.contains(e.target) && e.target !== input) {
+                dropdown.classList.add('hidden');
+            }
+        });
     }
 
     init();
