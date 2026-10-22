@@ -388,6 +388,7 @@ def render_post_page(job):
         </tr>
         """
 
+    post_canonical = f"https://rozgarone.web.app/posts/{slug}.html"
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -395,6 +396,83 @@ def render_post_page(job):
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{title} &mdash; RozgarOne</title>
     <meta name="description" content="{title}: Full notification, vacancies, dates, eligibility criteria, and direct official PDF links.">
+    
+    <!-- SEO Master Canonical & Social Tags -->
+    <link rel="canonical" href="{post_canonical}">
+    <meta name="keywords" content="{title}, sarkari result, sarkari naukri 2026, {org} recruitment, online form, admit card, exam date, eligibility, rozgarone">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    
+    <!-- Open Graph / WhatsApp Preview -->
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="{title} &mdash; RozgarOne">
+    <meta property="og:description" content="{title}: Full notification, vacancies, dates, eligibility criteria, and direct official PDF links.">
+    <meta property="og:url" content="{post_canonical}">
+    <meta property="og:image" content="https://rozgarone.web.app/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="RozgarOne">
+    <meta property="og:locale" content="en_IN">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{title}">
+    <meta name="twitter:description" content="{title}: Full notification, vacancies, dates, eligibility criteria, and direct official PDF links.">
+    <meta name="twitter:image" content="https://rozgarone.web.app/assets/og-image.jpg">
+
+    <!-- Schema.org JobPosting & Breadcrumbs -->
+    <script type="application/ld+json">
+    {{
+      "@context": "https://schema.org",
+      "@graph": [
+        {{
+          "@type": "JobPosting",
+          "@id": "{post_canonical}#job",
+          "title": "{title.replace('"', '')}",
+          "description": "{title.replace('"', '')} - Official Recruitment Notification. Check eligibility, vacancies, and apply online.",
+          "datePosted": "2026-10-22",
+          "validThrough": "2026-12-31",
+          "employmentType": "FULL_TIME",
+          "hiringOrganization": {{
+            "@type": "Organization",
+            "name": "{org.replace('"', '')}",
+            "sameAs": "https://rozgarone.web.app"
+          }},
+          "jobLocation": {{
+            "@type": "Place",
+            "address": {{
+              "@type": "PostalAddress",
+              "addressCountry": "IN"
+            }}
+          }}
+        }},
+        {{
+          "@type": "BreadcrumbList",
+          "@id": "{post_canonical}#breadcrumb",
+          "itemListElement": [
+            {{
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://rozgarone.web.app/"
+            }},
+            {{
+              "@type": "ListItem",
+              "position": 2,
+              "name": "{cat}",
+              "item": "https://rozgarone.web.app/trending.html"
+            }},
+            {{
+              "@type": "ListItem",
+              "position": 3,
+              "name": "{title.replace('"', '')}",
+              "item": "{post_canonical}"
+            }}
+          ]
+        }}
+      ]
+    }}
+    </script>
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>body {{ font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }}</style>

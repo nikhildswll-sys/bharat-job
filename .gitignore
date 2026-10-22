@@ -15,3 +15,6 @@ __pycache__/
 
 auto_engine.log
 
+
+scratch/
+firebase-debug.log
