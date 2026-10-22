@@ -274,13 +274,13 @@ def build_vacancy_tables(job):
 def render_post_page(job):
     slug = job.get('slug') or job.get('id')
     title = clean_text(job.get('title') or job.get('short_title') or 'Recruitment Notification')
-    org = clean_text(job.get('organization') or 'Government of India')
-    cat = clean_text((job.get('category_id') or 'GOVT').upper())
+    org = clean_text(job.get('organization') or job.get('org') or 'Government of India')
+    cat = clean_text((job.get('category_id') or job.get('cat') or 'GOVT').upper())
     post_date = clean_text(job.get('post_date') or 'Recent')
     vac = clean_text(job.get('total_vacancies') or 'Multiple Posts')
     status = clean_text(job.get('status') or 'Active')
     short_info = clean_text(job.get('short_info') or '')
-    logo_svg = get_svg_logo(job.get('category_id'), job.get('title'))
+    logo_svg = get_svg_logo(job.get('category_id') or job.get('cat'), job.get('title'))
 
     apply_url, notif_pdf, result_url, admit_url, answer_url, portal_url, all_valid_links = extract_action_links(job)
 
@@ -328,7 +328,7 @@ def render_post_page(job):
         """
 
     # Dates
-    dates = job.get('important_dates', {})
+    dates = job.get('important_dates') or job.get('dates') or {}
     dates_html = ""
     if dates and isinstance(dates, dict):
         for k, v in dates.items():
@@ -338,25 +338,82 @@ def render_post_page(job):
                 <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(v)}</span>
             </div>
             """
-    else:
+    elif dates and isinstance(dates, list):
+        for item in dates:
+            if isinstance(item, dict):
+                for k, v in item.items():
+                    dates_html += f"""
+                    <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
+                        <span class="text-neutral-500 text-xs font-medium">{clean_text(k)}</span>
+                        <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(v)}</span>
+                    </div>
+                    """
+            else:
+                dates_html += f'<div class="py-1 text-xs text-neutral-800 font-medium">{clean_text(item)}</div>'
+    elif dates and isinstance(dates, str):
+        lines = [ln.strip() for ln in dates.replace('<br>', '\n').split('\n') if ln.strip()]
+        for ln in lines:
+            if ':' in ln:
+                k, v = ln.split(':', 1)
+                dates_html += f"""
+                <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
+                    <span class="text-neutral-500 text-xs font-medium">{clean_text(k)}</span>
+                    <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(v)}</span>
+                </div>
+                """
+            else:
+                dates_html += f'<div class="py-1 text-xs text-neutral-800 font-medium">{clean_text(ln)}</div>'
+    if not dates_html:
         dates_html = '<p class="text-neutral-400 text-xs py-2 italic">Refer to notification PDF</p>'
 
     # Fees
-    fees = job.get('application_fee', {})
+    fees = job.get('application_fee') or job.get('fees') or {}
     fees_html = ""
     if fees and isinstance(fees, dict):
         for k, v in fees.items():
+            val = str(v)
+            if val.isdigit():
+                val = f"₹{val}/-"
+            elif not val.startswith('₹') and any(c.isdigit() for c in val):
+                val = f"₹{val}"
             fees_html += f"""
             <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">{clean_text(k)}</span>
-                <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(v)}</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(val)}</span>
             </div>
             """
-    else:
+    elif fees and isinstance(fees, list):
+        for item in fees:
+            if isinstance(item, dict):
+                for k, v in item.items():
+                    val = str(v)
+                    if val.isdigit(): val = f"₹{val}/-"
+                    fees_html += f"""
+                    <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
+                        <span class="text-neutral-500 text-xs font-medium">{clean_text(k)}</span>
+                        <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(val)}</span>
+                    </div>
+                    """
+            else:
+                fees_html += f'<div class="py-1 text-xs text-neutral-800 font-medium">{clean_text(item)}</div>'
+    elif fees and isinstance(fees, str):
+        lines = [ln.strip() for ln in fees.replace('<br>', '\n').split('\n') if ln.strip()]
+        for ln in lines:
+            if ':' in ln:
+                k, v = ln.split(':', 1)
+                fees_html += f"""
+                <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
+                    <span class="text-neutral-500 text-xs font-medium">{clean_text(k)}</span>
+                    <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(v)}</span>
+                </div>
+                """
+            else:
+                fees_html += f'<div class="py-1 text-xs text-neutral-800 font-medium">{clean_text(ln)}</div>'
+    if not fees_html:
         fees_html = '<p class="text-neutral-400 text-xs py-2 italic">As per recruitment rules</p>'
 
     # Age limit
-    age = job.get('age_limit', {})
+    age = job.get('age_limit') or job.get('age') or {}
     age_html = ""
     if age and isinstance(age, dict):
         for k, v in age.items():
@@ -366,7 +423,41 @@ def render_post_page(job):
                 <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(v)}</span>
             </div>
             """
-    else:
+    elif age and isinstance(age, list):
+        for item in age:
+            if isinstance(item, dict):
+                for k, v in item.items():
+                    age_html += f"""
+                    <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
+                        <span class="text-neutral-500 text-xs font-medium">{clean_text(k)}</span>
+                        <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(v)}</span>
+                    </div>
+                    """
+            else:
+                age_html += f'<div class="py-1 text-xs text-neutral-800 font-medium">{clean_text(item)}</div>'
+    elif age and isinstance(age, str):
+        parts = [p.strip() for p in age.replace('<br>', '\n').split('\n') if p.strip()]
+        if len(parts) == 1 and '.' in parts[0]:
+            subparts = [sp.strip() for sp in parts[0].split('.') if sp.strip()]
+            for sp in subparts:
+                age_html += f"""
+                <div class="py-2 border-b border-neutral-100 last:border-b-0">
+                    <span class="text-neutral-900 text-xs font-bold">{clean_text(sp)}</span>
+                </div>
+                """
+        else:
+            for ln in parts:
+                if ':' in ln:
+                    k, v = ln.split(':', 1)
+                    age_html += f"""
+                    <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
+                        <span class="text-neutral-500 text-xs font-medium">{clean_text(k)}</span>
+                        <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(v)}</span>
+                    </div>
+                    """
+                else:
+                    age_html += f'<div class="py-1 text-xs text-neutral-800 font-medium">{clean_text(ln)}</div>'
+    if not age_html:
         age_html = '<p class="text-neutral-400 text-xs py-2 italic">As per department rules</p>'
 
     # Clean Table
