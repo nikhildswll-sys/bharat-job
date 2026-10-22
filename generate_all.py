@@ -68,8 +68,9 @@ def get_svg_logo(cat_id, title=""):
 def extract_action_links(job):
     imp = job.get('important_links', {})
     all_l = job.get('all_links', [])
+    raw_links = job.get('links', {})
     
-    apply_url = None
+    apply_url = job.get('apply_url')
     notif_pdf = None
     result_url = None
     admit_url = None
@@ -77,23 +78,44 @@ def extract_action_links(job):
     portal_url = None
     all_valid_links = []
 
-    # Flatten all candidate links
+    # Flatten all candidate links from all possible formats
     all_candidates = []
     if isinstance(imp, dict):
         for k, items in imp.items():
-            for it in items:
-                all_candidates.append((k, it))
-    for it in all_l:
-        all_candidates.append(('all', it))
+            if isinstance(items, list):
+                for it in items:
+                    all_candidates.append((k, it))
+            elif isinstance(items, str):
+                all_candidates.append((k, {'label': k, 'url': items, 'text': 'Click Here'}))
+    if isinstance(all_l, list):
+        for it in all_l:
+            if isinstance(it, dict):
+                all_candidates.append(('all', it))
+    if isinstance(raw_links, dict):
+        for k, v in raw_links.items():
+            if isinstance(v, str):
+                all_candidates.append(('links', {'label': k, 'url': v, 'text': 'Click Here'}))
+            elif isinstance(v, dict):
+                all_candidates.append(('links', v))
+    elif isinstance(raw_links, list):
+        for it in raw_links:
+            if isinstance(it, dict):
+                all_candidates.append(('links', it))
 
-    # Promotional / spam link keywords (only filter promotional or external social links, NEVER real pdfs)
+    # Also check direct job['apply_url']
+    if apply_url and not any(it.get('url') == apply_url for _, it in all_candidates if isinstance(it, dict)):
+        all_candidates.append(('apply', {'label': 'Apply Online', 'url': apply_url, 'text': 'Apply Online Portal'}))
+
+    # Promotional / spam link keywords
     promo_unwanted = ['telegram', 'whatsapp', 'play.google', 'apple.com', 'resizer', 'compress', 'age calculator', 'typing-test', 'youtube', 'facebook', 'twitter', 'instagram']
 
     for bucket, it in all_candidates:
+        if not isinstance(it, dict): continue
         u = it.get('url', '').strip()
         if not u: continue
-        lbl = it.get('label', '')
-        txt = it.get('text', '')
+        lbl = it.get('label') or it.get('name') or bucket.replace('_', ' ').title()
+        is_pdf = it.get('is_pdf') or 'pdf' in u.lower() or u.lower().endswith('.pdf')
+        txt = it.get('text') or ('Download PDF' if is_pdf else 'Click Here')
         u_lower = u.lower()
         lbl_txt = f"{lbl} {txt}".lower()
         parsed_path = urlparse(u_lower).path
@@ -108,7 +130,6 @@ def extract_action_links(job):
         if 'sarkariresult.com/latestjob' in u_lower or 'sarkariresult.com/admitcard' in u_lower or 'sarkariresult.com/result' in u_lower:
             continue
 
-        is_pdf = it.get('is_pdf') or 'pdf' in u_lower or u_lower.endswith('.pdf')
         clean_lbl = clean_text(lbl or bucket.replace('_', ' ').title())
         clean_txt = clean_text(txt or ('Download PDF' if is_pdf else 'Click Here'))
 
@@ -127,7 +148,7 @@ def extract_action_links(job):
                 apply_url = u
 
         if not notif_pdf:
-            if is_pdf and (re.search(r'\b(notification|advt|advertisement|notice|vacancy|date|corrigendum)\b', lbl_txt) or any(w in parsed_path for w in ['notif', 'notice', 'advt'])):
+            if (is_pdf and (re.search(r'\b(notification|advt|advertisement|notice|vacancy|date|corrigendum)\b', lbl_txt) or any(w in parsed_path for w in ['notif', 'notice', 'advt']))) or ('notification' in lbl_txt or 'notice' in lbl_txt or 'advt' in lbl_txt):
                 notif_pdf = u
 
         if not admit_url and (re.search(r'\b(admit card|hall ticket|call letter|exam city)\b', lbl_txt) or 'admit' in parsed_path):
@@ -143,57 +164,82 @@ def extract_action_links(job):
             if not is_pdf:
                 portal_url = u
 
-    # Fallback for notif_pdf: first PDF found
+    # Fallback for notif_pdf: first PDF found or first link with notice
     if not notif_pdf:
         for it in all_valid_links:
-            if it['is_pdf']:
+            if it['is_pdf'] or 'notice' in it['label'].lower() or 'notification' in it['label'].lower():
                 notif_pdf = it['url']
                 break
 
-    # Fallback for portal_url: first .gov.in link
+    # Fallback for portal_url: first .gov.in link or official website
     if not portal_url:
         for it in all_valid_links:
-            if '.gov.in' in it['url'] or '.nic.in' in it['url']:
+            if '.gov.in' in it['url'] or '.nic.in' in it['url'] or 'official' in it['label'].lower():
                 portal_url = it['url']
                 break
 
     return apply_url, notif_pdf, result_url, admit_url, answer_url, portal_url, all_valid_links
 
+
 # Build Clean Vacancy Tables
 def build_vacancy_tables(job):
     vacancies_raw = job.get('vacancies', [])
-    vac_count = clean_text(job.get('total_vacancies') or 'Multiple Posts')
+    vac_details = job.get('vacancy_details', [])
+    vac_count = clean_text(job.get('total_vacancies') or job.get('vac') or 'Multiple Posts')
 
     post_rows = []
     zone_rows = []
 
     skip_words = ['name of post', 'post date', 'important dates', 'short information', 'how to fill', 'click here']
 
-    for r in vacancies_raw:
-        if not isinstance(r, list) or len(r) == 0:
-            continue
-        first_col = str(r[0]).strip().lower()
-        if any(w in first_col for w in skip_words):
-            continue
-        
-        # Skip raw merged text blob row (len > 10 or very long string)
-        if len(r) > 10 or len(str(r[0])) > 100:
-            continue
+    # 1. Check vacancy_details (list of dicts)
+    if isinstance(vac_details, list):
+        for item in vac_details:
+            if isinstance(item, dict):
+                post = item.get('post_name') or item.get('post') or item.get('name') or clean_text(job.get('title'))
+                seats = str(item.get('total') or item.get('seats') or item.get('vacancies') or vac_count)
+                elig = item.get('eligibility') or item.get('qualification') or job.get('eligibility') or 'Refer to Notification'
+                post_rows.append({
+                    'post': clean_text(post),
+                    'seats': clean_text(seats),
+                    'elig': clean_text(elig)
+                })
 
-        if len(r) == 7: # RRB Zone wise row: [RRB Name, UR, OBC, EWS, SC, ST, Total]
-            zone_rows.append([clean_text(x) for x in r])
-        elif len(r) >= 3:
-            post_rows.append({
-                'post': clean_text(r[0]),
-                'seats': clean_text(r[1]),
-                'elig': clean_text(r[2])
-            })
-        elif len(r) == 2:
-            post_rows.append({
-                'post': clean_text(r[0]),
-                'seats': clean_text(r[1]),
-                'elig': 'Refer to Notification'
-            })
+    # 2. Check vacancies (list of lists)
+    if isinstance(vacancies_raw, list):
+        for r in vacancies_raw:
+            if not isinstance(r, list) or len(r) == 0:
+                continue
+            first_col = str(r[0]).strip().lower()
+            if any(w in first_col for w in skip_words):
+                continue
+            
+            # Skip raw merged text blob row (len > 10 or very long string)
+            if len(r) > 10 or len(str(r[0])) > 100:
+                continue
+
+            if len(r) == 7: # RRB Zone wise row: [RRB Name, UR, OBC, EWS, SC, ST, Total]
+                zone_rows.append([clean_text(x) for x in r])
+            elif len(r) >= 3:
+                post_rows.append({
+                    'post': clean_text(r[0]),
+                    'seats': clean_text(r[1]),
+                    'elig': clean_text(r[2])
+                })
+            elif len(r) == 2:
+                post_rows.append({
+                    'post': clean_text(r[0]),
+                    'seats': clean_text(r[1]),
+                    'elig': 'Refer to Notification'
+                })
+
+    # 3. Fallback: If no post_rows yet, but eligibility is provided on the job
+    if not post_rows and job.get('eligibility'):
+        post_rows.append({
+            'post': clean_text(job.get('title') or 'Recruitment Notification'),
+            'seats': clean_text(vac_count),
+            'elig': clean_text(job.get('eligibility'))
+        })
 
     output_html = ""
 
