@@ -183,15 +183,10 @@
     }
 
     function getPayAndQual(job) {
-        const t = (job.title || '').toLowerCase();
-        const c = (job.cat || '').toLowerCase();
-
-        if (t.includes('cgl') || c === 'ssc') return { pay: '₹ 25,500 – 81,100', qual: 'Graduate' };
-        if (t.includes('po') || c.includes('bank')) return { pay: '₹ 36,000 – 63,800', qual: 'Graduate / Any Degree' };
-        if (t.includes('ntpc') || c === 'railways') return { pay: '₹ 19,900 – 63,200', qual: '12th / Graduate' };
-        if (t.includes('upsc') || c === 'upsc') return { pay: '₹ 56,100 – 2,50,000', qual: 'Graduate' };
-        if (c === 'defence' || t.includes('army')) return { pay: '₹ 21,700 – 69,100', qual: '10th / 12th / Degree' };
-        return { pay: 'As Per Rules', qual: '10th / 12th / Degree' };
+        // Return verified qualification and verified salary from source data
+        const qual = job.qualification || 'Check Notification';
+        const pay = job.salary ? job.salary : 'As per official rules';
+        return { pay, qual };
     }
 
     // Top Featured 6 Jobs
@@ -199,45 +194,68 @@
         const container = document.getElementById('latestJobsContainer');
         if (!container) return;
 
-        if (!items || items.length === 0) {
-            container.innerHTML = '<div class="py-8 text-center text-neutral-400 text-xs">No matching jobs found.</div>';
+        // Requirement 1: Only show verified, active (non-expired) jobs in Latest Jobs feed
+        const activeOnly = (items || []).filter(j => !j.is_expired);
+        const displayItems = activeOnly.length > 0 ? activeOnly : (items || []).slice(0, 10);
+
+        if (displayItems.length === 0) {
+            container.innerHTML = '<div class="py-8 text-center text-neutral-400 text-xs">No active jobs currently available. Check back soon!</div>';
             return;
         }
 
-                container.innerHTML = items.slice(0, 10).map(j => {
+        container.innerHTML = displayItems.slice(0, 10).map(j => {
             const logo = getRealLogo(j.category_id || j.cat, j.title);
-            const { pay, qual } = getPayAndQual(j);
-            const slug = j.id;
+            const slug = j.id || j.slug;
             const title = j.title || 'Government Recruitment';
             const org = j.org || 'Official Conducting Body';
-            const dateStr = j.date ? `Last Date: ${j.date}` : 'Closing Soon';
+            const dateStr = j.deadline_display ? `Last Date: ${j.deadline_display}` : (j.date ? `Last Date: ${j.date}` : 'Closing Soon');
+            const qual = j.qualification || 'Check Notification';
+            const isExp = j.is_expired === true;
+            const vacBadge = (j.vac && j.vac !== 'Check Notification') ? `<span class="bg-blue-50 text-blue-700 font-bold px-2 py-0.5 rounded-md">${escapeHTML(j.vac)}</span>` : '';
+            const payBadge = j.salary ? `<span class="text-amber-800 bg-amber-50 font-bold px-2 py-0.5 rounded-md">${escapeHTML(j.salary)}</span>` : '';
+            const statusBadge = isExp ? `<span class="bg-neutral-100 text-neutral-500 font-bold px-2 py-0.5 rounded-md">Closed</span>` : `<span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded-md">Active</span>`;
 
             return `
-            <div class="py-3 sm:py-3.5 flex items-center justify-between gap-3 hover:bg-neutral-50/80 p-2 sm:p-2.5 rounded-2xl transition-all group border-b border-neutral-100 last:border-0">
+            <div class="py-3 sm:py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-neutral-50/80 p-2.5 sm:p-3 rounded-2xl transition-all group border-b border-neutral-100 last:border-0">
                 <div class="flex items-start gap-3 flex-1 min-w-0">
                     <img src="${logo}" alt="Logo" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg?v=7'">
                     <div class="min-w-0 flex-1">
+                        <div class="flex items-center gap-1.5 mb-1 flex-wrap text-[10px]">
+                            ${statusBadge}
+                            ${vacBadge}
+                            <span class="text-neutral-400 font-medium">${escapeHTML(j.state || 'All India')}</span>
+                        </div>
                         <h3 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-blue-600 transition-colors leading-snug line-clamp-2">
                             <a href="posts/${slug}.html">${escapeHTML(title)}</a>
                         </h3>
                         <p class="text-[11px] text-neutral-500 font-medium truncate mt-0.5">${escapeHTML(org)}</p>
                         
                         <div class="flex flex-wrap items-center gap-1.5 mt-1.5 text-[10px] font-semibold text-neutral-600">
-                            <span class="text-neutral-700 bg-neutral-100 px-2 py-0.5 rounded-md">${pay}</span>
-                            <span class="bg-neutral-100 px-2 py-0.5 rounded-md text-neutral-600">${qual}</span>
-                            <span class="text-rose-600 font-bold bg-rose-50 px-2 py-0.5 rounded-md font-mono text-[10px]">
-                                ${dateStr}
+                            ${payBadge}
+                            <span class="bg-neutral-100 px-2 py-0.5 rounded-md text-neutral-700 font-medium">${escapeHTML(qual)}</span>
+                            <span class="${isExp ? 'text-neutral-400 bg-neutral-100' : 'text-rose-600 font-bold bg-rose-50'} px-2 py-0.5 rounded-md font-mono text-[10px]">
+                                ${escapeHTML(dateStr)}
                             </span>
                         </div>
                     </div>
                 </div>
 
-                <div class="shrink-0 self-center">
+                <div class="shrink-0 flex items-center gap-2 self-start sm:self-center">
                     <a href="posts/${slug}.html" 
-                       class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-3.5 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
-                        <span>Apply</span>
-                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+                       class="text-neutral-700 hover:text-blue-600 font-bold text-xs px-3 py-1.5 rounded-xl border border-neutral-200 hover:border-blue-300 bg-white transition-colors">
+                        Details
                     </a>
+                    ${isExp ? `
+                        <span class="bg-neutral-100 text-neutral-400 font-bold text-xs px-3 py-1.5 rounded-xl cursor-not-allowed">
+                            Closed
+                        </span>
+                    ` : `
+                        <a href="${j.apply_url || ('posts/' + slug + '.html')}" target="_blank" rel="noopener noreferrer" 
+                           class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-3.5 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
+                            <span>Apply</span>
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+                        </a>
+                    `}
                 </div>
             </div>
             `;
@@ -550,6 +568,9 @@
     let currentExplorerPage = 1;
     let currentCategory = 'all';
     let currentSearchTerm = '';
+    let currentStatusFilter = 'active'; // Requirement 1: Hide expired by default
+    let currentQualificationFilter = 'all';
+    let currentStateFilter = 'all';
     let explorerFilteredJobs = [];
 
     function initExplorer() {
@@ -653,6 +674,35 @@
             const title = (j.title || '').toLowerCase();
             const org = (j.org || '').toLowerCase();
             const status = (j.status || '').toLowerCase();
+            const isExp = j.is_expired === true;
+            const qual = (j.qualification || '').toLowerCase();
+            const state = (j.state || '').toLowerCase();
+
+            // Status Filter Check (Active vs All vs Expired)
+            if (currentStatusFilter === 'active') {
+                // Keep active jobs, or results/admit cards
+                if (isExp && !['results', 'admit_cards', 'answer_keys'].includes(c)) {
+                    return;
+                }
+            } else if (currentStatusFilter === 'expired') {
+                if (!isExp) {
+                    return;
+                }
+            }
+
+            // Qualification Filter Check
+            if (currentQualificationFilter !== 'all') {
+                if (currentQualificationFilter === '10th' && !qual.includes('10th') && !qual.includes('matric')) return;
+                if (currentQualificationFilter === '12th' && !qual.includes('12th') && !qual.includes('intermediate') && !qual.includes('10+2')) return;
+                if (currentQualificationFilter === 'diploma' && !qual.includes('diploma') && !qual.includes('polytechnic') && !qual.includes('iti')) return;
+                if (currentQualificationFilter === 'graduate' && !qual.includes('graduate') && !qual.includes('degree') && !qual.includes('b.e') && !qual.includes('b.tech') && !qual.includes('b.sc') && !qual.includes('llb') && !qual.includes('mbbs')) return;
+                if (currentQualificationFilter === 'post_graduate' && !qual.includes('post graduate') && !qual.includes('master') && !qual.includes('m.sc') && !qual.includes('m.tech')) return;
+            }
+
+            // State Filter Check
+            if (currentStateFilter !== 'all') {
+                if (!state.includes(currentStateFilter.toLowerCase())) return;
+            }
 
             // Smart Category check
             if (currentCategory !== 'all') {
@@ -792,28 +842,34 @@
             return;
         }
 
-        // Render Cards with Authentic Official Government Logos
+        // Render Cards with Verified Data, Expiry Badges & Official Buttons
         container.innerHTML = currentSlice.map(j => {
             const logo = getRealLogo(j.category_id || j.cat, j.title);
-            const slug = j.id;
+            const slug = j.id || j.slug;
             const title = j.title || 'Government Notification';
             const org = j.org || 'Official Conducting Body';
             const cat = (j.category_id || j.cat || 'GOVT').toUpperCase();
-            const dateStr = j.date || 'Recent';
+            const isExp = j.is_expired === true;
+            const dateStr = isExp ? (j.deadline_display ? `Closed: ${j.deadline_display}` : 'Application Closed') : (j.deadline_display ? `Last Date: ${j.deadline_display}` : (j.date || 'Active'));
+            const statusClass = isExp ? 'bg-neutral-100 text-neutral-500 border border-neutral-200' : 'bg-emerald-50 text-emerald-700 border border-emerald-200';
+            const statusText = isExp ? 'Application Closed' : (j.status || 'Active');
+            const qual = j.qualification || 'Check Notification';
+            const vacBadge = (j.vac && j.vac !== 'Check Notification') ? `<span class="bg-neutral-100 text-neutral-800 font-bold text-[10px] px-2 py-0.5 rounded-md">${escapeHTML(j.vac)}</span>` : '';
+            const salaryBadge = j.salary ? `<span class="bg-amber-50 text-amber-800 font-bold text-[10px] px-2 py-0.5 rounded-md">${escapeHTML(j.salary)}</span>` : '';
 
             return `
-            <div class="bg-white border border-neutral-200/90 hover:border-blue-500 rounded-2xl p-4 flex flex-col justify-between transition-all hover:shadow-md group">
+            <div class="bg-white border ${isExp ? 'border-neutral-200/80 opacity-90' : 'border-neutral-200/90 hover:border-blue-500'} rounded-2xl p-4 flex flex-col justify-between transition-all hover:shadow-md group">
                 <div>
-                    <div class="flex items-start justify-between gap-3 mb-2.5">
+                    <div class="flex items-start justify-between gap-2 mb-2 flex-wrap">
                         <span class="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-md bg-neutral-100 text-neutral-700">
                             ${cat}
                         </span>
-                        <span class="text-[10px] text-neutral-400 font-medium">
-                            ${dateStr}
+                        <span class="text-[10px] font-bold px-2 py-0.5 rounded-md ${statusClass}">
+                            ${escapeHTML(statusText)}
                         </span>
                     </div>
 
-                    <div class="flex items-start gap-3 mb-3">
+                    <div class="flex items-start gap-3 mb-2.5">
                         <img src="${logo}" alt="Logo" loading="lazy" decoding="async" class="w-10 h-10 rounded-xl p-1 bg-neutral-50 border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
                         <div class="min-w-0 flex-1">
                             <h3 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-blue-600 transition-colors line-clamp-2 leading-snug">
@@ -822,16 +878,30 @@
                             <p class="text-[11px] text-neutral-500 font-medium truncate mt-0.5">${escapeHTML(org)}</p>
                         </div>
                     </div>
+
+                    <div class="flex flex-wrap items-center gap-1.5 mb-3 text-[10px]">
+                        ${vacBadge}
+                        <span class="bg-blue-50 text-blue-700 font-semibold px-2 py-0.5 rounded-md">${escapeHTML(qual)}</span>
+                        ${salaryBadge}
+                        <span class="${isExp ? 'text-neutral-400 bg-neutral-100' : 'text-rose-600 font-bold bg-rose-50'} px-2 py-0.5 rounded-md font-mono">
+                            ${escapeHTML(dateStr)}
+                        </span>
+                    </div>
                 </div>
 
-                <div class="pt-3 border-t border-neutral-100 flex items-center justify-between mt-auto">
-                    <a href="posts/${slug}.html" class="text-xs font-bold text-blue-600 hover:text-blue-800 flex items-center gap-1 transition-colors">
-                        <span>View Details</span>
-                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                <div class="pt-3 border-t border-neutral-100 flex items-center justify-between mt-auto gap-2">
+                    <a href="posts/${slug}.html" class="text-xs font-bold text-neutral-700 hover:text-blue-600 px-3 py-1.5 rounded-xl border border-neutral-200 hover:border-blue-300 bg-white transition-colors">
+                        View Details
                     </a>
-                    <a href="posts/${slug}.html" class="bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-bold text-[11px] px-3 py-1.5 rounded-lg border border-emerald-200 transition-colors">
-                        Apply / PDF
-                    </a>
+                    ${isExp ? `
+                        <span class="text-[11px] font-bold text-neutral-400 bg-neutral-100 px-3 py-1.5 rounded-xl cursor-not-allowed">
+                            Closed
+                        </span>
+                    ` : `
+                        <a href="${j.apply_url || ('posts/' + slug + '.html')}" target="_blank" rel="noopener noreferrer" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-[11px] px-3.5 py-1.5 rounded-xl transition-colors shadow-2xs flex items-center gap-1">
+                            <span>Apply Official</span> &rarr;
+                        </a>
+                    `}
                 </div>
             </div>
             `;
@@ -890,6 +960,34 @@
 
         const el = document.getElementById('allJobsExplorerSection');
         if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+
+    
+    window.setExplorerStatusFilter = function (status) {
+        currentStatusFilter = status;
+        document.querySelectorAll('.exp-status-btn').forEach(btn => {
+            const bStatus = btn.getAttribute('data-status');
+            const isActive = bStatus === status;
+            btn.classList.toggle('active', isActive);
+            btn.classList.toggle('bg-blue-600', isActive);
+            btn.classList.toggle('text-white', isActive);
+            if (!isActive) {
+                btn.classList.add('bg-white', 'text-neutral-700', 'border', 'border-neutral-200');
+            } else {
+                btn.classList.remove('bg-white', 'text-neutral-700', 'border', 'border-neutral-200');
+            }
+        });
+        filterExplorerData();
+    };
+
+    window.setExplorerQualFilter = function (qual) {
+        currentQualificationFilter = qual;
+        filterExplorerData();
+    };
+
+    window.setExplorerStateFilter = function (state) {
+        currentStateFilter = state;
+        filterExplorerData();
     };
 
     window.setExplorerCategory = function (cat) {

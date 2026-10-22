@@ -1,3 +1,5 @@
+import sys; sys.path.insert(0, r'D:\bharat-job')
+from scripts.date_utils import extract_deadline
 from urllib.parse import urlparse
 """
 Complete UI Redesign & Data Fixer
@@ -319,6 +321,9 @@ def build_vacancy_tables(job):
 # Render Post Dedicated Page
 def render_post_page(job):
     slug = job.get('slug') or job.get('id')
+    d_date, d_str, is_expired = extract_deadline(job)
+    if is_expired is None:
+        is_expired = job.get('is_expired', False)
     title = clean_text(job.get('title') or job.get('short_title') or 'Recruitment Notification')
     org = clean_text(job.get('organization') or job.get('org') or 'Government of India')
     cat = clean_text((job.get('category_id') or job.get('cat') or 'GOVT').upper())
@@ -658,6 +663,33 @@ def render_post_page(job):
             <span class="text-neutral-600 truncate max-w-md">{title}</span>
         </nav>
 
+        <!-- Expiry Status & Candidate Advisory Banners -->
+        {'''
+        <div class="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-xs sm:text-sm text-amber-900 leading-relaxed mb-5 flex items-start gap-3 shadow-xs">
+            <span class="text-xl shrink-0">⚠️</span>
+            <div>
+                <strong class="font-bold">Application Window Closed / Expired:</strong> 
+                The online application deadline for this notification has passed. This record is preserved for candidate reference, exam dates, admit cards, and result verification.
+            </div>
+        </div>
+        ''' if is_expired else '''
+        <div class="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-xs sm:text-sm text-emerald-900 leading-relaxed mb-5 flex items-start gap-3 shadow-xs">
+            <span class="text-xl shrink-0">✅</span>
+            <div>
+                <strong class="font-bold">Application Window Active:</strong> 
+                Online applications are currently being accepted. Candidates are advised to submit forms well before the closing date.
+            </div>
+        </div>
+        '''}
+
+        <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-2xl text-xs text-slate-600 leading-relaxed mb-6 flex items-start gap-2.5">
+            <span class="text-sm shrink-0">📢</span>
+            <div>
+                <strong class="font-bold text-slate-800">Official Candidate Advisory:</strong>
+                Candidates must verify all eligibility conditions, age criteria, and instructions from the official recruitment notification PDF before submitting applications or paying exam fees.
+            </div>
+        </div>
+
         <!-- Post Hero Banner Card -->
         <div class="bg-white border border-neutral-200 rounded-3xl p-6 sm:p-8 mb-6 shadow-xs">
             <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-6 border-b border-neutral-100">
@@ -738,6 +770,34 @@ def render_post_page(job):
                 <span class="text-xs font-bold text-neutral-600 bg-neutral-100 px-3 py-1 rounded-lg">{vac}</span>
             </div>
             {vac_table_html}
+        </section>
+
+        <!-- Selection Process & How to Apply Instructions -->
+        <section class="mb-8 grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div class="p-5 rounded-2xl border border-neutral-200 bg-white shadow-xs">
+                <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900 mb-3 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-blue-600"></span>
+                    Selection Procedure
+                </h3>
+                <ul class="text-xs text-neutral-700 space-y-2">
+                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span> Stage 1: Computer Based Test (CBT) / Written Examination</li>
+                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span> Stage 2: Skill Test / Typing / Physical Test (if applicable)</li>
+                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span> Stage 3: Document Verification (DV) &amp; Medical Examination</li>
+                </ul>
+            </div>
+            <div class="p-5 rounded-2xl border border-neutral-200 bg-white shadow-xs">
+                <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-900 mb-3 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+                    How to Apply Online
+                </h3>
+                <ol class="text-xs text-neutral-700 space-y-1.5 list-decimal list-inside">
+                    <li>Visit the official portal link provided in the table below.</li>
+                    <li>Complete One-Time Registration (OTR) if required by the commission.</li>
+                    <li>Upload scanned photo, signature, and educational certificates.</li>
+                    <li>Pay the applicable examination fee through online payment gateway.</li>
+                    <li>Submit the application form and keep a printed copy for future reference.</li>
+                </ol>
+            </div>
         </section>
 
         <!-- Official Links Table -->
