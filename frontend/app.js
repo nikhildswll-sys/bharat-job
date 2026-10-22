@@ -107,12 +107,12 @@
         if (hasStartedApp) return;
         hasStartedApp = true;
 
-        syncTotalJobCounts();
-        renderTopSections();
-        initNewspaper();
-        initExplorer();
-        bindSearch();
-        fetchHomeWeatherLive(currentHomeLat, currentHomeLon);
+        try { syncTotalJobCounts(); } catch (e) { console.error('syncTotalJobCounts error:', e); }
+        try { renderTopSections(); } catch (e) { console.error('renderTopSections error:', e); }
+        try { initNewspaper(); } catch (e) { console.error('initNewspaper error:', e); }
+        try { initExplorer(); } catch (e) { console.error('initExplorer error:', e); }
+        try { bindSearch(); } catch (e) { console.error('bindSearch error:', e); }
+        try { fetchHomeWeatherLive(currentHomeLat, currentHomeLon); } catch (e) { console.error('fetchHomeWeatherLive error:', e); }
     }
 
     function getRealLogo(cat, title) {
@@ -535,6 +535,12 @@
     // ==========================================
     // ALL JOBS EXPLORER & SMART CATEGORY FILTER
     // ==========================================
+    const ITEMS_PER_PAGE = 24;
+    let currentExplorerPage = 1;
+    let currentCategory = 'all';
+    let currentSearchTerm = '';
+    let explorerFilteredJobs = [];
+
     function initExplorer() {
         explorerFilteredJobs = allJobs;
         currentExplorerPage = 1;
