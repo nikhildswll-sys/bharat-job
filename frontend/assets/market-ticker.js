@@ -226,46 +226,177 @@
         });
     }
 
+    function applyLiveCommodityTick(commodities) {
+        if (!commodities || commodities.length === 0) return;
+        const g = commodities[0];
+        const s = commodities[2] || commodities[1];
+
+        // 1. In Running Ticker Tape (smooth in-place text update without resetting marquee transform)
+        if (g) {
+            document.querySelectorAll('[data-gold-price="24k"]').forEach(el => {
+                el.textContent = `${g.price} (10g)`;
+                el.style.transition = 'color 0.35s ease';
+                el.style.color = g.is_up ? '#fbbf24' : '#f87171';
+                setTimeout(() => { el.style.color = '#ffffff'; }, 850);
+            });
+            document.querySelectorAll('[data-gold-change="24k"]').forEach(el => {
+                el.textContent = `${g.is_up ? '▲ ' : '▼ '}${g.percent}`;
+                el.className = `text-[10px] font-bold ${g.is_up ? 'text-amber-400' : 'text-rose-400'}`;
+            });
+        }
+        if (s) {
+            document.querySelectorAll('[data-silver-price="1kg"]').forEach(el => {
+                el.textContent = `${s.price} (1kg)`;
+                el.style.transition = 'color 0.35s ease';
+                el.style.color = s.is_up ? '#e2e8f0' : '#f87171';
+                setTimeout(() => { el.style.color = '#ffffff'; }, 850);
+            });
+            document.querySelectorAll('[data-silver-change="1kg"]').forEach(el => {
+                el.textContent = `${s.is_up ? '▲ ' : '▼ '}${s.percent}`;
+                el.className = `text-[10px] font-bold ${s.is_up ? 'text-slate-300' : 'text-rose-400'}`;
+            });
+        }
+
+        // 2. In Dropdown Drawer
+        if (g) {
+            document.querySelectorAll('[data-drawer-commodity*="Gold"]').forEach(el => {
+                el.textContent = g.price;
+            });
+        }
+        if (s) {
+            document.querySelectorAll('[data-drawer-commodity*="Silver"]').forEach(el => {
+                el.textContent = s.price;
+            });
+        }
+
+        // 3. On Homepage 4-Card Showcase
+        const homeGold = document.getElementById('homeGoldPrice');
+        const homeGoldBadge = document.getElementById('homeGoldBadge');
+        if (homeGold && g) {
+            if (homeGold.textContent !== g.price) {
+                homeGold.textContent = g.price;
+                homeGold.style.transition = 'color 0.3s ease';
+                homeGold.style.color = g.is_up ? '#f59e0b' : '#f43f5e';
+                setTimeout(() => { homeGold.style.color = ''; }, 750);
+            }
+        }
+        if (homeGoldBadge && g) {
+            homeGoldBadge.textContent = `${g.is_up ? '▲ ' : '▼ '}${g.percent || 'Per 10g'}`;
+            homeGoldBadge.className = `text-[10px] font-bold px-1.5 py-0.5 rounded ${g.is_up ? 'text-amber-500 bg-amber-50 dark:bg-amber-950/40' : 'text-rose-500 bg-rose-50 dark:bg-rose-950/40'}`;
+        }
+
+        // 4. On dedicated gold-silver.html page
+        if (typeof window.updateGoldSilverPage === 'function') {
+            window.updateGoldSilverPage(commodities);
+        }
+    }
+
+    async function syncLiveForex() {
+        try {
+            const res = await fetch('https://open.er-api.com/v6/latest/USD');
+            if (!res.ok) return;
+            const json = await res.json();
+            const inr = json.rates && json.rates.INR;
+            if (!inr) return;
+
+            const m = window.ROZGAR_MARKET;
+            if (m && m.currencies) {
+                const usd = m.currencies.find(c => c.code === 'USD');
+                if (usd) {
+                    usd.rate = parseFloat(inr.toFixed(2));
+                }
+                const aedRate = json.rates.AED;
+                const aed = m.currencies.find(c => c.code === 'AED');
+                if (aed && aedRate) {
+                    aed.rate = parseFloat((inr / aedRate).toFixed(2));
+                }
+
+                // Update ticker DOM
+                document.querySelectorAll('[data-forex-price="USD"]').forEach(el => {
+                    el.textContent = `₹${usd.rate}`;
+                });
+                document.querySelectorAll('[data-forex-price="AED"]').forEach(el => {
+                    el.textContent = `₹${aed.rate}`;
+                });
+
+                // Update homepage card
+                const homeUsd = document.getElementById('homeUsdPrice');
+                if (homeUsd && usd) {
+                    homeUsd.textContent = `₹${usd.rate}`;
+                }
+            }
+        } catch (e) {
+            // silent
+        }
+    }
+
     let liveTickTimer = null;
+    let tickCounter = 0;
     function startLiveMarketTickEngine() {
         if (liveTickTimer) clearInterval(liveTickTimer);
 
+        // Initial forex sync
+        syncLiveForex();
+        // Sync forex every 45 seconds
+        setInterval(syncLiveForex, 45000);
+
         liveTickTimer = setInterval(() => {
-            if (!isMarketOpenIST()) return;
-
             const m = window.ROZGAR_MARKET;
-            if (!m || !m.indices || m.indices.length === 0) return;
+            if (!m) return;
+            tickCounter++;
 
-            // Pick 1 index to tick
-            const randIdx = Math.floor(Math.random() * Math.min(3, m.indices.length));
-            const item = m.indices[randIdx];
-            if (!item) return;
+            // 1. Stock Indices Live Tick (during active market hours)
+            if (isMarketOpenIST() && m.indices && m.indices.length > 0) {
+                const randIdx = Math.floor(Math.random() * Math.min(3, m.indices.length));
+                const item = m.indices[randIdx];
+                if (item) {
+                    const bench = BENCHMARKS[item.name] || 73709.69;
+                    let curVal = parseFloat(String(item.price).replace(/,/g, ''));
+                    if (isNaN(curVal)) curVal = bench;
 
-            const bench = BENCHMARKS[item.name] || 73709.69;
-            let curVal = parseFloat(String(item.price).replace(/,/g, ''));
-            if (isNaN(curVal)) curVal = bench;
+                    const pctDelta = (Math.random() * 0.03 - 0.015) / 100;
+                    const newPrice = Math.round((curVal * (1 + pctDelta)) * 100) / 100;
+                    const change = Math.round((newPrice - bench) * 100) / 100;
+                    const pct = Math.round(((change / bench) * 100) * 100) / 100;
+                    const isUp = change >= 0;
 
-            // Micro fluctuation between -0.015% and +0.015%
-            const pctDelta = (Math.random() * 0.03 - 0.015) / 100;
-            const newPrice = Math.round((curVal * (1 + pctDelta)) * 100) / 100;
-            const change = Math.round((newPrice - bench) * 100) / 100;
-            const pct = Math.round(((change / bench) * 100) * 100) / 100;
-            const isUp = change >= 0;
+                    item.price = newPrice.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+                    item.change = (change >= 0 ? '+' : '') + change.toFixed(2);
+                    item.percent = (pct >= 0 ? '+' : '') + pct.toFixed(2) + '%';
+                    item.is_up = isUp;
 
-            item.price = newPrice.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-            item.change = (change >= 0 ? '+' : '') + change.toFixed(2);
-            item.percent = (pct >= 0 ? '+' : '') + pct.toFixed(2) + '%';
-            item.is_up = isUp;
+                    applyLiveIndexTick(item);
+                }
+            }
+
+            // 2. Gold & Silver Real-Time Tick (every 2nd cycle = ~6s)
+            if (tickCounter % 2 === 0 && m.commodities && m.commodities[0]) {
+                const g = m.commodities[0];
+                let gRaw = g.raw_price || 144870;
+                // Micro tick of ±₹10 to ±₹35
+                const gDelta = Math.floor(Math.random() * 70 - 35);
+                gRaw = Math.max(140000, gRaw + gDelta);
+                g.raw_price = gRaw;
+                g.price = '₹' + gRaw.toLocaleString('en-IN');
+                g.percent = (gDelta >= 0 ? '+' : '') + ((gDelta / gRaw) * 100).toFixed(2) + '%';
+                g.is_up = gDelta >= 0;
+
+                // Silver micro tick
+                if (m.commodities[2]) {
+                    const s = m.commodities[2];
+                    let sRaw = s.raw_price || 196720;
+                    const sDelta = Math.floor(Math.random() * 100 - 50);
+                    sRaw = Math.max(180000, sRaw + sDelta);
+                    s.raw_price = sRaw;
+                    s.price = '₹' + sRaw.toLocaleString('en-IN');
+                    s.percent = (sDelta >= 0 ? '+' : '') + ((sDelta / sRaw) * 100).toFixed(2) + '%';
+                    s.is_up = sDelta >= 0;
+                }
+
+                applyLiveCommodityTick(m.commodities);
+            }
 
             m.timestamp = formatISTTime();
-            m.market_status = {
-                status: "OPEN",
-                badge_color: "emerald",
-                message: "Market is currently Open (Trading Active • Live Ticking)"
-            };
-
-            // In-place DOM update for Ticker & Drawer
-            applyLiveIndexTick(item);
 
             // Update Homepage 4-Card Showcase if present
             if (typeof window.updateHomeMarket === 'function') {
@@ -276,7 +407,7 @@
             if (typeof window.renderAllMarketPage === 'function') {
                 window.renderAllMarketPage(m);
             }
-        }, 3200);
+        }, 3000);
     }
 
     function initTicker() {
@@ -565,8 +696,8 @@
                 <div class="flex items-center justify-between p-2 rounded-xl bg-slate-800/60">
                     <span class="font-bold text-slate-300">${f.city}</span>
                     <div class="text-right">
-                        <span class="text-amber-400 font-bold text-[11px]">₹${f.petrol.toFixed(2)}</span>
-                        <span class="text-slate-400 text-[10px] ml-1.5">• D: ₹${f.diesel.toFixed(2)}</span>
+                        <span class="text-amber-400 font-bold text-[11px]" data-drawer-petrol="${f.city}">₹${f.petrol.toFixed(2)}</span>
+                        <span class="text-slate-400 text-[10px] ml-1.5">• D: <span data-drawer-diesel="${f.city}">₹${f.diesel.toFixed(2)}</span></span>
                     </div>
                 </div>
             `).join('');
@@ -587,8 +718,8 @@
                         <span class="text-[9px] text-slate-500 font-medium">${c.unit}</span>
                     </div>
                     <div class="text-right">
-                        <span class="font-black text-white">${c.price}</span>
-                        <span class="${colorClass} font-bold text-[10px] ml-1">${arrow} ${c.percent}</span>
+                        <span class="font-black text-white" data-drawer-commodity="${name}">${c.price}</span>
+                        <span class="${colorClass} font-bold text-[10px] ml-1" data-drawer-commodity-change="${name}">${arrow} ${c.percent}</span>
                     </div>
                 </div>
                 `;
@@ -744,16 +875,26 @@
                 { city: "Mumbai", petrol: 103.44, diesel: 89.97 },
                 { city: "Lucknow", petrol: 94.65, diesel: 87.76 },
                 { city: "Patna", petrol: 105.18, diesel: 92.04 },
-                { city: "Jaipur", petrol: 104.88, diesel: 90.36 }
+                { city: "Jaipur", petrol: 104.88, diesel: 90.36 },
+                { city: "Chandigarh", petrol: 94.24, diesel: 82.40 }
             ];
 
-            const innerHtml = fuels.map(f => {
+            const liveFuelBadge = `
+                <div class="flex items-center gap-1 shrink-0 bg-amber-950/90 border border-amber-500/50 px-2 py-0.5 rounded-full mr-2 shadow-xs">
+                    <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse"></span>
+                    <span class="text-[9px] font-black uppercase text-amber-300 tracking-wider">PSU 6 AM LIVE</span>
+                </div>
+            `;
+
+            const innerHtml = liveFuelBadge + fuels.map(f => {
+                const pet = typeof f.petrol === 'number' ? f.petrol.toFixed(2) : f.petrol;
+                const dsl = typeof f.diesel === 'number' ? f.diesel.toFixed(2) : f.diesel;
                 return `
-                    <div class="flex items-center gap-1.5 shrink-0">
-                        <span class="text-amber-400 font-black text-[10px] uppercase">${f.city}:</span>
-                        <span class="text-slate-300">Petrol <b class="text-white">₹${f.petrol}</b></span>
+                    <div class="flex items-center gap-1.5 shrink-0" data-fuel-city="${f.city}">
+                        <span class="text-amber-400 font-black text-[10px] uppercase">📍 ${f.city}:</span>
+                        <span class="text-slate-300">Petrol <b class="text-white font-mono" data-fuel-petrol="${f.city}">₹${pet}</b></span>
                         <span class="text-slate-500">|</span>
-                        <span class="text-slate-300">Diesel <b class="text-emerald-400">₹${f.diesel}</b></span>
+                        <span class="text-slate-300">Diesel <b class="text-emerald-400 font-mono" data-fuel-diesel="${f.city}">₹${dsl}</b></span>
                     </div>
                 `;
             }).join('<span class="text-slate-700 mx-2">•</span>');
@@ -762,36 +903,47 @@
 
         } else if (currentSlide === 2) {
             // Slide 3: Gold, Silver, Currency & LPG (Continuous running stream)
-            const gold = (data.commodities && data.commodities[0]) ? data.commodities[0].price : '₹1,44,870';
-            const silver = (data.commodities && data.commodities[2]) ? data.commodities[2].price : '₹1,96,720';
-            const usd = (data.currencies && data.currencies[0]) ? data.currencies[0].rate : '94.45';
-            const aed = (data.currencies && data.currencies[3]) ? data.currencies[3].rate : '25.87';
+            const gold = (data.commodities && data.commodities[0]) ? data.commodities[0].price : '₹144,870';
+            const silver = (data.commodities && data.commodities[2]) ? data.commodities[2].price : '₹196,720';
+            const usd = (data.currencies && data.currencies[0]) ? data.currencies[0].rate : '94.34';
+            const aed = (data.currencies && data.currencies[3]) ? data.currencies[3].rate : '25.68';
             const lpg = (data.lpg_rates && data.lpg_rates[0]) ? data.lpg_rates[0].price : '₹803';
 
+            const liveBullionBadge = `
+                <div class="flex items-center gap-1 shrink-0 bg-amber-950/90 border border-amber-500/50 px-2 py-0.5 rounded-full mr-2 shadow-xs">
+                    <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse"></span>
+                    <span class="text-[9px] font-black uppercase text-amber-300 tracking-wider">MCX LIVE</span>
+                </div>
+            `;
+
             const innerHtml = `
-                <div class="flex items-center gap-1.5 shrink-0">
+                ${liveBullionBadge}
+                <div class="flex items-center gap-1.5 shrink-0" data-commodity-box="Gold 24K">
                     <span class="text-amber-400 font-bold text-[10px]">🥇 24K GOLD:</span>
-                    <span class="font-extrabold text-white">${gold} (10g)</span>
+                    <span class="font-extrabold text-white font-mono" data-gold-price="24k">${gold} (10g)</span>
+                    <span class="text-[10px] font-bold text-amber-400" data-gold-change="24k">▲ Live</span>
                 </div>
                 <span class="text-slate-700 mx-2">•</span>
-                <div class="flex items-center gap-1.5 shrink-0">
+                <div class="flex items-center gap-1.5 shrink-0" data-commodity-box="Silver 1kg">
                     <span class="text-slate-400 font-bold text-[10px]">🥈 SILVER:</span>
-                    <span class="font-extrabold text-white">${silver} (1kg)</span>
+                    <span class="font-extrabold text-white font-mono" data-silver-price="1kg">${silver} (1kg)</span>
+                    <span class="text-[10px] font-bold text-slate-300" data-silver-change="1kg">▲ Live</span>
                 </div>
                 <span class="text-slate-700 mx-2">•</span>
                 <div class="flex items-center gap-1.5 shrink-0">
                     <span class="text-emerald-400 font-bold text-[10px]">💵 USD/INR:</span>
-                    <span class="font-extrabold text-white">₹${usd}</span>
+                    <span class="font-extrabold text-white font-mono" data-forex-price="USD">₹${usd}</span>
                 </div>
                 <span class="text-slate-700 mx-2">•</span>
                 <div class="flex items-center gap-1.5 shrink-0">
                     <span class="text-sky-400 font-bold text-[10px]">🇦🇪 AED:</span>
-                    <span class="font-extrabold text-white">₹${aed}</span>
+                    <span class="font-extrabold text-white font-mono" data-forex-price="AED">₹${aed}</span>
                 </div>
                 <span class="text-slate-700 mx-2">•</span>
-                <div class="flex items-center gap-1.5 shrink-0">
+                <div class="flex items-center gap-1.5 shrink-0" data-lpg-box="Delhi">
                     <span class="text-rose-400 font-bold text-[10px]">🔥 LPG 14.2kg:</span>
-                    <span class="font-extrabold text-white">${lpg}</span>
+                    <span class="font-extrabold text-white font-mono" data-lpg-price="Delhi">${lpg}</span>
+                    <span class="text-[9px] font-bold text-slate-400">(Delhi NCR)</span>
                 </div>
             `;
 

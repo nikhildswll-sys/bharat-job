@@ -51,8 +51,8 @@
 <body class="bg-[#f8fafc] dark:bg-[#0b1120] text-slate-900 dark:text-slate-100 antialiased min-h-screen flex flex-col selection:bg-amber-500 selection:text-white">
 
     <!-- Include 3-Slide Top Bar -->
-    <script src="market_data.js" defer></script>
-    <script src="assets/market-ticker.js" defer></script>
+    <script src="market_data.js?v=20261022_9" defer></script>
+    <script src="assets/market-ticker.js?v=20261022_9" defer></script>
 
     <!-- Top Navigation Header -->
     <header class="bg-white dark:bg-[#0f172a] border-b border-slate-200 dark:border-slate-800 sticky top-0 z-40 w-full transition-colors shadow-xs">
@@ -382,6 +382,19 @@
                 if (input) input.addEventListener('input', updateCalculator);
             });
             updateCalculator();
+
+            // Auto-sync fuel rates snapshot every 45s
+            setInterval(async () => {
+                try {
+                    const r = await fetch('market_data.json?v=' + Date.now());
+                    if (r.ok) {
+                        const fresh = await r.json();
+                        if (fresh.fuel_rates && fresh.fuel_rates.length > 5) {
+                            renderCards(fresh.fuel_rates);
+                        }
+                    }
+                } catch(e) {}
+            }, 45000);
         });
     </script>
 </body>
