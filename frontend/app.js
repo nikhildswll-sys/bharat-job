@@ -87,19 +87,30 @@
     }
 
     function loadFullDataset() {
-        const script = document.createElement('script');
-        script.src = 'data.js?v=' + Date.now();
-        script.async = true;
-        script.onload = function () {
+        function onDatasetLoaded() {
             if (window.BHARAT_JOBS && Array.isArray(window.BHARAT_JOBS)) {
                 allJobs = window.BHARAT_JOBS;
                 syncTotalJobCounts();
-                initExplorer();
+                if (currentSearchTerm) {
+                    filterExplorerData();
+                } else {
+                    initExplorer();
+                }
                 if (!hasStartedApp) {
                     startApp();
                 }
             }
-        };
+        }
+
+        if (window.BHARAT_JOBS && Array.isArray(window.BHARAT_JOBS) && window.BHARAT_JOBS.length > 500) {
+            onDatasetLoaded();
+            return;
+        }
+
+        const script = document.createElement('script');
+        script.src = 'data.js?v=20261022_9';
+        script.async = true;
+        script.onload = onDatasetLoaded;
         document.body.appendChild(script);
     }
 
@@ -585,8 +596,59 @@
         bindExplorerSearch();
     }
 
+    function smartMatchJob(job, rawQuery) {
+        if (!rawQuery) return { match: true, score: 0 };
+        const q = rawQuery.toLowerCase().trim();
+        if (!q) return { match: true, score: 0 };
+
+        const title = (job.title || '').toLowerCase();
+        const org = (job.org || '').toLowerCase();
+        const slug = (job.slug || job.id || '').toLowerCase().replace(/[-_]/g, ' ');
+        const cat = (job.category_id || job.cat || '').toLowerCase();
+        const shortInfo = (job.short_info || '').toLowerCase();
+        const fullCorpus = title + ' ' + org + ' ' + slug + ' ' + cat + ' ' + shortInfo;
+
+        // Split query into tokens
+        const rawTokens = q.split(/[\s,\-_/]+/).filter(Boolean);
+        if (rawTokens.length === 0) return { match: true, score: 0 };
+
+        // Filter meta words if meaningful tokens exist
+        const metaWords = new Set(['sarkari', 'sarkariresult', 'rozgar', 'rozgarone', 'online', 'portal']);
+        let tokens = rawTokens.filter(t => !metaWords.has(t));
+        if (tokens.length === 0) tokens = rawTokens;
+
+        // Check if all tokens match anywhere in corpus
+        const allFound = tokens.every(t => fullCorpus.includes(t));
+        if (!allFound) {
+            return { match: false, score: 0 };
+        }
+
+        // Calculate relevance score
+        let score = 0;
+        if (title.includes(q)) {
+            score += 250;
+        } else if (fullCorpus.includes(q)) {
+            score += 120;
+        }
+
+        tokens.forEach(t => {
+            if (title.includes(t)) score += 35;
+            if (org.includes(t)) score += 20;
+            if (slug.includes(t)) score += 15;
+        });
+
+        // Boost 2026/latest recruitments
+        if (title.includes('2026') || slug.includes('2026')) {
+            score += 20;
+        }
+
+        return { match: true, score };
+    }
+
     function filterExplorerData() {
-        explorerFilteredJobs = allJobs.filter(j => {
+        const scoredJobs = [];
+
+        (allJobs || []).forEach(j => {
             const c = (j.category_id || j.cat || '').toLowerCase();
             const title = (j.title || '').toLowerCase();
             const org = (j.org || '').toLowerCase();
@@ -596,95 +658,100 @@
             if (currentCategory !== 'all') {
                 if (currentCategory === 'admission' || currentCategory === 'admissions') {
                     if (!(c === 'admission' || c === 'school_board' || title.includes('admission') || title.includes('entrance') || title.includes('neet') || title.includes('cuet') || title.includes('cet') || title.includes('jee'))) {
-                        return false;
+                        return;
                     }
                 } else if (currentCategory === 'state_psc' || currentCategory === 'psc') {
                     const pscKeywords = ['psc', 'bpsc', 'uppsc', 'mppsc', 'rpsc', 'ukpsc', 'jpsc', 'hpsc', 'gpsc', 'wbpsc', 'appsc', 'tspsc', 'kpsc', 'state'];
                     if (!pscKeywords.some(w => title.includes(w) || org.includes(w))) {
-                        return false;
+                        return;
                     }
                 } else if (currentCategory === 'answer_keys' || currentCategory === 'answer_key') {
                     if (!(c === 'answer_keys' || title.includes('answer key') || title.includes('response sheet') || title.includes('objection'))) {
-                        return false;
+                        return;
                     }
                 } else if (currentCategory === 'syllabus') {
                     if (!(c === 'syllabus' || title.includes('syllabus') || title.includes('exam pattern'))) {
-                        return false;
+                        return;
                     }
                 } else if (currentCategory === 'teaching') {
                     const teachKeywords = ['teach', 'tet', 'ctet', 'uptet', 'stet', 'pgt', 'tgt', 'prt', 'professor', 'kvs', 'nvs', 'faculty'];
                     if (!teachKeywords.some(w => title.includes(w) || org.includes(w))) {
-                        return false;
+                        return;
                     }
                 } else if (currentCategory === 'police') {
                     const policeKeywords = ['police', 'constable', 'sub inspector', 'daroga', 'cisf', 'crpf', 'bsf', 'itbp', 'ssb'];
                     if (!(c.includes('police') || policeKeywords.some(w => title.includes(w) || org.includes(w)))) {
-                        return false;
+                        return;
                     }
                 } else if (currentCategory === 'banking') {
                     const bankKeywords = ['bank', 'ibps', 'sbi', 'pnb', 'rbi', 'nabard', 'sebi', 'baroda'];
                     if (!(c === 'banking' || c === 'banking_ibps' || bankKeywords.some(w => title.includes(w) || org.includes(w)))) {
-                        return false;
+                        return;
                     }
                 } else if (currentCategory === 'railways') {
                     const rlyKeywords = ['railway', 'rrb', 'rrc', 'ntpc', 'alp'];
                     if (!(c === 'railways' || rlyKeywords.some(w => title.includes(w) || org.includes(w)))) {
-                        return false;
+                        return;
                     }
                 } else if (currentCategory === 'defence') {
                     const defKeywords = ['defence', 'army', 'navy', 'airforce', 'agniveer', 'nda', 'cds', 'afcat', 'coast guard', 'paramilitary'];
                     if (!(['defence', 'army', 'navy', 'airforce', 'coast_guard', 'paramilitary'].includes(c) || defKeywords.some(w => title.includes(w) || org.includes(w)))) {
-                        return false;
+                        return;
                     }
                 } else if (currentCategory === 'ssc') {
                     if (!(c === 'ssc' || title.includes('ssc') || title.includes('cgl') || title.includes('chsl') || title.includes('mts'))) {
-                        return false;
+                        return;
                     }
                 } else if (currentCategory === 'upsc') {
                     if (!(c === 'upsc' || title.includes('upsc') || title.includes('civil service') || title.includes('ias') || title.includes('ips'))) {
-                        return false;
+                        return;
                     }
                 } else if (currentCategory === 'admit_cards') {
-                    // Strictly exclude any results
                     if (status.includes('result') || title.includes('result') || title.includes('final result')) {
-                        return false;
+                        return;
                     }
                     if (!(c === 'admit_cards' || status.includes('admit') || title.includes('admit card') || title.includes('hall ticket') || title.includes('call letter'))) {
-                        return false;
+                        return;
                     }
                 } else if (currentCategory === 'results') {
-                    // Strictly results
                     if (status.includes('application open') && !title.includes('result') && !title.includes('marks') && !title.includes('scorecard') && !title.includes('merit list')) {
-                        return false;
+                        return;
                     }
                     if (!(c === 'results' || status.includes('result') || title.includes('result') || title.includes('marks') || title.includes('scorecard') || title.includes('merit list') || title.includes('cut off'))) {
-                        return false;
+                        return;
                     }
                 } else if (currentCategory === 'latest_jobs') {
-                    // True active job recruitment
                     const isResult = status.includes('result') || title.includes('result');
                     const isAdmit = status.includes('admit') || title.includes('admit card') || title.includes('hall ticket');
                     const isAns = status.includes('answer key') || title.includes('answer key');
                     if (isResult || isAdmit || isAns) {
-                        return false;
+                        return;
                     }
                     if (!(status.includes('application open') || c === 'latest_jobs' || ['ssc', 'upsc', 'banking', 'railways', 'defence', 'police', 'teaching'].includes(c))) {
-                        return false;
+                        return;
                     }
                 } else if (c !== currentCategory.toLowerCase()) {
-                    return false;
+                    return;
                 }
             }
 
-            // Search term check
+            // Smart Search Check & Scoring
             if (currentSearchTerm) {
-                if (!title.includes(currentSearchTerm) && !org.includes(currentSearchTerm) && !c.includes(currentSearchTerm)) {
-                    return false;
+                const matchResult = smartMatchJob(j, currentSearchTerm);
+                if (!matchResult.match) {
+                    return;
                 }
+                scoredJobs.push({ job: j, score: matchResult.score });
+            } else {
+                scoredJobs.push({ job: j, score: 0 });
             }
-
-            return true;
         });
+
+        // Sort by score if searching, else keep natural order
+        if (currentSearchTerm) {
+            scoredJobs.sort((a, b) => b.score - a.score);
+        }
+        explorerFilteredJobs = scoredJobs.map(item => item.job);
 
         currentExplorerPage = 1;
         updateExplorerView();
@@ -857,9 +924,29 @@
 
     window.triggerSearch = function () {
         const input = document.getElementById('mainSearchInput');
+        const dropdown = document.getElementById('searchSuggestionsDropdown');
+        if (dropdown) dropdown.classList.add('hidden');
         if (!input) return;
         const q = input.value.toLowerCase().trim();
         currentSearchTerm = q;
+
+        // When searching from top hero search bar, reset category to 'all'
+        // so the search is NOT constrained by prior category tabs!
+        currentCategory = 'all';
+        document.querySelectorAll('.exp-cat-btn').forEach(b => {
+            const bCat = (b.getAttribute('data-cat') || '').toLowerCase();
+            const isActive = bCat === 'all';
+            b.classList.toggle('active', isActive);
+            b.classList.toggle('bg-blue-600', isActive);
+            b.classList.toggle('text-white', isActive);
+            if (!isActive) {
+                b.classList.add('bg-white', 'text-neutral-700', 'border', 'border-neutral-200');
+                b.classList.remove('bg-blue-600', 'text-white');
+            } else {
+                b.classList.remove('bg-white', 'text-neutral-700', 'border', 'border-neutral-200');
+                b.classList.add('bg-blue-600', 'text-white');
+            }
+        });
 
         const expInput = document.getElementById('explorerSearchInput');
         if (expInput) expInput.value = q;
@@ -1018,13 +1105,16 @@
                 return;
             }
 
-            // Search in allJobs (title, org, category)
-            const matches = (allJobs || []).filter(j => {
-                const t = (j.title || '').toLowerCase();
-                const o = (j.org || '').toLowerCase();
-                const c = (j.category_id || j.cat || '').toLowerCase();
-                return t.includes(query) || o.includes(query) || c.includes(query);
-            }).slice(0, 6);
+            // Smart multi-token search in allJobs
+            const scored = [];
+            (allJobs || []).forEach(j => {
+                const res = smartMatchJob(j, query);
+                if (res.match) {
+                    scored.push({ job: j, score: res.score });
+                }
+            });
+            scored.sort((a, b) => b.score - a.score);
+            const matches = scored.slice(0, 6).map(s => s.job);
 
             if (matches.length === 0) {
                 dropdown.innerHTML = `
