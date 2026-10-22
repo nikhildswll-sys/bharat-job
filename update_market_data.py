@@ -70,10 +70,10 @@ def main():
 
     # 1. INDICES
     raw_indices = [
-        ("BSE SENSEX", "%5EBSESN", "73,709.69", -143.21, -0.19),
-        ("NIFTY 50", "%5ENSEI", "22,811.35", -77.60, -0.34),
-        ("BANK NIFTY", "%5ENSEBANK", "54,976.90", -511.20, -0.92),
-        ("NIFTY IT", "%5ECNXIT", "38,420.50", 412.30, 1.08),
+        ("BSE SENSEX", "%5EBSESN", "73,263.84", -445.85, -0.60),
+        ("NIFTY 50", "%5ENSEI", "22,646.70", -164.65, -0.72),
+        ("BANK NIFTY", "%5ENSEBANK", "54,653.95", -322.95, -0.59),
+        ("NIFTY IT", "%5ECNXIT", "32,462.30", 39.80, 0.12),
         ("BSE MIDCAP", "%5EBSE-MC", "42,150.80", -95.40, -0.23)
     ]
     indices = []
@@ -196,6 +196,10 @@ def main():
  */
 
 window.ROZGAR_MARKET = {json.dumps(payload, indent=4, ensure_ascii=False)};
+
+if (typeof window !== 'undefined' && typeof window.updateHomeMarket === 'function') {{
+    window.updateHomeMarket(window.ROZGAR_MARKET);
+}}
 
 if (typeof module !== 'undefined' && module.exports) {{
     module.exports = window.ROZGAR_MARKET;

@@ -550,10 +550,10 @@ function initTicker() {
     function getMarketData() {
         return window.ROZGAR_MARKET || {
             indices: [
-                { name: "BSE SENSEX", price: "73,709.69", change: "-143.21", percent: "-0.19%", is_up: false },
-                { name: "NIFTY 50", price: "22,811.35", change: "-77.60", percent: "-0.34%", is_up: false },
-                { name: "BANK NIFTY", price: "54,976.90", change: "-511.20", percent: "-0.92%", is_up: false },
-                { name: "NIFTY IT", price: "32,422.50", change: "+906.20", percent: "+2.88%", is_up: true }
+                { name: "BSE SENSEX", price: "73,263.84", change: "-445.85", percent: "-0.60%", is_up: false },
+                { name: "NIFTY 50", price: "22,646.70", change: "-164.65", percent: "-0.72%", is_up: false },
+                { name: "BANK NIFTY", price: "54,653.95", change: "-322.95", percent: "-0.59%", is_up: false },
+                { name: "NIFTY IT", price: "32,462.30", change: "+39.80", percent: "+0.12%", is_up: true }
             ],
             fuel_rates: [
                 { city: "Delhi", petrol: 94.72, diesel: 87.62 },
@@ -695,6 +695,9 @@ function initTicker() {
         s.onload = function() {
             renderSlideContent();
             renderDrawerContent();
+            if (window.ROZGAR_MARKET && typeof window.updateHomeMarket === 'function') {
+                window.updateHomeMarket(window.ROZGAR_MARKET);
+            }
             document.body.removeChild(s);
         };
         document.body.appendChild(s);
