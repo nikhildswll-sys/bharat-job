@@ -53,28 +53,37 @@
     }
 
     function syncTotalJobCounts() {
-        const total = allJobs && allJobs.length > 0 ? allJobs.length : 4379;
+        const isFull = allJobs && allJobs.length > 500;
+        const total = isFull ? allJobs.length : 4379;
         const formatted = total.toLocaleString('en-IN');
         document.querySelectorAll('[data-total]').forEach(el => {
             el.textContent = formatted;
         });
 
-        const activeJobsCount = allJobs.filter(j => (j.status || '').toLowerCase().includes('application open')).length;
-        const resultsCount = allJobs.filter(j => (j.status || '').toLowerCase().includes('result')).length;
-        const admitCount = allJobs.filter(j => (j.status || '').toLowerCase().includes('admit')).length;
-        const closingCount = allJobs.filter(j => j.is_closing || (j.status || '').toLowerCase().includes('closing')).length;
+        const activeJobsCount = isFull 
+            ? allJobs.filter(j => (j.status || '').toLowerCase().includes('application open')).length 
+            : 1535;
+        const admitCount = isFull 
+            ? allJobs.filter(j => (j.status || '').toLowerCase().includes('admit')).length 
+            : 584;
+        const resultsCount = isFull 
+            ? allJobs.filter(j => (j.status || '').toLowerCase().includes('result')).length 
+            : 1931;
+        const closingCount = isFull 
+            ? allJobs.filter(j => j.is_closing || (j.status || '').toLowerCase().includes('closing')).length 
+            : 38;
 
         const heroMetric = document.getElementById('heroTotalJobsMetric');
-        if (heroMetric) heroMetric.textContent = (activeJobsCount || 1535).toLocaleString('en-IN') + '+';
+        if (heroMetric) heroMetric.textContent = activeJobsCount.toLocaleString('en-IN') + '+';
 
         const admitMetric = document.getElementById('heroAdmitCardsMetric');
-        if (admitMetric) admitMetric.textContent = (admitCount || 584).toLocaleString('en-IN') + '+';
+        if (admitMetric) admitMetric.textContent = admitCount.toLocaleString('en-IN') + '+';
 
         const resultMetric = document.getElementById('heroResultsMetric');
-        if (resultMetric) resultMetric.textContent = (resultsCount || 1931).toLocaleString('en-IN') + '+';
+        if (resultMetric) resultMetric.textContent = resultsCount.toLocaleString('en-IN') + '+';
 
         const closingMetric = document.getElementById('heroClosingSoonMetric');
-        if (closingMetric) closingMetric.textContent = (closingCount || 38).toLocaleString('en-IN') + '+';
+        if (closingMetric) closingMetric.textContent = closingCount.toLocaleString('en-IN') + '+';
     }
 
     function loadFullDataset() {
@@ -429,31 +438,21 @@
 
     function initNewspaper() {
         const candidateNews = window.BHARAT_NEWS || window.BHARAT_NEWS_DATA;
-        if (candidateNews && candidateNews.categories) {
+        if (candidateNews && candidateNews.categories && candidateNews.categories.top_news && candidateNews.categories.top_news.length > 0) {
             newsData = candidateNews;
             renderNewspaper(currentNewsCategory);
         } else {
-            setTimeout(() => {
-                const retryNews = window.BHARAT_NEWS || window.BHARAT_NEWS_DATA;
-                if (retryNews && retryNews.categories) {
-                    newsData = retryNews;
-                    renderNewspaper(currentNewsCategory);
-                } else {
-                    fetch('news.json?v=' + Date.now())
-                        .then(r => r.json())
-                        .then(data => {
-                            newsData = data;
-                            renderNewspaper(currentNewsCategory);
-                        })
-                        .catch(err => {
-                            console.error('News fetch error:', err);
-                            const container = document.getElementById('newspaperListContainer');
-                            if (container && (!container.innerHTML || container.innerHTML.includes('Loading'))) {
-                                container.innerHTML = '<div class="py-6 text-center text-xs text-neutral-400">News updates loading. Please refresh or check connection.</div>';
-                            }
-                        });
-                }
-            }, 80);
+            fetch('news.json?v=' + Date.now())
+                .then(r => r.json())
+                .then(data => {
+                    if (data && data.categories && data.categories.top_news && data.categories.top_news.length > 0) {
+                        newsData = data;
+                        renderNewspaper(currentNewsCategory);
+                    }
+                })
+                .catch(err => {
+                    console.error('News fetch error:', err);
+                });
         }
     }
 
