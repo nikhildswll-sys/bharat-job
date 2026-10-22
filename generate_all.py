@@ -12,16 +12,19 @@ import os
 import json
 import re
 
-DATA_DIR = "data"
-FRONTEND_DIR = "frontend"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_DIR = os.path.join(BASE_DIR, "data")
+FRONTEND_DIR = os.path.join(BASE_DIR, "frontend")
 POSTS_DIR = os.path.join(FRONTEND_DIR, "posts")
 
 os.makedirs(POSTS_DIR, exist_ok=True)
 
-with open(os.path.join(DATA_DIR, "master_index.json"), "r", encoding="utf-8") as f:
-    master = json.load(f)
-
-print(f"Loaded {len(master)} posts from master_index.")
+try:
+    with open(os.path.join(DATA_DIR, "master_index.json"), "r", encoding="utf-8") as f:
+        master = json.load(f)
+    print(f"Loaded {len(master)} posts from master_index.")
+except Exception:
+    master = []
 
 def clean_text(s):
     if not s: return ""
