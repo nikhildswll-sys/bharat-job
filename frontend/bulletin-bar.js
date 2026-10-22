@@ -279,4 +279,118 @@
     window.addEventListener('load', function() {
         setTimeout(createOrUpdateBar, 800);
     });
+
+    // ========================================================
+    // VIRAL TRAFFIC, WHATSAPP SHARING & GOOGLE SCHEMA ENGINE
+    // ========================================================
+    function initViralTrafficEngine() {
+        const isPost = window.location.pathname.includes('/posts/');
+        const pageTitle = document.title || 'Govt Job Notification 2026';
+        const pageUrl = window.location.href;
+
+        // 1. In Post Pages: Inject WhatsApp & Telegram share buttons in Action Bar
+        if (isPost) {
+            const actionBars = document.querySelectorAll('.flex.flex-wrap.items-center.gap-3');
+            if (actionBars.length > 0) {
+                const targetBar = actionBars[0];
+                if (!targetBar.querySelector('.rozgar-wa-btn')) {
+                    const waText = encodeURIComponent(`🚨 *${pageTitle.split('|')[0].trim()}*\n✅ Check Full Notification, Dates & Direct Apply Online Link:\n👉 ${pageUrl}\n\n📢 *Shared via RozgarOne* (Bharat Fastest Govt Job Portal)`);
+                    const waBtn = document.createElement('a');
+                    waBtn.className = 'rozgar-wa-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-[#25D366] hover:bg-[#20ba59] shadow-sm transition-all hover:scale-[1.02]';
+                    waBtn.href = `https://api.whatsapp.com/send?text=${waText}`;
+                    waBtn.target = '_blank';
+                    waBtn.rel = 'noopener noreferrer';
+                    waBtn.innerHTML = `
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
+                        <span>Share on WhatsApp</span>
+                    `;
+
+                    const tgBtn = document.createElement('a');
+                    tgBtn.className = 'rozgar-tg-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-[#0088cc] hover:bg-[#0077b5] shadow-sm transition-all hover:scale-[1.02]';
+                    tgBtn.href = 'https://t.me/rozgarone';
+                    tgBtn.target = '_blank';
+                    tgBtn.rel = 'noopener noreferrer';
+                    tgBtn.innerHTML = `
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.75-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .37z"/></svg>
+                        <span>Join Telegram</span>
+                    `;
+
+                    targetBar.appendChild(waBtn);
+                    targetBar.appendChild(tgBtn);
+                }
+            }
+
+            // 2. Google for Jobs Schema.org JSON-LD Auto-Injector
+            if (!document.getElementById('schema-job-posting')) {
+                try {
+                    const h1 = document.querySelector('h1');
+                    const orgEl = document.querySelector('.text-neutral-600.font-semibold');
+                    const jobTitle = h1 ? h1.textContent.trim() : pageTitle;
+                    const hiringOrg = orgEl ? orgEl.textContent.trim() : 'Government of India';
+
+                    const schemaScript = document.createElement('script');
+                    schemaScript.id = 'schema-job-posting';
+                    schemaScript.type = 'application/ld+json';
+                    schemaScript.textContent = JSON.stringify({
+                        "@context": "https://schema.org/",
+                        "@type": "JobPosting",
+                        "title": jobTitle,
+                        "description": jobTitle + " — Official Sarkari Result & Recruitment Notification. Apply online, eligibility, admit card, syllabus, and results.",
+                        "identifier": {
+                            "@type": "PropertyValue",
+                            "name": hiringOrg,
+                            "value": window.location.pathname
+                        },
+                        "datePosted": new Date().toISOString().split('T')[0],
+                        "validThrough": "2026-12-31",
+                        "employmentType": "FULL_TIME",
+                        "hiringOrganization": {
+                            "@type": "Organization",
+                            "name": hiringOrg,
+                            "sameAs": "https://rozgarone.web.app"
+                        },
+                        "jobLocation": {
+                            "@type": "Place",
+                            "address": {
+                                "@type": "PostalAddress",
+                                "addressCountry": "IN"
+                            }
+                        }
+                    });
+                    document.head.appendChild(schemaScript);
+                } catch(e) {}
+            }
+        }
+
+        // 3. Mobile Floating Viral Action Bar (Universal for all pages)
+        if (!document.getElementById('mobileFloatingViralBar')) {
+            const floatBar = document.createElement('div');
+            floatBar.id = 'mobileFloatingViralBar';
+            floatBar.className = 'fixed bottom-0 left-0 right-0 z-50 p-2 sm:hidden bg-slate-900/95 backdrop-blur-md border-t border-slate-700/80 flex items-center justify-between gap-2 shadow-2xl';
+            
+            const waShareText = encodeURIComponent(`🔥 *RozgarOne — Bharat Ka Fastest Govt Job Portal*\n✅ Latest Jobs, Admit Card, Answer Key, Share Market & Fuel Rates!\n👉 Visit: ${window.location.href}`);
+
+            floatBar.innerHTML = `
+                <a href="https://api.whatsapp.com/send?text=${waShareText}" target="_blank" rel="noopener noreferrer" class="flex-1 flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl bg-[#25D366] text-white font-extrabold text-xs shadow-xs active:scale-95 transition-transform">
+                    <svg class="w-4 h-4 fill-white" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
+                    <span>WhatsApp Share</span>
+                </a>
+                <a href="https://t.me/rozgarone" target="_blank" rel="noopener noreferrer" class="flex-1 flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl bg-[#0088cc] text-white font-extrabold text-xs shadow-xs active:scale-95 transition-transform">
+                    <svg class="w-4 h-4 fill-white" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.75-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .37z"/></svg>
+                    <span>Join Telegram</span>
+                </a>
+            `;
+            document.body.appendChild(floatBar);
+            document.body.style.paddingBottom = '58px';
+        }
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initViralTrafficEngine);
+    } else {
+        initViralTrafficEngine();
+    }
+    window.addEventListener('load', function() {
+        setTimeout(initViralTrafficEngine, 500);
+    });
 })();
