@@ -24,8 +24,8 @@
     function isDarkPreferred() {
         const stored = getStoredTheme();
         if (stored === 'dark') return true;
-        if (stored === 'light') return false;
-        return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        // Default is ALWAYS clean white / light theme when opening website
+        return false;
     }
 
     // 3. Apply theme to <html>
@@ -136,10 +136,12 @@
     };
 
     // 6. Listen for system preference changes (if user hasn't explicitly set a preference)
+    // System listener disabled: Default stays white unless user explicitly clicks toggle
     if (window.matchMedia) {
         window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function (e) {
-            if (!getStoredTheme()) {
-                applyTheme(e.matches);
+            // Respect default white theme unless user manually toggled
+            if (getStoredTheme() === 'dark') {
+                applyTheme(true);
             }
         });
     }
