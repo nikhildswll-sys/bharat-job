@@ -167,7 +167,7 @@ function initTicker() {
         // Create main container
         const container = document.createElement('div');
         container.id = 'rozgarTopSliderBar';
-        container.className = 'w-full bg-[#070b14] text-slate-200 border-b border-slate-800 text-[11px] font-semibold select-none z-50 transition-colors shadow-sm sticky top-0';
+        container.className = 'w-full bg-[#070b14] text-slate-200 border-b border-slate-800 text-[11px] font-semibold select-none z-30 transition-colors shadow-sm relative';
 
         container.innerHTML = `
             <!-- Top Compact Ticker Row -->
@@ -459,7 +459,8 @@ function initTicker() {
         if (!panel) return;
 
         renderDrawerContent();
-        panel.style.maxHeight = '800px';
+        panel.style.maxHeight = '85vh';
+        panel.style.overflowY = 'auto';
         if (btnText) btnText.textContent = 'Hide Details';
         if (btnArrow) btnArrow.textContent = '▲';
         isDrawerOpen = true;

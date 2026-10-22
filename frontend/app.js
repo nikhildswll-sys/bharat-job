@@ -214,7 +214,7 @@
                         <div class="flex flex-wrap items-center gap-1.5 mt-1.5 text-[10px] font-semibold text-neutral-600">
                             <span class="text-neutral-700 bg-neutral-100 px-2 py-0.5 rounded-md">${pay}</span>
                             <span class="bg-neutral-100 px-2 py-0.5 rounded-md text-neutral-600">${qual}</span>
-                            <span class="text-neutral-400 font-mono text-[10px]">
+                            <span class="text-rose-600 font-bold bg-rose-50 px-2 py-0.5 rounded-md font-mono text-[10px]">
                                 ${dateStr}
                             </span>
                         </div>
