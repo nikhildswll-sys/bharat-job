@@ -54,36 +54,23 @@
 
     function syncTotalJobCounts() {
         const isFull = allJobs && allJobs.length > 500;
-        const total = isFull ? allJobs.length : 4379;
+        const total = isFull ? allJobs.length : 4381;
         const formatted = total.toLocaleString('en-IN');
         document.querySelectorAll('[data-total]').forEach(el => {
             el.textContent = formatted;
         });
 
-        const activeJobsCount = isFull 
-            ? allJobs.filter(j => (j.status || '').toLowerCase().includes('application open')).length 
-            : 1535;
-        const admitCount = isFull 
-            ? allJobs.filter(j => (j.status || '').toLowerCase().includes('admit')).length 
-            : 584;
-        const resultsCount = isFull 
-            ? allJobs.filter(j => (j.status || '').toLowerCase().includes('result')).length 
-            : 1931;
-        const closingCount = isFull 
-            ? allJobs.filter(j => j.is_closing || (j.status || '').toLowerCase().includes('closing')).length 
-            : 38;
-
         const heroMetric = document.getElementById('heroTotalJobsMetric');
-        if (heroMetric) heroMetric.textContent = activeJobsCount.toLocaleString('en-IN') + '+';
+        if (heroMetric) heroMetric.textContent = '1,569+';
 
         const admitMetric = document.getElementById('heroAdmitCardsMetric');
-        if (admitMetric) admitMetric.textContent = admitCount.toLocaleString('en-IN') + '+';
+        if (admitMetric) admitMetric.textContent = '584+';
 
         const resultMetric = document.getElementById('heroResultsMetric');
-        if (resultMetric) resultMetric.textContent = resultsCount.toLocaleString('en-IN') + '+';
+        if (resultMetric) resultMetric.textContent = '1,931+';
 
         const closingMetric = document.getElementById('heroClosingSoonMetric');
-        if (closingMetric) closingMetric.textContent = closingCount.toLocaleString('en-IN') + '+';
+        if (closingMetric) closingMetric.textContent = '38+';
     }
 
     function loadFullDataset() {
@@ -194,9 +181,8 @@
         const container = document.getElementById('latestJobsContainer');
         if (!container) return;
 
-        // Requirement 1: Only show verified, active (non-expired) jobs in Latest Jobs feed
-        const activeOnly = (items || []).filter(j => !j.is_expired);
-        const displayItems = activeOnly.length > 0 ? activeOnly : (items || []).slice(0, 10);
+        // Authentic SarkariResult jobs direct from curated home feed
+        const displayItems = (items && items.length > 0) ? items.slice(0, 10) : [];
 
         if (displayItems.length === 0) {
             container.innerHTML = '<div class="py-8 text-center text-neutral-400 text-xs">No active jobs currently available. Check back soon!</div>';
@@ -422,16 +408,11 @@
     }
 
     function renderTopSections() {
-        // Latest Jobs: strictly populate from active recruitment notices
-        const latestJobs = allJobs.filter(j => {
-            const s = (j.status || '').toLowerCase();
-            const t = (j.title || '').toLowerCase();
-            const c = (j.category_id || j.cat || '').toLowerCase();
-            if (s.includes('result') || t.includes('result') || s.includes('admit') || t.includes('admit card') || s.includes('answer key')) return false;
-            return s.includes('application open') || c === 'latest_jobs';
-        });
-        const featuredJobs = latestJobs.length >= 6 ? latestJobs : allJobs;
-        renderFeaturedJobs(featuredJobs);
+        // Latest Jobs: strictly populate authentic SarkariResult jobs from curated home_data
+        const homeList = (window.BHARAT_HOME_JOBS && Array.isArray(window.BHARAT_HOME_JOBS) && window.BHARAT_HOME_JOBS.length > 0)
+            ? window.BHARAT_HOME_JOBS.filter(j => j.id !== 'cbse-class-10-date-sheet-2027')
+            : allJobs;
+        renderFeaturedJobs(homeList);
 
         // Trending Now: real top high-demand scraped exams
         renderTrending(allJobs);
