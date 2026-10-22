@@ -358,7 +358,7 @@
                         <div class="flex items-start gap-2.5 mb-2">
                             <span class="text-xs font-black text-neutral-400 dark:text-slate-500 mt-0.5">#${rank}</span>
                             <h3 class="text-base font-extrabold text-neutral-900 dark:text-white capitalize group-hover:text-blue-600 transition-colors leading-snug">
-                                ${escapeHTML(t.query)}
+                                <a href="trend.html?id=${t.id}">${escapeHTML(t.query)}</a>
                             </h3>
                         </div>
 
@@ -392,9 +392,9 @@
                         <span class="text-[11px] font-bold text-neutral-400">
                             ${articles.length} news stories
                         </span>
-                        <button onclick="openDetailsModal('${t.id}')" class="bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs px-3.5 py-1.5 rounded-xl shadow-2xs transition-transform active:scale-95 flex items-center gap-1">
-                            <span>Deep Details</span> &rarr;
-                        </button>
+                        <a href="trend.html?id=${t.id}" class="bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs px-3.5 py-1.5 rounded-xl shadow-2xs transition-transform active:scale-95 flex items-center gap-1">
+                            <span>Full Deep Article</span> &rarr;
+                        </a>
                     </div>
                 </div>
                 `;

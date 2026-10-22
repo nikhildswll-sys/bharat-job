@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pageTitle">Google Trends Deep Details &mdash; RozgarOne</title>
+    <meta id="pageMetaDesc" name="description" content="Explore real-time Google search traffic spikes, breaking news stories, and deep verified facts on RozgarOne.">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48x48.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+
+    <!-- Dark Mode Anti-Flicker & Theme Init -->
+    <script>
+        (function() {
+            var t = localStorage.getItem('rozgar_theme');
+            if (t === 'dark') {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        })();
+    </script>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class'
+        };
+    </script>
+    <link rel="stylesheet" href="assets/dark-mode.css">
+    <script src="assets/theme.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-[#f8fafc] dark:bg-[#0b1120] text-neutral-900 dark:text-neutral-100 antialiased min-h-screen flex flex-col">
+
+    <!-- Sticky Navigation Header -->
+    <header class="bg-white dark:bg-[#0f172a] border-b border-neutral-200 dark:border-slate-800 sticky top-0 z-50 transition-colors">
+        <div class="max-w-[1200px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="flex items-center gap-2 group shrink-0" title="RozgarOne">
+                    <img src="assets/favicon-48x48.png" alt="RozgarOne" class="w-9 h-9 rounded-xl shadow-xs">
+                    <span class="text-lg font-black tracking-tight text-slate-900 dark:text-white hidden sm:inline">Rozgar<span class="text-blue-600">One</span></span>
+                </a>
+                <nav class="hidden md:flex items-center gap-2 text-xs sm:text-sm font-semibold">
+                    <a href="index.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white px-3 py-2 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors">Jobs</a>
+                    <a href="prep.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors flex items-center gap-1 font-bold text-indigo-600">🎯 Prep Zone</a>
+                    <a href="news.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white px-3 py-2 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors">Newspaper</a>
+                    <a href="trending.html" class="bg-blue-600 text-white rounded-lg px-3 py-1.5 shadow-xs font-bold">🔥 Trending Hub</a>
+                    <a href="closing-soon.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white px-3 py-2 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors">Closing Soon</a>
+                </nav>
+            </div>
+            <div class="flex items-center gap-2">
+                <button id="themeToggleBtn" onclick="toggleTheme()" data-theme-toggle class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl border border-neutral-200 dark:border-neutral-700 bg-white dark:bg-slate-800 hover:bg-neutral-100 dark:hover:bg-slate-700 flex items-center justify-center transition-colors shrink-0 shadow-2xs cursor-pointer" aria-label="Toggle Dark Mode" title="Toggle Dark/Light Mode">
+                    <span class="theme-icon-moon inline-block text-slate-700 dark:text-neutral-300">🌙</span>
+                    <span class="theme-icon-sun hidden text-amber-400">☀️</span>
+                </button>
+                <a href="https://t.me/rozgarone" target="_blank" rel="noopener noreferrer" class="bg-[#0088cc] hover:bg-[#0077b5] text-white font-extrabold px-2.5 py-1.5 rounded-xl text-xs flex items-center gap-1 shadow-xs transition-transform active:scale-95 shrink-0"><span>✈️</span><span class="hidden sm:inline">Telegram</span></a>
+                <a href="trending.html" class="text-xs font-bold text-neutral-700 dark:text-neutral-300 bg-neutral-100 dark:bg-slate-800 hover:bg-neutral-200 dark:hover:bg-slate-700 px-3 py-1.5 rounded-lg transition-colors">&larr; All Trends</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-[1200px] mx-auto px-4 sm:px-6 py-6 sm:py-10 w-full flex-1">
+
+        <!-- Breadcrumbs -->
+        <nav class="flex items-center gap-2 text-xs text-neutral-500 dark:text-neutral-400 mb-6 font-semibold overflow-x-auto no-scrollbar">
+            <a href="index.html" class="hover:text-blue-600">Home</a>
+            <span>&rsaquo;</span>
+            <a href="trending.html" class="hover:text-blue-600">Google Trends</a>
+            <span>&rsaquo;</span>
+            <span id="breadcrumbCategory" class="capitalize">Category</span>
+            <span>&rsaquo;</span>
+            <span id="breadcrumbCurrent" class="text-neutral-900 dark:text-white truncate max-w-[200px] sm:max-w-xs">Trend Detail</span>
+        </nav>
+
+        <!-- Big Hero Banner Card (Just like CBSE Post) -->
+        <div class="bg-white dark:bg-slate-800/90 border border-neutral-200/90 dark:border-slate-700 rounded-3xl p-6 sm:p-10 shadow-sm mb-8 relative overflow-hidden">
+            <div class="absolute -right-12 -top-12 w-48 h-48 bg-blue-100/50 dark:bg-blue-600/10 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="flex items-center gap-2 flex-wrap mb-3 relative z-10">
+                <span id="heroRankBadge" class="bg-gradient-to-r from-red-600 to-amber-600 text-white text-[11px] font-black uppercase px-3 py-1 rounded-lg shadow-xs flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
+                    Google Trends #1 India
+                </span>
+                <span id="heroTrafficBadge" class="bg-red-50 dark:bg-red-950/60 text-red-700 dark:text-red-300 font-extrabold text-xs px-3 py-1 rounded-lg border border-red-200/80 dark:border-red-900/40">
+                    🔥 1M+ Google Searches
+                </span>
+                <span id="heroCategoryBadge" class="bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 font-bold text-xs px-3 py-1 rounded-lg capitalize border border-blue-200/60 dark:border-blue-900/40">
+                    Category
+                </span>
+                <span class="text-xs text-neutral-400 dark:text-neutral-500 font-medium" id="heroUpdatedTime">
+                    Updated Just Now
+                </span>
+            </div>
+
+            <h1 id="heroHeadline" class="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 dark:text-white tracking-tight leading-tight mb-4 relative z-10 capitalize">
+                Loading Trend Details...
+            </h1>
+
+            <p id="heroSummary" class="text-sm sm:text-base text-neutral-600 dark:text-slate-300 leading-relaxed max-w-4xl relative z-10 mb-6">
+                Analyzing search trends, news stories, and public search interest across India...
+            </p>
+
+            <!-- Quick Action / Share Buttons -->
+            <div class="flex items-center gap-3 flex-wrap relative z-10 pt-4 border-t border-neutral-100 dark:border-slate-700/80">
+                <a id="shareWhatsAppBtn" href="#" target="_blank" rel="noopener noreferrer" class="bg-[#25D366] hover:bg-[#20ba59] text-white font-extrabold text-xs px-4 py-2.5 rounded-xl shadow-xs transition-transform active:scale-95 flex items-center gap-1.5">
+                    <span>📲</span> Share on WhatsApp
+                </a>
+                <a id="shareTelegramBtn" href="#" target="_blank" rel="noopener noreferrer" class="bg-[#0088cc] hover:bg-[#0077b5] text-white font-extrabold text-xs px-4 py-2.5 rounded-xl shadow-xs transition-transform active:scale-95 flex items-center gap-1.5">
+                    <span>✈️</span> Share Telegram
+                </a>
+                <button onclick="copyCurrentLink()" class="bg-neutral-100 dark:bg-slate-700 hover:bg-neutral-200 dark:hover:bg-slate-600 text-neutral-800 dark:text-white font-bold text-xs px-4 py-2.5 rounded-xl transition-colors flex items-center gap-1.5">
+                    <span>🔗</span> Copy Link
+                </button>
+                <a id="googleSearchDirect" href="#" target="_blank" rel="noopener noreferrer" class="ml-auto text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline flex items-center gap-1">
+                    <span>Open in Google Search</span> &nearr;
+                </a>
+            </div>
+        </div>
+
+        <!-- 3 Quick Facts Metric Cards (Search Traffic, Region, Primary Topic) -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
+            <div class="bg-white dark:bg-slate-800 border border-neutral-200/90 dark:border-slate-700 p-4 sm:p-5 rounded-2xl shadow-xs">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-neutral-400 block mb-1">Search Volume Spike</span>
+                <span id="factTraffic" class="text-xl sm:text-2xl font-black text-red-600 dark:text-red-400 block leading-tight">--</span>
+                <span class="text-[10px] text-neutral-500">Real-time daily spike in India</span>
+            </div>
+            <div class="bg-white dark:bg-slate-800 border border-neutral-200/90 dark:border-slate-700 p-4 sm:p-5 rounded-2xl shadow-xs">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-neutral-400 block mb-1">Geographic Region</span>
+                <span class="text-xl sm:text-2xl font-black text-neutral-900 dark:text-white block leading-tight">India (Pan-National)</span>
+                <span class="text-[10px] text-neutral-500">High search interest across all states</span>
+            </div>
+            <div class="bg-white dark:bg-slate-800 border border-neutral-200/90 dark:border-slate-700 p-4 sm:p-5 rounded-2xl shadow-xs">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-neutral-400 block mb-1">Live Media Stories</span>
+                <span id="factArticlesCount" class="text-xl sm:text-2xl font-black text-blue-600 dark:text-blue-400 block leading-tight">--</span>
+                <span class="text-[10px] text-neutral-500">Covered by major national publishers</span>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            
+            <!-- LEFT MAIN COLUMN: Detailed Story & News Coverage (8 Cols) -->
+            <div class="lg:col-span-8 space-y-8">
+
+                <!-- 1. Why is this Trending Card -->
+                <div class="bg-white dark:bg-slate-800 border border-neutral-200/90 dark:border-slate-700 rounded-3xl p-6 sm:p-8 shadow-xs">
+                    <h2 class="text-lg sm:text-xl font-black text-neutral-900 dark:text-white mb-3 flex items-center gap-2">
+                        <span>🔍</span> Why Is This Trending Today?
+                    </h2>
+                    <div id="narrativeSection" class="text-xs sm:text-sm text-neutral-700 dark:text-slate-300 leading-relaxed space-y-3">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+
+                <!-- 2. Live Verified News Coverage & Headlines -->
+                <div class="bg-white dark:bg-slate-800 border border-neutral-200/90 dark:border-slate-700 rounded-3xl p-6 sm:p-8 shadow-xs">
+                    <div class="flex items-center justify-between pb-4 border-b border-neutral-100 dark:border-slate-700 mb-6">
+                        <div>
+                            <h2 class="text-lg sm:text-xl font-black text-neutral-900 dark:text-white">
+                                📰 Live News Coverage &amp; Reports
+                            </h2>
+                            <p class="text-xs text-neutral-500 dark:text-neutral-400 mt-0.5">
+                                Verified articles and reports from top national publishers
+                            </p>
+                        </div>
+                        <span class="bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 font-extrabold text-xs px-3 py-1 rounded-xl" id="newsCountBadge">
+                            Verified
+                        </span>
+                    </div>
+
+                    <div id="articlesList" class="space-y-4">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+
+                <!-- 3. Key Takeaways Fact Sheet Table -->
+                <div class="bg-white dark:bg-slate-800 border border-neutral-200/90 dark:border-slate-700 rounded-3xl p-6 sm:p-8 shadow-xs">
+                    <h2 class="text-lg sm:text-xl font-black text-neutral-900 dark:text-white mb-4 flex items-center gap-2">
+                        <span>📊</span> Trend Fast Facts &amp; Key Takeaways
+                    </h2>
+                    <div class="overflow-x-auto rounded-xl border border-neutral-200/80 dark:border-slate-700">
+                        <table class="w-full text-left text-xs sm:text-sm">
+                            <tbody class="divide-y divide-neutral-100 dark:divide-slate-700/80 font-medium">
+                                <tr class="bg-neutral-50/50 dark:bg-slate-800/40">
+                                    <td class="py-3 px-4 text-neutral-500 dark:text-neutral-400 font-bold w-1/3">Search Term</td>
+                                    <td id="tableQuery" class="py-3 px-4 font-extrabold text-neutral-900 dark:text-white capitalize">--</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 text-neutral-500 dark:text-neutral-400 font-bold">Search Volume Spike</td>
+                                    <td id="tableTraffic" class="py-3 px-4 font-bold text-red-600 dark:text-red-400">--</td>
+                                </tr>
+                                <tr class="bg-neutral-50/50 dark:bg-slate-800/40">
+                                    <td class="py-3 px-4 text-neutral-500 dark:text-neutral-400 font-bold">Category</td>
+                                    <td id="tableCategory" class="py-3 px-4 font-bold text-neutral-900 dark:text-white capitalize">--</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 text-neutral-500 dark:text-neutral-400 font-bold">Primary Country</td>
+                                    <td class="py-3 px-4 font-bold text-neutral-900 dark:text-white">India (Google Trends IN)</td>
+                                </tr>
+                                <tr class="bg-neutral-50/50 dark:bg-slate-800/40">
+                                    <td class="py-3 px-4 text-neutral-500 dark:text-neutral-400 font-bold">Data Source</td>
+                                    <td class="py-3 px-4 font-bold text-blue-600">Google Trends Real-Time Engine</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- 4. Frequently Asked Questions (FAQ) Section -->
+                <div class="bg-white dark:bg-slate-800 border border-neutral-200/90 dark:border-slate-700 rounded-3xl p-6 sm:p-8 shadow-xs">
+                    <h2 class="text-lg sm:text-xl font-black text-neutral-900 dark:text-white mb-4 flex items-center gap-2">
+                        <span>❓</span> Frequently Asked Questions (FAQs)
+                    </h2>
+                    <div id="faqList" class="space-y-3">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- RIGHT SIDEBAR (4 Cols) -->
+            <div class="lg:col-span-4 space-y-6">
+
+                <!-- Related Searches Tag Cloud -->
+                <div class="bg-white dark:bg-slate-800 border border-neutral-200/90 dark:border-slate-700 rounded-3xl p-5 sm:p-6 shadow-xs">
+                    <h3 class="text-sm font-black uppercase tracking-wider text-neutral-900 dark:text-white mb-3 flex items-center gap-2">
+                        <span>🔎</span> Related Search Queries
+                    </h3>
+                    <p class="text-xs text-neutral-500 dark:text-neutral-400 mb-3">
+                        Popular phrases and questions people are asking alongside this topic:
+                    </p>
+                    <div id="relatedTagsList" class="flex flex-wrap gap-1.5">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+
+                <!-- Back to Hub Callout -->
+                <div class="bg-gradient-to-br from-blue-50 to-indigo-50 dark:from-slate-800 dark:to-slate-800/80 border border-blue-200 dark:border-slate-700 p-5 rounded-3xl">
+                    <h4 class="text-sm font-extrabold text-blue-900 dark:text-blue-300 mb-1">
+                        Explore 390+ Other Trends
+                    </h4>
+                    <p class="text-xs text-neutral-600 dark:text-slate-300 mb-4 leading-relaxed">
+                        Track live exam schedules, cricket match scorecards, entertainment news, and market surges.
+                    </p>
+                    <a href="trending.html" class="block text-center bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs py-2.5 rounded-xl shadow-xs transition-colors">
+                        View All Trending Topics &rarr;
+                    </a>
+                </div>
+
+                <!-- RozgarOne Verified Notice -->
+                <div class="bg-white dark:bg-slate-800 border border-neutral-200/90 dark:border-slate-700 p-5 rounded-3xl text-xs text-neutral-500 dark:text-neutral-400">
+                    <strong class="text-neutral-800 dark:text-neutral-200 font-bold block mb-1">Disclaimer &amp; Verification</strong>
+                    Trending data is fetched live from Google Trends India. News coverage is syndicated from verified national publishers for informational purposes.
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Recommendations at Bottom -->
+        <div class="mt-12 pt-8 border-t border-neutral-200 dark:border-slate-800">
+            <h3 class="text-xl font-black text-neutral-900 dark:text-white mb-4">
+                🔥 Other Hot Topics Trending Right Now
+            </h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4" id="moreTrendsGrid">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-neutral-200 dark:border-slate-800 bg-white dark:bg-slate-900 py-6 mt-auto">
+        <div class="max-w-[1200px] mx-auto px-4 sm:px-6 flex items-center justify-between text-xs text-neutral-500 dark:text-neutral-400">
+            <div><strong class="font-bold text-neutral-800 dark:text-white">RozgarOne Portal</strong> &mdash; Modern, verified government data &amp; real-time trends.</div>
+            <a href="index.html" class="hover:text-blue-600 font-medium">Home</a>
+        </div>
+    </footer>
+
+    <!-- Load Trends Dataset -->
+    <script src="trends_data.js?v=20261023_2"></script>
+
+    <script>
+        function escapeHTML(str) {
+            if (!str) return '';
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function getTrendFromURL() {
+            const params = new URLSearchParams(window.location.search);
+            const id = params.get('id');
+            const q = params.get('q');
+            const all = window.GOOGLE_TRENDS_DATA || [];
+
+            if (id) {
+                const found = all.find(t => t.id === id);
+                if (found) return found;
+            }
+
+            if (q) {
+                const normQ = q.toLowerCase().replace(/[-_]/g, ' ');
+                const found = all.find(t => t.query.toLowerCase() === normQ || t.query.toLowerCase().includes(normQ));
+                if (found) return found;
+            }
+
+            // Default to first trend if nothing specified
+            return all.length > 0 ? all[0] : null;
+        }
+
+        function renderTrendPage() {
+            const trend = getTrendFromURL();
+            if (!trend) {
+                document.getElementById('heroHeadline').textContent = "Trending Topic Not Found";
+                return;
+            }
+
+            const queryCapitalized = trend.query.split(' ').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+            const pageTitle = `${queryCapitalized}: Google Trends Real-Time Spikes, Live News & In-Depth Details — RozgarOne`;
+            document.title = pageTitle;
+
+            // Breadcrumbs
+            document.getElementById('breadcrumbCategory').textContent = trend.category.replace('_', ' ');
+            document.getElementById('breadcrumbCurrent').textContent = queryCapitalized;
+
+            // Hero
+            document.getElementById('heroRankBadge').innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span> Rank #${trend.rank || 1} on Google Trends`;
+            document.getElementById('heroTrafficBadge').textContent = `🔥 ${trend.traffic_display || '50K+'} Searches`;
+            document.getElementById('heroCategoryBadge').textContent = trend.category.replace('_', ' ');
+            document.getElementById('heroHeadline').textContent = `${queryCapitalized}: Real-Time Spikes & Complete News Breakdown`;
+            
+            const articles = trend.articles || [];
+            let summaryText = trend.overview;
+            if (!summaryText && articles.length > 0) {
+                summaryText = `Discover everything about '${trend.query}' trending in India today. Top stories: "${articles[0].title}" from ${articles[0].source || 'news sources'}.`;
+            }
+            document.getElementById('heroSummary').textContent = summaryText;
+
+            // Fact cards
+            document.getElementById('factTraffic').textContent = `${trend.traffic_display || '50K+'} Searches`;
+            document.getElementById('factArticlesCount').textContent = `${articles.length} Verified Stories`;
+
+            // Fact Table
+            document.getElementById('tableQuery').textContent = queryCapitalized;
+            document.getElementById('tableTraffic').textContent = `${trend.traffic_display} Search Spikes`;
+            document.getElementById('tableCategory').textContent = trend.category.replace('_', ' ');
+
+            // Share Links
+            const currentURL = window.location.href;
+            document.getElementById('shareWhatsAppBtn').href = `https://api.whatsapp.com/send?text=${encodeURIComponent(`Check out trending topic: ${queryCapitalized} on RozgarOne: ${currentURL}`)}`;
+            document.getElementById('shareTelegramBtn').href = `https://t.me/share/url?url=${encodeURIComponent(currentURL)}&text=${encodeURIComponent(`${queryCapitalized} is trending on Google with ${trend.traffic_display} searches!`)}`;
+            document.getElementById('googleSearchDirect').href = `https://www.google.com/search?q=${encodeURIComponent(trend.query)}`;
+
+            // Narrative Section
+            const narrative = document.getElementById('narrativeSection');
+            if (articles.length > 0) {
+                narrative.innerHTML = `
+                    <p class="text-sm font-semibold text-neutral-800 dark:text-white">
+                        <strong>${escapeHTML(queryCapitalized)}</strong> witnessed a massive spike in searches in India with over <strong>${escapeHTML(trend.traffic_display)}</strong> Google queries recorded in real time.
+                    </p>
+                    <p>
+                        Major national and international media houses including <strong>${escapeHTML(articles.map(a => a.source).filter(Boolean).slice(0, 3).join(', '))}</strong> have published active coverage on this topic.
+                    </p>
+                    <p>
+                        Leading the reporting, <em>"${escapeHTML(articles[0].title)}"</em> by <strong>${escapeHTML(articles[0].source || 'Verified Source')}</strong> highlights key developments that sparked reader interest.
+                    </p>
+                `;
+            } else {
+                narrative.innerHTML = `
+                    <p>
+                        <strong>${escapeHTML(queryCapitalized)}</strong> is currently experiencing sudden search traffic across India with over <strong>${escapeHTML(trend.traffic_display)}</strong> queries.
+                    </p>
+                    <p>
+                        Users are actively searching for related topics including <em>${escapeHTML((trend.related || []).slice(0, 4).join(', '))}</em>.
+                    </p>
+                `;
+            }
+
+            // News Articles List
+            const articlesContainer = document.getElementById('articlesList');
+            if (articles.length > 0) {
+                document.getElementById('newsCountBadge').textContent = `${articles.length} Verified Stories`;
+                articlesContainer.innerHTML = articles.map(a => `
+                    <div class="p-4 rounded-2xl bg-neutral-50/80 dark:bg-slate-900/60 border border-neutral-100 dark:border-slate-700/60 hover:border-blue-300 dark:hover:border-blue-700 transition-colors">
+                        <div class="flex items-center justify-between gap-2 text-[11px] font-bold text-neutral-400 mb-1.5">
+                            <span class="text-blue-600 dark:text-blue-400 font-extrabold uppercase tracking-wider">${escapeHTML(a.source || 'News Source')}</span>
+                            <span>${escapeHTML(a.time || '')}</span>
+                        </div>
+                        <a href="${a.url || '#'}" target="_blank" rel="noopener noreferrer" class="text-sm sm:text-base font-extrabold text-neutral-900 dark:text-white hover:text-blue-600 transition-colors block mb-1.5 leading-snug">
+                            ${escapeHTML(a.title)} &nearr;
+                        </a>
+                        ${a.snippet ? `
+                        <p class="text-xs text-neutral-600 dark:text-slate-300 leading-relaxed">
+                            ${escapeHTML(a.snippet)}
+                        </p>
+                        ` : ''}
+                    </div>
+                `).join('');
+            } else {
+                articlesContainer.innerHTML = `
+                    <div class="p-6 text-center text-xs text-neutral-500">
+                        Live news updates are currently being aggregated for this query. You can view the live Google coverage directly via the link above.
+                    </div>
+                `;
+            }
+
+            // Related Tags
+            const relatedContainer = document.getElementById('relatedTagsList');
+            const related = trend.related || [];
+            if (related.length > 0) {
+                relatedContainer.innerHTML = related.map(r => `
+                    <a href="https://www.google.com/search?q=${encodeURIComponent(r)}" target="_blank" rel="noopener noreferrer"
+                       class="text-xs font-semibold bg-neutral-100 dark:bg-slate-700/80 hover:bg-neutral-200 dark:hover:bg-slate-700 text-neutral-800 dark:text-neutral-200 px-3 py-1.5 rounded-xl transition-colors">
+                        ${escapeHTML(r)} &nearr;
+                    </a>
+                `).join('');
+            } else {
+                relatedContainer.innerHTML = '<span class="text-xs text-neutral-400">None available</span>';
+            }
+
+            // Frequently Asked Questions (FAQ)
+            const faqContainer = document.getElementById('faqList');
+            const faqs = [
+                {
+                    q: `Why is "${queryCapitalized}" trending on Google in India?`,
+                    a: `"${queryCapitalized}" is trending due to sudden high search volume with over ${trend.traffic_display} searches in India today, driven by recent announcements, match developments, or news coverage.`
+                },
+                {
+                    q: `What are people searching about "${queryCapitalized}"?`,
+                    a: `According to Google Trends data, users are actively querying terms such as ${related.slice(0, 4).join(', ') || queryCapitalized}.`
+                },
+                {
+                    q: `Where can I get verified live coverage for "${queryCapitalized}"?`,
+                    a: `Verified stories from publishers including ${articles.slice(0, 3).map(a => a.source).filter(Boolean).join(', ') || 'Google News'} are listed above with direct links to the official reports.`
+                }
+            ];
+
+            faqContainer.innerHTML = faqs.map(f => `
+                <div class="p-3.5 rounded-2xl bg-neutral-50 dark:bg-slate-900/40 border border-neutral-100 dark:border-slate-700/60">
+                    <h4 class="text-xs sm:text-sm font-bold text-neutral-900 dark:text-white mb-1">
+                        ${escapeHTML(f.q)}
+                    </h4>
+                    <p class="text-xs text-neutral-600 dark:text-slate-300 leading-relaxed">
+                        ${escapeHTML(f.a)}
+                    </p>
+                </div>
+            `).join('');
+
+            // Bottom Recommendations Grid
+            const all = window.GOOGLE_TRENDS_DATA || [];
+            const otherTrends = all.filter(t => t.id !== trend.id).slice(0, 4);
+            const moreGrid = document.getElementById('moreTrendsGrid');
+            if (moreGrid) {
+                moreGrid.innerHTML = otherTrends.map(ot => `
+                    <a href="trend.html?id=${ot.id}" class="bg-white dark:bg-slate-800 border border-neutral-200/90 dark:border-slate-700 rounded-2xl p-4 shadow-2xs hover:shadow-sm hover:border-blue-400 transition-all flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-center justify-between text-[10px] font-bold mb-2">
+                                <span class="text-red-500">🔥 ${ot.traffic_display}</span>
+                                <span class="capitalize text-neutral-400">${ot.category.replace('_', ' ')}</span>
+                            </div>
+                            <h4 class="text-xs sm:text-sm font-bold text-neutral-900 dark:text-white group-hover:text-blue-600 transition-colors capitalize line-clamp-2">
+                                ${escapeHTML(ot.query)}
+                            </h4>
+                        </div>
+                        <span class="text-[11px] font-bold text-blue-600 dark:text-blue-400 mt-3 block">Read Details &rarr;</span>
+                    </a>
+                `).join('');
+            }
+        }
+
+        function copyCurrentLink() {
+            navigator.clipboard.writeText(window.location.href).then(() => {
+                alert('Link copied to clipboard!');
+            }).catch(() => {
+                prompt('Copy this link:', window.location.href);
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', renderTrendPage);
+    </script>
+
+    <script src="playzora-promo.js?v=1"></script>
+    <script type="module" src="firebase-init.js"></script>
+    <script src="bulletin-bar.js?v=1"></script>
+</body>
+</html>
