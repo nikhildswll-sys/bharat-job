@@ -72,6 +72,58 @@
     }
 
     // 5. Global Toggle function
+    
+    // 7. Global 'More' Dropdown Toggle Support
+    window.toggleNavMore = function (e) {
+        if (e) {
+            e.preventDefault();
+            e.stopPropagation();
+        }
+        var menu = document.getElementById('moreDropdownMenu');
+        var arrow = document.getElementById('moreNavArrowSvg');
+        var btn = document.getElementById('moreDropdownBtn');
+        if (!menu) return;
+        var isClosed = menu.classList.contains('hidden');
+        if (isClosed) {
+            menu.classList.remove('hidden');
+            if (arrow) arrow.classList.add('rotate-180');
+            if (btn) btn.setAttribute('aria-expanded', 'true');
+        } else {
+            menu.classList.add('hidden');
+            if (arrow) arrow.classList.remove('rotate-180');
+            if (btn) btn.setAttribute('aria-expanded', 'false');
+        }
+    };
+
+    
+    // Outside click & Escape support for 'More' dropdown
+    document.addEventListener('click', function(e) {
+        var container = document.getElementById('moreDropdownContainer');
+        var menu = document.getElementById('moreDropdownMenu');
+        var arrow = document.getElementById('moreNavArrowSvg');
+        var btn = document.getElementById('moreDropdownBtn');
+        if (menu && !menu.classList.contains('hidden')) {
+            if (!container || !container.contains(e.target)) {
+                menu.classList.add('hidden');
+                if (arrow) arrow.classList.remove('rotate-180');
+                if (btn) btn.setAttribute('aria-expanded', 'false');
+            }
+        }
+    });
+
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+            var menu = document.getElementById('moreDropdownMenu');
+            var arrow = document.getElementById('moreNavArrowSvg');
+            var btn = document.getElementById('moreDropdownBtn');
+            if (menu && !menu.classList.contains('hidden')) {
+                menu.classList.add('hidden');
+                if (arrow) arrow.classList.remove('rotate-180');
+                if (btn) btn.setAttribute('aria-expanded', 'false');
+            }
+        }
+    });
+
     window.toggleTheme = function () {
         const currentlyDark = document.documentElement.classList.contains('dark');
         const nextIsDark = !currentlyDark;
