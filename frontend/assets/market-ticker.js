@@ -389,12 +389,76 @@ function initTicker() {
         }
     }
 
+        function renderDrawerContent() {
+        const m = window.ROZGAR_MARKET;
+        if (!m) return;
+
+        // 1. Stock Indices
+        const indicesBox = document.getElementById('drawerIndicesList');
+        if (indicesBox && m.indices && m.indices.length > 0) {
+            indicesBox.innerHTML = m.indices.slice(0, 4).map(idx => {
+                const isUp = idx.is_up;
+                const colorClass = isUp ? 'text-emerald-400' : 'text-rose-400';
+                const arrow = isUp ? '▲' : '▼';
+                return `
+                <div class="flex items-center justify-between p-2 rounded-xl bg-slate-800/60">
+                    <span class="font-bold text-slate-300">${idx.name}</span>
+                    <div class="text-right">
+                        <span class="font-black text-white">${idx.price}</span>
+                        <span class="${colorClass} font-bold text-[10px] ml-1.5">${arrow} ${idx.percent}</span>
+                    </div>
+                </div>
+                `;
+            }).join('');
+        }
+
+        // 2. City-Wise Petrol & Diesel
+        const fuelBox = document.getElementById('drawerFuelList');
+        if (fuelBox && m.fuel_rates && m.fuel_rates.length > 0) {
+            fuelBox.innerHTML = m.fuel_rates.slice(0, 4).map(f => `
+                <div class="flex items-center justify-between p-2 rounded-xl bg-slate-800/60">
+                    <span class="font-bold text-slate-300">${f.city}</span>
+                    <div class="text-right">
+                        <span class="text-amber-400 font-bold text-[11px]">₹${f.petrol.toFixed(2)}</span>
+                        <span class="text-slate-400 text-[10px] ml-1.5">• D: ₹${f.diesel.toFixed(2)}</span>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // 3. Gold, Silver & Bullion
+        const commBox = document.getElementById('drawerCommoditiesList');
+        if (commBox && m.commodities && m.commodities.length > 0) {
+            commBox.innerHTML = m.commodities.slice(0, 4).map(c => {
+                const isUp = c.is_up;
+                const colorClass = isUp ? 'text-emerald-400' : 'text-rose-400';
+                const arrow = isUp ? '▲' : '▼';
+                const name = c.name.split('(')[0].trim();
+                return `
+                <div class="flex items-center justify-between p-2 rounded-xl bg-slate-800/60">
+                    <div>
+                        <span class="font-bold text-slate-300 block leading-tight">${name}</span>
+                        <span class="text-[9px] text-slate-500 font-medium">${c.unit}</span>
+                    </div>
+                    <div class="text-right">
+                        <span class="font-black text-white">${c.price}</span>
+                        <span class="${colorClass} font-bold text-[10px] ml-1">${arrow} ${c.percent}</span>
+                    </div>
+                </div>
+                `;
+            }).join('');
+        }
+
+        updateDrawerWeatherLive();
+    }
+
     function openDrawer() {
         const panel = document.getElementById('marketDrawerPanel');
         const btnText = document.getElementById('drawerBtnText');
         const btnArrow = document.getElementById('drawerBtnArrow');
         if (!panel) return;
 
+        renderDrawerContent();
         panel.style.maxHeight = '800px';
         if (btnText) btnText.textContent = 'Hide Details';
         if (btnArrow) btnArrow.textContent = '▲';
