@@ -89,8 +89,8 @@
     </script>
     <link rel="stylesheet" href="assets/dark-mode.css">
     <script src="assets/theme.js" defer></script>
-    <script src="market_data.js?v=20261022_8" defer></script>
-    <script src="assets/market-ticker.js?v=20261022_8" defer></script>
+    <script src="market_data.js?v=20261022_9" defer></script>
+    <script src="assets/market-ticker.js?v=20261022_9" defer></script>
         <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
         body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
@@ -1446,7 +1446,14 @@
                         var s = m.indices[0];
                         var el = document.getElementById('homeSensexPrice');
                         var bg = document.getElementById('homeSensexBadge');
-                        if (el) el.textContent = s.price;
+                        if (el) {
+                            if (el.textContent !== s.price) {
+                                el.textContent = s.price;
+                                el.style.transition = 'color 0.3s ease';
+                                el.style.color = s.is_up ? '#10b981' : '#f43f5e';
+                                setTimeout(function() { el.style.color = ''; }, 750);
+                            }
+                        }
                         if (bg) {
                             bg.textContent = (s.is_up ? '▲ ' : '▼ ') + s.percent;
                             bg.className = 'text-[10px] font-bold px-1.5 py-0.5 rounded ' + (s.is_up ? 'text-emerald-500 bg-emerald-50 dark:bg-emerald-950/40' : 'text-rose-500 bg-rose-50 dark:bg-rose-950/40');
@@ -1456,7 +1463,14 @@
                         var n = m.indices[1];
                         var el = document.getElementById('homeNiftyPrice');
                         var bg = document.getElementById('homeNiftyBadge');
-                        if (el) el.textContent = n.price;
+                        if (el) {
+                            if (el.textContent !== n.price) {
+                                el.textContent = n.price;
+                                el.style.transition = 'color 0.3s ease';
+                                el.style.color = n.is_up ? '#10b981' : '#f43f5e';
+                                setTimeout(function() { el.style.color = ''; }, 750);
+                            }
+                        }
                         if (bg) {
                             bg.textContent = (n.is_up ? '▲ ' : '▼ ') + n.percent;
                             bg.className = 'text-[10px] font-bold px-1.5 py-0.5 rounded ' + (n.is_up ? 'text-emerald-500 bg-emerald-50 dark:bg-emerald-950/40' : 'text-rose-500 bg-rose-50 dark:bg-rose-950/40');
