@@ -463,6 +463,29 @@ def render_post_page(job):
     if not fees_html:
         fees_html = '<p class="text-neutral-400 text-xs py-2 italic">As per recruitment rules</p>'
 
+    # SarkariResult Authentic Payment Method
+    pay_mode = "Pay the Examination Fee Through Online Debit Card, Credit Card, Net Banking, UPI or E-Challan Offline Fee Mode Only."
+    for row in job.get('vacancies', []):
+        for cell in row:
+            if isinstance(cell, str):
+                pm = re.search(r'(Pay\s+the\s+(?:Exam(?:ination)?|Application)?\s*Fee[^\.\n\<\>]+(?:Only|Mode|Offline|Challan)?)', cell, re.I)
+                if pm:
+                    pay_mode = re.sub(r'\s+', ' ', pm.group(1).strip())
+                    break
+        if pay_mode != "Pay the Examination Fee Through Online Debit Card, Credit Card, Net Banking, UPI or E-Challan Offline Fee Mode Only.":
+            break
+
+    fees_html += f'''
+    <div class="mt-3.5 pt-3 border-t border-neutral-100 dark:border-slate-800">
+        <div class="flex items-start gap-2 text-xs">
+            <span class="text-emerald-600 dark:text-emerald-400 font-bold shrink-0 mt-0.5">💳</span>
+            <div class="text-[11px] leading-relaxed text-neutral-600 dark:text-neutral-300">
+                <strong class="font-bold text-neutral-900 dark:text-white">Payment Mode:</strong> {clean_text(pay_mode)}
+            </div>
+        </div>
+    </div>
+    '''
+
     # Age limit
     age = job.get('age_limit') or job.get('age') or {}
     age_html = ""
