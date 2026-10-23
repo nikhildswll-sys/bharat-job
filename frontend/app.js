@@ -525,6 +525,7 @@
         renderClosingSoon(allJobs);
 
         // Admit cards: strictly exclude posts whose status is 'Result Released' or 'Result Declared'
+        const admitOrder = (window.SARKARI_SLUG_ORDER && window.SARKARI_SLUG_ORDER.admit_cards) || [];
         const admitItems = allJobs.filter(j => {
             const c = (j.category_id || j.cat || '').toLowerCase();
             const t = (j.title || '').toLowerCase();
@@ -532,15 +533,38 @@
             if (s.includes('result') || t.includes('result') || t.includes('final result')) return false;
             return c === 'admit_cards' || t.includes('admit card') || t.includes('hall ticket') || s.includes('admit');
         });
+        // Exact 1-to-1 order matching SarkariResult Admit Card column
+        admitItems.sort((a, b) => {
+            const idA = a.id || a.slug;
+            const idB = b.id || b.slug;
+            const idxA = admitOrder.indexOf(idA);
+            const idxB = admitOrder.indexOf(idB);
+            if (idxA !== -1 && idxB !== -1) return idxA - idxB;
+            if (idxA !== -1) return -1;
+            if (idxB !== -1) return 1;
+            return 0;
+        });
         renderAdmitCards(admitItems);
 
         // Results: items whose status or title declares a result
+        const resultOrder = (window.SARKARI_SLUG_ORDER && window.SARKARI_SLUG_ORDER.results) || [];
         const resultItems = allJobs.filter(j => {
             const c = (j.category_id || j.cat || '').toLowerCase();
             const t = (j.title || '').toLowerCase();
             const s = (j.status || '').toLowerCase();
             if (s.includes('application open') && !t.includes('result') && !t.includes('marks') && !t.includes('scorecard') && !t.includes('merit list')) return false;
             return s.includes('result') || t.includes('result') || c === 'results' || t.includes('marks') || t.includes('scorecard');
+        });
+        // Exact 1-to-1 order matching SarkariResult Result column
+        resultItems.sort((a, b) => {
+            const idA = a.id || a.slug;
+            const idB = b.id || b.slug;
+            const idxA = resultOrder.indexOf(idA);
+            const idxB = resultOrder.indexOf(idB);
+            if (idxA !== -1 && idxB !== -1) return idxA - idxB;
+            if (idxA !== -1) return -1;
+            if (idxB !== -1) return 1;
+            return 0;
         });
         renderResults(resultItems);
     }
@@ -882,13 +906,44 @@
             }
         });
 
-        // Sort by score if searching, else sort by active freshness matching latest jobs
+        // Sort by score if searching, else sort by exact SarkariResult section order
         if (currentSearchTerm) {
             scoredJobs.sort((a, b) => b.score - a.score);
         } else {
+            const sarkariOrder = window.SARKARI_SLUG_ORDER || {};
+            const curCat = (currentCategory || 'all').toLowerCase();
+            let activeOrderList = [];
+
+            if (curCat === 'latest_jobs') {
+                activeOrderList = sarkariOrder.latest_jobs || [];
+            } else if (curCat === 'admit_cards') {
+                activeOrderList = sarkariOrder.admit_cards || [];
+            } else if (curCat === 'results') {
+                activeOrderList = sarkariOrder.results || [];
+            } else if (curCat === 'answer_keys' || curCat === 'answer_key') {
+                activeOrderList = sarkariOrder.answer_keys || [];
+            } else if (curCat === 'syllabus') {
+                activeOrderList = sarkariOrder.syllabus || [];
+            } else if (curCat === 'admissions' || curCat === 'admission') {
+                activeOrderList = sarkariOrder.admission || [];
+            } else {
+                // For 'all' tab: order is Latest Jobs (1, 2, 3...) -> Admit Cards (1, 2, 3...) -> Results (1, 2, 3...)
+                activeOrderList = (sarkariOrder.latest_jobs || []).concat(sarkariOrder.admit_cards || []).concat(sarkariOrder.results || []);
+            }
+
             scoredJobs.sort((a, b) => {
                 const jA = a.job;
                 const jB = b.job;
+                const idA = jA.id || jA.slug;
+                const idB = jB.id || jB.slug;
+
+                const idxA = activeOrderList.indexOf(idA);
+                const idxB = activeOrderList.indexOf(idB);
+
+                if (idxA !== -1 && idxB !== -1) return idxA - idxB;
+                if (idxA !== -1) return -1;
+                if (idxB !== -1) return 1;
+
                 const expA = isJobExpired(jA);
                 const expB = isJobExpired(jB);
                 if (expA !== expB) return expA ? 1 : -1;
@@ -899,9 +954,7 @@
                 const openB = statB.includes('application open');
                 if (openA !== openB) return openA ? -1 : 1;
 
-                const dateA = (jA.date || jA.post_date || '').toString();
-                const dateB = (jB.date || jB.post_date || '').toString();
-                return dateB.localeCompare(dateA);
+                return 0;
             });
         }
         explorerFilteredJobs = scoredJobs.map(item => item.job);
