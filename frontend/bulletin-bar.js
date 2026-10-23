@@ -391,41 +391,150 @@
     // ========================================================
     // VIRAL TRAFFIC, WHATSAPP SHARING & GOOGLE SCHEMA ENGINE
     // ========================================================
+    window.sharePostDirectly = function(jobId, jobTitle, jobOrg, e) {
+        if (e) {
+            e.preventDefault();
+            e.stopPropagation();
+        }
+        const cleanId = (jobId || '').replace('.html', '');
+        const postUrl = `https://rozgarone.web.app/posts/${cleanId}.html`;
+        const cleanTitle = (jobTitle || 'Government Recruitment Notification 2026').trim();
+        const orgLine = jobOrg ? `🏢 *Recruiter:* ${jobOrg}\n` : '';
+        const shareText = `🚨 *${cleanTitle}*\n${orgLine}✅ *Check Official Notification, Important Dates & Direct Apply Online Link:*\n👉 ${postUrl}\n\n📢 *Shared via RozgarOne* (Bharat's Fastest Govt Job Portal)`;
+
+        if (navigator.share) {
+            navigator.share({
+                title: cleanTitle,
+                text: shareText,
+                url: postUrl
+            }).catch(() => {
+                openShareFallback(postUrl, shareText);
+            });
+        } else {
+            openShareFallback(postUrl, shareText);
+        }
+    };
+
+    window.copyPostLink = function(url, btnEl, e) {
+        if (e) {
+            e.preventDefault();
+            e.stopPropagation();
+        }
+        const targetUrl = url || (window.location.origin + window.location.pathname);
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(targetUrl).then(() => {
+                showShareToast('✅ Direct Page Link Copied!');
+                if (btnEl) {
+                    const orig = btnEl.innerHTML;
+                    btnEl.innerHTML = '<span>✅ Copied!</span>';
+                    setTimeout(() => { btnEl.innerHTML = orig; }, 2000);
+                }
+            }).catch(() => {
+                showShareToast('✅ Link: ' + targetUrl);
+            });
+        } else {
+            showShareToast('✅ Link: ' + targetUrl);
+        }
+    };
+
+    function openShareFallback(url, text) {
+        const waUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(text)}`;
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(url).catch(() => {});
+        }
+        showShareToast('✅ Opening WhatsApp...');
+    }
+
+    function showShareToast(msg) {
+        let toast = document.getElementById('rozgarShareToast');
+        if (!toast) {
+            toast = document.createElement('div');
+            toast.id = 'rozgarShareToast';
+            toast.className = 'fixed bottom-6 left-1/2 -translate-x-1/2 z-[9999] bg-slate-900 text-white text-xs font-bold px-5 py-2.5 rounded-2xl shadow-2xl border border-slate-700 transition-all duration-300 pointer-events-none opacity-0';
+            document.body.appendChild(toast);
+        }
+        toast.textContent = msg;
+        toast.style.opacity = '1';
+        toast.style.transform = 'translate(-50%, -8px)';
+        setTimeout(() => {
+            toast.style.opacity = '0';
+            toast.style.transform = 'translate(-50%, 0)';
+        }, 2800);
+    }
+
     function initViralTrafficEngine() {
         const isPost = window.location.pathname.includes('/posts/');
-        const pageTitle = document.title || 'Govt Job Notification 2026';
-        const pageUrl = window.location.href;
+        const pageTitle = (document.title || 'Govt Job Notification 2026').split('|')[0].trim();
+        // Ensure absolute canonical public URL for sharing
+        const cleanPath = window.location.pathname;
+        const pageUrl = window.location.origin.includes('rozgarone.web.app') 
+            ? window.location.href 
+            : `https://rozgarone.web.app${cleanPath.startsWith('/') ? cleanPath : '/' + cleanPath}`;
 
-        // 1. In Post Pages: Inject WhatsApp & Telegram share buttons in Action Bar
+        // 1. In Post Pages: Inject WhatsApp, Telegram & Copy Link share buttons in Action Bar
         if (isPost) {
             const actionBars = document.querySelectorAll('.flex.flex-wrap.items-center.gap-3');
             if (actionBars.length > 0) {
                 const targetBar = actionBars[0];
                 if (!targetBar.querySelector('.rozgar-wa-btn')) {
-                    const waText = encodeURIComponent(`🚨 *${pageTitle.split('|')[0].trim()}*\n✅ Check Full Notification, Dates & Direct Apply Online Link:\n👉 ${pageUrl}\n\n📢 *Shared via RozgarOne* (Bharat Fastest Govt Job Portal)`);
+                    const waText = `🚨 *${pageTitle}*\n✅ Check Full Notification, Dates & Direct Apply Online Link:\n👉 ${pageUrl}\n\n📢 *Shared via RozgarOne* (Bharat Fastest Govt Job Portal)`;
+                    
+                    // WhatsApp Share Button
                     const waBtn = document.createElement('a');
-                    waBtn.className = 'rozgar-wa-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-[#25D366] hover:bg-[#20ba59] shadow-sm transition-all hover:scale-[1.02]';
-                    waBtn.href = `https://api.whatsapp.com/send?text=${waText}`;
+                    waBtn.className = 'rozgar-wa-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-[#25D366] hover:bg-[#20ba59] shadow-sm transition-all hover:scale-[1.02] cursor-pointer';
+                    waBtn.href = `https://api.whatsapp.com/send?text=${encodeURIComponent(waText)}`;
                     waBtn.target = '_blank';
                     waBtn.rel = 'noopener noreferrer';
                     waBtn.innerHTML = `
-                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
                         <span>Share on WhatsApp</span>
                     `;
 
+                    // Telegram Share Button
                     const tgBtn = document.createElement('a');
-                    tgBtn.className = 'rozgar-tg-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-[#0088cc] hover:bg-[#0077b5] shadow-sm transition-all hover:scale-[1.02]';
-                    tgBtn.href = 'https://t.me/rozgarone';
+                    tgBtn.className = 'rozgar-tg-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-[#0088cc] hover:bg-[#0077b5] shadow-sm transition-all hover:scale-[1.02] cursor-pointer';
+                    tgBtn.href = `https://t.me/share/url?url=${encodeURIComponent(pageUrl)}&text=${encodeURIComponent(waText)}`;
                     tgBtn.target = '_blank';
                     tgBtn.rel = 'noopener noreferrer';
                     tgBtn.innerHTML = `
-                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.75-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .37z"/></svg>
-                        <span>Join Telegram</span>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.75-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .37z"/></svg>
+                        <span>Share on Telegram</span>
+                    `;
+
+                    // Copy Link Button
+                    const copyBtn = document.createElement('button');
+                    copyBtn.type = 'button';
+                    copyBtn.className = 'rozgar-copy-btn inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-neutral-800 bg-neutral-100 hover:bg-neutral-200 border border-neutral-200 transition-all cursor-pointer';
+                    copyBtn.onclick = function(e) { window.copyPostLink(pageUrl, this, e); };
+                    copyBtn.innerHTML = `
+                        <span>📋</span>
+                        <span>Copy Page Link</span>
                     `;
 
                     targetBar.appendChild(waBtn);
                     targetBar.appendChild(tgBtn);
+                    targetBar.appendChild(copyBtn);
                 }
+            }
+
+            // Mobile Sticky Bottom Share Pill
+            if (!document.getElementById('rozgarMobileBottomShare')) {
+                const mobBar = document.createElement('div');
+                mobBar.id = 'rozgarMobileBottomShare';
+                mobBar.className = 'md:hidden fixed bottom-3 left-3 right-3 z-50 bg-slate-900/95 backdrop-blur-md rounded-2xl p-2 shadow-2xl border border-slate-700/80 flex items-center justify-between gap-2';
+                const mobWaText = `🚨 *${pageTitle}*\n✅ Check Full Notification, Dates & Apply Online Link:\n👉 ${pageUrl}`;
+                mobBar.innerHTML = `
+                    <a href="https://api.whatsapp.com/send?text=${encodeURIComponent(mobWaText)}" target="_blank" rel="noopener noreferrer" class="flex-1 bg-[#25D366] hover:bg-[#20ba59] text-white font-bold text-xs py-2.5 px-3 rounded-xl flex items-center justify-center gap-1.5 shadow-xs">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
+                        <span>Share WhatsApp</span>
+                    </a>
+                    <button onclick="window.copyPostLink('${pageUrl}', this, event)" class="bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs py-2.5 px-3.5 rounded-xl border border-slate-600 flex items-center gap-1 shrink-0">
+                        <span>📋</span>
+                        <span>Copy</span>
+                    </button>
+                `;
+                document.body.appendChild(mobBar);
             }
 
             // 2. Google for Jobs Schema.org JSON-LD Auto-Injector
