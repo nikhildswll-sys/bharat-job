@@ -623,6 +623,22 @@
         }
     }
 
+    // Auto-load Ads Engine across all pages & posts
+    try {
+        if (!window.ROZGAR_ADS_LOADED && !document.querySelector('script[src*="ads-engine.js"]')) {
+            window.ROZGAR_ADS_LOADED = true;
+            const isPost = window.location.pathname.includes('/posts/');
+            const prefix = isPost ? '../' : '';
+            const s1 = document.createElement('script');
+            s1.src = prefix + 'ads_config.js?v=2';
+            document.head.appendChild(s1);
+            const s2 = document.createElement('script');
+            s2.src = prefix + 'ads-engine.js?v=2';
+            s2.defer = true;
+            document.head.appendChild(s2);
+        }
+    } catch(e) {}
+
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', initViralTrafficEngine);
     } else {

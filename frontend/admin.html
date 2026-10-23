@@ -470,19 +470,58 @@
                                     </div>
                                 </label>
 
-                                <!-- Slot 5: Post Page In-Article Ad -->
+                                <!-- Slot 5: Creative Slide-In Corner Drawer (Side se nikalne wala card) -->
+                                <label class="flex items-start gap-3 p-3.5 rounded-2xl bg-slate-950/60 border border-amber-500/40 hover:border-amber-400 transition-colors cursor-pointer group">
+                                    <input type="checkbox" id="slotSlideDrawer" onchange="updateAdConfigFromUI()" class="mt-1 w-4 h-4 rounded text-amber-500 focus:ring-0 bg-slate-800 border-slate-700 cursor-pointer" checked>
+                                    <div class="flex-1 min-w-0">
+                                        <div class="flex items-center justify-between">
+                                            <span class="text-xs font-bold text-amber-300 group-hover:text-amber-200 transition-colors flex items-center gap-1.5">
+                                                <span>🎁 Slide-In Corner Drawer (From Side Screen)</span>
+                                                <span class="text-[9px] bg-amber-400 text-slate-950 font-black px-1.5 py-0.2 rounded">POPULAR</span>
+                                            </span>
+                                            <span class="text-[10px] font-mono bg-amber-500/10 text-amber-400 border border-amber-500/30 px-2 py-0.5 rounded">Desktop &amp; Mobile</span>
+                                        </div>
+                                        <p class="text-[11px] text-slate-300 mt-0.5">Smoothly slides in from bottom-right side of the screen with image, star rating, CTA button, and minimize/close toggle.</p>
+                                    </div>
+                                </label>
+
+                                <!-- Slot 6: Post Page Top Banner -->
+                                <label class="flex items-start gap-3 p-3.5 rounded-2xl bg-slate-950/60 border border-slate-800/80 hover:border-slate-700 transition-colors cursor-pointer group">
+                                    <input type="checkbox" id="slotPostTop" onchange="updateAdConfigFromUI()" class="mt-1 w-4 h-4 rounded text-blue-600 focus:ring-0 bg-slate-800 border-slate-700 cursor-pointer" checked>
+                                    <div class="flex-1 min-w-0">
+                                        <div class="flex items-center justify-between">
+                                            <span class="text-xs font-bold text-white group-hover:text-blue-400 transition-colors">Post Detail Page: Top Banner</span>
+                                            <span class="text-[10px] font-mono bg-blue-500/10 text-blue-400 border border-blue-500/30 px-2 py-0.5 rounded">Post Top Slot</span>
+                                        </div>
+                                        <p class="text-[11px] text-slate-400 mt-0.5">Appears right below breadcrumbs at the very top of each post page.</p>
+                                    </div>
+                                </label>
+
+                                <!-- Slot 7: Post Page In-Article Ad -->
                                 <label class="flex items-start gap-3 p-3.5 rounded-2xl bg-slate-950/60 border border-slate-800/80 hover:border-slate-700 transition-colors cursor-pointer group">
                                     <input type="checkbox" id="slotPostArticle" onchange="updateAdConfigFromUI()" class="mt-1 w-4 h-4 rounded text-blue-600 focus:ring-0 bg-slate-800 border-slate-700 cursor-pointer" checked>
                                     <div class="flex-1 min-w-0">
                                         <div class="flex items-center justify-between">
-                                            <span class="text-xs font-bold text-white group-hover:text-rose-400 transition-colors">Post In-Article Banner</span>
-                                            <span class="text-[10px] font-mono bg-rose-500/10 text-rose-400 border border-rose-500/30 px-2 py-0.5 rounded">High Engagement</span>
+                                            <span class="text-xs font-bold text-white group-hover:text-rose-400 transition-colors">Post Detail Page: In-Article Card</span>
+                                            <span class="text-[10px] font-mono bg-rose-500/10 text-rose-400 border border-rose-500/30 px-2 py-0.5 rounded">Mid-Content Slot</span>
                                         </div>
-                                        <p class="text-[11px] text-slate-400 mt-0.5">Appears inside post pages between Important Dates/Fees and Vacancy Breakdown.</p>
+                                        <p class="text-[11px] text-slate-400 mt-0.5">Appears between Important Dates/Fees and Vacancy Breakdown table.</p>
                                     </div>
                                 </label>
 
-                                <!-- Slot 6: Interstitial Modal -->
+                                <!-- Slot 8: Post Page Pre-Download Links Ad -->
+                                <label class="flex items-start gap-3 p-3.5 rounded-2xl bg-slate-950/60 border border-slate-800/80 hover:border-slate-700 transition-colors cursor-pointer group">
+                                    <input type="checkbox" id="slotPostDownload" onchange="updateAdConfigFromUI()" class="mt-1 w-4 h-4 rounded text-blue-600 focus:ring-0 bg-slate-800 border-slate-700 cursor-pointer" checked>
+                                    <div class="flex-1 min-w-0">
+                                        <div class="flex items-center justify-between">
+                                            <span class="text-xs font-bold text-white group-hover:text-emerald-400 transition-colors">Post Detail Page: Pre-Download Links Table Banner</span>
+                                            <span class="text-[10px] font-mono bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 px-2 py-0.5 rounded">Highest CTR</span>
+                                        </div>
+                                        <p class="text-[11px] text-slate-400 mt-0.5">Appears right above Official Verification Links &amp; PDF Downloads table where candidates click.</p>
+                                    </div>
+                                </label>
+
+                                <!-- Slot 9: Interstitial Modal -->
                                 <label class="flex items-start gap-3 p-3.5 rounded-2xl bg-slate-950/60 border border-slate-800/80 hover:border-slate-700 transition-colors cursor-pointer group">
                                     <input type="checkbox" id="slotInterstitial" onchange="updateAdConfigFromUI()" class="mt-1 w-4 h-4 rounded text-blue-600 focus:ring-0 bg-slate-800 border-slate-700 cursor-pointer">
                                     <div class="flex-1 min-w-0">
@@ -568,6 +607,9 @@
                             <button onclick="saveAdsConfig()" class="px-5 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-500 active:scale-95 text-white font-black text-xs flex items-center gap-2 shadow-lg shadow-emerald-600/30 cursor-pointer transition-all">
                                 <span>💾 Save &amp; Apply Live on Website</span>
                             </button>
+                            <button onclick="testAdClick()" class="px-4 py-3 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs flex items-center gap-1.5 shadow-md cursor-pointer transition-all">
+                                <span>🔗 Test Click Destination URL</span>
+                            </button>
                             <button onclick="copyExportAdsConfig()" class="px-4 py-3 rounded-2xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs flex items-center gap-1.5 border border-slate-700 cursor-pointer transition-all">
                                 <span>📋 Copy ads_config.js Code</span>
                             </button>
@@ -618,6 +660,29 @@
                                             <span id="prevCtaTop" class="text-[10px] font-black bg-gradient-to-r from-amber-400 to-orange-500 text-slate-950 px-2.5 py-1.5 rounded-lg shrink-0 whitespace-nowrap">
                                                 Start Free &rarr;
                                             </span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- 1.5 Creative Slide-In Drawer Preview -->
+                                <div>
+                                    <span class="text-[10px] font-bold text-amber-400 uppercase tracking-wider block mb-1.5">🎁 Creative Slide-In Side Drawer Preview:</span>
+                                    <div class="rounded-3xl p-3.5 bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 border border-amber-500/50 text-white shadow-xl">
+                                        <div class="flex items-center justify-between pb-2 mb-2 border-b border-white/10 text-[9px]">
+                                            <span class="font-black bg-amber-400 text-slate-950 px-1.5 py-0.2 rounded font-mono">SPONSORED</span>
+                                            <span class="text-amber-300 font-bold">⭐ Recommended Sponsor</span>
+                                            <span class="text-slate-400">&times;</span>
+                                        </div>
+                                        <div class="flex items-center gap-2.5 mb-2">
+                                            <img id="prevImgDrawer" src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=300" class="w-14 h-14 object-cover rounded-xl shrink-0 border border-white/10">
+                                            <div class="min-w-0 flex-1">
+                                                <h6 id="prevTitleDrawer" class="text-xs font-black text-white truncate">Exclusive Exam Test Series</h6>
+                                                <p id="prevSubDrawer" class="text-[10px] text-slate-300 truncate">10,000+ Practice MCQs</p>
+                                                <span class="text-[9px] text-emerald-400 font-bold">Verified Direct Access</span>
+                                            </div>
+                                        </div>
+                                        <div class="text-center py-1.5 rounded-xl bg-gradient-to-r from-amber-400 via-orange-500 to-rose-500 text-slate-950 font-black text-xs">
+                                            <span id="prevCtaDrawer">Check Details Now</span> &rarr;
                                         </div>
                                     </div>
                                 </div>
