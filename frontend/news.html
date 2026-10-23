@@ -3,21 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RozgarOne Newspaper — Daily Employment News & Cabinet Updates</title>
+    <title>RozgarOne Daily E-Paper &mdash; 23 October 2026 Edition of Record | Verified Employment &amp; National News</title>
     
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Read daily verified government employment news, cabinet decisions, exam notices, and editorial headlines curated for competitive aspirants at RozgarOne.">
-    <meta name="keywords" content="employment news, rojgar samachar, govt jobs news, cabinet decisions, upsc current affairs, ssc news, railway news, rozgarone newspaper">
+    <meta name="description" content="Read the official RozgarOne Daily Digital Newspaper (23 October 2026 Edition). Verified government recruitment, RRB JE admit cards, Jio Platforms IPO subscription chart, Nifty 50 trend, RBI repo rate 5.50%, and West Asia updates.">
+    <meta name="keywords" content="RozgarOne Daily, RozgarOne newspaper, employment news 23 oct 2026, jio platforms ipo subscription, rrb je admit card cen 04 2026, rbi repo rate 5.50, cbse class 10 date sheet 2027, india vs nz t20i christchurch, haryana power strike, cert-in ai agents">
     <link rel="canonical" href="https://rozgarone.web.app/news.html">
     <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://rozgarone.web.app/news.html">
+    <meta property="og:site_name" content="RozgarOne">
+    <meta property="og:title" content="RozgarOne Daily — 23 October 2026 Digital Edition (8 Pages, Free)">
+    <meta property="og:description" content="Verified employment news, Jio IPO 5.15x subscription chart, Nifty 50 analysis, RRB JE 4,029 admit cards, and India record T20I chase.">
+    <meta property="og:image" content="https://rozgarone.web.app/assets/epaper/pages/page-1.webp">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="RozgarOne Daily — 23 October 2026 Digital Newspaper">
+    <meta name="twitter:description" content="Official verified e-paper: Govt jobs table, market charts, sports scoreboard, and fact-checked news.">
+    <meta name="twitter:image" content="https://rozgarone.web.app/assets/epaper/pages/page-1.webp">
+
+    <!-- Structured Data (JSON-LD) for Google News & Newspaper -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "NewsMediaOrganization",
+      "name": "RozgarOne Daily",
+      "url": "https://rozgarone.web.app/news.html",
+      "logo": "https://rozgarone.web.app/assets/favicon-48x48.png",
+      "publishingPrinciples": "https://rozgarone.web.app/disclaimer.html",
+      "hasPart": [
+        {
+          "@type": "PublicationIssue",
+          "issueNumber": "Edition of Record 23 Oct 2026",
+          "datePublished": "2026-10-23",
+          "pageStart": "1",
+          "pageEnd": "8"
+        }
+      ]
+    }
+    </script>
 
     <!-- Favicon -->
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48x48.png">
     <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 
-    <!-- Tailwind CSS -->
-        <!-- Dark Mode Anti-Flicker & Theme Init -->
+    <!-- Dark Mode Anti-Flicker & Theme Init -->
     <script>
         (function() {
             var t = localStorage.getItem('rozgar_theme');
@@ -37,19 +71,34 @@
     </script>
     <link rel="stylesheet" href="assets/dark-mode.css">
     <script src="assets/theme.js" defer></script>
-    <script src="market_data.js" defer></script>
-    <script src="assets/market-ticker.js" defer></script>
-        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="market_data.js?v=20261023_1" defer></script>
+    <script src="assets/market-ticker.js?v=20261023_1" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
     <style>
         body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .font-newspaper { font-family: 'Playfair Display', Georgia, serif; }
         .no-scrollbar::-webkit-scrollbar { display: none; }
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .newspaper-grid {
+            column-count: 1;
+            column-gap: 1.5rem;
+        }
+        @media (min-width: 768px) {
+            .newspaper-grid { column-count: 2; }
+        }
+        @media (min-width: 1200px) {
+            .newspaper-grid { column-count: 3; }
+        }
+        .newspaper-card {
+            break-inside: avoid;
+            margin-bottom: 1.5rem;
+        }
     </style>
 </head>
-<body class="bg-[#f8fafc] text-neutral-900 antialiased min-h-screen flex flex-col overflow-x-hidden selection:bg-blue-600 selection:text-white">
+<body class="bg-[#f8fafc] dark:bg-[#0b1120] text-neutral-900 dark:text-neutral-100 antialiased min-h-screen flex flex-col selection:bg-blue-600 selection:text-white">
 
     <!-- Top Navigation Header -->
-        <header class="bg-white dark:bg-[#0f172a] border-b border-neutral-200 dark:border-slate-800 sticky top-0 z-50">
+    <header class="bg-white dark:bg-[#0f172a] border-b border-neutral-200 dark:border-slate-800 sticky top-0 z-50">
         <div class="max-w-[1400px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
             <div class="flex items-center gap-3">
                 <a href="index.html" class="flex items-center gap-2 group shrink-0" title="RozgarOne">
@@ -57,13 +106,13 @@
                     <span class="text-lg font-black tracking-tight text-slate-900 dark:text-white hidden sm:inline">Rozgar<span class="text-blue-600">One</span></span>
                 </a>
                 <nav class="hidden md:flex items-center gap-2 text-xs sm:text-sm font-semibold">
-                    <a href="index.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors">Jobs</a>
-                    <a href="prep.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors flex items-center gap-1 font-bold text-indigo-600">🎯 Prep Zone</a>
-                    <a href="news.html" class="bg-blue-600 text-white rounded-lg px-3 py-1.5">Newspaper</a>
-                    <a href="blog.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors">Blog</a>
-                    <a href="trending.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors">Trending</a>
-                    <a href="closing-soon.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors">Closing Soon</a>
-                    <a href="tools.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors">Tools</a>
+                    <a href="index.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors">Jobs</a>
+                    <a href="prep.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors flex items-center gap-1 font-bold text-indigo-600 dark:text-indigo-400">🎯 Prep Zone</a>
+                    <a href="news.html" class="bg-blue-600 text-white rounded-lg px-3 py-1.5 shadow-xs font-bold">📰 Newspaper</a>
+                    <a href="gold-silver.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors">🪙 Gold Bhav</a>
+                    <a href="market.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors">📈 Market</a>
+                    <a href="trending.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors">Trending</a>
+                    <a href="closing-soon.html" class="text-neutral-600 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white px-3 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors">Closing Soon</a>
                 </nav>
             </div>
             <div class="flex items-center gap-2">
@@ -78,63 +127,620 @@
         <!-- Mobile Quick Sub-Bar -->
         <div class="md:hidden flex items-center gap-2 px-3 py-1.5 bg-neutral-50/90 dark:bg-slate-900 border-t border-neutral-100 dark:border-slate-800 overflow-x-auto no-scrollbar text-xs font-bold text-neutral-600 dark:text-neutral-300">
             <a href="index.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">📋 Jobs</a>
-            <a href="prep.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">🎯 Prep Zone</a>
             <a href="news.html" class="text-blue-600 bg-white dark:bg-slate-800 px-3 py-1 rounded-lg shadow-2xs border border-neutral-200/80 whitespace-nowrap">📰 Newspaper</a>
+            <a href="prep.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">🎯 Prep Zone</a>
+            <a href="gold-silver.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">🪙 Gold</a>
+            <a href="market.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">📈 Market</a>
             <a href="trending.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">🔥 Trending</a>
-            <a href="closing-soon.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">⏰ Closing Soon</a>
-            <a href="tools.html" class="px-2.5 py-1 hover:text-neutral-900 whitespace-nowrap">🛠️ Tools</a>
         </div>
     </header>
 
     <!-- Main Content Container -->
     <main class="max-w-[1400px] mx-auto px-3 sm:px-6 py-6 sm:py-8 w-full flex-1">
-        
-        <!-- Page Title & Header -->
-        <div class="bg-white border border-neutral-200 rounded-2xl p-5 sm:p-7 shadow-sm mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
-            <div>
-                <div class="flex items-center gap-2 mb-1.5">
-                    <span class="w-2.5 h-5 rounded bg-blue-600 inline-block"></span>
-                    <span class="text-xs font-bold uppercase tracking-wider text-blue-600 bg-blue-50 px-2 py-0.5 rounded-md">Live Verified Feed</span>
-                    <span class="text-xs text-neutral-400 font-medium">• Updated 24/7</span>
+
+        <!-- ========================================== -->
+        <!-- 1. OFFICIAL ROZGARONE DAILY MASTHEAD BANNER -->
+        <!-- ========================================== -->
+        <div class="bg-white dark:bg-slate-900 border-2 border-slate-900 dark:border-slate-700 rounded-3xl p-5 sm:p-8 shadow-sm mb-8 relative overflow-hidden">
+            <!-- Masthead Top Meta Bar -->
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 dark:border-slate-800 pb-3 text-[11px] sm:text-xs font-bold text-slate-600 dark:text-slate-400 uppercase tracking-widest">
+                <div class="flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span>JOBS &bull; RESULTS &bull; NEWS &mdash; VERIFIED</span>
                 </div>
-                <h1 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
-                    Daily Employment Newspaper &amp; Current Affairs
+                <div class="text-center font-extrabold text-slate-800 dark:text-slate-200">
+                    DAILY DIGITAL EDITION &bull; ENGLISH
+                </div>
+                <div class="text-right">
+                    <span class="bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-400 px-2 py-0.5 rounded-md font-black">FREE TO READ &bull; 8 PAGES</span>
+                </div>
+            </div>
+
+            <!-- Masthead Title -->
+            <div class="py-5 sm:py-7 text-center border-b border-slate-200 dark:border-slate-800">
+                <h1 class="text-4xl sm:text-6xl md:text-7xl font-black font-newspaper tracking-tight text-slate-950 dark:text-white leading-none">
+                    ROZGARONE DAILY
                 </h1>
-                <p class="text-xs sm:text-sm text-neutral-500 font-medium mt-1">
-                    Authentic recruitment headlines, exam schedules, and cabinet updates curated from India's premier national dailies.
+                <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 italic mt-2.5 font-medium max-w-2xl mx-auto">
+                    &ldquo;Every story carries its source and publication date. Unverified items are labelled, never presented as fact.&rdquo;
                 </p>
+                <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-4 mt-3 text-xs font-bold text-slate-700 dark:text-slate-300">
+                    <span class="bg-slate-100 dark:bg-slate-800 px-3 py-1 rounded-full">📅 Friday, 23 October 2026</span>
+                    <span class="bg-slate-100 dark:bg-slate-800 px-3 py-1 rounded-full">🕒 Edition of record: 23 October 2026</span>
+                    <span class="bg-blue-50 text-blue-700 dark:bg-blue-950 dark:text-blue-300 px-3 py-1 rounded-full border border-blue-200 dark:border-blue-900">National &amp; Employment Daily</span>
+                </div>
             </div>
 
-            <!-- Search in news -->
-            <div class="relative w-full md:w-72 shrink-0">
-                <svg class="w-4 h-4 text-neutral-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
-                <input type="text" id="newsSearchInput" placeholder="Search news, exams, topics..." 
-                       class="w-full pl-10 pr-4 py-2 text-xs bg-neutral-50 border border-neutral-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-600 transition-all">
+            <!-- Masthead Financial Ticker Strip -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-4 py-3 border-b border-slate-200 dark:border-slate-800 text-xs">
+                <div class="p-2 sm:p-2.5 bg-slate-50 dark:bg-slate-800/60 rounded-xl text-center">
+                    <div class="text-[10px] font-bold text-slate-400 uppercase">NIFTY 50</div>
+                    <div class="text-xs sm:text-sm font-black text-rose-600">22,687.65 ▼0.54%</div>
+                </div>
+                <div class="p-2 sm:p-2.5 bg-slate-50 dark:bg-slate-800/60 rounded-xl text-center">
+                    <div class="text-[10px] font-bold text-slate-400 uppercase">SENSEX</div>
+                    <div class="text-xs sm:text-sm font-black text-rose-600">73,249.39 ▼0.62%</div>
+                </div>
+                <div class="p-2 sm:p-2.5 bg-slate-50 dark:bg-slate-800/60 rounded-xl text-center">
+                    <div class="text-[10px] font-bold text-slate-400 uppercase">RBI REPO RATE</div>
+                    <div class="text-xs sm:text-sm font-black text-emerald-600">5.50% (+25 bps)</div>
+                </div>
+                <div class="p-2 sm:p-2.5 bg-slate-50 dark:bg-slate-800/60 rounded-xl text-center">
+                    <div class="text-[10px] font-bold text-slate-400 uppercase">JIO IPO (DAY 2)</div>
+                    <div class="text-xs sm:text-sm font-black text-blue-600">5.15x Subscribed</div>
+                </div>
+            </div>
+
+            <!-- E-Paper Action Bar: Read Digital vs Download Official PDF vs Page Scans -->
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4">
+                <div class="flex flex-wrap items-center gap-2 w-full sm:w-auto">
+                    <button onclick="switchViewMode('interactive')" id="viewModeInteractiveBtn" class="flex-1 sm:flex-none px-4 py-2.5 rounded-xl font-black text-xs sm:text-sm bg-blue-600 text-white shadow-xs transition-transform active:scale-95 flex items-center justify-center gap-1.5">
+                        <span>⚡ Interactive Web Edition</span>
+                    </button>
+                    <button onclick="switchViewMode('pages')" id="viewModePagesBtn" class="flex-1 sm:flex-none px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors flex items-center justify-center gap-1.5">
+                        <span>📖 8-Page Scan Viewer</span>
+                    </button>
+                    <button onclick="switchViewMode('rss')" id="viewModeRssBtn" class="flex-1 sm:flex-none px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors flex items-center justify-center gap-1.5">
+                        <span>🌐 Live 24/7 RSS (230+)</span>
+                    </button>
+                </div>
+                <div class="flex items-center gap-2 w-full sm:w-auto">
+                    <a href="assets/epaper/rozgarone-daily-23-oct-2026.pdf" download="rozgarone-daily-23-oct-2026.pdf" class="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow-xs transition-transform active:scale-95 flex items-center justify-center gap-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                        <span>Download Official PDF (8 Pages &bull; 147 KB)</span>
+                    </a>
+                </div>
             </div>
         </div>
 
-        <!-- Category Filter Tabs -->
-        <div class="flex items-center gap-2 overflow-x-auto pb-2 mb-6 no-scrollbar text-xs font-bold" id="newsCategoryBar">
-            <button onclick="setNewsCategory('all')" class="news-tab-btn active bg-blue-600 text-white px-4 py-2 rounded-xl transition-all shadow-xs shrink-0" data-cat="all">All News (230)</button>
-            <button onclick="setNewsCategory('top_news')" class="news-tab-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-4 py-2 rounded-xl transition-all shrink-0" data-cat="top_news">Top News (80)</button>
-            <button onclick="setNewsCategory('editorial')" class="news-tab-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-4 py-2 rounded-xl transition-all shrink-0" data-cat="editorial">Editorial (30)</button>
-            <button onclick="setNewsCategory('economy')" class="news-tab-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-4 py-2 rounded-xl transition-all shrink-0" data-cat="economy">Economy (60)</button>
-            <button onclick="setNewsCategory('government')" class="news-tab-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-4 py-2 rounded-xl transition-all shrink-0" data-cat="government">Government &amp; Cabinet (60)</button>
+        <!-- ============================================================== -->
+        <!-- VIEW 1: INTERACTIVE DIGITAL EDITION (CHARTS, STORIES & TABLES) -->
+        <!-- ============================================================== -->
+        <div id="interactiveEditionView" class="space-y-8">
+
+            <!-- Search & Quick Desk Jump Bar -->
+            <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-2xs flex flex-col md:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-2 overflow-x-auto no-scrollbar w-full md:w-auto pb-1 md:pb-0 text-xs font-bold">
+                    <button onclick="filterEpaperCategory('all')" class="epaper-cat-btn active bg-slate-900 text-white dark:bg-white dark:text-slate-900 px-3.5 py-2 rounded-xl shrink-0" data-cat="all">All Stories (20 Desks)</button>
+                    <button onclick="filterEpaperCategory('jobs')" class="epaper-cat-btn bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-3.5 py-2 rounded-xl shrink-0" data-cat="jobs">💼 Jobs &amp; Exams (16)</button>
+                    <button onclick="filterEpaperCategory('economy')" class="epaper-cat-btn bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-3.5 py-2 rounded-xl shrink-0" data-cat="economy">📊 Economy &amp; IPO</button>
+                    <button onclick="filterEpaperCategory('sports')" class="epaper-cat-btn bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-3.5 py-2 rounded-xl shrink-0" data-cat="sports">🏏 Sports &amp; T20I</button>
+                    <button onclick="filterEpaperCategory('haryana')" class="epaper-cat-btn bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-3.5 py-2 rounded-xl shrink-0" data-cat="haryana">🌾 Haryana &amp; Strike</button>
+                    <button onclick="filterEpaperCategory('tech')" class="epaper-cat-btn bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-3.5 py-2 rounded-xl shrink-0" data-cat="tech">🤖 AI &amp; Tech</button>
+                    <button onclick="filterEpaperCategory('editorial')" class="epaper-cat-btn bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-3.5 py-2 rounded-xl shrink-0" data-cat="editorial">⚖️ Fact Checks</button>
+                </div>
+                <div class="relative w-full md:w-64 shrink-0">
+                    <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                    <input type="text" id="epaperSearchInput" placeholder="Search stories, IPO, exam..." class="w-full pl-9 pr-3 py-2 text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-600 transition-all">
+                </div>
+            </div>
+
+            <!-- ============================================== -->
+            <!-- 2. LEAD STORY: WEST ASIA CRISIS & CONFIRMED BOX -->
+            <!-- ============================================== -->
+            <article id="story-west-asia" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 sm:p-8 shadow-sm">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                    <!-- Left: Lead Article Text (8 cols) -->
+                    <div class="lg:col-span-8 space-y-3">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="px-2.5 py-0.5 rounded-md text-[10px] font-black uppercase tracking-wider bg-rose-600 text-white">LEAD STORY &bull; WEST ASIA</span>
+                            <span class="px-2.5 py-0.5 rounded-md text-[10px] font-black uppercase tracking-wider bg-blue-100 text-blue-800 dark:bg-blue-950 dark:text-blue-300">REPORTED</span>
+                            <span class="text-xs text-slate-500">Edition Page 1</span>
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black font-newspaper text-slate-950 dark:text-white leading-tight">
+                            West Asia crisis widens: drone strikes hit Saudi infrastructure, an Indian national killed
+                        </h2>
+                        <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed font-normal">
+                            Live reports from 22 October describe attacks on infrastructure in Saudi Arabia, including the King Fahd International Airport in Dammam, and fresh incidents near the Strait of Hormuz. India’s foreign ministry called the attacks unacceptable. A Kuwait-flagged tanker carrying 21 Indian seafarers was struck by an unidentified projectile in Hormuz; all crew were reported safe. Reports differ on the Dammam toll (one to two deaths reported), and details are still emerging.
+                        </p>
+                        <div class="pt-2 text-xs text-slate-500 dark:text-slate-400 font-medium border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+                            <span><strong>Reported Source:</strong> ETV Bharat live blog, Gulf News (22 Oct 2026); Washington Post (US ordered diplomats out of Saudi Arabia)</span>
+                            <button onclick="copyStoryLink('story-west-asia')" class="text-blue-600 hover:underline font-bold text-xs flex items-center gap-1 shrink-0">🔗 Copy Link</button>
+                        </div>
+                    </div>
+
+                    <!-- Right: Confirmed / Not Confirmed Sidebar (4 cols) -->
+                    <div class="lg:col-span-4 bg-amber-50/80 dark:bg-slate-800/80 border border-amber-200 dark:border-amber-900/40 rounded-2xl p-5 space-y-4">
+                        <div class="flex items-center gap-2 border-b border-amber-200 dark:border-amber-900/50 pb-2">
+                            <span class="text-base">🔍</span>
+                            <h3 class="text-xs font-black uppercase tracking-wider text-amber-950 dark:text-amber-200">WHAT IS CONFIRMED / WHAT IS NOT</h3>
+                        </div>
+                        
+                        <div class="space-y-1.5">
+                            <h4 class="text-xs font-bold text-emerald-700 dark:text-emerald-400 flex items-center gap-1">
+                                <span>✓</span> Reported by Multiple Outlets:
+                            </h4>
+                            <p class="text-[11px] text-slate-700 dark:text-slate-300 leading-snug">
+                                Attacks on Saudi infrastructure; Indian casualties; India’s MEA condemnation; US ordered departure of non-emergency diplomatic staff from Saudi Arabia.
+                            </p>
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <h4 class="text-xs font-bold text-amber-700 dark:text-amber-400 flex items-center gap-1">
+                                <span>⚠</span> Claims, Not Independently Verified:
+                            </h4>
+                            <p class="text-[11px] text-slate-700 dark:text-slate-300 leading-snug">
+                                Iran’s Revolutionary Guard says vessels were hit and others struck mines west of Hormuz; Houthis say a Saudi attack hit a yacht carrying 14 Indians off Yemen. India says it is still ascertaining details.
+                            </p>
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <h4 class="text-xs font-bold text-indigo-700 dark:text-indigo-400 flex items-center gap-1">
+                                <span>ℹ</span> Anonymous-Source Report:
+                            </h4>
+                            <p class="text-[11px] text-slate-700 dark:text-slate-300 leading-snug">
+                                NPR says the US and Israel are planning for a possible attack on Iran in early November after US midterm elections. Not confirmed by officials.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- ============================================================== -->
+            <!-- 3. INTERACTIVE CHARTS & VISUALS SECTION (JIO IPO & NIFTY TREND) -->
+            <!-- ============================================================== -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+                <!-- CHART 1: JIO PLATFORMS IPO SUBSCRIPTION BAR CHART -->
+                <article id="story-jio-ipo" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 sm:p-7 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2.5 py-0.5 rounded-md text-[10px] font-black uppercase tracking-wider bg-red-600 text-white">MARKETS &bull; IPO</span>
+                                <span class="px-2.5 py-0.5 rounded-md text-[10px] font-black uppercase tracking-wider bg-blue-100 text-blue-800 dark:bg-blue-950 dark:text-blue-300">REPORTED</span>
+                            </div>
+                            <span class="text-xs text-slate-400">Page 1 Graphic</span>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-black font-newspaper text-slate-950 dark:text-white mb-2">
+                            Jio Platforms’ ₹30,213 crore IPO draws 5.15x bids by day two
+                        </h3>
+                        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5">
+                            The fresh-issue-only IPO (price band ₹1,065–₹1,119, lot of 12 shares) opened on 21 October and closes on 23 October. By 4:48 pm on 22 October it was 5.15x subscribed, led by heavy institutional interest. Grey-market premiums are unofficial.
+                        </p>
+
+                        <!-- Interactive SVG Bar Chart -->
+                        <div class="bg-slate-50 dark:bg-slate-800/60 rounded-2xl p-4 border border-slate-100 dark:border-slate-700/60 mb-3">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="text-xs font-black text-slate-800 dark:text-slate-200 uppercase tracking-wider">Jio Platforms IPO: subscription by category (times)</span>
+                                <span class="text-[10px] text-slate-500 font-semibold">As of 22 Oct, 4:48 PM</span>
+                            </div>
+                            
+                            <div class="space-y-3">
+                                <!-- QIB Bar -->
+                                <div>
+                                    <div class="flex justify-between text-xs font-bold mb-1">
+                                        <span class="text-slate-700 dark:text-slate-300">QIB (Institutional)</span>
+                                        <span class="text-red-600 font-black">12.30x</span>
+                                    </div>
+                                    <div class="w-full bg-slate-200 dark:bg-slate-700 rounded-full h-4 overflow-hidden">
+                                        <div class="bg-red-600 h-4 rounded-full transition-all duration-1000" style="width: 100%;"></div>
+                                    </div>
+                                </div>
+
+                                <!-- NII Bar -->
+                                <div>
+                                    <div class="flex justify-between text-xs font-bold mb-1">
+                                        <span class="text-slate-700 dark:text-slate-300">NII (High Net-Worth)</span>
+                                        <span class="text-amber-600 font-black">5.39x</span>
+                                    </div>
+                                    <div class="w-full bg-slate-200 dark:bg-slate-700 rounded-full h-4 overflow-hidden">
+                                        <div class="bg-amber-600 h-4 rounded-full transition-all duration-1000" style="width: 43.8%;"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Retail Bar -->
+                                <div>
+                                    <div class="flex justify-between text-xs font-bold mb-1">
+                                        <span class="text-slate-700 dark:text-slate-300">Retail Individual</span>
+                                        <span class="text-blue-600 font-black">1.47x</span>
+                                    </div>
+                                    <div class="w-full bg-slate-200 dark:bg-slate-700 rounded-full h-4 overflow-hidden">
+                                        <div class="bg-blue-600 h-4 rounded-full transition-all duration-1000" style="width: 12.0%;"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Total Bar -->
+                                <div>
+                                    <div class="flex justify-between text-xs font-bold mb-1">
+                                        <span class="text-slate-900 dark:text-white font-black">Overall Total Bids</span>
+                                        <span class="text-emerald-600 font-black text-sm">5.15x</span>
+                                    </div>
+                                    <div class="w-full bg-slate-200 dark:bg-slate-700 rounded-full h-4 overflow-hidden">
+                                        <div class="bg-emerald-600 h-4 rounded-full transition-all duration-1000" style="width: 41.9%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-3 border-t border-slate-100 dark:border-slate-800 text-[11px] text-slate-500 flex items-center justify-between">
+                        <span><strong>Source:</strong> IndMoney, Groww, IndiaInfoline &bull; Closes 23 Oct</span>
+                        <button onclick="copyStoryLink('story-jio-ipo')" class="text-blue-600 font-bold hover:underline">🔗 Copy</button>
+                    </div>
+                </article>
+
+                <!-- SCOREBOARD CARD: INDIA VS NEW ZEALAND 1ST T20I -->
+                <article id="story-t20i-christchurch" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 sm:p-7 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2.5 py-0.5 rounded-md text-[10px] font-black uppercase tracking-wider bg-emerald-600 text-white">CRICKET &bull; 1ST T20I</span>
+                                <span class="px-2.5 py-0.5 rounded-md text-[10px] font-black uppercase tracking-wider bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">CONFIRMED</span>
+                            </div>
+                            <span class="text-xs text-slate-400">Page 1 Scoreboard</span>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-black font-newspaper text-slate-950 dark:text-white mb-2">
+                            India chase down 226 to win the New Zealand T20I opener
+                        </h3>
+                        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
+                            India reached 230/6 in 19.4 overs to beat New Zealand by four wickets in Christchurch after the hosts made 225/4. ESPNcricinfo’s report called it India’s highest-ever successful chase in T20Is, with captain Shreyas Iyer, Sanju Samson and Dhir named among the stars.
+                        </p>
+
+                        <!-- Scoreboard Visual Card -->
+                        <div class="bg-gradient-to-br from-slate-900 to-indigo-950 text-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-800 mb-3">
+                            <div class="flex items-center justify-between text-[11px] font-bold text-slate-400 border-b border-slate-800 pb-2 mb-3">
+                                <span>CHRISTCHURCH &bull; 22 OCT 2026</span>
+                                <span class="text-amber-400">HIGHEST T20I CHASE</span>
+                            </div>
+                            
+                            <div class="grid grid-cols-2 gap-4 text-center">
+                                <div class="bg-slate-800/60 p-3 rounded-xl border border-slate-700/60">
+                                    <div class="text-xs font-bold text-slate-300 mb-0.5">NEW ZEALAND</div>
+                                    <div class="text-xl sm:text-2xl font-black text-white">225/4</div>
+                                    <div class="text-[10px] text-slate-400">20.0 overs</div>
+                                </div>
+                                <div class="bg-blue-600/30 p-3 rounded-xl border border-blue-500/50">
+                                    <div class="text-xs font-bold text-blue-300 mb-0.5">INDIA 🏆</div>
+                                    <div class="text-xl sm:text-2xl font-black text-amber-300">230/6</div>
+                                    <div class="text-[10px] text-blue-200">19.4 overs</div>
+                                </div>
+                            </div>
+
+                            <div class="mt-3 pt-2.5 border-t border-slate-800 text-center text-xs font-black text-emerald-400">
+                                India won by 4 wickets, 2 balls to spare &bull; 2nd T20I on 24 Oct
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-3 border-t border-slate-100 dark:border-slate-800 text-[11px] text-slate-500 flex items-center justify-between">
+                        <span><strong>Source:</strong> ESPNcricinfo match report &amp; ball-by-ball</span>
+                        <button onclick="copyStoryLink('story-t20i-christchurch')" class="text-blue-600 font-bold hover:underline">🔗 Copy</button>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- ============================================================== -->
+            <!-- 4. NIFTY 50 MULTI-SESSION HISTORICAL TREND CHART & TABLE -->
+            <!-- ============================================================== -->
+            <article id="story-nifty-trend" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 sm:p-8 shadow-sm">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 mb-4">
+                    <div>
+                        <div class="flex items-center gap-2 mb-1">
+                            <span class="px-2.5 py-0.5 rounded-md text-[10px] font-black uppercase tracking-wider bg-emerald-600 text-white">STOCK MARKET &bull; PAGE 5</span>
+                            <span class="px-2.5 py-0.5 rounded-md text-[10px] font-black uppercase tracking-wider bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">CONFIRMED</span>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-black font-newspaper text-slate-950 dark:text-white">
+                            Nifty 50 Closing Level Trend &amp; Multi-Session Historical Data
+                        </h3>
+                    </div>
+                    <div class="text-xs text-slate-500 font-medium">
+                        Source: Kotak Neo, India TV, Business Standard (12–22 Oct 2026)
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                    <!-- SVG Trend Graphic (7 cols) -->
+                    <div class="lg:col-span-7 bg-slate-50 dark:bg-slate-800/60 rounded-2xl p-4 border border-slate-200 dark:border-slate-700/60">
+                        <div class="flex items-center justify-between text-xs font-bold text-slate-700 dark:text-slate-300 mb-2">
+                            <span>Nifty 50 Closing Level (Oct 12 to Oct 22)</span>
+                            <span class="text-rose-600 font-black">Range: 22,363 &ndash; 23,146</span>
+                        </div>
+                        <!-- SVG Curve -->
+                        <svg viewBox="0 0 600 220" class="w-full h-auto text-blue-600">
+                            <!-- Grid lines -->
+                            <line x1="50" y1="20" x2="570" y2="20" stroke="#cbd5e1" stroke-dasharray="3 3" stroke-width="1"/>
+                            <text x="15" y="25" font-size="10" fill="#94a3b8">23100</text>
+                            
+                            <line x1="50" y1="75" x2="570" y2="75" stroke="#cbd5e1" stroke-dasharray="3 3" stroke-width="1"/>
+                            <text x="15" y="80" font-size="10" fill="#94a3b8">22825</text>
+                            
+                            <line x1="50" y1="130" x2="570" y2="130" stroke="#cbd5e1" stroke-dasharray="3 3" stroke-width="1"/>
+                            <text x="15" y="135" font-size="10" fill="#94a3b8">22550</text>
+                            
+                            <line x1="50" y1="185" x2="570" y2="185" stroke="#cbd5e1" stroke-dasharray="3 3" stroke-width="1"/>
+                            <text x="15" y="190" font-size="10" fill="#94a3b8">22275</text>
+
+                            <!-- Gradient area -->
+                            <defs>
+                                <linearGradient id="niftyGrad" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#2563eb" stop-opacity="0.25"/>
+                                    <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+                                </linearGradient>
+                            </defs>
+
+                            <!-- Trend Line & Area -->
+                            <!-- Points: 12 Oct (75, 170), 13 Oct (155, 100), 14 Oct (235, 118), 15 Oct (315, 48), 16 Oct (395, 20), 21 Oct (475, 83), 22 Oct (555, 106) -->
+                            <polygon points="75,170 155,100 235,118 315,48 395,20 475,83 555,106 555,190 75,190" fill="url(#niftyGrad)"/>
+                            <polyline fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+                                points="75,170 155,100 235,118 315,48 395,20 475,83 555,106"/>
+
+                            <!-- Data point dots -->
+                            <circle cx="75" cy="170" r="4" fill="#2563eb"/>
+                            <circle cx="155" cy="100" r="4" fill="#16a34a"/>
+                            <circle cx="235" cy="118" r="4" fill="#dc2626"/>
+                            <circle cx="315" cy="48" r="4" fill="#16a34a"/>
+                            <circle cx="395" cy="20" r="4" fill="#16a34a"/>
+                            <circle cx="475" cy="83" r="4" fill="#2563eb"/>
+                            <circle cx="555" cy="106" r="4" fill="#dc2626"/>
+
+                            <!-- Dates on x axis -->
+                            <text x="65" y="208" font-size="11" font-weight="bold" fill="#64748b">12 Oct</text>
+                            <text x="145" y="208" font-size="11" font-weight="bold" fill="#64748b">13 Oct</text>
+                            <text x="225" y="208" font-size="11" font-weight="bold" fill="#64748b">14 Oct</text>
+                            <text x="305" y="208" font-size="11" font-weight="bold" fill="#64748b">15 Oct</text>
+                            <text x="385" y="208" font-size="11" font-weight="bold" fill="#64748b">16 Oct</text>
+                            <text x="465" y="208" font-size="11" font-weight="bold" fill="#64748b">21 Oct</text>
+                            <text x="545" y="208" font-size="11" font-weight="bold" fill="#64748b">22 Oct</text>
+                        </svg>
+                        <p class="text-[10px] text-slate-400 mt-2 italic text-center">
+                            *Oct 17–20 closes not verified, so omitted. Informational only, not investment advice.
+                        </p>
+                    </div>
+
+                    <!-- Exact Data Table (5 cols) -->
+                    <div class="lg:col-span-5 overflow-x-auto">
+                        <table class="w-full text-xs text-left">
+                            <thead class="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-extrabold uppercase text-[10px]">
+                                <tr>
+                                    <th class="p-2 rounded-l-lg">Date</th>
+                                    <th class="p-2">Sensex</th>
+                                    <th class="p-2">Nifty 50</th>
+                                    <th class="p-2 rounded-r-lg">Change</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100 dark:divide-slate-800 font-medium">
+                                <tr><td class="p-2 font-bold">12 Oct</td><td class="p-2">71,924.68</td><td class="p-2 font-bold">22,363.35</td><td class="p-2 text-rose-600 font-bold">&minus;0.70%</td></tr>
+                                <tr><td class="p-2 font-bold">13 Oct</td><td class="p-2">73,003.78</td><td class="p-2 font-bold">22,721.95</td><td class="p-2 text-emerald-600 font-bold">+1.60%</td></tr>
+                                <tr><td class="p-2 font-bold">14 Oct</td><td class="p-2">72,781.89</td><td class="p-2 font-bold">22,622.70</td><td class="p-2 text-rose-600 font-bold">&minus;0.44%</td></tr>
+                                <tr><td class="p-2 font-bold">15 Oct</td><td class="p-2">74,315.61</td><td class="p-2 font-bold">22,997.35</td><td class="p-2 text-emerald-600 font-bold">+1.66%</td></tr>
+                                <tr><td class="p-2 font-bold">16 Oct</td><td class="p-2 text-slate-400">n/v*</td><td class="p-2 font-bold">23,146.15</td><td class="p-2 text-emerald-600 font-bold">+0.65%</td></tr>
+                                <tr><td class="p-2 font-bold">21 Oct</td><td class="p-2">73,709.69</td><td class="p-2 font-bold">22,811.35</td><td class="p-2 text-slate-400 font-bold">n/a</td></tr>
+                                <tr class="bg-rose-50/50 dark:bg-rose-950/20"><td class="p-2 font-bold text-rose-700 dark:text-rose-300">22 Oct</td><td class="p-2 font-bold">73,249.39</td><td class="p-2 font-bold text-rose-700 dark:text-rose-300">22,687.65</td><td class="p-2 text-rose-600 font-black">&minus;0.54%</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </article>
+
+            <!-- ============================================================== -->
+            <!-- 5. VERIFIED GOVERNMENT JOBS & ADMIT CARDS TABLE (PAGE 4 TABLE) -->
+            <!-- ============================================================== -->
+            <article id="story-jobs-table" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 sm:p-8 shadow-sm">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-4">
+                    <div>
+                        <div class="flex items-center gap-2 mb-1">
+                            <span class="px-2.5 py-0.5 rounded-md text-[10px] font-black uppercase tracking-wider bg-blue-600 text-white">PAGE 4 &bull; OFFICIAL TABLE</span>
+                            <span class="px-2.5 py-0.5 rounded-md text-[10px] font-black uppercase tracking-wider bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">VERIFIED DESK</span>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-black font-newspaper text-slate-950 dark:text-white">
+                            Government Jobs, Results &amp; Admit Cards (16 Live Opportunities)
+                        </h3>
+                    </div>
+                    <div class="text-xs text-slate-500">
+                        Always verify eligibility, fee, and last date on the official recruiter portal before applying.
+                    </div>
+                </div>
+
+                <!-- Table Filter Search -->
+                <div class="mb-4">
+                    <input type="text" id="jobsTableFilter" oninput="filterJobsTable()" placeholder="Filter recruitments (e.g. RRB, HPSC, Teacher, Apprentice)..." 
+                           class="w-full sm:w-80 px-3.5 py-2 text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-blue-600 focus:outline-none">
+                </div>
+
+                <!-- Table -->
+                <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-800">
+                    <table class="w-full text-xs text-left" id="verifiedJobsTable">
+                        <thead class="bg-slate-100 dark:bg-slate-800/90 text-slate-700 dark:text-slate-300 font-black uppercase text-[10px] tracking-wider">
+                            <tr>
+                                <th class="p-3">Recruitment / Event</th>
+                                <th class="p-3">Posts</th>
+                                <th class="p-3">Key Date &amp; Status</th>
+                                <th class="p-3">Official Site</th>
+                                <th class="p-3">Tag</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100 dark:divide-slate-800 font-medium" id="verifiedJobsBody">
+                            <!-- Populated dynamically via JS -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="mt-4 p-3.5 bg-slate-50 dark:bg-slate-800/50 rounded-xl text-[11px] text-slate-500 space-y-1">
+                    <p><strong>How to read this table:</strong> Only the RRB JE exam schedule and the HPSC HCS result were cross-checked across more than one outlet citing the recruiter’s notice. Everything tagged VERIFY comes from job-listing aggregators and may carry dates or post counts that differ from the official advertisement. Always check the official site before paying any fee.</p>
+                </div>
+            </article>
+
+            <!-- ============================================================== -->
+            <!-- 6. MULTI-DESK COMPREHENSIVE NEWS STORIES (NEWSPAPER GRID) -->
+            <!-- ============================================================== -->
+            <div>
+                <div class="flex items-center justify-between mb-5 border-b border-slate-200 dark:border-slate-800 pb-3">
+                    <h3 class="text-2xl font-black font-newspaper text-slate-950 dark:text-white">
+                        All Desks &bull; National, Haryana, AI, Science &amp; Editorial
+                    </h3>
+                    <span class="text-xs font-bold text-slate-500">20 Sections Indexed</span>
+                </div>
+
+                <div class="newspaper-grid" id="epaperArticlesContainer">
+                    <!-- Populated dynamically from epaper_data.js -->
+                </div>
+            </div>
+
+            <!-- ============================================================== -->
+            <!-- 7. FACT CHECKS, EXPLAINERS & EDITORIAL (PAGE 7 SECTION) -->
+            <!-- ============================================================== -->
+            <article id="story-fact-checks" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 sm:p-8 shadow-sm space-y-6">
+                <div class="border-b border-slate-200 dark:border-slate-800 pb-3 flex items-center justify-between">
+                    <div>
+                        <span class="px-2.5 py-0.5 rounded-md text-[10px] font-black uppercase tracking-wider bg-purple-600 text-white">PAGE 7 &bull; FACT CHECKS</span>
+                        <h3 class="text-2xl font-black font-newspaper text-slate-950 dark:text-white mt-1">
+                            Fact Checks, Discrepancies &amp; Regulatory Explainers
+                        </h3>
+                    </div>
+                    <span class="text-xs text-slate-400 font-medium">RozgarOne Verification Unit</span>
+                </div>
+
+                <!-- Explainers Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="p-4 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border border-slate-200/80 dark:border-slate-700/60 space-y-2">
+                        <span class="text-[10px] font-black uppercase tracking-wider text-blue-600 dark:text-blue-400">EXPLAINER &bull; RBI POLICY</span>
+                        <h4 class="text-sm font-bold text-slate-900 dark:text-white">What &ldquo;Calibrated Tightening&rdquo; Means</h4>
+                        <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                            It is the RBI’s signal that interest rates will not be cut for now, and that the next move could be another hike or a pause, depending on inflation and growth. The October minutes record that the stance change passed 4–2.
+                        </p>
+                    </div>
+
+                    <div class="p-4 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border border-slate-200/80 dark:border-slate-700/60 space-y-2">
+                        <span class="text-[10px] font-black uppercase tracking-wider text-amber-600 dark:text-amber-400">EXPLAINER &bull; POWER DISCOMS</span>
+                        <h4 class="text-sm font-bold text-slate-900 dark:text-white">What a Parallel Distribution Licence Is</h4>
+                        <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                            In general, it lets a second company supply electricity in an area already served by the existing distributor. The unions fear it will take away paying consumers from the state utility in Gurugram and Nuh.
+                        </p>
+                    </div>
+
+                    <div class="p-4 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border border-slate-200/80 dark:border-slate-700/60 space-y-2">
+                        <span class="text-[10px] font-black uppercase tracking-wider text-emerald-600 dark:text-emerald-400">EXPLAINER &bull; AUTO TECH</span>
+                        <h4 class="text-sm font-bold text-slate-900 dark:text-white">What AEBS (Emergency Braking) Does</h4>
+                        <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                            An Advanced Emergency Braking System applies the brakes automatically when the driver fails to respond to a likely collision, either to avoid it or to reduce its impact under the proposed AIS-185 safety standard.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Fact Checks Table -->
+                <div class="space-y-3">
+                    <h4 class="text-base font-bold text-slate-900 dark:text-white">Fact Checks Table: Claims vs What We Found</h4>
+                    <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-800">
+                        <table class="w-full text-xs text-left" id="factChecksTable">
+                            <thead class="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-extrabold uppercase text-[10px]">
+                                <tr>
+                                    <th class="p-3 w-1/3">Claim or Reported Figure</th>
+                                    <th class="p-3 w-2/3">What We Verified &amp; Found</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100 dark:divide-slate-800 font-medium" id="factChecksBody">
+                                <!-- Populated dynamically -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </article>
+
         </div>
 
-        <!-- News Articles Grid -->
-        <div id="fullNewsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
-            <!-- Dynamically populated from news_data.js -->
+        <!-- ============================================================== -->
+        <!-- VIEW 2: 8-PAGE SCAN VIEWER (CRISP DIGITAL PREVIEW OF ORIGINAL) -->
+        <!-- ============================================================== -->
+        <div id="pagesScanView" class="hidden space-y-6">
+            <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 sm:p-7 shadow-sm">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+                    <div>
+                        <h2 class="text-xl sm:text-2xl font-black font-newspaper text-slate-950 dark:text-white">
+                            Official 8-Page Digital Newspaper Flipbook
+                        </h2>
+                        <p class="text-xs text-slate-500 mt-1">High-definition scans of RozgarOne Daily (23 October 2026 Edition)</p>
+                    </div>
+                    <!-- Page Selector Buttons -->
+                    <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1">
+                        <button onclick="showScanPage(1)" class="page-nav-btn active px-3 py-1.5 rounded-lg text-xs font-black bg-blue-600 text-white" data-page="1">Page 1</button>
+                        <button onclick="showScanPage(2)" class="page-nav-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300" data-page="2">Page 2</button>
+                        <button onclick="showScanPage(3)" class="page-nav-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300" data-page="3">Page 3</button>
+                        <button onclick="showScanPage(4)" class="page-nav-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300" data-page="4">Page 4</button>
+                        <button onclick="showScanPage(5)" class="page-nav-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300" data-page="5">Page 5</button>
+                        <button onclick="showScanPage(6)" class="page-nav-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300" data-page="6">Page 6</button>
+                        <button onclick="showScanPage(7)" class="page-nav-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300" data-page="7">Page 7</button>
+                        <button onclick="showScanPage(8)" class="page-nav-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300" data-page="8">Page 8</button>
+                    </div>
+                </div>
+
+                <!-- Page Display Container -->
+                <div class="relative bg-slate-100 dark:bg-slate-950 p-2 sm:p-6 rounded-2xl flex flex-col items-center justify-center border border-slate-200 dark:border-slate-800">
+                    <img id="activeScanImage" src="assets/epaper/pages/page-1.webp" alt="RozgarOne Daily Page 1" class="max-w-full h-auto rounded-lg shadow-xl border border-slate-300 dark:border-slate-700">
+                    
+                    <!-- Page Prev / Next Controls -->
+                    <div class="flex items-center gap-4 mt-6">
+                        <button onclick="changeScanPage(-1)" class="px-4 py-2 rounded-xl text-xs font-bold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 transition-colors shadow-2xs">
+                            &larr; Previous Page
+                        </button>
+                        <span id="scanPageIndicator" class="text-xs font-black text-slate-600 dark:text-slate-300">Page 1 of 8</span>
+                        <button onclick="changeScanPage(1)" class="px-4 py-2 rounded-xl text-xs font-bold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 transition-colors shadow-2xs">
+                            Next Page &rarr;
+                        </button>
+                    </div>
+                </div>
+            </div>
         </div>
 
-        <!-- Pagination or Load More -->
-        <div class="text-center pt-2 pb-6" id="newsLoadMoreWrap">
-            <button onclick="loadMoreArticles()" id="newsLoadMoreBtn" class="bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200 font-bold text-xs px-8 py-3 rounded-xl transition-all shadow-2xs">
-                Load More News Articles &darr;
-            </button>
+        <!-- ============================================================== -->
+        <!-- VIEW 3: LIVE 24/7 RSS STREAM (AUTOMATED STREAM FROM NEWS.JSON) -->
+        <!-- ============================================================== -->
+        <div id="rssStreamView" class="hidden space-y-6">
+            <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 sm:p-7 shadow-sm">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+                    <div>
+                        <div class="flex items-center gap-2 mb-1">
+                            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                            <span class="text-xs font-black uppercase text-emerald-600 dark:text-emerald-400">Live 24/7 Google RSS News Wire</span>
+                        </div>
+                        <h2 class="text-2xl font-black font-newspaper text-slate-950 dark:text-white">
+                            Continuous Indian Employment &amp; National News Feed
+                        </h2>
+                    </div>
+                    <!-- Category Tabs -->
+                    <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 text-xs font-bold">
+                        <button onclick="setRssCategory('all')" class="rss-tab-btn active bg-blue-600 text-white px-3.5 py-1.5 rounded-xl shrink-0" data-rcat="all">All (230+)</button>
+                        <button onclick="setRssCategory('top_news')" class="rss-tab-btn bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-3.5 py-1.5 rounded-xl shrink-0" data-rcat="top_news">Top News</button>
+                        <button onclick="setRssCategory('economy')" class="rss-tab-btn bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-3.5 py-1.5 rounded-xl shrink-0" data-rcat="economy">Economy</button>
+                        <button onclick="setRssCategory('government')" class="rss-tab-btn bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-3.5 py-1.5 rounded-xl shrink-0" data-rcat="government">Cabinet</button>
+                    </div>
+                </div>
+
+                <!-- RSS Articles Grid -->
+                <div id="rssArticlesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- Populated via news.json -->
+                </div>
+
+                <!-- Load More Button -->
+                <div class="text-center pt-6" id="rssLoadMoreWrap">
+                    <button onclick="loadMoreRss()" id="rssLoadMoreBtn" class="bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800 font-bold text-xs px-8 py-3 rounded-xl transition-all shadow-2xs hover:bg-blue-100">
+                        Load More Live Articles &darr;
+                    </button>
+                </div>
+            </div>
         </div>
 
-        <!-- Playzora Game Promo Card in Newspaper -->
+        <!-- Playzora Promo Card in Newspaper -->
         <section class="mt-8 bg-gradient-to-r from-slate-950 via-indigo-950 to-slate-900 rounded-2xl p-5 sm:p-7 text-white shadow-md border border-indigo-800/40 flex flex-col md:flex-row items-center justify-between gap-6">
             <div>
                 <div class="flex items-center gap-2 mb-2">
@@ -144,8 +750,7 @@
                 <h3 class="text-lg sm:text-xl font-black text-white mb-1">Take a Quick Mental Break &amp; Recharge!</h3>
                 <p class="text-xs text-slate-300 font-medium">Enjoy 100+ Free Browser Games — Brain IQ Puzzles, Speed Runners, and Mind Relaxers.</p>
             </div>
-            <a href="https://t.me/rozgarone" target="_blank" rel="noopener noreferrer" class="bg-[#0088cc] hover:bg-[#0077b5] text-white font-extrabold px-2.5 py-1.5 rounded-xl text-xs flex items-center gap-1 shadow-xs transition-transform active:scale-95 shrink-0" title="Join RozgarOne Telegram Channel"><span>✈️</span><span class="hidden sm:inline">Telegram</span></a>
-                <a href="https://playzoragame.online" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-500 text-slate-950 font-black px-6 py-2.5 rounded-xl text-xs sm:text-sm whitespace-nowrap shadow-md transition-transform hover:scale-105 active:scale-95">
+            <a href="https://playzoragame.online" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-500 text-slate-950 font-black px-6 py-2.5 rounded-xl text-xs sm:text-sm whitespace-nowrap shadow-md transition-transform hover:scale-105 active:scale-95">
                 Play on Playzora &rarr;
             </a>
         </section>
@@ -153,129 +758,346 @@
     </main>
 
     <!-- Footer -->
-    <footer class="border-t border-neutral-200 bg-white py-8 mt-auto">
-        <div class="max-w-[1400px] mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
+    <footer class="border-t border-neutral-200 dark:border-slate-800 bg-white dark:bg-slate-900 py-8 mt-auto">
+        <div class="max-w-[1400px] mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500 dark:text-slate-400">
             <div>
-                <strong class="font-bold text-neutral-800">RozgarOne</strong> &mdash; Modern Indian Government Recruitment &amp; Newspaper Portal.
+                <strong class="font-bold text-neutral-800 dark:text-white">RozgarOne Daily</strong> &mdash; Official Digital Newspaper &amp; Employment Journal.
             </div>
             <div class="flex flex-wrap items-center gap-3 sm:gap-4 font-medium">
                 <a href="index.html" class="hover:text-blue-600">Home</a>
                 <a href="news.html" class="text-blue-600 font-bold">Newspaper</a>
+                <a href="assets/epaper/rozgarone-daily-23-oct-2026.pdf" download class="hover:text-blue-600">Download PDF</a>
+                <a href="gold-silver.html" class="hover:text-blue-600">Gold &amp; Silver</a>
                 <a href="privacy.html" class="hover:text-blue-600">Privacy Policy</a>
-                <a href="terms.html" class="hover:text-blue-600">Terms of Use</a>
-                <a href="faq.html" class="hover:text-blue-600">FAQ</a>
                 <a href="disclaimer.html" class="hover:text-blue-600">Disclaimer</a>
-                <a href="contact.html" class="hover:text-blue-600">Contact Us</a>
-                <a href="https://t.me/rozgarone" target="_blank" rel="noopener noreferrer" class="bg-[#0088cc] hover:bg-[#0077b5] text-white font-extrabold px-2.5 py-1.5 rounded-xl text-xs flex items-center gap-1 shadow-xs transition-transform active:scale-95 shrink-0" title="Join RozgarOne Telegram Channel"><span>✈️</span><span class="hidden sm:inline">Telegram</span></a>
                 <a href="https://t.me/rozgarone" target="_blank" rel="noopener noreferrer" class="text-[#0088cc] hover:underline font-bold flex items-center gap-1">✈️ Telegram Channel</a>
-                <a href="https://playzoragame.online" target="_blank" rel="noopener noreferrer" class="text-amber-600 font-bold">🎮 Playzora Games</a>
             </div>
         </div>
     </footer>
 
     <!-- Scripts -->
-    <script src="news_data.js?v=20261020_11"></script>
+    <script src="epaper_data.js?v=20261023_1"></script>
+    <script src="news_data.js?v=20261023_1"></script>
     <script>
-        let currentCat = 'all';
-        let currentQuery = '';
-        let displayLimit = 24;
+        // 1. VIEW MODE SWITCHER (Interactive vs Page Scans vs Live RSS)
+        let currentView = 'interactive';
+        function switchViewMode(mode) {
+            currentView = mode;
+            const intView = document.getElementById('interactiveEditionView');
+            const scanView = document.getElementById('pagesScanView');
+            const rssView = document.getElementById('rssStreamView');
+            
+            const btnInt = document.getElementById('viewModeInteractiveBtn');
+            const btnPages = document.getElementById('viewModePagesBtn');
+            const btnRss = document.getElementById('viewModeRssBtn');
 
-        function getAllArticles() {
+            // Reset classes
+            const activeClass = "flex-1 sm:flex-none px-4 py-2.5 rounded-xl font-black text-xs sm:text-sm bg-blue-600 text-white shadow-xs transition-transform active:scale-95 flex items-center justify-center gap-1.5";
+            const inactiveClass = "flex-1 sm:flex-none px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors flex items-center justify-center gap-1.5";
+
+            btnInt.className = (mode === 'interactive') ? activeClass : inactiveClass;
+            btnPages.className = (mode === 'pages') ? activeClass : inactiveClass;
+            btnRss.className = (mode === 'rss') ? activeClass : inactiveClass;
+
+            intView.classList.toggle('hidden', mode !== 'interactive');
+            scanView.classList.toggle('hidden', mode !== 'pages');
+            rssView.classList.toggle('hidden', mode !== 'rss');
+
+            if (mode === 'rss') {
+                renderRssArticles();
+            }
+        }
+
+        // 2. PAGE SCAN FLIPBOOK VIEWER
+        let currentScanPage = 1;
+        function showScanPage(page) {
+            currentScanPage = page;
+            const img = document.getElementById('activeScanImage');
+            const indicator = document.getElementById('scanPageIndicator');
+            img.src = `assets/epaper/pages/page-${page}.webp`;
+            img.alt = `RozgarOne Daily Page ${page}`;
+            indicator.innerText = `Page ${page} of 8`;
+
+            document.querySelectorAll('.page-nav-btn').forEach(btn => {
+                if (parseInt(btn.getAttribute('data-page')) === page) {
+                    btn.className = "page-nav-btn active px-3 py-1.5 rounded-lg text-xs font-black bg-blue-600 text-white";
+                } else {
+                    btn.className = "page-nav-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300";
+                }
+            });
+        }
+
+        function changeScanPage(delta) {
+            let next = currentScanPage + delta;
+            if (next < 1) next = 8;
+            if (next > 8) next = 1;
+            showScanPage(next);
+        }
+
+        // 3. POPULATE VERIFIED JOBS TABLE
+        function renderJobsTable(filterQuery = '') {
+            const body = document.getElementById('verifiedJobsBody');
+            if (!body || !window.ROZGAR_EPAPER_DATA) return;
+            const list = window.ROZGAR_EPAPER_DATA.jobs_table || [];
+            const q = filterQuery.toLowerCase();
+
+            const filtered = list.filter(item => {
+                if (!q) return true;
+                return (item.recruitment || '').toLowerCase().includes(q) ||
+                       (item.key_date || '').toLowerCase().includes(q) ||
+                       (item.site || '').toLowerCase().includes(q) ||
+                       (item.posts || '').toLowerCase().includes(q);
+            });
+
+            if (filtered.length === 0) {
+                body.innerHTML = '<tr><td colspan="5" class="p-6 text-center text-slate-400">No recruitment matches your filter.</td></tr>';
+                return;
+            }
+
+            body.innerHTML = filtered.map((item, idx) => {
+                const tagColor = item.tag === 'REPORTED' 
+                    ? 'bg-blue-100 text-blue-800 dark:bg-blue-950 dark:text-blue-300'
+                    : 'bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300';
+                return `
+                <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-800/40 transition-colors">
+                    <td class="p-3 font-bold text-slate-900 dark:text-white">${item.recruitment}</td>
+                    <td class="p-3 font-black text-blue-600 dark:text-blue-400 whitespace-nowrap">${item.posts}</td>
+                    <td class="p-3 text-slate-600 dark:text-slate-300">${item.key_date}</td>
+                    <td class="p-3 font-semibold text-slate-700 dark:text-slate-300 whitespace-nowrap">
+                        <span class="inline-block px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-[11px] font-mono">${item.site}</span>
+                    </td>
+                    <td class="p-3 whitespace-nowrap">
+                        <span class="px-2 py-0.5 rounded text-[10px] font-black uppercase tracking-wider ${tagColor}">${item.tag}</span>
+                    </td>
+                </tr>
+                `;
+            }).join('');
+        }
+
+        function filterJobsTable() {
+            const input = document.getElementById('jobsTableFilter');
+            renderJobsTable(input.value.trim());
+        }
+
+        // 4. POPULATE FACT CHECKS TABLE
+        function renderFactChecksTable() {
+            const body = document.getElementById('factChecksBody');
+            if (!body || !window.ROZGAR_EPAPER_DATA) return;
+            const items = window.ROZGAR_EPAPER_DATA.fact_checks || [];
+            body.innerHTML = items.map(item => `
+                <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-800/40 transition-colors">
+                    <td class="p-3 font-bold text-slate-900 dark:text-white align-top">${item.claim}</td>
+                    <td class="p-3 text-slate-700 dark:text-slate-300 leading-relaxed align-top">${item.finding}</td>
+                </tr>
+            `).join('');
+        }
+
+        // 5. POPULATE MULTI-DESK ARTICLES GRID
+        let epaperCat = 'all';
+        let epaperQuery = '';
+
+        function renderEpaperArticles() {
+            const container = document.getElementById('epaperArticlesContainer');
+            if (!container || !window.ROZGAR_EPAPER_DATA) return;
+            const articles = window.ROZGAR_EPAPER_DATA.articles || [];
+
+            let filtered = articles;
+            if (epaperCat !== 'all') {
+                filtered = filtered.filter(a => {
+                    const c = (a.category || '').toLowerCase();
+                    if (epaperCat === 'jobs') return c.includes('jobs') || c.includes('education') || c.includes('govt');
+                    if (epaperCat === 'economy') return c.includes('economy') || c.includes('payments') || c.includes('loans');
+                    if (epaperCat === 'sports') return c.includes('cricket') || c.includes('sports');
+                    if (epaperCat === 'haryana') return c.includes('haryana');
+                    if (epaperCat === 'tech') return c.includes('tech') || c.includes('ai') || c.includes('space') || c.includes('auto');
+                    if (epaperCat === 'editorial') return c.includes('editorial') || c.includes('guidance');
+                    return true;
+                });
+            }
+
+            if (epaperQuery) {
+                const q = epaperQuery.toLowerCase();
+                filtered = filtered.filter(a => 
+                    (a.title || '').toLowerCase().includes(q) ||
+                    (a.body || '').toLowerCase().includes(q) ||
+                    (a.category || '').toLowerCase().includes(q)
+                );
+            }
+
+            if (filtered.length === 0) {
+                container.innerHTML = '<div class="col-span-full py-12 text-center text-slate-400">No newspaper stories found matching your filter.</div>';
+                return;
+            }
+
+            container.innerHTML = filtered.map(a => {
+                let badgeClass = "bg-blue-100 text-blue-800 dark:bg-blue-950 dark:text-blue-300";
+                if (a.tag === 'CONFIRMED') badgeClass = "bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300";
+                if (a.tag === 'DRAFT') badgeClass = "bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300";
+                if (a.tag === 'CLAIM') badgeClass = "bg-purple-100 text-purple-800 dark:bg-purple-950 dark:text-purple-300";
+                if (a.tag === 'OPINION') badgeClass = "bg-slate-200 text-slate-800 dark:bg-slate-800 dark:text-slate-300";
+
+                return `
+                <div class="newspaper-card bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-xs hover:border-blue-400 dark:hover:border-blue-500 transition-all flex flex-col justify-between" id="${a.id}">
+                    <div class="space-y-2 mb-4">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="text-[10px] font-black uppercase tracking-wider text-slate-400 dark:text-slate-500">${a.category}</span>
+                            <span class="px-2 py-0.5 rounded text-[9px] font-black uppercase tracking-wider ${badgeClass}">${a.tag}</span>
+                        </div>
+                        <h4 class="text-base sm:text-lg font-black font-newspaper text-slate-950 dark:text-white leading-snug hover:text-blue-600 transition-colors cursor-pointer" onclick="copyStoryLink('${a.id}')">
+                            ${a.title}
+                        </h4>
+                        <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed font-normal">
+                            ${a.body}
+                        </p>
+                    </div>
+                    <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-[10px] text-slate-400">
+                        <span class="truncate max-w-[200px]" title="${a.source}">${a.source}</span>
+                        <div class="flex items-center gap-2">
+                            <button onclick="shareOnWhatsApp('${a.title}', '${a.id}')" class="text-emerald-600 hover:text-emerald-700 font-bold" title="Share on WhatsApp">WhatsApp</button>
+                            <span>&bull;</span>
+                            <button onclick="copyStoryLink('${a.id}')" class="text-blue-600 hover:underline font-bold" title="Copy Direct Link">Share</button>
+                        </div>
+                    </div>
+                </div>
+                `;
+            }).join('');
+        }
+
+        function filterEpaperCategory(cat) {
+            epaperCat = cat;
+            document.querySelectorAll('.epaper-cat-btn').forEach(btn => {
+                if (btn.getAttribute('data-cat') === cat) {
+                    btn.className = "epaper-cat-btn active bg-slate-900 text-white dark:bg-white dark:text-slate-900 px-3.5 py-2 rounded-xl shrink-0";
+                } else {
+                    btn.className = "epaper-cat-btn bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-3.5 py-2 rounded-xl shrink-0";
+                }
+            });
+            renderEpaperArticles();
+        }
+
+        document.getElementById('epaperSearchInput').addEventListener('input', (e) => {
+            epaperQuery = e.target.value.trim();
+            renderEpaperArticles();
+        });
+
+        // 6. SHARING & PERMALINK UTILITIES
+        function copyStoryLink(id) {
+            const url = window.location.origin + window.location.pathname + '#' + id;
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText(url).then(() => {
+                    alert('Direct story link copied to clipboard!\n' + url);
+                });
+            } else {
+                prompt('Copy this story URL:', url);
+            }
+        }
+
+        function shareOnWhatsApp(title, id) {
+            const url = window.location.origin + window.location.pathname + '#' + id;
+            const text = encodeURIComponent(`📰 ${title}\n\nRead on RozgarOne Daily:\n${url}`);
+            window.open(`https://api.whatsapp.com/send?text=${text}`, '_blank');
+        }
+
+        // 7. LIVE RSS STREAM LOGIC
+        let currentRssCat = 'all';
+        let rssDisplayLimit = 24;
+
+        function getRssArticles() {
             const candidate = window.BHARAT_NEWS || window.BHARAT_NEWS_DATA;
             if (!candidate || !candidate.categories) return [];
             let all = [];
             const cats = candidate.categories;
-            if (currentCat === 'all') {
-                for (let k in cats) {
-                    all = all.concat(cats[k]);
-                }
-            } else if (cats[currentCat]) {
-                all = cats[currentCat];
-            }
-            if (currentQuery) {
-                const q = currentQuery.toLowerCase();
-                all = all.filter(a => (a.title || '').toLowerCase().includes(q) || (a.source || '').toLowerCase().includes(q));
+            if (currentRssCat === 'all') {
+                for (let k in cats) all = all.concat(cats[k]);
+            } else if (cats[currentRssCat]) {
+                all = cats[currentRssCat];
             }
             return all;
         }
 
-        function renderArticles() {
-            const container = document.getElementById('fullNewsGrid');
-            const items = getAllArticles();
-            const visible = items.slice(0, displayLimit);
+        function renderRssArticles() {
+            const container = document.getElementById('rssArticlesGrid');
+            const items = getRssArticles();
+            const visible = items.slice(0, rssDisplayLimit);
 
             if (visible.length === 0) {
-                container.innerHTML = '<div class="col-span-full py-12 text-center text-neutral-400 text-sm">No articles found matching your criteria.</div>';
-                document.getElementById('newsLoadMoreWrap').style.display = 'none';
+                container.innerHTML = '<div class="col-span-full py-12 text-center text-slate-400">Loading live news feed...</div>';
+                fetch('news.json?v=' + Date.now())
+                    .then(r => r.json())
+                    .then(d => {
+                        window.BHARAT_NEWS = d;
+                        window.BHARAT_NEWS_DATA = d;
+                        renderRssArticles();
+                    })
+                    .catch(() => {});
                 return;
             }
 
             container.innerHTML = visible.map(item => {
                 const img = item.image || 'assets/news-1.svg';
                 return `
-                <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="bg-white border border-neutral-200/90 hover:border-blue-300 rounded-2xl p-3 sm:p-4 flex flex-col justify-between hover:shadow-md transition-all group">
+                <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-blue-400 rounded-2xl p-4 flex flex-col justify-between hover:shadow-md transition-all group">
                     <div class="flex items-start gap-3 mb-3">
-                        <img src="${img}" alt="News Photo" loading="lazy" decoding="async" class="w-20 h-16 sm:w-24 sm:h-20 rounded-xl object-cover bg-neutral-100 shrink-0 border border-neutral-200" onerror="this.src='assets/news-1.svg'">
+                        <img src="${img}" alt="News Photo" loading="lazy" decoding="async" class="w-20 h-16 rounded-xl object-cover bg-slate-100 shrink-0 border border-slate-200 dark:border-slate-700" onerror="this.src='assets/news-1.svg'">
                         <div class="min-w-0 flex-1">
-                            <h3 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-blue-600 transition-colors line-clamp-3 leading-snug">
+                            <h4 class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 transition-colors line-clamp-3 leading-snug">
                                 ${item.title}
-                            </h3>
+                            </h4>
                         </div>
                     </div>
-                    <div class="pt-2 border-t border-neutral-100 flex items-center justify-between text-[10px] text-neutral-400 font-medium">
-                        <span class="text-blue-600 font-bold bg-blue-50 border border-blue-100 px-2 py-0.5 rounded-md truncate max-w-[140px]">${item.source}</span>
+                    <div class="pt-2 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-[10px] text-slate-400 font-medium">
+                        <span class="text-blue-600 font-bold bg-blue-50 dark:bg-blue-950 px-2 py-0.5 rounded max-w-[130px] truncate">${item.source}</span>
                         <span>${item.time_ago}</span>
-                        <svg class="w-3.5 h-3.5 text-neutral-300 group-hover:text-blue-600 ml-auto transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        <svg class="w-3.5 h-3.5 text-slate-300 group-hover:text-blue-600 ml-auto transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                     </div>
                 </a>
                 `;
             }).join('');
 
-            const wrap = document.getElementById('newsLoadMoreWrap');
-            if (items.length > displayLimit) {
+            const wrap = document.getElementById('rssLoadMoreWrap');
+            if (items.length > rssDisplayLimit) {
                 wrap.style.display = 'block';
-                document.getElementById('newsLoadMoreBtn').innerText = `Load More News (${items.length - displayLimit} more available)`;
+                document.getElementById('rssLoadMoreBtn').innerText = `Load More Live Articles (${items.length - rssDisplayLimit} remaining)`;
             } else {
                 wrap.style.display = 'none';
             }
         }
 
-        function setNewsCategory(cat) {
-            currentCat = cat;
-            displayLimit = 24;
-            document.querySelectorAll('.news-tab-btn').forEach(btn => {
-                if (btn.getAttribute('data-cat') === cat) {
-                    btn.className = 'news-tab-btn active bg-blue-600 text-white px-4 py-2 rounded-xl transition-all shadow-xs shrink-0';
+        function setRssCategory(cat) {
+            currentRssCat = cat;
+            rssDisplayLimit = 24;
+            document.querySelectorAll('.rss-tab-btn').forEach(btn => {
+                if (btn.getAttribute('data-rcat') === cat) {
+                    btn.className = "rss-tab-btn active bg-blue-600 text-white px-3.5 py-1.5 rounded-xl shrink-0";
                 } else {
-                    btn.className = 'news-tab-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-4 py-2 rounded-xl transition-all shrink-0';
+                    btn.className = "rss-tab-btn bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-3.5 py-1.5 rounded-xl shrink-0";
                 }
             });
-            renderArticles();
-        if (getAllArticles().length === 0) {
-            fetch('news.json?v=20261020_11')
-                .then(r => r.json())
-                .then(data => {
-                    window.BHARAT_NEWS = data;
-                    window.BHARAT_NEWS_DATA = data;
-                    renderArticles();
-                })
-                .catch(e => console.error('News fallback fetch failed:', e));
-        }
+            renderRssArticles();
         }
 
-        function loadMoreArticles() {
-            displayLimit += 24;
-            renderArticles();
+        function loadMoreRss() {
+            rssDisplayLimit += 24;
+            renderRssArticles();
         }
 
-        document.getElementById('newsSearchInput').addEventListener('input', (e) => {
-            currentQuery = e.target.value.trim();
-            displayLimit = 24;
-            renderArticles();
+        // INITIAL PAGE LOAD
+        document.addEventListener('DOMContentLoaded', () => {
+            renderJobsTable();
+            renderFactChecksTable();
+            renderEpaperArticles();
+
+            // Handle direct hash scroll if someone opens link like #story-jio-ipo
+            if (window.location.hash) {
+                const target = document.querySelector(window.location.hash);
+                if (target) {
+                    setTimeout(() => {
+                        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        target.classList.add('ring-2', 'ring-blue-600');
+                    }, 300);
+                }
+            }
         });
-
-        // Initial render
-        renderArticles();
     </script>
     <script src="playzora-promo.js?v=1"></script>
     <script type="module" src="firebase-init.js"></script>
