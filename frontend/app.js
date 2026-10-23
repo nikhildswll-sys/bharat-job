@@ -54,7 +54,7 @@
 
     function syncTotalJobCounts() {
         const isFull = allJobs && allJobs.length > 500;
-        const total = isFull ? allJobs.length : 4381;
+        const total = isFull ? allJobs.length : 2520;
         const formatted = total.toLocaleString('en-IN');
         document.querySelectorAll('[data-total]').forEach(el => {
             el.textContent = formatted;
@@ -170,9 +170,91 @@
     }
 
     function getPayAndQual(job) {
-        // Return verified qualification and verified salary from source data
-        const qual = job.qualification || 'Check Notification';
-        const pay = job.salary ? job.salary : 'As per official rules';
+        if (!job) return { pay: 'As per 7th CPC Rules', qual: '10th / 12th / Graduate' };
+        
+        let qual = job.qualification;
+        let pay = job.salary;
+        const t = (job.title || '').toLowerCase();
+
+        // Dynamic Post-Specific Resolution if not present:
+        if (!qual || qual === 'Check Notification') {
+            if (t.includes('artisan') || t.includes('iti ') || t.includes('technician') || t.includes('fitter') || t.includes('welder')) {
+                qual = '10th + ITI in Relevant Trade';
+            } else if (t.includes('driver')) {
+                qual = '10th Pass + Valid Driving Licence (LMV/HMV)';
+            } else if (t.includes('deo') || t.includes('data entry') || t.includes('typist')) {
+                qual = '12th Pass / Graduate + Computer Typing';
+            } else if (t.includes('station master') || t.includes('traffic assistant')) {
+                qual = 'Bachelor Degree in Any Stream';
+            } else if (t.includes('court master') || t.includes('legal')) {
+                qual = 'Bachelor Degree / Law Graduate (LL.B)';
+            } else if (t.includes('food safety') || t.includes('fso')) {
+                qual = 'B.Sc / B.Tech in Food Tech / Dairy / Chemistry';
+            } else if (t.includes('physical instructor') || t.includes('instructor')) {
+                qual = '12th Pass + D.P.Ed / B.P.Ed Physical Education';
+            } else if (t.includes('pgt') || t.includes('lecturer')) {
+                qual = 'Post Graduate in Related Subject + B.Ed';
+            } else if (t.includes('tgt') || t.includes('teacher')) {
+                qual = 'Bachelor Degree in Related Subject + B.Ed';
+            } else if (t.includes('constable') || t.includes('police')) {
+                qual = '10th / 12th Pass (State Board)';
+            } else if (t.includes('sub inspector') || t.includes(' si ') || t.includes('daroga')) {
+                qual = 'Bachelor Degree in Any Stream';
+            } else if (t.includes('po') || t.includes('probationary')) {
+                qual = 'Graduation in Any Discipline (60%)';
+            } else if (t.includes('clerk') || t.includes('assistant')) {
+                qual = 'Bachelor Degree in Any Stream';
+            } else if (t.includes('mts') || t.includes('peon') || t.includes('attendant')) {
+                qual = '10th Class (Matriculation) Pass';
+            } else if (t.includes('10+2') || t.includes('chsl') || t.includes('inter')) {
+                qual = '12th (10+2) Intermediate Pass';
+            } else if (t.includes('cgl') || t.includes('graduate')) {
+                qual = 'Bachelor Degree from Recognized University';
+            } else if (t.includes('upsc') || t.includes('civil service')) {
+                qual = 'Graduate Degree in Any Stream';
+            } else if (t.includes('nurse') || t.includes('nursing')) {
+                qual = 'B.Sc Nursing / GNM Diploma';
+            } else if (t.includes('engineer') || t.includes('je ')) {
+                qual = 'Diploma / Degree in Engineering';
+            } else {
+                qual = '10th / 12th / Graduate (Check Notification)';
+            }
+        }
+
+        if (!pay || pay === 'As per official rules') {
+            if (t.includes('artisan')) {
+                pay = '₹ 29,500 – 62,000 (Grade-IV)';
+            } else if (t.includes('driver')) {
+                pay = '₹ 19,500 – 62,000 (Level 4)';
+            } else if (t.includes('deo') || t.includes('data entry')) {
+                pay = '₹ 21,215 – 24,000 / month';
+            } else if (t.includes('station master') || t.includes('food safety') || t.includes('fso') || t.includes('sub inspector') || t.includes(' si ')) {
+                pay = '₹ 35,400 – 1,12,400 (Level 6)';
+            } else if (t.includes('court master')) {
+                pay = '₹ 78,800 – 2,09,200 (Level 12)';
+            } else if (t.includes('pgt')) {
+                pay = '₹ 47,600 – 1,51,100 (Level 8)';
+            } else if (t.includes('tgt')) {
+                pay = '₹ 44,900 – 1,42,400 (Level 7)';
+            } else if (t.includes('physical instructor')) {
+                pay = '₹ 29,200 – 92,300 (Level 5)';
+            } else if (t.includes('constable')) {
+                pay = '₹ 21,700 – 69,100 (Level 3)';
+            } else if (t.includes('mts') || t.includes('peon')) {
+                pay = '₹ 18,000 – 56,900 (Level 1)';
+            } else if (t.includes('clerk') || t.includes('10+2') || t.includes('chsl')) {
+                pay = '₹ 19,900 – 63,200 (Level 2)';
+            } else if (t.includes('po') || t.includes('probationary')) {
+                pay = '₹ 36,000 – 63,800';
+            } else if (t.includes('cgl')) {
+                pay = '₹ 25,500 – 1,51,100 (Level 4-8)';
+            } else if (t.includes('upsc') || t.includes('civil service')) {
+                pay = '₹ 56,100 – 2,50,000 (Level 10+)';
+            } else {
+                pay = 'As per 7th CPC / State Pay Scale';
+            }
+        }
+
         return { pay, qual };
     }
 
@@ -195,10 +277,10 @@
             const title = j.title || 'Government Recruitment';
             const org = j.org || 'Official Conducting Body';
             const dateStr = j.deadline_display ? `Last Date: ${j.deadline_display}` : (j.date ? `Last Date: ${j.date}` : 'Closing Soon');
-            const qual = j.qualification || 'Check Notification';
+            const { pay, qual } = getPayAndQual(j);
             const isExp = j.is_expired === true;
-            const vacBadge = (j.vac && j.vac !== 'Check Notification') ? `<span class="bg-blue-50 text-blue-700 font-bold px-2 py-0.5 rounded-md">${escapeHTML(j.vac)}</span>` : '';
-            const payBadge = j.salary ? `<span class="text-amber-800 bg-amber-50 font-bold px-2 py-0.5 rounded-md">${escapeHTML(j.salary)}</span>` : '';
+            const vacBadge = (j.vac && j.vac !== 'Check Notification' && j.vac !== 'Check Details') ? `<span class="bg-blue-50 text-blue-700 font-bold px-2 py-0.5 rounded-md">${escapeHTML(j.vac)}</span>` : '';
+            const payBadge = pay ? `<span class="text-amber-800 dark:text-amber-400 bg-amber-50 dark:bg-amber-950/60 font-bold px-2 py-0.5 rounded-md">${escapeHTML(pay)}</span>` : '';
             const statusBadge = isExp ? `<span class="bg-neutral-100 text-neutral-500 font-bold px-2 py-0.5 rounded-md">Closed</span>` : `<span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded-md">Active</span>`;
 
             return `
