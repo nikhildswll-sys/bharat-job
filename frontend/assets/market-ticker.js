@@ -484,7 +484,7 @@
         // Create main container
         const container = document.createElement('div');
         container.id = 'rozgarTopSliderBar';
-        container.className = 'w-full bg-[#070b14] text-slate-200 border-b border-slate-800 text-[11px] font-semibold select-none z-30 transition-colors shadow-sm relative';
+        container.className = 'w-full max-w-full overflow-hidden bg-[#070b14] text-slate-200 border-b border-slate-800 text-[11px] font-semibold select-none z-30 transition-colors shadow-sm relative';
 
         container.innerHTML = `
             
@@ -523,24 +523,24 @@
 
                     <!-- 3 Slide Pills -->
                     <div class="flex items-center bg-slate-900/90 p-0.5 rounded-lg border border-slate-800 text-[10px]">
-                        <button type="button" class="slide-pill px-2 py-0.5 rounded-md font-bold transition-all text-slate-300 hover:text-white" data-slide="0">
-                            📈 <span class="hidden md:inline">Share </span>Market
+                        <button type="button" class="slide-pill px-1.5 sm:px-2 py-0.5 rounded-md font-bold transition-all text-slate-300 hover:text-white" data-slide="0" title="Share Market">
+                            📈<span class="hidden sm:inline ml-1">Market</span>
                         </button>
-                        <button type="button" class="slide-pill px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white" data-slide="1">
-                            ⛽ Petrol<span class="hidden md:inline"> & Diesel</span>
+                        <button type="button" class="slide-pill px-1.5 sm:px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white" data-slide="1" title="Petrol Rates">
+                            ⛽<span class="hidden sm:inline ml-1">Petrol</span>
                         </button>
-                        <button type="button" class="slide-pill px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white" data-slide="2">
-                            🪙 Gold<span class="hidden md:inline"> & Silver</span>
+                        <button type="button" class="slide-pill px-1.5 sm:px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white" data-slide="2" title="Gold Rates">
+                            🪙<span class="hidden sm:inline ml-1">Gold</span>
                         </button>
-                        <button type="button" class="slide-pill px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white" data-slide="3">
-                            🌦️ Weather<span class="hidden md:inline"> & AQI</span>
+                        <button type="button" class="slide-pill px-1.5 sm:px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white" data-slide="3" title="Weather & AQI">
+                            🌦️<span class="hidden sm:inline ml-1">Weather</span>
                         </button>
                         
                     </div>
                 </div>
 
                 <!-- Middle: Active Slide Ticker Content -->
-                <div id="tickerSlideTrack" class="flex-1 flex items-center rozgar-ticker-wrap no-scrollbar whitespace-nowrap cursor-pointer transition-opacity duration-300 py-1" title="Click to view full details">
+                <div id="tickerSlideTrack" class="flex-1 min-w-0 flex items-center rozgar-ticker-wrap no-scrollbar whitespace-nowrap cursor-pointer transition-opacity duration-300 py-1" title="Click to view full details">
                     <div id="tickerSlideContent" class="flex items-center gap-4 text-[11px] font-medium text-slate-300">
                         <!-- Populated dynamically -->
                     </div>

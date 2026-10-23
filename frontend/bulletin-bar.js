@@ -174,7 +174,7 @@
         if (!bar) {
             bar = document.createElement('div');
             bar.id = 'topBulletinsBar';
-            bar.className = 'w-full text-xs py-1.5 sm:py-2 px-3 sm:px-6 relative z-[60] flex items-center justify-between overflow-hidden shadow-xs';
+            bar.className = 'w-full max-w-full text-xs py-1.5 sm:py-2 px-2.5 sm:px-6 relative z-[60] flex items-center justify-between overflow-hidden shadow-xs';
             
             // Inject before header or at top of body
             const header = document.querySelector('header');
@@ -193,6 +193,7 @@
                         0% { transform: translateX(0%); }
                         100% { transform: translateX(-50%); }
                     }
+                    #topBulletinsBar { max-width: 100vw !important; width: 100% !important; overflow: hidden !important; box-sizing: border-box !important; }
                     .bulletin-marquee-track {
                         display: flex;
                         width: max-content;
@@ -249,7 +250,7 @@
             </div>
 
             <!-- Scrolling Bulletins Track -->
-            <div class="overflow-hidden flex-1 relative mx-2 sm:mx-3 cursor-pointer" title="Hover to pause">
+            <div class="overflow-hidden flex-1 min-w-0 relative mx-1.5 sm:mx-3 cursor-pointer" title="Hover to pause">
                 <div class="bulletin-marquee-track">
                     <div class="flex items-center">${itemsHtml}</div>
                     <div class="flex items-center">${itemsHtml}</div>

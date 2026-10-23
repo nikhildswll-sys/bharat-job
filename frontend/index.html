@@ -132,10 +132,15 @@
     <script src="assets/market-ticker.js?v=20261023_1" defer></script>
         <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
+        html, body {
+            overflow-x: hidden !important;
+            max-width: 100vw !important;
+            width: 100% !important;
+            position: relative;
+        }
         body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
         .no-scrollbar::-webkit-scrollbar { display: none; }
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-
     </style>
 </head>
 <body class="bg-[#f8fafc] text-neutral-900 antialiased min-h-screen flex flex-col selection:bg-blue-600 selection:text-white overflow-x-hidden w-full">
@@ -300,9 +305,9 @@
                     </svg>
                 </button>
                 <a href="https://t.me/rozgarone" target="_blank" rel="noopener noreferrer" class="bg-[#0088cc] hover:bg-[#0077b5] text-white font-extrabold px-2.5 py-1.5 rounded-xl text-xs flex items-center gap-1 shadow-xs transition-transform active:scale-95 shrink-0" title="Join RozgarOne Telegram Channel"><span>✈️</span><span class="hidden sm:inline">Telegram</span></a>
-                <a href="https://playzoragame.online" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 hover:from-amber-600 text-white font-black px-3 py-1.5 rounded-xl text-xs flex items-center gap-1.5 shadow-xs transition-transform active:scale-95 shrink-0">
+                <a href="https://playzoragame.online" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 hover:from-amber-600 text-white font-black px-2 sm:px-3 py-1.5 rounded-xl text-xs flex items-center gap-1 sm:gap-1.5 shadow-xs transition-transform active:scale-95 shrink-0" title="Play Free Games">
                     <span>🎮</span>
-                    <span>Game Zone</span>
+                    <span class="hidden sm:inline">Game Zone</span>
                 </a>
 
                 <button onclick="document.getElementById('mainSearchInput').focus()" class="w-8 h-8 rounded-full hover:bg-neutral-100 flex items-center justify-center text-neutral-600 transition-colors shrink-0" title="Search">
@@ -1320,9 +1325,14 @@
                             <span class="text-xs bg-red-50 text-red-700 dark:bg-red-950/60 dark:text-red-400 font-extrabold px-2.5 py-0.5 rounded-md uppercase tracking-wider">📺 100% Free Video Classes</span>
                             <span class="text-xs text-neutral-400 font-medium">&bull; Daily Current Affairs &amp; Shortcuts</span>
                         </div>
-                        <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white tracking-tight">
-                            Free Daily Video Masterclasses &amp; Strategy
-                        </h2>
+                        <div class="flex items-center justify-between gap-2">
+                            <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white tracking-tight">
+                                Free Daily Video Masterclasses &amp; Strategy
+                            </h2>
+                            <span class="sm:hidden text-[10px] font-extrabold text-blue-600 bg-blue-50 dark:bg-blue-950/60 px-2 py-0.5 rounded-md shrink-0 flex items-center gap-1 border border-blue-200/60 dark:border-blue-900/40">
+                                Swipe &rarr;
+                            </span>
+                        </div>
                         <p class="text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 mt-1">
                             Watch daily morning current affairs by Krati Ma'am, Speed Maths tricks by Aditya Ranjan Sir, Reasoning marathons, and Indian Polity by Khan Sir &mdash; zero ads!
                         </p>
@@ -1333,11 +1343,11 @@
                     </a>
                 </div>
 
-                <!-- 4 Videos Grid -->
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+                <!-- 4 Videos Grid (Mobile Swipe Carousel + Desktop Grid) -->
+                <div class="flex overflow-x-auto snap-x snap-mandatory gap-3 sm:gap-5 pb-3 sm:pb-0 no-scrollbar sm:grid sm:grid-cols-2 lg:grid-cols-4">
                     
                     <!-- Video 1: Daily CA -->
-                    <div class="bg-[#f8fafc] dark:bg-slate-800/60 border border-neutral-200/80 dark:border-slate-700/60 rounded-2xl overflow-hidden hover:shadow-md transition-all flex flex-col justify-between group">
+                    <div class="w-[82vw] max-w-[320px] sm:w-auto shrink-0 snap-start bg-[#f8fafc] dark:bg-slate-800/60 border border-neutral-200/80 dark:border-slate-700/60 rounded-2xl overflow-hidden hover:shadow-md transition-all flex flex-col justify-between group">
                         <div>
                             <div class="relative aspect-video bg-slate-950 overflow-hidden cursor-pointer" onclick="window.location.href='prep.html?tab=videos'">
                                 <img src="https://img.youtube.com/vi/w5PyFC99KsM/hqdefault.jpg" alt="Daily Current Affairs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 opacity-90 group-hover:opacity-100">
@@ -1365,7 +1375,7 @@
                     </div>
 
                     <!-- Video 2: Speed Maths -->
-                    <div class="bg-[#f8fafc] dark:bg-slate-800/60 border border-neutral-200/80 dark:border-slate-700/60 rounded-2xl overflow-hidden hover:shadow-md transition-all flex flex-col justify-between group">
+                    <div class="w-[82vw] max-w-[320px] sm:w-auto shrink-0 snap-start bg-[#f8fafc] dark:bg-slate-800/60 border border-neutral-200/80 dark:border-slate-700/60 rounded-2xl overflow-hidden hover:shadow-md transition-all flex flex-col justify-between group">
                         <div>
                             <div class="relative aspect-video bg-slate-950 overflow-hidden cursor-pointer" onclick="window.location.href='prep.html?tab=videos'">
                                 <img src="https://img.youtube.com/vi/ojX2MRpO0Yo/hqdefault.jpg" alt="Speed Maths" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 opacity-90 group-hover:opacity-100">
@@ -1393,7 +1403,7 @@
                     </div>
 
                     <!-- Video 3: Reasoning -->
-                    <div class="bg-[#f8fafc] dark:bg-slate-800/60 border border-neutral-200/80 dark:border-slate-700/60 rounded-2xl overflow-hidden hover:shadow-md transition-all flex flex-col justify-between group">
+                    <div class="w-[82vw] max-w-[320px] sm:w-auto shrink-0 snap-start bg-[#f8fafc] dark:bg-slate-800/60 border border-neutral-200/80 dark:border-slate-700/60 rounded-2xl overflow-hidden hover:shadow-md transition-all flex flex-col justify-between group">
                         <div>
                             <div class="relative aspect-video bg-slate-950 overflow-hidden cursor-pointer" onclick="window.location.href='prep.html?tab=videos'">
                                 <img src="https://img.youtube.com/vi/juxmDrsuhak/hqdefault.jpg" alt="Reasoning Revision" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 opacity-90 group-hover:opacity-100">
@@ -1421,7 +1431,7 @@
                     </div>
 
                     <!-- Video 4: Samvidhan by Khan Sir -->
-                    <div class="bg-[#f8fafc] dark:bg-slate-800/60 border border-neutral-200/80 dark:border-slate-700/60 rounded-2xl overflow-hidden hover:shadow-md transition-all flex flex-col justify-between group">
+                    <div class="w-[82vw] max-w-[320px] sm:w-auto shrink-0 snap-start bg-[#f8fafc] dark:bg-slate-800/60 border border-neutral-200/80 dark:border-slate-700/60 rounded-2xl overflow-hidden hover:shadow-md transition-all flex flex-col justify-between group">
                         <div>
                             <div class="relative aspect-video bg-slate-950 overflow-hidden cursor-pointer" onclick="window.location.href='prep.html?tab=videos'">
                                 <img src="https://img.youtube.com/vi/a8IQPZHwdKU/hqdefault.jpg" alt="Indian Polity by Khan Sir" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 opacity-90 group-hover:opacity-100">
@@ -1759,9 +1769,14 @@
                                 <span class="text-[11px] font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2.5 py-0.5 rounded-md border border-emerald-200/60 dark:border-emerald-900/40">✓ Zero Mistakes Guarantee</span>
                                 <span class="text-xs text-neutral-500 dark:text-neutral-400">Step-by-Step Online Form Filling</span>
                             </div>
-                            <h2 class="text-lg sm:text-2xl font-black text-slate-900 dark:text-white tracking-tight flex items-center gap-2">
-                                <span>📹 सरकारी फॉर्म कैसे भरें? Step-by-Step Video Guides</span>
-                            </h2>
+                            <div class="flex items-center justify-between gap-2">
+                                <h2 class="text-lg sm:text-2xl font-black text-slate-900 dark:text-white tracking-tight flex items-center gap-2">
+                                    <span>📹 सरकारी फॉर्म कैसे भरें? Step-by-Step Video Guides</span>
+                                </h2>
+                                <span class="sm:hidden text-[10px] font-extrabold text-rose-600 bg-rose-50 dark:bg-rose-950/60 px-2 py-0.5 rounded-md shrink-0 flex items-center gap-1 border border-rose-200/60 dark:border-rose-900/40">
+                                    Swipe &rarr;
+                                </span>
+                            </div>
                             <p class="text-xs sm:text-sm text-neutral-600 dark:text-slate-300 mt-1 max-w-3xl">
                                 Online form bharte samay photo size, signature dimension, live webcam capture, DigiLocker marksheet fetch aur fee challan me galti na karein. Army, Navy, Police, SSC, Railway, CBSE aur Bank forms ke live video tutorials dekhein:
                             </p>
@@ -1807,7 +1822,7 @@
                     </div>
 
                     <!-- Guides Dynamic Grid -->
-                    <div id="formGuidesContainer" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 pt-4">
+                    <div id="formGuidesContainer" class="flex overflow-x-auto snap-x snap-mandatory gap-3.5 sm:gap-5 pb-3 sm:pb-0 no-scrollbar sm:grid sm:grid-cols-2 lg:grid-cols-4 pt-4">
                         <!-- Populated by JS -->
                     </div>
 
@@ -2118,7 +2133,7 @@
             const safeUrl = (g.applyUrl || 'https://rozgarone.web.app').replace(/'/g, "\\'");
 
             return `
-            <div class="bg-[#f8fafc] dark:bg-slate-800/60 border border-neutral-200/80 dark:border-slate-700/60 rounded-2xl overflow-hidden hover:shadow-md transition-all flex flex-col justify-between group">
+            <div class="w-[82vw] max-w-[320px] sm:w-auto shrink-0 snap-start bg-[#f8fafc] dark:bg-slate-800/60 border border-neutral-200/80 dark:border-slate-700/60 rounded-2xl overflow-hidden hover:shadow-md transition-all flex flex-col justify-between group">
                 <div>
                     <!-- Video Thumbnail with Play Button -->
                     <div class="relative aspect-video bg-slate-950 overflow-hidden cursor-pointer" onclick="openGuideVideoModal('${g.videoId}', '${safeTitle}', '${safeChannel}', '${safeUrl}')">
