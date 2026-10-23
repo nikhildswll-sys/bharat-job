@@ -1006,119 +1006,6 @@
                     </div>
                 </div>
 
-                
-
-        <section id="allJobsExplorerSection" class="bg-white border border-neutral-200/90 rounded-2xl p-4 sm:p-6 shadow-sm">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
-                <div>
-                    <div class="flex items-center gap-2 mb-1">
-                        <span class="w-2.5 h-5 rounded bg-blue-600 inline-block"></span>
-                        <h2 class="text-lg sm:text-2xl font-black text-neutral-900 tracking-tight">
-                            Explore All Government Jobs &amp; Opportunities
-                        </h2>
-                    </div>
-                    <p class="text-xs text-neutral-500 font-medium">
-                        Browse across all <strong class="text-neutral-900 font-bold" id="totalJobsCounter" data-total>4,378</strong> verified notifications with direct official PDF links.
-                    </p>
-                </div>
-
-                <div class="flex items-center gap-2 self-start sm:self-center">
-                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200/60">
-                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                        <span data-total>4,378</span> Verified Posts
-                    </span>
-                </div>
-            </div>
-
-            <!-- Active / Expired & Filter Controls Bar -->
-            <div class="bg-neutral-50 border border-neutral-200/90 rounded-2xl p-3 sm:p-4 mb-4 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3 text-xs">
-                <!-- Status Filter Pills -->
-                <div class="flex items-center gap-2 overflow-x-auto pb-1 md:pb-0 no-scrollbar">
-                    <span class="text-neutral-500 font-bold shrink-0">Status:</span>
-                    <button onclick="setExplorerStatusFilter('active')" class="exp-status-btn active bg-blue-600 text-white font-bold px-3 py-1.5 rounded-xl transition-all shadow-2xs shrink-0 flex items-center gap-1.5" data-status="active">
-                        <span class="w-2 h-2 rounded-full bg-emerald-400"></span> Active Opportunities
-                    </button>
-                    <button onclick="setExplorerStatusFilter('all')" class="exp-status-btn bg-white hover:bg-neutral-100 text-neutral-700 font-bold border border-neutral-200 px-3 py-1.5 rounded-xl transition-all shrink-0" data-status="all">
-                        All Listings
-                    </button>
-                    <button onclick="setExplorerStatusFilter('expired')" class="exp-status-btn bg-white hover:bg-neutral-100 text-neutral-500 font-bold border border-neutral-200 px-3 py-1.5 rounded-xl transition-all shrink-0" data-status="expired">
-                        ⌛ Expired Archive
-                    </button>
-                </div>
-
-                <!-- Qualification & State Dropdowns -->
-                <div class="flex items-center gap-2 flex-wrap">
-                    <select onchange="setExplorerQualFilter(this.value)" class="bg-white border border-neutral-200 rounded-xl px-2.5 py-1.5 text-xs font-semibold text-neutral-700 focus:outline-none focus:border-blue-600">
-                        <option value="all">🎓 All Qualifications</option>
-                        <option value="10th">10th Pass (Matric)</option>
-                        <option value="12th">12th Pass (Inter)</option>
-                        <option value="diploma">Diploma / ITI</option>
-                        <option value="graduate">Graduate Degree</option>
-                        <option value="post_graduate">Post Graduate</option>
-                    </select>
-
-                    <select onchange="setExplorerStateFilter(this.value)" class="bg-white border border-neutral-200 rounded-xl px-2.5 py-1.5 text-xs font-semibold text-neutral-700 focus:outline-none focus:border-blue-600">
-                        <option value="all">📍 All India / States</option>
-                        <option value="Haryana">Haryana</option>
-                        <option value="Uttar Pradesh">Uttar Pradesh</option>
-                        <option value="Bihar">Bihar</option>
-                        <option value="Rajasthan">Rajasthan</option>
-                        <option value="Delhi">Delhi</option>
-                        <option value="Madhya Pradesh">Madhya Pradesh</option>
-                    </select>
-                </div>
-            </div>
-
-            <!-- Categories Tabs Filter Bar -->
-            <div class="flex items-center gap-2 overflow-x-auto pb-3 mb-6 no-scrollbar text-xs font-bold" id="explorerCategoryPills">
-                <button onclick="setExplorerCategory('all')" class="exp-cat-btn active bg-blue-600 text-white px-3.5 py-2 rounded-xl transition-all shadow-xs shrink-0" data-cat="all">All (<span data-total>4,378</span>)</button>
-                <button onclick="setExplorerCategory('latest_jobs')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="latest_jobs">Latest Jobs (1,535)</button>
-                <button onclick="setExplorerCategory('results')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="results">Results (1,931)</button>
-                <button onclick="setExplorerCategory('admit_cards')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="admit_cards">Admit Cards (584)</button>
-                <button onclick="setExplorerCategory('answer_keys')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0 font-bold" data-cat="answer_keys">🔑 Answer Key (150)</button>
-                <button onclick="setExplorerCategory('admissions')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="admissions">Admission (616)</button>
-                <button onclick="setExplorerCategory('syllabus')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0 font-bold" data-cat="syllabus">📚 Syllabus (66)</button>
-                <button onclick="setExplorerCategory('ssc')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="ssc">SSC (524)</button>
-                <button onclick="setExplorerCategory('banking')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="banking">Banking (464)</button>
-                <button onclick="setExplorerCategory('defence')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="defence">Defence (450)</button>
-                <button onclick="setExplorerCategory('police')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="police">Police (430)</button>
-                <button onclick="setExplorerCategory('teaching')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="teaching">Teaching (333)</button>
-                <button onclick="setExplorerCategory('railways')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="railways">Railways (225)</button>
-                <button onclick="setExplorerCategory('upsc')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="upsc">UPSC (151)</button>
-            </div>
-
-            <!-- Jobs Grid / Directory (24 cards per page) -->
-            <div id="explorerJobsContainer" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
-                <!-- Dynamically populated -->
-            </div>
-
-            <!-- Pagination Bar -->
-            <div id="explorerPagination" class="flex flex-col sm:flex-row items-center justify-between gap-4 bg-white border border-neutral-200 rounded-2xl p-4 shadow-xs">
-                <!-- Status text -->
-                <div class="text-xs text-neutral-500 font-medium" id="paginationStatusText">
-                    Showing <span class="font-bold text-neutral-900" id="pageRangeText">1-24</span> of <span class="font-bold text-neutral-900" id="totalCountText" data-total>4,378</span> jobs
-                </div>
-
-                <!-- Page Navigation Buttons -->
-                <div class="flex items-center gap-1.5" id="paginationButtons">
-                    <!-- Dynamic buttons -->
-                </div>
-            </div>
-        
-        <!-- Trust, Authority & Official Data Disclaimer -->
-        <div class="mt-6 p-4 sm:p-5 bg-white border border-neutral-200 rounded-2xl text-[11px] sm:text-xs text-neutral-600 leading-relaxed shadow-2xs">
-            <div class="flex items-start gap-2.5">
-                <span class="text-base leading-none">🏛️</span>
-                <div>
-                    <strong class="font-bold text-neutral-900">Official Portal Disclaimer &amp; Candidate Advisory:</strong>
-                    <p class="mt-0.5 text-neutral-500">
-                        RozgarOne compiles and aggregates government recruitment notifications, admit card release notices, and result declarations directly from official government gazettes, union and state recruitment commission portals (including <span class="font-semibold text-neutral-700">ssc.gov.in</span>, <span class="font-semibold text-neutral-700">upsc.gov.in</span>, <span class="font-semibold text-neutral-700">rrbapply.gov.in</span>, and <span class="font-semibold text-neutral-700">ibps.in</span>). RozgarOne compiles and aggregates government recruitment notifications directly from official gazettes and commission portals. While notices are continually audited against official sources, candidates are strongly advised to verify critical dates and requirements directly from original notification documents before submitting applications.
-                    </p>
-                </div>
-            </div>
-        </div>
-</section>
-
                 <!-- 4. TWO SIDE-BY-SIDE CARDS: ADMIT CARDS & RESULTS -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                     
@@ -1505,7 +1392,118 @@
 
     
         <!-- ========================================== -->
-        <!-- FULL ALL-JOBS DIRECTORY & EXPLORER (4,378 JOBS) -->
+        <!-- FULL ALL-JOBS DIRECTORY & EXPLORER (FULL WIDTH - 1400px) -->
+        <section id="allJobsExplorerSection" class="mt-8 bg-white border border-neutral-200/90 rounded-3xl p-5 sm:p-8 shadow-sm">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+                <div>
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="w-2.5 h-5 rounded bg-blue-600 inline-block"></span>
+                        <h2 class="text-lg sm:text-2xl font-black text-neutral-900 tracking-tight">
+                            Explore All Government Jobs &amp; Opportunities
+                        </h2>
+                    </div>
+                    <p class="text-xs text-neutral-500 font-medium">
+                        Browse across all <strong class="text-neutral-900 font-bold" id="totalJobsCounter" data-total>4,378</strong> verified notifications with direct official PDF links.
+                    </p>
+                </div>
+
+                <div class="flex items-center gap-2 self-start sm:self-center">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200/60">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                        <span data-total>4,378</span> Verified Posts
+                    </span>
+                </div>
+            </div>
+
+            <!-- Active / Expired & Filter Controls Bar -->
+            <div class="bg-neutral-50 border border-neutral-200/90 rounded-2xl p-3 sm:p-4 mb-4 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3 text-xs">
+                <!-- Status Filter Pills -->
+                <div class="flex items-center gap-2 overflow-x-auto pb-1 md:pb-0 no-scrollbar">
+                    <span class="text-neutral-500 font-bold shrink-0">Status:</span>
+                    <button onclick="setExplorerStatusFilter('active')" class="exp-status-btn active bg-blue-600 text-white font-bold px-3 py-1.5 rounded-xl transition-all shadow-2xs shrink-0 flex items-center gap-1.5" data-status="active">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400"></span> Active Opportunities
+                    </button>
+                    <button onclick="setExplorerStatusFilter('all')" class="exp-status-btn bg-white hover:bg-neutral-100 text-neutral-700 font-bold border border-neutral-200 px-3 py-1.5 rounded-xl transition-all shrink-0" data-status="all">
+                        All Listings
+                    </button>
+                    <button onclick="setExplorerStatusFilter('expired')" class="exp-status-btn bg-white hover:bg-neutral-100 text-neutral-500 font-bold border border-neutral-200 px-3 py-1.5 rounded-xl transition-all shrink-0" data-status="expired">
+                        ⌛ Expired Archive
+                    </button>
+                </div>
+
+                <!-- Qualification & State Dropdowns -->
+                <div class="flex items-center gap-2 flex-wrap">
+                    <select onchange="setExplorerQualFilter(this.value)" class="bg-white border border-neutral-200 rounded-xl px-2.5 py-1.5 text-xs font-semibold text-neutral-700 focus:outline-none focus:border-blue-600">
+                        <option value="all">🎓 All Qualifications</option>
+                        <option value="10th">10th Pass (Matric)</option>
+                        <option value="12th">12th Pass (Inter)</option>
+                        <option value="diploma">Diploma / ITI</option>
+                        <option value="graduate">Graduate Degree</option>
+                        <option value="post_graduate">Post Graduate</option>
+                    </select>
+
+                    <select onchange="setExplorerStateFilter(this.value)" class="bg-white border border-neutral-200 rounded-xl px-2.5 py-1.5 text-xs font-semibold text-neutral-700 focus:outline-none focus:border-blue-600">
+                        <option value="all">📍 All India / States</option>
+                        <option value="Haryana">Haryana</option>
+                        <option value="Uttar Pradesh">Uttar Pradesh</option>
+                        <option value="Bihar">Bihar</option>
+                        <option value="Rajasthan">Rajasthan</option>
+                        <option value="Delhi">Delhi</option>
+                        <option value="Madhya Pradesh">Madhya Pradesh</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Categories Tabs Filter Bar -->
+            <div class="flex items-center gap-2 overflow-x-auto pb-3 mb-6 no-scrollbar text-xs font-bold" id="explorerCategoryPills">
+                <button onclick="setExplorerCategory('all')" class="exp-cat-btn active bg-blue-600 text-white px-3.5 py-2 rounded-xl transition-all shadow-xs shrink-0" data-cat="all">All (<span data-total>4,378</span>)</button>
+                <button onclick="setExplorerCategory('latest_jobs')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="latest_jobs">Latest Jobs (1,535)</button>
+                <button onclick="setExplorerCategory('results')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="results">Results (1,931)</button>
+                <button onclick="setExplorerCategory('admit_cards')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="admit_cards">Admit Cards (584)</button>
+                <button onclick="setExplorerCategory('answer_keys')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0 font-bold" data-cat="answer_keys">🔑 Answer Key (150)</button>
+                <button onclick="setExplorerCategory('admissions')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="admissions">Admission (616)</button>
+                <button onclick="setExplorerCategory('syllabus')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0 font-bold" data-cat="syllabus">📚 Syllabus (66)</button>
+                <button onclick="setExplorerCategory('ssc')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="ssc">SSC (524)</button>
+                <button onclick="setExplorerCategory('banking')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="banking">Banking (464)</button>
+                <button onclick="setExplorerCategory('defence')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="defence">Defence (450)</button>
+                <button onclick="setExplorerCategory('police')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="police">Police (430)</button>
+                <button onclick="setExplorerCategory('teaching')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="teaching">Teaching (333)</button>
+                <button onclick="setExplorerCategory('railways')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="railways">Railways (225)</button>
+                <button onclick="setExplorerCategory('upsc')" class="exp-cat-btn bg-white hover:bg-neutral-50 text-neutral-700 border border-neutral-200 px-3.5 py-2 rounded-xl transition-all shrink-0" data-cat="upsc">UPSC (151)</button>
+            </div>
+
+            <!-- Jobs Grid / Directory (24 cards per page) -->
+            <div id="explorerJobsContainer" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
+                <!-- Dynamically populated -->
+            </div>
+
+            <!-- Pagination Bar -->
+            <div id="explorerPagination" class="flex flex-col sm:flex-row items-center justify-between gap-4 bg-white border border-neutral-200 rounded-2xl p-4 shadow-xs">
+                <!-- Status text -->
+                <div class="text-xs text-neutral-500 font-medium" id="paginationStatusText">
+                    Showing <span class="font-bold text-neutral-900" id="pageRangeText">1-24</span> of <span class="font-bold text-neutral-900" id="totalCountText" data-total>4,378</span> jobs
+                </div>
+
+                <!-- Page Navigation Buttons -->
+                <div class="flex items-center gap-1.5" id="paginationButtons">
+                    <!-- Dynamic buttons -->
+                </div>
+            </div>
+        
+        <!-- Trust, Authority & Official Data Disclaimer -->
+        <div class="mt-6 p-4 sm:p-5 bg-white border border-neutral-200 rounded-2xl text-[11px] sm:text-xs text-neutral-600 leading-relaxed shadow-2xs">
+            <div class="flex items-start gap-2.5">
+                <span class="text-base leading-none">🏛️</span>
+                <div>
+                    <strong class="font-bold text-neutral-900">Official Portal Disclaimer &amp; Candidate Advisory:</strong>
+                    <p class="mt-0.5 text-neutral-500">
+                        RozgarOne compiles and aggregates government recruitment notifications, admit card release notices, and result declarations directly from official government gazettes, union and state recruitment commission portals (including <span class="font-semibold text-neutral-700">ssc.gov.in</span>, <span class="font-semibold text-neutral-700">upsc.gov.in</span>, <span class="font-semibold text-neutral-700">rrbapply.gov.in</span>, and <span class="font-semibold text-neutral-700">ibps.in</span>). RozgarOne compiles and aggregates government recruitment notifications directly from official gazettes and commission portals. While notices are continually audited against official sources, candidates are strongly advised to verify critical dates and requirements directly from original notification documents before submitting applications.
+                    </p>
+                </div>
+            </div>
+        </div>
+</section>
+        
         <!-- ========================================== -->
         
         <!-- ========================================== -->
