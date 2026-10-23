@@ -46,10 +46,6 @@ jobs:
         run: |
           python update_market_data.py
 
-      - name: Sync Daily YouTube Video Classes & News Bulletin
-        run: |
-          python scripts/sync_youtube_classes.py
-
       - name: Broadcast New Jobs to Telegram Channel
         run: |
           python telegram_poster.py

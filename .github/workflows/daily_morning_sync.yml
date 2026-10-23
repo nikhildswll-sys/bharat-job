@@ -1,0 +1,58 @@
+name: Daily Morning YouTube Classes & Current Affairs Sync (11:00 AM IST)
+
+on:
+  schedule:
+    # 05:30 UTC = 11:00 AM IST (Indian Standard Time) every morning
+    - cron: '30 5 * * *'
+  workflow_dispatch:
+    # Allows one-click manual trigger from the GitHub Actions tab anytime
+
+permissions:
+  contents: write
+
+jobs:
+  sync-daily-youtube:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install Python Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests
+
+      - name: Sync Today's Fresh YouTube Classes & News Desk
+        run: |
+          python scripts/sync_youtube_classes.py
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+
+      - name: Commit and Push Changes If Any
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add frontend/video_classes_data.js
+          if git diff --staged --quiet; then
+            echo "No video updates to commit."
+          else
+            git commit -m "Auto: Daily 11:00 AM IST YouTube classes & news sync [skip ci]"
+            git push
+          fi
+
+      - name: Deploy to Firebase Hosting
+        run: npx --yes firebase-tools deploy --only hosting --project rozgarone-98695 --token "$FIREBASE_TOKEN"
+        env:
+          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
