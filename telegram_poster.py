@@ -287,8 +287,10 @@ def send_telegram_job(job):
         f"📌 <b>{title}</b>\n\n"
         f"🏢 <b>Recruiter:</b> {org}\n"
         f"{detail_line}\n\n"
+        f"👉 <b>Check Notification & Direct Apply Link:</b>\n"
+        f"🔗 {post_url}\n\n"
         f"⚡ <i>Fastest verified updates by RozgarOne</i>\n"
-        f"🌐 <b>Website:</b> {BASE_URL}"
+        f"📢 Join @rozgarone for fastest alerts"
     )
 
     inline_keyboard = {
