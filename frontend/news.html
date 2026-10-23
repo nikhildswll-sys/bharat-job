@@ -236,45 +236,58 @@
             </div>
 
             <!-- ============================================== -->
-            <!-- OFFICIAL DAILY NEWS VIDEO BULLETIN             -->
+            <!-- OFFICIAL DAILY NEWS VIDEO HUB (4 BULLETINS)     -->
             <!-- ============================================== -->
             <div class="bg-gradient-to-r from-slate-900 via-slate-800 to-indigo-950 text-white rounded-3xl p-5 sm:p-7 shadow-sm border border-slate-700/60">
-                <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
-                    <!-- Video Details -->
-                    <div class="space-y-2.5 max-w-xl">
-                        <div class="flex items-center gap-2">
+                <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-700/60 pb-4 mb-5">
+                    <div>
+                        <div class="flex items-center gap-2 mb-1">
                             <span class="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-red-600 text-white flex items-center gap-1.5 shadow-2xs">
                                 <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
-                                Official Video Bulletin
+                                Video News Desk &bull; 4 Bulletins
                             </span>
-                            <span class="text-xs text-amber-400 font-bold">Sansad TV &bull; DD News Round-Up</span>
-                            <span class="text-xs text-slate-400">&bull; 12:45 Mins</span>
+                            <span class="text-xs text-amber-400 font-bold">DD News &bull; Sansad TV &bull; The Hindu</span>
                         </div>
                         <h2 class="text-xl sm:text-2xl font-black text-white leading-snug">
-                            Watch: Daily National &amp; Employment News Bulletin (23 October 2026)
+                            Daily Video Bulletins &amp; National News Analysis
                         </h2>
-                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-normal">
-                            Comprehensive audio-visual summary of West Asia developments, RBI 5.50% repo rate decision, RRB JE admit cards, and Jio Platforms IPO subscription.
-                        </p>
-                        <div class="flex items-center gap-3 pt-1">
-                            <button onclick="playNewsBulletinVideo()" id="playNewsVideoBtn" class="bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow-xs transition-transform active:scale-95 flex items-center gap-2 cursor-pointer">
-                                <span>▶ Watch Today's Video Bulletin</span>
-                            </button>
-                            <span class="text-xs text-slate-400 font-medium">Free &bull; No Ads</span>
+                    </div>
+                    <span class="text-xs text-slate-400 font-medium">Click any bulletin on the right to play</span>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                    <!-- Left: Main Video Player (7 Cols) -->
+                    <div class="lg:col-span-7 space-y-3">
+                        <div class="aspect-video w-full bg-slate-950 rounded-2xl overflow-hidden shadow-2xl border border-slate-700/80 relative flex items-center justify-center group" id="newsMainPlayerWrap">
+                            <img id="newsActiveThumb" src="https://img.youtube.com/vi/qD6GkaU2lD0/hqdefault.jpg" alt="News Video Thumbnail" class="w-full h-full object-cover opacity-85 group-hover:opacity-95 transition-opacity">
+                            <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                                <button onclick="playActiveNewsVideo()" class="w-16 h-16 rounded-full bg-red-600 hover:bg-red-700 text-white flex items-center justify-center shadow-2xl transition-transform hover:scale-110 active:scale-95 cursor-pointer">
+                                    <svg class="w-7 h-7 ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                </button>
+                            </div>
+                            <div class="absolute bottom-3 left-3 bg-black/70 backdrop-blur-md px-2.5 py-1 rounded-md text-[10px] font-bold text-white flex items-center gap-1.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+                                <span id="newsActiveBadge">NATIONAL BULLETIN</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex items-center justify-between text-xs font-bold text-slate-400 mb-1">
+                                <span id="newsActiveChannel" class="text-amber-400">DD News Official</span>
+                                <span id="newsActiveDuration">Live Stream</span>
+                            </div>
+                            <h3 id="newsActiveTitle" class="text-base sm:text-lg font-black text-white leading-snug">
+                                DD News LIVE Stream: 24x7 National &amp; Employment News Bulletin
+                            </h3>
+                            <p id="newsActiveDesc" class="text-xs text-slate-300 leading-relaxed font-normal mt-1">
+                                Official government morning bulletin covering West Asia developments, RBI 5.50% repo rate decision, national recruitment notices, and market updates.
+                            </p>
                         </div>
                     </div>
 
-                    <!-- Video Player / Thumbnail Container -->
-                    <div class="w-full lg:w-[460px] aspect-video bg-slate-950 rounded-2xl overflow-hidden shadow-xl border border-slate-700/80 relative flex items-center justify-center group" id="newsVideoContainer">
-                        <img src="https://img.youtube.com/vi/QzW1w7W2pEI/hqdefault.jpg" alt="Daily News Video Thumbnail" class="w-full h-full object-cover opacity-80 group-hover:opacity-95 transition-opacity" onerror="this.src='assets/og-image.jpg'">
-                        <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
-                            <button onclick="playNewsBulletinVideo()" class="w-16 h-16 rounded-full bg-red-600 hover:bg-red-700 text-white flex items-center justify-center shadow-2xl transition-transform hover:scale-110 active:scale-95 cursor-pointer">
-                                <svg class="w-7 h-7 ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                            </button>
-                        </div>
-                        <div class="absolute bottom-3 left-3 bg-black/70 backdrop-blur-md px-2.5 py-1 rounded-md text-[10px] font-bold text-white">
-                            23 Oct 2026 Edition Bulletin
-                        </div>
+                    <!-- Right: Playlist of 4 News Videos (5 Cols) -->
+                    <div class="lg:col-span-5 space-y-2.5" id="newsPlaylistContainer">
+                        <!-- Populated dynamically via JS -->
                     </div>
                 </div>
             </div>
@@ -1127,12 +1140,110 @@
         }
 
         
-        // PLAY DAILY NEWS VIDEO BULLETIN
-        function playNewsBulletinVideo() {
-            const container = document.getElementById('newsVideoContainer');
+        // MULTI-BULLETIN VIDEO HUB ENGINE
+        let activeNewsIndex = 0;
+
+        function getNewsBulletins() {
+            return (window.ROZGAR_VIDEO_CLASSES && window.ROZGAR_VIDEO_CLASSES.newspaper_bulletins) || [
+                {
+                    id: "news-1",
+                    title: "DD News LIVE Stream: 24x7 National & Employment News Bulletin",
+                    channel: "DD News Official",
+                    videoId: "qD6GkaU2lD0",
+                    duration: "Live Daily",
+                    badge: "NATIONAL BULLETIN",
+                    description: "Official government morning bulletin covering West Asia developments, RBI 5.50% repo rate decision, national recruitment notices, and market updates."
+                },
+                {
+                    id: "news-2",
+                    title: "Daily The Hindu & Editorial Analysis in Hindi for Competitive Exams",
+                    channel: "Let's Crack UPSC CSE Hindi • Atul Jain Sir",
+                    videoId: "8tivoREVXLg",
+                    duration: "55:30",
+                    badge: "EDITORIAL ANALYSIS",
+                    description: "Deep dive into today's major editorial columns, international relations, economic policies, and governance developments."
+                },
+                {
+                    id: "news-3",
+                    title: "Current Affairs Today: Top Employment News & National Headlines",
+                    channel: "Testbook • Krati Ma'am",
+                    videoId: "w5PyFC99KsM",
+                    duration: "45:00",
+                    badge: "EXAM HEADLINES",
+                    description: "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
+                },
+                {
+                    id: "news-4",
+                    title: "Sansad TV Vishesh: Cabinet Decisions, Parliament Bills & Policies",
+                    channel: "Sansad TV Official",
+                    videoId: "Ud7TiCEvB1U",
+                    duration: "25:40",
+                    badge: "CABINET & BILLS",
+                    description: "Special analytical coverage on government welfare schemes, economic reforms, and parliamentary updates."
+                }
+            ];
+        }
+
+        function renderNewsPlaylist() {
+            const container = document.getElementById('newsPlaylistContainer');
             if (!container) return;
-            const v = (window.ROZGAR_VIDEO_CLASSES && window.ROZGAR_VIDEO_CLASSES.newspaper_bulletin) || { videoId: "QzW1w7W2pEI", title: "Daily News Bulletin" };
-            container.innerHTML = `
+            const items = getNewsBulletins();
+
+            container.innerHTML = items.map((v, idx) => {
+                const isActive = (idx === activeNewsIndex);
+                const borderClass = isActive 
+                    ? "bg-slate-800/90 border-blue-500 shadow-md ring-1 ring-blue-500" 
+                    : "bg-slate-900/60 border-slate-700/60 hover:border-slate-500 hover:bg-slate-800/50";
+                const thumb = `https://img.youtube.com/vi/${v.videoId}/hqdefault.jpg`;
+
+                return `
+                <div onclick="selectNewsVideo(${idx})" class="p-2.5 rounded-2xl border ${borderClass} transition-all cursor-pointer flex items-center gap-3 group">
+                    <div class="relative w-24 h-16 rounded-xl overflow-hidden bg-slate-950 shrink-0">
+                        <img src="${thumb}" alt="${v.title}" class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform" onerror="this.src='assets/og-image.jpg'">
+                        <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+                            <span class="w-6 h-6 rounded-full bg-red-600 text-white flex items-center justify-center text-[10px] font-bold">▶</span>
+                        </div>
+                        <span class="absolute bottom-1 right-1 bg-black/80 text-white text-[8px] font-bold px-1 rounded">${v.duration || 'Video'}</span>
+                    </div>
+                    <div class="min-w-0 flex-1">
+                        <div class="flex items-center justify-between text-[9px] font-extrabold uppercase tracking-wider mb-0.5">
+                            <span class="text-amber-400">${v.badge || 'News'}</span>
+                            <span class="text-slate-400 truncate max-w-[100px]">${v.channel}</span>
+                        </div>
+                        <h4 class="text-xs font-bold text-white line-clamp-2 leading-snug group-hover:text-blue-400 transition-colors">
+                            ${v.title}
+                        </h4>
+                    </div>
+                </div>
+                `;
+            }).join('');
+        }
+
+        function selectNewsVideo(idx) {
+            activeNewsIndex = idx;
+            const items = getNewsBulletins();
+            const v = items[idx];
+            if (!v) return;
+
+            document.getElementById('newsActiveThumb').src = `https://img.youtube.com/vi/${v.videoId}/hqdefault.jpg`;
+            document.getElementById('newsActiveTitle').innerText = v.title;
+            document.getElementById('newsActiveChannel').innerHTML = v.channel;
+            document.getElementById('newsActiveDuration').innerText = v.duration;
+            document.getElementById('newsActiveBadge').innerText = v.badge;
+            document.getElementById('newsActiveDesc').innerText = v.description;
+
+            renderNewsPlaylist();
+            playActiveNewsVideo();
+        }
+
+        function playActiveNewsVideo() {
+            const wrap = document.getElementById('newsMainPlayerWrap');
+            if (!wrap) return;
+            const items = getNewsBulletins();
+            const v = items[activeNewsIndex];
+            if (!v) return;
+
+            wrap.innerHTML = `
                 <iframe class="w-full h-full rounded-2xl" 
                         src="https://www.youtube-nocookie.com/embed/${v.videoId}?autoplay=1&rel=0&modestbranding=1" 
                         title="${v.title}" 
@@ -1141,13 +1252,12 @@
                         allowfullscreen>
                 </iframe>
             `;
-            const btn = document.getElementById('playNewsVideoBtn');
-            if (btn) btn.innerHTML = '<span>▶ Playing Live Video Bulletin</span>';
         }
 
         // INITIAL PAGE LOAD
         document.addEventListener('DOMContentLoaded', () => {
             renderJobsTable();
+            renderNewsPlaylist();
             renderFactChecksTable();
             renderEpaperArticles();
 
