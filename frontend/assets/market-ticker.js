@@ -521,21 +521,20 @@
                         <span class="hidden sm:inline">LIVE</span>
                     </div>
 
-                    <!-- 3 Slide Pills -->
-                    <div class="flex items-center bg-slate-900/90 p-0.5 rounded-lg border border-slate-800 text-[10px]">
-                        <button type="button" class="slide-pill px-1.5 sm:px-2 py-0.5 rounded-md font-bold transition-all text-slate-300 hover:text-white" data-slide="0" title="Share Market">
-                            📈<span class="hidden sm:inline ml-1">Market</span>
+                    <!-- 4 Slide Pills: On mobile only the active pill shows, desktop shows all -->
+                    <div class="flex items-center bg-slate-900/90 p-0.5 rounded-lg border border-slate-800 text-[10px] shrink-0">
+                        <button type="button" class="slide-pill inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md font-bold transition-all bg-blue-600 text-white shadow-xs shrink-0" data-slide="0" title="Share Market">
+                            <span>📈</span><span class="ml-0.5">Market</span>
                         </button>
-                        <button type="button" class="slide-pill px-1.5 sm:px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white" data-slide="1" title="Petrol Rates">
-                            ⛽<span class="hidden sm:inline ml-1">Petrol</span>
+                        <button type="button" class="slide-pill hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white shrink-0" data-slide="1" title="Petrol Rates">
+                            <span>⛽</span><span class="ml-0.5">Petrol</span>
                         </button>
-                        <button type="button" class="slide-pill px-1.5 sm:px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white" data-slide="2" title="Gold Rates">
-                            🪙<span class="hidden sm:inline ml-1">Gold</span>
+                        <button type="button" class="slide-pill hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white shrink-0" data-slide="2" title="Gold Rates">
+                            <span>🪙</span><span class="ml-0.5">Gold</span>
                         </button>
-                        <button type="button" class="slide-pill px-1.5 sm:px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white" data-slide="3" title="Weather & AQI">
-                            🌦️<span class="hidden sm:inline ml-1">Weather</span>
+                        <button type="button" class="slide-pill hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white shrink-0" data-slide="3" title="Weather & AQI">
+                            <span>🌦️</span><span class="ml-0.5">Weather</span>
                         </button>
-                        
                     </div>
                 </div>
 
@@ -836,13 +835,13 @@
             renderSlideContent();
         }
 
-        // Update active pill style
+        // Update active pill style: On mobile (< sm), ONLY active pill is visible so ticker stream gets full width!
         const pills = document.querySelectorAll('.slide-pill');
         pills.forEach((pill, i) => {
             if (i === currentSlide) {
-                pill.className = 'slide-pill px-2 py-0.5 rounded-md font-bold transition-all bg-blue-600 text-white shadow-xs';
+                pill.className = 'slide-pill inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md font-bold text-[10px] transition-all bg-blue-600 text-white shadow-xs shrink-0';
             } else {
-                pill.className = 'slide-pill px-2 py-0.5 rounded-md font-bold transition-all text-slate-400 hover:text-white';
+                pill.className = 'slide-pill hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded-md font-bold text-[10px] transition-all text-slate-400 hover:text-white shrink-0';
             }
         });
 
