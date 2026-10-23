@@ -443,6 +443,71 @@
                     </div>
                 </div>
 
+                                <!-- 1.6 ROZGARONE USER GUIDE & FORM FILLING VIDEO DESK -->
+                <section class="bg-white dark:bg-slate-900 border border-neutral-200/90 dark:border-slate-800 rounded-3xl p-4 sm:p-6 shadow-xs transition-all hover:shadow-md">
+                    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-4 border-b border-neutral-100 dark:border-slate-800">
+                        <div>
+                            <div class="flex items-center gap-2 mb-1.5 flex-wrap">
+                                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-rose-600 text-white shadow-2xs">
+                                    <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                    Official User Guide &bull; Videos
+                                </span>
+                                <span class="text-[11px] font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2.5 py-0.5 rounded-md border border-emerald-200/60 dark:border-emerald-900/40">✓ Zero Mistakes Guarantee</span>
+                                <span class="text-xs text-neutral-500 dark:text-neutral-400">Step-by-Step Online Form Filling</span>
+                            </div>
+                            <h2 class="text-lg sm:text-2xl font-black text-slate-900 dark:text-white tracking-tight flex items-center gap-2">
+                                <span>📹 सरकारी फॉर्म कैसे भरें? Step-by-Step Video Guides</span>
+                            </h2>
+                            <p class="text-xs sm:text-sm text-neutral-600 dark:text-slate-300 mt-1 max-w-3xl">
+                                Online form bharte samay photo size, signature dimension, live webcam capture, DigiLocker marksheet fetch aur fee challan me galti na karein. Army, Navy, Police, SSC, Railway, CBSE aur Bank forms ke live video tutorials dekhein:
+                            </p>
+                        </div>
+
+                        <!-- Quick Utility Links -->
+                        <div class="flex items-center gap-2 shrink-0 flex-wrap">
+                            <a href="tools.html" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 text-xs font-bold transition-all shadow-2xs">
+                                <span>📐 Photo Resizer Tool</span>
+                            </a>
+                            <a href="tools.html" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 text-xs font-bold transition-all shadow-2xs">
+                                <span>🎂 Age Calculator</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Category Filter Tabs -->
+                    <div class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto py-3 no-scrollbar border-b border-neutral-100 dark:border-slate-800" id="formGuideCategoryTabs">
+                        <button onclick="filterFormGuides('all')" data-cat="all" class="form-guide-tab active-guide-tab px-3 py-1.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition-all shadow-2xs bg-blue-600 text-white cursor-pointer">
+                            🔥 All Guides (8)
+                        </button>
+                        <button onclick="filterFormGuides('ssc')" data-cat="ssc" class="form-guide-tab px-3 py-1.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition-all text-neutral-600 dark:text-neutral-300 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+                            🏛️ SSC &amp; Central
+                        </button>
+                        <button onclick="filterFormGuides('army')" data-cat="army" class="form-guide-tab px-3 py-1.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition-all text-neutral-600 dark:text-neutral-300 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+                            🪖 Indian Army
+                        </button>
+                        <button onclick="filterFormGuides('navy')" data-cat="navy" class="form-guide-tab px-3 py-1.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition-all text-neutral-600 dark:text-neutral-300 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+                            ⚓ Indian Navy
+                        </button>
+                        <button onclick="filterFormGuides('police')" data-cat="police" class="form-guide-tab px-3 py-1.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition-all text-neutral-600 dark:text-neutral-300 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+                            👮 State Police
+                        </button>
+                        <button onclick="filterFormGuides('railway')" data-cat="railway" class="form-guide-tab px-3 py-1.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition-all text-neutral-600 dark:text-neutral-300 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+                            🚆 Railway (RRB)
+                        </button>
+                        <button onclick="filterFormGuides('cbse')" data-cat="cbse" class="form-guide-tab px-3 py-1.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition-all text-neutral-600 dark:text-neutral-300 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+                            📚 CBSE Board
+                        </button>
+                        <button onclick="filterFormGuides('bank')" data-cat="bank" class="form-guide-tab px-3 py-1.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition-all text-neutral-600 dark:text-neutral-300 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+                            🏦 Banking &amp; IBPS
+                        </button>
+                    </div>
+
+                    <!-- Guides Dynamic Grid -->
+                    <div id="formGuidesContainer" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 pt-4">
+                        <!-- Populated by JS -->
+                    </div>
+                </section>
+
                 <!-- 2. TOP 4 METRIC SUMMARY CARDS (GRID-COLS-4) -->
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3.5">
                     
@@ -1983,10 +2048,167 @@
     <script src="news_data.js?v=20261022_4"></script>
     <script src="answer_keys_data.js?v=20261022_4"></script>
     <script src="syllabus_data.js?v=20261022_4"></script>
+    <script src="video_classes_data.js?v=20261023_2"></script>
     <script src="app.js?v=20261022_8"></script>
     <script src="playzora-promo.js?v=1"></script>
     <!-- Firebase SDK & Dynamic 3-Hour Bulletins Bar -->
     <script type="module" src="firebase-init.js"></script>
     <script src="bulletin-bar.js?v=1"></script>
+    <!-- ========================================== -->
+    <!-- FORM GUIDE THEATER VIDEO MODAL             -->
+    <!-- ========================================== -->
+    <div id="guideVideoModal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6 transition-opacity">
+        <div class="bg-white dark:bg-slate-900 rounded-3xl overflow-hidden shadow-2xl border border-neutral-200 dark:border-slate-800 max-w-3xl w-full flex flex-col">
+            <div class="p-4 sm:p-5 flex items-center justify-between border-b border-neutral-200 dark:border-slate-800">
+                <div class="flex items-center gap-2">
+                    <span class="w-3 h-3 rounded-full bg-red-600 animate-pulse"></span>
+                    <h3 class="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white">
+                        Form Filling Video Tutorial
+                    </h3>
+                </div>
+                <button onclick="closeGuideVideoModal()" class="p-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold transition-colors cursor-pointer">
+                    ✕ Close
+                </button>
+            </div>
+            
+            <div class="relative aspect-video bg-black" id="guideModalVideoFrameWrap">
+                <!-- iframe injected dynamically -->
+            </div>
+
+            <div class="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-slate-50 dark:bg-slate-950/40 border-t border-neutral-200 dark:border-slate-800">
+                <div class="space-y-1">
+                    <h4 id="guideModalVideoTitle" class="text-sm font-black text-slate-900 dark:text-white line-clamp-1">Title</h4>
+                    <p id="guideModalVideoMeta" class="text-xs text-slate-500 dark:text-slate-400">Channel Name</p>
+                </div>
+                <div class="flex items-center gap-2 shrink-0">
+                    <a id="guideModalApplyLink" href="https://ssc.gov.in" target="_blank" rel="noopener noreferrer" class="bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs px-4 py-2 rounded-xl transition-all shadow-xs flex items-center gap-1.5">
+                        <span>Open Official Portal ↗</span>
+                    </a>
+                    <a href="tools.html" class="bg-slate-200 hover:bg-slate-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 font-bold text-xs px-3 py-2 rounded-xl transition-all">
+                        <span>Resize Photo / Sig</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    // Form Filling Video Guides Renderer
+    function renderFormGuides(category = 'all') {
+        const container = document.getElementById('formGuidesContainer');
+        if (!container) return;
+        
+        const guides = window.ROZGAR_FORM_GUIDES || (window.ROZGAR_VIDEO_CLASSES && window.ROZGAR_VIDEO_CLASSES.form_guides) || [];
+        const filtered = category === 'all' ? guides : guides.filter(g => g.category === category);
+        
+        if (filtered.length === 0) {
+            container.innerHTML = '<div class="col-span-full py-8 text-center text-sm text-neutral-500">No guides found for this category.</div>';
+            return;
+        }
+
+        container.innerHTML = filtered.map(g => {
+            const thumb = 'https://img.youtube.com/vi/' + g.videoId + '/hqdefault.jpg';
+            const safeTitle = (g.title || '').replace(/'/g, "\\'").replace(/"/g, '&quot;');
+            const safeChannel = (g.channel || '').replace(/'/g, "\\'").replace(/"/g, '&quot;');
+            const safeUrl = (g.applyUrl || 'https://rozgarone.web.app').replace(/'/g, "\\'");
+
+            return `
+            <div class="bg-[#f8fafc] dark:bg-slate-800/60 border border-neutral-200/80 dark:border-slate-700/60 rounded-2xl overflow-hidden hover:shadow-md transition-all flex flex-col justify-between group">
+                <div>
+                    <!-- Video Thumbnail with Play Button -->
+                    <div class="relative aspect-video bg-slate-950 overflow-hidden cursor-pointer" onclick="openGuideVideoModal('${g.videoId}', '${safeTitle}', '${safeChannel}', '${safeUrl}')">
+                        <img src="${thumb}" alt="${g.title}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 opacity-90 group-hover:opacity-100" onerror="this.src='assets/hero-banner.jpg'">
+                        <div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors flex items-center justify-center">
+                            <div class="w-12 h-12 rounded-full bg-red-600 text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+                                <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                            </div>
+                        </div>
+                        <span class="absolute bottom-2 right-2 bg-black/80 text-white text-[9px] font-bold px-1.5 py-0.5 rounded">${g.duration}</span>
+                        <span class="absolute top-2 left-2 bg-red-600 text-white text-[9px] font-black uppercase px-2 py-0.5 rounded shadow-xs">${g.badge}</span>
+                    </div>
+
+                    <div class="p-3.5 space-y-1.5">
+                        <div class="flex items-center justify-between text-[10px] text-blue-600 font-extrabold">
+                            <span class="truncate max-w-[170px]">${g.channel}</span>
+                            <span class="text-neutral-400 font-semibold">${g.portalName || ''}</span>
+                        </div>
+                        <h3 class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white line-clamp-2 leading-snug group-hover:text-blue-600 transition-colors cursor-pointer" onclick="openGuideVideoModal('${g.videoId}', '${safeTitle}', '${safeChannel}', '${safeUrl}')">
+                            ${g.title}
+                        </h3>
+                        <p class="text-[11px] text-emerald-700 dark:text-emerald-400 font-medium bg-emerald-50 dark:bg-emerald-950/40 p-1.5 rounded-lg border border-emerald-100 dark:border-emerald-900/40 line-clamp-1">
+                            🎯 ${g.keySteps}
+                        </p>
+                    </div>
+                </div>
+
+                <div class="p-3 pt-0 flex items-center gap-2">
+                    <button onclick="openGuideVideoModal('${g.videoId}', '${safeTitle}', '${safeChannel}', '${safeUrl}')" class="flex-1 bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs py-2 rounded-xl transition-colors flex items-center justify-center gap-1 shadow-2xs cursor-pointer">
+                        <span>▶ Watch Guide</span>
+                    </button>
+                    <a href="${g.applyUrl}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-2 bg-slate-100 hover:bg-slate-200 dark:bg-slate-700 dark:hover:bg-slate-600 text-slate-700 dark:text-slate-200 font-bold text-xs rounded-xl transition-colors shrink-0" title="Open Official Portal">
+                        <span>Portal ↗</span>
+                    </a>
+                </div>
+            </div>
+            `;
+        }).join('');
+    }
+
+    function filterFormGuides(cat) {
+        document.querySelectorAll('.form-guide-tab').forEach(btn => {
+            if (btn.getAttribute('data-cat') === cat) {
+                btn.className = 'form-guide-tab active-guide-tab px-3 py-1.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition-all shadow-2xs bg-blue-600 text-white cursor-pointer';
+            } else {
+                btn.className = 'form-guide-tab px-3 py-1.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition-all text-neutral-600 dark:text-neutral-300 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer';
+            }
+        });
+        renderFormGuides(cat);
+    }
+
+    function openGuideVideoModal(videoId, title, channel, applyUrl) {
+        const modal = document.getElementById('guideVideoModal');
+        const wrap = document.getElementById('guideModalVideoFrameWrap');
+        const titleEl = document.getElementById('guideModalVideoTitle');
+        const metaEl = document.getElementById('guideModalVideoMeta');
+        const applyLink = document.getElementById('guideModalApplyLink');
+
+        if (titleEl) titleEl.textContent = title;
+        if (metaEl) metaEl.textContent = channel + ' • Step-by-Step Tutorial';
+        if (applyLink && applyUrl) applyLink.href = applyUrl;
+
+        if (wrap) {
+            wrap.innerHTML = '<iframe class="w-full h-full" src="https://www.youtube-nocookie.com/embed/' + videoId + '?autoplay=1&rel=0&modestbranding=1" title="' + title + '" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
+        }
+        if (modal) {
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+    }
+
+    function closeGuideVideoModal() {
+        const modal = document.getElementById('guideVideoModal');
+        const wrap = document.getElementById('guideModalVideoFrameWrap');
+        if (wrap) wrap.innerHTML = '';
+        if (modal) {
+            modal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+    }
+
+    // Modal listeners
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeGuideVideoModal();
+    });
+    document.getElementById('guideVideoModal')?.addEventListener('click', (e) => {
+        if (e.target.id === 'guideVideoModal') closeGuideVideoModal();
+    });
+
+    // Auto-init on DOMContentLoaded or immediate
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', () => renderFormGuides('all'));
+    } else {
+        renderFormGuides('all');
+    }
+    </script>
 </body>
 </html>
