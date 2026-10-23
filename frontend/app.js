@@ -8,6 +8,17 @@
 
 (function () {
     let allJobs = [];
+    function cleanJobDataset(list) {
+        if (!Array.isArray(list)) return [];
+        return list.filter(j => {
+            if (!j || !j.title) return false;
+            const t = j.title.toLowerCase();
+            if (t.includes('rozgarone 2026') || t.includes('rozgarone.com') || t.includes('rozgarones')) return false;
+            if (/\b(2015|2016|2017|2018|2019)\b/.test(t)) return false;
+            return true;
+        });
+    }
+
     let hasStartedApp = false;
 
     let currentNewsCategory = 'top_news';
@@ -26,12 +37,12 @@
     function init() {
         function checkAndStart() {
             if (window.BHARAT_HOME_JOBS && Array.isArray(window.BHARAT_HOME_JOBS) && window.BHARAT_HOME_JOBS.length > 0) {
-                allJobs = window.BHARAT_HOME_JOBS;
+                allJobs = cleanJobDataset(window.BHARAT_HOME_JOBS);
                 startApp();
                 loadFullDataset();
                 return true;
             } else if (window.BHARAT_JOBS && Array.isArray(window.BHARAT_JOBS) && window.BHARAT_JOBS.length > 0) {
-                allJobs = window.BHARAT_JOBS;
+                allJobs = cleanJobDataset(window.BHARAT_JOBS);
                 startApp();
                 return true;
             }
@@ -76,7 +87,7 @@
     function loadFullDataset() {
         function onDatasetLoaded() {
             if (window.BHARAT_JOBS && Array.isArray(window.BHARAT_JOBS)) {
-                allJobs = window.BHARAT_JOBS;
+                allJobs = cleanJobDataset(window.BHARAT_JOBS);
                 syncTotalJobCounts();
                 if (currentSearchTerm) {
                     filterExplorerData();
@@ -740,6 +751,8 @@
             const isExp = j.is_expired === true;
             const qual = (j.qualification || '').toLowerCase();
             const state = (j.state || '').toLowerCase();
+            if (title.includes('rozgarone 2026') || title.includes('rozgarone.com') || title.includes('rozgarones')) return;
+            if (/\b(2015|2016|2017|2018|2019)\b/.test(title)) return;
 
             // Status Filter Check (Active vs All vs Expired)
             if (currentStatusFilter === 'active') {
