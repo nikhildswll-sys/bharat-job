@@ -7,7 +7,7 @@ Directly captures real-time columns:
 - Answer Keys
 - Syllabus
 - Admission
-And safely integrates with rich post details without overwriting existing data.
+And keeps frontend/home_data.js, frontend/data.js, and app.js 100% in sync with exact 1-to-1 ordering.
 """
 
 import os
@@ -19,8 +19,6 @@ import glob
 import requests
 from bs4 import BeautifulSoup
 from urllib.parse import urlparse
-
-from scraper.parser import parse_post_details
 
 BASE_DIR = os.path.abspath(os.path.dirname(__file__))
 DATA_DIR = os.path.join(BASE_DIR, "data")
@@ -50,75 +48,87 @@ def clean_text(s):
     s = re.sub(r'\|\s*$', '', s)
     return s.strip(' -|:\n\r\t')
 
-def detect_category(title, col_cat):
-    tl = title.lower()
-    if 'ssc' in tl or 'cgl' in tl or 'chsl' in tl or 'mts' in tl or 'cpo' in tl:
-        return 'ssc'
-    elif 'railway' in tl or 'rrb' in tl or 'ntpc' in tl or 'alp' in tl or 'technician' in tl or 'rrc' in tl:
-        return 'railways'
-    elif 'bank' in tl or 'ibps' in tl or 'sbi' in tl or 'rbi' in tl or 'nabard' in tl:
-        return 'banking'
-    elif 'police' in tl or 'constable' in tl or 'si' in tl or 'cisf' in tl or 'crpf' in tl or 'bsf' in tl or 'army' in tl or 'airforce' in tl or 'navy' in tl or 'defence' in tl:
-        return 'police' if 'police' in tl else 'defence'
-    elif 'upsc' in tl or 'civil services' in tl or 'ias' in tl or 'nda' in tl or 'cds' in tl:
-        return 'upsc'
-    elif 'teacher' in tl or 'tet' in tl or 'pgt' in tl or 'tgt' in tl or 'prt' in tl or 'ctet' in tl or 'school' in tl:
-        return 'teaching'
-    return col_cat
+def extract_columns_from_soup(soup):
+    columns = {
+        'results': [],
+        'admit_cards': [],
+        'latest_jobs': [],
+        'answer_keys': [],
+        'syllabus': [],
+        'admission': []
+    }
 
-def detect_status(title, col_cat):
-    tl = title.lower()
-    if 'result' in tl:
-        return 'Result Declared'
-    elif 'admit' in tl or 'hall ticket' in tl:
-        return 'Admit Card Out'
-    elif 'answer' in tl:
-        return 'Answer Key Out'
-    elif 'apply online' in tl or 'online form' in tl:
-        return 'Application Open'
-    elif 'extended' in tl:
-        return 'Date Extended'
-    return 'Active'
+    # Strategy 1: GenerateBlocks / WordPress Block Columns (modern SarkariResult layout)
+    cols = soup.find_all('div', class_=lambda c: c and ('gb-grid-column' in c or 'wp-block-column' in c))
+    for col in cols:
+        h = col.find(['h2', 'h3', 'h4', 'div', 'p', 'strong', 'b'])
+        if not h: continue
+        h_txt = h.get_text(strip=True).lower()
 
-def extract_vacancies(title):
-    m = re.search(r'for\s+([\d,]+)\s*post', title, re.IGNORECASE)
-    if m:
-        return f"{m.group(1)} Posts"
-    m2 = re.search(r'([\d,]+)\s*post', title, re.IGNORECASE)
-    if m2:
-        return f"{m2.group(1)} Posts"
-    return "Multiple Posts"
+        target_key = None
+        if 'result' in h_txt and 'admit' not in h_txt:
+            target_key = 'results'
+        elif 'admit' in h_txt:
+            target_key = 'admit_cards'
+        elif 'latest' in h_txt and 'job' in h_txt:
+            target_key = 'latest_jobs'
+        elif 'answer' in h_txt and 'key' in h_txt:
+            target_key = 'answer_keys'
+        elif 'syllabus' in h_txt:
+            target_key = 'syllabus'
+        elif 'admission' in h_txt:
+            target_key = 'admission'
 
-def get_official_link(slug, title):
-    tl = title.lower()
-    if 'railway' in tl or 'rrb' in tl:
-        return 'https://www.rrbapply.gov.in/'
-    elif 'ssc' in tl:
-        return 'https://ssc.gov.in/'
-    elif 'upsc' in tl:
-        return 'https://upsc.gov.in/'
-    elif 'bpsc' in tl or 'bihar' in tl:
-        return 'https://www.bpsc.bih.nic.in/'
-    elif 'uppsc' in tl or 'upessc' in tl:
-        return 'https://uppsc.up.nic.in/'
-    elif 'upsssc' in tl:
-        return 'https://upsssc.gov.in/'
-    elif 'sbi' in tl:
-        return 'https://sbi.co.in/web/careers'
-    elif 'ibps' in tl:
-        return 'https://www.ibps.in/'
-    elif 'supreme court' in tl or 'sci' in tl:
-        return 'https://main.sci.gov.in/recruitment'
-    elif 'airforce' in tl or 'agniveer' in tl:
-        return 'https://agnipathvayu.cdac.in/'
-    elif 'dsssb' in tl:
-        return 'https://dsssbonline.nic.in/'
-    elif 'cwc' in tl:
-        return 'https://cewacor.nic.in/'
-    return 'https://rozgarone.web.app/'
+        if not target_key or len(columns[target_key]) > 0:
+            continue
+
+        for a in col.find_all('a', href=True):
+            raw_title = clean_text(a.get_text(strip=True))
+            href = a['href'].strip()
+            if not raw_title or len(raw_title) < 4: continue
+            if raw_title.lower() in ['result', 'admit card', 'latest job', 'latest jobs', 'answer key', 'syllabus', 'admission', 'view more', 'view all', 'more', 'click here']:
+                continue
+
+            parsed = urlparse(href)
+            path_slug = re.sub(r'\.html?$', '', os.path.basename(parsed.path.strip('/')))
+            if not path_slug or len(path_slug) < 3:
+                path_slug = re.sub(r'[^a-zA-Z0-9]+', '-', raw_title.lower()).strip('-')[:70]
+
+            columns[target_key].append({
+                'title': raw_title,
+                'href': href,
+                'slug': path_slug
+            })
+
+    # Strategy 2: Legacy fallback (lists with ul.sarkari-quick-list)
+    if not any(len(v) > 0 for v in columns.values()):
+        lists = soup.find_all('ul', class_='sarkari-quick-list')
+        for ul in lists:
+            heading = ul.find_previous(['h2', 'h1', 'div', 'b', 'strong'])
+            heading_text = heading.text.strip().lower() if heading else ''
+            target_key = None
+            if 'result' in heading_text: target_key = 'results'
+            elif 'admit' in heading_text: target_key = 'admit_cards'
+            elif 'latest job' in heading_text: target_key = 'latest_jobs'
+            elif 'answer key' in heading_text: target_key = 'answer_keys'
+            elif 'syllabus' in heading_text: target_key = 'syllabus'
+            elif 'admission' in heading_text: target_key = 'admission'
+
+            if not target_key: continue
+            for a in ul.find_all('a', href=True):
+                raw_title = clean_text(a.text.strip())
+                href = a['href'].strip()
+                if not raw_title or len(raw_title) < 5: continue
+                parsed = urlparse(href)
+                path_slug = re.sub(r'\.html?$', '', os.path.basename(parsed.path.strip('/')))
+                if not path_slug or len(path_slug) < 3:
+                    path_slug = re.sub(r'[^a-zA-Z0-9]+', '-', raw_title.lower()).strip('-')[:70]
+                columns[target_key].append({'title': raw_title, 'href': href, 'slug': path_slug})
+
+    return columns
 
 def scrape_homepage_live():
-    print("[*] Fetching live homepage...")
+    print("[*] Fetching live homepage from SarkariResult...")
     headers = {
         'User-Agent': random.choice(USER_AGENTS),
         'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
@@ -137,7 +147,8 @@ def scrape_homepage_live():
                 r = res
                 print(f"[OK] Live homepage reached from {src}")
                 break
-        except Exception:
+        except Exception as e:
+            print(f"[-] Could not reach {src}: {e}")
             continue
 
     if not r:
@@ -145,80 +156,82 @@ def scrape_homepage_live():
         return False
 
     soup = BeautifulSoup(r.text, 'html.parser')
+    columns = extract_columns_from_soup(soup)
 
-    # Load existing detailed master index
-    existing_posts = []
-    existing_map = {}
-    if os.path.exists(MASTER_INDEX_FILE):
-        try:
-            with open(MASTER_INDEX_FILE, 'r', encoding='utf-8') as f:
-                existing_posts = json.load(f)
-                for ep in existing_posts:
-                    slug = ep.get('slug') or ep.get('id')
-                    if slug: existing_map[slug] = ep
-        except Exception as e:
-            print("[-] Could not load existing master index:", e)
+    print(f"[OK] Extracted live columns: Latest Jobs={len(columns['latest_jobs'])}, Admit Cards={len(columns['admit_cards'])}, Results={len(columns['results'])}")
 
-    # Also build map of existing disk post JSONs
-    disk_json_map = {}
-    for pf in glob.glob(os.path.join(DATA_DIR, '*/posts/*.json')):
-        slug = os.path.basename(pf).replace('.json', '')
-        disk_json_map[slug] = pf
-
-    # Parse columns
-    columns = {
-        'results': [],
-        'admit_cards': [],
-        'latest_jobs': [],
-        'answer_keys': [],
-        'syllabus': [],
-        'admission': []
-    }
-
-    lists = soup.find_all('ul', class_='sarkari-quick-list')
-    for ul in lists:
-        heading = ul.find_previous(['h2', 'h1', 'div', 'b', 'strong'])
-        heading_text = heading.text.strip().lower() if heading else ''
-        
-        target_key = None
-        if 'result' in heading_text:
-            target_key = 'results'
-        elif 'admit' in heading_text:
-            target_key = 'admit_cards'
-        elif 'latest job' in heading_text:
-            target_key = 'latest_jobs'
-        elif 'answer key' in heading_text:
-            target_key = 'answer_keys'
-        elif 'syllabus' in heading_text:
-            target_key = 'syllabus'
-        elif 'admission' in heading_text:
-            target_key = 'admission'
-
-        if not target_key:
-            continue
-
-        for a in ul.find_all('a', href=True):
-            raw_title = clean_text(a.text.strip())
-            href = a['href'].strip()
-            if not raw_title or len(raw_title) < 5:
-                continue
-
-            parsed = urlparse(href)
-            path_slug = re.sub(r'\.html?$', '', os.path.basename(parsed.path.strip('/')))
-            if not path_slug or len(path_slug) < 3:
-                path_slug = re.sub(r'[^a-zA-Z0-9]+', '-', raw_title.lower()).strip('-')[:70]
-
-            columns[target_key].append({
-                'title': raw_title,
-                'href': href,
-                'slug': path_slug
-            })
-
-    # Update auxiliary data (answer keys & syllabus) only if non-empty
+    # Update auxiliary data (answer keys & syllabus)
     if len(columns.get('answer_keys', [])) > 0 or len(columns.get('syllabus', [])) > 0:
         update_aux_data(columns['answer_keys'], columns['syllabus'])
         print("[OK] Auxiliary answer keys and syllabus synchronized cleanly.")
+
+    # Update home_data.js and app.js ordering if columns are extracted
+    if len(columns['latest_jobs']) > 0:
+        sync_homepage_datasets(columns)
+
     return True
+
+def sync_homepage_datasets(columns):
+    home_data_path = os.path.join(FRONTEND_DIR, 'home_data.js')
+    if not os.path.exists(home_data_path): return
+
+    try:
+        with open(home_data_path, 'r', encoding='utf-8') as f:
+            t = f.read()
+        prefix = 'window.BHARAT_HOME_JOBS = '
+        raw = t[len(prefix):].rstrip(';\n ')
+        existing_home = json.loads(raw)
+        existing_map = {j.get('id') or j.get('slug'): j for j in existing_home}
+
+        ordered_latest = [item['slug'] for item in columns.get('latest_jobs', [])]
+        ordered_admit = [item['slug'] for item in columns.get('admit_cards', [])]
+        ordered_result = [item['slug'] for item in columns.get('results', [])]
+
+        new_home_list = []
+        seen = set()
+
+        for s in ordered_latest + ordered_admit + ordered_result:
+            if s not in seen and s in existing_map:
+                new_home_list.append(existing_map[s])
+                seen.add(s)
+
+        # Remaining active jobs
+        for s, j in existing_map.items():
+            if s not in seen and not j.get('is_expired'):
+                new_home_list.append(j)
+                seen.add(s)
+
+        # Expired jobs
+        for s, j in existing_map.items():
+            if s not in seen and j.get('is_expired'):
+                new_home_list.append(j)
+                seen.add(s)
+
+        with open(home_data_path, 'w', encoding='utf-8') as f:
+            f.write(prefix + json.dumps(new_home_list, ensure_ascii=False) + ';\n')
+
+        # Update window.SARKARI_SLUG_ORDER in app.js
+        app_js_path = os.path.join(FRONTEND_DIR, 'app.js')
+        if os.path.exists(app_js_path):
+            with open(app_js_path, 'r', encoding='utf-8') as f:
+                app_content = f.read()
+
+            new_order = {
+                'latest_jobs': ordered_latest,
+                'admit_cards': ordered_admit,
+                'results': ordered_result,
+                'answer_keys': [item['slug'] for item in columns.get('answer_keys', [])],
+                'syllabus': [item['slug'] for item in columns.get('syllabus', [])],
+                'admission': [item['slug'] for item in columns.get('admission', [])]
+            }
+            order_js = f"window.SARKARI_SLUG_ORDER = {json.dumps(new_order, ensure_ascii=False)};\n"
+            app_content = re.sub(r'window\.SARKARI_SLUG_ORDER\s*=\s*\{.*?\};\n', order_js, app_content, flags=re.DOTALL)
+            with open(app_js_path, 'w', encoding='utf-8') as f:
+                f.write(app_content)
+
+        print("[OK] Homepage datasets and exact SarkariResult order synchronized successfully.")
+    except Exception as e:
+        print("[-] sync_homepage_datasets error:", e)
 
 def update_aux_data(answer_keys, syllabus_items):
     # Answer Keys
