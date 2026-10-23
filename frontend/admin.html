@@ -158,6 +158,9 @@
                 <button onclick="switchTab('actions')" id="tabBtnActions" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 font-bold text-xs flex items-center gap-1.5 transition-all cursor-pointer">
                     <span>⚙️ Automation & Workflows</span>
                 </button>
+                <button onclick="switchTab('ads')" id="tabBtnAds" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 font-bold text-xs flex items-center gap-1.5 transition-all cursor-pointer">
+                    <span>🎯 Ads Centre & Slots</span>
+                </button>
             </div>
 
             <!-- TAB 1: JOB EXPLORER & SEARCH -->
@@ -377,6 +380,292 @@
                 </div>
             </div>
 
+                    <!-- TAB 5: ADS CENTRE & MONETIZATION MANAGER -->
+            <div id="viewAds" class="hidden">
+                <!-- Top Master Switch Card -->
+                <div class="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 border border-indigo-800/40 rounded-3xl p-6 sm:p-8 mb-6 shadow-md flex flex-col md:flex-row md:items-center justify-between gap-6">
+                    <div>
+                        <div class="flex items-center gap-2 mb-1">
+                            <span class="text-[10px] font-black uppercase tracking-wider bg-amber-400 text-slate-950 px-2 py-0.5 rounded font-mono">Google AdSense Style</span>
+                            <span class="text-xs text-indigo-300 font-bold">RozgarOne Monetization Engine</span>
+                        </div>
+                        <h3 class="text-lg sm:text-xl font-black text-white">RozgarOne Ads Centre &amp; Placements</h3>
+                        <p class="text-xs text-slate-300 mt-1 max-w-xl leading-relaxed">
+                            Control banner slots, native in-feed ads, floating anchor banners, and sponsored partnerships. Ads auto-adjust between desktop &amp; mobile with zero user disturbance.
+                        </p>
+                    </div>
+
+                    <div class="flex items-center gap-4 bg-slate-950/80 p-3.5 rounded-2xl border border-indigo-700/50 shrink-0">
+                        <div class="text-right">
+                            <span class="block text-xs font-bold text-white">Global Ads Status</span>
+                            <span id="masterAdStatusText" class="text-[11px] font-mono text-emerald-400 font-bold">● Active &amp; Serving</span>
+                        </div>
+                        <label class="relative inline-flex items-center cursor-pointer">
+                            <input type="checkbox" id="masterAdToggle" onchange="toggleMasterAds()" class="sr-only peer" checked>
+                            <div class="w-14 h-7 bg-slate-800 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[4px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-6 after:w-6 after:transition-all peer-checked:bg-emerald-600"></div>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                    
+                    <!-- Left Column: Slot Selector & Ad Creative Details (7 cols) -->
+                    <div class="lg:col-span-7 space-y-6">
+                        
+                        <!-- 1. Ad Placement Slots Checklist -->
+                        <div class="bg-slate-900 border border-slate-800 rounded-3xl p-5 sm:p-6 shadow-xs">
+                            <div class="flex items-center justify-between mb-4">
+                                <h4 class="text-sm font-bold text-white flex items-center gap-2">
+                                    <span>📍 Ad Placement Slots (Select where ads appear)</span>
+                                </h4>
+                                <span class="text-[10px] text-slate-400 font-mono">Auto-Adjusting</span>
+                            </div>
+
+                            <div class="space-y-3">
+                                <!-- Slot 1: Top Leaderboard -->
+                                <label class="flex items-start gap-3 p-3.5 rounded-2xl bg-slate-950/60 border border-slate-800/80 hover:border-slate-700 transition-colors cursor-pointer group">
+                                    <input type="checkbox" id="slotTopLeaderboard" onchange="updateAdConfigFromUI()" class="mt-1 w-4 h-4 rounded text-blue-600 focus:ring-0 bg-slate-800 border-slate-700 cursor-pointer" checked>
+                                    <div class="flex-1 min-w-0">
+                                        <div class="flex items-center justify-between">
+                                            <span class="text-xs font-bold text-white group-hover:text-blue-400 transition-colors">Top Leaderboard Banner</span>
+                                            <span class="text-[10px] font-mono bg-blue-500/10 text-blue-400 border border-blue-500/30 px-2 py-0.5 rounded">728x90 Desktop / 320x50 Mobile</span>
+                                        </div>
+                                        <p class="text-[11px] text-slate-400 mt-0.5">Appears right below the main navigation header across homepage and category pages.</p>
+                                    </div>
+                                </label>
+
+                                <!-- Slot 2: In-Feed Native Card -->
+                                <label class="flex items-start gap-3 p-3.5 rounded-2xl bg-slate-950/60 border border-slate-800/80 hover:border-slate-700 transition-colors cursor-pointer group">
+                                    <input type="checkbox" id="slotInFeed" onchange="updateAdConfigFromUI()" class="mt-1 w-4 h-4 rounded text-blue-600 focus:ring-0 bg-slate-800 border-slate-700 cursor-pointer" checked>
+                                    <div class="flex-1 min-w-0">
+                                        <div class="flex items-center justify-between">
+                                            <span class="text-xs font-bold text-white group-hover:text-amber-400 transition-colors">In-Feed Native Job Ad</span>
+                                            <span class="text-[10px] font-mono bg-amber-500/10 text-amber-400 border border-amber-500/30 px-2 py-0.5 rounded">Native Card Style</span>
+                                        </div>
+                                        <p class="text-[11px] text-slate-400 mt-0.5">Blends naturally between latest job cards (after 3rd listing) with high click-through rate.</p>
+                                    </div>
+                                </label>
+
+                                <!-- Slot 3: Sidebar Rectangular Ad -->
+                                <label class="flex items-start gap-3 p-3.5 rounded-2xl bg-slate-950/60 border border-slate-800/80 hover:border-slate-700 transition-colors cursor-pointer group">
+                                    <input type="checkbox" id="slotSidebar" onchange="updateAdConfigFromUI()" class="mt-1 w-4 h-4 rounded text-blue-600 focus:ring-0 bg-slate-800 border-slate-700 cursor-pointer" checked>
+                                    <div class="flex-1 min-w-0">
+                                        <div class="flex items-center justify-between">
+                                            <span class="text-xs font-bold text-white group-hover:text-purple-400 transition-colors">Sidebar Rectangular Ad</span>
+                                            <span class="text-[10px] font-mono bg-purple-500/10 text-purple-400 border border-purple-500/30 px-2 py-0.5 rounded">300x250 Medium Rectangle</span>
+                                        </div>
+                                        <p class="text-[11px] text-slate-400 mt-0.5">Fixed widget in the desktop side column beside Admit Cards &amp; Results.</p>
+                                    </div>
+                                </label>
+
+                                <!-- Slot 4: Bottom Floating Anchor Bar -->
+                                <label class="flex items-start gap-3 p-3.5 rounded-2xl bg-slate-950/60 border border-slate-800/80 hover:border-slate-700 transition-colors cursor-pointer group">
+                                    <input type="checkbox" id="slotBottomAnchor" onchange="updateAdConfigFromUI()" class="mt-1 w-4 h-4 rounded text-blue-600 focus:ring-0 bg-slate-800 border-slate-700 cursor-pointer" checked>
+                                    <div class="flex-1 min-w-0">
+                                        <div class="flex items-center justify-between">
+                                            <span class="text-xs font-bold text-white group-hover:text-emerald-400 transition-colors">Bottom Floating Anchor Ad</span>
+                                            <span class="text-[10px] font-mono bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 px-2 py-0.5 rounded">Mobile &amp; Desktop Sticky</span>
+                                        </div>
+                                        <p class="text-[11px] text-slate-400 mt-0.5">Slender bar fixed at the bottom with a ✕ dismiss button (non-intrusive for visitors).</p>
+                                    </div>
+                                </label>
+
+                                <!-- Slot 5: Post Page In-Article Ad -->
+                                <label class="flex items-start gap-3 p-3.5 rounded-2xl bg-slate-950/60 border border-slate-800/80 hover:border-slate-700 transition-colors cursor-pointer group">
+                                    <input type="checkbox" id="slotPostArticle" onchange="updateAdConfigFromUI()" class="mt-1 w-4 h-4 rounded text-blue-600 focus:ring-0 bg-slate-800 border-slate-700 cursor-pointer" checked>
+                                    <div class="flex-1 min-w-0">
+                                        <div class="flex items-center justify-between">
+                                            <span class="text-xs font-bold text-white group-hover:text-rose-400 transition-colors">Post In-Article Banner</span>
+                                            <span class="text-[10px] font-mono bg-rose-500/10 text-rose-400 border border-rose-500/30 px-2 py-0.5 rounded">High Engagement</span>
+                                        </div>
+                                        <p class="text-[11px] text-slate-400 mt-0.5">Appears inside post pages between Important Dates/Fees and Vacancy Breakdown.</p>
+                                    </div>
+                                </label>
+
+                                <!-- Slot 6: Interstitial Modal -->
+                                <label class="flex items-start gap-3 p-3.5 rounded-2xl bg-slate-950/60 border border-slate-800/80 hover:border-slate-700 transition-colors cursor-pointer group">
+                                    <input type="checkbox" id="slotInterstitial" onchange="updateAdConfigFromUI()" class="mt-1 w-4 h-4 rounded text-blue-600 focus:ring-0 bg-slate-800 border-slate-700 cursor-pointer">
+                                    <div class="flex-1 min-w-0">
+                                        <div class="flex items-center justify-between">
+                                            <span class="text-xs font-bold text-white group-hover:text-amber-300 transition-colors">New Page Interstitial Transition</span>
+                                            <span class="text-[10px] font-mono bg-slate-800 text-slate-400 px-2 py-0.5 rounded">Optional / Pop-up</span>
+                                        </div>
+                                        <p class="text-[11px] text-slate-400 mt-0.5">Smooth 3-second transition card when opening posts with skip &amp; close buttons.</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- 2. Ad Creative & Content Editor -->
+                        <div class="bg-slate-900 border border-slate-800 rounded-3xl p-5 sm:p-6 shadow-xs">
+                            <h4 class="text-sm font-bold text-white mb-1 flex items-center gap-2">
+                                <span>🎨 Ad Content &amp; Media Creative</span>
+                            </h4>
+                            <p class="text-xs text-slate-400 mb-5">Customize what visitors see: image, text headlines, destination URL, and call-to-action button.</p>
+
+                            <div class="space-y-4">
+                                <!-- Banner Image Upload & URL -->
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-300 mb-1.5">Banner Image (Upload File OR Paste URL)</label>
+                                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                        <div class="relative">
+                                            <input type="file" id="adImageFileInput" accept="image/*" onchange="handleAdImageUpload(event)"
+                                                   class="w-full text-xs text-slate-400 file:mr-3 file:py-2 file:px-3 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-blue-600 file:text-white hover:file:bg-blue-500 cursor-pointer bg-slate-950 border border-slate-800 rounded-xl p-1.5">
+                                        </div>
+                                        <input type="url" id="adImageUrlInput" oninput="updateAdConfigFromUI()" placeholder="Or paste image URL (https://...)" 
+                                               class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-blue-500">
+                                    </div>
+                                </div>
+
+                                <!-- Target Website Link -->
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-300 mb-1.5">Target Destination Website Link *</label>
+                                    <input type="url" id="adTargetUrlInput" oninput="updateAdConfigFromUI()" required placeholder="https://example.com/apply or https://rozgarone.web.app/prep.html" 
+                                           class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-blue-500 font-mono">
+                                </div>
+
+                                <!-- Headline & Subtitle -->
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-300 mb-1.5">Ad Headline / Title *</label>
+                                        <input type="text" id="adTitleInput" oninput="updateAdConfigFromUI()" required placeholder="e.g. SSC & Railway 10,000+ Mock Tests" 
+                                               class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-blue-500">
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-300 mb-1.5">Sub-headline / Description</label>
+                                        <input type="text" id="adSubtitleInput" oninput="updateAdConfigFromUI()" placeholder="e.g. Practice online with instant rank & bilingual solutions" 
+                                               class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-blue-500">
+                                    </div>
+                                </div>
+
+                                <!-- CTA Button Text, Badge & Brand -->
+                                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-300 mb-1.5">Button Text (CTA)</label>
+                                        <input type="text" id="adCtaInput" oninput="updateAdConfigFromUI()" placeholder="e.g. Start Free Test" 
+                                               class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-blue-500">
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-300 mb-1.5">Badge Text</label>
+                                        <select id="adBadgeSelect" onchange="updateAdConfigFromUI()" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none">
+                                            <option value="Sponsored">Sponsored</option>
+                                            <option value="Ad">Ad</option>
+                                            <option value="Special Offer">Special Offer</option>
+                                            <option value="Partner">Partner</option>
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-300 mb-1.5">Sponsor Brand Name</label>
+                                        <input type="text" id="adBrandInput" oninput="updateAdConfigFromUI()" placeholder="e.g. RozgarOne Academy" 
+                                               class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-blue-500">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons Bar -->
+                        <div class="flex flex-wrap items-center gap-3">
+                            <button onclick="saveAdsConfig()" class="px-5 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-500 active:scale-95 text-white font-black text-xs flex items-center gap-2 shadow-lg shadow-emerald-600/30 cursor-pointer transition-all">
+                                <span>💾 Save &amp; Apply Live on Website</span>
+                            </button>
+                            <button onclick="copyExportAdsConfig()" class="px-4 py-3 rounded-2xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs flex items-center gap-1.5 border border-slate-700 cursor-pointer transition-all">
+                                <span>📋 Copy ads_config.js Code</span>
+                            </button>
+                            <button onclick="resetDefaultAds()" class="px-3.5 py-3 rounded-2xl bg-slate-900 hover:bg-slate-800 text-slate-400 hover:text-slate-200 text-xs font-semibold cursor-pointer transition-all">
+                                <span>🔄 Reset Defaults</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Interactive Live Device Previews (5 cols) -->
+                    <div class="lg:col-span-5 space-y-5">
+                        <div class="bg-slate-900 border border-slate-800 rounded-3xl p-5 shadow-xs sticky top-20">
+                            
+                            <!-- Preview Header with Device Switcher -->
+                            <div class="flex items-center justify-between pb-3.5 mb-4 border-b border-slate-800">
+                                <div>
+                                    <h4 class="text-xs font-bold text-white uppercase tracking-wider">Live Ad Preview</h4>
+                                    <p class="text-[10px] text-slate-400">See exactly how it appears to visitors</p>
+                                </div>
+                                
+                                <div class="flex items-center gap-1 bg-slate-950 p-1 rounded-xl border border-slate-800">
+                                    <button onclick="switchPreviewDevice('desktop')" id="prevBtnDesktop" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-blue-600 text-white transition-all">
+                                        🖥️ Desktop
+                                    </button>
+                                    <button onclick="switchPreviewDevice('mobile')" id="prevBtnMobile" class="px-2.5 py-1 rounded-lg text-xs font-bold text-slate-400 hover:text-white transition-all">
+                                        📱 Mobile
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Live Preview Frame Container -->
+                            <div id="previewFrameContainer" class="space-y-4">
+                                
+                                <!-- 1. Top Banner Preview -->
+                                <div>
+                                    <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-1.5">1. Top Leaderboard Banner:</span>
+                                    <div id="prevTopBanner" class="rounded-2xl p-3 bg-gradient-to-r from-slate-950 via-indigo-950 to-slate-900 border border-indigo-800/40 text-white shadow-xs">
+                                        <div class="flex items-center gap-2.5">
+                                            <img id="prevImgTop" src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=300" class="w-12 h-12 object-cover rounded-xl shrink-0 border border-white/10">
+                                            <div class="min-w-0 flex-1">
+                                                <div class="flex items-center gap-1.5 mb-0.5">
+                                                    <span id="prevBadgeTop" class="text-[8px] font-black uppercase bg-amber-400 text-slate-950 px-1 py-0.2 rounded font-mono">Sponsored</span>
+                                                    <span id="prevBrandTop" class="text-[10px] text-indigo-300 font-bold truncate">RozgarOne Academy</span>
+                                                </div>
+                                                <h5 id="prevTitleTop" class="text-xs font-bold text-white truncate">Top SSC & Railway Test Series</h5>
+                                                <p id="prevSubTop" class="text-[10px] text-slate-400 truncate">10,000+ Practice MCQs</p>
+                                            </div>
+                                            <span id="prevCtaTop" class="text-[10px] font-black bg-gradient-to-r from-amber-400 to-orange-500 text-slate-950 px-2.5 py-1.5 rounded-lg shrink-0 whitespace-nowrap">
+                                                Start Free &rarr;
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- 2. In-Feed Card Preview -->
+                                <div>
+                                    <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-1.5">2. In-Feed Native Card:</span>
+                                    <div id="prevInFeedCard" class="p-3.5 rounded-2xl bg-amber-500/5 border border-amber-500/30 text-white shadow-xs">
+                                        <div class="flex items-center justify-between gap-2.5">
+                                            <div class="flex items-center gap-2.5 min-w-0 flex-1">
+                                                <img id="prevImgFeed" src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=300" class="w-10 h-10 object-cover rounded-xl shrink-0 border border-amber-400/40">
+                                                <div class="min-w-0">
+                                                    <span id="prevBadgeFeed" class="text-[8px] font-black uppercase bg-amber-500 text-slate-950 px-1 py-0.2 rounded font-mono">Sponsored</span>
+                                                    <h5 id="prevTitleFeed" class="text-xs font-bold text-white truncate mt-0.5">Top SSC & Railway Test Series</h5>
+                                                    <p id="prevSubFeed" class="text-[10px] text-slate-400 truncate">Practice online mock tests</p>
+                                                </div>
+                                            </div>
+                                            <span id="prevCtaFeed" class="text-[10px] font-black bg-amber-500 text-slate-950 px-2.5 py-1 rounded-lg shrink-0">
+                                                Check Now &rarr;
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- 3. Bottom Sticky Anchor Bar Preview -->
+                                <div>
+                                    <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-1.5">3. Bottom Floating Anchor Bar:</span>
+                                    <div id="prevBottomBar" class="p-2.5 rounded-xl bg-slate-950 border border-slate-800 flex items-center justify-between gap-2 shadow-xs">
+                                        <div class="flex items-center gap-1.5 min-w-0 flex-1">
+                                            <span class="text-[8px] font-black uppercase bg-amber-400 text-slate-950 px-1 py-0.2 rounded font-mono">Ad</span>
+                                            <span id="prevTitleBottom" class="text-[11px] font-bold text-white truncate">Top SSC & Railway Test Series</span>
+                                        </div>
+                                        <div class="flex items-center gap-1.5 shrink-0">
+                                            <span id="prevCtaBottom" class="text-[9px] font-black bg-amber-400 text-slate-950 px-2 py-1 rounded">
+                                                Visit &rarr;
+                                            </span>
+                                            <span class="text-slate-500 text-xs px-1">&times;</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
         </main>
     </div>
 
@@ -466,10 +755,11 @@
             filteredJobs = [...allJobs];
             renderTable();
             populateTgSelect();
+            initAdsCentreUI();
         }
 
         function switchTab(tabId) {
-            const tabs = ['jobs', 'create', 'telegram', 'actions'];
+            const tabs = ['jobs', 'create', 'telegram', 'actions', 'ads'];
             tabs.forEach(t => {
                 const view = document.getElementById('view' + t.charAt(0).toUpperCase() + t.slice(1));
                 const btn = document.getElementById('tabBtn' + t.charAt(0).toUpperCase() + t.slice(1));

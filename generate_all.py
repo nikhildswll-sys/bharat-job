@@ -972,6 +972,8 @@ def render_post_page(job):
     <script type="module" src="../firebase-init.js"></script>
     <script src="../bulletin-bar.js?v=1"></script>
     <script src="../playzora-promo.js?v=1"></script>
+    <script src="../ads_config.js?v=1"></script>
+    <script src="../ads-engine.js?v=1" defer></script>
 </body>
 </html>
 """
