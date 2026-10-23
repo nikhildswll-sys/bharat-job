@@ -39,6 +39,16 @@ def safe_fetch(symbol):
     except Exception:
         return None, 0.0, 0.0
 
+def fetch_bullion_price(symbol):
+    try:
+        url = f'https://api.gold-api.com/price/{symbol}'
+        req = urllib.request.Request(url, headers=HEADERS)
+        with urllib.request.urlopen(req, timeout=5) as resp:
+            data = json.loads(resp.read().decode())
+            return data.get('price')
+    except Exception:
+        return None
+
 def get_market_status():
     utc_now = datetime.now(timezone.utc)
     ist_now = utc_now + timedelta(hours=5, minutes=30)
@@ -117,15 +127,21 @@ def main():
             currencies.append({"name": name, "code": code, "symbol": symbol_char, "rate": fb_p, "change": "+0.04", "percent": "+0.05%", "is_up": True})
 
     # 3. COMMODITIES
+    gold_live = fetch_bullion_price("XAU")
     gold_usd, gold_chg, gold_pct = safe_fetch("GC=F")
-    if gold_usd is None:
+    if gold_live:
+        gold_usd = gold_live
+    elif gold_usd is None:
         gold_usd = 4131.0
         gold_pct = -0.25
     # Calculate 24K and 22K per 10 grams in INR
     gold_24k = round((gold_usd * usd_price / 31.1035) * 10 * 1.15, -1)
     gold_22k = round(gold_24k * 0.916, -1)
+    silver_live = fetch_bullion_price("XAG")
     silver_usd, _, silver_pct = safe_fetch("SI=F")
-    if silver_usd is None:
+    if silver_live:
+        silver_usd = silver_live
+    elif silver_usd is None:
         silver_usd = 66.80
         silver_pct = 0.45
     # Indian retail physical silver benchmark with import duty and GST

@@ -46,10 +46,6 @@ jobs:
         run: |
           python update_market_data.py
 
-      - name: Update Google Trends (390+ Real-Time Trends & News Coverage)
-        run: |
-          python scripts/update_trends.py
-
       - name: Broadcast New Jobs to Telegram Channel
         run: |
           python telegram_poster.py

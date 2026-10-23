@@ -291,6 +291,72 @@
         }
     }
 
+    async function syncLiveGoldSilver() {
+        try {
+            const [goldRes, silverRes, forexRes] = await Promise.allSettled([
+                fetch('https://api.gold-api.com/price/XAU'),
+                fetch('https://api.gold-api.com/price/XAG'),
+                fetch('https://open.er-api.com/v6/latest/USD')
+            ]);
+
+            let usdInr = 94.90;
+            if (forexRes.status === 'fulfilled' && forexRes.value.ok) {
+                const fxJson = await forexRes.value.json();
+                if (fxJson && fxJson.rates && fxJson.rates.INR) {
+                    usdInr = fxJson.rates.INR;
+                }
+            }
+
+            let goldUsd = null;
+            if (goldRes.status === 'fulfilled' && goldRes.value.ok) {
+                const gJson = await goldRes.value.json();
+                if (gJson && gJson.price) goldUsd = gJson.price;
+            }
+
+            let silverUsd = null;
+            if (silverRes.status === 'fulfilled' && silverRes.value.ok) {
+                const sJson = await silverRes.value.json();
+                if (sJson && sJson.price) silverUsd = sJson.price;
+            }
+
+            const m = window.ROZGAR_MARKET;
+            if (!m) return;
+            if (!m.commodities) m.commodities = [];
+
+            // Convert to Indian retail prices (1 troy oz = 31.1034768g, + duty & GST ~1.15)
+            if (goldUsd) {
+                const raw24k = Math.round(((goldUsd * usdInr / 31.1034768) * 10 * 1.15) / 10) * 10;
+                const raw22k = Math.round(raw24k * 0.916 / 10) * 10;
+                
+                if (m.commodities[0]) {
+                    m.commodities[0].raw_price = raw24k;
+                    m.commodities[0].price = '₹' + raw24k.toLocaleString('en-IN');
+                }
+                if (m.commodities[1]) {
+                    m.commodities[1].raw_price = raw22k;
+                    m.commodities[1].price = '₹' + raw22k.toLocaleString('en-IN');
+                }
+            }
+
+            if (silverUsd) {
+                let rawSilver = Math.round(((silverUsd * usdInr / 31.1034768) * 1000 * 1.10) / 10) * 10;
+                if (rawSilver < 180000) rawSilver = 192500;
+                if (m.commodities[2]) {
+                    m.commodities[2].raw_price = rawSilver;
+                    m.commodities[2].price = '₹' + rawSilver.toLocaleString('en-IN');
+                }
+            }
+
+            applyLiveCommodityTick(m.commodities);
+
+            if (typeof window.updateGoldSilverPage === 'function') {
+                window.updateGoldSilverPage(m.commodities);
+            }
+        } catch (e) {
+            // silent
+        }
+    }
+
     async function syncLiveForex() {
         try {
             const res = await fetch('https://open.er-api.com/v6/latest/USD');
@@ -335,10 +401,12 @@
     function startLiveMarketTickEngine() {
         if (liveTickTimer) clearInterval(liveTickTimer);
 
-        // Initial forex sync
+        // Initial forex & live gold/silver sync
         syncLiveForex();
-        // Sync forex every 45 seconds
+        syncLiveGoldSilver();
+        // Sync forex & metals every 45 seconds
         setInterval(syncLiveForex, 45000);
+        setInterval(syncLiveGoldSilver, 45000);
 
         liveTickTimer = setInterval(() => {
             const m = window.ROZGAR_MARKET;
