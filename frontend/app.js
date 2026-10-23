@@ -270,6 +270,16 @@
         return { pay, qual };
     }
 
+    function isJobExpired(j) {
+        if (!j) return false;
+        if (j.is_expired === true) return true;
+        const s = (j.status || '').toLowerCase();
+        if (s.includes('closed') || s.includes('expired') || s.includes('last date over') || s.includes('ended')) {
+            return true;
+        }
+        return false;
+    }
+
     // Top Featured 6 Jobs
     function renderFeaturedJobs(items) {
         const container = document.getElementById('latestJobsContainer');
@@ -290,7 +300,7 @@
             const org = j.org || 'Official Conducting Body';
             const dateStr = j.deadline_display ? `Last Date: ${j.deadline_display}` : (j.date ? `Last Date: ${j.date}` : 'Closing Soon');
             const { pay, qual } = getPayAndQual(j);
-            const isExp = j.is_expired === true;
+            const isExp = isJobExpired(j);
             const vacBadge = (j.vac && j.vac !== 'Check Notification' && j.vac !== 'Check Details') ? `<span class="bg-blue-50 text-blue-700 font-bold px-2 py-0.5 rounded-md">${escapeHTML(j.vac)}</span>` : '';
             const payBadge = pay ? `<span class="text-amber-800 dark:text-amber-400 bg-amber-50 dark:bg-amber-950/60 font-bold px-2 py-0.5 rounded-md">${escapeHTML(pay)}</span>` : '';
             const statusBadge = isExp ? `<span class="bg-neutral-100 text-neutral-500 font-bold px-2 py-0.5 rounded-md">Closed</span>` : `<span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded-md">Active</span>`;
@@ -679,14 +689,12 @@
             if (mainInp) mainInp.value = qParam;
         }
 
+        filterExplorerData();
         if (catParam || qParam) {
-            filterExplorerData();
             setTimeout(() => {
                 const el = document.getElementById('allJobsExplorerSection');
                 if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
             }, 300);
-        } else {
-            updateExplorerView();
         }
 
         bindExplorerSearch();
@@ -749,7 +757,7 @@
             const title = (j.title || '').toLowerCase();
             const org = (j.org || '').toLowerCase();
             const status = (j.status || '').toLowerCase();
-            const isExp = j.is_expired === true;
+            const isExp = isJobExpired(j);
             const qual = (j.qualification || '').toLowerCase();
             const state = (j.state || '').toLowerCase();
             if (title.includes('rozgarone 2026') || title.includes('rozgarone.com') || title.includes('rozgarones')) return;
@@ -874,9 +882,27 @@
             }
         });
 
-        // Sort by score if searching, else keep natural order
+        // Sort by score if searching, else sort by active freshness matching latest jobs
         if (currentSearchTerm) {
             scoredJobs.sort((a, b) => b.score - a.score);
+        } else {
+            scoredJobs.sort((a, b) => {
+                const jA = a.job;
+                const jB = b.job;
+                const expA = isJobExpired(jA);
+                const expB = isJobExpired(jB);
+                if (expA !== expB) return expA ? 1 : -1;
+
+                const statA = (jA.status || '').toLowerCase();
+                const statB = (jB.status || '').toLowerCase();
+                const openA = statA.includes('application open');
+                const openB = statB.includes('application open');
+                if (openA !== openB) return openA ? -1 : 1;
+
+                const dateA = (jA.date || jA.post_date || '').toString();
+                const dateB = (jB.date || jB.post_date || '').toString();
+                return dateB.localeCompare(dateA);
+            });
         }
         explorerFilteredJobs = scoredJobs.map(item => item.job);
 
