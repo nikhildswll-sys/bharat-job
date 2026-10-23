@@ -1,4 +1,4 @@
-name: Telegram Auto Poster (Every 15 Minutes)
+name: Telegram Auto Poster (Live Updates)
 
 on:
   schedule:
@@ -24,9 +24,14 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Post Next Available Job to Telegram
+      - name: Install Python Dependencies
         run: |
-          python telegram_poster.py --batch 2
+          python -m pip install --upgrade pip
+          pip install requests pillow
+
+      - name: Broadcast Genuinely New Updates to Telegram
+        run: |
+          python telegram_poster.py --batch 1
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
