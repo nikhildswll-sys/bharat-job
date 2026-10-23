@@ -332,13 +332,13 @@
 
                 <div class="shrink-0 flex items-center gap-1.5 self-start sm:self-center">
                     <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('${slug}', '${escapeHTML(title)}', '${escapeHTML(org)}', event);}" 
-                            class="p-1.5 sm:px-2.5 sm:py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 transition-all flex items-center gap-1 text-xs font-bold shrink-0 cursor-pointer" 
-                            title="Share on WhatsApp / Telegram">
-                        <svg class="w-3.5 h-3.5 fill-current text-emerald-600" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
-                        <span class="hidden sm:inline">Share</span>
+                            class="px-2.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold shrink-0 cursor-pointer" 
+                            title="Share on WhatsApp">
+                        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
+                        <span>Share</span>
                     </button>
                     <a href="posts/${slug}.html" 
-                       class="text-neutral-700 hover:text-blue-600 font-bold text-xs px-3 py-1.5 rounded-xl border border-neutral-200 hover:border-blue-300 bg-white transition-colors">
+                       class="hidden sm:inline-flex text-neutral-700 hover:text-blue-600 font-bold text-xs px-3 py-1.5 rounded-xl border border-neutral-200 hover:border-blue-300 bg-white transition-colors">
                         Details
                     </a>
                     ${isExp ? `
@@ -383,8 +383,9 @@
                     </div>
                 </a>
                 <div class="flex items-center gap-1 shrink-0 ml-2">
-                    <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('${j.id}', '${escapeHTML(j.title)}', '', event);}" class="p-1.5 rounded-lg text-emerald-600 hover:bg-emerald-50 transition-colors" title="Share Admit Card Link">
-                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
+                    <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('${j.id}', '${escapeHTML(j.title)}', '', event);}" class="px-2 py-1 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 transition-colors flex items-center gap-1 text-[11px] font-bold" title="Share Admit Card Link">
+                        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
+                        <span>Share</span>
                     </button>
                     <a href="posts/${j.id}.html" class="p-1 text-neutral-300 group-hover:text-blue-600 transition-colors">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
@@ -420,8 +421,9 @@
                     </div>
                 </a>
                 <div class="flex items-center gap-1 shrink-0 ml-2">
-                    <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('${j.id}', '${escapeHTML(j.title)}', '', event);}" class="p-1.5 rounded-lg text-emerald-600 hover:bg-emerald-50 transition-colors" title="Share Result Link">
-                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
+                    <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('${j.id}', '${escapeHTML(j.title)}', '', event);}" class="px-2 py-1 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 transition-colors flex items-center gap-1 text-[11px] font-bold" title="Share Result Link">
+                        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
+                        <span>Share</span>
                     </button>
                     <a href="posts/${j.id}.html" class="p-1 text-neutral-300 group-hover:text-purple-600 transition-colors">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
@@ -1068,10 +1070,10 @@
                 <div class="pt-3 border-t border-neutral-100 flex items-center justify-between mt-auto gap-2">
                     <div class="flex items-center gap-1.5">
                         <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('${slug}', '${escapeHTML(title)}', '${escapeHTML(org)}', event);}" 
-                                class="p-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 transition-all flex items-center gap-1 text-[11px] font-bold cursor-pointer" 
-                                title="Share on WhatsApp & Telegram">
+                                class="px-2.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold cursor-pointer" 
+                                title="Share on WhatsApp">
                             <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
-                            <span class="hidden sm:inline">Share</span>
+                            <span>Share</span>
                         </button>
                         <a href="posts/${slug}.html" class="text-xs font-bold text-neutral-700 hover:text-blue-600 px-3 py-1.5 rounded-xl border border-neutral-200 hover:border-blue-300 bg-white transition-colors">
                             Details
