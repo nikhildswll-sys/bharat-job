@@ -630,10 +630,10 @@
             const isPost = window.location.pathname.includes('/posts/');
             const prefix = isPost ? '../' : '';
             const s1 = document.createElement('script');
-            s1.src = prefix + 'ads_config.js?v=2';
+            s1.src = prefix + 'ads_config.js?v=3';
             document.head.appendChild(s1);
             const s2 = document.createElement('script');
-            s2.src = prefix + 'ads-engine.js?v=2';
+            s2.src = prefix + 'ads-engine.js?v=3';
             s2.defer = true;
             document.head.appendChild(s2);
         }
