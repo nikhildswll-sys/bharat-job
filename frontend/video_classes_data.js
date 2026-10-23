@@ -80,10 +80,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-Yl71YQZkTlI",
-                    "title": "Current Affairs Today | 23 October 2026 Current Affairs | Daily Current Affairs By Ashutosh Sir",
-                    "channel": "Adda247 SSC Exams",
-                    "videoId": "Yl71YQZkTlI",
+                    "id": "ca-8tivoREVXLg",
+                    "title": "23 October 2026 | The Hindu Analysis in Hindi | Daily Current Affairs Analysis | UPSC Atul Jain",
+                    "channel": "Let's Crack UPSC CSE Hindi",
+                    "videoId": "8tivoREVXLg",
                     "duration": "45:00",
                     "views": "Latest Upload",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -102,20 +102,6 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Formula shortcuts, Vedic maths, percentage, ratio, and time & work tricks that work across all exams.",
             "videos": [
                 {
-                    "id": "math-ltwbVMteYJQ",
-                    "title": "UPSSSC PET 2026 DI Sample Paper 01 🔥 | Pet Di Class | Data Interpretation | Aditya Ranjan Sir",
-                    "channel": "Vidyagram State Exams",
-                    "videoId": "ltwbVMteYJQ",
-                    "duration": "30:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
-                    "tags": [
-                        "Simplification",
-                        "Short Tricks",
-                        "Calculations"
-                    ]
-                },
-                {
                     "id": "math-uU1rzYn5C9A",
                     "title": "Best Math Teacher for SSC CGL 2026 🔥 Gagan Sir Vs Aditya Sir #ssccgl #ssc #gaganpratapmaths",
                     "channel": "Study With Avinash",
@@ -130,10 +116,24 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "math-FlChoFt3uN0",
-                    "title": "Gagan  Pratap Sir Vs Aditya Ranjan Sir. math short tricks famus #vs #maths #gaganpratapmaths #shorts",
-                    "channel": "Math Short  Sir 🎯",
-                    "videoId": "FlChoFt3uN0",
+                    "id": "math-kMKWYokVgRY",
+                    "title": "227.85/200 🎯 Maths कैसे Strong करें ? Aditya Ranjan Sir #share #maths #ssc",
+                    "channel": "Aditya Ranjan Talks",
+                    "videoId": "kMKWYokVgRY",
+                    "duration": "30:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Simplification",
+                        "Short Tricks",
+                        "Calculations"
+                    ]
+                },
+                {
+                    "id": "math-OlF3w4a3TKs",
+                    "title": "Number System Tricks by Aditya Ranjan Sir Maths | SSC CGL CHSL MTS CPO MATHS #maths #ssc #shorttrick",
+                    "channel": "Maths WIZARD Aditya Ranjan",
+                    "videoId": "OlF3w4a3TKs",
                     "duration": "30:00",
                     "views": "Top Class",
                     "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
@@ -152,20 +152,6 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Syllogism, seating arrangement, coding-decoding, and series puzzles explained step-by-step.",
             "videos": [
                 {
-                    "id": "reas-LfKVqa-V8_g",
-                    "title": "💥इंतज़ार ख़त्म Reasoning Foundation (0 to Hero) Special Batch आ गया है #Deepaksir #gagansir #rrb",
-                    "channel": "Reasoning Life By Deepak Sir",
-                    "videoId": "LfKVqa-V8_g",
-                    "duration": "45:00",
-                    "views": "High Scoring",
-                    "exam": "SSC GD, CGL, RRB Group D, NTPC",
-                    "tags": [
-                        "Reasoning",
-                        "Short Tricks",
-                        "Full Marks"
-                    ]
-                },
-                {
                     "id": "reas-W08AHQRZFpE",
                     "title": "SSC CGL 2025 | Reasoning | Missing Number | Complete Concepts + Practice | Reasoning by Vinay Sir",
                     "channel": "Adda247 SSC Exams",
@@ -180,10 +166,24 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "reas-RCbQaGXaV_c",
-                    "title": "Top 5 Railway Reasoning Teachers In YT!! #reasoning #rwa #ssccglpreparation #ntpc #competitioneksoch",
-                    "channel": "Competition Ek Soch",
-                    "videoId": "RCbQaGXaV_c",
+                    "id": "reas-LfKVqa-V8_g",
+                    "title": "💥इंतज़ार ख़त्म Reasoning Foundation (0 to Hero) Special Batch आ गया है #Deepaksir #gagansir #rrb",
+                    "channel": "Reasoning Life By Deepak Sir",
+                    "videoId": "LfKVqa-V8_g",
+                    "duration": "45:00",
+                    "views": "High Scoring",
+                    "exam": "SSC GD, CGL, RRB Group D, NTPC",
+                    "tags": [
+                        "Reasoning",
+                        "Short Tricks",
+                        "Full Marks"
+                    ]
+                },
+                {
+                    "id": "reas-MyqQdY7P5h4",
+                    "title": "RRB NTPC/SSC CGL 2020 | Reasoning Marathon by Himanshu Gajendra | Previous Year Questions",
+                    "channel": "wifistudy by Unacademy",
+                    "videoId": "MyqQdY7P5h4",
                     "duration": "45:00",
                     "views": "High Scoring",
                     "exam": "SSC GD, CGL, RRB Group D, NTPC",
@@ -202,10 +202,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Indian Constitution, Modern History, National Parks, Classical Dances, and Biology/Physics capsules.",
             "videos": [
                 {
-                    "id": "gk-a8IQPZHwdKU",
-                    "title": "सम्पूर्ण संविधान || Article 1 to 395 || By Karan Sir | #kgsias #kgs #polity #indianpolity #ias",
-                    "channel": "Khan Global Studies",
-                    "videoId": "a8IQPZHwdKU",
+                    "id": "gk-GjB3CJOjEq4",
+                    "title": "सम्पूर्ण संविधान 1000 प्रश्न | Complete Indian Polity | Sampurn Samvidhan | Polity Marathon Gk Trick",
+                    "channel": "Ravi Study GK",
+                    "videoId": "GjB3CJOjEq4",
                     "duration": "1:15:00",
                     "views": "Top Class",
                     "exam": "UPSC, SSC, Railway, State PCS",
@@ -216,10 +216,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "gk-yzLh11PW8j8",
-                    "title": "संविधान के सभी संशोधन एक ही Class में ! | Polity by Khan Sir | KGS Railway Exams",
-                    "channel": "KGS Railway Exams",
-                    "videoId": "yzLh11PW8j8",
+                    "id": "gk-daT17CdrSvY",
+                    "title": "संविधान के महत्त्वपूर्ण 555 प्रश्न | Polity Important Questions | Samvidhan GK | Polity Matrathon",
+                    "channel": "Ravi Study GK",
+                    "videoId": "daT17CdrSvY",
                     "duration": "1:15:00",
                     "views": "Top Class",
                     "exam": "UPSC, SSC, Railway, State PCS",
@@ -230,10 +230,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "gk-UU4_dtXFGic",
-                    "title": "संसद by Khan Sir | लोकसभा राज्यसभा राष्ट्रपति एक क्लास में पूरा Details by Khan Sir for All SSC Exam",
-                    "channel": "KGS SSC Exams",
-                    "videoId": "UU4_dtXFGic",
+                    "id": "gk--JzVh-BomlI",
+                    "title": "Sanvidhan Practice| संविधान by Khan Sir|Sanvidhan class",
+                    "channel": "lakchay",
+                    "videoId": "-JzVh-BomlI",
                     "duration": "1:15:00",
                     "views": "Top Class",
                     "exam": "UPSC, SSC, Railway, State PCS",
