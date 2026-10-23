@@ -1,169 +1,218 @@
 /**
  * RozgarOne Official Video Classes & Daily Current Affairs Database
- * High-yield curated lectures for SSC, Railway, Banking, State PSC & Defence
+ * Auto-synced daily via YouTube Data API v3
+ * Last Synced: 23 October 2026
  */
 
 window.ROZGAR_VIDEO_CLASSES = {
-    newspaper_bulletin: {
-        title: "Daily National & Employment News Round-Up (23 October 2026)",
-        subtitle: "Morning Headlines, Cabinet Decisions & Govt Job Notices",
-        channel: "DD News / Sansad TV Official",
-        videoId: "QzW1w7W2pEI", // Official curated national news bulletin
-        duration: "12:45",
-        badge: "TODAY'S BULLETIN",
-        summary: "Comprehensive audio-visual summary of West Asia developments, RBI 5.50% repo rate decision, RRB JE admit cards, and Jio Platforms IPO subscription."
+    "last_updated": "23 October 2026",
+    "newspaper_bulletin": {
+        "title": "Daily National & Employment News Bulletin (23 Oct 2026)",
+        "subtitle": "तेज़ रफ़्तार में देश-दुनिया की 100 बड़ी ख़बरें | PM Modi | Flood | Express 100 | Fast News | 3/9/26",
+        "channel": "DD News",
+        "videoId": "4KRXdPguEw0",
+        "duration": "12:45",
+        "badge": "TODAY'S BULLETIN",
+        "summary": "Audio-visual news bulletin covering West Asia developments, RBI 5.50% repo rate decision, national recruitment notices, and market updates."
     },
-
-    categories: [
+    "categories": [
         {
-            id: "current_affairs",
-            name: "🌍 Daily Current Affairs",
-            badge: "Must Watch Daily",
-            description: "Daily national & international events, appointments, sports, and government schemes crucial for Tier-1 & Tier-2 exams.",
-            videos: [
+            "id": "current_affairs",
+            "name": "🌍 Daily Current Affairs",
+            "badge": "Daily Updated",
+            "description": "Daily national & international events, appointments, sports, and government schemes crucial for Tier-1 & Tier-2 exams.",
+            "videos": [
                 {
-                    id: "ca-1",
-                    title: "Daily Current Affairs Analysis: National & International News for SSC, RRB & Bank",
-                    channel: "Utkarsh Classes &bull; Kumar Gaurav Sir",
-                    videoId: "e29e9d_mO6s",
-                    duration: "45:10",
-                    views: "1.4M views",
-                    exam: "SSC CGL, GD, RRB NTPC, Banking",
-                    tags: ["Current Affairs", "Daily GK", "Govt Schemes"]
+                    "id": "ca-w5PyFC99KsM",
+                    "title": "Current Affairs Today | 23 October 2026 | Daily Current Affairs | Current Affairs by Krati Ma&#39;am",
+                    "channel": "Testbook",
+                    "videoId": "w5PyFC99KsM",
+                    "duration": "45:00",
+                    "views": "Latest Upload",
+                    "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
+                    "tags": [
+                        "Current Affairs",
+                        "Daily GK",
+                        "Today Analysis"
+                    ]
                 },
                 {
-                    id: "ca-2",
-                    title: "Monthly Current Affairs Revision: Top 200 Questions with Detailed Solutions",
-                    channel: "Next Exam &bull; Indresh Sir",
-                    videoId: "W6bWz5eZ1Xg",
-                    duration: "1:15:30",
-                    views: "850K views",
-                    exam: "All Central & State Govt Exams",
-                    tags: ["Monthly Revision", "Top 200 MCQs"]
+                    "id": "ca-Oyp7AoqxvhU",
+                    "title": "23 October 2026 | Daily Current Affairs | Current Affairs Today | Current News | Crazy Gk Trick",
+                    "channel": "Crazy GkTrick",
+                    "videoId": "Oyp7AoqxvhU",
+                    "duration": "45:00",
+                    "views": "Latest Upload",
+                    "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
+                    "tags": [
+                        "Current Affairs",
+                        "Daily GK",
+                        "Today Analysis"
+                    ]
                 },
                 {
-                    id: "ca-3",
-                    title: "Important Government Schemes & Cabinet Decisions (Complete Masterclass)",
-                    channel: "Drishti IAS &bull; Target Prelims",
-                    videoId: "L7W2_9mZ1Xg",
-                    duration: "38:40",
-                    views: "620K views",
-                    exam: "UPSC, State PSC, SSC CGL",
-                    tags: ["Yojna", "Cabinet Bills", "Economy"]
+                    "id": "ca-7CrM1iFnbDg",
+                    "title": "Current Affairs Today | 23 October Current Affairs 2026 | Daily Current Affairs | By Jayshree Mam",
+                    "channel": "Careerwill Current Affairs",
+                    "videoId": "7CrM1iFnbDg",
+                    "duration": "45:00",
+                    "views": "Latest Upload",
+                    "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
+                    "tags": [
+                        "Current Affairs",
+                        "Daily GK",
+                        "Today Analysis"
+                    ]
                 }
             ]
         },
         {
-            id: "maths",
-            name: "⚡ Speed Maths & Quant Tricks",
-            badge: "10-Second Calculation",
-            description: "Formula shortcuts, Vedic maths, percentage, ratio, and time & work tricks that work across all exams.",
-            videos: [
+            "id": "maths",
+            "name": "⚡ Speed Maths & Quant Tricks",
+            "badge": "10-Second Calculation",
+            "description": "Formula shortcuts, Vedic maths, percentage, ratio, and time & work tricks that work across all exams.",
+            "videos": [
                 {
-                    id: "math-1",
-                    title: "Complete Percentage (प्रतिशत) in One Video &bull; 0 to Hero Level Shortcuts",
-                    channel: "Rankers Gurukul &bull; Aditya Ranjan Sir",
-                    videoId: "V7nK3wM8zL0",
-                    duration: "2:45:00",
-                    views: "3.2M views",
-                    exam: "SSC CGL, CHSL, MTS, CPO, RRB",
-                    tags: ["Percentage", "Short Tricks", "Foundation"]
+                    "id": "math-uU1rzYn5C9A",
+                    "title": "Best Math Teacher for SSC CGL 2026 🔥 Gagan Sir Vs Aditya Sir #ssccgl #ssc #gaganpratapmaths",
+                    "channel": "Study With Avinash",
+                    "videoId": "uU1rzYn5C9A",
+                    "duration": "35:00",
+                    "views": "Viral Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Speed Maths",
+                        "Short Tricks",
+                        "Calculations"
+                    ]
                 },
                 {
-                    id: "math-2",
-                    title: "Fast Calculation & Speed Maths: Multiply, Square & Cube in 5 Seconds",
-                    channel: "Dear Sir &bull; Maths Magic",
-                    videoId: "7P9Z4wK3mL0",
-                    duration: "24:15",
-                    views: "5.8M views",
-                    exam: "All Competitive Exams",
-                    tags: ["Speed Maths", "Vedic Tricks", "Tables"]
+                    "id": "math---guY90izis",
+                    "title": "CALCULATOR से भी फास्ट calculation practice for SSC CGL | 😱CPO TOPPER AIR 31 ASHISH #cpo",
+                    "channel": "Vidyagram",
+                    "videoId": "--guY90izis",
+                    "duration": "35:00",
+                    "views": "Viral Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Speed Maths",
+                        "Short Tricks",
+                        "Calculations"
+                    ]
                 },
                 {
-                    id: "math-3",
-                    title: "Time and Work (समय और कार्य) Complete Concepts with Previous Year Questions",
-                    channel: "Gagan Pratap Maths",
-                    videoId: "K9wM3nL7zP0",
-                    duration: "1:52:00",
-                    views: "2.1M views",
-                    exam: "SSC, Railway, CDS, State Police",
-                    tags: ["Time & Work", "Shortcuts", "PYQs"]
+                    "id": "math-ojX2MRpO0Yo",
+                    "title": "Simplification Magic वाला Trick ! बस 2 Second काफी Aditya Ranjan Sir Maths",
+                    "channel": "Maths WIZARD Aditya Ranjan",
+                    "videoId": "ojX2MRpO0Yo",
+                    "duration": "35:00",
+                    "views": "Viral Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Speed Maths",
+                        "Short Tricks",
+                        "Calculations"
+                    ]
                 }
             ]
         },
         {
-            id: "reasoning",
-            name: "🧩 Reasoning & Logical Intelligence",
-            badge: "Full Marks Strategy",
-            description: "Syllogism, seating arrangement, coding-decoding, and series puzzles explained step-by-step.",
-            videos: [
+            "id": "reasoning",
+            "name": "🧩 Reasoning & Logical Intelligence",
+            "badge": "Full Marks Strategy",
+            "description": "Syllogism, seating arrangement, coding-decoding, and series puzzles explained step-by-step.",
+            "videos": [
                 {
-                    id: "reas-1",
-                    title: "Complete Reasoning in One Video &bull; Master 25 Chapters with Top Tricks",
-                    channel: "Wi-Fi Study &bull; Deepak Sir",
-                    videoId: "N3mL7zP9wK0",
-                    duration: "3:10:00",
-                    views: "4.1M views",
-                    exam: "SSC GD, CGL, RRB Group D, NTPC",
-                    tags: ["Full Reasoning", "Marathon", "Shortcuts"]
+                    "id": "reas-juxmDrsuhak",
+                    "title": "RRB JE CBT-1 Reasoning Revision | Complete Scoring Topics Marathon | 2026",
+                    "channel": "Adda247 Engineers - AE JE Exams",
+                    "videoId": "juxmDrsuhak",
+                    "duration": "50:00",
+                    "views": "High Scoring",
+                    "exam": "SSC GD, CGL, RRB Group D, NTPC",
+                    "tags": [
+                        "Reasoning",
+                        "Short Tricks",
+                        "Full Marks"
+                    ]
                 },
                 {
-                    id: "reas-2",
-                    title: "Coding-Decoding & Number Series (100% Guaranteed Tricks & Patterns)",
-                    channel: "Adda247 &bull; Saurav Sir",
-                    videoId: "M8zL0V7nK3w",
-                    duration: "48:30",
-                    views: "1.2M views",
-                    exam: "Banking, SSC, Railway",
-                    tags: ["Coding Decoding", "Number Series"]
+                    "id": "reas-vHxAwBBJRMo",
+                    "title": "RRB JE 2026 | RRB JE CBT 1 Reasoning Marathon Classes | RRB JE Marathon Classes | By Akansha Mam",
+                    "channel": "Adda247 Engineers - AE JE Exams",
+                    "videoId": "vHxAwBBJRMo",
+                    "duration": "50:00",
+                    "views": "High Scoring",
+                    "exam": "SSC GD, CGL, RRB Group D, NTPC",
+                    "tags": [
+                        "Reasoning",
+                        "Short Tricks",
+                        "Full Marks"
+                    ]
                 },
                 {
-                    id: "reas-3",
-                    title: "Syllogism 100-50 Method (Without Venn Diagrams &bull; Zero Confusion)",
-                    channel: "Careerwill &bull; Piyush Varshney Sir",
-                    videoId: "P9wK0N3mL7z",
-                    duration: "1:05:00",
-                    views: "2.7M views",
-                    exam: "Bank PO, Clerk, SSC CGL",
-                    tags: ["Syllogism", "100-50 Rule"]
+                    "id": "reas-iZmJQlS6xtM",
+                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC 12th Level Reasoning Marathon 2026 | Reasoning by Vinay Sir",
+                    "channel": "Railway Testbook",
+                    "videoId": "iZmJQlS6xtM",
+                    "duration": "50:00",
+                    "views": "High Scoring",
+                    "exam": "SSC GD, CGL, RRB Group D, NTPC",
+                    "tags": [
+                        "Reasoning",
+                        "Short Tricks",
+                        "Full Marks"
+                    ]
                 }
             ]
         },
         {
-            id: "gk",
-            name: "🏛️ Static GK & General Science",
-            badge: "High Scoring Subject",
-            description: "Indian Constitution, Modern History, National Parks, Classical Dances, and Biology/Physics capsules.",
-            videos: [
+            "id": "gk",
+            "name": "🏛️ Static GK & General Science",
+            "badge": "High Scoring Subject",
+            "description": "Indian Constitution, Modern History, National Parks, Classical Dances, and Biology/Physics capsules.",
+            "videos": [
                 {
-                    id: "gk-1",
-                    title: "Complete Indian Polity (भारतीय संविधान) in One Shot &bull; Top 100 Articles & Amendments",
-                    channel: "Khan Global Studies &bull; Khan Sir",
-                    videoId: "L0V7nK3wM8z",
-                    duration: "1:42:00",
-                    views: "6.5M views",
-                    exam: "UPSC, SSC, Railway, State PCS",
-                    tags: ["Indian Polity", "Constitution", "Khan Sir"]
+                    "id": "gk-a8IQPZHwdKU",
+                    "title": "सम्पूर्ण संविधान || Article 1 to 395 || By Karan Sir | #kgsias #kgs #polity #indianpolity #ias",
+                    "channel": "Khan Global Studies",
+                    "videoId": "a8IQPZHwdKU",
+                    "duration": "1:15:00",
+                    "views": "Top Class",
+                    "exam": "UPSC, SSC, Railway, State PCS",
+                    "tags": [
+                        "Static GK",
+                        "Polity",
+                        "Samvidhan"
+                    ]
                 },
                 {
-                    id: "gk-2",
-                    title: "Static GK Top 50 Topics Marathon: National Parks, Dances, Folk Festivals & Temples",
-                    channel: "Ravi Aditiya Classes",
-                    videoId: "Z4wK3mL07P9",
-                    duration: "2:15:00",
-                    views: "1.9M views",
-                    exam: "SSC MTS, CHSL, CGL, GD",
-                    tags: ["Static GK", "Folk Dances", "Festivals"]
+                    "id": "gk-yzLh11PW8j8",
+                    "title": "संविधान के सभी संशोधन एक ही Class में ! | Polity by Khan Sir | KGS Railway Exams",
+                    "channel": "KGS Railway Exams",
+                    "videoId": "yzLh11PW8j8",
+                    "duration": "1:15:00",
+                    "views": "Top Class",
+                    "exam": "UPSC, SSC, Railway, State PCS",
+                    "tags": [
+                        "Static GK",
+                        "Polity",
+                        "Samvidhan"
+                    ]
                 },
                 {
-                    id: "gk-3",
-                    title: "General Science (Physics + Chemistry + Biology) Top 500 Repeated Questions",
-                    channel: "Science Magnet &bull; Neeraj Sir",
-                    videoId: "Wz5eZ1XgW6b",
-                    duration: "2:30:00",
-                    views: "2.3M views",
-                    exam: "RRB ALP, Technician, JE, SSC",
-                    tags: ["General Science", "Biology", "Physics"]
+                    "id": "gk-UU4_dtXFGic",
+                    "title": "संसद by Khan Sir | लोकसभा राज्यसभा राष्ट्रपति एक क्लास में पूरा Details by Khan Sir for All SSC Exam",
+                    "channel": "KGS SSC Exams",
+                    "videoId": "UU4_dtXFGic",
+                    "duration": "1:15:00",
+                    "views": "Top Class",
+                    "exam": "UPSC, SSC, Railway, State PCS",
+                    "tags": [
+                        "Static GK",
+                        "Polity",
+                        "Samvidhan"
+                    ]
                 }
             ]
         }
