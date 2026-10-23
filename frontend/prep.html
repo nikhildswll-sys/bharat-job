@@ -618,6 +618,7 @@ let currentPrepTab = 'tests';
             const tabParam = urlParams.get('tab') || localStorage.getItem('openPrepTab');
             renderTests();
             renderPdfs();
+            renderVideoClasses();
             if (tabParam === 'videos') {
                 switchPrepTab('videos');
                 localStorage.removeItem('openPrepTab');
@@ -1312,6 +1313,157 @@ Are you sure you want to finalize and submit the test?`;
 
         function closeSyllabusModal() {
             document.getElementById('syllabusDetailModal').classList.add('hidden');
+        }
+
+        // ==========================================
+        // FREE VIDEO CLASSES ENGINE
+        // ==========================================
+        let currentVideoCat = 'all';
+        let currentVideoSearch = '';
+        let activeModalVideo = null;
+
+        function getAllVideos() {
+            if (!window.ROZGAR_VIDEO_CLASSES || !window.ROZGAR_VIDEO_CLASSES.categories) return [];
+            let all = [];
+            window.ROZGAR_VIDEO_CLASSES.categories.forEach(cat => {
+                if (currentVideoCat === 'all' || cat.id === currentVideoCat) {
+                    (cat.videos || []).forEach(v => {
+                        all.push({ ...v, category_name: cat.name, category_id: cat.id });
+                    });
+                }
+            });
+            if (currentVideoSearch) {
+                const q = currentVideoSearch.toLowerCase();
+                all = all.filter(v => 
+                    (v.title || '').toLowerCase().includes(q) ||
+                    (v.channel || '').toLowerCase().includes(q) ||
+                    (v.exam || '').toLowerCase().includes(q) ||
+                    (v.tags || []).some(t => t.toLowerCase().includes(q))
+                );
+            }
+            return all;
+        }
+
+        function renderVideoClasses() {
+            const container = document.getElementById('videoClassesGridContainer');
+            if (!container) return;
+            const videos = getAllVideos();
+
+            if (videos.length === 0) {
+                container.innerHTML = '<div class="col-span-full py-12 text-center text-neutral-400 text-sm">No video classes found matching your search.</div>';
+                return;
+            }
+
+            container.innerHTML = videos.map(v => {
+                const safeTitle = (v.title || '').replace(/'/g, "\\'").replace(/"/g, '&quot;');
+                const safeChannel = (v.channel || '').replace(/'/g, "\\'").replace(/"/g, '&quot;');
+                const thumb = `https://img.youtube.com/vi/${v.videoId}/hqdefault.jpg`;
+
+                return `
+                <div class="bg-white dark:bg-slate-900 border border-neutral-200/90 dark:border-slate-800 rounded-3xl overflow-hidden shadow-xs hover:shadow-md transition-all flex flex-col justify-between group">
+                    <div>
+                        <!-- Video Thumbnail with Play Button -->
+                        <div class="relative aspect-video bg-slate-950 overflow-hidden cursor-pointer" onclick="openPrepVideoModal('${v.videoId}', '${safeTitle}', '${safeChannel}')">
+                            <img src="${thumb}" alt="${v.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 opacity-90 group-hover:opacity-100" onerror="this.src='assets/og-image.jpg'">
+                            <div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors flex items-center justify-center">
+                                <div class="w-14 h-14 rounded-full bg-red-600 group-hover:bg-red-700 text-white flex items-center justify-center shadow-2xl transition-transform group-hover:scale-110">
+                                    <svg class="w-7 h-7 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                </div>
+                            </div>
+                            <span class="absolute bottom-2.5 right-2.5 bg-black/80 backdrop-blur-xs text-white text-[10px] font-black px-2 py-0.5 rounded-md">${v.duration || 'Class'}</span>
+                            <span class="absolute top-2.5 left-2.5 bg-blue-600/95 text-white text-[9px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-md shadow-2xs">${v.category_name ? v.category_name.split(' ')[1] : 'Lecture'}</span>
+                        </div>
+
+                        <!-- Video Details -->
+                        <div class="p-4 sm:p-5 space-y-2.5">
+                            <div class="flex items-center justify-between text-[11px] text-neutral-400 font-bold">
+                                <span class="text-blue-600 dark:text-blue-400 font-extrabold truncate max-w-[160px]">${v.channel}</span>
+                                <span class="bg-neutral-100 dark:bg-slate-800 px-2 py-0.5 rounded text-[10px] text-neutral-500">${v.views || 'Free'}</span>
+                            </div>
+                            <h4 class="text-sm sm:text-base font-black text-neutral-900 dark:text-white line-clamp-2 leading-snug group-hover:text-blue-600 transition-colors cursor-pointer" onclick="openPrepVideoModal('${v.videoId}', '${safeTitle}', '${safeChannel}')">
+                                ${v.title}
+                            </h4>
+                            <div class="text-xs text-slate-500 dark:text-slate-400 font-medium flex items-center gap-1.5">
+                                <span>🎯</span>
+                                <span><strong class="text-slate-700 dark:text-slate-300">Exam:</strong> ${v.exam || 'All Govt Exams'}</span>
+                            </div>
+                            <div class="flex flex-wrap gap-1 pt-1">
+                                ${(v.tags || []).map(t => `<span class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 text-[10px] font-bold px-2 py-0.5 rounded-md">${t}</span>`).join('')}
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-4 pt-0 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between gap-2 mt-2">
+                        <button onclick="openPrepVideoModal('${v.videoId}', '${safeTitle}', '${safeChannel}')" class="flex-1 bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs py-2.5 rounded-xl transition-all shadow-xs flex items-center justify-center gap-1.5 active:scale-95 cursor-pointer">
+                            <span>▶ Watch Class</span>
+                        </button>
+                        <button onclick="shareVideoClass('${safeTitle}', '${v.videoId}')" class="p-2.5 rounded-xl border border-neutral-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300 transition-colors flex items-center justify-center cursor-pointer shadow-2xs" title="Share with Study Group">
+                            <span>📲</span>
+                        </button>
+                    </div>
+                </div>
+                `;
+            }).join('');
+        }
+
+        function filterVideos(cat) {
+            currentVideoCat = cat;
+            document.querySelectorAll('.video-filter-btn').forEach(btn => {
+                if (btn.getAttribute('data-vcat') === cat) {
+                    btn.className = "video-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap cursor-pointer";
+                } else {
+                    btn.className = "video-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white dark:bg-slate-800 text-neutral-600 dark:text-neutral-300 border border-neutral-200 dark:border-slate-700 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer";
+                }
+            });
+            renderVideoClasses();
+        }
+
+        function handleVideoSearch() {
+            currentVideoSearch = document.getElementById('videoSearchInput').value.trim();
+            renderVideoClasses();
+        }
+
+        function openPrepVideoModal(videoId, title, channel) {
+            activeModalVideo = { videoId, title, channel };
+            const modal = document.getElementById('prepVideoModal');
+            const frameWrap = document.getElementById('prepModalVideoFrameWrap');
+            const titleEl = document.getElementById('prepModalVideoTitle');
+            const metaEl = document.getElementById('prepModalVideoMeta');
+
+            if (titleEl) titleEl.innerText = title;
+            if (metaEl) metaEl.innerHTML = `Educator / Channel: <strong class="text-blue-600">${channel}</strong> &bull; 100% Free Access`;
+            if (frameWrap) {
+                frameWrap.innerHTML = `
+                    <iframe class="w-full h-full" 
+                            src="https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1" 
+                            title="${title}" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                    </iframe>
+                `;
+            }
+            if (modal) modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closePrepVideoModal() {
+            const modal = document.getElementById('prepVideoModal');
+            const frameWrap = document.getElementById('prepModalVideoFrameWrap');
+            if (frameWrap) frameWrap.innerHTML = '';
+            if (modal) modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        function shareVideoClass(title, videoId) {
+            const text = encodeURIComponent(`🎯 *Free Video Class on RozgarOne:*\n\n📚 ${title}\n\nWatch here:\nhttps://rozgarone.web.app/prep.html?tab=videos`);
+            window.open(`https://api.whatsapp.com/send?text=${text}`, '_blank');
+        }
+
+        function shareActiveModalVideo() {
+            if (activeModalVideo) {
+                shareVideoClass(activeModalVideo.title, activeModalVideo.videoId);
+            }
         }
     </script>
 </body>
