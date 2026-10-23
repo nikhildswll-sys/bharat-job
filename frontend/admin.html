@@ -4,316 +4,691 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>RozgarOne &mdash; Internal Administrative &amp; Verification Console</title>
-    <meta name="robots" content="noindex, nofollow">
+    <!-- Strictly block all search engines from indexing this page -->
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }</style>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
+        .font-mono { font-family: 'JetBrains Mono', monospace; }
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            20%, 60% { transform: translateX(-8px); }
+            40%, 80% { transform: translateX(8px); }
+        }
+        .animate-shake { animation: shake 0.4s ease-in-out; }
+    </style>
 </head>
-<body class="bg-slate-900 text-slate-100 min-h-screen flex flex-col antialiased selection:bg-blue-600 selection:text-white">
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col antialiased selection:bg-blue-600 selection:text-white">
 
-    <!-- Auth Protection Modal -->
-    <div id="authOverlay" class="fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-md flex items-center justify-center p-4">
-        <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-8 max-w-md w-full shadow-2xl text-center">
-            <div class="w-14 h-14 rounded-2xl bg-blue-600/20 border border-blue-500/40 text-blue-400 flex items-center justify-center mx-auto mb-4 text-2xl font-black">
-                🔒
+    <!-- 1. AUTH PROTECTION OVERLAY (Locked by default) -->
+    <div id="authOverlay" class="fixed inset-0 z-50 bg-slate-950/95 backdrop-blur-xl flex items-center justify-center p-4">
+        <div id="loginCard" class="bg-slate-900 border border-slate-800 rounded-3xl p-7 sm:p-9 max-w-md w-full shadow-2xl text-center relative overflow-hidden">
+            <div class="absolute -top-12 -right-12 w-32 h-32 bg-blue-600/20 rounded-full blur-2xl pointer-events-none"></div>
+            <div class="absolute -bottom-12 -left-12 w-32 h-32 bg-emerald-600/15 rounded-full blur-2xl pointer-events-none"></div>
+
+            <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-blue-600 to-indigo-600 text-white flex items-center justify-center mx-auto mb-5 shadow-lg shadow-blue-600/30">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
             </div>
-            <h2 class="text-xl font-black text-white">RozgarOne Admin Console</h2>
-            <p class="text-xs text-slate-400 mt-1 mb-6">Restricted administrative access. Enter your administrator passkey to manage recruitments, verify records, and audit deadlines.</p>
+            
+            <h2 class="text-2xl font-black text-white tracking-tight">Rozgar<span class="text-blue-500">One</span> Admin</h2>
+            <p class="text-xs text-slate-400 mt-2 mb-6 leading-relaxed">
+                Private Administrative Console. Enter master passkey to manage jobs, audit database, and control Telegram broadcasts.
+            </p>
             
             <form onsubmit="handleAuth(event)" class="space-y-4">
-                <input type="password" id="adminPasskey" placeholder="Enter Administrator Passkey" 
-                       class="w-full bg-slate-950 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-blue-500">
-                <div id="authError" class="text-xs text-rose-400 font-bold hidden">Invalid passkey. Access denied.</div>
-                <button type="submit" class="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm py-3 rounded-xl transition-colors shadow-md">
-                    Unlock Console &rarr;
+                <div class="relative">
+                    <input type="password" id="adminPasskey" placeholder="Enter Administrator Passkey" autocomplete="current-password" autofocus
+                           class="w-full bg-slate-950 border border-slate-700/80 rounded-2xl px-4 py-3.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 transition-all pr-11">
+                    <button type="button" onclick="togglePassVisibility()" class="absolute right-3.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-200 text-xs font-bold p-1">
+                        <span id="eyeText">👁️</span>
+                    </button>
+                </div>
+                
+                <div id="authError" class="text-xs text-rose-400 font-bold bg-rose-950/40 border border-rose-900/50 py-2 rounded-xl hidden">
+                    ❌ Invalid passkey. Access denied.
+                </div>
+                
+                <button type="submit" class="w-full bg-blue-600 hover:bg-blue-500 active:scale-[0.98] text-white font-black text-sm py-3.5 rounded-2xl transition-all shadow-lg shadow-blue-600/30 flex items-center justify-center gap-2 cursor-pointer">
+                    <span>Unlock Admin Console</span>
+                    <span>&rarr;</span>
                 </button>
             </form>
-            <p class="text-[10px] text-slate-500 mt-4">&copy; 2026 RozgarOne Verification Framework</p>
+            
+            <div class="mt-6 pt-5 border-t border-slate-800/80 flex items-center justify-between text-[11px] text-slate-500">
+                <span>RozgarOne Core 2026</span>
+                <span class="text-emerald-400 font-mono">● System Online</span>
+            </div>
         </div>
     </div>
 
-    <!-- Main Admin Dashboard -->
+    <!-- 2. MAIN ADMIN DASHBOARD (Visible only after authentication) -->
     <div id="adminApp" class="hidden flex-1 flex flex-col">
-        <!-- Top Bar -->
-        <header class="bg-slate-950 border-b border-slate-800 px-6 py-4 flex items-center justify-between sticky top-0 z-40">
+        <!-- Top App Bar -->
+        <header class="bg-slate-900/90 border-b border-slate-800/80 px-4 sm:px-8 py-3.5 flex items-center justify-between sticky top-0 z-40 backdrop-blur-md">
             <div class="flex items-center gap-3">
-                <span class="text-lg font-black tracking-tight text-white">Rozgar<span class="text-blue-500">One</span> Admin</span>
-                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-blue-500/10 text-blue-400 border border-blue-500/30">v2.4 Audit Engine</span>
+                <a href="index.html" target="_blank" class="flex items-center gap-2 group">
+                    <img src="assets/favicon-48x48.png" alt="Logo" class="w-8 h-8 rounded-xl shadow-xs">
+                    <span class="text-lg font-black tracking-tight text-white">Rozgar<span class="text-blue-500">One</span></span>
+                </a>
+                <span class="hidden sm:inline-block text-[11px] font-mono px-2.5 py-0.5 rounded-lg bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 font-bold">
+                    Admin Master
+                </span>
             </div>
-            <div class="flex items-center gap-4 text-xs">
-                <span class="text-slate-400">Current Audit Date: <strong class="text-white">22 Oct 2026</strong></span>
-                <a href="index.html" target="_blank" class="text-slate-300 hover:text-white px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 transition-colors">&larr; Live Portal</a>
-                <button onclick="handleLogout()" class="text-rose-400 hover:text-rose-300 font-bold">Logout</button>
+            
+            <div class="flex items-center gap-2.5 sm:gap-3 text-xs">
+                <a href="index.html" target="_blank" class="hidden md:inline-flex items-center gap-1.5 text-slate-300 hover:text-white px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 transition-colors">
+                    <span>🌐 Live Portal</span>
+                    <span class="text-[10px]">&rarr;</span>
+                </a>
+                <a href="https://t.me/rozgarone" target="_blank" class="hidden sm:inline-flex items-center gap-1.5 text-white px-3 py-1.5 rounded-xl bg-[#0088cc] hover:bg-[#0077b5] font-bold transition-colors">
+                    <span>📢 Telegram</span>
+                </a>
+                <button onclick="handleLogout()" class="px-3.5 py-1.5 rounded-xl bg-rose-950/40 hover:bg-rose-900/50 text-rose-300 border border-rose-800/50 font-bold transition-colors flex items-center gap-1 cursor-pointer">
+                    <span>🔒 Logout</span>
+                </button>
             </div>
         </header>
 
-        <main class="max-w-7xl mx-auto px-4 sm:px-6 py-8 w-full flex-1">
-            <!-- Metric Stats Grid -->
-            <div class="grid grid-cols-2 md:grid-cols-5 gap-4 mb-8">
-                <div class="bg-slate-800/80 border border-slate-700/80 rounded-2xl p-4">
+        <main class="max-w-7xl mx-auto px-4 sm:px-6 py-6 sm:py-8 w-full flex-1">
+            
+            <!-- Welcome Header -->
+            <div class="mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div>
+                    <h1 class="text-xl sm:text-2xl font-black text-white tracking-tight flex items-center gap-2">
+                        <span>Administrator Control Center</span>
+                        <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                    </h1>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-1">
+                        Manage recruitments, audit deadlines, test Telegram broadcasts, and monitor automated daily syncs.
+                    </p>
+                </div>
+                <div class="flex items-center gap-2 text-xs font-mono">
+                    <span class="px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-300">
+                        Daily Sync: <strong class="text-emerald-400">11:00 AM IST</strong>
+                    </span>
+                </div>
+            </div>
+
+            <!-- Stats Metric Cards -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4 mb-8">
+                <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 shadow-xs">
                     <p class="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Total Database</p>
-                    <p class="text-2xl font-black text-white mt-1" id="statTotal">--</p>
-                    <p class="text-[10px] text-slate-500 mt-1">Unique recruitment posts</p>
+                    <p class="text-xl sm:text-2xl font-black text-white mt-1" id="statTotal">--</p>
+                    <p class="text-[10px] text-slate-500 mt-0.5">Scraped posts</p>
                 </div>
-                <div class="bg-emerald-950/30 border border-emerald-800/40 rounded-2xl p-4">
-                    <p class="text-[11px] font-bold text-emerald-400 uppercase tracking-wider">Active Opportunities</p>
-                    <p class="text-2xl font-black text-emerald-300 mt-1" id="statActive">--</p>
-                    <p class="text-[10px] text-emerald-500 mt-1">Deadline >= 22 Oct 2026</p>
+                <div class="bg-emerald-950/30 border border-emerald-800/40 rounded-2xl p-4 shadow-xs">
+                    <p class="text-[11px] font-bold text-emerald-400 uppercase tracking-wider">Active Jobs</p>
+                    <p class="text-xl sm:text-2xl font-black text-emerald-300 mt-1" id="statActive">--</p>
+                    <p class="text-[10px] text-emerald-600 mt-0.5">Future deadline</p>
                 </div>
-                <div class="bg-amber-950/30 border border-amber-800/40 rounded-2xl p-4">
+                <div class="bg-blue-950/30 border border-blue-800/40 rounded-2xl p-4 shadow-xs">
+                    <p class="text-[11px] font-bold text-blue-400 uppercase tracking-wider">Admit Cards</p>
+                    <p class="text-xl sm:text-2xl font-black text-blue-300 mt-1" id="statAdmit">--</p>
+                    <p class="text-[10px] text-blue-500 mt-0.5">Hall tickets live</p>
+                </div>
+                <div class="bg-purple-950/30 border border-purple-800/40 rounded-2xl p-4 shadow-xs">
+                    <p class="text-[11px] font-bold text-purple-400 uppercase tracking-wider">Results Live</p>
+                    <p class="text-xl sm:text-2xl font-black text-purple-300 mt-1" id="statResults">--</p>
+                    <p class="text-[10px] text-purple-500 mt-0.5">Scorecards live</p>
+                </div>
+                <div class="bg-rose-950/30 border border-rose-800/40 rounded-2xl p-4 shadow-xs">
+                    <p class="text-[11px] font-bold text-rose-400 uppercase tracking-wider">YouTube Prep</p>
+                    <p class="text-xl sm:text-2xl font-black text-rose-300 mt-1" id="statVideos">24+</p>
+                    <p class="text-[10px] text-rose-500 mt-0.5">8 Subject classes</p>
+                </div>
+                <div class="bg-amber-950/30 border border-amber-800/40 rounded-2xl p-4 shadow-xs">
                     <p class="text-[11px] font-bold text-amber-400 uppercase tracking-wider">Expired Archive</p>
-                    <p class="text-2xl font-black text-amber-300 mt-1" id="statExpired">--</p>
-                    <p class="text-[10px] text-amber-500 mt-1">Application closed</p>
-                </div>
-                <div class="bg-rose-950/30 border border-rose-800/40 rounded-2xl p-4">
-                    <p class="text-[11px] font-bold text-rose-400 uppercase tracking-wider">Flagged Queue</p>
-                    <p class="text-2xl font-black text-rose-300 mt-1" id="statFlagged">--</p>
-                    <p class="text-[10px] text-rose-500 mt-1">Missing deadline or URL</p>
-                </div>
-                <div class="bg-purple-950/30 border border-purple-800/40 rounded-2xl p-4 col-span-2 md:col-span-1">
-                    <p class="text-[11px] font-bold text-purple-400 uppercase tracking-wider">Verification Rate</p>
-                    <p class="text-2xl font-black text-purple-300 mt-1" id="statVerified">100%</p>
-                    <p class="text-[10px] text-purple-400 mt-1">Validated against sources</p>
+                    <p class="text-xl sm:text-2xl font-black text-amber-300 mt-1" id="statExpired">--</p>
+                    <p class="text-[10px] text-amber-500 mt-0.5">Preserved records</p>
                 </div>
             </div>
 
-            <!-- Dashboard Tabs -->
-            <div class="flex items-center gap-2 border-b border-slate-800 pb-3 mb-6 overflow-x-auto text-xs font-bold">
-                <button onclick="switchTab('active')" id="tabBtnActive" class="px-4 py-2 rounded-xl bg-blue-600 text-white">Active Opportunities</button>
-                <button onclick="switchTab('flagged')" id="tabBtnFlagged" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300">Flagged Review Queue (<span id="flaggedBadge">0</span>)</button>
-                <button onclick="switchTab('duplicates')" id="tabBtnDuplicates" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300">Duplicate Inspector</button>
-                <button onclick="switchTab('audit')" id="tabBtnAudit" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300">Audit &amp; Action Log</button>
+            <!-- Navigation Tabs Bar -->
+            <div class="flex flex-wrap items-center gap-2 mb-6 border-b border-slate-800/80 pb-3">
+                <button onclick="switchTab('jobs')" id="tabBtnJobs" class="px-4 py-2 rounded-xl bg-blue-600 text-white font-bold text-xs flex items-center gap-1.5 transition-all cursor-pointer">
+                    <span>📋 Job Database Explorer</span>
+                </button>
+                <button onclick="switchTab('create')" id="tabBtnCreate" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 font-bold text-xs flex items-center gap-1.5 transition-all cursor-pointer">
+                    <span>➕ New Post Generator</span>
+                </button>
+                <button onclick="switchTab('telegram')" id="tabBtnTelegram" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 font-bold text-xs flex items-center gap-1.5 transition-all cursor-pointer">
+                    <span>📢 Telegram Broadcast Helper</span>
+                </button>
+                <button onclick="switchTab('actions')" id="tabBtnActions" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 font-bold text-xs flex items-center gap-1.5 transition-all cursor-pointer">
+                    <span>⚙️ Automation & Workflows</span>
+                </button>
             </div>
 
-            <!-- Tab 1: Active Opportunities Manager -->
-            <div id="viewActive">
-                <div class="flex items-center justify-between mb-4">
-                    <h3 class="text-sm font-bold text-white">Active Recruitments (Accepting Applications)</h3>
-                    <input type="text" id="activeSearch" oninput="filterActiveTable()" placeholder="Search active jobs..." 
-                           class="bg-slate-950 border border-slate-700 rounded-xl px-3 py-1.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-blue-500 w-64">
-                </div>
-                <div class="overflow-x-auto border border-slate-800 rounded-2xl bg-slate-950">
-                    <table class="w-full text-left text-xs border-collapse">
-                        <thead class="bg-slate-900 border-b border-slate-800 text-[11px] font-bold text-slate-400 uppercase">
-                            <tr>
-                                <th class="py-3 px-4">Recruitment Post</th>
-                                <th class="py-3 px-4">Organization</th>
-                                <th class="py-3 px-4">Vacancies</th>
-                                <th class="py-3 px-4">Qualification</th>
-                                <th class="py-3 px-4">Application Deadline</th>
-                                <th class="py-3 px-4 text-right">Actions</th>
-                            </tr>
-                        </thead>
-                        <tbody id="activeTableBody" class="divide-y divide-slate-800">
-                            <!-- Populated dynamically -->
-                        </tbody>
-                    </table>
-                </div>
-            </div>
+            <!-- TAB 1: JOB EXPLORER & SEARCH -->
+            <div id="viewJobs">
+                <div class="bg-slate-900 border border-slate-800 rounded-3xl p-5 sm:p-6 mb-6 shadow-xs">
+                    <div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3 mb-5">
+                        <div class="relative flex-1">
+                            <input type="text" id="jobSearchInput" oninput="filterJobsTable()" placeholder="Search by title, organization, or slug..." 
+                                   class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-2.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-blue-500">
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <select id="catFilter" onchange="filterJobsTable()" class="bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-xs text-slate-300 focus:outline-none">
+                                <option value="ALL">All Categories</option>
+                                <option value="LATEST_JOBS">Latest Jobs</option>
+                                <option value="ADMIT_CARDS">Admit Cards</option>
+                                <option value="RESULTS">Results</option>
+                                <option value="ANSWER_KEYS">Answer Keys</option>
+                                <option value="SYLLABUS">Syllabus</option>
+                            </select>
+                            <select id="statusFilter" onchange="filterJobsTable()" class="bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-xs text-slate-300 focus:outline-none">
+                                <option value="ALL">All Status</option>
+                                <option value="ACTIVE">Active Only</option>
+                                <option value="EXPIRED">Expired Only</option>
+                            </select>
+                        </div>
+                    </div>
 
-            <!-- Tab 2: Flagged Review Queue -->
-            <div id="viewFlagged" class="hidden">
-                <div class="p-4 bg-rose-950/20 border border-rose-900/40 rounded-2xl mb-6 text-xs text-rose-300">
-                    <strong>Review Queue Advisory:</strong> Listings in this queue have missing deadlines, unparseable date formats, or missing official URLs. Review and verify against official notification gazettes before publishing.
-                </div>
-                <div class="overflow-x-auto border border-slate-800 rounded-2xl bg-slate-950">
-                    <table class="w-full text-left text-xs border-collapse">
-                        <thead class="bg-slate-900 border-b border-slate-800 text-[11px] font-bold text-slate-400 uppercase">
-                            <tr>
-                                <th class="py-3 px-4">Title &amp; Slug</th>
-                                <th class="py-3 px-4">Category</th>
-                                <th class="py-3 px-4">Flag Reason</th>
-                                <th class="py-3 px-4 text-right">Review Actions</th>
-                            </tr>
-                        </thead>
-                        <tbody id="flaggedTableBody" class="divide-y divide-slate-800">
-                            <!-- Populated dynamically -->
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-
-            <!-- Tab 3: Duplicate Inspector -->
-            <div id="viewDuplicates" class="hidden">
-                <div class="p-4 bg-blue-950/20 border border-blue-900/40 rounded-2xl mb-6 text-xs text-blue-300">
-                    <strong>Deduplication Engine:</strong> Scans the entire 4,378 records to flag identical recruitment notices published under different slugs.
-                </div>
-                <div id="duplicatesContainer" class="space-y-4">
-                    <!-- Populated dynamically -->
-                </div>
-            </div>
-
-            <!-- Tab 4: Audit & Action Log -->
-            <div id="viewAudit" class="hidden">
-                <div class="bg-slate-950 border border-slate-800 rounded-2xl p-5">
-                    <h3 class="text-sm font-bold text-white mb-4">System Verification Log</h3>
-                    <div id="auditLogContainer" class="space-y-2 text-xs font-mono text-slate-400">
-                        <div class="py-1 border-b border-slate-800/80"><span class="text-emerald-400">[2026-10-22 23:30 IST]</span> Full system audit executed. 4,378 jobs evaluated.</div>
-                        <div class="py-1 border-b border-slate-800/80"><span class="text-blue-400">[2026-10-22 23:31 IST]</span> Deduplication engine removed 39 duplicate slugs.</div>
-                        <div class="py-1 border-b border-slate-800/80"><span class="text-amber-400">[2026-10-22 23:32 IST]</span> 3,694 expired jobs marked and excluded from active feeds.</div>
-                        <div class="py-1 border-b border-slate-800/80"><span class="text-emerald-400">[2026-10-22 23:33 IST]</span> Verified 31 active opportunities with future deadlines >= 22 Oct 2026.</div>
+                    <!-- Table -->
+                    <div class="overflow-x-auto rounded-2xl border border-slate-800">
+                        <table class="w-full text-left border-collapse text-xs">
+                            <thead class="bg-slate-950 border-b border-slate-800 text-[11px] font-bold text-slate-400 uppercase">
+                                <tr>
+                                    <th class="py-3 px-4">Title &amp; Slug</th>
+                                    <th class="py-3 px-4">Organization</th>
+                                    <th class="py-3 px-4">Category</th>
+                                    <th class="py-3 px-4">Deadline</th>
+                                    <th class="py-3 px-4 text-right">Quick Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="jobsTableBody" class="divide-y divide-slate-800/80">
+                                <!-- Rendered dynamically -->
+                            </tbody>
+                        </table>
+                    </div>
+                    <div id="tablePagination" class="flex items-center justify-between text-xs text-slate-400 mt-4 px-2">
+                        <span id="showingCount">Showing 0 of 0</span>
+                        <div class="flex items-center gap-2">
+                            <button onclick="prevPage()" id="prevBtn" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-white disabled:opacity-40 disabled:cursor-not-allowed">Previous</button>
+                            <span id="pageIndicator" class="font-mono">1</span>
+                            <button onclick="nextPage()" id="nextBtn" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-white disabled:opacity-40 disabled:cursor-not-allowed">Next</button>
+                        </div>
                     </div>
                 </div>
             </div>
+
+            <!-- TAB 2: MANUAL NEW POST GENERATOR -->
+            <div id="viewCreate" class="hidden">
+                <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-8 mb-6 shadow-xs max-w-4xl">
+                    <h3 class="text-base font-black text-white mb-1">Create New Recruitment Entry</h3>
+                    <p class="text-xs text-slate-400 mb-6">Fill in recruitment details below to generate a standardized JSON record for deployment.</p>
+
+                    <form onsubmit="handleCreatePost(event)" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-300 mb-1.5">Post Title *</label>
+                                <input type="text" id="newTitle" required placeholder="e.g. SSC CGL 2026 Online Application" 
+                                       class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-blue-500">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-300 mb-1.5">Organization / Department *</label>
+                                <input type="text" id="newOrg" required placeholder="e.g. Staff Selection Commission (SSC)" 
+                                       class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-blue-500">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-300 mb-1.5">Category *</label>
+                                <select id="newCat" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none">
+                                    <option value="LATEST_JOBS">Latest Jobs</option>
+                                    <option value="ADMIT_CARDS">Admit Cards</option>
+                                    <option value="RESULTS">Results</option>
+                                    <option value="ANSWER_KEYS">Answer Keys</option>
+                                    <option value="SYLLABUS">Syllabus</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-300 mb-1.5">Total Vacancies</label>
+                                <input type="text" id="newVac" placeholder="e.g. 17735 Post" 
+                                       class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-blue-500">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-300 mb-1.5">Last Date / Exam Date</label>
+                                <input type="text" id="newDate" placeholder="e.g. 2026-11-20" 
+                                       class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-blue-500">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-300 mb-1.5">Official Apply Online URL</label>
+                                <input type="url" id="newApply" placeholder="https://ssc.gov.in/..." 
+                                       class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-blue-500">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-300 mb-1.5">Official Notification PDF URL</label>
+                                <input type="url" id="newPdf" placeholder="https://ssc.gov.in/pdf/..." 
+                                       class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-blue-500">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex items-center gap-2 cursor-pointer transition-all">
+                            <span>✨ Generate Formatted Record</span>
+                        </button>
+                    </form>
+
+                    <!-- Output JSON Box -->
+                    <div id="newPostOutputBox" class="mt-6 hidden">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs font-bold text-emerald-400">Generated JSON Record:</span>
+                            <button onclick="copyGeneratedJson()" class="px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-white text-[11px] font-bold">
+                                📋 Copy JSON
+                            </button>
+                        </div>
+                        <pre id="newPostJson" class="p-4 bg-slate-950 border border-slate-800 rounded-xl text-xs font-mono text-emerald-300 overflow-x-auto"></pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 3: TELEGRAM BROADCAST HELPER -->
+            <div id="viewTelegram" class="hidden">
+                <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-8 mb-6 shadow-xs max-w-4xl">
+                    <h3 class="text-base font-black text-white mb-1">Telegram Broadcast Helper &amp; Preview</h3>
+                    <p class="text-xs text-slate-400 mb-6">Preview and prepare high-conversion Telegram channel broadcast messages with canonical RozgarOne post URLs.</p>
+
+                    <div class="mb-4">
+                        <label class="block text-xs font-bold text-slate-300 mb-1.5">Select Job to Preview:</label>
+                        <select id="tgJobSelect" onchange="updateTelegramPreview()" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none">
+                            <!-- Populated dynamically -->
+                        </select>
+                    </div>
+
+                    <div class="p-5 bg-slate-950 border border-slate-800 rounded-2xl mb-4">
+                        <h4 class="text-xs font-bold text-slate-400 mb-2 uppercase tracking-wider">Live Broadcast Caption Preview:</h4>
+                        <div id="tgPreviewText" class="whitespace-pre-wrap font-mono text-xs text-slate-200 bg-slate-900/80 p-4 rounded-xl border border-slate-800">
+                            Select a job above to generate message
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-3">
+                        <button onclick="copyTgCaption()" class="px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs flex items-center gap-1.5 cursor-pointer">
+                            <span>📋 Copy Broadcast Text</span>
+                        </button>
+                        <a href="https://web.telegram.org/" target="_blank" class="px-4 py-2.5 rounded-xl bg-[#0088cc] hover:bg-[#0077b5] text-white font-bold text-xs flex items-center gap-1.5 cursor-pointer">
+                            <span>🚀 Open Telegram Web</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 4: AUTOMATION & GITHUB ACTIONS HUB -->
+            <div id="viewActions" class="hidden">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-6">
+                    <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6">
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                                Daily Morning Sync (11:00 AM IST)
+                            </h3>
+                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400">CRON 30 5 * * *</span>
+                        </div>
+                        <p class="text-xs text-slate-400 mb-4 leading-relaxed">
+                            Automatically triggers YouTube prep classes sync (8 subjects) and refreshes live news feeds every morning.
+                        </p>
+                        <a href="https://github.com/nikhildswll-sys/bharat-job/actions/workflows/daily_morning_sync.yml" target="_blank" 
+                           class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs transition-colors">
+                            <span>Run Workflow on GitHub</span>
+                            <span class="text-[10px]">&rarr;</span>
+                        </a>
+                    </div>
+
+                    <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6">
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                                <span class="w-2.5 h-2.5 rounded-full bg-blue-400"></span>
+                                Auto Scraper &amp; Job Ingestion
+                            </h3>
+                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-blue-500/10 text-blue-400">Every 2 Hours</span>
+                        </div>
+                        <p class="text-xs text-slate-400 mb-4 leading-relaxed">
+                            Continuously scrapes latest Sarkari results, admit cards, and vacancies from central &amp; state commission boards.
+                        </p>
+                        <a href="https://github.com/nikhildswll-sys/bharat-job/actions/workflows/auto_scraper.yml" target="_blank" 
+                           class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs transition-colors">
+                            <span>Run Scraper on GitHub</span>
+                            <span class="text-[10px]">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6">
+                    <h3 class="text-sm font-bold text-white mb-2">Server &amp; Deployment Health</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs font-mono">
+                        <div class="p-3 bg-slate-950 border border-slate-800 rounded-xl">
+                            <span class="text-slate-400 block text-[10px]">HOSTING TARGET</span>
+                            <span class="text-emerald-400 font-bold">rozgarone.web.app</span>
+                        </div>
+                        <div class="p-3 bg-slate-950 border border-slate-800 rounded-xl">
+                            <span class="text-slate-400 block text-[10px]">FRAMEWORK</span>
+                            <span class="text-blue-400 font-bold">Firebase Global CDN</span>
+                        </div>
+                        <div class="p-3 bg-slate-950 border border-slate-800 rounded-xl">
+                            <span class="text-slate-400 block text-[10px]">MASTER ADMIN PASSKEY</span>
+                            <span class="text-amber-400 font-bold">nikhil0987</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
         </main>
     </div>
 
-    <script src="data.js?v=20261022_admin"></script>
+    <!-- Toast Notification -->
+    <div id="adminToast" class="fixed bottom-6 right-6 z-[99999] bg-slate-900 text-white text-xs font-bold px-4 py-2.5 rounded-2xl border border-slate-700 shadow-2xl transition-all duration-300 opacity-0 pointer-events-none translate-y-2">
+        Notification
+    </div>
+
+    <!-- Data dependencies -->
+    <script src="home_data.js"></script>
+    <script src="data.js"></script>
+
     <script>
-        const PASSKEY = "rozgarone2026admin";
+        // MASTER ADMIN CONFIGURATION
+        const ADMIN_PASSKEY = "nikhil0987";
+        const SESSION_KEY = "rozgar_admin_session_auth";
+
+        function togglePassVisibility() {
+            const input = document.getElementById('adminPasskey');
+            const eye = document.getElementById('eyeText');
+            if (input.type === 'password') {
+                input.type = 'text';
+                eye.textContent = '🔒';
+            } else {
+                input.type = 'password';
+                eye.textContent = '👁️';
+            }
+        }
 
         function handleAuth(e) {
             e.preventDefault();
             const val = document.getElementById('adminPasskey').value.trim();
-            if (val === PASSKEY) {
-                sessionStorage.setItem('rozgar_admin_auth', 'true');
+            if (val === ADMIN_PASSKEY) {
+                sessionStorage.setItem(SESSION_KEY, 'authorized_nikhil');
                 document.getElementById('authOverlay').classList.add('hidden');
                 document.getElementById('adminApp').classList.remove('hidden');
                 initAdmin();
             } else {
-                document.getElementById('authError').classList.remove('hidden');
+                const err = document.getElementById('authError');
+                err.classList.remove('hidden');
+                const card = document.getElementById('loginCard');
+                card.classList.add('animate-shake');
+                setTimeout(() => card.classList.remove('animate-shake'), 400);
             }
         }
 
         function handleLogout() {
-            sessionStorage.removeItem('rozgar_admin_auth');
+            sessionStorage.removeItem(SESSION_KEY);
             location.reload();
         }
 
-        if (sessionStorage.getItem('rozgar_admin_auth') === 'true') {
+        // Auto-unlock if session is already active
+        if (sessionStorage.getItem(SESSION_KEY) === 'authorized_nikhil') {
             document.getElementById('authOverlay').classList.add('hidden');
             document.getElementById('adminApp').classList.remove('hidden');
             window.addEventListener('DOMContentLoaded', initAdmin);
         }
 
-        let jobs = [];
+        // Global State
+        let allJobs = [];
+        let filteredJobs = [];
+        let currentPage = 1;
+        const pageSize = 25;
 
         function initAdmin() {
-            jobs = window.BHARAT_JOBS || [];
-            
-            const total = jobs.length;
-            const active = jobs.filter(j => !j.is_expired && !['results', 'admit_cards', 'answer_keys'].includes(j.cat)).length;
-            const expired = jobs.filter(j => j.is_expired).length;
-            const flagged = jobs.filter(j => j.flagged).length;
+            // Load from data.js or fallback to home_data
+            if (window.BHARAT_JOBS && window.BHARAT_JOBS.length > 0) {
+                allJobs = window.BHARAT_JOBS;
+            } else if (window.HOME_DATA && window.HOME_DATA.latest) {
+                allJobs = window.HOME_DATA.latest;
+            } else {
+                allJobs = [];
+            }
+
+            const total = allJobs.length;
+            const active = allJobs.filter(j => !j.is_expired && !['results', 'admit_cards', 'answer_keys'].includes(j.cat)).length;
+            const expired = allJobs.filter(j => j.is_expired).length;
+            const admit = allJobs.filter(j => j.cat === 'admit_cards' || (j.title && j.title.toLowerCase().includes('admit'))).length;
+            const results = allJobs.filter(j => j.cat === 'results' || (j.title && j.title.toLowerCase().includes('result'))).length;
 
             document.getElementById('statTotal').innerText = total.toLocaleString();
             document.getElementById('statActive').innerText = active.toLocaleString();
             document.getElementById('statExpired').innerText = expired.toLocaleString();
-            document.getElementById('statFlagged').innerText = flagged.toLocaleString();
-            document.getElementById('flaggedBadge').innerText = flagged.toLocaleString();
+            document.getElementById('statAdmit').innerText = admit.toLocaleString();
+            document.getElementById('statResults').innerText = results.toLocaleString();
 
-            renderActiveTable(jobs.filter(j => !j.is_expired && !['results', 'admit_cards', 'answer_keys'].includes(j.cat)));
-            renderFlaggedTable(jobs.filter(j => j.flagged));
-            renderDuplicates(jobs);
+            filteredJobs = [...allJobs];
+            renderTable();
+            populateTgSelect();
         }
 
-        function switchTab(tab) {
-            const tabs = ['active', 'flagged', 'duplicates', 'audit'];
+        function switchTab(tabId) {
+            const tabs = ['jobs', 'create', 'telegram', 'actions'];
             tabs.forEach(t => {
-                const el = document.getElementById('view' + t.charAt(0).toUpperCase() + t.slice(1));
+                const view = document.getElementById('view' + t.charAt(0).toUpperCase() + t.slice(1));
                 const btn = document.getElementById('tabBtn' + t.charAt(0).toUpperCase() + t.slice(1));
-                if (t === tab) {
-                    el.classList.remove('hidden');
-                    btn.className = 'px-4 py-2 rounded-xl bg-blue-600 text-white';
+                if (t === tabId) {
+                    view.classList.remove('hidden');
+                    btn.className = 'px-4 py-2 rounded-xl bg-blue-600 text-white font-bold text-xs flex items-center gap-1.5 transition-all cursor-pointer';
                 } else {
-                    el.classList.add('hidden');
-                    btn.className = 'px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300';
+                    view.classList.add('hidden');
+                    btn.className = 'px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 font-bold text-xs flex items-center gap-1.5 transition-all cursor-pointer';
                 }
             });
         }
 
-        function renderActiveTable(list) {
-            const tbody = document.getElementById('activeTableBody');
-            if (!tbody) return;
-            tbody.innerHTML = list.map(j => `
-                <tr class="hover:bg-slate-900/60 transition-colors">
-                    <td class="py-3 px-4 font-bold text-white">
-                        <a href="posts/${j.id || j.slug}.html" target="_blank" class="hover:text-blue-400">${j.title}</a>
-                        <div class="text-[10px] text-slate-400 font-mono mt-0.5">${j.advt_no || 'Official Notice'}</div>
-                    </td>
-                    <td class="py-3 px-4 text-slate-300">${j.org || 'Official Body'}</td>
-                    <td class="py-3 px-4 text-emerald-400 font-bold">${j.vac || 'Check Notification'}</td>
-                    <td class="py-3 px-4 text-blue-300">${j.qualification || 'Check Notification'}</td>
-                    <td class="py-3 px-4 font-mono text-rose-400 font-bold">${j.deadline_display || j.date || 'Active'}</td>
-                    <td class="py-3 px-4 text-right">
-                        <button onclick="markExpired('${j.id}')" class="px-2.5 py-1 rounded bg-amber-950/60 hover:bg-amber-900/60 text-amber-300 border border-amber-800/40 text-[10px] font-bold">
-                            Mark Expired
-                        </button>
-                    </td>
-                </tr>
-            `).join('');
-        }
+        function filterJobsTable() {
+            const q = (document.getElementById('jobSearchInput').value || '').toLowerCase().trim();
+            const cat = document.getElementById('catFilter').value;
+            const status = document.getElementById('statusFilter').value;
 
-        function renderFlaggedTable(list) {
-            const tbody = document.getElementById('flaggedTableBody');
-            if (!tbody) return;
-            tbody.innerHTML = list.slice(0, 50).map(j => `
-                <tr class="hover:bg-slate-900/60 transition-colors">
-                    <td class="py-3 px-4 font-bold text-white">
-                        <a href="posts/${j.id || j.slug}.html" target="_blank" class="hover:text-blue-400">${j.title}</a>
-                        <div class="text-[10px] text-slate-500 font-mono mt-0.5">${j.id}</div>
-                    </td>
-                    <td class="py-3 px-4 text-slate-400 uppercase font-mono text-[10px]">${j.cat}</td>
-                    <td class="py-3 px-4 text-rose-400 font-medium">${(j.flagged_reasons || []).join('; ') || 'Needs manual check'}</td>
-                    <td class="py-3 px-4 text-right space-x-2">
-                        <button onclick="approveRecord('${j.id}')" class="px-2.5 py-1 rounded bg-emerald-950/60 hover:bg-emerald-900/60 text-emerald-300 border border-emerald-800/40 text-[10px] font-bold">
-                            Verify &amp; Keep
-                        </button>
-                    </td>
-                </tr>
-            `).join('');
-        }
+            filteredJobs = allJobs.filter(j => {
+                const title = (j.title || '').toLowerCase();
+                const org = (j.org || j.organization || '').toLowerCase();
+                const slug = (j.id || j.slug || '').toLowerCase();
 
-        function renderDuplicates(list) {
-            const container = document.getElementById('duplicatesContainer');
-            if (!container) return;
-            const titleMap = {};
-            list.forEach(j => {
-                const t = (j.title || '').toLowerCase().trim();
-                if (t.length > 15) {
-                    titleMap[t] = titleMap[t] || [];
-                    titleMap[t].push(j);
+                const matchText = !q || title.includes(q) || org.includes(q) || slug.includes(q);
+
+                let matchCat = true;
+                if (cat !== 'ALL') {
+                    const c = (j.cat || j.category_id || '').toUpperCase();
+                    if (cat === 'LATEST_JOBS') matchCat = ['LATEST', 'LATEST_JOBS', 'GOVT'].includes(c) || (!['ADMIT_CARDS', 'RESULTS', 'ANSWER_KEYS', 'SYLLABUS'].includes(c));
+                    else if (cat === 'ADMIT_CARDS') matchCat = c.includes('ADMIT');
+                    else if (cat === 'RESULTS') matchCat = c.includes('RESULT');
+                    else if (cat === 'ANSWER_KEYS') matchCat = c.includes('ANSWER');
+                    else if (cat === 'SYLLABUS') matchCat = c.includes('SYLLABUS');
                 }
+
+                let matchStatus = true;
+                if (status === 'ACTIVE') matchStatus = !j.is_expired;
+                else if (status === 'EXPIRED') matchStatus = !!j.is_expired;
+
+                return matchText && matchCat && matchStatus;
             });
 
-            const dupes = Object.values(titleMap).filter(arr => arr.length > 1);
-            if (dupes.length === 0) {
-                container.innerHTML = '<div class="p-6 bg-slate-950 border border-slate-800 rounded-2xl text-center text-xs text-slate-400">Zero duplicates detected! Database is clean.</div>';
+            currentPage = 1;
+            renderTable();
+        }
+
+        function renderTable() {
+            const tbody = document.getElementById('jobsTableBody');
+            if (!tbody) return;
+
+            const start = (currentPage - 1) * pageSize;
+            const end = start + pageSize;
+            const slice = filteredJobs.slice(start, end);
+
+            if (slice.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="5" class="py-8 text-center text-slate-500 text-xs">No matching recruitment notices found.</td></tr>`;
+                document.getElementById('showingCount').innerText = 'Showing 0 of 0';
                 return;
             }
 
-            container.innerHTML = dupes.map(group => `
-                <div class="p-4 bg-slate-950 border border-slate-800 rounded-2xl">
-                    <h4 class="text-xs font-bold text-white mb-2">${group[0].title}</h4>
-                    <div class="space-y-1.5 text-xs text-slate-400">
-                        ${group.map(item => `
-                            <div class="flex items-center justify-between py-1 border-b border-slate-900 last:border-0 font-mono text-[11px]">
-                                <span>Slug: ${item.id} | Date: ${item.date}</span>
-                                <span class="text-blue-400 font-bold">${item.cat}</span>
-                            </div>
-                        `).join('')}
-                    </div>
-                </div>
+            tbody.innerHTML = slice.map(j => {
+                const slug = j.id || j.slug || '';
+                const postUrl = `posts/${slug}.html`;
+                const title = j.title || 'Recruitment Notice';
+                const org = j.org || j.organization || 'Government Department';
+                const cat = (j.cat || j.category_id || 'JOB').toUpperCase();
+                const deadline = j.deadline_display || j.date || (j.is_expired ? 'Expired' : 'Active');
+                const isExp = !!j.is_expired;
+
+                return `
+                <tr class="hover:bg-slate-900/60 transition-colors">
+                    <td class="py-3 px-4 font-bold text-white max-w-sm">
+                        <a href="${postUrl}" target="_blank" class="hover:text-blue-400 line-clamp-1">${escapeHTML(title)}</a>
+                        <span class="text-[10px] text-slate-500 font-mono">${escapeHTML(slug)}</span>
+                    </td>
+                    <td class="py-3 px-4 text-slate-300 max-w-xs truncate">${escapeHTML(org)}</td>
+                    <td class="py-3 px-4">
+                        <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded ${cat.includes('ADMIT') ? 'bg-blue-950 text-blue-300 border border-blue-800/40' : (cat.includes('RESULT') ? 'bg-purple-950 text-purple-300 border border-purple-800/40' : 'bg-slate-800 text-slate-300')}">
+                            ${cat}
+                        </span>
+                    </td>
+                    <td class="py-3 px-4 font-mono text-[11px] ${isExp ? 'text-rose-400 font-bold' : 'text-emerald-400 font-bold'}">
+                        ${escapeHTML(deadline)}
+                    </td>
+                    <td class="py-3 px-4 text-right space-x-1 whitespace-nowrap">
+                        <a href="${postUrl}" target="_blank" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-white text-[11px] font-bold inline-block">
+                            View Live
+                        </a>
+                        <button onclick="copyPostCanonical('${slug}')" class="px-2.5 py-1 rounded bg-blue-950 hover:bg-blue-900 text-blue-300 border border-blue-800/40 text-[11px] font-bold">
+                            Copy Link
+                        </button>
+                    </td>
+                </tr>
+                `;
+            }).join('');
+
+            document.getElementById('showingCount').innerText = `Showing ${start + 1} - ${Math.min(end, filteredJobs.length)} of ${filteredJobs.length.toLocaleString()}`;
+            document.getElementById('pageIndicator').innerText = currentPage;
+            document.getElementById('prevBtn').disabled = currentPage <= 1;
+            document.getElementById('nextBtn').disabled = end >= filteredJobs.length;
+        }
+
+        function prevPage() {
+            if (currentPage > 1) {
+                currentPage--;
+                renderTable();
+            }
+        }
+
+        function nextPage() {
+            if ((currentPage * pageSize) < filteredJobs.length) {
+                currentPage++;
+                renderTable();
+            }
+        }
+
+        function copyPostCanonical(slug) {
+            const url = `https://rozgarone.web.app/posts/${slug}.html`;
+            navigator.clipboard.writeText(url).then(() => {
+                showToast('📋 Canonical Link Copied!');
+            });
+        }
+
+        // New Post Generator
+        function handleCreatePost(e) {
+            e.preventDefault();
+            const title = document.getElementById('newTitle').value.trim();
+            const org = document.getElementById('newOrg').value.trim();
+            const cat = document.getElementById('newCat').value;
+            const vac = document.getElementById('newVac').value.trim() || 'Multiple Posts';
+            const date = document.getElementById('newDate').value.trim() || new Date().toISOString().split('T')[0];
+            const applyUrl = document.getElementById('newApply').value.trim();
+            const pdfUrl = document.getElementById('newPdf').value.trim();
+
+            const slug = title.toLowerCase()
+                .replace(/[^a-z0-9]+/g, '-')
+                .replace(/(^-|-$)+/g, '')
+                .slice(0, 50);
+
+            const record = {
+                id: slug,
+                slug: slug,
+                title: title,
+                org: org,
+                cat: cat.toLowerCase(),
+                vac: vac,
+                deadline_display: date,
+                apply_url: applyUrl || `posts/${slug}.html`,
+                pdf_url: pdfUrl || `posts/${slug}.html`,
+                is_expired: false,
+                post_date: new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
+            };
+
+            const jsonStr = JSON.stringify(record, null, 2);
+            document.getElementById('newPostJson').textContent = jsonStr;
+            document.getElementById('newPostOutputBox').classList.remove('hidden');
+            showToast('✨ Record generated! Ready to copy.');
+        }
+
+        function copyGeneratedJson() {
+            const txt = document.getElementById('newPostJson').textContent;
+            navigator.clipboard.writeText(txt).then(() => {
+                showToast('📋 JSON copied to clipboard!');
+            });
+        }
+
+        // Telegram Preview
+        function populateTgSelect() {
+            const sel = document.getElementById('tgJobSelect');
+            if (!sel) return;
+            sel.innerHTML = allJobs.slice(0, 30).map((j, i) => `
+                <option value="${i}">${escapeHTML(j.title || 'Job Notice')} (${escapeHTML(j.org || 'Official')})</option>
             `).join('');
+            updateTelegramPreview();
         }
 
-        function filterActiveTable() {
-            const q = document.getElementById('activeSearch').value.toLowerCase().trim();
-            const list = jobs.filter(j => !j.is_expired && !['results', 'admit_cards', 'answer_keys'].includes(j.cat));
-            const filtered = list.filter(j => (j.title || '').toLowerCase().includes(q) || (j.org || '').toLowerCase().includes(q));
-            renderActiveTable(filtered);
+        function updateTelegramPreview() {
+            const sel = document.getElementById('tgJobSelect');
+            const idx = parseInt(sel.value || '0', 10);
+            const job = allJobs[idx];
+            if (!job) return;
+
+            const title = (job.title || 'Recruitment Notice 2026').trim();
+            const org = (job.org || job.organization || 'Govt of India').trim();
+            const slug = job.id || job.slug || '';
+            const vac = job.vac || 'Multiple Posts';
+            const postUrl = `https://rozgarone.web.app/posts/${slug}.html`;
+
+            const text = `📢 *${title}*\n\n🏛️ *Recruiter:* ${org}\n🔢 *Total Vacancies:* ${vac}\n\n👉 *Direct Apply Online, Notification PDF & Dates:*\n🔗 ${postUrl}\n\n🇮🇳 *RozgarOne — Bharat's Fastest Govt Job Portal*`;
+
+            document.getElementById('tgPreviewText').textContent = text;
         }
 
-        function markExpired(id) {
-            alert('Listing ' + id + ' marked as Expired in admin queue.');
-            const logEl = document.getElementById('auditLogContainer');
-            logEl.innerHTML = `<div class="py-1 border-b border-slate-800/80"><span class="text-amber-400">[${new Date().toLocaleTimeString()}]</span> Manual override: marked ${id} as Expired.</div>` + logEl.innerHTML;
+        function copyTgCaption() {
+            const txt = document.getElementById('tgPreviewText').textContent;
+            navigator.clipboard.writeText(txt).then(() => {
+                showToast('📢 Telegram Caption Copied!');
+            });
         }
 
-        function approveRecord(id) {
-            alert('Listing ' + id + ' verified and approved.');
-            const logEl = document.getElementById('auditLogContainer');
-            logEl.innerHTML = `<div class="py-1 border-b border-slate-800/80"><span class="text-emerald-400">[${new Date().toLocaleTimeString()}]</span> Verified record: ${id} cleared from review queue.</div>` + logEl.innerHTML;
+        function showToast(msg) {
+            const toast = document.getElementById('adminToast');
+            toast.textContent = msg;
+            toast.classList.remove('opacity-0', 'translate-y-2');
+            toast.classList.add('opacity-100', 'translate-y-0');
+            setTimeout(() => {
+                toast.classList.remove('opacity-100', 'translate-y-0');
+                toast.classList.add('opacity-0', 'translate-y-2');
+            }, 2500);
+        }
+
+        function escapeHTML(str) {
+            if (!str) return '';
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#039;');
         }
     </script>
 </body>
