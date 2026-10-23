@@ -80,10 +80,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-8tivoREVXLg",
-                    "title": "23 October 2026 | The Hindu Analysis in Hindi | Daily Current Affairs Analysis | UPSC Atul Jain",
-                    "channel": "Let's Crack UPSC CSE Hindi",
-                    "videoId": "8tivoREVXLg",
+                    "id": "ca-Yl71YQZkTlI",
+                    "title": "Current Affairs Today | 23 October 2026 Current Affairs | Daily Current Affairs By Ashutosh Sir",
+                    "channel": "Adda247 SSC Exams",
+                    "videoId": "Yl71YQZkTlI",
                     "duration": "45:00",
                     "views": "Latest Upload",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -152,10 +152,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Syllogism, seating arrangement, coding-decoding, and series puzzles explained step-by-step.",
             "videos": [
                 {
-                    "id": "reas-W08AHQRZFpE",
-                    "title": "SSC CGL 2025 | Reasoning | Missing Number | Complete Concepts + Practice | Reasoning by Vinay Sir",
-                    "channel": "Adda247 SSC Exams",
-                    "videoId": "W08AHQRZFpE",
+                    "id": "reas-LfKVqa-V8_g",
+                    "title": "💥इंतज़ार ख़त्म Reasoning Foundation (0 to Hero) Special Batch आ गया है #Deepaksir #gagansir #rrb",
+                    "channel": "Reasoning Life By Deepak Sir",
+                    "videoId": "LfKVqa-V8_g",
                     "duration": "45:00",
                     "views": "High Scoring",
                     "exam": "SSC GD, CGL, RRB Group D, NTPC",
@@ -166,10 +166,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "reas-LfKVqa-V8_g",
-                    "title": "💥इंतज़ार ख़त्म Reasoning Foundation (0 to Hero) Special Batch आ गया है #Deepaksir #gagansir #rrb",
-                    "channel": "Reasoning Life By Deepak Sir",
-                    "videoId": "LfKVqa-V8_g",
+                    "id": "reas-W08AHQRZFpE",
+                    "title": "SSC CGL 2025 | Reasoning | Missing Number | Complete Concepts + Practice | Reasoning by Vinay Sir",
+                    "channel": "Adda247 SSC Exams",
+                    "videoId": "W08AHQRZFpE",
                     "duration": "45:00",
                     "views": "High Scoring",
                     "exam": "SSC GD, CGL, RRB Group D, NTPC",
