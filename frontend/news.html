@@ -236,6 +236,50 @@
             </div>
 
             <!-- ============================================== -->
+            <!-- OFFICIAL DAILY NEWS VIDEO BULLETIN             -->
+            <!-- ============================================== -->
+            <div class="bg-gradient-to-r from-slate-900 via-slate-800 to-indigo-950 text-white rounded-3xl p-5 sm:p-7 shadow-sm border border-slate-700/60">
+                <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
+                    <!-- Video Details -->
+                    <div class="space-y-2.5 max-w-xl">
+                        <div class="flex items-center gap-2">
+                            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-red-600 text-white flex items-center gap-1.5 shadow-2xs">
+                                <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+                                Official Video Bulletin
+                            </span>
+                            <span class="text-xs text-amber-400 font-bold">Sansad TV &bull; DD News Round-Up</span>
+                            <span class="text-xs text-slate-400">&bull; 12:45 Mins</span>
+                        </div>
+                        <h2 class="text-xl sm:text-2xl font-black text-white leading-snug">
+                            Watch: Daily National &amp; Employment News Bulletin (23 October 2026)
+                        </h2>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-normal">
+                            Comprehensive audio-visual summary of West Asia developments, RBI 5.50% repo rate decision, RRB JE admit cards, and Jio Platforms IPO subscription.
+                        </p>
+                        <div class="flex items-center gap-3 pt-1">
+                            <button onclick="playNewsBulletinVideo()" id="playNewsVideoBtn" class="bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow-xs transition-transform active:scale-95 flex items-center gap-2 cursor-pointer">
+                                <span>▶ Watch Today's Video Bulletin</span>
+                            </button>
+                            <span class="text-xs text-slate-400 font-medium">Free &bull; No Ads</span>
+                        </div>
+                    </div>
+
+                    <!-- Video Player / Thumbnail Container -->
+                    <div class="w-full lg:w-[460px] aspect-video bg-slate-950 rounded-2xl overflow-hidden shadow-xl border border-slate-700/80 relative flex items-center justify-center group" id="newsVideoContainer">
+                        <img src="https://img.youtube.com/vi/QzW1w7W2pEI/hqdefault.jpg" alt="Daily News Video Thumbnail" class="w-full h-full object-cover opacity-80 group-hover:opacity-95 transition-opacity" onerror="this.src='assets/og-image.jpg'">
+                        <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                            <button onclick="playNewsBulletinVideo()" class="w-16 h-16 rounded-full bg-red-600 hover:bg-red-700 text-white flex items-center justify-center shadow-2xl transition-transform hover:scale-110 active:scale-95 cursor-pointer">
+                                <svg class="w-7 h-7 ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                            </button>
+                        </div>
+                        <div class="absolute bottom-3 left-3 bg-black/70 backdrop-blur-md px-2.5 py-1 rounded-md text-[10px] font-bold text-white">
+                            23 Oct 2026 Edition Bulletin
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================== -->
             <!-- 2. LEAD STORY: WEST ASIA CRISIS & CONFIRMED BOX -->
             <!-- ============================================== -->
             <article id="story-west-asia" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 sm:p-8 shadow-sm">
@@ -777,6 +821,7 @@
 
     <!-- Scripts -->
     <script src="epaper_data.js?v=20261023_1"></script>
+    <script src="video_classes_data.js?v=20261023_1"></script>
     <script src="news_data.js?v=20261023_1"></script>
     <script>
         // 1. VIEW MODE SWITCHER (Interactive vs Page Scans vs Live RSS)
@@ -1079,6 +1124,25 @@
         function loadMoreRss() {
             rssDisplayLimit += 24;
             renderRssArticles();
+        }
+
+        
+        // PLAY DAILY NEWS VIDEO BULLETIN
+        function playNewsBulletinVideo() {
+            const container = document.getElementById('newsVideoContainer');
+            if (!container) return;
+            const v = (window.ROZGAR_VIDEO_CLASSES && window.ROZGAR_VIDEO_CLASSES.newspaper_bulletin) || { videoId: "QzW1w7W2pEI", title: "Daily News Bulletin" };
+            container.innerHTML = `
+                <iframe class="w-full h-full rounded-2xl" 
+                        src="https://www.youtube-nocookie.com/embed/${v.videoId}?autoplay=1&rel=0&modestbranding=1" 
+                        title="${v.title}" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                </iframe>
+            `;
+            const btn = document.getElementById('playNewsVideoBtn');
+            if (btn) btn.innerHTML = '<span>▶ Playing Live Video Bulletin</span>';
         }
 
         // INITIAL PAGE LOAD

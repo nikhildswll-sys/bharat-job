@@ -36,6 +36,7 @@
     <link rel="stylesheet" href="assets/dark-mode.css">
     <script src="assets/theme.js" defer></script>
     <script src="prep_data.js"></script>
+    <script src="video_classes_data.js?v=20261023_1"></script>
     <script src="syllabus_data.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
@@ -135,6 +136,10 @@
                     <button id="tabBtnSyllabus" onclick="switchPrepTab('syllabus')" class="px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 text-white/80 hover:text-white hover:bg-white/10 cursor-pointer">
                         <span>📚</span>
                         <span>Syllabus &amp; Pattern</span>
+                    </button>
+                    <button id="tabBtnVideos" onclick="switchPrepTab('videos')" class="px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 text-white/80 hover:text-white hover:bg-white/10 cursor-pointer">
+                        <span>📺</span>
+                        <span>Free Video Classes (CA, GK, Maths)</span>
                     </button>
                 </div>
             </div>
@@ -280,7 +285,73 @@
             </div>
         </section>
 
+        <!-- ========================================== -->
+        <!-- SECTION 5: FREE DAILY VIDEO CLASSES        -->
+        <!-- ========================================== -->
+        <section id="sectionVideos" class="hidden">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 mb-6">
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-black text-neutral-900 dark:text-neutral-100 flex items-center gap-2">
+                        <span>📺</span> <span>Free Video Classes &amp; Daily Masterclasses</span>
+                    </h2>
+                    <p class="text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 mt-1">
+                        High-yield video lectures covering Daily Current Affairs, Speed Maths shortcuts, Reasoning puzzles, and Static GK for all competitive exams.
+                    </p>
+                </div>
+                <div class="relative w-full sm:w-72">
+                    <input type="text" id="videoSearchInput" oninput="handleVideoSearch()" placeholder="Search video topics or teachers..." class="w-full pl-9 pr-4 py-2 text-xs rounded-xl border border-neutral-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-neutral-800 dark:text-neutral-200 placeholder-neutral-400 focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-all">
+                    <svg class="w-4 h-4 text-neutral-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Video Category Filter Pills -->
+            <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 mb-6">
+                <button onclick="filterVideos('all')" class="video-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white shadow-xs transition-colors whitespace-nowrap cursor-pointer" data-vcat="all">All Classes (12 Masterclasses)</button>
+                <button onclick="filterVideos('current_affairs')" class="video-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white dark:bg-slate-800 text-neutral-600 dark:text-neutral-300 border border-neutral-200 dark:border-slate-700 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer" data-vcat="current_affairs">🌍 Daily Current Affairs</button>
+                <button onclick="filterVideos('maths')" class="video-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white dark:bg-slate-800 text-neutral-600 dark:text-neutral-300 border border-neutral-200 dark:border-slate-700 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer" data-vcat="maths">⚡ Speed Maths &amp; Tricks</button>
+                <button onclick="filterVideos('reasoning')" class="video-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white dark:bg-slate-800 text-neutral-600 dark:text-neutral-300 border border-neutral-200 dark:border-slate-700 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer" data-vcat="reasoning">🧩 Reasoning &amp; Logic</button>
+                <button onclick="filterVideos('gk')" class="video-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white dark:bg-slate-800 text-neutral-600 dark:text-neutral-300 border border-neutral-200 dark:border-slate-700 hover:border-blue-400 transition-colors whitespace-nowrap cursor-pointer" data-vcat="gk">🏛️ Static GK &amp; Science</button>
+            </div>
+
+            <!-- Videos Grid -->
+            <div id="videoClassesGridContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mb-10">
+                <!-- Injected dynamically -->
+            </div>
+        </section>
+
     </main>
+
+    <!-- ========================================== -->
+    <!-- PREP VIDEO PLAYER MODAL                    -->
+    <!-- ========================================== -->
+    <div id="prepVideoModal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6 transition-opacity">
+        <div class="bg-white dark:bg-slate-900 rounded-3xl overflow-hidden shadow-2xl border border-neutral-200 dark:border-slate-800 max-w-3xl w-full flex flex-col">
+            <div class="p-4 sm:p-5 flex items-center justify-between border-b border-neutral-200 dark:border-slate-800">
+                <div class="flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-red-600 animate-pulse"></span>
+                    <h3 id="prepModalVideoTitle" class="text-xs sm:text-sm font-black text-slate-900 dark:text-white truncate max-w-lg">
+                        Video Class Player
+                    </h3>
+                </div>
+                <button onclick="closePrepVideoModal()" class="p-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold transition-colors">
+                    ✕ Close
+                </button>
+            </div>
+            <div class="aspect-video w-full bg-black" id="prepModalVideoFrameWrap">
+                <!-- Iframe injected -->
+            </div>
+            <div class="p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3 text-xs bg-slate-50 dark:bg-slate-800/50">
+                <div id="prepModalVideoMeta" class="text-slate-500 font-medium">Channel / Teacher info</div>
+                <div class="flex items-center gap-2">
+                    <button onclick="shareActiveModalVideo()" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-3.5 py-1.5 rounded-xl flex items-center gap-1.5 shadow-2xs">
+                        <span>📲 Share with Study Friends</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <!-- ========================================== -->
     <!-- CBT EXAM CONTAINER FULLSCREEN MODAL        -->
@@ -547,7 +618,10 @@ let currentPrepTab = 'tests';
             const tabParam = urlParams.get('tab') || localStorage.getItem('openPrepTab');
             renderTests();
             renderPdfs();
-            if (tabParam === 'syllabus') {
+            if (tabParam === 'videos') {
+                switchPrepTab('videos');
+                localStorage.removeItem('openPrepTab');
+            } else if (tabParam === 'syllabus') {
                 switchPrepTab('syllabus');
                 localStorage.removeItem('openPrepTab');
             } else if (tabParam === 'pdfs') {
@@ -571,11 +645,13 @@ let currentPrepTab = 'tests';
             const btnPdfs = document.getElementById('tabBtnPdfs');
             const btnMath = document.getElementById('tabBtnMath');
             const btnSyllabus = document.getElementById('tabBtnSyllabus');
+            const btnVideos = document.getElementById('tabBtnVideos');
 
             const secTests = document.getElementById('sectionTests');
             const secPdfs = document.getElementById('sectionPdfs');
             const secMath = document.getElementById('sectionMath');
             const secSyllabus = document.getElementById('sectionSyllabus');
+            const secVideos = document.getElementById('sectionVideos');
 
             const activeStyle = "px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 bg-white text-blue-950 shadow-md cursor-pointer";
             const inactiveStyle = "px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 text-white/80 hover:text-white hover:bg-white/10 cursor-pointer";
@@ -584,16 +660,19 @@ let currentPrepTab = 'tests';
             if (btnPdfs) btnPdfs.className = tab === 'pdfs' ? activeStyle : inactiveStyle;
             if (btnMath) btnMath.className = tab === 'math' ? activeStyle : inactiveStyle;
             if (btnSyllabus) btnSyllabus.className = tab === 'syllabus' ? activeStyle : inactiveStyle;
+            if (btnVideos) btnVideos.className = tab === 'videos' ? activeStyle : inactiveStyle;
 
             if (secTests) secTests.classList.toggle('hidden', tab !== 'tests');
             if (secPdfs) secPdfs.classList.toggle('hidden', tab !== 'pdfs');
             if (secMath) secMath.classList.toggle('hidden', tab !== 'math');
             if (secSyllabus) secSyllabus.classList.toggle('hidden', tab !== 'syllabus');
+            if (secVideos) secVideos.classList.toggle('hidden', tab !== 'videos');
 
             if (tab === 'tests') renderTests();
             if (tab === 'pdfs') renderPdfs();
             if (tab === 'math') renderMathSubTab(currentMathSubTab);
             if (tab === 'syllabus') renderSyllabus();
+            if (tab === 'videos') renderVideoClasses();
         }
 
         // Render Mock Tests
