@@ -550,6 +550,239 @@
         return 'general';
     }
 
+    // -------------------------------------------------------------
+    // MARKETPLACE PROMOTIONS DATA FOR IN-BETWEEN SECTIONS
+    // -------------------------------------------------------------
+    const STUDY_EARBUDS = [
+        {
+            title: "boAt Airdopes 141 ANC TWS Earbuds (32dB Active Noise Cancellation, 42H Battery)",
+            shortTitle: "boAt Airdopes 141 ANC",
+            badge: "#1 BESTSELLER AUDIO",
+            rating: "4.8 ★ (1,45,000+ reviews)",
+            price: "₹1,299",
+            originalPrice: "₹3,990",
+            discount: "68% OFF",
+            features: "32dB ANC • 42H Battery • ENx Quad Mic",
+            asin: "B09N3ZNHTY",
+            image: "/assets/store/boat_airdopes_141.jpg"
+        },
+        {
+            title: "Noise Buds VS104 Truly Wireless (45H Playtime, Quad Mic ENC, Instacharge)",
+            shortTitle: "Noise Buds VS104",
+            badge: "TOP CLASSROOM CHOICE",
+            rating: "4.7 ★ (85,000+ reviews)",
+            price: "₹1,099",
+            originalPrice: "₹2,999",
+            discount: "62% OFF",
+            features: "45H Playtime • Instacharge 10m=200m • Quad Mic",
+            asin: "B0B3R4T7S6",
+            image: "/assets/store/noise_buds_vs104.jpg"
+        },
+        {
+            title: "Boult Audio Z40 TWS (60H Battery Life, Zen Environmental Noise Cancellation)",
+            shortTitle: "Boult Audio Z40",
+            badge: "60H LONGEST BATTERY",
+            rating: "4.8 ★ (1,10,000+ reviews)",
+            price: "₹1,199",
+            originalPrice: "₹3,999",
+            discount: "70% OFF",
+            features: "60 Hours Playtime • Zen Dual Mic • IPX5",
+            asin: "B0BQC1Q4R9",
+            image: "/assets/store/boult_audio_z40.jpg"
+        },
+        {
+            title: "OnePlus Nord Buds 2r (Dual Mic AI Clear Call, 38H Playtime, 12.4mm Driver)",
+            shortTitle: "OnePlus Nord Buds 2r",
+            badge: "ONEPLUS AUDIO",
+            rating: "4.9 ★ (72,000+ reviews)",
+            price: "₹1,799",
+            originalPrice: "₹2,299",
+            discount: "22% OFF",
+            features: "12.4mm Drivers • Dolby Atmos • AI Clear Call",
+            asin: "B0C6FRGQJ3",
+            image: "/assets/store/oneplus_nord_buds.jpg"
+        }
+    ];
+
+    const STATIONERY_KIT = [
+        {
+            title: "Classmate Pulse A4 Long Notebooks (Set of 6, Ruled / Spiral, 300 Pages)",
+            shortTitle: "Classmate A4 Registers (Set of 6)",
+            badge: "#1 STUDENT REGISTERS",
+            rating: "4.8 ★ (34,000+ reviews)",
+            price: "₹480",
+            originalPrice: "₹640",
+            discount: "25% OFF",
+            features: "6 Large Registers • Smooth 70 GSM Paper",
+            asin: "B01LZ9X9V6",
+            image: "/assets/store/classmate_notebooks.jpg"
+        },
+        {
+            title: "Hauser XO 0.6mm Extra Dark Ball Pens (Pack of 50 Smooth Flow Pens)",
+            shortTitle: "Hauser XO Smooth Pens (Pack of 50)",
+            badge: "EXAM HALL ESSENTIAL",
+            rating: "4.7 ★ (28,000+ reviews)",
+            price: "₹299",
+            originalPrice: "₹500",
+            discount: "40% OFF",
+            features: "50 Pens Bucket • Ultra Smooth German Ink",
+            asin: "B07V2K3MDT",
+            image: "/assets/store/hauser_xo_pens.jpg"
+        },
+        {
+            title: "Portronics Ruffpad 8.5 Inch LCD Writing Slate (Paperless Rough Work)",
+            shortTitle: "Portronics Ruffpad 8.5\" LCD Slate",
+            badge: "PAPERLESS MATH WORK",
+            rating: "4.8 ★ (42,000+ reviews)",
+            price: "₹299",
+            originalPrice: "₹899",
+            discount: "67% OFF",
+            features: "Instant Clear Button • Save Rough Paper",
+            asin: "B0892B3V9G",
+            image: "/assets/store/portronics_ruffpad.jpg"
+        },
+        {
+            title: "Wipro 6W LED Study Table Lamp (3 Color Modes, Flexible Gooseneck)",
+            shortTitle: "Wipro 6W LED Desk Study Lamp",
+            badge: "NIGHT STUDY LIGHT",
+            rating: "4.7 ★ (19,000+ reviews)",
+            price: "₹699",
+            originalPrice: "₹1,499",
+            discount: "53% OFF",
+            features: "Eye Care Warm/Cool Light • Touch Dimmer",
+            asin: "B07T4BNJ3X",
+            image: "/assets/store/study_table_lamp.jpg"
+        }
+    ];
+
+    // -------------------------------------------------------------
+    // HELPER: FIND OFFICIAL LINKS TABLE
+    // -------------------------------------------------------------
+    function findOfficialLinksTable() {
+        const tables = Array.from(document.querySelectorAll('table'));
+        for (let i = 0; i < tables.length; i++) {
+            const txt = (tables[i].innerText || '').toLowerCase();
+            if (txt.includes('link description') || txt.includes('apply online') || txt.includes('official website')) {
+                return tables[i];
+            }
+        }
+        return tables.length > 0 ? tables[tables.length - 1] : null;
+    }
+
+    // -------------------------------------------------------------
+    // SECTION 1: MID-POST TWS EARBUDS DEAL BANNER
+    // Injected immediately after Dates / Fees / Age Grid
+    // -------------------------------------------------------------
+    function injectMidPostEarbudsPromo() {
+        if (!window.location.pathname.includes('/posts/')) return;
+        if (document.getElementById('rozgarMidEarbudsPromo')) return;
+
+        const datesGrid = document.querySelector('.grid-cols-1.md\\:grid-cols-3') || 
+                          document.querySelector('.grid.grid-cols-1') || 
+                          document.querySelector('table');
+
+        if (!datesGrid) return;
+
+        const section = document.createElement('section');
+        section.id = 'rozgarMidEarbudsPromo';
+        section.className = 'my-8 bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-950 text-white border-2 border-indigo-500/50 rounded-3xl p-5 sm:p-7 shadow-2xl relative overflow-hidden';
+
+        section.innerHTML = `
+            <!-- Header Strip -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-5 border-b border-slate-800">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-2xl bg-indigo-500 text-white flex items-center justify-center font-black text-xl shadow-lg shrink-0">
+                        🎧
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2 flex-wrap">
+                            <span class="text-[10px] font-black uppercase tracking-wider bg-indigo-500 text-white px-2.5 py-0.5 rounded font-mono shadow-sm">STUDY FOCUS TECH</span>
+                            <span class="text-[11px] font-bold text-amber-400">Up to 70% OFF &bull; Active Noise Cancellation</span>
+                        </div>
+                        <h3 class="text-base sm:text-lg font-black text-white tracking-tight mt-0.5">
+                            Best Wireless Study Earbuds for Online Classes &amp; Mock Tests
+                        </h3>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2 shrink-0">
+                    <a href="/marketplace" class="bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-sm">
+                        <span>🛍️ Visit Store</span> &rarr;
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product Cards Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+                ${STUDY_EARBUDS.map(item => {
+                    const buyUrl = getProductUrl(item.asin);
+                    return `
+                        <div class="bg-slate-900/90 border border-slate-800 hover:border-indigo-400 rounded-2xl p-4 flex flex-col justify-between hover:shadow-2xl transition-all group hover:-translate-y-1">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-2.5">
+                                    <span class="text-[9px] font-black uppercase tracking-wider px-2 py-0.5 rounded bg-indigo-400/20 text-indigo-300 font-mono border border-indigo-400/30">
+                                        ${item.badge}
+                                    </span>
+                                    <span class="text-[10px] font-black text-emerald-400 bg-emerald-950/60 border border-emerald-500/30 px-2 py-0.5 rounded font-mono">
+                                        ${item.discount}
+                                    </span>
+                                </div>
+
+                                <a href="${buyUrl}" target="_blank" rel="sponsored nofollow noopener" 
+                                   class="block relative aspect-square max-h-40 w-full mx-auto mb-3 rounded-xl overflow-hidden shadow-lg border border-slate-700/80 group-hover:scale-105 group-hover:border-indigo-400 transition-all bg-white flex items-center justify-center p-2">
+                                    <img src="${item.image}" 
+                                         alt="${item.title}" 
+                                         class="w-full h-full object-contain" 
+                                         loading="lazy" />
+                                </a>
+
+                                <h4 class="font-bold text-xs sm:text-sm text-slate-100 group-hover:text-indigo-300 transition-colors line-clamp-2 leading-snug mb-1">
+                                    <a href="${buyUrl}" target="_blank" rel="sponsored nofollow noopener">
+                                        ${item.title}
+                                    </a>
+                                </h4>
+
+                                <p class="text-[10px] text-slate-400 mb-2 truncate">
+                                    ⚡ ${item.features}
+                                </p>
+
+                                <div class="flex items-baseline gap-2 mb-2">
+                                    <span class="text-base font-black text-white font-mono">${item.price}</span>
+                                    <span class="text-xs text-slate-500 line-through font-mono">${item.originalPrice}</span>
+                                    <span class="text-[10px] text-amber-300 ml-auto font-bold">${item.rating}</span>
+                                </div>
+                            </div>
+
+                            <div class="mt-2 pt-2.5 border-t border-slate-800">
+                                <a href="${buyUrl}" target="_blank" rel="sponsored nofollow noopener" 
+                                   class="w-full flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl bg-gradient-to-r from-indigo-500 to-blue-600 hover:from-indigo-400 hover:to-blue-500 text-white font-black text-xs shadow-md shadow-indigo-500/20 active:scale-95 transition-all text-center">
+                                    <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M15.93 17.09c-2.82 2.08-6.9 3.19-10.45 3.19-4.94 0-9.4-2.14-12.82-5.71-.27-.28-.05-.65.31-.44 4.09 2.37 9.04 3.79 14.15 3.79 3.15 0 6.64-.63 9.87-1.95.49-.2.9.36.44.71l-1.5 1.41zm1.25-1.97c-.36-.46-2.37-.22-3.28-.11-.28.03-.32-.2-.07-.38 1.63-1.14 4.31-.81 4.62-.42.31.38-.08 3.08-1.63 4.34-.24.2-.43.09-.3-.17.43-.88 1.02-2.8 1.02-2.8l-.36-.46z"/></svg>
+                                    <span>Buy on Amazon</span>
+                                </a>
+                            </div>
+                        </div>
+                    `;
+                }).join('')}
+            </div>
+
+            <!-- Footer Strip -->
+            <div class="mt-4 pt-3 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-400 gap-2">
+                <span class="flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                    Amazon Prime Delivery &bull; 100% Original Products &bull; Pay on Delivery Available
+                </span>
+                <span class="text-[10px] font-mono text-slate-500">
+                    Tag: ${AMAZON_TAG}
+                </span>
+            </div>
+        `;
+
+        datesGrid.parentNode.insertBefore(section, datesGrid.nextSibling);
+    }
+
+    // -------------------------------------------------------------
+    // SECTION 2: EXAM-MATCHED BOOKS RECOMMENDATION WIDGET
+    // Injected immediately before the Official Links Table
+    // -------------------------------------------------------------
     function injectRecommendedBooks() {
         if (!window.location.pathname.includes('/posts/')) return;
         
@@ -561,7 +794,7 @@
 
         const section = document.createElement('section');
         section.id = 'rozgarAmazonBooksWidget';
-        section.className = 'mt-8 bg-gradient-to-br from-amber-500/5 via-slate-900 to-indigo-950/40 text-white border-2 border-amber-400/60 rounded-3xl p-5 sm:p-7 shadow-2xl relative overflow-hidden';
+        section.className = 'my-8 bg-gradient-to-br from-amber-500/5 via-slate-900 to-indigo-950/40 text-white border-2 border-amber-400/60 rounded-3xl p-5 sm:p-7 shadow-2xl relative overflow-hidden';
 
         section.innerHTML = `
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-5 border-b border-slate-800">
@@ -579,13 +812,14 @@
                         </h3>
                     </div>
                 </div>
-                <div class="flex items-center gap-1.5 shrink-0 bg-slate-800/80 px-3 py-1.5 rounded-xl border border-slate-700/60">
-                    <span class="w-2 h-2 rounded-full bg-emerald-400 inline-block animate-pulse"></span>
-                    <span class="text-[11px] font-bold text-slate-300">Exam Matched Books</span>
+                <div class="flex items-center gap-2 shrink-0">
+                    <a href="/marketplace" class="bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-black px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-sm">
+                        <span>🛍️ View All 50+ Books</span> &rarr;
+                    </a>
                 </div>
             </div>
 
-            <!-- Books Cards Grid with Real Cover Photos & Bulletproof Fallback -->
+            <!-- Books Cards Grid with Real Cover Photos & CSS 3D Fallback -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
                 ${data.books.map(b => {
                     const directUrl = getProductUrl(b.asin);
@@ -614,25 +848,21 @@
                                          onerror="this.style.display='none'; if(this.nextElementSibling) this.nextElementSibling.style.display='flex';" />
                                     ` : ''}
 
-                                    <!-- CSS 3D Fallback (Always present, displayed only if image fails or missing) -->
+                                    <!-- CSS 3D Fallback -->
                                     <div class="w-full h-full flex flex-col justify-between p-3.5 text-center text-white select-none rounded-xl"
                                          style="${b.coverImg ? 'display:none;' : 'display:flex;'} background: linear-gradient(135deg, ${b.gradient[0]}, ${b.gradient[1]});">
                                         
-                                        <!-- Left Spine 3D Effect -->
                                         <div class="absolute left-0 top-0 bottom-0 w-3 bg-black/40 border-r border-white/20"></div>
 
-                                        <!-- Top Mini Stamp -->
                                         <div class="ml-2 inline-block px-2 py-0.5 rounded bg-amber-400 text-slate-950 text-[9px] font-black uppercase tracking-wider shadow">
                                             ${b.badge}
                                         </div>
 
-                                        <!-- Book Title Box -->
                                         <div class="ml-2 my-auto">
                                             <span class="block text-[9px] font-bold text-amber-300 uppercase tracking-widest leading-none mb-1">2026 EDITION</span>
                                             <h5 class="text-xs sm:text-sm font-black text-white leading-snug drop-shadow-sm line-clamp-3">${b.shortTitle}</h5>
                                         </div>
 
-                                        <!-- Bottom Quality Bar -->
                                         <div class="ml-2 border-t border-white/20 pt-1.5 flex items-center justify-between text-[10px] text-slate-200">
                                             <span class="font-bold text-amber-300">★ 4.9 RATED</span>
                                             <span class="font-mono text-emerald-300">${b.discount}</span>
@@ -640,7 +870,6 @@
                                     </div>
                                 </a>
 
-                                <!-- Title & Details -->
                                 <h4 class="font-bold text-sm text-slate-100 group-hover:text-amber-400 transition-colors line-clamp-2 leading-snug mb-1.5">
                                     <a href="${directUrl}" target="_blank" rel="sponsored nofollow noopener">
                                         ${b.title}
@@ -654,7 +883,6 @@
                                 </div>
                             </div>
 
-                            <!-- Single Direct Working Amazon Purchase Button -->
                             <div class="mt-3 pt-3 border-t border-slate-800">
                                 <a href="${directUrl}" target="_blank" rel="sponsored nofollow noopener" 
                                    class="w-full flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-gradient-to-r from-amber-400 to-yellow-500 hover:from-amber-300 hover:to-yellow-400 text-slate-950 font-black text-xs shadow-lg shadow-amber-400/20 active:scale-95 transition-all text-center">
@@ -685,6 +913,16 @@
             </div>
         `;
 
+        // Insert right before the Official Links table / section
+        const linksTable = findOfficialLinksTable();
+        if (linksTable) {
+            const container = linksTable.closest('section') || linksTable.parentElement;
+            if (container && container.parentNode) {
+                container.parentNode.insertBefore(section, container);
+                return;
+            }
+        }
+
         const postArticle = document.querySelector('article') || document.querySelector('.prose') || document.getElementById('postContent') || document.querySelector('main');
         if (postArticle) {
             postArticle.appendChild(section);
@@ -693,9 +931,235 @@
         }
     }
 
+    // -------------------------------------------------------------
+    // SECTION 3: EXAM-DAY STATIONERY & STUDY DESK KIT
+    // Injected immediately after the Official Links Table
+    // -------------------------------------------------------------
+    function injectPreLinksStationeryKitPromo() {
+        if (!window.location.pathname.includes('/posts/')) return;
+        if (document.getElementById('rozgarStationeryKitPromo')) return;
+
+        const linksTable = findOfficialLinksTable();
+        const anchorNode = linksTable ? (linksTable.closest('section') || linksTable.parentElement) : null;
+
+        const section = document.createElement('section');
+        section.id = 'rozgarStationeryKitPromo';
+        section.className = 'my-8 bg-gradient-to-br from-emerald-950 via-slate-900 to-slate-950 text-white border-2 border-emerald-500/50 rounded-3xl p-5 sm:p-7 shadow-2xl relative overflow-hidden';
+
+        section.innerHTML = `
+            <!-- Header Strip -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-5 border-b border-slate-800">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-2xl bg-emerald-500 text-slate-950 flex items-center justify-center font-black text-xl shadow-lg shrink-0">
+                        📝
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2 flex-wrap">
+                            <span class="text-[10px] font-black uppercase tracking-wider bg-emerald-400 text-slate-950 px-2.5 py-0.5 rounded font-mono shadow-sm">EXAM DAY &amp; STUDY ESSENTIALS</span>
+                            <span class="text-[11px] font-bold text-emerald-300">Fast Amazon Delivery &bull; Verified Student Packs</span>
+                        </div>
+                        <h3 class="text-base sm:text-lg font-black text-white tracking-tight mt-0.5">
+                            Registers, Smooth Flow Pens &amp; Calculation Slates for Exam Prep
+                        </h3>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2 shrink-0">
+                    <a href="/marketplace" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-black px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-sm">
+                        <span>🛍️ Visit Student Store</span> &rarr;
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product Cards Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+                ${STATIONERY_KIT.map(item => {
+                    const buyUrl = getProductUrl(item.asin);
+                    return `
+                        <div class="bg-slate-900/90 border border-slate-800 hover:border-emerald-400 rounded-2xl p-4 flex flex-col justify-between hover:shadow-2xl transition-all group hover:-translate-y-1">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-2.5">
+                                    <span class="text-[9px] font-black uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-400/20 text-emerald-300 font-mono border border-emerald-400/30">
+                                        ${item.badge}
+                                    </span>
+                                    <span class="text-[10px] font-black text-emerald-400 bg-emerald-950/60 border border-emerald-500/30 px-2 py-0.5 rounded font-mono">
+                                        ${item.discount}
+                                    </span>
+                                </div>
+
+                                <a href="${buyUrl}" target="_blank" rel="sponsored nofollow noopener" 
+                                   class="block relative aspect-square max-h-40 w-full mx-auto mb-3 rounded-xl overflow-hidden shadow-lg border border-slate-700/80 group-hover:scale-105 group-hover:border-emerald-400 transition-all bg-white flex items-center justify-center p-2">
+                                    <img src="${item.image}" 
+                                         alt="${item.title}" 
+                                         class="w-full h-full object-contain" 
+                                         loading="lazy" />
+                                </a>
+
+                                <h4 class="font-bold text-xs sm:text-sm text-slate-100 group-hover:text-emerald-300 transition-colors line-clamp-2 leading-snug mb-1">
+                                    <a href="${buyUrl}" target="_blank" rel="sponsored nofollow noopener">
+                                        ${item.title}
+                                    </a>
+                                </h4>
+
+                                <p class="text-[10px] text-slate-400 mb-2 truncate">
+                                    📦 ${item.features}
+                                </p>
+
+                                <div class="flex items-baseline gap-2 mb-2">
+                                    <span class="text-base font-black text-white font-mono">${item.price}</span>
+                                    <span class="text-xs text-slate-500 line-through font-mono">${item.originalPrice}</span>
+                                    <span class="text-[10px] text-amber-300 ml-auto font-bold">${item.rating}</span>
+                                </div>
+                            </div>
+
+                            <div class="mt-2 pt-2.5 border-t border-slate-800">
+                                <a href="${buyUrl}" target="_blank" rel="sponsored nofollow noopener" 
+                                   class="w-full flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-slate-950 font-black text-xs shadow-md shadow-emerald-500/20 active:scale-95 transition-all text-center">
+                                    <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M15.93 17.09c-2.82 2.08-6.9 3.19-10.45 3.19-4.94 0-9.4-2.14-12.82-5.71-.27-.28-.05-.65.31-.44 4.09 2.37 9.04 3.79 14.15 3.79 3.15 0 6.64-.63 9.87-1.95.49-.2.9.36.44.71l-1.5 1.41zm1.25-1.97c-.36-.46-2.37-.22-3.28-.11-.28.03-.32-.2-.07-.38 1.63-1.14 4.31-.81 4.62-.42.31.38-.08 3.08-1.63 4.34-.24.2-.43.09-.3-.17.43-.88 1.02-2.8 1.02-2.8l-.36-.46z"/></svg>
+                                    <span>Buy on Amazon</span>
+                                </a>
+                            </div>
+                        </div>
+                    `;
+                }).join('')}
+            </div>
+
+            <!-- Footer Strip -->
+            <div class="mt-4 pt-3 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-400 gap-2">
+                <span class="flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                    Direct Amazon Delivery &bull; Pay on Delivery &bull; Easy Returns
+                </span>
+                <span class="text-[10px] font-mono text-slate-500">
+                    Tag: ${AMAZON_TAG}
+                </span>
+            </div>
+        `;
+
+        if (anchorNode && anchorNode.parentNode) {
+            anchorNode.parentNode.insertBefore(section, anchorNode.nextSibling);
+        } else {
+            const main = document.querySelector('main') || document.body;
+            main.appendChild(section);
+        }
+    }
+
+    // -------------------------------------------------------------
+    // SECTION 4: LISTING PAGES PROMOTIONAL BANNER
+    // Runs on category listing pages (latest-jobs, admit-card, results, etc.)
+    // -------------------------------------------------------------
+    function injectListingPagePromo() {
+        if (window.location.pathname.includes('/posts/')) return;
+        if (window.location.pathname.includes('/marketplace')) return;
+        if (document.getElementById('rozgarListingMarketplacePromo')) return;
+
+        const main = document.querySelector('main');
+        if (!main) return;
+
+        // Find injection point after header / advisory
+        const targetNode = main.querySelector('.p-4.bg-slate-50') || 
+                           main.querySelector('.p-4') || 
+                           main.firstElementChild;
+
+        const promo = document.createElement('div');
+        promo.id = 'rozgarListingMarketplacePromo';
+        promo.className = 'mb-8 bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 border-2 border-indigo-500/40 rounded-3xl p-5 text-white shadow-xl relative overflow-hidden';
+
+        promo.innerHTML = `
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 mb-4 border-b border-slate-800">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-2xl bg-amber-400 text-slate-950 flex items-center justify-center font-black text-xl shadow-lg shrink-0">
+                        🛍️
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-[10px] font-black uppercase tracking-wider bg-amber-400 text-slate-950 px-2 py-0.5 rounded font-mono">STUDENT STORE</span>
+                            <span class="text-[11px] font-bold text-amber-300">50+ Exam Books, ANC Earbuds &amp; Stationery</span>
+                        </div>
+                        <h3 class="text-sm sm:text-base font-black text-white mt-0.5">
+                            Exam Preparation Deals &bull; Verified Amazon Prime Best Deals
+                        </h3>
+                    </div>
+                </div>
+                <a href="/marketplace" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs shadow-md transition-all self-start md:self-auto shrink-0">
+                    <span>Explore Full Marketplace</span> &rarr;
+                </a>
+            </div>
+
+            <!-- Mini 4-Item Reel -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                <a href="${getProductUrl('B09N3ZNHTY')}" target="_blank" rel="sponsored nofollow noopener" 
+                   class="bg-slate-950/60 hover:bg-slate-800/80 border border-slate-800 hover:border-amber-400/60 rounded-xl p-2.5 transition-all group flex items-center gap-2.5">
+                    <img src="/assets/store/boat_airdopes_141.jpg" alt="boAt 141" class="w-11 h-11 object-contain rounded-lg bg-white p-1 shrink-0" />
+                    <div class="min-w-0">
+                        <span class="text-[9px] font-bold text-amber-400 block truncate">boAt Airdopes 141 ANC</span>
+                        <div class="flex items-center gap-1 text-[11px] font-black text-white font-mono">
+                            <span>₹1,299</span>
+                            <span class="text-[9px] text-emerald-400 font-bold">68% OFF</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="${getProductUrl('9371860332')}" target="_blank" rel="sponsored nofollow noopener" 
+                   class="bg-slate-950/60 hover:bg-slate-800/80 border border-slate-800 hover:border-amber-400/60 rounded-xl p-2.5 transition-all group flex items-center gap-2.5">
+                    <img src="/assets/books/kiran_ssc_math.jpg" alt="Kiran Math" class="w-11 h-11 object-cover rounded-lg bg-slate-900 shrink-0" />
+                    <div class="min-w-0">
+                        <span class="text-[9px] font-bold text-amber-400 block truncate">Kiran SSC Math 11.5K+</span>
+                        <div class="flex items-center gap-1 text-[11px] font-black text-white font-mono">
+                            <span>₹540</span>
+                            <span class="text-[9px] text-emerald-400 font-bold">38% OFF</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="${getProductUrl('B01LZ9X9V6')}" target="_blank" rel="sponsored nofollow noopener" 
+                   class="bg-slate-950/60 hover:bg-slate-800/80 border border-slate-800 hover:border-amber-400/60 rounded-xl p-2.5 transition-all group flex items-center gap-2.5">
+                    <img src="/assets/store/classmate_notebooks.jpg" alt="Classmate Registers" class="w-11 h-11 object-contain rounded-lg bg-white p-1 shrink-0" />
+                    <div class="min-w-0">
+                        <span class="text-[9px] font-bold text-amber-400 block truncate">Classmate 6 Registers</span>
+                        <div class="flex items-center gap-1 text-[11px] font-black text-white font-mono">
+                            <span>₹480</span>
+                            <span class="text-[9px] text-emerald-400 font-bold">25% OFF</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="${getProductUrl('B07V2K3MDT')}" target="_blank" rel="sponsored nofollow noopener" 
+                   class="bg-slate-950/60 hover:bg-slate-800/80 border border-slate-800 hover:border-amber-400/60 rounded-xl p-2.5 transition-all group flex items-center gap-2.5">
+                    <img src="/assets/store/hauser_xo_pens.jpg" alt="Hauser XO Pens" class="w-11 h-11 object-contain rounded-lg bg-white p-1 shrink-0" />
+                    <div class="min-w-0">
+                        <span class="text-[9px] font-bold text-amber-400 block truncate">Hauser XO 50 Pens</span>
+                        <div class="flex items-center gap-1 text-[11px] font-black text-white font-mono">
+                            <span>₹299</span>
+                            <span class="text-[9px] text-emerald-400 font-bold">40% OFF</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        `;
+
+        if (targetNode && targetNode.nextSibling) {
+            main.insertBefore(promo, targetNode.nextSibling);
+        } else {
+            main.insertBefore(promo, main.firstChild);
+        }
+    }
+
+    // -------------------------------------------------------------
+    // RUN ALL PROMOTIONS (IN-BETWEEN SECTIONS)
+    // -------------------------------------------------------------
+    function runAllPromotions() {
+        if (window.location.pathname.includes('/posts/')) {
+            injectMidPostEarbudsPromo();
+            injectRecommendedBooks();
+            injectPreLinksStationeryKitPromo();
+        } else {
+            injectListingPagePromo();
+        }
+    }
+
     if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', injectRecommendedBooks);
+        document.addEventListener('DOMContentLoaded', runAllPromotions);
     } else {
-        injectRecommendedBooks();
+        runAllPromotions();
     }
 })();
