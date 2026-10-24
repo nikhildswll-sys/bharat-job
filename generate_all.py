@@ -559,7 +559,7 @@ def render_post_page(job):
         </tr>
         """
 
-    post_canonical = f"https://rozgarone.web.app/posts/{slug}.html"
+    post_canonical = f"https://rozgarone.online/posts/{slug}.html"
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -578,7 +578,7 @@ def render_post_page(job):
     <meta property="og:title" content="{title} &mdash; RozgarOne">
     <meta property="og:description" content="{title}: Full notification, vacancies, dates, eligibility criteria, and direct official PDF links.">
     <meta property="og:url" content="{post_canonical}">
-    <meta property="og:image" content="https://rozgarone.web.app/assets/og-image.jpg">
+    <meta property="og:image" content="https://rozgarone.online/assets/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:site_name" content="RozgarOne">
@@ -588,7 +588,7 @@ def render_post_page(job):
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{title}">
     <meta name="twitter:description" content="{title}: Full notification, vacancies, dates, eligibility criteria, and direct official PDF links.">
-    <meta name="twitter:image" content="https://rozgarone.web.app/assets/og-image.jpg">
+    <meta name="twitter:image" content="https://rozgarone.online/assets/og-image.jpg">
 
     <!-- Schema.org JobPosting & Breadcrumbs -->
     <script type="application/ld+json">
@@ -606,7 +606,7 @@ def render_post_page(job):
           "hiringOrganization": {{
             "@type": "Organization",
             "name": "{org.replace('"', '')}",
-            "sameAs": "https://rozgarone.web.app"
+            "sameAs": "https://rozgarone.online"
           }},
           "jobLocation": {{
             "@type": "Place",
@@ -624,13 +624,13 @@ def render_post_page(job):
               "@type": "ListItem",
               "position": 1,
               "name": "Home",
-              "item": "https://rozgarone.web.app/"
+              "item": "https://rozgarone.online/"
             }},
             {{
               "@type": "ListItem",
               "position": 2,
               "name": "{cat}",
-              "item": "https://rozgarone.web.app/trending.html"
+              "item": "https://rozgarone.online/trending.html"
             }},
             {{
               "@type": "ListItem",

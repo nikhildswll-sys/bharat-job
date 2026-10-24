@@ -685,7 +685,7 @@
                                 <!-- Target Website Link -->
                                 <div>
                                     <label class="block text-xs font-bold text-slate-300 mb-1.5">Target Destination Website Link *</label>
-                                    <input type="url" id="adTargetUrlInput" oninput="updateAdConfigFromUI()" required placeholder="https://example.com/apply or https://rozgarone.web.app/prep.html" 
+                                    <input type="url" id="adTargetUrlInput" oninput="updateAdConfigFromUI()" required placeholder="https://example.com/apply or https://rozgarone.online/prep.html" 
                                            class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3.5 py-2.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-blue-500 font-mono">
                                 </div>
 
@@ -1114,7 +1114,7 @@
         }
 
         function copyPostCanonical(slug) {
-            const url = `https://rozgarone.web.app/posts/${slug}.html`;
+            const url = `https://rozgarone.online/posts/${slug}.html`;
             navigator.clipboard.writeText(url).then(() => {
                 showToast('📋 Canonical Link Copied!');
             });
@@ -1183,7 +1183,7 @@
             const org = (job.org || job.organization || 'Govt of India').trim();
             const slug = job.id || job.slug || '';
             const vac = job.vac || 'Multiple Posts';
-            const postUrl = `https://rozgarone.web.app/posts/${slug}.html`;
+            const postUrl = `https://rozgarone.online/posts/${slug}.html`;
 
             const text = `📢 *${title}*\n\n🏛️ *Recruiter:* ${org}\n🔢 *Total Vacancies:* ${vac}\n\n👉 *Direct Apply Online, Notification PDF & Dates:*\n🔗 ${postUrl}\n\n🇮🇳 *RozgarOne — Bharat's Fastest Govt Job Portal*`;
 
@@ -1357,7 +1357,7 @@
             currentAdsConfig.creative = {
                 id: 'rozgar_ad_' + Date.now(),
                 imageUrl: document.getElementById('adImageUrlInput')?.value.trim() || '',
-                targetUrl: document.getElementById('adTargetUrlInput')?.value.trim() || 'https://rozgarone.web.app/prep.html',
+                targetUrl: document.getElementById('adTargetUrlInput')?.value.trim() || 'https://rozgarone.online/prep.html',
                 title: document.getElementById('adTitleInput')?.value.trim() || 'Exclusive Career Prep & Test Series',
                 subtitle: document.getElementById('adSubtitleInput')?.value.trim() || '10,000+ Practice MCQs, CBT Mock Tests & Live Classes',
                 ctaText: document.getElementById('adCtaInput')?.value.trim() || 'Check Details Now',

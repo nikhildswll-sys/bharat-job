@@ -7,7 +7,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const BASE_URL = 'https://rozgarone.web.app';
+const BASE_URL = 'https://rozgarone.online';
 const TODAY = new Date().toISOString().split('T')[0];
 
 const CORE_ROUTES = [
@@ -72,7 +72,7 @@ function generateSitemap() {
     const robotsContent = `User-agent: *
 Allow: /
 
-Sitemap: https://rozgarone.web.app/sitemap.xml
+Sitemap: https://rozgarone.online/sitemap.xml
 `;
 
     // Ensure target directories exist

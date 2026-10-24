@@ -41,7 +41,7 @@ window.ROZGAR_DEFAULT_ADS = {
         title: 'Top SSC, UPSC & Railway Test Series 2026',
         subtitle: '10,000+ Practice MCQs, CBT Mock Tests & Live Classes at RozgarOne Prep Zone',
         imageUrl: 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1200&auto=format&fit=crop&q=80',
-        targetUrl: 'https://rozgarone.web.app/prep.html',
+        targetUrl: 'https://rozgarone.online/prep.html',
         ctaText: 'Start Free Mock Test',
         badge: 'Sponsored Partner',
         brand: 'RozgarOne Academy',

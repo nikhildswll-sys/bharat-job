@@ -397,7 +397,7 @@
             e.stopPropagation();
         }
         const cleanId = (jobId || '').replace('.html', '').trim();
-        const postUrl = `https://rozgarone.web.app/posts/${cleanId}.html`;
+        const postUrl = `https://rozgarone.online/posts/${cleanId}.html`;
         const cleanTitle = (jobTitle || 'Government Recruitment Notification 2026').trim();
         const orgLine = jobOrg ? `🏛️ *Recruiter:* ${jobOrg}\n` : '';
         const shareText = `📢 *${cleanTitle}*\n${orgLine}👉 *Check Official Notification, Important Dates & Direct Apply Online Link:*\n🔗 ${postUrl}\n\n🇮🇳 *Shared via RozgarOne* (Bharat's Fastest Govt Job Portal)`;
@@ -473,7 +473,7 @@
         const cleanPath = path;
         const pageUrl = window.location.origin.includes('rozgarone.web.app') 
             ? window.location.href 
-            : `https://rozgarone.web.app${cleanPath.startsWith('/') ? cleanPath : '/' + cleanPath}`;
+            : `https://rozgarone.online${cleanPath.startsWith('/') ? cleanPath : '/' + cleanPath}`;
 
         if (isPost) {
             const waShareText = `📢 *${pageTitle}*\n👉 *Check Official Notification, Dates & Apply Online Link:*\n🔗 ${pageUrl}\n\n🇮🇳 *Shared via RozgarOne* (Bharat's Fastest Govt Job Portal)`;
@@ -607,7 +607,7 @@
                         "hiringOrganization": {
                             "@type": "Organization",
                             "name": hiringOrg,
-                            "sameAs": "https://rozgarone.web.app"
+                            "sameAs": "https://rozgarone.online"
                         },
                         "jobLocation": {
                             "@type": "Place",

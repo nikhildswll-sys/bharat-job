@@ -69,7 +69,7 @@ HUBS = [
 
 def generate_hub_html(hub):
     fn = hub['filename']
-    canonical = f"https://rozgarone.web.app/{fn}"
+    canonical = f"https://rozgarone.online/{fn}"
     
     cat_badge = "${(j.category_id || j.cat || 'GOVT').toUpperCase()}"
     return f"""<!DOCTYPE html>
@@ -114,7 +114,7 @@ def generate_hub_html(hub):
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://rozgarone.web.app/"
+          "item": "https://rozgarone.online/"
         }},
         {{
           "@type": "ListItem",

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>RozgarOne Jobs API &amp; Developer Pricing — High Speed Sarkari Alerts API</title>
     <meta name="description" content="Access verified Government of India recruitment data, admit cards, and exam results via RozgarOne REST API. Build mobile apps, Telegram alert bots, and student job boards with ultra-low latency.">
-    <link rel="canonical" href="https://rozgarone.web.app/api.html">
+    <link rel="canonical" href="https://rozgarone.online/api.html">
     <link rel="icon" href="/favicon.ico">
         <!-- Dark Mode Anti-Flicker & Theme Init -->
     <script>
@@ -392,13 +392,13 @@
 
             <!-- Code Blocks -->
             <div class="font-mono text-xs overflow-x-auto pb-3">
-                <pre id="code_curl" class="text-emerald-400 leading-relaxed"><code>curl -X GET "https://rozgarone.web.app/api/v1/jobs?category=railways&limit=5" \
+                <pre id="code_curl" class="text-emerald-400 leading-relaxed"><code>curl -X GET "https://rozgarone.online/api/v1/jobs?category=railways&limit=5" \
   -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Accept: application/json"</code></pre>
 
                 <pre id="code_python" class="text-emerald-400 leading-relaxed hidden"><code>import requests
 
-url = "https://rozgarone.web.app/api/v1/jobs"
+url = "https://rozgarone.online/api/v1/jobs"
 headers = {"Authorization": "Bearer YOUR_API_KEY"}
 params = {"category": "railways", "limit": 5}
 
@@ -406,7 +406,7 @@ response = requests.get(url, headers=headers, params=params)
 jobs = response.json()
 print(f"Fetched {len(jobs['data'])} active recruitments!")</code></pre>
 
-                <pre id="code_js" class="text-emerald-400 leading-relaxed hidden"><code>const res = await fetch("https://rozgarone.web.app/api/v1/jobs?category=railways", {
+                <pre id="code_js" class="text-emerald-400 leading-relaxed hidden"><code>const res = await fetch("https://rozgarone.online/api/v1/jobs?category=railways", {
   headers: { "Authorization": "Bearer YOUR_API_KEY" }
 });
 const { data } = await res.json();

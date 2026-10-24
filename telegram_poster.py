@@ -34,7 +34,7 @@ CHAT_ID = _env_chat if _env_chat else _DEFAULT_CHAT_ID
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 HISTORY_FILE = os.path.join(BASE_DIR, "posted_telegram.json")
-BASE_URL = "https://rozgarone.web.app"
+BASE_URL = "https://rozgarone.online"
 
 
 def load_posted_history():
