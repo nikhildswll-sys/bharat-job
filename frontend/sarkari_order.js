@@ -74,6 +74,7 @@ window.SARKARI_SLUG_ORDER = {
     "bob-lbo-aug26"
   ],
   "results": [
+    "isro-various-post-jul26",
     "up-police-home-guard-02-2025",
     "ccl-various-post-july26",
     "ssc-gd-2025-exam-2026",
@@ -107,8 +108,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-alp-cen-01-2025",
     "upsssc-enforcement-04-2023",
     "upsssc-havaldar-11-exam-2026",
-    "upsssc-10-exam-2026",
-    "ibps-po-xvi-mt-june26"
+    "upsssc-10-exam-2026"
   ],
   "answer_keys": [
     "rrb-section-controller-03-2026",

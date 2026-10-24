@@ -15,8 +15,7 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"admit_cards": ["rrb-a
             if (!j || !j.title) return false;
             const t = j.title.toLowerCase();
             if (t.includes('rozgarone 2026') || t.includes('rozgarone.com') || t.includes('rozgarones')) return false;
-            if (/\b(2015|2016|2017|2018|2019)\b/.test(t)) return false;
-            return true;
+                        return true;
         });
     }
 
@@ -65,24 +64,144 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"admit_cards": ["rrb-a
     }
 
     function syncTotalJobCounts() {
-        const isFull = allJobs && allJobs.length > 500;
-        const total = isFull ? allJobs.length : 2520;
+        if (!allJobs || !Array.isArray(allJobs) || allJobs.length === 0) {
+            return;
+        }
+
+        const isFull = allJobs.length >= 1000;
+        if (!isFull) {
+            // Keep SSR verified baseline counts until full dataset finishes loading
+            return;
+        }
+
+        const total = allJobs.length;
         const formatted = total.toLocaleString('en-IN');
         document.querySelectorAll('[data-total]').forEach(el => {
             el.textContent = formatted;
         });
 
+        // Dynamic category & status aggregation directly from canonical dataset
+        let activeJobsCount = 0;
+        let resultsCount = 0;
+        let admitCardsCount = 0;
+        let closingSoonCount = 0;
+
+        for (let i = 0; i < allJobs.length; i++) {
+            const j = allJobs[i];
+            const s = (j.status || '').toLowerCase();
+            if (s.includes('application open')) {
+                activeJobsCount++;
+            } else if (s.includes('result')) {
+                resultsCount++;
+            } else if (s.includes('admit')) {
+                admitCardsCount++;
+            }
+
+            if (j.close === true || j.is_closing === true) {
+                closingSoonCount++;
+            }
+        }
+
         const heroMetric = document.getElementById('heroTotalJobsMetric');
-        if (heroMetric) heroMetric.textContent = '1,569+';
+        if (heroMetric) heroMetric.textContent = activeJobsCount.toLocaleString('en-IN') + '+';
 
         const admitMetric = document.getElementById('heroAdmitCardsMetric');
-        if (admitMetric) admitMetric.textContent = '584+';
+        if (admitMetric) admitMetric.textContent = admitCardsCount.toLocaleString('en-IN') + '+';
 
         const resultMetric = document.getElementById('heroResultsMetric');
-        if (resultMetric) resultMetric.textContent = '1,931+';
+        if (resultMetric) resultMetric.textContent = resultsCount.toLocaleString('en-IN') + '+';
 
         const closingMetric = document.getElementById('heroClosingSoonMetric');
-        if (closingMetric) closingMetric.textContent = '38+';
+        if (closingMetric) closingMetric.textContent = closingSoonCount.toLocaleString('en-IN') + '+';
+
+        // Dynamically harmonize explorer category tab pills with matching counts
+        const catButtons = document.querySelectorAll('.exp-cat-btn');
+        if (catButtons && catButtons.length > 0) {
+            const btnCounts = {
+                latest_jobs: 0,
+                results: 0,
+                admit_cards: 0,
+                answer_keys: 0,
+                admissions: 0,
+                syllabus: 0,
+                ssc: 0,
+                banking: 0,
+                defence: 0,
+                police: 0,
+                teaching: 0,
+                railways: 0,
+                upsc: 0
+            };
+
+            for (let i = 0; i < allJobs.length; i++) {
+                const j = allJobs[i];
+                const c = (j.category_id || j.cat || '').toLowerCase();
+                const title = (j.title || '').toLowerCase();
+                const org = (j.org || j.organization || '').toLowerCase();
+                const status = (j.status || '').toLowerCase();
+
+                const isResult = status.includes('result') || title.includes('result');
+                const isAdmit = status.includes('admit') || title.includes('admit card') || title.includes('hall ticket');
+                const isAns = status.includes('answer key') || title.includes('answer key');
+
+                if (!isResult && !isAdmit && !isAns && (status.includes('application open') || c === 'latest_jobs' || ['ssc', 'upsc', 'banking', 'railways', 'defence', 'police', 'teaching'].includes(c))) {
+                    btnCounts.latest_jobs++;
+                }
+                if (!(status.includes('application open') && !title.includes('result') && !title.includes('marks') && !title.includes('scorecard') && !title.includes('merit list'))) {
+                    if (c === 'results' || status.includes('result') || title.includes('result') || title.includes('marks') || title.includes('scorecard') || title.includes('merit list') || title.includes('cut off')) {
+                        btnCounts.results++;
+                    }
+                }
+                if (!(status.includes('result') || title.includes('result') || title.includes('final result'))) {
+                    if (c === 'admit_cards' || status.includes('admit') || title.includes('admit card') || title.includes('hall ticket') || title.includes('call letter')) {
+                        btnCounts.admit_cards++;
+                    }
+                }
+                if (c === 'answer_keys' || title.includes('answer key') || title.includes('response sheet') || title.includes('objection')) {
+                    btnCounts.answer_keys++;
+                }
+                if (c === 'admission' || c === 'school_board' || title.includes('admission') || title.includes('entrance') || title.includes('neet') || title.includes('cuet') || title.includes('cet') || title.includes('jee')) {
+                    btnCounts.admissions++;
+                }
+                if (c === 'syllabus' || title.includes('syllabus') || title.includes('exam pattern')) {
+                    btnCounts.syllabus++;
+                }
+                if (c === 'ssc' || title.includes('ssc') || title.includes('cgl') || title.includes('chsl') || title.includes('mts')) {
+                    btnCounts.ssc++;
+                }
+                const bankKeywords = ['bank', 'ibps', 'sbi', 'pnb', 'rbi', 'nabard', 'sebi', 'baroda'];
+                if (c === 'banking' || c === 'banking_ibps' || bankKeywords.some(w => title.includes(w) || org.includes(w))) {
+                    btnCounts.banking++;
+                }
+                const defKeywords = ['defence', 'army', 'navy', 'airforce', 'agniveer', 'nda', 'cds', 'afcat', 'coast guard', 'paramilitary'];
+                if (['defence', 'army', 'navy', 'airforce', 'coast_guard', 'paramilitary'].includes(c) || defKeywords.some(w => title.includes(w) || org.includes(w))) {
+                    btnCounts.defence++;
+                }
+                const policeKeywords = ['police', 'constable', 'sub inspector', 'daroga', 'cisf', 'crpf', 'bsf', 'itbp', 'ssb'];
+                if (c.includes('police') || policeKeywords.some(w => title.includes(w) || org.includes(w))) {
+                    btnCounts.police++;
+                }
+                const teachKeywords = ['teach', 'tet', 'ctet', 'uptet', 'stet', 'pgt', 'tgt', 'prt', 'professor', 'kvs', 'nvs', 'faculty'];
+                if (teachKeywords.some(w => title.includes(w) || org.includes(w))) {
+                    btnCounts.teaching++;
+                }
+                const rlyKeywords = ['railway', 'rrb', 'rrc', 'ntpc', 'alp'];
+                if (c === 'railways' || rlyKeywords.some(w => title.includes(w) || org.includes(w))) {
+                    btnCounts.railways++;
+                }
+                if (c === 'upsc' || title.includes('upsc') || title.includes('civil service') || title.includes('ias') || title.includes('ips')) {
+                    btnCounts.upsc++;
+                }
+            }
+
+            catButtons.forEach(btn => {
+                const cat = btn.getAttribute('data-cat');
+                if (cat && btnCounts[cat] !== undefined) {
+                    const label = btn.textContent.replace(/\s*\([\d,]+\)/, '').trim();
+                    btn.textContent = label + ' (' + btnCounts[cat].toLocaleString('en-IN') + ')';
+                }
+            });
+        }
     }
 
     function loadFullDataset() {
@@ -108,7 +227,7 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"admit_cards": ["rrb-a
         }
 
         const script = document.createElement('script');
-        script.src = 'data.js?v=20261022_9';
+        script.src = 'data.js?v=20261024_1';
         script.async = true;
         script.onload = onDatasetLoaded;
         document.body.appendChild(script);
@@ -821,8 +940,7 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"admit_cards": ["rrb-a
             const qual = (j.qualification || '').toLowerCase();
             const state = (j.state || '').toLowerCase();
             if (title.includes('rozgarone 2026') || title.includes('rozgarone.com') || title.includes('rozgarones')) return;
-            if (/\b(2015|2016|2017|2018|2019)\b/.test(title)) return;
-
+            
             // Status Filter Check (Active vs All vs Expired)
             if (currentStatusFilter === 'active') {
                 // Keep active jobs, or results/admit cards

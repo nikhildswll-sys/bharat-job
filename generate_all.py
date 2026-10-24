@@ -194,6 +194,72 @@ def build_vacancy_tables(job):
 
     skip_words = ['name of post', 'post date', 'important dates', 'short information', 'how to fill', 'click here']
 
+    # 0. Check custom structured subject_vacancies / vacancy_overview
+    if job.get('subject_vacancies') and job.get('vacancy_overview'):
+        overview = job['vacancy_overview']
+        subjects = job['subject_vacancies']
+        
+        overview_rows = ""
+        for o in overview:
+            overview_rows += f"""
+            <tr class="border-b border-neutral-100 hover:bg-neutral-50/60 transition-colors">
+                <td class="py-3.5 px-4 text-xs font-bold text-neutral-900 align-top">{o['post_name']}</td>
+                <td class="py-3.5 px-4 text-xs font-black text-blue-700 whitespace-nowrap align-top text-center font-mono">{o['total']:,}</td>
+                <td class="py-3.5 px-4 text-xs text-neutral-600 leading-relaxed align-top">{o.get('eligibility', 'Check Notification')}</td>
+            </tr>
+            """
+            
+        subj_rows = ""
+        for s in subjects:
+            wing_color = "text-rose-700" if s.get('wing') == 'Balika' else "text-blue-700"
+            subj_rows += f"""
+            <tr class="border-b border-neutral-100 hover:bg-neutral-50/60 transition-colors">
+                <td class="py-2.5 px-3 sm:px-4 text-xs font-bold text-neutral-900">{s.get('subject')}</td>
+                <td class="py-2 px-3 text-xs font-semibold {wing_color}">{s.get('wing')}</td>
+                <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono">{s.get('ur', '-')}</td>
+                <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono">{s.get('ews', '-')}</td>
+                <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono">{s.get('obc', '-')}</td>
+                <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono">{s.get('sc', '-')}</td>
+                <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono">{s.get('st', '-')}</td>
+                <td class="py-2 px-3 text-xs font-bold text-center font-mono {wing_color} bg-neutral-50/50">{s.get('total', 0):,}</td>
+            </tr>
+            """
+
+        return f"""
+        <div class="overflow-x-auto border border-neutral-200 rounded-2xl bg-white shadow-xs mb-6">
+            <table class="w-full text-left border-collapse min-w-[600px]">
+                <thead class="bg-neutral-50 border-b border-neutral-200 text-[11px] font-bold text-neutral-500 uppercase tracking-wider">
+                    <tr>
+                        <th class="py-3 px-4">Post Name</th>
+                        <th class="py-3 px-4 text-center">Total Vacancies</th>
+                        <th class="py-3 px-4">Eligibility &amp; Qualification Criteria</th>
+                    </tr>
+                </thead>
+                <tbody>{overview_rows}</tbody>
+            </table>
+        </div>
+        <div class="mt-6 mb-6">
+            <h3 class="text-xs sm:text-sm font-bold uppercase tracking-wider text-neutral-900 mb-2">Subject-Wise &amp; Category-Wise Vacancy Breakdown</h3>
+            <div class="overflow-x-auto border border-neutral-200 rounded-2xl bg-white shadow-xs">
+                <table class="w-full text-left border-collapse min-w-[680px]">
+                    <thead class="bg-neutral-50 border-b border-neutral-200 text-[11px] font-bold text-neutral-500 uppercase tracking-wider">
+                        <tr>
+                            <th class="py-2.5 px-3 sm:px-4">Subject Name</th>
+                            <th class="py-2.5 px-3">Wing</th>
+                            <th class="py-2.5 px-2.5 text-center">UR</th>
+                            <th class="py-2.5 px-2.5 text-center">EWS</th>
+                            <th class="py-2.5 px-2.5 text-center">OBC</th>
+                            <th class="py-2.5 px-2.5 text-center">SC</th>
+                            <th class="py-2.5 px-2.5 text-center">ST</th>
+                            <th class="py-2.5 px-3 text-center font-black text-neutral-900">Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>{subj_rows}</tbody>
+                </table>
+            </div>
+        </div>
+        """
+
     # 1. Check vacancy_details (list of dicts)
     if isinstance(vac_details, list):
         for item in vac_details:
