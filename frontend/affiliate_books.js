@@ -151,6 +151,20 @@
         return /\b(ssc|cgl|chsl|mts|cpo|ssc gd|delhi police constable|selection post)\b/.test(t);
     }
 
+    // Helper: Find Brief Overview box (top of post)
+    function findBriefOverviewBox() {
+        const allDivs = Array.from(document.querySelectorAll('div, section'));
+        for (const el of allDivs) {
+            if (el.textContent && el.textContent.includes('Brief Overview:')) {
+                const box = el.closest('.p-4') || el;
+                return box;
+            }
+        }
+        const hero = document.querySelector('h1')?.closest('.bg-white');
+        if (hero) return hero;
+        return null;
+    }
+
     // Helper: Find official links table
     function findOfficialLinksTable() {
         const tables = Array.from(document.querySelectorAll('table'));
@@ -164,11 +178,10 @@
     }
 
     // -------------------------------------------------------------
-    // POST PAGE: INJECT SSC BOOKS (Below Verification Table)
+    // POST PAGE: INJECT RECOMMENDED BOOKS (Directly Below Brief Overview)
     // -------------------------------------------------------------
     function injectPostSscBooksPromo() {
         if (!window.location.pathname.includes('/posts/')) return;
-        if (!isSscPost()) return;
         if (document.getElementById('rozgarSscBooksPromo')) return;
 
         const section = document.createElement('section');
@@ -181,17 +194,17 @@
                     <span class="w-7 h-7 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center font-bold text-sm shrink-0">📚</span>
                     <div>
                         <h3 class="text-xs sm:text-sm font-bold text-neutral-900 tracking-tight">
-                            Best Recommended Preparation Books for SSC (CGL, CHSL, MTS &amp; GD)
+                            Recommended Exam Preparation Books (SSC &amp; Competitive Exams)
                         </h3>
                         <p class="text-[11px] text-neutral-500">100% Genuine Publisher Editions &bull; Verified Direct Amazon Links</p>
                     </div>
                 </div>
                 <a href="/marketplace" class="text-xs font-bold text-blue-600 hover:text-blue-700 hover:underline flex items-center gap-1 shrink-0">
-                    <span>All Books</span> &rarr;
+                    <span>Candidate Store</span> &rarr;
                 </a>
             </div>
 
-            <!-- Compact 2-column on mobile, 5-column / 4-column on desktop -->
+            <!-- Compact 2-column on mobile, 5-column on desktop -->
             <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-3.5">
                 ${SSC_BOOKS.map(item => {
                     const buyUrl = item.link || getProductUrl(item.asin);
@@ -208,7 +221,7 @@
                                 </div>
 
                                 <a href="${buyUrl}" target="_blank" rel="sponsored nofollow noopener" 
-                                   class="block aspect-square max-h-32 sm:max-h-40 w-full mx-auto mb-2 rounded-lg overflow-hidden bg-white border border-neutral-200/60 p-1.5 flex items-center justify-center">
+                                   class="block aspect-[3/4] max-h-36 sm:max-h-44 w-full mx-auto mb-2 rounded-lg overflow-hidden bg-white border border-neutral-200/60 p-1 flex items-center justify-center">
                                     <img src="${item.image}" 
                                          alt="${item.title}" 
                                          class="w-full h-full object-contain group-hover:scale-105 transition-transform" 
@@ -246,11 +259,17 @@
             </div>
         `;
 
+        // Insert directly BELOW Brief Overview box (as requested)
+        const briefBox = findBriefOverviewBox();
+        if (briefBox && briefBox.parentNode) {
+            briefBox.parentNode.insertBefore(section, briefBox.nextSibling);
+            return;
+        }
+
         const linksTable = findOfficialLinksTable();
         if (linksTable) {
             const container = linksTable.closest('section') || linksTable.parentElement;
             if (container && container.parentNode) {
-                // Insert directly BELOW verification links table
                 container.parentNode.insertBefore(section, container.nextSibling);
                 return;
             }
@@ -341,12 +360,6 @@
                 <span class="font-mono">Tag: ${AMAZON_TAG}</span>
             </div>
         `;
-
-        const sscPromo = document.getElementById('rozgarSscBooksPromo');
-        if (sscPromo && sscPromo.parentNode) {
-            sscPromo.parentNode.insertBefore(section, sscPromo.nextSibling);
-            return;
-        }
 
         const linksTable = findOfficialLinksTable();
         if (linksTable) {
