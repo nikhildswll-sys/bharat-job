@@ -955,7 +955,7 @@ def render_post_page(job):
     <script src="../playzora-promo.js?v=1"></script>
     <script src="../ads_config.js?v=1"></script>
     <script src="../ads-engine.js?v=1" defer></script>
-</body>
+    <script src="/affiliate_books.js" defer></script>\n</body>
 </html>
 """
 
