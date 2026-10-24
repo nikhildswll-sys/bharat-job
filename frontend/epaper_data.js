@@ -1,16 +1,16 @@
 /**
- * RozgarOne Daily — Edition of Record: 23 October 2026
+ * RozgarOne Daily — Edition of Record: 24 October 2026
  * Complete Structured Database extracted from Official 8-Page PDF
  */
 
 window.ROZGAR_EPAPER_DATA = {
     edition: {
         title: "ROZGARONE DAILY",
-        edition_date: "Friday, 23 October 2026",
-        edition_of_record: "23 October 2026",
+        edition_date: "Saturday, 24 October 2026",
+        edition_of_record: "24 October 2026",
         tagline: "Every story carries its source and publication date. Unverified items are labelled, never presented as fact.",
         meta: "JOBS · RESULTS · NEWS — VERIFIED | DAILY DIGITAL EDITION · ENGLISH | FREE TO READ · 8 PAGES",
-        pdf_url: "assets/epaper/rozgarone-daily-23-oct-2026.pdf",
+        pdf_url: "assets/epaper/rozgarone-daily-24-oct-2026.pdf",
         pdf_size: "147 KB",
         total_pages: 8,
         pages: [
@@ -91,7 +91,7 @@ window.ROZGAR_EPAPER_DATA = {
         title: "Sensex, Nifty fall for a second session on high crude",
         tag: "CONFIRMED",
         tag_color: "emerald",
-        sources: "Business Standard, Kotak Neo, India TV (12–23 Oct 2026)",
+        sources: "Business Standard, Kotak Neo, India TV (12–24 Oct 2026)",
         summary: "The Nifty 50 closed at 22,687.65 on Thursday, down 123.70 points or 0.54%. The Sensex ended at 73,249.39, down 0.62%, from 73,709.69 a day earlier. The Nifty Midcap 100 and Smallcap 100 fell 0.87% and 1.17%. Persistent high crude prices and escalating geopolitical tensions weighed on sentiment.",
         sessions: [
             { date: "12 Oct", sensex: "71,924.68", nifty: 22363.35, nifty_str: "22,363.35", chg: "-0.70%" },
@@ -239,7 +239,7 @@ window.ROZGAR_EPAPER_DATA = {
             title: "Editorial: Official first, always — Why job seekers must verify directly",
             tag: "OPINION",
             tag_color: "slate",
-            source: "The RozgarOne Daily Editorial Board · 23 Oct 2026",
+            source: "The RozgarOne Daily Editorial Board · 24 Oct 2026",
             body: "A job notice is only as good as its source. In compiling today’s listings we found the same vacancy reported with different last dates on different aggregator sites, and an application window that one site claims has reopened without official proof. For a competitive aspirant, a wrong date is a lost year. Our advice is simple: read the advertisement on the recruiter’s own portal, verify fee deadlines there, and never pay through unofficial links."
         }
     ]

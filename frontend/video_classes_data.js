@@ -1,11 +1,11 @@
 /**
  * RozgarOne Official Video Classes, News Bulletins & Form Filling Guides Database
  * Auto-synced daily via YouTube Data API v3
- * Last Synced: 23 October 2026
+ * Last Synced: 24 October 2026
  */
 
 window.ROZGAR_VIDEO_CLASSES = {
-    "last_updated": "23 October 2026",
+    "last_updated": "24 October 2026",
     "newspaper_bulletins": [
         {
             "id": "news-1",
@@ -14,34 +14,34 @@ window.ROZGAR_VIDEO_CLASSES = {
             "videoId": "qD6GkaU2lD0",
             "duration": "Live Daily",
             "badge": "NATIONAL BULLETIN",
-            "description": "Official government morning bulletin covering West Asia developments, RBI 5.50% repo rate decision, national recruitment notices, and market updates."
+            "description": "Official government morning bulletin covering UPESSC 17,735 teacher recruitment, national vacancies, and market updates."
         },
         {
             "id": "news-2",
-            "title": "Daily The Hindu & Editorial Analysis in Hindi for Competitive Exams",
+            "title": "24 October 2026 | The Hindu Analysis in Hindi | Daily Current Affairs",
             "channel": "Let's Crack UPSC CSE Hindi • Atul Jain Sir",
-            "videoId": "8tivoREVXLg",
-            "duration": "55:30",
+            "videoId": "EteIBNwNMjA",
+            "duration": "58:12",
             "badge": "EDITORIAL ANALYSIS",
-            "description": "Deep dive into today's major editorial columns, international relations, economic policies, and governance developments."
+            "description": "Today's comprehensive breakdown of major editorials, international relations, economic policies, and governance developments."
         },
         {
             "id": "news-3",
-            "title": "Current Affairs Today: Top Employment News & National Headlines",
-            "channel": "Testbook • Krati Ma'am",
-            "videoId": "w5PyFC99KsM",
-            "duration": "45:00",
+            "title": "What to Read in Today's Newspaper? | Daily News Analysis (24 Oct 2026)",
+            "channel": "NEXT IAS",
+            "videoId": "Ty4yZEHGHL8",
+            "duration": "42:15",
             "badge": "EXAM HEADLINES",
-            "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
+            "description": "Exam-focused breakdown of today's newspaper headlines, government notifications, appointments, and national developments."
         },
         {
             "id": "news-4",
-            "title": "Sansad TV Vishesh: Cabinet Decisions, Parliament Bills & Policies",
-            "channel": "Sansad TV Official",
-            "videoId": "Ud7TiCEvB1U",
-            "duration": "25:40",
-            "badge": "CABINET & BILLS",
-            "description": "Special analytical coverage on government welfare schemes, economic reforms, and parliamentary updates."
+            "title": "24 October 2026 Current Affairs Today: Top Exam Questions & GK Quiz",
+            "channel": "NextRank Bihar",
+            "videoId": "jt3s61f06H8",
+            "duration": "28:40",
+            "badge": "DAILY CURRENT AFFAIRS",
+            "description": "High-yield current affairs mcqs and notes for SSC CGL, GD, RRB NTPC, Banking, and State PSC exams."
         }
     ],
     "categories": [
@@ -52,12 +52,12 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Daily national & international events, appointments, sports, and government schemes crucial for Tier-1 & Tier-2 exams.",
             "videos": [
                 {
-                    "id": "ca-w5PyFC99KsM",
-                    "title": "Current Affairs Today | 23 October 2026 | Daily Current Affairs | Current Affairs by Krati Ma&#39;am",
+                    "id": "ca-cOPh1vnULig",
+                    "title": "Current Affairs Today | 24 October 2026 | Daily Current Affairs | Current Affairs by Krati Ma&#39;am",
                     "channel": "Testbook",
-                    "videoId": "w5PyFC99KsM",
-                    "duration": "53:15",
-                    "views": "46K views",
+                    "videoId": "cOPh1vnULig",
+                    "duration": "54:10",
+                    "views": "24K views",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
                     "tags": [
                         "Current Affairs",
@@ -66,12 +66,12 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-8tivoREVXLg",
-                    "title": "23 October 2026 | The Hindu Analysis in Hindi | Daily Current Affairs Analysis | UPSC Atul Jain",
-                    "channel": "Let's Crack UPSC CSE Hindi",
-                    "videoId": "8tivoREVXLg",
-                    "duration": "1:18:01",
-                    "views": "17K views",
+                    "id": "ca-difCLvVMcNc",
+                    "title": "24 October 2026 | Daily Current Affairs | Current Affairs Today | Current News | Crazy Gk Trick",
+                    "channel": "Crazy GkTrick",
+                    "videoId": "difCLvVMcNc",
+                    "duration": "33:54",
+                    "views": "14K views",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
                     "tags": [
                         "Current Affairs",
@@ -80,12 +80,12 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-im2scj_Kxqc",
-                    "title": "Next Dose3147 | 23 October 2026 Current Affairs | Daily Current Affairs | Current Affairs in Hindi",
-                    "channel": "NEXT EXAM",
-                    "videoId": "im2scj_Kxqc",
-                    "duration": "18:39",
-                    "views": "58K views",
+                    "id": "ca-KdR59BGerQE",
+                    "title": "Current Affairs Today | 24 October 2026 Current Affairs | Daily Current Affairs by Abhijeet Sir",
+                    "channel": "Banking Testbook",
+                    "videoId": "KdR59BGerQE",
+                    "duration": "1:10:41",
+                    "views": "12K views",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
                     "tags": [
                         "Current Affairs",
@@ -130,12 +130,12 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "math-OlF3w4a3TKs",
-                    "title": "Number System Tricks by Aditya Ranjan Sir Maths | SSC CGL CHSL MTS CPO MATHS #maths #ssc #shorttrick",
-                    "channel": "Maths WIZARD Aditya Ranjan",
-                    "videoId": "OlF3w4a3TKs",
-                    "duration": "0:52",
-                    "views": "1.6M views",
+                    "id": "math-lxxPLezJsuc",
+                    "title": "Gagan Pratap Vs Aditya Ranjan Best Math Teacher| Best Math Teacher in YouTube| #ssc #teacher #shorts",
+                    "channel": "DRS SSC ",
+                    "videoId": "lxxPLezJsuc",
+                    "duration": "0:41",
+                    "views": "325K views",
                     "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
                     "tags": [
                         "Simplification",
@@ -185,7 +185,7 @@ window.ROZGAR_VIDEO_CLASSES = {
                     "channel": "Competition Ek Soch",
                     "videoId": "RCbQaGXaV_c",
                     "duration": "1:40",
-                    "views": "59K views",
+                    "views": "60K views",
                     "exam": "SSC GD, CGL, RRB Group D, NTPC",
                     "tags": [
                         "Reasoning",
@@ -221,7 +221,7 @@ window.ROZGAR_VIDEO_CLASSES = {
                     "channel": "KGS Railway Exams",
                     "videoId": "yzLh11PW8j8",
                     "duration": "1:57:11",
-                    "views": "823K views",
+                    "views": "825K views",
                     "exam": "UPSC, SSC, Railway, State PCS",
                     "tags": [
                         "Static GK",
@@ -285,7 +285,7 @@ window.ROZGAR_VIDEO_CLASSES = {
                     "channel": "English by Neetu Mam",
                     "videoId": "oAXSBu5mfrk",
                     "duration": "2:12:21",
-                    "views": "268K views",
+                    "views": "269K views",
                     "exam": "SSC CGL, CHSL, CPO, Banking PO",
                     "tags": [
                         "English Grammar",
@@ -369,12 +369,12 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "comp-Ym1XzL0FbmU",
-                    "title": "Computer Marathon Class for RRB NTPC CBT 2, SSC CGL Mains, Delhi Police | By Aman Sir",
-                    "channel": "SSC LAB",
-                    "videoId": "Ym1XzL0FbmU",
-                    "duration": "3:05:11",
-                    "views": "22K views",
+                    "id": "comp-Xx1j7nBroCc",
+                    "title": "SSC CGL Tier-2 Computer Preparation | कैसे करें पूरी तैयारी? | Computer Book पर Special Offer",
+                    "channel": "RBE Revolution By Education",
+                    "videoId": "Xx1j7nBroCc",
+                    "duration": "5:34",
+                    "views": "43K views",
                     "exam": "SSC CGL Tier-2, Delhi Police, RRB JE, Bank",
                     "tags": [
                         "Computer Awareness",
@@ -383,12 +383,12 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "comp-Xx1j7nBroCc",
-                    "title": "SSC CGL Tier-2 Computer Preparation | कैसे करें पूरी तैयारी? | Computer Book पर Special Offer",
-                    "channel": "RBE Revolution By Education",
-                    "videoId": "Xx1j7nBroCc",
-                    "duration": "5:34",
-                    "views": "43K views",
+                    "id": "comp-Ym1XzL0FbmU",
+                    "title": "Computer Marathon Class for RRB NTPC CBT 2, SSC CGL Mains, Delhi Police | By Aman Sir",
+                    "channel": "SSC LAB",
+                    "videoId": "Ym1XzL0FbmU",
+                    "duration": "3:05:11",
+                    "views": "22K views",
                     "exam": "SSC CGL Tier-2, Delhi Police, RRB JE, Bank",
                     "tags": [
                         "Computer Awareness",
@@ -433,12 +433,12 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "phys-FdaqiF4y93A",
-                    "title": "Agniveer Chest Measurements | Army Bharti 2023 | Indian Army Bharti 2023 | Agniveer | Indian Army",
+                    "id": "phys-b0Q-AJqXFtE",
+                    "title": "Agniveer Army Rally Bharti 2023 | Agniveer Army Physical Test 2923 | #agniveer #armyphysicaltest",
                     "channel": "AD Army Point",
-                    "videoId": "FdaqiF4y93A",
-                    "duration": "0:18",
-                    "views": "1.4M views",
+                    "videoId": "b0Q-AJqXFtE",
+                    "duration": "0:10",
+                    "views": "1.5M views",
                     "exam": "Army Agniveer, UP Police, SSC GD, BSF, CISF",
                     "tags": [
                         "1600m Running",
@@ -535,7 +535,7 @@ window.ROZGAR_VIDEO_CLASSES = {
                     "channel": "A24 Knowledge",
                     "videoId": "_DrfVmohke8",
                     "duration": "15:35",
-                    "views": "28K views",
+                    "views": "44K views",
                     "exam": "Railways RRB",
                     "tags": [
                         "Railways RRB",
@@ -550,7 +550,7 @@ window.ROZGAR_VIDEO_CLASSES = {
                     "channel": "Harshit Ki Padhai",
                     "videoId": "aocTjiOIPB4",
                     "duration": "9:51",
-                    "views": "34K views",
+                    "views": "35K views",
                     "exam": "CBSE Board",
                     "tags": [
                         "CBSE Board",
@@ -692,4 +692,3 @@ window.ROZGAR_VIDEO_CLASSES = {
         }
     ]
 };
-window.ROZGAR_FORM_GUIDES = window.ROZGAR_VIDEO_CLASSES.form_guides;
