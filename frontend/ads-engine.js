@@ -7,6 +7,17 @@
 
 (function() {
     'use strict';
+    
+    // HARD KILL SWITCH: Clean up any lingering elements immediately
+    try {
+        localStorage.removeItem('rozgar_custom_ads');
+        const els = document.querySelectorAll('.rozgar-ad, #rozgarTopRibbon, #rozgarBottomAnchor, #rozgarSlideDrawer, #rozgarFloatingBubble, #rozgarToastAlert, [id^="rozgarAd"], .rozgar-ad-slot');
+        els.forEach(el => el.remove());
+    } catch(e) {}
+
+    // GLOBAL HARD STOP: No ads will ever execute
+    return;
+
 
     // ----------------------------------------------------
     // Frequency Capping & Smart Snooze Engine
