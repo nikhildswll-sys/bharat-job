@@ -29,12 +29,18 @@
             const saved = localStorage.getItem('rozgar_custom_ads');
             if (saved) {
                 const parsed = JSON.parse(saved);
+                const isGloballyOff = (window.ROZGAR_DEFAULT_ADS && window.ROZGAR_DEFAULT_ADS.enabled === false);
                 return Object.assign({}, window.ROZGAR_DEFAULT_ADS, parsed, {
+                    enabled: isGloballyOff ? false : (parsed.enabled !== false),
                     slots: Object.assign({}, (window.ROZGAR_DEFAULT_ADS && window.ROZGAR_DEFAULT_ADS.slots) || {}, parsed.slots || {})
                 });
             }
         } catch(e) {}
-        return window.ROZGAR_ADS_CONFIG || window.ROZGAR_DEFAULT_ADS || null;
+        const cfg = window.ROZGAR_ADS_CONFIG || window.ROZGAR_DEFAULT_ADS || null;
+        if (window.ROZGAR_DEFAULT_ADS && window.ROZGAR_DEFAULT_ADS.enabled === false && cfg) {
+            cfg.enabled = false;
+        }
+        return cfg;
     }
 
     /**

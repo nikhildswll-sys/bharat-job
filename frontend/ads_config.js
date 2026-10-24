@@ -1,12 +1,12 @@
 // ========================================================
-// ROZGARONE OFFICIAL ADS & MONETIZATION ENGINE CONFIG (v3.1)
+// ROZGARONE OFFICIAL ADS & MONETIZATION ENGINE CONFIG (v3.2)
 // SarkariResult-Style Slots: Admit Card, Result, Answer Key (Slot 1-2)
 // 15 Creative Formats + Smart Frequency Capping / Snooze Engine
 // Controlled via RozgarOne Admin Console (/admin.html)
 // ========================================================
 
 window.ROZGAR_DEFAULT_ADS = {
-    enabled: true,
+    enabled: false, // OFF: Disabled by Admin (All slots paused, 100% preserved)
     frequency: {
         snoozeMinutes: 10,       // After closing an ad, snooze floating ads for 10 minutes
         snoozePageViews: 4,      // Also skip next 4 page views after closing an ad
@@ -60,6 +60,8 @@ try {
         if (JSON.parse(saved).slots) {
             window.ROZGAR_ADS_CONFIG.slots = Object.assign({}, window.ROZGAR_DEFAULT_ADS.slots, JSON.parse(saved).slots);
         }
+        // Force disabled globally right now
+        window.ROZGAR_ADS_CONFIG.enabled = false;
     } else {
         window.ROZGAR_ADS_CONFIG = window.ROZGAR_DEFAULT_ADS;
     }
