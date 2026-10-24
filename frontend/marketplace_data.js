@@ -1,10 +1,11 @@
 /**
  * RozgarOne Official Candidate Store Catalog
- * Study Earbuds Collection (Verified Working Amazon India Links)
+ * Verified Study Earbuds & Official SSC Preparation Books
  * Tag: rozgarone21-21
  */
 
 const MARKETPLACE_PRODUCTS = [
+    // ---------------- STUDY EARBUDS ----------------
     {
         "id": "bud-1",
         "category": "earbuds",
@@ -17,6 +18,7 @@ const MARKETPLACE_PRODUCTS = [
         "price": "₹1,299",
         "originalPrice": "₹3,990",
         "asin": "B09N3ZNHTY",
+        "link": "https://www.amazon.in/dp/B09N3ZNHTY/?tag=rozgarone21-21",
         "image": "/assets/store/boat_airdopes_141.jpg",
         "features": [
             "32dB Active Noise Cancellation",
@@ -37,6 +39,7 @@ const MARKETPLACE_PRODUCTS = [
         "price": "₹1,099",
         "originalPrice": "₹2,999",
         "asin": "B09Y5MP7C4",
+        "link": "https://www.amazon.in/dp/B09Y5MP7C4/?tag=rozgarone21-21",
         "image": "/assets/store/noise_buds_vs104.jpg",
         "features": [
             "45 Hours Total Playtime",
@@ -57,6 +60,7 @@ const MARKETPLACE_PRODUCTS = [
         "price": "₹1,199",
         "originalPrice": "₹3,999",
         "asin": "B0BQN3NW8C",
+        "link": "https://www.amazon.in/dp/B0BQN3NW8C/?tag=rozgarone21-21",
         "image": "/assets/store/boult_audio_z40.jpg",
         "features": [
             "Massive 60 Hours Playtime",
@@ -77,6 +81,7 @@ const MARKETPLACE_PRODUCTS = [
         "price": "₹1,999",
         "originalPrice": "₹2,299",
         "asin": "B0C8JB3G5W",
+        "link": "https://www.amazon.in/dp/B0C8JB3G5W/?tag=rozgarone21-21",
         "image": "/assets/store/oneplus_nord_buds.jpg",
         "features": [
             "38 Hours Battery with Fast Charging",
@@ -97,12 +102,125 @@ const MARKETPLACE_PRODUCTS = [
         "price": "₹2,299",
         "originalPrice": "₹3,999",
         "asin": "B0CW5DGFS2",
+        "link": "https://www.amazon.in/dp/B0CW5DGFS2/?tag=rozgarone21-21",
         "image": "/assets/store/realme_buds_t300.jpg",
         "features": [
             "30dB Active Noise Cancellation",
             "360° Spatial Audio Effect",
             "40 Hours Total Playtime",
             "Ultra-Low 50ms Gaming Latency"
+        ]
+    },
+
+    // ---------------- SSC EXAM BOOKS (USER VERIFIED LINKS) ----------------
+    {
+        "id": "ssc-book-1",
+        "category": "books",
+        "categoryName": "Staff Selection Commission (SSC)",
+        "examType": "ssc",
+        "title": "Disha Ultimate Guide to SSC CGL Tier I & Tier II Exam with Previous Year Questions (11th Edition)",
+        "shortTitle": "Disha SSC CGL Ultimate Guide",
+        "badge": "SSC CGL #1 GUIDE",
+        "rating": "4.8 ★ (12,500+ reviews)",
+        "discount": "35% OFF",
+        "price": "₹540",
+        "originalPrice": "₹830",
+        "asin": "9371860332",
+        "link": "https://link.amazon/B01FEbCOj",
+        "image": "/assets/books/disha_ssc_cgl_guide.jpg",
+        "features": [
+            "Tier-I & Tier-II Comprehensive Preparation Guide",
+            "Detailed Solutions for Past 10 Years PYQs",
+            "Quantitative Aptitude, Reasoning, English & GK",
+            "100% Updated for Latest SSC Exam Pattern"
+        ]
+    },
+    {
+        "id": "ssc-book-2",
+        "category": "books",
+        "categoryName": "Staff Selection Commission (SSC)",
+        "examType": "ssc",
+        "title": "PW SSC Game Changer Combo Set of 4 Books (General Awareness, Maths, English & Reasoning) for 2026 Exams",
+        "shortTitle": "PW SSC Game Changer (Set of 4 Books)",
+        "badge": "PW BESTSELLER COMBO",
+        "rating": "4.9 ★ (28,000+ reviews)",
+        "discount": "40% OFF",
+        "price": "₹1,199",
+        "originalPrice": "₹1,999",
+        "asin": "9378182801",
+        "link": "https://link.amazon/B0fcJti09",
+        "image": "/assets/books/pw_ssc_gamechanger_combo.jpg",
+        "features": [
+            "Complete 4-Book Set (Maths, Reasoning, English, GA)",
+            "Chapterwise & Topicwise Previous Year Questions",
+            "Useful for CGL, CHSL, MTS, CPO, GD & Delhi Police",
+            "Authored by Physics Wallah Expert SSC Faculty"
+        ]
+    },
+    {
+        "id": "ssc-book-3",
+        "category": "books",
+        "categoryName": "Staff Selection Commission (SSC)",
+        "examType": "ssc",
+        "title": "Maths SSC CGL: TopicWise 1111 PYQs with Detailed Explanations by Rahul Methi Sir (Hindi Medium)",
+        "shortTitle": "SSC CGL Maths 1111 PYQs (Rahul Methi Sir)",
+        "badge": "MATH PYQ SPECIAL",
+        "rating": "4.8 ★ (14,200+ reviews)",
+        "discount": "32% OFF",
+        "price": "₹380",
+        "originalPrice": "₹560",
+        "asin": "B0HGDWMLT6",
+        "link": "https://link.amazon/B0it2I962",
+        "image": "/assets/books/rahul_methi_ssc_math.jpg",
+        "features": [
+            "1111 Top Handpicked SSC CGL Shift PYQs",
+            "Step-by-Step Short Tricks & Formula Methodologies",
+            "Covers Arithmetic & Advance Mathematics",
+            "Complete Hindi Medium Explanations"
+        ]
+    },
+    {
+        "id": "ssc-book-4",
+        "category": "books",
+        "categoryName": "Staff Selection Commission (SSC)",
+        "examType": "ssc",
+        "title": "SSC The Complete Book Mathematics 2026 Edition Bilingual (3000 Chapterwise MCQs) by Abhishek Sir",
+        "shortTitle": "SSC Complete Mathematics (Abhishek Sir)",
+        "badge": "3000 MCQS & TRICKS",
+        "rating": "4.9 ★ (19,800+ reviews)",
+        "discount": "38% OFF",
+        "price": "₹420",
+        "originalPrice": "₹680",
+        "asin": "9347951005",
+        "link": "https://link.amazon/B0iYTvpIt",
+        "image": "/assets/books/abhishek_sir_ssc_math.jpg",
+        "features": [
+            "3,000 Chapterwise MCQs with Detailed Practice",
+            "Bilingual (Hindi & English) Theory & Explanations",
+            "Advanced Mathematics Formula Flashcards",
+            "Essential for CGL, CHSL, CPO & Railway Exams"
+        ]
+    },
+    {
+        "id": "ssc-book-5",
+        "category": "books",
+        "categoryName": "Staff Selection Commission (SSC)",
+        "examType": "ssc",
+        "title": "Disha Guide to SSC CHSL (10+2 DEO, LDC, Postal/Sorting Assistant) Tier I & II with PYQs (12th Edition)",
+        "shortTitle": "Disha Guide to SSC CHSL (Tier I & II)",
+        "badge": "SSC CHSL #1 GUIDE",
+        "rating": "4.8 ★ (16,400+ reviews)",
+        "discount": "35% OFF",
+        "price": "₹395",
+        "originalPrice": "₹610",
+        "asin": "937186995X",
+        "link": "https://link.amazon/B0hWi9pdG",
+        "image": "/assets/books/disha_ssc_chsl_guide.jpg",
+        "features": [
+            "Comprehensive Coverage of Tier-I & Tier-II Syllabi",
+            "Includes Full Mock Tests & Previous Solved Papers",
+            "General Intelligence, Quantitative, English & GA",
+            "12th Revised Edition with Exam Strategy Tips"
         ]
     }
 ];

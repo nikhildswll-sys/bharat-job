@@ -104,10 +104,10 @@
                         <span>Official Candidate Store &bull; 100% Verified Working Amazon Links</span>
                     </div>
                     <h1 class="text-2xl sm:text-3xl lg:text-4xl font-black text-neutral-900 tracking-tight leading-tight">
-                        Study TWS Earbuds &amp; Audio Deals
+                        Study Earbuds &amp; SSC Books Deals
                     </h1>
                     <p class="text-neutral-500 text-xs sm:text-sm mt-2 leading-relaxed">
-                        Online classes, YouTube lectures aur exam preparation ke liye best Noise Cancelling TWS earbuds — direct Amazon Prime delivery aur Cash on Delivery ke saath.
+                        Online classes ke liye best TWS earbuds aur SSC CGL, CHSL, MTS &amp; GD ki top recommended books — direct Amazon Prime delivery aur Cash on Delivery ke saath.
                     </p>
                     
                     <div class="flex items-center gap-4 mt-4 text-[11px] text-neutral-600 flex-wrap font-semibold">
@@ -144,21 +144,23 @@
     <section class="sticky top-16 z-30 bg-white/95 backdrop-blur-md border-b border-neutral-200 py-3 px-4 sm:px-6 shadow-2xs">
         <div class="max-w-[1400px] mx-auto flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             
-            <!-- Filter Badge -->
-            <div class="flex items-center gap-2">
-                <span class="px-3.5 py-1.5 rounded-xl text-xs font-black bg-neutral-900 text-white shrink-0 shadow-2xs flex items-center gap-1.5">
-                    <span>🎧</span>
-                    <span>Study Earbuds (<span id="count-all">5</span>)</span>
-                </span>
-                <span class="text-xs text-neutral-500 font-medium hidden sm:inline">
-                    boAt &bull; Noise &bull; Boult &bull; OnePlus &bull; realme
-                </span>
+            <!-- Category Tabs -->
+            <div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5">
+                <button onclick="filterCategory('all')" id="btn-all" class="filter-btn active px-3.5 py-1.5 rounded-xl text-xs font-black bg-neutral-900 text-white transition-all shrink-0 shadow-2xs">
+                    🌟 All (<span id="count-all">10</span>)
+                </button>
+                <button onclick="filterCategory('earbuds')" id="btn-earbuds" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold border border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-50 transition-all shrink-0">
+                    🎧 Study Earbuds (<span id="count-earbuds">5</span>)
+                </button>
+                <button onclick="filterCategory('books')" id="btn-books" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold border border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-50 transition-all shrink-0">
+                    📚 SSC Books (<span id="count-books">5</span>)
+                </button>
             </div>
 
             <!-- Instant Search Input -->
             <div class="relative w-full sm:w-80 shrink-0">
                 <input type="text" id="storeSearchInput" onkeyup="handleSearch()" 
-                       placeholder="Search boAt, Noise, Boult, ANC..." 
+                       placeholder="Search books, earbuds, Disha, PW..." 
                        class="w-full bg-neutral-50 border border-neutral-200 focus:border-blue-500 rounded-xl px-4 py-2 text-xs text-neutral-900 placeholder-neutral-400 outline-none transition-all pl-9">
                 <span class="absolute left-3 top-2.5 text-neutral-400 text-xs">🔍</span>
             </div>
@@ -219,6 +221,7 @@
     <script src="marketplace_data.js"></script>
     <script>
         const AMAZON_TAG = 'rozgarone21-21';
+        let currentCategory = 'all';
         let currentSearch = '';
 
         function getDirectAmazonUrl(asin) {
@@ -232,6 +235,8 @@
             
             const prods = (typeof MARKETPLACE_PRODUCTS !== 'undefined') ? MARKETPLACE_PRODUCTS : [];
             let filtered = prods.filter(p => {
+                if (currentCategory !== 'all' && p.category !== currentCategory) return false;
+
                 if (currentSearch.trim() !== '') {
                     const q = currentSearch.toLowerCase();
                     const match = p.title.toLowerCase().includes(q) ||
@@ -242,7 +247,7 @@
                 return true;
             });
 
-            if (counter) counter.innerText = 'Showing ' + filtered.length + ' deals';
+            if (counter) counter.innerText = 'Showing ' + filtered.length + ' verified deals';
 
             if (filtered.length === 0) {
                 grid.innerHTML = '';
@@ -253,7 +258,7 @@
             noResults.classList.add('hidden');
 
             grid.innerHTML = filtered.map(p => {
-                const buyUrl = getDirectAmazonUrl(p.asin);
+                const buyUrl = p.link || getDirectAmazonUrl(p.asin);
                 return `
                     <div class="bg-white border border-neutral-200/90 hover:border-neutral-300 rounded-2xl p-3 flex flex-col justify-between hover:shadow-sm transition-all group">
                         <div>
@@ -313,16 +318,33 @@
             }).join('');
         }
 
+        function filterCategory(cat) {
+            currentCategory = cat;
+            document.querySelectorAll('.filter-btn').forEach(b => {
+                b.className = 'filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold border border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-50 transition-all shrink-0';
+            });
+            const activeBtn = document.getElementById('btn-' + cat);
+            if (activeBtn) {
+                activeBtn.className = 'filter-btn active px-3.5 py-1.5 rounded-xl text-xs font-black bg-neutral-900 text-white transition-all shrink-0 shadow-2xs';
+            }
+            renderProducts();
+        }
+
         function handleSearch() {
             currentSearch = document.getElementById('storeSearchInput').value;
             renderProducts();
         }
 
         document.addEventListener('DOMContentLoaded', () => {
-            const countEl = document.getElementById('count-all');
-            if (countEl && typeof MARKETPLACE_PRODUCTS !== 'undefined') {
-                countEl.innerText = MARKETPLACE_PRODUCTS.length;
-            }
+            const prods = (typeof MARKETPLACE_PRODUCTS !== 'undefined') ? MARKETPLACE_PRODUCTS : [];
+            const countAll = document.getElementById('count-all');
+            const countBuds = document.getElementById('count-earbuds');
+            const countBooks = document.getElementById('count-books');
+            
+            if (countAll) countAll.innerText = prods.length;
+            if (countBuds) countBuds.innerText = prods.filter(p => p.category === 'earbuds').length;
+            if (countBooks) countBooks.innerText = prods.filter(p => p.category === 'books').length;
+
             renderProducts();
         });
     </script>
