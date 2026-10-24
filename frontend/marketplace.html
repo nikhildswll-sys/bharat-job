@@ -104,10 +104,10 @@
                         <span>Official Candidate Store &bull; 100% Verified Working Amazon Links</span>
                     </div>
                     <h1 class="text-2xl sm:text-3xl lg:text-4xl font-black text-neutral-900 tracking-tight leading-tight">
-                        Study Earbuds &amp; SSC Books Deals
+                        Candidate Store &mdash; Study Earbuds, SSC &amp; Banking Books
                     </h1>
                     <p class="text-neutral-500 text-xs sm:text-sm mt-2 leading-relaxed">
-                        Online classes ke liye best TWS earbuds aur SSC CGL, CHSL, MTS &amp; GD ki top recommended books — direct Amazon Prime delivery aur Cash on Delivery ke saath.
+                        Online classes ke liye ANC earbuds aur SSC (CGL, CHSL, MTS) &amp; Banking (IBPS, RRB, SBI) ki verified preparation books — direct Amazon Prime delivery aur Cash on Delivery ke saath.
                     </p>
                     
                     <div class="flex items-center gap-4 mt-4 text-[11px] text-neutral-600 flex-wrap font-semibold">
@@ -147,13 +147,16 @@
             <!-- Category Tabs -->
             <div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5">
                 <button onclick="filterCategory('all')" id="btn-all" class="filter-btn active px-3.5 py-1.5 rounded-xl text-xs font-black bg-neutral-900 text-white transition-all shrink-0 shadow-2xs">
-                    🌟 All (<span id="count-all">10</span>)
+                    🌟 All (<span id="count-all">14</span>)
                 </button>
                 <button onclick="filterCategory('earbuds')" id="btn-earbuds" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold border border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-50 transition-all shrink-0">
                     🎧 Study Earbuds (<span id="count-earbuds">5</span>)
                 </button>
-                <button onclick="filterCategory('books')" id="btn-books" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold border border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-50 transition-all shrink-0">
-                    📚 SSC Books (<span id="count-books">5</span>)
+                <button onclick="filterCategory('ssc')" id="btn-ssc" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold border border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-50 transition-all shrink-0">
+                    📚 SSC Books (<span id="count-ssc">5</span>)
+                </button>
+                <button onclick="filterCategory('banking')" id="btn-banking" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold border border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-50 transition-all shrink-0">
+                    🏦 Banking Books (<span id="count-banking">4</span>)
                 </button>
             </div>
 
@@ -235,12 +238,21 @@
             
             const prods = (typeof MARKETPLACE_PRODUCTS !== 'undefined') ? MARKETPLACE_PRODUCTS : [];
             let filtered = prods.filter(p => {
-                if (currentCategory !== 'all' && p.category !== currentCategory) return false;
+                if (currentCategory === 'earbuds') {
+                    if (p.category !== 'earbuds') return false;
+                } else if (currentCategory === 'ssc') {
+                    if (p.examType !== 'ssc') return false;
+                } else if (currentCategory === 'banking') {
+                    if (p.examType !== 'banking') return false;
+                } else if (currentCategory === 'books') {
+                    if (p.category !== 'books') return false;
+                }
 
                 if (currentSearch.trim() !== '') {
                     const q = currentSearch.toLowerCase();
                     const match = p.title.toLowerCase().includes(q) ||
                                   p.shortTitle.toLowerCase().includes(q) ||
+                                  (p.categoryName && p.categoryName.toLowerCase().includes(q)) ||
                                   (p.features && p.features.some(f => f.toLowerCase().includes(q)));
                     if (!match) return false;
                 }
@@ -339,11 +351,13 @@
             const prods = (typeof MARKETPLACE_PRODUCTS !== 'undefined') ? MARKETPLACE_PRODUCTS : [];
             const countAll = document.getElementById('count-all');
             const countBuds = document.getElementById('count-earbuds');
-            const countBooks = document.getElementById('count-books');
+            const countSsc = document.getElementById('count-ssc');
+            const countBanking = document.getElementById('count-banking');
             
             if (countAll) countAll.innerText = prods.length;
             if (countBuds) countBuds.innerText = prods.filter(p => p.category === 'earbuds').length;
-            if (countBooks) countBooks.innerText = prods.filter(p => p.category === 'books').length;
+            if (countSsc) countSsc.innerText = prods.filter(p => p.examType === 'ssc').length;
+            if (countBanking) countBanking.innerText = prods.filter(p => p.examType === 'banking').length;
 
             renderProducts();
         });

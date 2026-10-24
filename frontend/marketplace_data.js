@@ -222,6 +222,96 @@ const MARKETPLACE_PRODUCTS = [
             "General Intelligence, Quantitative, English & GA",
             "12th Revised Edition with Exam Strategy Tips"
         ]
+    },
+
+    // ---------------- BANKING & RRB EXAMS (USER VERIFIED LINKS - MARKETPLACE ONLY) ----------------
+    {
+        "id": "bank-book-1",
+        "category": "books",
+        "categoryName": "Banking & RRB Exams",
+        "examType": "banking",
+        "title": "Disha IBPS RRB Guide for Officer Scale 1 Preliminary & Main Exams with Past Year Questions (9th Edition)",
+        "shortTitle": "Disha IBPS RRB Guide (Officer Scale 1)",
+        "badge": "IBPS RRB #1 GUIDE",
+        "rating": "4.7 ★ (6,800+ reviews)",
+        "discount": "20% OFF",
+        "price": "₹658",
+        "originalPrice": "₹820",
+        "asin": "9362255782",
+        "link": "https://www.amazon.in/dp/9362255782/?tag=rozgarone21-21",
+        "image": "/assets/books/bank_book_9362255782.jpg",
+        "features": [
+            "Preliminary & Main Exam Comprehensive Guide",
+            "Previous Year Solved Papers & Practice Sets",
+            "Reasoning, Quantitative, Computer & GA",
+            "Updated for Latest IBPS RRB Exam Pattern"
+        ]
+    },
+    {
+        "id": "bank-book-2",
+        "category": "books",
+        "categoryName": "Banking & RRB Exams",
+        "examType": "banking",
+        "title": "ToppersNotes Bank Exam Preparation Study Material (Hindi Medium - Set of 4 Books) for IBPS / RRB / SBI PO & Clerk",
+        "shortTitle": "ToppersNotes Bank Exam Notes (Hindi - Set of 4)",
+        "badge": "TOPPERSNOTES HINDI COMBO",
+        "rating": "4.8 ★ (4,200+ reviews)",
+        "discount": "65% OFF",
+        "price": "₹1,379",
+        "originalPrice": "₹3,996",
+        "asin": "B0DDY76VKL",
+        "link": "https://link.amazon/B03DEEN2y",
+        "image": "/assets/books/toppersnotes_bank_hindi_combo.jpg",
+        "features": [
+            "Complete 4-Book Notes Combo (Hindi Medium)",
+            "Covers IBPS, RRB, SBI PO & Clerk Syllabi",
+            "Topper Handwritten Style Conceptual Explanations",
+            "Speed Maths, High-Level Reasoning & Banking Awareness"
+        ]
+    },
+    {
+        "id": "bank-book-3",
+        "category": "books",
+        "categoryName": "Banking & RRB Exams",
+        "examType": "banking",
+        "title": "ToppersNotes Bank Exam Preparation Study Material (English Medium - Set of 4 Books) for IBPS / RRB / SBI PO & Clerk",
+        "shortTitle": "ToppersNotes Bank Exam Notes (English - Set of 4)",
+        "badge": "TOPPERSNOTES ENGLISH COMBO",
+        "rating": "4.8 ★ (5,600+ reviews)",
+        "discount": "70% OFF",
+        "price": "₹1,199",
+        "originalPrice": "₹3,996",
+        "asin": "B081NSRQM5",
+        "link": "https://link.amazon/B09R5uYJp",
+        "image": "/assets/books/toppersnotes_bank_english_combo.jpg",
+        "features": [
+            "Complete 4-Book Notes Combo (English Medium)",
+            "Comprehensive Coverage for IBPS, SBI & RRB Exams",
+            "Concise Formulas, Tricks & High-Yield Summary",
+            "Best Self-Study Material for Bank Aspirants"
+        ]
+    },
+    {
+        "id": "bank-book-4",
+        "category": "books",
+        "categoryName": "Banking & RRB Exams",
+        "examType": "banking",
+        "title": "Disha 43 IBPS RRB Officer Scale 1 & Office Assistant Prelim & Main Solved Papers (2013-2025) 7th Edition",
+        "shortTitle": "Disha 43 IBPS RRB Solved Papers (2013-2025)",
+        "badge": "43 SOLVED PAPERS PYQS",
+        "rating": "4.8 ★ (8,900+ reviews)",
+        "discount": "42% OFF",
+        "price": "₹490",
+        "originalPrice": "₹850",
+        "asin": "9371860642",
+        "link": "https://link.amazon/B07D1FmKi",
+        "image": "/assets/books/disha_ibps_rrb_solved_papers.jpg",
+        "features": [
+            "43 Yearwise Solved Question Papers (2013 to 2025)",
+            "Officer Scale-1 & Office Assistant Prelim + Main",
+            "Step-by-Step 100% Authentic Detailed Solutions",
+            "Must-Have PYQ Bank for IBPS RRB Preparation"
+        ]
     }
 ];
 
