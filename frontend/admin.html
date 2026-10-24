@@ -462,33 +462,7 @@
 
                             <div class="space-y-3">
                                 
-                                <!-- SarkariResult Category Slots Group -->
-                                <div class="p-3.5 rounded-2xl bg-gradient-to-r from-emerald-950/40 via-purple-950/30 to-slate-950 border border-emerald-500/40">
-                                    <span class="text-[10px] font-black uppercase text-amber-400 block mb-2 font-mono">⭐ SarkariResult-Style Category Column Slots (Slot 1-2)</span>
-                                    
-                                    <div class="space-y-2.5">
-                                        <!-- Admit Card Slot -->
-                                        <label class="flex items-center gap-2.5 cursor-pointer">
-                                            <input type="checkbox" id="slotAdmitCard" onchange="updateAdConfigFromUI()" class="w-4 h-4 rounded text-emerald-500 focus:ring-0 bg-slate-800 border-slate-700 cursor-pointer" checked>
-                                            <span class="text-xs font-bold text-emerald-300">Admit Card Box & Page (Slot 1-2 Ad)</span>
-                                            <span class="text-[9px] bg-emerald-500/20 text-emerald-400 px-1.5 py-0.2 rounded font-mono ml-auto">Emerald Slot</span>
-                                        </label>
-
-                                        <!-- Results Slot -->
-                                        <label class="flex items-center gap-2.5 cursor-pointer">
-                                            <input type="checkbox" id="slotResult" onchange="updateAdConfigFromUI()" class="w-4 h-4 rounded text-purple-500 focus:ring-0 bg-slate-800 border-slate-700 cursor-pointer" checked>
-                                            <span class="text-xs font-bold text-purple-300">Results Box & Page (Slot 1-2 Ad)</span>
-                                            <span class="text-[9px] bg-purple-500/20 text-purple-400 px-1.5 py-0.2 rounded font-mono ml-auto">Purple Slot</span>
-                                        </label>
-
-                                        <!-- Answer Key Slot -->
-                                        <label class="flex items-center gap-2.5 cursor-pointer">
-                                            <input type="checkbox" id="slotAnswerKey" onchange="updateAdConfigFromUI()" class="w-4 h-4 rounded text-blue-500 focus:ring-0 bg-slate-800 border-slate-700 cursor-pointer" checked>
-                                            <span class="text-xs font-bold text-blue-300">Answer Key Page & Section (Slot 1-2 Ad)</span>
-                                            <span class="text-[9px] bg-blue-500/20 text-blue-400 px-1.5 py-0.2 rounded font-mono ml-auto">Blue Slot</span>
-                                        </label>
-                                    </div>
-                                </div>
+                                
 
 <!-- Format 1 -->
                                 <label class="flex items-start gap-3 p-3.5 rounded-2xl bg-slate-950/60 border border-slate-800/80 hover:border-slate-700 transition-colors cursor-pointer group">
@@ -1292,9 +1266,7 @@
             // Populate Slots Checkboxes
             const slots = currentAdsConfig.slots || {};
             const slotMap = {
-                'slotAdmitCard': 'admit_card_slot',
-                'slotResult': 'result_slot',
-                'slotAnswerKey': 'answer_key_slot',
+                
                 'slotTopLeaderboard': 'top_leaderboard',
                 'slotSlideDrawer': 'slide_drawer',
                 'slotTopRibbon': 'top_ribbon',
@@ -1362,9 +1334,7 @@
 
             // Slots
             currentAdsConfig.slots = {
-                admit_card_slot: !!document.getElementById('slotAdmitCard')?.checked,
-                result_slot: !!document.getElementById('slotResult')?.checked,
-                answer_key_slot: !!document.getElementById('slotAnswerKey')?.checked,
+                
                 top_leaderboard: !!document.getElementById('slotTopLeaderboard')?.checked,
                 slide_drawer: !!document.getElementById('slotSlideDrawer')?.checked,
                 top_ribbon: !!document.getElementById('slotTopRibbon')?.checked,

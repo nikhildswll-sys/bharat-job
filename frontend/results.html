@@ -693,14 +693,36 @@
 
         function initDynamicResults() {
             if (!window.BHARAT_JOBS || !Array.isArray(window.BHARAT_JOBS)) return;
+            const resultOrder = (window.SARKARI_SLUG_ORDER && window.SARKARI_SLUG_ORDER.results) || [];
             allResults = window.BHARAT_JOBS.filter(j => {
                 if (!j || !j.title) return false;
+                const id = j.id || j.slug;
                 const c = (j.category_id || j.cat || '').toLowerCase();
                 const t = (j.title || '').toLowerCase();
                 const s = (j.status || '').toLowerCase();
-                if (s.includes('application open') && !t.includes('result') && !t.includes('marks') && !t.includes('scorecard') && !t.includes('merit list')) return false;
-                return c === 'results' || s.includes('result') || t.includes('result') || t.includes('marks') || t.includes('scorecard') || t.includes('merit list') || t.includes('cut off');
+                if (resultOrder.includes(id)) return true;
+                return s.includes('result') || t.includes('result') || c === 'results' || t.includes('marks') || t.includes('scorecard') || t.includes('merit list');
             });
+
+            // Order exactly matching SarkariResult
+            const itemMap = new Map();
+            allResults.forEach(j => itemMap.set(j.id || j.slug, j));
+            const ordered = [];
+            const used = new Set();
+            resultOrder.forEach(slug => {
+                if (itemMap.has(slug)) {
+                    ordered.push(itemMap.get(slug));
+                    used.add(slug);
+                }
+            });
+            allResults.forEach(j => {
+                const id = j.id || j.slug;
+                if (!used.has(id)) {
+                    ordered.push(j);
+                    used.add(id);
+                }
+            });
+            allResults = ordered;
 
             if (allResults.length > 0) {
                 renderCards();
@@ -774,6 +796,18 @@
 
         window.filterCards = function() {
             displayedCount = 24;
+            const resultOrder = (window.SARKARI_SLUG_ORDER && window.SARKARI_SLUG_ORDER.results) || [];
+            allResults.sort((a, b) => {
+                const idA = a.id || a.slug;
+                const idB = b.id || b.slug;
+                const idxA = resultOrder.indexOf(idA);
+                const idxB = resultOrder.indexOf(idB);
+                if (idxA !== -1 && idxB !== -1) return idxA - idxB;
+                if (idxA !== -1) return -1;
+                if (idxB !== -1) return 1;
+                return 0;
+            });
+
             if (allResults.length > 0) {
                 renderCards();
             } else {

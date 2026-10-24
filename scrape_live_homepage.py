@@ -225,9 +225,17 @@ def sync_homepage_datasets(columns):
                 'admission': [item['slug'] for item in columns.get('admission', [])]
             }
             order_js = f"window.SARKARI_SLUG_ORDER = {json.dumps(new_order, ensure_ascii=False)};\n"
-            app_content = re.sub(r'window\.SARKARI_SLUG_ORDER\s*=\s*\{.*?\};\n', order_js, app_content, flags=re.DOTALL)
+            if 'window.SARKARI_SLUG_ORDER' in app_content:
+                app_content = re.sub(r'window\.SARKARI_SLUG_ORDER\s*=\s*\{.*?\};?\n?', order_js, app_content, flags=re.DOTALL)
+            else:
+                app_content = order_js + app_content
+
             with open(app_js_path, 'w', encoding='utf-8') as f:
                 f.write(app_content)
+
+            order_js_path = os.path.join(FRONTEND_DIR, 'sarkari_order.js')
+            with open(order_js_path, 'w', encoding='utf-8') as f:
+                f.write(f"window.SARKARI_SLUG_ORDER = {json.dumps(new_order, ensure_ascii=False, indent=2)};\n")
 
         print("[OK] Homepage datasets and exact SarkariResult order synchronized successfully.")
     except Exception as e:

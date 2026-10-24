@@ -28,6 +28,8 @@
     <script src="assets/theme.js" defer></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>body { font-family: 'Plus Jakarta Sans', sans-serif; }</style>
+    <script src="sarkari_order.js?v=20261024"></script>
+    <script src="answer_keys_data.js?v=20261024"></script>
 </head>
 <body class="bg-[#f8fafc] dark:bg-[#0b1120] text-neutral-900 dark:text-neutral-100 antialiased min-h-screen flex flex-col">
 
@@ -1271,16 +1273,103 @@
         </div>
     </footer>
 
+    
     <script>
-        function filterCards() {
-            const query = (document.getElementById('searchInput')?.value || '').toLowerCase();
-            const cards = document.querySelectorAll('#cardsGridContainer > div');
-            cards.forEach(c => {
-                const text = c.innerText.toLowerCase();
-                c.style.display = (!query || text.includes(query)) ? '' : 'none';
-            });
+        let allAnswerKeys = [];
+        let displayedCount = 24;
+
+        function initAnswerKeys() {
+            if (window.ROZGAR_ANSWER_KEYS && window.ROZGAR_ANSWER_KEYS.answer_keys) {
+                allAnswerKeys = window.ROZGAR_ANSWER_KEYS.answer_keys;
+            }
+            if (allAnswerKeys.length > 0) {
+                renderAnswerKeyCards();
+            }
         }
+
+        function renderAnswerKeyCards() {
+            const container = document.getElementById('cardsGridContainer');
+            if (!container) return;
+            const query = (document.getElementById('searchInput')?.value || '').toLowerCase().trim();
+
+            const filtered = allAnswerKeys.filter(j => {
+                if (!query) return true;
+                const text = (j.title + ' ' + (j.category || '')).toLowerCase();
+                return text.includes(query);
+            });
+
+            const toShow = filtered.slice(0, displayedCount);
+            container.innerHTML = toShow.map(j => {
+                const title = j.title || 'Official Answer Key 2026';
+                const date = j.date || 'October 2026';
+                const slug = j.slug || j.id;
+                const postUrl = j.url || `posts/${slug}.html`;
+
+                return `
+                <div class="bg-white dark:bg-[#131b2e] border border-neutral-200/90 dark:border-slate-800 hover:border-blue-400 rounded-2xl p-5 flex flex-col justify-between transition-all hover:shadow-sm group w-full">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-lg bg-neutral-900 text-white dark:bg-slate-700">ANSWER KEY</span>
+                            <span class="text-[10px] font-bold px-2 py-0.5 rounded-md bg-blue-50 dark:bg-blue-950/40 text-blue-700 dark:text-blue-400 border border-blue-200 dark:border-blue-900/40">Official Key Out</span>
+                        </div>
+                        <div class="flex items-start gap-3 mb-3">
+                            <div class="w-10 h-10 rounded-xl bg-blue-50 dark:bg-slate-800 border border-neutral-200 dark:border-slate-700 flex items-center justify-center text-lg shrink-0">🔑</div>
+                            <h3 class="text-sm font-bold text-neutral-900 dark:text-neutral-100 group-hover:text-blue-600 transition-colors line-clamp-2 leading-snug">
+                                <a href="${postUrl}">${title}</a>
+                            </h3>
+                        </div>
+                        <div class="flex items-center gap-1.5 text-xs text-neutral-500 dark:text-neutral-400 mb-3">
+                            <span class="truncate max-w-[200px]">Official Conducting Body</span>
+                            <span class="text-neutral-300">&bull;</span>
+                            <span class="text-[11px] font-mono text-neutral-400">${date}</span>
+                        </div>
+                    </div>
+                    <div class="pt-4 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between gap-2">
+                        <span class="text-[11px] font-bold text-blue-600 dark:text-blue-400 flex items-center gap-1"><span>⚡</span> Verified Live</span>
+                        <a href="${postUrl}" class="bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-4 py-2 rounded-xl transition-colors shadow-xs">
+                            View Answer Key &rarr;
+                        </a>
+                    </div>
+                </div>
+                `;
+            }).join('');
+
+            // Add Load More button
+            const existingBtn = document.getElementById('loadMoreAkBtn');
+            if (existingBtn) existingBtn.remove();
+
+            if (filtered.length > displayedCount) {
+                const btnContainer = document.createElement('div');
+                btnContainer.id = 'loadMoreAkBtn';
+                btnContainer.className = 'col-span-full py-6 text-center';
+                btnContainer.innerHTML = `
+                    <button onclick="displayedCount += 24; renderAnswerKeyCards();" class="px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs transition-colors shadow-sm cursor-pointer">
+                        Load More Answer Keys (${filtered.length - displayedCount} remaining) ↓
+                    </button>
+                `;
+                container.appendChild(btnContainer);
+            }
+        }
+
+        window.filterCards = function() {
+            displayedCount = 24;
+            if (allAnswerKeys.length > 0) {
+                renderAnswerKeyCards();
+            } else {
+                const query = (document.getElementById('searchInput')?.value || '').toLowerCase();
+                const cards = document.querySelectorAll('#cardsGridContainer > div');
+                cards.forEach(c => {
+                    const text = c.innerText.toLowerCase();
+                    c.style.display = (!query || text.includes(query)) ? '' : 'none';
+                });
+            }
+        };
+
+        window.addEventListener('load', () => {
+            initAnswerKeys();
+        });
     </script>
+
 
     <!-- RozgarOne Smart Ads & Category Placement Engine -->
     <script src="ads_config.js?v=3"></script>
