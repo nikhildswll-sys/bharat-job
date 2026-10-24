@@ -394,6 +394,7 @@
             </div>
             `;
         }).join('');
+        if (window.injectCategoryAds) window.injectCategoryAds();
     }
 
     function renderResults(items) {
@@ -432,6 +433,7 @@
             </div>
             `;
         }).join('');
+        if (window.injectCategoryAds) window.injectCategoryAds();
     }
 
     function renderTrending(items) {
