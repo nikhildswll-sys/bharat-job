@@ -175,6 +175,10 @@
                 <a href="results.html" onclick="if(window.filterByTab){filterByTab('results'); return false;}" class="text-neutral-600 dark:text-slate-300 hover:text-neutral-900 dark:hover:text-white px-2.5 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors whitespace-nowrap cursor-pointer">Results</a>
                 <a href="prep.html" class="text-indigo-600 dark:text-indigo-400 px-2.5 py-1.5 rounded-lg hover:bg-indigo-50 dark:hover:bg-indigo-950/40 transition-colors whitespace-nowrap font-bold">Prep Zone</a>
                 <a href="news.html" class="text-neutral-600 dark:text-slate-300 hover:text-neutral-900 dark:hover:text-white px-2.5 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors whitespace-nowrap">Newspaper</a>
+                <a href="live-tv.html" class="text-rose-600 dark:text-rose-400 px-2.5 py-1.5 rounded-lg hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors whitespace-nowrap font-extrabold flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-rose-600 animate-pulse"></span>
+                    Live TV
+                </a>
                 <a href="blog.html" class="text-neutral-600 dark:text-slate-300 hover:text-neutral-900 dark:hover:text-white px-2.5 py-1.5 rounded-lg hover:bg-neutral-100 dark:hover:bg-slate-800 transition-colors whitespace-nowrap">Blog</a>
                 <a href="tools.html" class="text-emerald-600 dark:text-emerald-400 px-2.5 py-1.5 rounded-lg hover:bg-emerald-50 dark:hover:bg-emerald-950/40 transition-colors whitespace-nowrap font-bold">🛠️ Candidate Tools</a>
                                 <!-- More Dropdown Menu -->
@@ -187,6 +191,10 @@
                     <div id="moreDropdownMenu" class="hidden absolute right-0 top-full mt-2 w-64 bg-white dark:bg-slate-900 rounded-2xl shadow-2xl border border-neutral-200 dark:border-slate-800 p-2 z-50">
                         <div class="py-1 border-b border-neutral-100 dark:border-slate-800 mb-1">
                             <span class="px-3 py-1 text-[10px] font-black uppercase tracking-wider text-slate-400 dark:text-slate-500 block">⚡ Live Services</span>
+                            <a href="live-tv.html" class="flex items-center gap-2 px-3 py-2 text-xs font-semibold rounded-xl text-neutral-800 dark:text-slate-100 hover:bg-rose-50 dark:hover:bg-rose-950/40 hover:text-rose-600 transition-colors">
+                                <span class="w-2 h-2 rounded-full bg-rose-600 animate-pulse"></span>
+                                <span>📺</span> 24x7 Live TV &amp; Radio
+                            </a>
                             <a href="weather.html" class="flex items-center gap-2 px-3 py-2 text-xs font-semibold rounded-xl text-neutral-800 dark:text-slate-100 hover:bg-neutral-100 dark:hover:bg-slate-800 hover:text-sky-600 transition-colors">
                                 <span>🌦️</span> Weather &amp; AQI Hub
                             </a>
@@ -1776,7 +1784,170 @@
             </div>
         </section>
 
-        
+
+        <!-- 🔴 24x7 LIVE TV, NEWS & STUDY RADIO SHOWCASE SECTION -->
+        <section class="max-w-[1400px] mx-auto px-3 sm:px-6 my-8">
+            <div class="bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 text-white border border-slate-800 rounded-3xl p-5 sm:p-8 shadow-2xl relative overflow-hidden">
+                <div class="absolute -right-20 -top-20 w-80 h-80 bg-rose-600/10 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="absolute -left-20 -bottom-20 w-80 h-80 bg-indigo-600/10 rounded-full blur-3xl pointer-events-none"></div>
+
+                <div class="relative z-10">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+                        <div>
+                            <div class="flex items-center gap-2 mb-1.5 flex-wrap">
+                                <span class="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-rose-600 text-white shadow-md">
+                                    <span class="w-2 h-2 rounded-full bg-white animate-ping"></span>
+                                    24x7 Live Streaming
+                                </span>
+                                <span class="text-xs bg-slate-800 text-slate-300 px-2.5 py-0.5 rounded-md font-bold border border-slate-700">Zero Buffering &bull; Free TV</span>
+                            </div>
+                            <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight flex items-center gap-2">
+                                <span>📺 Live TV Channels, News &amp; Study Radio</span>
+                            </h2>
+                            <p class="text-xs sm:text-sm text-slate-400 mt-1 max-w-2xl">
+                                Aaj Tak, NDTV India, Zee News 24x7 Live, nonstop Lofi Study Beats for deep revision, Bollywood Classics, and Live Sports commentary.
+                            </p>
+                        </div>
+
+                        <a href="live-tv.html" class="inline-flex items-center gap-1.5 bg-rose-600 hover:bg-rose-700 text-white font-black text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow-lg transition-transform hover:scale-105 active:scale-95 shrink-0">
+                            <span>Open Full Cinema TV Desk &rarr;</span>
+                        </a>
+                    </div>
+
+                    <!-- 6 Featured Live Channels Grid (Swipeable on Mobile) -->
+                    <div class="flex overflow-x-auto snap-x snap-mandatory gap-3 sm:gap-4 pb-2 sm:pb-0 no-scrollbar sm:grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
+                        
+                        <!-- 1. Aaj Tak Live -->
+                        <a href="live-tv.html?ch=aaj-tak" class="w-[72vw] max-w-[260px] sm:w-auto shrink-0 snap-start bg-slate-900/90 border border-slate-800 hover:border-rose-500/80 rounded-2xl overflow-hidden p-3 transition-all flex flex-col justify-between group shadow-md hover:shadow-xl hover:-translate-y-1">
+                            <div>
+                                <div class="relative aspect-video bg-black rounded-xl overflow-hidden mb-2.5">
+                                    <img src="https://img.youtube.com/vi/Nq2wYlWFucg/hqdefault.jpg" alt="Aaj Tak Live" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                                    <div class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded bg-rose-600 text-white text-[9px] font-black uppercase tracking-wider flex items-center gap-1 shadow">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-white animate-ping"></span>
+                                        LIVE
+                                    </div>
+                                    <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors flex items-center justify-center">
+                                        <div class="w-9 h-9 rounded-full bg-rose-600 text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+                                            <svg class="w-4 h-4 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                                <h3 class="text-xs font-black text-white group-hover:text-rose-400 transition-colors line-clamp-1">Aaj Tak LIVE TV</h3>
+                                <p class="text-[11px] text-slate-400 line-clamp-1 mt-0.5">National breaking news 24x7</p>
+                            </div>
+                            <span class="text-[10px] font-bold text-rose-400 mt-2 flex items-center gap-1">▶ Watch Live</span>
+                        </a>
+
+                        <!-- 2. NDTV India Live -->
+                        <a href="live-tv.html?ch=ndtv-india" class="w-[72vw] max-w-[260px] sm:w-auto shrink-0 snap-start bg-slate-900/90 border border-slate-800 hover:border-rose-500/80 rounded-2xl overflow-hidden p-3 transition-all flex flex-col justify-between group shadow-md hover:shadow-xl hover:-translate-y-1">
+                            <div>
+                                <div class="relative aspect-video bg-black rounded-xl overflow-hidden mb-2.5">
+                                    <img src="https://img.youtube.com/vi/MN8p-Vrn6G0/hqdefault.jpg" alt="NDTV India Live" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                                    <div class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded bg-rose-600 text-white text-[9px] font-black uppercase tracking-wider flex items-center gap-1 shadow">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-white animate-ping"></span>
+                                        LIVE
+                                    </div>
+                                    <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors flex items-center justify-center">
+                                        <div class="w-9 h-9 rounded-full bg-rose-600 text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+                                            <svg class="w-4 h-4 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                                <h3 class="text-xs font-black text-white group-hover:text-rose-400 transition-colors line-clamp-1">NDTV India LIVE</h3>
+                                <p class="text-[11px] text-slate-400 line-clamp-1 mt-0.5">Khabar wahi jo sach ho</p>
+                            </div>
+                            <span class="text-[10px] font-bold text-rose-400 mt-2 flex items-center gap-1">▶ Watch Live</span>
+                        </a>
+
+                        <!-- 3. Zee News Live -->
+                        <a href="live-tv.html?ch=zee-news" class="w-[72vw] max-w-[260px] sm:w-auto shrink-0 snap-start bg-slate-900/90 border border-slate-800 hover:border-rose-500/80 rounded-2xl overflow-hidden p-3 transition-all flex flex-col justify-between group shadow-md hover:shadow-xl hover:-translate-y-1">
+                            <div>
+                                <div class="relative aspect-video bg-black rounded-xl overflow-hidden mb-2.5">
+                                    <img src="https://img.youtube.com/vi/FkwtmaSJh3k/hqdefault.jpg" alt="Zee News Live" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                                    <div class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded bg-rose-600 text-white text-[9px] font-black uppercase tracking-wider flex items-center gap-1 shadow">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-white animate-ping"></span>
+                                        LIVE
+                                    </div>
+                                    <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors flex items-center justify-center">
+                                        <div class="w-9 h-9 rounded-full bg-rose-600 text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+                                            <svg class="w-4 h-4 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                                <h3 class="text-xs font-black text-white group-hover:text-rose-400 transition-colors line-clamp-1">Zee News LIVE</h3>
+                                <p class="text-[11px] text-slate-400 line-clamp-1 mt-0.5">Bharat Ka Bharosa 24x7</p>
+                            </div>
+                            <span class="text-[10px] font-bold text-rose-400 mt-2 flex items-center gap-1">▶ Watch Live</span>
+                        </a>
+
+                        <!-- 4. Lofi Girl Study Music -->
+                        <a href="live-tv.html?ch=lofi-girl" class="w-[72vw] max-w-[260px] sm:w-auto shrink-0 snap-start bg-slate-900/90 border border-slate-800 hover:border-purple-500/80 rounded-2xl overflow-hidden p-3 transition-all flex flex-col justify-between group shadow-md hover:shadow-xl hover:-translate-y-1">
+                            <div>
+                                <div class="relative aspect-video bg-black rounded-xl overflow-hidden mb-2.5">
+                                    <img src="https://img.youtube.com/vi/rFZHOHl-L8A/hqdefault.jpg" alt="Lofi Girl Study Music" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                                    <div class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded bg-purple-600 text-white text-[9px] font-black uppercase tracking-wider flex items-center gap-1 shadow">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-white animate-ping"></span>
+                                        STUDY
+                                    </div>
+                                    <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors flex items-center justify-center">
+                                        <div class="w-9 h-9 rounded-full bg-purple-600 text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+                                            <svg class="w-4 h-4 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                                <h3 class="text-xs font-black text-white group-hover:text-purple-400 transition-colors line-clamp-1">Lofi Girl Radio</h3>
+                                <p class="text-[11px] text-slate-400 line-clamp-1 mt-0.5">Beats to relax &amp; study 24x7</p>
+                            </div>
+                            <span class="text-[10px] font-bold text-purple-400 mt-2 flex items-center gap-1">▶ Listen Live</span>
+                        </a>
+
+                        <!-- 5. T-Series Bollywood Radio -->
+                        <a href="live-tv.html?ch=tseries-hits" class="w-[72vw] max-w-[260px] sm:w-auto shrink-0 snap-start bg-slate-900/90 border border-slate-800 hover:border-amber-500/80 rounded-2xl overflow-hidden p-3 transition-all flex flex-col justify-between group shadow-md hover:shadow-xl hover:-translate-y-1">
+                            <div>
+                                <div class="relative aspect-video bg-black rounded-xl overflow-hidden mb-2.5">
+                                    <img src="https://img.youtube.com/vi/aIXV_HoK608/hqdefault.jpg" alt="T-Series Bollywood" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                                    <div class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded bg-amber-500 text-slate-950 text-[9px] font-black uppercase tracking-wider flex items-center gap-1 shadow">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-black animate-ping"></span>
+                                        MUSIC
+                                    </div>
+                                    <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors flex items-center justify-center">
+                                        <div class="w-9 h-9 rounded-full bg-amber-500 text-slate-950 flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+                                            <svg class="w-4 h-4 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                                <h3 class="text-xs font-black text-white group-hover:text-amber-400 transition-colors line-clamp-1">T-Series Station</h3>
+                                <p class="text-[11px] text-slate-400 line-clamp-1 mt-0.5">Bollywood hits 24x7 live</p>
+                            </div>
+                            <span class="text-[10px] font-bold text-amber-400 mt-2 flex items-center gap-1">▶ Listen Live</span>
+                        </a>
+
+                        <!-- 6. Sports Tak Live Cricket -->
+                        <a href="live-tv.html?ch=sports-tak" class="w-[72vw] max-w-[260px] sm:w-auto shrink-0 snap-start bg-slate-900/90 border border-slate-800 hover:border-emerald-500/80 rounded-2xl overflow-hidden p-3 transition-all flex flex-col justify-between group shadow-md hover:shadow-xl hover:-translate-y-1">
+                            <div>
+                                <div class="relative aspect-video bg-black rounded-xl overflow-hidden mb-2.5">
+                                    <img src="https://img.youtube.com/vi/mDQBudRtpUs/hqdefault.jpg" alt="Sports Tak Live" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                                    <div class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded bg-emerald-600 text-white text-[9px] font-black uppercase tracking-wider flex items-center gap-1 shadow">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-white animate-ping"></span>
+                                        SPORTS
+                                    </div>
+                                    <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors flex items-center justify-center">
+                                        <div class="w-9 h-9 rounded-full bg-emerald-600 text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+                                            <svg class="w-4 h-4 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                                <h3 class="text-xs font-black text-white group-hover:text-emerald-400 transition-colors line-clamp-1">Sports Tak LIVE</h3>
+                                <p class="text-[11px] text-slate-400 line-clamp-1 mt-0.5">Live cricket &amp; match desk</p>
+                            </div>
+                            <span class="text-[10px] font-bold text-emerald-400 mt-2 flex items-center gap-1">▶ Watch Live</span>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- CANDIDATE PREPARATION & FREE UTILITIES HUB -->
         <section class="mt-6 sm:mt-10 mb-4 sm:mb-6">
             <div class="flex items-center justify-between mb-3.5 px-1">
