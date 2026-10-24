@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280">
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <filter id="pShadow" x="-5%" y="-5%" width="115%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="8" y="8" width="264" height="264" rx="16" fill="url(#pBg)" stroke="#e5e7eb" stroke-width="1.5" filter="url(#pShadow)"/>
+
+  <!-- Badge -->
+  <g transform="translate(24, 22)">
+    <rect x="0" y="0" width="140" height="22" rx="11" fill="#f1f5f9"/>
+    <text x="70" y="15" font-family="Arial, sans-serif" font-size="8.5" font-weight="800" fill="#334155" text-anchor="middle" letter-spacing="0.5">
+      ★ SMART STUDY WATCH
+    </text>
+  </g>
+
+  <!-- Central Visual / Icon -->
+  <g transform="translate(140, 115) scale(1.1)">
+    
+  <rect x="-35" y="-35" width="70" height="70" rx="18" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+  <rect x="-24" y="-24" width="48" height="48" rx="8" fill="#0f172a"/>
+  <!-- Display time -->
+  <text x="0" y="-3" font-family="Arial, sans-serif" font-size="12" font-weight="900" fill="#38bdf8" text-anchor="middle">10:45</text>
+  <text x="0" y="11" font-family="Arial, sans-serif" font-size="7" font-weight="700" fill="#94a3b8" text-anchor="middle">EXAM TIMER</text>
+  <!-- Straps -->
+  <path d="M -18 -35 L -14 -60 L 14 -60 L 18 -35 Z" fill="#334155"/>
+  <path d="M -18 35 L -14 60 L 14 60 L 18 35 Z" fill="#334155"/>
+
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="140" y="210" font-family="Arial, sans-serif" font-size="14" font-weight="900" fill="#0f172a" text-anchor="middle">
+    Noise ColorFit Pulse
+  </text>
+  <text x="140" y="230" font-family="Arial, sans-serif" font-size="12" font-weight="800" fill="#2563eb" text-anchor="middle">
+    1.4" HD Smartwatch &amp; Timer
+  </text>
+  <text x="140" y="250" font-family="Arial, sans-serif" font-size="9.5" font-weight="600" fill="#64748b" text-anchor="middle">
+    Heart Rate, SpO2 &amp; Exam Countdown
+  </text>
+</svg>

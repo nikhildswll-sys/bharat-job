@@ -47,8 +47,8 @@
                     badge: "CET SOLVED PAPERS",
                     discount: "40% OFF",
                     asin: "9371860332",
-                    coverImg: "/assets/books/kiran_ssc_math.jpg",
-                    gradient: ["#b91c1c", "#7f1d1d"]
+                    coverImg: "/assets/books/hssc_cet_solved.svg",
+                    gradient: ["#065f46", "#022c22"]
                 },
                 {
                     title: "Lucent's Samanya Gyan (General Knowledge) for Haryana Exams",
@@ -104,14 +104,14 @@
                     gradient: ["#0284c7", "#0c4a6e"]
                 },
                 {
-                    title: "Rakesh Yadav Quick Math & Formula Class Notes (Arithmetic + Advance)",
-                    shortTitle: "RAKESH YADAV ADVANCE MATH",
-                    publisher: "Rakesh Yadav Publication",
-                    rating: "4.8 ★ (22,000+ reviews)",
-                    badge: "SHORTCUT TRICKS",
+                    title: "Pinnacle SSC Reasoning 7200+ Chapterwise Solved MCQs (TCS Pattern)",
+                    shortTitle: "PINNACLE SSC REASONING",
+                    publisher: "Pinnacle Publications",
+                    rating: "4.8 ★ (19,000+ reviews)",
+                    badge: "REASONING MASTERY",
                     discount: "35% OFF",
-                    asin: "9389795885",
-                    coverImg: "/assets/books/rakesh_yadav_math.jpg",
+                    asin: "8195645755",
+                    coverImg: "/assets/books/pinnacle_reasoning.svg",
                     gradient: ["#6b21a8", "#3b0764"]
                 },
                 {
@@ -146,37 +146,37 @@
                     gradient: ["#ea580c", "#9a3412"]
                 },
                 {
-                    title: "Speedy Railway Samanya Vigyan (General Science 2026 Edition)",
-                    shortTitle: "SPEEDY RAILWAY SCIENCE SPECIAL",
-                    publisher: "Speedy Publication",
+                    title: "The Platform Rukmini Railway Samanya Vigyan (General Science 2026)",
+                    shortTitle: "THE PLATFORM RUKMINI SCIENCE",
+                    publisher: "Rukmini Prakashan",
                     rating: "4.8 ★ (16,000+ reviews)",
                     badge: "SCIENCE SPECIAL",
                     discount: "40% OFF",
-                    asin: "B0GYF6J7QF",
-                    coverImg: "/assets/books/speedy_railway.jpg",
+                    asin: "9384761176",
+                    coverImg: "/assets/books/rukmini_platform_science.svg",
                     gradient: ["#0f766e", "#134e4a"]
                 },
                 {
-                    title: "Kiran RRB NTPC & Group D Mathematics Chapterwise Solved Papers",
-                    shortTitle: "KIRAN RAILWAY MATH SOLVED",
-                    publisher: "Kiran Institute Experts",
-                    rating: "4.9 ★ (31,000+ reviews)",
-                    badge: "CBT SOLVED MCQS",
+                    title: "Rakesh Yadav Railway Mathematics Quick Calculation Class Notes",
+                    shortTitle: "RAKESH YADAV RAILWAY MATH",
+                    publisher: "Rakesh Yadav Readers Pub",
+                    rating: "4.8 ★ (22,000+ reviews)",
+                    badge: "SHORTCUT TRICKS",
                     discount: "38% OFF",
-                    asin: "9371860332",
-                    coverImg: "/assets/books/kiran_ssc_math.jpg",
-                    gradient: ["#b91c1c", "#7f1d1d"]
+                    asin: "9389795885",
+                    coverImg: "/assets/books/rakesh_yadav_math.jpg",
+                    gradient: ["#831843", "#500724"]
                 },
                 {
-                    title: "Lucent's Railway General Knowledge (Comprehensive Theory & Facts)",
-                    shortTitle: "LUCENT RAILWAY GK SPECIAL",
+                    title: "Lucent's Samanya Vigyan (General Science Physics, Chemistry, Bio)",
+                    shortTitle: "LUCENT'S SAMANYA VIGYAN",
                     publisher: "Dr. Binay Karna • Lucent",
-                    rating: "4.9 ★ (52,000+ reviews)",
-                    badge: "TOP CHOICE",
+                    rating: "4.9 ★ (45,000+ reviews)",
+                    badge: "SCIENCE BIBLE",
                     discount: "30% OFF",
-                    asin: "B0FYXSZQ9F",
-                    coverImg: "/assets/books/lucent_gk.jpg",
-                    gradient: ["#1e3a8a", "#172554"]
+                    asin: "9384761176",
+                    coverImg: "/assets/books/lucent_science.svg",
+                    gradient: ["#0e7490", "#155e75"]
                 }
             ]
         },
@@ -200,28 +200,17 @@
                 },
                 {
                     title: "Arihant Teacher Selection & CTET Success Master Guide (Paper 1 & 2)",
-                    shortTitle: "ARIHANT TEACHER SUCCESS MASTER",
+                    shortTitle: "ARIHANT CTET SUCCESS MASTER",
                     publisher: "Arihant Publications",
                     rating: "4.8 ★ (18,500+ reviews)",
                     badge: "TGT / PGT GUIDE",
                     discount: "35% OFF",
-                    asin: "9362257629",
-                    coverImg: "/assets/books/arihant_haryana.jpg",
-                    gradient: ["#047857", "#064e3b"]
+                    asin: "9359981885",
+                    coverImg: "/assets/books/arihant_ctet.svg",
+                    gradient: ["#c2410c", "#7c2d12"]
                 },
                 {
-                    title: "Kiran BPSC Teacher, UP TGT & CTET Solved Question Papers",
-                    shortTitle: "KIRAN TEACHING SOLVED PAPERS",
-                    publisher: "Kiran Publication",
-                    rating: "4.7 ★ (11,400+ reviews)",
-                    badge: "PRACTICE WORKBOOK",
-                    discount: "38% OFF",
-                    asin: "9371860332",
-                    coverImg: "/assets/books/kiran_ssc_math.jpg",
-                    gradient: ["#b91c1c", "#7f1d1d"]
-                },
-                {
-                    title: "Neetu Singh English & Hindi Language Pedagogy for Teaching Competitions",
+                    title: "Neetu Singh English Language Pedagogy & Grammar for Teaching Exams",
                     shortTitle: "ENGLISH FOR TEACHERS (NEETU SINGH)",
                     publisher: "KD Campus Publication",
                     rating: "4.9 ★ (38,000+ reviews)",
@@ -230,6 +219,17 @@
                     asin: "9386386992",
                     coverImg: "/assets/books/neetu_singh_english.jpg",
                     gradient: ["#0284c7", "#0c4a6e"]
+                },
+                {
+                    title: "Lucent's Samanya Gyan (General Knowledge for Teacher Selection & TET)",
+                    shortTitle: "LUCENT'S SAMANYA GYAN",
+                    publisher: "Dr. Binay Karna • Lucent",
+                    rating: "4.9 ★ (52,000+ reviews)",
+                    badge: "GK MUST HAVE",
+                    discount: "30% OFF",
+                    asin: "B0FYXSZQ9F",
+                    coverImg: "/assets/books/lucent_gk.jpg",
+                    gradient: ["#1e3a8a", "#172554"]
                 }
             ]
         },
@@ -259,19 +259,19 @@
                     badge: "50 ABHYAS SETS",
                     discount: "35% OFF",
                     asin: "B0DD7TWP32",
-                    coverImg: "/assets/books/ram_singh_army.jpg",
+                    coverImg: "/assets/books/ram_singh_army.svg",
                     gradient: ["#4d7c0f", "#14532d"]
                 },
                 {
-                    title: "Kiran Paramilitary, BSF & Defense Constable Chapterwise Solved Papers",
-                    shortTitle: "KIRAN DEFENSE SOLVED PAPERS",
-                    publisher: "Kiran Publication",
-                    rating: "4.7 ★ (11,400+ reviews)",
-                    badge: "SOLVED PAPERS",
-                    discount: "40% OFF",
-                    asin: "9371860332",
-                    coverImg: "/assets/books/kiran_ssc_math.jpg",
-                    gradient: ["#b91c1c", "#7f1d1d"]
+                    title: "Lucent's Samanya Gyan (General Knowledge) for Defense & Armed Forces",
+                    shortTitle: "LUCENT DEFENSE GK",
+                    publisher: "Dr. Binay Karna • Lucent",
+                    rating: "4.9 ★ (52,000+ reviews)",
+                    badge: "TOP DEFENSE GK",
+                    discount: "30% OFF",
+                    asin: "B0FYXSZQ9F",
+                    coverImg: "/assets/books/lucent_gk.jpg",
+                    gradient: ["#1e3a8a", "#172554"]
                 },
                 {
                     title: "Rakesh Yadav Quick Math & Fast Calculation Class Notes for Defense",
@@ -294,15 +294,15 @@
             accentColor: "red",
             books: [
                 {
-                    title: "Aditya Publication Vastunishth Samanya Hindi (Police Constable & SI Special)",
-                    shortTitle: "ADITYA SAMANYA HINDI",
-                    publisher: "Aditya Publication",
+                    title: "Ghatna Chakra Samanya Hindi (Police Constable & SI All Exams Solved)",
+                    shortTitle: "GHATNA CHAKRA SAMANYA HINDI",
+                    publisher: "Samarth Ghatna Chakra",
                     rating: "4.9 ★ (29,000+ reviews)",
                     badge: "POLICE HINDI #1",
                     discount: "35% OFF",
-                    asin: "9362257629",
-                    coverImg: "/assets/books/arihant_haryana.jpg",
-                    gradient: ["#047857", "#064e3b"]
+                    asin: "9384761176",
+                    coverImg: "/assets/books/ghatna_chakra_hindi.svg",
+                    gradient: ["#1e40af", "#1e1b4b"]
                 },
                 {
                     title: "Rakesh Yadav Police Constable Math & Reasoning Formula Book",
@@ -316,15 +316,15 @@
                     gradient: ["#831843", "#500724"]
                 },
                 {
-                    title: "Kiran Police Constable & SI All Shifts Chapterwise Solved Papers",
-                    shortTitle: "KIRAN POLICE SOLVED PAPERS",
-                    publisher: "Kiran Publication",
-                    rating: "4.7 ★ (11,400+ reviews)",
-                    badge: "ALL SHIFTS SOLVED",
-                    discount: "40% OFF",
-                    asin: "9371860332",
-                    coverImg: "/assets/books/kiran_ssc_math.jpg",
-                    gradient: ["#b91c1c", "#7f1d1d"]
+                    title: "R.S. Aggarwal Verbal & Non-Verbal Reasoning for Police Constable & SI",
+                    shortTitle: "RS AGGARWAL REASONING",
+                    publisher: "S. Chand & Company",
+                    rating: "4.8 ★ (35,000+ reviews)",
+                    badge: "REASONING STANDARD",
+                    discount: "35% OFF",
+                    asin: "B0CVGWMLQL",
+                    coverImg: "/assets/books/rs_aggarwal_reasoning.svg",
+                    gradient: ["#4c1d95", "#2e1065"]
                 },
                 {
                     title: "Lucent's Samanya Gyan (General Knowledge) for Police Recruitment 2026",
@@ -347,15 +347,26 @@
             accentColor: "indigo",
             books: [
                 {
-                    title: "Kiran & Adda247 Reasoning & Quantitative Aptitude for Banking & LIC",
-                    shortTitle: "BANKING QUANT & REASONING",
-                    publisher: "Banking Exam Expert Team",
+                    title: "Adda247 Ace Banking Combo (Reasoning, Quantitative Aptitude & English)",
+                    shortTitle: "ADDA247 ACE BANKING COMBO",
+                    publisher: "Adda247 Publication Team",
                     rating: "4.9 ★ (31,000+ reviews)",
                     badge: "BANK ASPIRANT #1",
                     discount: "38% OFF",
-                    asin: "9371860332",
-                    coverImg: "/assets/books/kiran_ssc_math.jpg",
-                    gradient: ["#b91c1c", "#7f1d1d"]
+                    asin: "9352534026",
+                    coverImg: "/assets/books/adda247_banking.svg",
+                    gradient: ["#b91c1c", "#1e293b"]
+                },
+                {
+                    title: "R.S. Aggarwal Quantitative Aptitude for Banking & Insurance",
+                    shortTitle: "RS AGGARWAL QUANTITATIVE APTITUDE",
+                    publisher: "S. Chand & Company",
+                    rating: "4.9 ★ (48,000+ reviews)",
+                    badge: "QUANTITATIVE BIBLE",
+                    discount: "35% OFF",
+                    asin: "9352534026",
+                    coverImg: "/assets/books/rs_aggarwal_quant.svg",
+                    gradient: ["#1e3a8a", "#172554"]
                 },
                 {
                     title: "Neetu Singh English for Banking Competitions (Grammar & Comprehension)",
@@ -369,26 +380,15 @@
                     gradient: ["#0284c7", "#0c4a6e"]
                 },
                 {
-                    title: "Rakesh Yadav Fast Arithmetic & Data Interpretation Class Notes",
-                    shortTitle: "RAKESH YADAV ARITHMETIC",
-                    publisher: "Rakesh Yadav Readers Pub",
-                    rating: "4.8 ★ (22,000+ reviews)",
-                    badge: "SPEED CALCULATION",
+                    title: "R.S. Aggarwal Verbal & Non-Verbal Reasoning for Bank PO & Clerk",
+                    shortTitle: "RS AGGARWAL BANK REASONING",
+                    publisher: "S. Chand & Company",
+                    rating: "4.8 ★ (35,000+ reviews)",
+                    badge: "REASONING STANDARD",
                     discount: "35% OFF",
-                    asin: "9389795885",
-                    coverImg: "/assets/books/rakesh_yadav_math.jpg",
-                    gradient: ["#831843", "#500724"]
-                },
-                {
-                    title: "Lucent's Banking & Financial Awareness 2026 (Economy & Current Affairs)",
-                    shortTitle: "BANKING & GENERAL AWARENESS",
-                    publisher: "Dr. Binay Karna • Lucent",
-                    rating: "4.9 ★ (52,000+ reviews)",
-                    badge: "FINANCIAL GK",
-                    discount: "30% OFF",
-                    asin: "B0FYXSZQ9F",
-                    coverImg: "/assets/books/lucent_gk.jpg",
-                    gradient: ["#1e3a8a", "#172554"]
+                    asin: "B0CVGWMLQL",
+                    coverImg: "/assets/books/rs_aggarwal_reasoning.svg",
+                    gradient: ["#4c1d95", "#2e1065"]
                 }
             ]
         },
@@ -406,7 +406,7 @@
                     rating: "4.9 ★ (42,000+ reviews)",
                     badge: "CIVIL SERVICES BIBLE",
                     discount: "30% OFF",
-                    asin: "9364447670",
+                    asin: "9355325347",
                     coverImg: "/assets/books/laxmikanth_polity.jpg",
                     gradient: ["#991b1b", "#450a0a"]
                 },
@@ -417,31 +417,31 @@
                     rating: "4.9 ★ (34,000+ reviews)",
                     badge: "HISTORY BIBLE",
                     discount: "30% OFF",
-                    asin: "9364447670",
-                    coverImg: "/assets/books/laxmikanth_polity.jpg",
-                    gradient: ["#7c2d12", "#431407"]
+                    asin: "8179309479",
+                    coverImg: "/assets/books/spectrum_history.svg",
+                    gradient: ["#1e3a8a", "#1e293b"]
                 },
                 {
-                    title: "Lucent's General Studies & Prelims Factbook 2026 Edition",
-                    shortTitle: "LUCENT PRELIMS FACTBOOK",
-                    publisher: "Dr. Binay Karna • Lucent",
-                    rating: "4.9 ★ (52,000+ reviews)",
-                    badge: "PRELIMS FACTBOOK",
+                    title: "Indian Art and Culture for Civil Services (5th Edition) - Nitin Singhania",
+                    shortTitle: "NITIN SINGHANIA ART & CULTURE",
+                    publisher: "McGraw Hill Education",
+                    rating: "4.9 ★ (28,000+ reviews)",
+                    badge: "ART & CULTURE #1",
+                    discount: "32% OFF",
+                    asin: "9355325924",
+                    coverImg: "/assets/books/nitin_singhania.svg",
+                    gradient: ["#78350f", "#451a03"]
+                },
+                {
+                    title: "Indian Economy for Civil Services (18th Edition) by Ramesh Singh",
+                    shortTitle: "RAMESH SINGH INDIAN ECONOMY",
+                    publisher: "McGraw Hill Education",
+                    rating: "4.8 ★ (25,000+ reviews)",
+                    badge: "ECONOMY STANDARD",
                     discount: "30% OFF",
-                    asin: "B0FYXSZQ9F",
-                    coverImg: "/assets/books/lucent_gk.jpg",
-                    gradient: ["#1e3a8a", "#172554"]
-                },
-                {
-                    title: "Kiran Chapterwise 25 Years Solved Question Papers for Civil Services",
-                    shortTitle: "KIRAN UPSC SOLVED PAPERS",
-                    publisher: "Kiran Institute Experts",
-                    rating: "4.7 ★ (11,400+ reviews)",
-                    badge: "PREVIOUS YEARS",
-                    discount: "38% OFF",
-                    asin: "9371860332",
-                    coverImg: "/assets/books/kiran_ssc_math.jpg",
-                    gradient: ["#6b21a8", "#3b0764"]
+                    asin: "9364446577",
+                    coverImg: "/assets/books/ramesh_singh_economy.svg",
+                    gradient: ["#065f46", "#022c22"]
                 }
             ]
         },
@@ -575,7 +575,7 @@
             originalPrice: "₹2,999",
             discount: "62% OFF",
             features: "45H Playtime • Instacharge",
-            asin: "B0GWDB5JTG",
+            asin: "B09Y5MP7C4",
             image: "/assets/store/noise_buds_vs104.jpg"
         },
         {
@@ -587,19 +587,19 @@
             originalPrice: "₹3,999",
             discount: "70% OFF",
             features: "60H Battery • BoomX Bass",
-            asin: "B0GKXZZ5N8",
+            asin: "B0BQN3NW8C",
             image: "/assets/store/boult_audio_z40.jpg"
         },
         {
-            title: "boAt Airdopes 131 Wireless (60H Total Playback, 13mm Drivers, ASAP Charge)",
-            shortTitle: "boAt Airdopes 131",
-            badge: "BEST VALUE",
-            rating: "4.7 ★",
-            price: "₹899",
-            originalPrice: "₹2,990",
-            discount: "69% OFF",
-            features: "60H Playback • Type-C ASAP",
-            asin: "B086PKMZ21",
+            title: "OnePlus Nord Buds 2r Wireless Earbuds (38H Playtime, 12.4mm Drivers)",
+            shortTitle: "OnePlus Nord Buds 2r",
+            badge: "ONEPLUS AUDIO",
+            rating: "4.8 ★",
+            price: "₹1,999",
+            originalPrice: "₹2,299",
+            discount: "13% OFF",
+            features: "38H Battery • 12.4mm Bass",
+            asin: "B0C8JB3G5W",
             image: "/assets/store/oneplus_nord_buds.jpg"
         }
     ];
@@ -618,40 +618,40 @@
             image: "/assets/store/classmate_notebooks.jpg"
         },
         {
-            title: "Classmate Long Exercise Notebooks (Pack of 6, Ruled 240 Pages)",
-            shortTitle: "Classmate Notebooks (6-Pack)",
-            badge: "ROUGH REGISTERS",
-            rating: "4.8 ★",
-            price: "₹360",
-            originalPrice: "₹450",
-            discount: "20% OFF",
-            features: "Pack of 6 • Ozone Treated",
-            asin: "B00LZLPDGE",
-            image: "/assets/store/classmate_notebooks.jpg"
-        },
-        {
-            title: "Hauser XO 0.6mm Extra Dark Ball Pens (Pack of 50 Smooth Flow Pens)",
-            shortTitle: "Hauser XO 50 Pens Bucket",
+            title: "Hauser XO 0.6mm Extra Dark Ball Pens (Pack of 25 Smooth Flow Pens)",
+            shortTitle: "Hauser XO Ball Pens (25-Pack)",
             badge: "EXAM PENS",
             rating: "4.7 ★",
-            price: "₹299",
-            originalPrice: "₹500",
-            discount: "40% OFF",
-            features: "Bucket of 50 • Dark Ink",
-            asin: "9389986443",
+            price: "₹249",
+            originalPrice: "₹350",
+            discount: "29% OFF",
+            features: "Pack of 25 • Ultra Dark Ink",
+            asin: "B0CGX2H9X5",
             image: "/assets/store/hauser_xo_pens.jpg"
         },
         {
             title: "Portronics Ruffpad 8.5 Inch LCD Writing Slate (Paperless Maths & Reasoning)",
-            shortTitle: "Portronics 8.5-Inch LCD Slate",
+            shortTitle: "Portronics 8.5E LCD Slate",
             badge: "ROUGH SLATE",
             rating: "4.8 ★",
             price: "₹299",
             originalPrice: "₹899",
             discount: "67% OFF",
             features: "One-Touch Erase • Eye Care",
-            asin: "9389986451",
+            asin: "B09GF6JBZN",
             image: "/assets/store/portronics_ruffpad.jpg"
+        },
+        {
+            title: "Wipro 6W LED Adjustable Study Table Lamp (3 Color Modes, Touch Dimming)",
+            shortTitle: "Wipro 6W Study Table Lamp",
+            badge: "DESK LIGHT",
+            rating: "4.7 ★",
+            price: "₹899",
+            originalPrice: "₹1,800",
+            discount: "50% OFF",
+            features: "3 Light Modes • Eye Care",
+            asin: "B07TQTSQZ9",
+            image: "/assets/store/study_table_lamp.jpg"
         }
     ];
 

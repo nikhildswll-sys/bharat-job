@@ -120,8 +120,8 @@
                 <!-- Quick Stats Box (Clean Light Cards) -->
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 shrink-0">
                     <div class="p-3 rounded-2xl bg-neutral-50 border border-neutral-200/80 text-center">
-                        <span class="block text-xl font-black text-neutral-900">100</span>
-                        <span class="text-[10px] font-bold text-neutral-500">Curated Products</span>
+                        <span class="block text-xl font-black text-neutral-900">100% Real</span>
+                        <span class="text-[10px] font-bold text-neutral-500">Verified Catalog</span>
                     </div>
                     <div class="p-3 rounded-2xl bg-neutral-50 border border-neutral-200/80 text-center">
                         <span class="block text-xl font-black text-emerald-700">100%</span>
@@ -147,19 +147,19 @@
             <!-- Category Tabs -->
             <div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5">
                 <button onclick="filterCategory('all')" id="btn-all" class="filter-btn active px-3.5 py-1.5 rounded-xl text-xs font-black bg-neutral-900 text-white transition-all shrink-0 shadow-2xs">
-                    🌟 All (<span id="count-all">100</span>)
+                    🌟 All (<span id="count-all">0</span>)
                 </button>
                 <button onclick="filterCategory('earbuds')" id="btn-earbuds" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold border border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-50 transition-all shrink-0">
-                    🎧 Study Earbuds (4)
+                    🎧 Study Earbuds (<span id="count-earbuds">0</span>)
                 </button>
                 <button onclick="filterCategory('books')" id="btn-books" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold border border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-50 transition-all shrink-0">
-                    📚 90+ Exam Books
+                    📚 Exam Books (<span id="count-books">0</span>)
                 </button>
                 <button onclick="filterCategory('stationery')" id="btn-stationery" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold border border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-50 transition-all shrink-0">
-                    ✏️ Stationery &amp; Registers (4)
+                    ✏️ Stationery &amp; Gear (<span id="count-stationery">0</span>)
                 </button>
                 <button onclick="filterCategory('smartwatch')" id="btn-smartwatch" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold border border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-50 transition-all shrink-0">
-                    ⏱️ Timers &amp; Watches (2)
+                    ⏱️ Timers &amp; Watches (<span id="count-smartwatch">0</span>)
                 </button>
             </div>
 
@@ -392,7 +392,19 @@
         }
 
         document.addEventListener('DOMContentLoaded', () => {
-            document.getElementById('count-all').innerText = MARKETPLACE_PRODUCTS.length;
+            const prods = (typeof MARKETPLACE_PRODUCTS !== 'undefined') ? MARKETPLACE_PRODUCTS : [];
+            const cAll = prods.length;
+            const cBuds = prods.filter(p => p.category === 'earbuds').length;
+            const cBooks = prods.filter(p => p.category === 'books').length;
+            const cStat = prods.filter(p => p.category === 'stationery').length;
+            const cWatch = prods.filter(p => p.category === 'smartwatch').length;
+
+            if (document.getElementById('count-all')) document.getElementById('count-all').innerText = cAll;
+            if (document.getElementById('count-earbuds')) document.getElementById('count-earbuds').innerText = cBuds;
+            if (document.getElementById('count-books')) document.getElementById('count-books').innerText = cBooks;
+            if (document.getElementById('count-stationery')) document.getElementById('count-stationery').innerText = cStat;
+            if (document.getElementById('count-smartwatch')) document.getElementById('count-smartwatch').innerText = cWatch;
+            
             renderProducts();
         });
     </script>
