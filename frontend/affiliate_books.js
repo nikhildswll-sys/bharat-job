@@ -2,7 +2,7 @@
  * RozgarOne Official Amazon Associates Affiliate Recommendation Engine
  * Tag: rozgarone21-21
  * Fully Customized by Exam Category (HSSC, SSC, Railway, UPSC, Police, Teaching, Defense, Banking)
- * Bulletproof Zero-Broken-Image CSS 3D Book Graphics + Live Verified Direct Amazon Product URLs
+ * Real High-Resolution Book Cover Photos + Zero-Broken Fallback + Live Verified Direct Amazon Product URLs
  */
 
 (function() {
@@ -15,7 +15,7 @@
         return `https://www.amazon.in/dp/${asin}/?tag=${AMAZON_TAG}`;
     }
 
-    // High-converting exam books mapped to live 200-OK Amazon India ASINs
+    // High-converting exam books mapped to live 200-OK Amazon India ASINs and local high-res cover photos
     const EXAM_BOOKS_DB = {
         hssc: {
             categoryName: "Haryana HSSC & HPSC Examinations (CET, Group C, Group D, Police)",
@@ -29,6 +29,7 @@
                     badge: "HSSC #1 BESTSELLER",
                     discount: "35% OFF",
                     asin: "9362257629",
+                    coverImg: "/assets/books/arihant_haryana.jpg",
                     gradient: ["#047857", "#064e3b"] // Emerald Green
                 },
                 {
@@ -39,6 +40,7 @@
                     badge: "#1 ALL-EXAM BIBLE",
                     discount: "30% OFF",
                     asin: "B0FYXSZQ9F",
+                    coverImg: "/assets/books/lucent_gk.jpg",
                     gradient: ["#1e3a8a", "#172554"] // Navy Blue
                 },
                 {
@@ -49,6 +51,7 @@
                     badge: "TOP MATH TRICKS",
                     discount: "38% OFF",
                     asin: "9389795885",
+                    coverImg: "/assets/books/rakesh_yadav_math.jpg",
                     gradient: ["#831843", "#500724"] // Deep Maroon
                 },
                 {
@@ -59,6 +62,7 @@
                     badge: "PREVIOUS YEARS",
                     discount: "40% OFF",
                     asin: "9371860332",
+                    coverImg: "/assets/books/kiran_ssc_math.jpg",
                     gradient: ["#b91c1c", "#7f1d1d"] // Crimson Red
                 }
             ]
@@ -76,6 +80,7 @@
                     badge: "#1 SSC BESTSELLER",
                     discount: "38% OFF",
                     asin: "9371860332",
+                    coverImg: "/assets/books/kiran_ssc_math.jpg",
                     gradient: ["#b91c1c", "#7f1d1d"] // Crimson Red
                 },
                 {
@@ -86,6 +91,7 @@
                     badge: "ENGLISH BIBLE",
                     discount: "35% OFF",
                     asin: "9386386992",
+                    coverImg: "/assets/books/neetu_singh_english.jpg",
                     gradient: ["#0284c7", "#0c4a6e"] // Royal Blue
                 },
                 {
@@ -96,6 +102,7 @@
                     badge: "GK MUST HAVE",
                     discount: "30% OFF",
                     asin: "B0FYXSZQ9F",
+                    coverImg: "/assets/books/lucent_gk.jpg",
                     gradient: ["#1e3a8a", "#172554"] // Navy Blue
                 },
                 {
@@ -106,6 +113,7 @@
                     badge: "SHORTCUT TRICKS",
                     discount: "35% OFF",
                     asin: "9389795885",
+                    coverImg: "/assets/books/rakesh_yadav_math.jpg",
                     gradient: ["#6b21a8", "#3b0764"] // Purple
                 }
             ]
@@ -123,6 +131,7 @@
                     badge: "RAILWAY #1 BESTSELLER",
                     discount: "40% OFF",
                     asin: "B0GYF6J7QF",
+                    coverImg: "/assets/books/speedy_railway.jpg",
                     gradient: ["#ea580c", "#9a3412"] // Orange
                 },
                 {
@@ -133,6 +142,7 @@
                     badge: "11,500+ SOLVED MCQS",
                     discount: "38% OFF",
                     asin: "9371860332",
+                    coverImg: "/assets/books/kiran_ssc_math.jpg",
                     gradient: ["#b91c1c", "#7f1d1d"] // Crimson Red
                 },
                 {
@@ -143,6 +153,7 @@
                     badge: "ALL EXAM TOP CHOICE",
                     discount: "30% OFF",
                     asin: "B0FYXSZQ9F",
+                    coverImg: "/assets/books/lucent_gk.jpg",
                     gradient: ["#1e3a8a", "#172554"] // Navy Blue
                 },
                 {
@@ -153,6 +164,7 @@
                     badge: "CBT EXAM SPECIAL",
                     discount: "35% OFF",
                     asin: "9389795885",
+                    coverImg: "/assets/books/rakesh_yadav_math.jpg",
                     gradient: ["#0f766e", "#134e4a"] // Teal
                 }
             ]
@@ -170,6 +182,7 @@
                     badge: "CIVIL SERVICES BIBLE",
                     discount: "30% OFF",
                     asin: "9364447670",
+                    coverImg: "/assets/books/laxmikanth_polity.jpg",
                     gradient: ["#991b1b", "#450a0a"] // Deep Red
                 },
                 {
@@ -180,6 +193,7 @@
                     badge: "PRELIMS FACTBOOK",
                     discount: "30% OFF",
                     asin: "B0FYXSZQ9F",
+                    coverImg: "/assets/books/lucent_gk.jpg",
                     gradient: ["#1e3a8a", "#172554"] // Navy Blue
                 },
                 {
@@ -190,6 +204,7 @@
                     badge: "STATE PSC SPECIAL",
                     discount: "35% OFF",
                     asin: "9362257629",
+                    coverImg: "/assets/books/arihant_haryana.jpg",
                     gradient: ["#047857", "#064e3b"] // Emerald Green
                 },
                 {
@@ -200,6 +215,7 @@
                     badge: "PREVIOUS YEARS",
                     discount: "38% OFF",
                     asin: "9371860332",
+                    coverImg: "/assets/books/kiran_ssc_math.jpg",
                     gradient: ["#6b21a8", "#3b0764"] // Purple
                 }
             ]
@@ -217,6 +233,7 @@
                     badge: "POLICE #1 BESTSELLER",
                     discount: "38% OFF",
                     asin: "9389795885",
+                    coverImg: "/assets/books/rakesh_yadav_math.jpg",
                     gradient: ["#831843", "#500724"] // Deep Maroon
                 },
                 {
@@ -227,6 +244,7 @@
                     badge: "GK MUST HAVE",
                     discount: "30% OFF",
                     asin: "B0FYXSZQ9F",
+                    coverImg: "/assets/books/lucent_gk.jpg",
                     gradient: ["#1e3a8a", "#172554"] // Navy Blue
                 },
                 {
@@ -237,6 +255,7 @@
                     badge: "CONSTABLE & SI",
                     discount: "35% OFF",
                     asin: "9362257629",
+                    coverImg: "/assets/books/arihant_haryana.jpg",
                     gradient: ["#047857", "#064e3b"] // Emerald Green
                 },
                 {
@@ -247,6 +266,7 @@
                     badge: "SOLVED PAPERS",
                     discount: "40% OFF",
                     asin: "9371860332",
+                    coverImg: "/assets/books/kiran_ssc_math.jpg",
                     gradient: ["#b91c1c", "#7f1d1d"] // Crimson Red
                 }
             ]
@@ -264,6 +284,7 @@
                     badge: "#1 TEACHING BESTSELLER",
                     discount: "30% OFF",
                     asin: "9371869186",
+                    coverImg: "/assets/books/himanshi_singh_ctet.jpg",
                     gradient: ["#0f766e", "#134e4a"] // Teal
                 },
                 {
@@ -274,6 +295,7 @@
                     badge: "GENERAL STUDIES",
                     discount: "30% OFF",
                     asin: "B0FYXSZQ9F",
+                    coverImg: "/assets/books/lucent_gk.jpg",
                     gradient: ["#1e3a8a", "#172554"] // Navy Blue
                 },
                 {
@@ -284,6 +306,7 @@
                     badge: "PRACTICE WORKBOOK",
                     discount: "38% OFF",
                     asin: "9371860332",
+                    coverImg: "/assets/books/kiran_ssc_math.jpg",
                     gradient: ["#b91c1c", "#7f1d1d"] // Crimson Red
                 },
                 {
@@ -294,6 +317,7 @@
                     badge: "LANGUAGE MASTERY",
                     discount: "35% OFF",
                     asin: "9386386992",
+                    coverImg: "/assets/books/neetu_singh_english.jpg",
                     gradient: ["#0284c7", "#0c4a6e"] // Royal Blue
                 }
             ]
@@ -311,6 +335,7 @@
                     badge: "ARMY GD #1 BESTSELLER",
                     discount: "35% OFF",
                     asin: "B0DD7TWP32",
+                    coverImg: "/assets/books/ram_singh_army.jpg",
                     gradient: ["#3f6212", "#1a2e05"] // Olive Green
                 },
                 {
@@ -321,6 +346,7 @@
                     badge: "DEFENSE GK BIBLE",
                     discount: "30% OFF",
                     asin: "B0FYXSZQ9F",
+                    coverImg: "/assets/books/lucent_gk.jpg",
                     gradient: ["#1e3a8a", "#172554"] // Navy Blue
                 },
                 {
@@ -331,6 +357,7 @@
                     badge: "FORMULAS & TRICKS",
                     discount: "38% OFF",
                     asin: "9389795885",
+                    coverImg: "/assets/books/rakesh_yadav_math.jpg",
                     gradient: ["#831843", "#500724"] // Deep Maroon
                 },
                 {
@@ -341,6 +368,7 @@
                     badge: "SOLVED PAPERS",
                     discount: "40% OFF",
                     asin: "9371860332",
+                    coverImg: "/assets/books/kiran_ssc_math.jpg",
                     gradient: ["#b91c1c", "#7f1d1d"] // Crimson Red
                 }
             ]
@@ -358,6 +386,7 @@
                     badge: "BANK ASPIRANT #1",
                     discount: "38% OFF",
                     asin: "9371860332",
+                    coverImg: "/assets/books/kiran_ssc_math.jpg",
                     gradient: ["#b91c1c", "#7f1d1d"] // Crimson Red
                 },
                 {
@@ -368,6 +397,7 @@
                     badge: "ENGLISH GRAMMAR #1",
                     discount: "35% OFF",
                     asin: "9386386992",
+                    coverImg: "/assets/books/neetu_singh_english.jpg",
                     gradient: ["#0284c7", "#0c4a6e"] // Royal Blue
                 },
                 {
@@ -378,6 +408,7 @@
                     badge: "SPEED CALCULATION",
                     discount: "35% OFF",
                     asin: "9389795885",
+                    coverImg: "/assets/books/rakesh_yadav_math.jpg",
                     gradient: ["#831843", "#500724"] // Deep Maroon
                 },
                 {
@@ -388,6 +419,7 @@
                     badge: "CURRENT AFFAIRS & GK",
                     discount: "30% OFF",
                     asin: "B0FYXSZQ9F",
+                    coverImg: "/assets/books/lucent_gk.jpg",
                     gradient: ["#1e3a8a", "#172554"] // Navy Blue
                 }
             ]
@@ -405,6 +437,7 @@
                     badge: "#1 ALL-EXAM BIBLE",
                     discount: "30% OFF",
                     asin: "B0FYXSZQ9F",
+                    coverImg: "/assets/books/lucent_gk.jpg",
                     gradient: ["#1e3a8a", "#172554"] // Navy Blue
                 },
                 {
@@ -415,6 +448,7 @@
                     badge: "TCS PATTERN",
                     discount: "38% OFF",
                     asin: "9371860332",
+                    coverImg: "/assets/books/kiran_ssc_math.jpg",
                     gradient: ["#b91c1c", "#7f1d1d"] // Crimson Red
                 },
                 {
@@ -425,6 +459,7 @@
                     badge: "TOP ENGLISH BOOK",
                     discount: "35% OFF",
                     asin: "9386386992",
+                    coverImg: "/assets/books/neetu_singh_english.jpg",
                     gradient: ["#0284c7", "#0c4a6e"] // Royal Blue
                 },
                 {
@@ -435,6 +470,7 @@
                     badge: "SHORTCUTS & FORMULAE",
                     discount: "35% OFF",
                     asin: "9389795885",
+                    coverImg: "/assets/books/rakesh_yadav_math.jpg",
                     gradient: ["#831843", "#500724"] // Deep Maroon
                 }
             ]
@@ -451,12 +487,12 @@
         }
 
         // 2. SSC Check
-        if (fullText.includes('ssc') || fullText.includes('cgl') || fullText.includes('chsl') || fullText.includes('mts') || fullText.includes('gd-constable') || fullText.includes('stenographer') || fullText.includes('cpo')) {
+        if (fullText.includes('ssc') || fullText.includes('cgl') || fullText.includes('chsl') || fullText.includes('mts') || fullText.includes('cpo') || fullText.includes('ssc gd') || fullText.includes('selection post')) {
             return 'ssc';
         }
 
         // 3. Railway Check
-        if (fullText.includes('rrb') || fullText.includes('railway') || fullText.includes('ntpc') || fullText.includes('alp') || fullText.includes('technician') || fullText.includes('rrc') || fullText.includes('loco pilot')) {
+        if (fullText.includes('rrb') || fullText.includes('railway') || fullText.includes('ntpc') || fullText.includes('alp') || fullText.includes('technician') || fullText.includes('rrc')) {
             return 'railway';
         }
 
@@ -524,7 +560,7 @@
                 </div>
             </div>
 
-            <!-- Books Cards Grid with Bulletproof Zero-Broken CSS 3D Book Graphics -->
+            <!-- Books Cards Grid with Real Cover Photos & Bulletproof Fallback -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
                 ${data.books.map(b => {
                     const directUrl = getProductUrl(b.asin);
@@ -541,70 +577,93 @@
                                     </span>
                                 </div>
 
-                                <!-- BULLETPROOF CSS 3D BOOK COVER (NEVER BREAKS) -->
+                                <!-- REAL BOOK COVER THUMBNAIL (With CSS 3D Fallback) -->
                                 <a href="${directUrl}" target="_blank" rel="sponsored nofollow noopener" 
-                                   class="block relative aspect-[3/4] max-h-48 mx-auto mb-3.5 rounded-xl overflow-hidden shadow-lg border border-slate-700/80 flex flex-col justify-between p-3.5 text-center text-white select-none transition-transform group-hover:scale-105"
-                                   style="background: linear-gradient(135deg, ${b.gradient[0]}, ${b.gradient[1]}); box-shadow: 4px 6px 15px rgba(0,0,0,0.5);">
+                                   class="block relative aspect-[3/4] max-h-56 w-full mx-auto mb-3.5 rounded-xl overflow-hidden shadow-xl border border-slate-700/80 group-hover:scale-105 group-hover:border-amber-400 transition-all bg-slate-950 flex items-center justify-center">
                                     
-                                    <!-- Left Spine 3D Effect -->
-                                    <div class="absolute left-0 top-0 bottom-0 w-3 bg-black/40 border-r border-white/20"></div>
+                                    ${b.coverImg ? `
+                                    <img src="${b.coverImg}" 
+                                         alt="${b.title}" 
+                                         class="w-full h-full object-cover rounded-xl" 
+                                         loading="lazy" 
+                                         onerror="this.style.display='none'; if(this.nextElementSibling) this.nextElementSibling.style.display='flex';" />
+                                    ` : ''}
 
-                                    <!-- Top Mini Stamp -->
-                                    <div class="ml-2 inline-block px-2 py-0.5 rounded bg-amber-400 text-slate-950 text-[9px] font-black uppercase tracking-wider shadow">
-                                        ${b.badge}
-                                    </div>
+                                    <!-- CSS 3D Fallback (Always present, displayed only if image fails or missing) -->
+                                    <div class="w-full h-full flex flex-col justify-between p-3.5 text-center text-white select-none rounded-xl"
+                                         style="${b.coverImg ? 'display:none;' : 'display:flex;'} background: linear-gradient(135deg, ${b.gradient[0]}, ${b.gradient[1]});">
+                                        
+                                        <!-- Left Spine 3D Effect -->
+                                        <div class="absolute left-0 top-0 bottom-0 w-3 bg-black/40 border-r border-white/20"></div>
 
-                                    <!-- Book Title Box -->
-                                    <div class="ml-2 my-auto">
-                                        <span class="block text-[9px] font-bold text-amber-300 uppercase tracking-widest leading-none mb-1">2026 EDITION</span>
-                                        <h5 class="text-xs sm:text-sm font-black text-white leading-snug drop-shadow-sm line-clamp-3">${b.shortTitle}</h5>
-                                        <span class="block text-[10px] text-slate-200 mt-1 font-semibold">${b.publisher}</span>
-                                    </div>
+                                        <!-- Top Mini Stamp -->
+                                        <div class="ml-2 inline-block px-2 py-0.5 rounded bg-amber-400 text-slate-950 text-[9px] font-black uppercase tracking-wider shadow">
+                                            ${b.badge}
+                                        </div>
 
-                                    <!-- Bottom Quality Seal -->
-                                    <div class="ml-2 pt-1.5 border-t border-white/20 text-[8.5px] font-bold text-amber-200 flex items-center justify-center gap-1">
-                                        <span>★ 100% EXAM ORIENTED ★</span>
+                                        <!-- Book Title Box -->
+                                        <div class="ml-2 my-auto">
+                                            <span class="block text-[9px] font-bold text-amber-300 uppercase tracking-widest leading-none mb-1">2026 EDITION</span>
+                                            <h5 class="text-xs sm:text-sm font-black text-white leading-snug drop-shadow-sm line-clamp-3">${b.shortTitle}</h5>
+                                        </div>
+
+                                        <!-- Bottom Quality Bar -->
+                                        <div class="ml-2 border-t border-white/20 pt-1.5 flex items-center justify-between text-[10px] text-slate-200">
+                                            <span class="font-bold text-amber-300">★ 4.9 RATED</span>
+                                            <span class="font-mono text-emerald-300">${b.discount}</span>
+                                        </div>
                                     </div>
                                 </a>
 
-                                <!-- Book Info Text -->
-                                <h4 class="text-xs sm:text-sm font-black text-white group-hover:text-amber-400 transition-colors line-clamp-2 leading-snug mb-1">
+                                <!-- Title & Details -->
+                                <h4 class="font-bold text-sm text-slate-100 group-hover:text-amber-400 transition-colors line-clamp-2 leading-snug mb-1.5">
                                     <a href="${directUrl}" target="_blank" rel="sponsored nofollow noopener">
                                         ${b.title}
                                     </a>
                                 </h4>
-                                <p class="text-[11px] text-slate-400 font-medium truncate mb-1">
-                                    ${b.publisher}
-                                </p>
-                                <div class="flex items-center gap-1.5 text-[11px] font-bold text-amber-400">
-                                    <span>${b.rating}</span>
+
+                                <div class="text-[11px] text-slate-400 flex items-center gap-1.5 mb-2">
+                                    <span>${b.publisher}</span>
+                                    <span>&bull;</span>
+                                    <span class="text-amber-300 font-semibold">${b.rating}</span>
                                 </div>
                             </div>
 
-                            <!-- DIRECT WORKING AMAZON REDIRECT BUTTON -->
-                            <div class="mt-4 pt-3 border-t border-slate-800">
-                                <a href="${directUrl}" target="_blank" rel="sponsored nofollow noopener"
-                                   class="w-full py-2.5 px-3 rounded-xl bg-gradient-to-r from-amber-400 via-amber-500 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-slate-950 font-black text-xs flex items-center justify-center gap-1.5 shadow-md transition-transform group-hover:scale-105 active:scale-95">
+                            <!-- Single Direct Working Amazon Purchase Button -->
+                            <div class="mt-3 pt-3 border-t border-slate-800">
+                                <a href="${directUrl}" target="_blank" rel="sponsored nofollow noopener" 
+                                   class="w-full flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-gradient-to-r from-amber-400 to-yellow-500 hover:from-amber-300 hover:to-yellow-400 text-slate-950 font-black text-xs shadow-lg shadow-amber-400/20 active:scale-95 transition-all text-center">
+                                    <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24">
+                                        <path d="M15.93 17.09c-2.82 2.08-6.9 3.19-10.45 3.19-4.94 0-9.4-2.14-12.82-5.71-.27-.28-.05-.65.31-.44 4.09 2.37 9.04 3.79 14.15 3.79 3.15 0 6.64-.63 9.87-1.95.49-.2.9.36.44.71l-1.5 1.41zm1.25-1.97c-.36-.46-2.37-.22-3.28-.11-.28.03-.32-.2-.07-.38 1.63-1.14 4.31-.81 4.62-.42.31.38-.08 3.08-1.63 4.34-.24.2-.43.09-.3-.17.43-.88 1.02-2.8 1.02-2.8l-.36-.46z"/>
+                                    </svg>
                                     <span>Buy This Book on Amazon</span>
-                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                                 </a>
+                                <p class="text-[10px] text-slate-400 text-center mt-1.5 flex items-center justify-center gap-1">
+                                    <svg class="w-3 h-3 text-emerald-400 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                                    <span>Direct Product &bull; Pay on Delivery</span>
+                                </p>
                             </div>
                         </div>
                     `;
                 }).join('')}
             </div>
 
-            <!-- Mandatory Amazon Associates Compliance Disclosure -->
-            <div class="mt-5 pt-3 border-t border-slate-800 text-center">
-                <p class="text-[10px] text-slate-400 font-medium">
-                    Disclaimer: RozgarOne is an Amazon Associate. As an Amazon Associate, we earn from qualifying purchases at zero extra cost to the buyer. All prices &amp; discounts are governed by Amazon.in.
-                </p>
+            <!-- Amazon Associates Compliance Disclosure -->
+            <div class="mt-5 pt-3.5 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-400 gap-2">
+                <span class="flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+                    As an Amazon Associate, RozgarOne earns from qualifying purchases. Price &amp; stock subject to Amazon.in.
+                </span>
+                <span class="text-[10px] font-mono text-slate-500">
+                    Affiliate Tracking ID: ${AMAZON_TAG} &bull; 100% Genuine Books
+                </span>
             </div>
         `;
 
-        const targetSection = document.querySelector('section.mt-8') || document.querySelector('section:last-of-type') || document.body;
-        if (targetSection && targetSection.parentNode) {
-            targetSection.parentNode.insertBefore(section, targetSection);
+        // Inject below official post table / content
+        const postArticle = document.querySelector('article') || document.querySelector('.prose') || document.getElementById('postContent') || document.querySelector('main');
+        if (postArticle) {
+            postArticle.appendChild(section);
         } else {
             document.body.appendChild(section);
         }
