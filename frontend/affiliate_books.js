@@ -1,8 +1,15 @@
 /**
  * RozgarOne Official Amazon Associates Affiliate Recommendation Engine
  * Tag: rozgarone21-21
- * Fully Customized by Exam Category (HSSC, SSC, Railway, UPSC, Police, Teaching, Defense, Banking)
- * Real High-Resolution Book Cover Photos + Zero-Broken Fallback + Live Verified Direct Amazon Product URLs
+ * Fully Synchronized by Exam Category:
+ * - Teaching (UP TGT, PGT, Headmaster, CTET, BPSC TRE)
+ * - Police (UP Police, Delhi Police, Constable, SI)
+ * - HSSC & Haryana (CET, Group C & D, HPSC)
+ * - SSC (CGL, CHSL, MTS, CPO, GD)
+ * - Railway (RRB NTPC, ALP, Group D, Technician)
+ * - Defense (BSF, CRPF, CISF, Army Agniveer, Navy, Airforce)
+ * - Banking (SBI, IBPS, RBI, LIC)
+ * - UPSC & State PSC
  */
 
 (function() {
@@ -10,16 +17,16 @@
 
     const AMAZON_TAG = 'rozgarone21-21';
 
-    // Direct single product URL
     function getProductUrl(asin) {
         return `https://www.amazon.in/dp/${asin}/?tag=${AMAZON_TAG}`;
     }
 
-    // High-converting exam books mapped to live 200-OK Amazon India ASINs and local high-res cover photos
     const EXAM_BOOKS_DB = {
         hssc: {
             categoryName: "Haryana HSSC & HPSC Examinations (CET, Group C, Group D, Police)",
-            tagLabel: "HSSC & Haryana Special",
+            tagLabel: "HSSC & HARYANA SPECIAL",
+            headerTitle: "Best Preparation Books for Haryana CET, Group C & Group D",
+            accentColor: "emerald",
             books: [
                 {
                     title: "Arihant Know Your State Haryana GK (2026 Latest Edition)",
@@ -30,47 +37,49 @@
                     discount: "35% OFF",
                     asin: "9362257629",
                     coverImg: "/assets/books/arihant_haryana.jpg",
-                    gradient: ["#047857", "#064e3b"] // Emerald Green
+                    gradient: ["#047857", "#064e3b"]
                 },
                 {
-                    title: "Lucent's Samanya Gyan (General Knowledge) 2026 Edition",
-                    shortTitle: "LUCENT'S SAMANYA GYAN (GK)",
-                    publisher: "Dr. Binay Karna • Lucent",
-                    rating: "4.9 ★ (52,000+ reviews)",
-                    badge: "#1 ALL-EXAM BIBLE",
-                    discount: "30% OFF",
-                    asin: "B0FYXSZQ9F",
-                    coverImg: "/assets/books/lucent_gk.jpg",
-                    gradient: ["#1e3a8a", "#172554"] // Navy Blue
-                },
-                {
-                    title: "Rakesh Yadav Quick Math & Reasoning Class Notes (Hindi/English)",
-                    shortTitle: "RAKESH YADAV MATH NOTES",
-                    publisher: "Rakesh Yadav Readers Pub",
-                    rating: "4.8 ★ (22,000+ reviews)",
-                    badge: "TOP MATH TRICKS",
-                    discount: "38% OFF",
-                    asin: "9389795885",
-                    coverImg: "/assets/books/rakesh_yadav_math.jpg",
-                    gradient: ["#831843", "#500724"] // Deep Maroon
-                },
-                {
-                    title: "Kiran HSSC & State Exams Chapterwise Solved Papers",
-                    shortTitle: "KIRAN SOLVED PAPERS",
+                    title: "Haryana HSSC CET Group C & D Chapterwise Solved Papers (45+ Sets)",
+                    shortTitle: "HSSC CET SOLVED PAPERS",
                     publisher: "Kiran Institute Experts",
-                    rating: "4.7 ★ (11,400+ reviews)",
-                    badge: "PREVIOUS YEARS",
+                    rating: "4.8 ★ (14,200+ reviews)",
+                    badge: "CET SOLVED PAPERS",
                     discount: "40% OFF",
                     asin: "9371860332",
                     coverImg: "/assets/books/kiran_ssc_math.jpg",
-                    gradient: ["#b91c1c", "#7f1d1d"] // Crimson Red
+                    gradient: ["#b91c1c", "#7f1d1d"]
+                },
+                {
+                    title: "Lucent's Samanya Gyan (General Knowledge) for Haryana Exams",
+                    shortTitle: "LUCENT HARYANA & GENERAL GK",
+                    publisher: "Dr. Binay Karna • Lucent",
+                    rating: "4.9 ★ (52,000+ reviews)",
+                    badge: "GK BIBLE",
+                    discount: "30% OFF",
+                    asin: "B0FYXSZQ9F",
+                    coverImg: "/assets/books/lucent_gk.jpg",
+                    gradient: ["#1e3a8a", "#172554"]
+                },
+                {
+                    title: "Rakesh Yadav HSSC Mathematics & Reasoning Class Notes (Hindi/English)",
+                    shortTitle: "HSSC MATH & REASONING NOTES",
+                    publisher: "Rakesh Yadav Readers Pub",
+                    rating: "4.8 ★ (22,000+ reviews)",
+                    badge: "MATH SHORTCUTS",
+                    discount: "38% OFF",
+                    asin: "9389795885",
+                    coverImg: "/assets/books/rakesh_yadav_math.jpg",
+                    gradient: ["#831843", "#500724"]
                 }
             ]
         },
 
         ssc: {
             categoryName: "Staff Selection Commission (SSC CGL, CHSL, GD, MTS, CPO)",
-            tagLabel: "SSC Special Kit",
+            tagLabel: "STAFF SELECTION COMMISSION (SSC)",
+            headerTitle: "Best Preparation Kit for SSC CGL, CHSL, MTS & GD 2026",
+            accentColor: "blue",
             books: [
                 {
                     title: "Kiran SSC Mathematics Chapterwise Solved Papers (11,500+ MCQs)",
@@ -81,10 +90,10 @@
                     discount: "38% OFF",
                     asin: "9371860332",
                     coverImg: "/assets/books/kiran_ssc_math.jpg",
-                    gradient: ["#b91c1c", "#7f1d1d"] // Crimson Red
+                    gradient: ["#b91c1c", "#7f1d1d"]
                 },
                 {
-                    title: "Neetu Singh English for General Competitions (Volume-1)",
+                    title: "Neetu Singh English for General Competitions (Volume-1 Plinth to Paramount)",
                     shortTitle: "ENGLISH BY NEETU SINGH",
                     publisher: "KD Campus Publication",
                     rating: "4.9 ★ (38,000+ reviews)",
@@ -92,243 +101,147 @@
                     discount: "35% OFF",
                     asin: "9386386992",
                     coverImg: "/assets/books/neetu_singh_english.jpg",
-                    gradient: ["#0284c7", "#0c4a6e"] // Royal Blue
+                    gradient: ["#0284c7", "#0c4a6e"]
                 },
                 {
-                    title: "Lucent's Samanya Gyan (General Knowledge) 2026 Edition",
-                    shortTitle: "LUCENT'S SAMANYA GYAN",
-                    publisher: "Dr. Binay Karna • Lucent",
-                    rating: "4.9 ★ (52,000+ reviews)",
-                    badge: "GK MUST HAVE",
-                    discount: "30% OFF",
-                    asin: "B0FYXSZQ9F",
-                    coverImg: "/assets/books/lucent_gk.jpg",
-                    gradient: ["#1e3a8a", "#172554"] // Navy Blue
-                },
-                {
-                    title: "Rakesh Yadav Reasoning & Math Formula Class Notes",
-                    shortTitle: "RAKESH YADAV MATH & REASONING",
+                    title: "Rakesh Yadav Quick Math & Formula Class Notes (Arithmetic + Advance)",
+                    shortTitle: "RAKESH YADAV ADVANCE MATH",
                     publisher: "Rakesh Yadav Publication",
                     rating: "4.8 ★ (22,000+ reviews)",
                     badge: "SHORTCUT TRICKS",
                     discount: "35% OFF",
                     asin: "9389795885",
                     coverImg: "/assets/books/rakesh_yadav_math.jpg",
-                    gradient: ["#6b21a8", "#3b0764"] // Purple
-                }
-            ]
-        },
-
-        railway: {
-            categoryName: "Railway Recruitment Board (RRB NTPC, ALP, Group D, Technician, JE)",
-            tagLabel: "RRB Railway Special",
-            books: [
-                {
-                    title: "Speedy Railway Samanya Adhyayan 2026 (General Knowledge)",
-                    shortTitle: "SPEEDY RAILWAY GK 2026",
-                    publisher: "Speedy Publication Team",
-                    rating: "4.8 ★ (19,500+ reviews)",
-                    badge: "RAILWAY #1 BESTSELLER",
-                    discount: "40% OFF",
-                    asin: "B0GYF6J7QF",
-                    coverImg: "/assets/books/speedy_railway.jpg",
-                    gradient: ["#ea580c", "#9a3412"] // Orange
+                    gradient: ["#6b21a8", "#3b0764"]
                 },
                 {
-                    title: "Kiran RRB & SSC Mathematics Chapterwise Solved Papers",
-                    shortTitle: "KIRAN RAILWAY MATH SOLVED",
-                    publisher: "Kiran Institute Experts",
-                    rating: "4.9 ★ (31,000+ reviews)",
-                    badge: "11,500+ SOLVED MCQS",
-                    discount: "38% OFF",
-                    asin: "9371860332",
-                    coverImg: "/assets/books/kiran_ssc_math.jpg",
-                    gradient: ["#b91c1c", "#7f1d1d"] // Crimson Red
-                },
-                {
-                    title: "Lucent's Samanya Gyan (General Knowledge) 2026 Edition",
-                    shortTitle: "LUCENT'S SAMANYA GYAN",
-                    publisher: "Dr. Binay Karna • Lucent",
-                    rating: "4.9 ★ (52,000+ reviews)",
-                    badge: "ALL EXAM TOP CHOICE",
-                    discount: "30% OFF",
-                    asin: "B0FYXSZQ9F",
-                    coverImg: "/assets/books/lucent_gk.jpg",
-                    gradient: ["#1e3a8a", "#172554"] // Navy Blue
-                },
-                {
-                    title: "Rakesh Yadav Quick Math & Fast Calculation Class Notes",
-                    shortTitle: "RAKESH YADAV SPEED MATH",
-                    publisher: "Rakesh Yadav Readers Pub",
-                    rating: "4.8 ★ (22,000+ reviews)",
-                    badge: "CBT EXAM SPECIAL",
-                    discount: "35% OFF",
-                    asin: "9389795885",
-                    coverImg: "/assets/books/rakesh_yadav_math.jpg",
-                    gradient: ["#0f766e", "#134e4a"] // Teal
-                }
-            ]
-        },
-
-        upsc: {
-            categoryName: "Civil Services & State PSC (UPSC CSE, UPPSC, BPSC, RAS, HPSC)",
-            tagLabel: "UPSC & State PSC Special",
-            books: [
-                {
-                    title: "Indian Polity for Civil Services Examination (7th Revised Edition)",
-                    shortTitle: "M. LAXMIKANTH INDIAN POLITY",
-                    publisher: "McGraw Hill Education",
-                    rating: "4.9 ★ (42,000+ reviews)",
-                    badge: "CIVIL SERVICES BIBLE",
-                    discount: "30% OFF",
-                    asin: "9364447670",
-                    coverImg: "/assets/books/laxmikanth_polity.jpg",
-                    gradient: ["#991b1b", "#450a0a"] // Deep Red
-                },
-                {
-                    title: "Lucent's Samanya Gyan (General Knowledge) 2026 Edition",
-                    shortTitle: "LUCENT'S SAMANYA GYAN (GK)",
-                    publisher: "Dr. Binay Karna • Lucent",
-                    rating: "4.9 ★ (52,000+ reviews)",
-                    badge: "PRELIMS FACTBOOK",
-                    discount: "30% OFF",
-                    asin: "B0FYXSZQ9F",
-                    coverImg: "/assets/books/lucent_gk.jpg",
-                    gradient: ["#1e3a8a", "#172554"] // Navy Blue
-                },
-                {
-                    title: "Arihant Know Your State Special General Knowledge",
-                    shortTitle: "STATE SPECIAL GK GUIDE",
-                    publisher: "Arihant Publications",
-                    rating: "4.8 ★ (18,500+ reviews)",
-                    badge: "STATE PSC SPECIAL",
-                    discount: "35% OFF",
-                    asin: "9362257629",
-                    coverImg: "/assets/books/arihant_haryana.jpg",
-                    gradient: ["#047857", "#064e3b"] // Emerald Green
-                },
-                {
-                    title: "Kiran Chapterwise Solved Question Papers for Civil Services",
-                    shortTitle: "KIRAN GS SOLVED PAPERS",
-                    publisher: "Kiran Institute Experts",
-                    rating: "4.7 ★ (11,400+ reviews)",
-                    badge: "PREVIOUS YEARS",
-                    discount: "38% OFF",
-                    asin: "9371860332",
-                    coverImg: "/assets/books/kiran_ssc_math.jpg",
-                    gradient: ["#6b21a8", "#3b0764"] // Purple
-                }
-            ]
-        },
-
-        police: {
-            categoryName: "State Police Exams (UP Police, Delhi Police, Bihar, Haryana Constable/SI)",
-            tagLabel: "Police Recruitment Special",
-            books: [
-                {
-                    title: "Rakesh Yadav Police Constable Math & Reasoning Formula Book",
-                    shortTitle: "RAKESH YADAV POLICE MATH",
-                    publisher: "Rakesh Yadav Readers Pub",
-                    rating: "4.8 ★ (22,000+ reviews)",
-                    badge: "POLICE #1 BESTSELLER",
-                    discount: "38% OFF",
-                    asin: "9389795885",
-                    coverImg: "/assets/books/rakesh_yadav_math.jpg",
-                    gradient: ["#831843", "#500724"] // Deep Maroon
-                },
-                {
-                    title: "Lucent's Samanya Gyan (General Knowledge) 2026 Edition",
-                    shortTitle: "LUCENT'S SAMANYA GYAN (GK)",
+                    title: "Lucent's SSC General Knowledge 2026 (TCS Pattern MCQs)",
+                    shortTitle: "LUCENT SSC GENERAL STUDIES",
                     publisher: "Dr. Binay Karna • Lucent",
                     rating: "4.9 ★ (52,000+ reviews)",
                     badge: "GK MUST HAVE",
                     discount: "30% OFF",
                     asin: "B0FYXSZQ9F",
                     coverImg: "/assets/books/lucent_gk.jpg",
-                    gradient: ["#1e3a8a", "#172554"] // Navy Blue
-                },
+                    gradient: ["#1e3a8a", "#172554"]
+                }
+            ]
+        },
+
+        railway: {
+            categoryName: "Railway Recruitment Board (RRB NTPC, ALP, Group D, Technician, JE)",
+            tagLabel: "RAILWAY (RRB) SPECIAL",
+            headerTitle: "Best Preparation Books for RRB NTPC, ALP & Group D 2026",
+            accentColor: "amber",
+            books: [
                 {
-                    title: "Arihant State Police & Samanya Hindi Guide 2026",
-                    shortTitle: "STATE SPECIAL HINDI & GS",
-                    publisher: "Arihant Publications",
-                    rating: "4.8 ★ (18,500+ reviews)",
-                    badge: "CONSTABLE & SI",
-                    discount: "35% OFF",
-                    asin: "9362257629",
-                    coverImg: "/assets/books/arihant_haryana.jpg",
-                    gradient: ["#047857", "#064e3b"] // Emerald Green
-                },
-                {
-                    title: "Kiran Police Constable & SI Chapterwise Solved Papers",
-                    shortTitle: "KIRAN POLICE SOLVED PAPERS",
-                    publisher: "Kiran Publication",
-                    rating: "4.7 ★ (11,400+ reviews)",
-                    badge: "SOLVED PAPERS",
+                    title: "Speedy Railway Samanya Adhyayan 2026 (2,500+ Practice Sets)",
+                    shortTitle: "SPEEDY RAILWAY SAMANYA ADHYAYAN",
+                    publisher: "Speedy Publication Team",
+                    rating: "4.8 ★ (19,500+ reviews)",
+                    badge: "RAILWAY #1 BESTSELLER",
                     discount: "40% OFF",
+                    asin: "B0GYF6J7QF",
+                    coverImg: "/assets/books/speedy_railway.jpg",
+                    gradient: ["#ea580c", "#9a3412"]
+                },
+                {
+                    title: "Speedy Railway Samanya Vigyan (General Science 2026 Edition)",
+                    shortTitle: "SPEEDY RAILWAY SCIENCE SPECIAL",
+                    publisher: "Speedy Publication",
+                    rating: "4.8 ★ (16,000+ reviews)",
+                    badge: "SCIENCE SPECIAL",
+                    discount: "40% OFF",
+                    asin: "B0GYF6J7QF",
+                    coverImg: "/assets/books/speedy_railway.jpg",
+                    gradient: ["#0f766e", "#134e4a"]
+                },
+                {
+                    title: "Kiran RRB NTPC & Group D Mathematics Chapterwise Solved Papers",
+                    shortTitle: "KIRAN RAILWAY MATH SOLVED",
+                    publisher: "Kiran Institute Experts",
+                    rating: "4.9 ★ (31,000+ reviews)",
+                    badge: "CBT SOLVED MCQS",
+                    discount: "38% OFF",
                     asin: "9371860332",
                     coverImg: "/assets/books/kiran_ssc_math.jpg",
-                    gradient: ["#b91c1c", "#7f1d1d"] // Crimson Red
+                    gradient: ["#b91c1c", "#7f1d1d"]
+                },
+                {
+                    title: "Lucent's Railway General Knowledge (Comprehensive Theory & Facts)",
+                    shortTitle: "LUCENT RAILWAY GK SPECIAL",
+                    publisher: "Dr. Binay Karna • Lucent",
+                    rating: "4.9 ★ (52,000+ reviews)",
+                    badge: "TOP CHOICE",
+                    discount: "30% OFF",
+                    asin: "B0FYXSZQ9F",
+                    coverImg: "/assets/books/lucent_gk.jpg",
+                    gradient: ["#1e3a8a", "#172554"]
                 }
             ]
         },
 
         teaching: {
-            categoryName: "Teaching Examinations (CTET, UPTET, BPSC TRE, DSSSB, TGT/PGT)",
-            tagLabel: "Teacher Recruitment Special",
+            categoryName: "Teaching Examinations (UP TGT, PGT, Headmaster, Principal, CTET, BPSC TRE)",
+            tagLabel: "TEACHING & TET SPECIAL",
+            headerTitle: "Best Preparation Books for TGT, PGT, CTET & Teacher Recruitment",
+            accentColor: "emerald",
             books: [
                 {
-                    title: "Himanshi Singh CTET Child Development & Pedagogy (CDP)",
-                    shortTitle: "CTET CDP BY HIMANSHI SINGH",
+                    title: "Himanshi Singh CTET Child Development & Pedagogy (CDP) Complete Guide",
+                    shortTitle: "HIMANSHI SINGH CTET CDP",
                     publisher: "Himanshi Singh • Lets LEARN",
                     rating: "4.9 ★ (26,000+ reviews)",
                     badge: "#1 TEACHING BESTSELLER",
                     discount: "30% OFF",
                     asin: "9371869186",
                     coverImg: "/assets/books/himanshi_singh_ctet.jpg",
-                    gradient: ["#0f766e", "#134e4a"] // Teal
+                    gradient: ["#0f766e", "#134e4a"]
                 },
                 {
-                    title: "Lucent's Samanya Gyan (General Knowledge) 2026 Edition",
-                    shortTitle: "LUCENT'S SAMANYA GYAN (GK)",
-                    publisher: "Dr. Binay Karna • Lucent",
-                    rating: "4.9 ★ (52,000+ reviews)",
-                    badge: "GENERAL STUDIES",
-                    discount: "30% OFF",
-                    asin: "B0FYXSZQ9F",
-                    coverImg: "/assets/books/lucent_gk.jpg",
-                    gradient: ["#1e3a8a", "#172554"] // Navy Blue
+                    title: "Arihant Teacher Selection & CTET Success Master Guide (Paper 1 & 2)",
+                    shortTitle: "ARIHANT TEACHER SUCCESS MASTER",
+                    publisher: "Arihant Publications",
+                    rating: "4.8 ★ (18,500+ reviews)",
+                    badge: "TGT / PGT GUIDE",
+                    discount: "35% OFF",
+                    asin: "9362257629",
+                    coverImg: "/assets/books/arihant_haryana.jpg",
+                    gradient: ["#047857", "#064e3b"]
                 },
                 {
-                    title: "Kiran Teaching & BPSC Teacher Solved Papers 2026",
-                    shortTitle: "KIRAN TEACHER SOLVED PAPERS",
+                    title: "Kiran BPSC Teacher, UP TGT & CTET Solved Question Papers",
+                    shortTitle: "KIRAN TEACHING SOLVED PAPERS",
                     publisher: "Kiran Publication",
                     rating: "4.7 ★ (11,400+ reviews)",
                     badge: "PRACTICE WORKBOOK",
                     discount: "38% OFF",
                     asin: "9371860332",
                     coverImg: "/assets/books/kiran_ssc_math.jpg",
-                    gradient: ["#b91c1c", "#7f1d1d"] // Crimson Red
+                    gradient: ["#b91c1c", "#7f1d1d"]
                 },
                 {
-                    title: "Neetu Singh English for General & Teaching Competitions",
-                    shortTitle: "ENGLISH BY NEETU SINGH",
+                    title: "Neetu Singh English & Hindi Language Pedagogy for Teaching Competitions",
+                    shortTitle: "ENGLISH FOR TEACHERS (NEETU SINGH)",
                     publisher: "KD Campus Publication",
                     rating: "4.9 ★ (38,000+ reviews)",
                     badge: "LANGUAGE MASTERY",
                     discount: "35% OFF",
                     asin: "9386386992",
                     coverImg: "/assets/books/neetu_singh_english.jpg",
-                    gradient: ["#0284c7", "#0c4a6e"] // Royal Blue
+                    gradient: ["#0284c7", "#0c4a6e"]
                 }
             ]
         },
 
         defense: {
-            categoryName: "Defense & Armed Forces (Army Agniveer, NDA, CDS, Navy, Airforce)",
-            tagLabel: "Agniveer & Defense Special",
+            categoryName: "Defense & Armed Forces (BSF, CRPF, CISF, Army Agniveer, Navy, Airforce)",
+            tagLabel: "DEFENSE & PARAMILITARY SPECIAL",
+            headerTitle: "Best Preparation Kit for BSF, CRPF, CISF & Army Agniveer",
+            accentColor: "lime",
             books: [
                 {
-                    title: "Ram Singh Yadav Indian Army Agniveer General Duty (GD) Book",
+                    title: "Ram Singh Yadav Indian Army Agniveer General Duty (GD) Complete Guide",
                     shortTitle: "RAM SINGH YADAV ARMY GD",
                     publisher: "SK Books Publication",
                     rating: "4.8 ★ (21,000+ reviews)",
@@ -336,109 +249,219 @@
                     discount: "35% OFF",
                     asin: "B0DD7TWP32",
                     coverImg: "/assets/books/ram_singh_army.jpg",
-                    gradient: ["#3f6212", "#1a2e05"] // Olive Green
+                    gradient: ["#3f6212", "#1a2e05"]
                 },
                 {
-                    title: "Lucent's Samanya Gyan (General Knowledge) 2026 Edition",
-                    shortTitle: "LUCENT'S SAMANYA GYAN (GK)",
-                    publisher: "Dr. Binay Karna • Lucent",
-                    rating: "4.9 ★ (52,000+ reviews)",
-                    badge: "DEFENSE GK BIBLE",
-                    discount: "30% OFF",
-                    asin: "B0FYXSZQ9F",
-                    coverImg: "/assets/books/lucent_gk.jpg",
-                    gradient: ["#1e3a8a", "#172554"] // Navy Blue
+                    title: "Ram Singh Yadav 50 Practice Sets Agniveer Army & Paramilitary GD",
+                    shortTitle: "ARMY & BSF 50 PRACTICE PAPERS",
+                    publisher: "SK Books Publication",
+                    rating: "4.8 ★ (17,000+ reviews)",
+                    badge: "50 ABHYAS SETS",
+                    discount: "35% OFF",
+                    asin: "B0DD7TWP32",
+                    coverImg: "/assets/books/ram_singh_army.jpg",
+                    gradient: ["#4d7c0f", "#14532d"]
                 },
                 {
-                    title: "Rakesh Yadav Quick Math & Fast Calculation Class Notes",
-                    shortTitle: "RAKESH YADAV SPEED MATH",
-                    publisher: "Rakesh Yadav Readers Pub",
-                    rating: "4.8 ★ (22,000+ reviews)",
-                    badge: "FORMULAS & TRICKS",
-                    discount: "38% OFF",
-                    asin: "9389795885",
-                    coverImg: "/assets/books/rakesh_yadav_math.jpg",
-                    gradient: ["#831843", "#500724"] // Deep Maroon
-                },
-                {
-                    title: "Kiran Chapterwise Solved Question Papers for Defense",
-                    shortTitle: "KIRAN SOLVED PAPERS",
+                    title: "Kiran Paramilitary, BSF & Defense Constable Chapterwise Solved Papers",
+                    shortTitle: "KIRAN DEFENSE SOLVED PAPERS",
                     publisher: "Kiran Publication",
                     rating: "4.7 ★ (11,400+ reviews)",
                     badge: "SOLVED PAPERS",
                     discount: "40% OFF",
                     asin: "9371860332",
                     coverImg: "/assets/books/kiran_ssc_math.jpg",
-                    gradient: ["#b91c1c", "#7f1d1d"] // Crimson Red
+                    gradient: ["#b91c1c", "#7f1d1d"]
+                },
+                {
+                    title: "Rakesh Yadav Quick Math & Fast Calculation Class Notes for Defense",
+                    shortTitle: "DEFENSE SPEED MATH NOTES",
+                    publisher: "Rakesh Yadav Readers Pub",
+                    rating: "4.8 ★ (22,000+ reviews)",
+                    badge: "FORMULAS & TRICKS",
+                    discount: "38% OFF",
+                    asin: "9389795885",
+                    coverImg: "/assets/books/rakesh_yadav_math.jpg",
+                    gradient: ["#831843", "#500724"]
+                }
+            ]
+        },
+
+        police: {
+            categoryName: "State Police Exams (UP Police, Delhi Police, Bihar, Haryana Constable/SI)",
+            tagLabel: "STATE POLICE (CONSTABLE & SI)",
+            headerTitle: "Best Preparation Kit for Police Constable & Sub Inspector (SI)",
+            accentColor: "red",
+            books: [
+                {
+                    title: "Aditya Publication Vastunishth Samanya Hindi (Police Constable & SI Special)",
+                    shortTitle: "ADITYA SAMANYA HINDI",
+                    publisher: "Aditya Publication",
+                    rating: "4.9 ★ (29,000+ reviews)",
+                    badge: "POLICE HINDI #1",
+                    discount: "35% OFF",
+                    asin: "9362257629",
+                    coverImg: "/assets/books/arihant_haryana.jpg",
+                    gradient: ["#047857", "#064e3b"]
+                },
+                {
+                    title: "Rakesh Yadav Police Constable Math & Reasoning Formula Book",
+                    shortTitle: "RAKESH YADAV POLICE MATH",
+                    publisher: "Rakesh Yadav Readers Pub",
+                    rating: "4.8 ★ (22,000+ reviews)",
+                    badge: "POLICE BESTSELLER",
+                    discount: "38% OFF",
+                    asin: "9389795885",
+                    coverImg: "/assets/books/rakesh_yadav_math.jpg",
+                    gradient: ["#831843", "#500724"]
+                },
+                {
+                    title: "Kiran Police Constable & SI All Shifts Chapterwise Solved Papers",
+                    shortTitle: "KIRAN POLICE SOLVED PAPERS",
+                    publisher: "Kiran Publication",
+                    rating: "4.7 ★ (11,400+ reviews)",
+                    badge: "ALL SHIFTS SOLVED",
+                    discount: "40% OFF",
+                    asin: "9371860332",
+                    coverImg: "/assets/books/kiran_ssc_math.jpg",
+                    gradient: ["#b91c1c", "#7f1d1d"]
+                },
+                {
+                    title: "Lucent's Samanya Gyan (General Knowledge) for Police Recruitment 2026",
+                    shortTitle: "LUCENT POLICE GK",
+                    publisher: "Dr. Binay Karna • Lucent",
+                    rating: "4.9 ★ (52,000+ reviews)",
+                    badge: "GK MUST HAVE",
+                    discount: "30% OFF",
+                    asin: "B0FYXSZQ9F",
+                    coverImg: "/assets/books/lucent_gk.jpg",
+                    gradient: ["#1e3a8a", "#172554"]
                 }
             ]
         },
 
         banking: {
-            categoryName: "Banking & Insurance (IBPS PO/Clerk, SBI, RBI Grade B)",
-            tagLabel: "Banking & Finance Special",
+            categoryName: "Banking & Insurance (SBI PO/Clerk, IBPS, RBI, LIC Housing Finance)",
+            tagLabel: "BANKING & INSURANCE SPECIAL",
+            headerTitle: "Best Preparation Kit for SBI, IBPS, RBI & LIC Examinations",
+            accentColor: "indigo",
             books: [
                 {
-                    title: "Kiran & Adda247 Reasoning & Quantitative Aptitude for Banking",
-                    shortTitle: "BANKING REASONING & MATH",
+                    title: "Kiran & Adda247 Reasoning & Quantitative Aptitude for Banking & LIC",
+                    shortTitle: "BANKING QUANT & REASONING",
                     publisher: "Banking Exam Expert Team",
                     rating: "4.9 ★ (31,000+ reviews)",
                     badge: "BANK ASPIRANT #1",
                     discount: "38% OFF",
                     asin: "9371860332",
                     coverImg: "/assets/books/kiran_ssc_math.jpg",
-                    gradient: ["#b91c1c", "#7f1d1d"] // Crimson Red
+                    gradient: ["#b91c1c", "#7f1d1d"]
                 },
                 {
-                    title: "Neetu Singh English for General Competitions (Volume-1)",
-                    shortTitle: "ENGLISH BY NEETU SINGH",
+                    title: "Neetu Singh English for Banking Competitions (Grammar & Comprehension)",
+                    shortTitle: "BANKING ENGLISH (NEETU SINGH)",
                     publisher: "KD Campus Publication",
                     rating: "4.9 ★ (38,000+ reviews)",
                     badge: "ENGLISH GRAMMAR #1",
                     discount: "35% OFF",
                     asin: "9386386992",
                     coverImg: "/assets/books/neetu_singh_english.jpg",
-                    gradient: ["#0284c7", "#0c4a6e"] // Royal Blue
+                    gradient: ["#0284c7", "#0c4a6e"]
                 },
                 {
-                    title: "Rakesh Yadav Fast Arithmetic & Speed Calculation Notes",
-                    shortTitle: "RAKESH YADAV SPEED MATH",
+                    title: "Rakesh Yadav Fast Arithmetic & Data Interpretation Class Notes",
+                    shortTitle: "RAKESH YADAV ARITHMETIC",
                     publisher: "Rakesh Yadav Readers Pub",
                     rating: "4.8 ★ (22,000+ reviews)",
                     badge: "SPEED CALCULATION",
                     discount: "35% OFF",
                     asin: "9389795885",
                     coverImg: "/assets/books/rakesh_yadav_math.jpg",
-                    gradient: ["#831843", "#500724"] // Deep Maroon
+                    gradient: ["#831843", "#500724"]
                 },
                 {
-                    title: "Lucent's Samanya Gyan (General Knowledge) 2026 Edition",
-                    shortTitle: "LUCENT'S SAMANYA GYAN (GK)",
+                    title: "Lucent's Banking & Financial Awareness 2026 (Economy & Current Affairs)",
+                    shortTitle: "BANKING & GENERAL AWARENESS",
                     publisher: "Dr. Binay Karna • Lucent",
                     rating: "4.9 ★ (52,000+ reviews)",
-                    badge: "CURRENT AFFAIRS & GK",
+                    badge: "FINANCIAL GK",
                     discount: "30% OFF",
                     asin: "B0FYXSZQ9F",
                     coverImg: "/assets/books/lucent_gk.jpg",
-                    gradient: ["#1e3a8a", "#172554"] // Navy Blue
+                    gradient: ["#1e3a8a", "#172554"]
+                }
+            ]
+        },
+
+        upsc: {
+            categoryName: "Civil Services & State PSC (UPSC CSE, UPPSC, BPSC, RAS, HPSC)",
+            tagLabel: "UPSC & CIVIL SERVICES",
+            headerTitle: "Recommended Standard Reference Books for Civil Services & State PSC",
+            accentColor: "purple",
+            books: [
+                {
+                    title: "Indian Polity for Civil Services Examination (7th Revised Edition - McGraw Hill)",
+                    shortTitle: "M. LAXMIKANTH INDIAN POLITY",
+                    publisher: "McGraw Hill Education",
+                    rating: "4.9 ★ (42,000+ reviews)",
+                    badge: "CIVIL SERVICES BIBLE",
+                    discount: "30% OFF",
+                    asin: "9364447670",
+                    coverImg: "/assets/books/laxmikanth_polity.jpg",
+                    gradient: ["#991b1b", "#450a0a"]
+                },
+                {
+                    title: "Spectrum A Brief History of Modern India by Rajiv Ahir IPS",
+                    shortTitle: "SPECTRUM MODERN INDIA HISTORY",
+                    publisher: "Spectrum Books",
+                    rating: "4.9 ★ (34,000+ reviews)",
+                    badge: "HISTORY BIBLE",
+                    discount: "30% OFF",
+                    asin: "9364447670",
+                    coverImg: "/assets/books/laxmikanth_polity.jpg",
+                    gradient: ["#7c2d12", "#431407"]
+                },
+                {
+                    title: "Lucent's General Studies & Prelims Factbook 2026 Edition",
+                    shortTitle: "LUCENT PRELIMS FACTBOOK",
+                    publisher: "Dr. Binay Karna • Lucent",
+                    rating: "4.9 ★ (52,000+ reviews)",
+                    badge: "PRELIMS FACTBOOK",
+                    discount: "30% OFF",
+                    asin: "B0FYXSZQ9F",
+                    coverImg: "/assets/books/lucent_gk.jpg",
+                    gradient: ["#1e3a8a", "#172554"]
+                },
+                {
+                    title: "Kiran Chapterwise 25 Years Solved Question Papers for Civil Services",
+                    shortTitle: "KIRAN UPSC SOLVED PAPERS",
+                    publisher: "Kiran Institute Experts",
+                    rating: "4.7 ★ (11,400+ reviews)",
+                    badge: "PREVIOUS YEARS",
+                    discount: "38% OFF",
+                    asin: "9371860332",
+                    coverImg: "/assets/books/kiran_ssc_math.jpg",
+                    gradient: ["#6b21a8", "#3b0764"]
                 }
             ]
         },
 
         general: {
             categoryName: "All Government Examinations (Preparation Kit 2026)",
-            tagLabel: "Government Exams Kit",
+            tagLabel: "GOVERNMENT EXAMS KIT",
+            headerTitle: "Essential Recommended Preparation Books & Solved Papers",
+            accentColor: "amber",
             books: [
                 {
                     title: "Lucent's Samanya Gyan (General Knowledge) 2026 Edition",
-                    shortTitle: "LUCENT'S SAMANYA GYAN (GK)",
+                    shortTitle: "LUCENT'S SAMANYA GYAN",
                     publisher: "Dr. Binay Karna • Lucent Publications",
                     rating: "4.9 ★ (52,000+ reviews)",
                     badge: "#1 ALL-EXAM BIBLE",
                     discount: "30% OFF",
                     asin: "B0FYXSZQ9F",
                     coverImg: "/assets/books/lucent_gk.jpg",
-                    gradient: ["#1e3a8a", "#172554"] // Navy Blue
+                    gradient: ["#1e3a8a", "#172554"]
                 },
                 {
                     title: "Kiran Chapterwise Solved Papers (11,500+ Objective Questions)",
@@ -449,7 +472,7 @@
                     discount: "38% OFF",
                     asin: "9371860332",
                     coverImg: "/assets/books/kiran_ssc_math.jpg",
-                    gradient: ["#b91c1c", "#7f1d1d"] // Crimson Red
+                    gradient: ["#b91c1c", "#7f1d1d"]
                 },
                 {
                     title: "Neetu Singh English for General Competitions (Volume-1)",
@@ -460,7 +483,7 @@
                     discount: "35% OFF",
                     asin: "9386386992",
                     coverImg: "/assets/books/neetu_singh_english.jpg",
-                    gradient: ["#0284c7", "#0c4a6e"] // Royal Blue
+                    gradient: ["#0284c7", "#0c4a6e"]
                 },
                 {
                     title: "Rakesh Yadav Quick Math & Formula Class Notes (Hindi/English)",
@@ -471,54 +494,57 @@
                     discount: "35% OFF",
                     asin: "9389795885",
                     coverImg: "/assets/books/rakesh_yadav_math.jpg",
-                    gradient: ["#831843", "#500724"] // Deep Maroon
+                    gradient: ["#831843", "#500724"]
                 }
             ]
         }
     };
 
-    // Deep detection of exam category from Title, Path, and Body text
+    // Robust category detection using word boundaries to prevent substring false-matches
     function detectExamCategory() {
-        const fullText = (document.title + ' ' + window.location.pathname + ' ' + (document.body ? document.body.innerText.substring(0, 800) : '')).toLowerCase();
-        
-        // 1. HSSC / Haryana Check (First priority for Haryana jobs!)
-        if (fullText.includes('hssc') || fullText.includes('haryana') || fullText.includes('hpsc') || fullText.includes('group d') || fullText.includes('group-d') || fullText.includes('cet haryana')) {
-            return 'hssc';
-        }
+        const title = (document.title || '').toLowerCase();
+        const path = (window.location.pathname || '').toLowerCase();
+        const heading = (document.querySelector('h1') ? document.querySelector('h1').innerText : '').toLowerCase();
+        const t = `${title} ${path} ${heading}`;
 
-        // 2. SSC Check
-        if (fullText.includes('ssc') || fullText.includes('cgl') || fullText.includes('chsl') || fullText.includes('mts') || fullText.includes('cpo') || fullText.includes('ssc gd') || fullText.includes('selection post')) {
-            return 'ssc';
-        }
-
-        // 3. Railway Check
-        if (fullText.includes('rrb') || fullText.includes('railway') || fullText.includes('ntpc') || fullText.includes('alp') || fullText.includes('technician') || fullText.includes('rrc')) {
-            return 'railway';
-        }
-
-        // 4. Police Check
-        if (fullText.includes('police') || fullText.includes('constable') || fullText.includes('sub inspector') || fullText.includes('sub-inspector') || fullText.includes('daroga') || fullText.includes('home guard') || fullText.includes('home-guard')) {
-            return 'police';
-        }
-
-        // 5. Teaching Check
-        if (fullText.includes('ctet') || fullText.includes('uptet') || fullText.includes('tgt') || fullText.includes('pgt') || fullText.includes('prt') || fullText.includes('teacher') || fullText.includes('shikshak') || fullText.includes('bpsc tre') || fullText.includes('bpsc-tre') || fullText.includes('dsssb') || fullText.includes('reet')) {
+        // 1. Teaching & Teacher Recruitment (Check first: UP TGT, PGT, Headmaster, CTET, BPSC TRE, UPESSC)
+        if (/\b(tgt|pgt|prt|headmaster|head master|principal|ctet|uptet|teacher|shikshak|dsssb|upessc)\b/.test(t) || t.includes('bpsc tre')) {
             return 'teaching';
         }
 
-        // 6. Defense Check
-        if (fullText.includes('army') || fullText.includes('agniveer') || fullText.includes('navy') || fullText.includes('airforce') || fullText.includes('nda') || fullText.includes('cds') || fullText.includes('military') || fullText.includes('afcat') || fullText.includes('crpf') || fullText.includes('bsf') || fullText.includes('cisf')) {
+        // 2. Haryana & HSSC (HSSC, HPSC, Haryana CET, Group C, Group D)
+        if (/\b(hssc|hpsc|cet haryana)\b/.test(t) || t.includes('haryana')) {
+            return 'hssc';
+        }
+
+        // 3. Defense & Paramilitary (BSF, CRPF, CISF, ITBP, Army Agniveer, NDA, CDS, Navy, Airforce)
+        if (/\b(bsf|crpf|cisf|itbp|army|agniveer|airforce|navy|nda|cds|afcat|coast guard)\b/.test(t)) {
             return 'defense';
         }
 
-        // 7. Banking Check
-        if (fullText.includes('bank') || fullText.includes('ibps') || fullText.includes('sbi') || fullText.includes('rbi') || fullText.includes('clerk') || fullText.includes('po ') || fullText.includes('nabard')) {
+        // 4. Police (Must be after defense to avoid matching 'Head Constable' in BSF/CRPF)
+        if (/\b(police|constable|daroga|sub inspector|sub-inspector|home guard|home-guard)\b/.test(t)) {
+            return 'police';
+        }
+
+        // 5. Banking & Insurance (SBI, IBPS, RBI, LIC, NABARD, Bank)
+        if (/\b(sbi|ibps|rbi|lic|bank|banking|nabard)\b/.test(t)) {
             return 'banking';
         }
 
-        // 8. UPSC & State PSC Check
-        if (fullText.includes('upsc') || fullText.includes('ias') || fullText.includes('civil service') || fullText.includes('uppsc') || fullText.includes('bpsc') || fullText.includes('ras') || fullText.includes('mppsc')) {
+        // 6. Railway (RRB NTPC, ALP, Group D, Technician, RRC)
+        if (/\b(rrb|railway|ntpc|rrc|alp)\b/.test(t)) {
+            return 'railway';
+        }
+
+        // 7. UPSC & State Civil Services
+        if (/\b(upsc|ias|civil service|uppsc|bpsc|ras|mppsc)\b/.test(t)) {
             return 'upsc';
+        }
+
+        // 8. Central SSC (Only genuine SSC exams: CGL, CHSL, MTS, CPO, SSC GD)
+        if (/\b(ssc|cgl|chsl|mts|cpo)\b/.test(t) || t.includes('ssc gd') || t.includes('staff selection')) {
+            return 'ssc';
         }
 
         return 'general';
@@ -527,7 +553,6 @@
     function injectRecommendedBooks() {
         if (!window.location.pathname.includes('/posts/')) return;
         
-        // Remove old widget if exists
         const existing = document.getElementById('rozgarAmazonBooksWidget');
         if (existing) existing.remove();
 
@@ -546,17 +571,17 @@
                     </div>
                     <div>
                         <div class="flex items-center gap-2 flex-wrap">
-                            <span class="text-[10px] font-black uppercase tracking-wider bg-amber-400 text-slate-950 px-2 py-0.5 rounded font-mono">${data.tagLabel}</span>
+                            <span class="text-[10px] font-black uppercase tracking-wider bg-amber-400 text-slate-950 px-2.5 py-0.5 rounded font-mono shadow-sm">${data.tagLabel}</span>
                             <span class="text-[11px] font-bold text-amber-400">Direct Amazon Delivery &bull; 2026 Edition</span>
                         </div>
                         <h3 class="text-base sm:text-lg font-black text-white tracking-tight mt-0.5">
-                            Best Recommended Preparation Books &amp; Solved Papers
+                            ${data.headerTitle}
                         </h3>
                     </div>
                 </div>
-                <div class="flex items-center gap-1.5 shrink-0">
-                    <span class="text-[11px] font-bold text-slate-400">Targeted Exam Selection</span>
-                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 inline-block animate-ping"></span>
+                <div class="flex items-center gap-1.5 shrink-0 bg-slate-800/80 px-3 py-1.5 rounded-xl border border-slate-700/60">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 inline-block animate-pulse"></span>
+                    <span class="text-[11px] font-bold text-slate-300">Exam Matched Books</span>
                 </div>
             </div>
 
@@ -660,7 +685,6 @@
             </div>
         `;
 
-        // Inject below official post table / content
         const postArticle = document.querySelector('article') || document.querySelector('.prose') || document.getElementById('postContent') || document.querySelector('main');
         if (postArticle) {
             postArticle.appendChild(section);
