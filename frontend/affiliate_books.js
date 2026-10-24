@@ -848,7 +848,8 @@
         if (linksTable) {
             const container = linksTable.closest('section') || linksTable.parentElement;
             if (container && container.parentNode) {
-                container.parentNode.insertBefore(section, container);
+                // Insert directly BELOW the Official Verification Links table
+                container.parentNode.insertBefore(section, container.nextSibling);
                 return;
             }
         }
@@ -941,7 +942,10 @@
             </div>
         `;
 
-        if (anchorNode && anchorNode.parentNode) {
+        const booksSection = document.getElementById('rozgarAffiliateBooksPromo');
+        if (booksSection && booksSection.parentNode) {
+            booksSection.parentNode.insertBefore(section, booksSection.nextSibling);
+        } else if (anchorNode && anchorNode.parentNode) {
             anchorNode.parentNode.insertBefore(section, anchorNode.nextSibling);
         } else {
             const main = document.querySelector('main') || document.body;
