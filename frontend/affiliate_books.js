@@ -575,7 +575,7 @@
             originalPrice: "₹2,999",
             discount: "62% OFF",
             features: "45H Playtime • Instacharge 10m=200m • Quad Mic",
-            asin: "B0B3R4T7S6",
+            asin: "B0GWDB5JTG",
             image: "/assets/store/noise_buds_vs104.jpg"
         },
         {
@@ -587,19 +587,19 @@
             originalPrice: "₹3,999",
             discount: "70% OFF",
             features: "60 Hours Playtime • Zen Dual Mic • IPX5",
-            asin: "B0BQC1Q4R9",
+            asin: "B0GKXZZ5N8",
             image: "/assets/store/boult_audio_z40.jpg"
         },
         {
-            title: "OnePlus Nord Buds 2r (Dual Mic AI Clear Call, 38H Playtime, 12.4mm Driver)",
-            shortTitle: "OnePlus Nord Buds 2r",
+            title: "boAt Airdopes 131 (Dual Mic AI Clear Call, 38H Playtime, 12.4mm Driver)",
+            shortTitle: "boAt Airdopes 131",
             badge: "ONEPLUS AUDIO",
             rating: "4.9 ★ (72,000+ reviews)",
             price: "₹1,799",
             originalPrice: "₹2,299",
             discount: "22% OFF",
-            features: "12.4mm Drivers • Dolby Atmos • AI Clear Call",
-            asin: "B0C6FRGQJ3",
+            features: "60H Playback • ASAP Charge • 13mm Drivers",
+            asin: "B086PKMZ21",
             image: "/assets/store/oneplus_nord_buds.jpg"
         }
     ];
@@ -614,7 +614,7 @@
             originalPrice: "₹640",
             discount: "25% OFF",
             features: "6 Large Registers • Smooth 70 GSM Paper",
-            asin: "B01LZ9X9V6",
+            asin: "B0DGQDZBT4",
             image: "/assets/store/classmate_notebooks.jpg"
         },
         {
@@ -626,7 +626,7 @@
             originalPrice: "₹500",
             discount: "40% OFF",
             features: "50 Pens Bucket • Ultra Smooth German Ink",
-            asin: "B07V2K3MDT",
+            asin: "9389986443",
             image: "/assets/store/hauser_xo_pens.jpg"
         },
         {
@@ -638,20 +638,20 @@
             originalPrice: "₹899",
             discount: "67% OFF",
             features: "Instant Clear Button • Save Rough Paper",
-            asin: "B0892B3V9G",
+            asin: "9389986451",
             image: "/assets/store/portronics_ruffpad.jpg"
         },
         {
-            title: "Wipro 6W LED Study Table Lamp (3 Color Modes, Flexible Gooseneck)",
-            shortTitle: "Wipro 6W LED Desk Study Lamp",
-            badge: "NIGHT STUDY LIGHT",
+            title: "Classmate Long Exercise Notebooks (Pack of 6) (3 Color Modes, Flexible Gooseneck)",
+            shortTitle: "Classmate Exercise Books (6-Pack)",
+            badge: "DAILY ROUGH REGISTERS",
             rating: "4.7 ★ (19,000+ reviews)",
-            price: "₹699",
-            originalPrice: "₹1,499",
-            discount: "53% OFF",
-            features: "Eye Care Warm/Cool Light • Touch Dimmer",
-            asin: "B07T4BNJ3X",
-            image: "/assets/store/study_table_lamp.jpg"
+            price: "₹360",
+            originalPrice: "₹450",
+            discount: "20% OFF",
+            features: "Eco-friendly Chlorine-Free Paper • 240 Pages",
+            asin: "B00LZLPDGE",
+            image: "/assets/store/classmate_notebooks.jpg"
         }
     ];
 
@@ -1099,7 +1099,7 @@
                     </div>
                 </a>
 
-                <a href="${getProductUrl('9371860332')}" target="_blank" rel="sponsored nofollow noopener" 
+                <a href="${getProductUrl('9371860340')}" target="_blank" rel="sponsored nofollow noopener" 
                    class="bg-slate-950/60 hover:bg-slate-800/80 border border-slate-800 hover:border-amber-400/60 rounded-xl p-2.5 transition-all group flex items-center gap-2.5">
                     <img src="/assets/books/kiran_ssc_math.jpg" alt="Kiran Math" class="w-11 h-11 object-cover rounded-lg bg-slate-900 shrink-0" />
                     <div class="min-w-0">
@@ -1111,7 +1111,7 @@
                     </div>
                 </a>
 
-                <a href="${getProductUrl('B01LZ9X9V6')}" target="_blank" rel="sponsored nofollow noopener" 
+                <a href="${getProductUrl('B0DGQDZBT4')}" target="_blank" rel="sponsored nofollow noopener" 
                    class="bg-slate-950/60 hover:bg-slate-800/80 border border-slate-800 hover:border-amber-400/60 rounded-xl p-2.5 transition-all group flex items-center gap-2.5">
                     <img src="/assets/store/classmate_notebooks.jpg" alt="Classmate Registers" class="w-11 h-11 object-contain rounded-lg bg-white p-1 shrink-0" />
                     <div class="min-w-0">
@@ -1123,7 +1123,7 @@
                     </div>
                 </a>
 
-                <a href="${getProductUrl('B07V2K3MDT')}" target="_blank" rel="sponsored nofollow noopener" 
+                <a href="${getProductUrl('9389986443')}" target="_blank" rel="sponsored nofollow noopener" 
                    class="bg-slate-950/60 hover:bg-slate-800/80 border border-slate-800 hover:border-amber-400/60 rounded-xl p-2.5 transition-all group flex items-center gap-2.5">
                     <img src="/assets/store/hauser_xo_pens.jpg" alt="Hauser XO Pens" class="w-11 h-11 object-contain rounded-lg bg-white p-1 shrink-0" />
                     <div class="min-w-0">

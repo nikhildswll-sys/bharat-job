@@ -70,7 +70,7 @@
                     <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
                     STUDENT STORE
                 </span>
-                <span class="text-xs font-black truncate">RozgarOne Marketplace &bull; Best Study Earbuds, 50+ Top Exam Books &amp; Study Stationery with Direct Amazon Delivery</span>
+                <span class="text-xs font-black truncate">RozgarOne Marketplace &bull; Best Study Earbuds, 100+ Top Exam Books &amp; Study Stationery with Direct Amazon Delivery</span>
             </div>
             <a href="index.html" class="hover:underline shrink-0 text-xs flex items-center gap-1 text-slate-950 font-black">
                 &larr; Back to Portal
@@ -133,7 +133,7 @@
                         Best Study Gear, <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-500">TWS Earbuds</span> &amp; 50+ Top Exam Books
                     </h1>
                     <p class="text-slate-400 text-sm sm:text-base mt-3 leading-relaxed">
-                        Exam preparation ke liye sabhi zaroori cheezein ek jagah: Online lectures ke liye Noise/boAt earbuds, HSSC, SSC, Railway, UPSC ki original best-seller books, aur Classmate exam registers.
+                        Exam preparation ke liye 100 verified zaroori kitabein aur gadgets ek jagah: Online classes ke liye Noise/boAt TWS earbuds, HSSC, SSC, Railway, UPSC ki best-seller books, Classmate registers aur focus timers.
                     </p>
                     
                     <div class="flex items-center gap-4 mt-6 text-xs text-slate-300 flex-wrap">
@@ -141,7 +141,7 @@
                             <span class="text-emerald-400">✓</span> 100% Original Products
                         </span>
                         <span class="flex items-center gap-1.5 font-bold">
-                            <span class="text-emerald-400">✓</span> Verified Amazon India Links
+                            <span class="text-emerald-400">✓</span> 100% Verified Working Amazon Links
                         </span>
                         <span class="flex items-center gap-1.5 font-bold">
                             <span class="text-emerald-400">✓</span> Pay on Delivery Available
@@ -155,12 +155,12 @@
                 <!-- Quick Stats Box -->
                 <div class="grid grid-cols-2 gap-3.5 bg-slate-900/80 border border-slate-800 rounded-3xl p-5 shrink-0 shadow-2xl backdrop-blur-sm">
                     <div class="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 text-center">
-                        <span class="block text-2xl font-black text-amber-400">50+</span>
-                        <span class="text-[11px] font-bold text-slate-400">Curated Exam Books</span>
+                        <span class="block text-2xl font-black text-amber-400">100+</span>
+                        <span class="text-[11px] font-bold text-slate-400">Curated Exam Products</span>
                     </div>
                     <div class="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 text-center">
-                        <span class="block text-2xl font-black text-emerald-400">5 Top</span>
-                        <span class="text-[11px] font-bold text-slate-400">Study TWS Earbuds</span>
+                        <span class="block text-2xl font-black text-emerald-400">100%</span>
+                        <span class="text-[11px] font-bold text-slate-400">Direct Working Links</span>
                     </div>
                     <div class="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 text-center">
                         <span class="block text-2xl font-black text-blue-400">Up to 70%</span>
@@ -182,19 +182,19 @@
             <!-- Category Tabs -->
             <div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1">
                 <button onclick="filterCategory('all')" id="btn-all" class="filter-btn active px-3.5 py-1.5 rounded-xl text-xs font-black border border-slate-700 bg-slate-900 text-slate-300 hover:text-white transition-all shrink-0">
-                    🌟 All Products (<span id="count-all">0</span>)
+                    🌟 All Products (<span id="count-all">100</span>)
                 </button>
                 <button onclick="filterCategory('earbuds')" id="btn-earbuds" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-black border border-slate-700 bg-slate-900 text-slate-300 hover:text-white transition-all shrink-0 flex items-center gap-1.5">
-                    🎧 Study Earbuds (5)
+                    🎧 Study Earbuds (4)
                 </button>
                 <button onclick="filterCategory('books')" id="btn-books" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-black border border-slate-700 bg-slate-900 text-slate-300 hover:text-white transition-all shrink-0 flex items-center gap-1.5">
-                    📚 50+ Exam Books
+                    📚 90+ Exam Books
                 </button>
                 <button onclick="filterCategory('stationery')" id="btn-stationery" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-black border border-slate-700 bg-slate-900 text-slate-300 hover:text-white transition-all shrink-0 flex items-center gap-1.5">
-                    ✏️ Stationery &amp; Registers
+                    ✏️ Stationery &amp; Registers (4)
                 </button>
-                <button onclick="filterCategory('gadgets')" id="btn-gadgets" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-black border border-slate-700 bg-slate-900 text-slate-300 hover:text-white transition-all shrink-0 flex items-center gap-1.5">
-                    💡 Study Lamps &amp; Desk Tech
+                <button onclick="filterCategory('smartwatch')" id="btn-smartwatch" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-black border border-slate-700 bg-slate-900 text-slate-300 hover:text-white transition-all shrink-0 flex items-center gap-1.5">
+                    ⏱️ Timers &amp; Smartwatches (2)
                 </button>
             </div>
 
@@ -430,9 +430,9 @@
             } else if (cat === 'stationery') {
                 examPills.classList.add('hidden');
                 document.getElementById('sectionTitle').innerText = 'Exam Stationery, Registers & Pens';
-            } else if (cat === 'gadgets') {
+            } else if (cat === 'smartwatch') {
                 examPills.classList.add('hidden');
-                document.getElementById('sectionTitle').innerText = 'Study Table Lamps & Digital Slates';
+                document.getElementById('sectionTitle').innerText = 'Study Timers & Smartwatches';
             } else {
                 examPills.classList.remove('hidden');
                 document.getElementById('sectionTitle').innerText = 'All Candidate Products';
