@@ -1,5 +1,5 @@
 {
-  "timestamp": "24 Oct 2026 | 04:27 AM IST",
+  "timestamp": "24 Oct 2026 | 09:15 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -9,14 +9,14 @@
     {
       "name": "BSE SENSEX",
       "price": "73,123.83",
-      "change": "-125.56",
+      "change": "-125.57",
       "percent": "-0.17%",
       "is_up": false
     },
     {
       "name": "NIFTY 50",
       "price": "22,600.00",
-      "change": "-87.65",
+      "change": "-87.70",
       "percent": "-0.39%",
       "is_up": false
     },
@@ -30,7 +30,7 @@
     {
       "name": "NIFTY IT",
       "price": "31,995.50",
-      "change": "-85.75",
+      "change": "-85.70",
       "percent": "-0.27%",
       "is_up": false
     },
@@ -47,27 +47,27 @@
       "name": "US Dollar (USD)",
       "code": "USD",
       "symbol": "$",
-      "rate": 94.93,
-      "change": "+0.12",
-      "percent": "+0.13%",
+      "rate": 94.94,
+      "change": "+0.13",
+      "percent": "+0.14%",
       "is_up": true
     },
     {
       "name": "Euro (EUR)",
       "code": "EUR",
       "symbol": "€",
-      "rate": 106.37,
-      "change": "-0.00",
-      "percent": "-0.00%",
+      "rate": 106.34,
+      "change": "-0.03",
+      "percent": "-0.03%",
       "is_up": false
     },
     {
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 126.94,
-      "change": "-0.06",
-      "percent": "-0.04%",
+      "rate": 126.95,
+      "change": "-0.04",
+      "percent": "-0.03%",
       "is_up": false
     },
     {
@@ -92,9 +92,9 @@
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 66.8,
-      "change": "+0.27",
-      "percent": "+0.40%",
+      "rate": 66.77,
+      "change": "+0.24",
+      "percent": "+0.36%",
       "is_up": true
     },
     {
@@ -110,7 +110,7 @@
       "name": "Saudi Riyal (SAR)",
       "code": "SAR",
       "symbol": "﷼",
-      "rate": 25.31,
+      "rate": 25.32,
       "change": "-0.08",
       "percent": "-0.32%",
       "is_up": false
@@ -119,7 +119,7 @@
       "name": "Kuwaiti Dinar (KWD)",
       "code": "KWD",
       "symbol": "KD",
-      "rate": 308.52,
+      "rate": 308.56,
       "change": "-1.05",
       "percent": "-0.34%",
       "is_up": false
@@ -129,8 +129,8 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹140,290",
-      "raw_price": 140290.0,
+      "price": "₹140,300",
+      "raw_price": 140300.0,
       "percent": "-1.24%",
       "is_up": false
     },
@@ -153,7 +153,7 @@
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
-      "price": "$111.66 (₹10,600)",
+      "price": "$111.66 (₹10,601)",
       "raw_price": 111.66,
       "percent": "+2.76%",
       "is_up": true
