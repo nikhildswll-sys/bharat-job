@@ -23,15 +23,10 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Build Android APK with Gradle
         working-directory: android
         run: |
-          gradle wrapper --gradle-version 8.5 || true
-          chmod +x ./gradlew || true
-          ./gradlew assembleRelease --no-daemon
+          gradle assembleRelease --no-daemon
 
       - name: Copy Built APK to Assets
         run: |
@@ -46,12 +41,3 @@ jobs:
           git add frontend/assets/RozgarOne.apk
           git commit -m "chore(apk): build and publish latest RozgarOne.apk [skip ci]" || echo "No changes"
           git push origin main
-
-      - name: Deploy to Firebase Hosting
-        uses: FirebaseExtended/action-hosting-deploy@v0
-        with:
-          repoToken: '${{ secrets.GITHUB_TOKEN }}'
-          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_ROZGARONE_98695 }}'
-          channelId: live
-          projectId: rozgarone-98695
-        continue-on-error: true
