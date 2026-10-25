@@ -624,8 +624,162 @@ STRICT RULES:
             opacity: 0.5;
             cursor: not-allowed;
         }
+
+        /* Voice Mic Button */
+        .ai-mic-btn {
+            background: #f1f5f9;
+            color: #475569;
+            border: 1px solid #cbd5e1;
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            flex-shrink: 0;
+        }
+        .ai-mic-btn:hover {
+            background: #e2e8f0;
+            color: #1e293b;
+        }
+        .ai-mic-btn.is-recording {
+            background: #ef4444 !important;
+            color: #ffffff !important;
+            border-color: #dc2626 !important;
+            animation: aiMicPulse 1s infinite alternate;
+        }
+        @keyframes aiMicPulse {
+            from { transform: scale(1); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.6); }
+            to { transform: scale(1.08); box-shadow: 0 0 0 8px rgba(239, 68, 68, 0); }
+        }
+        .dark .ai-mic-btn {
+            background: #1e293b;
+            border-color: #334155;
+            color: #94a3b8;
+        }
+        .dark .ai-mic-btn:hover {
+            background: #334155;
+            color: #f8fafc;
+        }
+
+        /* Message Audio Speak Button */
+        .ai-speak-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            margin-top: 8px;
+            padding: 4px 10px;
+            border-radius: 9999px;
+            background: #eff6ff;
+            color: #1d4ed8;
+            border: 1px solid #bfdbfe;
+            font-size: 11.5px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        .ai-speak-btn:hover {
+            background: #dbeafe;
+            color: #1e40af;
+        }
+        .ai-speak-btn.is-speaking {
+            background: #ef4444 !important;
+            border-color: #dc2626 !important;
+            color: #ffffff !important;
+            animation: aiMicPulse 1.2s infinite alternate;
+        }
+        .dark .ai-speak-btn {
+            background: #1e293b;
+            border-color: #3b82f6;
+            color: #93c5fd;
+        }
+        .dark .ai-speak-btn:hover {
+            background: #2563eb;
+            color: #ffffff;
+        }
     `;
     document.head.appendChild(styleEl);
+
+    // Voice Assistant Engine (SpeechSynthesis + Web Speech API)
+    let isAutoVoiceOn = false;
+    let recognition = null;
+    let isRecording = false;
+
+    function cleanTextForSpeech(text) {
+        if (!text) return '';
+        return text
+            .replace(/[*#_~`>]/g, '')
+            .replace(/https?:\/\/\S+/g, '')
+            .replace(/\n+/g, '. ')
+            .trim();
+    }
+
+    function speakText(text, btnEl) {
+        if (!('speechSynthesis' in window)) {
+            alert('Aapke browser mein voice aawaz support uplabdh nahi hai.');
+            return;
+        }
+
+        if (window.speechSynthesis.speaking) {
+            window.speechSynthesis.cancel();
+            document.querySelectorAll('.ai-speak-btn').forEach(b => {
+                b.classList.remove('is-speaking');
+                const span = b.querySelector('span');
+                if (span) span.textContent = 'Aawaz Sunein 🔊';
+            });
+            if (btnEl && btnEl.dataset.playing === 'true') {
+                btnEl.dataset.playing = 'false';
+                return;
+            }
+        }
+
+        const clean = cleanTextForSpeech(text);
+        if (!clean) return;
+
+        const utterance = new SpeechSynthesisUtterance(clean);
+        utterance.lang = 'hi-IN';
+        utterance.rate = 1.0;
+        utterance.pitch = 1.0;
+
+        const voices = window.speechSynthesis.getVoices();
+        const hindiVoice = voices.find(v => v.lang === 'hi-IN' || v.lang === 'hi_IN') ||
+                           voices.find(v => v.lang && v.lang.startsWith('hi')) ||
+                           voices.find(v => v.lang === 'en-IN' || v.lang === 'en_IN');
+        if (hindiVoice) utterance.voice = hindiVoice;
+
+        if (btnEl) {
+            btnEl.classList.add('is-speaking');
+            btnEl.dataset.playing = 'true';
+            const span = btnEl.querySelector('span');
+            if (span) span.textContent = 'Rokein ⏹️';
+        }
+
+        utterance.onend = () => {
+            if (btnEl) {
+                btnEl.classList.remove('is-speaking');
+                btnEl.dataset.playing = 'false';
+                const span = btnEl.querySelector('span');
+                if (span) span.textContent = 'Aawaz Sunein 🔊';
+            }
+        };
+
+        utterance.onerror = () => {
+            if (btnEl) {
+                btnEl.classList.remove('is-speaking');
+                btnEl.dataset.playing = 'false';
+                const span = btnEl.querySelector('span');
+                if (span) span.textContent = 'Aawaz Sunein 🔊';
+            }
+        };
+
+        window.speechSynthesis.speak(utterance);
+    }
+
+    if (typeof window !== 'undefined' && 'speechSynthesis' in window && window.speechSynthesis.onvoiceschanged !== undefined) {
+        window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+    }
 
     // 4. Create Launcher and Chat Box DOM
     function initChatWidget() {
@@ -664,6 +818,7 @@ STRICT RULES:
                     </div>
                 </div>
                 <div class="ai-header-actions">
+                    <button class="ai-hdr-btn" id="rozgarAiVoiceToggle" title="Auto Voice (Aawaz On/Off)">🔇</button>
                     <button class="ai-hdr-btn" id="rozgarAiClearBtn" title="Clear Conversation">&#x1F5D1;&#xFE0F;</button>
                     <button class="ai-hdr-btn" id="rozgarAiCloseBtn" title="Close Chat">&times;</button>
                 </div>
@@ -676,7 +831,15 @@ STRICT RULES:
                 <button class="ai-chip" data-prompt="Admit Card download karne ka sabse aasan tarika kya hai?">📝 Admit Card</button>
             </div>
             <div class="ai-footer">
-                <input type="text" class="ai-input" id="rozgarAiInput" placeholder="Apna sawal yahan likhein..." maxlength="300" autocomplete="off" />
+                <input type="text" class="ai-input" id="rozgarAiInput" placeholder="Sawal likhein ya mic se bol kar poochein..." maxlength="300" autocomplete="off" />
+                <button class="ai-mic-btn" id="rozgarAiMicBtn" title="Bol kar poochhein (Voice Mic)">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                        <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                        <line x1="12" y1="19" x2="12" y2="23"></line>
+                        <line x1="8" y1="23" x2="16" y2="23"></line>
+                    </svg>
+                </button>
                 <button class="ai-send-btn" id="rozgarAiSendBtn" title="Send Message">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                         <line x1="22" y1="2" x2="11" y2="13"></line>
@@ -705,10 +868,85 @@ STRICT RULES:
         // Events
         const closeBtn = document.getElementById('rozgarAiCloseBtn');
         const clearBtn = document.getElementById('rozgarAiClearBtn');
+        const voiceToggleBtn = document.getElementById('rozgarAiVoiceToggle');
+        const micBtn = document.getElementById('rozgarAiMicBtn');
         const input = document.getElementById('rozgarAiInput');
         const sendBtn = document.getElementById('rozgarAiSendBtn');
         const body = document.getElementById('rozgarAiBody');
         const chips = document.getElementById('rozgarAiChips');
+
+        // Auto Voice Toggle (Aawaz On/Off)
+        if (voiceToggleBtn) {
+            voiceToggleBtn.addEventListener('click', () => {
+                isAutoVoiceOn = !isAutoVoiceOn;
+                voiceToggleBtn.textContent = isAutoVoiceOn ? '🔊' : '🔇';
+                voiceToggleBtn.title = isAutoVoiceOn ? 'Auto Voice: ON (AI bol kar jawab dega)' : 'Auto Voice: OFF';
+                if (!isAutoVoiceOn && window.speechSynthesis) {
+                    window.speechSynthesis.cancel();
+                }
+            });
+        }
+
+        // Voice Mic (Speech Recognition)
+        const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+        if (SpeechRec) {
+            recognition = new SpeechRec();
+            recognition.continuous = false;
+            recognition.interimResults = true;
+            recognition.lang = 'hi-IN';
+
+            recognition.onstart = () => {
+                isRecording = true;
+                if (micBtn) micBtn.classList.add('is-recording');
+                if (input) input.placeholder = 'Sun raha hoon... Boliye 🎙️';
+            };
+
+            recognition.onresult = (e) => {
+                let transcript = '';
+                for (let i = e.resultIndex; i < e.results.length; i++) {
+                    transcript += e.results[i][0].transcript;
+                }
+                if (input) input.value = transcript;
+            };
+
+            recognition.onend = () => {
+                isRecording = false;
+                if (micBtn) micBtn.classList.remove('is-recording');
+                if (input) {
+                    input.placeholder = 'Sawal likhein ya mic se bol kar poochein...';
+                    const finalVal = input.value.trim();
+                    if (finalVal) {
+                        sendMessage(finalVal);
+                    }
+                }
+            };
+
+            recognition.onerror = (e) => {
+                isRecording = false;
+                if (micBtn) micBtn.classList.remove('is-recording');
+                if (input) input.placeholder = 'Sawal likhein ya mic se bol kar poochein...';
+            };
+
+            if (micBtn) {
+                micBtn.addEventListener('click', () => {
+                    if (!recognition) return;
+                    if (isRecording) {
+                        recognition.stop();
+                    } else {
+                        try {
+                            if (window.speechSynthesis) window.speechSynthesis.cancel();
+                            recognition.start();
+                        } catch (err) {
+                            console.warn('[RozgarOne AI] Mic start error:', err);
+                        }
+                    }
+                });
+            }
+        } else if (micBtn) {
+            micBtn.addEventListener('click', () => {
+                alert('Aapke browser mein Mic support uplabdh nahi hai. Kripya Chrome ya Google browser mein try karein.');
+            });
+        }
 
         let isOpen = false;
         function toggleChat() {
@@ -795,7 +1033,29 @@ STRICT RULES:
                 `;
             }
 
+            // Add Listen in Voice button for bot replies
+            if (msg.role === 'assistant' && !msg.content.includes('Server abhi busy')) {
+                html += `
+                    <button class="ai-speak-btn" data-msg-idx="${chatMessages.indexOf(msg)}" title="Aawaz mein sunein (Listen in Hindi)">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                            <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                        </svg>
+                        <span>Aawaz Sunein 🔊</span>
+                    </button>
+                `;
+            }
+
             el.innerHTML = html;
+
+            // Bind click to speak button
+            const speakBtn = el.querySelector('.ai-speak-btn');
+            if (speakBtn) {
+                speakBtn.addEventListener('click', () => {
+                    speakText(msg.content, speakBtn);
+                });
+            }
+
             body.appendChild(el);
         });
 
@@ -930,6 +1190,10 @@ STRICT RULES:
             try {
                 sessionStorage.setItem(STORAGE_KEY, JSON.stringify(chatMessages));
             } catch (e) {}
+
+            if (isAutoVoiceOn) {
+                setTimeout(() => speakText(botReply), 300);
+            }
         } else {
             chatMessages.push({
                 role: 'assistant',
