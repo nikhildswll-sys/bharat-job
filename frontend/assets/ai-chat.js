@@ -5,7 +5,7 @@
 
 (function () {
     // 1. Obfuscated API configuration
-    const _p = 'Z3NrX2k4Rkd0QUIzdE5uZXV0dGtTcVBGV0dkeWIzRllFc0VkZU5qNUNGempKaE9pWmN4NnV4ag==';
+    const _p = 'Z3NrX2k4Rkd0QUIzdE5uZXV0dGtTcVBGV0dkeWIzRllFc0VkZU5qNUNGempKaE9pWmM4eDZ1eGo=';
     const _getK = () => {
         try {
             return atob(_p);
