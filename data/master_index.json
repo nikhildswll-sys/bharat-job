@@ -14337,7 +14337,7 @@
     "post_date": "25 October 2026",
     "update_date": "25 October 2026",
     "short_info": "National Testing Agency (NTA),has released The Notificationson theofficial websitefor theJEE MAIN Examination (January 2027).Theexamwill be conducted from20 – 28 January 2027, andNTA Application Formhas started on24 October 2026& the candidates can apply until the22 November 2026..Candidates must check the complete details forNTA JEE Mains Session I Online Form 2027.Link are given below.",
-    "total_vacancies": "Not Available",
+    "total_vacancies": "Entrance Exam",
     "important_dates": {
       "Online Apply Start Date": "24 October 2026",
       "Online Apply Last Date": "22 November 2026",
@@ -14347,16 +14347,24 @@
       "Result Declared": "Will Be Updated Here Soon"
     },
     "application_fee": {
-      "General, OBC, EWS": "₹ 1000/- To 2000/",
-      "SC / ST, PwD": "₹ 500/- To 1000/"
+      "Paper 1 Only (General Male)": "₹1,000/-",
+      "Paper 1 Only (EWS / OBC NCL Male)": "₹900/-",
+      "Paper 1 Only (Female All Categories)": "₹800/-",
+      "Paper 1 Only (SC / ST / PwD)": "₹500/-",
+      "Both Paper 1 & 2 (General / OBC Male)": "₹2,000/-",
+      "Both Paper 1 & 2 (Female All)": "₹1,600/-",
+      "Both Paper 1 & 2 (SC / ST)": "₹1,000/-"
     },
-    "age_limit": {},
+    "age_limit": {
+      "Minimum Age": "No Lower Age Limit",
+      "Maximum Age": "No Upper Age Limit",
+      "Age Criteria": "Candidates who have passed 10+2 / equivalent exam in 2025, 2026, or appearing in 2027 irrespective of their age are eligible."
+    },
     "vacancies": [
       [
-        "Education Qualification"
-      ],
-      [
-        "Candidates who have passed their Class 12 or equivalent examination in 2025 or 2026, as well as those currently appearing for the Class 12 or equivalent examination in 2026, are eligible to apply for JEE (Main) 2026. It is strongly advised to thoroughly read the official notification before proceeding with the online application."
+        "BE / B.Tech / B.Arch (Engineering & Architecture)",
+        "Session 1 Exam",
+        "Passed / Appearing 10+2 (Intermediate) with Physics, Chemistry, Math (PCM) Stream in Any Recognized Board in India."
       ]
     ],
     "category_wise_vacancies": [],
@@ -14453,7 +14461,14 @@
         "is_official_portal": true
       }
     ],
-    "status": "Application Open"
+    "status": "Application Open",
+    "vacancy_details": [
+      {
+        "post_name": "BE / B.Tech / B.Arch (Undergraduate Engineering & Architecture)",
+        "total": "Session 1 Entrance Exam",
+        "eligibility": "Passed / Appearing 10+2 (Intermediate) with Physics, Chemistry, Math (PCM) Stream in Any Recognized Board in India."
+      }
+    ]
   },
   {
     "id": "upessc-up-tgt-2026",
@@ -23027,7 +23042,7 @@
     "post_date": "25 October 2026 | 12:49 AM",
     "update_date": "",
     "short_info": "National Testing Agency NTA has released the Joint Entrance Examination JEEMAIN Session I All the candidates who want to apply from 24/10/2026 to 22/11/2026. candidates should read the JEEMAIN 2027 information brochure for all the information related to the entrance exam like syllabus, eligibility, age limit, fees, Course and University List, information and other types of information and then apply.",
-    "total_vacancies": "",
+    "total_vacancies": "Entrance Exam",
     "important_dates": {
       "Application Begin": "24/10/2026",
       "Last Date for Apply Online": "22/11/2026",
@@ -23038,38 +23053,24 @@
       "Admit Card Available": "13/01/2027"
     },
     "application_fee": {
-      "General Male": "1000/-",
-      "EWS / OBC NCL Male": "900/-",
-      "General / OBC / EWS (Female)": "1600/-",
-      "SC / ST (Male)": "1000/-",
-      "SC / ST": "(Female) : 1000/-",
-      "General / OBC / EWS (Male)": "2000/-"
+      "Paper 1 Only (General Male)": "₹1,000/-",
+      "Paper 1 Only (EWS / OBC NCL Male)": "₹900/-",
+      "Paper 1 Only (Female All Categories)": "₹800/-",
+      "Paper 1 Only (SC / ST / PwD)": "₹500/-",
+      "Both Paper 1 & 2 (General / OBC Male)": "₹2,000/-",
+      "Both Paper 1 & 2 (Female All)": "₹1,600/-",
+      "Both Paper 1 & 2 (SC / ST)": "₹1,000/-"
     },
-    "age_limit": {},
+    "age_limit": {
+      "Minimum Age": "No Lower Age Limit",
+      "Maximum Age": "No Upper Age Limit",
+      "Age Criteria": "Candidates who have passed 10+2 / equivalent exam in 2025, 2026, or appearing in 2027 irrespective of their age are eligible."
+    },
     "vacancies": [
       [
-        "Name Of Post :",
-        "NTA JEEMAIN Admissions 2027 Apply Online for Session I January 2027 Exam"
-      ],
-      [
-        "Post Date / Update :",
-        "25 October 2026 | 12:49 AM"
-      ],
-      [
-        "Short Information",
-        "National Testing Agency NTA has released the Joint Entrance Examination JEEMAIN Session I All the candidates who want to apply from 24/10/2026 to 22/11/2026 . candidates should read the JEEMAIN 2027 information brochure for all the information related to the entrance exam like syllabus, eligibility, age limit, fees, Course and University List, information and other types of information and then apply."
-      ],
-      [
-        "Important Dates Application Begin : 24/10/2026 Last Date for Apply Online : 22/11/2026 Last Date Fee Payment : 22/11/2026 With Late Fee Rs. 500/- Last Date : 26/11/2026 Correction Date : 27-29 November 2026 NTA JEEMAIN 2027 Exam Date : 20-28 January 2027 Exam City Available : 30/12/2026 Admit Card Available : 13/01/2027",
-        "Application Fee For Paper 1 Only : General Male : 1000/- EWS / OBC NCL Male : 900/- General / OBC / EWS (Female) : 800/- SC / ST (Male) : 500/- SC / ST : (Female) : 500/ For Paper 1 & 2 Both Paper General / OBC / EWS (Male) : 2000/- General / OBC / EWS (Female) : 1600/- SC / ST (Male) : 1000/- SC / ST : (Female) : 1000/- Pay the Exam Fee Through Online Debit Card, Credit Card or Net Banking, UPI Fee Mode"
-      ],
-      [
-        "Course Name",
-        "NTA JEEMAIN Entrance Test Eligibility 2027"
-      ],
-      [
-        "BE / B.Tech / B.Arch.",
-        "Passed / Appearing 10+2 (Intermediate) with Physics, Chemistry, Math PCM Stream Exam in Any Recognized Board in India."
+        "BE / B.Tech / B.Arch (Engineering & Architecture)",
+        "Session 1 Exam",
+        "Passed / Appearing 10+2 (Intermediate) with Physics, Chemistry, Math (PCM) Stream in Any Recognized Board in India."
       ]
     ],
     "category_wise_vacancies": [],
@@ -23137,7 +23138,14 @@
         "is_official_portal": true
       }
     ],
-    "status": "Admission Open"
+    "status": "Admission Open",
+    "vacancy_details": [
+      {
+        "post_name": "BE / B.Tech / B.Arch (Undergraduate Engineering & Architecture)",
+        "total": "Session 1 Entrance Exam",
+        "eligibility": "Passed / Appearing 10+2 (Intermediate) with Physics, Chemistry, Math (PCM) Stream in Any Recognized Board in India."
+      }
+    ]
   },
   {
     "id": "uppsc-ro-aro-jun26",

@@ -309,6 +309,15 @@ def build_vacancy_tables(job):
                         'seats': clean_text(r[1]),
                         'elig': 'Refer to Notification'
                     })
+            elif len(r) == 1:
+                r0_str = clean_text(r[0])
+                r0_lower = r0_str.lower()
+                if any(w in r0_lower for w in ['passed', 'appearing', '10th', '12th', 'class 12', 'degree', 'diploma', 'graduate', 'marks', 'qualification', 'eligibility', 'b.tech', 'be', 'b.arch', 'intermediate']):
+                    post_rows.append({
+                        'post': clean_text(job.get('short_title') or job.get('title') or 'Course / Eligibility Criteria'),
+                        'seats': clean_text(vac_count),
+                        'elig': r0_str
+                    })
 
     # 3. Fallback: If no post_rows yet, but eligibility is provided on the job
     if not post_rows and job.get('eligibility'):
