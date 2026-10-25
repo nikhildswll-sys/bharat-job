@@ -804,10 +804,12 @@ STRICT RULES:
         body.scrollTop = body.scrollHeight;
 
         const apiKey = _getK();
-        // Clean history slice: exclude any error messages so AI prompt stays pure
-        const validHistory = chatMessages
-            .filter(m => m.role === 'user' || (m.role === 'assistant' && !m.content.includes('Server abhi busy') && !m.content.includes('Technical problem')));
-        const historySlice = validHistory.slice(-MAX_HISTORY);
+        // Clean history slice: ONLY send standard { role, content } to Groq.
+        // Never send extra properties like 'suggestion' (Groq API strictly rejects unsupported properties with 400 Bad Request).
+        const historySlice = chatMessages
+            .filter(m => m.role === 'user' || (m.role === 'assistant' && !m.content.includes('Server abhi busy') && !m.content.includes('Technical problem')))
+            .slice(-MAX_HISTORY)
+            .map(m => ({ role: m.role, content: m.content }));
         const messagesPayload = [getSystemPrompt(), ...historySlice];
 
         let botReply = null;
@@ -848,7 +850,8 @@ STRICT RULES:
                         break;
                     }
                 } else {
-                    console.warn(`[RozgarOne AI] Model ${item.model} returned status ${response.status}. Trying next model...`);
+                    const errText = await response.text();
+                    console.warn(`[RozgarOne AI] Model ${item.model} returned status ${response.status}:`, errText);
                 }
             } catch (err) {
                 console.warn(`[RozgarOne AI] Failed to query ${item.model}:`, err);
