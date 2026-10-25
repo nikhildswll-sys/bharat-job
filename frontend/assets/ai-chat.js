@@ -5,11 +5,20 @@
  */
 
 (function () {
-    // 1. Obfuscated API configuration
+    // 1. Obfuscated API configuration (Groq Cloud & Google Gemini AI Studio)
     const _p = 'Z3NrX2k4Rkd0QUIzdE5uZXV0dGtTcVBGV0dkeWIzRllFc0VkZU5qNUNGempKaE9pWmM4eDZ1eGo=';
     const _getK = () => {
         try {
             return atob(_p);
+        } catch (e) {
+            return '';
+        }
+    };
+
+    const _pG = 'QVEuQWI4Uk42Si11eHUwSzBFd2taUmxSazJnY1lLM3g4emhPeGxOXy0wa1A4VFlhTDNVUlE=';
+    const _getG = () => {
+        try {
+            return atob(_pG);
         } catch (e) {
             return '';
         }
@@ -133,6 +142,56 @@ STRICT RULES:
 4. Jawab concise rakhein (3-5 short bullet points). Lambe bore answers na dein.
 5. Tone hamesha polite, encouraging aur supportive senior mentor ki tarah ho.${liveJobsSnippet}`
         };
+    }
+
+    // Google Gemini AI Studio Backup Engine
+    async function queryGemini(systemPromptText, historySlice) {
+        const key = _getG();
+        if (!key) return null;
+
+        const contents = (historySlice || []).map(m => ({
+            role: m.role === 'assistant' ? 'model' : 'user',
+            parts: [{ text: m.content }]
+        }));
+
+        const bodyPayload = {
+            systemInstruction: {
+                parts: [{ text: systemPromptText }]
+            },
+            contents: contents,
+            generationConfig: {
+                temperature: 0.6,
+                maxOutputTokens: 450
+            }
+        };
+
+        const geminiModels = ['gemini-3.5-flash-lite', 'gemini-flash-latest', 'gemma-4-26b-a4b-it'];
+        for (const m of geminiModels) {
+            try {
+                console.log('[RozgarOne AI] Querying Google Gemini model:', m);
+                const controller = new AbortController();
+                const timeoutId = setTimeout(() => controller.abort(), 12000);
+                const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent?key=${key}`, {
+                    method: 'POST',
+                    signal: controller.signal,
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(bodyPayload)
+                });
+                clearTimeout(timeoutId);
+
+                if (res.ok) {
+                    const data = await res.json();
+                    const text = data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
+                    if (text) return text;
+                } else {
+                    const errText = await res.text();
+                    console.warn(`[RozgarOne AI] Gemini ${m} status ${res.status}:`, errText);
+                }
+            } catch (err) {
+                console.warn(`[RozgarOne AI] Failed to query Gemini ${m}:`, err);
+            }
+        }
+        return null;
     }
 
     // 3. Inject CSS Styles
@@ -856,6 +915,12 @@ STRICT RULES:
             } catch (err) {
                 console.warn(`[RozgarOne AI] Failed to query ${item.model}:`, err);
             }
+        }
+
+        // Secondary Failover: If Groq models are exhausted or rate limited, query Google Gemini
+        if (!botReply) {
+            console.log('[RozgarOne AI] Groq pool unavailable. Switching to Google Gemini Engine...');
+            botReply = await queryGemini(getSystemPrompt().content, historySlice);
         }
 
         if (botReply) {
