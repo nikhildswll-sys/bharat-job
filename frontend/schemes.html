@@ -198,7 +198,16 @@
                 container.innerHTML = '';
 
                 const filtered = allSchemes.filter(s => {
-                    const matchesCategory = activeCategory === 'all' || s.category === activeCategory;
+                    let matchesCategory = activeCategory === 'all' || s.category === activeCategory;
+                    if (activeCategory === 'energy') {
+                        matchesCategory = matchesCategory || s.category === 'housing';
+                    }
+                    if (activeCategory === 'employment') {
+                        matchesCategory = matchesCategory || s.category === 'youth';
+                    }
+                    if (activeCategory === 'student') {
+                        matchesCategory = matchesCategory || s.category === 'youth' || s.category === 'admission';
+                    }
                     const q = searchQuery.toLowerCase().trim();
                     if (!q) return matchesCategory;
 

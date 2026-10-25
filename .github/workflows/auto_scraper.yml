@@ -38,6 +38,10 @@ jobs:
         run: |
           python scrape_incremental.py
 
+      - name: Scrape Sarkari Yojana & Government Schemes
+        run: |
+          python scrape_schemes.py
+
       - name: Scrape State-Wise Government Jobs
         run: |
           python scrape_state_jobs.py

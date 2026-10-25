@@ -21,6 +21,7 @@ import scrape_live_homepage
 import scrape_real_news
 import scrape_answer_keys
 import scrape_syllabus
+import scrape_schemes
 import generate_all
 import generate_sitemap
 
@@ -166,6 +167,10 @@ def run_incremental_update():
             scrape_syllabus.scrape_syllabus()
         except Exception as e:
             print("[-] Syllabus error:", e)
+        try:
+            scrape_schemes.scrape_all_schemes()
+        except Exception as e:
+            print("[-] Schemes error:", e)
         return False
 
     # Scrape each new posting
@@ -288,6 +293,10 @@ def run_incremental_update():
         scrape_syllabus.scrape_syllabus()
     except Exception as e:
         print("[-] Syllabus error:", e)
+    try:
+        scrape_schemes.scrape_all_schemes()
+    except Exception as e:
+        print("[-] Schemes error:", e)
     print("[OK] Incremental update complete!")
     return newly_added > 0
 
