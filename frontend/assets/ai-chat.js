@@ -35,16 +35,33 @@
         chatMessages = [];
     }
 
-    // Default system prompt
-    const SYSTEM_PROMPT = {
-        role: 'system',
-        content: `Aap RozgarOne (rozgarone.online) ke official AI Career Assistant hain. Aapka kaam Indian students aur sarkari job aspirants ko Hindi aur Hinglish mein accurate, helpful aur to-the-point jawab dena hai.
-Guidelines:
-1. UPSC, SSC (CGL, CHSL, GD, MTS), Railway (RRB NTPC, Group D, ALP), Banking (IBPS, SBI), Police bharti, Defence (Agniveer, AFCAT), State PSCs, Teaching (CTET, UPTET) ke baare mein accurate eligibility, age limit, syllabus aur process batayein.
-2. Jawab concise rakhein (3-5 short bullet points). Lambe bore answers na dein.
-3. RozgarOne par daily e-paper aur direct job links uplabdh hain, unka reference dein.
-4. Tone polite, supportive aur inspiring ho (jaise ek helpful senior mentor baat karta hai).`
-    };
+    // Build dynamic system prompt with live active jobs from website
+    function getSystemPrompt() {
+        let liveJobsSnippet = '';
+        try {
+            if (window.BHARAT_HOME_JOBS && Array.isArray(window.BHARAT_HOME_JOBS)) {
+                const topJobs = window.BHARAT_HOME_JOBS.slice(0, 8).map(j => {
+                    const title = j.title || j.short_title || '';
+                    const total = j.total_vacancies || '';
+                    const lastDate = j.important_dates?.['Online Apply Last Date'] || j.important_dates?.['Last Date for Registration'] || 'Active';
+                    return `- ${title} (${total}) [Last Date: ${lastDate}]`;
+                });
+                liveJobsSnippet = '\n\nRozgarOne Website Par Abhi LIVE Active Bhartiyan:\n' + topJobs.join('\n');
+            }
+        } catch (e) {}
+
+        return {
+            role: 'system',
+            content: `Aap RozgarOne (rozgarone.online) ke official AI Career Assistant hain. Aapka kaam Indian students aur sarkari job aspirants ko seedha Hindi aur Hinglish mein accurate, helpful aur to-the-point jawab dena hai.
+
+STRICT RULES:
+1. KABHI BHI student ko ye mat kaho ki "E-paper par dekho", "Paper padho", ya "Website par jakar dekho". Student aapse pooch raha hai, isliye aapko KHUD yahan chat mein saari details, post names, age limit aur eligibility direct batani hai!
+2. Agar student 10th/12th pass ya graduate jobs pooche, to exact job recruitments ke naam, eligibility aur age limit chat mein list karein (jaise Railway RRB NTPC 10+2, SSC GD Constable, State Police Constable, Post Office GDS, Agniveer, SSC CHSL/CGL).
+3. Agar student syllabus pooche, to direct subjects, marks aur exam pattern chat mein batayein.
+4. Jawab concise rakhein (3-5 short bullet points). Lambe bore answers na dein.
+5. Tone hamesha polite, encouraging aur supportive senior mentor ki tarah ho.${liveJobsSnippet}`
+        };
+    }
 
     // 3. Inject CSS Styles
     const styleEl = document.createElement('style');
@@ -596,7 +613,7 @@ Guidelines:
 
         const apiKey = _getK();
         const historySlice = chatMessages.slice(-MAX_HISTORY);
-        const messagesPayload = [SYSTEM_PROMPT, ...historySlice];
+        const messagesPayload = [getSystemPrompt(), ...historySlice];
 
         let botReply = null;
 
