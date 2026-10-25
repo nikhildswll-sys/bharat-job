@@ -51,7 +51,7 @@
                             📲 Install App
                         </button>
                         <a href="/download-app.html" class="bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-xs py-1.5 px-3 rounded-xl border border-slate-700 text-center">
-                            APK (3 MB)
+                            APK (4.4 MB)
                         </a>
                     </div>
                 </div>
