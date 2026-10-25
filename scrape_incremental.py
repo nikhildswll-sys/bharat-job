@@ -86,16 +86,19 @@ def run_incremental_update():
 
     # Fetch homepage to find latest job links (with multi-portal fallback for cloud/GitHub Actions)
     portal_urls = [
+        "https://sarkariresult.com.cm",
         "https://www.sarkariresult.com",
         "https://www.sarkariresults.org.in"
     ]
     resp = None
+    active_portal = "https://sarkariresult.com.cm"
     for p_url in portal_urls:
         try:
             print(f"[*] Trying recruitment source: {p_url}...")
             r = requests.get(p_url, headers=get_stealth_headers(), timeout=12)
             if r.status_code == 200 and len(r.text) > 10000:
                 resp = r
+                active_portal = p_url
                 print(f"[OK] Successfully reached {p_url}")
                 break
             else:
@@ -139,7 +142,7 @@ def run_incremental_update():
 
         if slug not in existing_slugs and not any(x["slug"] == slug for x in found_links):
             # Form complete URL
-            full_url = href if href.startswith("http") else f"https://www.sarkariresult.com/{path}"
+            full_url = href if href.startswith("http") else f"{active_portal.rstrip('/')}/{path}"
             found_links.append({
                 "slug": slug,
                 "url": full_url,
