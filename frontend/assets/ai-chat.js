@@ -1,6 +1,6 @@
 /**
  * RozgarOne Official AI Assistant Widget
- * Powered by Groq Ultra-Fast AI Engine
+ * Powered by Groq Ultra-Fast AI Engine with Multi-Model Auto-Fallback
  */
 
 (function () {
@@ -14,7 +14,15 @@
         }
     };
 
-    const GROQ_MODEL = 'qwen/qwen3.8-27b';
+    // Auto-Failover Priority List (Total ~10,000 Free Daily Messages Pool)
+    const MODELS_POOL = [
+        'qwen/qwen3.8-27b',       // 1. Primary: Lightning-fast, fluent Hindi
+        'openai/gpt-oss-120b',    // 2. Secondary: High intelligence 120B reasoning model
+        'openai/gpt-oss-20b',     // 3. Backup: Fast 20B
+        'allam-2-7b'              // 4. Large Quota: 7,000 requests pool
+    ];
+
+    let currentModelIndex = 0;
     const MAX_HISTORY = 6;
     const STORAGE_KEY = 'rozgar_ai_chat_history';
 
@@ -557,7 +565,7 @@ Guidelines:
         return formatted;
     }
 
-    // 6. Send Message to Groq API
+    // 6. Send Message to Groq API with Auto-Failover
     async function sendMessage(userText) {
         const input = document.getElementById('rozgarAiInput');
         const sendBtn = document.getElementById('rozgarAiSendBtn');
@@ -582,54 +590,63 @@ Guidelines:
         body.appendChild(typingEl);
         body.scrollTop = body.scrollHeight;
 
-        try {
-            const apiKey = _getK();
-            if (!apiKey) throw new Error('API key missing');
+        const apiKey = _getK();
+        const historySlice = chatMessages.slice(-MAX_HISTORY);
+        const messagesPayload = [SYSTEM_PROMPT, ...historySlice];
 
-            // Build payload with limited history for speed and context
-            const historySlice = chatMessages.slice(-MAX_HISTORY);
-            const messagesPayload = [SYSTEM_PROMPT, ...historySlice];
+        let botReply = null;
 
-            const response = await fetch('https://api.groq.com/openai/v1/chat/completions', {
-                method: 'POST',
-                headers: {
-                    'Authorization': `Bearer ${apiKey}`,
-                    'Content-Type': 'application/json'
-                },
-                body: JSON.stringify({
-                    model: GROQ_MODEL,
-                    messages: messagesPayload,
-                    temperature: 0.6,
-                    max_tokens: 350
-                })
-            });
+        // Try models sequentially (Auto-failover if one model hits quota/rate-limit)
+        for (let i = 0; i < MODELS_POOL.length; i++) {
+            const modelToTry = MODELS_POOL[(currentModelIndex + i) % MODELS_POOL.length];
+            try {
+                console.log('[RozgarOne AI] Querying model:', modelToTry);
+                const response = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+                    method: 'POST',
+                    headers: {
+                        'Authorization': `Bearer ${apiKey}`,
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        model: modelToTry,
+                        messages: messagesPayload,
+                        temperature: 0.6,
+                        max_tokens: 350
+                    })
+                });
 
-            if (!response.ok) {
-                const errData = await response.json().catch(() => ({}));
-                throw new Error(errData.error?.message || `API Error: ${response.status}`);
+                if (response.ok) {
+                    const data = await response.json();
+                    botReply = data.choices?.[0]?.message?.content?.trim();
+                    if (botReply) {
+                        currentModelIndex = (currentModelIndex + i) % MODELS_POOL.length;
+                        break;
+                    }
+                } else {
+                    console.warn(`[RozgarOne AI] Model ${modelToTry} returned status ${response.status}. Trying next model...`);
+                }
+            } catch (err) {
+                console.warn(`[RozgarOne AI] Failed to query ${modelToTry}:`, err);
             }
+        }
 
-            const data = await response.json();
-            const botReply = data.choices?.[0]?.message?.content || 'Kripya apna sawal dobara poochein.';
-
+        if (botReply) {
             chatMessages.push({ role: 'assistant', content: botReply });
             try {
                 sessionStorage.setItem(STORAGE_KEY, JSON.stringify(chatMessages));
             } catch (e) {}
-
-        } catch (err) {
-            console.error('[RozgarOne AI] Error:', err);
+        } else {
             chatMessages.push({
                 role: 'assistant',
-                content: 'Server abhi busy hai. Kripya thodi der baad dobara koshish karein ya seedha RozgarOne home page par jobs dekhein.'
+                content: 'Server abhi busy hai. Kripya 1 minute baad dobara refresh karein ya seedha RozgarOne par job notifications dekhein.'
             });
-        } finally {
-            const typing = document.getElementById('rozgarAiTyping');
-            if (typing) typing.remove();
-            renderMessages();
-            if (sendBtn) sendBtn.disabled = false;
-            if (input) input.focus();
         }
+
+        const typing = document.getElementById('rozgarAiTyping');
+        if (typing) typing.remove();
+        renderMessages();
+        if (sendBtn) sendBtn.disabled = false;
+        if (input) input.focus();
     }
 
     // 7. Auto initialize when DOM is ready
