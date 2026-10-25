@@ -33,6 +33,9 @@
         if (sessionStorage.getItem('rozgar_install_dismissed')) return;
         if (document.getElementById('rozgarAppInstallBanner')) return;
 
+        document.body.classList.add('has-install-banner');
+        window.dispatchEvent(new CustomEvent('rozgar-banner-toggled', { detail: { open: true } }));
+
         const banner = document.createElement('div');
         banner.id = 'rozgarAppInstallBanner';
         banner.className = 'fixed bottom-3 left-3 right-3 sm:left-auto sm:right-6 sm:w-80 z-50 bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 text-white p-3.5 sm:p-4 rounded-2xl shadow-2xl border border-blue-500/40 backdrop-blur-md transition-all duration-300 animate-bounce-once';
@@ -42,7 +45,7 @@
                 <div class="flex-1 min-w-0">
                     <div class="flex items-center justify-between">
                         <span class="text-[10px] font-black uppercase tracking-wider text-amber-400">Official Web App</span>
-                        <button onclick="dismissInstallBanner()" class="text-slate-400 hover:text-white p-0.5 text-base leading-none" title="Close">&times;</button>
+                        <button onclick="dismissInstallBanner()" class="text-slate-200 hover:text-white bg-white/10 hover:bg-white/25 active:scale-90 w-7 h-7 rounded-full flex items-center justify-center text-lg leading-none transition-all cursor-pointer shrink-0" aria-label="Close" title="Close">&times;</button>
                     </div>
                     <h4 class="text-xs sm:text-sm font-black text-white leading-tight mt-0.5">
                         Get RozgarOne App
@@ -82,6 +85,8 @@
     window.dismissInstallBanner = function() {
         const b = document.getElementById('rozgarAppInstallBanner');
         if (b) b.remove();
+        document.body.classList.remove('has-install-banner');
+        window.dispatchEvent(new CustomEvent('rozgar-banner-toggled', { detail: { open: false } }));
         sessionStorage.setItem('rozgar_install_dismissed', 'true');
     };
 })();

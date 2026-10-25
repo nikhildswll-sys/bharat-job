@@ -1,6 +1,7 @@
 /**
  * RozgarOne Official AI Assistant Widget
  * Powered by Groq Ultra-Fast AI Engine with Multi-Model Auto-Fallback
+ * Features smart occasional feature recommendations (PrepZone, Market, Fuel, Gold, Live TV)
  */
 
 (function () {
@@ -25,6 +26,74 @@
     let currentModelIndex = 0;
     const MAX_HISTORY = 6;
     const STORAGE_KEY = 'rozgar_ai_chat_history';
+
+    // RozgarOne Ecosystem Feature Recommendations (Shown "kabhi-kabhi")
+    const ROZGAR_FEATURE_SUGGESTIONS = [
+        {
+            badge: '🎯 PrepZone',
+            title: 'Free Mock Tests & CBT Exam Practice',
+            url: '/prep.html'
+        },
+        {
+            badge: '📈 Live Market & Sensex',
+            title: 'Sensex, Nifty & Live Stock Market',
+            url: '/market.html'
+        },
+        {
+            badge: '⛽ Petrol & Diesel Rates',
+            title: 'Apne City Ke Daily Fuel Rates Dekhein',
+            url: '/fuel.html'
+        },
+        {
+            badge: '🪙 Gold & Silver Rates',
+            title: '22K/24K Sone-Chandi Ka Live Bhav',
+            url: '/gold-silver.html'
+        },
+        {
+            badge: '📺 Live News TV',
+            title: 'Free Hindi News Channels & Current Affairs',
+            url: '/live-tv.html'
+        },
+        {
+            badge: '📚 Marketplace',
+            title: 'Sarkari Exam Books & Study Material Deals',
+            url: '/marketplace.html'
+        },
+        {
+            badge: '🛠️ 16 Free Student Tools',
+            title: 'Photo, Sign Resizer & Govt Age Calculator',
+            url: '/tools.html'
+        }
+    ];
+
+    function pickOccasionalSuggestion(userText) {
+        // Show roughly ~40% of the time ("kabhi-kabhi, har chat me nahi")
+        if (Math.random() > 0.42) return null;
+
+        const lower = (userText || '').toLowerCase();
+        if (lower.includes('exam') || lower.includes('test') || lower.includes('prep') || lower.includes('cbt') || lower.includes('tayari') || lower.includes('syllabus')) {
+            return ROZGAR_FEATURE_SUGGESTIONS[0]; // PrepZone
+        }
+        if (lower.includes('share') || lower.includes('sensex') || lower.includes('nifty') || lower.includes('market')) {
+            return ROZGAR_FEATURE_SUGGESTIONS[1]; // Market
+        }
+        if (lower.includes('petrol') || lower.includes('diesel') || lower.includes('fuel') || lower.includes('tel')) {
+            return ROZGAR_FEATURE_SUGGESTIONS[2]; // Fuel
+        }
+        if (lower.includes('gold') || lower.includes('silver') || lower.includes('chandi') || lower.includes('sona')) {
+            return ROZGAR_FEATURE_SUGGESTIONS[3]; // Gold
+        }
+        if (lower.includes('tv') || lower.includes('news') || lower.includes('samachar') || lower.includes('current')) {
+            return ROZGAR_FEATURE_SUGGESTIONS[4]; // Live TV
+        }
+        if (lower.includes('book') || lower.includes('kitab') || lower.includes('material')) {
+            return ROZGAR_FEATURE_SUGGESTIONS[5]; // Marketplace
+        }
+
+        // Random pick from the remaining pool
+        const idx = Math.floor(Math.random() * ROZGAR_FEATURE_SUGGESTIONS.length);
+        return ROZGAR_FEATURE_SUGGESTIONS[idx];
+    }
 
     // 2. Chat history in memory / session
     let chatMessages = [];
@@ -83,7 +152,7 @@ STRICT RULES:
             border: 2px solid rgba(255, 255, 255, 0.4);
             box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.55), 0 8px 10px -6px rgba(37, 99, 235, 0.35);
             cursor: pointer;
-            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
             outline: none;
             padding: 0;
         }
@@ -107,12 +176,21 @@ STRICT RULES:
             70% { box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
             100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
         }
+
+        /* Mobile specific adjustments: Float above install banner if banner exists */
         @media (max-width: 640px) {
             #rozgarAiLauncher {
-                bottom: 82px;
+                bottom: 24px;
                 right: 16px;
                 width: 48px;
                 height: 48px;
+            }
+            body.has-install-banner #rozgarAiLauncher {
+                bottom: 165px !important;
+            }
+            body.has-install-banner #rozgarAiBox {
+                bottom: 155px !important;
+                height: 460px !important;
             }
         }
 
@@ -175,7 +253,6 @@ STRICT RULES:
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 20px;
             border: 1.5px solid rgba(255, 255, 255, 0.4);
             position: relative;
         }
@@ -274,6 +351,87 @@ STRICT RULES:
         }
         .ai-msg-bot li {
             margin-bottom: 4px;
+        }
+
+        /* Occasional Feature Recommendation Box */
+        .ai-sug-box {
+            margin-top: 10px;
+            padding: 8px 10px;
+            background: rgba(37, 99, 235, 0.08);
+            border: 1px dashed rgba(37, 99, 235, 0.35);
+            border-radius: 12px;
+            font-size: 12px;
+        }
+        .dark .ai-sug-box {
+            background: rgba(30, 58, 138, 0.25);
+            border-color: rgba(96, 165, 250, 0.35);
+        }
+        .ai-sug-header {
+            font-size: 10.5px;
+            font-weight: 700;
+            color: #1e40af;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            margin-bottom: 5px;
+        }
+        .dark .ai-sug-header {
+            color: #93c5fd;
+        }
+        .ai-sug-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            padding: 7px 10px;
+            background: #ffffff;
+            border: 1px solid #bfdbfe;
+            border-radius: 8px;
+            text-decoration: none;
+            color: #1e293b;
+            transition: all 0.15s ease;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        .ai-sug-link:hover {
+            background: #2563eb;
+            color: #ffffff;
+            border-color: #2563eb;
+            transform: translateX(2px);
+        }
+        .dark .ai-sug-link {
+            background: #0f172a;
+            border-color: #334155;
+            color: #f1f5f9;
+        }
+        .dark .ai-sug-link:hover {
+            background: #2563eb;
+            color: #ffffff;
+        }
+        .ai-sug-badge {
+            font-weight: 800;
+            color: #2563eb;
+            white-space: nowrap;
+            font-size: 12px;
+        }
+        .ai-sug-link:hover .ai-sug-badge {
+            color: #fef08a;
+        }
+        .dark .ai-sug-badge {
+            color: #60a5fa;
+        }
+        .ai-sug-desc {
+            flex: 1;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            font-size: 11.5px;
+        }
+        .ai-sug-arr {
+            font-weight: bold;
+            color: #3b82f6;
+        }
+        .ai-sug-link:hover .ai-sug-arr {
+            color: #ffffff;
         }
 
         /* Quick Suggestion Chips */
@@ -467,6 +625,21 @@ STRICT RULES:
         `;
         document.body.appendChild(chatBox);
 
+        // Keep position in sync with install banner state
+        function syncBannerState() {
+            const banner = document.getElementById('rozgarAppInstallBanner');
+            const isVisible = banner && banner.style.display !== 'none' && document.body.contains(banner);
+            if (isVisible) {
+                document.body.classList.add('has-install-banner');
+            } else {
+                document.body.classList.remove('has-install-banner');
+            }
+        }
+        window.addEventListener('rozgar-banner-toggled', syncBannerState);
+        window.addEventListener('resize', syncBannerState);
+        syncBannerState();
+        setInterval(syncBannerState, 1500);
+
         // Events
         const closeBtn = document.getElementById('rozgarAiCloseBtn');
         const clearBtn = document.getElementById('rozgarAiClearBtn');
@@ -535,7 +708,7 @@ STRICT RULES:
             welcomeMsg.className = 'ai-msg ai-msg-bot';
             welcomeMsg.innerHTML = `
                 <div><strong>Namaste! 🙏 Main RozgarOne AI Assistant hoon.</strong></div>
-                <div style="margin-top:6px;">Sarkari naukri ki eligibility, age limit, syllabus, admit card ya newspaper e-paper ke baare mein kuch bhi poochiye!</div>
+                <div style="margin-top:6px;">Sarkari naukri ki eligibility, age limit, syllabus, admit card ya prep guidance ke baare mein kuch bhi poochiye!</div>
             `;
             body.appendChild(welcomeMsg);
             return;
@@ -544,7 +717,23 @@ STRICT RULES:
         chatMessages.forEach((msg) => {
             const el = document.createElement('div');
             el.className = `ai-msg ${msg.role === 'user' ? 'ai-msg-user' : 'ai-msg-bot'}`;
-            el.innerHTML = formatMarkdown(msg.content);
+            let html = formatMarkdown(msg.content);
+
+            // If an occasional suggestion is attached to this bot reply
+            if (msg.suggestion) {
+                html += `
+                    <div class="ai-sug-box">
+                        <div class="ai-sug-header">💡 RozgarOne Explore:</div>
+                        <a href="${msg.suggestion.url}" class="ai-sug-link" target="_blank" rel="noopener">
+                            <span class="ai-sug-badge">${msg.suggestion.badge}</span>
+                            <span class="ai-sug-desc">${msg.suggestion.title}</span>
+                            <span class="ai-sug-arr">&rarr;</span>
+                        </a>
+                    </div>
+                `;
+            }
+
+            el.innerHTML = html;
             body.appendChild(el);
         });
 
@@ -652,7 +841,9 @@ STRICT RULES:
         }
 
         if (botReply) {
-            chatMessages.push({ role: 'assistant', content: botReply });
+            // Pick an occasional suggestion (PrepZone, Market, Fuel, Gold, Live TV, Marketplace)
+            const occasionalSug = pickOccasionalSuggestion(userText);
+            chatMessages.push({ role: 'assistant', content: botReply, suggestion: occasionalSug });
             try {
                 sessionStorage.setItem(STORAGE_KEY, JSON.stringify(chatMessages));
             } catch (e) {}
