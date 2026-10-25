@@ -15,15 +15,12 @@
         }
     };
 
-    // Auto-Failover Priority List (Total ~10,000 Free Daily Messages Pool)
+    // Auto-Failover Priority List (Qwen primary, GPT-OSS reasoning fallbacks)
     const MODELS_POOL = [
-        'qwen/qwen3.8-27b',       // 1. Primary: Lightning-fast, fluent Hindi
-        'openai/gpt-oss-120b',    // 2. Secondary: High intelligence 120B reasoning model
-        'openai/gpt-oss-20b',     // 3. Backup: Fast 20B
-        'allam-2-7b'              // 4. Large Quota: 7,000 requests pool
+        { model: 'qwen/qwen3.8-27b', maxTokens: 450 },     // 1. Primary: Lightning-fast (0.6s), 100% reliable Hindi & English
+        { model: 'openai/gpt-oss-120b', maxTokens: 800 },  // 2. High Intelligence 120B fallback
+        { model: 'openai/gpt-oss-20b', maxTokens: 800 }    // 3. 20B fallback
     ];
-
-    let currentModelIndex = 0;
     const MAX_HISTORY = 6;
     const STORAGE_KEY = 'rozgar_ai_chat_history';
 
@@ -99,7 +96,13 @@
     let chatMessages = [];
     try {
         const saved = sessionStorage.getItem(STORAGE_KEY);
-        if (saved) chatMessages = JSON.parse(saved);
+        if (saved) {
+            const parsed = JSON.parse(saved);
+            if (Array.isArray(parsed)) {
+                // Strip any old error messages
+                chatMessages = parsed.filter(m => !m.content || (!m.content.includes('Server abhi busy') && !m.content.includes('Technical problem')));
+            }
+        }
     } catch (e) {
         chatMessages = [];
     }
@@ -801,42 +804,54 @@ STRICT RULES:
         body.scrollTop = body.scrollHeight;
 
         const apiKey = _getK();
-        const historySlice = chatMessages.slice(-MAX_HISTORY);
+        // Clean history slice: exclude any error messages so AI prompt stays pure
+        const validHistory = chatMessages
+            .filter(m => m.role === 'user' || (m.role === 'assistant' && !m.content.includes('Server abhi busy') && !m.content.includes('Technical problem')));
+        const historySlice = validHistory.slice(-MAX_HISTORY);
         const messagesPayload = [getSystemPrompt(), ...historySlice];
 
         let botReply = null;
 
-        // Try models sequentially (Auto-failover if one model hits quota/rate-limit)
+        // Always query primary model first (Qwen is ultrafast and reliable), then fallback if needed
         for (let i = 0; i < MODELS_POOL.length; i++) {
-            const modelToTry = MODELS_POOL[(currentModelIndex + i) % MODELS_POOL.length];
+            const item = MODELS_POOL[i];
             try {
-                console.log('[RozgarOne AI] Querying model:', modelToTry);
+                console.log('[RozgarOne AI] Querying model:', item.model);
+                const controller = new AbortController();
+                const timeoutId = setTimeout(() => controller.abort(), 12000);
+
                 const response = await fetch('https://api.groq.com/openai/v1/chat/completions', {
                     method: 'POST',
+                    signal: controller.signal,
                     headers: {
                         'Authorization': `Bearer ${apiKey}`,
                         'Content-Type': 'application/json'
                     },
                     body: JSON.stringify({
-                        model: modelToTry,
+                        model: item.model,
                         messages: messagesPayload,
                         temperature: 0.6,
-                        max_tokens: 350
+                        max_tokens: item.maxTokens
                     })
                 });
+                clearTimeout(timeoutId);
 
                 if (response.ok) {
                     const data = await response.json();
-                    botReply = data.choices?.[0]?.message?.content?.trim();
-                    if (botReply) {
-                        currentModelIndex = (currentModelIndex + i) % MODELS_POOL.length;
+                    const choice = data.choices?.[0];
+                    let text = choice?.message?.content?.trim();
+                    if (!text && choice?.message?.reasoning) {
+                        text = choice.message.reasoning.trim();
+                    }
+                    if (text) {
+                        botReply = text;
                         break;
                     }
                 } else {
-                    console.warn(`[RozgarOne AI] Model ${modelToTry} returned status ${response.status}. Trying next model...`);
+                    console.warn(`[RozgarOne AI] Model ${item.model} returned status ${response.status}. Trying next model...`);
                 }
             } catch (err) {
-                console.warn(`[RozgarOne AI] Failed to query ${modelToTry}:`, err);
+                console.warn(`[RozgarOne AI] Failed to query ${item.model}:`, err);
             }
         }
 
