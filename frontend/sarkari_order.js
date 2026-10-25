@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "sib-junior-officer-operations-2026"
   ],
   "admit_cards": [
+    "mp-police-si-subedar-2026",
     "bob-so-2026",
     "upsssc-pet-2026",
     "up-special-tet-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "uiicl-ao-2026",
     "upsc-ies-iss-2026",
     "aai-junior-executive-manager-2026",
-    "rajasthan-high-court-stenographer-2026",
-    "wcl-mining-sirdar-assistant-foreman-2026"
+    "rajasthan-high-court-stenographer-2026"
   ],
   "results": [
     "isro-assistant-2026",
