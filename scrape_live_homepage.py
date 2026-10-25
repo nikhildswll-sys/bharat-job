@@ -179,9 +179,15 @@ def sync_homepage_datasets(columns):
     try:
         with open(home_data_path, 'r', encoding='utf-8') as f:
             t = f.read()
-        prefix = 'window.BHARAT_HOME_JOBS = '
-        raw = t[len(prefix):].rstrip(';\n ')
-        existing_home = json.loads(raw)
+        prefix = '// RozgarOne Home Feed - Auto-synced strictly from sarkariresult.com.cm\nwindow.BHARAT_HOME_JOBS = '
+        existing_home = []
+        p = t.find('[')
+        rp = t.rfind(']')
+        if p != -1 and rp != -1:
+            try:
+                existing_home = json.loads(t[p:rp+1])
+            except Exception:
+                existing_home = []
         existing_map = {j.get('id') or j.get('slug'): j for j in existing_home}
 
         # Also merge master_index map so newly scraped jobs are immediately included in home_data
