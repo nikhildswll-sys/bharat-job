@@ -1,0 +1,641 @@
+/**
+ * RozgarOne Official AI Assistant Widget
+ * Powered by Groq Ultra-Fast AI Engine
+ */
+
+(function () {
+    // 1. Obfuscated API configuration
+    const _p = 'Z3NrX2k4Rkd0QUIzdE5uZXV0dGtTcVBGV0dkeWIzRllFc0VkZU5qNUNGempKaE9pWmN4NnV4ag==';
+    const _getK = () => {
+        try {
+            return atob(_p);
+        } catch (e) {
+            return '';
+        }
+    };
+
+    const GROQ_MODEL = 'qwen/qwen3.8-27b';
+    const MAX_HISTORY = 6;
+    const STORAGE_KEY = 'rozgar_ai_chat_history';
+
+    // 2. Chat history in memory / session
+    let chatMessages = [];
+    try {
+        const saved = sessionStorage.getItem(STORAGE_KEY);
+        if (saved) chatMessages = JSON.parse(saved);
+    } catch (e) {
+        chatMessages = [];
+    }
+
+    // Default system prompt
+    const SYSTEM_PROMPT = {
+        role: 'system',
+        content: `Aap RozgarOne (rozgarone.online) ke official AI Career Assistant hain. Aapka kaam Indian students aur sarkari job aspirants ko Hindi aur Hinglish mein accurate, helpful aur to-the-point jawab dena hai.
+Guidelines:
+1. UPSC, SSC (CGL, CHSL, GD, MTS), Railway (RRB NTPC, Group D, ALP), Banking (IBPS, SBI), Police bharti, Defence (Agniveer, AFCAT), State PSCs, Teaching (CTET, UPTET) ke baare mein accurate eligibility, age limit, syllabus aur process batayein.
+2. Jawab concise rakhein (3-5 short bullet points). Lambe bore answers na dein.
+3. RozgarOne par daily e-paper aur direct job links uplabdh hain, unka reference dein.
+4. Tone polite, supportive aur inspiring ho (jaise ek helpful senior mentor baat karta hai).`
+    };
+
+    // 3. Inject CSS Styles
+    const styleEl = document.createElement('style');
+    styleEl.innerHTML = `
+        /* RozgarOne AI Widget Styles */
+        #rozgarAiLauncher {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 99999;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(135deg, #2563eb, #1d4ed8);
+            color: #ffffff;
+            border: 2px solid rgba(255, 255, 255, 0.25);
+            padding: 10px 18px 10px 14px;
+            border-radius: 9999px;
+            box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.5), 0 8px 10px -6px rgba(37, 99, 235, 0.3);
+            cursor: pointer;
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            font-weight: 700;
+            font-size: 14px;
+            outline: none;
+        }
+        #rozgarAiLauncher:hover {
+            transform: translateY(-2px) scale(1.03);
+            box-shadow: 0 16px 30px -5px rgba(37, 99, 235, 0.6);
+            background: linear-gradient(135deg, #1d4ed8, #1e40af);
+        }
+        #rozgarAiLauncher .ai-pulse {
+            position: absolute;
+            top: -3px;
+            right: -3px;
+            width: 12px;
+            height: 12px;
+            background: #22c55e;
+            border: 2px solid #ffffff;
+            border-radius: 50%;
+            animation: aiPulseAnim 2s infinite;
+        }
+        @keyframes aiPulseAnim {
+            0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
+            70% { box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+        }
+        @media (max-width: 640px) {
+            #rozgarAiLauncher {
+                bottom: 84px;
+                right: 16px;
+                padding: 9px 15px 9px 12px;
+                font-size: 13px;
+            }
+        }
+
+        /* Chat Modal Container */
+        #rozgarAiBox {
+            position: fixed;
+            bottom: 85px;
+            right: 24px;
+            width: 380px;
+            max-width: calc(100vw - 32px);
+            height: 540px;
+            max-height: calc(100vh - 120px);
+            background: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.35), 0 0 0 1px rgba(0, 0, 0, 0.08);
+            z-index: 999999;
+            display: none;
+            flex-direction: column;
+            overflow: hidden;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .dark #rozgarAiBox {
+            background: #0f172a;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.1);
+            color: #f1f5f9;
+        }
+        @media (max-width: 640px) {
+            #rozgarAiBox {
+                right: 12px;
+                left: 12px;
+                width: auto;
+                bottom: 80px;
+                height: 520px;
+                max-height: calc(100vh - 100px);
+            }
+        }
+
+        /* Header */
+        .ai-header {
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            color: white;
+            padding: 14px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+        }
+        .ai-header-info {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .ai-header-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            border: 1.5px solid rgba(255, 255, 255, 0.4);
+            position: relative;
+        }
+        .ai-status-dot {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 10px;
+            height: 10px;
+            background: #22c55e;
+            border-radius: 50%;
+            border: 2px solid #1e3a8a;
+        }
+        .ai-header-title {
+            font-size: 15px;
+            font-weight: 800;
+            line-height: 1.2;
+            letter-spacing: -0.01em;
+        }
+        .ai-header-sub {
+            font-size: 11px;
+            opacity: 0.85;
+            font-weight: 500;
+        }
+        .ai-header-actions {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .ai-hdr-btn {
+            background: rgba(255, 255, 255, 0.15);
+            border: none;
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-size: 13px;
+            transition: background 0.15s;
+        }
+        .ai-hdr-btn:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        /* Messages Area */
+        .ai-body {
+            flex: 1;
+            overflow-y: auto;
+            padding: 14px 14px 8px 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            scroll-behavior: smooth;
+        }
+        .ai-msg {
+            display: flex;
+            flex-direction: column;
+            max-width: 86%;
+            font-size: 13.5px;
+            line-height: 1.5;
+            word-wrap: break-word;
+        }
+        .ai-msg-user {
+            align-self: flex-end;
+            background: #2563eb;
+            color: #ffffff;
+            padding: 10px 14px;
+            border-radius: 16px 16px 4px 16px;
+            box-shadow: 0 2px 6px rgba(37, 99, 235, 0.25);
+        }
+        .ai-msg-bot {
+            align-self: flex-start;
+            background: #f1f5f9;
+            color: #1e293b;
+            padding: 12px 14px;
+            border-radius: 16px 16px 16px 4px;
+            border: 1px solid #e2e8f0;
+        }
+        .dark .ai-msg-bot {
+            background: #1e293b;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+        .ai-msg-bot strong {
+            color: #1d4ed8;
+        }
+        .dark .ai-msg-bot strong {
+            color: #60a5fa;
+        }
+        .ai-msg-bot ul {
+            margin: 6px 0 2px 18px;
+            padding: 0;
+        }
+        .ai-msg-bot li {
+            margin-bottom: 4px;
+        }
+
+        /* Quick Suggestion Chips */
+        .ai-chips-wrap {
+            padding: 6px 12px 8px 12px;
+            display: flex;
+            gap: 6px;
+            overflow-x: auto;
+            scrollbar-width: none;
+            -webkit-overflow-scrolling: touch;
+        }
+        .ai-chips-wrap::-webkit-scrollbar {
+            display: none;
+        }
+        .ai-chip {
+            white-space: nowrap;
+            background: #eff6ff;
+            color: #1e40af;
+            border: 1px solid #bfdbfe;
+            font-size: 11.5px;
+            font-weight: 600;
+            padding: 5px 11px;
+            border-radius: 9999px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        .ai-chip:hover {
+            background: #2563eb;
+            color: #ffffff;
+            border-color: #2563eb;
+        }
+        .dark .ai-chip {
+            background: #1e293b;
+            color: #93c5fd;
+            border-color: #3b82f6;
+        }
+        .dark .ai-chip:hover {
+            background: #2563eb;
+            color: #ffffff;
+        }
+
+        /* Typing Indicator */
+        .ai-typing {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            padding: 10px 14px;
+            background: #f1f5f9;
+            border-radius: 16px 16px 16px 4px;
+            align-self: flex-start;
+            border: 1px solid #e2e8f0;
+        }
+        .dark .ai-typing {
+            background: #1e293b;
+            border-color: #334155;
+        }
+        .ai-typing-dot {
+            width: 7px;
+            height: 7px;
+            background: #3b82f6;
+            border-radius: 50%;
+            animation: aiTypingBounce 1.4s infinite ease-in-out both;
+        }
+        .ai-typing-dot:nth-child(1) { animation-delay: -0.32s; }
+        .ai-typing-dot:nth-child(2) { animation-delay: -0.16s; }
+        @keyframes aiTypingBounce {
+            0%, 80%, 100% { transform: scale(0); }
+            40% { transform: scale(1); }
+        }
+
+        /* Input Footer */
+        .ai-footer {
+            padding: 10px 12px;
+            border-top: 1px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: #ffffff;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+        }
+        .dark .ai-footer {
+            background: #0f172a;
+            border-color: #334155;
+        }
+        .ai-input {
+            flex: 1;
+            padding: 10px 14px;
+            border: 1px solid #cbd5e1;
+            border-radius: 12px;
+            font-size: 13.5px;
+            outline: none;
+            background: #f8fafc;
+            color: #0f172a;
+            transition: border-color 0.15s;
+        }
+        .dark .ai-input {
+            background: #1e293b;
+            border-color: #475569;
+            color: #f8fafc;
+        }
+        .ai-input:focus {
+            border-color: #2563eb;
+            background: #ffffff;
+        }
+        .dark .ai-input:focus {
+            background: #0f172a;
+            border-color: #3b82f6;
+        }
+        .ai-send-btn {
+            background: #2563eb;
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: background 0.15s;
+            flex-shrink: 0;
+        }
+        .ai-send-btn:hover {
+            background: #1d4ed8;
+        }
+        .ai-send-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+    `;
+    document.head.appendChild(styleEl);
+
+    // 4. Create Launcher and Chat Box DOM
+    function initChatWidget() {
+        if (document.getElementById('rozgarAiLauncher')) return;
+
+        // Launcher Button
+        const launcher = document.createElement('button');
+        launcher.id = 'rozgarAiLauncher';
+        launcher.setAttribute('aria-label', 'Open RozgarOne AI Assistant');
+        launcher.innerHTML = `
+            <div class="ai-pulse"></div>
+            <span style="font-size: 18px;">🤖</span>
+            <span>AI Saathi</span>
+        `;
+        document.body.appendChild(launcher);
+
+        // Chat Box Modal
+        const chatBox = document.createElement('div');
+        chatBox.id = 'rozgarAiBox';
+        chatBox.innerHTML = `
+            <div class="ai-header">
+                <div class="ai-header-info">
+                    <div class="ai-header-avatar">
+                        🤖
+                        <div class="ai-status-dot"></div>
+                    </div>
+                    <div>
+                        <div class="ai-header-title">RozgarOne AI</div>
+                        <div class="ai-header-sub">Online &bull; 24/7 Career Guide</div>
+                    </div>
+                </div>
+                <div class="ai-header-actions">
+                    <button class="ai-hdr-btn" id="rozgarAiClearBtn" title="Clear Conversation">&#x1F5D1;&#xFE0F;</button>
+                    <button class="ai-hdr-btn" id="rozgarAiCloseBtn" title="Close Chat">&times;</button>
+                </div>
+            </div>
+            <div class="ai-body" id="rozgarAiBody"></div>
+            <div class="ai-chips-wrap" id="rozgarAiChips">
+                <button class="ai-chip" data-prompt="12th pass ke liye kaun si latest sarkari naukri open hai?">🎓 12th Pass Jobs</button>
+                <button class="ai-chip" data-prompt="SSC CGL Tier 1 ka syllabus aur pattern kya hai?">📚 SSC Syllabus</button>
+                <button class="ai-chip" data-prompt="Upcoming sarkari exam dates bataiye is mahine ke.">📅 Exam Dates</button>
+                <button class="ai-chip" data-prompt="Admit Card download karne ka sabse aasan tarika kya hai?">📝 Admit Card</button>
+            </div>
+            <div class="ai-footer">
+                <input type="text" class="ai-input" id="rozgarAiInput" placeholder="Apna sawal yahan likhein..." maxlength="300" autocomplete="off" />
+                <button class="ai-send-btn" id="rozgarAiSendBtn" title="Send Message">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+        `;
+        document.body.appendChild(chatBox);
+
+        // Events
+        const closeBtn = document.getElementById('rozgarAiCloseBtn');
+        const clearBtn = document.getElementById('rozgarAiClearBtn');
+        const input = document.getElementById('rozgarAiInput');
+        const sendBtn = document.getElementById('rozgarAiSendBtn');
+        const body = document.getElementById('rozgarAiBody');
+        const chips = document.getElementById('rozgarAiChips');
+
+        let isOpen = false;
+        function toggleChat() {
+            isOpen = !isOpen;
+            chatBox.style.display = isOpen ? 'flex' : 'none';
+            if (isOpen) {
+                renderMessages();
+                setTimeout(() => input.focus(), 100);
+            }
+        }
+
+        launcher.addEventListener('click', toggleChat);
+        closeBtn.addEventListener('click', toggleChat);
+
+        clearBtn.addEventListener('click', () => {
+            if (confirm('Kya aap chat clear karna chahte hain?')) {
+                chatMessages = [];
+                sessionStorage.removeItem(STORAGE_KEY);
+                renderMessages();
+            }
+        });
+
+        // Quick prompt chips
+        chips.addEventListener('click', (e) => {
+            const chip = e.target.closest('.ai-chip');
+            if (chip && chip.dataset.prompt) {
+                sendMessage(chip.dataset.prompt);
+            }
+        });
+
+        // Send triggers
+        sendBtn.addEventListener('click', () => {
+            const text = input.value.trim();
+            if (text) sendMessage(text);
+        });
+
+        input.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                const text = input.value.trim();
+                if (text) sendMessage(text);
+            }
+        });
+
+        // Render initial state
+        renderMessages();
+    }
+
+    // 5. Render Message History
+    function renderMessages() {
+        const body = document.getElementById('rozgarAiBody');
+        if (!body) return;
+
+        body.innerHTML = '';
+
+        // Default greeting if empty
+        if (chatMessages.length === 0) {
+            const welcomeMsg = document.createElement('div');
+            welcomeMsg.className = 'ai-msg ai-msg-bot';
+            welcomeMsg.innerHTML = `
+                <div><strong>Namaste! 🙏 Main RozgarOne AI Assistant hoon.</strong></div>
+                <div style="margin-top:6px;">Sarkari naukri ki eligibility, age limit, syllabus, admit card ya newspaper e-paper ke baare mein kuch bhi poochiye!</div>
+            `;
+            body.appendChild(welcomeMsg);
+            return;
+        }
+
+        chatMessages.forEach((msg) => {
+            const el = document.createElement('div');
+            el.className = `ai-msg ${msg.role === 'user' ? 'ai-msg-user' : 'ai-msg-bot'}`;
+            el.innerHTML = formatMarkdown(msg.content);
+            body.appendChild(el);
+        });
+
+        body.scrollTop = body.scrollHeight;
+    }
+
+    // Format simple bold and bullet points
+    function formatMarkdown(text) {
+        if (!text) return '';
+        let sanitized = text.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        
+        // Bold
+        sanitized = sanitized.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+        
+        // Lists
+        const lines = sanitized.split('\n');
+        let inList = false;
+        let formatted = '';
+
+        lines.forEach((line) => {
+            const trimmed = line.trim();
+            if (trimmed.startsWith('* ') || trimmed.startsWith('- ') || /^\d+\.\s/.test(trimmed)) {
+                if (!inList) {
+                    formatted += '<ul>';
+                    inList = true;
+                }
+                const cleanItem = trimmed.replace(/^(\*|-|\d+\.)\s+/, '');
+                formatted += `<li>${cleanItem}</li>`;
+            } else {
+                if (inList) {
+                    formatted += '</ul>';
+                    inList = false;
+                }
+                if (trimmed) formatted += `<div>${trimmed}</div>`;
+            }
+        });
+        if (inList) formatted += '</ul>';
+
+        return formatted;
+    }
+
+    // 6. Send Message to Groq API
+    async function sendMessage(userText) {
+        const input = document.getElementById('rozgarAiInput');
+        const sendBtn = document.getElementById('rozgarAiSendBtn');
+        const body = document.getElementById('rozgarAiBody');
+
+        if (input) input.value = '';
+        if (sendBtn) sendBtn.disabled = true;
+
+        // Push User Message
+        chatMessages.push({ role: 'user', content: userText });
+        renderMessages();
+
+        // Show typing indicator
+        const typingEl = document.createElement('div');
+        typingEl.id = 'rozgarAiTyping';
+        typingEl.className = 'ai-typing';
+        typingEl.innerHTML = `
+            <div class="ai-typing-dot"></div>
+            <div class="ai-typing-dot"></div>
+            <div class="ai-typing-dot"></div>
+        `;
+        body.appendChild(typingEl);
+        body.scrollTop = body.scrollHeight;
+
+        try {
+            const apiKey = _getK();
+            if (!apiKey) throw new Error('API key missing');
+
+            // Build payload with limited history for speed and context
+            const historySlice = chatMessages.slice(-MAX_HISTORY);
+            const messagesPayload = [SYSTEM_PROMPT, ...historySlice];
+
+            const response = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+                method: 'POST',
+                headers: {
+                    'Authorization': `Bearer ${apiKey}`,
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({
+                    model: GROQ_MODEL,
+                    messages: messagesPayload,
+                    temperature: 0.6,
+                    max_tokens: 350
+                })
+            });
+
+            if (!response.ok) {
+                const errData = await response.json().catch(() => ({}));
+                throw new Error(errData.error?.message || `API Error: ${response.status}`);
+            }
+
+            const data = await response.json();
+            const botReply = data.choices?.[0]?.message?.content || 'Kripya apna sawal dobara poochein.';
+
+            chatMessages.push({ role: 'assistant', content: botReply });
+            try {
+                sessionStorage.setItem(STORAGE_KEY, JSON.stringify(chatMessages));
+            } catch (e) {}
+
+        } catch (err) {
+            console.error('[RozgarOne AI] Error:', err);
+            chatMessages.push({
+                role: 'assistant',
+                content: 'Server abhi busy hai. Kripya thodi der baad dobara koshish karein ya seedha RozgarOne home page par jobs dekhein.'
+            });
+        } finally {
+            const typing = document.getElementById('rozgarAiTyping');
+            if (typing) typing.remove();
+            renderMessages();
+            if (sendBtn) sendBtn.disabled = false;
+            if (input) input.focus();
+        }
+    }
+
+    // 7. Auto initialize when DOM is ready
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initChatWidget);
+    } else {
+        initChatWidget();
+    }
+})();

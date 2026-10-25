@@ -164,3 +164,14 @@ if (window.location.hostname === 'rozgarone.web.app' || window.location.hostname
         updateToggleButtons(startDark);
     }
 })();
+
+// Auto-load RozgarOne AI Assistant Widget
+(function() {
+    if (!document.getElementById('rozgarAiScript')) {
+        const s = document.createElement('script');
+        s.id = 'rozgarAiScript';
+        s.src = '/assets/ai-chat.js';
+        s.defer = true;
+        document.head.appendChild(s);
+    }
+})();

@@ -18,7 +18,8 @@ const PRECACHE_ASSETS = [
   '/assets/icon-192x192.png',
   '/assets/icon-512x512.png',
   '/assets/theme.js',
-  '/assets/dark-mode.css'
+  '/assets/dark-mode.css',
+  '/assets/ai-chat.js'
 ];
 
 // Install: precache critical assets & activate immediately
