@@ -274,8 +274,8 @@ def build_vacancy_tables(job):
                     'elig': clean_text(elig)
                 })
 
-    # 2. Check vacancies (list of lists)
-    if isinstance(vacancies_raw, list):
+    # 2. Check vacancies (list of lists) if not already populated from vacancy_details
+    if not post_rows and isinstance(vacancies_raw, list):
         for r in vacancies_raw:
             if not isinstance(r, list) or len(r) == 0:
                 continue
@@ -296,11 +296,19 @@ def build_vacancy_tables(job):
                     'elig': clean_text(r[2])
                 })
             elif len(r) == 2:
-                post_rows.append({
-                    'post': clean_text(r[0]),
-                    'seats': clean_text(r[1]),
-                    'elig': 'Refer to Notification'
-                })
+                r1_lower = str(r[1]).lower()
+                if any(w in r1_lower for w in ['degree', 'diploma', 'pass', '10th', '12th', 'b.ed', 'graduate', 'marks', 'eligibility', 'master', 'qualification']):
+                    post_rows.append({
+                        'post': clean_text(r[0]),
+                        'seats': clean_text(vac_count),
+                        'elig': clean_text(r[1])
+                    })
+                else:
+                    post_rows.append({
+                        'post': clean_text(r[0]),
+                        'seats': clean_text(r[1]),
+                        'elig': 'Refer to Notification'
+                    })
 
     # 3. Fallback: If no post_rows yet, but eligibility is provided on the job
     if not post_rows and job.get('eligibility'):
@@ -316,10 +324,12 @@ def build_vacancy_tables(job):
     if post_rows:
         rows_str = ""
         for p in post_rows:
+            seats_val = clean_text(p['seats'])
+            nowrap_class = "whitespace-nowrap" if len(seats_val) < 25 else "leading-relaxed"
             rows_str += f"""
             <tr class="border-b border-neutral-100 hover:bg-neutral-50/60 transition-colors">
                 <td class="py-3 px-4 text-xs font-bold text-neutral-900 align-top">{p['post']}</td>
-                <td class="py-3 px-4 text-xs font-bold text-blue-700 whitespace-nowrap align-top">{p['seats']}</td>
+                <td class="py-3 px-4 text-xs font-bold text-blue-700 {nowrap_class} align-top">{seats_val}</td>
                 <td class="py-3 px-4 text-xs text-neutral-600 leading-relaxed align-top">{p['elig']}</td>
             </tr>
             """
