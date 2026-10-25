@@ -555,23 +555,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-icsil-vacancy-2026-3-firemen-20-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "20/10/2026",
-        "title": "ICSIL Vacancy 2026 - 3 Firemen",
-        "post_name": "Firemen",
-        "vacancies": "3 Posts",
-        "qualification": "12TH",
-        "last_date": "25-10-2026",
-        "notification_url": "https://icsil.in/app/uploads/advertisement/CRIH_(Firemen)_ONLINE.pdf",
-        "apply_url": "https://icsil.in/app/uploads/advertisement/CRIH_(Firemen)_ONLINE.pdf",
-        "status": "Application Open"
-    },
-    {
         "id": "up-iit-kanpur-vacancy-2026-1-project-p-23-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -586,6 +569,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "15 Days",
         "notification_url": "https://www.iitk.ac.in/dord/project/doaa-ppdf-23-10-26.html",
         "apply_url": "https://www.iitk.ac.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-iwai-vacancy-2026-1-director-23-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "23/10/2026",
+        "title": "IWAI Vacancy 2026 - 1 Director",
+        "post_name": "Director",
+        "vacancies": "1 Posts",
+        "qualification": "B.Tech/B.E",
+        "last_date": "45 days",
+        "notification_url": "https://shipmin.gov.in/sites/default/files/IWAI%20letter%20dt.%2006.10.2026.pdf",
+        "apply_url": "https://www.iwai.gov.in/",
         "status": "Application Open"
     },
     {
@@ -1116,23 +1116,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-iit-indore-vacancy-2026-1-project-a-23-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "23/10/2026",
-        "title": "IIT Indore Vacancy 2026 - 1 Project Assistant",
-        "post_name": "Project Assistant",
-        "vacancies": "1 Posts",
-        "qualification": "M.Sc",
-        "last_date": "25-10-2026",
-        "notification_url": "https://www.iiti.ac.in/uploads/career/2026/Oct/9ba53485a240db51cffd27d46bd3acf0.pdf",
-        "apply_url": "https://www.iiti.ac.in",
-        "status": "Application Open"
-    },
-    {
         "id": "mp-icmr-nithr-vacancy-2026-25-project--23-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1351,6 +1334,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "30 Days",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ee8fe9093fbbb687bef15a38facc44d2/uploads/2024/12/20241212553878328.pdf",
         "apply_url": "https://cdsgwalior.nic.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-iiitm-gwalior-vacancy-2026-research-22-10-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "22/10/2026",
+        "title": "IIITM Gwalior Vacancy 2026 - Research Assistant/ Intern",
+        "post_name": "Research Assistant/ Intern",
+        "vacancies": "Not Mentioned",
+        "qualification": "B.Tech/B.E",
+        "last_date": "29-10-2026",
+        "notification_url": "https://iiitm.ac.in/public/recruitments/attachments/KVNmobzObymGzfeSIdVuDUw2QBdpAgSeUCGEf1yr.pdf",
+        "apply_url": "https://www.iiitm.ac.in",
         "status": "Application Open"
     },
     {
@@ -2466,23 +2466,6 @@ window.ROZGAR_STATE_JOBS = [
         "state_color": "purple",
         "official_portal": "https://sssc.uk.gov.in",
         "post_date": "22/10/2026",
-        "title": "IIT Roorkee Vacancy 2026 - 1 Junior Research Fellow",
-        "post_name": "Junior Research Fellow",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E, M.E/M.Tech, M.Sc",
-        "last_date": "25-10-2026",
-        "notification_url": "https://iitr.ac.in/Careers/static/Project_Jobs/CSE/2026/adv221020263.pdf",
-        "apply_url": "https://iitr.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-iit-roorkee-vacancy-2026-1-junior-r-22-10-2026-2",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "22/10/2026",
         "title": "IIT Roorkee Vacancy 2026 - 1 Junior Research Fellow/Senior Research Fellow",
         "post_name": "Junior Research Fellow/Senior Research Fellow",
         "vacancies": "1 Posts",
@@ -2493,7 +2476,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "uttarakhand-iit-roorkee-vacancy-2026-1-junior-r-22-10-2026-3",
+        "id": "uttarakhand-iit-roorkee-vacancy-2026-1-junior-r-22-10-2026-2",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
         "state_badge": "Uttarakhand",
@@ -2510,7 +2493,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "uttarakhand-iit-roorkee-vacancy-2026-1-junior-r-22-10-2026-4",
+        "id": "uttarakhand-iit-roorkee-vacancy-2026-1-junior-r-22-10-2026-3",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
         "state_badge": "Uttarakhand",
@@ -2527,7 +2510,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "uttarakhand-iit-roorkee-vacancy-2026-1-junior-r-22-10-2026-5",
+        "id": "uttarakhand-iit-roorkee-vacancy-2026-1-junior-r-22-10-2026-4",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
         "state_badge": "Uttarakhand",
@@ -2626,6 +2609,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "01-11-2026",
         "notification_url": "https://forest.uk.gov.in/uploads/recruitments/rec-5161_nnfd.pdf",
         "apply_url": "https://forest.uk.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "uttarakhand-india-optel-vacancy-2026-1-director-17-10-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "17/10/2026",
+        "title": "India Optel Vacancy 2026 - 1 Director",
+        "post_name": "Director",
+        "vacancies": "1 Posts",
+        "qualification": "B.Tech/B.E",
+        "last_date": "06-11-2026",
+        "notification_url": "https://indiaoptel.in/sites/default/files/2026-10/advertisement-for-director-dcc.pdf",
+        "apply_url": "https://indiaoptel.in/sites/default/files/2026-10/advertisement-for-director-dcc.pdf",
         "status": "Application Open"
     }
 ];

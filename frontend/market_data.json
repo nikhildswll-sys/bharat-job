@@ -1,5 +1,5 @@
 {
-  "timestamp": "25 Oct 2026 | 10:58 PM IST",
+  "timestamp": "26 Oct 2026 | 02:02 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -56,10 +56,10 @@
       "name": "Euro (EUR)",
       "code": "EUR",
       "symbol": "€",
-      "rate": 106.34,
-      "change": "-0.03",
-      "percent": "-0.03%",
-      "is_up": false
+      "rate": 106.58,
+      "change": "+0.20",
+      "percent": "+0.19%",
+      "is_up": true
     },
     {
       "name": "British Pound (GBP)",
@@ -75,26 +75,26 @@
       "code": "AED",
       "symbol": "د.إ",
       "rate": 25.8,
-      "change": "+0.03",
-      "percent": "+0.13%",
+      "change": "+0.04",
+      "percent": "+0.14%",
       "is_up": true
     },
     {
       "name": "Canadian Dollar (CAD)",
       "code": "CAD",
       "symbol": "C$",
-      "rate": 67.78,
-      "change": "+0.10",
-      "percent": "+0.15%",
-      "is_up": true
+      "rate": 67.59,
+      "change": "-0.08",
+      "percent": "-0.13%",
+      "is_up": false
     },
     {
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 66.77,
-      "change": "+0.24",
-      "percent": "+0.36%",
+      "rate": 66.75,
+      "change": "+0.22",
+      "percent": "+0.32%",
       "is_up": true
     },
     {
@@ -131,31 +131,31 @@
       "unit": "10 Grams",
       "price": "₹140,290",
       "raw_price": 140290.0,
-      "percent": "-1.29%",
-      "is_up": false
+      "percent": "+0.00%",
+      "is_up": true
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
       "price": "₹128,510",
       "raw_price": 128510.0,
-      "percent": "-1.29%",
-      "is_up": false
+      "percent": "+0.00%",
+      "is_up": true
     },
     {
       "name": "Silver (99.9% Fine)",
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "-1.92%",
-      "is_up": false
+      "percent": "+0.00%",
+      "is_up": true
     },
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
       "price": "$111.70 (₹10,604)",
       "raw_price": 111.7,
-      "percent": "+2.80%",
+      "percent": "+0.00%",
       "is_up": true
     }
   ],
