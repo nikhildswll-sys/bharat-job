@@ -11,7 +11,7 @@
     "trailingSlash": false,
     "headers": [
       {
-        "source": "**/@(ads-engine|ads_config|affiliate_books|service-worker|ai-chat|theme)*.js",
+        "source": "**/@(ads-engine|ads_config|affiliate_books|service-worker|ai-chat|theme|schemes_data)*.js",
         "headers": [
           {
             "key": "Cache-Control",

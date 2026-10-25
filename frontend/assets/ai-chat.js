@@ -41,6 +41,11 @@
             url: '/prep.html'
         },
         {
+            badge: '🏛️ Sarkari Yojana',
+            title: 'PM Kisan, PM Internship, Ayushman & All Govt Schemes',
+            url: '/schemes.html'
+        },
+        {
             badge: '📈 Live Market & Sensex',
             title: 'Sensex, Nifty & Live Stock Market',
             url: '/market.html'
@@ -77,23 +82,26 @@
         if (Math.random() > 0.42) return null;
 
         const lower = (userText || '').toLowerCase();
+        if (lower.includes('yojana') || lower.includes('scheme') || lower.includes('kisan') || lower.includes('ayushman') || lower.includes('pension') || lower.includes('scholarship') || lower.includes('internship') || lower.includes('awas') || lower.includes('surya ghar')) {
+            return ROZGAR_FEATURE_SUGGESTIONS.find(s => s.url === '/schemes.html') || ROZGAR_FEATURE_SUGGESTIONS[1];
+        }
         if (lower.includes('exam') || lower.includes('test') || lower.includes('prep') || lower.includes('cbt') || lower.includes('tayari') || lower.includes('syllabus')) {
-            return ROZGAR_FEATURE_SUGGESTIONS[0]; // PrepZone
+            return ROZGAR_FEATURE_SUGGESTIONS.find(s => s.url === '/prep.html') || ROZGAR_FEATURE_SUGGESTIONS[0];
         }
         if (lower.includes('share') || lower.includes('sensex') || lower.includes('nifty') || lower.includes('market')) {
-            return ROZGAR_FEATURE_SUGGESTIONS[1]; // Market
+            return ROZGAR_FEATURE_SUGGESTIONS.find(s => s.url === '/market.html');
         }
         if (lower.includes('petrol') || lower.includes('diesel') || lower.includes('fuel') || lower.includes('tel')) {
-            return ROZGAR_FEATURE_SUGGESTIONS[2]; // Fuel
+            return ROZGAR_FEATURE_SUGGESTIONS.find(s => s.url === '/fuel.html');
         }
         if (lower.includes('gold') || lower.includes('silver') || lower.includes('chandi') || lower.includes('sona')) {
-            return ROZGAR_FEATURE_SUGGESTIONS[3]; // Gold
+            return ROZGAR_FEATURE_SUGGESTIONS.find(s => s.url === '/gold-silver.html');
         }
         if (lower.includes('tv') || lower.includes('news') || lower.includes('samachar') || lower.includes('current')) {
-            return ROZGAR_FEATURE_SUGGESTIONS[4]; // Live TV
+            return ROZGAR_FEATURE_SUGGESTIONS.find(s => s.url === '/live-tv.html');
         }
         if (lower.includes('book') || lower.includes('kitab') || lower.includes('material')) {
-            return ROZGAR_FEATURE_SUGGESTIONS[5]; // Marketplace
+            return ROZGAR_FEATURE_SUGGESTIONS.find(s => s.url === '/marketplace.html');
         }
 
         // Random pick from the remaining pool
@@ -140,7 +148,8 @@ STRICT RULES:
 2. Agar student 10th/12th pass ya graduate jobs pooche, to exact job recruitments ke naam, eligibility aur age limit chat mein list karein (jaise Railway RRB NTPC 10+2, SSC GD Constable, State Police Constable, Post Office GDS, Agniveer, SSC CHSL/CGL).
 3. Agar student syllabus pooche, to direct subjects, marks aur exam pattern chat mein batayein.
 4. Jawab concise rakhein (3-5 short bullet points). Lambe bore answers na dein.
-5. Tone hamesha polite, encouraging aur supportive senior mentor ki tarah ho.${liveJobsSnippet}`
+5. Tone hamesha polite, encouraging aur supportive senior mentor ki tarah ho.
+6. Agar student sarkari yojana (PM Kisan, PM Internship, Ayushman Bharat, Free Laptop/Tablet, PM Surya Ghar, NSP Scholarship, PM Awas) ke bare me pooche to scheme ki eligibility, labh (financial benefits) batayein aur mention karein ki RozgarOne ke Sarkari Yojana Hub (/schemes.html) par direct official online links uplabdh hain.${liveJobsSnippet}`
         };
     }
 
