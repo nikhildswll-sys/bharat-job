@@ -702,10 +702,14 @@ STRICT RULES:
     `;
     document.head.appendChild(styleEl);
 
-    // Voice Assistant Engine (SpeechSynthesis + Web Speech API)
+    // Voice Assistant Engine (High-Fidelity Google Indian Hindi Audio + Web Speech API)
     let isAutoVoiceOn = false;
     let recognition = null;
     let isRecording = false;
+    let currentAudio = null;
+    let currentAudioBtn = null;
+    let ttsQueue = [];
+    let ttsQueueIdx = 0;
 
     function cleanTextForSpeech(text) {
         if (!text) return '';
@@ -716,64 +720,123 @@ STRICT RULES:
             .trim();
     }
 
+    function stopSpeaking() {
+        if (currentAudio) {
+            currentAudio.pause();
+            currentAudio.currentTime = 0;
+            currentAudio = null;
+        }
+        if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+            window.speechSynthesis.cancel();
+        }
+        document.querySelectorAll('.ai-speak-btn').forEach(b => {
+            b.classList.remove('is-speaking');
+            const span = b.querySelector('span');
+            if (span) span.textContent = 'Aawaz Sunein 🔊';
+        });
+        currentAudioBtn = null;
+    }
+
+    function chunkTextForTTS(text, maxLen = 130) {
+        if (!text) return [];
+        const rawParts = text.split(/[\n•\-*|]+/).map(p => p.trim()).filter(Boolean);
+        const chunks = [];
+        for (const part of rawParts) {
+            if (part.length <= maxLen) {
+                chunks.push(part);
+            } else {
+                const subParts = part.split(/[,.?!]+/).map(s => s.trim()).filter(Boolean);
+                for (const sub of subParts) {
+                    if (sub.length <= maxLen) {
+                        chunks.push(sub);
+                    } else {
+                        const words = sub.split(/\s+/);
+                        let acc = '';
+                        for (const w of words) {
+                            if ((acc + ' ' + w).length <= maxLen) {
+                                acc = (acc + ' ' + w).trim();
+                            } else {
+                                if (acc) chunks.push(acc);
+                                acc = w;
+                            }
+                        }
+                        if (acc) chunks.push(acc);
+                    }
+                }
+            }
+        }
+        return chunks;
+    }
+
     function speakText(text, btnEl) {
-        if (!('speechSynthesis' in window)) {
-            alert('Aapke browser mein voice aawaz support uplabdh nahi hai.');
+        if (btnEl && btnEl.classList.contains('is-speaking')) {
+            stopSpeaking();
             return;
         }
 
-        if (window.speechSynthesis.speaking) {
-            window.speechSynthesis.cancel();
-            document.querySelectorAll('.ai-speak-btn').forEach(b => {
-                b.classList.remove('is-speaking');
-                const span = b.querySelector('span');
-                if (span) span.textContent = 'Aawaz Sunein 🔊';
-            });
-            if (btnEl && btnEl.dataset.playing === 'true') {
-                btnEl.dataset.playing = 'false';
-                return;
-            }
-        }
+        stopSpeaking();
 
         const clean = cleanTextForSpeech(text);
         if (!clean) return;
 
-        const utterance = new SpeechSynthesisUtterance(clean);
-        utterance.lang = 'hi-IN';
-        utterance.rate = 1.0;
-        utterance.pitch = 1.0;
-
-        const voices = window.speechSynthesis.getVoices();
-        const hindiVoice = voices.find(v => v.lang === 'hi-IN' || v.lang === 'hi_IN') ||
-                           voices.find(v => v.lang && v.lang.startsWith('hi')) ||
-                           voices.find(v => v.lang === 'en-IN' || v.lang === 'en_IN');
-        if (hindiVoice) utterance.voice = hindiVoice;
+        const chunks = chunkTextForTTS(clean);
+        if (chunks.length === 0) return;
 
         if (btnEl) {
             btnEl.classList.add('is-speaking');
-            btnEl.dataset.playing = 'true';
             const span = btnEl.querySelector('span');
             if (span) span.textContent = 'Rokein ⏹️';
+            currentAudioBtn = btnEl;
         }
 
-        utterance.onend = () => {
-            if (btnEl) {
-                btnEl.classList.remove('is-speaking');
-                btnEl.dataset.playing = 'false';
-                const span = btnEl.querySelector('span');
-                if (span) span.textContent = 'Aawaz Sunein 🔊';
-            }
-        };
+        ttsQueue = chunks;
+        ttsQueueIdx = 0;
 
-        utterance.onerror = () => {
-            if (btnEl) {
-                btnEl.classList.remove('is-speaking');
-                btnEl.dataset.playing = 'false';
-                const span = btnEl.querySelector('span');
-                if (span) span.textContent = 'Aawaz Sunein 🔊';
+        function playNextChunk() {
+            if (ttsQueueIdx >= ttsQueue.length) {
+                stopSpeaking();
+                return;
             }
-        };
 
+            const sentence = ttsQueue[ttsQueueIdx++];
+            const audioUrl = `https://translate.google.com/translate_tts?ie=UTF-8&tl=hi&client=tw-ob&q=${encodeURIComponent(sentence)}`;
+            const audio = new Audio(audioUrl);
+            currentAudio = audio;
+
+            audio.onended = () => {
+                playNextChunk();
+            };
+
+            audio.onerror = () => {
+                fallbackSpeechSynthesis(chunks.slice(ttsQueueIdx - 1).join('. '), btnEl);
+            };
+
+            audio.play().catch(e => {
+                fallbackSpeechSynthesis(chunks.join('. '), btnEl);
+            });
+        }
+
+        playNextChunk();
+    }
+
+    function fallbackSpeechSynthesis(cleanText, btnEl) {
+        if (!('speechSynthesis' in window)) {
+            stopSpeaking();
+            return;
+        }
+        window.speechSynthesis.cancel();
+        window.speechSynthesis.resume();
+        const utterance = new SpeechSynthesisUtterance(cleanText);
+        utterance.lang = 'hi-IN';
+        utterance.rate = 1.0;
+        window._rozgarUtterance = utterance;
+
+        const voices = window.speechSynthesis.getVoices();
+        const v = voices.find(v => v.lang && (v.lang.startsWith('hi') || v.lang.includes('IN')));
+        if (v) utterance.voice = v;
+
+        utterance.onend = () => stopSpeaking();
+        utterance.onerror = () => stopSpeaking();
         window.speechSynthesis.speak(utterance);
     }
 
@@ -922,9 +985,16 @@ STRICT RULES:
             };
 
             recognition.onerror = (e) => {
+                console.warn('[RozgarOne AI Mic] Error:', e.error);
                 isRecording = false;
                 if (micBtn) micBtn.classList.remove('is-recording');
                 if (input) input.placeholder = 'Sawal likhein ya mic se bol kar poochein...';
+
+                if (e.error === 'not-allowed' || e.error === 'permission-denied') {
+                    alert('Microphone permission allow karein! Browser ke address bar mein Lock 🔒 icon par click karke Mic ON karein.');
+                } else if (e.error === 'network' || e.error === 'service-not-allowed') {
+                    alert('Aapke browser (Brave / Private window) mein speech service block hai. Kripya type karke poochein ya Chrome browser use karein.');
+                }
             };
 
             if (micBtn) {
