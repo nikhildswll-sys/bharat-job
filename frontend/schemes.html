@@ -241,7 +241,9 @@
 
                             <!-- Titles -->
                             <h3 class="text-base font-extrabold text-neutral-900 dark:text-white leading-snug mb-1">
-                                ${s.title}
+                                <a href="/schemes/${s.id || s.slug}.html" class="hover:text-blue-600 transition-colors">
+                                    ${s.title}
+                                </a>
                             </h3>
                             <div class="text-xs font-semibold text-neutral-500 dark:text-slate-400 mb-3">
                                 ${s.hindi_title || ''}
@@ -268,16 +270,22 @@
                         </div>
 
                         <!-- Direct Action Buttons -->
-                        <div class="pt-3 border-t border-neutral-100 dark:border-slate-800 flex flex-wrap items-center gap-2">
-                            <a href="${s.apply_url}" target="_blank" rel="noopener noreferrer" 
-                               class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 shadow-sm transition-all text-center">
-                                <span>Official Apply Portal</span>
-                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        <div class="pt-3 border-t border-neutral-100 dark:border-slate-800 flex flex-col gap-2">
+                            <a href="/schemes/${s.id || s.slug}.html" 
+                               class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl text-xs font-black text-blue-700 dark:text-blue-300 bg-blue-50 hover:bg-blue-100 dark:bg-blue-950/60 dark:hover:bg-blue-900/60 border border-blue-200 dark:border-blue-800 transition-all text-center">
+                                <span>📖 Poori Jankari &amp; Apply Guide Dekhein &rarr;</span>
                             </a>
-                            <a href="${s.status_url}" target="_blank" rel="noopener noreferrer" 
-                               class="inline-flex items-center justify-center px-3 py-2 rounded-xl text-xs font-bold text-neutral-700 dark:text-slate-200 bg-neutral-100 hover:bg-neutral-200 dark:bg-slate-800 dark:hover:bg-slate-700 transition-colors">
-                                <span>Check Status / eKYC</span>
-                            </a>
+                            <div class="flex items-center gap-2">
+                                <a href="${s.apply_url}" target="_blank" rel="noopener noreferrer" 
+                                   class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 shadow-sm transition-all text-center">
+                                    <span>Direct Apply Portal</span>
+                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                                </a>
+                                <a href="${s.status_url}" target="_blank" rel="noopener noreferrer" 
+                                   class="inline-flex items-center justify-center px-3 py-2 rounded-xl text-xs font-bold text-neutral-700 dark:text-slate-200 bg-neutral-100 hover:bg-neutral-200 dark:bg-slate-800 dark:hover:bg-slate-700 transition-colors">
+                                    <span>Status / eKYC</span>
+                                </a>
+                            </div>
                         </div>
                     `;
 

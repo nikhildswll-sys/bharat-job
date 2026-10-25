@@ -238,6 +238,13 @@ window.ROZGAR_SCHEMES_DATA = {json.dumps(schemes, indent=4, ensure_ascii=False)}
         f.write(js_content)
     print(f"[OK] Generated {SCHEMES_JS_FILE}")
 
+    # 5. Generate dedicated deep detail HTML pages for each scheme
+    try:
+        import generate_schemes
+        generate_schemes.generate_all_scheme_pages()
+    except Exception as e:
+        print("[-] Error generating scheme pages:", e)
+
     return len(schemes)
 
 def scrape_all_schemes():
