@@ -167,9 +167,58 @@ def extract_action_links(job):
             if not is_pdf:
                 portal_url = u
 
+    # Dedicated Link Buckets for Category-Specific Buttons
+    result_links = []
+    admit_links = []
+    answer_links = []
+
+    # Priority 1: Direct from job['important_links']
+    imp_links = job.get('important_links') or {}
+    for r in imp_links.get('download_result', []):
+        if isinstance(r, dict) and r.get('url'):
+            u = r.get('url').strip()
+            if u and not any(x['url'] == u for x in result_links) and not any(c in u.lower() for c in ['sarkariresult', 'sarkariexam']):
+                result_links.append({'label': clean_text(r.get('label') or 'Download Result'), 'url': u})
+
+    for a in imp_links.get('download_admit_card', []):
+        if isinstance(a, dict) and a.get('url'):
+            u = a.get('url').strip()
+            if u and not any(x['url'] == u for x in admit_links) and not any(c in u.lower() for c in ['sarkariresult', 'sarkariexam']):
+                admit_links.append({'label': clean_text(a.get('label') or 'Download Admit Card'), 'url': u})
+
+    for ans in imp_links.get('download_answer_key', []):
+        if isinstance(ans, dict) and ans.get('url'):
+            u = ans.get('url').strip()
+            if u and not any(x['url'] == u for x in answer_links) and not any(c in u.lower() for c in ['sarkariresult', 'sarkariexam']):
+                answer_links.append({'label': clean_text(ans.get('label') or 'Download Answer Key'), 'url': u})
+
+    # Priority 2: From all_valid_links matching keywords
+    for it in all_valid_links:
+        u = it['url']
+        lbl = it['label'].lower()
+        if any(w in lbl for w in ['result', 'marks', 'score card', 'scorecard', 'merit list', 'cut off', 'cutoff']):
+            if not any(x['url'] == u for x in result_links):
+                result_links.append({'label': it['label'], 'url': u})
+        elif any(w in lbl for w in ['admit card', 'hall ticket', 'call letter', 'exam city']):
+            if not any(x['url'] == u for x in admit_links):
+                admit_links.append({'label': it['label'], 'url': u})
+        elif any(w in lbl for w in ['answer key', 'ans key', 'response sheet', 'objection']):
+            if not any(x['url'] == u for x in answer_links):
+                answer_links.append({'label': it['label'], 'url': u})
+
+    if result_links and not result_url:
+        result_url = result_links[0]['url']
+    if admit_links and not admit_url:
+        admit_url = admit_links[0]['url']
+    if answer_links and not answer_url:
+        answer_url = answer_links[0]['url']
+
     # Fallback for notif_pdf: first PDF found or first link with notice
     if not notif_pdf:
         for it in all_valid_links:
+            # Make sure notif_pdf does not steal the result link
+            if result_url and it['url'] == result_url:
+                continue
             if it['is_pdf'] or 'notice' in it['label'].lower() or 'notification' in it['label'].lower():
                 notif_pdf = it['url']
                 break
@@ -181,7 +230,7 @@ def extract_action_links(job):
                 portal_url = it['url']
                 break
 
-    return apply_url, notif_pdf, result_url, admit_url, answer_url, portal_url, all_valid_links
+    return apply_url, notif_pdf, result_url, admit_url, answer_url, portal_url, all_valid_links, result_links, admit_links, answer_links
 
 
 # Build Clean Vacancy Tables
@@ -419,50 +468,124 @@ def render_post_page(job):
     short_info = clean_text(job.get('short_info') or '')
     logo_svg = get_svg_logo(job.get('category_id') or job.get('cat'), job.get('title'))
 
-    apply_url, notif_pdf, result_url, admit_url, answer_url, portal_url, all_valid_links = extract_action_links(job)
+    apply_url, notif_pdf, result_url, admit_url, answer_url, portal_url, all_valid_links, result_links, admit_links, answer_links = extract_action_links(job)
 
-    # Big Header Action Buttons
+    # Category-Specific Smart Action Buttons Hierarchy
+    cat_id = clean_text(job.get('category_id') or job.get('cat') or '').lower()
+    title_lower = clean_text(job.get('title') or '').lower()
+
+    is_result_post = (cat_id == 'results') or any(w in title_lower for w in ['final result', 'result declared', 'exam result', 'score card', 'merit list', 'marks'])
+    is_admit_post = (cat_id == 'admit_cards') or any(w in title_lower for w in ['admit card', 'hall ticket', 'call letter', 'exam city'])
+    is_answer_post = (cat_id == 'answer_keys') or any(w in title_lower for w in ['answer key', 'response sheet', 'objection link'])
+
     action_btns_html = ""
-    if notif_pdf:
-        action_btns_html += f"""
-        <a href="{notif_pdf}" target="_blank" rel="noopener noreferrer" 
-           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-rose-600 hover:bg-rose-700 shadow-sm transition-all hover:scale-[1.02]">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-            Download Notification PDF
-        </a>
-        """
-    if apply_url:
-        action_btns_html += f"""
-        <a href="{apply_url}" target="_blank" rel="noopener noreferrer" 
-           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm transition-all hover:scale-[1.02]">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-            Apply Online Portal
-        </a>
-        """
-    if admit_url:
-        action_btns_html += f"""
-        <a href="{admit_url}" target="_blank" rel="noopener noreferrer" 
-           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-indigo-600 hover:bg-indigo-700 shadow-sm transition-all hover:scale-[1.02]">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 5v2m0 4v2m0 4v2M5 5a2 2 0 00-2 2v3a2 2 0 110 4v3a2 2 0 002 2h14a2 2 0 002-2v-3a2 2 0 110-4V7a2 2 0 00-2-2H5z"/></svg>
-            Download Admit Card
-        </a>
-        """
-    if result_url and result_url != notif_pdf:
-        action_btns_html += f"""
-        <a href="{result_url}" target="_blank" rel="noopener noreferrer" 
-           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-purple-600 hover:bg-purple-700 shadow-sm transition-all hover:scale-[1.02]">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-            Download Result PDF
-        </a>
-        """
-    if portal_url:
-        action_btns_html += f"""
-        <a href="{portal_url}" target="_blank" rel="noopener noreferrer" 
-           class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-neutral-800 bg-neutral-100 hover:bg-neutral-200 transition-colors">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
-            Official Website
-        </a>
-        """
+
+    if is_result_post:
+        # RESULTS POST: Show prominent Result Download Button(s) First! Never show expired apply/admit buttons.
+        target_results = result_links if result_links else ([{'label': 'Download Result', 'url': result_url}] if result_url else [])
+        for r_link in target_results[:3]:
+            r_url = r_link.get('url') if isinstance(r_link, dict) else r_link
+            r_lbl = r_link.get('label') if isinstance(r_link, dict) else 'Check / Download Result'
+            action_btns_html += f"""
+            <a href="{r_url}" target="_blank" rel="noopener noreferrer" 
+               class="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-black text-xs sm:text-sm text-white bg-emerald-600 hover:bg-emerald-700 shadow-md hover:shadow-lg transition-all hover:scale-[1.02]">
+                <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                {r_lbl}
+            </a>
+            """
+        if notif_pdf and notif_pdf != result_url:
+            action_btns_html += f"""
+            <a href="{notif_pdf}" target="_blank" rel="noopener noreferrer" 
+               class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-neutral-700 bg-neutral-100 hover:bg-neutral-200 transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                Result Notice / Cutoff
+            </a>
+            """
+        if portal_url:
+            action_btns_html += f"""
+            <a href="{portal_url}" target="_blank" rel="noopener noreferrer" 
+               class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-neutral-800 bg-neutral-100 hover:bg-neutral-200 transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
+                Official Website
+            </a>
+            """
+
+    elif is_admit_post:
+        # ADMIT CARD POST: Show prominent Admit Card Download Button(s) First!
+        target_admits = admit_links if admit_links else ([{'label': 'Download Admit Card', 'url': admit_url}] if admit_url else [])
+        for a_link in target_admits[:3]:
+            a_url = a_link.get('url') if isinstance(a_link, dict) else a_link
+            a_lbl = a_link.get('label') if isinstance(a_link, dict) else 'Download Admit Card'
+            action_btns_html += f"""
+            <a href="{a_url}" target="_blank" rel="noopener noreferrer" 
+               class="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-black text-xs sm:text-sm text-white bg-indigo-600 hover:bg-indigo-700 shadow-md hover:shadow-lg transition-all hover:scale-[1.02]">
+                <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 5v2m0 4v2m0 4v2M5 5a2 2 0 00-2 2v3a2 2 0 110 4v3a2 2 0 002 2h14a2 2 0 002-2v-3a2 2 0 110-4V7a2 2 0 00-2-2H5z"/></svg>
+                {a_lbl}
+            </a>
+            """
+        if notif_pdf and notif_pdf != admit_url:
+            action_btns_html += f"""
+            <a href="{notif_pdf}" target="_blank" rel="noopener noreferrer" 
+               class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-neutral-700 bg-neutral-100 hover:bg-neutral-200 transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                Exam City / Date Notice
+            </a>
+            """
+        if portal_url:
+            action_btns_html += f"""
+            <a href="{portal_url}" target="_blank" rel="noopener noreferrer" 
+               class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-neutral-800 bg-neutral-100 hover:bg-neutral-200 transition-colors">
+                Official Website
+            </a>
+            """
+
+    elif is_answer_post:
+        # ANSWER KEY POST: Show Answer Key Button(s) First!
+        target_answers = answer_links if answer_links else ([{'label': 'Download Answer Key', 'url': answer_url}] if answer_url else [])
+        for ans_link in target_answers[:3]:
+            ans_url = ans_link.get('url') if isinstance(ans_link, dict) else ans_link
+            ans_lbl = ans_link.get('label') if isinstance(ans_link, dict) else 'Download Answer Key'
+            action_btns_html += f"""
+            <a href="{ans_url}" target="_blank" rel="noopener noreferrer" 
+               class="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-black text-xs sm:text-sm text-white bg-amber-600 hover:bg-amber-700 shadow-md hover:shadow-lg transition-all hover:scale-[1.02]">
+                <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z"/></svg>
+                {ans_lbl}
+            </a>
+            """
+        if portal_url:
+            action_btns_html += f"""
+            <a href="{portal_url}" target="_blank" rel="noopener noreferrer" 
+               class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-neutral-800 bg-neutral-100 hover:bg-neutral-200 transition-colors">
+                Official Website
+            </a>
+            """
+
+    else:
+        # LATEST JOBS & ADMISSIONS: Prominent Notification PDF + Apply Online
+        if notif_pdf:
+            action_btns_html += f"""
+            <a href="{notif_pdf}" target="_blank" rel="noopener noreferrer" 
+               class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-rose-600 hover:bg-rose-700 shadow-sm transition-all hover:scale-[1.02]">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                Download Notification PDF
+            </a>
+            """
+        if apply_url and not is_expired:
+            action_btns_html += f"""
+            <a href="{apply_url}" target="_blank" rel="noopener noreferrer" 
+               class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm transition-all hover:scale-[1.02]">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                Apply Online Portal
+            </a>
+            """
+        if portal_url:
+            action_btns_html += f"""
+            <a href="{portal_url}" target="_blank" rel="noopener noreferrer" 
+               class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-neutral-800 bg-neutral-100 hover:bg-neutral-200 transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
+                Official Website
+            </a>
+            """
 
     # Dates
     dates = job.get('important_dates') or job.get('dates') or {}
