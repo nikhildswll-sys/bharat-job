@@ -55,31 +55,29 @@ Guidelines:
             bottom: 24px;
             right: 24px;
             z-index: 99999;
+            width: 54px;
+            height: 54px;
+            border-radius: 50%;
             display: flex;
             align-items: center;
-            gap: 8px;
-            background: linear-gradient(135deg, #2563eb, #1d4ed8);
+            justify-content: center;
+            background: linear-gradient(135deg, #1e40af, #2563eb, #3b82f6);
             color: #ffffff;
-            border: 2px solid rgba(255, 255, 255, 0.25);
-            padding: 10px 18px 10px 14px;
-            border-radius: 9999px;
-            box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.5), 0 8px 10px -6px rgba(37, 99, 235, 0.3);
+            border: 2px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.55), 0 8px 10px -6px rgba(37, 99, 235, 0.35);
             cursor: pointer;
             transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-weight: 700;
-            font-size: 14px;
             outline: none;
+            padding: 0;
         }
         #rozgarAiLauncher:hover {
-            transform: translateY(-2px) scale(1.03);
-            box-shadow: 0 16px 30px -5px rgba(37, 99, 235, 0.6);
-            background: linear-gradient(135deg, #1d4ed8, #1e40af);
+            transform: translateY(-2px) scale(1.08);
+            box-shadow: 0 16px 32px -5px rgba(37, 99, 235, 0.65);
         }
         #rozgarAiLauncher .ai-pulse {
             position: absolute;
-            top: -3px;
-            right: -3px;
+            top: 1px;
+            right: 1px;
             width: 12px;
             height: 12px;
             background: #22c55e;
@@ -94,10 +92,10 @@ Guidelines:
         }
         @media (max-width: 640px) {
             #rozgarAiLauncher {
-                bottom: 84px;
+                bottom: 82px;
                 right: 16px;
-                padding: 9px 15px 9px 12px;
-                font-size: 13px;
+                width: 48px;
+                height: 48px;
             }
         }
 
@@ -396,14 +394,17 @@ Guidelines:
     function initChatWidget() {
         if (document.getElementById('rozgarAiLauncher')) return;
 
-        // Launcher Button
+        // Launcher Button (Clean, compact, perfect round circle)
         const launcher = document.createElement('button');
         launcher.id = 'rozgarAiLauncher';
         launcher.setAttribute('aria-label', 'Open RozgarOne AI Assistant');
+        launcher.setAttribute('title', 'RozgarOne AI Saathi');
         launcher.innerHTML = `
             <div class="ai-pulse"></div>
-            <span style="font-size: 18px;">🤖</span>
-            <span>AI Saathi</span>
+            <svg width="25" height="25" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20 12C20 7.58172 16.4183 4 12 4C7.58172 4 4 7.58172 4 12C4 13.8487 4.62881 15.551 5.68886 16.9077L4.5 20.5L8.31885 19.4676C9.44498 19.8118 10.6936 20 12 20C16.4183 20 20 16.4183 20 12Z" fill="white" fill-opacity="0.18" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 7.5L13.2 10.3L16 11.5L13.2 12.7L12 15.5L10.8 12.7L8 11.5L10.8 10.3L12 7.5Z" fill="#FDE047" stroke="#FEF08A" stroke-width="0.8" stroke-linejoin="round"/>
+            </svg>
         `;
         document.body.appendChild(launcher);
 
@@ -414,7 +415,10 @@ Guidelines:
             <div class="ai-header">
                 <div class="ai-header-info">
                     <div class="ai-header-avatar">
-                        🤖
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 12C20 7.58172 16.4183 4 12 4C7.58172 4 4 7.58172 4 12C4 13.8487 4.62881 15.551 5.68886 16.9077L4.5 20.5L8.31885 19.4676C9.44498 19.8118 10.6936 20 12 20C16.4183 20 20 16.4183 20 12Z" fill="white" fill-opacity="0.25" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 7.5L13.2 10.3L16 11.5L13.2 12.7L12 15.5L10.8 12.7L8 11.5L10.8 10.3L12 7.5Z" fill="#FDE047" stroke="#FEF08A" stroke-width="0.8" stroke-linejoin="round"/>
+                        </svg>
                         <div class="ai-status-dot"></div>
                     </div>
                     <div>
