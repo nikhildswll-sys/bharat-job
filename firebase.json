@@ -11,7 +11,7 @@
     "trailingSlash": false,
     "headers": [
       {
-        "source": "**/@(ads-engine|ads_config|affiliate_books)*.js",
+        "source": "**/@(ads-engine|ads_config|affiliate_books|service-worker)*.js",
         "headers": [
           {
             "key": "Cache-Control",
