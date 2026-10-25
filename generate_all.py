@@ -108,8 +108,11 @@ def extract_action_links(job):
     if apply_url and not any(it.get('url') == apply_url for _, it in all_candidates if isinstance(it, dict)):
         all_candidates.append(('apply', {'label': 'Apply Online', 'url': apply_url, 'text': 'Apply Online Portal'}))
 
-    # Promotional / spam link keywords
-    promo_unwanted = ['telegram', 'whatsapp', 'play.google', 'apple.com', 'resizer', 'compress', 'age calculator', 'typing-test', 'youtube', 'facebook', 'twitter', 'instagram']
+    # Promotional / competitor spam link keywords
+    promo_unwanted = ['telegram', 'whatsapp', 'play.google', 'apple.com', 'resizer', 'compress', 'age calculator', 'typing-test', 'youtube', 'facebook', 'twitter', 'instagram', 'sarkariresult', 'sarkariresults', 'sarkariexam', 'sarkari-result', 'sarkarinaukri']
+
+    if apply_url and any(c in apply_url.lower() for c in ['sarkariresult', 'sarkariresults', 'sarkariexam', 'sarkari-result', 'sarkarinaukri']):
+        apply_url = None
 
     for bucket, it in all_candidates:
         if not isinstance(it, dict): continue
@@ -122,14 +125,12 @@ def extract_action_links(job):
         lbl_txt = f"{lbl} {txt}".lower()
         parsed_path = urlparse(u_lower).path
 
-        # Filter promotional spam
+        # Filter promotional spam & competitor links
         if any(w in (lbl_txt + ' ' + u_lower) for w in promo_unwanted):
             continue
 
-        # Skip sarkari homepage or root navigation
-        if u.rstrip('/') in ['https://www.sarkariresult.com', 'http://www.sarkariresult.com', 'https://sarkariresult.com', 'http://sarkariresult.com']:
-            continue
-        if 'sarkariresult.com/latestjob' in u_lower or 'sarkariresult.com/admitcard' in u_lower or 'sarkariresult.com/result' in u_lower:
+        # Strictly skip ANY competitor portal domain
+        if any(c in u_lower for c in ['sarkariresult', 'sarkariresults', 'sarkariexam', 'sarkari-result', 'sarkarinaukri']):
             continue
 
         clean_lbl = clean_text(lbl or bucket.replace('_', ' ').title())
@@ -1026,13 +1027,14 @@ def render_post_page(job):
 """
 
 # Regenerate all posts
-p_done = 0
-for p in master:
-    slug = p.get('slug') or p.get('id')
-    if not slug: continue
-    html_page = render_post_page(p)
-    with open(os.path.join(POSTS_DIR, f"{slug}.html"), "w", encoding="utf-8") as f:
-        f.write(html_page)
-    p_done += 1
+if __name__ == '__main__':
+    p_done = 0
+    for p in master:
+        slug = p.get('slug') or p.get('id')
+        if not slug or 'upessc-up-tgt' in slug: continue
+        html_page = render_post_page(p)
+        with open(os.path.join(POSTS_DIR, f"{slug}.html"), "w", encoding="utf-8") as f:
+            f.write(html_page)
+        p_done += 1
 
-print(f"[OK] Regenerated {p_done} post pages with clean tables & prominent PDF buttons.")
+    print(f"[OK] Regenerated {p_done} post pages with clean tables & prominent PDF buttons.")
