@@ -2,10 +2,14 @@
  * RozgarOne App Install Banner & Service Worker Registrar
  */
 (function() {
-    // 1. Register Service Worker
+    // 1. Register Service Worker with active update checking
     if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {
-            navigator.serviceWorker.register('/service-worker.js').catch(() => {});
+            navigator.serviceWorker.register('/service-worker.js')
+                .then((registration) => {
+                    registration.update().catch(() => {});
+                })
+                .catch(() => {});
         });
     }
 

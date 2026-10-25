@@ -3,6 +3,11 @@
  * Handles instant anti-flicker theme init, localStorage persistence, Tailwind compatibility, and smooth UI toggling.
  */
 
+// Canonical Domain Redirect (Always serve from official rozgarone.online)
+if (window.location.hostname === 'rozgarone.web.app' || window.location.hostname === 'rozgarone.firebaseapp.com') {
+    window.location.replace('https://rozgarone.online' + window.location.pathname + window.location.search + window.location.hash);
+}
+
 (function () {
     const STORAGE_KEY = 'rozgar_theme';
 
