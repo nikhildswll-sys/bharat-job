@@ -1,5 +1,6 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "uppsc-ro-aro-jun26",
     "upessc-up-tgt-07-2026",
     "upessc-up-headmaster-09-2026",
     "lic-hfl-apprentice-oct26",
@@ -33,8 +34,7 @@ window.SARKARI_SLUG_ORDER = {
     "sci-junior-court-assistant-sep26",
     "mphc-stenographer-grade-ii-666-exam",
     "dsssb-various-post-oct26",
-    "csjmu-kanpur-teaching-oct26",
-    "blet-september26"
+    "csjmu-kanpur-teaching-oct26"
   ],
   "admit_cards": [
     "bank-of-baroda-so-august26",
@@ -172,6 +172,7 @@ window.SARKARI_SLUG_ORDER = {
     "uptet-2026"
   ],
   "admission": [
+    "nta-jeemain-session1-jan27",
     "up-scholarship-postmatric-jul26",
     "nta-niftee-admission",
     "gate-2027",

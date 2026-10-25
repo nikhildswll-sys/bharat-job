@@ -183,6 +183,18 @@ def sync_homepage_datasets(columns):
         existing_home = json.loads(raw)
         existing_map = {j.get('id') or j.get('slug'): j for j in existing_home}
 
+        # Also merge master_index map so newly scraped jobs are immediately included in home_data
+        if os.path.exists(MASTER_INDEX_FILE):
+            try:
+                with open(MASTER_INDEX_FILE, 'r', encoding='utf-8') as mf:
+                    master_posts = json.load(mf)
+                    for mp in master_posts:
+                        mid = mp.get('id') or mp.get('slug')
+                        if mid and mid not in existing_map:
+                            existing_map[mid] = mp
+            except Exception as mex:
+                print("[-] Could not merge master_index:", mex)
+
         ordered_latest = [item['slug'] for item in columns.get('latest_jobs', [])]
         ordered_admit = [item['slug'] for item in columns.get('admit_cards', [])]
         ordered_result = [item['slug'] for item in columns.get('results', [])]
