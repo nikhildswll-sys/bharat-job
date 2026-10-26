@@ -85,22 +85,6 @@ window.ROZGAR_EPAPER_DATA = {
         summary: "P.V. Sindhu took the opening game 21-16 in Paris on Sunday but conceded the next two, 21-11 and 21-12, to world No. 1 An Se Young in 61 minutes. An stretched her head-to-head record against Sindhu to 11-0 and extended her winning streak to 50 matches. Sindhu missed becoming the first Indian woman since Aparna Popat in 1998 to win the French Open. In women's cricket, India Women secured their ODI series against Zimbabwe behind centuries from Harmanpreet Kaur and Deepti Sharma in a total of 328/6."
     },
 
-    nifty_chart: {
-        id: "market-preopen-review",
-        title: "Nifty 50 reopens at 22,600 after 4-day slide; global eyes on US Fed 27–28 Oct meeting",
-        tag: "REPORTED",
-        tag_color: "blue",
-        sources: "Business Standard; DSIJ; Kotak Securities (25–26 Oct 2026)",
-        summary: "After losing 2.36% last week to close at 22,600, Indian markets face a testing week with crude oil near $115/bbl, the two-day US Federal Reserve FOMC meeting starting Tuesday 27 Oct, and key corporate Q2 earnings releases. GIFT Nifty traded steady at 22,590.",
-        sessions: [
-            { date: "15 Oct", sensex: "74,315.61", nifty: 22997.35, nifty_str: "22,997.35", chg: "+1.66%" },
-            { date: "21 Oct", sensex: "73,709.69", nifty: 22811.35, nifty_str: "22,811.35", chg: "-0.81%" },
-            { date: "22 Oct", sensex: "73,249.39", nifty: 22687.65, nifty_str: "22,687.65", chg: "-0.54%" },
-            { date: "23 Oct", sensex: "73,123.83", nifty: 22600.00, nifty_str: "22,600.00", chg: "-0.39%" },
-            { date: "26 Oct (Pre)", sensex: "Indicated Flat", nifty: 22590.00, nifty_str: "22,590 (GIFT)", chg: "-0.07%" }
-        ]
-    },
-
     jobs_table: [
         { recruitment: "BPSC TRE 4.0 Teacher Recruitment", posts: "32,388", key_date: "LAST DAY: Online applications close TODAY, 26 October 2026!", site: "bpsc.bih.nic.in", tag: "CLOSING TODAY" },
         { recruitment: "UPESSC UP TGT Teacher (Advt 07/2026)", posts: "17,735", key_date: "16,193 Balak + 1,542 Balika. Apply 24 Oct to 23 Nov.", site: "upessc.gov.in", tag: "VERIFIED" },
@@ -131,40 +115,94 @@ window.ROZGAR_EPAPER_DATA = {
 
     articles: [
         {
-            id: "world-iran-trump-statement",
-            category: "World News · West Asia",
-            title: "Iran: Trump says 'no strike today' but keeps military options open; naval blockade continues",
+            id: "jobs-bpsc-tre-closes-today",
+            category: "Jobs Desk · Closing Today",
+            title: "BPSC TRE 4.0 recruitment for 32,388 teacher posts closes today, 26 October",
+            tag: "CLOSING TODAY",
+            tag_color: "rose",
+            source: "BPSC Notification; Education Dept Bihar · 26 Oct 2026",
+            body: "The Bihar Public Service Commission (BPSC) concludes the online registration process for Teacher Recruitment Examination (TRE) 4.0 today, 26 October 2026. With 32,388 primary, middle, secondary, and higher secondary teaching vacancies on offer, candidates who have cleared Bihar STET / CTET are urged to finalize fee submissions before the midnight server closure at bpsc.bih.nic.in."
+        },
+        {
+            id: "jobs-upessc-tgt-verified",
+            category: "Jobs Desk · UPESSC TGT",
+            title: "UPESSC opens portal for 17,735 TGT teacher posts across Balak and Balika schools",
+            tag: "CONFIRMED",
+            tag_color: "emerald",
+            source: "UPESSC Prayagraj; RozgarOne Verification · 25–26 Oct 2026",
+            body: "Uttar Pradesh Education Service Selection Commission (UPESSC) has released Advt 07/2026 offering 17,735 Trained Graduate Teacher (TGT) vacancies, comprising 16,193 seats in Balak Varg and 1,542 in Balika Varg. Online registrations are live from 24 October through 23 November across 17 subjects including Hindi, English, Mathematics, and Science."
+        },
+        {
+            id: "haryana-khet-bachao-taraori",
+            category: "Haryana · Agriculture",
+            title: "Khet Bachao Abhiyaan launched at Taraori in Karnal as farmers mobilize against acquisition",
+            tag: "CONFIRMED",
+            tag_color: "emerald",
+            source: "Organiser; GS Times; Asianet Newsable · 22–26 Oct 2026",
+            body: "Farmers in Haryana formally launched the Khet Bachao Abhiyaan at Taraori, Karnal on 22 October. Farmer representatives resolved to oppose forced land acquisitions for expressway extensions and corporate corridors, demanding enhanced compensation under fair market valuation. The movement plans block-level panchayats across Kurukshetra, Kaithal and Karnal."
+        },
+        {
+            id: "haryana-power-strike-settlement",
+            category: "Haryana · Governance",
+            title: "Haryana power staff end strike after CM Saini & Anil Vij letter blocks parallel distribution licence",
+            tag: "CONFIRMED",
+            tag_color: "emerald",
+            source: "The Tribune; ANI · 23–25 Oct 2026",
+            body: "Haryana power employees called off their statewide agitation following high-level deliberations in Panchkula with Chief Minister Nayab Singh Saini and Energy Minister Anil Vij. The government issued an official directive under Section 108(1) of the Electricity Act instructing the regulator not to operationalise any parallel private distribution licences in Gurugram and Faridabad."
+        },
+        {
+            id: "sports-sindhu-french-open",
+            category: "Sports · Badminton",
+            title: "P.V. Sindhu finishes runner-up in French Open Super 750 after thrilling 3-game battle against An Se Young",
+            tag: "CONFIRMED",
+            tag_color: "emerald",
+            source: "IANS; Daijiworld; SocialNews.XYZ · 25–26 Oct 2026",
+            body: "Two-time Olympic medallist P.V. Sindhu clinched the first game 21-16 in Paris on Sunday, displaying trademark smashes, before South Korea's World No. 1 An Se Young mounted a fierce comeback to take the next two games 21-11, 21-12 in 61 minutes. Sindhu took silver while An extended her winning run to 50 matches."
+        },
+        {
+            id: "sports-india-women-odi-series",
+            category: "Sports · Cricket",
+            title: "India Women seal ODI series against Zimbabwe behind centuries from Harmanpreet Kaur & Deepti Sharma",
             tag: "REPORTED",
             tag_color: "blue",
-            source: "The National; India TV; ABC News; Arab Times · 25–26 Oct 2026",
-            body: "Donald Trump said on Sunday he has 'a decision to make' regarding Iran and that 'there will not be a strike today', after stating on Saturday that the United States could strike as early as Sunday or negotiate a deal. The White House affirmed the naval blockade remains in full force. A third US aircraft carrier strike group has entered the Persian Gulf region, and US diplomatic and military staff have been directed not to utilize Saudi airports without explicit authorisation. ABC News cited Israeli officials indicating potential strike plans following the 3 November US midterms."
+            source: "OMMCOM News; ESPNcricinfo · 25–26 Oct 2026",
+            body: "Dominant centuries from skipper Harmanpreet Kaur and all-rounder Deepti Sharma powered India Women to a mammoth 328/6 in the second ODI, sealing an unassailable series victory against Zimbabwe. The bowling attack bundled out Zimbabwe comfortably to wrap up an emphatic win."
+        },
+        {
+            id: "economy-gift-nifty-reopen",
+            category: "Economy & Markets",
+            title: "Markets reopen after four straight losses; GIFT Nifty steady at 22,590 ahead of US Fed rate meet",
+            tag: "REPORTED",
+            tag_color: "blue",
+            source: "Business Standard; DSIJ; Kotak Securities · 26 Oct 2026",
+            body: "Dalal Street resumes trading following last week's 2.36% decline that pulled Nifty 50 down to 22,600. GIFT Nifty indicated a calm start around 22,590 (-0.07%). Investors are closely evaluating elevated Brent crude ($115/bbl) and preparing for the two-day US Federal Open Market Committee (FOMC) meeting commencing 27 October."
+        },
+        {
+            id: "economy-jio-ipo-allotment-today",
+            category: "Economy & Markets",
+            title: "Jio Platforms ₹30,213 crore IPO allotment finalized today; refunds & demat credit on Tuesday",
+            tag: "REPORTED",
+            tag_color: "blue",
+            source: "IPO Watch; Chittorgarh; Link Intime · 26 Oct 2026",
+            body: "The basis of allotment for the record-breaking ₹30,213 crore Jio Platforms initial public offering is scheduled for finalization today (26 October). The public issue closed with an overwhelming 22.19x subscription. Successful bidders will see share credit in their demat accounts by 27 October, with BSE and NSE listing on 28 October."
         },
         {
             id: "tech-morth-vahan-certin-audit",
-            category: "Cybersecurity & Technology",
+            category: "Tech & Cyber",
             title: "MoRTH orders emergency CERT-In security audit of VAHAN and SARATHI national vehicle portals",
             tag: "CONFIRMED",
             tag_color: "emerald",
             source: "Financial Express; Cyber Beat; TechPortal · 25–26 Oct 2026",
-            body: "The Ministry of Road Transport and Highways (MoRTH) ordered an urgent CERT-In cybersecurity audit after reports surfaced that vehicle-owner records and licence database entries from VAHAN and SARATHI were illicitly offered on dark web forums for nominal sums. RTI findings reveal tens of thousands of private commercial entities had historically been granted portal API credentials. The ministry instructed all state transport departments to review access tokens and implement stricter multi-factor access protocols."
+            body: "The Ministry of Road Transport and Highways (MoRTH) directed CERT-In to conduct an immediate forensic security audit of national databases VAHAN and SARATHI after reports revealed vehicle-owner records being circulated on dark web forums. State transport authorities were instructed to revoke stale API tokens granted to third-party commercial vendors."
         },
         {
-            id: "national-pm-mann-ki-baat-139",
-            category: "National · Governance",
-            title: "PM Modi warns of 'Digital Arrest' cyber gangs, highlights space startups in 139th Mann Ki Baat",
+            id: "tech-pm-mann-ki-baat-digital-arrest",
+            category: "Tech & AI",
+            title: "PM Modi alerts citizens against 'Digital Arrest' cyber rackets in 139th Mann Ki Baat broadcast",
             tag: "CONFIRMED",
             tag_color: "emerald",
-            source: "DD News; PIB; All India Radio · 25 Oct 2026",
-            body: "In the 139th episode of Mann Ki Baat, Prime Minister Narendra Modi alerted citizens against sophisticated cyber fraud known as 'Digital Arrest', where fraudsters impersonate law enforcement over video calls. Modi explained that no government agency ever arrests individuals over Skype or phone calls and advised citizens to 'Stop, Think, and Take Action' by dialling 1930. He also commended India's burgeoning space tech startups and urged support for indigenous artisans ahead of the festival season."
-        },
-        {
-            id: "agri-digital-farmer-ids",
-            category: "Agriculture & Rural Economy",
-            title: "Digital Agriculture Mission generates over 11 crore Digital Farmer IDs across 14 states",
-            tag: "CONFIRMED",
-            tag_color: "emerald",
-            source: "Krishi Jagran; PIB Delhi; Ministry of Agriculture · 25 Oct 2026",
-            body: "Under the Centre's Digital Agriculture Mission, over 11 crore verified Digital Farmer IDs have now been created. The digital registry links land records, PM-KISAN database entries, crop cultivation patterns, and soil health cards, enabling seamless Direct Benefit Transfer (DBT) and streamlined access to institutional credit without intermediaries."
+            source: "DD News; PIB Delhi · 25 Oct 2026",
+            body: "In his monthly radio address, Prime Minister Narendra Modi raised alarm over fraudulent 'Digital Arrest' scams where cybercriminals intimidate victims via video calls. Emphasizing that no Indian investigative agency conducts arrests online, Modi advised citizens to follow 'Ruko, Socho, Action Lo' and immediately dial the National Cyber Crime Helpline at 1930."
         },
         {
             id: "editorial-data-privacy-view",
@@ -173,16 +211,16 @@ window.ROZGAR_EPAPER_DATA = {
             tag: "OPINION",
             tag_color: "purple",
             source: "The RozgarOne Daily Editorial Board · 26 Oct 2026",
-            body: "Within a single week, disclosure that customer records were located on the dark web and the transport ministry's audit of VAHAN underscore an inescapable reality: personal citizen data is only as secure as the weakest third-party credential granted access to it. RTI records demonstrate thousands of commercial entities held credentials to public databases. Access rules on paper are not technical controls; ministries and banks must immediately audit token usage and notify affected individuals."
+            body: "Within a single week, revelation of SBI customer records on dark web forums and the transport ministry's emergency audit of VAHAN underline a sobering systemic truth: public data remains only as secure as the most lenient private integration permitted access to it. Token access must be tightly policed with continuous cryptographic logging."
         },
         {
-            id: "hpsc-food-safety-warning",
-            category: "Jobs Desk · Fraud Alert",
-            title: "Panchkula: check HPSC food-safety posts on hpsc.gov.in before paying any third-party fee",
+            id: "jobs-hpsc-food-safety-warning",
+            category: "Jobs Desk · Caution Alert",
+            title: "Panchkula: check HPSC food-safety posts on hpsc.gov.in before paying any unverified third-party fee",
             tag: "CAUTION",
             tag_color: "amber",
             source: "PW; Testbook; SarkariResult alerts · 25–26 Oct 2026",
-            body: "HPSC's recruitment for 45 Food Safety Officer posts (Advt 25/2026) officially closed on 19 October. Aggregator claims suggesting applications have reopened from 22–28 October remain unverified on the official Commission portal. Candidates are strictly warned not to make fee payments to unauthorized intermediaries."
+            body: "HPSC's recruitment for 45 Food Safety Officer posts (Advt 25/2026) officially expired on 19 October. Viral rumors claiming portal reopening from 22–28 October lack official confirmation on hpsc.gov.in. Aspirants are cautioned not to fall prey to fraudulent job payment rackets."
         }
     ]
 };
