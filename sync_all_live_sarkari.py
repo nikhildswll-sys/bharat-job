@@ -322,7 +322,10 @@ def sync_live_portal():
     # 8. Update Top 6 HTML in frontend/index.html
     update_index_static_columns(cols, master_map)
 
-    # 9. Update answer_keys_data.js
+    # 9. Update Pre-rendered Cards in admit-card.html and results.html
+    update_admit_and_results_pages(cols, master_map)
+
+    # 10. Update answer_keys_data.js
     if 'answer_keys' in cols and cols['answer_keys']:
         formatted_ak = []
         for it in cols['answer_keys']:
@@ -404,6 +407,105 @@ def update_index_static_columns(cols, master_map):
         print("[OK] Updated frontend/index.html top 6 Admit Cards and Results static blocks")
     else:
         print("[-] Could not pattern match index.html containers (may already be customized)")
+
+def update_admit_and_results_pages(cols, master_map):
+    # 1. admit-card.html
+    admit_path = os.path.join(FRONTEND_DIR, 'admit-card.html')
+    if os.path.exists(admit_path):
+        with open(admit_path, 'r', encoding='utf-8') as f:
+            admit_html = f.read()
+
+        cards = []
+        for it in cols.get('admit_cards', [])[:24]:
+            s = it['slug']
+            p = master_map.get(s, {})
+            title = p.get('short_title') or p.get('title') or it.get('title') or s
+            org = p.get('organization') or p.get('org') or 'Government Recruitment'
+            cat = (p.get('category_id') or p.get('cat') or 'ADMIT CARD').upper()
+            date = p.get('post_date') or 'October 2026'
+
+            cards.append(f'''        <div class="bg-white dark:bg-[#131b2e] border border-neutral-200/90 dark:border-slate-800 hover:border-emerald-400 rounded-2xl p-5 flex flex-col justify-between transition-all hover:shadow-sm group w-full">
+            <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                    <span class="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-lg bg-neutral-900 text-white dark:bg-slate-700">{cat}</span>
+                    <span class="text-[10px] font-bold px-2 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-900/40">Admit Card Out</span>
+                </div>
+                <div class="flex items-start gap-3 mb-3">
+                    <div class="w-10 h-10 rounded-xl bg-blue-50 dark:bg-slate-800 border border-neutral-200 dark:border-slate-700 flex items-center justify-center text-lg shrink-0">🎫</div>
+                    <h3 class="text-sm font-bold text-neutral-900 dark:text-neutral-100 group-hover:text-blue-600 transition-colors line-clamp-2 leading-snug">
+                        <a href="posts/{s}.html">{title}</a>
+                    </h3>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-neutral-500 dark:text-neutral-400 mb-3">
+                    <span class="truncate max-w-[200px]">{org}</span>
+                    <span class="text-neutral-300">&bull;</span>
+                    <span class="text-[11px] font-mono text-neutral-400">{date}</span>
+                </div>
+            </div>
+            <div class="pt-4 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between gap-2">
+                <span class="text-[11px] font-bold text-emerald-600 dark:text-emerald-400 flex items-center gap-1"><span>⚡</span> Verified Live</span>
+                <a href="posts/{s}.html" class="bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-4 py-2 rounded-xl transition-colors shadow-xs">
+                    View Details &rarr;
+                </a>
+            </div>
+        </div>''')
+
+        pat = r'(<div id="cardsGridContainer"[^>]*>).*?(</div>\s*</div>\s*<noscript>)'
+        rep = r'\1\n' + '\n'.join(cards) + '\n        ' + r'\2'
+        new_admit = re.sub(pat, rep, admit_html, count=1, flags=re.DOTALL)
+        if new_admit != admit_html:
+            with open(admit_path, 'w', encoding='utf-8') as f:
+                f.write(new_admit)
+            print("[OK] Updated pre-rendered cards in admit-card.html")
+
+    # 2. results.html
+    results_path = os.path.join(FRONTEND_DIR, 'results.html')
+    if os.path.exists(results_path):
+        with open(results_path, 'r', encoding='utf-8') as f:
+            results_html = f.read()
+
+        cards = []
+        for it in cols.get('results', [])[:24]:
+            s = it['slug']
+            p = master_map.get(s, {})
+            title = p.get('short_title') or p.get('title') or it.get('title') or s
+            org = p.get('organization') or p.get('org') or 'Government Recruitment'
+            cat = (p.get('category_id') or p.get('cat') or 'RESULTS').upper()
+            date = p.get('post_date') or 'October 2026'
+
+            cards.append(f'''        <div class="bg-white dark:bg-[#131b2e] border border-neutral-200/90 dark:border-slate-800 hover:border-blue-400 rounded-2xl p-5 flex flex-col justify-between transition-all hover:shadow-sm group w-full">
+            <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                    <span class="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-lg bg-neutral-900 text-white dark:bg-slate-700">{cat}</span>
+                    <span class="text-[10px] font-bold px-2 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-900/40">Result Declared</span>
+                </div>
+                <div class="flex items-start gap-3 mb-3">
+                    <div class="w-10 h-10 rounded-xl bg-blue-50 dark:bg-slate-800 border border-neutral-200 dark:border-slate-700 flex items-center justify-center text-lg shrink-0">🏆</div>
+                    <h3 class="text-sm font-bold text-neutral-900 dark:text-neutral-100 group-hover:text-blue-600 transition-colors line-clamp-2 leading-snug">
+                        <a href="posts/{s}.html">{title}</a>
+                    </h3>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-neutral-500 dark:text-neutral-400 mb-3">
+                    <span class="truncate max-w-[200px]">{org}</span>
+                    <span class="text-neutral-300">&bull;</span>
+                    <span class="text-[11px] font-mono text-neutral-400">{date}</span>
+                </div>
+            </div>
+            <div class="pt-4 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between gap-2">
+                <span class="text-[11px] font-bold text-emerald-600 dark:text-emerald-400 flex items-center gap-1"><span>⚡</span> Verified Live</span>
+                <a href="posts/{s}.html" class="bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-4 py-2 rounded-xl transition-colors shadow-xs">
+                    View Details &rarr;
+                </a>
+            </div>
+        </div>''')
+
+        pat = r'(<div id="cardsGridContainer"[^>]*>).*?(</div>\s*</div>\s*<noscript>)'
+        rep = r'\1\n' + '\n'.join(cards) + '\n        ' + r'\2'
+        new_results = re.sub(pat, rep, results_html, count=1, flags=re.DOTALL)
+        if new_results != results_html:
+            with open(results_path, 'w', encoding='utf-8') as f:
+                f.write(new_results)
+            print("[OK] Updated pre-rendered cards in results.html")
 
 if __name__ == '__main__':
     sync_live_portal()
