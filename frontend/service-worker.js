@@ -4,7 +4,7 @@
  * Zero ERR_FAILED guarantee
  */
 
-const CACHE_NAME = 'rozgarone-pwa-v8-20261026-fullai';
+const CACHE_NAME = 'rozgarone-pwa-v9-20261026-clickablelinks';
 
 const PRECACHE_ASSETS = [
   '/',

@@ -594,6 +594,39 @@ STRICT ACCURACY & PERMISSION RULES:
         .ai-msg-bot li {
             margin-bottom: 4px;
         }
+        .ai-msg a, .ai-chat-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            color: #1d4ed8;
+            background: #dbeafe;
+            padding: 3px 8px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 12px;
+            margin: 4px 0;
+            transition: all 0.15s ease-in-out;
+            border: 1px solid #bfdbfe;
+            word-break: break-all;
+        }
+        .ai-msg a:hover, .ai-chat-link:hover {
+            background: #2563eb;
+            color: #ffffff;
+            border-color: #1d4ed8;
+            text-decoration: none;
+            transform: translateY(-1px);
+            box-shadow: 0 2px 4px rgba(37, 99, 235, 0.2);
+        }
+        .dark .ai-msg a, .dark .ai-chat-link {
+            color: #93c5fd;
+            background: #1e3a8a;
+            border-color: #2563eb;
+        }
+        .dark .ai-msg a:hover, .dark .ai-chat-link:hover {
+            background: #3b82f6;
+            color: #ffffff;
+        }
 
         /* Occasional Feature Recommendation Box */
         .ai-sug-box {
@@ -1312,14 +1345,20 @@ STRICT ACCURACY & PERMISSION RULES:
         body.scrollTop = body.scrollHeight;
     }
 
-    // Format simple bold and bullet points
+    // Format markdown: clickable links, bold, lists, and line breaks
     function formatMarkdown(text) {
         if (!text) return '';
         let sanitized = text.replace(/</g, '&lt;').replace(/>/g, '&gt;');
-        
+
+        // Markdown Links: [Link Title](https://...)
+        sanitized = sanitized.replace(/\[([^\]]+)\]\((https?:\/\/[^\s\)\"\']+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer" class="ai-chat-link">$1 ↗</a>');
+
+        // Standalone raw URLs: https://... (that aren't already part of an <a> tag)
+        sanitized = sanitized.replace(/(^|[\s(])(https?:\/\/[^\s\<\>\"\'\)]+)/g, '$1<a href="$2" target="_blank" rel="noopener noreferrer" class="ai-chat-link">$2 ↗</a>');
+
         // Bold
         sanitized = sanitized.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
-        
+
         // Lists
         const lines = sanitized.split('\n');
         let inList = false;
