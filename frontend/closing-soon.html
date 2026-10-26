@@ -321,13 +321,23 @@
     <script src="/assets/ai-chat.js?v=18_dual_ai_monitor" defer></script>
 
     <!-- Dataset & Real-Time Closing Soon Engine -->
-    <script src="data.js?v=20261026_LIVE_154623"></script>
+    <script src="data.js?v=20261026_LIVE_155540"></script>
     <script>
     (function() {
         let currentFilter = 'week';
         let closingDataList = [];
 
-        const today = new Date();
+        function isJobExpired(j) {
+            if (!j) return false;
+            if (j.is_expired === true) return true;
+            const s = (j.status || '').toLowerCase();
+            if (s.includes('closed') || s.includes('expired') || s.includes('last date over') || s.includes('ended')) return true;
+            return false;
+        }
+
+        function calculateClosingList() {
+            const allJobs = window.BHARAT_JOBS || [];
+            const today = new Date();
             const todayDateOnly = new Date(today.getFullYear(), today.getMonth(), today.getDate());
 
             const result = [];
@@ -337,7 +347,7 @@
                 let dStr = j.deadline;
                 if (!dStr && j.date) {
                     const m = j.date.match(/(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4})/);
-                    if (m) dStr = ${m[3]}--;
+                    if (m) dStr = `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}`;
                 }
                 if (!dStr) return;
 

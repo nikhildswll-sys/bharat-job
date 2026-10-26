@@ -598,7 +598,7 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"admit_cards": ["mpesb
             let dStr = j.deadline;
             if (!dStr && j.date) {
                 const m = j.date.match(/(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4})/);
-                if (m) dStr = ${m[3]}--;
+                if (m) dStr = `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}`;
             }
             if (dStr) {
                 const parts = dStr.split('-');
