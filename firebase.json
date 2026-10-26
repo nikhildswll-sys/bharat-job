@@ -11,7 +11,7 @@
     "trailingSlash": false,
     "headers": [
       {
-        "source": "**/@(ads-engine|ads_config|affiliate_books|service-worker|ai-chat|theme|schemes_data|epaper_data|news_data)*.js",
+        "source": "**/@(app|data|sarkari_order|home_data|video_classes_data|answer_keys_data|syllabus_data|market_data|ads-engine|ads_config|affiliate_books|service-worker|ai-chat|theme|schemes_data|epaper_data|news_data)*.js",
         "headers": [
           {
             "key": "Cache-Control",

@@ -321,33 +321,36 @@
     <script src="/assets/ai-chat.js?v=18_dual_ai_monitor" defer></script>
 
     <!-- Dataset & Real-Time Closing Soon Engine -->
-    <script src="data.js?v=20261026_closing_sync"></script>
+    <script src="data.js?v=20261026_LIVE_154623"></script>
     <script>
     (function() {
         let currentFilter = 'week';
         let closingDataList = [];
 
         const today = new Date();
-        today.setHours(0, 0, 0, 0);
+            const todayDateOnly = new Date(today.getFullYear(), today.getMonth(), today.getDate());
 
-        function calculateClosingList() {
-            const rawJobs = window.BHARAT_JOBS || [];
             const result = [];
 
-            rawJobs.forEach(j => {
+            allJobs.forEach(j => {
+                if (isJobExpired(j)) return;
                 let dStr = j.deadline;
                 if (!dStr && j.date) {
                     const m = j.date.match(/(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4})/);
-                    if (m) dStr = `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}`;
+                    if (m) dStr = ${m[3]}--;
                 }
                 if (!dStr) return;
 
-                const dDate = new Date(dStr);
-                if (isNaN(dDate.getTime())) return;
-                dDate.setHours(23, 59, 59, 999);
-
-                const diffTime = dDate.getTime() - today.getTime();
-                const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+                const parts = dStr.split('-');
+                let diffDays;
+                if (parts.length === 3) {
+                    const targetDate = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+                    diffDays = Math.round((targetDate.getTime() - todayDateOnly.getTime()) / (1000 * 60 * 60 * 24));
+                } else {
+                    const dDate = new Date(dStr);
+                    if (isNaN(dDate.getTime())) return;
+                    diffDays = Math.round((dDate.getTime() - todayDateOnly.getTime()) / (1000 * 60 * 60 * 24));
+                }
 
                 // Only include ACTIVE jobs (0 days left or more). Never include already expired jobs.
                 if (diffDays >= 0) {

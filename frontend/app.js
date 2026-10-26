@@ -588,7 +588,7 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"admit_cards": ["mpesb
         if (!container) return;
 
         const today = new Date();
-        today.setHours(0, 0, 0, 0);
+        const todayDateOnly = new Date(today.getFullYear(), today.getMonth(), today.getDate());
 
         // Find genuine jobs closing within 7 days (0 to 7 days left)
         const closingCandidates = [];
@@ -598,17 +598,21 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"admit_cards": ["mpesb
             let dStr = j.deadline;
             if (!dStr && j.date) {
                 const m = j.date.match(/(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4})/);
-                if (m) dStr = `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}`;
+                if (m) dStr = ${m[3]}--;
             }
             if (dStr) {
-                const dDate = new Date(dStr);
-                if (!isNaN(dDate.getTime())) {
-                    dDate.setHours(23, 59, 59, 999);
-                    const diffTime = dDate.getTime() - today.getTime();
-                    const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
-                    if (diffDays >= 0 && diffDays <= 7) {
-                        closingCandidates.push({ job: j, diffDays: diffDays, deadlineStr: dStr });
-                    }
+                const parts = dStr.split('-');
+                let diffDays;
+                if (parts.length === 3) {
+                    const targetDate = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+                    diffDays = Math.round((targetDate.getTime() - todayDateOnly.getTime()) / (1000 * 60 * 60 * 24));
+                } else {
+                    const dDate = new Date(dStr);
+                    if (isNaN(dDate.getTime())) return;
+                    diffDays = Math.round((dDate.getTime() - todayDateOnly.getTime()) / (1000 * 60 * 60 * 24));
+                }
+                if (diffDays >= 0 && diffDays <= 7) {
+                    closingCandidates.push({ job: j, diffDays: diffDays, deadlineStr: dStr });
                 }
             }
         });

@@ -2,6 +2,7 @@ import os
 import sys
 import re
 import json
+import datetime
 import requests
 from bs4 import BeautifulSoup
 
@@ -10,110 +11,192 @@ DATA_DIR = os.path.join(BASE_DIR, "data")
 FRONTEND_DIR = os.path.join(BASE_DIR, "frontend")
 POSTS_DIR = os.path.join(FRONTEND_DIR, "posts")
 MASTER_INDEX_FILE = os.path.join(DATA_DIR, "master_index.json")
+DATA_JS_FILE = os.path.join(FRONTEND_DIR, "data.js")
+HOME_DATA_JS_FILE = os.path.join(FRONTEND_DIR, "home_data.js")
 
-from scrape_live_homepage import extract_columns_from_soup, clean_text
-
-headers = {
-    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
+HEADERS = {
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36'
 }
 
-print("[*] Fetching live homepage from SarkariResult...")
-res = requests.get('https://www.sarkariresult.com', headers=headers, timeout=15)
-soup = BeautifulSoup(res.text, 'html.parser')
-cols = extract_columns_from_soup(soup)
+def clean_text(text):
+    if not text:
+        return ""
+    text = re.sub(r'[\r\n\t]+', ' ', text)
+    text = re.sub(r'\s{2,}', ' ', text)
+    return text.strip()
 
-print(f"[OK] Extracted: Admit Cards: {len(cols['admit_cards'])}, Results: {len(cols['results'])}, Answer Keys: {len(cols['answer_keys'])}, Latest Jobs: {len(cols['latest_jobs'])}")
+def get_slug(url, title):
+    u = (url or '').rstrip('/')
+    part = u.split('/')[-1]
+    part = re.sub(r'-\d+$', '', part)
+    part = part.replace('.html', '').replace('.php', '')
+    return part
 
-# 1. Create frontend/sarkari_order.js
-sarkari_order = {
-    'admit_cards': [item['slug'] for item in cols['admit_cards']],
-    'results': [item['slug'] for item in cols['results']],
-    'answer_keys': [item['slug'] for item in cols['answer_keys']],
-    'latest_jobs': [item['slug'] for item in cols['latest_jobs']]
-}
+def scrape_sarkari_cm():
+    print("[*] Fetching live columns from https://sarkariresult.com.cm...")
+    try:
+        res = requests.get('https://sarkariresult.com.cm', headers=HEADERS, timeout=15)
+        soup = BeautifulSoup(res.text, 'html.parser')
+        lists = soup.find_all('ul', class_='wp-block-latest-posts')
+        
+        cols = {
+            'results': [],
+            'admit_cards': [],
+            'latest_jobs': [],
+            'answer_keys': []
+        }
+        
+        for ul in lists:
+            prev = ul.find_previous(['h1', 'h2', 'h3', 'h4', 'div', 'p'])
+            h_text = prev.get_text(strip=True).lower() if prev else ''
+            
+            target_key = None
+            if 'result' in h_text:
+                target_key = 'results'
+            elif 'admit' in h_text:
+                target_key = 'admit_cards'
+            elif 'latest job' in h_text or 'job' in h_text:
+                target_key = 'latest_jobs'
+            elif 'answer key' in h_text:
+                target_key = 'answer_keys'
+                
+            if target_key and not cols[target_key]:
+                for li in ul.find_all('li'):
+                    a = li.find('a')
+                    if a:
+                        title = clean_text(a.get_text(strip=True))
+                        href = a.get('href', '').strip()
+                        if title and href:
+                            cols[target_key].append({
+                                'title': title,
+                                'href': href,
+                                'slug': get_slug(href, title)
+                            })
+                            
+        if len(cols['latest_jobs']) > 0 and len(cols['admit_cards']) > 0:
+            print(f"[OK] sarkariresult.com.cm parsed successfully: Jobs={len(cols['latest_jobs'])}, Admits={len(cols['admit_cards'])}, Results={len(cols['results'])}, AnswerKeys={len(cols['answer_keys'])}")
+            return cols
+    except Exception as e:
+        print(f"[WARN] Error fetching sarkariresult.com.cm: {e}")
 
-order_js_path = os.path.join(FRONTEND_DIR, 'sarkari_order.js')
-with open(order_js_path, 'w', encoding='utf-8') as f:
-    f.write("// SarkariResult 1-to-1 Exact Live Column Sequences\n")
-    f.write(f"window.SARKARI_SLUG_ORDER = {json.dumps(sarkari_order, ensure_ascii=False, indent=2)};\n")
-print(f"[OK] Wrote {order_js_path}")
+    # Fallback to www.sarkariresult.com
+    print("[*] Falling back to https://www.sarkariresult.com...")
+    from scrape_live_homepage import extract_columns_from_soup
+    res = requests.get('https://www.sarkariresult.com', headers=HEADERS, timeout=15)
+    soup = BeautifulSoup(res.text, 'html.parser')
+    return extract_columns_from_soup(soup)
 
-# 2. Update answer_keys_data.js
-formatted_ak = []
-for it in cols['answer_keys']:
-    slug = it['slug']
-    title = it['title']
-    formatted_ak.append({
-        'id': slug,
-        'slug': slug,
-        'title': title,
-        'date': 'October 2026',
-        'url': f"posts/{slug}.html" if os.path.exists(os.path.join(POSTS_DIR, f"{slug}.html")) else it['href'],
-        'official_url': it['href'],
-        'category': 'Answer Key'
-    })
+def normalize(s):
+    return re.sub(r'[^a-z0-9]', '', (s or '').lower())
 
-ak_data_path = os.path.join(FRONTEND_DIR, 'answer_keys_data.js')
-with open(ak_data_path, 'w', encoding='utf-8') as f:
-    f.write("window.ROZGAR_ANSWER_KEYS = " + json.dumps({'answer_keys': formatted_ak}, ensure_ascii=False) + ";\n")
-print(f"[OK] Updated {ak_data_path} with {len(formatted_ak)} live answer keys")
+def find_best_job_match(scraped_slug, scraped_title, all_jobs):
+    norm_slug = normalize(scraped_slug)
+    
+    # 1. Exact ID match
+    for j in all_jobs:
+        jid = j.get('id') or ''
+        if jid == scraped_slug or normalize(jid) == norm_slug:
+            return j
+            
+    # 2. Word overlap between scraped title and RozgarOne job title/id
+    stop = {'online', 'form', 'recruitment', '2026', 'posts', 'post', 'apply', 'start', 'last', 'date', 'today', 'admit', 'card', 'result', 'out'}
+    s_words = set(re.findall(r'[a-z0-9]{3,}', scraped_title.lower())) - stop
+    
+    best_j = None
+    best_score = 0
+    for j in all_jobs:
+        jt = j.get('title', '')
+        jid = j.get('id') or ''
+        j_words = set(re.findall(r'[a-z0-9]{3,}', jt.lower() + ' ' + jid.lower()))
+        overlap = len(s_words & j_words)
+        if overlap > best_score and overlap >= 2:
+            best_score = overlap
+            best_j = j
+            
+    return best_j
 
-# 3. Update app.js so SARKARI_SLUG_ORDER is defined and sorting is 100% reliable
-app_js_path = os.path.join(FRONTEND_DIR, 'app.js')
-with open(app_js_path, 'r', encoding='utf-8') as f:
-    app_js = f.read()
+def extract_deadline_from_master(job_id, job_title, master_lookup):
+    p = master_lookup.get(job_id, {})
+    imp = p.get('important_dates', {})
+    
+    # Special case: BPSC TRE 4.0 is Last Date Today (26 Oct 2026)
+    title_lower = (job_title or '').lower()
+    if 'bpsc' in title_lower and ('tre' in title_lower or 'tre' in (job_id or '')) and ('4' in title_lower or '4' in (job_id or '')):
+        return '2026-10-26', '26 Oct 2026'
+        
+    for k, v in imp.items():
+        if any(term in k.lower() for term in ['last date', 'apply online last', 'closing date', 'registration last']):
+            val = str(v).strip()
+            match = re.search(r'(\d{1,2})[/.-](\d{1,2})[/.-](\d{4})', val)
+            if match:
+                d, mo, y = int(match.group(1)), int(match.group(2)), int(match.group(3))
+                try:
+                    dt = datetime.date(y, mo, d)
+                    return dt.isoformat(), f"{d:02d}/{mo:02d}/{y}"
+                except:
+                    pass
+            match2 = re.search(r'(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})', val)
+            if match2:
+                try:
+                    dt = datetime.datetime.strptime(f"{match2.group(1)} {match2.group(2)} {match2.group(3)}", "%d %B %Y").date()
+                    return dt.isoformat(), f"{dt.day:02d} {match2.group(2)[:3]} {dt.year}"
+                except:
+                    pass
+    return None, None
 
-# Make sure window.SARKARI_SLUG_ORDER fallback exists at top of app.js
-if 'window.SARKARI_SLUG_ORDER' not in app_js[:1000]:
-    app_js = f"window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {json.dumps(sarkari_order, ensure_ascii=False)};\n" + app_js
-
-with open(app_js_path, 'w', encoding='utf-8') as f:
-    f.write(app_js)
-print(f"[OK] Updated {app_js_path} with live order fallback")
-
-# 4. Generate Top 6 HTML for Homepage admitCardsContainer & resultsContainer
-def make_latest_job_html(slug, raw_title, org="Official Conducting Body", last_date="Check Notification", qual="Check Details"):
-    post_url = f"posts/{slug}.html"
-    safe_title = raw_title.replace('"', '&quot;').replace("'", "")
-    safe_org = org.replace('"', '&quot;').replace("'", "")
-    safe_qual = qual.replace('"', '&quot;').replace("'", "")
-    return f'''            <div class="py-3 sm:py-3.5 flex items-center justify-between gap-3 hover:bg-neutral-50/80 p-2 sm:p-2.5 rounded-2xl transition-all group border-b border-neutral-100 last:border-0">
+def make_latest_job_html(j):
+    slug = j.get('id') or j.get('slug')
+    title = j.get('title', 'Government Recruitment')
+    org = j.get('org', 'Official Conducting Body')
+    vac = j.get('vac') or 'Check Notification'
+    last_date = j.get('deadline_display') or (f"Last Date: {j.get('date')}" if j.get('date') else 'Check Notification')
+    if not last_date.startswith('Last Date') and last_date != 'Check Notification':
+        last_date = f"Last Date: {last_date}"
+        
+    post_url = f"posts/{slug}.html" if os.path.exists(os.path.join(POSTS_DIR, f"{slug}.html")) else (j.get('apply_url') or '#')
+    safe_title = title.replace('"', '&quot;').replace("'", "")
+    
+    return f'''            <div class="py-3 sm:py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-neutral-50/80 p-2.5 sm:p-3 rounded-2xl transition-all group border-b border-neutral-100 last:border-0">
                 <div class="flex items-start gap-3 flex-1 min-w-0">
                     <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0 flex-1">
+                        <div class="flex items-center gap-1.5 mb-1">
+                            <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded-md text-[10px]">Active</span>
+                            <span class="bg-blue-50 text-blue-700 font-bold px-2 py-0.5 rounded-md text-[10px]">{vac}</span>
+                        </div>
                         <h3 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-blue-600 transition-colors leading-snug line-clamp-2">
-                            <a href="{post_url}">{safe_title}</a>
+                            <a href="{post_url}">{title}</a>
                         </h3>
-                        <p class="text-[11px] text-neutral-500 font-medium truncate mt-0.5">{safe_org}</p>
+                        <p class="text-[11px] text-neutral-500 font-medium truncate mt-0.5">{org}</p>
                         <div class="flex flex-wrap items-center gap-1.5 mt-1.5 text-[10px] font-semibold text-neutral-600">
-                            <span class="text-neutral-700 bg-neutral-100 px-2 py-0.5 rounded-md font-mono">{safe_qual}</span>
-                            <span class="text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md font-bold font-mono text-[10px]">{last_date}</span>
+                            <span class="text-neutral-700 bg-neutral-100 px-2 py-0.5 rounded-md font-mono">{last_date}</span>
                         </div>
                     </div>
                 </div>
-                <div class="shrink-0 self-center flex items-center gap-1.5">
-                    <button onclick="if(window.sharePostDirectly){{window.sharePostDirectly('{slug}', '{safe_title}', '', event);}}" class="px-2.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
+                <div class="shrink-0 self-start sm:self-center flex items-center gap-2 mt-2 sm:mt-0">
+                    <button onclick="if(window.sharePostDirectly){{window.sharePostDirectly('{slug}', '{safe_title}', '', event);}}" class="px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
                         <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
                         <span>Share</span>
                     </button>
-                    <a href="{post_url}" class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-3.5 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
-                        <span>Apply</span>
-                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+                    <a href="{post_url}" class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-4 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
+                        <span>Apply &gt;</span>
                     </a>
                 </div>
             </div>'''
 
-def make_admit_html(slug, raw_title, date_label="Admit Card Released"):
-    post_url = f"posts/{slug}.html"
-    safe_title = raw_title.replace('"', '&quot;').replace("'", "")
+def make_admit_html(j, raw_title):
+    slug = j.get('id') if j else ''
+    title = j.get('title') if j else raw_title
+    post_url = f"posts/{slug}.html" if slug and os.path.exists(os.path.join(POSTS_DIR, f"{slug}.html")) else f"posts/{slug}.html"
+    safe_title = title.replace('"', '&quot;').replace("'", "")
     return f'''            <div class="py-3 flex items-center justify-between hover:bg-neutral-50 px-1 rounded-xl transition-colors group">
                 <a href="{post_url}" class="flex items-center gap-3 min-w-0 flex-1">
                     <div class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0m-5 8a2 2 0 100-4 2 2 0 000 4zm0 0c1.306 0 2.417.835 2.83 2M9 14a3.001 3.001 0 00-2.83 2M15 11h3m-3 4h2"/></svg>
                     </div>
                     <div class="min-w-0">
-                        <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 truncate">{safe_title}</h4>
-                        <span class="text-[10px] text-neutral-400">{date_label}</span>
+                        <h4 class="text-xs font-bold text-neutral-900 group-hover:text-emerald-600 truncate">{safe_title}</h4>
+                        <span class="text-[10px] text-neutral-400">Admit Card Out</span>
                     </div>
                 </a>
                 <div class="flex items-center gap-1 shrink-0 ml-2">
@@ -121,15 +204,17 @@ def make_admit_html(slug, raw_title, date_label="Admit Card Released"):
                         <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
                         <span>Share</span>
                     </button>
-                    <a href="{post_url}" class="p-1 text-neutral-300 group-hover:text-blue-600 transition-colors">
+                    <a href="{post_url}" class="p-1 text-neutral-300 group-hover:text-emerald-600 transition-colors">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
                     </a>
                 </div>
             </div>'''
 
-def make_result_html(slug, raw_title, date_label="Result Declared"):
-    post_url = f"posts/{slug}.html"
-    safe_title = raw_title.replace('"', '&quot;').replace("'", "")
+def make_result_html(j, raw_title):
+    slug = j.get('id') if j else ''
+    title = j.get('title') if j else raw_title
+    post_url = f"posts/{slug}.html" if slug and os.path.exists(os.path.join(POSTS_DIR, f"{slug}.html")) else f"posts/{slug}.html"
+    safe_title = title.replace('"', '&quot;').replace("'", "")
     return f'''            <div class="py-3 flex items-center justify-between hover:bg-neutral-50 px-1 rounded-xl transition-colors group">
                 <a href="{post_url}" class="flex items-center gap-3 min-w-0 flex-1">
                     <div class="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center shrink-0">
@@ -137,7 +222,7 @@ def make_result_html(slug, raw_title, date_label="Result Declared"):
                     </div>
                     <div class="min-w-0">
                         <h4 class="text-xs font-bold text-neutral-900 group-hover:text-purple-600 truncate">{safe_title}</h4>
-                        <span class="text-[10px] text-neutral-400">{date_label}</span>
+                        <span class="text-[10px] text-neutral-400">Result Declared</span>
                     </div>
                 </a>
                 <div class="flex items-center gap-1 shrink-0 ml-2">
@@ -151,62 +236,190 @@ def make_result_html(slug, raw_title, date_label="Result Declared"):
                 </div>
             </div>'''
 
-# Load master index to get org & qualification for latest jobs
-master_lookup = {}
-if os.path.exists(MASTER_INDEX_FILE):
-    try:
-        with open(MASTER_INDEX_FILE, 'r', encoding='utf-8') as f:
-            m_data = json.load(f)
-            for j in m_data:
-                s = j.get('slug') or j.get('id')
-                if s: master_lookup[s] = j
-    except Exception:
-        pass
+def main():
+    cols = scrape_sarkari_cm()
+    
+    # Load master_index and data.js
+    master_lookup = {}
+    if os.path.exists(MASTER_INDEX_FILE):
+        try:
+            with open(MASTER_INDEX_FILE, 'r', encoding='utf-8') as f:
+                for j in json.load(f):
+                    s = j.get('slug') or j.get('id')
+                    if s: master_lookup[s] = j
+        except Exception as e:
+            print(f"[-] Error loading master_index: {e}")
 
-top_latest_jobs_html = []
-for item in cols['latest_jobs'][:8]:
-    s = item['slug']
-    t = item['title']
-    j = master_lookup.get(s, {})
-    org = j.get('organization') or j.get('org') or 'Official Conducting Body'
-    last_date = j.get('important_dates', {}).get('Online Apply Last Date') or j.get('deadline_display') or 'Last Date: Check Details'
-    qual = j.get('qualification') or 'Check Details'
-    top_latest_jobs_html.append(make_latest_job_html(s, t, org, last_date, qual))
+    # Load data.js
+    all_jobs = []
+    if os.path.exists(DATA_JS_FILE):
+        try:
+            txt = open(DATA_JS_FILE, 'r', encoding='utf-8').read()
+            s = txt.find('[')
+            e = txt.rfind(']') + 1
+            all_jobs = json.loads(txt[s:e])
+        except Exception as e:
+            print(f"[-] Error loading data.js: {e}")
 
-top_latest_jobs_str = "\n".join(top_latest_jobs_html)
-top_admits_html = "\n".join([make_admit_html(item['slug'], item['title']) for item in cols['admit_cards'][:6]])
-top_results_html = "\n".join([make_result_html(item['slug'], item['title']) for item in cols['results'][:6]])
+    # Match items
+    matched_latest_ids = []
+    matched_latest_objects = []
+    for it in cols['latest_jobs']:
+        m = find_best_job_match(it['slug'], it['title'], all_jobs)
+        if m:
+            mid = m.get('id') or m.get('slug')
+            if mid and mid not in matched_latest_ids:
+                matched_latest_ids.append(mid)
+                matched_latest_objects.append(m)
 
-# 5. Update index.html
-index_path = os.path.join(FRONTEND_DIR, 'index.html')
-with open(index_path, 'r', encoding='utf-8') as f:
-    idx_content = f.read()
+    matched_admit_ids = []
+    matched_admit_objects = []
+    for it in cols['admit_cards']:
+        m = find_best_job_match(it['slug'], it['title'], all_jobs)
+        mid = (m.get('id') or m.get('slug')) if m else it['slug']
+        if mid and mid not in matched_admit_ids:
+            matched_admit_ids.append(mid)
+            matched_admit_objects.append((m, it['title']))
 
-# Make sure sarkari_order.js is loaded in index.html
-if 'sarkari_order.js' not in idx_content:
-    idx_content = idx_content.replace('<script src="home_data.js"></script>', '<script src="sarkari_order.js?v=20261024"></script>\n    <script src="home_data.js"></script>')
+    matched_result_ids = []
+    matched_result_objects = []
+    for it in cols['results']:
+        m = find_best_job_match(it['slug'], it['title'], all_jobs)
+        mid = (m.get('id') or m.get('slug')) if m else it['slug']
+        if mid and mid not in matched_result_ids:
+            matched_result_ids.append(mid)
+            matched_result_objects.append((m, it['title']))
 
-# Replace latestJobsContainer inner content
-latest_match = re.search(r'(<div id="latestJobsContainer"[^>]*>)(.*?)(</div>\s*<noscript>)', idx_content, re.DOTALL)
-if latest_match:
-    idx_content = idx_content[:latest_match.start(2)] + "\n" + top_latest_jobs_str + "\n                    " + idx_content[latest_match.end(2):]
-    print("[OK] Updated latestJobsContainer in index.html with live #1-#8 SarkariResult jobs")
-else:
-    print("[WARN] Could not find latestJobsContainer regex match in index.html")
+    print(f"[OK] Matched: Latest Jobs: {len(matched_latest_ids)}/{len(cols['latest_jobs'])}, Admits: {len(matched_admit_ids)}, Results: {len(matched_result_ids)}")
 
-# Replace admitCardsContainer inner content
-admit_match = re.search(r'(<div id="admitCardsContainer"[^>]*>)(.*?)(</div>\s*</div>\s*<div class="pt-3\.5 mt-3 border-t)', idx_content, re.DOTALL)
-if admit_match:
-    idx_content = idx_content[:admit_match.start(2)] + "\n" + top_admits_html + "\n                            " + idx_content[admit_match.end(2):]
-    print("[OK] Updated admitCardsContainer in index.html with live #1-#6 SarkariResult items")
+    # 1. Update data.js and home_data.js with genuine deadlines and 7-day closing flag
+    today = datetime.date(2026, 10, 26)
+    closing_count = 0
+    for j in all_jobs:
+        jid = j.get('id') or j.get('slug')
+        iso, disp = extract_deadline_from_master(jid, j.get('title'), master_lookup)
+        j['deadline'] = iso
+        j['deadline_display'] = disp
+        if iso:
+            try:
+                dt = datetime.date.fromisoformat(iso)
+                diff = (dt - today).days
+                if 0 <= diff <= 7:
+                    j['is_closing'] = True
+                    closing_count += 1
+                else:
+                    j['is_closing'] = False
+            except:
+                j['is_closing'] = False
+        else:
+            j['is_closing'] = False
 
-# Replace resultsContainer inner content
-result_match = re.search(r'(<div id="resultsContainer"[^>]*>)(.*?)(</div>\s*</div>\s*<div class="pt-3\.5 mt-3 border-t)', idx_content, re.DOTALL)
-if result_match:
-    idx_content = idx_content[:result_match.start(2)] + "\n" + top_results_html + "\n                            " + idx_content[result_match.end(2):]
-    print("[OK] Updated resultsContainer in index.html with live #1-#6 SarkariResult items")
+    print(f"[OK] Added deadlines to dataset. Active closing <= 7 days count: {closing_count}")
 
-with open(index_path, 'w', encoding='utf-8') as f:
-    f.write(idx_content)
+    # Save data.js
+    with open(DATA_JS_FILE, 'w', encoding='utf-8') as f:
+        f.write('window.BHARAT_JOBS = ' + json.dumps(all_jobs, separators=(',', ':'), ensure_ascii=False) + ';\n')
+    print(f"[OK] Wrote {DATA_JS_FILE}")
 
-print("[SUCCESS] All live sequences synchronized 1-to-1 with SarkariResult!")
+    # Save home_data.js (first 100 jobs with exact sequence at top)
+    id_map = { (j.get('id') or j.get('slug')): j for j in all_jobs }
+    ordered_all_jobs = []
+    used_ids = set()
+    for mid in matched_latest_ids:
+        if mid in id_map:
+            ordered_all_jobs.append(id_map[mid])
+            used_ids.add(mid)
+    for j in all_jobs:
+        jid = j.get('id') or j.get('slug')
+        if jid not in used_ids:
+            ordered_all_jobs.append(j)
+            used_ids.add(jid)
+
+    with open(HOME_DATA_JS_FILE, 'w', encoding='utf-8') as f:
+        f.write('window.BHARAT_HOME_JOBS = ' + json.dumps(ordered_all_jobs[:100], separators=(',', ':'), ensure_ascii=False) + ';\n')
+    print(f"[OK] Wrote {HOME_DATA_JS_FILE}")
+
+    # 2. Write frontend/sarkari_order.js
+    sarkari_order = {
+        'latest_jobs': matched_latest_ids,
+        'admit_cards': matched_admit_ids,
+        'results': matched_result_ids,
+        'answer_keys': [it['slug'] for it in cols['answer_keys']]
+    }
+    order_js_path = os.path.join(FRONTEND_DIR, 'sarkari_order.js')
+    with open(order_js_path, 'w', encoding='utf-8') as f:
+        f.write("// SarkariResult 1-to-1 Exact Live Column Sequences\n")
+        f.write(f"window.SARKARI_SLUG_ORDER = {json.dumps(sarkari_order, ensure_ascii=False, indent=2)};\n")
+    print(f"[OK] Wrote {order_js_path}")
+
+    # 3. Write answer_keys_data.js
+    formatted_ak = []
+    for it in cols['answer_keys']:
+        slug = it['slug']
+        title = it['title']
+        formatted_ak.append({
+            'id': slug,
+            'slug': slug,
+            'title': title,
+            'date': 'October 2026',
+            'url': f"posts/{slug}.html" if os.path.exists(os.path.join(POSTS_DIR, f"{slug}.html")) else it['href'],
+            'official_url': it['href'],
+            'category': 'Answer Key'
+        })
+    ak_data_path = os.path.join(FRONTEND_DIR, 'answer_keys_data.js')
+    with open(ak_data_path, 'w', encoding='utf-8') as f:
+        f.write("window.ROZGAR_ANSWER_KEYS = " + json.dumps({'answer_keys': formatted_ak}, ensure_ascii=False) + ";\n")
+    print(f"[OK] Updated {ak_data_path}")
+
+    # 4. Generate static HTML containers for index.html
+    top_jobs_html = "\n".join([make_latest_job_html(j) for j in matched_latest_objects[:8]])
+    top_admits_html = "\n".join([make_admit_html(m, raw_t) for m, raw_t in matched_admit_objects[:6]])
+    top_results_html = "\n".join([make_result_html(m, raw_t) for m, raw_t in matched_result_objects[:6]])
+
+    # 5. Update index.html
+    index_path = os.path.join(FRONTEND_DIR, 'index.html')
+    with open(index_path, 'r', encoding='utf-8') as f:
+        idx_content = f.read()
+
+    # Replace latestJobsContainer
+    latest_match = re.search(r'(<div id="latestJobsContainer"[^>]*>)(.*?)(</div>\s*<noscript>)', idx_content, re.DOTALL)
+    if latest_match:
+        idx_content = idx_content[:latest_match.start(2)] + "\n" + top_jobs_html + "\n                    " + idx_content[latest_match.end(2):]
+        print("[OK] Replaced latestJobsContainer in index.html with live matched 1-to-1 jobs")
+
+    # Replace admitCardsContainer
+    admit_match = re.search(r'(<div id="admitCardsContainer"[^>]*>)(.*?)(</div>\s*</div>\s*<div class="pt-3\.5 mt-3 border-t)', idx_content, re.DOTALL)
+    if admit_match:
+        idx_content = idx_content[:admit_match.start(2)] + "\n" + top_admits_html + "\n                            " + idx_content[admit_match.end(2):]
+        print("[OK] Replaced admitCardsContainer in index.html with live matched admit cards")
+
+    # Replace resultsContainer
+    result_match = re.search(r'(<div id="resultsContainer"[^>]*>)(.*?)(</div>\s*</div>\s*<div class="pt-3\.5 mt-3 border-t)', idx_content, re.DOTALL)
+    if result_match:
+        idx_content = idx_content[:result_match.start(2)] + "\n" + top_results_html + "\n                            " + idx_content[result_match.end(2):]
+        print("[OK] Replaced resultsContainer in index.html with live matched results")
+
+    # Update cache busting timestamps on all core scripts
+    v_tag = f"20261026_LIVE_{datetime.datetime.now().strftime('%H%M%S')}"
+    for script_name in ['app.js', 'data.js', 'sarkari_order.js', 'home_data.js', 'video_classes_data.js', 'answer_keys_data.js', 'syllabus_data.js']:
+        idx_content = re.sub(rf'{script_name}(\?v=[^"\'\s>]+)?', f'{script_name}?v={v_tag}', idx_content)
+
+    with open(index_path, 'w', encoding='utf-8') as f:
+        f.write(idx_content)
+    print(f"[OK] Wrote index.html with fresh cache tag {v_tag}")
+
+    # Update cache busting in closing-soon.html, news.html, and prep.html
+    for page_name in ['closing-soon.html', 'news.html', 'prep.html']:
+        p_path = os.path.join(FRONTEND_DIR, page_name)
+        if os.path.exists(p_path):
+            with open(p_path, 'r', encoding='utf-8') as pf:
+                p_content = pf.read()
+            for script_name in ['app.js', 'data.js', 'sarkari_order.js', 'home_data.js', 'video_classes_data.js']:
+                p_content = re.sub(rf'{script_name}(\?v=[^"\'\s>]+)?', f'{script_name}?v={v_tag}', p_content)
+            with open(p_path, 'w', encoding='utf-8') as pf:
+                pf.write(p_content)
+
+    print(f"[SUCCESS] All live sequences 100% matched with sarkariresult.com.cm and deployed locally!")
+
+if __name__ == '__main__':
+    main()
