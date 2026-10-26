@@ -1,7 +1,6 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "admit_cards": [
-    "mpesb-sub-inspector-subedar-sep26",
     "bank-of-baroda-so-august26",
     "rrb-alp-cen-01-2026",
     "uppsc-various-june23",
@@ -35,7 +34,8 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-junior-engineer-2026",
     "delhi-hc-jja-restorer-feb26",
     "uppsc-atp-november25",
-    "chhattisgarh-set-jul26"
+    "chhattisgarh-set-jul26",
+    "bob-lbo-aug26"
   ],
   "results": [
     "isro-various-post-jul26",
@@ -112,7 +112,6 @@ window.SARKARI_SLUG_ORDER = {
     "nta-csir-net-june2026"
   ],
   "latest_jobs": [
-    "uppsc-ro-aro-jun26",
     "upessc-up-tgt-07-2026",
     "upessc-up-headmaster-09-2026",
     "lic-hfl-apprentice-oct26",
@@ -146,6 +145,7 @@ window.SARKARI_SLUG_ORDER = {
     "sci-junior-court-assistant-sep26",
     "mphc-stenographer-grade-ii-666-exam",
     "dsssb-various-post-oct26",
-    "csjmu-kanpur-teaching-oct26"
+    "csjmu-kanpur-teaching-oct26",
+    "blet-september26"
   ]
 };

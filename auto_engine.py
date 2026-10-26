@@ -50,6 +50,9 @@ def task_scrape_and_deploy():
     # Step 1: Incremental scrape
     code, stdout, stderr = run_cmd(f"{sys.executable} scrape_incremental.py")
     log_and_print(f"[Scraper] Result code: {code}")
+    # Step 1a: Sync 1-to-1 exact SarkariResult homepage sequence
+    log_and_print("[Sarkari Sync] Synchronizing exact live order from SarkariResult...")
+    run_cmd(f"{sys.executable} sync_sarkari_exact_order.py")
     # Step 1b: Live Market Data refresh
     log_and_print("[Live Feeds] Fetching live Sensex data...")
     run_cmd(f"{sys.executable} update_market_data.py")

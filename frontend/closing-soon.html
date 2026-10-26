@@ -249,14 +249,62 @@
     </header>
 
     <main class="max-w-[1400px] mx-auto px-4 sm:px-6 py-8 w-full flex-1">
-        <div class="mb-6">
-            <h1 class="text-2xl sm:text-3xl font-black text-neutral-900 tracking-tight">⏰ Closing Soon &bull; Last Date Alert</h1>
-            <p class="text-neutral-500 text-xs sm:text-sm mt-1">All recruitment notices and admissions ending soon</p>
+        <!-- Header Banner with Stats -->
+        <div class="bg-gradient-to-r from-rose-900 via-rose-950 to-slate-900 rounded-3xl p-6 sm:p-8 text-white mb-8 border border-rose-800/40 shadow-sm relative overflow-hidden">
+            <div class="max-w-2xl relative z-10">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-rose-500/20 text-rose-300 border border-rose-500/30 mb-3 animate-pulse">
+                    <span>🚨 Urgent Deadline Alert</span>
+                </div>
+                <h1 class="text-2xl sm:text-4xl font-black tracking-tight mb-2">
+                    Closing Soon &bull; Last Date Alert
+                </h1>
+                <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                    Verified real-time countdown for government jobs, admit cards, and admissions ending in the next 7 days. Apply before server slowdowns and fee payment portals close.
+                </p>
+            </div>
+
+            <!-- Urgent Countdown Metrics Bar -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4 mt-6 pt-6 border-t border-rose-800/40">
+                <div class="bg-white/5 backdrop-blur-md rounded-2xl p-3 sm:p-4 border border-white/10">
+                    <span class="text-[10px] sm:text-xs text-rose-300 font-bold block uppercase tracking-wider">Ending in 48 Hours</span>
+                    <span class="text-xl sm:text-2xl font-black text-white" id="statEnding48h">--</span>
+                </div>
+                <div class="bg-white/5 backdrop-blur-md rounded-2xl p-3 sm:p-4 border border-white/10">
+                    <span class="text-[10px] sm:text-xs text-amber-300 font-bold block uppercase tracking-wider">Ending This Week</span>
+                    <span class="text-xl sm:text-2xl font-black text-white" id="statEndingWeek">--</span>
+                </div>
+                <div class="col-span-2 sm:col-span-1 bg-white/5 backdrop-blur-md rounded-2xl p-3 sm:p-4 border border-white/10">
+                    <span class="text-[10px] sm:text-xs text-emerald-300 font-bold block uppercase tracking-wider">Total Active Closing</span>
+                    <span class="text-xl sm:text-2xl font-black text-white" id="statTotalClosing">--</span>
+                </div>
+            </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-            
-        
+        <!-- Filter Tabs & Real-time Search -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+            <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+                <button onclick="setClosingFilter('week')" id="tabBtnWeek" class="closing-tab active-tab px-4 py-2 rounded-xl text-xs font-black transition-all bg-rose-600 text-white shadow-xs cursor-pointer">
+                    ⏰ Ending This Week (1 Week Rule)
+                </button>
+                <button onclick="setClosingFilter('48h')" id="tabBtn48h" class="closing-tab px-4 py-2 rounded-xl text-xs font-bold transition-all bg-white dark:bg-slate-900 border border-neutral-200 dark:border-slate-800 text-neutral-700 dark:text-neutral-300 hover:bg-neutral-100 cursor-pointer">
+                    🚨 Next 48 Hours
+                </button>
+                <button onclick="setClosingFilter('all')" id="tabBtnAll" class="closing-tab px-4 py-2 rounded-xl text-xs font-bold transition-all bg-white dark:bg-slate-900 border border-neutral-200 dark:border-slate-800 text-neutral-700 dark:text-neutral-300 hover:bg-neutral-100 cursor-pointer">
+                    📅 All Ending This Month
+                </button>
+            </div>
+            <div class="relative w-full sm:w-64">
+                <input type="text" id="closingSearchInput" oninput="filterClosingCards()" placeholder="Search closing jobs..." class="w-full px-3.5 py-2 text-xs bg-white dark:bg-slate-900 border border-neutral-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500">
+            </div>
+        </div>
+
+        <!-- Dynamic Jobs Grid -->
+        <div id="closingGridContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="col-span-full py-16 text-center text-neutral-400 text-sm">
+                <svg class="animate-spin h-6 w-6 mx-auto mb-2 text-rose-600" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" fill="none"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8z"></path></svg>
+                Calculating real-time deadlines from live database...
+            </div>
+        </div>
     </main>
 
     <footer class="border-t border-neutral-200 bg-white py-6 mt-auto">
@@ -271,5 +319,167 @@
     <script src="bulletin-bar.js?v=1"></script>
     <script src="/affiliate_books.js?v=SYNC_2026_EXAM" defer></script>
     <script src="/assets/ai-chat.js?v=18_dual_ai_monitor" defer></script>
+
+    <!-- Dataset & Real-Time Closing Soon Engine -->
+    <script src="data.js?v=20261026_closing_sync"></script>
+    <script>
+    (function() {
+        let currentFilter = 'week';
+        let closingDataList = [];
+
+        const today = new Date();
+        today.setHours(0, 0, 0, 0);
+
+        function calculateClosingList() {
+            const rawJobs = window.BHARAT_JOBS || [];
+            const result = [];
+
+            rawJobs.forEach(j => {
+                let dStr = j.deadline;
+                if (!dStr && j.date) {
+                    const m = j.date.match(/(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4})/);
+                    if (m) dStr = `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}`;
+                }
+                if (!dStr) return;
+
+                const dDate = new Date(dStr);
+                if (isNaN(dDate.getTime())) return;
+                dDate.setHours(23, 59, 59, 999);
+
+                const diffTime = dDate.getTime() - today.getTime();
+                const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+
+                // Only include ACTIVE jobs (0 days left or more). Never include already expired jobs.
+                if (diffDays >= 0) {
+                    result.push({
+                        job: j,
+                        diffDays: diffDays,
+                        deadlineStr: dStr,
+                        deadlineDisplay: j.deadline_display || j.date || dStr
+                    });
+                }
+            });
+
+            // Sort ascending: jobs ending in 0, 1, 2 days come first!
+            result.sort((a, b) => a.diffDays - b.diffDays);
+            closingDataList = result;
+
+            // Update stats
+            const ending48h = result.filter(x => x.diffDays <= 2).length;
+            const endingWeek = result.filter(x => x.diffDays <= 7).length;
+            const total = result.length;
+
+            const el48 = document.getElementById('statEnding48h');
+            const elWeek = document.getElementById('statEndingWeek');
+            const elTotal = document.getElementById('statTotalClosing');
+            if (el48) el48.textContent = ending48h + ' Posts';
+            if (elWeek) elWeek.textContent = endingWeek + ' Posts';
+            if (elTotal) elTotal.textContent = total + ' Posts';
+
+            renderCards();
+        }
+
+        window.setClosingFilter = function(filterMode) {
+            currentFilter = filterMode;
+            document.querySelectorAll('.closing-tab').forEach(b => {
+                b.className = 'closing-tab px-4 py-2 rounded-xl text-xs font-bold transition-all bg-white dark:bg-slate-900 border border-neutral-200 dark:border-slate-800 text-neutral-700 dark:text-neutral-300 hover:bg-neutral-100 cursor-pointer';
+            });
+            const activeBtn = document.getElementById(filterMode === 'week' ? 'tabBtnWeek' : (filterMode === '48h' ? 'tabBtn48h' : 'tabBtnAll'));
+            if (activeBtn) {
+                activeBtn.className = 'closing-tab active-tab px-4 py-2 rounded-xl text-xs font-black transition-all bg-rose-600 text-white shadow-xs cursor-pointer';
+            }
+            renderCards();
+        };
+
+        window.filterClosingCards = function() {
+            renderCards();
+        };
+
+        function renderCards() {
+            const container = document.getElementById('closingGridContainer');
+            if (!container) return;
+
+            const searchTerm = (document.getElementById('closingSearchInput')?.value || '').toLowerCase().trim();
+
+            let filtered = closingDataList.filter(item => {
+                if (currentFilter === '48h') return item.diffDays <= 2;
+                if (currentFilter === 'week') return item.diffDays <= 7;
+                return true; // all
+            });
+
+            if (searchTerm) {
+                filtered = filtered.filter(item => {
+                    const t = (item.job.title || '').toLowerCase();
+                    const o = (item.job.org || '').toLowerCase();
+                    return t.includes(searchTerm) || o.includes(searchTerm);
+                });
+            }
+
+            if (filtered.length === 0) {
+                container.innerHTML = '<div class="col-span-full py-16 text-center text-neutral-500 text-xs bg-white dark:bg-slate-900 border border-neutral-200 dark:border-slate-800 rounded-3xl p-8">No recruitment notices matching this deadline filter.</div>';
+                return;
+            }
+
+            container.innerHTML = filtered.map(({ job: j, diffDays, deadlineDisplay }) => {
+                const slug = j.id || j.slug;
+                const title = j.title || 'Government Recruitment';
+                const org = j.org || 'Official Commission';
+                const vac = (j.vac && j.vac !== 'Check Notification') ? j.vac : 'Check Vacancies';
+                const qual = j.qualification || 'Check Eligibility';
+                const applyUrl = j.apply_url || `posts/${slug}.html`;
+
+                let badgeHtml = '';
+                if (diffDays === 0) {
+                    badgeHtml = '<span class="px-2.5 py-1 rounded-lg text-xs font-black bg-red-600 text-white shadow-xs animate-pulse">🚨 Last Day Today!</span>';
+                } else if (diffDays === 1) {
+                    badgeHtml = '<span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-rose-100 text-rose-800 border border-rose-300">🔥 1 Day Left</span>';
+                } else if (diffDays <= 3) {
+                    badgeHtml = `<span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-amber-100 text-amber-900 border border-amber-300">⏳ ${diffDays} Days Left</span>`;
+                } else {
+                    badgeHtml = `<span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-neutral-100 text-neutral-700 border border-neutral-200 font-mono">${diffDays} Days Left</span>`;
+                }
+
+                return `
+                <div class="bg-white dark:bg-slate-900 border border-neutral-200/90 dark:border-slate-800 rounded-2xl p-5 hover:shadow-md transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="text-[10px] font-bold text-neutral-400 dark:text-neutral-500 uppercase tracking-wider truncate max-w-[180px]">${org}</span>
+                            ${badgeHtml}
+                        </div>
+                        <h3 class="text-xs sm:text-sm font-bold text-neutral-900 dark:text-white group-hover:text-rose-600 transition-colors line-clamp-2 leading-snug mb-3">
+                            <a href="posts/${slug}.html">${title}</a>
+                        </h3>
+                        <div class="flex flex-wrap items-center gap-1.5 mb-4 text-[10px] font-semibold">
+                            <span class="bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 px-2 py-0.5 rounded-md font-bold">${vac}</span>
+                            <span class="bg-neutral-100 dark:bg-slate-800 text-neutral-700 dark:text-neutral-300 px-2 py-0.5 rounded-md truncate max-w-[190px]">${qual}</span>
+                        </div>
+                    </div>
+                    <div class="pt-3 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between gap-2">
+                        <div class="flex items-center gap-1.5 text-xs text-neutral-500 font-medium font-mono">
+                            <svg class="w-3.5 h-3.5 text-rose-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                            <span>${deadlineDisplay}</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <a href="${applyUrl}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs transition-colors shadow-2xs">
+                                Apply &rarr;
+                            </a>
+                            <a href="posts/${slug}.html" class="px-2.5 py-1.5 rounded-xl bg-neutral-100 hover:bg-neutral-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-neutral-700 dark:text-neutral-300 font-semibold text-xs transition-colors">
+                                Details
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                `;
+            }).join('');
+        }
+
+        // Init on load
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', calculateClosingList);
+        } else {
+            calculateClosingList();
+        }
+    })();
+    </script>
 </body>
 </html>

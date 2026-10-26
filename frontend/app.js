@@ -587,15 +587,46 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"admit_cards": ["mpesb
         const container = document.getElementById('closingSoonContainer');
         if (!container) return;
 
-        // Filter jobs flagged as closing soon from scraped data
-        const closingList = items.filter(j => j.close === true);
-        const displayList = closingList.length >= 4 ? closingList.slice(0, 4) : items.slice(0, 4);
+        const today = new Date();
+        today.setHours(0, 0, 0, 0);
 
-        container.innerHTML = displayList.map((j, idx) => {
+        // Find genuine jobs closing within 7 days (0 to 7 days left)
+        const closingCandidates = [];
+
+        items.forEach(j => {
+            if (isJobExpired(j)) return;
+            let dStr = j.deadline;
+            if (!dStr && j.date) {
+                const m = j.date.match(/(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4})/);
+                if (m) dStr = `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}`;
+            }
+            if (dStr) {
+                const dDate = new Date(dStr);
+                if (!isNaN(dDate.getTime())) {
+                    dDate.setHours(23, 59, 59, 999);
+                    const diffTime = dDate.getTime() - today.getTime();
+                    const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+                    if (diffDays >= 0 && diffDays <= 7) {
+                        closingCandidates.push({ job: j, diffDays: diffDays, deadlineStr: dStr });
+                    }
+                }
+            }
+        });
+
+        // Sort ascending: jobs ending in 0, 1, 2 days come first!
+        closingCandidates.sort((a, b) => a.diffDays - b.diffDays);
+
+        const displayList = closingCandidates.slice(0, 4);
+
+        if (displayList.length === 0) {
+            container.innerHTML = '<div class="py-4 text-center text-xs text-neutral-400">No active applications closing in the next 7 days.</div>';
+            return;
+        }
+
+        container.innerHTML = displayList.map(({ job: j, diffDays }) => {
             let title = j.title || 'Government Recruitment';
-            let rawDate = j.last_date || j.date || '';
+            let rawDate = j.deadline_display || j.date || '';
 
-            // Clean title
             let shortTitle = title.replace(/Recruitment\s*20\d\d.*/i, '')
                                  .replace(/Apply Online.*/i, '')
                                  .replace(/for\s*\d+\s*Post.*/i, '')
@@ -603,40 +634,38 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"admit_cards": ["mpesb
                                  .trim();
             if (shortTitle.length > 26) shortTitle = shortTitle.slice(0, 24) + '...';
 
-            // Clean date display (e.g. 17/10/2026 -> 17 Oct)
-            let dateDisplay = 'Closing Soon';
-            const m = rawDate.match(/(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{2,4})/);
-            if (m) {
-                const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-                const mIdx = parseInt(m[2], 10) - 1;
-                if (mIdx >= 0 && mIdx < 12) {
-                    dateDisplay = `${m[1]} ${months[mIdx]}`;
-                }
-            } else if (rawDate && rawDate.length <= 15) {
-                dateDisplay = rawDate;
+            let dateDisplay = rawDate || 'Closing Soon';
+
+            let daysText = '';
+            let badgeColor = '';
+            if (diffDays === 0) {
+                daysText = '🚨 Last Day Today!';
+                badgeColor = 'bg-rose-100 text-rose-800 border-rose-300 animate-pulse';
+            } else if (diffDays === 1) {
+                daysText = '🔥 1 Day Left';
+                badgeColor = 'bg-rose-50 text-rose-700 border-rose-200';
+            } else {
+                daysText = `⏳ ${diffDays} Days Left`;
+                badgeColor = diffDays <= 3 
+                    ? 'bg-rose-50 text-rose-700 border-rose-200' 
+                    : 'bg-amber-50 text-amber-700 border-amber-200';
             }
 
-            const daysLeft = [2, 3, 5, 7][idx % 4];
-            const badgeColor = daysLeft <= 3 
-                ? 'bg-rose-50 text-rose-700 border-rose-200' 
-                : 'bg-amber-50 text-amber-700 border-amber-200';
-
             return `
-            <a href="posts/${j.id}.html" class="py-2 sm:py-2.5 flex items-center justify-between hover:bg-neutral-50 px-1 rounded transition-colors group" title="${j.title}">
+            <a href="posts/${j.id || j.slug}.html" class="py-2 sm:py-2.5 flex items-center justify-between hover:bg-neutral-50 px-1 rounded transition-colors group" title="${escapeHTML(j.title)}">
                 <div class="flex items-center gap-1.5 sm:gap-2 min-w-0 pr-2">
-                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-neutral-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                    <span class="font-bold text-[11px] sm:text-xs text-neutral-900 group-hover:text-blue-600 truncate max-w-[130px] sm:max-w-[180px] md:max-w-[220px]">${shortTitle}</span>
+                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-rose-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    <span class="font-bold text-[11px] sm:text-xs text-neutral-900 group-hover:text-blue-600 truncate max-w-[130px] sm:max-w-[180px] md:max-w-[220px]">${escapeHTML(shortTitle)}</span>
                 </div>
                 <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
-                    <span class="text-[9px] sm:text-[10px] text-neutral-400 hidden sm:inline font-mono">Last: ${dateDisplay}</span>
-                    <span class="px-2 py-0.5 rounded-md text-[9px] sm:text-[10px] font-bold ${badgeColor} border">${daysLeft} Days Left</span>
+                    <span class="text-[9px] sm:text-[10px] text-neutral-400 hidden sm:inline font-mono">Last: ${escapeHTML(dateDisplay)}</span>
+                    <span class="px-2 py-0.5 rounded-md text-[9px] sm:text-[10px] font-bold ${badgeColor} border">${daysText}</span>
                 </div>
             </a>
             `;
         }).join('');
     }
 
-    
     function getOrderedItems(items, orderList) {
         if (!orderList || !Array.isArray(orderList) || orderList.length === 0) return items;
         const itemMap = new Map();
@@ -669,9 +698,9 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"admit_cards": ["mpesb
         function renderTopSections() {
         // Latest Jobs: 1-to-1 exact SarkariResult live sequence
         const latestOrder = (window.SARKARI_SLUG_ORDER && window.SARKARI_SLUG_ORDER.latest_jobs) || [];
-        const baseLatest = (window.BHARAT_HOME_JOBS && Array.isArray(window.BHARAT_HOME_JOBS) && window.BHARAT_HOME_JOBS.length > 0)
-            ? window.BHARAT_HOME_JOBS
-            : allJobs;
+        const baseLatest = (allJobs && allJobs.length > 0)
+            ? allJobs
+            : (window.BHARAT_HOME_JOBS || []);
         const latestItems = baseLatest.filter(j => {
             const id = j.id || j.slug;
             const t = (j.title || '').toLowerCase();

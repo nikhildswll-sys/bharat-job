@@ -72,6 +72,37 @@ with open(app_js_path, 'w', encoding='utf-8') as f:
 print(f"[OK] Updated {app_js_path} with live order fallback")
 
 # 4. Generate Top 6 HTML for Homepage admitCardsContainer & resultsContainer
+def make_latest_job_html(slug, raw_title, org="Official Conducting Body", last_date="Check Notification", qual="Check Details"):
+    post_url = f"posts/{slug}.html"
+    safe_title = raw_title.replace('"', '&quot;').replace("'", "")
+    safe_org = org.replace('"', '&quot;').replace("'", "")
+    safe_qual = qual.replace('"', '&quot;').replace("'", "")
+    return f'''            <div class="py-3 sm:py-3.5 flex items-center justify-between gap-3 hover:bg-neutral-50/80 p-2 sm:p-2.5 rounded-2xl transition-all group border-b border-neutral-100 last:border-0">
+                <div class="flex items-start gap-3 flex-1 min-w-0">
+                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-blue-600 transition-colors leading-snug line-clamp-2">
+                            <a href="{post_url}">{safe_title}</a>
+                        </h3>
+                        <p class="text-[11px] text-neutral-500 font-medium truncate mt-0.5">{safe_org}</p>
+                        <div class="flex flex-wrap items-center gap-1.5 mt-1.5 text-[10px] font-semibold text-neutral-600">
+                            <span class="text-neutral-700 bg-neutral-100 px-2 py-0.5 rounded-md font-mono">{safe_qual}</span>
+                            <span class="text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md font-bold font-mono text-[10px]">{last_date}</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="shrink-0 self-center flex items-center gap-1.5">
+                    <button onclick="if(window.sharePostDirectly){{window.sharePostDirectly('{slug}', '{safe_title}', '', event);}}" class="px-2.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
+                        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
+                        <span>Share</span>
+                    </button>
+                    <a href="{post_url}" class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-3.5 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
+                        <span>Apply</span>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+            </div>'''
+
 def make_admit_html(slug, raw_title, date_label="Admit Card Released"):
     post_url = f"posts/{slug}.html"
     safe_title = raw_title.replace('"', '&quot;').replace("'", "")
@@ -120,6 +151,29 @@ def make_result_html(slug, raw_title, date_label="Result Declared"):
                 </div>
             </div>'''
 
+# Load master index to get org & qualification for latest jobs
+master_lookup = {}
+if os.path.exists(MASTER_INDEX_FILE):
+    try:
+        with open(MASTER_INDEX_FILE, 'r', encoding='utf-8') as f:
+            m_data = json.load(f)
+            for j in m_data:
+                s = j.get('slug') or j.get('id')
+                if s: master_lookup[s] = j
+    except Exception:
+        pass
+
+top_latest_jobs_html = []
+for item in cols['latest_jobs'][:8]:
+    s = item['slug']
+    t = item['title']
+    j = master_lookup.get(s, {})
+    org = j.get('organization') or j.get('org') or 'Official Conducting Body'
+    last_date = j.get('important_dates', {}).get('Online Apply Last Date') or j.get('deadline_display') or 'Last Date: Check Details'
+    qual = j.get('qualification') or 'Check Details'
+    top_latest_jobs_html.append(make_latest_job_html(s, t, org, last_date, qual))
+
+top_latest_jobs_str = "\n".join(top_latest_jobs_html)
 top_admits_html = "\n".join([make_admit_html(item['slug'], item['title']) for item in cols['admit_cards'][:6]])
 top_results_html = "\n".join([make_result_html(item['slug'], item['title']) for item in cols['results'][:6]])
 
@@ -131,6 +185,14 @@ with open(index_path, 'r', encoding='utf-8') as f:
 # Make sure sarkari_order.js is loaded in index.html
 if 'sarkari_order.js' not in idx_content:
     idx_content = idx_content.replace('<script src="home_data.js"></script>', '<script src="sarkari_order.js?v=20261024"></script>\n    <script src="home_data.js"></script>')
+
+# Replace latestJobsContainer inner content
+latest_match = re.search(r'(<div id="latestJobsContainer"[^>]*>)(.*?)(</div>\s*<noscript>)', idx_content, re.DOTALL)
+if latest_match:
+    idx_content = idx_content[:latest_match.start(2)] + "\n" + top_latest_jobs_str + "\n                    " + idx_content[latest_match.end(2):]
+    print("[OK] Updated latestJobsContainer in index.html with live #1-#8 SarkariResult jobs")
+else:
+    print("[WARN] Could not find latestJobsContainer regex match in index.html")
 
 # Replace admitCardsContainer inner content
 admit_match = re.search(r'(<div id="admitCardsContainer"[^>]*>)(.*?)(</div>\s*</div>\s*<div class="pt-3\.5 mt-3 border-t)', idx_content, re.DOTALL)
