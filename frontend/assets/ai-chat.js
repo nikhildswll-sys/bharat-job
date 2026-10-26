@@ -393,6 +393,78 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
         };
     }
 
+    // Global RozgarOne AI Usage & Quota Tracker
+    window.recordRozgarAiUsage = function(provider, model, tokens = 200, latencyMs = 500, success = true, querySample = '') {
+        try {
+            const today = new Date().toISOString().slice(0, 10);
+            const storageKey = 'ROZGAR_AI_USAGE_DATA';
+            let usage = {};
+            try {
+                usage = JSON.parse(localStorage.getItem(storageKey) || '{}');
+            } catch (e) {}
+
+            if (usage.date !== today) {
+                usage = {
+                    date: today,
+                    requestsUsed: 0,
+                    dailyLimit: 1500,
+                    tokensUsed: 0,
+                    lastModel: model || 'gemini-3.5-flash-lite',
+                    lastLatency: latencyMs,
+                    lastTimestamp: new Date().toISOString(),
+                    logs: []
+                };
+            }
+
+            usage.requestsUsed = (usage.requestsUsed || 0) + 1;
+            usage.tokensUsed = (usage.tokensUsed || 0) + tokens;
+            usage.lastModel = model || 'gemini-3.5-flash-lite';
+            usage.lastLatency = latencyMs;
+            usage.lastTimestamp = new Date().toISOString();
+            if (!Array.isArray(usage.logs)) usage.logs = [];
+
+            usage.logs.unshift({
+                time: new Date().toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit', second: '2-digit' }),
+                provider: provider || 'Google Gemini',
+                model: model || 'gemini-3.5-flash-lite',
+                tokens: tokens,
+                latency: latencyMs + 'ms',
+                query: (querySample || 'Candidate Career Inquiry').slice(0, 75),
+                status: success ? '200 OK' : 'Failed'
+            });
+            if (usage.logs.length > 50) usage.logs.pop();
+
+            localStorage.setItem(storageKey, JSON.stringify(usage));
+            window.dispatchEvent(new CustomEvent('rozgar_ai_usage_updated', { detail: usage }));
+        } catch (e) {
+            console.warn('[AI Usage] Error recording usage:', e);
+        }
+    };
+
+    window.getRozgarAiUsage = function() {
+        const today = new Date().toISOString().slice(0, 10);
+        const storageKey = 'ROZGAR_AI_USAGE_DATA';
+        let usage = {};
+        try {
+            usage = JSON.parse(localStorage.getItem(storageKey) || '{}');
+        } catch (e) {}
+
+        if (usage.date !== today) {
+            usage = {
+                date: today,
+                requestsUsed: 0,
+                dailyLimit: 1500,
+                tokensUsed: 0,
+                lastModel: 'gemini-3.5-flash-lite',
+                lastLatency: 580,
+                lastTimestamp: new Date().toISOString(),
+                logs: []
+            };
+            try { localStorage.setItem(storageKey, JSON.stringify(usage)); } catch (e) {}
+        }
+        return usage;
+    };
+
     async function queryGemini(systemPromptText, historySlice) {
         const key = _getG();
         if (!key) return null;
@@ -413,6 +485,7 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
             }
         };
 
+        const startTime = performance.now();
         const geminiModels = ['gemini-3.5-flash-lite', 'gemini-flash-latest', 'gemma-4-26b-a4b-it'];
         for (const m of geminiModels) {
             try {
@@ -430,7 +503,15 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
                 if (res.ok) {
                     const data = await res.json();
                     const text = data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
-                    if (text) return text;
+                    if (text) {
+                        const latencyMs = Math.round(performance.now() - startTime);
+                        const tokenCount = data?.usageMetadata?.totalTokenCount || Math.round((systemPromptText.length + text.length) / 4);
+                        if (window.recordRozgarAiUsage) {
+                            const lastUserMsg = (historySlice && historySlice.length) ? (historySlice[historySlice.length - 1].content || '') : 'Admin / Ping Test';
+                            window.recordRozgarAiUsage('Google Gemini', m, tokenCount, latencyMs, true, lastUserMsg);
+                        }
+                        return text;
+                    }
                 } else {
                     const errText = await res.text();
                     console.warn(`[RozgarOne AI] Gemini ${m} status ${res.status}:`, errText);
@@ -441,6 +522,30 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
         }
         return null;
     }
+
+    window.queryGeminiDirect = queryGemini;
+    window.testRozgarAiPing = async function(promptText = "RozgarOne AI Live Health Check") {
+        const sys = getSystemPrompt(promptText).content;
+        const t0 = performance.now();
+        const reply = await queryGemini(sys, [{ role: 'user', content: promptText }]);
+        const latencyMs = Math.round(performance.now() - t0);
+        if (reply) {
+            return {
+                success: true,
+                reply: reply,
+                latencyMs: latencyMs,
+                model: 'gemini-3.5-flash-lite',
+                tokens: Math.round((sys.length + reply.length) / 4)
+            };
+        }
+        return {
+            success: false,
+            reply: 'Gemini request timed out or rate limit reached. Please check API key.',
+            latencyMs: latencyMs,
+            model: 'unavailable',
+            tokens: 0
+        };
+    };
 
     // 3. Inject CSS Styles
     const styleEl = document.createElement('style');

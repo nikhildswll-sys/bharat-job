@@ -172,8 +172,30 @@ def run_enrichment():
     active_jobs.sort(key=lambda x: x.get('deadline') or '9999-99-99')
 
     # 1. Update frontend/data.js (All jobs, with accurate flags)
-    # Put Active jobs at the beginning so users see active recruitments first!
-    sorted_all_jobs = sorted(enriched_jobs, key=lambda x: (x.get('is_expired', True), x.get('deadline') or '0000-00-00'), reverse=False)
+    # Put Active recruitment jobs at the very beginning so candidates & admin see live recruitments first!
+    def sort_key(job):
+        is_exp = job.get('is_expired', True)
+        cat = str(job.get('category_id') or job.get('cat') or '').lower()
+        is_other = cat in ['results', 'admit_cards', 'answer_keys']
+        dl = job.get('deadline')
+        
+        # Priority 0: Active genuine recruitments & admissions with future deadlines (closing soonest first)
+        if not is_exp and not is_other:
+            return (0, dl or '9999-99-99')
+        # Priority 1: Active Admit Cards
+        elif not is_exp and cat == 'admit_cards':
+            return (1, dl or '9999-99-99')
+        # Priority 2: Active Results
+        elif not is_exp and cat == 'results':
+            return (2, dl or '9999-99-99')
+        # Priority 3: Other active items (answer keys, etc.)
+        elif not is_exp:
+            return (3, dl or '9999-99-99')
+        # Priority 4: Expired records
+        else:
+            return (4, dl or '0000-00-00')
+
+    sorted_all_jobs = sorted(enriched_jobs, key=sort_key)
 
     data_js_path = r'D:\bharat-job\frontend\data.js'
     with open(data_js_path, 'w', encoding='utf-8') as f:
