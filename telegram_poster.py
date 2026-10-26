@@ -4,9 +4,10 @@ Automatically broadcasts genuine NEW government job notifications, admit cards, 
 to the Telegram channel @rozgarone.
 
 Key Principles:
-1. ONLY POSTS LATEST: Only picks live front-page items from frontend/home_data.js.
-2. NO ARCHIVE/RANDOM SPAM: If all live items are already posted, DOES NOT POST ANYTHING.
-3. UNIQUE DYNAMIC CARDS: Generates a distinct branded card graphic for every single post.
+1. ONLY POSTS LATEST: Only picks live front-page items from frontend/sarkari_order.js.
+2. NO ARCHIVE/OLD SPAM: Never digs into historical archives. If all live items are already posted, DOES NOT POST ANYTHING.
+3. DIRECT WEBSITE LINKS: Every message and inline button provides direct 1-click links to rozgarone.online.
+4. UNIQUE DYNAMIC CARDS: Generates a distinct branded card graphic for every single post.
 """
 
 import os
@@ -70,7 +71,7 @@ def sync_git_push():
 def save_posted_history(history_set):
     try:
         with open(HISTORY_FILE, "w", encoding="utf-8") as f:
-            json.dump(list(history_set), f, indent=2)
+            json.dump(sorted(list(history_set)), f, indent=2)
         sync_git_push()
     except Exception as e:
         print(f"[!] Warning saving history: {e}")
@@ -122,28 +123,29 @@ def generate_post_banner_card(job, out_path):
         org = (job.get("org") or job.get("organization") or "Government of India").strip()
         vac = (job.get("vac") or job.get("total_vacancies") or "Official Vacancy").strip()
         status = (job.get("status") or "Application Open").strip()
+        cat = (job.get("category_id") or job.get("cat") or "").lower()
         status_lower = status.lower()
 
         # Category styling
-        if 'result' in status_lower:
+        if 'result' in status_lower or 'result' in cat:
             badge_text = "🏆 EXAM RESULT DECLARED"
             badge_bg = "#9333ea"
             accent_color = "#fde047"
             bg_top = "#3b0764"
             bg_bot = "#0f172a"
-        elif 'admit' in status_lower:
+        elif 'admit' in status_lower or 'admit' in cat:
             badge_text = "🎫 ADMIT CARD / HALL TICKET OUT"
             badge_bg = "#059669"
             accent_color = "#6ee7b7"
             bg_top = "#064e3b"
             bg_bot = "#022c22"
-        elif 'answer' in status_lower:
+        elif 'answer' in status_lower or 'answer' in cat:
             badge_text = "🔑 ANSWER KEY & OBJECTIONS LIVE"
             badge_bg = "#0284c7"
             accent_color = "#7dd3fc"
             bg_top = "#083344"
             bg_bot = "#0f172a"
-        elif 'admission' in status_lower:
+        elif 'admission' in status_lower or 'admission' in cat:
             badge_text = "🎓 ADMISSION NOTIFICATION 2026"
             badge_bg = "#d97706"
             accent_color = "#fcd34d"
@@ -163,7 +165,6 @@ def generate_post_banner_card(job, out_path):
         # Subtle vertical gradient
         for y_step in range(150, height):
             ratio = (y_step - 150) / (height - 150)
-            # Blend towards bg_bot
             r = int(15 * ratio + 30 * (1 - ratio))
             g = int(23 * ratio + 27 * (1 - ratio))
             b = int(42 * ratio + 75 * (1 - ratio))
@@ -204,12 +205,12 @@ def generate_post_banner_card(job, out_path):
             draw.text((100, 450), f"Recruiter: {org[:52]}", fill=accent_color)
             draw.text((100, 495), f"Vacancies: {vac}  |  Status: {status}", fill="#e2e8f0")
 
-        # Footer
+        # Footer with official website URL
         draw.rectangle([(0, height - 60), (width, height)], fill="#020617")
         if font_footer:
-            draw.text((70, height - 44), "ROZGARONE.WEB.APP  •  Bharat's Fastest Govt Jobs & Result Portal", font=font_footer, fill="#94a3b8")
+            draw.text((70, height - 44), "ROZGARONE.ONLINE  •  Bharat's Fastest Govt Jobs & Result Portal", font=font_footer, fill="#94a3b8")
         else:
-            draw.text((70, height - 44), "ROZGARONE.WEB.APP  •  Bharat's Fastest Govt Jobs & Result Portal", fill="#94a3b8")
+            draw.text((70, height - 44), "ROZGARONE.ONLINE  •  Bharat's Fastest Govt Jobs & Result Portal", fill="#94a3b8")
 
         img.save(out_path, format="JPEG", quality=92)
         return True
@@ -223,7 +224,7 @@ def get_category_fallback_photo(job):
     Selects a distinct category-specific photo URL if custom card cannot be generated.
     """
     title_lower = (job.get("title") or "").lower()
-    org_lower = (job.get("org") or job.get("organization") or "").lower()
+    cat_lower = (job.get("category_id") or job.get("cat") or "").lower()
     status_lower = (job.get("status") or "").lower()
 
     if "railway" in title_lower or "rrb" in title_lower or "rrc" in title_lower:
@@ -236,9 +237,9 @@ def get_category_fallback_photo(job):
         return f"{BASE_URL}/assets/logo-upsc.png"
     elif "bank" in title_lower or "ibps" in title_lower or "sbi" in title_lower:
         return f"{BASE_URL}/assets/logo-ibps.png"
-    elif "result" in status_lower:
+    elif "result" in status_lower or "result" in cat_lower:
         return f"{BASE_URL}/assets/og-image.jpg"
-    elif "admit" in status_lower:
+    elif "admit" in status_lower or "admit" in cat_lower:
         return f"{BASE_URL}/assets/hero-illustration.png"
     else:
         return f"{BASE_URL}/assets/hero-banner-new.jpg"
@@ -246,61 +247,71 @@ def get_category_fallback_photo(job):
 
 def send_telegram_job(job):
     """
-    Sends a formatted notification to Telegram with dynamic graphic card and inline buttons.
+    Sends a formatted notification to Telegram with dynamic graphic card and inline buttons
+    pointing directly to rozgarone.online.
     """
     if not BOT_TOKEN or BOT_TOKEN == "YOUR_BOT_TOKEN_HERE":
         print("[!] Invalid Telegram Bot Token")
         return False
 
-    job_id = job.get("id") or job.get("slug")
+    job_id = job.get("slug") or job.get("id")
     if not job_id:
         return False
 
     title = clean_html(job.get("title") or "Government Recruitment 2026")
-    org = clean_html(job.get("org") or job.get("organization") or "Government of India")
-    vac = clean_html(job.get("vac") or job.get("total_vacancies") or "Check Details")
+    org = clean_html(job.get("organization") or job.get("org") or "Government of India")
+    vac = clean_html(job.get("total_vacancies") or job.get("vac") or "Check Notification")
     status = (job.get("status") or "Application Open").strip()
-    post_date = clean_html(job.get("date") or job.get("post_date") or "2026")
+    post_date = clean_html(job.get("post_date") or job.get("date") or "2026")
+    cat = (job.get("category_id") or job.get("cat") or "").lower()
 
     post_url = f"{BASE_URL}/posts/{job_id}.html"
 
-    # Status-specific header badge & line
+    # Status & category-specific header badge & lines
     status_lower = status.lower()
-    if 'result' in status_lower:
-        badge = "🏆 <b>EXAM RESULT DECLARED</b>"
-        detail_line = "📊 <b>Status:</b> Scorecard / Merit List Declared"
-    elif 'admit' in status_lower:
+    if 'result' in status_lower or 'result' in cat:
+        badge = "🏆 <b>SARKARI RESULT DECLARED 2026</b>"
+        detail_line = "📊 <b>Status:</b> Scorecard / Merit List Live"
+        action_btn_text = "🏆 Check Result on RozgarOne ➔"
+    elif 'admit' in status_lower or 'admit' in cat:
         badge = "🎫 <b>ADMIT CARD / HALL TICKET OUT</b>"
         detail_line = "📥 <b>Status:</b> Download Exam Hall Ticket"
-    elif 'answer key' in status_lower:
+        action_btn_text = "🎫 Download Admit Card on RozgarOne ➔"
+    elif 'answer key' in status_lower or 'answer' in cat:
         badge = "🔑 <b>OFFICIAL ANSWER KEY RELEASED</b>"
-        detail_line = "📝 <b>Status:</b> Answer Key &amp; Objection Link Live"
-    elif 'admission' in status_lower:
+        detail_line = "📝 <b>Status:</b> Answer Key & Objection Link Live"
+        action_btn_text = "🔑 Check Answer Key on RozgarOne ➔"
+    elif 'admission' in status_lower or 'admission' in cat:
         badge = "🎓 <b>ADMISSION NOTIFICATION 2026</b>"
         detail_line = f"👥 <b>Seats / Intake:</b> {vac}"
+        action_btn_text = "🎓 View Admission Details on RozgarOne ➔"
     else:
-        badge = "🚨 <b>NEW GOVT RECRUITMENT 2026</b>"
-        detail_line = f"👥 <b>Total Vacancies:</b> {vac}\n⏰ <b>Date:</b> {post_date}"
+        badge = "🚨 <b>NEW SARKARI NAUKRI 2026</b>"
+        detail_line = f"👥 <b>Total Vacancies:</b> {vac}\n⏰ <b>Notification Date:</b> {post_date}"
+        action_btn_text = "📝 View Details & Apply Online ➔"
 
+    # Message caption with direct RozgarOne website links
     caption = (
         f"{badge}\n\n"
         f"📌 <b>{title}</b>\n\n"
-        f"🏢 <b>Recruiter:</b> {org}\n"
+        f"🏢 <b>Board / Recruiter:</b> {org}\n"
         f"{detail_line}\n\n"
-        f"👉 <b>Check Notification & Direct Apply Link:</b>\n"
-        f"🔗 {post_url}\n\n"
-        f"⚡ <i>Fastest verified updates by RozgarOne</i>\n"
-        f"📢 Join @rozgarone for fastest alerts"
+        f"👉 <b>Website Direct Link (RozgarOne):</b>\n"
+        f"🔗 <a href=\"{post_url}\">{post_url}</a>\n\n"
+        f"🌐 <b>Website Home (All Jobs & Results):</b>\n"
+        f"🔗 <a href=\"{BASE_URL}\">{BASE_URL}</a>\n\n"
+        f"⚡ <i>Sabse Tez & Verified Updates Sirf RozgarOne Par</i>\n"
+        f"📢 Share with friends & Join @rozgarone"
     )
 
     inline_keyboard = {
         "inline_keyboard": [
             [
-                {"text": "🌐 Check Full Notification & Apply Online", "url": post_url}
+                {"text": action_btn_text, "url": post_url}
             ],
             [
-                {"text": "📢 Join Telegram Channel", "url": "https://t.me/rozgarone"},
-                {"text": "⚡ View All Latest Jobs", "url": BASE_URL}
+                {"text": "⚡ Visit RozgarOne Website", "url": BASE_URL},
+                {"text": "📢 Join Telegram Channel", "url": "https://t.me/rozgarone"}
             ]
         ]
     }
@@ -386,43 +397,77 @@ def send_telegram_job(job):
 
 def load_candidate_jobs():
     """
-    CRITICAL: ONLY loads genuine live homepage items from frontend/home_data.js.
-    Does NOT dig into the 1500+ archived jobs, preventing random outdated spam.
+    CRITICAL: ONLY loads active live items from frontend/sarkari_order.js.
+    Prioritizes the newest items at the top of:
+    - Results
+    - Admit Cards
+    - Latest Jobs
+    - Answer Keys
+    STRICT: Does NOT pull from archived/historical lists, ensuring ONLY fresh active items
+    are ever broadcasted.
     """
-    jobs = []
-    home_data_path = os.path.join(BASE_DIR, "frontend", "home_data.js")
-
-    if os.path.exists(home_data_path):
+    master_map = {}
+    master_index_path = os.path.join(BASE_DIR, "data", "master_index.json")
+    if os.path.exists(master_index_path):
         try:
-            with open(home_data_path, "r", encoding="utf-8") as f:
-                content = f.read()
-                start = content.find("[")
-                end = content.rfind("]") + 1
-                if start != -1 and end != -1:
-                    raw = content[start:end]
-                    jobs = json.loads(raw)
+            with open(master_index_path, "r", encoding="utf-8") as f:
+                for item in json.load(f):
+                    sid = item.get("slug") or item.get("id")
+                    if sid:
+                        master_map[sid] = item
         except Exception as e:
-            print(f"[-] Error loading home_data.js: {e}")
+            print(f"[-] Error loading master_index: {e}")
 
-    # Fallback to master index top 20 ONLY if home_data is missing
-    if not jobs:
-        master_index_path = os.path.join(BASE_DIR, "data", "master_index.json")
-        if os.path.exists(master_index_path):
+    # Fallback to frontend/data.js if master_index is missing
+    if not master_map:
+        data_js_path = os.path.join(BASE_DIR, "frontend", "data.js")
+        if os.path.exists(data_js_path):
             try:
-                with open(master_index_path, "r", encoding="utf-8") as f:
-                    all_m = json.load(f)
-                    jobs = all_m[:25]
+                with open(data_js_path, "r", encoding="utf-8") as f:
+                    c = f.read()
+                    start = c.find("[")
+                    end = c.rfind("]") + 1
+                    if start != -1 and end != -1:
+                        for item in json.loads(c[start:end]):
+                            sid = item.get("id") or item.get("slug")
+                            if sid:
+                                master_map[sid] = item
             except Exception as e:
-                print(f"[-] Error loading master_index: {e}")
+                print(f"[-] Error loading data.js: {e}")
 
-    # Filter out expired or invalid items
+    # Read live column sequence from sarkari_order.js
+    active_slugs_in_order = []
+    order_js_path = os.path.join(BASE_DIR, "frontend", "sarkari_order.js")
+    if os.path.exists(order_js_path):
+        try:
+            with open(order_js_path, "r", encoding="utf-8") as f:
+                c = f.read()
+                start = c.find("{")
+                end = c.rfind("}") + 1
+                if start != -1 and end != -1:
+                    order_data = json.loads(c[start:end])
+                    # Interleave top items from each category:
+                    # 1st of Results, 1st of Admit Cards, 1st of Latest Jobs, 2nd, 3rd, etc.
+                    max_depth = 15
+                    for i in range(max_depth):
+                        for cat in ["results", "admit_cards", "latest_jobs", "answer_keys"]:
+                            cat_list = order_data.get(cat, [])
+                            if i < len(cat_list):
+                                s = cat_list[i]
+                                if s and s not in active_slugs_in_order:
+                                    active_slugs_in_order.append(s)
+        except Exception as e:
+            print(f"[-] Error loading sarkari_order.js: {e}")
+
+    # Build ordered list of genuine live jobs
     valid_jobs = []
-    for j in jobs:
-        if j.get("is_expired") is True:
+    for s in active_slugs_in_order:
+        item = master_map.get(s)
+        if not item:
             continue
-        if not j.get("title") or not (j.get("id") or j.get("slug")):
+        if item.get("is_expired") is True:
             continue
-        valid_jobs.append(j)
+        valid_jobs.append(item)
 
     return valid_jobs
 
@@ -440,8 +485,8 @@ def post_next_batch(count=1):
         print("[!] No live candidate jobs available right now.")
         return 0
 
-    unposted = [j for j in live_jobs if (j.get("id") or j.get("slug")) not in history]
-    print(f"[*] Found {len(unposted)} unposted live items out of {len(live_jobs)} live homepage notices.")
+    unposted = [j for j in live_jobs if (j.get("slug") or j.get("id")) not in history]
+    print(f"[*] Found {len(unposted)} unposted live items out of {len(live_jobs)} top live notices.")
 
     # STRICT CHECK: If no new items, DO NOTHING!
     if not unposted:
@@ -451,7 +496,7 @@ def post_next_batch(count=1):
 
     posted_now = 0
     for job in unposted:
-        jid = job.get("id") or job.get("slug")
+        jid = job.get("slug") or job.get("id")
         success = send_telegram_job(job)
         if success:
             history.add(jid)
