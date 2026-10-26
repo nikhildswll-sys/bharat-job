@@ -1126,9 +1126,11 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"admit_cards": ["mpesb
                 if (idxA !== -1) return -1;
                 if (idxB !== -1) return 1;
 
-                const expA = isJobExpired(jA);
-                const expB = isJobExpired(jB);
-                if (expA !== expB) return expA ? 1 : -1;
+                if (curCat !== 'results' && curCat !== 'admit_cards') {
+                    const expA = isJobExpired(jA);
+                    const expB = isJobExpired(jB);
+                    if (expA !== expB) return expA ? 1 : -1;
+                }
 
                 const statA = (jA.status || '').toLowerCase();
                 const statB = (jB.status || '').toLowerCase();
@@ -1187,20 +1189,71 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"admit_cards": ["mpesb
             const title = j.title || 'Government Notification';
             const org = j.org || 'Official Conducting Body';
             const cat = (j.category_id || j.cat || 'GOVT').toUpperCase();
-            const isExp = j.is_expired === true;
-            const dateStr = isExp ? (j.deadline_display ? `Closed: ${j.deadline_display}` : 'Application Closed') : (j.deadline_display ? `Last Date: ${j.deadline_display}` : (j.date || 'Active'));
-            const statusClass = isExp ? 'bg-neutral-100 text-neutral-500 border border-neutral-200' : 'bg-emerald-50 text-emerald-700 border border-emerald-200';
-            const statusText = isExp ? 'Application Closed' : (j.status || 'Active');
+            
+            const tLower = title.toLowerCase();
+            const sLower = (j.status || '').toLowerCase();
+            const cLower = (j.category_id || j.cat || '').toLowerCase();
+
+            const isResult = cLower === 'results' || sLower.includes('result') || tLower.includes('result') || tLower.includes('marks') || tLower.includes('scorecard') || tLower.includes('merit list') || tLower.includes('cut off');
+            const isAdmit = !isResult && (cLower === 'admit_cards' || sLower.includes('admit') || tLower.includes('admit card') || tLower.includes('hall ticket') || tLower.includes('call letter'));
+            const isAnsKey = !isResult && !isAdmit && (cLower.includes('answer') || sLower.includes('answer key') || tLower.includes('answer key'));
+
+            let badgeCategory = cat;
+            let statusClass = 'bg-emerald-50 text-emerald-700 border border-emerald-200';
+            let statusText = j.status || 'Active';
+            let dateStr = '';
+            let dateClass = 'text-rose-600 font-bold bg-rose-50';
+            let actionBtnText = 'Apply Official';
+            let actionBtnClass = 'bg-emerald-600 hover:bg-emerald-700 text-white';
+            let isItemClosed = false;
+
+            if (isResult) {
+                badgeCategory = 'RESULTS';
+                statusClass = 'bg-purple-50 text-purple-700 border border-purple-200';
+                statusText = 'Result Declared';
+                dateStr = 'Result Declared';
+                dateClass = 'text-purple-700 font-bold bg-purple-50';
+                actionBtnText = 'Check Result';
+                actionBtnClass = 'bg-purple-600 hover:bg-purple-700 text-white';
+            } else if (isAdmit) {
+                badgeCategory = 'ADMIT CARD';
+                statusClass = 'bg-blue-50 text-blue-700 border border-blue-200';
+                statusText = 'Admit Card Out';
+                dateStr = 'Admit Card Live';
+                dateClass = 'text-blue-700 font-bold bg-blue-50';
+                actionBtnText = 'Download Admit Card';
+                actionBtnClass = 'bg-blue-600 hover:bg-blue-700 text-white';
+            } else if (isAnsKey) {
+                badgeCategory = 'ANSWER KEY';
+                statusClass = 'bg-amber-50 text-amber-700 border border-amber-200';
+                statusText = 'Answer Key Out';
+                dateStr = 'Answer Key Live';
+                dateClass = 'text-amber-700 font-bold bg-amber-50';
+                actionBtnText = 'Check Answer Key';
+                actionBtnClass = 'bg-amber-600 hover:bg-amber-700 text-white';
+            } else {
+                const isExp = j.is_expired === true || sLower.includes('closed');
+                if (isExp) {
+                    isItemClosed = true;
+                    statusClass = 'bg-neutral-100 text-neutral-500 border border-neutral-200';
+                    statusText = 'Application Closed';
+                    dateStr = j.deadline_display ? `Closed: ${j.deadline_display}` : 'Application Closed';
+                    dateClass = 'text-neutral-400 bg-neutral-100';
+                } else {
+                    dateStr = j.deadline_display ? `Last Date: ${j.deadline_display}` : (j.date || 'Active');
+                }
+            }
+
             const qual = j.qualification || 'Check Notification';
             const vacBadge = (j.vac && j.vac !== 'Check Notification') ? `<span class="bg-neutral-100 text-neutral-800 font-bold text-[10px] px-2 py-0.5 rounded-md">${escapeHTML(j.vac)}</span>` : '';
             const salaryBadge = j.salary ? `<span class="bg-amber-50 text-amber-800 font-bold text-[10px] px-2 py-0.5 rounded-md">${escapeHTML(j.salary)}</span>` : '';
 
             return `
-            <div class="bg-white border ${isExp ? 'border-neutral-200/80 opacity-90' : 'border-neutral-200/90 hover:border-blue-500'} rounded-2xl p-4 flex flex-col justify-between transition-all hover:shadow-md group">
+            <div class="bg-white border ${isItemClosed ? 'border-neutral-200/80 opacity-90' : 'border-neutral-200/90 hover:border-blue-500'} rounded-2xl p-4 flex flex-col justify-between transition-all hover:shadow-md group">
                 <div>
                     <div class="flex items-start justify-between gap-2 mb-2 flex-wrap">
                         <span class="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-md bg-neutral-100 text-neutral-700">
-                            ${cat}
+                            ${badgeCategory}
                         </span>
                         <span class="text-[10px] font-bold px-2 py-0.5 rounded-md ${statusClass}">
                             ${escapeHTML(statusText)}
@@ -1221,7 +1274,7 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"admit_cards": ["mpesb
                         ${vacBadge}
                         <span class="bg-blue-50 text-blue-700 font-semibold px-2 py-0.5 rounded-md">${escapeHTML(qual)}</span>
                         ${salaryBadge}
-                        <span class="${isExp ? 'text-neutral-400 bg-neutral-100' : 'text-rose-600 font-bold bg-rose-50'} px-2 py-0.5 rounded-md font-mono">
+                        <span class="${dateClass} px-2 py-0.5 rounded-md font-mono">
                             ${escapeHTML(dateStr)}
                         </span>
                     </div>
@@ -1239,13 +1292,13 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"admit_cards": ["mpesb
                             Details
                         </a>
                     </div>
-                    ${isExp ? `
+                    ${isItemClosed ? `
                         <span class="text-[11px] font-bold text-neutral-400 bg-neutral-100 px-3 py-1.5 rounded-xl cursor-not-allowed">
                             Closed
                         </span>
                     ` : `
-                        <a href="${j.apply_url || ('posts/' + slug + '.html')}" target="_blank" rel="noopener noreferrer" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-[11px] px-3.5 py-1.5 rounded-xl transition-colors shadow-2xs flex items-center gap-1">
-                            <span>Apply Official</span> &rarr;
+                        <a href="${j.apply_url || ('posts/' + slug + '.html')}" target="_blank" rel="noopener noreferrer" class="${actionBtnClass} font-bold text-[11px] px-3.5 py-1.5 rounded-xl transition-colors shadow-2xs flex items-center gap-1">
+                            <span>${actionBtnText}</span> &rarr;
                         </a>
                     `}
                 </div>
