@@ -4,7 +4,7 @@
  * Zero ERR_FAILED guarantee
  */
 
-const CACHE_NAME = 'rozgarone-pwa-v5-20261026-clean';
+const CACHE_NAME = 'rozgarone-pwa-v6-20261026-admit';
 
 const PRECACHE_ASSETS = [
   '/',
