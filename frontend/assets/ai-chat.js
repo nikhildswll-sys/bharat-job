@@ -520,7 +520,7 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
         };
 
         const startTime = performance.now();
-        const geminiModels = ['gemini-3-flash-preview', 'gemini-3.6-flash', 'gemini-3.1-flash-lite', 'gemini-3.5-flash-lite', 'gemini-3.8-flash'];
+        const geminiModels = ['gemini-3-flash-preview', 'gemini-3.1-flash-lite', 'gemini-3.5-flash-lite', 'gemini-3.8-flash', 'gemini-3.6-flash'];
         for (const m of geminiModels) {
             try {
                 console.log('[RozgarOne AI] Querying Google Gemini model:', m);
@@ -1235,7 +1235,47 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
         return chunks;
     }
 
-    function speakText(text, btnEl) {
+        async function queryGeminiTTS(text) {
+        const key = _getG();
+        if (!key) return null;
+        const clean = (text || '').trim();
+        if (!clean) return null;
+
+        // Keep concise natural speech summary (first 350 chars) for lightning-fast voice response
+        const speechSnippet = clean.length > 350 ? clean.slice(0, 350).replace(/[,.\s]+$/, '') + '...' : clean;
+        const ttsModels = ['gemini-3.8-flash-lite-tts', 'gemini-3.8-flash-tts', 'gemini-2.5-flash-preview-tts'];
+
+        for (const m of ttsModels) {
+            try {
+                const controller = new AbortController();
+                const timeoutId = setTimeout(() => controller.abort(), 7000);
+                const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent?key=${key}`, {
+                    method: 'POST',
+                    signal: controller.signal,
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        contents: [{ parts: [{ text: speechSnippet }] }]
+                    })
+                });
+                clearTimeout(timeoutId);
+                if (res.ok) {
+                    const data = await res.json();
+                    const part = data?.candidates?.[0]?.content?.parts?.[0];
+                    const base64Data = part?.inlineData?.data;
+                    const mimeType = part?.inlineData?.mimeType || 'audio/wav';
+                    if (base64Data) {
+                        return { mimeType, data: base64Data };
+                    }
+                }
+            } catch (e) {
+                console.warn(`[RozgarOne AI] TTS model ${m} error:`, e);
+            }
+        }
+        return null;
+    }
+    window.queryGeminiTTS = queryGeminiTTS;
+
+    async function speakText(text, btnEl) {
         if (btnEl && btnEl.classList.contains('is-speaking')) {
             stopSpeaking();
             return;
@@ -1246,44 +1286,38 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
         const clean = cleanTextForSpeech(text);
         if (!clean) return;
 
-        const chunks = chunkTextForTTS(clean);
-        if (chunks.length === 0) return;
-
         if (btnEl) {
             btnEl.classList.add('is-speaking');
             const span = btnEl.querySelector('span');
-            if (span) span.textContent = 'Rokein ⏹️';
+            if (span) span.textContent = 'Aawaz Load Ho Rahi Hai ⏳...';
             currentAudioBtn = btnEl;
         }
 
-        ttsQueue = chunks;
-        ttsQueueIdx = 0;
-
-        function playNextChunk() {
-            if (ttsQueueIdx >= ttsQueue.length) {
-                stopSpeaking();
+        // 1. Primary: Google Gemini Unlimited Studio AI TTS Model (Audio WAV)
+        try {
+            const ttsAudio = await queryGeminiTTS(clean);
+            if (ttsAudio && ttsAudio.data) {
+                if (btnEl) {
+                    const span = btnEl.querySelector('span');
+                    if (span) span.textContent = 'Rokein ⏹️';
+                }
+                const audio = new Audio(`data:${ttsAudio.mimeType || 'audio/wav'};base64,${ttsAudio.data}`);
+                currentAudio = audio;
+                audio.onended = () => stopSpeaking();
+                audio.onerror = () => fallbackSpeechSynthesis(clean, btnEl);
+                await audio.play();
                 return;
             }
-
-            const sentence = ttsQueue[ttsQueueIdx++];
-            const audioUrl = `https://translate.google.com/translate_tts?ie=UTF-8&tl=hi&client=tw-ob&q=${encodeURIComponent(sentence)}`;
-            const audio = new Audio(audioUrl);
-            currentAudio = audio;
-
-            audio.onended = () => {
-                playNextChunk();
-            };
-
-            audio.onerror = () => {
-                fallbackSpeechSynthesis(chunks.slice(ttsQueueIdx - 1).join('. '), btnEl);
-            };
-
-            audio.play().catch(e => {
-                fallbackSpeechSynthesis(chunks.join('. '), btnEl);
-            });
+        } catch (err) {
+            console.warn('[RozgarOne AI] Gemini TTS audio play error:', err);
         }
 
-        playNextChunk();
+        // 2. Fallback: Fast client-side Web Speech Synthesis API
+        if (btnEl) {
+            const span = btnEl.querySelector('span');
+            if (span) span.textContent = 'Rokein ⏹️';
+        }
+        fallbackSpeechSynthesis(clean, btnEl);
     }
 
     function fallbackSpeechSynthesis(cleanText, btnEl) {

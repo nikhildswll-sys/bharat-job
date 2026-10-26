@@ -1585,6 +1585,67 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"admit_cards": ["mpesb
         const dropdown = document.getElementById('searchSuggestionsDropdown');
         if (!input) return;
 
+        // Voice Search Recognition for Main Search Bar
+        const voiceBtn = document.getElementById('mainVoiceSearchBtn');
+        if (voiceBtn) {
+            const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+            if (SpeechRec) {
+                let isListening = false;
+                const rec = new SpeechRec();
+                rec.continuous = false;
+                rec.interimResults = false;
+                rec.lang = 'hi-IN'; // Recognizes both Hindi and Indian-accented English exam names
+
+                rec.onstart = () => {
+                    isListening = true;
+                    voiceBtn.classList.add('text-red-600', 'animate-pulse', 'bg-red-50');
+                    voiceBtn.classList.remove('text-neutral-400');
+                    input.placeholder = 'बोलिए, सुन रहे हैं (Listening...)...';
+                };
+
+                rec.onresult = (event) => {
+                    const transcript = event.results?.[0]?.[0]?.transcript?.trim();
+                    if (transcript) {
+                        input.value = transcript;
+                        if (dropdown) dropdown.classList.add('hidden');
+                        triggerSearch();
+                    }
+                };
+
+                rec.onend = () => {
+                    isListening = false;
+                    voiceBtn.classList.remove('text-red-600', 'animate-pulse', 'bg-red-50');
+                    voiceBtn.classList.add('text-neutral-400');
+                    input.placeholder = 'Search for jobs, exams, organizations...';
+                };
+
+                rec.onerror = (e) => {
+                    console.warn('[RozgarOne Voice Search] Error:', e.error);
+                    isListening = false;
+                    voiceBtn.classList.remove('text-red-600', 'animate-pulse', 'bg-red-50');
+                    voiceBtn.classList.add('text-neutral-400');
+                    input.placeholder = 'Search for jobs, exams, organizations...';
+                };
+
+                voiceBtn.addEventListener('click', () => {
+                    if (isListening) {
+                        rec.stop();
+                    } else {
+                        try {
+                            rec.start();
+                        } catch (err) {
+                            console.warn('[RozgarOne Voice Search] Start failed:', err);
+                        }
+                    }
+                });
+            } else {
+                voiceBtn.addEventListener('click', () => {
+                    alert('Aapke browser mein Voice Search support uplabdh nahi hai. Kripya Chrome ya Google browser mein try karein.');
+                });
+            }
+        }
+
+
         input.addEventListener('keydown', (e) => {
             if (e.key === 'Enter') {
                 if (dropdown) dropdown.classList.add('hidden');
