@@ -393,7 +393,7 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
         };
     }
 
-    // Global RozgarOne AI Usage & Quota Tracker
+    // Dual-Engine AI Usage & Quota Tracker (Groq Cloud & Google Gemini)
     window.recordRozgarAiUsage = function(provider, model, tokens = 200, latencyMs = 500, success = true, querySample = '') {
         try {
             const today = new Date().toISOString().slice(0, 10);
@@ -403,36 +403,56 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
                 usage = JSON.parse(localStorage.getItem(storageKey) || '{}');
             } catch (e) {}
 
-            if (usage.date !== today) {
+            const isGroq = String(provider).toLowerCase().includes('groq') || String(model).toLowerCase().includes('qwen') || String(model).toLowerCase().includes('gpt-oss');
+
+            if (usage.date !== today || !usage.groq || !usage.gemini) {
                 usage = {
                     date: today,
-                    requestsUsed: 0,
-                    dailyLimit: 1500,
-                    tokensUsed: 0,
-                    lastModel: model || 'gemini-3.5-flash-lite',
-                    lastLatency: latencyMs,
-                    lastTimestamp: new Date().toISOString(),
-                    logs: []
+                    groq: {
+                        requestsUsed: (usage.groq && usage.groq.requestsUsed) || 0,
+                        dailyLimit: 14400, // Groq Cloud Free Tier limit (14,400 RPD)
+                        tokensUsed: (usage.groq && usage.groq.tokensUsed) || 0,
+                        rpmLimit: 30,
+                        lastModel: 'qwen/qwen3.8-27b',
+                        lastLatency: 420,
+                        status: 'Active 🟢'
+                    },
+                    gemini: {
+                        requestsUsed: (usage.gemini && usage.gemini.requestsUsed) || (usage.requestsUsed || 0),
+                        dailyLimit: 1500, // Google Gemini 2.5 Flash Free Tier limit (1,500 RPD)
+                        tokensUsed: (usage.gemini && usage.gemini.tokensUsed) || (usage.tokensUsed || 0),
+                        rpmLimit: 15,
+                        lastModel: 'gemini-3.5-flash-lite',
+                        lastLatency: 580,
+                        status: 'Active 🟢'
+                    },
+                    totalRequests: (usage.totalRequests || 0),
+                    totalTokens: (usage.totalTokens || 0),
+                    logs: Array.isArray(usage.logs) ? usage.logs : []
                 };
             }
 
-            usage.requestsUsed = (usage.requestsUsed || 0) + 1;
-            usage.tokensUsed = (usage.tokensUsed || 0) + tokens;
-            usage.lastModel = model || 'gemini-3.5-flash-lite';
-            usage.lastLatency = latencyMs;
-            usage.lastTimestamp = new Date().toISOString();
-            if (!Array.isArray(usage.logs)) usage.logs = [];
+            const target = isGroq ? usage.groq : usage.gemini;
+            target.requestsUsed = (target.requestsUsed || 0) + 1;
+            target.tokensUsed = (target.tokensUsed || 0) + tokens;
+            target.lastModel = model || (isGroq ? 'qwen/qwen3.8-27b' : 'gemini-3.5-flash-lite');
+            target.lastLatency = latencyMs;
+            target.status = success ? 'Active 🟢' : 'Degraded ⚠️';
 
+            usage.totalRequests = (usage.totalRequests || 0) + 1;
+            usage.totalTokens = (usage.totalTokens || 0) + tokens;
+
+            if (!Array.isArray(usage.logs)) usage.logs = [];
             usage.logs.unshift({
                 time: new Date().toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit', second: '2-digit' }),
-                provider: provider || 'Google Gemini',
-                model: model || 'gemini-3.5-flash-lite',
+                provider: isGroq ? 'Groq Cloud' : 'Google Gemini',
+                model: model || (isGroq ? 'qwen/qwen3.8-27b' : 'gemini-3.5-flash-lite'),
                 tokens: tokens,
                 latency: latencyMs + 'ms',
                 query: (querySample || 'Candidate Career Inquiry').slice(0, 75),
                 status: success ? '200 OK' : 'Failed'
             });
-            if (usage.logs.length > 50) usage.logs.pop();
+            if (usage.logs.length > 60) usage.logs.pop();
 
             localStorage.setItem(storageKey, JSON.stringify(usage));
             window.dispatchEvent(new CustomEvent('rozgar_ai_usage_updated', { detail: usage }));
@@ -449,16 +469,30 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
             usage = JSON.parse(localStorage.getItem(storageKey) || '{}');
         } catch (e) {}
 
-        if (usage.date !== today) {
+        if (usage.date !== today || !usage.groq || !usage.gemini) {
             usage = {
                 date: today,
-                requestsUsed: 0,
-                dailyLimit: 1500,
-                tokensUsed: 0,
-                lastModel: 'gemini-3.5-flash-lite',
-                lastLatency: 580,
-                lastTimestamp: new Date().toISOString(),
-                logs: []
+                groq: {
+                    requestsUsed: (usage.groq && usage.groq.requestsUsed) || 0,
+                    dailyLimit: 14400,
+                    tokensUsed: (usage.groq && usage.groq.tokensUsed) || 0,
+                    rpmLimit: 30,
+                    lastModel: 'qwen/qwen3.8-27b',
+                    lastLatency: 420,
+                    status: 'Active 🟢'
+                },
+                gemini: {
+                    requestsUsed: (usage.gemini && usage.gemini.requestsUsed) || (usage.requestsUsed || 0),
+                    dailyLimit: 1500,
+                    tokensUsed: (usage.gemini && usage.gemini.tokensUsed) || (usage.tokensUsed || 0),
+                    rpmLimit: 15,
+                    lastModel: 'gemini-3.5-flash-lite',
+                    lastLatency: 580,
+                    status: 'Active 🟢'
+                },
+                totalRequests: (usage.totalRequests || 0),
+                totalTokens: (usage.totalTokens || 0),
+                logs: Array.isArray(usage.logs) ? usage.logs : []
             };
             try { localStorage.setItem(storageKey, JSON.stringify(usage)); } catch (e) {}
         }
@@ -524,27 +558,74 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
     }
 
     window.queryGeminiDirect = queryGemini;
-    window.testRozgarAiPing = async function(promptText = "RozgarOne AI Live Health Check") {
+
+    window.queryGroqDirect = async function(promptText) {
+        const apiKey = _getK();
         const sys = getSystemPrompt(promptText).content;
         const t0 = performance.now();
-        const reply = await queryGemini(sys, [{ role: 'user', content: promptText }]);
+        const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+            method: 'POST',
+            headers: {
+                'Authorization': `Bearer ${apiKey}`,
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+                model: 'qwen/qwen3.8-27b',
+                messages: [{ role: 'system', content: sys }, { role: 'user', content: promptText }],
+                temperature: 0.6,
+                max_tokens: 450
+            })
+        });
         const latencyMs = Math.round(performance.now() - t0);
-        if (reply) {
-            return {
-                success: true,
-                reply: reply,
-                latencyMs: latencyMs,
-                model: 'gemini-3.5-flash-lite',
-                tokens: Math.round((sys.length + reply.length) / 4)
-            };
+        if (res.ok) {
+            const data = await res.json();
+            const text = data.choices?.[0]?.message?.content?.trim();
+            const tokens = data.usage?.total_tokens || Math.round((sys.length + (text ? text.length : 0)) / 4);
+            if (window.recordRozgarAiUsage) {
+                window.recordRozgarAiUsage('Groq Cloud', 'qwen/qwen3.8-27b', tokens, latencyMs, true, promptText);
+            }
+            return { success: true, reply: text, model: 'qwen/qwen3.8-27b', latencyMs, tokens, provider: 'Groq Cloud' };
         }
-        return {
-            success: false,
-            reply: 'Gemini request timed out or rate limit reached. Please check API key.',
-            latencyMs: latencyMs,
-            model: 'unavailable',
-            tokens: 0
-        };
+        throw new Error('Groq returned HTTP ' + res.status);
+    };
+
+    window.testRozgarAiPing = async function(promptText = "RozgarOne AI Live Health Check", engine = 'BOTH') {
+        const results = {};
+        
+        // Test Groq
+        if (engine === 'GROQ' || engine === 'BOTH') {
+            try {
+                results.groq = await window.queryGroqDirect(promptText);
+            } catch (e) {
+                results.groq = { success: false, reply: 'Groq error: ' + e.message, latencyMs: 0, model: 'qwen', provider: 'Groq Cloud' };
+            }
+        }
+
+        // Test Gemini
+        if (engine === 'GEMINI' || engine === 'BOTH') {
+            const sys = getSystemPrompt(promptText).content;
+            const t0 = performance.now();
+            try {
+                const reply = await queryGemini(sys, [{ role: 'user', content: promptText }]);
+                const latencyMs = Math.round(performance.now() - t0);
+                if (reply) {
+                    results.gemini = {
+                        success: true,
+                        reply: reply,
+                        latencyMs: latencyMs,
+                        model: 'gemini-3.5-flash-lite',
+                        tokens: Math.round((sys.length + reply.length) / 4),
+                        provider: 'Google Gemini'
+                    };
+                } else {
+                    results.gemini = { success: false, reply: 'Gemini request timed out or rate limited.', latencyMs, model: 'gemini-flash', provider: 'Google Gemini' };
+                }
+            } catch (e) {
+                results.gemini = { success: false, reply: 'Gemini error: ' + e.message, latencyMs: 0, model: 'gemini-flash', provider: 'Google Gemini' };
+            }
+        }
+
+        return results;
     };
 
     // 3. Inject CSS Styles
@@ -1568,6 +1649,7 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
         if (input) input.value = '';
         if (sendBtn) sendBtn.disabled = true;
 
+        window._lastMsgStart = performance.now();
         // Push User Message
         chatMessages.push({ role: 'user', content: userText });
         renderMessages();
@@ -1628,6 +1710,11 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
                     }
                     if (text) {
                         botReply = text;
+                        const latencyMs = Math.round(performance.now() - (window._lastMsgStart || performance.now()));
+                        const tokenEstimate = data.usage?.total_tokens || Math.round((messagesPayload[0].content.length + text.length) / 4);
+                        if (window.recordRozgarAiUsage) {
+                            window.recordRozgarAiUsage('Groq Cloud', item.model, tokenEstimate, latencyMs, true, userText);
+                        }
                         break;
                     }
                 } else {

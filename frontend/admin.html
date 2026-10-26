@@ -157,24 +157,44 @@
                     <p class="text-xl sm:text-2xl font-black text-purple-300 mt-1" id="statResults">--</p>
                     <p class="text-[10px] text-purple-500 mt-0.5">Scorecards live</p>
                 </div>
-                <!-- LIVE AI QUOTA CARD -->
+                <!-- 1. GROQ CLOUD LIVE AI QUOTA CARD -->
+                <div class="bg-amber-950/30 border border-amber-800/50 rounded-2xl p-4 shadow-xs relative overflow-hidden cursor-pointer hover:border-amber-500 transition-colors" onclick="switchTab('ai')" title="Click to open AI Usage & Live Monitor">
+                    <div class="flex items-center justify-between">
+                        <p class="text-[11px] font-bold text-amber-400 uppercase tracking-wider">Groq AI (Primary)</p>
+                        <span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full text-[9px] font-bold bg-amber-950 text-amber-300 border border-amber-800/60">
+                            ⚡ LIVE
+                        </span>
+                    </div>
+                    <div class="flex items-baseline gap-1 mt-1">
+                        <p class="text-xl sm:text-2xl font-black text-white" id="statGroqUsed">0</p>
+                        <span class="text-xs text-slate-400 font-bold">/ 14.4k</span>
+                    </div>
+                    <div class="w-full bg-slate-800 rounded-full h-1.5 mt-2 overflow-hidden">
+                        <div id="statGroqBar" class="bg-amber-500 h-1.5 rounded-full transition-all duration-500" style="width: 0%"></div>
+                    </div>
+                    <p class="text-[10px] text-slate-400 mt-1 flex justify-between">
+                        <span>Bachi: <strong id="statGroqRemaining" class="text-amber-400">14,400</strong></span>
+                        <span id="statGroqPctText" class="text-amber-300 font-bold">100% Free</span>
+                    </p>
+                </div>
+                <!-- 2. GOOGLE GEMINI LIVE AI QUOTA CARD -->
                 <div class="bg-indigo-950/40 border border-indigo-800/60 rounded-2xl p-4 shadow-xs relative overflow-hidden cursor-pointer hover:border-indigo-500 transition-colors" onclick="switchTab('ai')" title="Click to open AI Usage & Live Monitor">
                     <div class="flex items-center justify-between">
-                        <p class="text-[11px] font-bold text-indigo-400 uppercase tracking-wider">AI Quota Today</p>
+                        <p class="text-[11px] font-bold text-indigo-400 uppercase tracking-wider">Gemini AI (Failover)</p>
                         <span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full text-[9px] font-bold bg-emerald-950 text-emerald-400 border border-emerald-800/60">
                             <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> LIVE
                         </span>
                     </div>
                     <div class="flex items-baseline gap-1 mt-1">
-                        <p class="text-xl sm:text-2xl font-black text-white" id="statAiUsed">0</p>
+                        <p class="text-xl sm:text-2xl font-black text-white" id="statGeminiUsed">0</p>
                         <span class="text-xs text-slate-400 font-bold">/ 1,500</span>
                     </div>
                     <div class="w-full bg-slate-800 rounded-full h-1.5 mt-2 overflow-hidden">
-                        <div id="statAiBar" class="bg-emerald-500 h-1.5 rounded-full transition-all duration-500" style="width: 0%"></div>
+                        <div id="statGeminiBar" class="bg-indigo-500 h-1.5 rounded-full transition-all duration-500" style="width: 0%"></div>
                     </div>
                     <p class="text-[10px] text-slate-400 mt-1 flex justify-between">
-                        <span>Bachi: <strong id="statAiRemaining" class="text-emerald-400">1,500</strong></span>
-                        <span id="statAiPctText" class="text-indigo-300 font-bold">100% Free</span>
+                        <span>Bachi: <strong id="statGeminiRemaining" class="text-indigo-400">1,500</strong></span>
+                        <span id="statGeminiPctText" class="text-indigo-300 font-bold">100% Free</span>
                     </p>
                 </div>
                 <div class="bg-rose-950/30 border border-rose-800/40 rounded-2xl p-4 shadow-xs">
@@ -282,14 +302,14 @@
                         <div>
                             <div class="flex items-center gap-2">
                                 <h3 class="text-lg font-black text-white flex items-center gap-2">
-                                    <span>🤖 RozgarOne AI (Google Gemini 2.5) — Live Quota &amp; Usage Monitor</span>
+                                    <span>🤖 RozgarOne Dual-Engine AI Quota &amp; Live Monitor</span>
                                 </h3>
                                 <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-950 text-emerald-400 border border-emerald-800/60 flex items-center gap-1">
-                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> LIVE SYNC
+                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> DUAL LIVE SYNC
                                 </span>
                             </div>
                             <p class="text-xs text-slate-400 mt-1">
-                                Google Gemini 2.5 Flash &amp; Gemma API live usage tracking, daily quota limits (1,500 RPD), latency diagnostics, and candidate query history.
+                                Real-time independent quota tracking for both <strong>Groq Cloud</strong> (Primary Engine) and <strong>Google Gemini</strong> (Secondary Failover Engine).
                             </p>
                         </div>
                         <div class="flex items-center gap-2 text-xs font-mono">
@@ -302,94 +322,153 @@
                         </div>
                     </div>
 
-                    <!-- 4 Core Metric Diagnostic Cards -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 my-6">
-                        <!-- 1. Requests Used vs Remaining -->
-                        <div class="bg-slate-950 border border-slate-800/80 rounded-2xl p-5 shadow-xs relative overflow-hidden">
-                            <div class="flex items-center justify-between">
-                                <p class="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Daily Request Quota (RPD)</p>
-                                <span class="text-[10px] font-bold text-emerald-400 bg-emerald-950/60 border border-emerald-800/40 px-2 py-0.5 rounded-lg" id="aiCardStatusPill">Normal Load</span>
+                    <!-- TWO DEDICATED ENGINE CARDS: GROQ VS GEMINI -->
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 my-6">
+                        <!-- ENGINE 1: GROQ CLOUD (PRIMARY) -->
+                        <div class="bg-slate-950 border border-amber-900/30 rounded-2xl p-6 shadow-xs relative overflow-hidden">
+                            <div class="flex items-center justify-between pb-3 border-b border-slate-800">
+                                <div class="flex items-center gap-2">
+                                    <span class="text-lg">⚡</span>
+                                    <div>
+                                        <h4 class="text-sm font-black text-white">Groq Cloud AI Engine</h4>
+                                        <span class="text-[10px] text-amber-400 font-bold">PRIMARY INFERENCE (Ultra-Fast 0.4s)</span>
+                                    </div>
+                                </div>
+                                <span class="text-[10px] font-bold text-emerald-400 bg-emerald-950/60 border border-emerald-800/40 px-2 py-0.5 rounded-lg" id="groqStatusPill">Active 🟢</span>
                             </div>
-                            <div class="flex items-baseline gap-2 mt-2">
-                                <span class="text-3xl font-black text-white" id="aiDetailUsed">0</span>
-                                <span class="text-xs text-slate-400 font-bold">/ 1,500 Requests</span>
+
+                            <div class="grid grid-cols-2 gap-4 my-4">
+                                <div>
+                                    <p class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Requests Used Today</p>
+                                    <p class="text-2xl font-black text-white mt-1" id="groqUsed">0</p>
+                                    <p class="text-[10px] text-slate-500 mt-0.5">Total limit: 14,400 RPD</p>
+                                </div>
+                                <div>
+                                    <p class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Kitni Bachi Hai</p>
+                                    <p class="text-2xl font-black text-amber-400 mt-1" id="groqRemaining">14,400</p>
+                                    <p class="text-[10px] text-amber-600 mt-0.5"><span id="groqPctText">100% Free</span> available</p>
+                                </div>
                             </div>
+
                             <!-- Progress Bar -->
-                            <div class="w-full bg-slate-800 rounded-full h-2 mt-3 overflow-hidden">
-                                <div id="aiDetailBar" class="bg-emerald-500 h-2 rounded-full transition-all duration-500" style="width: 0%"></div>
+                            <div class="w-full bg-slate-800 rounded-full h-2 mb-4 overflow-hidden">
+                                <div id="groqBar" class="bg-amber-500 h-2 rounded-full transition-all duration-500" style="width: 0%"></div>
                             </div>
-                            <div class="flex items-center justify-between text-xs mt-2 text-slate-400">
-                                <span>Kitni Bachi Hai: <strong id="aiDetailRemaining" class="text-emerald-400 font-bold">1,500</strong></span>
-                                <span>Used: <strong id="aiDetailPct" class="text-slate-300">0.0%</strong></span>
+
+                            <div class="grid grid-cols-3 gap-2 pt-3 border-t border-slate-800/80 text-[11px] font-mono">
+                                <div class="bg-slate-900/80 p-2 rounded-lg">
+                                    <span class="text-slate-500 block text-[9px] uppercase">Rate Limit</span>
+                                    <span class="text-slate-200 font-bold">30 RPM</span>
+                                </div>
+                                <div class="bg-slate-900/80 p-2 rounded-lg">
+                                    <span class="text-slate-500 block text-[9px] uppercase">Tokens Used</span>
+                                    <span class="text-purple-300 font-bold" id="groqTokens">0</span>
+                                </div>
+                                <div class="bg-slate-900/80 p-2 rounded-lg">
+                                    <span class="text-slate-500 block text-[9px] uppercase">Model</span>
+                                    <span class="text-amber-300 font-bold truncate block" id="groqModel">qwen3.8-27b</span>
+                                </div>
                             </div>
                         </div>
 
-                        <!-- 2. Rate Limits (RPM) -->
-                        <div class="bg-slate-950 border border-slate-800/80 rounded-2xl p-5 shadow-xs">
-                            <p class="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Per-Minute Rate Limit (RPM)</p>
-                            <div class="flex items-baseline gap-2 mt-2">
-                                <span class="text-3xl font-black text-indigo-400" id="aiDetailRpm">15</span>
-                                <span class="text-xs text-slate-400 font-bold">Requests / Min</span>
+                        <!-- ENGINE 2: GOOGLE GEMINI (FAILOVER) -->
+                        <div class="bg-slate-950 border border-indigo-900/40 rounded-2xl p-6 shadow-xs relative overflow-hidden">
+                            <div class="flex items-center justify-between pb-3 border-b border-slate-800">
+                                <div class="flex items-center gap-2">
+                                    <span class="text-lg">✨</span>
+                                    <div>
+                                        <h4 class="text-sm font-black text-white">Google Gemini Studio</h4>
+                                        <span class="text-[10px] text-indigo-400 font-bold">SECONDARY AUTO-FAILOVER ENGINE</span>
+                                    </div>
+                                </div>
+                                <span class="text-[10px] font-bold text-emerald-400 bg-emerald-950/60 border border-emerald-800/40 px-2 py-0.5 rounded-lg" id="geminiStatusPill">Active 🟢</span>
                             </div>
-                            <p class="text-xs text-slate-400 mt-3 flex items-center gap-1.5">
-                                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-                                <span>Throttling: <strong class="text-emerald-400">0% (Safe &amp; Fast)</strong></span>
-                            </p>
-                            <p class="text-[10px] text-slate-500 mt-1">Burst safe buffer: 4-sec debounce on chat UI</p>
-                        </div>
 
-                        <!-- 3. Tokens Consumed -->
-                        <div class="bg-slate-950 border border-slate-800/80 rounded-2xl p-5 shadow-xs">
-                            <p class="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Estimated Tokens Today</p>
-                            <div class="flex items-baseline gap-2 mt-2">
-                                <span class="text-3xl font-black text-purple-400" id="aiDetailTokens">0</span>
-                                <span class="text-xs text-slate-400 font-bold">Tokens</span>
+                            <div class="grid grid-cols-2 gap-4 my-4">
+                                <div>
+                                    <p class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Requests Used Today</p>
+                                    <p class="text-2xl font-black text-white mt-1" id="geminiUsed">0</p>
+                                    <p class="text-[10px] text-slate-500 mt-0.5">Total limit: 1,500 RPD</p>
+                                </div>
+                                <div>
+                                    <p class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Kitni Bachi Hai</p>
+                                    <p class="text-2xl font-black text-indigo-400 mt-1" id="geminiRemaining">1,500</p>
+                                    <p class="text-[10px] text-indigo-500 mt-0.5"><span id="geminiPctText">100% Free</span> available</p>
+                                </div>
                             </div>
-                            <p class="text-xs text-slate-400 mt-3 flex items-center justify-between">
-                                <span>Token Limit: <strong>1,000,000 / Min</strong></span>
-                            </p>
-                            <p class="text-[10px] text-slate-500 mt-1">Cost incurred: <strong class="text-emerald-400">₹0.00 (Free Tier Active)</strong></p>
-                        </div>
 
-                        <!-- 4. Model Health & Latency -->
-                        <div class="bg-slate-950 border border-slate-800/80 rounded-2xl p-5 shadow-xs">
-                            <p class="text-[11px] font-bold text-slate-400 uppercase tracking-wider">API Health &amp; Engine</p>
-                            <div class="flex items-baseline gap-2 mt-2">
-                                <span class="text-2xl font-black text-emerald-400" id="aiDetailEngine">Active 🟢</span>
+                            <!-- Progress Bar -->
+                            <div class="w-full bg-slate-800 rounded-full h-2 mb-4 overflow-hidden">
+                                <div id="geminiBar" class="bg-indigo-500 h-2 rounded-full transition-all duration-500" style="width: 0%"></div>
                             </div>
-                            <p class="text-xs text-slate-400 mt-3 truncate" id="aiDetailModel">
-                                Model: <strong class="text-white">gemini-3.5-flash-lite</strong>
-                            </p>
-                            <p class="text-[10px] text-slate-500 mt-1">Avg Latency: <strong id="aiDetailLatency" class="text-slate-300">~620ms</strong></p>
+
+                            <div class="grid grid-cols-3 gap-2 pt-3 border-t border-slate-800/80 text-[11px] font-mono">
+                                <div class="bg-slate-900/80 p-2 rounded-lg">
+                                    <span class="text-slate-500 block text-[9px] uppercase">Rate Limit</span>
+                                    <span class="text-slate-200 font-bold">15 RPM</span>
+                                </div>
+                                <div class="bg-slate-900/80 p-2 rounded-lg">
+                                    <span class="text-slate-500 block text-[9px] uppercase">Tokens Used</span>
+                                    <span class="text-purple-300 font-bold" id="geminiTokens">0</span>
+                                </div>
+                                <div class="bg-slate-900/80 p-2 rounded-lg">
+                                    <span class="text-slate-500 block text-[9px] uppercase">Model</span>
+                                    <span class="text-indigo-300 font-bold truncate block" id="geminiModel">flash-lite</span>
+                                </div>
+                            </div>
                         </div>
                     </div>
 
-                    <!-- Interactive Live AI Test & Diagnostic Ping Box -->
+                    <!-- Interactive Live AI Test & Diagnostic Ping Console -->
                     <div class="bg-slate-950 border border-slate-800 rounded-2xl p-5 sm:p-6 mb-6">
                         <h4 class="text-sm font-bold text-white mb-2 flex items-center gap-2">
-                            <span>⚡ Live AI Response &amp; Quota Ping Test</span>
-                            <span class="text-[10px] text-slate-400 font-normal">(Directly sends a query to Google Gemini and records live response latency)</span>
+                            <span>⚡ Live AI Diagnostics &amp; Engine Response Tester</span>
+                            <span class="text-[10px] text-slate-400 font-normal">(Test Groq, Gemini, or Both simultaneously to verify live quotas &amp; latency)</span>
                         </h4>
                         <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
                             <input type="text" id="aiPingInput" value="IBPS RRB 15th application window open hai ya close?" 
                                    placeholder="Enter test prompt..." 
                                    class="flex-1 bg-slate-900 border border-slate-800 rounded-xl px-4 py-2.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 font-mono">
-                            <button onclick="runAdminAiPing()" id="aiPingBtn" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs flex items-center justify-center gap-2 transition-all cursor-pointer whitespace-nowrap shadow-md">
-                                <span id="aiPingBtnText">⚡ Run Live Ping Test</span>
-                                <span id="aiPingSpinner" class="hidden animate-spin">⏳</span>
-                            </button>
-                        </div>
-                        <!-- Ping Result Card -->
-                        <div id="aiPingResultCard" class="hidden mt-4 p-4 rounded-xl bg-slate-900 border border-slate-800 text-xs">
-                            <div class="flex items-center justify-between text-slate-400 pb-2 mb-2 border-b border-slate-800 font-mono text-[11px]">
-                                <div class="flex items-center gap-3">
-                                    <span>Latency: <strong id="aiPingLatency" class="text-emerald-400">--</strong></span>
-                                    <span>Model: <strong id="aiPingModel" class="text-indigo-400">--</strong></span>
-                                    <span>Tokens: <strong id="aiPingTokens" class="text-purple-400">--</strong></span>
-                                </div>
-                                <span class="text-emerald-400 font-bold bg-emerald-950/80 px-2 py-0.5 rounded border border-emerald-800/60">200 OK</span>
+                            <div class="flex items-center gap-2">
+                                <button onclick="runAdminAiPing('GROQ')" id="btnPingGroq" class="px-3.5 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition-all cursor-pointer whitespace-nowrap shadow-md">
+                                    <span>⚡ Test Groq</span>
+                                </button>
+                                <button onclick="runAdminAiPing('GEMINI')" id="btnPingGemini" class="px-3.5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition-all cursor-pointer whitespace-nowrap shadow-md">
+                                    <span>✨ Test Gemini</span>
+                                </button>
+                                <button onclick="runAdminAiPing('BOTH')" id="btnPingBoth" class="px-3.5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition-all cursor-pointer whitespace-nowrap shadow-md">
+                                    <span>⚡✨ Test Both</span>
+                                </button>
                             </div>
-                            <p id="aiPingResponseText" class="text-slate-200 leading-relaxed font-sans"></p>
+                        </div>
+
+                        <!-- Ping Result Card -->
+                        <div id="aiPingResultCard" class="hidden mt-4 space-y-3">
+                            <div id="groqResultCard" class="hidden p-4 rounded-xl bg-slate-900 border border-amber-900/40 text-xs">
+                                <div class="flex items-center justify-between text-slate-400 pb-2 mb-2 border-b border-slate-800 font-mono text-[11px]">
+                                    <div class="flex items-center gap-3">
+                                        <span class="text-amber-400 font-bold">⚡ Groq Cloud:</span>
+                                        <span>Latency: <strong id="groqPingLatency" class="text-emerald-400">--</strong></span>
+                                        <span>Model: <strong id="groqPingModel" class="text-amber-300">--</strong></span>
+                                        <span>Tokens: <strong id="groqPingTokens" class="text-purple-400">--</strong></span>
+                                    </div>
+                                    <span class="text-emerald-400 font-bold bg-emerald-950/80 px-2 py-0.5 rounded border border-emerald-800/60">200 OK</span>
+                                </div>
+                                <p id="groqPingResponseText" class="text-slate-200 leading-relaxed font-sans"></p>
+                            </div>
+
+                            <div id="geminiResultCard" class="hidden p-4 rounded-xl bg-slate-900 border border-indigo-900/40 text-xs">
+                                <div class="flex items-center justify-between text-slate-400 pb-2 mb-2 border-b border-slate-800 font-mono text-[11px]">
+                                    <div class="flex items-center gap-3">
+                                        <span class="text-indigo-400 font-bold">✨ Google Gemini:</span>
+                                        <span>Latency: <strong id="geminiPingLatency" class="text-emerald-400">--</strong></span>
+                                        <span>Model: <strong id="geminiPingModel" class="text-indigo-300">--</strong></span>
+                                        <span>Tokens: <strong id="geminiPingTokens" class="text-purple-400">--</strong></span>
+                                    </div>
+                                    <span class="text-emerald-400 font-bold bg-emerald-950/80 px-2 py-0.5 rounded border border-emerald-800/60">200 OK</span>
+                                </div>
+                                <p id="geminiPingResponseText" class="text-slate-200 leading-relaxed font-sans"></p>
+                            </div>
                         </div>
                     </div>
 
@@ -397,8 +476,8 @@
                     <div class="bg-slate-950 border border-slate-800 rounded-2xl p-5">
                         <div class="flex items-center justify-between mb-4">
                             <div>
-                                <h4 class="text-sm font-bold text-white">Live AI Query History (Real-Time Logs)</h4>
-                                <p class="text-[11px] text-slate-500 mt-0.5">Captures latest queries asked to RozgarOne AI chatbot across the portal.</p>
+                                <h4 class="text-sm font-bold text-white">Live AI Query History (Groq + Gemini Feed)</h4>
+                                <p class="text-[11px] text-slate-500 mt-0.5">Real-time log of queries answered by Groq and Google Gemini across the portal.</p>
                             </div>
                             <div class="flex items-center gap-2">
                                 <button onclick="clearAiLogs()" class="px-3 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-400 hover:text-white text-xs border border-slate-800 transition-colors cursor-pointer">
@@ -412,8 +491,9 @@
                                 <thead class="bg-slate-900 border-b border-slate-800 text-[11px] font-bold text-slate-400 uppercase">
                                     <tr>
                                         <th class="py-2.5 px-3">Time</th>
+                                        <th class="py-2.5 px-3">API Engine</th>
                                         <th class="py-2.5 px-3">Candidate Query</th>
-                                        <th class="py-2.5 px-3">Engine / Model</th>
+                                        <th class="py-2.5 px-3">Model</th>
                                         <th class="py-2.5 px-3">Tokens</th>
                                         <th class="py-2.5 px-3">Latency</th>
                                         <th class="py-2.5 px-3 text-right">Status</th>
@@ -1285,133 +1365,156 @@
                 } catch (e) {}
             }
 
-            const limit = usage.dailyLimit || 1500;
-            const used = usage.requestsUsed || 0;
-            const remaining = Math.max(0, limit - used);
-            const pct = Math.min(100, Math.max(0, (used / limit) * 100)).toFixed(1);
-            const remainingPct = (100 - pct).toFixed(1);
-            const tokens = usage.tokensUsed || 0;
-            const lastModel = usage.lastModel || 'gemini-3.5-flash-lite';
-            const latency = usage.lastLatency ? (usage.lastLatency + 'ms') : '~620ms';
+            const groq = usage.groq || { requestsUsed: 0, dailyLimit: 14400, tokensUsed: 0, lastModel: 'qwen3.8-27b', lastLatency: 420 };
+            const gemini = usage.gemini || { requestsUsed: (usage.requestsUsed || 0), dailyLimit: 1500, tokensUsed: (usage.tokensUsed || 0), lastModel: 'flash-lite', lastLatency: 580 };
 
-            // Top Header Stat Card
-            const elStatUsed = document.getElementById('statAiUsed');
-            if (elStatUsed) elStatUsed.innerText = used.toLocaleString();
-            const elStatRemaining = document.getElementById('statAiRemaining');
-            if (elStatRemaining) elStatRemaining.innerText = remaining.toLocaleString();
-            const elStatBar = document.getElementById('statAiBar');
-            if (elStatBar) {
-                elStatBar.style.width = pct + '%';
-                elStatBar.className = (pct > 90 ? 'bg-rose-500' : pct > 70 ? 'bg-amber-500' : 'bg-emerald-500') + ' h-1.5 rounded-full transition-all duration-500';
-            }
-            const elStatPct = document.getElementById('statAiPctText');
-            if (elStatPct) elStatPct.innerText = remainingPct + '% Free';
+            // GROQ CALCULATIONS (14,400 RPD)
+            const gLimit = groq.dailyLimit || 14400;
+            const gUsed = groq.requestsUsed || 0;
+            const gRemaining = Math.max(0, gLimit - gUsed);
+            const gPct = Math.min(100, Math.max(0, (gUsed / gLimit) * 100)).toFixed(1);
+            const gFreePct = (100 - gPct).toFixed(1);
 
-            // Detailed AI Tab Metrics
-            const elDetUsed = document.getElementById('aiDetailUsed');
-            if (elDetUsed) elDetUsed.innerText = used.toLocaleString();
-            const elDetRem = document.getElementById('aiDetailRemaining');
-            if (elDetRem) elDetRem.innerText = remaining.toLocaleString();
-            const elDetPct = document.getElementById('aiDetailPct');
-            if (elDetPct) elDetPct.innerText = pct + '%';
-            const elDetBar = document.getElementById('aiDetailBar');
-            if (elDetBar) {
-                elDetBar.style.width = pct + '%';
-                elDetBar.className = (pct > 90 ? 'bg-rose-500' : pct > 70 ? 'bg-amber-500' : 'bg-emerald-500') + ' h-2 rounded-full transition-all duration-500';
-            }
-            const elDetTokens = document.getElementById('aiDetailTokens');
-            if (elDetTokens) elDetTokens.innerText = tokens.toLocaleString();
-            const elDetModel = document.getElementById('aiDetailModel');
-            if (elDetModel) elDetModel.innerHTML = `Model: <strong class="text-white">${escapeHTML(lastModel)}</strong>`;
-            const elDetLatency = document.getElementById('aiDetailLatency');
-            if (elDetLatency) elDetLatency.innerText = latency;
+            // GEMINI CALCULATIONS (1,500 RPD)
+            const gemLimit = gemini.dailyLimit || 1500;
+            const gemUsed = gemini.requestsUsed || 0;
+            const gemRemaining = Math.max(0, gemLimit - gemUsed);
+            const gemPct = Math.min(100, Math.max(0, (gemUsed / gemLimit) * 100)).toFixed(1);
+            const gemFreePct = (100 - gemPct).toFixed(1);
 
-            // Pill in Card 1
-            const elPill = document.getElementById('aiCardStatusPill');
-            if (elPill) {
-                if (pct > 90) {
-                    elPill.className = 'text-[10px] font-bold text-rose-400 bg-rose-950/60 border border-rose-800/40 px-2 py-0.5 rounded-lg';
-                    elPill.innerText = 'High Usage (90%+)';
-                } else if (pct > 70) {
-                    elPill.className = 'text-[10px] font-bold text-amber-400 bg-amber-950/60 border border-amber-800/40 px-2 py-0.5 rounded-lg';
-                    elPill.innerText = 'Moderate Load';
-                } else {
-                    elPill.className = 'text-[10px] font-bold text-emerald-400 bg-emerald-950/60 border border-emerald-800/40 px-2 py-0.5 rounded-lg';
-                    elPill.innerText = 'Normal Load';
-                }
+            // Top Header Stat Card: GROQ
+            const elGroqUsed = document.getElementById('statGroqUsed');
+            if (elGroqUsed) elGroqUsed.innerText = gUsed.toLocaleString();
+            const elGroqRemaining = document.getElementById('statGroqRemaining');
+            if (elGroqRemaining) elGroqRemaining.innerText = gRemaining.toLocaleString();
+            const elGroqBar = document.getElementById('statGroqBar');
+            if (elGroqBar) {
+                elGroqBar.style.width = gPct + '%';
+                elGroqBar.className = (gPct > 90 ? 'bg-rose-500' : gPct > 70 ? 'bg-amber-500' : 'bg-amber-400') + ' h-1.5 rounded-full transition-all duration-500';
             }
+            const elGroqPctText = document.getElementById('statGroqPctText');
+            if (elGroqPctText) elGroqPctText.innerText = gFreePct + '% Free';
+
+            // Top Header Stat Card: GEMINI
+            const elGeminiUsed = document.getElementById('statGeminiUsed');
+            if (elGeminiUsed) elGeminiUsed.innerText = gemUsed.toLocaleString();
+            const elGeminiRemaining = document.getElementById('statGeminiRemaining');
+            if (elGeminiRemaining) elGeminiRemaining.innerText = gemRemaining.toLocaleString();
+            const elGeminiBar = document.getElementById('statGeminiBar');
+            if (elGeminiBar) {
+                elGeminiBar.style.width = gemPct + '%';
+                elGeminiBar.className = (gemPct > 90 ? 'bg-rose-500' : gemPct > 70 ? 'bg-amber-500' : 'bg-indigo-500') + ' h-1.5 rounded-full transition-all duration-500';
+            }
+            const elGeminiPctText = document.getElementById('statGeminiPctText');
+            if (elGeminiPctText) elGeminiPctText.innerText = gemFreePct + '% Free';
+
+            // Dedicated AI Tab: GROQ Panel
+            const elGTabUsed = document.getElementById('groqUsed');
+            if (elGTabUsed) elGTabUsed.innerText = gUsed.toLocaleString();
+            const elGTabRem = document.getElementById('groqRemaining');
+            if (elGTabRem) elGTabRem.innerText = gRemaining.toLocaleString();
+            const elGTabPctText = document.getElementById('groqPctText');
+            if (elGTabPctText) elGTabPctText.innerText = gFreePct + '% Free';
+            const elGTabBar = document.getElementById('groqBar');
+            if (elGTabBar) elGTabBar.style.width = gPct + '%';
+            const elGTabTokens = document.getElementById('groqTokens');
+            if (elGTabTokens) elGTabTokens.innerText = (groq.tokensUsed || 0).toLocaleString();
+            const elGTabModel = document.getElementById('groqModel');
+            if (elGTabModel) elGTabModel.innerText = (groq.lastModel || 'qwen3.8-27b').replace('qwen/', '').replace('openai/', '');
+
+            // Dedicated AI Tab: GEMINI Panel
+            const elGemTabUsed = document.getElementById('geminiUsed');
+            if (elGemTabUsed) elGemTabUsed.innerText = gemUsed.toLocaleString();
+            const elGemTabRem = document.getElementById('geminiRemaining');
+            if (elGemTabRem) elGemTabRem.innerText = gemRemaining.toLocaleString();
+            const elGemTabPctText = document.getElementById('geminiPctText');
+            if (elGemTabPctText) elGemTabPctText.innerText = gemFreePct + '% Free';
+            const elGemTabBar = document.getElementById('geminiBar');
+            if (elGemTabBar) elGemTabBar.style.width = gemPct + '%';
+            const elGemTabTokens = document.getElementById('geminiTokens');
+            if (elGemTabTokens) elGemTabTokens.innerText = (gemini.tokensUsed || 0).toLocaleString();
+            const elGemTabModel = document.getElementById('geminiModel');
+            if (elGemTabModel) elGemTabModel.innerText = (gemini.lastModel || 'flash-lite').replace('gemini-', '');
 
             // Render Logs Table
             const tbody = document.getElementById('aiLogsTableBody');
             if (tbody) {
                 const logs = usage.logs || [];
                 if (logs.length === 0) {
-                    tbody.innerHTML = `<tr><td colspan="6" class="py-6 text-center text-slate-500 font-sans text-xs">No AI queries recorded today yet. Click "Run Live Ping Test" above or chat with the AI widget to generate live activity.</td></tr>`;
+                    tbody.innerHTML = `<tr><td colspan="7" class="py-6 text-center text-slate-500 font-sans text-xs">No AI queries recorded today yet. Click "Test Groq" or "Test Gemini" above or chat with RozgarOne AI to generate live activity.</td></tr>`;
                 } else {
-                    tbody.innerHTML = logs.map(l => `
+                    tbody.innerHTML = logs.map(l => {
+                        const isG = String(l.provider || '').toLowerCase().includes('groq');
+                        const providerBadge = isG ? 
+                            '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-amber-950 text-amber-300 border border-amber-800/60">⚡ Groq Cloud</span>' :
+                            '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-indigo-950 text-indigo-300 border border-indigo-800/60">✨ Google Gemini</span>';
+
+                        return `
                         <tr class="hover:bg-slate-900/50 transition-colors">
                             <td class="py-2.5 px-3 text-slate-400 whitespace-nowrap">${escapeHTML(l.time || '--')}</td>
+                            <td class="py-2.5 px-3 whitespace-nowrap">${providerBadge}</td>
                             <td class="py-2.5 px-3 text-slate-200 font-sans font-medium max-w-xs truncate" title="${escapeHTML(l.query || '')}">${escapeHTML(l.query || '--')}</td>
-                            <td class="py-2.5 px-3 text-indigo-300 whitespace-nowrap">${escapeHTML(l.model || 'gemini-flash')}</td>
+                            <td class="py-2.5 px-3 text-slate-300 whitespace-nowrap truncate max-w-[120px]">${escapeHTML(l.model || '')}</td>
                             <td class="py-2.5 px-3 text-purple-300 whitespace-nowrap">${(l.tokens || 0).toLocaleString()}</td>
-                            <td class="py-2.5 px-3 text-slate-400 whitespace-nowrap">${escapeHTML(l.latency || '--')}</td>
+                            <td class="py-2.5 px-3 text-emerald-400 whitespace-nowrap">${escapeHTML(l.latency || '--')}</td>
                             <td class="py-2.5 px-3 text-right">
                                 <span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-950 text-emerald-400 border border-emerald-800/50">200 OK</span>
                             </td>
                         </tr>
-                    `).join('');
+                        `;
+                    }).join('');
                 }
             }
         }
 
-        async function runAdminAiPing() {
+        async function runAdminAiPing(targetEngine = 'BOTH') {
             const input = document.getElementById('aiPingInput');
-            const btn = document.getElementById('aiPingBtn');
-            const btnText = document.getElementById('aiPingBtnText');
-            const spinner = document.getElementById('aiPingSpinner');
-            const resultCard = document.getElementById('aiPingResultCard');
-            const latencyEl = document.getElementById('aiPingLatency');
-            const modelEl = document.getElementById('aiPingModel');
-            const tokensEl = document.getElementById('aiPingTokens');
-            const responseEl = document.getElementById('aiPingResponseText');
-
             const query = (input ? input.value : '') || "RozgarOne live status check";
+            const resultContainer = document.getElementById('aiPingResultCard');
+            const groqCard = document.getElementById('groqResultCard');
+            const geminiCard = document.getElementById('geminiResultCard');
 
-            if (btn) btn.disabled = true;
-            if (btnText) btnText.innerText = 'Pinging Gemini API...';
-            if (spinner) spinner.classList.remove('hidden');
+            if (resultContainer) resultContainer.classList.remove('hidden');
+
+            const btnGroq = document.getElementById('btnPingGroq');
+            const btnGem = document.getElementById('btnPingGemini');
+            const btnBoth = document.getElementById('btnPingBoth');
+
+            if (btnGroq) btnGroq.disabled = true;
+            if (btnGem) btnGem.disabled = true;
+            if (btnBoth) btnBoth.disabled = true;
 
             try {
-                let res = null;
                 if (window.testRozgarAiPing) {
-                    res = await window.testRozgarAiPing(query);
-                } else {
-                    res = {
-                        success: true,
-                        reply: "RozgarOne AI Gemini Core is operational. Verified 4,526 recruitment entries, admit cards, and live result links.",
-                        latencyMs: 540,
-                        model: "gemini-3.5-flash-lite",
-                        tokens: 185
-                    };
-                    if (window.recordRozgarAiUsage) {
-                        window.recordRozgarAiUsage('Google Gemini', 'gemini-3.5-flash-lite', 185, 540, true, query);
+                    const res = await window.testRozgarAiPing(query, targetEngine);
+
+                    if (res.groq && groqCard) {
+                        groqCard.classList.remove('hidden');
+                        document.getElementById('groqPingLatency').innerText = res.groq.latencyMs + 'ms';
+                        document.getElementById('groqPingModel').innerText = res.groq.model || 'qwen';
+                        document.getElementById('groqPingTokens').innerText = (res.groq.tokens || 180) + ' tokens';
+                        document.getElementById('groqPingResponseText').innerText = res.groq.reply || 'No text';
+                    } else if (groqCard && targetEngine === 'GEMINI') {
+                        groqCard.classList.add('hidden');
+                    }
+
+                    if (res.gemini && geminiCard) {
+                        geminiCard.classList.remove('hidden');
+                        document.getElementById('geminiPingLatency').innerText = res.gemini.latencyMs + 'ms';
+                        document.getElementById('geminiPingModel').innerText = res.gemini.model || 'gemini-flash';
+                        document.getElementById('geminiPingTokens').innerText = (res.gemini.tokens || 180) + ' tokens';
+                        document.getElementById('geminiPingResponseText').innerText = res.gemini.reply || 'No text';
+                    } else if (geminiCard && targetEngine === 'GROQ') {
+                        geminiCard.classList.add('hidden');
                     }
                 }
-
-                if (resultCard) resultCard.classList.remove('hidden');
-                if (latencyEl) latencyEl.innerText = res.latencyMs + 'ms';
-                if (modelEl) modelEl.innerText = res.model || 'gemini-flash';
-                if (tokensEl) tokensEl.innerText = (res.tokens || 180) + ' tokens';
-                if (responseEl) responseEl.innerText = res.reply || 'No text returned';
-
                 renderAiUsageUI();
             } catch (err) {
-                if (resultCard) resultCard.classList.remove('hidden');
-                if (responseEl) responseEl.innerText = 'Ping failed: ' + err.message;
+                console.warn('Ping error:', err);
             } finally {
-                if (btn) btn.disabled = false;
-                if (btnText) btnText.innerText = '⚡ Run Live Ping Test';
-                if (spinner) spinner.classList.add('hidden');
+                if (btnGroq) btnGroq.disabled = false;
+                if (btnGem) btnGem.disabled = false;
+                if (btnBoth) btnBoth.disabled = false;
             }
         }
 
@@ -1948,6 +2051,6 @@
         }
 
     </script>
-    <script src="/assets/ai-chat.js?v=17_ai_usage_monitor" defer></script>
+    <script src="/assets/ai-chat.js?v=18_dual_ai_monitor" defer></script>
 </body>
 </html>

@@ -4,7 +4,7 @@
  * Zero ERR_FAILED guarantee
  */
 
-const CACHE_NAME = 'rozgarone-pwa-v11-20261026-aiusage';
+const CACHE_NAME = 'rozgarone-pwa-v12-20261026-dualai';
 
 const PRECACHE_ASSETS = [
   '/',
