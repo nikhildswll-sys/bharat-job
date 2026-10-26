@@ -11,7 +11,7 @@
     "trailingSlash": false,
     "headers": [
       {
-        "source": "**/@(ads-engine|ads_config|affiliate_books|service-worker|ai-chat|theme|schemes_data)*.js",
+        "source": "**/@(ads-engine|ads_config|affiliate_books|service-worker|ai-chat|theme|schemes_data|epaper_data|news_data)*.js",
         "headers": [
           {
             "key": "Cache-Control",
@@ -24,6 +24,36 @@
           {
             "key": "Expires",
             "value": "0"
+          }
+        ]
+      },
+      {
+        "source": "**/*.html",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache, no-store, must-revalidate, max-age=0"
+          },
+          {
+            "key": "Pragma",
+            "value": "no-cache"
+          },
+          {
+            "key": "Expires",
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "source": "assets/epaper/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache, no-store, must-revalidate, max-age=0"
+          },
+          {
+            "key": "Pragma",
+            "value": "no-cache"
           }
         ]
       },
@@ -58,16 +88,7 @@
         "headers": [
           {
             "key": "Cache-Control",
-            "value": "max-age=604800, public"
-          }
-        ]
-      },
-      {
-        "source": "**/*data.js",
-        "headers": [
-          {
-            "key": "Cache-Control",
-            "value": "public, max-age=86400, s-maxage=604800"
+            "value": "public, max-age=86400"
           }
         ]
       },
@@ -76,16 +97,7 @@
         "headers": [
           {
             "key": "Cache-Control",
-            "value": "public, max-age=3600, s-maxage=86400"
-          }
-        ]
-      },
-      {
-        "source": "**/*.html",
-        "headers": [
-          {
-            "key": "Cache-Control",
-            "value": "public, max-age=1800, s-maxage=7200"
+            "value": "no-cache, no-store, must-revalidate, max-age=0"
           }
         ]
       }

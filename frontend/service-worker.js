@@ -4,13 +4,12 @@
  * Zero ERR_FAILED guarantee
  */
 
-const CACHE_NAME = 'rozgarone-pwa-v4';
+const CACHE_NAME = 'rozgarone-pwa-v5-20261026-clean';
 
 const PRECACHE_ASSETS = [
   '/',
   '/favicon.ico',
   '/index.html',
-  '/news.html',
   '/download-app.html',
   '/manifest.json',
   '/assets/favicon-32x32.png',
