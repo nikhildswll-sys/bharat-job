@@ -512,7 +512,18 @@
                 `).join('');
             }
 
+            window.renderFuelCards = renderCards;
             renderCards(fuelList);
+
+            // Immediate fresh fetch on load
+            fetch('/market_data.json?v=' + Date.now(), { cache: 'no-store' })
+                .then(r => r.json())
+                .then(fresh => {
+                    if (fresh && fresh.fuel_rates && fresh.fuel_rates.length > 5) {
+                        window.renderFuelCards(fresh.fuel_rates);
+                    }
+                })
+                .catch(() => {});
 
             if (searchInput) {
                 searchInput.addEventListener('input', function(e) {
@@ -564,5 +575,6 @@
         });
     </script>
     <script src="/assets/ai-chat.js?v=18_dual_ai_monitor" defer></script>
+    <script src="assets/live-rates.js?v=20261026_live" defer></script>
 </body>
 </html>
