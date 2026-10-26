@@ -83,7 +83,7 @@ async def render():
         f.write("file 'scene_2.png'\nduration 4.3\n")
         f.write("file 'scene_3.png'\nduration 4.5\n")
         f.write("file 'scene_4.png'\nduration 4.0\n")
-        f.write("file 'scene_5.png'\nduration 4.0\n")
+        f.write("file 'scene_5.png'\nduration 4.5\n")
         f.write("file 'scene_5.png'\n")
 
     audio_file = "d:/bharat-job/ad_voiceover.wav"
