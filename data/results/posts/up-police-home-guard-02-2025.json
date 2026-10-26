@@ -3,19 +3,21 @@
   "slug": "up-police-home-guard-02-2025",
   "source_url": "https://www.sarkariresult.com/2025/up-police-home-guard-02-2025/",
   "category_id": "results",
-  "title": "UP Police Home Guard Recruitment 2025 Exam Final Result 2026",
-  "short_title": "UP Police Home Guard Recruitment 2025 Exam Final Result 2026",
-  "organization": "State Police Recruitment Board",
-  "post_date": "Download Mobile Apps for Latest Updates",
+  "title": "UP Police Home Guard Recruitment 2025 Marks 2026",
+  "short_title": "UP Police Home Guard Marks 2026",
+  "organization": "UP Police Home Guard",
+  "post_date": "",
   "update_date": "",
   "short_info": "Uttar Pradesh Police Recruitment & Promotion Board (UPPRPB) has released Home Guard Recruitment Notification. Those candidates who are Enrolled in this UP Police Home Guard Exam 2026 can Check the Result. Read the notification for recruitment eligibility, post information, selection procedure, Practice Test, pay scale and all other information.",
-  "total_vacancies": "41424 Post",
+  "total_vacancies": "Check Notification",
   "important_dates": {
     "Application Begin": "17/11/2025",
     "Last Date for Apply Online": "17/12/2025",
     "Last Date Pay Exam Fee": "17/12/2025",
     "Correction Date": "18-21 December 2025",
+    "Sample OMR Sheet / Instruction": "05/02/2026",
     "Exam Date": "25-27 April 2026",
+    "Exam City Available": "18/04/2026",
     "Admit Card Available": "13/09/2026",
     "Answer Key Available": "07/05/2026",
     "Result Available": "28/06/2026",
@@ -25,52 +27,39 @@
     "Final Result Available": "02/10/2026 (Tentative)"
   },
   "application_fee": {
-    "Sample OMR Sheet / Instruction": "05/02/2026",
-    "General / OBC / EWS": "400/-",
-    "SC / ST": "300/-"
+    "General / OBC / EWS": "400/",
+    "SC / ST": "300/"
   },
   "age_limit": {
     "Minimum Age": "18 Years",
-    "Maximum Age": "30 Years"
+    "Maximum Age": "30 Years",
+    "Age Rule": "Age Relaxation Extra as per UP Police Home Guard Recruitment Rules."
   },
-  "vacancies": [
-    [
-      "Name Of Post :",
-      "UP Police Home Guard Recruitment 2025 Exam Final Result 2026"
-    ],
-    [
-      "Post Date / Update :",
-      "03 October 2026 | 19:24 PM"
-    ],
-    [
-      "Short Information",
-      "Uttar Pradesh Police Recruitment & Promotion Board (UPPRPB) has released Home Guard Recruitment Notification. Those candidates who are Enrolled in this UP Police Home Guard Exam 2026 can Check the Result. Read the notification for recruitment eligibility, post information, selection procedure, Practice Test, pay scale and all other information."
-    ],
-    [
-      "Important Dates Application Begin : 17/11/2025 Last Date for Apply Online : 17/12/2025 Last Date Pay Exam Fee : 17/12/2025 Correction Date : 18-21 December 2025 Sample OMR Sheet / Instruction: 05/02/2026 Exam Date : 25-27 April 2026 Exam City Available : 18/04/2026 Admit Card Available : 3 Days Before Exam Answer Key Available : 07/05/2026 Result Available : 28/06/2026 DV / PST Exam Date : 13/07/2026 to 07/08/2026 DV / PST Admit Card Available : 06/07/2026 PET / PST Exam Date Start : 15 September 2026 Admit Card Available : 13/09/2026 Final Result Available : 02/10/2026 (Tentative)",
-      "Application Fee General / OBC / EWS : 400/- SC / ST : 300/- Pay the Examination Fee Through Cast at E Challan or Debit Card, Credit Card, Net Banking"
-    ],
-    [
-      "UP Police Home Guards",
-      "41424",
-      "Class 10th Matric Passed from Recognized Board. More Eligibility Details Read the Notification."
-    ]
+  "vacancies": [],
+  "vacancy_details": [
+    {
+      "post_name": "Post Date / Update",
+      "total": "24 October 2026 | 11:45 AM",
+      "eligibility": "Refer to Notification"
+    },
+    {
+      "post_name": "Short Information",
+      "total": "Check Notification",
+      "eligibility": "Uttar Pradesh Police Recruitment & Promotion Board (UPPRPB) has released Home Guard Recruitment Notification. Those candidates who are Enrolled in this UP Police Home Guard Exam 2026 can Check the Result. Read the notification for recruitment eligibility, post information, selection procedure, Practice Test, pay scale and all other information."
+    }
   ],
   "category_wise_vacancies": [],
-  "eligibility_summary": [
-    "Short Information",
-    "Uttar Pradesh Police Recruitment & Promotion Board (UPPRPB) has released Home Guard Recruitment Notification. Those candidates who are Enrolled in this UP Police Home Guard Exam 2026 can Check the Result. Read the notification for recruitment eligibility, post information, selection procedure, Practice Test, pay scale and all other information.",
-    "Post Name",
-    "Total Post",
-    "UP Police Home Guard Eligibility",
-    "UP Police Home Guards",
-    "41424",
-    "Class 10th Matric Passed from Recognized Board. More Eligibility Details Read the Notification.",
-    "How to Fill UP Police Home Guard Recruitment Online Form 2025 UP Police Home Guard Recruitment for Various Post Candidate Can Apply Between 17/11/2025 to 17/12/2025 Candidate Read the Notification Before Apply the Recruitment Application Form in UP Police Home Guard Recruitment 2025. Kindly Check and Collect the All Document – Eligibility, ID Proof, Address Details, Basic Details. Kindly Ready Scan Document Related to Recruitment Form – Photo, Sign, ID Proof, Etc. Before Submit the Application Form Must Check the Preview and All Column Carefully. If Candidate Required to Paying the Application Fee Must Submit. If You have Not the Required Application Fees Your Form is Not Completed. Take A Print Out of Final Submitted Form."
-  ],
+  "eligibility_summary": [],
   "how_to_apply": [],
   "important_links": {
     "apply_online": [
+      {
+        "label": "Find Registration Number",
+        "text": "Click Here",
+        "url": "https://www.hgupexam2025.com/HGDistrictIntimation/forgotappno.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
       {
         "label": "Apply Online OTR",
         "text": "Click Here",
@@ -112,7 +101,7 @@
       },
       {
         "label": "Download DV /PST Admit Card Notice",
-        "text": "Click Here",
+        "text": "Download PDF",
         "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Scanca58556c-b19a-416d-8b7a-31935fd803db.pdf",
         "is_pdf": true,
         "is_official_portal": true
@@ -132,7 +121,76 @@
         "is_official_portal": false
       }
     ],
-    "download_answer_key": [
+    "download_answer_key": [],
+    "download_result": [
+      {
+        "label": "Download Marks",
+        "text": "Click Here",
+        "url": "https://www.hgupexam2025.com/hgrequestmail/loginpage.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Final Result",
+        "text": "Click Here",
+        "url": "https://www.hgupexam2025.com/hg25finalresults/loginpage.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Final Result Notice",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/HG_03-10-2026d59cc153-9562-47ee-a56a-a1eede0e6ef0.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Result",
+        "text": "Click Here",
+        "url": "https://www.hgupexam2025.com/hg2025writtentestresults/loginpage.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
+    "download_syllabus": [],
+    "official_website": [
+      {
+        "label": "Official Website",
+        "text": "Click Here",
+        "url": "https://uppbpb.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "other_links": [
+      {
+        "label": "Download PET New Exam Notice",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig1_1109202654e5f4ec-372d-40e6-8235-26f9fe33e93c.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Exam Postponed Notice",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/img20260910_18171661ce805421-8a73-42d8-b67d-a6b908ba80fb.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Revised PET/PST Exam Notice",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig1_0309269f58baac-9dc8-47e6-8130-9a425f55cf39.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Date Change Notice",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/img20260713_170704299779d63a-5d71-4b27-8b1a-cdf96f7616ff.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
       {
         "label": "Download Final Answer Key",
         "text": "Click Here",
@@ -156,71 +214,32 @@
       },
       {
         "label": "Download Answer Key Notice",
-        "text": "Click Here",
+        "text": "Download PDF",
         "url": "https://uppbpb.gov.in/FilesUploaded/Notice/HG_OBJECTIONdb562e10-dc41-45a7-b54a-4d3d53c5042a.pdf",
         "is_pdf": true,
         "is_official_portal": true
-      }
-    ],
-    "download_result": [
-      {
-        "label": "Download Final Result",
-        "text": "Click Here",
-        "url": "https://www.hgupexam2025.com/hg25finalresults/loginpage.aspx",
-        "is_pdf": false,
-        "is_official_portal": false
       },
       {
-        "label": "Download Final Result Notice",
-        "text": "Click Here",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/HG_03-10-2026d59cc153-9562-47ee-a56a-a1eede0e6ef0.pdf",
+        "label": "Download Exam City Notice",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/18-04-2026-HG7e5d0ffa-f2f7-4c1e-949c-ac513a6d5328.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
-        "label": "Download PET Notice",
-        "text": "Click Here",
-        "url": "https://doc.sarkariresults.org.in/UP_Police_Home_Guard_PET_Notice.pdf",
+        "label": "Download Exam Notice",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/2025122218425721496f299d0-f521-4f33-92d0-092cf133f0a7.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
-        "label": "Download Result",
-        "text": "Click Here",
-        "url": "https://www.hgupexam2025.com/hg2025writtentestresults/loginpage.aspx",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Result Notice",
-        "text": "Click Here",
-        "url": "https://www.sarkariresult.com/wp-content/uploads/2026/06/DVPST_SHORTLISTED6ab0ebfd-2a09-419f-bbcb-5b51450c85c2.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Answer Key Notice",
-        "text": "Click Here",
-        "url": "https://www.sarkariresult.com/wp-content/uploads/2026/06/HG_ANSWER_KEY4250ea18-8d87-4470-9fb3-bd116581ca03.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Admit Card Notice",
-        "text": "Click Here",
-        "url": "https://doc.sarkariresults.org.in/PRPB-31-202659d7b0ba32-6635-44e3-a392-b7b0af577ab5%20(1).pdf",
+        "label": "Download Correction Notice",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/202512171749338462fbfc01f-4006-4709-afa9-928f9851486f.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
-      {
-        "label": "Download Sample OMR Sheet / Instruction",
-        "text": "Click Here",
-        "url": "https://doc.sarkariresults.org.in/UP_Police_Home_Guard_Sample_OMR_Sheet.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      }
-    ],
-    "download_syllabus": [
       {
         "label": "Download Syllabus",
         "text": "Click Here",
@@ -228,81 +247,30 @@
         "is_pdf": false,
         "is_official_portal": false
       }
-    ],
-    "official_website": [
-      {
-        "label": "Download PET New Exam Notice",
-        "text": "Click Here",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig1_1109202654e5f4ec-372d-40e6-8235-26f9fe33e93c.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Exam Postponed Notice",
-        "text": "Click Here",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/img20260910_18171661ce805421-8a73-42d8-b67d-a6b908ba80fb.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Revised PET/PST Exam Notice",
-        "text": "Click Here",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig1_0309269f58baac-9dc8-47e6-8130-9a425f55cf39.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download PET / PST Exam Schedule",
-        "text": "Click Here",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Home%20guard%20PET%20Vigyapti7d79c455-d213-4c41-b206-88028a30ba31.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Date Change Notice",
-        "text": "Click Here",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/img20260713_170704299779d63a-5d71-4b27-8b1a-cdf96f7616ff.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download DV / PST Exam Instruction",
-        "text": "Click Here",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Adobe%20Scan%2003%20Jul%2020261c2ecd3e-3cf7-422d-a444-03257954855b.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Exam City Notice",
-        "text": "Click Here",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/18-04-2026-HG7e5d0ffa-f2f7-4c1e-949c-ac513a6d5328.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Exam Notice",
-        "text": "Click Here",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/2025122218425721496f299d0-f521-4f33-92d0-092cf133f0a7.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Correction Notice",
-        "text": "Click Here",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/202512171749338462fbfc01f-4006-4709-afa9-928f9851486f.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Official Website",
-        "text": "Click Here",
-        "url": "https://uppbpb.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
     ]
   },
   "all_links": [
+    {
+      "label": "Skip to content",
+      "text": "Click Here",
+      "url": "#content",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Follow",
+      "text": "Click Here",
+      "url": "https://x.com/srofficial2012",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Download Marks",
+      "text": "Click Here",
+      "url": "https://www.hgupexam2025.com/hgrequestmail/loginpage.aspx",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
     {
       "label": "Download Final Result",
       "text": "Click Here",
@@ -312,7 +280,7 @@
     },
     {
       "label": "Download Final Result Notice",
-      "text": "Click Here",
+      "text": "Download PDF",
       "url": "https://uppbpb.gov.in/FilesUploaded/Notice/HG_03-10-2026d59cc153-9562-47ee-a56a-a1eede0e6ef0.pdf",
       "is_pdf": true,
       "is_official_portal": true
@@ -326,14 +294,14 @@
     },
     {
       "label": "Download PET New Exam Notice",
-      "text": "Click Here",
+      "text": "Download PDF",
       "url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig1_1109202654e5f4ec-372d-40e6-8235-26f9fe33e93c.pdf",
       "is_pdf": true,
       "is_official_portal": true
     },
     {
       "label": "Download Exam Postponed Notice",
-      "text": "Click Here",
+      "text": "Download PDF",
       "url": "https://uppbpb.gov.in/FilesUploaded/Notice/img20260910_18171661ce805421-8a73-42d8-b67d-a6b908ba80fb.pdf",
       "is_pdf": true,
       "is_official_portal": true
@@ -347,22 +315,15 @@
     },
     {
       "label": "Download Revised PET/PST Exam Notice",
-      "text": "Click Here",
+      "text": "Download PDF",
       "url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig1_0309269f58baac-9dc8-47e6-8130-9a425f55cf39.pdf",
       "is_pdf": true,
       "is_official_portal": true
     },
     {
       "label": "Download PET / PST Exam Schedule",
-      "text": "Click Here",
+      "text": "Download PDF",
       "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Home%20guard%20PET%20Vigyapti7d79c455-d213-4c41-b206-88028a30ba31.pdf",
-      "is_pdf": true,
-      "is_official_portal": true
-    },
-    {
-      "label": "Download PET Notice",
-      "text": "Click Here",
-      "url": "https://doc.sarkariresults.org.in/UP_Police_Home_Guard_PET_Notice.pdf",
       "is_pdf": true,
       "is_official_portal": true
     },
@@ -375,21 +336,21 @@
     },
     {
       "label": "Download Date Change Notice",
-      "text": "Click Here",
+      "text": "Download PDF",
       "url": "https://uppbpb.gov.in/FilesUploaded/Notice/img20260713_170704299779d63a-5d71-4b27-8b1a-cdf96f7616ff.pdf",
       "is_pdf": true,
       "is_official_portal": true
     },
     {
       "label": "Download DV /PST Admit Card Notice",
-      "text": "Click Here",
+      "text": "Download PDF",
       "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Scanca58556c-b19a-416d-8b7a-31935fd803db.pdf",
       "is_pdf": true,
       "is_official_portal": true
     },
     {
       "label": "Download DV / PST Exam Instruction",
-      "text": "Click Here",
+      "text": "Download PDF",
       "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Adobe%20Scan%2003%20Jul%2020261c2ecd3e-3cf7-422d-a444-03257954855b.pdf",
       "is_pdf": true,
       "is_official_portal": true
@@ -409,24 +370,10 @@
       "is_official_portal": false
     },
     {
-      "label": "Download Result Notice",
-      "text": "Click Here",
-      "url": "https://www.sarkariresult.com/wp-content/uploads/2026/06/DVPST_SHORTLISTED6ab0ebfd-2a09-419f-bbcb-5b51450c85c2.pdf",
-      "is_pdf": true,
-      "is_official_portal": false
-    },
-    {
       "label": "Download Final Answer Key",
       "text": "Click Here",
       "url": "https://www.hgupexam2025.com/hg2025finalkey/Login.aspx",
       "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
-      "label": "Download Answer Key Notice",
-      "text": "Click Here",
-      "url": "https://www.sarkariresult.com/wp-content/uploads/2026/06/HG_ANSWER_KEY4250ea18-8d87-4470-9fb3-bd116581ca03.pdf",
-      "is_pdf": true,
       "is_official_portal": false
     },
     {
@@ -445,7 +392,7 @@
     },
     {
       "label": "Download Answer Key Notice",
-      "text": "Click Here",
+      "text": "Download PDF",
       "url": "https://uppbpb.gov.in/FilesUploaded/Notice/HG_OBJECTIONdb562e10-dc41-45a7-b54a-4d3d53c5042a.pdf",
       "is_pdf": true,
       "is_official_portal": true
@@ -472,13 +419,6 @@
       "is_official_portal": false
     },
     {
-      "label": "Download Admit Card Notice",
-      "text": "Click Here",
-      "url": "https://doc.sarkariresults.org.in/PRPB-31-202659d7b0ba32-6635-44e3-a392-b7b0af577ab5%20(1).pdf",
-      "is_pdf": true,
-      "is_official_portal": true
-    },
-    {
       "label": "Check Exam City Details",
       "text": "Click Here",
       "url": "https://www.hgupexam2025.com/HGDistrictIntimation/loginpage.aspx",
@@ -487,21 +427,14 @@
     },
     {
       "label": "Download Exam City Notice",
-      "text": "Click Here",
+      "text": "Download PDF",
       "url": "https://uppbpb.gov.in/FilesUploaded/Notice/18-04-2026-HG7e5d0ffa-f2f7-4c1e-949c-ac513a6d5328.pdf",
       "is_pdf": true,
       "is_official_portal": true
     },
     {
-      "label": "Download Sample OMR Sheet / Instruction",
-      "text": "Click Here",
-      "url": "https://doc.sarkariresults.org.in/UP_Police_Home_Guard_Sample_OMR_Sheet.pdf",
-      "is_pdf": true,
-      "is_official_portal": true
-    },
-    {
       "label": "Download Exam Notice",
-      "text": "Click Here",
+      "text": "Download PDF",
       "url": "https://uppbpb.gov.in/FilesUploaded/Notice/2025122218425721496f299d0-f521-4f33-92d0-092cf133f0a7.pdf",
       "is_pdf": true,
       "is_official_portal": true
@@ -522,7 +455,7 @@
     },
     {
       "label": "Download Correction Notice",
-      "text": "Click Here",
+      "text": "Download PDF",
       "url": "https://uppbpb.gov.in/FilesUploaded/Notice/202512171749338462fbfc01f-4006-4709-afa9-928f9851486f.pdf",
       "is_pdf": true,
       "is_official_portal": true
@@ -561,7 +494,14 @@
       "url": "https://uppbpb.gov.in/",
       "is_pdf": false,
       "is_official_portal": true
+    },
+    {
+      "label": "Linkedin",
+      "text": "Click Here",
+      "url": "https://www.linkedin.com/company/sarkariresult-com/",
+      "is_pdf": false,
+      "is_official_portal": false
     }
   ],
-  "status": "Result Released"
+  "status": "Result Declared"
 }

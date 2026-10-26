@@ -281,16 +281,23 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
     else:
         post["organization"] = post["title"].split('Recruitment')[0].split('Online Form')[0].strip() or "Government of India"
 
-    # Status
+    # Category & Status Determination
     cat_id = (post.get("category_id") or "").lower()
-    if cat_id == 'results' or 'result' in t_lower:
-        post["status"] = "Result Declared"
-    elif cat_id == 'admit_cards' or 'admit' in t_lower:
+    if cat_id == 'admit_cards' or any(w in t_lower for w in ['admit card', 'hall ticket', 'call letter', 'exam city']):
+        post["category_id"] = "admit_cards"
         post["status"] = "Admit Card Out"
+    elif cat_id == 'results' or any(w in t_lower for w in ['result', 'marks', 'score card', 'scorecard', 'merit list']):
+        post["category_id"] = "results"
+        post["status"] = "Result Declared"
     elif cat_id == 'answer_keys' or 'answer key' in t_lower:
+        post["category_id"] = "answer_keys"
         post["status"] = "Answer Key Out"
     elif 'admission' in cat_id or 'admission' in t_lower:
+        post["category_id"] = "admission"
         post["status"] = "Admission Open"
+    elif not post.get("category_id") or post.get("category_id") == "general":
+        post["category_id"] = "latest_jobs"
+        post["status"] = "Application Open"
     else:
         post["status"] = "Application Open"
 

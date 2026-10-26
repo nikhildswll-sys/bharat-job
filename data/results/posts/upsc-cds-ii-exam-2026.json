@@ -4,12 +4,12 @@
   "source_url": "https://www.sarkariresult.com/upsc/upsc-cds-ii-exam-2026/",
   "category_id": "results",
   "title": "UPSC Combined Defence Service CDS II Recruitment 2026 Result",
-  "short_title": "UPSC Combined Defence Service CDS II Recruitment 2026 Result",
+  "short_title": "UPSC CDS II Result 2026",
   "organization": "Union Public Service Commission (UPSC)",
-  "post_date": "19 October 2026",
+  "post_date": "",
   "update_date": "",
   "short_info": "Union Public Service Commission (UPSC) has released Combined Defence Services Exam Second Examination 2026 Notification. Those candidates who are Enrolled in this UPSC CDS II Vacancy 2026 can Download Result. Read the notification for recruitment eligibility, post information, selection procedure, pay scale and all other information.",
-  "total_vacancies": "451 Post",
+  "total_vacancies": "Check Notification",
   "important_dates": {
     "Application Begin": "20/05/2026",
     "Last Date for Apply Online": "11/06/2026",
@@ -21,55 +21,29 @@
     "Result Available": "19/10/2026"
   },
   "application_fee": {
-    "General / OBC / EWS": "200/-",
-    "SC / ST / Female": "0/-"
+    "General / OBC / EWS": "200/",
+    "SC / ST / Female": "0/"
   },
   "age_limit": {
     "Minimum Age": "20 Years",
-    "Maximum Age": "24 Years"
+    "Maximum Age": "24 Years",
+    "Age Rule": "Age Relaxation Extra as per Rules"
   },
-  "vacancies": [
-    [
-      "Name Of Post :",
-      "UPSC Combined Defence Service CDS II Recruitment 2026 Result"
-    ],
-    [
-      "Post Date / Update :",
-      "19 October 2026 | 07:55 PM"
-    ],
-    [
-      "Short Information",
-      "Union Public Service Commission (UPSC) has released Combined Defence Services Exam Second Examination 2026 Notification. Those candidates who are Enrolled in this UPSC CDS II Vacancy 2026 can Download Result. Read the notification for recruitment eligibility, post information, selection procedure, pay scale and all other information."
-    ],
-    [
-      "Important Dates Application Begin : 20/05/2026 Last Date for Apply Online : 11/06/2026 Pay Exam Fee Last Date : 11/06/2026 Correction Date : As per Schedule Exam Date : 13/09/2026 Admit Card Available : 03/09/2026 Answer key Available : 16/09/2026 Result Available : 19/10/2026",
-      "Application Fee General / OBC / EWS : 200/- SC / ST / Female : 0/- Pay the Examination Fee Through Debit Card / Credit Card / Net Banking or Pay the Exam Fee Through E Challan"
-    ],
-    [
-      "UPSC CDS II Eligibility 2026 For IMA & OTA : Bachelor Degree in Any Stream. For Naval Academy : Bachelor Degree in Engineering . For Airforce : Bachelor Degree in Any Stream with Physics & Math in 10+2 Level",
-      "CDS 2 Age Limit as on 01/07/2027 Minimum Age : 20 Years Maximum Age : 24 Years for Post Wise Details Read Notification. Age Relaxation Extra as per Rules"
-    ],
-    [
-      "Indian Military Academy IMA",
-      "100",
-      "Indian Naval Academy",
-      "26"
-    ],
-    [
-      "Air Force Academy",
-      "32",
-      "Officers Training Academy OTA",
-      "293"
-    ]
+  "vacancies": [],
+  "vacancy_details": [
+    {
+      "post_name": "Post Date / Update",
+      "total": "19 October 2026 | 07:55 PM",
+      "eligibility": "Refer to Notification"
+    },
+    {
+      "post_name": "Short Information",
+      "total": "Check Notification",
+      "eligibility": "Union Public Service Commission (UPSC) has released Combined Defence Services Exam Second Examination 2026 Notification. Those candidates who are Enrolled in this UPSC CDS II Vacancy 2026 can Download Result. Read the notification for recruitment eligibility, post information, selection procedure, pay scale and all other information."
+    }
   ],
   "category_wise_vacancies": [],
-  "eligibility_summary": [
-    "Short Information",
-    "Union Public Service Commission (UPSC) has released Combined Defence Services Exam Second Examination 2026 Notification. Those candidates who are Enrolled in this UPSC CDS II Vacancy 2026 can Download Result. Read the notification for recruitment eligibility, post information, selection procedure, pay scale and all other information.",
-    "UPSC CDS II Eligibility 2026 For IMA & OTA : Bachelor Degree in Any Stream. For Naval Academy : Bachelor Degree in Engineering . For Airforce : Bachelor Degree in Any Stream with Physics & Math in 10+2 Level",
-    "CDS 2 Age Limit as on 01/07/2027 Minimum Age : 20 Years Maximum Age : 24 Years for Post Wise Details Read Notification. Age Relaxation Extra as per Rules",
-    "Sarkari Result® How to Fill CDS II Exam Notification 2026 Online Form Union Public Service Commission UPSC Are Issued Combined Defence Academy CDS 2 Recruitment 2026 Notification and Invited Online Application Form for the UPCS CDS II Recruitment 2026 Candidate Can Apply Online for 20 May 2026 to 11June 2026. Candidate Read the Notification Before Apply the UPSC CDS II Recruitment Application Form in UPSC Latest Defence Vacancies 2026. Kindly Check and College the All Document – Eligibility, ID Proof, Address Details, Basic Details. Kindly Ready Scan Document Related to Recruitment Form – Photo, Sign, ID Proof, Etc. Before Submit the Application Form Must Check the Preview and All Column Carefully. If Candidate Required to Paying the Application Fee Must Submit. If You have Not the Required Application Fees Your Form is Not Completed. Take A Print Out of Final Submitted Form. For the latest updates on Sarkari Result, admit card, answer key, and result, always visit SarkariResult.com, the official website for Sarkari Result in India (Since 2012)."
-  ],
+  "eligibility_summary": [],
   "how_to_apply": [],
   "important_links": {
     "apply_online": [
@@ -84,7 +58,7 @@
     "download_notification": [
       {
         "label": "Download Notification",
-        "text": "Click Here",
+        "text": "Download PDF",
         "url": "https://upsc.gov.in/sites/default/files/Notif-CDS-II-2026-Engl-200526.pdf",
         "is_pdf": true,
         "is_official_portal": true
@@ -99,88 +73,89 @@
         "is_official_portal": true
       }
     ],
-    "download_answer_key": [
+    "download_answer_key": [],
+    "download_result": [
+      {
+        "label": "Download Result",
+        "text": "Download PDF",
+        "url": "https://www.upsc.gov.in/sites/default/files/WR-CDSE-II-2026-Engl-19102026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      }
+    ],
+    "download_syllabus": [],
+    "official_website": [
+      {
+        "label": "Official Website",
+        "text": "Click Here",
+        "url": "https://upsc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "other_links": [
       {
         "label": "Download Answer Key",
-        "text": "English",
+        "text": "Download PDF",
         "url": "https://www.upsc.gov.in/sites/default/files/ProvAnsKey-English-CDSE-II-26-16092026.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
         "label": "Download Answer Key",
-        "text": "General Knowledge",
+        "text": "Download PDF",
         "url": "https://www.upsc.gov.in/sites/default/files/ProvAnsKey-GK-CDSE-II-26-160926.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
         "label": "Download Answer Key",
-        "text": "Elementary Mathematics",
+        "text": "Download PDF",
         "url": "https://www.upsc.gov.in/sites/default/files/ProvAnsKey-ElMath-CDSE-II-26-160926.pdf",
         "is_pdf": true,
-        "is_official_portal": true
-      }
-    ],
-    "download_result": [
-      {
-        "label": "Download Result",
-        "text": "Click Here",
-        "url": "https://www.upsc.gov.in/sites/default/files/WR-CDSE-II-2026-Engl-19102026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "For OTR Registration",
-        "text": "UPSC OTR Registration",
-        "url": "https://www.sarkariresult.com/upsc/upsc-otr-registration/",
-        "is_pdf": false,
-        "is_official_portal": false
-      }
-    ],
-    "download_syllabus": [],
-    "official_website": [
-      {
-        "label": "Download Exam Schedule",
-        "text": "Click Here",
-        "url": "https://www.upsc.gov.in/sites/default/files/TT-CDSE-II-2026-Engl-100826.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Official Website",
-        "text": "UPSC Official Website",
-        "url": "https://upsc.gov.in/",
-        "is_pdf": false,
         "is_official_portal": true
       }
     ]
   },
   "all_links": [
     {
-      "label": "Download Result",
+      "label": "Skip to content",
       "text": "Click Here",
+      "url": "#content",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Follow",
+      "text": "Click Here",
+      "url": "https://x.com/srofficial2012",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Download Result",
+      "text": "Download PDF",
       "url": "https://www.upsc.gov.in/sites/default/files/WR-CDSE-II-2026-Engl-19102026.pdf",
       "is_pdf": true,
       "is_official_portal": true
     },
     {
       "label": "Download Answer Key",
-      "text": "English",
+      "text": "Download PDF",
       "url": "https://www.upsc.gov.in/sites/default/files/ProvAnsKey-English-CDSE-II-26-16092026.pdf",
       "is_pdf": true,
       "is_official_portal": true
     },
     {
       "label": "Download Answer Key",
-      "text": "General Knowledge",
+      "text": "Download PDF",
       "url": "https://www.upsc.gov.in/sites/default/files/ProvAnsKey-GK-CDSE-II-26-160926.pdf",
       "is_pdf": true,
       "is_official_portal": true
     },
     {
       "label": "Download Answer Key",
-      "text": "Elementary Mathematics",
+      "text": "Download PDF",
       "url": "https://www.upsc.gov.in/sites/default/files/ProvAnsKey-ElMath-CDSE-II-26-160926.pdf",
       "is_pdf": true,
       "is_official_portal": true
@@ -194,14 +169,14 @@
     },
     {
       "label": "Kaise Download Kare (Hindi Video)",
-      "text": "Watch Video",
+      "text": "Click Here",
       "url": "https://youtu.be/Y1gIU5N_7XA",
       "is_pdf": false,
       "is_official_portal": false
     },
     {
       "label": "Download Exam Schedule",
-      "text": "Click Here",
+      "text": "Download PDF",
       "url": "https://www.upsc.gov.in/sites/default/files/TT-CDSE-II-2026-Engl-100826.pdf",
       "is_pdf": true,
       "is_official_portal": true
@@ -214,26 +189,26 @@
       "is_official_portal": true
     },
     {
-      "label": "For OTR Registration",
-      "text": "UPSC OTR Registration",
-      "url": "https://www.sarkariresult.com/upsc/upsc-otr-registration/",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
       "label": "Download Notification",
-      "text": "Click Here",
+      "text": "Download PDF",
       "url": "https://upsc.gov.in/sites/default/files/Notif-CDS-II-2026-Engl-200526.pdf",
       "is_pdf": true,
       "is_official_portal": true
     },
     {
       "label": "Official Website",
-      "text": "UPSC Official Website",
+      "text": "Click Here",
       "url": "https://upsc.gov.in/",
       "is_pdf": false,
       "is_official_portal": true
+    },
+    {
+      "label": "Linkedin",
+      "text": "Click Here",
+      "url": "https://www.linkedin.com/company/sarkariresult-com/",
+      "is_pdf": false,
+      "is_official_portal": false
     }
   ],
-  "status": "Result Released"
+  "status": "Result Declared"
 }

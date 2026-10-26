@@ -136,8 +136,8 @@ def scrape_homepage_live():
         'Referer': 'https://www.google.com/'
     }
     portal_sources = [
-        'https://sarkariresult.com.cm',
         'https://www.sarkariresult.com',
+        'https://sarkariresult.com.cm',
         'https://www.sarkariresults.org.in'
     ]
     r = None
