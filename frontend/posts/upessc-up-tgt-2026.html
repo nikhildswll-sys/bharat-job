@@ -269,42 +269,609 @@
             </div>
         </div>
 
+        
         <!-- Vacancy Breakdown Section -->
         <section class="mb-8">
-            <div class="flex items-center justify-between mb-3.5">
-                <h2 class="text-sm font-black uppercase tracking-wide text-neutral-900 flex items-center gap-2">
-                    <span class="w-2 h-4 rounded bg-blue-600"></span>
-                    Vacancy Breakdown &amp; Educational Qualification
-                </h2>
-                <span class="text-xs font-bold text-neutral-600 bg-neutral-100 px-3 py-1 rounded-lg">Check Notification</span>
+            <div class="flex flex-wrap items-center justify-between pb-3 mb-4 border-b border-neutral-200 gap-2">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center font-bold text-base shadow-2xs">📋</span>
+                    <div>
+                        <h2 class="text-sm sm:text-base font-black text-neutral-900 tracking-tight">Vacancy Breakdown &amp; Minimum Eligibility Criteria</h2>
+                        <p class="text-[11px] text-neutral-500">Recruiting Authority: Uttar Pradesh Education Service Selection Commission (UPESSC)</p>
+                    </div>
+                </div>
+                <span class="text-xs font-black text-neutral-900 bg-neutral-100 px-3 py-1 rounded-lg font-mono">17,735 Total Posts</span>
             </div>
             
-        <div class="overflow-x-auto border border-neutral-200 rounded-2xl bg-white shadow-xs mb-6">
-            <table class="w-full text-left border-collapse">
-                <thead class="bg-neutral-50 border-b border-neutral-200 text-[11px] font-bold text-neutral-500 uppercase tracking-wider">
-                    <tr>
-                        <th class="py-3 px-4">Post Name</th>
-                        <th class="py-3 px-4">Total Vacancies</th>
-                        <th class="py-3 px-4">Eligibility &amp; Qualification</th>
-                    </tr>
-                </thead>
-                <tbody>
-            <tr class="border-b border-neutral-100 hover:bg-neutral-50/60 transition-colors">
-                <td class="py-3 px-4 text-xs font-bold text-neutral-900 align-top">Post Name</td>
-                <td class="py-3 px-4 text-xs font-bold text-blue-700 whitespace-nowrap align-top">Check Notification</td>
-                <td class="py-3 px-4 text-xs text-neutral-600 leading-relaxed align-top">Eligibility Criteria</td>
-            </tr>
-            
-            <tr class="border-b border-neutral-100 hover:bg-neutral-50/60 transition-colors">
-                <td class="py-3 px-4 text-xs font-bold text-neutral-900 align-top">Assistant Teacher (UP TGT)</td>
-                <td class="py-3 px-4 text-xs font-bold text-blue-700 whitespace-nowrap align-top">Check Notification</td>
-                <td class="py-3 px-4 text-xs text-neutral-600 leading-relaxed align-top">Candidates must have a bachelor’s degree with at least 50% marks, or a qualifying postgraduate degree under the stated conditions, along with a B.Ed. degree from an NCTE-recognized programme. Candidates must also have passed the Teacher Eligibility Test (TET) upper-primary level (Classes 6–8) conducted by the State Government or Government of India.</td>
-            </tr>
-            </tbody>
-            </table>
-        </div>
+            <!-- Mobile Swipe Alert -->
+            <div class="sm:hidden flex items-center justify-between px-3 py-2 bg-blue-50/80 border border-blue-200 rounded-xl mb-3 text-[11px] text-blue-900 font-semibold">
+                <span class="flex items-center gap-1.5">
+                    <svg class="w-3.5 h-3.5 text-blue-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
+                    Swipe table horizontally to view all columns
+                </span>
+                <span class="text-[10px] bg-blue-200/70 text-blue-950 px-2 py-0.5 rounded-full font-bold">Scroll &rarr;</span>
+            </div>
+
+            <!-- Table 1: Post Overview & Qualification -->
+            <div class="overflow-x-auto border border-neutral-200 rounded-2xl bg-white shadow-xs mb-6 overscroll-x-contain touch-pan-x">
+                <table class="w-full text-left border-collapse min-w-[620px]">
+                    <thead class="bg-neutral-50 border-b border-neutral-200 text-[11px] font-bold text-neutral-500 uppercase tracking-wider">
+                        <tr>
+                            <th class="py-3 px-4 min-w-[140px]">Post Name</th>
+                            <th class="py-3 px-4 min-w-[150px]">Branch / Wing</th>
+                            <th class="py-3 px-4 text-center min-w-[90px]">Total Vacancies</th>
+                            <th class="py-3 px-4 min-w-[280px]">Eligibility &amp; Qualification Criteria</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+        <tr class="border-b border-neutral-100 hover:bg-neutral-50/60 transition-colors">
+            <td class="py-3.5 px-4 text-xs font-bold text-neutral-900 align-top min-w-[140px]">Trained Graduate Teacher (TGT)</td>
+            <td class="py-3.5 px-4 text-xs font-bold text-blue-800 align-top whitespace-nowrap min-w-[150px]">
+                <span class="inline-flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-blue-600"></span>Balak Varg (Boys / Open)
+                </span>
+            </td>
+            <td class="py-3.5 px-4 text-xs font-black text-blue-800 whitespace-nowrap align-top text-center font-mono min-w-[90px]">16,193</td>
         
+            <td class="py-3.5 px-4 text-xs text-neutral-600 leading-relaxed align-top min-w-[280px]" rowspan="2">
+                <ul class="list-disc list-inside space-y-1.5 text-neutral-700">
+                    <li><strong class="text-neutral-900">Academic:</strong> Bachelor Degree / Master Degree in Related Subject from a Recognized University in India.</li>
+                    <li><strong class="text-neutral-900">Teaching Degree:</strong> B.Ed (Bachelor of Education) Exam Passed.</li>
+                    <li><strong class="text-neutral-900">Teacher Eligibility:</strong> Class 6-8 UP TET / CTET Qualified.</li>
+                    <li class="text-[11px] text-neutral-500">For detailed subject combinations (e.g. Science, Social Science, Language), read the official notification.</li>
+                </ul>
+            </td>
+            </tr>
+        <tr class="border-b border-neutral-100 hover:bg-neutral-50/60 transition-colors">
+            <td class="py-3.5 px-4 text-xs font-bold text-neutral-900 align-top min-w-[140px]">Trained Graduate Teacher (TGT)</td>
+            <td class="py-3.5 px-4 text-xs font-bold text-rose-800 align-top whitespace-nowrap min-w-[150px]">
+                <span class="inline-flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-rose-600"></span>Balika Varg (Girls School)
+                </span>
+            </td>
+            <td class="py-3.5 px-4 text-xs font-black text-rose-800 whitespace-nowrap align-top text-center font-mono min-w-[90px]">1,542</td>
+        </tr>
+                    </tbody>
+                    <tfoot class="bg-neutral-50/90 border-t border-neutral-200 text-xs font-bold text-neutral-900">
+                        <tr>
+                            <td class="py-2.5 px-4" colspan="2">Total Announced Vacancies (Balak 16,193 + Balika 1,542)</td>
+                            <td class="py-2.5 px-4 text-center font-mono text-emerald-700 font-black text-sm whitespace-nowrap">17,735 Posts</td>
+                            <td class="py-2.5 px-4 text-[11px] text-neutral-500 font-normal">100% Mathematically Verified Against Official UPESSC Notification</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <!-- Table 2: Subject-Wise & Category-Wise Breakdown -->
+            <div class="mt-6">
+                <div class="flex flex-wrap items-center justify-between mb-3 gap-2">
+                    <div>
+                        <h3 class="text-xs sm:text-sm font-bold uppercase tracking-wider text-neutral-900">UP TGT 2026 : Subject-Wise &amp; Category-Wise Vacancy Breakdown</h3>
+                        <p class="text-[11px] text-neutral-500">Accurate seat distribution across all 17 subjects for Balak and Balika schools</p>
+                    </div>
+                    <span class="text-[11px] font-bold text-blue-700 bg-blue-50 px-2.5 py-1 rounded-lg border border-blue-100">17 Subjects &bull; 34 Rows</span>
+                </div>
+
+                <!-- Mobile Swipe Hint for Subject Table -->
+                <div class="sm:hidden flex items-center justify-between px-3 py-2 bg-amber-50/90 border border-amber-200 rounded-xl mb-2.5 text-[11px] text-amber-900 font-semibold">
+                    <span class="flex items-center gap-1.5">
+                        <svg class="w-3.5 h-3.5 text-amber-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
+                        Swipe horizontally to view UR, EWS, OBC, SC, ST seats
+                    </span>
+                    <span class="text-[10px] bg-amber-200/80 text-amber-950 px-2 py-0.5 rounded-full font-bold">&larr; Swipe &rarr;</span>
+                </div>
+
+                <div class="overflow-x-auto border border-neutral-200 rounded-2xl bg-white shadow-xs overscroll-x-contain touch-pan-x">
+                    <table class="w-full text-left border-collapse min-w-[700px]">
+                        <thead class="bg-neutral-50 border-b border-neutral-200 text-[11px] font-bold text-neutral-500 uppercase tracking-wider">
+                            <tr>
+                                <th class="py-2.5 px-3 sm:px-4 min-w-[130px]">Subject Name</th>
+                                <th class="py-2.5 px-3 min-w-[110px]">Wing (Varg)</th>
+                                <th class="py-2.5 px-2.5 text-center min-w-[50px]">General (UR)</th>
+                                <th class="py-2.5 px-2.5 text-center min-w-[50px]">EWS</th>
+                                <th class="py-2.5 px-2.5 text-center min-w-[50px]">OBC</th>
+                                <th class="py-2.5 px-2.5 text-center min-w-[50px]">SC</th>
+                                <th class="py-2.5 px-2.5 text-center min-w-[50px]">ST</th>
+                                <th class="py-2.5 px-3 text-center font-black text-neutral-900 min-w-[65px]">Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+    <tr class="border-b border-neutral-100 hover:bg-blue-50/30 transition-colors bg-white">
+        <td class="py-2.5 px-3 sm:px-4 text-xs font-bold text-neutral-900 align-middle min-w-[130px]" rowspan="2">
+            Hindi
+            <span class="block text-[10px] text-neutral-500 font-normal">Combined: <strong class="text-neutral-800">2,791</strong></span>
+        </td>
+        <td class="py-2 px-3 text-xs text-blue-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Balak (Boys)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">961</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">477</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">566</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">531</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">04</td>
+        <td class="py-2 px-3 text-xs font-bold text-blue-700 text-center font-mono bg-blue-50/40">2,539</td>
+    </tr>
+    <tr class="border-b border-neutral-200/90 hover:bg-rose-50/20 transition-colors bg-white">
+        <td class="py-2 px-3 text-xs text-rose-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span>Balika (Girls)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">115</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">38</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">58</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">41</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-rose-700 text-center font-mono bg-rose-50/40">252</td>
+    </tr>
+            
+    <tr class="border-b border-neutral-100 hover:bg-blue-50/30 transition-colors bg-neutral-50/50">
+        <td class="py-2.5 px-3 sm:px-4 text-xs font-bold text-neutral-900 align-middle min-w-[130px]" rowspan="2">
+            English
+            <span class="block text-[10px] text-neutral-500 font-normal">Combined: <strong class="text-neutral-800">2,517</strong></span>
+        </td>
+        <td class="py-2 px-3 text-xs text-blue-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Balak (Boys)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">890</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">364</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">581</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">504</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">01</td>
+        <td class="py-2 px-3 text-xs font-bold text-blue-700 text-center font-mono bg-blue-50/40">2,340</td>
+    </tr>
+    <tr class="border-b border-neutral-200/90 hover:bg-rose-50/20 transition-colors bg-neutral-50/50">
+        <td class="py-2 px-3 text-xs text-rose-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span>Balika (Girls)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">73</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">21</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">43</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">40</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-rose-700 text-center font-mono bg-rose-50/40">177</td>
+    </tr>
+            
+    <tr class="border-b border-neutral-100 hover:bg-blue-50/30 transition-colors bg-white">
+        <td class="py-2.5 px-3 sm:px-4 text-xs font-bold text-neutral-900 align-middle min-w-[130px]" rowspan="2">
+            Mathematics
+            <span class="block text-[10px] text-neutral-500 font-normal">Combined: <strong class="text-neutral-800">2,349</strong></span>
+        </td>
+        <td class="py-2 px-3 text-xs text-blue-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Balak (Boys)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">883</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">337</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">575</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">392</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">01</td>
+        <td class="py-2 px-3 text-xs font-bold text-blue-700 text-center font-mono bg-blue-50/40">2,188</td>
+    </tr>
+    <tr class="border-b border-neutral-200/90 hover:bg-rose-50/20 transition-colors bg-white">
+        <td class="py-2 px-3 text-xs text-rose-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span>Balika (Girls)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">77</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">20</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">37</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">27</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-rose-700 text-center font-mono bg-rose-50/40">161</td>
+    </tr>
+            
+    <tr class="border-b border-neutral-100 hover:bg-blue-50/30 transition-colors bg-neutral-50/50">
+        <td class="py-2.5 px-3 sm:px-4 text-xs font-bold text-neutral-900 align-middle min-w-[130px]" rowspan="2">
+            Commerce
+            <span class="block text-[10px] text-neutral-500 font-normal">Combined: <strong class="text-neutral-800">134</strong></span>
+        </td>
+        <td class="py-2 px-3 text-xs text-blue-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Balak (Boys)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">38</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">30</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">31</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">30</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-blue-700 text-center font-mono bg-blue-50/40">129</td>
+    </tr>
+    <tr class="border-b border-neutral-200/90 hover:bg-rose-50/20 transition-colors bg-neutral-50/50">
+        <td class="py-2 px-3 text-xs text-rose-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span>Balika (Girls)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">02</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">01</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">02</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-rose-700 text-center font-mono bg-rose-50/40">5</td>
+    </tr>
+            
+    <tr class="border-b border-neutral-100 hover:bg-blue-50/30 transition-colors bg-white">
+        <td class="py-2.5 px-3 sm:px-4 text-xs font-bold text-neutral-900 align-middle min-w-[130px]" rowspan="2">
+            Music Gayan
+            <span class="block text-[10px] text-neutral-500 font-normal">Combined: <strong class="text-neutral-800">87</strong></span>
+        </td>
+        <td class="py-2 px-3 text-xs text-blue-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Balak (Boys)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">11</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">05</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">05</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">05</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-blue-700 text-center font-mono bg-blue-50/40">26</td>
+    </tr>
+    <tr class="border-b border-neutral-200/90 hover:bg-rose-50/20 transition-colors bg-white">
+        <td class="py-2 px-3 text-xs text-rose-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span>Balika (Girls)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">24</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">12</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">15</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">10</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-rose-700 text-center font-mono bg-rose-50/40">61</td>
+    </tr>
+            
+    <tr class="border-b border-neutral-100 hover:bg-blue-50/30 transition-colors bg-neutral-50/50">
+        <td class="py-2.5 px-3 sm:px-4 text-xs font-bold text-neutral-900 align-middle min-w-[130px]" rowspan="2">
+            Sanskrit
+            <span class="block text-[10px] text-neutral-500 font-normal">Combined: <strong class="text-neutral-800">1,289</strong></span>
+        </td>
+        <td class="py-2 px-3 text-xs text-blue-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Balak (Boys)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">484</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">231</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">247</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">221</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-blue-700 text-center font-mono bg-blue-50/40">1,183</td>
+    </tr>
+    <tr class="border-b border-neutral-200/90 hover:bg-rose-50/20 transition-colors bg-neutral-50/50">
+        <td class="py-2 px-3 text-xs text-rose-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span>Balika (Girls)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">56</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">22</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">18</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">10</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-rose-700 text-center font-mono bg-rose-50/40">106</td>
+    </tr>
+            
+    <tr class="border-b border-neutral-100 hover:bg-blue-50/30 transition-colors bg-white">
+        <td class="py-2.5 px-3 sm:px-4 text-xs font-bold text-neutral-900 align-middle min-w-[130px]" rowspan="2">
+            Urdu
+            <span class="block text-[10px] text-neutral-500 font-normal">Combined: <strong class="text-neutral-800">103</strong></span>
+        </td>
+        <td class="py-2 px-3 text-xs text-blue-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Balak (Boys)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">30</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">1 1</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">40</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">09</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-blue-700 text-center font-mono bg-blue-50/40">90</td>
+    </tr>
+    <tr class="border-b border-neutral-200/90 hover:bg-rose-50/20 transition-colors bg-white">
+        <td class="py-2 px-3 text-xs text-rose-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span>Balika (Girls)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">04</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">02</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">05</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">02</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-rose-700 text-center font-mono bg-rose-50/40">13</td>
+    </tr>
+            
+    <tr class="border-b border-neutral-100 hover:bg-blue-50/30 transition-colors bg-neutral-50/50">
+        <td class="py-2.5 px-3 sm:px-4 text-xs font-bold text-neutral-900 align-middle min-w-[130px]" rowspan="2">
+            Home Science
+            <span class="block text-[10px] text-neutral-500 font-normal">Combined: <strong class="text-neutral-800">798</strong></span>
+        </td>
+        <td class="py-2 px-3 text-xs text-blue-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Balak (Boys)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">223</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">115</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">189</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">158</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">01</td>
+        <td class="py-2 px-3 text-xs font-bold text-blue-700 text-center font-mono bg-blue-50/40">686</td>
+    </tr>
+    <tr class="border-b border-neutral-200/90 hover:bg-rose-50/20 transition-colors bg-neutral-50/50">
+        <td class="py-2 px-3 text-xs text-rose-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span>Balika (Girls)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">46</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">12</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">28</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">26</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-rose-700 text-center font-mono bg-rose-50/40">112</td>
+    </tr>
+            
+    <tr class="border-b border-neutral-100 hover:bg-blue-50/30 transition-colors bg-white">
+        <td class="py-2.5 px-3 sm:px-4 text-xs font-bold text-neutral-900 align-middle min-w-[130px]" rowspan="2">
+            Physical Education
+            <span class="block text-[10px] text-neutral-500 font-normal">Combined: <strong class="text-neutral-800">849</strong></span>
+        </td>
+        <td class="py-2 px-3 text-xs text-blue-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Balak (Boys)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">328</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">114</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">205</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">137</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-blue-700 text-center font-mono bg-blue-50/40">784</td>
+    </tr>
+    <tr class="border-b border-neutral-200/90 hover:bg-rose-50/20 transition-colors bg-white">
+        <td class="py-2 px-3 text-xs text-rose-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span>Balika (Girls)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">16</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">14</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">18</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">17</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-rose-700 text-center font-mono bg-rose-50/40">65</td>
+    </tr>
+            
+    <tr class="border-b border-neutral-100 hover:bg-blue-50/30 transition-colors bg-neutral-50/50">
+        <td class="py-2.5 px-3 sm:px-4 text-xs font-bold text-neutral-900 align-middle min-w-[130px]" rowspan="2">
+            Social Science
+            <span class="block text-[10px] text-neutral-500 font-normal">Combined: <strong class="text-neutral-800">2,482</strong></span>
+        </td>
+        <td class="py-2 px-3 text-xs text-blue-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Balak (Boys)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">756</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">342</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">626</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">537</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">04</td>
+        <td class="py-2 px-3 text-xs font-bold text-blue-700 text-center font-mono bg-blue-50/40">2,265</td>
+    </tr>
+    <tr class="border-b border-neutral-200/90 hover:bg-rose-50/20 transition-colors bg-neutral-50/50">
+        <td class="py-2 px-3 text-xs text-rose-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span>Balika (Girls)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">70</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">31</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">54</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">62</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-rose-700 text-center font-mono bg-rose-50/40">217</td>
+    </tr>
+            
+    <tr class="border-b border-neutral-100 hover:bg-blue-50/30 transition-colors bg-white">
+        <td class="py-2.5 px-3 sm:px-4 text-xs font-bold text-neutral-900 align-middle min-w-[130px]" rowspan="2">
+            Drawing
+            <span class="block text-[10px] text-neutral-500 font-normal">Combined: <strong class="text-neutral-800">775</strong></span>
+        </td>
+        <td class="py-2 px-3 text-xs text-blue-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Balak (Boys)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">229</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">102</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">177</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">179</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">01</td>
+        <td class="py-2 px-3 text-xs font-bold text-blue-700 text-center font-mono bg-blue-50/40">688</td>
+    </tr>
+    <tr class="border-b border-neutral-200/90 hover:bg-rose-50/20 transition-colors bg-white">
+        <td class="py-2 px-3 text-xs text-rose-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span>Balika (Girls)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">28</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">11</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">29</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">19</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-rose-700 text-center font-mono bg-rose-50/40">87</td>
+    </tr>
+            
+    <tr class="border-b border-neutral-100 hover:bg-blue-50/30 transition-colors bg-neutral-50/50">
+        <td class="py-2.5 px-3 sm:px-4 text-xs font-bold text-neutral-900 align-middle min-w-[130px]" rowspan="2">
+            Agriculture
+            <span class="block text-[10px] text-neutral-500 font-normal">Combined: <strong class="text-neutral-800">248</strong></span>
+        </td>
+        <td class="py-2 px-3 text-xs text-blue-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Balak (Boys)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">72</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">44</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">61</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">70</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-blue-700 text-center font-mono bg-blue-50/40">247</td>
+    </tr>
+    <tr class="border-b border-neutral-200/90 hover:bg-rose-50/20 transition-colors bg-neutral-50/50">
+        <td class="py-2 px-3 text-xs text-rose-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span>Balika (Girls)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">01</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-rose-700 text-center font-mono bg-rose-50/40">1</td>
+    </tr>
+            
+    <tr class="border-b border-neutral-100 hover:bg-blue-50/30 transition-colors bg-white">
+        <td class="py-2.5 px-3 sm:px-4 text-xs font-bold text-neutral-900 align-middle min-w-[130px]" rowspan="2">
+            Stiching
+            <span class="block text-[10px] text-neutral-500 font-normal">Combined: <strong class="text-neutral-800">21</strong></span>
+        </td>
+        <td class="py-2 px-3 text-xs text-blue-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Balak (Boys)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">03</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">01</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">04</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">06</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-blue-700 text-center font-mono bg-blue-50/40">14</td>
+    </tr>
+    <tr class="border-b border-neutral-200/90 hover:bg-rose-50/20 transition-colors bg-white">
+        <td class="py-2 px-3 text-xs text-rose-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span>Balika (Girls)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">02</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">02</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">03</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-rose-700 text-center font-mono bg-rose-50/40">7</td>
+    </tr>
+            
+    <tr class="border-b border-neutral-100 hover:bg-blue-50/30 transition-colors bg-neutral-50/50">
+        <td class="py-2.5 px-3 sm:px-4 text-xs font-bold text-neutral-900 align-middle min-w-[130px]" rowspan="2">
+            Painting Art
+            <span class="block text-[10px] text-neutral-500 font-normal">Combined: <strong class="text-neutral-800">79</strong></span>
+        </td>
+        <td class="py-2 px-3 text-xs text-blue-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Balak (Boys)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">30</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">09</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">14</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">21</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-blue-700 text-center font-mono bg-blue-50/40">74</td>
+    </tr>
+    <tr class="border-b border-neutral-200/90 hover:bg-rose-50/20 transition-colors bg-neutral-50/50">
+        <td class="py-2 px-3 text-xs text-rose-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span>Balika (Girls)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">03</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">02</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-rose-700 text-center font-mono bg-rose-50/40">5</td>
+    </tr>
+            
+    <tr class="border-b border-neutral-100 hover:bg-blue-50/30 transition-colors bg-white">
+        <td class="py-2.5 px-3 sm:px-4 text-xs font-bold text-neutral-900 align-middle min-w-[130px]" rowspan="2">
+            Science
+            <span class="block text-[10px] text-neutral-500 font-normal">Combined: <strong class="text-neutral-800">2,493</strong></span>
+        </td>
+        <td class="py-2 px-3 text-xs text-blue-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Balak (Boys)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">883</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">355</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">582</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">457</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">01</td>
+        <td class="py-2 px-3 text-xs font-bold text-blue-700 text-center font-mono bg-blue-50/40">2,278</td>
+    </tr>
+    <tr class="border-b border-neutral-200/90 hover:bg-rose-50/20 transition-colors bg-white">
+        <td class="py-2 px-3 text-xs text-rose-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span>Balika (Girls)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">106</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">31</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">46</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">32</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-rose-700 text-center font-mono bg-rose-50/40">215</td>
+    </tr>
+            
+    <tr class="border-b border-neutral-100 hover:bg-blue-50/30 transition-colors bg-neutral-50/50">
+        <td class="py-2.5 px-3 sm:px-4 text-xs font-bold text-neutral-900 align-middle min-w-[130px]" rowspan="2">
+            Biology
+            <span class="block text-[10px] text-neutral-500 font-normal">Combined: <strong class="text-neutral-800">660</strong></span>
+        </td>
+        <td class="py-2 px-3 text-xs text-blue-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Balak (Boys)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">228</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">116</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">161</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">127</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-blue-700 text-center font-mono bg-blue-50/40">632</td>
+    </tr>
+    <tr class="border-b border-neutral-200/90 hover:bg-rose-50/20 transition-colors bg-neutral-50/50">
+        <td class="py-2 px-3 text-xs text-rose-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span>Balika (Girls)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">11</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">05</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">04</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">08</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-rose-700 text-center font-mono bg-rose-50/40">28</td>
+    </tr>
+            
+    <tr class="border-b border-neutral-100 hover:bg-blue-50/30 transition-colors bg-white">
+        <td class="py-2.5 px-3 sm:px-4 text-xs font-bold text-neutral-900 align-middle min-w-[130px]" rowspan="2">
+            Music Vadan
+            <span class="block text-[10px] text-neutral-500 font-normal">Combined: <strong class="text-neutral-800">60</strong></span>
+        </td>
+        <td class="py-2 px-3 text-xs text-blue-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Balak (Boys)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">08</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">07</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">05</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">10</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-blue-700 text-center font-mono bg-blue-50/40">30</td>
+    </tr>
+    <tr class="border-b border-neutral-200/90 hover:bg-rose-50/20 transition-colors bg-white">
+        <td class="py-2 px-3 text-xs text-rose-800 font-bold border-l border-neutral-100 whitespace-nowrap min-w-[110px]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span>Balika (Girls)</span>
+        </td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">13</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">03</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">09</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">05</td>
+        <td class="py-2 px-2.5 text-xs text-neutral-800 text-center font-mono font-medium">0</td>
+        <td class="py-2 px-3 text-xs font-bold text-rose-700 text-center font-mono bg-rose-50/40">30</td>
+    </tr>
+            
+                        </tbody>
+                        <tfoot class="bg-neutral-100 font-bold text-xs text-neutral-900 border-t-2 border-neutral-300">
+                            <tr class="border-b border-neutral-200">
+                                <td class="py-2.5 px-3 sm:px-4 text-blue-900 font-extrabold" colspan="2">Balak Varg (Boys) Total</td>
+                                <td class="py-2.5 px-2.5 text-center font-mono font-bold">6,057</td>
+                                <td class="py-2.5 px-2.5 text-center font-mono font-bold">2,660</td>
+                                <td class="py-2.5 px-2.5 text-center font-mono font-bold">4,069</td>
+                                <td class="py-2.5 px-2.5 text-center font-mono font-bold">3,394</td>
+                                <td class="py-2.5 px-2.5 text-center font-mono font-bold">13</td>
+                                <td class="py-2.5 px-3 text-center font-mono font-black text-blue-700">16,193</td>
+                            </tr>
+                            <tr class="border-b border-neutral-200">
+                                <td class="py-2.5 px-3 sm:px-4 text-rose-900 font-extrabold" colspan="2">Balika Varg (Girls) Total</td>
+                                <td class="py-2.5 px-2.5 text-center font-mono font-bold">647</td>
+                                <td class="py-2.5 px-2.5 text-center font-mono font-bold">222</td>
+                                <td class="py-2.5 px-2.5 text-center font-mono font-bold">369</td>
+                                <td class="py-2.5 px-2.5 text-center font-mono font-bold">304</td>
+                                <td class="py-2.5 px-2.5 text-center font-mono font-bold">0</td>
+                                <td class="py-2.5 px-3 text-center font-mono font-black text-rose-700">1,542</td>
+                            </tr>
+                            <tr class="bg-neutral-200/70 font-black text-xs sm:text-sm">
+                                <td class="py-3 px-3 sm:px-4 text-neutral-950 font-extrabold" colspan="2">Grand Total Vacancies (Balak + Balika)</td>
+                                <td class="py-3 px-2.5 text-center font-mono font-black">6,704</td>
+                                <td class="py-3 px-2.5 text-center font-mono font-black">2,882</td>
+                                <td class="py-3 px-2.5 text-center font-mono font-black">4,438</td>
+                                <td class="py-3 px-2.5 text-center font-mono font-black">3,698</td>
+                                <td class="py-3 px-2.5 text-center font-mono font-black">13</td>
+                                <td class="py-3 px-3 text-center font-mono text-emerald-700 font-extrabold text-sm sm:text-base">17,735</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
         </section>
+    
 
         <!-- Selection Process & How to Apply Instructions -->
         <section class="mb-8 grid grid-cols-1 md:grid-cols-2 gap-5">

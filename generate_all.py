@@ -1173,6 +1173,17 @@ if __name__ == '__main__':
     p_done = 0
     for p in master:
         slug = p.get('slug') or p.get('id')
+        if slug:
+            ind_path = os.path.join(DATA_DIR, "latest_jobs", "posts", f"{slug}.json")
+            if os.path.exists(ind_path):
+                try:
+                    with open(ind_path, "r", encoding="utf-8") as f_ind:
+                        ind_d = json.load(f_ind)
+                        for k, v in ind_d.items():
+                            if k in ['vacancy_overview', 'subject_vacancies']:
+                                p[k] = v
+                except Exception:
+                    pass
         if not slug or 'upessc-up-tgt' in slug: continue
         html_page = render_post_page(p)
         with open(os.path.join(POSTS_DIR, f"{slug}.html"), "w", encoding="utf-8") as f:
