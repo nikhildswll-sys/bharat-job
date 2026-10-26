@@ -375,6 +375,8 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
                     </svg>
                 </button>
+                <a href="/quiz-battle" class="hidden sm:flex items-center gap-1 bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white font-extrabold px-2.5 py-1.5 rounded-xl text-xs shadow-xs transition-transform active:scale-95 shrink-0" title="Play 60-Second Quiz Battle"><span>⚡</span><span>60s Battle</span></a>
+                <a href="/roll-finder" class="hidden md:flex items-center gap-1 bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 border border-blue-200 dark:border-blue-800 font-extrabold px-2.5 py-1.5 rounded-xl text-xs shadow-xs transition-transform active:scale-95 shrink-0" title="Search Roll No in Result PDF"><span>🔍</span><span>Roll Finder</span></a>
                 <a href="https://t.me/rozgarone" target="_blank" rel="noopener noreferrer" class="bg-[#0088cc] hover:bg-[#0077b5] text-white font-extrabold px-2.5 py-1.5 rounded-xl text-xs flex items-center gap-1 shadow-xs transition-transform active:scale-95 shrink-0" title="Join RozgarOne Telegram Channel"><span>✈️</span><span class="hidden sm:inline">Telegram</span></a>
                 <button onclick="document.getElementById('mainSearchInput').focus()" class="w-8 h-8 rounded-full hover:bg-neutral-100 flex items-center justify-center text-neutral-600 transition-colors shrink-0" title="Search">
                     <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -391,6 +393,9 @@
             <a href="admit-card.html" onclick="if(window.filterByTab){filterByTab('admit_cards'); return false;}" class="px-2.5 py-1 text-neutral-600 dark:text-slate-300 whitespace-nowrap shrink-0 cursor-pointer">Admit Card</a>
             <a href="results.html" onclick="if(window.filterByTab){filterByTab('results'); return false;}" class="px-2.5 py-1 text-neutral-600 dark:text-slate-300 whitespace-nowrap shrink-0 cursor-pointer">Results</a>
             <a href="prep.html" class="px-2.5 py-1 text-indigo-600 font-bold whitespace-nowrap shrink-0">Prep Zone</a>
+            <a href="quiz-battle.html" class="px-2.5 py-1 text-amber-600 dark:text-amber-400 font-black whitespace-nowrap shrink-0 flex items-center gap-1"><span>⚡</span>60s Battle</a>
+            <a href="roll-finder.html" class="px-2.5 py-1 text-blue-600 dark:text-blue-400 font-black whitespace-nowrap shrink-0 flex items-center gap-1"><span>🔍</span>Roll Finder</a>
+            
             <a href="schemes.html" class="px-2.5 py-1 text-amber-600 font-bold whitespace-nowrap shrink-0 flex items-center gap-1"><span>🏛️</span>Yojana</a>
             <a href="marketplace.html" class="px-2.5 py-1 text-amber-600 dark:text-amber-400 font-extrabold whitespace-nowrap shrink-0 flex items-center gap-1"><span>🛍️</span>Marketplace</a>
             <a href="market.html" class="px-2.5 py-1 text-emerald-600 font-bold whitespace-nowrap shrink-0">Market</a>
@@ -451,6 +456,13 @@
 
                             <!-- Quick Horizontal Category Pills Bar -->
                             <div class="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar text-xs font-bold text-neutral-700">
+                                <a href="/quiz-battle" class="bg-amber-50 hover:bg-amber-100 text-amber-700 dark:text-amber-300 dark:bg-amber-950/40 px-3 py-1.5 rounded-xl border border-amber-300 dark:border-amber-700 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors font-extrabold shrink-0">
+                                    <span class="text-sm">⚡</span> 60s Quiz Battle
+                                </a>
+                                <a href="/roll-finder" class="bg-blue-50 hover:bg-blue-100 text-blue-700 dark:text-blue-300 dark:bg-blue-950/40 px-3 py-1.5 rounded-xl border border-blue-300 dark:border-blue-700 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors font-extrabold shrink-0">
+                                    <span class="text-sm">🔍</span> Result Roll Finder
+                                </a>
+                                
                                 <button onclick="filterByTab('upsc')" class="bg-neutral-50 hover:bg-neutral-100 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors">
                                     <span class="text-sm">🏛️</span> UPSC
                                 </button>

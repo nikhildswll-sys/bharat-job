@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="hi" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>60-Second Daily Live Quiz Battle — Current Affairs & GK Speed Test | RozgarOne</title>
+    <meta name="description" content="Play the 60-Second Daily Live Quiz Battle for SSC, Railway, UPSC, and State Police. Test your speed in Current Affairs and challenge your friends on WhatsApp.">
+    <link rel="canonical" href="https://rozgarone.online/quiz-battle">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rozgarone.online/quiz-battle">
+    <meta property="og:title" content="60-Second Live Quiz Battle — Can you beat my score? ⚡ | RozgarOne">
+    <meta property="og:description" content="Attempt 10 rapid-fire Current Affairs questions in 60 seconds. Test your exam readiness and share your rank!">
+    <meta property="og:image" content="https://rozgarone.online/assets/og-image.jpg">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { darkMode: 'class' };
+    </script>
+    <link rel="stylesheet" href="assets/dark-mode.css">
+    <script src="assets/theme.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&family=Outfit:wght@600;800;900&display=swap" rel="stylesheet">
+    <!-- Canvas Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .font-outfit { font-family: 'Outfit', sans-serif; }
+        @keyframes pulse-fast {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+        }
+        .animate-pulse-fast {
+            animation: pulse-fast 0.6s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-[#f8fafc] dark:bg-neutral-950 text-neutral-900 dark:text-neutral-100 min-h-screen flex flex-col selection:bg-amber-500 selection:text-white transition-colors duration-200">
+
+    <!-- Top Navigation Header -->
+    <header class="sticky top-0 z-40 bg-white/95 dark:bg-neutral-900/95 backdrop-blur-md border-b border-neutral-200 dark:border-neutral-800 transition-colors">
+        <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="/" class="flex items-center gap-2.5">
+                <div class="w-10 h-10 rounded-xl bg-amber-500 text-white flex items-center justify-center font-black text-xl shadow-md shadow-amber-500/25">
+                    ⚡
+                </div>
+                <div>
+                    <span class="text-lg font-black tracking-tight text-neutral-900 dark:text-white">Rozgar<span class="text-amber-500">Battle</span></span>
+                    <span class="block text-[10px] font-bold text-neutral-500 -mt-1 tracking-wider uppercase">60s Live Speed Test</span>
+                </div>
+            </a>
+
+            <div class="flex items-center gap-2">
+                <a href="/roll-finder" class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-400 font-extrabold text-xs border border-blue-500/30 hover:bg-blue-500/20 transition-all">
+                    <span>🔍</span> <span>Roll No Finder</span>
+                </a>
+                <a href="/prep.html" class="px-3 py-1.5 rounded-xl bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-300 font-bold text-xs hover:bg-neutral-200 transition-colors">
+                    PrepZone
+                </a>
+                <button id="themeToggleBtn" class="w-9 h-9 rounded-xl border border-neutral-200 dark:border-neutral-800 flex items-center justify-center text-neutral-600 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors" title="Toggle Theme">
+                    🌙
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Game Arena -->
+    <main class="flex-1 max-w-2xl w-full mx-auto px-4 py-6 sm:py-10 flex flex-col justify-center">
+
+        <!-- 1. START SCREEN -->
+        <div id="startScreen" class="bg-white dark:bg-neutral-900 rounded-3xl p-6 sm:p-10 border border-neutral-200 dark:border-neutral-800 shadow-xl text-center">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 dark:bg-amber-950/60 border border-amber-300 dark:border-amber-700 text-amber-700 dark:text-amber-400 text-xs font-black uppercase tracking-wider mb-4 animate-bounce">
+                🔥 DAILY SPEED CHALLENGE
+            </span>
+
+            <h1 class="text-3xl sm:text-4xl font-black text-neutral-900 dark:text-white tracking-tight leading-tight">
+                60-Second <span class="text-amber-500">Quiz Battle</span> ⚡
+            </h1>
+            <p class="text-xs sm:text-sm text-neutral-600 dark:text-neutral-400 mt-2 max-w-md mx-auto leading-relaxed">
+                10 Rapid-Fire Current Affairs & GK questions! Har sahi jawab par +10 points aur Streak Multiplier!
+            </p>
+
+            <div class="grid grid-cols-3 gap-3 my-6 sm:my-8 text-center text-xs font-extrabold">
+                <div class="p-3 rounded-2xl bg-neutral-50 dark:bg-neutral-800/60 border border-neutral-200 dark:border-neutral-700/60">
+                    <div class="text-xl mb-1">⏱️</div>
+                    <div class="text-neutral-900 dark:text-white">60 Seconds</div>
+                    <div class="text-[10px] text-neutral-400">Total Timer</div>
+                </div>
+                <div class="p-3 rounded-2xl bg-neutral-50 dark:bg-neutral-800/60 border border-neutral-200 dark:border-neutral-700/60">
+                    <div class="text-xl mb-1">🎯</div>
+                    <div class="text-neutral-900 dark:text-white">10 Questions</div>
+                    <div class="text-[10px] text-neutral-400">Bilingual</div>
+                </div>
+                <div class="p-3 rounded-2xl bg-neutral-50 dark:bg-neutral-800/60 border border-neutral-200 dark:border-neutral-700/60">
+                    <div class="text-xl mb-1">🔥</div>
+                    <div class="text-neutral-900 dark:text-white">Streaks</div>
+                    <div class="text-[10px] text-neutral-400">Bonus Points</div>
+                </div>
+            </div>
+
+            <button id="startGameBtn" class="w-full py-4 rounded-2xl bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 hover:from-amber-600 hover:to-orange-600 active:scale-[0.98] text-white font-black text-lg shadow-xl shadow-amber-500/25 transition-all flex items-center justify-center gap-2">
+                <span>Start Battle Now ⚔️</span>
+            </button>
+        </div>
+
+        <!-- 2. ACTIVE QUIZ PLAYING SCREEN -->
+        <div id="quizScreen" class="hidden flex-col gap-4">
+            
+            <!-- Top HUD Bar: Timer, Score, Streak, Lifeline -->
+            <div class="flex items-center justify-between p-4 rounded-2xl bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 shadow-sm">
+                
+                <!-- Circular/Box Timer -->
+                <div class="flex items-center gap-2">
+                    <div id="timerBadge" class="w-12 h-12 rounded-xl bg-neutral-100 dark:bg-neutral-800 border-2 border-amber-500 flex items-center justify-center font-outfit text-xl font-black text-amber-500">
+                        60
+                    </div>
+                    <div class="text-left">
+                        <div class="text-[10px] font-bold uppercase tracking-wider text-neutral-400">Time Left</div>
+                        <div id="streakLabel" class="text-xs font-extrabold text-orange-500">1x Normal</div>
+                    </div>
+                </div>
+
+                <!-- Current Score -->
+                <div class="text-center">
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-neutral-400">Your Score</span>
+                    <div id="scoreDisplay" class="font-outfit text-2xl font-black text-emerald-600 dark:text-emerald-400">
+                        0
+                    </div>
+                </div>
+
+                <!-- Question Counter -->
+                <div class="text-right">
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-neutral-400">Progress</span>
+                    <div id="questionProgress" class="font-outfit text-sm font-extrabold text-neutral-800 dark:text-neutral-200">
+                        Q 1 / 10
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Lifeline 50:50 & Skip Button Bar -->
+            <div class="flex items-center justify-between gap-2 px-1 text-xs">
+                <button id="lifeline50Btn" class="px-3 py-1.5 rounded-xl bg-neutral-100 dark:bg-neutral-800 hover:bg-neutral-200 text-neutral-700 dark:text-neutral-300 font-bold border border-neutral-200 dark:border-neutral-700 flex items-center gap-1 transition-all">
+                    <span>💡</span> <span>50:50 Lifeline (1 Left)</span>
+                </button>
+                <button id="skipBtn" class="px-3 py-1.5 rounded-xl bg-neutral-100 dark:bg-neutral-800 hover:bg-neutral-200 text-neutral-700 dark:text-neutral-300 font-bold border border-neutral-200 dark:border-neutral-700 flex items-center gap-1 transition-all">
+                    <span>⏩</span> <span>Skip</span>
+                </button>
+            </div>
+
+            <!-- Question Card Box -->
+            <div class="bg-white dark:bg-neutral-900 rounded-3xl p-6 sm:p-8 border border-neutral-200 dark:border-neutral-800 shadow-xl relative overflow-hidden">
+                <span id="qCategoryBadge" class="inline-block px-2.5 py-0.5 rounded-full bg-blue-100 dark:bg-blue-950/60 text-blue-700 dark:text-blue-400 text-[10px] font-extrabold uppercase tracking-wider mb-3">
+                    Current Affairs
+                </span>
+
+                <h3 id="questionText" class="text-base sm:text-lg font-black text-neutral-900 dark:text-white leading-snug mb-6">
+                    Question loading...
+                </h3>
+
+                <!-- 4 Options Grid -->
+                <div id="optionsContainer" class="space-y-3">
+                    <!-- Dynamic buttons injected via JS -->
+                </div>
+            </div>
+
+        </div>
+
+        <!-- 3. GAME OVER / RESULT SCREEN -->
+        <div id="resultScreen" class="hidden bg-white dark:bg-neutral-900 rounded-3xl p-6 sm:p-10 border border-neutral-200 dark:border-neutral-800 shadow-2xl text-center">
+            
+            <div id="rankIcon" class="w-20 h-20 rounded-3xl bg-amber-500/10 text-amber-500 border border-amber-500/30 flex items-center justify-center text-4xl mx-auto mb-3 shadow-lg">
+                🏆
+            </div>
+
+            <span id="rankBadge" class="inline-block px-3 py-1 rounded-full bg-amber-100 dark:bg-amber-950/60 text-amber-700 dark:text-amber-400 text-xs font-black uppercase tracking-wider mb-2">
+                SARKARI TOPPER
+            </span>
+
+            <h2 class="text-2xl sm:text-3xl font-black text-neutral-900 dark:text-white">
+                Battle Finished! ⚡
+            </h2>
+
+            <!-- Final Stats Grid -->
+            <div class="grid grid-cols-3 gap-3 my-6 text-center">
+                <div class="p-3.5 rounded-2xl bg-neutral-50 dark:bg-neutral-800/60 border border-neutral-200 dark:border-neutral-700/60">
+                    <div class="text-[10px] font-bold uppercase text-neutral-400">Total Score</div>
+                    <div id="finalScore" class="font-outfit text-2xl font-black text-emerald-600 dark:text-emerald-400">0</div>
+                </div>
+                <div class="p-3.5 rounded-2xl bg-neutral-50 dark:bg-neutral-800/60 border border-neutral-200 dark:border-neutral-700/60">
+                    <div class="text-[10px] font-bold uppercase text-neutral-400">Correct</div>
+                    <div id="finalCorrect" class="font-outfit text-2xl font-black text-blue-600 dark:text-blue-400">0/10</div>
+                </div>
+                <div class="p-3.5 rounded-2xl bg-neutral-50 dark:bg-neutral-800/60 border border-neutral-200 dark:border-neutral-700/60">
+                    <div class="text-[10px] font-bold uppercase text-neutral-400">Max Streak</div>
+                    <div id="finalStreak" class="font-outfit text-2xl font-black text-orange-500">0x</div>
+                </div>
+            </div>
+
+            <!-- VIRAL WHATSAPP & TELEGRAM CHALLENGE BUTTONS -->
+            <div class="space-y-3">
+                <a id="shareWhatsAppBtn" href="#" target="_blank" rel="noopener" class="w-full py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm shadow-lg shadow-emerald-600/30 flex items-center justify-center gap-2 transform active:scale-95 transition-all">
+                    <span>💬</span>
+                    <span>Challenge Friends on WhatsApp</span>
+                </a>
+
+                <a id="shareTelegramBtn" href="#" target="_blank" rel="noopener" class="w-full py-3 rounded-xl bg-[#0088cc] hover:bg-[#0077b5] text-white font-extrabold text-xs shadow-md flex items-center justify-center gap-2 transform active:scale-95 transition-all">
+                    <span>✈️</span>
+                    <span>Share in Telegram Study Groups</span>
+                </a>
+
+                <button id="restartBtn" class="w-full py-3 rounded-xl bg-neutral-100 dark:bg-neutral-800 hover:bg-neutral-200 dark:hover:bg-neutral-700 text-neutral-700 dark:text-neutral-200 font-black text-xs transition-colors">
+                    🔄 Play Again (New Questions)
+                </button>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Question Bank & Game Engine -->
+    <script>
+        const QUESTIONS_POOL = [
+            {
+                q: "Railway RRB CEN 03/2026 ke antargat haal hi me kaun si answer key jaari hui?",
+                options: ["Section Controller", "Station Master", "Goods Guard", "Track Maintainer"],
+                ans: 0,
+                cat: "Railway Current 2026"
+            },
+            {
+                q: "ISRO ka Assistant & Junior Personal Assistant Result 2026 kis official portal par check kiya jata hai?",
+                options: ["isro.gov.in", "drdo.gov.in", "bpsc.bih.nic.in", "ssc.gov.in"],
+                ans: 0,
+                cat: "Scientific Bodies"
+            },
+            {
+                q: "SSC GD Constable Bharti 2026 me kis central armed police force ke maximum posts hote hain?",
+                options: ["BSF & CISF", "Navy Command", "Territorial Army", "Intelligence Bureau"],
+                ans: 0,
+                cat: "Defense & Police"
+            },
+            {
+                q: "7th Central Pay Commission (CPC) ke antargat Level-1 (Group D) ka Basic Pay kitna hota hai?",
+                options: ["₹18,000", "₹21,700", "₹25,500", "₹35,400"],
+                ans: 0,
+                cat: "Govt Pay Matrix"
+            },
+            {
+                q: "Bharat me Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) ke tahat saal me kitni rashi di jaati hai?",
+                options: ["₹6,000 (3 Kist)", "₹4,000 (2 Kist)", "₹8,000 (4 Kist)", "₹10,000"],
+                ans: 0,
+                cat: "Sarkari Yojana"
+            },
+            {
+                q: "UP Home Guard Bharti me physical efficiency test (PET) me kitni running hoti hai?",
+                options: ["4.8 KM / 2.4 KM", "1.6 KM", "5 KM", "800 Meters"],
+                ans: 0,
+                cat: "State Police"
+            },
+            {
+                q: "UPSC Combined Defence Services (CDS) exam conduct karne wali nodel agency kaun si hai?",
+                options: ["UPSC (Union Public Service Commission)", "SSC", "IBPS", "NTA"],
+                ans: 0,
+                cat: "Defense Recruitment"
+            },
+            {
+                q: "Bharat ke Sanvidhan me Samvidhan Sanshodhan (Amendment) ka pravidhan kis Article me hai?",
+                options: ["Article 368", "Article 356", "Article 370", "Article 352"],
+                ans: 0,
+                cat: "Indian Polity"
+            },
+            {
+                q: "Computer exam me RAM ka poora naam kya hota hai?",
+                options: ["Random Access Memory", "Read Access Memory", "Rapid Action Memory", "Row Array Memory"],
+                ans: 0,
+                cat: "General Computer"
+            },
+            {
+                q: "World Cup 2026 aur Olympic Games se sambandhit sports Current Affairs kis subject me aate hain?",
+                options: ["General Awareness / Static GK", "Reasoning", "Mathematics", "English Comprehension"],
+                ans: 0,
+                cat: "Exam Syllabus"
+            }
+        ];
+
+        let timeLeft = 60;
+        let timerInterval = null;
+        let currentQIndex = 0;
+        let score = 0;
+        let correctCount = 0;
+        let currentStreak = 0;
+        let maxStreak = 0;
+        let lifelineUsed = false;
+        let activeQuestions = [];
+
+        const startScreen = document.getElementById('startScreen');
+        const quizScreen = document.getElementById('quizScreen');
+        const resultScreen = document.getElementById('resultScreen');
+
+        const startGameBtn = document.getElementById('startGameBtn');
+        const timerBadge = document.getElementById('timerBadge');
+        const scoreDisplay = document.getElementById('scoreDisplay');
+        const streakLabel = document.getElementById('streakLabel');
+        const qProgress = document.getElementById('questionProgress');
+        const qText = document.getElementById('questionText');
+        const qCat = document.getElementById('qCategoryBadge');
+        const optionsContainer = document.getElementById('optionsContainer');
+        const lifeline50Btn = document.getElementById('lifeline50Btn');
+        const skipBtn = document.getElementById('skipBtn');
+
+        const finalScore = document.getElementById('finalScore');
+        const finalCorrect = document.getElementById('finalCorrect');
+        const finalStreak = document.getElementById('finalStreak');
+        const rankIcon = document.getElementById('rankIcon');
+        const rankBadge = document.getElementById('rankBadge');
+        const shareWABtn = document.getElementById('shareWhatsAppBtn');
+        const shareTeleBtn = document.getElementById('shareTelegramBtn');
+        const restartBtn = document.getElementById('restartBtn');
+
+        startGameBtn.addEventListener('click', startGame);
+        restartBtn.addEventListener('click', startGame);
+
+        function startGame() {
+            // Shuffle questions
+            activeQuestions = [...QUESTIONS_POOL].sort(() => 0.5 - Math.random()).slice(0, 10);
+            timeLeft = 60;
+            currentQIndex = 0;
+            score = 0;
+            correctCount = 0;
+            currentStreak = 0;
+            maxStreak = 0;
+            lifelineUsed = false;
+
+            lifeline50Btn.disabled = false;
+            lifeline50Btn.classList.remove('opacity-40', 'cursor-not-allowed');
+
+            startScreen.classList.add('hidden');
+            resultScreen.classList.add('hidden');
+            quizScreen.classList.remove('hidden');
+
+            renderQuestion();
+            startTimer();
+        }
+
+        function startTimer() {
+            clearInterval(timerInterval);
+            timerBadge.textContent = timeLeft;
+            timerBadge.classList.remove('animate-pulse-fast', 'border-rose-500', 'text-rose-500');
+
+            timerInterval = setInterval(() => {
+                timeLeft--;
+                timerBadge.textContent = timeLeft;
+
+                if (timeLeft <= 10) {
+                    timerBadge.classList.add('animate-pulse-fast', 'border-rose-500', 'text-rose-500');
+                }
+
+                if (timeLeft <= 0) {
+                    clearInterval(timerInterval);
+                    endGame();
+                }
+            }, 1000);
+        }
+
+        function renderQuestion() {
+            if (currentQIndex >= activeQuestions.length) {
+                endGame();
+                return;
+            }
+
+            const q = activeQuestions[currentQIndex];
+            qCat.textContent = q.cat;
+            qText.textContent = `${currentQIndex + 1}. ${q.q}`;
+            qProgress.textContent = `Q ${currentQIndex + 1} / ${activeQuestions.length}`;
+            scoreDisplay.textContent = score;
+
+            // Update streak
+            if (currentStreak >= 3) {
+                streakLabel.textContent = `🔥 ${currentStreak}x Super Streak!`;
+            } else if (currentStreak >= 2) {
+                streakLabel.textContent = `⚡ 2x Streak!`;
+            } else {
+                streakLabel.textContent = `1x Normal`;
+            }
+
+            optionsContainer.innerHTML = '';
+            q.options.forEach((opt, idx) => {
+                const btn = document.createElement('button');
+                btn.className = 'w-full p-3.5 rounded-2xl bg-neutral-50 dark:bg-neutral-800/80 hover:bg-neutral-100 dark:hover:bg-neutral-800 border-2 border-neutral-200 dark:border-neutral-700 font-bold text-xs sm:text-sm text-left text-neutral-800 dark:text-neutral-100 flex items-center justify-between gap-3 transition-all active:scale-[0.99]';
+                btn.innerHTML = `
+                    <span class="flex items-center gap-2.5">
+                        <span class="w-6 h-6 rounded-lg bg-neutral-200 dark:bg-neutral-700 flex items-center justify-center text-xs font-black shrink-0">${String.fromCharCode(65 + idx)}</span>
+                        <span>${escapeHtml(opt)}</span>
+                    </span>
+                    <span class="indicator text-sm"></span>
+                `;
+                btn.addEventListener('click', () => handleAnswer(idx, btn));
+                optionsContainer.appendChild(btn);
+            });
+        }
+
+        function handleAnswer(selectedIdx, clickedBtn) {
+            // Disable all options
+            const btns = optionsContainer.querySelectorAll('button');
+            btns.forEach(b => b.disabled = true);
+
+            const q = activeQuestions[currentQIndex];
+            const isCorrect = selectedIdx === q.ans;
+
+            if (isCorrect) {
+                clickedBtn.classList.remove('bg-neutral-50', 'dark:bg-neutral-800/80', 'border-neutral-200', 'dark:border-neutral-700');
+                clickedBtn.classList.add('bg-emerald-500', 'border-emerald-600', 'text-white');
+                clickedBtn.querySelector('.indicator').textContent = '✅';
+
+                correctCount++;
+                currentStreak++;
+                if (currentStreak > maxStreak) maxStreak = currentStreak;
+
+                const multiplier = currentStreak >= 3 ? 3 : currentStreak >= 2 ? 2 : 1;
+                score += 10 * multiplier;
+            } else {
+                clickedBtn.classList.remove('bg-neutral-50', 'dark:bg-neutral-800/80', 'border-neutral-200', 'dark:border-neutral-700');
+                clickedBtn.classList.add('bg-rose-500', 'border-rose-600', 'text-white');
+                clickedBtn.querySelector('.indicator').textContent = '❌';
+
+                // Highlight correct
+                if (btns[q.ans]) {
+                    btns[q.ans].classList.add('border-emerald-500', 'bg-emerald-50', 'dark:bg-emerald-950/40', 'text-emerald-700', 'dark:text-emerald-300');
+                    btns[q.ans].querySelector('.indicator').textContent = '✅';
+                }
+                currentStreak = 0;
+            }
+
+            setTimeout(() => {
+                currentQIndex++;
+                renderQuestion();
+            }, 600);
+        }
+
+        // 50:50 Lifeline
+        lifeline50Btn.addEventListener('click', () => {
+            if (lifelineUsed) return;
+            lifelineUsed = true;
+            lifeline50Btn.disabled = true;
+            lifeline50Btn.classList.add('opacity-40', 'cursor-not-allowed');
+
+            const q = activeQuestions[currentQIndex];
+            const wrongIndices = [0, 1, 2, 3].filter(idx => idx !== q.ans);
+            // Hide 2 wrong options
+            const shuffledWrong = wrongIndices.sort(() => 0.5 - Math.random()).slice(0, 2);
+            const btns = optionsContainer.querySelectorAll('button');
+            shuffledWrong.forEach(idx => {
+                if (btns[idx]) {
+                    btns[idx].style.visibility = 'hidden';
+                }
+            });
+        });
+
+        // Skip button
+        skipBtn.addEventListener('click', () => {
+            currentStreak = 0;
+            currentQIndex++;
+            renderQuestion();
+        });
+
+        function endGame() {
+            clearInterval(timerInterval);
+            quizScreen.classList.add('hidden');
+            resultScreen.classList.remove('hidden');
+
+            finalScore.textContent = score;
+            finalCorrect.textContent = `${correctCount} / ${activeQuestions.length}`;
+            finalStreak.textContent = `${maxStreak}x`;
+
+            let badgeTitle = 'SERIOUS ASPIRANT';
+            let icon = '🎯';
+
+            if (score >= 80) {
+                badgeTitle = 'SARKARI TOPPER 🏆';
+                icon = '👑';
+                if (typeof confetti === 'function') {
+                    confetti({ particleCount: 100, spread: 80, origin: { y: 0.6 } });
+                }
+            } else if (score >= 50) {
+                badgeTitle = 'EXAM WARRIOR ⚡';
+                icon = '⚔️';
+            }
+
+            rankBadge.textContent = badgeTitle;
+            rankIcon.textContent = icon;
+
+            // Build viral challenge message
+            const shareText = `Maine RozgarOne 60-Second Quiz Battle me ${score} Points (${correctCount}/10 Correct) banaye hain! ⚡🔥\n\nKya tumhara current affairs & GK mujhse behtar hai? Dum hai toh mera record tod kar dikhao!\n\nKhel kar dekho 👉 https://rozgarone.online/quiz-battle`;
+
+            shareWABtn.href = `https://api.whatsapp.com/send?text=${encodeURIComponent(shareText)}`;
+            shareTeleBtn.href = `https://t.me/share/url?url=https://rozgarone.online/quiz-battle&text=${encodeURIComponent(shareText)}`;
+        }
+
+        function escapeHtml(str) {
+            return (str || '').replace(/[&<>"']/g, m => ({
+                '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;'
+            })[m]);
+        }
+    </script>
+</body>
+</html>
