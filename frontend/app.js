@@ -64,9 +64,7 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"admit_cards": ["mpesb
     }
 
     function syncTotalJobCounts() {
-        if (!allJobs || !Array.isArray(allJobs) || allJobs.length === 0) {
-            return;
-        }
+        if (!allJobs || !Array.isArray(allJobs) || allJobs.length === 0) return;
 
         const isFull = allJobs.length >= 1000;
         if (!isFull) {
@@ -80,36 +78,98 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"admit_cards": ["mpesb
             el.textContent = formatted;
         });
 
-        // Dynamic category & status aggregation directly from canonical dataset
-        let activeJobsCount = 0;
-        let resultsCount = 0;
-        let admitCardsCount = 0;
+        // Dynamic category aggregation directly from canonical dataset
+        const btnCounts = {
+            latest_jobs: 0,
+            results: 0,
+            admit_cards: 0,
+            answer_keys: 0,
+            admissions: 0,
+            syllabus: 0,
+            ssc: 0,
+            banking: 0,
+            defence: 0,
+            police: 0,
+            teaching: 0,
+            railways: 0,
+            upsc: 0
+        };
         let closingSoonCount = 0;
 
         for (let i = 0; i < allJobs.length; i++) {
             const j = allJobs[i];
-            const s = (j.status || '').toLowerCase();
-            if (s.includes('application open')) {
-                activeJobsCount++;
-            } else if (s.includes('result')) {
-                resultsCount++;
-            } else if (s.includes('admit')) {
-                admitCardsCount++;
-            }
+            const c = (j.category_id || j.cat || '').toLowerCase();
+            const title = (j.title || '').toLowerCase();
+            const org = (j.org || j.organization || '').toLowerCase();
+            const status = (j.status || '').toLowerCase();
 
             if (j.close === true || j.is_closing === true) {
                 closingSoonCount++;
             }
+
+            const isResult = status.includes('result') || title.includes('result');
+            const isAdmit = status.includes('admit') || title.includes('admit card') || title.includes('hall ticket');
+            const isAns = status.includes('answer key') || title.includes('answer key');
+
+            if (!isResult && !isAdmit && !isAns && (status.includes('application open') || c === 'latest_jobs' || ['ssc', 'upsc', 'banking', 'railways', 'defence', 'police', 'teaching'].includes(c))) {
+                btnCounts.latest_jobs++;
+            }
+            if (!(status.includes('application open') && !title.includes('result') && !title.includes('marks') && !title.includes('scorecard') && !title.includes('merit list'))) {
+                if (c === 'results' || status.includes('result') || title.includes('result') || title.includes('marks') || title.includes('scorecard') || title.includes('merit list') || title.includes('cut off')) {
+                    btnCounts.results++;
+                }
+            }
+            if (!(status.includes('result') || title.includes('result') || title.includes('final result'))) {
+                if (c === 'admit_cards' || status.includes('admit') || title.includes('admit card') || title.includes('hall ticket') || title.includes('call letter')) {
+                    btnCounts.admit_cards++;
+                }
+            }
+            if (c === 'answer_keys' || title.includes('answer key') || title.includes('response sheet') || title.includes('objection')) {
+                btnCounts.answer_keys++;
+            }
+            if (c === 'admission' || c === 'school_board' || title.includes('admission') || title.includes('entrance') || title.includes('neet') || title.includes('cuet') || title.includes('cet') || title.includes('jee')) {
+                btnCounts.admissions++;
+            }
+            if (c === 'syllabus' || title.includes('syllabus') || title.includes('exam pattern')) {
+                btnCounts.syllabus++;
+            }
+            if (c === 'ssc' || title.includes('ssc') || title.includes('cgl') || title.includes('chsl') || title.includes('mts')) {
+                btnCounts.ssc++;
+            }
+            const bankKeywords = ['bank', 'ibps', 'sbi', 'pnb', 'rbi', 'nabard', 'sebi', 'baroda'];
+            if (c === 'banking' || c === 'banking_ibps' || bankKeywords.some(w => title.includes(w) || org.includes(w))) {
+                btnCounts.banking++;
+            }
+            const defKeywords = ['defence', 'army', 'navy', 'airforce', 'agniveer', 'nda', 'cds', 'afcat', 'coast guard', 'paramilitary'];
+            if (['defence', 'army', 'navy', 'airforce', 'coast_guard', 'paramilitary'].includes(c) || defKeywords.some(w => title.includes(w) || org.includes(w))) {
+                btnCounts.defence++;
+            }
+            const policeKeywords = ['police', 'constable', 'sub inspector', 'daroga', 'cisf', 'crpf', 'bsf', 'itbp', 'ssb'];
+            if (c.includes('police') || policeKeywords.some(w => title.includes(w) || org.includes(w))) {
+                btnCounts.police++;
+            }
+            const teachKeywords = ['teach', 'tet', 'ctet', 'uptet', 'stet', 'pgt', 'tgt', 'prt', 'professor', 'kvs', 'nvs', 'faculty'];
+            if (teachKeywords.some(w => title.includes(w) || org.includes(w))) {
+                btnCounts.teaching++;
+            }
+            const rlyKeywords = ['railway', 'rrb', 'rrc', 'ntpc', 'alp'];
+            if (c === 'railways' || rlyKeywords.some(w => title.includes(w) || org.includes(w))) {
+                btnCounts.railways++;
+            }
+            if (c === 'upsc' || title.includes('upsc') || title.includes('civil service') || title.includes('ias') || title.includes('ips')) {
+                btnCounts.upsc++;
+            }
         }
 
+        // Harmonize Top Hero Cards with Explorer Tab counts so they never contradict each other
         const heroMetric = document.getElementById('heroTotalJobsMetric');
-        if (heroMetric) heroMetric.textContent = activeJobsCount.toLocaleString('en-IN') + '+';
+        if (heroMetric) heroMetric.textContent = btnCounts.latest_jobs.toLocaleString('en-IN') + '+';
 
         const admitMetric = document.getElementById('heroAdmitCardsMetric');
-        if (admitMetric) admitMetric.textContent = admitCardsCount.toLocaleString('en-IN') + '+';
+        if (admitMetric) admitMetric.textContent = btnCounts.admit_cards.toLocaleString('en-IN') + '+';
 
         const resultMetric = document.getElementById('heroResultsMetric');
-        if (resultMetric) resultMetric.textContent = resultsCount.toLocaleString('en-IN') + '+';
+        if (resultMetric) resultMetric.textContent = btnCounts.results.toLocaleString('en-IN') + '+';
 
         const closingMetric = document.getElementById('heroClosingSoonMetric');
         if (closingMetric) closingMetric.textContent = closingSoonCount.toLocaleString('en-IN') + '+';
@@ -117,83 +177,6 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"admit_cards": ["mpesb
         // Dynamically harmonize explorer category tab pills with matching counts
         const catButtons = document.querySelectorAll('.exp-cat-btn');
         if (catButtons && catButtons.length > 0) {
-            const btnCounts = {
-                latest_jobs: 0,
-                results: 0,
-                admit_cards: 0,
-                answer_keys: 0,
-                admissions: 0,
-                syllabus: 0,
-                ssc: 0,
-                banking: 0,
-                defence: 0,
-                police: 0,
-                teaching: 0,
-                railways: 0,
-                upsc: 0
-            };
-
-            for (let i = 0; i < allJobs.length; i++) {
-                const j = allJobs[i];
-                const c = (j.category_id || j.cat || '').toLowerCase();
-                const title = (j.title || '').toLowerCase();
-                const org = (j.org || j.organization || '').toLowerCase();
-                const status = (j.status || '').toLowerCase();
-
-                const isResult = status.includes('result') || title.includes('result');
-                const isAdmit = status.includes('admit') || title.includes('admit card') || title.includes('hall ticket');
-                const isAns = status.includes('answer key') || title.includes('answer key');
-
-                if (!isResult && !isAdmit && !isAns && (status.includes('application open') || c === 'latest_jobs' || ['ssc', 'upsc', 'banking', 'railways', 'defence', 'police', 'teaching'].includes(c))) {
-                    btnCounts.latest_jobs++;
-                }
-                if (!(status.includes('application open') && !title.includes('result') && !title.includes('marks') && !title.includes('scorecard') && !title.includes('merit list'))) {
-                    if (c === 'results' || status.includes('result') || title.includes('result') || title.includes('marks') || title.includes('scorecard') || title.includes('merit list') || title.includes('cut off')) {
-                        btnCounts.results++;
-                    }
-                }
-                if (!(status.includes('result') || title.includes('result') || title.includes('final result'))) {
-                    if (c === 'admit_cards' || status.includes('admit') || title.includes('admit card') || title.includes('hall ticket') || title.includes('call letter')) {
-                        btnCounts.admit_cards++;
-                    }
-                }
-                if (c === 'answer_keys' || title.includes('answer key') || title.includes('response sheet') || title.includes('objection')) {
-                    btnCounts.answer_keys++;
-                }
-                if (c === 'admission' || c === 'school_board' || title.includes('admission') || title.includes('entrance') || title.includes('neet') || title.includes('cuet') || title.includes('cet') || title.includes('jee')) {
-                    btnCounts.admissions++;
-                }
-                if (c === 'syllabus' || title.includes('syllabus') || title.includes('exam pattern')) {
-                    btnCounts.syllabus++;
-                }
-                if (c === 'ssc' || title.includes('ssc') || title.includes('cgl') || title.includes('chsl') || title.includes('mts')) {
-                    btnCounts.ssc++;
-                }
-                const bankKeywords = ['bank', 'ibps', 'sbi', 'pnb', 'rbi', 'nabard', 'sebi', 'baroda'];
-                if (c === 'banking' || c === 'banking_ibps' || bankKeywords.some(w => title.includes(w) || org.includes(w))) {
-                    btnCounts.banking++;
-                }
-                const defKeywords = ['defence', 'army', 'navy', 'airforce', 'agniveer', 'nda', 'cds', 'afcat', 'coast guard', 'paramilitary'];
-                if (['defence', 'army', 'navy', 'airforce', 'coast_guard', 'paramilitary'].includes(c) || defKeywords.some(w => title.includes(w) || org.includes(w))) {
-                    btnCounts.defence++;
-                }
-                const policeKeywords = ['police', 'constable', 'sub inspector', 'daroga', 'cisf', 'crpf', 'bsf', 'itbp', 'ssb'];
-                if (c.includes('police') || policeKeywords.some(w => title.includes(w) || org.includes(w))) {
-                    btnCounts.police++;
-                }
-                const teachKeywords = ['teach', 'tet', 'ctet', 'uptet', 'stet', 'pgt', 'tgt', 'prt', 'professor', 'kvs', 'nvs', 'faculty'];
-                if (teachKeywords.some(w => title.includes(w) || org.includes(w))) {
-                    btnCounts.teaching++;
-                }
-                const rlyKeywords = ['railway', 'rrb', 'rrc', 'ntpc', 'alp'];
-                if (c === 'railways' || rlyKeywords.some(w => title.includes(w) || org.includes(w))) {
-                    btnCounts.railways++;
-                }
-                if (c === 'upsc' || title.includes('upsc') || title.includes('civil service') || title.includes('ias') || title.includes('ips')) {
-                    btnCounts.upsc++;
-                }
-            }
-
             catButtons.forEach(btn => {
                 const cat = btn.getAttribute('data-cat');
                 if (cat && btnCounts[cat] !== undefined) {
