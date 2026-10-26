@@ -14,13 +14,13 @@ window.ROZGAR_EPAPER_DATA = {
         pdf_size: "160 KB",
         total_pages: 7,
         pages: [
-            { page_num: 1, title: "Front Page — Bay of Bengal Cyclone Orange Alert, Sindhu French Open Final, Iran Trump Statement, Markets", image: "assets/epaper/pages/page-1.webp" },
-            { page_num: 2, title: "World & National — West Asia Carrier Deployments, PM Mann Ki Baat, 11 Cr Farmer IDs & Khet Bachao", image: "assets/epaper/pages/page-2.webp" },
-            { page_num: 3, title: "Jobs & Exams Desk — BPSC TRE 4.0 Closes Today, UPESSC TGT 17,735, RRB JE & NTPC Verification", image: "assets/epaper/pages/page-3.webp" },
-            { page_num: 4, title: "Technology & Cyber Desk — MoRTH Orders CERT-In Audit of VAHAN/SARATHI, India Women ODI Win", image: "assets/epaper/pages/page-4.webp" },
-            { page_num: 5, title: "Science & Environment — Cyclone Watch Storm Track, Port Signals & Wind Scale Specifications", image: "assets/epaper/pages/page-5.webp" },
-            { page_num: 6, title: "Editorial, Explainers & Fact Checks — Data Privacy View, Cyclone/Orange Alert Explainers, Fact Checks Table", image: "assets/epaper/pages/page-6.webp" },
-            { page_num: 7, title: "Sources of Record & Methodological Disclosures", image: "assets/epaper/pages/page-7.webp" }
+            { page_num: 1, title: "Front Page — Bay of Bengal Cyclone Orange Alert, Sindhu French Open Final, Iran Trump Statement, Markets", image: "assets/epaper/26oct/page-1.webp" },
+            { page_num: 2, title: "World & National — West Asia Carrier Deployments, PM Mann Ki Baat, 11 Cr Farmer IDs & Khet Bachao", image: "assets/epaper/26oct/page-2.webp" },
+            { page_num: 3, title: "Jobs & Exams Desk — BPSC TRE 4.0 Closes Today, UPESSC TGT 17,735, RRB JE & NTPC Verification", image: "assets/epaper/26oct/page-3.webp" },
+            { page_num: 4, title: "Technology & Cyber Desk — MoRTH Orders CERT-In Audit of VAHAN/SARATHI, India Women ODI Win", image: "assets/epaper/26oct/page-4.webp" },
+            { page_num: 5, title: "Science & Environment — Cyclone Watch Storm Track, Port Signals & Wind Scale Specifications", image: "assets/epaper/26oct/page-5.webp" },
+            { page_num: 6, title: "Editorial, Explainers & Fact Checks — Data Privacy View, Cyclone/Orange Alert Explainers, Fact Checks Table", image: "assets/epaper/26oct/page-6.webp" },
+            { page_num: 7, title: "Sources of Record & Methodological Disclosures", image: "assets/epaper/26oct/page-7.webp" }
         ],
         market_bar: [
             { name: "NIFTY 50", value: "22,600.00", change: "-0.39% (23 Oct Close)", is_up: false },
