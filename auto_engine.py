@@ -56,6 +56,9 @@ def task_scrape_and_deploy():
     # Step 1b: Live Market Data refresh
     log_and_print("[Live Feeds] Fetching live Sensex data...")
     run_cmd(f"{sys.executable} update_market_data.py")
+    # Step 1c: Sync Daily Video Classes & Bulletins
+    log_and_print("[Videos Sync] Synchronizing daily YouTube video classes & bulletins...")
+    run_cmd(f"{sys.executable} scripts/sync_youtube_classes.py")
 
     # Step 2: Deploy to Firebase Hosting
     log_and_print("[Deploy] Deploying latest updates to Firebase Hosting (rozgarone-98695)...")

@@ -21,6 +21,7 @@ import json
 import os
 import sys
 import re
+import html
 from datetime import datetime, timezone, timedelta
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -61,11 +62,11 @@ def search_youtube_videos(query, max_results=3):
                     continue
                 results.append({
                     "id": vid,
-                    "title": snip.get("title", ""),
-                    "channel": snip.get("channelTitle", ""),
+                    "title": html.unescape(snip.get("title", "")),
+                    "channel": html.unescape(snip.get("channelTitle", "")),
                     "videoId": vid,
                     "publishedAt": snip.get("publishedAt", ""),
-                    "description": snip.get("description", "")
+                    "description": html.unescape(snip.get("description", ""))
                 })
             return results
     except Exception as e:
@@ -138,7 +139,20 @@ def main():
     
     print(f"[INFO] Syncing YouTube classes and guides for date: {today_str}")
 
-    # 1. 4-Bulletin News Desk
+    # 1. 4-Bulletin News Desk (Dynamic Live Fetching for Today)
+    print("[INFO] Fetching live Daily Video Bulletins...")
+    live_hindu = search_youtube_videos(f"the hindu analysis atul jain {today_str} in hindi", max_results=1)
+    if not live_hindu:
+        live_hindu = search_youtube_videos("the hindu analysis atul jain today in hindi", max_results=1)
+
+    live_ca = search_youtube_videos(f"daily current affairs today {today_str} in hindi", max_results=1)
+    if not live_ca:
+        live_ca = search_youtube_videos("current affairs krati maam today", max_results=1)
+
+    live_sansad = search_youtube_videos("sansad tv mudda aapka latest", max_results=1)
+    if not live_sansad:
+        live_sansad = search_youtube_videos("sansad tv vishesh latest", max_results=1)
+
     newspaper_bulletins = [
         {
             "id": "news-1",
@@ -147,31 +161,31 @@ def main():
             "videoId": "qD6GkaU2lD0",
             "duration": "Live Daily",
             "badge": "NATIONAL BULLETIN",
-            "description": "Official government morning bulletin covering West Asia developments, RBI 5.50% repo rate decision, national recruitment notices, and market updates."
+            "description": f"Official government 24x7 live bulletin covering national recruitment notices, cabinet decisions, and daily employment updates for {today_str}."
         },
         {
             "id": "news-2",
-            "title": "Daily The Hindu & Editorial Analysis in Hindi for Competitive Exams",
-            "channel": "Let's Crack UPSC CSE Hindi • Atul Jain Sir",
-            "videoId": "8tivoREVXLg",
+            "title": live_hindu[0]["title"] if live_hindu else f"Daily The Hindu & Editorial Analysis in Hindi ({today_str})",
+            "channel": live_hindu[0]["channel"] if live_hindu else "Let's Crack UPSC CSE Hindi • Atul Jain Sir",
+            "videoId": live_hindu[0]["videoId"] if live_hindu else "sugTqEFYulU",
             "duration": "55:30",
             "badge": "EDITORIAL ANALYSIS",
-            "description": "Deep dive into today's major editorial columns, international relations, economic policies, and governance developments."
+            "description": f"Deep dive into today's major editorial columns, international relations, economic policies, and governance developments ({today_str})."
         },
         {
             "id": "news-3",
-            "title": "Current Affairs Today: Top Employment News & National Headlines",
-            "channel": "Testbook • Krati Ma'am",
-            "videoId": "w5PyFC99KsM",
+            "title": live_ca[0]["title"] if live_ca else f"Current Affairs Today | {today_str} | Daily Current Affairs",
+            "channel": live_ca[0]["channel"] if live_ca else "Testbook • Krati Ma'am",
+            "videoId": live_ca[0]["videoId"] if live_ca else "xJY72569gwQ",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
-            "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
+            "description": f"Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news ({today_str})."
         },
         {
             "id": "news-4",
-            "title": "Sansad TV Vishesh: Cabinet Decisions, Parliament Bills & Policies",
-            "channel": "Sansad TV Official",
-            "videoId": "Ud7TiCEvB1U",
+            "title": live_sansad[0]["title"] if live_sansad else "Sansad TV Vishesh: Cabinet Decisions, Parliament Bills & Policies",
+            "channel": live_sansad[0]["channel"] if live_sansad else "Sansad TV Official",
+            "videoId": live_sansad[0]["videoId"] if live_sansad else "Ud7TiCEvB1U",
             "duration": "25:40",
             "badge": "CABINET & BILLS",
             "description": "Special analytical coverage on government welfare schemes, economic reforms, and parliamentary updates."
@@ -180,6 +194,8 @@ def main():
 
     # 2. Daily Current Affairs
     ca_items = search_youtube_videos(f"daily current affairs today {today_str} in hindi", max_results=3)
+    if not ca_items:
+        ca_items = search_youtube_videos("daily current affairs today in hindi", max_results=3)
     ca_videos = []
     for item in ca_items:
         ca_videos.append({
@@ -694,7 +710,7 @@ def main():
 
     # Collect all video objects to enrich in batch with real viewCounts & exact durations
     all_videos_to_enrich = []
-    for lst in [ca_videos, math_videos, reas_videos, gk_videos, eng_videos, hindi_videos, comp_videos, phys_videos, form_guide_category_videos]:
+    for lst in [newspaper_bulletins, ca_videos, math_videos, reas_videos, gk_videos, eng_videos, hindi_videos, comp_videos, phys_videos, form_guide_category_videos]:
         all_videos_to_enrich.extend(lst)
 
     print(f"[INFO] Enriching {len(all_videos_to_enrich)} videos using YouTube Data API v3 'videos.list'...")
@@ -784,7 +800,21 @@ window.ROZGAR_FORM_GUIDES = window.ROZGAR_VIDEO_CLASSES.form_guides;
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         f.write(content)
 
-    print(f"[SUCCESS] 8 Mega Video Classes categories and form filling guides synced cleanly to {OUTPUT_FILE}!")
+    # Bust browser caches across key HTML pages
+    v_tag = ist_now.strftime("%Y%m%d_%H%M%S")
+    for filename in ['index.html', 'news.html', 'prep.html']:
+        filepath = os.path.join(FRONTEND_DIR, filename)
+        if os.path.exists(filepath):
+            try:
+                with open(filepath, 'r', encoding='utf-8') as f:
+                    c = f.read()
+                c = re.sub(r'video_classes_data\.js(\?v=[^"\'\s>]+)?', f'video_classes_data.js?v={v_tag}', c)
+                with open(filepath, 'w', encoding='utf-8') as f:
+                    f.write(c)
+            except Exception as e:
+                print(f"[WARN] Failed to update cache tag in {filename}: {e}")
+
+    print(f"[SUCCESS] 8 Mega Video Classes categories and form filling guides synced cleanly to {OUTPUT_FILE} (v={v_tag})!")
 
 if __name__ == "__main__":
     main()
