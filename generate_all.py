@@ -384,11 +384,14 @@ def build_vacancy_tables(job):
         for p in post_rows:
             seats_val = clean_text(p['seats'])
             nowrap_class = "whitespace-nowrap" if len(seats_val) < 25 else "leading-relaxed"
+            elig_val = clean_text(p['elig'])
+            if not elig_val or any(generic in elig_val.lower() for generic in ['refer to notification', 'check notification', 'read official notification', 'refer notification']):
+                elig_val = derive_smart_eligibility(job.get('title', ''), p['post'], job.get('short_info', ''), job.get('qualification', ''))
             rows_str += f"""
             <tr class="border-b border-neutral-100 hover:bg-neutral-50/60 transition-colors">
                 <td class="py-3 px-4 text-xs font-bold text-neutral-900 align-top">{p['post']}</td>
                 <td class="py-3 px-4 text-xs font-bold text-blue-700 {nowrap_class} align-top">{seats_val}</td>
-                <td class="py-3 px-4 text-xs text-neutral-600 leading-relaxed align-top">{p['elig']}</td>
+                <td class="py-3 px-4 text-xs text-neutral-600 leading-relaxed align-top">{elig_val}</td>
             </tr>
             """
         output_html += f"""

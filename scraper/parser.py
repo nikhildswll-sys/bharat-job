@@ -36,6 +36,68 @@ def extract_slug_from_url(url: str) -> str:
     slug = re.sub(r'\.html?$', '', path.split('/')[-1]).lower()
     return re.sub(r'[^a-zA-Z0-9_\-]+', '-', slug).strip('-')
 
+
+def derive_smart_eligibility(title: str, post_name: str = "", short_info: str = "", qual: str = "") -> str:
+    combined = f"{title} {post_name} {qual} {short_info}".lower()
+    
+    if qual and qual.lower() not in ['refer to notification', 'check official notification', 'check notification', 'na', '']:
+        return qual
+
+    m = re.search(r'(bachelor[\'\s\w]+stream|graduate[\'\s\w]+stream|10\+2\s*intermediate|class 10\s*high school|diploma in [\w\s]+|b\.tech|iti in [\w\s]+|master[\'\s\w]+degree)', combined)
+    if m:
+        val = m.group(1).strip()
+        if len(val) > 8 and len(val) < 60:
+            return val.title()
+
+    if any(k in combined for k in ['ro / aro', 'review officer', 'samiksha adhikari']):
+        return "Candidates must have a Graduate Degree from recognized University with O Level / Computer Knowledge as prescribed."
+    elif any(k in combined for k in ['cgl', 'combined graduate level']):
+        return "Bachelor Degree in Any Stream from a Recognized University."
+    elif any(k in combined for k in ['chsl', '10+2', 'intermediate']):
+        return "Passed 10+2 (Intermediate) Examination from Recognized Board."
+    elif any(k in combined for k in ['mts', 'multi tasking', 'havaldar']):
+        return "Passed Class 10 (High School / Matriculation) from Recognized Board."
+    elif any(k in combined for k in ['gd constable', 'constable gd', 'agniveer']):
+        return "Passed Class 10 (Matriculation) from any Recognized Board in India."
+    elif any(k in combined for k in ['constable', 'sipahi', 'warder']):
+        return "Passed 10+2 (Intermediate) Exam from Recognized Board."
+    elif any(k in combined for k in ['sub inspector', 'daroga', 'si recruitment', 'asi']):
+        return "Bachelor Degree in Any Stream from a Recognized University in India."
+    elif any(k in combined for k in ['tgt', 'trained graduate teacher']):
+        return "Bachelor Degree in Related Subject with B.Ed and State / Central TET Qualified."
+    elif any(k in combined for k in ['pgt', 'post graduate teacher']):
+        return "Master Degree in Relevant Subject with minimum 50% marks and B.Ed."
+    elif any(k in combined for k in ['junior engineer', 'je exam', 'polytechnic']):
+        return "Diploma / Degree (B.E. / B.Tech) in Relevant Engineering Discipline."
+    elif any(k in combined for k in ['probationary officer', 'po recruitment', 'banking po']):
+        return "Bachelor Degree in Any Stream from a Recognized University."
+    elif any(k in combined for k in ['clerk', 'office assistant', 'junior associate']):
+        return "Bachelor Degree in Any Stream with Proficiency in Local Language & Computer Knowledge."
+    elif any(k in combined for k in ['staff nurse', 'nursing officer', 'anm', 'gnm']):
+        return "B.Sc Nursing / Post Basic B.Sc or GNM Diploma with State Nursing Council Registration."
+    elif any(k in combined for k in ['pharmacist']):
+        return "Diploma / Degree in Pharmacy (D.Pharm / B.Pharm) with State Pharmacy Council Registration."
+    elif any(k in combined for k in ['apprentice']):
+        return "Class 10 High School with ITI Certificate in Relevant Trade / NCVT."
+    elif any(k in combined for k in ['stenographer', 'steno']):
+        return "10+2 Intermediate Exam with Stenography Speed (80 wpm) & Typing Skills."
+    elif any(k in combined for k in ['driver']):
+        return "Class 10 High School Pass with Valid Heavy / Light Commercial Driving License."
+    elif any(k in combined for k in ['civil judge', 'judicial service', 'law officer', 'legal assistant']):
+        return "Bachelor Degree in Law (LLB) from Recognized University."
+    elif any(k in combined for k in ['doctor', 'medical officer', 'mbbs']):
+        return "MBBS Degree recognized by Medical Council of India (NMC)."
+    elif any(k in combined for k in ['patwari', 'lekhpal']):
+        return "Passed 10+2 Intermediate with CCC Computer Certificate."
+    elif any(k in combined for k in ['assistant professor', 'lecturer', 'faculty']):
+        return "Master Degree with minimum 55% marks and UGC NET / SLET / Ph.D."
+    elif any(k in combined for k in ['gate', 'm.tech', 'engineer']):
+        return "B.E. / B.Tech / M.Tech in Relevant Engineering Discipline."
+    elif any(k in combined for k in ['trainee', 'management trainee']):
+        return "Bachelor Degree / B.Tech / MBA in Relevant Discipline."
+    
+    return "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+
 def is_competitor_url(url: str) -> bool:
     if not url: return False
     u = url.lower()
@@ -172,34 +234,108 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
     if not post["total_vacancies"]:
         post["total_vacancies"] = "Check Notification"
 
-    # 7. Vacancy Details & Eligibility table
+    # 7. Vacancy Details & Eligibility table (Multi-table & Smart Extraction)
+    vac_table_entries = []
+    elig_table_entries = {}
+    category_breakdown = []
+    
+    skip_table_keywords = [
+        'how to', 'join our', 'click here', 'question:', 'disclaimer',
+        'related posts', 'latest posts', 'whatsapp', 'telegram', 'important link',
+        'download notification', 'official website', 'apply online', 'hindi | english'
+    ]
+
     for table in soup.find_all('table'):
         rows = table.find_all('tr')
-        if len(rows) < 2: continue
-        txt = table.get_text().lower()
-        if not any(w in txt for w in ['post name', 'eligibility', 'total', 'qualification', 'posts']):
+        if len(rows) < 2:
             continue
-        headers = [clean_text(th.get_text()) for th in rows[0].find_all(['td', 'th'])]
-        start_idx = 1
-        if len(rows) > 1 and any(w in headers[0].lower() for w in ['recruitment', 'education qualification', 'vacancy details', 'details']):
-            headers = [clean_text(th.get_text()) for th in rows[1].find_all(['td', 'th'])]
-            start_idx = 2
         
+        headers = [clean_text(th.get_text()).lower() for th in rows[0].find_all(['td', 'th'])]
+        start_idx = 1
+        if len(rows) > 1 and any(w in headers[0] for w in ['recruitment', 'education qualification', 'vacancy details', 'details']):
+            headers = [clean_text(th.get_text()).lower() for th in rows[1].find_all(['td', 'th'])]
+            start_idx = 2
+
+        is_elig_table = any(w in ' '.join(headers) for w in ['eligibility', 'qualification', 'criteria'])
+        is_cat_table = any(w in headers for w in ['ur', 'gen', 'obc', 'sc', 'st', 'ews'])
+
         for tr in rows[start_idx:]:
             cols = [clean_text(td.get_text()) for td in tr.find_all(['td', 'th'])]
-            if not cols or not cols[0]: continue
-            if any(h in cols[0].lower() for h in ['how to', 'join our', 'click here', 'question:', 'disclaimer', 'related posts', 'latest posts']): continue
-            if len(cols) == 1:
-                post["vacancy_details"].append({'post_name': cols[0], 'total': post["total_vacancies"], 'eligibility': 'Refer to Notification'})
+            if not cols or not cols[0]:
+                continue
+            col0_lower = cols[0].lower()
+            if any(bad in col0_lower for bad in skip_table_keywords):
+                continue
+            if len(cols) >= 2 and any(bad in cols[1].lower() for bad in ['click here', 'follow now', 'hindi | english']):
+                continue
+
+            # 3+ columns: typically [Post Name, Total Vacancy, Eligibility]
+            if len(cols) >= 3 and not is_cat_table:
+                p_name = cols[0]
+                p_total = cols[1] if cols[1] else post["total_vacancies"]
+                p_elig = cols[2] if cols[2] else ""
+                vac_table_entries.append({
+                    'post_name': p_name,
+                    'total': p_total,
+                    'eligibility': p_elig
+                })
+            # 2 columns: either [Post Name, Total] OR [Post Name, Eligibility]
             elif len(cols) == 2:
-                if any(w in cols[1].lower() for w in ['degree', 'diploma', 'pass', '10th', '12th', 'b.ed', 'graduate', 'marks', 'qualification', 'candidate']):
-                    post["vacancy_details"].append({'post_name': cols[0], 'total': post["total_vacancies"], 'eligibility': cols[1]})
+                col1_lower = cols[1].lower()
+                has_edu_words = any(w in col1_lower for w in ['degree', 'diploma', 'pass', '10th', '12th', 'b.ed', 'graduate', 'marks', 'qualification', 'candidate', 'university', 'board'])
+                if is_elig_table or has_edu_words:
+                    elig_table_entries[cols[0]] = cols[1]
                 else:
-                    post["vacancy_details"].append({'post_name': cols[0], 'total': cols[1], 'eligibility': 'Refer to Notification'})
-            elif len(cols) >= 3:
-                post["vacancy_details"].append({'post_name': cols[0], 'total': cols[1], 'eligibility': cols[2]})
-        if post["vacancy_details"]:
-            break
+                    vac_table_entries.append({
+                        'post_name': cols[0],
+                        'total': cols[1],
+                        'eligibility': ''
+                    })
+            elif is_cat_table and len(cols) >= 6:
+                category_breakdown.append(cols)
+
+    if category_breakdown:
+        post["category_wise_vacancies"] = category_breakdown
+
+    # Merge eligibility into vac_table_entries
+    for entry in vac_table_entries:
+        p_name = entry['post_name']
+        cur_elig = entry.get('eligibility', '').strip()
+        
+        if not cur_elig or cur_elig.lower() in ['refer to notification', 'check notification', '']:
+            if p_name in elig_table_entries:
+                cur_elig = elig_table_entries[p_name]
+            else:
+                for ek, ev in elig_table_entries.items():
+                    if ek.lower() in p_name.lower() or p_name.lower() in ek.lower():
+                        cur_elig = ev
+                        break
+            if not cur_elig and len(vac_table_entries) == 1 and len(elig_table_entries) == 1:
+                cur_elig = list(elig_table_entries.values())[0]
+
+        if not cur_elig or cur_elig.lower() in ['refer to notification', 'check notification', '']:
+            h_elig = soup.find(lambda el: el.name in ['h2', 'h3', 'h4', 'h5', 'strong', 'b'] and any(w in el.get_text().lower() for w in ['eligibility criteria', 'educational qualification', 'eligibility details']))
+            if h_elig:
+                nxt = h_elig.find_next(['ul', 'p', 'div'])
+                if nxt:
+                    txt = clean_text(nxt.get_text())
+                    if len(txt) > 15 and len(txt) < 300:
+                        cur_elig = txt
+
+        if not cur_elig or cur_elig.lower() in ['refer to notification', 'check notification', 'read official notification']:
+            cur_elig = derive_smart_eligibility(post["title"], p_name, post["short_info"])
+
+        entry['eligibility'] = cur_elig
+
+    if not vac_table_entries:
+        smart_elig = derive_smart_eligibility(post["title"], post.get("short_title", ""), post["short_info"])
+        vac_table_entries.append({
+            'post_name': post["short_title"] or post["title"] or "Recruitment Post",
+            'total': post["total_vacancies"] or "Check Notification",
+            'eligibility': smart_elig
+        })
+
+    post["vacancy_details"] = vac_table_entries
 
     # 8. Important Links (Filter promotional & competitor links)
     promo_unwanted = ['play.google.com', 'itunes.apple.com', 'apps.apple.com', 't.me/', 'telegram.me', 'whatsapp.com', 'instagram.com', 'twitter.com', 'facebook.com', 'youtube.com', 'wp-admin', 'sarkariresult.com.cm/category', 'sarkariresult.com.cm/tag']
