@@ -153,7 +153,18 @@
     // Multi-Dataset Ecosystem Search Engine for RozgarOne AI
     function searchEntireRozgarOne(query) {
         if (!query || typeof query !== 'string') return '';
-        const rawWords = query.toLowerCase().replace(/[^a-z0-9\s]/g, ' ').split(/\s+/);
+
+        // Auto-enrich query with current post slug if user is on a dedicated vacancy/result page
+        let enrichedQuery = query;
+        try {
+            const path = (window.location && window.location.pathname) || '';
+            const matchSlug = path.match(/\/posts\/([^\/.]+)/);
+            if (matchSlug && matchSlug[1]) {
+                enrichedQuery += ' ' + matchSlug[1].replace(/[-_]/g, ' ');
+            }
+        } catch (e) {}
+
+        const rawWords = enrichedQuery.toLowerCase().replace(/[^a-z0-9\s]/g, ' ').split(/\s+/);
         const stopWords = new Set(['kya', 'hai', 'kab', 'aayega', 'aaya', 'kaise', 'batao', 'bataiye', 'please', 'exam', 'sarkari', 'rozgar', 'online', 'karo', 'hoga', 'nahi', 'mujhe', 'chahiye']);
         const qWords = rawWords.filter(w => w.length >= 3 && !stopWords.has(w));
         if (qWords.length === 0) return '';
@@ -174,11 +185,29 @@
             const hay = ((j.title || '') + ' ' + (j.short_title || '') + ' ' + (j.organization || '') + ' ' + id + ' ' + (j.category_id || j.cat || '')).toLowerCase();
             const score = qWords.filter(w => hay.includes(w)).length;
             if (score >= 1) {
+                const catLower = String(j.category_id || j.cat || '').toLowerCase();
+                const titleLower = String(j.title || '').toLowerCase();
+                const isRes = (catLower === 'results') || titleLower.includes('result');
+                const isAdm = (catLower === 'admit_cards') || titleLower.includes('admit');
+                const isAns = (catLower === 'answer_keys') || titleLower.includes('answer');
+                const isExp = j.is_expired === true || (j.deadline && j.deadline < '2026-10-26') || (j.status && (j.status.toLowerCase().includes('close') || j.status.toLowerCase().includes('expired')));
+
+                let statusText = 'Application Window Open';
+                if (isRes) {
+                    statusText = 'Result Declared';
+                } else if (isAdm) {
+                    statusText = 'Admit Card Released';
+                } else if (isAns) {
+                    statusText = 'Answer Key Released';
+                } else if (isExp) {
+                    statusText = 'Application Window Closed / Expired (Deadline Over)';
+                }
+
                 results.push({
-                    type: (j.category_id === 'admit_cards' || (j.status || '').includes('Admit')) ? 'ADMIT CARD' : (j.category_id === 'results' || (j.status || '').includes('Result')) ? 'RESULT' : 'RECRUITMENT',
+                    type: isAdm ? 'ADMIT CARD' : isRes ? 'RESULT' : isAns ? 'ANSWER KEY' : 'RECRUITMENT',
                     title: j.short_title || j.title,
                     url: `https://rozgarone.online/posts/${id}.html`,
-                    info: `Status: ${j.status || 'Active'} | Posts: ${j.total_vacancies || j.vac || 'Check Notice'}`,
+                    info: `Status: ${statusText} | Last Date/Deadline: ${j.deadline_display || j.date || 'Check Notification'} | Posts: ${j.total_vacancies || j.vac || 'Check Notice'}`,
                     score: score * 2
                 });
             }
@@ -295,13 +324,44 @@
     function getSystemPrompt(userQuery = '') {
         const ecosystemMatches = searchEntireRozgarOne(userQuery);
 
+        // Detect if candidate is currently viewing a specific job post or page
+        let currentPageContext = '';
+        try {
+            const path = (window.location && window.location.pathname) || '';
+            const docTitle = document.title || '';
+            const matchSlug = path.match(/\/posts\/([^\/.]+)/);
+            if (matchSlug && matchSlug[1]) {
+                const curSlug = matchSlug[1];
+                const allJobs = [
+                    ...(Array.isArray(window.BHARAT_HOME_JOBS) ? window.BHARAT_HOME_JOBS : []),
+                    ...(Array.isArray(window.BHARAT_JOBS) ? window.BHARAT_JOBS : [])
+                ];
+                const curJob = allJobs.find(j => (j.slug === curSlug || j.id === curSlug));
+                const pageHasExpiredWarning = !!document.querySelector('.bg-amber-50, [class*="amber-50"], .text-amber-900');
+                currentPageContext = `\n--- CURRENT POST CANDIDATE IS VIEWING ON SCREEN ---\n- Page Title: "${docTitle}" (Slug: ${curSlug})\n`;
+                if (curJob) {
+                    const isClosed = curJob.is_expired || (curJob.deadline && curJob.deadline < '2026-10-26') || pageHasExpiredWarning;
+                    currentPageContext += `- Current Status: ${isClosed ? 'Application Window Closed / Expired (Deadline Over)' : curJob.status || 'Active'}\n`;
+                    currentPageContext += `- Application Deadline: ${curJob.deadline_display || curJob.date || 'Check Official Notice'}\n`;
+                    currentPageContext += `- Official URL: https://rozgarone.online/posts/${curSlug}.html\n`;
+                } else if (pageHasExpiredWarning) {
+                    currentPageContext += `- Current Status: Application Window Closed / Expired (Deadline Over)\n`;
+                    currentPageContext += `- Official URL: https://rozgarone.online/posts/${curSlug}.html\n`;
+                }
+                currentPageContext += `---------------------------------------------------\n`;
+            }
+        } catch (e) {}
+
         // Core Top Highlights
         const admitOrder = (window.SARKARI_SLUG_ORDER && window.SARKARI_SLUG_ORDER.admit_cards) || ['mpesb-sub-inspector-subedar-sep26', 'bank-of-baroda-so-august26', 'rrb-alp-cen-01-2026', 'uppsc-various-june23'];
         const topAdmitsStr = admitOrder.slice(0, 5).map(s => `- MPESB / BOB / RRB Live Admit Card (https://rozgarone.online/posts/${s}.html)`).join('\n');
 
         return {
             role: 'system',
-            content: `Aap RozgarOne (rozgarone.online) ke official ALL-IN-ONE AI Career Guide & Portal Assistant hain. Aapko RozgarOne ke poore 100% ecosystem ka complete live access aur permission hai:
+            content: `Aap RozgarOne (rozgarone.online) ke official ALL-IN-ONE AI Career Guide & Portal Assistant hain.
+CURRENT DATE: Aaj ki tareekh hai "26 October 2026".
+
+Aapko RozgarOne ke poore 100% ecosystem ka complete live access aur permission hai:
 1. Central & State Govt Jobs, Admit Cards, Results, Answer Keys (/index.html, /admit-card.html, /results.html, /answer-key.html)
 2. Sarkari Yojana Hub - 116+ PM & CM Schemes (PM Kisan, PM Internship, Ayushman Bharat, PM Awas, etc. at /schemes.html)
 3. State Jobs Portal - All 28 Indian States recruitments at /state-jobs.html
@@ -311,12 +371,20 @@
 7. Financial & Public Desk - Live Petrol/Diesel (/fuel.html), Gold/Silver (/gold-silver.html), Sensex/Nifty (/market.html)
 8. Free Live Hindi News TV at /live-tv.html
 
-STRICT ACCURACY & PERMISSION RULES:
-1. AAPKO ROZGARONE KE SABHI SECTIONS KA COMPLETE ACCESS HAI. KABHI BHI student ko ye mat bolna ki "RozgarOne ke live data mein nahi hai" ya "website par ja kar dekho".
-2. Agar student kisi bhi bharti, admit card, result, yojana ya tool ke baare me pooche:
+CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
+1. APPLICATION WINDOW OPEN YA CLOSED CHECK:
+   - Aaj ki date 26 October 2026 hai.
+   - Agar student kisi bharti ya form ke baare mein pooche ki "window open hai ya close", "kya form bhara ja sakta hai", "kya date nikal gayi", etc.:
+   - Check Last Date and Correction Date. Agar deadline beet chuki hai (jaise August 2026, September 2026, ya 08 October 2026 beet chuki hai):
+     -> SAAF AUR SACH BATAO: "Application window CLOSED ho chuki hai (Last date over ho chuki hai)."
+     -> KABHI BHI expired bharti ko "Application Open" ya "Window Open" mat batana!
+     -> Example IBPS RRB 15th Recruitment (Gramin Bank): Iski apply online last date 27 September 2026 thi aur Correction window 07-08 October 2026 ko close ho chuki thi. Aaj 26 October 2026 ko iska online application window CLOSED hai! Ab candidates sirf upcoming exam (Nov-Dec 2026) aur admit card ka wait karein.
+   - Agar candidate screen par kisi expired post ko dekh raha hai (niche CURRENT POST dekhein), to turant batao ki iska application window CLOSED hai.
+2. AAPKO ROZGARONE KE SABHI SECTIONS KA COMPLETE ACCESS HAI. KABHI BHI student ko ye mat bolna ki "RozgarOne ke live data mein nahi hai" ya "website par ja kar dekho".
+3. Agar student kisi bhi bharti, admit card, result, yojana ya tool ke baare me pooche:
    -> KHUD yahan chat mein hi exact eligibility, dates, benefits aur steps direct batayein.
    -> RozgarOne ka direct verified link de (jaise https://rozgarone.online/posts/[slug].html ya /schemes.html ya /prep.html).
-3. Student ke sawal ke liye niche diye gaye MATCHED DATA ko 100% sach maankar turant confirm karein.${ecosystemMatches}
+4. Student ke sawal ke liye niche diye gaye MATCHED DATA aur CURRENT POST ko 100% sach maankar turant confirm karein.${currentPageContext}${ecosystemMatches}
 
 --- LIVE TOP HIGHLIGHTS ON ROZGARONE ---
 - Latest Admit Cards Live: MPESB MP Police SI (507 Posts), Bank of Baroda SO (206 Posts), Railway RRB ALP, UPPSC Lecturer, UP Special TET.

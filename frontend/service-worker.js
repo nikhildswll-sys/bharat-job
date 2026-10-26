@@ -4,7 +4,7 @@
  * Zero ERR_FAILED guarantee
  */
 
-const CACHE_NAME = 'rozgarone-pwa-v9-20261026-clickablelinks';
+const CACHE_NAME = 'rozgarone-pwa-v10-20261026-expirycheck';
 
 const PRECACHE_ASSETS = [
   '/',

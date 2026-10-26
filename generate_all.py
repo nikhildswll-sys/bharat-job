@@ -478,6 +478,27 @@ def render_post_page(job):
     is_admit_post = (cat_id == 'admit_cards') or any(w in title_lower for w in ['admit card', 'hall ticket', 'call letter', 'exam city'])
     is_answer_post = (cat_id == 'answer_keys') or any(w in title_lower for w in ['answer key', 'response sheet', 'objection link'])
 
+    # Accurate Status and Badge Styling
+    if is_result_post:
+        status = 'Result Declared'
+        status_badge_class = 'bg-blue-50 text-blue-700 border-blue-200'
+    elif is_admit_post:
+        status = 'Admit Card Released'
+        status_badge_class = 'bg-indigo-50 text-indigo-700 border-indigo-200'
+    elif is_answer_post:
+        status = 'Answer Key Released'
+        status_badge_class = 'bg-cyan-50 text-cyan-700 border-cyan-200'
+    elif is_expired:
+        status = 'Application Closed'
+        status_badge_class = 'bg-amber-50 text-amber-800 border-amber-200'
+    else:
+        if status.lower() in ['application closed', 'closed', 'expired']:
+            status = 'Application Closed'
+            status_badge_class = 'bg-amber-50 text-amber-800 border-amber-200'
+        else:
+            status = 'Application Open'
+            status_badge_class = 'bg-emerald-50 text-emerald-700 border-emerald-200'
+
     action_btns_html = ""
 
     if is_result_post:
@@ -933,7 +954,7 @@ def render_post_page(job):
                     <div>
                         <div class="flex flex-wrap items-center gap-2 mb-2">
                             <span class="text-[11px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-lg bg-neutral-900 text-white">{cat}</span>
-                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200">{status}</span>
+                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-lg {status_badge_class} border">{status}</span>
                             <span class="text-xs text-neutral-400 font-medium ml-2">{post_date}</span>
                         </div>
                         <h1 class="text-xl sm:text-2xl font-black text-neutral-900 tracking-tight leading-snug">
@@ -1164,7 +1185,8 @@ def render_post_page(job):
     <script src="../playzora-promo.js?v=1"></script>
     <script src="../ads_config.js?v=1"></script>
     <script src="../ads-engine.js?v=1" defer></script>
-    <script src="/affiliate_books.js" defer></script>\n</body>
+    <script src="/affiliate_books.js" defer></script>
+    <script src="/assets/ai-chat.js?v=16_expiry_check" defer></script>\n</body>
 </html>
 """
 

@@ -1,7 +1,7 @@
 import re
 from datetime import datetime, date
 
-CURRENT_DATE = date(2026, 10, 22)
+CURRENT_DATE = max(date(2026, 10, 26), date.today())
 
 MONTH_MAP = {
     'jan': 1, 'january': 1,
