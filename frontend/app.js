@@ -1055,11 +1055,14 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"admit_cards": ["mpesb
                         return;
                     }
                 } else if (currentCategory === 'results') {
-                    if (status.includes('application open') && !title.includes('result') && !title.includes('marks') && !title.includes('scorecard') && !title.includes('merit list')) {
-                        return;
-                    }
-                    if (!(c === 'results' || status.includes('result') || title.includes('result') || title.includes('marks') || title.includes('scorecard') || title.includes('merit list') || title.includes('cut off'))) {
-                        return;
+                    const isSarkariResultSlug = (window.SARKARI_SLUG_ORDER && window.SARKARI_SLUG_ORDER.results && window.SARKARI_SLUG_ORDER.results.includes(j.id || j.slug));
+                    if (!isSarkariResultSlug) {
+                        if (status.includes('application open') && !title.includes('result') && !title.includes('marks') && !title.includes('scorecard') && !title.includes('merit list')) {
+                            return;
+                        }
+                        if (!(c === 'results' || status.includes('result') || title.includes('result') || title.includes('marks') || title.includes('scorecard') || title.includes('merit list') || title.includes('cut off'))) {
+                            return;
+                        }
                     }
                 } else if (currentCategory === 'latest_jobs') {
                     const isResult = status.includes('result') || title.includes('result');

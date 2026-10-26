@@ -1458,5 +1458,20 @@ window.BHARAT_HOME_JOBS = [
     "deadline": "2026-05-20",
     "deadline_display": "20 May 2026",
     "category_id": "results"
+  },
+  {
+    "id": "upsc-geo-scientist-2021",
+    "title": "UP GEO Scientist Recruitment 2020 Pre Exam Result, Final Result 2021",
+    "org": "Union Public Service Commission (UPSC)",
+    "cat": "results",
+    "date": "Find More Latest Updates UP Vidhan Parishad ARO Recruitment 2020 UP Vidhan Parishad RO & Other Post Recruitment 2020 SSC Junior Engineer Recruitment 2020 Bihar COMFED Recruitment 2020 UPPCL Account Clerk Recruitment 2020",
+    "vac": "40 Post",
+    "status": "Result Declared",
+    "apply_url": "https://www.upsconline.nic.in/mainmenu2.php",
+    "is_trending": false,
+    "is_closing": false,
+    "deadline": "2020-10-27",
+    "deadline_display": "27/10/2020",
+    "category_id": "results"
   }
 ];

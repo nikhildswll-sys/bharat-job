@@ -54,17 +54,22 @@ window.SARKARI_SLUG_ORDER = {
     "rajasthan-high-court-july26"
   ],
   "results": [
+    "rrb-section-controller-03-2026",
     "isro-various-post-jul26",
+    "up-home-guard-2026",
     "ccl-various-post-july26",
     "ssc-gd-constable-2026",
-    "ibps-so-16th-june26",
     "upsc-cds-ii-exam-2026",
-    "sbi-clerk-backlog-aug26",
-    "uppsc-lt-grade-teacher-2025",
+    "haryana-hpsc-hcs-2026",
+    "upsc-geo-scientist-2021",
+    "rbi-officer-grade-b-2026",
+    "rrb-technician-cen-02-2026",
     "sbi-po-june26",
     "up-police-constable-jan26",
     "ssb-hc-ministerial-jul21",
     "upsc-nda-ii-exam-2026",
+    "sbi-clerk-backlog-aug26",
+    "uppsc-lt-grade-teacher-2025",
     "rajasthan-rpsc-senior-teacher-07-2025",
     "upsssc-moharir-07-2022",
     "upsssc-cane-13-exam-2026",
@@ -74,10 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "nicl-assistant-july26",
     "rrb-isolated-cen-08-2025",
     "ssc-stenographer-2025",
-    "ssc-chsl-2025",
-    "up-home-guard-2026",
-    "haryana-hpsc-hcs-2026",
-    "rbi-officer-grade-b-2026"
+    "ssc-chsl-2025"
   ],
   "answer_keys": [
     "rrb-section-controller-03",
