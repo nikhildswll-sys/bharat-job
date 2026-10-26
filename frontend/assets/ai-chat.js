@@ -5,6 +5,30 @@
  */
 
 (function () {
+
+    // Preload entire RozgarOne Ecosystem Data (Schemes, State Jobs, Market, Answer Keys)
+    function preloadAllRozgarOneData() {
+        const toLoad = [
+            { key: 'ROZGAR_SCHEMES_DATA', src: '/schemes_data.js' },
+            { key: 'ROZGAR_STATE_JOBS', src: '/state_jobs_data.js' },
+            { key: 'ROZGAR_MARKET', src: '/market_data.js' },
+            { key: 'ROZGAR_ANSWER_KEYS', src: '/answer_keys_data.js' }
+        ];
+        toLoad.forEach(item => {
+            if (!window[item.key] && !document.querySelector(`script[src="${item.src}"]`)) {
+                const s = document.createElement('script');
+                s.src = item.src;
+                s.defer = true;
+                document.head.appendChild(s);
+            }
+        });
+    }
+    if (typeof requestIdleCallback === 'function') {
+        requestIdleCallback(preloadAllRozgarOneData);
+    } else {
+        setTimeout(preloadAllRozgarOneData, 600);
+    }
+
     // 1. Obfuscated API configuration (Groq Cloud & Google Gemini AI Studio)
     const _p = 'Z3NrX2k4Rkd0QUIzdE5uZXV0dGtTcVBGV0dkeWIzRllFc0VkZU5qNUNGempKaE9pWmM4eDZ1eGo=';
     const _getK = () => {
@@ -125,119 +149,182 @@
     }
 
     // Build dynamic system prompt with live active jobs, admit cards, and results from website
-    function getSystemPrompt(userQuery = '') {
-        let liveDataSnippet = '';
-        try {
-            const allAvailable = [
-                ...(Array.isArray(window.BHARAT_HOME_JOBS) ? window.BHARAT_HOME_JOBS : []),
-                ...(Array.isArray(window.BHARAT_JOBS) ? window.BHARAT_JOBS : [])
-            ];
-            
-            const itemMap = new Map();
-            allAvailable.forEach(j => {
-                const id = j.id || j.slug;
-                if (id && !itemMap.has(id)) itemMap.set(id, j);
-            });
+    
+    // Multi-Dataset Ecosystem Search Engine for RozgarOne AI
+    function searchEntireRozgarOne(query) {
+        if (!query || typeof query !== 'string') return '';
+        const rawWords = query.toLowerCase().replace(/[^a-z0-9\s]/g, ' ').split(/\s+/);
+        const stopWords = new Set(['kya', 'hai', 'kab', 'aayega', 'aaya', 'kaise', 'batao', 'bataiye', 'please', 'exam', 'sarkari', 'rozgar', 'online', 'karo', 'hoga', 'nahi', 'mujhe', 'chahiye']);
+        const qWords = rawWords.filter(w => w.length >= 3 && !stopWords.has(w));
+        if (qWords.length === 0) return '';
 
-            // Top Live Admit Cards
-            const admitOrder = (window.SARKARI_SLUG_ORDER && window.SARKARI_SLUG_ORDER.admit_cards) || [
-                'mpesb-sub-inspector-subedar-sep26',
-                'bank-of-baroda-so-august26',
-                'rrb-alp-cen-01-2026',
-                'uppsc-various-june23',
-                'up-special-tet-exam',
-                'ssc-junior-engineer-2026'
-            ];
-            const topAdmits = admitOrder.slice(0, 6).map(slug => {
-                const j = itemMap.get(slug);
-                const title = j ? (j.short_title || j.title) : slug;
-                return `- [ADMIT CARD OUT] ${title} (Page: https://rozgarone.online/posts/${slug}.html)`;
-            });
+        const results = [];
 
-            // Top Live Results
-            const resultOrder = (window.SARKARI_SLUG_ORDER && window.SARKARI_SLUG_ORDER.results) || [
-                'isro-various-post-jul26',
-                'up-police-home-guard-02-2025',
-                'ccl-various-post-july26',
-                'ssc-gd-2025-exam-2026',
-                'ibps-so-16th-june26'
-            ];
-            const topResults = resultOrder.slice(0, 5).map(slug => {
-                const j = itemMap.get(slug);
-                const title = j ? (j.short_title || j.title) : slug;
-                return `- [RESULT DECLARED] ${title} (Page: https://rozgarone.online/posts/${slug}.html)`;
-            });
+        // 1. Central & State Recruitments, Admit Cards, Results
+        const allJobs = [
+            ...(Array.isArray(window.BHARAT_HOME_JOBS) ? window.BHARAT_HOME_JOBS : []),
+            ...(Array.isArray(window.BHARAT_JOBS) ? window.BHARAT_JOBS : [])
+        ];
+        const seenJobs = new Set();
+        for (const j of allJobs) {
+            const id = j.id || j.slug;
+            if (!id || seenJobs.has(id)) continue;
+            seenJobs.add(id);
 
-            // Top Live Latest Jobs
-            const latestOrder = (window.SARKARI_SLUG_ORDER && window.SARKARI_SLUG_ORDER.latest_jobs) || [];
-            const topJobs = (latestOrder.length > 0 ? latestOrder.slice(0, 6).map(s => itemMap.get(s)).filter(Boolean) : Array.from(itemMap.values()).slice(0, 6)).map(j => {
-                const title = j.short_title || j.title || '';
-                const total = j.total_vacancies || j.vac || '';
-                const slug = j.id || j.slug;
-                return `- [LATEST JOB] ${title} (${total}) (Page: https://rozgarone.online/posts/${slug}.html)`;
-            });
-
-            // User Query Relevance Search
-            let matchedSnippet = '';
-            if (userQuery && typeof userQuery === 'string') {
-                const qWords = userQuery.toLowerCase().replace(/[^a-z0-9\s]/g, ' ').split(/\s+/).filter(w => w.length >= 3 && !['kya', 'hai', 'kab', 'aayega', 'aaya', 'kaise', 'batao', 'please', 'exam', 'sarkari'].includes(w));
-                
-                if (qWords.length > 0) {
-                    const matched = [];
-                    for (const [id, j] of itemMap.entries()) {
-                        const hay = ((j.title || '') + ' ' + (j.short_title || '') + ' ' + (j.organization || '') + ' ' + id).toLowerCase();
-                        const matchScore = qWords.filter(w => hay.includes(w)).length;
-                        if (matchScore >= 1) {
-                            matched.push({ job: j, score: matchScore });
-                        }
-                    }
-                    matched.sort((a, b) => b.score - a.score);
-                    if (matched.length > 0) {
-                        const topMatched = matched.slice(0, 4).map(m => {
-                            const j = m.job;
-                            const slug = j.id || j.slug;
-                            const title = j.short_title || j.title;
-                            const cat = j.category_id || j.cat || 'Recruitment';
-                            const status = j.status || 'Active';
-                            return `* MATCH FOUND ON ROZGARONE: "${title}"\n  - Category: ${cat} | Current Status: ${status}\n  - Official Link on RozgarOne: https://rozgarone.online/posts/${slug}.html\n  - Total Vacancy / Info: ${j.total_vacancies || j.vac || 'Refer to Post'}`;
-                        });
-                        matchedSnippet = '\n\n=== RELEVANT EXAMS/NOTICES CURRENTLY LIVE ON ROZGARONE FOR THIS USER QUERY ===\n' + topMatched.join('\n\n') + '\n========================================================================\n';
-                    }
-                }
+            const hay = ((j.title || '') + ' ' + (j.short_title || '') + ' ' + (j.organization || '') + ' ' + id + ' ' + (j.category_id || j.cat || '')).toLowerCase();
+            const score = qWords.filter(w => hay.includes(w)).length;
+            if (score >= 1) {
+                results.push({
+                    type: (j.category_id === 'admit_cards' || (j.status || '').includes('Admit')) ? 'ADMIT CARD' : (j.category_id === 'results' || (j.status || '').includes('Result')) ? 'RESULT' : 'RECRUITMENT',
+                    title: j.short_title || j.title,
+                    url: `https://rozgarone.online/posts/${id}.html`,
+                    info: `Status: ${j.status || 'Active'} | Posts: ${j.total_vacancies || j.vac || 'Check Notice'}`,
+                    score: score * 2
+                });
             }
-
-            liveDataSnippet = `\n\nRozgarOne Website Par LIVE Trending & Important Updates:
---- LATEST ADMIT CARDS RELEASED ---
-${topAdmits.join('\n')}
-
---- LATEST RESULTS DECLARED ---
-${topResults.join('\n')}
-
---- TOP ACTIVE RECRUITMENTS ---
-${topJobs.join('\n')}${matchedSnippet}`;
-        } catch (e) {
-            console.warn('[AI Prompt] Data build warning:', e);
         }
+
+        // 2. Sarkari Yojana & Government Schemes
+        const schemes = Array.isArray(window.ROZGAR_SCHEMES_DATA) ? window.ROZGAR_SCHEMES_DATA : [];
+        for (const sc of schemes) {
+            const hay = ((sc.title || '') + ' ' + (sc.hindi_title || '') + ' ' + (sc.tagline || '') + ' ' + (sc.category || '') + ' ' + (sc.ministry || '')).toLowerCase();
+            const score = qWords.filter(w => hay.includes(w)).length;
+            if (score >= 1) {
+                results.push({
+                    type: 'GOVT SCHEME (YOJANA)',
+                    title: sc.title + (sc.hindi_title ? ` (${sc.hindi_title})` : ''),
+                    url: sc.apply_url || 'https://rozgarone.online/schemes.html',
+                    info: `Ministry: ${sc.ministry || 'Govt of India'} | Benefits: ${(sc.overview || sc.tagline || '').slice(0, 90)}...`,
+                    score: score * 2.5
+                });
+            }
+        }
+
+        // 3. State-Wise Jobs
+        const stateJobs = Array.isArray(window.ROZGAR_STATE_JOBS) ? window.ROZGAR_STATE_JOBS : [];
+        for (const sj of stateJobs) {
+            const hay = ((sj.title || '') + ' ' + (sj.state_name || '') + ' ' + (sj.post_name || '')).toLowerCase();
+            const score = qWords.filter(w => hay.includes(w)).length;
+            if (score >= 1) {
+                results.push({
+                    type: 'STATE GOVT JOB',
+                    title: `${sj.title} [State: ${sj.state_name || 'State'}]`,
+                    url: sj.apply_url || 'https://rozgarone.online/state-jobs.html',
+                    info: `Vacancies: ${sj.vacancies || 'Various'} | Last Date: ${sj.last_date || 'Active'}`,
+                    score: score * 1.8
+                });
+            }
+        }
+
+        // 4. Answer Keys
+        const akList = (window.ROZGAR_ANSWER_KEYS && window.ROZGAR_ANSWER_KEYS.answer_keys) || [];
+        for (const ak of akList) {
+            const hay = ((ak.title || '') + ' ' + (ak.slug || '')).toLowerCase();
+            const score = qWords.filter(w => hay.includes(w)).length;
+            if (score >= 1) {
+                results.push({
+                    type: 'ANSWER KEY',
+                    title: ak.title,
+                    url: 'https://rozgarone.online/answer-key.html',
+                    info: 'Status: Official Answer Key Released',
+                    score: score * 2.2
+                });
+            }
+        }
+
+        // 5. Special Tool / Service keyword matches
+        const qStr = query.toLowerCase();
+        if (qStr.includes('photo') || qStr.includes('sign') || qStr.includes('resize') || qStr.includes('age') || qStr.includes('typing') || qStr.includes('tool')) {
+            results.push({
+                type: 'STUDENT TOOLS',
+                title: 'RozgarOne 16 Free Candidate Tools (Photo & Sign Resizer, Govt Age Calculator)',
+                url: 'https://rozgarone.online/tools.html',
+                info: 'Instantly resize photos to 20-50KB and signature to 10-20KB for SSC, UPSC, IBPS forms without quality loss',
+                score: 10
+            });
+        }
+        if (qStr.includes('mock') || qStr.includes('test') || qStr.includes('prep') || qStr.includes('cbt') || qStr.includes('tayari') || qStr.includes('syllabus')) {
+            results.push({
+                type: 'PREP ZONE CBT TESTS',
+                title: 'RozgarOne Free Exam Prep Zone & Mock Tests',
+                url: 'https://rozgarone.online/prep.html',
+                info: 'Full length free CBT practice exams for SSC CGL/CHSL/GD, Railway RRB NTPC/ALP, Banking, Police and Teaching exams',
+                score: 10
+            });
+        }
+        if (qStr.includes('petrol') || qStr.includes('diesel') || qStr.includes('fuel')) {
+            results.push({
+                type: 'DAILY FUEL RATES',
+                title: 'Live City-wise Petrol & Diesel Rates',
+                url: 'https://rozgarone.online/fuel.html',
+                info: 'Real-time updated fuel prices for Delhi, Mumbai, UP, Bihar, MP and all cities',
+                score: 10
+            });
+        }
+        if (qStr.includes('gold') || qStr.includes('silver') || qStr.includes('sona') || qStr.includes('sone') || qStr.includes('chandi')) {
+            results.push({
+                type: 'LIVE GOLD & SILVER RATES',
+                title: '22K & 24K Sone-Chandi Ka Aaj Ka Bhav',
+                url: 'https://rozgarone.online/gold-silver.html',
+                info: 'Live MCX & Bullion gold and silver rates updated every minute',
+                score: 10
+            });
+        }
+        if (qStr.includes('share') || qStr.includes('sensex') || qStr.includes('nifty') || qStr.includes('market')) {
+            results.push({
+                type: 'STOCK MARKET & SENSEX',
+                title: 'Live Sensex, Nifty & Forex Currency Hub',
+                url: 'https://rozgarone.online/market.html',
+                info: 'Real-time BSE Sensex, NSE Nifty, Top Gainers/Losers, and USD/INR Forex conversion',
+                score: 10
+            });
+        }
+
+        // Sort by score and take top 5
+        results.sort((a, b) => b.score - a.score);
+        const topMatches = results.slice(0, 5);
+
+        if (topMatches.length === 0) return '';
+
+        return '\n\n=== ROZGARONE VERIFIED LIVE DATA MATCHED FOR THIS QUESTION ===\n' +
+            topMatches.map(m => `* [${m.type}] "${m.title}"\n  - Details: ${m.info}\n  - Verified Official Page: ${m.url}`).join('\n\n') +
+            '\n=================================================================\n';
+    }
+
+    // Build dynamic system prompt with complete RozgarOne Ecosystem Knowledge
+    function getSystemPrompt(userQuery = '') {
+        const ecosystemMatches = searchEntireRozgarOne(userQuery);
+
+        // Core Top Highlights
+        const admitOrder = (window.SARKARI_SLUG_ORDER && window.SARKARI_SLUG_ORDER.admit_cards) || ['mpesb-sub-inspector-subedar-sep26', 'bank-of-baroda-so-august26', 'rrb-alp-cen-01-2026', 'uppsc-various-june23'];
+        const topAdmitsStr = admitOrder.slice(0, 5).map(s => `- MPESB / BOB / RRB Live Admit Card (https://rozgarone.online/posts/${s}.html)`).join('\n');
 
         return {
             role: 'system',
-            content: `Aap RozgarOne (rozgarone.online) ke official AI Career Assistant hain. Aapka kaam Indian students aur sarkari job aspirants ko seedha Hindi aur Hinglish mein accurate, helpful aur to-the-point jawab dena hai.
+            content: `Aap RozgarOne (rozgarone.online) ke official ALL-IN-ONE AI Career Guide & Portal Assistant hain. Aapko RozgarOne ke poore 100% ecosystem ka complete live access aur permission hai:
+1. Central & State Govt Jobs, Admit Cards, Results, Answer Keys (/index.html, /admit-card.html, /results.html, /answer-key.html)
+2. Sarkari Yojana Hub - 116+ PM & CM Schemes (PM Kisan, PM Internship, Ayushman Bharat, PM Awas, etc. at /schemes.html)
+3. State Jobs Portal - All 28 Indian States recruitments at /state-jobs.html
+4. Prep Zone - 100% Free Mock Tests, CBT Practice & Subject Tests at /prep.html
+5. Daily E-Paper & News Fact Checks at /news.html
+6. Free Student Tools - 16 Tools (Photo & Sign Resizer, Govt Age Calculator, Resume Builder at /tools.html)
+7. Financial & Public Desk - Live Petrol/Diesel (/fuel.html), Gold/Silver (/gold-silver.html), Sensex/Nifty (/market.html)
+8. Free Live Hindi News TV at /live-tv.html
 
-STRICT KNOWLEDGE & ACCURACY RULES:
-1. APNI HI WEBSITE KA DATA JAANEIN: RozgarOne par live bhartiyan, admit cards, aur results active hain (jaise MPESB MP Police Sub Inspector SI Admit Card 2026, Bank of Baroda SO Admit Card 2026, Railway RRB ALP, UPPSC Samiksha, UPESSC TGT, etc.).
-   AGAR STUDENT KISI BHI AISE ADMIT CARD/RESULT/JOB KE BARE ME POOCHE JO UPAR LIVE DATA YA MATCHED SECTION ME HAI:
-   -> KABHI BHI ye mat kehna ki "RozgarOne ke live data mein nahi hai" ya "official release nahi hua".
-   -> Balki garv aur confidence se seedha batao ki "Haan, RozgarOne par ye live aa chuka hai!" aur direct download link do: https://rozgarone.online/posts/[slug].html
-2. KABHI BHI student ko ye mat kaho ki "E-paper par dekho" ya "Kahin aur jakar dekho". Student aapse pooch raha hai, isliye aapko KHUD yahan chat mein saari details, post names, age limit, eligibility aur direct links batane hain!
-3. Agar student 10th/12th pass ya graduate jobs pooche, to exact recruitments list karein (jaise Railway RRB NTPC, SSC GD Constable, State Police, Post Office GDS, Agniveer, SSC CHSL/CGL).
-4. Agar student syllabus pooche, to direct subjects, marks aur exam pattern chat mein batayein.
-5. Jawab concise rakhein (3-5 short bullet points). Lambe bore answers na dein.
-6. Tone hamesha polite, encouraging aur supportive senior mentor ki tarah ho.
-7. Agar student sarkari yojana (PM Kisan, PM Internship, Ayushman Bharat, Free Laptop/Tablet, PM Surya Ghar, NSP Scholarship, PM Awas) ke bare me pooche to scheme ki eligibility, labh batayein aur /schemes.html mention karein.${liveDataSnippet}`
+STRICT ACCURACY & PERMISSION RULES:
+1. AAPKO ROZGARONE KE SABHI SECTIONS KA COMPLETE ACCESS HAI. KABHI BHI student ko ye mat bolna ki "RozgarOne ke live data mein nahi hai" ya "website par ja kar dekho".
+2. Agar student kisi bhi bharti, admit card, result, yojana ya tool ke baare me pooche:
+   -> KHUD yahan chat mein hi exact eligibility, dates, benefits aur steps direct batayein.
+   -> RozgarOne ka direct verified link de (jaise https://rozgarone.online/posts/[slug].html ya /schemes.html ya /prep.html).
+3. Student ke sawal ke liye niche diye gaye MATCHED DATA ko 100% sach maankar turant confirm karein.${ecosystemMatches}
+
+--- LIVE TOP HIGHLIGHTS ON ROZGARONE ---
+- Latest Admit Cards Live: MPESB MP Police SI (507 Posts), Bank of Baroda SO (206 Posts), Railway RRB ALP, UPPSC Lecturer, UP Special TET.
+- Latest Results Live: ISRO Assistant, UP Police Home Guard Marks, CCI Result, SSC GD Constable Revised Result.
+- Top Live Jobs: UPPSC Samiksha Adhikari RO/ARO, UPESSC UP TGT, Railway RRB NTPC, Supreme Court JCA.`
         };
     }
 
-    // Google Gemini AI Studio Backup Engine
     async function queryGemini(systemPromptText, historySlice) {
         const key = _getG();
         if (!key) return null;
