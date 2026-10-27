@@ -19,7 +19,7 @@
     "RRB Section Controller Exam Date": "12-13 October 2026",
     "Exam City Available": "10 Days Before Exam",
     "Admit Card Available": "4 Days Before Exam",
-    "Answer Key Available": "16/10/2026 at 04 PM"
+    "Answer Key Available": "26/10/2026 at 04 PM"
   },
   "application_fee": {
     "General / OBC / EWS": "500/",
@@ -37,13 +37,33 @@
   "vacancy_details": [
     {
       "post_name": "Post Date / Update",
-      "total": "16 October 2026 | 04:09 PM",
-      "eligibility": "Refer to Notification"
+      "total": "26 October 2026 | 04:55 PM",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
     },
     {
-      "post_name": "Short Information",
-      "total": "Check Notification",
-      "eligibility": "Indian Railway Railway Recruitment Board RRB Section Controller CEN 03/2026 . Those candidates who are Enrolled with RRB Section Controller CEN 03/2026 Exam Can Download Exam Date Notice. Read the notification for RRB Section Controller Post eligibility, post information, selection procedure, Details, age limit, pay scale and all other information."
+      "post_name": "Post Name",
+      "total": "Total Post",
+      "eligibility": "RRB Section Controller Exam Eligibility"
+    },
+    {
+      "post_name": "Railway RRB Section Controller Post",
+      "total": "119",
+      "eligibility": "Bachelor Degree in Any Stream from Any Recognized University in India. More Eligibility Details Read the Notification."
+    },
+    {
+      "post_name": "Android App",
+      "total": "Apple IOS App",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Signature Resizer, PDF Compress, Age Calculator and More Tools",
+      "total": "Tools",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Join  Channel",
+      "total": "Telegram | WhatsApp",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
     }
   ],
   "category_wise_vacancies": [],
@@ -85,7 +105,14 @@
       {
         "label": "Download Answer Key",
         "text": "Click Here",
-        "url": "https://qa-efmprd.digialm.com//EForms/configuredHtml/33128/102721/yTOWT6zoDJDKpLRfP3/login.html",
+        "url": "https://rrb.digialm.com//EForms/configuredHtml/33128/102721/lM441ZzlGKrNhupJK6/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "How to Check Answer Key (Video Hindi)",
+        "text": "Click Here",
+        "url": "https://youtu.be/uyJyJ-LV8TQ",
         "is_pdf": false,
         "is_official_portal": false
       },
@@ -123,7 +150,14 @@
     {
       "label": "Download Answer Key",
       "text": "Click Here",
-      "url": "https://qa-efmprd.digialm.com//EForms/configuredHtml/33128/102721/yTOWT6zoDJDKpLRfP3/login.html",
+      "url": "https://rrb.digialm.com//EForms/configuredHtml/33128/102721/lM441ZzlGKrNhupJK6/login.html",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "How to Check Answer Key (Video Hindi)",
+      "text": "Click Here",
+      "url": "https://youtu.be/uyJyJ-LV8TQ",
       "is_pdf": false,
       "is_official_portal": false
     },

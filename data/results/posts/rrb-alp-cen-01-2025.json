@@ -44,12 +44,262 @@
     {
       "post_name": "Post Date / Update",
       "total": "20 October 2026 | 06:14 PM",
-      "eligibility": "Refer to Notification"
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
     },
     {
-      "post_name": "Short Information",
-      "total": "Check Notification",
-      "eligibility": "Indian Railway Railway Recruitment Board RRB Assistant Loco Pilot ALP CEN 01/2025. Those candidates who are interested in this Railway RRB CEN 01/2025 can Apply Online from 12/04/2025 to 19/05/2025. Read the notification for RRB Assistant Loco Pilot ALP CEN 01/2025 eligibility, post information, selection procedure, Details, age limit, pay scale and all other information."
+      "post_name": "Post Name",
+      "total": "Total Post",
+      "eligibility": "Railway RRB ALP Eligibility 2025"
+    },
+    {
+      "post_name": "Assistant Loco Pilot",
+      "total": "10970",
+      "eligibility": "Class 10th Matric with ITI from NCVT / SCVT Certificate in Fitter, Electrician, Instrument Mechanic, Millwright/Maintenance Mechanic, Mechanic (Radio & TV), Electronics Mechanic, Mechanic (Motor Vehicle), Wireman, Tractor Mechanic, Armature & Coil Winder, Mechanic (Diesel), Heat Engine, Turner, Machinist, Refrigeration & Air- Conditioning Mechanic. OR Class 10th with Diploma in Mechanical / Electrical / Electronics / Automobile Engineering (OR) combination of various streams of these Engineering disciplines from a recognised Institution in lieu of ITI. OR BE / B.Tech Degree in Mechanical / Electrical / Electronics / Automobile Engineering. More Eligibility Details Read the Notification."
+    },
+    {
+      "post_name": "RRB Name",
+      "total": "UR",
+      "eligibility": "EWS"
+    },
+    {
+      "post_name": "RRB Ahemdabad WR",
+      "total": "223",
+      "eligibility": "33"
+    },
+    {
+      "post_name": "RRB Ajmer NWR",
+      "total": "162",
+      "eligibility": "49"
+    },
+    {
+      "post_name": "RRB Ajmer WCR",
+      "total": "109",
+      "eligibility": "14"
+    },
+    {
+      "post_name": "RRB Bangalore SWR",
+      "total": "NA",
+      "eligibility": "NA"
+    },
+    {
+      "post_name": "RRB Bhopal WR",
+      "total": "23",
+      "eligibility": "0"
+    },
+    {
+      "post_name": "RRB Bhopal WCR",
+      "total": "221",
+      "eligibility": "111"
+    },
+    {
+      "post_name": "RRB Bhubaneswar ECOR",
+      "total": "646",
+      "eligibility": "92"
+    },
+    {
+      "post_name": "RRB Bilaspur CR",
+      "total": "435",
+      "eligibility": "106"
+    },
+    {
+      "post_name": "RRB Chandigarh NR",
+      "total": "188",
+      "eligibility": "44"
+    },
+    {
+      "post_name": "RRB Chennai SR",
+      "total": "155",
+      "eligibility": "41"
+    },
+    {
+      "post_name": "RRB Gorakhpur NER",
+      "total": "32",
+      "eligibility": "7"
+    },
+    {
+      "post_name": "RRB Guwahati NFR",
+      "total": "13",
+      "eligibility": "3"
+    },
+    {
+      "post_name": "RRB Jammu and Srinagar NR",
+      "total": "4",
+      "eligibility": "0"
+    },
+    {
+      "post_name": "RRB Kolkata ER",
+      "total": "194",
+      "eligibility": "51"
+    },
+    {
+      "post_name": "RRB Kolkata SER",
+      "total": "95",
+      "eligibility": "48"
+    },
+    {
+      "post_name": "RRB Malda ER",
+      "total": "171",
+      "eligibility": "33"
+    },
+    {
+      "post_name": "RRB Malda SER",
+      "total": "10",
+      "eligibility": "2"
+    },
+    {
+      "post_name": "RRB Mumbai SCR",
+      "total": "9",
+      "eligibility": "2"
+    },
+    {
+      "post_name": "RRB Mumbai CR",
+      "total": "152",
+      "eligibility": "38"
+    },
+    {
+      "post_name": "RRB Mumbai WR",
+      "total": "138",
+      "eligibility": "34"
+    },
+    {
+      "post_name": "RRB Muzaffarpur ECR",
+      "total": "36",
+      "eligibility": "9"
+    },
+    {
+      "post_name": "RRB Patna ECR",
+      "total": "14",
+      "eligibility": "3"
+    },
+    {
+      "post_name": "RRB Prayagraj NR",
+      "total": "33",
+      "eligibility": "8"
+    },
+    {
+      "post_name": "RRB Prayagraj NCR",
+      "total": "218",
+      "eligibility": "58"
+    },
+    {
+      "post_name": "RRB Ranchi ECR",
+      "total": "234",
+      "eligibility": "58"
+    },
+    {
+      "post_name": "RRB Ranchi SER",
+      "total": "255",
+      "eligibility": "66"
+    },
+    {
+      "post_name": "RRB Secunderabad SCR",
+      "total": "435",
+      "eligibility": "110"
+    },
+    {
+      "post_name": "RRB Secunderabad ECOR",
+      "total": "246",
+      "eligibility": "60"
+    },
+    {
+      "post_name": "RRB Siliuguri NFR",
+      "total": "39",
+      "eligibility": "10"
+    },
+    {
+      "post_name": "RRB Thiruvanathapuram SR",
+      "total": "55",
+      "eligibility": "21"
+    },
+    {
+      "post_name": "Android Apps",
+      "total": "Apple IOS Apps",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Download RRB Prayagraj CBT II Result",
+      "total": "Result | Cutoff",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Download RRB Mumbai CBT II Result",
+      "total": "Result & Cutoff",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Download RRB Jammu CBT II Result",
+      "total": "Result & Cutoff",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Download RRB Ajmer Result",
+      "total": "Result | Cutoff",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Download RRB Malad Result",
+      "total": "Result | Cutoff",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Download RRB Bhopal Result",
+      "total": "Result | Cutoff",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Download RRB Patna Result",
+      "total": "Result & Cutoff",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Download RRB Secunderabad Result",
+      "total": "Result | Cutoff",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Download RRB Ranchi Result",
+      "total": "Result | Cutoff",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Download RRB Chennai Result",
+      "total": "Result | Cutoff",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Download RRB Ahmedabad Result",
+      "total": "Result | Cutoff",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Download RRB Prayagraj Result",
+      "total": "Result & Cutoff",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Download Vacancy Increase Notice",
+      "total": "English | Hindi",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Download Date Extended Notice",
+      "total": "English",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Download FAQ",
+      "total": "English | Hindi",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "RRB Photo Resizer, Marriage Bio Data Maker and More Tools",
+      "total": "Tools",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Join  Channel",
+      "total": "Telegram | WhatsApp",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
     }
   ],
   "category_wise_vacancies": [],

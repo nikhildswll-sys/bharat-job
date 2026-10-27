@@ -35,15 +35,329 @@
     {
       "post_name": "Post Date / Update",
       "total": "19 October 2026 | 06:17 PM",
-      "eligibility": "Refer to Notification"
+      "eligibility": "Bachelor Degree in Any Stream with Proficiency in Local Language & Computer Knowledge."
     },
     {
-      "post_name": "Short Information",
-      "total": "Check Notification",
-      "eligibility": "State Bank of India SBI has released Junior Associates Clerk Recruitment 2026 Notification. Those candidates Are Enrolled to the Following SBI Clerk Backlog (Special) Recruitment 2026 Can Download Pre Result. Read the notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information."
+      "post_name": "Post Name",
+      "total": "Total Post",
+      "eligibility": "SBI Clerk Exam Eligibility"
+    },
+    {
+      "post_name": "SBI Junior Associates Clerk",
+      "total": "1538",
+      "eligibility": "Passed / Appearing Bachelor Degree in Any Stream in Any Recognized University in India. More Eligibility Details Read the Notification"
+    },
+    {
+      "post_name": "Post Name",
+      "total": "UR",
+      "eligibility": "EWS"
+    },
+    {
+      "post_name": "SBI Clerk Backlog Vacancies",
+      "total": "0",
+      "eligibility": "0"
+    },
+    {
+      "post_name": "SBI Clerk Backlog Exam 2026 : State Wise Vacancy Details State Name Language SC ST OBC Total Post Uttar Pradesh Hindi / Urdu 0 31 0 31 Rajasthan Hindi 20 86 0 106 Delhi Hindi 0 0 17 17 Bihar Hindi / Urdu 12 0 0 12 Jharkhand Hindi / Santhali 14 119 0 133 Madhya Pradesh MP Hindi 0 134 0 134 Chhattisgarh Hindi 0 26 0 26 Chandigarh UT Hindi / Punjabi 0 0 22 22 Jammu & Kashmir UT Hindi / Urdu 0 42 0 42 Himachal Pradesh Hindi 11 0 0 11 Punjab Hindi / Punjabi 0 0 18 18 Andhra Pradesh Telugu / Urdu 0 88 0 88 Karnataka Kannada 85 35 0 120 Odisha Odia 0 111 0 111 Tamil Nadu Tamil 65 0 0 65 Telangana Telugu / Urdu 0 32 0 32 West Bengal Bengali / Nepali 0 0 55 55 Maharashtra Marathi 0 165 0 165 Gujarat Gujarati 0 289 0 289 Assam Assamese / Bengali / Bodo 0 39 0 39 Tripura Bengali / Kokborok 0 22 0 22",
+      "total": "State Name",
+      "eligibility": "Language"
+    },
+    {
+      "post_name": "State Name",
+      "total": "Language",
+      "eligibility": "SC"
+    },
+    {
+      "post_name": "Uttar Pradesh",
+      "total": "Hindi / Urdu",
+      "eligibility": "0"
+    },
+    {
+      "post_name": "Rajasthan",
+      "total": "Hindi",
+      "eligibility": "20"
+    },
+    {
+      "post_name": "Delhi",
+      "total": "Hindi",
+      "eligibility": "0"
+    },
+    {
+      "post_name": "Bihar",
+      "total": "Hindi / Urdu",
+      "eligibility": "12"
+    },
+    {
+      "post_name": "Jharkhand",
+      "total": "Hindi / Santhali",
+      "eligibility": "14"
+    },
+    {
+      "post_name": "Madhya Pradesh MP",
+      "total": "Hindi",
+      "eligibility": "0"
+    },
+    {
+      "post_name": "Chhattisgarh",
+      "total": "Hindi",
+      "eligibility": "0"
+    },
+    {
+      "post_name": "Chandigarh UT",
+      "total": "Hindi / Punjabi",
+      "eligibility": "0"
+    },
+    {
+      "post_name": "Jammu & Kashmir UT",
+      "total": "Hindi / Urdu",
+      "eligibility": "0"
+    },
+    {
+      "post_name": "Himachal Pradesh",
+      "total": "Hindi",
+      "eligibility": "11"
+    },
+    {
+      "post_name": "Punjab",
+      "total": "Hindi / Punjabi",
+      "eligibility": "0"
+    },
+    {
+      "post_name": "Andhra Pradesh",
+      "total": "Telugu / Urdu",
+      "eligibility": "0"
+    },
+    {
+      "post_name": "Karnataka",
+      "total": "Kannada",
+      "eligibility": "85"
+    },
+    {
+      "post_name": "Odisha",
+      "total": "Odia",
+      "eligibility": "0"
+    },
+    {
+      "post_name": "Tamil Nadu",
+      "total": "Tamil",
+      "eligibility": "65"
+    },
+    {
+      "post_name": "Telangana",
+      "total": "Telugu / Urdu",
+      "eligibility": "0"
+    },
+    {
+      "post_name": "West Bengal",
+      "total": "Bengali / Nepali",
+      "eligibility": "0"
+    },
+    {
+      "post_name": "Maharashtra",
+      "total": "Marathi",
+      "eligibility": "0"
+    },
+    {
+      "post_name": "Gujarat",
+      "total": "Gujarati",
+      "eligibility": "0"
+    },
+    {
+      "post_name": "Assam",
+      "total": "Assamese / Bengali / Bodo",
+      "eligibility": "0"
+    },
+    {
+      "post_name": "Tripura",
+      "total": "Bengali / Kokborok",
+      "eligibility": "0"
+    },
+    {
+      "post_name": "Android App",
+      "total": "Apple IOS App",
+      "eligibility": "Bachelor Degree in Any Stream with Proficiency in Local Language & Computer Knowledge."
+    },
+    {
+      "post_name": "Signature Resizer, PDF Compress, Age Calculator and More Tools",
+      "total": "Tools",
+      "eligibility": "Bachelor Degree in Any Stream with Proficiency in Local Language & Computer Knowledge."
+    },
+    {
+      "post_name": "Join  Channel",
+      "total": "Telegram | WhatsApp",
+      "eligibility": "Bachelor Degree in Any Stream with Proficiency in Local Language & Computer Knowledge."
     }
   ],
-  "category_wise_vacancies": [],
+  "category_wise_vacancies": [
+    [
+      "Uttar Pradesh",
+      "Hindi / Urdu",
+      "0",
+      "31",
+      "0",
+      "31"
+    ],
+    [
+      "Rajasthan",
+      "Hindi",
+      "20",
+      "86",
+      "0",
+      "106"
+    ],
+    [
+      "Delhi",
+      "Hindi",
+      "0",
+      "0",
+      "17",
+      "17"
+    ],
+    [
+      "Bihar",
+      "Hindi / Urdu",
+      "12",
+      "0",
+      "0",
+      "12"
+    ],
+    [
+      "Jharkhand",
+      "Hindi / Santhali",
+      "14",
+      "119",
+      "0",
+      "133"
+    ],
+    [
+      "Madhya Pradesh MP",
+      "Hindi",
+      "0",
+      "134",
+      "0",
+      "134"
+    ],
+    [
+      "Chhattisgarh",
+      "Hindi",
+      "0",
+      "26",
+      "0",
+      "26"
+    ],
+    [
+      "Chandigarh UT",
+      "Hindi / Punjabi",
+      "0",
+      "0",
+      "22",
+      "22"
+    ],
+    [
+      "Jammu & Kashmir UT",
+      "Hindi / Urdu",
+      "0",
+      "42",
+      "0",
+      "42"
+    ],
+    [
+      "Himachal Pradesh",
+      "Hindi",
+      "11",
+      "0",
+      "0",
+      "11"
+    ],
+    [
+      "Punjab",
+      "Hindi / Punjabi",
+      "0",
+      "0",
+      "18",
+      "18"
+    ],
+    [
+      "Andhra Pradesh",
+      "Telugu / Urdu",
+      "0",
+      "88",
+      "0",
+      "88"
+    ],
+    [
+      "Karnataka",
+      "Kannada",
+      "85",
+      "35",
+      "0",
+      "120"
+    ],
+    [
+      "Odisha",
+      "Odia",
+      "0",
+      "111",
+      "0",
+      "111"
+    ],
+    [
+      "Tamil Nadu",
+      "Tamil",
+      "65",
+      "0",
+      "0",
+      "65"
+    ],
+    [
+      "Telangana",
+      "Telugu / Urdu",
+      "0",
+      "32",
+      "0",
+      "32"
+    ],
+    [
+      "West Bengal",
+      "Bengali / Nepali",
+      "0",
+      "0",
+      "55",
+      "55"
+    ],
+    [
+      "Maharashtra",
+      "Marathi",
+      "0",
+      "165",
+      "0",
+      "165"
+    ],
+    [
+      "Gujarat",
+      "Gujarati",
+      "0",
+      "289",
+      "0",
+      "289"
+    ],
+    [
+      "Assam",
+      "Assamese / Bengali / Bodo",
+      "0",
+      "39",
+      "0",
+      "39"
+    ],
+    [
+      "Tripura",
+      "Bengali / Kokborok",
+      "0",
+      "22",
+      "0",
+      "22"
+    ]
+  ],
   "eligibility_summary": [],
   "how_to_apply": [],
   "important_links": {

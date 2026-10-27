@@ -14,7 +14,13 @@
   "application_fee": {},
   "age_limit": {},
   "vacancies": [],
-  "vacancy_details": [],
+  "vacancy_details": [
+    {
+      "post_name": "Recruitment Post",
+      "total": "Check Notification",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    }
+  ],
   "category_wise_vacancies": [],
   "eligibility_summary": [],
   "how_to_apply": [],
