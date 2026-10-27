@@ -1201,23 +1201,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-mphc-vacancy-2026-418-stenographer--06-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "06/10/2026",
-        "title": "MPHC Vacancy 2026 - 418 Stenographer Grade-II, Stenographer Grade-III, Stenographer Grade-III (Court Manager S...",
-        "post_name": "Stenographer Grade-II, Stenographer Grade-III, Stenographer Grade-III (Court Manager Staff), and Assistant Grade-III (English Knowing)",
-        "vacancies": "418 Posts",
-        "qualification": "Any Graduate, Diploma",
-        "last_date": "27-10-2026",
-        "notification_url": "https://portal.mphc.gov.in/PDF/web_pdf/RE/Advertisement%20of%20Steno-II,%20III,%20III%20and%20AG-III%20EK-2026.pdf",
-        "apply_url": "https://www.mphc.gov.in",
-        "status": "Application Open"
-    },
-    {
         "id": "mp-aiims-bhopal-vacancy-2026-2-project-26-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1351,6 +1334,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "21-11-2026",
         "notification_url": "https://iifm.ac.in/uploads/files/ADVTSTENO.pdf",
         "apply_url": "https://erp.iifmbhopal.edu.in/iifmapp/apply/218",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-iifm-vacancy-2026-9-assistant-assis-23-10-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "23/10/2026",
+        "title": "IIFM Vacancy 2026 - 9 Assistant, Assistant Manager and More",
+        "post_name": "Assistant, Assistant Manager and More",
+        "vacancies": "9 Posts",
+        "qualification": "Any Post Graduate",
+        "last_date": "21-11-2026",
+        "notification_url": "https://iifm.ac.in/uploads/files/ADVTDEPU.pdf",
+        "apply_url": "https://iifm.ac.in",
         "status": "Application Open"
     },
     {
@@ -1983,23 +1983,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-hbch-vacancy-2026-4-laundry-supervi-23-10-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "23/10/2026",
-        "title": "HBCH Vacancy 2026 - 4 Laundry Supervisor, Laundry Attendant",
-        "post_name": "Laundry Supervisor, Laundry Attendant",
-        "vacancies": "4 Posts",
-        "qualification": "Any Graduate, 12TH, Diploma",
-        "last_date": "27-10-2026",
-        "notification_url": "https://tmc.gov.in/postmaster/ViewFile?FileId=6Q/F7nIkQfwFK3jAJ/x9ow==",
-        "apply_url": "https://tmc.gov.in/postmaster/ViewFile?FileId=6Q/F7nIkQfwFK3jAJ/x9ow==",
-        "status": "Application Open"
-    },
-    {
         "id": "punjab-punjabi-university-vacancy-2026-10--23-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -2068,23 +2051,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-panjab-university-vacancy-2026-1-gu-22-10-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "22/10/2026",
-        "title": "Panjab University Vacancy 2026 - 1 Guest Faculty",
-        "post_name": "Guest Faculty",
-        "vacancies": "1 Posts",
-        "qualification": "LLB",
-        "last_date": "27-10-2026",
-        "notification_url": "https://ssgpurch.puchd.ac.in/includes/noticeboard/2026/20261022131043-venueforinterview.pdf?2026=",
-        "apply_url": "https://ssgpurch.puchd.ac.in/includes/noticeboard/2026/20261022131043-venueforinterview.pdf?2026=",
-        "status": "Application Open"
-    },
-    {
         "id": "punjab-sssc-punjab-and-haryana-high-court--03-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -2116,6 +2082,40 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "30-11-2026",
         "notification_url": "https://www.scl.gov.in/career/Advertisement22102026.pdf",
         "apply_url": "https://www.scl.gov.in/career.html",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-iit-ropar-vacancy-2026-4-project-as-21-10-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "21/10/2026",
+        "title": "IIT Ropar Vacancy 2026 - 4 Project Associate-I",
+        "post_name": "Project Associate-I",
+        "vacancies": "4 Posts",
+        "qualification": "B.Tech/B.E, M.E/M.Tech, M.Sc, MS",
+        "last_date": "04-11-2026",
+        "notification_url": "https://www.iitrpr.ac.in/api/v2/files/download/224",
+        "apply_url": "https://www.iitrpr.ac.in/api/v2/files/download/224",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-pau-vacancy-2026-senior-lab-field-h-21-10-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "21/10/2026",
+        "title": "PAU Vacancy 2026 - Senior Lab/Field Helper",
+        "post_name": "Senior Lab/Field Helper",
+        "vacancies": "Not Mentioned",
+        "qualification": "10TH, 12TH, 8TH",
+        "last_date": "02-11-2026",
+        "notification_url": "https://pau.edu/index.php?_act=manageVacancy&DO=viewVacancyDetail&intID=7619",
+        "apply_url": "https://pau.edu/",
         "status": "Application Open"
     },
     {
