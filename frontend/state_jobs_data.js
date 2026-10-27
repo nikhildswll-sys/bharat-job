@@ -79,20 +79,37 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
-        "id": "delhi-bnc-vacancy-2026-2-assistant-profes-27-10-2026",
+        "id": "delhi-bhagini-nivedita-college-vacancy-20-27-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
         "state_badge": "Delhi",
         "state_color": "sky",
         "official_portal": "https://dsssb.delhi.gov.in",
         "post_date": "27/10/2026",
-        "title": "BNC Vacancy 2026 - 2 Assistant Professor",
+        "title": "Bhagini Nivedita College Vacancy 2026 - 2 Assistant Professor",
         "post_name": "Assistant Professor",
         "vacancies": "2 Posts",
-        "qualification": "Graduate, Post Graduate, M.Phil/Ph.D",
+        "qualification": "Post Graduate, M.Phil/Ph.D",
         "last_date": "02-11-2026",
         "notification_url": "https://www.du.ac.in/uploads/new-web/26102026-Advt-Guest%20Fac-%20HomeSci-Bhagini.pdf",
         "apply_url": "https://www.bhagininiveditadu.ac.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-maids-vacancy-2026-2-project-resear-08-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "08/10/2026",
+        "title": "MAIDS Vacancy 2026 - 2 Project Research Scientist III, Young Professional II",
+        "post_name": "Project Research Scientist III, Young Professional II",
+        "vacancies": "2 Posts",
+        "qualification": "BDS, M.Phil/Ph.D, M.Sc, Master of Dental Surgery, MBBS",
+        "last_date": "31-10-2026",
+        "notification_url": "https://maids.delhi.gov.in/sites/default/files/maids/circulars-orders/recruitment_corrigendum_0.pdf",
+        "apply_url": "https://maids.delhi.gov.in/",
         "status": "Application Open"
     },
     {
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "25-11-2026",
         "notification_url": "https://www.rrbapply.gov.in/",
         "apply_url": "https://www.rrbapply.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-spmcil-vacancy-2026-advocate-26-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "26/10/2026",
-        "title": "SPMCIL Vacancy 2026 - Advocate",
-        "post_name": "Advocate",
-        "vacancies": "Not Mentioned",
-        "qualification": "LLB",
-        "last_date": "14-11-2026",
-        "notification_url": "https://www.spmcil.com/wp-content/uploads/2026/10/Notice.pdf",
-        "apply_url": "https://www.spmcil.com/wp-content/uploads/2026/10/Notice.pdf",
         "status": "Application Open"
     },
     {
@@ -851,13 +851,13 @@ window.ROZGAR_STATE_JOBS = [
         "state_color": "orange",
         "official_portal": "https://rsmssb.rajasthan.gov.in",
         "post_date": "27/10/2026",
-        "title": "AIIMS Jodhpur Vacancy 2026 - 1 Project Technical Support-III",
-        "post_name": "Project Technical Support-III",
+        "title": "AIIMS Jodhpur Vacancy 2026 - 1 Project Technical Support III",
+        "post_name": "Project Technical Support III",
         "vacancies": "1 Posts",
         "qualification": "Graduate",
         "last_date": "03-11-2026",
         "notification_url": "https://aiimsjodhpur.edu.in/recruitment/Research/2026/1793093853_Adobe%20Scan%2027%20Oct%202026%20(1).pdf",
-        "apply_url": "https://aiimsjodhpur.edu.in/recruitment/Research/2026/1793093853_Adobe%20Scan%2027%20Oct%202026%20(1).pdf",
+        "apply_url": "https://aiimsjodhpur.edu.in",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-barc-vacancy-2026-2-technician-b-an-27-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "27/10/2026",
+        "title": "BARC Vacancy 2026 - 2 Technician/B (Animal House Attendant)",
+        "post_name": "Technician/B (Animal House Attendant)",
+        "vacancies": "2 Posts",
+        "qualification": "10TH, ITI, 12TH",
+        "last_date": "05-11-2026",
+        "notification_url": "https://www.barc.gov.in/careers/vacancy26.pdf",
+        "apply_url": "https://www.barc.gov.in/careers/vacancy26.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-tmc-vacancy-2026-2-physician-assist-27-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "03-11-2026",
         "notification_url": "https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Chief%20Personnel%20Officer/Recruitment%20Notice/advertisment.pdf",
         "apply_url": "https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Chief%20Personnel%20Officer/Recruitment%20Notice/advertisment.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-bmc-vacancy-2026-17-mri-assistant-m-26-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "26/10/2026",
-        "title": "BMC Vacancy 2026 - 17 MRI Assistant, Multipurpose Worker and More",
-        "post_name": "MRI Assistant, Multipurpose Worker and More",
-        "vacancies": "17 Posts",
-        "qualification": "10TH, 12TH, Diploma, Any Graduate, B.Sc, GNM, BPMT",
-        "last_date": "03-11-2026",
-        "notification_url": "https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Chief%20Personnel%20Officer/Recruitment%20Notice/HBTMC%20%26%20RNCH%20C%20%26%20D%20CONTRACT%20ADVT%202026.pdf",
-        "apply_url": "https://www.mcgm.gov.in",
         "status": "Application Open"
     },
     {
