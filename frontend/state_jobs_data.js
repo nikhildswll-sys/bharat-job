@@ -776,23 +776,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-esic-medical-college-hospital-bihta-20-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "20/10/2026",
-        "title": "ESIC Medical College & Hospital, Bihta Vacancy 2026 - 30 Senior Resident and Super Specialist Senior Resident",
-        "post_name": "Senior Resident and Super Specialist Senior Resident",
-        "vacancies": "30 Posts",
-        "qualification": "DNB, MS/MD",
-        "last_date": "27-10-2026",
-        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Recruitment_of_Senior_Residents_and_Super_Specialist_Senior_Residents_at_ESIC_Medical_College_amp_Hospital_Bihta_Patna_1792395280.pdf",
-        "apply_url": "https://esic.gov.in",
-        "status": "Application Open"
-    },
-    {
         "id": "bihar-igims-vacancy-2026-6-senior-residen-16-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
@@ -841,6 +824,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "31-10-2026",
         "notification_url": "https://cdn.s3waas.gov.in/s366808e327dc79d135ba18e051673d906/uploads/2026/10/17920548595454.pdf",
         "apply_url": "https://arwal.nic.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-igims-vacancy-2026-2-senior-residen-15-10-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "15/10/2026",
+        "title": "IGIMS Vacancy 2026 - 2 Senior Resident",
+        "post_name": "Senior Resident",
+        "vacancies": "2 Posts",
+        "qualification": "DNB, MBBS, MS/MD",
+        "last_date": "28-10-2026",
+        "notification_url": "https://www.igims.org/resources/uploads/TenderManagement/179204992885.pdf",
+        "apply_url": "https://www.igims.org/resources/uploads/TenderManagement/179204992885.pdf",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-kv-thane-vacancy-2026-3-tgt-primary-28-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "28/10/2026",
+        "title": "KV Thane Vacancy 2026 - 3 TGT, Primary Teacher, Vocational Instructor",
+        "post_name": "TGT, Primary Teacher, Vocational Instructor",
+        "vacancies": "3 Posts",
+        "qualification": "B.Tech/B.E, Diploma, B.Ed, M.Ed, D.El.Ed, B.El.Ed, 12TH, Intermediate",
+        "last_date": "29-10-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv044adb27c0ec934609f40f047be970/uploads/2026/10/2026102757.pdf",
+        "apply_url": "https://samvida-sathi.kvs.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-tmc-vacancy-2026-1-physiotherapist-27-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "03-11-2026",
         "notification_url": "https://recruitment.neeri.res.in/appform/Recruit/RECRUIT_RC_4C_Kolkata_27102026.pdf",
         "apply_url": "https://www.neeri.res.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-marathwada-administrative-and-devel-27-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "27/10/2026",
-        "title": "Marathwada Administrative and Development Training Institute Vacancy 2026 - 10 Registrar and Assistant Profess...",
-        "post_name": "Registrar and Assistant Professor",
-        "vacancies": "10 Posts",
-        "qualification": "-",
-        "last_date": "15-11-2026",
-        "notification_url": "https://maharashtra.gov.in/Site/Upload/PDF/Marathwada-Advt-26-10-2026.pdf",
-        "apply_url": "https://maharashtra.gov.in",
         "status": "Application Open"
     },
     {
@@ -2340,23 +2340,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-kvic-vacancy-2026-technical-expert--16-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "16/10/2026",
-        "title": "KVIC Vacancy 2026 - Technical Expert, Marketing Expert and More",
-        "post_name": "Technical Expert, Marketing Expert and More",
-        "vacancies": "Not Mentioned",
-        "qualification": "Any Graduate",
-        "last_date": "27-10-2026",
-        "notification_url": "https://www.kvic.gov.in/kvicres/update/others/Adv_MKTExprt_RNC_SORanchi_161026.pdf",
-        "apply_url": "https://www.kvic.gov.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "jharkhand-department-of-agriculture-animal-hu-16-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2371,6 +2354,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "30-10-2026",
         "notification_url": "https://cdn.s3waas.gov.in/s32bb232c0b13c774965ef8558f0fbd615/uploads/2026/10/17920645652660.pdf",
         "apply_url": "https://chaibasa.nic.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "jharkhand-iit-ism-dhanbad-vacancy-2026-1-anrf-15-10-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "15/10/2026",
+        "title": "IIT (ISM) Dhanbad Vacancy 2026 - 1 ANRF Junior Research Fellow",
+        "post_name": "ANRF Junior Research Fellow",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D",
+        "last_date": "03-11-2026",
+        "notification_url": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/1640/Project%20JRF_2026-10-15_16-42-48.pdf",
+        "apply_url": "https://www.iitism.ac.in/",
         "status": "Application Open"
     },
     {
