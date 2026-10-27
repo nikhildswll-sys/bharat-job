@@ -631,87 +631,89 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
     // 3. Inject CSS Styles
     const styleEl = document.createElement('style');
     styleEl.innerHTML = `
-        /* RozgarOne AI Widget Styles */
+        /* RozgarOne AI Widget - Ultra-Modern Glassmorphic 2.0 UI */
         #rozgarAiLauncher {
             position: fixed;
             bottom: 24px;
             right: 24px;
             z-index: 99999;
-            width: 54px;
-            height: 54px;
+            width: 58px;
+            height: 58px;
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            background: linear-gradient(135deg, #1e40af, #2563eb, #3b82f6);
+            background: linear-gradient(135deg, #2563eb 0%, #4f46e5 50%, #7c3aed 100%);
             color: #ffffff;
-            border: 2px solid rgba(255, 255, 255, 0.4);
-            box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.55), 0 8px 10px -6px rgba(37, 99, 235, 0.35);
+            border: 2px solid rgba(255, 255, 255, 0.45);
+            box-shadow: 0 14px 30px -4px rgba(79, 70, 229, 0.55), 0 4px 12px rgba(37, 99, 235, 0.3);
             cursor: pointer;
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
             outline: none;
             padding: 0;
         }
         #rozgarAiLauncher:hover {
-            transform: translateY(-2px) scale(1.08);
-            box-shadow: 0 16px 32px -5px rgba(37, 99, 235, 0.65);
+            transform: translateY(-3px) scale(1.08);
+            box-shadow: 0 20px 38px -4px rgba(79, 70, 229, 0.7), 0 0 22px rgba(124, 58, 237, 0.45);
         }
         #rozgarAiLauncher .ai-pulse {
             position: absolute;
-            top: 1px;
-            right: 1px;
-            width: 12px;
-            height: 12px;
-            background: #22c55e;
-            border: 2px solid #ffffff;
+            top: 2px;
+            right: 2px;
+            width: 13px;
+            height: 13px;
+            background: #10b981;
+            border: 2.5px solid #ffffff;
             border-radius: 50%;
             animation: aiPulseAnim 2s infinite;
         }
         @keyframes aiPulseAnim {
-            0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
-            70% { box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
-            100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+            0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+            70% { box-shadow: 0 0 0 9px rgba(16, 185, 129, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
         }
 
-        /* Mobile specific adjustments: Float above install banner if banner exists */
+        /* Mobile Adjustments */
         @media (max-width: 640px) {
             #rozgarAiLauncher {
-                bottom: 24px;
+                bottom: 22px;
                 right: 16px;
-                width: 48px;
-                height: 48px;
+                width: 52px;
+                height: 52px;
             }
             body.has-install-banner #rozgarAiLauncher {
                 bottom: 165px !important;
             }
             body.has-install-banner #rozgarAiBox {
                 bottom: 155px !important;
-                height: 460px !important;
+                height: 480px !important;
             }
         }
 
         /* Chat Modal Container */
         #rozgarAiBox {
             position: fixed;
-            bottom: 85px;
+            bottom: 92px;
             right: 24px;
-            width: 380px;
-            max-width: calc(100vw - 32px);
-            height: 540px;
+            width: 395px;
+            max-width: calc(100vw - 28px);
+            height: 580px;
             max-height: calc(100vh - 120px);
             background: #ffffff;
-            border-radius: 20px;
-            box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.35), 0 0 0 1px rgba(0, 0, 0, 0.08);
+            border-radius: 24px;
+            box-shadow: 0 25px 60px -12px rgba(15, 23, 42, 0.28), 0 0 0 1px rgba(0, 0, 0, 0.05);
             z-index: 999999;
             display: none;
             flex-direction: column;
             overflow: hidden;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
             transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            border: 1px solid rgba(226, 232, 240, 0.9);
         }
         .dark #rozgarAiBox {
-            background: #0f172a;
-            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.1);
+            background: #090d16;
+            border-color: rgba(255, 255, 255, 0.1);
+            box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(255, 255, 255, 0.08);
             color: #f1f5f9;
         }
         @media (max-width: 640px) {
@@ -720,126 +722,302 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
                 left: 12px;
                 width: auto;
                 bottom: 80px;
-                height: 520px;
-                max-height: calc(100vh - 100px);
+                height: 540px;
+                max-height: calc(100vh - 96px);
+                border-radius: 20px;
             }
         }
 
-        /* Header */
+        /* Ultra-Tech Frosted Header */
         .ai-header {
-            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 55%, #1e3a8a 100%);
             color: white;
             padding: 14px 16px;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            border-top-left-radius: 20px;
-            border-top-right-radius: 20px;
+            position: relative;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+        }
+        .ai-header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #38bdf8, #818cf8, #c084fc, #38bdf8);
+            background-size: 200% 100%;
+            animation: aiGradientMove 4s linear infinite;
+        }
+        @keyframes aiGradientMove {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 200% 50%; }
         }
         .ai-header-info {
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 12px;
         }
         .ai-header-avatar {
-            width: 36px;
-            height: 36px;
+            width: 40px;
+            height: 40px;
             border-radius: 50%;
-            background: rgba(255, 255, 255, 0.2);
+            background: linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(129, 140, 248, 0.35));
             display: flex;
             align-items: center;
             justify-content: center;
-            border: 1.5px solid rgba(255, 255, 255, 0.4);
+            border: 1.5px solid rgba(129, 140, 248, 0.6);
             position: relative;
+            box-shadow: 0 0 15px rgba(129, 140, 248, 0.35);
         }
         .ai-status-dot {
             position: absolute;
-            bottom: 0;
-            right: 0;
-            width: 10px;
-            height: 10px;
-            background: #22c55e;
+            bottom: -1px;
+            right: -1px;
+            width: 11px;
+            height: 11px;
+            background: #10b981;
             border-radius: 50%;
-            border: 2px solid #1e3a8a;
+            border: 2px solid #0f172a;
+            box-shadow: 0 0 8px #10b981;
+        }
+        .ai-header-title-row {
+            display: flex;
+            align-items: center;
+            gap: 6px;
         }
         .ai-header-title {
             font-size: 15px;
             font-weight: 800;
             line-height: 1.2;
             letter-spacing: -0.01em;
+            color: #ffffff;
+        }
+        .ai-badge-turbo {
+            font-size: 9.5px;
+            font-weight: 800;
+            text-transform: uppercase;
+            padding: 2px 6px;
+            border-radius: 9999px;
+            background: linear-gradient(135deg, #f59e0b, #ef4444);
+            color: #ffffff;
+            letter-spacing: 0.04em;
+            box-shadow: 0 2px 6px rgba(245, 158, 11, 0.35);
         }
         .ai-header-sub {
             font-size: 11px;
-            opacity: 0.85;
+            color: #cbd5e1;
             font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            margin-top: 2px;
+        }
+        .ai-live-dot-mini {
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: #10b981;
+            display: inline-block;
         }
         .ai-header-actions {
             display: flex;
             align-items: center;
-            gap: 6px;
+            gap: 5px;
         }
         .ai-hdr-btn {
-            background: rgba(255, 255, 255, 0.15);
-            border: none;
-            color: white;
-            width: 28px;
-            height: 28px;
-            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: #ffffff;
+            width: 32px;
+            height: 32px;
+            border-radius: 10px;
             display: flex;
             align-items: center;
             justify-content: center;
             cursor: pointer;
-            font-size: 13px;
-            transition: background 0.15s;
+            transition: all 0.2s ease;
         }
         .ai-hdr-btn:hover {
-            background: rgba(255, 255, 255, 0.3);
+            background: rgba(255, 255, 255, 0.25);
+            transform: scale(1.05);
+        }
+        .ai-hdr-btn.is-active {
+            background: #2563eb;
+            border-color: #3b82f6;
         }
 
-        /* Messages Area */
+        /* Body Area */
         .ai-body {
             flex: 1;
             overflow-y: auto;
-            padding: 14px 14px 8px 14px;
+            padding: 16px 14px 10px 14px;
             display: flex;
             flex-direction: column;
-            gap: 12px;
+            gap: 14px;
             scroll-behavior: smooth;
+            background: #f8fafc;
         }
+        .dark .ai-body {
+            background: #090d16;
+        }
+
+        /* Welcome Screen Hero */
+        .ai-welcome-hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 20px 12px 14px 12px;
+            animation: aiFadeIn 0.4s ease;
+        }
+        @keyframes aiFadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .ai-welcome-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: linear-gradient(135deg, rgba(56, 189, 248, 0.15), rgba(129, 140, 248, 0.2));
+            border: 1px solid rgba(129, 140, 248, 0.4);
+            color: #4f46e5;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 9999px;
+            margin-bottom: 10px;
+        }
+        .dark .ai-welcome-badge {
+            color: #a5b4fc;
+            border-color: rgba(129, 140, 248, 0.3);
+        }
+        .ai-welcome-title {
+            font-size: 18px;
+            font-weight: 800;
+            color: #0f172a;
+            margin: 0 0 6px 0;
+            letter-spacing: -0.01em;
+        }
+        .dark .ai-welcome-title {
+            color: #ffffff;
+        }
+        .ai-welcome-sub {
+            font-size: 12.5px;
+            color: #64748b;
+            margin: 0 0 16px 0;
+            line-height: 1.45;
+            max-width: 290px;
+        }
+        .dark .ai-welcome-sub {
+            color: #94a3b8;
+        }
+        .ai-welcome-grid {
+            display: grid;
+            grid-cols: 2;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            width: 100%;
+        }
+        .ai-welcome-card {
+            background: #ffffff;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 10px 10px;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .dark .ai-welcome-card {
+            background: #131b2e;
+            border-color: #1e293b;
+        }
+        .ai-welcome-card:hover {
+            border-color: #6366f1;
+            background: #eff6ff;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px -2px rgba(99, 102, 241, 0.15);
+        }
+        .dark .ai-welcome-card:hover {
+            background: #1e293b;
+            border-color: #818cf8;
+        }
+        .ai-w-icon {
+            font-size: 18px;
+            shrink: 0;
+        }
+        .ai-w-text {
+            font-size: 11.5px;
+            font-weight: 700;
+            color: #1e293b;
+            line-height: 1.25;
+        }
+        .dark .ai-w-text {
+            color: #e2e8f0;
+        }
+
+        /* Message Bubbles */
         .ai-msg {
             display: flex;
             flex-direction: column;
-            max-width: 86%;
+            max-width: 88%;
             font-size: 13.5px;
-            line-height: 1.5;
+            line-height: 1.55;
             word-wrap: break-word;
+            animation: aiMsgSlide 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        @keyframes aiMsgSlide {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
         }
         .ai-msg-user {
             align-self: flex-end;
-            background: #2563eb;
+            background: linear-gradient(135deg, #2563eb, #4f46e5);
             color: #ffffff;
-            padding: 10px 14px;
-            border-radius: 16px 16px 4px 16px;
-            box-shadow: 0 2px 6px rgba(37, 99, 235, 0.25);
+            padding: 11px 15px;
+            border-radius: 20px 20px 4px 20px;
+            box-shadow: 0 4px 14px rgba(37, 99, 235, 0.28);
+            font-weight: 500;
         }
         .ai-msg-bot {
             align-self: flex-start;
-            background: #f1f5f9;
+            background: #ffffff;
             color: #1e293b;
-            padding: 12px 14px;
-            border-radius: 16px 16px 16px 4px;
+            padding: 13px 15px;
+            border-radius: 20px 20px 20px 4px;
             border: 1px solid #e2e8f0;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
         }
         .dark .ai-msg-bot {
-            background: #1e293b;
+            background: #131b2e;
             color: #f1f5f9;
-            border-color: #334155;
+            border-color: #1e293b;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+        }
+        .ai-msg-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 10px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: #4f46e5;
+            margin-bottom: 6px;
+        }
+        .dark .ai-msg-tag {
+            color: #818cf8;
         }
         .ai-msg-bot strong {
-            color: #1d4ed8;
+            color: #1e40af;
+            font-weight: 700;
         }
         .dark .ai-msg-bot strong {
-            color: #60a5fa;
+            color: #93c5fd;
         }
         .ai-msg-bot ul {
             margin: 6px 0 2px 18px;
@@ -848,84 +1026,142 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
         .ai-msg-bot li {
             margin-bottom: 4px;
         }
+
+        /* Modern Links */
         .ai-msg a, .ai-chat-link {
             display: inline-flex;
             align-items: center;
-            gap: 4px;
+            gap: 5px;
             color: #1d4ed8;
-            background: #dbeafe;
-            padding: 3px 8px;
-            border-radius: 6px;
+            background: #eff6ff;
+            padding: 4px 10px;
+            border-radius: 8px;
             text-decoration: none;
             font-weight: 700;
             font-size: 12px;
-            margin: 4px 0;
-            transition: all 0.15s ease-in-out;
+            margin: 5px 0;
+            transition: all 0.2s ease;
             border: 1px solid #bfdbfe;
             word-break: break-all;
         }
         .ai-msg a:hover, .ai-chat-link:hover {
             background: #2563eb;
             color: #ffffff;
-            border-color: #1d4ed8;
-            text-decoration: none;
+            border-color: #2563eb;
             transform: translateY(-1px);
-            box-shadow: 0 2px 4px rgba(37, 99, 235, 0.2);
+            box-shadow: 0 3px 8px rgba(37, 99, 235, 0.25);
         }
         .dark .ai-msg a, .dark .ai-chat-link {
             color: #93c5fd;
-            background: #1e3a8a;
-            border-color: #2563eb;
+            background: #1e293b;
+            border-color: #3b82f6;
         }
         .dark .ai-msg a:hover, .dark .ai-chat-link:hover {
             background: #3b82f6;
             color: #ffffff;
         }
 
-        /* Occasional Feature Recommendation Box */
+        /* Voice Speak Wave Button */
+        .ai-speak-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 10px;
+            padding: 6px 12px;
+            border-radius: 9999px;
+            background: #f1f5f9;
+            color: #1e293b;
+            border: 1px solid #cbd5e1;
+            font-size: 11.5px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .ai-speak-btn:hover {
+            background: #e2e8f0;
+            transform: translateY(-1px);
+        }
+        .ai-speak-btn.is-speaking {
+            background: linear-gradient(135deg, #ef4444, #dc2626) !important;
+            border-color: #dc2626 !important;
+            color: #ffffff !important;
+            box-shadow: 0 4px 12px rgba(239, 68, 68, 0.4);
+        }
+        .dark .ai-speak-btn {
+            background: #1e293b;
+            border-color: #334155;
+            color: #e2e8f0;
+        }
+        .dark .ai-speak-btn:hover {
+            background: #334155;
+        }
+        .ai-wave-bars {
+            display: inline-flex;
+            align-items: flex-end;
+            gap: 2px;
+            height: 12px;
+        }
+        .ai-bar {
+            width: 2.5px;
+            height: 4px;
+            background: currentColor;
+            border-radius: 2px;
+            transition: height 0.2s ease;
+        }
+        .ai-speak-btn.is-speaking .ai-bar:nth-child(1) { animation: aiWave 0.8s infinite ease-in-out; }
+        .ai-speak-btn.is-speaking .ai-bar:nth-child(2) { animation: aiWave 0.8s infinite ease-in-out 0.2s; }
+        .ai-speak-btn.is-speaking .ai-bar:nth-child(3) { animation: aiWave 0.8s infinite ease-in-out 0.4s; }
+        .ai-speak-btn.is-speaking .ai-bar:nth-child(4) { animation: aiWave 0.8s infinite ease-in-out 0.1s; }
+        @keyframes aiWave {
+            0%, 100% { height: 4px; }
+            50% { height: 12px; }
+        }
+
+        /* Feature Recommendation Box */
         .ai-sug-box {
             margin-top: 10px;
-            padding: 8px 10px;
-            background: rgba(37, 99, 235, 0.08);
-            border: 1px dashed rgba(37, 99, 235, 0.35);
-            border-radius: 12px;
+            padding: 10px 12px;
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.06), rgba(99, 102, 241, 0.08));
+            border: 1px dashed rgba(99, 102, 241, 0.4);
+            border-radius: 14px;
             font-size: 12px;
         }
         .dark .ai-sug-box {
             background: rgba(30, 58, 138, 0.25);
-            border-color: rgba(96, 165, 250, 0.35);
+            border-color: rgba(129, 140, 248, 0.4);
         }
         .ai-sug-header {
             font-size: 10.5px;
-            font-weight: 700;
-            color: #1e40af;
+            font-weight: 800;
+            color: #4338ca;
             text-transform: uppercase;
             letter-spacing: 0.03em;
-            margin-bottom: 5px;
+            margin-bottom: 6px;
         }
         .dark .ai-sug-header {
-            color: #93c5fd;
+            color: #a5b4fc;
         }
         .ai-sug-link {
             display: flex;
             align-items: center;
             justify-content: space-between;
             gap: 8px;
-            padding: 7px 10px;
+            padding: 8px 12px;
             background: #ffffff;
             border: 1px solid #bfdbfe;
-            border-radius: 8px;
+            border-radius: 10px;
             text-decoration: none;
             color: #1e293b;
-            transition: all 0.15s ease;
+            transition: all 0.2s ease;
             font-size: 12px;
-            font-weight: 600;
+            font-weight: 700;
         }
         .ai-sug-link:hover {
             background: #2563eb;
             color: #ffffff;
             border-color: #2563eb;
-            transform: translateX(2px);
+            transform: translateX(3px);
+            box-shadow: 0 4px 10px rgba(37, 99, 235, 0.2);
         }
         .dark .ai-sug-link {
             background: #0f172a;
@@ -955,22 +1191,21 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
             text-overflow: ellipsis;
             font-size: 11.5px;
         }
-        .ai-sug-arr {
-            font-weight: bold;
-            color: #3b82f6;
-        }
-        .ai-sug-link:hover .ai-sug-arr {
-            color: #ffffff;
-        }
 
-        /* Quick Suggestion Chips */
+        /* Chips Bar */
         .ai-chips-wrap {
-            padding: 6px 12px 8px 12px;
+            padding: 8px 12px 10px 12px;
             display: flex;
             gap: 6px;
             overflow-x: auto;
             scrollbar-width: none;
             -webkit-overflow-scrolling: touch;
+            background: #ffffff;
+            border-top: 1px solid #f1f5f9;
+        }
+        .dark .ai-chips-wrap {
+            background: #090d16;
+            border-color: #1e293b;
         }
         .ai-chips-wrap::-webkit-scrollbar {
             display: none;
@@ -981,24 +1216,25 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
             color: #1e40af;
             border: 1px solid #bfdbfe;
             font-size: 11.5px;
-            font-weight: 600;
-            padding: 5px 11px;
+            font-weight: 700;
+            padding: 6px 12px;
             border-radius: 9999px;
             cursor: pointer;
-            transition: all 0.15s ease;
+            transition: all 0.2s ease;
         }
         .ai-chip:hover {
-            background: #2563eb;
+            background: linear-gradient(135deg, #2563eb, #4f46e5);
             color: #ffffff;
             border-color: #2563eb;
+            transform: translateY(-1px);
         }
         .dark .ai-chip {
-            background: #1e293b;
+            background: #131b2e;
             color: #93c5fd;
-            border-color: #3b82f6;
+            border-color: #1e3a8a;
         }
         .dark .ai-chip:hover {
-            background: #2563eb;
+            background: linear-gradient(135deg, #2563eb, #4f46e5);
             color: #ffffff;
         }
 
@@ -1006,21 +1242,31 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
         .ai-typing {
             display: flex;
             align-items: center;
-            gap: 4px;
+            gap: 6px;
             padding: 10px 14px;
-            background: #f1f5f9;
-            border-radius: 16px 16px 16px 4px;
+            background: #ffffff;
+            border-radius: 18px 18px 18px 4px;
             align-self: flex-start;
             border: 1px solid #e2e8f0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            font-size: 11.5px;
+            font-weight: 600;
+            color: #64748b;
         }
         .dark .ai-typing {
-            background: #1e293b;
-            border-color: #334155;
+            background: #131b2e;
+            border-color: #1e293b;
+            color: #94a3b8;
+        }
+        .ai-typing-dots {
+            display: flex;
+            align-items: center;
+            gap: 4px;
         }
         .ai-typing-dot {
-            width: 7px;
-            height: 7px;
-            background: #3b82f6;
+            width: 6px;
+            height: 6px;
+            background: #6366f1;
             border-radius: 50%;
             animation: aiTypingBounce 1.4s infinite ease-in-out both;
         }
@@ -1031,75 +1277,63 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
             40% { transform: scale(1); }
         }
 
-        /* Input Footer */
+        /* Modern Floating Input Island */
         .ai-footer {
-            padding: 10px 12px;
-            border-top: 1px solid #e2e8f0;
+            padding: 10px 14px 14px 14px;
+            background: #ffffff;
             display: flex;
             align-items: center;
             gap: 8px;
-            background: #ffffff;
-            border-bottom-left-radius: 20px;
-            border-bottom-right-radius: 20px;
+            border-bottom-left-radius: 24px;
+            border-bottom-right-radius: 24px;
         }
         .dark .ai-footer {
+            background: #090d16;
+        }
+        .ai-input-pill {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            background: #f1f5f9;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 9999px;
+            padding: 2px 6px 2px 14px;
+            transition: all 0.2s ease;
+        }
+        .dark .ai-input-pill {
+            background: #131b2e;
+            border-color: #1e293b;
+        }
+        .ai-input-pill:focus-within {
+            background: #ffffff;
+            border-color: #6366f1;
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.18);
+        }
+        .dark .ai-input-pill:focus-within {
             background: #0f172a;
-            border-color: #334155;
+            border-color: #818cf8;
+            box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.2);
         }
         .ai-input {
             flex: 1;
-            padding: 10px 14px;
-            border: 1px solid #cbd5e1;
-            border-radius: 12px;
-            font-size: 13.5px;
+            border: none;
             outline: none;
-            background: #f8fafc;
+            background: transparent;
+            font-size: 13.5px;
             color: #0f172a;
-            transition: border-color 0.15s;
+            font-family: inherit;
+            padding: 8px 0;
         }
         .dark .ai-input {
-            background: #1e293b;
-            border-color: #475569;
             color: #f8fafc;
         }
-        .ai-input:focus {
-            border-color: #2563eb;
-            background: #ffffff;
-        }
-        .dark .ai-input:focus {
-            background: #0f172a;
-            border-color: #3b82f6;
-        }
-        .ai-send-btn {
-            background: #2563eb;
-            color: white;
-            border: none;
-            width: 40px;
-            height: 40px;
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            transition: background 0.15s;
-            flex-shrink: 0;
-        }
-        .ai-send-btn:hover {
-            background: #1d4ed8;
-        }
-        .ai-send-btn:disabled {
-            opacity: 0.5;
-            cursor: not-allowed;
-        }
-
-        /* Voice Mic Button */
         .ai-mic-btn {
-            background: #f1f5f9;
-            color: #475569;
-            border: 1px solid #cbd5e1;
-            width: 40px;
-            height: 40px;
-            border-radius: 12px;
+            background: transparent;
+            color: #64748b;
+            border: none;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -1108,63 +1342,43 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
             flex-shrink: 0;
         }
         .ai-mic-btn:hover {
-            background: #e2e8f0;
-            color: #1e293b;
+            color: #2563eb;
+            background: rgba(37, 99, 235, 0.1);
         }
         .ai-mic-btn.is-recording {
             background: #ef4444 !important;
             color: #ffffff !important;
-            border-color: #dc2626 !important;
             animation: aiMicPulse 1s infinite alternate;
         }
-        @keyframes aiMicPulse {
-            from { transform: scale(1); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.6); }
-            to { transform: scale(1.08); box-shadow: 0 0 0 8px rgba(239, 68, 68, 0); }
-        }
         .dark .ai-mic-btn {
-            background: #1e293b;
-            border-color: #334155;
             color: #94a3b8;
         }
         .dark .ai-mic-btn:hover {
-            background: #334155;
-            color: #f8fafc;
+            color: #818cf8;
         }
-
-        /* Message Audio Speak Button */
-        .ai-speak-btn {
-            display: inline-flex;
+        .ai-send-btn {
+            background: linear-gradient(135deg, #2563eb, #4f46e5);
+            color: white;
+            border: none;
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            display: flex;
             align-items: center;
-            gap: 5px;
-            margin-top: 8px;
-            padding: 4px 10px;
-            border-radius: 9999px;
-            background: #eff6ff;
-            color: #1d4ed8;
-            border: 1px solid #bfdbfe;
-            font-size: 11.5px;
-            font-weight: 600;
+            justify-content: center;
             cursor: pointer;
-            transition: all 0.15s ease;
+            transition: all 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+            flex-shrink: 0;
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
         }
-        .ai-speak-btn:hover {
-            background: #dbeafe;
-            color: #1e40af;
+        .ai-send-btn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 6px 16px rgba(37, 99, 235, 0.45);
         }
-        .ai-speak-btn.is-speaking {
-            background: #ef4444 !important;
-            border-color: #dc2626 !important;
-            color: #ffffff !important;
-            animation: aiMicPulse 1.2s infinite alternate;
-        }
-        .dark .ai-speak-btn {
-            background: #1e293b;
-            border-color: #3b82f6;
-            color: #93c5fd;
-        }
-        .dark .ai-speak-btn:hover {
-            background: #2563eb;
-            color: #ffffff;
+        .ai-send-btn:disabled {
+            opacity: 0.4;
+            cursor: not-allowed;
+            transform: none !important;
         }
     `;
     document.head.appendChild(styleEl);
@@ -1349,61 +1563,87 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
     function initChatWidget() {
         if (document.getElementById('rozgarAiLauncher')) return;
 
-        // Launcher Button (Clean, compact, perfect round circle)
+        // Launcher Button (Modern glowing orb with dual sparkle)
         const launcher = document.createElement('button');
         launcher.id = 'rozgarAiLauncher';
         launcher.setAttribute('aria-label', 'Open RozgarOne AI Assistant');
-        launcher.setAttribute('title', 'RozgarOne AI Saathi');
+        launcher.setAttribute('title', 'RozgarOne AI Assistant ✨');
         launcher.innerHTML = `
             <div class="ai-pulse"></div>
-            <svg width="25" height="25" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M20 12C20 7.58172 16.4183 4 12 4C7.58172 4 4 7.58172 4 12C4 13.8487 4.62881 15.551 5.68886 16.9077L4.5 20.5L8.31885 19.4676C9.44498 19.8118 10.6936 20 12 20C16.4183 20 20 16.4183 20 12Z" fill="white" fill-opacity="0.18" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M12 7.5L13.2 10.3L16 11.5L13.2 12.7L12 15.5L10.8 12.7L8 11.5L10.8 10.3L12 7.5Z" fill="#FDE047" stroke="#FEF08A" stroke-width="0.8" stroke-linejoin="round"/>
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L14.2 8.2L20.5 10.5L14.2 12.8L12 19L9.8 12.8L3.5 10.5L9.8 8.2L12 2Z" fill="white" fill-opacity="0.95"/>
+                <path d="M19 16L20 18.5L22.5 19.5L20 20.5L19 23L18 20.5L15.5 19.5L18 18.5L19 16Z" fill="#FDE047"/>
             </svg>
         `;
         document.body.appendChild(launcher);
 
-        // Chat Box Modal
+        // Chat Box Modal (Modern Glassmorphic Shell)
         const chatBox = document.createElement('div');
         chatBox.id = 'rozgarAiBox';
         chatBox.innerHTML = `
             <div class="ai-header">
                 <div class="ai-header-info">
                     <div class="ai-header-avatar">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M20 12C20 7.58172 16.4183 4 12 4C7.58172 4 4 7.58172 4 12C4 13.8487 4.62881 15.551 5.68886 16.9077L4.5 20.5L8.31885 19.4676C9.44498 19.8118 10.6936 20 12 20C16.4183 20 20 16.4183 20 12Z" fill="white" fill-opacity="0.25" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M12 7.5L13.2 10.3L16 11.5L13.2 12.7L12 15.5L10.8 12.7L8 11.5L10.8 10.3L12 7.5Z" fill="#FDE047" stroke="#FEF08A" stroke-width="0.8" stroke-linejoin="round"/>
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L14.4 8.6L21 11L14.4 13.4L12 20L9.6 13.4L3 11L9.6 8.6L12 2Z" fill="#38BDF8"/>
+                            <path d="M19 15L19.8 17.2L22 18L19.8 18.8L19 21L18.2 18.8L16 18L18.2 17.2L19 15Z" fill="#FDE047"/>
                         </svg>
                         <div class="ai-status-dot"></div>
                     </div>
                     <div>
-                        <div class="ai-header-title">RozgarOne AI</div>
-                        <div class="ai-header-sub">Online &bull; 24/7 Career Guide</div>
+                        <div class="ai-header-title-row">
+                            <span class="ai-header-title">RozgarOne AI</span>
+                            <span class="ai-badge-turbo">✨ 2.0 Turbo</span>
+                        </div>
+                        <div class="ai-header-sub">
+                            <span class="ai-live-dot-mini"></span>
+                            <span>Online &bull; 24/7 Career Guide</span>
+                        </div>
                     </div>
                 </div>
                 <div class="ai-header-actions">
-                    <button class="ai-hdr-btn" id="rozgarAiVoiceToggle" title="Auto Voice (Aawaz On/Off)">🔇</button>
-                    <button class="ai-hdr-btn" id="rozgarAiClearBtn" title="Clear Conversation">&#x1F5D1;&#xFE0F;</button>
-                    <button class="ai-hdr-btn" id="rozgarAiCloseBtn" title="Close Chat">&times;</button>
+                    <button class="ai-hdr-btn" id="rozgarAiVoiceToggle" title="Auto Voice (Aawaz On/Off)">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                            <line x1="23" y1="9" x2="17" y2="15"></line>
+                            <line x1="17" y1="9" x2="23" y2="15"></line>
+                        </svg>
+                    </button>
+                    <button class="ai-hdr-btn" id="rozgarAiClearBtn" title="Clear Conversation">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="3 6 5 6 21 6"></polyline>
+                            <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+                        </svg>
+                    </button>
+                    <button class="ai-hdr-btn" id="rozgarAiCloseBtn" title="Close Chat">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg>
+                    </button>
                 </div>
             </div>
             <div class="ai-body" id="rozgarAiBody"></div>
             <div class="ai-chips-wrap" id="rozgarAiChips">
                 <button class="ai-chip" data-prompt="12th pass ke liye kaun si latest sarkari naukri open hai?">🎓 12th Pass Jobs</button>
                 <button class="ai-chip" data-prompt="SSC CGL Tier 1 ka syllabus aur pattern kya hai?">📚 SSC Syllabus</button>
+                <button class="ai-chip" data-prompt="Railway RRB Station Master aur NTPC recruitment details bataiye.">🚆 Railway NTPC</button>
                 <button class="ai-chip" data-prompt="Upcoming sarkari exam dates bataiye is mahine ke.">📅 Exam Dates</button>
-                <button class="ai-chip" data-prompt="Admit Card download karne ka sabse aasan tarika kya hai?">📝 Admit Card</button>
+                <button class="ai-chip" data-prompt="Admit Card download karne ka direct official link batao.">🎫 Admit Card</button>
+                <button class="ai-chip" data-prompt="PM Kisan aur major sarkari yojana ki latest list batao.">🏛️ Sarkari Yojana</button>
             </div>
             <div class="ai-footer">
-                <input type="text" class="ai-input" id="rozgarAiInput" placeholder="Sawal likhein ya mic se bol kar poochein..." maxlength="300" autocomplete="off" />
-                <button class="ai-mic-btn" id="rozgarAiMicBtn" title="Bol kar poochhein (Voice Mic)">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
-                        <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
-                        <line x1="12" y1="19" x2="12" y2="23"></line>
-                        <line x1="8" y1="23" x2="16" y2="23"></line>
-                    </svg>
-                </button>
+                <div class="ai-input-pill">
+                    <input type="text" class="ai-input" id="rozgarAiInput" placeholder="Sawal likhein ya mic se bol kar poochein..." maxlength="300" autocomplete="off" />
+                    <button class="ai-mic-btn" id="rozgarAiMicBtn" title="Bol kar poochhein (Voice Mic)">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                            <line x1="12" y1="19" x2="12" y2="23"></line>
+                            <line x1="8" y1="23" x2="16" y2="23"></line>
+                        </svg>
+                    </button>
+                </div>
                 <button class="ai-send-btn" id="rozgarAiSendBtn" title="Send Message">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                         <line x1="22" y1="2" x2="11" y2="13"></line>
@@ -1573,22 +1813,63 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
 
         body.innerHTML = '';
 
-        // Default greeting if empty
+        // Modern Hero Greeting Screen if chat is empty
         if (chatMessages.length === 0) {
-            const welcomeMsg = document.createElement('div');
-            welcomeMsg.className = 'ai-msg ai-msg-bot';
-            welcomeMsg.innerHTML = `
-                <div><strong>Namaste! 🙏 Main RozgarOne AI Assistant hoon.</strong></div>
-                <div style="margin-top:6px;">Sarkari naukri ki eligibility, age limit, syllabus, admit card ya prep guidance ke baare mein kuch bhi poochiye!</div>
+            const welcomeHero = document.createElement('div');
+            welcomeHero.className = 'ai-welcome-hero';
+            welcomeHero.innerHTML = `
+                <div class="ai-welcome-badge">
+                    <span>✨ Next-Gen AI Career Assistant</span>
+                </div>
+                <h3 class="ai-welcome-title">Namaste, Aspirant! 🙏</h3>
+                <p class="ai-welcome-sub">Main RozgarOne AI 2.0 Assistant hoon. Sarkari vacancy, admit card, result ya syllabus ke baare me kuch bhi poochein:</p>
+                <div class="ai-welcome-grid">
+                    <button class="ai-welcome-card" data-prompt="12th pass ke liye kaun si latest sarkari naukri open hai?">
+                        <span class="ai-w-icon">🎓</span>
+                        <span class="ai-w-text">12th Pass Jobs 2026</span>
+                    </button>
+                    <button class="ai-welcome-card" data-prompt="Admit Card download karne ka direct official link kahan milega?">
+                        <span class="ai-w-icon">🎫</span>
+                        <span class="ai-w-text">Admit Card Download</span>
+                    </button>
+                    <button class="ai-welcome-card" data-prompt="Latest sarkari exam results aur cutoff scorecards batao.">
+                        <span class="ai-w-icon">🏆</span>
+                        <span class="ai-w-text">Results &amp; Cutoff</span>
+                    </button>
+                    <button class="ai-welcome-card" data-prompt="SSC CGL aur Railway RRB exam pattern aur syllabus kya hai?">
+                        <span class="ai-w-icon">📚</span>
+                        <span class="ai-w-text">Syllabus &amp; Pattern</span>
+                    </button>
+                </div>
             `;
-            body.appendChild(welcomeMsg);
+            // Bind click to hero prompt cards
+            welcomeHero.querySelectorAll('.ai-welcome-card').forEach(card => {
+                card.addEventListener('click', () => {
+                    const prompt = card.getAttribute('data-prompt');
+                    if (prompt) sendMessage(prompt);
+                });
+            });
+            body.appendChild(welcomeHero);
             return;
         }
 
-        chatMessages.forEach((msg) => {
+        chatMessages.forEach((msg, idx) => {
             const el = document.createElement('div');
             el.className = `ai-msg ${msg.role === 'user' ? 'ai-msg-user' : 'ai-msg-bot'}`;
-            let html = formatMarkdown(msg.content);
+            
+            let html = '';
+            if (msg.role === 'assistant') {
+                html += `
+                    <div class="ai-msg-tag">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M12 2L14.4 8.6L21 11L14.4 13.4L12 20L9.6 13.4L3 11L9.6 8.6L12 2Z"/>
+                        </svg>
+                        <span>RozgarOne AI</span>
+                    </div>
+                `;
+            }
+
+            html += formatMarkdown(msg.content);
 
             // If an occasional suggestion is attached to this bot reply
             if (msg.suggestion) {
@@ -1604,14 +1885,16 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
                 `;
             }
 
-            // Add Listen in Voice button for bot replies
+            // Modern Soundwave Voice Button
             if (msg.role === 'assistant' && !msg.content.includes('Server abhi busy')) {
                 html += `
-                    <button class="ai-speak-btn" data-msg-idx="${chatMessages.indexOf(msg)}" title="Aawaz mein sunein (Listen in Hindi)">
-                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
-                            <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
-                        </svg>
+                    <button class="ai-speak-btn" data-msg-idx="${idx}" title="Aawaz mein sunein (Listen in Hindi)">
+                        <span class="ai-wave-bars">
+                            <span class="ai-bar"></span>
+                            <span class="ai-bar"></span>
+                            <span class="ai-bar"></span>
+                            <span class="ai-bar"></span>
+                        </span>
                         <span>Aawaz Sunein 🔊</span>
                     </button>
                 `;
@@ -1633,6 +1916,7 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
         body.scrollTop = body.scrollHeight;
     }
 
+    // Format markdown: clickable links, bold, lists, and line breaks
     // Format markdown: clickable links, bold, lists, and line breaks
     function formatMarkdown(text) {
         if (!text) return '';
@@ -1693,9 +1977,12 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
         typingEl.id = 'rozgarAiTyping';
         typingEl.className = 'ai-typing';
         typingEl.innerHTML = `
-            <div class="ai-typing-dot"></div>
-            <div class="ai-typing-dot"></div>
-            <div class="ai-typing-dot"></div>
+            <div class="ai-typing-dots">
+                <div class="ai-typing-dot"></div>
+                <div class="ai-typing-dot"></div>
+                <div class="ai-typing-dot"></div>
+            </div>
+            <span>RozgarOne AI soch raha hai... ⏳</span>
         `;
         body.appendChild(typingEl);
         body.scrollTop = body.scrollHeight;
