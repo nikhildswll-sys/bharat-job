@@ -199,11 +199,46 @@ def sync_live_portal():
             except Exception as e:
                 print(f"  [-] Failed fetching {href}: {e}")
 
+    # 4. Process Admissions (from cols['admission'])
+    print("\n--- Processing Live Admissions ---")
+    admission_slugs_in_order = []
+    for it in cols.get('admission', []):
+        slug = it['slug']
+        href = it['href']
+        title = it['title']
+        admission_slugs_in_order.append(slug)
+
+        if slug not in master_map:
+            print(f"[+] Missing Admission: {slug} ({title})")
+            try:
+                time.sleep(random.uniform(0.5, 1.2))
+                post_r = requests.get(href, headers=HEADERS, timeout=12)
+                if post_r.status_code == 200:
+                    parsed = parse_post_details(post_r.text, href, "admissions")
+                    parsed["id"] = slug
+                    parsed["slug"] = slug
+                    parsed["category_id"] = "admissions"
+                    parsed["status"] = "Admission Open"
+                    if not parsed.get("title") or len(parsed["title"]) < 5:
+                        parsed["title"] = title
+                    parsed["short_title"] = title
+
+                    p_dir = os.path.join(DATA_DIR, "admissions", "posts")
+                    os.makedirs(p_dir, exist_ok=True)
+                    with open(os.path.join(p_dir, f"{slug}.json"), "w", encoding="utf-8") as pf:
+                        json.dump(parsed, pf, indent=2, ensure_ascii=False)
+
+                    master_map[slug] = parsed
+                    updated_or_added_slugs.add(slug)
+                    print(f"  [OK] Successfully saved admission: {parsed['title'][:70]}")
+            except Exception as e:
+                print(f"  [-] Failed fetching {href}: {e}")
+
     # Reassemble master_posts
-    # Keep ordering: live latest, live admit, live results first, then remaining
+    # Strict ordering: live latest, live admit, live results, live admission first, then remaining
     ordered_master = []
     seen = set()
-    priority_slugs = latest_slugs_in_order + admit_slugs_in_order + result_slugs_in_order
+    priority_slugs = latest_slugs_in_order + admit_slugs_in_order + result_slugs_in_order + admission_slugs_in_order
     for s in priority_slugs:
         if s in master_map and s not in seen:
             ordered_master.append(master_map[s])
@@ -226,12 +261,13 @@ def sync_live_portal():
         json.dump(ordered_master, f, indent=2, ensure_ascii=False)
     print(f"[OK] Wrote {MASTER_INDEX_FILE}")
 
-    # 4. Generate frontend/sarkari_order.js
+    # 4. Generate frontend/sarkari_order.js strictly from sarkariresult.com.cm
     sarkari_order = {
-        'admit_cards': admit_slugs_in_order,
+        'latest_jobs': latest_slugs_in_order,
         'results': result_slugs_in_order,
-        'answer_keys': [item['slug'] for item in cols.get('answer_keys', [])],
-        'latest_jobs': latest_slugs_in_order
+        'admit_cards': admit_slugs_in_order,
+        'admission': admission_slugs_in_order,
+        'answer_keys': [item['slug'] for item in cols.get('answer_keys', [])]
     }
     order_js_path = os.path.join(FRONTEND_DIR, 'sarkari_order.js')
     with open(order_js_path, 'w', encoding='utf-8') as f:
@@ -411,10 +447,51 @@ def update_index_static_columns(cols, master_map):
     result_replacement = r'\1\n' + '\n'.join(result_items_html) + '\n                            ' + r'\2'
     new_html = re.sub(result_pattern, result_replacement, new_html, count=1, flags=re.DOTALL)
 
+    # Latest Jobs HTML (Top 6 strictly from sarkariresult.com.cm)
+    jobs_items_html = []
+    for it in cols.get('latest_jobs', [])[:6]:
+        s = it['slug']
+        t = it['title']
+        p = master_map.get(s, {})
+        org = p.get('organization') or p.get('org') or 'Official Conducting Body'
+        vac = p.get('total_vacancies') or p.get('vac') or 'Multiple Posts'
+        date = p.get('post_date') or 'Recent'
+        jobs_items_html.append(f'''            <div class="py-3 sm:py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-neutral-50/80 p-2.5 sm:p-3 rounded-2xl transition-all group border-b border-neutral-100 last:border-0">
+                <div class="flex items-start gap-3 flex-1 min-w-0">
+                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
+                    <div class="min-w-0 flex-1">
+                        <div class="flex items-center gap-1.5 mb-1">
+                            <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded-md text-[10px]">Active</span>
+                            <span class="bg-blue-50 text-blue-700 font-bold px-2 py-0.5 rounded-md text-[10px]">{vac}</span>
+                        </div>
+                        <h3 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-blue-600 transition-colors leading-snug line-clamp-2">
+                            <a href="posts/{s}.html">{t}</a>
+                        </h3>
+                        <p class="text-[11px] text-neutral-500 font-medium truncate mt-0.5">{org}</p>
+                        <div class="flex flex-wrap items-center gap-1.5 mt-1.5 text-[10px] font-semibold text-neutral-600">
+                            <span class="text-neutral-700 bg-neutral-100 px-2 py-0.5 rounded-md font-mono">{date}</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="shrink-0 self-start sm:self-center flex items-center gap-2 mt-2 sm:mt-0">
+                    <button onclick="if(window.sharePostDirectly){{window.sharePostDirectly('{s}', '{t}', '', event);}}" class="px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
+                        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
+                        <span>Share</span>
+                    </button>
+                    <a href="posts/{s}.html" class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-4 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
+                        <span>Apply &gt;</span>
+                    </a>
+                </div>
+            </div>''')
+
+    jobs_pattern = r'(<div id="latestJobsContainer"[^>]*>).*?(</div>\s*<noscript>)'
+    jobs_replacement = r'\1\n' + '\n'.join(jobs_items_html) + '\n                    ' + r'\2'
+    new_html = re.sub(jobs_pattern, jobs_replacement, new_html, count=1, flags=re.DOTALL)
+
     if new_html != html:
         with open(index_path, 'w', encoding='utf-8') as f:
             f.write(new_html)
-        print("[OK] Updated frontend/index.html top 6 Admit Cards and Results static blocks")
+        print("[OK] Updated frontend/index.html top 6 Latest Jobs, Admit Cards and Results static blocks")
     else:
         print("[-] Could not pattern match index.html containers (may already be customized)")
 

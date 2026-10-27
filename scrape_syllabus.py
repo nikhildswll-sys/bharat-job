@@ -9,13 +9,20 @@ headers = {
 }
 
 def scrape_syllabus():
-    url = 'https://www.sarkariresult.com/syllabus/'
-    print(f"Scraping official Exam Syllabus from {url}...")
-    try:
-        resp = requests.get(url, headers=headers, timeout=15)
-        resp.raise_for_status()
-    except Exception as e:
-        print("[-] Could not reach Syllabus URL:", e)
+    urls = ['https://sarkariresult.com.cm/syllabus/', 'https://www.sarkariresult.com/syllabus/']
+    resp = None
+    for url in urls:
+        print(f"Scraping official Exam Syllabus from {url}...")
+        try:
+            r = requests.get(url, headers=headers, timeout=15)
+            if r.status_code == 200 and len(r.text) > 10000:
+                r.encoding = 'utf-8'
+                resp = r
+                break
+        except Exception as e:
+            print(f"[-] Could not reach Syllabus URL {url}:", e)
+
+    if not resp:
         return []
 
     soup = BeautifulSoup(resp.text, 'html.parser')

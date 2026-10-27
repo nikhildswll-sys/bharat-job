@@ -10,13 +10,20 @@ headers = {
 }
 
 def scrape_answer_keys():
-    url = 'https://www.sarkariresult.com/answerkey/'
-    print(f"Scraping official Answer Keys from {url}...")
-    try:
-        resp = requests.get(url, headers=headers, timeout=15)
-        resp.raise_for_status()
-    except Exception as e:
-        print("[-] Could not reach Answer Keys URL:", e)
+    urls = ['https://sarkariresult.com.cm/answer-key/', 'https://www.sarkariresult.com/answerkey/']
+    resp = None
+    for url in urls:
+        print(f"Scraping official Answer Keys from {url}...")
+        try:
+            r = requests.get(url, headers=headers, timeout=15)
+            if r.status_code == 200 and len(r.text) > 10000:
+                r.encoding = 'utf-8'
+                resp = r
+                break
+        except Exception as e:
+            print(f"[-] Could not reach Answer Keys URL {url}:", e)
+
+    if not resp:
         return []
 
     soup = BeautifulSoup(resp.text, 'html.parser')
