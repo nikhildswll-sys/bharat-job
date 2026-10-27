@@ -5,6 +5,8 @@ on:
     # Runs automatically every 15 minutes with off-peak minute offset to eliminate queue delays
     - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
+  repository_dispatch:
+    types: [auto_ping, live_sync]
     # Allows you to manually trigger the scraper anytime with one click in GitHub Actions tab
 
 permissions:
