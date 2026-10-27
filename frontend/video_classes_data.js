@@ -18,8 +18,8 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-2",
-            "title": "27 October 2026 | The Hindu Analysis in Hindi | Daily Current Affairs Analysis | UPSC Atul Jain",
-            "channel": "Let's Crack UPSC CSE Hindi",
+            "title": "The Hindu Editorial & Current Affairs Analysis | UPSC Atul Jain",
+            "channel": "UPSC Hindi Atul Jain",
             "videoId": "njvhbG8tZp0",
             "duration": "55:30",
             "badge": "EDITORIAL ANALYSIS",
@@ -36,8 +36,8 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-4",
-            "title": "Sansad TV Vishesh: Cabinet Decisions & Parliamentary Analysis",
-            "channel": "Sansad TV Official",
+            "title": "Suprabhat | सुप्रभात | 22 October, 2026",
+            "channel": "Sansad TV",
             "videoId": "ubcG98Lx0oY",
             "duration": "25:40",
             "badge": "CABINET & BILLS",
@@ -79,10 +79,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-h_TWDJ6Iwbw",
-                    "title": "27 October 2026 Current Affairs//Daily Current Affairs #important #currentaffairs//Vikram Kumar #yt",
-                    "channel": "Shankar Study Adda357",
-                    "videoId": "h_TWDJ6Iwbw",
+                    "id": "ca-IVsvl6K6Bps",
+                    "title": "Daily Current Affairs | Current Affairs Today | Crazy Gk Trick",
+                    "channel": "Crazy GkTrick",
+                    "videoId": "IVsvl6K6Bps",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -98,7 +98,36 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "maths",
             "name": "Speed Maths & Quantitative Aptitude",
             "description": "Vedic maths calculation speed, simplification short tricks, and chapterwise concept marathons.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "math-keSCwiBzy2E",
+                    "title": "Gagan Pratap Sir की Maths Formula Pocket Book 😱 खरीदें या नहीं? | Honest Review",
+                    "channel": "Unbox The Book",
+                    "videoId": "keSCwiBzy2E",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Maths",
+                        "Calculation Speed",
+                        "Short Tricks"
+                    ]
+                },
+                {
+                    "id": "math-xw2TQMgYpEA",
+                    "title": "रेलवे गणित सम्पूर्ण मंथन 💯🔥 GAGAN PRATAP SIR 😎 #ssc #railway #maths #gaganpratapmaths",
+                    "channel": "SelectionWay Fire",
+                    "videoId": "xw2TQMgYpEA",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Maths",
+                        "Calculation Speed",
+                        "Short Tricks"
+                    ]
+                }
+            ]
         },
         {
             "id": "reasoning",
