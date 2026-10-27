@@ -1354,6 +1354,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-gjus-t-vacancy-2026-1-field-staff-27-10-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "27/10/2026",
+        "title": "GJUS&T Vacancy 2026 - 1 Field Staff",
+        "post_name": "Field Staff",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate",
+        "last_date": "10-11-2026",
+        "notification_url": "https://gjust.ac.in/portal/upload/DocScanner%20Oct%2027,%202026%204-48%20PM_27October2026_16-50-06-25.pdf",
+        "apply_url": "https://www.gjust.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-thsti-vacancy-2026-7-lab-technician-26-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1589,23 +1606,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "05-11-2026",
         "notification_url": "https://haryanapolice.gov.in/pdf/Engagement%20of%20170%20SPOs%20in%20Haryana%20Police%20Telecommunication%20Wing.pdf",
         "apply_url": "https://haryanapolice.gov.in/Public_Notice",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-luvas-vacancy-2026-27-teaching-asso-14-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "14/10/2026",
-        "title": "LUVAS Vacancy 2026 - 27 Teaching Associate",
-        "post_name": "Teaching Associate",
-        "vacancies": "27 Posts",
-        "qualification": "M.Sc, MVSC, M.Phil/Ph.D",
-        "last_date": "31-10-2026",
-        "notification_url": "https://luvas.edu.in/downloads/files/n6ace14bf6d789.pdf",
-        "apply_url": "https://www.luvas.edu.in",
         "status": "Application Open"
     },
     {
