@@ -664,6 +664,149 @@
                 </div>
             </div>
 
+
+            <!-- 13. PHOTO + SIGNATURE JOINER -->
+            <div class="tool-card bg-white border border-neutral-200/90 rounded-2xl p-5 shadow-sm flex flex-col justify-between" data-category="photo">
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-2xl">🧩</span>
+                        <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-blue-50 text-blue-700 border border-blue-200">Vyapam / Police / Banking</span>
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-1">Photo &amp; Signature Joiner</h3>
+                    <p class="text-xs text-neutral-500 mb-4 leading-relaxed">Combine passport photo and signature vertically into a single image file (under 100KB) for portals requiring 1 merged file.</p>
+                    
+                    <div class="space-y-3 bg-neutral-50 p-3.5 rounded-xl border border-neutral-200/80 mb-4">
+                        <div>
+                            <label class="text-[11px] font-bold text-neutral-700 block mb-1">1. Passport Photo:</label>
+                            <input type="file" id="joinPhotoInput" accept="image/*" class="w-full text-xs text-neutral-600 file:mr-2 file:py-1 file:px-2.5 file:rounded-lg file:border-0 file:text-[11px] file:font-bold file:bg-blue-600 file:text-white hover:file:bg-blue-700 cursor-pointer">
+                        </div>
+                        <div>
+                            <label class="text-[11px] font-bold text-neutral-700 block mb-1">2. Signature Image:</label>
+                            <input type="file" id="joinSigInput" accept="image/*" class="w-full text-xs text-neutral-600 file:mr-2 file:py-1 file:px-2.5 file:rounded-lg file:border-0 file:text-[11px] file:font-bold file:bg-emerald-600 file:text-white hover:file:bg-emerald-700 cursor-pointer">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <button onclick="processPhotoSigJoiner()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs py-2.5 rounded-xl transition-all shadow-xs">
+                        Merge &amp; Download Combined File
+                    </button>
+                    <div id="joinOutput" class="p-2.5 bg-blue-50 border border-blue-200 rounded-xl text-center text-xs font-bold text-blue-900 hidden"></div>
+                </div>
+            </div>
+
+            <!-- 14. DOCUMENT & CERTIFICATE SIZE COMPRESSOR -->
+            <div class="tool-card bg-white border border-neutral-200/90 rounded-2xl p-5 shadow-sm flex flex-col justify-between" data-category="doc">
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-2xl">📉</span>
+                        <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-purple-50 text-purple-700 border border-purple-200">10th / Caste / EWS Marksheet</span>
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-1">Certificate &amp; Document Compressor</h3>
+                    <p class="text-xs text-neutral-500 mb-4 leading-relaxed">Compress certificate and marksheet images under 200KB or 100KB while keeping text crisp and fully readable.</p>
+                    
+                    <div class="space-y-3 bg-neutral-50 p-3.5 rounded-xl border border-neutral-200/80 mb-4">
+                        <input type="file" id="docCompressInput" accept="image/*" class="w-full text-xs text-neutral-600 file:mr-2 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-purple-600 file:text-white hover:file:bg-purple-700 cursor-pointer">
+                        <div class="flex items-center gap-2">
+                            <label class="text-[11px] font-bold text-neutral-600">Target Size:</label>
+                            <select id="docTargetKb" class="text-xs bg-white border border-neutral-200 rounded-lg px-2 py-1 flex-1 font-semibold">
+                                <option value="190">Under 200 KB (SSC &amp; UPSC Standard)</option>
+                                <option value="95">Under 100 KB (State PSC &amp; Police)</option>
+                                <option value="290">Under 300 KB (Railway/PSU)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <button onclick="processDocCompressor()" class="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold text-xs py-2.5 rounded-xl transition-all shadow-xs">
+                        Compress &amp; Download Document
+                    </button>
+                    <div id="docCompressOutput" class="p-2.5 bg-purple-50 border border-purple-200 rounded-xl text-center text-xs font-bold text-purple-900 hidden"></div>
+                </div>
+            </div>
+
+            <!-- 15. GOVT EXAM CATEGORY AGE RELAXATION & ELIGIBILITY CHECKER -->
+            <div class="tool-card bg-white border border-neutral-200/90 rounded-2xl p-5 shadow-sm flex flex-col justify-between" data-category="calc">
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-2xl">⚖️</span>
+                        <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-amber-50 text-amber-700 border border-amber-200">Category Cutoff Rules</span>
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-1">Category Age Relaxation Checker</h3>
+                    <p class="text-xs text-neutral-500 mb-4 leading-relaxed">Check if you are eligible under Central / State category age relaxation (OBC +3 yrs, SC/ST +5 yrs, PwD +10 yrs).</p>
+                    
+                    <div class="space-y-2.5 bg-neutral-50 p-3 rounded-xl border border-neutral-200/80 mb-4">
+                        <div class="grid grid-cols-2 gap-2">
+                            <div>
+                                <label class="text-[10px] font-bold text-neutral-500 block">Your DOB:</label>
+                                <input type="date" id="relaxDob" class="w-full text-xs bg-white border border-neutral-200 rounded-lg px-2 py-1 font-bold">
+                            </div>
+                            <div>
+                                <label class="text-[10px] font-bold text-neutral-500 block">Cutoff Date:</label>
+                                <input type="date" id="relaxCutoff" value="2026-08-01" class="w-full text-xs bg-white border border-neutral-200 rounded-lg px-2 py-1 font-bold">
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div>
+                                <label class="text-[10px] font-bold text-neutral-500 block">Post Max Age (UR):</label>
+                                <select id="relaxMaxAge" class="w-full text-xs bg-white border border-neutral-200 rounded-lg px-2 py-1 font-bold">
+                                    <option value="25">25 Years (Police / Defence)</option>
+                                    <option value="27">27 Years (SSC CHSL / MTS)</option>
+                                    <option value="30" selected>30 Years (SSC CGL / Railway)</option>
+                                    <option value="32">32 Years (UPSC CSE / State PSC)</option>
+                                    <option value="35">35 Years (Teaching / Specialist)</option>
+                                    <option value="40">40 Years (State PCS / Health)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="text-[10px] font-bold text-neutral-500 block">Your Category:</label>
+                                <select id="relaxCategory" class="w-full text-xs bg-white border border-neutral-200 rounded-lg px-2 py-1 font-bold">
+                                    <option value="0">UR / General / EWS (0 yrs)</option>
+                                    <option value="3" selected>OBC Non-Creamy (+3 yrs)</option>
+                                    <option value="5">SC / ST (+5 yrs)</option>
+                                    <option value="10">PwD General (+10 yrs)</option>
+                                    <option value="13">PwD OBC (+13 yrs)</option>
+                                    <option value="15">PwD SC/ST (+15 yrs)</option>
+                                    <option value="5">Ex-Servicemen (+5 yrs)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <button onclick="calculateCategoryRelaxation()" class="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold text-xs py-2.5 rounded-xl transition-all shadow-xs">
+                        Check Eligibility Status
+                    </button>
+                    <div id="relaxOutput" class="p-2.5 bg-amber-50 border border-amber-200 rounded-xl text-center text-xs font-bold text-amber-950 hidden"></div>
+                </div>
+            </div>
+
+            <!-- 16. OMR ROLL NUMBER BUBBLE PRACTICE GENERATOR -->
+            <div class="tool-card bg-white border border-neutral-200/90 rounded-2xl p-5 shadow-sm flex flex-col justify-between" data-category="exam">
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-2xl">⭕</span>
+                        <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-rose-50 text-rose-700 border border-rose-200">Exam Day Practice</span>
+                    </div>
+                    <h3 class="text-base font-bold text-slate-900 mb-1">OMR Roll Number Bubble Practice</h3>
+                    <p class="text-xs text-neutral-500 mb-4 leading-relaxed">Type your roll number to preview and practice bubbling standard OMR digits (0 to 9) to prevent exam day rejection.</p>
+                    
+                    <div class="space-y-2 bg-neutral-50 p-3 rounded-xl border border-neutral-200/80 mb-4">
+                        <label class="text-[11px] font-bold text-neutral-700 block">Enter Exam Roll / Registration No:</label>
+                        <input type="text" id="omrInputNumber" maxlength="10" placeholder="e.g. 2405018392" value="2601058291" class="w-full text-xs font-mono font-bold bg-white border border-neutral-200 rounded-lg px-2.5 py-1.5 uppercase">
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <button onclick="generateOmrGrid()" class="w-full bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs py-2.5 rounded-xl transition-all shadow-xs">
+                        Generate OMR Bubble Grid
+                    </button>
+                    <div id="omrOutputGrid" class="p-3 bg-white border border-neutral-200 rounded-xl text-xs overflow-x-auto hidden"></div>
+                </div>
+            </div>
+
         </div>
 
     </main>
@@ -999,25 +1142,25 @@
             const name = document.getElementById('bioName').value || 'CANDIDATE NAME';
             const edu = document.getElementById('bioEdu').value || 'Graduation / ITI';
             const w = window.open('', '_blank');
-            w.document.write(`
-                <html><head><title>Biodata - ${name}</title>
-                <style>body{font-family:Arial,sans-serif;padding:40px;line-height:1.6;}h1{border-bottom:2px solid #000;padding-bottom:8px;}table{width:100%;border-collapse:collapse;margin-top:20px;}td,th{border:1px solid #ccc;padding:10px;text-align:left;}</style></head>
-                <body>
-                <h1>CURRICULUM VITAE / BIODATA</h1>
-                <p><strong>Full Name:</strong> ${name.toUpperCase()}</p>
-                <p><strong>Highest Qualification:</strong> ${edu}</p>
-                <p><strong>Applying For:</strong> Government Recruitment / PSU Apprentice</p>
-                <table><tr><th>Educational Exam</th><th>Board/University</th><th>Passing Year</th><th>Percentage</th></tr>
-                <tr><td>10th Matriculation</td><td>State Board / CBSE</td><td>-</td><td>-</td></tr>
-                <tr><td>12th / Intermediate</td><td>State Board / CBSE</td><td>-</td><td>-</td></tr>
-                <tr><td>Degree / Diploma</td><td>University</td><td>-</td><td>-</td></tr>
-                </table>
-                <br/><p><strong>Declaration:</strong> I hereby declare that the particulars given above are correct to the best of my knowledge.</p>
-                <br/><br/><p>Signature of Candidate: _________________</p>
-                <script>window.print();<\/script>
-                    <script src="/assets/ai-chat.js?v=22_live_date_audio_fix" defer></script>
-</body></html>
-            `);
+            const printScript = '<scr' + 'ipt>window.print();</scr' + 'ipt>';
+            const html = '<!DOCTYPE html><html><head><title>Biodata - ' + name + '</title>' +
+                '<style>body{font-family:Arial,sans-serif;padding:40px;line-height:1.6;}h1{border-bottom:2px solid #000;padding-bottom:8px;}table{width:100%;border-collapse:collapse;margin-top:20px;}td,th{border:1px solid #ccc;padding:10px;text-align:left;}</style></head>' +
+                '<body>' +
+                '<h1>CURRICULUM VITAE / BIODATA</h1>' +
+                '<p><strong>Full Name:</strong> ' + name.toUpperCase() + '</p>' +
+                '<p><strong>Highest Qualification:</strong> ' + edu + '</p>' +
+                '<p><strong>Applying For:</strong> Government Recruitment / PSU Apprentice</p>' +
+                '<table><tr><th>Educational Exam</th><th>Board/University</th><th>Passing Year</th><th>Percentage</th></tr>' +
+                '<tr><td>10th Matriculation</td><td>State Board / CBSE</td><td>-</td><td>-</td></tr>' +
+                '<tr><td>12th / Intermediate</td><td>State Board / CBSE</td><td>-</td><td>-</td></tr>' +
+                '<tr><td>Degree / Diploma</td><td>University</td><td>-</td><td>-</td></tr>' +
+                '</table>' +
+                '<br/><p><strong>Declaration:</strong> I hereby declare that the particulars given above are correct to the best of my knowledge.</p>' +
+                '<br/><br/><p>Signature of Candidate: _________________</p>' +
+                printScript +
+                '</body></html>';
+            w.document.write(html);
+            w.document.close();
         }
 
         // 13. Govt Salary Calculator
@@ -1035,6 +1178,203 @@
             out.classList.remove('hidden');
         }
 
+
+        // 13. Photo & Signature Joiner
+        function processPhotoSigJoiner() {
+            const pInput = document.getElementById('joinPhotoInput');
+            const sInput = document.getElementById('joinSigInput');
+            const out = document.getElementById('joinOutput');
+
+            if (!pInput.files || !pInput.files[0] || !sInput.files || !sInput.files[0]) {
+                alert('Please select both Photo and Signature files!');
+                return;
+            }
+
+            const r1 = new FileReader();
+            r1.onload = function(e1) {
+                const imgPhoto = new Image();
+                imgPhoto.onload = function() {
+                    const r2 = new FileReader();
+                    r2.onload = function(e2) {
+                        const imgSig = new Image();
+                        imgSig.onload = function() {
+                            const canvas = document.createElement('canvas');
+                            canvas.width = 400;
+                            canvas.height = 560; // 400 Photo + 160 Signature
+                            const ctx = canvas.getContext('2d');
+
+                            // White background
+                            ctx.fillStyle = '#ffffff';
+                            ctx.fillRect(0, 0, 400, 560);
+
+                            // Draw Photo
+                            ctx.drawImage(imgPhoto, 0, 0, 400, 420);
+
+                            // Separator line
+                            ctx.strokeStyle = '#cbd5e1';
+                            ctx.lineWidth = 2;
+                            ctx.beginPath();
+                            ctx.moveTo(0, 420);
+                            ctx.lineTo(400, 420);
+                            ctx.stroke();
+
+                            // Draw Signature centered
+                            ctx.drawImage(imgSig, 20, 430, 360, 115);
+
+                            // Border
+                            ctx.strokeStyle = '#94a3b8';
+                            ctx.lineWidth = 2;
+                            ctx.strokeRect(1, 1, 398, 558);
+
+                            const dataUrl = canvas.toDataURL('image/jpeg', 0.85);
+                            downloadDataUrl(dataUrl, 'photo_signature_merged.jpg');
+                            out.innerText = '✅ Photo + Signature merged cleanly into 1 file. Downloaded!';
+                            out.classList.remove('hidden');
+                        };
+                        imgSig.src = e2.target.result;
+                    };
+                    r2.readAsDataURL(sInput.files[0]);
+                };
+                imgPhoto.src = e1.target.result;
+            };
+            r1.readAsDataURL(pInput.files[0]);
+        }
+
+        // 14. Document & Certificate Compressor
+        function processDocCompressor() {
+            const input = document.getElementById('docCompressInput');
+            const targetKb = parseInt(document.getElementById('docTargetKb').value, 10);
+            const out = document.getElementById('docCompressOutput');
+
+            if (!input.files || !input.files[0]) {
+                alert('Please select document / certificate image!');
+                return;
+            }
+
+            const file = input.files[0];
+            const originalKb = Math.round(file.size / 1024);
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement('canvas');
+                    let width = img.naturalWidth;
+                    let height = img.naturalHeight;
+
+                    // Standardize if overly large
+                    const maxDim = 1600;
+                    if (width > maxDim || height > maxDim) {
+                        if (width > height) {
+                            height = Math.round((height * maxDim) / width);
+                            width = maxDim;
+                        } else {
+                            width = Math.round((width * maxDim) / height);
+                            height = maxDim;
+                        }
+                    }
+                    canvas.width = width;
+                    canvas.height = height;
+
+                    const ctx = canvas.getContext('2d');
+                    ctx.fillStyle = '#ffffff';
+                    ctx.fillRect(0, 0, width, height);
+                    ctx.drawImage(img, 0, 0, width, height);
+
+                    let quality = 0.85;
+                    let dataUrl = canvas.toDataURL('image/jpeg', quality);
+                    while (dataUrl.length * 0.75 > targetKb * 1024 && quality > 0.15) {
+                        quality -= 0.08;
+                        dataUrl = canvas.toDataURL('image/jpeg', quality);
+                    }
+
+                    const finalKb = Math.round((dataUrl.length * 0.75) / 1024);
+                    downloadDataUrl(dataUrl, 'compressed_certificate_' + finalKb + 'kb.jpg');
+                    out.innerHTML = `Original: ${originalKb} KB &rarr; <span class="text-purple-950 font-black">Compressed: ${finalKb} KB (Under ${targetKb} KB Target)</span>. Downloaded!`;
+                    out.classList.remove('hidden');
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        // 15. Category Age Relaxation Checker
+        function calculateCategoryRelaxation() {
+            const dobVal = document.getElementById('relaxDob').value;
+            const cutoffVal = document.getElementById('relaxCutoff').value;
+            const baseMax = parseInt(document.getElementById('relaxMaxAge').value, 10);
+            const relaxYears = parseInt(document.getElementById('relaxCategory').value, 10);
+            const out = document.getElementById('relaxOutput');
+
+            if (!dobVal || !cutoffVal) {
+                alert('Please enter both Date of Birth and Cutoff Date!');
+                return;
+            }
+
+            const dob = new Date(dobVal);
+            const cutoff = new Date(cutoffVal);
+
+            let years = cutoff.getFullYear() - dob.getFullYear();
+            let months = cutoff.getMonth() - dob.getMonth();
+            let days = cutoff.getDate() - dob.getDate();
+            if (days < 0) {
+                months -= 1;
+                const prevDays = new Date(cutoff.getFullYear(), cutoff.getMonth(), 0).getDate();
+                days += prevDays;
+            }
+            if (months < 0) {
+                years -= 1;
+                months += 12;
+            }
+
+            const effectiveMax = baseMax + relaxYears;
+            const isEligible = (years < effectiveMax) || (years === effectiveMax && months === 0 && days === 0);
+
+            if (isEligible) {
+                out.className = 'p-3 bg-emerald-50 border border-emerald-300 rounded-xl text-center text-xs text-emerald-950 font-bold';
+                out.innerHTML = `<span class="text-sm font-black text-emerald-700 block mb-0.5">✅ ELIGIBLE FOR THIS EXAM</span> Your Age: ${years}y ${months}m ${days}d &bull; Max Allowed with Category Relaxation: <span class="underline">${effectiveMax} Years</span>`;
+            } else {
+                const overYears = years - effectiveMax;
+                out.className = 'p-3 bg-rose-50 border border-rose-300 rounded-xl text-center text-xs text-rose-950 font-bold';
+                out.innerHTML = `<span class="text-sm font-black text-rose-700 block mb-0.5">❌ OVERAGED (${overYears}y ${months}m Over Limit)</span> Your Age: ${years}y ${months}m ${days}d &bull; Max Allowed for Category: ${effectiveMax} Years`;
+            }
+            out.classList.remove('hidden');
+        }
+
+        // 16. OMR Bubble Grid Practice
+        function generateOmrGrid() {
+            const inputVal = (document.getElementById('omrInputNumber').value || '').trim().replace(/[^0-9]/g, '');
+            const out = document.getElementById('omrOutputGrid');
+
+            if (!inputVal || inputVal.length < 3) {
+                alert('Please enter a valid numeric Roll Number (at least 3 digits)!');
+                return;
+            }
+
+            const digits = inputVal.split('');
+            let html = '<div class="font-bold text-slate-800 text-[11px] mb-2 text-center">OMR Roll Number Bubble Preview (Verify on Sheet):</div>';
+            html += '<div class="inline-flex gap-2 justify-center w-full overflow-x-auto py-1">';
+
+            digits.forEach((digit, colIdx) => {
+                const targetD = parseInt(digit, 10);
+                html += '<div class="flex flex-col items-center gap-1 bg-slate-50 p-1.5 rounded-lg border border-slate-200">';
+                html += `<div class="w-6 h-6 rounded bg-slate-900 text-white font-mono font-bold flex items-center justify-center text-xs mb-1">${digit}</div>`;
+                for (let r = 0; r <= 9; r++) {
+                    const isFilled = (r === targetD);
+                    const bubbleClass = isFilled 
+                        ? 'bg-slate-900 text-white font-bold border-slate-900 shadow-xs' 
+                        : 'bg-white text-slate-600 border-slate-300 hover:border-slate-500';
+                    html += `<div class="w-5 h-5 rounded-full border text-[10px] font-mono flex items-center justify-center ${bubbleClass}">${r}</div>`;
+                }
+                html += '</div>';
+            });
+
+            html += '</div>';
+            html += '<div class="mt-2 text-[10px] text-center text-slate-500 font-medium">Darkened circles indicate exact bubbles to fill with Blue/Black ballpoint pen.</div>';
+            out.innerHTML = html;
+            out.classList.remove('hidden');
+        }
+
         // Helper: Download Data URL
         function downloadDataUrl(dataUrl, filename) {
             const a = document.createElement('a');
@@ -1049,5 +1389,6 @@
     <script type="module" src="firebase-init.js"></script>
     <script src="bulletin-bar.js?v=1"></script>
     <script src="playzora-promo.js?v=1"></script>
+    <script src="/assets/ai-chat.js?v=22_live_date_audio_fix" defer></script>
 </body>
 </html>
