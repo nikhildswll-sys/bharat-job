@@ -106,6 +106,36 @@ def is_competitor_url(url: str) -> bool:
         return False
     return any(c in u for c in COMPETITOR_DOMAINS)
 
+def is_invalid_vacancy(post_name: str, total: str = "", elig: str = "") -> bool:
+    p = clean_text(str(post_name or "")).strip()
+    p_lower = p.lower()
+    t = clean_text(str(total or "")).strip()
+    t_lower = t.lower()
+    e = clean_text(str(elig or "")).strip()
+    e_lower = e.lower()
+
+    if not p or set(p).issubset({'-', '—', '–', '.', ' ', ',', '_'}):
+        return True
+    if p_lower in ['total', 'grand total', 'sub total', 'none', 'n/a', 'null', 'category', 'post name', 'name of post']:
+        return True
+
+    action_words = [
+        'download', 'click here', 'apply online', 'official website', 'follow now',
+        'check result', 'candidate login', 'login here', 'answer key', 'admit card',
+        'syllabus', 'join telegram', 'join whatsapp', 'view result', 'merit list'
+    ]
+    if any(p_lower.startswith(w) for w in action_words):
+        return True
+
+    cat_names = {'general', 'gen', 'ur', 'obc', 'sc', 'st', 'ews', 'category', 'total', 'post name'}
+    if t_lower in cat_names and (not e or e_lower in cat_names):
+        return True
+    if p_lower in cat_names and t_lower in cat_names:
+        return True
+
+    return False
+
+
 def parse_post_details(html_content: str, source_url: str, category_id: str = "general") -> dict:
     soup = BeautifulSoup(html_content, 'html.parser')
     slug = extract_slug_from_url(source_url)
@@ -241,7 +271,9 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
     vac_table_entries = []
     elig_table_entries = {}
     category_breakdown = []
-    
+    standalone_elig = ""
+    cat_keywords = {'ur', 'gen', 'general', 'obc', 'sc', 'st', 'ews', 'total'}
+
     skip_table_keywords = [
         'how to', 'join our', 'click here', 'question:', 'disclaimer',
         'related posts', 'latest posts', 'whatsapp', 'telegram', 'important link',
@@ -249,10 +281,46 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
     ]
 
     for table in soup.find_all('table'):
+        t_text = table.get_text().lower()
         rows = table.find_all('tr')
         if len(rows) < 2:
             continue
-        
+
+        # Skip promo, social, links, and FAQ tables entirely
+        if any(bad in t_text for bad in [
+            'click here', 'follow now', 'join our', 'whatsapp', 'telegram',
+            'important link', 'how to check', 'how to download', 'mode of selection',
+            'important question', 'disclaimer', 'related posts', 'latest posts'
+        ]):
+            continue
+
+        # Check if single column table is eligibility details
+        if any(w in t_text for w in ['eligibility criteria', 'educational qualification', 'eligibility details']):
+            for r in rows:
+                c_cells = [clean_text(td.get_text()) for td in r.find_all(['td', 'th'])]
+                if len(c_cells) == 1 and len(c_cells[0]) > 20 and not any(bad in c_cells[0].lower() for bad in ['how to', 'disclaimer', 'question:']):
+                    if any(w in c_cells[0].lower() for w in ['passed', 'exam', 'pet', 'degree', 'diploma', 'graduate', '10th', '12th', 'typing']):
+                        if not standalone_elig:
+                            standalone_elig = c_cells[0]
+
+        # Check if table has category breakdown (UR, OBC, SC, ST, etc.)
+        is_cat_table = False
+        cat_header_row = -1
+        for idx, r in enumerate(rows):
+            cell_words = set(clean_text(c.get_text()).lower() for c in r.find_all(['td', 'th']))
+            if len(cell_words.intersection(cat_keywords)) >= 3:
+                is_cat_table = True
+                cat_header_row = idx
+                break
+
+        if is_cat_table:
+            # Extract category breakdown rows safely
+            for r in rows[cat_header_row:]:
+                cols = [clean_text(td.get_text()) for td in r.find_all(['td', 'th'])]
+                if cols and len(cols) >= 5:
+                    category_breakdown.append(cols)
+            continue
+
         headers = [clean_text(th.get_text()).lower() for th in rows[0].find_all(['td', 'th'])]
         start_idx = 1
         if len(rows) > 1 and any(w in headers[0] for w in ['recruitment', 'education qualification', 'vacancy details', 'details']):
@@ -260,7 +328,6 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
             start_idx = 2
 
         is_elig_table = any(w in ' '.join(headers) for w in ['eligibility', 'qualification', 'criteria'])
-        is_cat_table = any(w in headers for w in ['ur', 'gen', 'obc', 'sc', 'st', 'ews'])
 
         for tr in rows[start_idx:]:
             cols = [clean_text(td.get_text()) for td in tr.find_all(['td', 'th'])]
@@ -273,29 +340,28 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
                 continue
 
             # 3+ columns: typically [Post Name, Total Vacancy, Eligibility]
-            if len(cols) >= 3 and not is_cat_table:
+            if len(cols) >= 3:
                 p_name = cols[0]
                 p_total = cols[1] if cols[1] else post["total_vacancies"]
                 p_elig = cols[2] if cols[2] else ""
-                vac_table_entries.append({
-                    'post_name': p_name,
-                    'total': p_total,
-                    'eligibility': p_elig
-                })
+                if not is_invalid_vacancy(p_name, p_total, p_elig):
+                    vac_table_entries.append({
+                        'post_name': p_name,
+                        'total': p_total,
+                        'eligibility': p_elig
+                    })
             # 2 columns: either [Post Name, Total] OR [Post Name, Eligibility]
             elif len(cols) == 2:
                 col1_lower = cols[1].lower()
                 has_edu_words = any(w in col1_lower for w in ['degree', 'diploma', 'pass', '10th', '12th', 'b.ed', 'graduate', 'marks', 'qualification', 'candidate', 'university', 'board'])
                 if is_elig_table or has_edu_words:
                     elig_table_entries[cols[0]] = cols[1]
-                else:
+                elif not is_invalid_vacancy(cols[0], cols[1]):
                     vac_table_entries.append({
                         'post_name': cols[0],
                         'total': cols[1],
                         'eligibility': ''
                     })
-            elif is_cat_table and len(cols) >= 6:
-                category_breakdown.append(cols)
 
     if category_breakdown:
         post["category_wise_vacancies"] = category_breakdown
@@ -317,6 +383,10 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
                 cur_elig = list(elig_table_entries.values())[0]
 
         if not cur_elig or cur_elig.lower() in ['refer to notification', 'check notification', '']:
+            if standalone_elig:
+                cur_elig = standalone_elig
+
+        if not cur_elig or cur_elig.lower() in ['refer to notification', 'check notification', '']:
             h_elig = soup.find(lambda el: el.name in ['h2', 'h3', 'h4', 'h5', 'strong', 'b'] and any(w in el.get_text().lower() for w in ['eligibility criteria', 'educational qualification', 'eligibility details']))
             if h_elig:
                 nxt = h_elig.find_next(['ul', 'p', 'div'])
@@ -330,8 +400,11 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
 
         entry['eligibility'] = cur_elig
 
+    # Discard any invalid vacancy rows
+    vac_table_entries = [e for e in vac_table_entries if not is_invalid_vacancy(e.get('post_name'), e.get('total'), e.get('eligibility'))]
+
     if not vac_table_entries:
-        smart_elig = derive_smart_eligibility(post["title"], post.get("short_title", ""), post["short_info"])
+        smart_elig = standalone_elig or derive_smart_eligibility(post["title"], post.get("short_title", ""), post["short_info"])
         vac_table_entries.append({
             'post_name': post["short_title"] or post["title"] or "Recruitment Post",
             'total': post["total_vacancies"] or "Check Notification",

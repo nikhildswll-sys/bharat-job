@@ -10,6 +10,7 @@ Generates:
 import os
 import json
 import re
+from scraper.parser import is_invalid_vacancy
 
 DATA_DIR = "data"
 FRONTEND_DIR = "frontend"
@@ -167,15 +168,23 @@ def render_post_html(job):
     skip_keywords = ["name of post", "post date", "important dates", "short information", "application fee", "age limit"]
     for item in vacancies_raw:
         if isinstance(item, dict):
-            clean_vacancies.append({"post": item.get("post_name") or "Post", "seats": item.get("total") or item.get("total_seats") or "-", "elig": item.get("eligibility") or "Refer Notification"})
+            p = item.get("post_name") or "Post"
+            s = item.get("total") or item.get("total_seats") or "-"
+            e = item.get("eligibility") or "Refer Notification"
+            if not is_invalid_vacancy(p, s, e):
+                clean_vacancies.append({"post": p, "seats": s, "elig": e})
         elif isinstance(item, list) and len(item) >= 2:
             first = str(item[0]).strip().lower()
             if any(k in first for k in skip_keywords): continue
-            clean_vacancies.append({
-                "post": str(item[0]).strip(),
-                "seats": str(item[1]).strip() if len(item) >= 3 else "-",
-                "elig": str(item[2]).strip() if len(item) >= 3 else str(item[1]).strip()
-            })
+            p = str(item[0]).strip()
+            s = str(item[1]).strip() if len(item) >= 3 else "-"
+            e = str(item[2]).strip() if len(item) >= 3 else str(item[1]).strip()
+            if not is_invalid_vacancy(p, s, e):
+                clean_vacancies.append({
+                    "post": p,
+                    "seats": s,
+                    "elig": e
+                })
 
     if clean_vacancies:
         rows_str = ""

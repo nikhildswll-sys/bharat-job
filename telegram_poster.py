@@ -270,7 +270,7 @@ def send_telegram_job(job):
     # Status & category-specific header badge & lines
     status_lower = status.lower()
     if 'result' in status_lower or 'result' in cat:
-        badge = "🏆 <b>SARKARI RESULT DECLARED 2026</b>"
+        badge = "🏆 <b>OFFICIAL RESULT DECLARED 2026</b>"
         detail_line = "📊 <b>Status:</b> Scorecard / Merit List Live"
         action_btn_text = "🏆 Check Result on RozgarOne ➔"
     elif 'admit' in status_lower or 'admit' in cat:
@@ -286,7 +286,7 @@ def send_telegram_job(job):
         detail_line = f"👥 <b>Seats / Intake:</b> {vac}"
         action_btn_text = "🎓 View Admission Details on RozgarOne ➔"
     else:
-        badge = "🚨 <b>NEW SARKARI NAUKRI 2026</b>"
+        badge = "🚨 <b>NEW RECRUITMENT NOTIFICATION 2026</b>"
         detail_line = f"👥 <b>Total Vacancies:</b> {vac}\n⏰ <b>Notification Date:</b> {post_date}"
         action_btn_text = "📝 View Details & Apply Online ➔"
 

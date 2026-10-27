@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0, r'D:\bharat-job')
 from scripts.date_utils import extract_deadline
-from scraper.parser import derive_smart_eligibility
+from scraper.parser import derive_smart_eligibility, is_invalid_vacancy
 from urllib.parse import urlparse
 """
 Complete UI Redesign & Data Fixer
@@ -320,11 +320,12 @@ def build_vacancy_tables(job):
                 post = item.get('post_name') or item.get('post') or item.get('name') or clean_text(job.get('title'))
                 seats = str(item.get('total') or item.get('seats') or item.get('vacancies') or vac_count)
                 elig = item.get('eligibility') or item.get('qualification') or job.get('eligibility') or 'Refer to Notification'
-                post_rows.append({
-                    'post': clean_text(post),
-                    'seats': clean_text(seats),
-                    'elig': clean_text(elig)
-                })
+                if not is_invalid_vacancy(post, seats, elig):
+                    post_rows.append({
+                        'post': clean_text(post),
+                        'seats': clean_text(seats),
+                        'elig': clean_text(elig)
+                    })
 
     # 2. Check vacancies (list of lists) if not already populated from vacancy_details
     if not post_rows and isinstance(vacancies_raw, list):
@@ -342,25 +343,28 @@ def build_vacancy_tables(job):
             if len(r) == 7: # RRB Zone wise row: [RRB Name, UR, OBC, EWS, SC, ST, Total]
                 zone_rows.append([clean_text(x) for x in r])
             elif len(r) >= 3:
-                post_rows.append({
-                    'post': clean_text(r[0]),
-                    'seats': clean_text(r[1]),
-                    'elig': clean_text(r[2])
-                })
-            elif len(r) == 2:
-                r1_lower = str(r[1]).lower()
-                if any(w in r1_lower for w in ['degree', 'diploma', 'pass', '10th', '12th', 'b.ed', 'graduate', 'marks', 'eligibility', 'master', 'qualification']):
-                    post_rows.append({
-                        'post': clean_text(r[0]),
-                        'seats': clean_text(vac_count),
-                        'elig': clean_text(r[1])
-                    })
-                else:
+                if not is_invalid_vacancy(r[0], r[1], r[2]):
                     post_rows.append({
                         'post': clean_text(r[0]),
                         'seats': clean_text(r[1]),
-                        'elig': 'Refer to Notification'
+                        'elig': clean_text(r[2])
                     })
+            elif len(r) == 2:
+                r1_lower = str(r[1]).lower()
+                if any(w in r1_lower for w in ['degree', 'diploma', 'pass', '10th', '12th', 'b.ed', 'graduate', 'marks', 'eligibility', 'master', 'qualification']):
+                    if not is_invalid_vacancy(r[0], vac_count, r[1]):
+                        post_rows.append({
+                            'post': clean_text(r[0]),
+                            'seats': clean_text(vac_count),
+                            'elig': clean_text(r[1])
+                        })
+                else:
+                    if not is_invalid_vacancy(r[0], r[1], ''):
+                        post_rows.append({
+                            'post': clean_text(r[0]),
+                            'seats': clean_text(r[1]),
+                            'elig': 'Refer to Notification'
+                        })
             elif len(r) == 1:
                 r0_str = clean_text(r[0])
                 r0_lower = r0_str.lower()
@@ -371,12 +375,16 @@ def build_vacancy_tables(job):
                         'elig': r0_str
                     })
 
-    # 3. Fallback: If no post_rows yet, but eligibility is provided on the job
-    if not post_rows and job.get('eligibility'):
+    # 3. Fallback: If no post_rows yet, generate clean fallback entry
+    if not post_rows:
+        fallback_name = clean_text(job.get('short_title') or job.get('title') or 'Recruitment Notification')
+        fallback_elig = clean_text(job.get('eligibility') or '')
+        if not fallback_elig or any(generic in fallback_elig.lower() for generic in ['refer to notification', 'check notification', 'read official notification']):
+            fallback_elig = derive_smart_eligibility(job.get('title', ''), fallback_name, job.get('short_info', ''), job.get('qualification', ''))
         post_rows.append({
-            'post': clean_text(job.get('title') or 'Recruitment Notification'),
+            'post': fallback_name,
             'seats': clean_text(vac_count),
-            'elig': clean_text(job.get('eligibility'))
+            'elig': fallback_elig
         })
 
     output_html = ""
