@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-sgpgims-vacancy-2026-3-junior-resid-27-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "27/10/2026",
+        "title": "SGPGIMS Vacancy 2026 - 3 Junior Resident",
+        "post_name": "Junior Resident",
+        "vacancies": "3 Posts",
+        "qualification": "-",
+        "last_date": "30-10-2026",
+        "notification_url": "https://sgpgims.org.in/Home/recruit/sr/2026/27.10.2026_%20JRNA%20Rolling%20Advt%20SUPPLIMENTARY.pdf",
+        "apply_url": "https://sgpgims.org.in/Home/Recruitment_activehtml",
+        "status": "Application Open"
+    },
+    {
         "id": "up-sgpgims-vacancy-2026-3-senior-resid-27-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "26-11-2026",
         "notification_url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=307&flag=E&FID=947",
         "apply_url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=307&flag=E&FID=947",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-pawan-hans-vacancy-2026-4-head-seni-26-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "26/10/2026",
-        "title": "Pawan Hans Vacancy 2026 - 4 Head, Senior Consultant and Consultant",
-        "post_name": "Head, Senior Consultant and Consultant",
-        "vacancies": "4 Posts",
-        "qualification": "B.Tech/B.E, MBA/PGDM, Any Graduate",
-        "last_date": "28-10-2026",
-        "notification_url": "https://www.pawanhans.co.in/english/CareerDetailsN.aspx?id=2548",
-        "apply_url": "https://www.pawanhans.co.in/english/CareerDetailsN.aspx?id=2548",
         "status": "Application Open"
     },
     {
@@ -1354,6 +1354,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-thsti-vacancy-2026-7-lab-technician-26-10-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "26/10/2026",
+        "title": "THSTI Vacancy 2026 - 7 Lab Technician, Project Research Scientist and More",
+        "post_name": "Lab Technician, Project Research Scientist and More",
+        "vacancies": "7 Posts",
+        "qualification": "B.Sc, Diploma, Any Post Graduate, DMLT, MLT",
+        "last_date": "17-11-2026",
+        "notification_url": "https://recruitment.thsti.in/public/upload/job_pdf/179292768678web-advt-RN-22.pdf",
+        "apply_url": "https://thsti.res.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-gug-vacancy-2026-1-sports-officer-a-12-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1419,23 +1436,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "23-11-2026",
         "notification_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1793084987_4256.pdf",
         "apply_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1793084987_4256.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-thsti-vacancy-2026-7-lab-technician-26-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "26/10/2026",
-        "title": "THSTI Vacancy 2026 - 7 Lab Technician, Project Research Scientist and More",
-        "post_name": "Lab Technician, Project Research Scientist and More",
-        "vacancies": "7 Posts",
-        "qualification": "Any Post Graduate, B.Sc, Diploma, DMLT, MLT",
-        "last_date": "04-11-2026",
-        "notification_url": "https://recruitment.thsti.in/public/upload/job_pdf/179292768678web-advt-RN-22.pdf",
-        "apply_url": "https://thsti.res.in/",
         "status": "Application Open"
     },
     {
@@ -1864,6 +1864,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "punjab-hbch-vacancy-2026-2-psychologist-tu-26-10-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "26/10/2026",
+        "title": "HBCH Vacancy 2026 - 2 Psychologist, Tutor",
+        "post_name": "Psychologist, Tutor",
+        "vacancies": "2 Posts",
+        "qualification": "M.A, M.Sc, M.Phil/Ph.D",
+        "last_date": "13-11-2026",
+        "notification_url": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=Q24ANDpliwpiMuGSB7s90A==",
+        "apply_url": "https://tmc.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "punjab-hbchrc-vacancy-2026-3-assistant-die-26-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -1875,25 +1892,8 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "Assistant Dietician, ELV Technician",
         "vacancies": "3 Posts",
         "qualification": "Diploma, ITI, M.Sc",
-        "last_date": "05-11-2026",
+        "last_date": "16-11-2026",
         "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2499",
-        "apply_url": "https://tmc.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-hbch-vacancy-2026-2-psychologist-tu-26-10-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "26/10/2026",
-        "title": "HBCH Vacancy 2026 - 2 Psychologist, Tutor",
-        "post_name": "Psychologist, Tutor",
-        "vacancies": "2 Posts",
-        "qualification": "M.Phil/Ph.D, M.Sc, M.A",
-        "last_date": "13-11-2026",
-        "notification_url": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=Q24ANDpliwpiMuGSB7s90A==",
         "apply_url": "https://tmc.gov.in/",
         "status": "Application Open"
     },
