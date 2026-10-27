@@ -72,7 +72,8 @@ jobs:
             echo "No new postings or changes to commit."
           else
             git commit -m "Auto-update: New recruitment notices, admit cards, and live news [skip ci]"
-            git push
+            git pull --rebase origin main || true
+            git push || true
           fi
 
       - name: Deploy to Firebase Hosting
