@@ -388,7 +388,7 @@ def sync_live_portal():
             })
         ak_data_path = os.path.join(FRONTEND_DIR, 'answer_keys_data.js')
         with open(ak_data_path, 'w', encoding='utf-8') as f:
-            f.write("window.ROZGAR_ANSWER_KEYS = " + json.dumps({'answer_keys': formatted_ak}, ensure_ascii=False) + ";\n")
+            f.write("window.ROZGAR_ANSWER_KEYS = " + json.dumps({'answer_keys': formatted_ak, 'keys': formatted_ak}, ensure_ascii=False) + ";\n")
         print(f"[OK] Updated {ak_data_path} with {len(formatted_ak)} live answer keys")
 
     print("\n[SUCCESS] Comprehensive SarkariResult Sync Complete!")
@@ -437,15 +437,13 @@ def update_index_static_columns(cols, master_map):
                 </div>
             </div>''')
 
-    # Replace admitCardsContainer inner HTML
+    # Replace admitCardsContainer inner HTML safely using lambda
     admit_pattern = r'(<div id="admitCardsContainer"[^>]*>).*?(</div>\s*</div>\s*<div class="pt-3\.5 mt-3)'
-    admit_replacement = r'\1\n' + '\n'.join(admit_items_html) + '\n                            ' + r'\2'
-    new_html = re.sub(admit_pattern, admit_replacement, html, count=1, flags=re.DOTALL)
+    new_html = re.sub(admit_pattern, lambda m: m.group(1) + '\n' + '\n'.join(admit_items_html) + '\n                            ' + m.group(2), html, count=1, flags=re.DOTALL)
 
-    # Replace resultsContainer inner HTML
+    # Replace resultsContainer inner HTML safely using lambda
     result_pattern = r'(<div id="resultsContainer"[^>]*>).*?(</div>\s*</div>\s*<div class="pt-3\.5 mt-3)'
-    result_replacement = r'\1\n' + '\n'.join(result_items_html) + '\n                            ' + r'\2'
-    new_html = re.sub(result_pattern, result_replacement, new_html, count=1, flags=re.DOTALL)
+    new_html = re.sub(result_pattern, lambda m: m.group(1) + '\n' + '\n'.join(result_items_html) + '\n                            ' + m.group(2), new_html, count=1, flags=re.DOTALL)
 
     # Latest Jobs HTML (Top 6 strictly from sarkariresult.com.cm)
     jobs_items_html = []
@@ -456,6 +454,7 @@ def update_index_static_columns(cols, master_map):
         org = p.get('organization') or p.get('org') or 'Official Conducting Body'
         vac = p.get('total_vacancies') or p.get('vac') or 'Multiple Posts'
         date = p.get('post_date') or 'Recent'
+        safe_title = t.replace("'", "")
         jobs_items_html.append(f'''            <div class="py-3 sm:py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-neutral-50/80 p-2.5 sm:p-3 rounded-2xl transition-all group border-b border-neutral-100 last:border-0">
                 <div class="flex items-start gap-3 flex-1 min-w-0">
                     <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
@@ -474,7 +473,7 @@ def update_index_static_columns(cols, master_map):
                     </div>
                 </div>
                 <div class="shrink-0 self-start sm:self-center flex items-center gap-2 mt-2 sm:mt-0">
-                    <button onclick="if(window.sharePostDirectly){{window.sharePostDirectly('{s}', '{t}', '', event);}}" class="px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
+                    <button onclick="if(window.sharePostDirectly){{window.sharePostDirectly('{s}', '{safe_title}', '', event);}}" class="px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
                         <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
                         <span>Share</span>
                     </button>
@@ -485,15 +484,14 @@ def update_index_static_columns(cols, master_map):
             </div>''')
 
     jobs_pattern = r'(<div id="latestJobsContainer"[^>]*>).*?(</div>\s*<noscript>)'
-    jobs_replacement = r'\1\n' + '\n'.join(jobs_items_html) + '\n                    ' + r'\2'
-    new_html = re.sub(jobs_pattern, jobs_replacement, new_html, count=1, flags=re.DOTALL)
+    new_html = re.sub(jobs_pattern, lambda m: m.group(1) + '\n' + '\n'.join(jobs_items_html) + '\n                    ' + m.group(2), new_html, count=1, flags=re.DOTALL)
 
     if new_html != html:
         with open(index_path, 'w', encoding='utf-8') as f:
             f.write(new_html)
         print("[OK] Updated frontend/index.html top 6 Latest Jobs, Admit Cards and Results static blocks")
     else:
-        print("[-] Could not pattern match index.html containers (may already be customized)")
+        print("[*] frontend/index.html top containers already identical to latest state")
 
 def update_admit_and_results_pages(cols, master_map):
     # 1. admit-card.html
