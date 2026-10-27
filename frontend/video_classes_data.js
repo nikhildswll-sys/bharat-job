@@ -27,9 +27,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-3",
-            "title": "Current Affairs Today | 27 October 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
+            "title": "SSC Exam 2027 | SSC Polity: Fundamental Rights - 2 | Class 4 | SSC GK GS Foundation | by Krati Ma'am",
             "channel": "Testbook",
-            "videoId": "8tXIH9jPoFc",
+            "videoId": "fnANGx7pl7Q",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
@@ -65,10 +65,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-8tXIH9jPoFc",
-                    "title": "Current Affairs Today | 27 October 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
+                    "id": "ca-fnANGx7pl7Q",
+                    "title": "SSC Exam 2027 | SSC Polity: Fundamental Rights - 2 | Class 4 | SSC GK GS Foundation | by Krati Ma'am",
                     "channel": "Testbook",
-                    "videoId": "8tXIH9jPoFc",
+                    "videoId": "fnANGx7pl7Q",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -128,10 +128,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "math-HCEtJHak_cM",
-                    "title": "Maths formula pocket book 😎📕 @GaganPratapMaths #ssc #railway #viral #books #maths #trending #reels",
-                    "channel": "SelectionWay Wale",
-                    "videoId": "HCEtJHak_cM",
+                    "id": "math-xw2TQMgYpEA",
+                    "title": "रेलवे गणित सम्पूर्ण मंथन 💯🔥 GAGAN PRATAP SIR 😎 #ssc #railway #maths #gaganpratapmaths",
+                    "channel": "SelectionWay Fire",
+                    "videoId": "xw2TQMgYpEA",
                     "duration": "35:00",
                     "views": "Top Class",
                     "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
@@ -397,10 +397,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
             "videos": [
                 {
-                    "id": "phys-DDKnAmpX1YE",
-                    "title": "1600 meter running kI jabaradast technique……watch full video",
-                    "channel": "Commando career Academy",
-                    "videoId": "DDKnAmpX1YE",
+                    "id": "phys-IAVLukLClW0",
+                    "title": "ARMY 1600 Meter Trial Running 4:30 Second में Complete कैसे करे ?",
+                    "channel": "Berhampur Physical Academy",
+                    "videoId": "IAVLukLClW0",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
@@ -411,10 +411,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "phys-L9TOUloKJF4",
-                    "title": "HP police bharti hamirpur | HP police bharti 1500 mtr running first batch 🪖",
+                    "id": "phys-uOuJ6IWxuFM",
+                    "title": "Hp police constable bharti hamirpur | police bharti hamirpur batch fourth 1500 mtr running",
                     "channel": "Himachal Se Munda",
-                    "videoId": "L9TOUloKJF4",
+                    "videoId": "uOuJ6IWxuFM",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
@@ -425,10 +425,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "phys-ltTT21oRJ_w",
-                    "title": "Hp police constable bharti hamirpur | police bharti high jump",
+                    "id": "phys-Z8Kj4AaZQtk",
+                    "title": "Hp police constable bharti hamirpur | police bharti hamirpur third batch 1500 mtr running",
                     "channel": "Himachal Se Munda",
-                    "videoId": "ltTT21oRJ_w",
+                    "videoId": "Z8Kj4AaZQtk",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
