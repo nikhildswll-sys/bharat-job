@@ -11,7 +11,16 @@
     "trailingSlash": false,
     "headers": [
       {
-        "source": "**/@(app|data|sarkari_order|home_data|video_classes_data|answer_keys_data|syllabus_data|market_data|ads-engine|ads_config|affiliate_books|service-worker|ai-chat|theme|schemes_data|epaper_data|news_data)*.js",
+        "source": "**/@(sarkari_order|home_data|data|news_data|answer_keys_data|syllabus_data|app)*.js",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=0, must-revalidate"
+          }
+        ]
+      },
+      {
+        "source": "**/@(video_classes_data|market_data|ads-engine|ads_config|affiliate_books|service-worker|ai-chat|theme|schemes_data|epaper_data)*.js",
         "headers": [
           {
             "key": "Cache-Control",

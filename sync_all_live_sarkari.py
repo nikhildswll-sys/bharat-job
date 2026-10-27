@@ -506,10 +506,15 @@ def update_index_static_columns(cols, master_map):
     jobs_pattern = r'(<div id="latestJobsContainer"[^>]*>).*?(</div>\s*<noscript>)'
     new_html = re.sub(jobs_pattern, lambda m: m.group(1) + '\n' + '\n'.join(jobs_items_html) + '\n                    ' + m.group(2), new_html, count=1, flags=re.DOTALL)
 
+    # Bump script cache-busters to ensure browser immediately loads fresh dynamic data
+    v_timestamp = time.strftime("%Y%m%d_%H%M%S")
+    for script_name in ['sarkari_order', 'home_data', 'data', 'news_data', 'answer_keys_data', 'syllabus_data', 'app']:
+        new_html = re.sub(re.escape(script_name) + "\\.js(?:\\?v=[^\"\'\\s>]+)?", f"{script_name}.js?v={v_timestamp}", new_html)
+
     if new_html != html:
         with open(index_path, 'w', encoding='utf-8') as f:
             f.write(new_html)
-        print("[OK] Updated frontend/index.html top 6 Latest Jobs, Admit Cards and Results static blocks")
+        print("[OK] Updated frontend/index.html top 6 Latest Jobs, Admit Cards, Results and script version tags")
     else:
         print("[*] frontend/index.html top containers already identical to latest state")
 
@@ -558,6 +563,9 @@ def update_admit_and_results_pages(cols, master_map):
         pat = r'(<div id="cardsGridContainer"[^>]*>).*?(</div>\s*</div>\s*<noscript>)'
         rep = r'\1\n' + '\n'.join(cards) + '\n        ' + r'\2'
         new_admit = re.sub(pat, rep, admit_html, count=1, flags=re.DOTALL)
+        v_timestamp = time.strftime("%Y%m%d_%H%M%S")
+        for script_name in ['sarkari_order', 'home_data', 'data', 'app']:
+            new_admit = re.sub(re.escape(script_name) + "\\.js(?:\\?v=[^\"\'\\s>]+)?", f"{script_name}.js?v={v_timestamp}", new_admit)
         if new_admit != admit_html:
             with open(admit_path, 'w', encoding='utf-8') as f:
                 f.write(new_admit)
@@ -607,6 +615,9 @@ def update_admit_and_results_pages(cols, master_map):
         pat = r'(<div id="cardsGridContainer"[^>]*>).*?(</div>\s*</div>\s*<noscript>)'
         rep = r'\1\n' + '\n'.join(cards) + '\n        ' + r'\2'
         new_results = re.sub(pat, rep, results_html, count=1, flags=re.DOTALL)
+        v_timestamp = time.strftime("%Y%m%d_%H%M%S")
+        for script_name in ['sarkari_order', 'home_data', 'data', 'app']:
+            new_results = re.sub(re.escape(script_name) + "\\.js(?:\\?v=[^\"\'\\s>]+)?", f"{script_name}.js?v={v_timestamp}", new_results)
         if new_results != results_html:
             with open(results_path, 'w', encoding='utf-8') as f:
                 f.write(new_results)

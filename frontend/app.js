@@ -392,7 +392,13 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"latest_jobs": ["bpsc-
         const displayItems = (items && items.length > 0) ? items.slice(0, 10) : [];
 
         if (displayItems.length === 0) {
-            container.innerHTML = '<div class="py-8 text-center text-neutral-400 text-xs">No active jobs currently available. Check back soon!</div>';
+            return;
+        }
+
+        // SSR Preservation Check: Never downgrade server-rendered items if client has stale cache
+        const existingLinks = Array.from(container.querySelectorAll('a[href^="posts/"]')).map(a => a.getAttribute('href').replace('posts/', '').replace('.html', ''));
+        const newSlugs = displayItems.map(j => j.slug || j.id);
+        if (existingLinks.length > 0 && existingLinks[0] && !newSlugs.includes(existingLinks[0])) {
             return;
         }
 
@@ -463,77 +469,61 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"latest_jobs": ["bpsc-
 
     function renderAdmitCards(items) {
         const container = document.getElementById('admitCardsContainer');
-        if (!container) return;
+        if (!container || !items || items.length === 0) return;
 
-        const colorClasses = [
-            { bg: 'bg-emerald-50 text-emerald-600', icon: 'M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0m-5 8a2 2 0 100-4 2 2 0 000 4zm0 0c1.306 0 2.417.835 2.83 2M9 14a3.001 3.001 0 00-2.83 2M15 11h3m-3 4h2' },
-            { bg: 'bg-rose-50 text-rose-600', icon: 'M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z' },
-            { bg: 'bg-blue-50 text-blue-600', icon: 'M15 5v2m0 4v2m0 4v2M5 5a2 2 0 00-2 2v3a2 2 0 110 4v3a2 2 0 002 2h14a2 2 0 002-2v-3a2 2 0 110-4V7a2 2 0 00-2-2H5z' },
-            { bg: 'bg-purple-50 text-purple-600', icon: 'M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253' }
-        ];
+        // SSR Preservation Check: Never downgrade server-rendered items if client has stale cache
+        const existingLinks = Array.from(container.querySelectorAll('a[href^="posts/"]')).map(a => a.getAttribute('href').replace('posts/', '').replace('.html', ''));
+        const newSlugs = items.slice(0, 6).map(j => j.slug || j.id);
+        if (existingLinks.length > 0 && existingLinks[0] && !newSlugs.includes(existingLinks[0])) {
+            return;
+        }
 
-        container.innerHTML = items.slice(0, 6).map((j, idx) => {
-            const clr = colorClasses[idx % colorClasses.length];
+        container.innerHTML = items.slice(0, 6).map(j => {
+            const slug = j.slug || j.id;
+            const title = escapeHTML(j.short_title || j.title || 'Admit Card');
             return `
             <div class="py-3 flex items-center justify-between hover:bg-neutral-50 px-1 rounded-xl transition-colors group">
-                <a href="posts/${j.id}.html" class="flex items-center gap-3 min-w-0 flex-1">
-                    <div class="w-8 h-8 rounded-lg ${clr.bg} flex items-center justify-center shrink-0">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="${clr.icon}"/></svg>
-                    </div>
+                <a href="posts/${slug}.html" class="flex items-center gap-3 min-w-0 flex-1">
+                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0">
-                        <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 truncate">${j.short_title || j.title}</h4>
+                        <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 truncate">${title}</h4>
                         <span class="text-[10px] text-neutral-400">Admit Card Released</span>
                     </div>
                 </a>
                 <div class="flex items-center gap-1 shrink-0 ml-2">
-                    <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('${j.id}', '${escapeHTML(j.title)}', '', event);}" class="px-2 py-1 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 transition-colors flex items-center gap-1 text-[11px] font-bold" title="Share Admit Card Link">
-                        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
-                        <span>Share</span>
-                    </button>
-                    <a href="posts/${j.id}.html" class="p-1 text-neutral-300 group-hover:text-blue-600 transition-colors">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                    </a>
+                    <a href="posts/${slug}.html" class="px-2.5 py-1 rounded-lg bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs font-bold transition-colors">Download</a>
                 </div>
-            </div>
-            `;
+            </div>`;
         }).join('');
     }
 
     function renderResults(items) {
         const container = document.getElementById('resultsContainer');
-        if (!container) return;
+        if (!container || !items || items.length === 0) return;
 
-        const colorClasses = [
-            { bg: 'bg-emerald-50 text-emerald-600' },
-            { bg: 'bg-blue-50 text-blue-600' },
-            { bg: 'bg-rose-50 text-rose-600' },
-            { bg: 'bg-amber-50 text-amber-600' }
-        ];
+        // SSR Preservation Check: Never downgrade server-rendered items if client has stale cache
+        const existingLinks = Array.from(container.querySelectorAll('a[href^="posts/"]')).map(a => a.getAttribute('href').replace('posts/', '').replace('.html', ''));
+        const newSlugs = items.slice(0, 6).map(j => j.slug || j.id);
+        if (existingLinks.length > 0 && existingLinks[0] && !newSlugs.includes(existingLinks[0])) {
+            return;
+        }
 
-        container.innerHTML = items.slice(0, 6).map((j, idx) => {
-            const clr = colorClasses[idx % colorClasses.length];
+        container.innerHTML = items.slice(0, 6).map(j => {
+            const slug = j.slug || j.id;
+            const title = escapeHTML(j.short_title || j.title || 'Result');
             return `
             <div class="py-3 flex items-center justify-between hover:bg-neutral-50 px-1 rounded-xl transition-colors group">
-                <a href="posts/${j.id}.html" class="flex items-center gap-3 min-w-0 flex-1">
-                    <div class="w-8 h-8 rounded-lg ${clr.bg} flex items-center justify-center shrink-0">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                    </div>
+                <a href="posts/${slug}.html" class="flex items-center gap-3 min-w-0 flex-1">
+                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0">
-                        <h4 class="text-xs font-bold text-neutral-900 group-hover:text-purple-600 truncate">${j.short_title || j.title}</h4>
+                        <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 truncate">${title}</h4>
                         <span class="text-[10px] text-neutral-400">Result Declared</span>
                     </div>
                 </a>
                 <div class="flex items-center gap-1 shrink-0 ml-2">
-                    <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('${j.id}', '${escapeHTML(j.title)}', '', event);}" class="px-2 py-1 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 transition-colors flex items-center gap-1 text-[11px] font-bold" title="Share Result Link">
-                        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
-                        <span>Share</span>
-                    </button>
-                    <a href="posts/${j.id}.html" class="p-1 text-neutral-300 group-hover:text-purple-600 transition-colors">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                    </a>
+                    <a href="posts/${slug}.html" class="px-2.5 py-1 rounded-lg bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs font-bold transition-colors">Check</a>
                 </div>
-            </div>
-            `;
+            </div>`;
         }).join('');
     }
 
