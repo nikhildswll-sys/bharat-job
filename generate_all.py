@@ -1,5 +1,6 @@
 import sys; sys.path.insert(0, r'D:\bharat-job')
 from scripts.date_utils import extract_deadline
+from scraper.parser import derive_smart_eligibility
 from urllib.parse import urlparse
 """
 Complete UI Redesign & Data Fixer

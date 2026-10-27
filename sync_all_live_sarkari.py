@@ -34,10 +34,20 @@ HEADERS = {
 }
 
 def sync_live_portal():
-    print("[*] Fetching live homepage from https://www.sarkariresult.com...")
-    res = requests.get('https://www.sarkariresult.com', headers=HEADERS, timeout=15)
-    soup = BeautifulSoup(res.text, 'html.parser')
-    cols = extract_columns_from_soup(soup)
+    print("[*] Fetching live homepage from https://sarkariresult.com.cm...")
+    try:
+        res = requests.get('https://sarkariresult.com.cm', headers=HEADERS, timeout=15)
+        res.encoding = 'utf-8'
+        soup = BeautifulSoup(res.text, 'html.parser')
+        cols = extract_columns_from_soup(soup)
+        if not cols.get('admit_cards') or len(cols['admit_cards']) == 0:
+            raise ValueError("Empty admit cards from primary source")
+    except Exception as e:
+        print(f"[-] Could not reach https://sarkariresult.com.cm: {e}, fallback to https://www.sarkariresult.com...")
+        res = requests.get('https://www.sarkariresult.com', headers=HEADERS, timeout=15)
+        res.encoding = 'utf-8'
+        soup = BeautifulSoup(res.text, 'html.parser')
+        cols = extract_columns_from_soup(soup)
 
     print(f"[OK] Live extracted: Admit Cards: {len(cols['admit_cards'])}, Results: {len(cols['results'])}, Latest Jobs: {len(cols['latest_jobs'])}")
 

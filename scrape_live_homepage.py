@@ -36,8 +36,8 @@ USER_AGENTS = [
 ]
 
 def clean_text(s):
-    if not s: return ""
-    s = str(s)
+    if not s: return ''
+    s = str(s).replace('\u2013', '-').replace('\u2014', '-').replace('&#8211;', '-').replace('&#8212;', '-').replace('&amp;', '&')
     s = re.sub(r'Download Mobile Apps for the Latest\s*Updates?', '', s, flags=re.IGNORECASE)
     s = re.sub(r'Sarkari\s*Result\s*Tools?', '', s, flags=re.IGNORECASE)
     s = re.sub(r'Sarkari\s*Result\s*Android\s*App', '', s, flags=re.IGNORECASE)
@@ -136,8 +136,8 @@ def scrape_homepage_live():
         'Referer': 'https://www.google.com/'
     }
     portal_sources = [
-        'https://www.sarkariresult.com',
         'https://sarkariresult.com.cm',
+        'https://www.sarkariresult.com',
         'https://www.sarkariresults.org.in'
     ]
     r = None
