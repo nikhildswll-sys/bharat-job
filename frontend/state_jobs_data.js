@@ -1099,6 +1099,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-pdpm-iiitdm-jabalpur-vacancy-2026-1-27-10-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "27/10/2026",
+        "title": "PDPM IIITDM Jabalpur Vacancy 2026 - 1 Junior Research Fellow",
+        "post_name": "Junior Research Fellow",
+        "vacancies": "1 Posts",
+        "qualification": "B.Tech/B.E, M.E/M.Tech, Post Graduate",
+        "last_date": "09-11-2026",
+        "notification_url": "https://www.iiitdmj.ac.in/jobs/download/JRF/JRF_Advertizement_ANRF_NA_27102026.pdf",
+        "apply_url": "https://www.iiitdmj.ac.in/jobs/download/JRF/JRF_Advertizement_ANRF_NA_27102026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-aiims-bhopal-vacancy-2026-1-multita-27-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1334,23 +1351,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "21-11-2026",
         "notification_url": "https://iifm.ac.in/uploads/files/ADVTSTENO.pdf",
         "apply_url": "https://erp.iifmbhopal.edu.in/iifmapp/apply/218",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-iifm-vacancy-2026-9-assistant-assis-23-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "23/10/2026",
-        "title": "IIFM Vacancy 2026 - 9 Assistant, Assistant Manager and More",
-        "post_name": "Assistant, Assistant Manager and More",
-        "vacancies": "9 Posts",
-        "qualification": "Any Post Graduate",
-        "last_date": "21-11-2026",
-        "notification_url": "https://iifm.ac.in/uploads/files/ADVTDEPU.pdf",
-        "apply_url": "https://iifm.ac.in",
         "status": "Application Open"
     },
     {
