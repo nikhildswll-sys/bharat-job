@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-diat-vacancy-2026-2-senior-research-27-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "27/10/2026",
+        "title": "DIAT Vacancy 2026 - 2 Senior Research Fellow, Junior Research Fellow",
+        "post_name": "Senior Research Fellow, Junior Research Fellow",
+        "vacancies": "2 Posts",
+        "qualification": "B.Tech/B.E, M.E/M.Tech, MS/MD, M.Sc",
+        "last_date": "09-11-2026",
+        "notification_url": "https://diat.ac.in/wp-content/uploads/2026/10/Advt-No.32-SRF-JRF-DIAT.pdf",
+        "apply_url": "https://diat.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-iiser-pune-vacancy-2026-3-junior-of-27-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10-12-2026",
         "notification_url": "https://nth.gov.in/storage/recruitment-notices/6470d1053e3b495bba9704e52d4e39171aa8c8e9_41.pdf",
         "apply_url": "https://nth.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-irel-vacancy-2026-131-tradesman-tra-16-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "16/10/2026",
-        "title": "IREL Vacancy 2026 - 131 Tradesman Trainee",
-        "post_name": "Tradesman Trainee",
-        "vacancies": "131 Posts",
-        "qualification": "ITI",
-        "last_date": "13-11-2026",
-        "notification_url": "https://www.irel.co.in/documents/20126/167125/Updated+Annx-2_Draft+Full+Advt.+-+36-2026+-+Final+%281%29.pdf/71ce0a05-b782-a651-c7ff-26e40da05979?t=1792824581621",
-        "apply_url": "https://www.irel.co.in/documents/20126/167125/Updated+Annx-2_Draft+Full+Advt.+-+36-2026+-+Final+%281%29.pdf/71ce0a05-b782-a651-c7ff-26e40da05979?t=1792824581621",
         "status": "Application Open"
     },
     {
