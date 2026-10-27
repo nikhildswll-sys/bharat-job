@@ -209,25 +209,33 @@ def sync_homepage_datasets(columns):
         new_home_list = []
         seen = set()
 
+        def sanitize_home_job(j):
+            keys_to_keep = [
+                'id', 'slug', 'title', 'short_title', 'organization', 'cat', 'category_id',
+                'total_vacancies', 'post_date', 'update_date', 'status', 'last_date',
+                'is_trending', 'is_closing', 'is_expired', 'official_url',
+                'apply_online', 'download_notification', 'source_url'
+            ]
+            cleaned = {k: j[k] for k in keys_to_keep if k in j and j[k] is not None}
+            if 'cat' not in cleaned and 'category_id' in cleaned:
+                cleaned['cat'] = cleaned['category_id']
+            return cleaned
+
         for s in ordered_latest + ordered_admit + ordered_result:
             if s not in seen and s in existing_map:
-                new_home_list.append(existing_map[s])
+                new_home_list.append(sanitize_home_job(existing_map[s]))
                 seen.add(s)
 
-        # Remaining active jobs
+        # Remaining active jobs (capped at 120 for instant 50KB mobile page load)
         for s, j in existing_map.items():
+            if len(new_home_list) >= 120:
+                break
             if s not in seen and not j.get('is_expired'):
-                new_home_list.append(j)
-                seen.add(s)
-
-        # Expired jobs
-        for s, j in existing_map.items():
-            if s not in seen and j.get('is_expired'):
-                new_home_list.append(j)
+                new_home_list.append(sanitize_home_job(j))
                 seen.add(s)
 
         with open(home_data_path, 'w', encoding='utf-8') as f:
-            f.write(prefix + json.dumps(new_home_list, ensure_ascii=False) + ';\n')
+            f.write(prefix + json.dumps(new_home_list, separators=(',', ':'), ensure_ascii=False) + ';\n')
 
         # Update window.SARKARI_SLUG_ORDER in app.js
         app_js_path = os.path.join(FRONTEND_DIR, 'app.js')

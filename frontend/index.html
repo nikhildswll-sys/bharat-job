@@ -1,28 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Cache Busting & Service Worker Auto-Purge -->
-    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-    <meta http-equiv="Pragma" content="no-cache">
-    <meta http-equiv="Expires" content="0">
-    <script>
-        (function() {
-            if ('serviceWorker' in navigator) {
-                navigator.serviceWorker.getRegistrations().then(function(regs) {
-                    for (var r of regs) { r.update(); }
-                });
-            }
-            if ('caches' in window) {
-                caches.keys().then(function(keys) {
-                    for (var k of keys) {
-                        if (k !== 'rozgarone-pwa-v5-20261026-clean') {
-                            caches.delete(k);
-                        }
-                    }
-                });
-            }
-        })();
-    </script>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -1167,7 +1145,7 @@
 
                     <!-- News Articles List (Live Scraped with Direct Redirect) -->
                     <div id="newspaperListContainer" class="flex flex-col divide-y divide-neutral-100 max-h-[520px] overflow-y-auto no-scrollbar pr-1">
-                        <!-- Populated dynamically by app.js?v=20261027_1345"bg-white border border-neutral-200/90 rounded-2xl p-4 sm:p-5 shadow-sm">
+                        <!-- Populated dynamically by app.js?v=20261027_1500"bg-white border border-neutral-200/90 rounded-2xl p-4 sm:p-5 shadow-sm">
                     <div class="flex items-center justify-between pb-3 mb-3 border-b border-neutral-100">
                         <div class="flex items-center gap-2">
                             <span class="w-2.5 h-4 rounded bg-emerald-500 inline-block"></span>
@@ -2524,13 +2502,12 @@
 
     <!-- App Scripts (Synchronous Strict Order to Prevent Race Conditions & Blank Screens) -->
     <script src="sarkari_order.js?v=20261026_LIVE_155540"></script>
-    <script src="home_data.js?v=20261027_1345"></script>
-    <script src="data.js?v=20261027_1345"></script>
-    <script src="news_data.js?v=20261027_1345"></script>
-    <script src="answer_keys_data.js?v=20261027_1345"></script>
-    <script src="syllabus_data.js?v=20261027_1345"></script>
-    <script src="video_classes_data.js?v=20261027_1345"></script>
-    <script src="app.js?v=20261027_1345"></script>
+    <script src="home_data.js?v=20261027_1500"></script>
+    <script src="news_data.js?v=20261027_1500"></script>
+    <script src="answer_keys_data.js?v=20261027_1500"></script>
+    <script src="syllabus_data.js?v=20261027_1500"></script>
+    <script src="video_classes_data.js?v=20261027_1500"></script>
+    <script src="app.js?v=20261027_1500"></script>
     <script src="playzora-promo.js?v=1"></script>
     <!-- Firebase SDK & Dynamic 3-Hour Bulletins Bar -->
     <script type="module" src="firebase-init.js"></script>

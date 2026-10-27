@@ -330,30 +330,38 @@ def sync_live_portal():
         f.write("window.BHARAT_JOBS = " + json.dumps(optimized, ensure_ascii=False) + ";\n")
     print(f"[OK] Wrote {data_js_path} with {len(optimized)} jobs")
 
-    # 6. Generate frontend/home_data.js (Lightweight feed)
+    # 6. Generate frontend/home_data.js (Ultra-Lightweight 50KB feed for instant loading)
+    def sanitize_home_job(j):
+        keys_to_keep = [
+            'id', 'slug', 'title', 'short_title', 'organization', 'cat', 'category_id',
+            'total_vacancies', 'post_date', 'update_date', 'status', 'last_date',
+            'is_trending', 'is_closing', 'is_expired', 'official_url',
+            'apply_online', 'download_notification', 'source_url'
+        ]
+        cleaned = {k: j[k] for k in keys_to_keep if k in j and j[k] is not None}
+        if 'cat' not in cleaned and 'category_id' in cleaned:
+            cleaned['cat'] = cleaned['category_id']
+        return cleaned
+
     home_feed = []
     seen_home = set()
     for s in priority_slugs:
         if s in master_map and s not in seen_home:
-            job_obj = dict(master_map[s])
-            job_obj['cat'] = job_obj.get('category_id') or job_obj.get('cat') or 'general'
-            home_feed.append(job_obj)
+            home_feed.append(sanitize_home_job(master_map[s]))
             seen_home.add(s)
 
-    # Top up to 100 with remaining active jobs
+    # Top up to 120 with remaining active jobs
     for p in ordered_master:
         if len(home_feed) >= 120: break
         s = p.get('slug') or p.get('id')
         if s and s not in seen_home:
-            job_obj = dict(p)
-            job_obj['cat'] = job_obj.get('category_id') or job_obj.get('cat') or 'general'
-            home_feed.append(job_obj)
+            home_feed.append(sanitize_home_job(p))
             seen_home.add(s)
 
     home_data_path = os.path.join(FRONTEND_DIR, 'home_data.js')
     with open(home_data_path, 'w', encoding='utf-8') as f:
         f.write("// RozgarOne Home Feed - Live 1-to-1 Synced from SarkariResult\n")
-        f.write("window.BHARAT_HOME_JOBS = " + json.dumps(home_feed, ensure_ascii=False) + ";\n")
+        f.write("window.BHARAT_HOME_JOBS = " + json.dumps(home_feed, separators=(',', ':'), ensure_ascii=False) + ";\n")
     print(f"[OK] Wrote {home_data_path} with {len(home_feed)} priority items")
 
     # 7. Render HTML for updated/added slugs (and check missing post HTML)

@@ -210,7 +210,7 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"latest_jobs": ["bpsc-
         }
 
         const script = document.createElement('script');
-        script.src = 'data.js?v=20261024_1';
+        script.src = 'data.js?v=20261027_1500';
         script.async = true;
         script.onload = onDatasetLoaded;
         document.body.appendChild(script);
