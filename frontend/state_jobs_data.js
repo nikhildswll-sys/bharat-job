@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-wapcos-vacancy-2026-expert-engineer-27-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "27/10/2026",
+        "title": "WAPCOS Vacancy 2026 - Expert, Engineer and More",
+        "post_name": "Expert, Engineer and More",
+        "vacancies": "Not Mentioned",
+        "qualification": "Any Post Graduate, B.Arch, B.Tech/B.E, CA, Diploma, M.A, M.E/M.Tech, MBA/PGDM, MCA",
+        "last_date": "31-03-2027",
+        "notification_url": "https://rep.wapcos.co.in/experts/invitations/e91da69a-0d80-443c-8136-41dbb037e882/notice/?view=1",
+        "apply_url": "https://rep.wapcos.co.in/experts/invitations/e91da69a-0d80-443c-8136-41dbb037e882/notice/?view=1",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-sgndkc-vacancy-2026-1-assistant-pro-27-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -243,7 +260,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "Administrative Officer",
         "vacancies": "1 Posts",
         "qualification": "Any Masters Degree",
-        "last_date": "21 days",
+        "last_date": "07-11-2026",
         "notification_url": "https://www.du.ac.in/uploads/new-web/26102026-rajdhani-Advt-AO.pdf",
         "apply_url": "https://www.du.ac.in",
         "status": "Application Open"
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "31-10-2026",
         "notification_url": "https://www.igdtuw.ac.in/IGDTUW/uploads/6a355518-b1b6-407c-89a8-f092934e56ae.pdf",
         "apply_url": "https://www.igdtuw.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-cwc-vacancy-2026-327-assistant-mana-16-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "16/10/2026",
-        "title": "CWC Vacancy 2026 - 327 Assistant Manager and Junior Executive",
-        "post_name": "Assistant Manager and Junior Executive",
-        "vacancies": "327 Posts",
-        "qualification": "B.Sc, B.Tech/B.E, Any Post Graduate, CA, MBA/PGDM, PG Diploma",
-        "last_date": "15-11-2026",
-        "notification_url": "https://www.cwceportal.com/Careers/Guidelines/45/45_Detailed%20Advertisement_7109fe46-7e18-4b68-84a5-8b6d6708e571.pdf",
-        "apply_url": "https://www.cewacor.nic.in",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-wapcos-vacancy-2026-16-site-enginee-27-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "27/10/2026",
+        "title": "WAPCOS Vacancy 2026 - 16 Site Engineer, Project Engineer, and Architect",
+        "post_name": "Site Engineer, Project Engineer, and Architect",
+        "vacancies": "16 Posts",
+        "qualification": "B.Tech/B.E, B.Arch",
+        "last_date": "13-11-2026",
+        "notification_url": "https://www.wapcos.co.in/english/doc/8da00cb8-13fa-4947-8672-a1e9e613fa3b/",
+        "apply_url": "https://www.wapcos.co.in/english/doc/8da00cb8-13fa-4947-8672-a1e9e613fa3b/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-diat-vacancy-2026-2-senior-research-27-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "25-11-2026",
         "notification_url": "https://merc.gov.in/wp-content/uploads/2026/10/Detailed-Advertisement-Independent-Member-CGRF.pdf",
         "apply_url": "https://merc.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-nth-vacancy-2026-1-director-24-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "24/10/2026",
-        "title": "NTH Vacancy 2026 - 1 Director",
-        "post_name": "Director",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E, Any Post Graduate",
-        "last_date": "10-12-2026",
-        "notification_url": "https://nth.gov.in/storage/recruitment-notices/6470d1053e3b495bba9704e52d4e39171aa8c8e9_41.pdf",
-        "apply_url": "https://nth.gov.in/",
         "status": "Application Open"
     },
     {
@@ -2374,6 +2374,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-nih-vacancy-2026-1-project-associat-27-10-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "27/10/2026",
+        "title": "NIH Vacancy 2026 - 1 Project Associate-I",
+        "post_name": "Project Associate-I",
+        "vacancies": "1 Posts",
+        "qualification": "Any Post Graduate",
+        "last_date": "16-11-2026",
+        "notification_url": "https://nihroorkee.gov.in/job27102026.pdf",
+        "apply_url": "https://www.nihroorkee.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-iit-roorkee-vacancy-2026-1-project--26-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -2609,23 +2626,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "30-10-2026",
         "notification_url": "https://iitr.ac.in/Careers/static/Project_Jobs/ECE/2026/adv221020261.pdf",
         "apply_url": "https://iitr.ac.in/Careers/static/Project_Jobs/ECE/2026/adv221020261.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-iit-roorkee-vacancy-2026-2-junior-r-21-10-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "21/10/2026",
-        "title": "IIT Roorkee Vacancy 2026 - 2 Junior Research Fellow",
-        "post_name": "Junior Research Fellow",
-        "vacancies": "2 Posts",
-        "qualification": "M.E/M.Tech, M.Sc",
-        "last_date": "05-11-2026",
-        "notification_url": "https://iitr.ac.in/Careers/static/Project_Jobs/ECE/2026/adv15102026.pdf",
-        "apply_url": "https://www.iitr.ac.in",
         "status": "Application Open"
     }
 ];
