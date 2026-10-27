@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-university-of-allahabad-vacancy-202-28-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "28/10/2026",
+        "title": "University of Allahabad Vacancy 2026 - 1 Postdoctoral Fellowship",
+        "post_name": "Postdoctoral Fellowship",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D",
+        "last_date": "18-11-2026",
+        "notification_url": "https://allduniv.ac.in/upload/file_collection/Advertisement%20for%20Postdoc%20Position%202810.pdf",
+        "apply_url": "https://www.allduniv.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-iffco-vacancy-2026-1-trainee-transp-27-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "08-12-2026",
         "notification_url": "https://hbtu.ac.in/Rec2026-27/updated-Regular%20Recruitment%202026.pdf",
         "apply_url": "https://hbtu.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-iit-bhu-vacancy-2026-1-junior-resea-26-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "26/10/2026",
-        "title": "IIT (BHU) Vacancy 2026 - 1 Junior Research Fellow",
-        "post_name": "Junior Research Fellow",
-        "vacancies": "1 Posts",
-        "qualification": "M.E/M.Tech, M.Pharma",
-        "last_date": "21-11-2026",
-        "notification_url": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_phe_ganga.pdf",
-        "apply_url": "https://www.iitbhu.ac.in",
         "status": "Application Open"
     },
     {
