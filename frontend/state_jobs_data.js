@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-bhu-vacancy-2026-2-indian-sign-lang-27-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "27/10/2026",
+        "title": "BHU Vacancy 2026 - 2 Indian Sign Languages Interpreter",
+        "post_name": "Indian Sign Languages Interpreter",
+        "vacancies": "2 Posts",
+        "qualification": "Any Bachelors Degree",
+        "last_date": "26-11-2026",
+        "notification_url": "https://www.bhu.ac.in/Images/files/Advt_%20Contractual-04-2026-2027%20(%20Indian%20Sign%20Language%20Interpereter).pdf",
+        "apply_url": "https://www.bhu.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-iit-kanpur-vacancy-2026-1-research--27-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "30-11-2026",
         "notification_url": "https://sgpgims.org.in/Home/recruit/Project/2026/Project_Genetics_241026_DrKausik.pdf",
         "apply_url": "https://sgpgims.org.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-cgst-lucknow-vacancy-2026-17-tax-as-22-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "22/10/2026",
-        "title": "CGST Lucknow Vacancy 2026 - 17 Tax Assistant, Havaldar",
-        "post_name": "Tax Assistant, Havaldar",
-        "vacancies": "17 Posts",
-        "qualification": "Any Bachelors Degree, 10TH",
-        "last_date": "23-11-2026",
-        "notification_url": "https://www.cbic.gov.in/",
-        "apply_url": "https://www.cbic.gov.in/",
         "status": "Application Open"
     },
     {

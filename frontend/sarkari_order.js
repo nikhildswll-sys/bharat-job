@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "dsssb-sweeper-chowkidar-2026"
   ],
   "admit_cards": [
+    "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
     "upsssc-pet-2026",
     "2026-ssc-cpo-si-sep26",
     "ssc-je-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "up-board-class-10th-12th-2027",
     "jhtet-online-form-2026",
     "upsc-principal-2026",
-    "uiicl-ao-2026",
-    "upsc-ies-iss-2026"
+    "uiicl-ao-2026"
   ],
   "results": [
     "rrb-section-controller-03-2026",

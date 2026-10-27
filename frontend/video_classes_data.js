@@ -27,9 +27,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-3",
-            "title": "SSC Exam 2027 | SSC Polity: Fundamental Rights - 2 | Class 4 | SSC GK GS Foundation | by Krati Ma'am",
+            "title": "Current Affairs Today | 28 October 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
             "channel": "Testbook",
-            "videoId": "fnANGx7pl7Q",
+            "videoId": "nprW30sxpkM",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
@@ -65,10 +65,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-fnANGx7pl7Q",
-                    "title": "SSC Exam 2027 | SSC Polity: Fundamental Rights - 2 | Class 4 | SSC GK GS Foundation | by Krati Ma'am",
+                    "id": "ca-nprW30sxpkM",
+                    "title": "Current Affairs Today | 28 October 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
                     "channel": "Testbook",
-                    "videoId": "fnANGx7pl7Q",
+                    "videoId": "nprW30sxpkM",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -397,10 +397,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
             "videos": [
                 {
-                    "id": "phys-IAVLukLClW0",
-                    "title": "ARMY 1600 Meter Trial Running 4:30 Second में Complete कैसे करे ?",
-                    "channel": "Berhampur Physical Academy",
-                    "videoId": "IAVLukLClW0",
+                    "id": "phys-L5LVsyCfwIM",
+                    "title": "🏃रनिंग में ये गलती ❌ कभी मत करना | Running Best tips hindi | Running kaise kare ?",
+                    "channel": "Commando physical Academy Itarsi",
+                    "videoId": "L5LVsyCfwIM",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
