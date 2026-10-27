@@ -397,10 +397,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
             "videos": [
                 {
-                    "id": "phys-L5LVsyCfwIM",
-                    "title": "🏃रनिंग में ये गलती ❌ कभी मत करना | Running Best tips hindi | Running kaise kare ?",
-                    "channel": "Commando physical Academy Itarsi",
-                    "videoId": "L5LVsyCfwIM",
+                    "id": "phys-IAVLukLClW0",
+                    "title": "ARMY 1600 Meter Trial Running 4:30 Second में Complete कैसे करे ?",
+                    "channel": "Berhampur Physical Academy",
+                    "videoId": "IAVLukLClW0",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
