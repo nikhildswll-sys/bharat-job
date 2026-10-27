@@ -632,6 +632,70 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
     const styleEl = document.createElement('style');
     styleEl.innerHTML = `
         /* RozgarOne AI Widget - Ultra-Modern Glassmorphic 2.0 UI */
+        /* Zero Horizontal Overflow Protection */
+        #rozgarAiBox, #rozgarAiBox * {
+            box-sizing: border-box !important;
+        }
+        #rozgarAiBox {
+            overflow-x: hidden !important;
+        }
+        .ai-body {
+            overflow-x: hidden !important;
+            overflow-y: auto !important;
+            word-wrap: break-word !important;
+            overflow-wrap: anywhere !important;
+            word-break: break-word !important;
+        }
+        .ai-msg {
+            max-width: 94% !important;
+            word-wrap: break-word !important;
+            overflow-wrap: anywhere !important;
+            word-break: break-word !important;
+            min-width: 0 !important;
+        }
+        .ai-msg a, .ai-chat-link {
+            display: inline-block !important;
+            max-width: 100% !important;
+            overflow-wrap: anywhere !important;
+            word-break: break-all !important;
+            white-space: normal !important;
+        }
+        .ai-msg-heading {
+            font-size: 13.5px;
+            font-weight: 800;
+            color: #1e40af;
+            margin-top: 10px;
+            margin-bottom: 4px;
+            letter-spacing: -0.01em;
+            line-height: 1.35;
+        }
+        .dark .ai-msg-heading {
+            color: #93c5fd;
+        }
+        .ai-divider {
+            border: none;
+            border-top: 1px solid #e2e8f0;
+            margin: 10px 0;
+        }
+        .dark .ai-divider {
+            border-color: #334155;
+        }
+        .ai-sug-box {
+            max-width: 100% !important;
+            overflow: hidden !important;
+        }
+        .ai-sug-link {
+            display: flex !important;
+            flex-wrap: wrap !important;
+            max-width: 100% !important;
+            overflow: hidden !important;
+        }
+        .ai-sug-desc {
+            white-space: normal !important;
+            word-break: break-word !important;
+            overflow-wrap: anywhere !important;
+        }
+
         #rozgarAiLauncher {
             position: fixed;
             bottom: 24px;
@@ -1917,27 +1981,52 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
     }
 
     // Format markdown: clickable links, bold, lists, and line breaks
-    // Format markdown: clickable links, bold, lists, and line breaks
+    // Format markdown: clickable links, bold, lists, headings (###), dividers, and line breaks
     function formatMarkdown(text) {
         if (!text) return '';
         let sanitized = text.replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
         // Markdown Links: [Link Title](https://...)
-        sanitized = sanitized.replace(/\[([^\]]+)\]\((https?:\/\/[^\s\)\"\']+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer" class="ai-chat-link">$1 ↗</a>');
+        sanitized = sanitized.replace(/\[([^\]]+)\]\((https?:\/\/[^\s\)\"\']+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer" class="ai-chat-link">$1 &#8599;</a>');
 
         // Standalone raw URLs: https://... (that aren't already part of an <a> tag)
-        sanitized = sanitized.replace(/(^|[\s(])(https?:\/\/[^\s\<\>\"\'\)]+)/g, '$1<a href="$2" target="_blank" rel="noopener noreferrer" class="ai-chat-link">$2 ↗</a>');
+        sanitized = sanitized.replace(/(^|[\s(])(https?:\/\/[^\s\<\>\"\'\)]+)/g, '$1<a href="$2" target="_blank" rel="noopener noreferrer" class="ai-chat-link">$2 &#8599;</a>');
 
-        // Bold
+        // Bold (**text** or __text__)
         sanitized = sanitized.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+        sanitized = sanitized.replace(/__(.*?)__/g, '<strong>$1</strong>');
 
-        // Lists
+        // Lines processing
         const lines = sanitized.split('\n');
         let inList = false;
         let formatted = '';
 
         lines.forEach((line) => {
-            const trimmed = line.trim();
+            let trimmed = line.trim();
+            if (!trimmed) {
+                if (inList) {
+                    formatted += '</ul>';
+                    inList = false;
+                }
+                return;
+            }
+
+            // 1. Horizontal Rules (---, ***, ___)
+            if (/^[-*_]{3,}$/.test(trimmed)) {
+                if (inList) { formatted += '</ul>'; inList = false; }
+                formatted += '<hr class="ai-divider" />';
+                return;
+            }
+
+            // 2. Markdown Headings (# to ######) - Strip #### and format cleanly
+            if (/^#{1,6}\s+/.test(trimmed)) {
+                if (inList) { formatted += '</ul>'; inList = false; }
+                const cleanHeading = trimmed.replace(/^#{1,6}\s+/, '').replace(/\s*#{1,6}$/, '');
+                formatted += `<div class="ai-msg-heading">${cleanHeading}</div>`;
+                return;
+            }
+
+            // 3. Bullet points and numbered lists
             if (trimmed.startsWith('* ') || trimmed.startsWith('- ') || /^\d+\.\s/.test(trimmed)) {
                 if (!inList) {
                     formatted += '<ul>';
@@ -1950,13 +2039,17 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
                     formatted += '</ul>';
                     inList = false;
                 }
-                if (trimmed) formatted += `<div>${trimmed}</div>`;
+                // Strip any accidental leading stray hashes (e.g. ###Text without space)
+                trimmed = trimmed.replace(/^#{1,6}\s*/, '');
+                formatted += `<div>${trimmed}</div>`;
             }
         });
         if (inList) formatted += '</ul>';
 
         return formatted;
     }
+
+    window.formatMarkdown = formatMarkdown;
 
     // 6. Send Message to Groq API with Auto-Failover
     async function sendMessage(userText) {
