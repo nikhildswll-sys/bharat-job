@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-sgndkc-vacancy-2026-1-assistant-pro-27-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "27/10/2026",
+        "title": "SGNDKC Vacancy 2026 - 1 Assistant Professor",
+        "post_name": "Assistant Professor",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D",
+        "last_date": "29-10-2026",
+        "notification_url": "https://www.du.ac.in/uploads/new-web/27102026-khalsa-Interview-Guest%20Faculty-EVS.pdf",
+        "apply_url": "https://www.du.ac.in/uploads/new-web/27102026-khalsa-Interview-Guest%20Faculty-EVS.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-bhel-vacancy-2026-660-artisan-14-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -317,20 +334,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-rrb-vacancy-2026-non-technical-popu-21-09-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "21/09/2026",
-        "title": "RRB Vacancy 2026 - Non-Technical Popular Categories",
-        "post_name": "Non-Technical Popular Categories",
-        "vacancies": "Not Mentioned",
-        "qualification": "Any Graduate",
-        "last_date": "06-11-2026",
-        "notification_url": "https://www.rrbapply.gov.in/assets/forms/CEN_06_2026_NTPC_G.pdf",
-        "apply_url": "https://www.rrbapply.gov.in/",
+        "id": "up-iit-bhu-varanasi-vacancy-2026-1-jun-27-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "27/10/2026",
+        "title": "IIT (BHU) Varanasi Vacancy 2026 - 1 Junior Research Assistant",
+        "post_name": "Junior Research Assistant",
+        "vacancies": "1 Posts",
+        "qualification": "B.Tech/B.E, M.E/M.Tech, M.Sc",
+        "last_date": "21 Days",
+        "notification_url": "https://iitbhu.ac.in/contents/institute/2026/project/project_ece_jrf_wearable.pdf",
+        "apply_url": "https://iitbhu.ac.in",
         "status": "Application Open"
     },
     {
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "11-11-2026",
         "notification_url": "https://www.aai.aero/sites/default/files/examdashboard_advertisement/Advt%20No%2014-2026-CHQ-SSCOs%20for%20engagement%20of%20Short%20Service%20Commission%20Officers%20in%20AAI.pdf",
         "apply_url": "https://www.aai.aero/sites/default/files/examdashboard_advertisement/Advt%20No%2014-2026-CHQ-SSCOs%20for%20engagement%20of%20Short%20Service%20Commission%20Officers%20in%20AAI.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-upessc-vacancy-2026-2647-principal--24-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "24/10/2026",
-        "title": "UPESSC Vacancy 2026 - 2647 Principal, Headmaster",
-        "post_name": "Principal, Headmaster",
-        "vacancies": "2647 Posts",
-        "qualification": "B.Ed, B.Tech/B.E, BPEd, Any Post Graduate",
-        "last_date": "22-11-2026",
-        "notification_url": "https://www.upessc.up.gov.in/Notice/e51a-5123-4329-4e57-72f0.pdf",
-        "apply_url": "https://www.upessc.up.gov.in/",
         "status": "Application Open"
     },
     {
@@ -1841,7 +1841,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "Director",
         "vacancies": "1 Posts",
         "qualification": "B.Tech/B.E, Any Post Graduate",
-        "last_date": "60 days",
+        "last_date": "10-12-2026",
         "notification_url": "https://nth.gov.in/storage/recruitment-notices/6470d1053e3b495bba9704e52d4e39171aa8c8e9_41.pdf",
         "apply_url": "https://nth.gov.in/",
         "status": "Application Open"
