@@ -1,4 +1,3 @@
-window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"latest_jobs": ["bpsc-school-teacher-tre-4-0-2026", "railway-rrb-station-master-2026", "uppsc-ro-aro-oct26", "upessc-up-tgt-2026", "rrb-ntpc-inter-level-07-2026", "upessc-up-principal-inter-level-2026", "upessc-up-headmaster-2026", "rrb-ntpc-graduate-level-06-2026", "isro-ursc-various-post-2026", "upessc-prt-assistant-teacher-2026", "rajasthan-safai-karmchari-2026", "up-anganwadi-bharti-2026", "upsssc-inter-12th-level-2026", "hpsc-fso-2026", "nta-jee-mains-session-i-2027", "supreme-court-sci-court-master-2026", "lic-hfl-apprentice-2026", "rrc-nwr-apprentice-2026", "bhel-artisan-various-trade-post-2026", "dsssb-sweeper-chowkidar-2026", "rrb-isolated-categories-2026", "isro-sdsc-shar-various-post-2026", "supreme-court-spa-2026", "cwc-assistant-manager-junior-executive-2026", "assam-rifles-technical-tradesman-2026"], "results": ["rrb-section-controller-03-2026", "isro-assistant-2026", "up-home-guard-2026", "cci-various-post-2026", "ssc-gd-constable-2026", "upsc-cds-2-2026", "haryana-hpsc-hcs-2026", "upsc-geo-scientist-2026", "rbi-officer-grade-b-2026", "rrb-technician-2026", "sbi-po-2026", "up-police-constable-2026", "ssb-hc-ministerial-2026", "upsc-nda-2-2026", "rpsc-2nd-grade-teacher-2025", "india-post-gds-july-2026", "dsssb-primary-teacher-prt-recruitment-2025-last-date", "upessc-principal-2026", "upsssc-cane-supervisor-2026", "upsssc-moharir-2022", "aiims-norcet-11th-nursing-officer-2026", "bihar-police-csbc-constable-2026", "ssc-selection-phase-14-2026", "ongc-geologists-and-engineers-e1-2026", "ssc-stenographer-c-d-2026"], "admit_cards": ["2026-ssc-cpo-si-sep26", "ssc-je-2026", "upsssc-pet-2026", "ssc-cgl-2026", "upsc-geo-scientist-2027", "rrb-je-2026", "mp-police-si-subedar-2026", "bob-so-2026", "up-special-tet-2026", "rrb-alp-2026", "uppsc-scientific-officer-2023-admit-card", "delhi-dcb-ae-and-je-2026", "nicl-assistant-2026", "ibps-so-xvi-2026", "mppsc-adpo-2026", "bsf-hc-ro-rm-2025", "railway-rrb-alp-2026", "bihar-stet-2026", "sbi-clerk-backlog-2026", "rrb-paramedical-staff-05-2026", "up-board-class-10th-12th-2027", "jhtet-online-form-2026", "upsc-principal-2026", "uiicl-ao-2026", "upsc-ies-iss-2026"], "admission": ["nta-jee-mains-session-i-2027", "bseb-slet-2026", "2026-aibe-22th-aug26", "clat-2026", "nta-niftee-2027", "nta-ugc-net-december-2026-2", "nta-csir-ugc-net-december-2026", "nta-swayam-2026-2", "bihar-bseb-deled-spot-admission-2025-27", "bcece-online-mop-up-counselling-2025", "bihar-iti-cat-2025-offline-mop-up-counselling-date-extended", "up-polytechnic-jeecup-online-counseling-2025", "muit-diploma-admissions-online-form-2025", "muit-noida-majmc-bajmc-bachelor-of-animation-online-form-2025", "central-sanskrit-university-csu-prak-shastri-online-form-2025"], "answer_keys": ["rrb-section-controller-03-2026", "rrb-technician-2026", "bpsc-apo-2026", "ssc-selection-phase-14-2026", "mpesb-group-2-sub-group-4-patwari-2026", "rajasthan-set-2026", "utet-2026", "nbems-various-post-2026", "upsssc-fsl-2026", "upsssc-forest-guard-wildlife-guard-2026", "airforce-group-y-medical-assistant-airmen-intake-02-2027", "indian-airforce-agniveer-vayu-intake-02-2027", "rrb-ntpc-inter-level-2025", "patna-high-court-assistant-2026", "ssc-stenographer-2026"]};
 /**
  * Bharat Job Portal — High Performance Interactive Application Script
  * - Uses Authentic Official Government Emblems (SSC, UPSC, Railways, IBPS, Defence, Police, Court)
@@ -192,7 +191,6 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"latest_jobs": ["bpsc-
             if (window.BHARAT_JOBS && Array.isArray(window.BHARAT_JOBS)) {
                 allJobs = cleanJobDataset(window.BHARAT_JOBS);
                 syncTotalJobCounts();
-                renderTopSections();
                 if (currentSearchTerm || currentCategory !== 'all') {
                     filterExplorerData();
                 } else {
@@ -210,7 +208,8 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"latest_jobs": ["bpsc-
         }
 
         const script = document.createElement('script');
-        script.src = 'data.js?v=20261027_1500';
+        const vTag = document.querySelector('script[src*="data.js"]')?.src?.split('?v=')[1] || Date.now();
+        script.src = 'data.js?v=' + vTag;
         script.async = true;
         script.onload = onDatasetLoaded;
         document.body.appendChild(script);
@@ -388,19 +387,14 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"latest_jobs": ["bpsc-
         const container = document.getElementById('latestJobsContainer');
         if (!container) return;
 
+        // SSR Preservation Guard: If server HTML already rendered 6 valid jobs, keep them intact!
+        if (container.children.length >= 6) {
+            return;
+        }
+
         // Authentic SarkariResult jobs direct from curated home feed
         const displayItems = (items && items.length > 0) ? items.slice(0, 10) : [];
-
-        if (displayItems.length === 0) {
-            return;
-        }
-
-        // SSR Preservation Check: Never downgrade server-rendered items if client has stale cache
-        const existingLinks = Array.from(container.querySelectorAll('a[href^="posts/"]')).map(a => a.getAttribute('href').replace('posts/', '').replace('.html', ''));
-        const newSlugs = displayItems.map(j => j.slug || j.id);
-        if (existingLinks.length > 0 && existingLinks[0] && !newSlugs.includes(existingLinks[0])) {
-            return;
-        }
+        if (displayItems.length === 0) return;
 
         container.innerHTML = displayItems.slice(0, 10).map(j => {
             const logo = getRealLogo(j.category_id || j.cat, j.title);
@@ -471,10 +465,8 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"latest_jobs": ["bpsc-
         const container = document.getElementById('admitCardsContainer');
         if (!container || !items || items.length === 0) return;
 
-        // SSR Preservation Check: Never downgrade server-rendered items if client has stale cache
-        const existingLinks = Array.from(container.querySelectorAll('a[href^="posts/"]')).map(a => a.getAttribute('href').replace('posts/', '').replace('.html', ''));
-        const newSlugs = items.slice(0, 6).map(j => j.slug || j.id);
-        if (existingLinks.length > 0 && existingLinks[0] && !newSlugs.includes(existingLinks[0])) {
+        // SSR Preservation Guard: If server HTML already rendered 6 valid admit cards, NEVER overwrite!
+        if (container.children.length >= 6) {
             return;
         }
 
@@ -501,10 +493,8 @@ window.SARKARI_SLUG_ORDER = window.SARKARI_SLUG_ORDER || {"latest_jobs": ["bpsc-
         const container = document.getElementById('resultsContainer');
         if (!container || !items || items.length === 0) return;
 
-        // SSR Preservation Check: Never downgrade server-rendered items if client has stale cache
-        const existingLinks = Array.from(container.querySelectorAll('a[href^="posts/"]')).map(a => a.getAttribute('href').replace('posts/', '').replace('.html', ''));
-        const newSlugs = items.slice(0, 6).map(j => j.slug || j.id);
-        if (existingLinks.length > 0 && existingLinks[0] && !newSlugs.includes(existingLinks[0])) {
+        // SSR Preservation Guard: If server HTML already rendered 6 valid results, NEVER overwrite!
+        if (container.children.length >= 6) {
             return;
         }
 

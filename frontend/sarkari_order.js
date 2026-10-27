@@ -55,11 +55,11 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-stenographer-c-d-2026"
   ],
   "admit_cards": [
-    "upsssc-pet-2026",
-    "ssc-je-2026",
     "cisf-constable-fire-dv-pet-pst-exam-date",
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
+    "upsssc-pet-2026",
+    "ssc-je-2026",
     "2026-ssc-cpo-si-sep26",
     "ssc-cgl-2026",
     "upsc-geo-scientist-2027",
