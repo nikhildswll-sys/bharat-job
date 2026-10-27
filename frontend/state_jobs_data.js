@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-iffco-vacancy-2026-1-trainee-transp-27-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "27/10/2026",
+        "title": "IFFCO Vacancy 2026 - 1 Trainee (Transportation)",
+        "post_name": "Trainee (Transportation)",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate, Diploma",
+        "last_date": "10-11-2026",
+        "notification_url": "https://iffco-public-assets.s3.ap-south-1.amazonaws.com/s3fs-public/2026-10/Trainee-Transportation.pdf?VersionId=HoVKy0XfNHnx83sb18cyTELsDkYYY8Mj",
+        "apply_url": "https://iffco-public-assets.s3.ap-south-1.amazonaws.com/s3fs-public/2026-10/Trainee-Transportation.pdf?VersionId=HoVKy0XfNHnx83sb18cyTELsDkYYY8Mj",
+        "status": "Application Open"
+    },
+    {
         "id": "up-sgpgims-vacancy-2026-3-junior-resid-27-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "21-11-2026",
         "notification_url": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_phe_ganga.pdf",
         "apply_url": "https://www.iitbhu.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-uppsc-vacancy-2026-501-samiksha-adh-26-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "26/10/2026",
-        "title": "UPPSC Vacancy 2026 - 501 Samiksha Adhikari, ARO, Care Taker and More",
-        "post_name": "Samiksha Adhikari, ARO, Care Taker and More",
-        "vacancies": "501 Posts",
-        "qualification": "Any Bachelors Degree, B.Com, Diploma",
-        "last_date": "26-11-2026",
-        "notification_url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=307&flag=E&FID=947",
-        "apply_url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=307&flag=E&FID=947",
         "status": "Application Open"
     },
     {
@@ -1116,23 +1116,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-iiitdm-jabalpur-vacancy-2026-1-rese-27-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "27/10/2026",
-        "title": "IIITDM Jabalpur Vacancy 2026 - 1 Research Associate",
-        "post_name": "Research Associate",
-        "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D",
-        "last_date": "30-10-2026",
-        "notification_url": "https://www.iiitdmj.ac.in/jobs/download/JRF/Advertisement-Oct-2026-MS-14102026.pdf",
-        "apply_url": "https://csirhrdg.res.in/Home/Index/1/Default/3374/56",
-        "status": "Application Open"
-    },
-    {
         "id": "mp-aiims-bhopal-vacancy-2026-20-junior-27-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1351,6 +1334,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "21-11-2026",
         "notification_url": "https://iifm.ac.in/uploads/files/ADVTSTENO.pdf",
         "apply_url": "https://erp.iifmbhopal.edu.in/iifmapp/apply/218",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-iifm-vacancy-2026-9-assistant-assis-23-10-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "23/10/2026",
+        "title": "IIFM Vacancy 2026 - 9 Assistant, Assistant Manager and More",
+        "post_name": "Assistant, Assistant Manager and More",
+        "vacancies": "9 Posts",
+        "qualification": "Any Post Graduate",
+        "last_date": "21-11-2026",
+        "notification_url": "https://iifm.ac.in/uploads/files/ADVTDEPU.pdf",
+        "apply_url": "https://iifm.ac.in",
         "status": "Application Open"
     },
     {
@@ -1864,6 +1864,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "punjab-dlsa-barnala-vacancy-2026-1-para-le-27-10-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "27/10/2026",
+        "title": "DLSA Barnala Vacancy 2026 - 1 Para-Legal Volunteer (Adhikar Mitra)",
+        "post_name": "Para-Legal Volunteer (Adhikar Mitra)",
+        "vacancies": "1 Posts",
+        "qualification": "-",
+        "last_date": "30-10-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec037371364b3d72ac9a3ed8638e6f0b/uploads/2026/10/2026102778.pdf",
+        "apply_url": "https://barnala.dcourts.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "punjab-hbch-vacancy-2026-2-psychologist-tu-26-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -2099,23 +2116,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "30-11-2026",
         "notification_url": "https://www.scl.gov.in/career/Advertisement22102026.pdf",
         "apply_url": "https://www.scl.gov.in/career.html",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-iit-ropar-vacancy-2026-4-project-as-21-10-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "21/10/2026",
-        "title": "IIT Ropar Vacancy 2026 - 4 Project Associate-I",
-        "post_name": "Project Associate-I",
-        "vacancies": "4 Posts",
-        "qualification": "B.Tech/B.E, M.E/M.Tech, M.Sc, MS",
-        "last_date": "04-11-2026",
-        "notification_url": "https://www.iitrpr.ac.in/api/v2/files/download/224",
-        "apply_url": "https://www.iitrpr.ac.in/api/v2/files/download/224",
         "status": "Application Open"
     },
     {
