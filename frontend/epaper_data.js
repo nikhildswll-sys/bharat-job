@@ -1,226 +1,213 @@
 /**
- * RozgarOne Daily — Edition of Record: Monday, 26 October 2026
+ * RozgarOne Daily — Edition of Record: Tuesday, 27 October 2026
  * Complete Structured Database extracted from Official 7-Page PDF
  */
 
 window.ROZGAR_EPAPER_DATA = {
     edition: {
         title: "ROZGARONE DAILY",
-        edition_date: "Monday, 26 October 2026",
-        edition_of_record: "26 October 2026",
+        edition_date: "Tuesday, 27 October 2026",
+        edition_of_record: "27 October 2026",
         tagline: "Every story carries its source and publication date. Unverified items are labelled, never presented as fact.",
         meta: "JOBS · RESULTS · NEWS — VERIFIED | DAILY DIGITAL EDITION · ENGLISH | FREE TO READ · 7 PAGES",
-        pdf_url: "assets/epaper/rozgarone-daily-26-oct-2026.pdf",
-        pdf_size: "160 KB",
+        pdf_url: "assets/epaper/rozgarone-daily-27-oct-2026.pdf",
+        pdf_size: "155 KB",
         total_pages: 7,
         pages: [
-            { page_num: 1, title: "Front Page — Bay of Bengal Cyclone Orange Alert, Sindhu French Open Final, Iran Trump Statement, Markets", image: "assets/epaper/26oct/page-1.webp" },
-            { page_num: 2, title: "World & National — West Asia Carrier Deployments, PM Mann Ki Baat, 11 Cr Farmer IDs & Khet Bachao", image: "assets/epaper/26oct/page-2.webp" },
-            { page_num: 3, title: "Jobs & Exams Desk — BPSC TRE 4.0 Closes Today, UPESSC TGT 17,735, RRB JE & NTPC Verification", image: "assets/epaper/26oct/page-3.webp" },
-            { page_num: 4, title: "Technology & Cyber Desk — MoRTH Orders CERT-In Audit of VAHAN/SARATHI, India Women ODI Win", image: "assets/epaper/26oct/page-4.webp" },
-            { page_num: 5, title: "Science & Environment — Cyclone Watch Storm Track, Port Signals & Wind Scale Specifications", image: "assets/epaper/26oct/page-5.webp" },
-            { page_num: 6, title: "Editorial, Explainers & Fact Checks — Data Privacy View, Cyclone/Orange Alert Explainers, Fact Checks Table", image: "assets/epaper/26oct/page-6.webp" },
-            { page_num: 7, title: "Sources of Record & Methodological Disclosures", image: "assets/epaper/26oct/page-7.webp" }
+            { page_num: 1, title: "Front Page — Cyclone Arnab Red Alert, India Women ODI Win, Iran Diplomatic Talks, Sensex/Nifty Higher, PM at RBI", image: "assets/epaper/27oct/page-1.webp" },
+            { page_num: 2, title: "India & World — PM Inaugurates RBI Cyber Institute, CM Saini Gujarat Outreach, Iran Strategic Decisions", image: "assets/epaper/27oct/page-2.webp" },
+            { page_num: 3, title: "Jobs, Education & Economy — Closing Today (MPHC, MPESB, ITBP), RRB JE CBT-1 Begins, Stock Market Volatile Monday", image: "assets/epaper/27oct/page-3.webp" },
+            { page_num: 4, title: "Tech, Sports & Policy — Banking Cyber Defense, VAHAN Audit, Ashoke Sen Oskar Klein Medal, Jailer 2 Box Office", image: "assets/epaper/27oct/page-4.webp" },
+            { page_num: 5, title: "Weather, Health & Local — Arnab Landfall Track, Delhi 17°C Lowest Min, SC Grants Ashish Mishra Bail for Diwali", image: "assets/epaper/27oct/page-5.webp" },
+            { page_num: 6, title: "Discrepancy Tables & Clarifications — Delhi AQI, BPSC TRE 4.0 Posts, UGC NET Deadline Variations", image: "assets/epaper/27oct/page-6.webp" },
+            { page_num: 7, title: "Sources of Record & Methodological Disclosures — 21 Verified Sources", image: "assets/epaper/27oct/page-7.webp" }
         ],
         market_bar: [
-            { name: "NIFTY 50", value: "22,600.00", change: "-0.39% (23 Oct Close)", is_up: false },
-            { name: "GIFT NIFTY", value: "≈22,590", change: "Pre-Open Flat (-0.07%)", is_up: false },
-            { name: "BRENT CRUDE", value: "≈$115 / bbl", change: "Elevated Volatility", is_up: false },
-            { name: "JIO IPO", value: "Allotment Today", change: "Listing 28 Oct (22.19x)", is_up: true },
-            { name: "FRENCH OPEN", value: "Sindhu Runner-Up", change: "An Se Young def. Sindhu", is_up: true }
+            { name: "NIFTY 50", value: "22,753.20", change: "+0.68% (26 Oct Close)", is_up: true },
+            { name: "SENSEX", value: "73,606.75", change: "+0.66% (+482.92 pts)", is_up: true },
+            { name: "BRENT CRUDE", value: "$110–116", change: "Off highs (from $117.4)", is_up: false },
+            { name: "US FED", value: "Meets 27–28 Oct", change: "Interest rate decision", is_up: true },
+            { name: "CRICKET", value: "India Women 328/6", change: "Beat ZIM by 121 runs (2-0)", is_up: true }
         ]
     },
 
     lead_story: {
-        id: "cyclone-bay-of-bengal",
-        category: "Lead Story · Cyclone Watch",
-        title: "Bay of Bengal system to become a cyclone; orange alert for Andhra Pradesh, south Odisha",
+        id: "cyclone-arnab-red-alert",
+        category: "Lead Story · Cyclone Arnab",
+        title: "Cyclone Arnab forms; red alert for Andhra Pradesh and south Odisha, landfall due on 28 October",
         tag: "CONFIRMED",
         tag_color: "emerald",
-        sources: "IMD National Bulletin No. 5 (25 Oct, 11:30 IST); ANI · 25–26 Oct 2026",
-        content: `A depression over the east-central Bay of Bengal was set to intensify into a deep depression on Sunday evening, IMD said. ANI quoted IMD as expecting a cyclonic storm over the west-central Bay by the morning of 26 October, and the 11:30 am national bulletin projects a severe cyclonic storm around the morning of 27 October. IMD has issued an orange cyclone alert for Andhra Pradesh and adjoining south Odisha coasts, with impact expected on 27–28 October. Cyclone warning signals are up at nine ports in Tamil Nadu and Puducherry.`,
+        sources: "IMD bulletin as reported by BusinessToday and The Week; Vajiram and Ravi tracker · 26 Oct 2026",
+        content: `The deep depression over the Bay of Bengal intensified into Cyclonic Storm "Arnab" at 5:30 am IST on 26 October, IMD said. Moving west-north-westwards at about 15 km/h, it is forecast to become a severe cyclonic storm by midnight and a very severe one the next day. IMD says it is very likely to cross the Andhra Pradesh and Yanam coasts between Bapatla and Visakhapatnam by the forenoon of 28 October, with sustained winds of 115–125 km/h gusting to 140 km/h. A red alert covers coastal Andhra Pradesh, Yanam and south Odisha.`,
         confirmed_box: {
-            title: "WHAT IMD SAYS / WHAT IS NOT KNOWN",
+            title: "WHAT IS KNOWN / WHAT IS NOT",
             confirmed: [
-                "IMD: Heavy rain is very likely in the warned areas from 25 to 27 October; seas turn very rough, then high on 26 October and very high by morning of 27 October",
-                "Fishermen strictly advised to stay off the west-central, north-west and south-west Bay of Bengal from 26 to 28 October",
-                "Cyclone warning signals hoisted at 9 ports across Tamil Nadu and Puducherry"
+                "IMD: widespread rain from 26 to 30 October; fishing and shipping advised to stay out of the Bay of Bengal and Andaman Sea; system centred near 15.4°N at 5:30 am on 26 October.",
+                "Preparations: BusinessToday reports large-scale evacuations of coastal hutment dwellers have begun; disaster-response teams deployed in Andhra Pradesh, Odisha and neighbouring states.",
+                "Red alert issued for coastal Andhra Pradesh, Yanam, and south Odisha; storm to intensify to very severe cyclonic storm before landfall."
             ],
             claims: [
-                "Local steps: Secondary sources report Odisha has ordered schools shut in five districts on 28 and 29 October (pending formal gazette on state portal)"
+                "Secondary trackers report zero major rain had been observed in Andhra Pradesh as of Monday morning prior to storm approach."
             ],
             unconfirmed: [
-                "Exact landfall point and time, peak wind speed at landfall, and official evacuation figures remain subject to subsequent IMD track bulletins"
+                "The exact landfall point, precise storm-surge height, official evacuation totals, and localized rainfall amounts remain subject to subsequent IMD track bulletins."
             ]
         }
     },
 
-    jio_ipo: {
-        id: "markets-reopen-jio-ipo",
-        title: "Markets reopen after four straight losses; GIFT Nifty flat; Jio Platforms IPO allotment today",
+    market_story: {
+        id: "sensex-nifty-volatile-monday",
+        title: "Sensex, Nifty close higher after a volatile Monday; metals lead recovery",
         tag: "REPORTED",
         tag_color: "blue",
-        sources: "Business Standard; DSIJ; Chittorgarh; IPO Watch (25–26 Oct 2026)",
-        summary: "GIFT Nifty was near 22,590 early on Monday, about 0.07% below Friday's Nifty close of 22,600, while Brent crude held near $115. Investors face September-quarter corporate earnings, crude volatility and the US Fed rate meeting on 27–28 October. Meanwhile, basis of allotment for the historic ₹30,213 crore Jio Platforms IPO is scheduled for today (26 October), ahead of Wednesday's listing.",
+        sources: "Kotak Neo; Business Standard · 26 Oct 2026",
+        summary: "The Nifty 50 closed at 22,753.20 (up 0.68%) and the Sensex at 73,606.75 (up 0.66%) after a choppy session that opened lower. Metal shares led the rebound, while the Nifty Midcap 100 gained 1.19% and Smallcap 100 gained 1.38%. Investors look ahead to the US Federal Reserve two-day policy meet starting 27 October.",
         data: [
-            { category: "QIB (Institutional)", times: 48.50, color: "#dc2626" },
-            { category: "NII (High Net-Worth)", times: 19.80, color: "#ea580c" },
-            { category: "Retail Individual", times: 4.25, color: "#2563eb" },
-            { category: "Overall Subscription", times: 22.19, color: "#16a34a" }
+            { date: "14 Oct", sensex: "72,781.89", nifty: "22,622.70", chg: "-0.44%" },
+            { date: "15 Oct", sensex: "74,315.61", nifty: "22,997.35", chg: "+1.66%" },
+            { date: "21 Oct", sensex: "73,709.69", nifty: "22,811.35", chg: "n/a" },
+            { date: "22 Oct", sensex: "73,249.39", nifty: "22,687.65", chg: "-0.54%" },
+            { date: "23 Oct", sensex: "73,123.83", nifty: "22,600.00", chg: "-0.39%" },
+            { date: "26 Oct", sensex: "73,606.75", nifty: "22,753.20", chg: "+0.68%" }
         ]
     },
 
-    badminton_scoreboard: {
-        id: "french-open-sindhu-final",
-        title: "Sindhu wins first game but loses French Open Super 750 final to World No. 1 An Se Young",
-        event: "French Open Super 750 · Women's Singles Final · Paris · 25 Oct 2026",
-        tag: "CONFIRMED",
-        tag_color: "emerald",
-        sources: "IANS; Daijiworld; SocialNews.XYZ (25 Oct 2026)",
+    sports_scoreboard: {
+        id: "india-women-zimbabwe-odi",
+        title: "India Women beat Zimbabwe by 121 runs behind Harmanpreet & Deepti centuries to seal ODI series 2-0",
+        event: "India Women vs Zimbabwe Women · 2nd ODI · 25–26 Oct 2026",
+        tag: "REPORTED",
+        tag_color: "blue",
+        sources: "TheTargetClasses digest; OMMCOM News; ESPN fixtures · 25–26 Oct 2026",
         players: [
-            { name: "P.V. Sindhu (IND)", scores: "21 · 11 · 12", status: "Runner-Up" },
-            { name: "An Se Young (KOR)", scores: "16 · 21 · 21", status: "Champion (61 min)" }
+            { name: "India Women", scores: "328/6 (50 ov)", status: "Winner by 121 runs" },
+            { name: "Zimbabwe Women", scores: "207 all out", status: "Lost by 121 runs" }
         ],
-        result: "An Se Young won 16-21, 21-11, 21-21 in 61 minutes (50-match winning streak; 11-0 vs Sindhu)",
-        summary: "P.V. Sindhu took the opening game 21-16 in Paris on Sunday but conceded the next two, 21-11 and 21-12, to world No. 1 An Se Young in 61 minutes. An stretched her head-to-head record against Sindhu to 11-0 and extended her winning streak to 50 matches. Sindhu missed becoming the first Indian woman since Aparna Popat in 1998 to win the French Open. In women's cricket, India Women secured their ODI series against Zimbabwe behind centuries from Harmanpreet Kaur and Deepti Sharma in a total of 328/6."
+        result: "India Women won by 121 runs to take an unassailable 2-0 lead; Harmanpreet Kaur and Deepti Sharma scored commanding centuries.",
+        summary: "Harmanpreet Kaur and Deepti Sharma hit centuries as India made 328/6 in the second ODI, and India won by 121 runs to seal the series 2-0. Vaishnavi came in for the rested Kranti Gaud. Meanwhile, the India men's cricket team faces New Zealand in the 3rd T20I at Wellington today with India leading 2-0."
     },
 
     jobs_table: [
-        { recruitment: "BPSC TRE 4.0 Teacher Recruitment", posts: "32,388", key_date: "LAST DAY: Online applications close TODAY, 26 October 2026!", site: "bpsc.bih.nic.in", tag: "CLOSING TODAY" },
+        { recruitment: "MP High Court Stenographer & Assistant", posts: "418", key_date: "LAST DAY: Online applications close TODAY, 27 October!", site: "mphc.gov.in", tag: "CLOSING TODAY" },
+        { recruitment: "MPESB Group-3 Sub Engineer (Reopened)", posts: "1,700", key_date: "LAST DAY: Reopened window closes TODAY, 27 October!", site: "esb.mp.gov.in", tag: "CLOSING TODAY" },
+        { recruitment: "ITBP HC Motor Mechanic & Counsellor", posts: "37", key_date: "LAST DAY: Applications close TODAY, 27 October!", site: "itbpolice.nic.in", tag: "CLOSING TODAY" },
+        { recruitment: "South Indian Bank Junior Officer", posts: "Officer", key_date: "LAST DAY: Application window closes TODAY, 27 October!", site: "southindianbank.com", tag: "CLOSING TODAY" },
+        { recruitment: "RRB JE, DMS, CMA (CEN 04/2026)", posts: "4,029", key_date: "CBT-1 starts TODAY & tomorrow (27–28 Oct). Admit cards out.", site: "rrbcdg.gov.in", tag: "EXAM TODAY" },
+        { recruitment: "RRB CEN 08/2026 Station Master", posts: "Station Master", key_date: "Online application form starts 27 Oct.", site: "rrbcdg.gov.in", tag: "NEW TODAY" },
+        { recruitment: "Supreme Court Junior Court Assistant", posts: "250", key_date: "Applications close tomorrow, 28 October.", site: "main.sci.gov.in", tag: "CLOSING SOON" },
+        { recruitment: "NICL Administrative Officer", posts: "321", key_date: "Application deadline closes 28 October.", site: "nationalinsurance.nic.co.in", tag: "CLOSING SOON" },
+        { recruitment: "UPESSC PRT Assistant Teacher", posts: "12,405", key_date: "Application window closes 28 October.", site: "upessc.gov.in", tag: "CLOSING SOON" },
+        { recruitment: "Rajasthan Safai Karamchari", posts: "24,752", key_date: "Application window closes 28 October.", site: "lsg.urban.rajasthan.gov.in", tag: "CLOSING SOON" },
         { recruitment: "UPESSC UP TGT Teacher (Advt 07/2026)", posts: "17,735", key_date: "16,193 Balak + 1,542 Balika. Apply 24 Oct to 23 Nov.", site: "upessc.gov.in", tag: "VERIFIED" },
-        { recruitment: "RRB JE, DMS, CMA (CEN 04/2026)", posts: "4,029", key_date: "Admit cards & city slip out; CBT-1 begins 27–28 Oct.", site: "rrbcdg.gov.in", tag: "REPORTED" },
-        { recruitment: "CDAC Project Engineers & Officers", posts: "951", key_date: "Online application window closes TODAY, 26 October.", site: "cdac.in", tag: "CLOSING TODAY" },
-        { recruitment: "UPPSC Staff Nurse 2026", posts: "Staff Nurse", key_date: "Prelims result declared; Mains exam registration begins.", site: "uppsc.up.nic.in", tag: "RESULT OUT" },
+        { recruitment: "Indian Army TGC-145", posts: "145", key_date: "Engineering graduates. Apply before 29 October.", site: "joinindianarmy.nic.in", tag: "CLOSING SOON" },
+        { recruitment: "UCO Bank Apprentices", posts: "530", key_date: "Online registration window closes 29 October.", site: "ucobank.com", tag: "CLOSING SOON" },
+        { recruitment: "MPESB Police Constable Driver", posts: "Driver", key_date: "Online application closes 29 October.", site: "esb.mp.gov.in", tag: "CLOSING SOON" },
         { recruitment: "RRB NTPC Graduate (CEN 06/2026)", posts: "3,548", key_date: "Graduate level posts. Application window closes 6 Nov.", site: "rrbcdg.gov.in", tag: "VERIFY" },
         { recruitment: "RRB NTPC Undergraduate (CEN 07/2026)", posts: "1,688", key_date: "12th pass posts. Application window closes 13 Nov.", site: "rrbcdg.gov.in", tag: "VERIFY" },
-        { recruitment: "Supreme Court Court Master (Shorthand)", posts: "20", key_date: "Level 11 (₹67,700). Applications 25 Oct to 15 Nov.", site: "main.sci.gov.in", tag: "VERIFY" },
-        { recruitment: "MP High Court Staff Recruitment", posts: "418", key_date: "Online applications close tomorrow, 27 Oct.", site: "mphc.gov.in", tag: "CLOSING SOON" },
-        { recruitment: "ITBP HC (Motor Mechanic)", posts: "21", key_date: "Online applications close tomorrow, 27 Oct.", site: "itbpolice.nic.in", tag: "CLOSING SOON" },
-        { recruitment: "UCO Bank Apprentices", posts: "530", key_date: "Online registration window closes 29 Oct.", site: "ucobank.com", tag: "VERIFY" },
-        { recruitment: "Bihar STET (Secondary Teacher)", posts: "Eligibility", key_date: "Admit cards active; exams underway through 20 Nov.", site: "bsebstet.com", tag: "VERIFY" },
-        { recruitment: "HPSC Food Safety Officer (Advt 25/2026)", posts: "45", key_date: "Closed 19 Oct. Candidates warned to verify any reopening claims on hpsc.gov.in.", site: "hpsc.gov.in", tag: "CAUTION" },
-        { recruitment: "CBSE Class 10 & 12 LOC Registration", posts: "Boards", key_date: "School LOC portal active; date sheets pending official announcement.", site: "cbse.gov.in", tag: "VERIFY" },
-        { recruitment: "RBI Pharmacist & DGQA Tech", posts: "22+", key_date: "RBI deadline 3 Nov. DGQA offline form closes 6 Nov.", site: "rbi.org.in / dgqa.gov.in", tag: "VERIFY" }
+        { recruitment: "DSSSB Various Group B & C", posts: "641", key_date: "Online applications open until 4 November.", site: "dsssb.delhi.gov.in", tag: "VERIFY" },
+        { recruitment: "Army TES 57 (Technical Entry Scheme)", posts: "90", key_date: "10+2 PCM entry. Online applications close 12 Nov.", site: "joinindianarmy.nic.in", tag: "VERIFY" }
     ],
 
     fact_checks: [
-        { claim: "Khet Bachao Abhiyaan launch date and place", finding: "Our 24–25 Oct editions stated 24 Oct at 'Tarawadi'. Organiser, GS Times and local reports confirm 22 Oct at Taraori, Karnal. Corrected in this edition." },
-        { claim: "Bay of Bengal Cyclone timing", finding: "ANI quotes IMD as expecting a cyclonic storm by morning of 26 Oct; IMD National Bulletin No. 5 projects severe cyclonic storm around morning of 27 Oct. Track updates continuously." },
-        { claim: "Brent crude price levels", finding: "Reports across 25–26 Oct range from $110 to $117 per barrel due to contract settlement timing vs real-time quotes." },
-        { claim: "BTSC Food Safety Officer vacancy count", finding: "One aggregator listed 105 posts, another 139. Candidates must rely strictly on the official BTSC advertisement." },
-        { claim: "RRB NTPC post figures", finding: "Official CEN notifications: Graduate (CEN 06/2026) has 3,548 posts; Undergraduate (CEN 07/2026) has 1,688 posts. Older combined viral figure of 5,236 is inaccurate." },
-        { claim: "Odisha school closures (28–29 Oct)", finding: "Reported by secondary outlet Nation Path News for 5 coastal districts; no official government gazette order issued on state portal as of morning 26 Oct." },
-        { claim: "Voter-roll deletions discrepancy", finding: "Reports cite 130 million (NPR) versus 12 crore (other outlets); Election Commission has not issued a single consolidated all-India aggregate figure." }
+        { claim: "Cyclone intensity forecast", finding: "Our 26 Oct edition cited a severe cyclonic storm by 27 Oct. IMD's 26 Oct update says very severe on landfall (28 Oct). The forecast was revised upward." },
+        { claim: "Nifty and Sensex close, 26 Oct", finding: "Kotak Neo and Business Standard: Nifty 22,753.20, Sensex 73,606.75. Business Remedies: Nifty 22,485.65, Sensex 72,783.15. We use the official exchange-verified first pair." },
+        { claim: "Brent crude, 26 Oct price", finding: "Quotes ranged from about $110 to $116 depending on time and source. Friday's close was about $117.4." },
+        { claim: "Delhi AQI on Sunday", finding: "153 (24-hour average, India TV and The Week) versus 167 cited in earlier digests due to different monitoring stations and time slices." },
+        { claim: "BPSC TRE 4.0 vacancy count", finding: "33,320 (one listing) versus 32,388 (earlier notices). Candidates must verify the exact finalized category quota on the BPSC official advertisement." },
+        { claim: "UGC NET December form deadline", finding: "Listings give 28 Oct, 31 Oct, and 5 Nov for CSIR-UGC NET across different aggregators. Check nta.ac.in directly before paying." },
+        { claim: "HPSC Food Safety Officer reopening", finding: "Window closed 19 Oct. Two sites claimed 28 Oct reopening, but remains unconfirmed by official HPSC notification." }
     ],
 
     articles: [
         {
-            id: "jobs-bpsc-tre-closes-today",
-            category: "Jobs Desk · Closing Today",
-            title: "BPSC TRE 4.0 recruitment for 32,388 teacher posts closes today, 26 October",
-            tag: "CLOSING TODAY",
-            tag_color: "rose",
-            source: "BPSC Notification; Education Dept Bihar · 26 Oct 2026",
-            body: "The Bihar Public Service Commission (BPSC) concludes the online registration process for Teacher Recruitment Examination (TRE) 4.0 today, 26 October 2026. With 32,388 primary, middle, secondary, and higher secondary teaching vacancies on offer, candidates who have cleared Bihar STET / CTET are urged to finalize fee submissions before the midnight server closure at bpsc.bih.nic.in."
-        },
-        {
-            id: "jobs-upessc-tgt-verified",
-            category: "Jobs Desk · UPESSC TGT",
-            title: "UPESSC opens portal for 17,735 TGT teacher posts across Balak and Balika schools",
+            id: "pm-rbi-cyber-centre",
+            category: "Cyber Security · National",
+            title: "PM Modi inaugurates RBI Data Centre & Cybersecurity Institute in Bhubaneswar to protect against economic warfare",
             tag: "CONFIRMED",
             tag_color: "emerald",
-            source: "UPESSC Prayagraj; RozgarOne Verification · 25–26 Oct 2026",
-            body: "Uttar Pradesh Education Service Selection Commission (UPESSC) has released Advt 07/2026 offering 17,735 Trained Graduate Teacher (TGT) vacancies, comprising 16,193 seats in Balak Varg and 1,542 in Balika Varg. Online registrations are live from 24 October through 23 November across 17 subjects including Hindi, English, Mathematics, and Science."
+            source: "PIB (pmindia.gov.in); Upstox; Entrepreneur India · 25–26 Oct 2026",
+            body: "Prime Minister Narendra Modi inaugurated the Reserve Bank of India's new Data Centre and Cybersecurity Training Institute in Bhubaneswar on 25 October. The ultra-secure facility houses mission-critical national financial backbone systems including RTGS and NEFT. Modi emphasized that modern warfare also targets financial systems and economies, requiring India's banks to deploy advanced AI cyber defense against state and rogue actors."
         },
         {
-            id: "haryana-khet-bachao-taraori",
-            category: "Haryana · Agriculture",
-            title: "Khet Bachao Abhiyaan launched at Taraori in Karnal as farmers mobilize against acquisition",
+            id: "haryana-saini-gujarat-outreach",
+            category: "Haryana · Investment",
+            title: "Haryana CM Nayab Singh Saini leads investment roadshow in Gujarat to pitch ₹5 lakh crore opportunities",
             tag: "CONFIRMED",
             tag_color: "emerald",
-            source: "Organiser; GS Times; Asianet Newsable · 22–26 Oct 2026",
-            body: "Farmers in Haryana formally launched the Khet Bachao Abhiyaan at Taraori, Karnal on 22 October. Farmer representatives resolved to oppose forced land acquisitions for expressway extensions and corporate corridors, demanding enhanced compensation under fair market valuation. The movement plans block-level panchayats across Kurukshetra, Kaithal and Karnal."
+            source: "IANS; SocialNews.XYZ; UNI · 26 Oct 2026",
+            body: "Haryana Chief Minister Nayab Singh Saini and Industries Minister Rao Narbir Singh lead a high-level state delegation to Gujarat on 27–28 October. Under the Make in Haryana Industrial Policy 2026, the state is pitching ₹5 lakh crore in investment opportunities across electronics, EV manufacturing, and green logistics, aiming to create over 10 lakh jobs by 2030."
         },
         {
-            id: "haryana-power-strike-settlement",
-            category: "Haryana · Governance",
-            title: "Haryana power staff end strike after CM Saini & Anil Vij letter blocks parallel distribution licence",
-            tag: "CONFIRMED",
-            tag_color: "emerald",
-            source: "The Tribune; ANI · 23–25 Oct 2026",
-            body: "Haryana power employees called off their statewide agitation following high-level deliberations in Panchkula with Chief Minister Nayab Singh Saini and Energy Minister Anil Vij. The government issued an official directive under Section 108(1) of the Electricity Act instructing the regulator not to operationalise any parallel private distribution licences in Gurugram and Faridabad."
+            id: "world-iran-tehran-talks",
+            category: "World · West Asia",
+            title: "Regional officials meet in Tehran as Trump weighs 'a deal or finish them off'; oil slips from peak",
+            tag: "REPORTED",
+            tag_color: "blue",
+            source: "Rigzone; Euronews; Newsquawk; CBS · 25–26 Oct 2026",
+            body: "Senior security envoys from Saudi Arabia, Turkey, and Pakistan met Iranian officials in Tehran for urgent mediation talks. Donald Trump stated it was 'getting to be decision time' on either a diplomatic pact or renewed military strikes. Meanwhile, Brent crude cooled from Friday's $117.4 to trade between $110 and $116 as market participants awaited the outcome of talks."
         },
         {
-            id: "sports-sindhu-french-open",
-            category: "Sports · Badminton",
-            title: "P.V. Sindhu finishes runner-up in French Open Super 750 after thrilling 3-game battle against An Se Young",
-            tag: "CONFIRMED",
-            tag_color: "emerald",
-            source: "IANS; Daijiworld; SocialNews.XYZ · 25–26 Oct 2026",
-            body: "Two-time Olympic medallist P.V. Sindhu clinched the first game 21-16 in Paris on Sunday, displaying trademark smashes, before South Korea's World No. 1 An Se Young mounted a fierce comeback to take the next two games 21-11, 21-12 in 61 minutes. Sindhu took silver while An extended her winning run to 50 matches."
+            id: "tech-vahan-certin-audit",
+            category: "Technology · Data Privacy",
+            title: "MoRTH initiates CERT-In security audit for VAHAN, SARATHI & e-Challan after private credential leaks",
+            tag: "REPORTED",
+            tag_color: "blue",
+            source: "NewsBytes; The420.in; Internet Freedom Foundation · 21–26 Oct 2026",
+            body: "Following reports that vehicle owner data was leaked and 25,314 private credentials were actively held by commercial entities, the Ministry of Road Transport and Highways requested CERT-In to audit VAHAN, SARATHI, and PUCC portals. Future access will require Transport Secretary clearance and Aadhaar-backed digital verification."
         },
         {
-            id: "sports-india-women-odi-series",
+            id: "science-ashoke-sen-medal",
+            category: "Science & Space",
+            title: "Theoretical physicist Ashoke Sen wins prestigious 2026 Oskar Klein Medal in historic first for India",
+            tag: "REPORTED",
+            tag_color: "blue",
+            source: "The Hindu; NextIAS; Adda247 · 24–26 Oct 2026",
+            body: "Renowned theoretical physicist Ashoke Sen has been awarded the 2026 Oskar Klein Medal by Stockholm University for his pioneering contributions to string theory, S-duality, and black hole entropy. This marks the first time an Indian physicist has received this landmark international physics prize."
+        },
+        {
+            id: "sports-india-women-seal-series",
             category: "Sports · Cricket",
-            title: "India Women seal ODI series against Zimbabwe behind centuries from Harmanpreet Kaur & Deepti Sharma",
+            title: "Harmanpreet and Deepti centuries power India Women to 328/6 and 121-run ODI series victory over Zimbabwe",
             tag: "REPORTED",
             tag_color: "blue",
-            source: "OMMCOM News; ESPNcricinfo · 25–26 Oct 2026",
-            body: "Dominant centuries from skipper Harmanpreet Kaur and all-rounder Deepti Sharma powered India Women to a mammoth 328/6 in the second ODI, sealing an unassailable series victory against Zimbabwe. The bowling attack bundled out Zimbabwe comfortably to wrap up an emphatic win."
+            source: "TheTargetClasses; OMMCOM News; ESPN · 25–26 Oct 2026",
+            body: "A batting masterclass from skipper Harmanpreet Kaur and all-rounder Deepti Sharma propelled India Women to an overwhelming 328/6 in the 2nd ODI, sealing a 121-run win and an unassailable 2-0 series lead against Zimbabwe. The India men's cricket team is slated to play New Zealand in the 3rd T20I at Wellington today."
         },
         {
-            id: "economy-gift-nifty-reopen",
-            category: "Economy & Markets",
-            title: "Markets reopen after four straight losses; GIFT Nifty steady at 22,590 ahead of US Fed rate meet",
+            id: "economy-fed-ipo-listing",
+            category: "Business & Economy",
+            title: "US Fed begins crucial 2-day rate meeting; Jio Platforms share allotment completed ahead of 28 Oct listing",
             tag: "REPORTED",
             tag_color: "blue",
-            source: "Business Standard; DSIJ; Kotak Securities · 26 Oct 2026",
-            body: "Dalal Street resumes trading following last week's 2.36% decline that pulled Nifty 50 down to 22,600. GIFT Nifty indicated a calm start around 22,590 (-0.07%). Investors are closely evaluating elevated Brent crude ($115/bbl) and preparing for the two-day US Federal Open Market Committee (FOMC) meeting commencing 27 October."
+            source: "India TV; Business Standard; IPO Watch · 24–26 Oct 2026",
+            body: "Global markets are focused on the US Federal Reserve's two-day policy deliberations starting 27 October. Domestically, the basis of allotment for the record-shattering ₹30,213 crore Jio Platforms IPO was completed on 26 October, with demat credit today and official listing scheduled for Wednesday, 28 October."
         },
         {
-            id: "economy-jio-ipo-allotment-today",
-            category: "Economy & Markets",
-            title: "Jio Platforms ₹30,213 crore IPO allotment finalized today; refunds & demat credit on Tuesday",
-            tag: "REPORTED",
-            tag_color: "blue",
-            source: "IPO Watch; Chittorgarh; Link Intime · 26 Oct 2026",
-            body: "The basis of allotment for the record-breaking ₹30,213 crore Jio Platforms initial public offering is scheduled for finalization today (26 October). The public issue closed with an overwhelming 22.19x subscription. Successful bidders will see share credit in their demat accounts by 27 October, with BSE and NSE listing on 28 October."
-        },
-        {
-            id: "tech-morth-vahan-certin-audit",
-            category: "Tech & Cyber",
-            title: "MoRTH orders emergency CERT-In security audit of VAHAN and SARATHI national vehicle portals",
+            id: "legal-sc-ashish-mishra-diwali",
+            category: "Crime & Courts",
+            title: "Supreme Court permits Ashish Mishra to visit Lakhimpur Kheri for Diwali under strict bail terms",
             tag: "CONFIRMED",
             tag_color: "emerald",
-            source: "Financial Express; Cyber Beat; TechPortal · 25–26 Oct 2026",
-            body: "The Ministry of Road Transport and Highways (MoRTH) directed CERT-In to conduct an immediate forensic security audit of national databases VAHAN and SARATHI after reports revealed vehicle-owner records being circulated on dark web forums. State transport authorities were instructed to revoke stale API tokens granted to third-party commercial vendors."
+            source: "IANS via SocialNews.XYZ; Whalesbook; NewsBytes · 22–26 Oct 2026",
+            body: "The Supreme Court allowed Lakhimpur Kheri violence case accused Ashish Mishra to visit his hometown to observe Diwali with family, directing him to return on 16 November under preexisting bail conditions. CJI Surya Kant stated the court was casting no aspersions on trial court directives."
         },
         {
-            id: "tech-pm-mann-ki-baat-digital-arrest",
-            category: "Tech & AI",
-            title: "PM Modi alerts citizens against 'Digital Arrest' cyber rackets in 139th Mann Ki Baat broadcast",
-            tag: "CONFIRMED",
-            tag_color: "emerald",
-            source: "DD News; PIB Delhi · 25 Oct 2026",
-            body: "In his monthly radio address, Prime Minister Narendra Modi raised alarm over fraudulent 'Digital Arrest' scams where cybercriminals intimidate victims via video calls. Emphasizing that no Indian investigative agency conducts arrests online, Modi advised citizens to follow 'Ruko, Socho, Action Lo' and immediately dial the National Cyber Crime Helpline at 1930."
-        },
-        {
-            id: "editorial-data-privacy-view",
+            id: "editorial-forecast-the-easy-part",
             category: "Editorial · RozgarOne View",
-            title: "Data that is sold cheaply was first handed out freely: The lessons of VAHAN and SBI leaks",
+            title: "The forecast is the easy part: What coastal disaster preparedness means when Arnab hits",
             tag: "OPINION",
             tag_color: "purple",
-            source: "The RozgarOne Daily Editorial Board · 26 Oct 2026",
-            body: "Within a single week, revelation of SBI customer records on dark web forums and the transport ministry's emergency audit of VAHAN underline a sobering systemic truth: public data remains only as secure as the most lenient private integration permitted access to it. Token access must be tightly policed with continuous cryptographic logging."
+            source: "The RozgarOne Daily Editorial Board · 27 Oct 2026",
+            body: "IMD's early warning for Cyclone Arnab crossing between Bapatla and Visakhapatnam is accurate and timely. What determines human outcome is execution: evacuating low-lying hutments 48 hours early, moving fishing vessels inland, and keeping mobile networks and medical supplies functional before landfall."
         },
         {
-            id: "jobs-hpsc-food-safety-warning",
-            category: "Jobs Desk · Caution Alert",
-            title: "Panchkula: check HPSC food-safety posts on hpsc.gov.in before paying any unverified third-party fee",
-            tag: "CAUTION",
-            tag_color: "amber",
-            source: "PW; Testbook; SarkariResult alerts · 25–26 Oct 2026",
-            body: "HPSC's recruitment for 45 Food Safety Officer posts (Advt 25/2026) officially expired on 19 October. Viral rumors claiming portal reopening from 22–28 October lack official confirmation on hpsc.gov.in. Aspirants are cautioned not to fall prey to fraudulent job payment rackets."
+            id: "agriculture-fertiliser-sales-dip",
+            category: "Agriculture & Farmers",
+            title: "Fertiliser sales decline as El Niño conditions affect farm demand; Khet Bachao Abhiyaan active in Karnal",
+            tag: "REPORTED",
+            tag_color: "blue",
+            source: "Indian Express; Organiser; GS Times · 22–26 Oct 2026",
+            body: "Fertiliser purchases registered a drop across key agrarian belts due to delayed rainfall under El Niño patterns. Meanwhile, the Khet Bachao Abhiyaan launched at Taraori in Karnal continues through 30 November, promoting balanced micro-nutrient fertilisation, water conservation, and soil testing."
         }
     ]
 };

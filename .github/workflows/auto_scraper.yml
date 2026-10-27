@@ -56,6 +56,10 @@ jobs:
         run: |
           python update_market_data.py
 
+      - name: Sync Fresh Daily Video Classes & Prep Zone
+        run: |
+          python scripts/sync_youtube_classes.py || true
+
       - name: Broadcast New Jobs to Telegram Channel
         run: |
           python telegram_poster.py

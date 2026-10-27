@@ -1,11 +1,11 @@
 /**
  * RozgarOne Official Video Classes, News Bulletins & Form Filling Guides Database
  * Auto-synced daily via YouTube Data API v3
- * Last Synced: 26 October 2026
+ * Last Synced: 27 October 2026
  */
 
 window.ROZGAR_VIDEO_CLASSES = {
-    "last_updated": "26 October 2026",
+    "last_updated": "27 October 2026",
     "newspaper_bulletins": [
         {
             "id": "news-1",
@@ -27,9 +27,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-3",
-            "title": "CURRENT AFFAIRS TODAY | 26 OCTOBER 2026 | DAILY CURRENT AFFAIRS | BY SP EXAMNITI",
-            "channel": "SP ExamNiti",
-            "videoId": "BGzwvBhMH9o",
+            "title": "Current Affairs Today | 27 October 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
+            "channel": "Testbook",
+            "videoId": "8tXIH9jPoFc",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
@@ -48,13 +48,13 @@ window.ROZGAR_VIDEO_CLASSES = {
         {
             "id": "current_affairs",
             "name": "Daily Current Affairs & GK",
-            "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 26 October 2026.",
+            "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 27 October 2026.",
             "videos": [
                 {
-                    "id": "ca-RyyH2eSZnYw",
-                    "title": "26 October 2026 Daily Current Affairs | Today Current Affairs | Current Affairs in hindi | Studykar",
-                    "channel": "Studykar",
-                    "videoId": "RyyH2eSZnYw",
+                    "id": "ca-8sZRIc9ExWo",
+                    "title": "27 October 2026 | Daily Current Affairs | Top 10 Most Important Questions | Current Affairs Today",
+                    "channel": "KD Current Affairs",
+                    "videoId": "8sZRIc9ExWo",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -65,10 +65,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-BGzwvBhMH9o",
-                    "title": "CURRENT AFFAIRS TODAY | 26 OCTOBER 2026 | DAILY CURRENT AFFAIRS | BY SP EXAMNITI",
-                    "channel": "SP ExamNiti",
-                    "videoId": "BGzwvBhMH9o",
+                    "id": "ca-8tXIH9jPoFc",
+                    "title": "Current Affairs Today | 27 October 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
+                    "channel": "Testbook",
+                    "videoId": "8tXIH9jPoFc",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -79,10 +79,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-IVsvl6K6Bps",
-                    "title": "27 October 2026 | Daily Current Affairs | Current Affairs Today | Current News | Crazy Gk Trick",
-                    "channel": "Crazy GkTrick",
-                    "videoId": "IVsvl6K6Bps",
+                    "id": "ca-h_TWDJ6Iwbw",
+                    "title": "27 October 2026 Current Affairs//Daily Current Affairs #important #currentaffairs//Vikram Kumar #yt",
+                    "channel": "Shankar Study Adda357",
+                    "videoId": "h_TWDJ6Iwbw",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -100,10 +100,24 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Vedic maths calculation speed, simplification short tricks, and chapterwise concept marathons.",
             "videos": [
                 {
-                    "id": "math-zigI5GZW2VQ",
-                    "title": "UP Police Constable 2026 | Maths Simplification | 17 दिन में 17 मैराथन | Maths By Aditya Ranjan Sir",
-                    "channel": "Vidyagram State Exams",
-                    "videoId": "zigI5GZW2VQ",
+                    "id": "math-dSfMbrVeOKA",
+                    "title": "Maths Tricks 🔥|| Simplification Trick || Aditya Ranjan Sir Maths | Rankers gurukul #shorts #maths",
+                    "channel": "Aditya Ranjan Talks",
+                    "videoId": "dSfMbrVeOKA",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Maths",
+                        "Calculation Speed",
+                        "Short Tricks"
+                    ]
+                },
+                {
+                    "id": "math-keSCwiBzy2E",
+                    "title": "Gagan Pratap Sir की Maths Formula Pocket Book 😱 खरीदें या नहीं? | Honest Review",
+                    "channel": "Unbox The Book",
+                    "videoId": "keSCwiBzy2E",
                     "duration": "35:00",
                     "views": "Top Class",
                     "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
@@ -118,20 +132,6 @@ window.ROZGAR_VIDEO_CLASSES = {
                     "title": "Maths formula pocket book 😎📕 @GaganPratapMaths #ssc #railway #viral #books #maths #trending #reels",
                     "channel": "SelectionWay Wale",
                     "videoId": "HCEtJHak_cM",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
-                    "tags": [
-                        "Maths",
-                        "Calculation Speed",
-                        "Short Tricks"
-                    ]
-                },
-                {
-                    "id": "math-G9ScfSsKClc",
-                    "title": "RRB ALP CBT-1 2026 Maths | Top 350 PYQs | पेपर से पहले रामबाण वीडियो 😎 | Gagan Pratap Sir #rrb #alp",
-                    "channel": "SelectionWay Railway",
-                    "videoId": "G9ScfSsKClc",
                     "duration": "35:00",
                     "views": "Top Class",
                     "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
@@ -348,6 +348,34 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Tier-2 qualifying computer marathons, MS Office shortcuts, hardware, and networking basics.",
             "videos": [
                 {
+                    "id": "comp-GKVLzuRNcds",
+                    "title": "Computer Awareness Marathon | IBPS RRB PO/Clerk 2024 Computer Marathon | RRB Computer Marathon | GBO",
+                    "channel": "Arora Educator",
+                    "videoId": "GKVLzuRNcds",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
+                    "tags": [
+                        "MS Office",
+                        "Networking",
+                        "Computer Theory"
+                    ]
+                },
+                {
+                    "id": "comp-QymJ9saulHM",
+                    "title": "RRB NTPC 2026 | WANT TO SCORE GOOD IN GK ? DO THIS !!",
+                    "channel": "PARMAR SSC",
+                    "videoId": "QymJ9saulHM",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
+                    "tags": [
+                        "MS Office",
+                        "Networking",
+                        "Computer Theory"
+                    ]
+                },
+                {
                     "id": "comp-pd44U8bQpaA",
                     "title": "RRB NTPC GRAD & UG | PYQ SERIES | POLITY | LEC : 1 | PARMAR SIR",
                     "channel": "PARMAR RAILWAY",
@@ -359,34 +387,6 @@ window.ROZGAR_VIDEO_CLASSES = {
                         "MS Office",
                         "Networking",
                         "Computer Theory"
-                    ]
-                },
-                {
-                    "id": "comp-bg9nRO8Y_pA",
-                    "title": "RRB NTPC 2026-27 | BEST GK STRATEGY FOR LAST 2 MONTHS",
-                    "channel": "PARMAR SSC",
-                    "videoId": "bg9nRO8Y_pA",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
-                    "tags": [
-                        "MS Office",
-                        "Networking",
-                        "Computer Theory"
-                    ]
-                },
-                {
-                    "id": "comp-sachin-1",
-                    "title": "Computer Marathon Class for SSC CGL Tier 2, RRB NTPC & Delhi Police",
-                    "channel": "Arora Educator • Sachin Sir",
-                    "videoId": "eGk7p1k2L4M",
-                    "duration": "1:45:00",
-                    "views": "350K views",
-                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
-                    "tags": [
-                        "Computer Marathon",
-                        "Operating System",
-                        "MS Office"
                     ]
                 }
             ]
@@ -411,31 +411,31 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "phys-indore-1",
-                    "title": "1600m Running 5 Minute Tips: Stamina & Breathing Technique",
-                    "channel": "Indore Physical Academy",
-                    "videoId": "t8Z2m9x1W5Y",
-                    "duration": "18:30",
-                    "views": "1.8M views",
-                    "exam": "Army Agniveer, Police Constable",
+                    "id": "phys-L9TOUloKJF4",
+                    "title": "HP police bharti hamirpur | HP police bharti 1500 mtr running first batch 🪖",
+                    "channel": "Himachal Se Munda",
+                    "videoId": "L9TOUloKJF4",
+                    "duration": "15:00",
+                    "views": "Top Class",
+                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
                     "tags": [
                         "1600m Running",
-                        "Stamina",
-                        "Breathing Technique"
+                        "Physical Test",
+                        "Medical Prep"
                     ]
                 },
                 {
-                    "id": "phys-police-1",
-                    "title": "Police & Defence Medical Test: Eye Vision (6/6), Knock Knee & Flat Foot",
-                    "channel": "Fit Aspirants Academy",
-                    "videoId": "k9Y1m4z7W2P",
-                    "duration": "22:15",
-                    "views": "920K views",
-                    "exam": "All Defence & Police Medicals",
+                    "id": "phys-ltTT21oRJ_w",
+                    "title": "Hp police constable bharti hamirpur | police bharti high jump",
+                    "channel": "Himachal Se Munda",
+                    "videoId": "ltTT21oRJ_w",
+                    "duration": "15:00",
+                    "views": "Top Class",
+                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
                     "tags": [
-                        "Medical Test",
-                        "Eye Vision",
-                        "Physical Test"
+                        "1600m Running",
+                        "Physical Test",
+                        "Medical Prep"
                     ]
                 }
             ]
