@@ -69,6 +69,27 @@
     ],
     "download_notification": [
       {
+        "label": "Check Interview Schedule Notice",
+        "text": "Download PDF",
+        "url": "https://www.upsc.gov.in/sites/default/files/Intv-IES-Exam-2026-Engl-151026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Interview Schedule Notice",
+        "text": "Download PDF",
+        "url": "https://www.upsc.gov.in/sites/default/files/Intv-ISS-Exam-2026-Engl-151026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://upsc.gov.in/sites/default/files/TT-IES-ISS-2026-Engl-020426.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
         "label": "Check Official Notification",
         "text": "Download PDF",
         "url": "https://upsc.gov.in/sites/default/files/Exam_Notification_IES_ISS_Eng_11022026.pdf",
@@ -121,20 +142,6 @@
     ],
     "other_links": [
       {
-        "label": "Check Interview Schedule Notice",
-        "text": "Download PDF",
-        "url": "https://www.upsc.gov.in/sites/default/files/Intv-IES-Exam-2026-Engl-151026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Interview Schedule Notice",
-        "text": "Download PDF",
-        "url": "https://www.upsc.gov.in/sites/default/files/Intv-ISS-Exam-2026-Engl-151026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
         "label": "Download ISS Answer Key",
         "text": "Download PDF",
         "url": "https://www.upsc.gov.in/sites/default/files/ProvAnsKey-Statistics-I-ISS-Examination-2026-240626.pdf",
@@ -145,13 +152,6 @@
         "label": "Download ISS Answer Key",
         "text": "Download PDF",
         "url": "https://www.upsc.gov.in/sites/default/files/ProvAnsKey-Statistics-II-ISS-Examination-2026-240626.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://upsc.gov.in/sites/default/files/TT-IES-ISS-2026-Engl-020426.pdf",
         "is_pdf": true,
         "is_official_portal": true
       }

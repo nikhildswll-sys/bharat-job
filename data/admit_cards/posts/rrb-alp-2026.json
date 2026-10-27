@@ -74,6 +74,27 @@
     ],
     "download_notification": [
       {
+        "label": "Check Exam City Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1792763913591City_Intimation_alp_eng.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1789988819651ALP_NOTICE_ENGLISH.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Revised Application Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1791961353606revised_application_status.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
         "label": "Check Official Notification",
         "text": "Download PDF",
         "url": "https://rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf",
@@ -96,25 +117,18 @@
     ],
     "other_links": [
       {
-        "label": "Check Exam City Notice",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1792763913591City_Intimation_alp_eng.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
+        "label": "Check Short Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/03/9e6b6ba2-0683-48b5-a706-03c544b98509.jpg",
+        "is_pdf": false,
+        "is_official_portal": false
       },
       {
-        "label": "Check Exam Date Notice",
+        "label": "Check Syllabus & Exam Pattern",
         "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1789988819651ALP_NOTICE_ENGLISH.pdf/examsDocuments",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/Railway-RRB-ALP-Syllabus-Exam-Pattern-2026.pdf",
         "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Revised Application Notice",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1791961353606revised_application_status.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
+        "is_official_portal": false
       }
     ]
   },
@@ -132,6 +146,13 @@
       "url": "https://indianrailways.gov.in/",
       "is_pdf": false,
       "is_official_portal": true
+    },
+    {
+      "label": "Assistant Loco Pilot (ALP)",
+      "text": "Download PDF",
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/CEN-01-2026-Eng-639143539720035538-24.pdf",
+      "is_pdf": true,
+      "is_official_portal": false
     },
     {
       "label": "Download Exam City Details",
@@ -183,11 +204,25 @@
       "is_official_portal": true
     },
     {
+      "label": "Check Short Notice",
+      "text": "Click Here",
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/03/9e6b6ba2-0683-48b5-a706-03c544b98509.jpg",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
       "label": "Check Official Notification",
       "text": "Download PDF",
       "url": "https://rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf",
       "is_pdf": true,
       "is_official_portal": true
+    },
+    {
+      "label": "Check Syllabus & Exam Pattern",
+      "text": "Download PDF",
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/Railway-RRB-ALP-Syllabus-Exam-Pattern-2026.pdf",
+      "is_pdf": true,
+      "is_official_portal": false
     },
     {
       "label": "Railway RRB ALP Official Website",

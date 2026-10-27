@@ -59,6 +59,13 @@
     ],
     "download_notification": [
       {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://www.upsc.gov.in/sites/default/files/RT-Corrigendum-124-Prncpl-704-VcPrncpl-Engl-161026_0.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
         "label": "Check Official Notification",
         "text": "Download PDF",
         "url": "https://www.upsc.gov.in/sites/default/files/AdvtNo-51-2026-Special-Engl-240726.pdf",
@@ -81,11 +88,11 @@
     ],
     "other_links": [
       {
-        "label": "Check Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://www.upsc.gov.in/sites/default/files/RT-Corrigendum-124-Prncpl-704-VcPrncpl-Engl-161026_0.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
+        "label": "Check Short Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/UPSC-Principal-and-Vice-Principal-Short-Notice.jpg",
+        "is_pdf": false,
+        "is_official_portal": false
       }
     ]
   },
@@ -117,6 +124,13 @@
       "url": "https://upsconline.nic.in/ora/ora-candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fora%2Fora-candidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F4d6b2479-c887-0843-7de6-a5636f2fd869&response_type=code&scope=openid",
       "is_pdf": false,
       "is_official_portal": true
+    },
+    {
+      "label": "Check Short Notice",
+      "text": "Click Here",
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/UPSC-Principal-and-Vice-Principal-Short-Notice.jpg",
+      "is_pdf": false,
+      "is_official_portal": false
     },
     {
       "label": "Check Official Notification",

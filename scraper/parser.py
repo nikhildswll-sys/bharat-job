@@ -101,6 +101,9 @@ def derive_smart_eligibility(title: str, post_name: str = "", short_info: str = 
 def is_competitor_url(url: str) -> bool:
     if not url: return False
     u = url.lower()
+    # Official notification PDFs and document uploads should never be blocked
+    if u.endswith('.pdf') or '.pdf?' in u or '/wp-content/uploads/' in u:
+        return False
     return any(c in u for c in COMPETITOR_DOMAINS)
 
 def parse_post_details(html_content: str, source_url: str, category_id: str = "general") -> dict:
@@ -377,13 +380,13 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
         if any(h in lbl_lower for h in ['latest posts', 'related posts', 'disclaimer', 'connect with us']):
             continue
 
-        if 'apply' in lbl_lower or 'registration' in lbl_lower:
+        if 'apply' in lbl_lower or 'registration' in lbl_lower or 'candidate login' in lbl_lower:
             post["important_links"]["apply_online"].append(link_item)
         elif 'admit' in lbl_lower or 'hall ticket' in lbl_lower:
             post["important_links"]["download_admit_card"].append(link_item)
         elif re.search(r'\b(result|marks|scorecard)\b', lbl_lower):
             post["important_links"]["download_result"].append(link_item)
-        elif 'notification' in lbl_lower or 'bulletin' in lbl_lower or 'advt' in lbl_lower:
+        elif 'notification' in lbl_lower or 'bulletin' in lbl_lower or 'advt' in lbl_lower or 'advertisement' in lbl_lower or 'rulebook' in lbl_lower or ('notice' in lbl_lower and is_pdf):
             post["important_links"]["download_notification"].append(link_item)
         elif 'official website' in lbl_lower:
             post["important_links"]["official_website"].append(link_item)

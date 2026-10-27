@@ -152,28 +152,6 @@
     ],
     "download_notification": [
       {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_je_2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      }
-    ],
-    "download_admit_card": [],
-    "download_answer_key": [],
-    "download_result": [],
-    "download_syllabus": [],
-    "official_website": [
-      {
-        "label": "SSC Official Website",
-        "text": "Click Here",
-        "url": "https://ssc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "other_links": [
-      {
         "label": "Check Revised Exam Date Notice",
         "text": "Download PDF",
         "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20notice_revised_dated_26_10_2026.pdf",
@@ -200,6 +178,35 @@
         "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_01102026.pdf",
         "is_pdf": true,
         "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_je_2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      }
+    ],
+    "download_admit_card": [],
+    "download_answer_key": [],
+    "download_result": [],
+    "download_syllabus": [],
+    "official_website": [
+      {
+        "label": "SSC Official Website",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "other_links": [
+      {
+        "label": "Check Syllabus & Exam Pattern",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/SSC-Junior-Engineer-JE-Syllabus-Exam-Pattern-2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
       }
     ]
   },
@@ -273,6 +280,13 @@
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_je_2026.pdf",
       "is_pdf": true,
       "is_official_portal": true
+    },
+    {
+      "label": "Check Syllabus & Exam Pattern",
+      "text": "Download PDF",
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/SSC-Junior-Engineer-JE-Syllabus-Exam-Pattern-2026.pdf",
+      "is_pdf": true,
+      "is_official_portal": false
     },
     {
       "label": "SSC Official Website",

@@ -173,8 +173,20 @@ def sync_live_portal():
         title = it['title']
         latest_slugs_in_order.append(slug)
 
-        if slug not in master_map:
+        existing = master_map.get(slug)
+        needs_fetch = False
+        if not existing:
+            needs_fetch = True
             print(f"[+] Missing Job: {slug} ({title})")
+        else:
+            imp_links = existing.get('important_links', {})
+            has_apply = bool(imp_links.get('apply_online')) if isinstance(imp_links, dict) else False
+            has_notif = bool(imp_links.get('download_notification')) if isinstance(imp_links, dict) else False
+            if not has_apply or not has_notif:
+                needs_fetch = True
+                print(f"[!] Re-fetching Job to update Apply/Notification links: {slug} (apply={has_apply}, notif={has_notif})")
+
+        if needs_fetch:
             try:
                 time.sleep(random.uniform(0.5, 1.2))
                 post_r = requests.get(href, headers=HEADERS, timeout=12)
@@ -348,9 +360,9 @@ def sync_live_portal():
     print(f"\n--- Regenerating Post HTML Pages ({len(updated_or_added_slugs)} updated/added) ---")
     rendered_count = 0
     # Also check all top 25 admit cards and results
-    must_render = updated_or_added_slugs.union(set(admit_slugs_in_order[:25])).union(set(result_slugs_in_order[:25]))
+    must_render = updated_or_added_slugs.union(set(admit_slugs_in_order[:25])).union(set(result_slugs_in_order[:25])).union(set(latest_slugs_in_order[:25]))
     for s in must_render:
-        if not s or 'upessc-up-tgt' in s:
+        if not s:
             continue
         p = master_map.get(s)
         if not p:

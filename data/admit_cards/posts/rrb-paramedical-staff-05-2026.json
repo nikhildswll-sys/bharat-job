@@ -93,6 +93,13 @@
     ],
     "download_notification": [
       {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1792295036161English_TS_Notice.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
         "label": "Check Official Notification",
         "text": "Download PDF",
         "url": "https://rrb.indianrailways.gov.in/-/image/1789382253677CEN_05_2026_Paramedical_Categories_English.pdf/examsDocuments",
@@ -115,11 +122,11 @@
     ],
     "other_links": [
       {
-        "label": "Check Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1792295036161English_TS_Notice.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
+        "label": "Check Short Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/rrb-paramedical-staff-052026-short-notice.webp",
+        "is_pdf": false,
+        "is_official_portal": false
       }
     ]
   },
@@ -151,6 +158,13 @@
       "url": "https://www.rrbapply.gov.in/#/auth/landing",
       "is_pdf": false,
       "is_official_portal": true
+    },
+    {
+      "label": "Check Short Notice",
+      "text": "Click Here",
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/rrb-paramedical-staff-052026-short-notice.webp",
+      "is_pdf": false,
+      "is_official_portal": false
     },
     {
       "label": "Check Official Notification",

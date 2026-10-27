@@ -68,6 +68,27 @@
     ],
     "download_notification": [
       {
+        "label": "Check Answer Key Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_rhq.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam City Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_for_selectionpost_08092026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/important_notice_21082026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
         "label": "Download Official Notification",
         "text": "Download PDF",
         "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_RHQ_2026_phase_xiv.pdf",
@@ -102,27 +123,6 @@
         "text": "Click Here",
         "url": "https://ssc.gov.in/login",
         "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Answer Key Notice",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_rhq.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Exam City Notice",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_for_selectionpost_08092026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/important_notice_21082026.pdf",
-        "is_pdf": true,
         "is_official_portal": true
       }
     ]

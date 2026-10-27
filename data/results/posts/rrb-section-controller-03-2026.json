@@ -77,6 +77,27 @@
     ],
     "download_notification": [
       {
+        "label": "Check Answer Key Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/179299755991426.10.2026_ENG_OBJECTION_TRACKER_NOTICE_FOR_CEN_03_2026_SC.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Application Status Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1789552281962ENG_HINDI_NOTICE_SC_03_2026.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1789113322014Section_Controller_CBT_Tentitive_Notice_CEN_03_2026.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
         "label": "Check Official Notification",
         "text": "Download PDF",
         "url": "https://rrb.indianrailways.gov.in/-/image/1784023647659FINAL_CEN_03_2026_SECTION_CONTROLLER.pdf/examsDocuments",
@@ -114,25 +135,11 @@
         "is_official_portal": false
       },
       {
-        "label": "Check Answer Key Notice",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/179299755991426.10.2026_ENG_OBJECTION_TRACKER_NOTICE_FOR_CEN_03_2026_SC.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Application Status Notice",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1789552281962ENG_HINDI_NOTICE_SC_03_2026.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1789113322014Section_Controller_CBT_Tentitive_Notice_CEN_03_2026.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
+        "label": "Check Short Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/06/rrb-section-controller.webp",
+        "is_pdf": false,
+        "is_official_portal": false
       }
     ]
   },
@@ -199,6 +206,13 @@
       "url": "https://www.rrbapply.gov.in/",
       "is_pdf": false,
       "is_official_portal": true
+    },
+    {
+      "label": "Check Short Notice",
+      "text": "Click Here",
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/06/rrb-section-controller.webp",
+      "is_pdf": false,
+      "is_official_portal": false
     },
     {
       "label": "Check Official Notification",

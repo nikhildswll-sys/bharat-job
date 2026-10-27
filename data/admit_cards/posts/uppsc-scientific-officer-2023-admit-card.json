@@ -178,6 +178,34 @@
     ],
     "download_notification": [
       {
+        "label": "Check Exam Notice (Scientific Officer)",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/05/UPPSC_Scientific-Officer_Exam_Date.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Exam Notice (Unani Medical Officer)",
+        "text": "Download PDF",
+        "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagkNxw/xhxgU4gIco6jqJn2P",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Notice (Homeopathic Residential Medical Officer)",
+        "text": "Download PDF",
+        "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagnYcFEkQEqdrMngQLO+Cez8",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Notice (Dental Surgeon)",
+        "text": "Download PDF",
+        "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagnmopksIvDzSUzPFkmgKJo2",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
         "label": "Official Notification",
         "text": "Click Here",
         "url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=548&flag=H&FID=755",
@@ -234,29 +262,7 @@
         "is_official_portal": true
       }
     ],
-    "other_links": [
-      {
-        "label": "Check Exam Notice (Unani Medical Officer)",
-        "text": "Download PDF",
-        "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagkNxw/xhxgU4gIco6jqJn2P",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Exam Notice (Homeopathic Residential Medical Officer)",
-        "text": "Download PDF",
-        "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagnYcFEkQEqdrMngQLO+Cez8",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Exam Notice (Dental Surgeon)",
-        "text": "Download PDF",
-        "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagnmopksIvDzSUzPFkmgKJo2",
-        "is_pdf": true,
-        "is_official_portal": true
-      }
-    ]
+    "other_links": []
   },
   "all_links": [
     {
@@ -293,6 +299,13 @@
       "url": "https://uppsc.up.nic.in/CandidatePages/AdmitCard/AdmitCard_New.aspx?/8bFzGHgwwQ/BmApoXRflNanEVZXzJORwA2b/cbd0sz4D18t0BWhWtjkMTVjHSu7uZRs2UF3YVaq5efl9iH2KDVFkD+7p0j9jp0S4PkGLj9JLOR4ICDRMFCoDLGlYC2HoBYWxp2SaCOBio7K5LZCnQ==",
       "is_pdf": false,
       "is_official_portal": true
+    },
+    {
+      "label": "Check Exam Notice (Scientific Officer)",
+      "text": "Download PDF",
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/05/UPPSC_Scientific-Officer_Exam_Date.pdf",
+      "is_pdf": true,
+      "is_official_portal": false
     },
     {
       "label": "Download Admit Card (Unani Medical officer)",

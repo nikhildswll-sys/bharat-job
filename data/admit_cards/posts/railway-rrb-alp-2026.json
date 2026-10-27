@@ -177,6 +177,90 @@
     ],
     "download_notification": [
       {
+        "label": "Check CBAT Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1790854888697Tentative_dates_CEN__01-2025(ALP)_CBAT-English.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check CBT-II Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://www.rrbpatna.gov.in/pdf/Notice%20on%20Tentative%20date_CBT-2_English.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Revised Vacancy Notice",
+        "text": "Download PDF",
+        "url": "https://rrbbhopal.gov.in/2026/CEN%2001%202025%20Corrigendum%20No%202%20-%20HINDI.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Revised Vacancy Notice",
+        "text": "Download PDF",
+        "url": "https://rrbbhopal.gov.in/2026/CEN%2001-2025_Corrigendum%20No.2_English.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Answer Key Notice",
+        "text": "Download PDF",
+        "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2026/03/Notice-on-Answer-Key-and-Raising-of-Objection-CEN-No.-01_2025ALP_Hindi_18.03.2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Answer Key Notice",
+        "text": "Download PDF",
+        "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2026/03/Notice-on-Answer-Key-and-Raising-of-Objection-CEN-No.-01_2025ALP_English_18.03.2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Revised Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://rrbahmedabad.gov.in/wp-content/uploads/2025/04/Revised-Tentative-dates-ALP-01-2024-HINDI.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Revised Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://rrbahmedabad.gov.in/wp-content/uploads/2025/04/Revised-Notice-on-Tentative-dates_CEN-01-2025ALP_Eng.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2026/01/Tentative-dates_CEN-01-2025ALP.pdf-HINDI.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2026/01/Tentative-dates_CEN-01-2025ALP.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Application Status Notice",
+        "text": "Download PDF",
+        "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2025/12/CEN-01-2025ALP_Application_Status_Hindi-Notice.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Application Status Notice",
+        "text": "Download PDF",
+        "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2025/12/CEN-01-2025ALP__Application_StatuS__English-Notice.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
         "label": "Check Official Notification",
         "text": "Download PDF",
         "url": "https://www.rrbkolkata.gov.in/file/Revised_CEN_01-2025_ALP.pdf",
@@ -355,13 +439,6 @@
     ],
     "other_links": [
       {
-        "label": "Check CBAT Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1790854888697Tentative_dates_CEN__01-2025(ALP)_CBAT-English.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
         "label": "Download CBT-II Answer Key",
         "text": "Click Here",
         "url": "https://rrb.digialm.com//EForms/configuredHtml/33128/97789/login.html",
@@ -369,88 +446,11 @@
         "is_official_portal": false
       },
       {
-        "label": "Check CBT-II Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://www.rrbpatna.gov.in/pdf/Notice%20on%20Tentative%20date_CBT-2_English.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Revised Vacancy Notice",
-        "text": "Download PDF",
-        "url": "https://rrbbhopal.gov.in/2026/CEN%2001%202025%20Corrigendum%20No%202%20-%20HINDI.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Revised Vacancy Notice",
-        "text": "Download PDF",
-        "url": "https://rrbbhopal.gov.in/2026/CEN%2001-2025_Corrigendum%20No.2_English.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
         "label": "Download Answer Key",
         "text": "Click Here",
         "url": "https://rrb.digialm.com//EForms/configuredHtml/33128/97789/login.html",
         "is_pdf": false,
         "is_official_portal": false
-      },
-      {
-        "label": "Check Answer Key Notice",
-        "text": "Download PDF",
-        "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2026/03/Notice-on-Answer-Key-and-Raising-of-Objection-CEN-No.-01_2025ALP_Hindi_18.03.2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Answer Key Notice",
-        "text": "Download PDF",
-        "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2026/03/Notice-on-Answer-Key-and-Raising-of-Objection-CEN-No.-01_2025ALP_English_18.03.2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Revised Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://rrbahmedabad.gov.in/wp-content/uploads/2025/04/Revised-Tentative-dates-ALP-01-2024-HINDI.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Revised Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://rrbahmedabad.gov.in/wp-content/uploads/2025/04/Revised-Notice-on-Tentative-dates_CEN-01-2025ALP_Eng.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2026/01/Tentative-dates_CEN-01-2025ALP.pdf-HINDI.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2026/01/Tentative-dates_CEN-01-2025ALP.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Application Status Notice",
-        "text": "Download PDF",
-        "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2025/12/CEN-01-2025ALP_Application_Status_Hindi-Notice.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Application Status Notice",
-        "text": "Download PDF",
-        "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2025/12/CEN-01-2025ALP__Application_StatuS__English-Notice.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
       }
     ]
   },
@@ -573,6 +573,13 @@
       "url": "https://rrb.indianrailways.gov.in/-/image/179086688945615-BHOPAL-RRB_ALP_CBT2_Publishing_report-v1.0.pdf/examsDocuments",
       "is_pdf": true,
       "is_official_portal": true
+    },
+    {
+      "label": "RRB Bhopal",
+      "text": "Click Here",
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/6e43f051-84c2-4b21-9611-f9cff41c5d68.jpg",
+      "is_pdf": false,
+      "is_official_portal": false
     },
     {
       "label": "RRB Ajmer",

@@ -5,16 +5,17 @@
     "source_url": "https://sarkariresult.com.cm/railway-rrb-station-master-2026/",
     "category_id": "latest_jobs",
     "title": "Railway RRB Station Master Recruitment 2026",
-    "short_title": "Railway RRB Station Master Recruitment 2026",
-    "organization": "RRB",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
-    "short_info": "Railway Recruitment Board RRB,has released ashort noticeon itsofficial websitefor the Recruitment ofRailway Station MasterPosts.This recruitment is for1250positions.RRB Application Formwill start on27 October 2026& the candidates can apply until25 November 2026. Candidates must check the complete details forRailway RRB Station Master Recruitment 2026.Link are given below.(Advt. No. CEN 08/2026)",
-    "total_vacancies": "1250 Posts Tentative",
+    "short_title": "Railway RRB Station Master Online Form 2026 - Start",
+    "organization": "Railway Recruitment Board (RRB)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Railway Recruitment Board RRB,has released aNotificationon itsofficial websitefor the Recruitment ofRailway Station MasterPosts.This recruitment is for1265positions.RRB Application Formhas started on27 October 2026& the candidates can apply until25 November 2026. Candidates must check the complete details forRailway RRB Station Master Recruitment 2026.Link are given below.(Advt. No. CEN 08/2026)",
+    "total_vacancies": "1265 Posts",
     "important_dates": {
       "Apply Online Start Date": "27 October 2026",
       "Apply Online Last Date": "25 November 2026",
-      "Last Date For Fee Payment": "25 November 2026",
+      "Last Date For Fee Payment": "27 November 2026",
+      "Correction Date": "28 November – 07 December 2026",
       "Exam Date": "Notify Later",
       "Admit Card": "Before Exam",
       "Result Declared Date": "Will Be Updated Here Soon"
@@ -26,82 +27,142 @@
       "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
     },
     "age_limit": {
-      "Minimum Age": "Available Soon",
-      "Maximum Age": "Available Soon",
+      "Minimum Age": "20 Years",
+      "Maximum Age": "33 Years",
       "Age Rule": "Railway RRB provides age relaxation for the Station Master position as per their regulations."
     },
-    "vacancies": [
-      [
-        "Post Name",
-        "Eligibility Criteria"
-      ],
-      [
-        "Railway RRB Station Master",
-        "Candidates who have Bachelor Degree in any stream from any recognized University in India will be eligible for this recruitment."
-      ]
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "General",
+        "total": "542",
+        "eligibility": "Candidates who have Bachelor Degree in any stream from any recognized University in India will be eligible for this recruitment."
+      },
+      {
+        "post_name": "OBC",
+        "total": "296",
+        "eligibility": "Candidates who have Bachelor Degree in any stream from any recognized University in India will be eligible for this recruitment."
+      },
+      {
+        "post_name": "EWS",
+        "total": "147",
+        "eligibility": "Candidates who have Bachelor Degree in any stream from any recognized University in India will be eligible for this recruitment."
+      },
+      {
+        "post_name": "SC",
+        "total": "176",
+        "eligibility": "Candidates who have Bachelor Degree in any stream from any recognized University in India will be eligible for this recruitment."
+      },
+      {
+        "post_name": "ST",
+        "total": "104",
+        "eligibility": "Candidates who have Bachelor Degree in any stream from any recognized University in India will be eligible for this recruitment."
+      }
     ],
     "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Railway Recruitment Board RRB,has released ashort noticeon itsofficial websitefor the Recruitment ofRailway Station MasterPosts.This recruitment is for1250positions.RRB Application Formwill start on27 October 2026& the candidates can apply until25 November 2026. Candidates must check the complete details forRailway RRB Station Master Recruitment 2026.Link are given below.(Advt. No. CEN 08/2026)"
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
+    "eligibility_summary": [],
+    "how_to_apply": [],
     "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://www.rrbapply.gov.in/#/auth/landing",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
       "official_website": [
         {
           "label": "official website of Railway RRB",
-          "url": "https://rrb.indianrailways.gov.in/"
+          "text": "Click Here",
+          "url": "https://rrb.indianrailways.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
         },
         {
           "label": "RRB Official Website",
-          "url": "https://rrb.indianrailways.gov.in/"
+          "text": "Click Here",
+          "url": "https://rrb.indianrailways.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Check Short Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Railway-RRB-Station-Master-Short-Notice-2026.webp",
+          "is_pdf": false,
+          "is_official_portal": false
         }
       ]
     },
     "all_links": [
       {
-        "label": "Railway Recruitment Board RRB",
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Railway Recruitment Board RRB,",
         "text": "Click Here",
         "url": "https://rrb.indianrailways.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "25 November 2026.",
+        "label": "official website of Railway RRB",
         "text": "Click Here",
         "url": "https://rrb.indianrailways.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "Click Here",
+        "label": "Apply Online Link",
         "text": "Click Here",
-        "url": "https://rrb.indianrailways.gov.in/",
+        "url": "https://www.rrbapply.gov.in/#/auth/landing",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "@YouTube",
+        "label": "Check Short Notice",
         "text": "Click Here",
-        "url": "https://www.youtube.com/@SarkariExam07",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Railway-RRB-Station-Master-Short-Notice-2026.webp",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Official Website",
+        "text": "Click Here",
+        "url": "https://rrb.indianrailways.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       }
     ],
-    "status": "Application Open",
-    "vacancy_details": [
-      {
-        "post_name": "Railway RRB Station Master",
-        "total": "1250 Posts Tentative",
-        "eligibility": "Candidates who have Bachelor Degree in any stream from any recognized University in India will be eligible for this recruitment."
-      }
-    ],
-    "is_expired": false
+    "status": "Application Open"
   },
   {
     "id": "mpesb-group-3-sub-engineer-2026",
@@ -448,16 +509,16 @@
     "source_url": "https://sarkariresult.com.cm/bpsc-school-teacher-tre-4-0-2026/",
     "category_id": "latest_jobs",
     "title": "BPSC School Teacher TRE 4.0 Recruitment 2026",
-    "short_title": "BPSC School Teacher TRE 4.0 Recruitment 2026",
-    "organization": "BPSC",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
-    "short_info": "Bihar Public Service Commission (BPSC),has releaseda Notificationfor the recruitment ofTRE 4.0 School Teacherson its official website. This recruitment is for33,320 positions. TheBPSC application processhas started on25 September 2026, and candidates can apply until26 October 2026. Theminimum age limit is 18 – 21 years, and themaximum age limit is 42 years as of 01 August 2026. Candidates must check the complete details for theBPSC School Teacher TRE 4.0 Recruitment 2026provided below.",
+    "short_title": "BPSC School Teacher TRE 4.0 Online Form 2026 (33,320 Posts) - Date Extend",
+    "organization": "Bihar Public Service Commission (BPSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Bihar Public Service Commission (BPSC),has releaseda Notificationfor the recruitment ofTRE 4.0 School Teacherson its official website. This recruitment is for33,320 positions. TheBPSC application processhas started on25 September 2026, and candidates can apply until03 November 2026. Theminimum age limit is 18 – 21 years, and themaximum age limit is 42 years as of 01 August 2026. Candidates must check the complete details for theBPSC School Teacher TRE 4.0 Recruitment 2026provided below.",
     "total_vacancies": "33,320 Posts",
     "important_dates": {
       "Online Apply Start Date": "25 September 2026",
-      "Online Apply Last Date": "26 October 2026",
-      "Last Date For Fee Payment": "25 October 2026",
+      "Online Apply Last Date": "03 November 2026 Extended",
+      "Last Date For Fee Payment": "02 November 2026",
       "Exam Date": "Notify Later",
       "Admit Card": "Before Exam",
       "Result Date": "Will Be Updated Here Soon"
@@ -470,182 +531,202 @@
       "Maximum Age": "42 Years (SC/ ST-Male & Female)",
       "Age Rule": "Bihar BPSC provides age relaxation for the Special School TRE 4.0 position as per their regulations."
     },
-    "vacancies": [
-      [
-        "BPSC School Teacher TRE 4.0 Recruitment 2026 : Education Qualification"
-      ],
-      [
-        "Post Name",
-        "Eligibility Criteria"
-      ],
-      [
-        "School Teacher (Class 1 to 5)",
-        "Bachelor Degree with 50% Marks and B.Ed Degree OR Bachelor Degree in Any Stream with Diploma in Elementary Education OR 10+2 Inter with 50% Marks with 2 Year Diploma in Elementary Education / Special Diploma OR 10+2 Inter with 45% Marks (As per 2002 Norms) with 2 Year Diploma in Elementary Education OR 10+2 Inter with 50% Marks with 4 Year BLEd Degree OR Master Degree with 55% Marks and B.Ed – Med 3 Year Degree CTET Paper I OR BTET Paper I Exam Qualified."
-      ],
-      [
-        "Middle School Teacher (Class 6 to 8)",
-        "Graduate with 2 Year Diploma in Elementry Education (D.Ed) OR Graduate / Post Graduate with 50% Marks with B.Ed OR Graduate with 45% Marks and B.Ed (NCTE Norms) OR Graduate with 50% Marks and BA BED and B.Sc Ed OR Graduate with 50% Marks and B.Ed Special OR Post Graduate with 55% Marks and 3 Year B.Ed – M.Ed Course. Form More Details, Read Official Notification."
-      ],
-      [
-        "School Teacher (Class 6 to 10)",
-        "Graduate / Post Graduate in Related Subject with Minimum 50% Marks and B.Ed Degree OR Graduate / Post Graduate in Related Subject with Minimum 45% Marks (As per 2002 Norms) and B.Ed Degree OR 4 Year Degree in BAEd / BScEd STET Paper I Exam Passed Form More Details, Read Official Notification."
-      ],
-      [
-        "Secondary School Teacher (TGT) (Class 9 to 10)",
-        "Graduate / Post Graduate in Related Subject with Minimum 50% Marks and B.Ed Degree OR Graduate / Post Graduate in Related Subject with Minimum 45% Marks (As per 2002 Norms) and B.Ed Degree OR 4 Year Degree in BAEd / BScEd STET Paper I Exam Passed (Subject Wise) Form More Details, Read Official Notification."
-      ],
-      [
-        "Secondary School Teacher (TGT)-Special (Class 9 to 10)",
-        "Graduate / Post Graduate in Related Subject with Minimum 50% Marks and B.Ed Degree OR Graduate / Post Graduate Degree in Related Subject with Minimum 45% Marks (As per 2002 Norms) and B.Ed Degree OR 4 Year Degree in BAEd / BScEd STET Paper I Exam Passed (Subject Wise)"
-      ],
-      [
-        "10+2 School Teacher (PGT) (Class 11 to 12)",
-        "Post Graduate in Related Subject with Minimum 50% Marks and B.Ed Degree OR Post Graduate in Related Subject with Minimum 45% Marks (As per 2002 Norms) and B.Ed Degree OR Post Graduate in Related Subject with 4 Year Degree in BAEd / BScEd OR Master Degree with 55% Marks and B.Ed – Med 3 Year Degree. STET Paper II Exam Passed Form More Details, Read Official Notification."
-      ]
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "BPSC School Teacher TRE 4.0 Recruitment 2026",
+        "total": "33,320 Posts",
+        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+      }
     ],
     "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Bihar Public Service Commission (BPSC),has releaseda Notificationfor the recruitment ofTRE 4.0 School Teacherson its official website. This recruitment is for33,320 positions. TheBPSC application processhas started on25 September 2026, and candidates can apply until26 October 2026. Theminimum age limit is 18 – 21 years, and themaximum age limit is 42 years as of 01 August 2026. Candidates must check the complete details for theBPSC School Teacher TRE 4.0 Recruitment 2026provided below."
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
+    "eligibility_summary": [],
+    "how_to_apply": [],
     "important_links": {
-      "official_website": [
-        {
-          "label": "official website of Bihar BPSC",
-          "url": "http://www.bpsc.bih.nic.in/"
-        },
-        {
-          "label": "Bihar BPSC Official Website",
-          "url": "http://www.bpsc.bih.nic.in/"
-        }
-      ],
       "apply_online": [
         {
           "label": "Apply Online Link",
-          "url": "https://bpsconline.bihar.gov.in/candidate/login"
+          "text": "Click Here",
+          "url": "https://bpsconline.bihar.gov.in/candidate/login",
+          "is_pdf": false,
+          "is_official_portal": true
         },
         {
           "label": "Check Online Apply Start Date Notice",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-152026-TRE-4.0-Advertisement_BPSC-20260922-vn0ekm.pdf"
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-152026-TRE-4.0-Advertisement_BPSC-20260922-vn0ekm.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Vacancy Increased Notice",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-cum-Corrigendum-152026-School-Teacher-Class-9-10-11-12-remaining-vacancies_BPSC-20260929-qxkdgl.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check District Wise Roster Vacancy Notice (Class 9 To 10)",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Class-9-to-10-Districtwise-Roster-Vacancies-7-subjects-9-Special-Teacher_BPSC-20260929-lja86g.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check District Wise Roster Vacancy Notice (Class 11 To 12)",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Class-11-to-12-Districtwise-Roster-Vacancies-8-subjects_BPSC-20260929-0j3qpt.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Postponed Notice",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-142026-TRE-4.0-Online-Application-Postponed_BPSC-20260831-yldqfj.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Official Notification",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/08/BPSC_TRE_4_NOTIFICATION_2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of Bihar BPSC",
+          "text": "Click Here",
+          "url": "http://www.bpsc.bih.nic.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Bihar BPSC Official Website",
+          "text": "Click Here",
+          "url": "http://www.bpsc.bih.nic.in/",
+          "is_pdf": false,
+          "is_official_portal": true
         }
       ],
       "other_links": [
         {
-          "label": "Check Vacancy Increased Notice",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-cum-Corrigendum-152026-School-Teacher-Class-9-10-11-12-remaining-vacancies_BPSC-20260929-qxkdgl.pdf"
+          "label": "Check Date Extend Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/43307843-F409-4F0D-9BCA-1AB9590FCCF2.webp",
+          "is_pdf": false,
+          "is_official_portal": false
         },
         {
-          "label": "Check District Wise Roster Vacancy Notice (Class 9 To 10)",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Class-9-to-10-Districtwise-Roster-Vacancies-7-subjects-9-Special-Teacher_BPSC-20260929-lja86g.pdf"
-        },
-        {
-          "label": "Check District Wise Roster Vacancy Notice (Class 11 To 12)",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Class-11-to-12-Districtwise-Roster-Vacancies-8-subjects_BPSC-20260929-0j3qpt.pdf"
-        },
-        {
-          "label": "Check Postponed Notice",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-142026-TRE-4.0-Online-Application-Postponed_BPSC-20260831-yldqfj.pdf"
+          "label": "Check Syllabus & Exam Pattern",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/08/BPSC-School-Teacher-TRE-4.0-Syllabus-Exam-Pattern-2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
         }
       ]
     },
     "all_links": [
       {
-        "label": "Bihar Public Service Commission (BPSC)",
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Bihar Public Service Commission (BPSC),",
         "text": "Click Here",
         "url": "http://www.bpsc.bih.nic.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "26 October 2026.",
+        "label": "official website of Bihar BPSC",
         "text": "Click Here",
         "url": "http://www.bpsc.bih.nic.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "Click Here",
+        "label": "Apply Online Link",
         "text": "Click Here",
         "url": "https://bpsconline.bihar.gov.in/candidate/login",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "Click Here",
+        "label": "Check Date Extend Notice",
         "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/43307843-F409-4F0D-9BCA-1AB9590FCCF2.webp",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Vacancy Increased Notice",
+        "text": "Download PDF",
         "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-cum-Corrigendum-152026-School-Teacher-Class-9-10-11-12-remaining-vacancies_BPSC-20260929-qxkdgl.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
-        "label": "Click Here",
-        "text": "Click Here",
+        "label": "Check District Wise Roster Vacancy Notice (Class 9 To 10)",
+        "text": "Download PDF",
         "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Class-9-to-10-Districtwise-Roster-Vacancies-7-subjects-9-Special-Teacher_BPSC-20260929-lja86g.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
-        "label": "Click Here",
-        "text": "Click Here",
+        "label": "Check District Wise Roster Vacancy Notice (Class 11 To 12)",
+        "text": "Download PDF",
         "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Class-11-to-12-Districtwise-Roster-Vacancies-8-subjects_BPSC-20260929-0j3qpt.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
-        "label": "Click Here",
-        "text": "Click Here",
+        "label": "Check Online Apply Start Date Notice",
+        "text": "Download PDF",
         "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-152026-TRE-4.0-Advertisement_BPSC-20260922-vn0ekm.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
-        "label": "Click Here",
-        "text": "Click Here",
+        "label": "Check Postponed Notice",
+        "text": "Download PDF",
         "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-142026-TRE-4.0-Online-Application-Postponed_BPSC-20260831-yldqfj.pdf",
         "is_pdf": true,
         "is_official_portal": true
+      },
+      {
+        "label": "Download Official Notification",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/08/BPSC_TRE_4_NOTIFICATION_2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Syllabus & Exam Pattern",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/08/BPSC-School-Teacher-TRE-4.0-Syllabus-Exam-Pattern-2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Bihar BPSC Official Website",
+        "text": "Click Here",
+        "url": "http://www.bpsc.bih.nic.in/",
+        "is_pdf": false,
+        "is_official_portal": true
       }
     ],
-    "status": "Application Open",
-    "vacancy_details": [
-      {
-        "post_name": "School Teacher (Class 1 to 5)",
-        "total": "33,320 Posts",
-        "eligibility": "Bachelor Degree with 50% Marks and B.Ed Degree OR Bachelor Degree in Any Stream with Diploma in Elementary Education OR 10+2 Inter with 50% Marks with 2 Year Diploma in Elementary Education / Special Diploma OR 10+2 Inter with 45% Marks (As per 2002 Norms) with 2 Year Diploma in Elementary Education OR 10+2 Inter with 50% Marks with 4 Year BLEd Degree OR Master Degree with 55% Marks and B.Ed – Med 3 Year Degree CTET Paper I OR BTET Paper I Exam Qualified."
-      },
-      {
-        "post_name": "Middle School Teacher (Class 6 to 8)",
-        "total": "33,320 Posts",
-        "eligibility": "Graduate with 2 Year Diploma in Elementry Education (D.Ed) OR Graduate / Post Graduate with 50% Marks with B.Ed OR Graduate with 45% Marks and B.Ed (NCTE Norms) OR Graduate with 50% Marks and BA BED and B.Sc Ed OR Graduate with 50% Marks and B.Ed Special OR Post Graduate with 55% Marks and 3 Year B.Ed – M.Ed Course. Form More Details, Read Official Notification."
-      },
-      {
-        "post_name": "School Teacher (Class 6 to 10)",
-        "total": "33,320 Posts",
-        "eligibility": "Graduate / Post Graduate in Related Subject with Minimum 50% Marks and B.Ed Degree OR Graduate / Post Graduate in Related Subject with Minimum 45% Marks (As per 2002 Norms) and B.Ed Degree OR 4 Year Degree in BAEd / BScEd STET Paper I Exam Passed Form More Details, Read Official Notification."
-      },
-      {
-        "post_name": "Secondary School Teacher (TGT) (Class 9 to 10)",
-        "total": "33,320 Posts",
-        "eligibility": "Graduate / Post Graduate in Related Subject with Minimum 50% Marks and B.Ed Degree OR Graduate / Post Graduate in Related Subject with Minimum 45% Marks (As per 2002 Norms) and B.Ed Degree OR 4 Year Degree in BAEd / BScEd STET Paper I Exam Passed (Subject Wise) Form More Details, Read Official Notification."
-      },
-      {
-        "post_name": "Secondary School Teacher (TGT)-Special (Class 9 to 10)",
-        "total": "33,320 Posts",
-        "eligibility": "Graduate / Post Graduate in Related Subject with Minimum 50% Marks and B.Ed Degree OR Graduate / Post Graduate Degree in Related Subject with Minimum 45% Marks (As per 2002 Norms) and B.Ed Degree OR 4 Year Degree in BAEd / BScEd STET Paper I Exam Passed (Subject Wise)"
-      },
-      {
-        "post_name": "10+2 School Teacher (PGT) (Class 11 to 12)",
-        "total": "33,320 Posts",
-        "eligibility": "Post Graduate in Related Subject with Minimum 50% Marks and B.Ed Degree OR Post Graduate in Related Subject with Minimum 45% Marks (As per 2002 Norms) and B.Ed Degree OR Post Graduate in Related Subject with 4 Year Degree in BAEd / BScEd OR Master Degree with 55% Marks and B.Ed – Med 3 Year Degree. STET Paper II Exam Passed Form More Details, Read Official Notification."
-      }
-    ],
-    "is_expired": false
+    "status": "Application Open"
   },
   {
     "id": "uppsc-ro-aro-oct26",
@@ -790,57 +871,92 @@
     "source_url": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
     "category_id": "latest_jobs",
     "title": "UPESSC UP TGT Recruitment 2026",
-    "short_title": "UPESSC UP TGT Recruitment 2026",
-    "organization": "UPESSC",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
+    "short_title": "UPESSC UP TGT Online Form 2026 (17,735 Posts)",
+    "organization": "Staff Selection Commission (SSC)",
+    "post_date": "",
+    "update_date": "",
     "short_info": "Uttar Pradesh Education Service Selection Commission UPESSC,has releaseda notificationon itsofficial websitefor the recruitment ofAssistant Teacher (Trained Graduate Grade) Posts.This recruitment is for17,735positions.UPESSC Application Formhas started on24 October 2026& the candidates can apply until the23 November 2026. Minimum age is21 Years& The Maximum Age Is 62 Yearsas on01 July 2026.Candidates must check the complete details forUPESSC UP TGT Recruitment 2026.Link are given below.(Advt. No. 07/2026)",
-    "total_vacancies": "17735 Post",
+    "total_vacancies": "17,735 Posts",
     "important_dates": {
+      "Online Apply Start Date": "24 October 2026",
+      "Online Apply Last Date": "23 November 2026",
+      "Last Date For Fee Payment": "23 November 2026",
+      "Correction Last Date": "26 November 2026",
       "Exam Date": "23 – 24 December 2026",
-      "Application Begin": "October 2026",
-      "Last Date for Registration": "November 2026"
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
     },
     "application_fee": {
-      "PH (Divyang)": "300/"
+      "General, EWS, OBC": "₹ 1000/",
+      "SC, ST": "₹ 500/",
+      "PH": "₹ 300/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
     },
     "age_limit": {
       "Minimum Age": "21 Years",
-      "Maximum Age": "62 Years"
+      "Maximum Age": "62 Years For Assistant Teacher (Attached Primary)",
+      "Age Rule": "UPESSC provides age relaxation for the UP TGT Assistant Teacher position as per their regulations."
     },
-    "vacancies": [
-      [
-        "Post Name",
-        "Eligibility Criteria"
-      ],
-      [
-        "Assistant Teacher (UP TGT)",
-        "Candidates must have a bachelor’s degree with at least 50% marks, or a qualifying postgraduate degree under the stated conditions, along with a B.Ed. degree from an NCTE-recognized programme. Candidates must also have passed the Teacher Eligibility Test (TET) upper-primary level (Classes 6–8) conducted by the State Government or Government of India."
-      ]
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "UPESSC UP TGT Recruitment 2026",
+        "total": "17,735 Posts",
+        "eligibility": "Bachelor Degree in Related Subject with B.Ed and State / Central TET Qualified."
+      }
     ],
     "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Uttar Pradesh Education Service Selection Commission UPESSC,has releaseda notificationon itsofficial websitefor the recruitment ofAssistant Teacher (Trained Graduate Grade) Posts.This recruitment is for17,735positions.UPESSC Application Formhas started on24 October 2026& the candidates can apply until the23 November 2026. Minimum age is21 Years& The Maximum Age Is 62 Yearsas on01 July 2026.Candidates must check the complete details forUPESSC UP TGT Recruitment 2026.Link are given below.(Advt. No. 07/2026)"
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
+    "eligibility_summary": [],
+    "how_to_apply": [],
     "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://apply.upessc.org/",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://www.upessc.up.gov.in/Notice/5520-7034-4820-d1bb-554c.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
       "official_website": [
         {
-          "label": "Official Conducting Body Portal",
-          "text": "Visit Official Portal",
-          "url": "https://www.google.com/search?q=UPESSC%20UP%20TGT%20Recruitment%202026%20official%20website",
+          "label": "official website of UPESSC",
+          "text": "Click Here",
+          "url": "https://upessc.up.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "UPESSC Official Website",
+          "text": "Click Here",
+          "url": "https://upessc.up.gov.in/",
           "is_pdf": false,
           "is_official_portal": true
         }
-      ]
+      ],
+      "other_links": []
     },
     "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
       {
         "label": "Uttar Pradesh Education Service Selection Commission UPESSC",
         "text": "Click Here",
@@ -849,408 +965,35 @@
         "is_official_portal": true
       },
       {
-        "label": "23 November 2026.",
+        "label": "official website of UPESSC",
         "text": "Click Here",
         "url": "https://upessc.up.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "Click Here",
+        "label": "Apply Online Link",
         "text": "Click Here",
         "url": "https://apply.upessc.org/",
         "is_pdf": false,
-        "is_official_portal": true
+        "is_official_portal": false
       },
       {
-        "label": "Click Here",
-        "text": "Click Here",
+        "label": "Check Official Notification",
+        "text": "Download PDF",
         "url": "https://www.upessc.up.gov.in/Notice/5520-7034-4820-d1bb-554c.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
-        "label": "Click Here",
+        "label": "UPESSC Official Website",
         "text": "Click Here",
         "url": "https://upessc.up.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
-      },
-      {
-        "label": "@YouTube",
-        "text": "Click Here",
-        "url": "https://www.youtube.com/@SarkariExam07",
-        "is_pdf": false,
-        "is_official_portal": true
       }
     ],
-    "status": "Application Open",
-    "vacancy_overview": [
-      {
-        "post_name": "Trained Graduate Teacher TGT (Balak Varg - Boys/Open)",
-        "wing": "Balak",
-        "ur": "6057",
-        "ews": "2660",
-        "obc": "4069",
-        "sc": "3394",
-        "st": "13",
-        "total": 16193,
-        "eligibility": "Bachelor / Master Degree with Related Subject. B.Ed Exam Passed. Class 6-8 TET Exam Passed. For subject-wise eligibility details, read the official notification."
-      },
-      {
-        "post_name": "Trained Graduate Teacher TGT (Balika Varg - Girls)",
-        "wing": "Balika",
-        "ur": "647",
-        "ews": "222",
-        "obc": "369",
-        "sc": "304",
-        "st": "0",
-        "total": 1542,
-        "eligibility": "Bachelor / Master Degree with Related Subject. B.Ed Exam Passed. Class 6-8 TET Exam Passed. For subject-wise eligibility details, read the official notification."
-      }
-    ],
-    "subject_vacancies": [
-      {
-        "subject": "Hindi",
-        "wing": "Balak",
-        "ur": "961",
-        "ews": "477",
-        "obc": "566",
-        "sc": "531",
-        "st": "04",
-        "total": 2539
-      },
-      {
-        "subject": "Hindi",
-        "wing": "Balika",
-        "ur": "115",
-        "ews": "38",
-        "obc": "58",
-        "sc": "41",
-        "st": "0",
-        "total": 252
-      },
-      {
-        "subject": "English",
-        "wing": "Balak",
-        "ur": "890",
-        "ews": "364",
-        "obc": "581",
-        "sc": "504",
-        "st": "01",
-        "total": 2340
-      },
-      {
-        "subject": "English",
-        "wing": "Balika",
-        "ur": "73",
-        "ews": "21",
-        "obc": "43",
-        "sc": "40",
-        "st": "0",
-        "total": 177
-      },
-      {
-        "subject": "Mathematics",
-        "wing": "Balak",
-        "ur": "883",
-        "ews": "337",
-        "obc": "575",
-        "sc": "392",
-        "st": "01",
-        "total": 2188
-      },
-      {
-        "subject": "Mathematics",
-        "wing": "Balika",
-        "ur": "77",
-        "ews": "20",
-        "obc": "37",
-        "sc": "27",
-        "st": "0",
-        "total": 161
-      },
-      {
-        "subject": "Commerce",
-        "wing": "Balak",
-        "ur": "38",
-        "ews": "30",
-        "obc": "31",
-        "sc": "30",
-        "st": "0",
-        "total": 129
-      },
-      {
-        "subject": "Commerce",
-        "wing": "Balika",
-        "ur": "02",
-        "ews": "0",
-        "obc": "01",
-        "sc": "02",
-        "st": "0",
-        "total": 5
-      },
-      {
-        "subject": "Music Gayan",
-        "wing": "Balak",
-        "ur": "11",
-        "ews": "05",
-        "obc": "05",
-        "sc": "05",
-        "st": "0",
-        "total": 26
-      },
-      {
-        "subject": "Music Gayan",
-        "wing": "Balika",
-        "ur": "24",
-        "ews": "12",
-        "obc": "15",
-        "sc": "10",
-        "st": "0",
-        "total": 61
-      },
-      {
-        "subject": "Sanskrit",
-        "wing": "Balak",
-        "ur": "484",
-        "ews": "231",
-        "obc": "247",
-        "sc": "221",
-        "st": "0",
-        "total": 1183
-      },
-      {
-        "subject": "Sanskrit",
-        "wing": "Balika",
-        "ur": "56",
-        "ews": "22",
-        "obc": "18",
-        "sc": "10",
-        "st": "0",
-        "total": 106
-      },
-      {
-        "subject": "Urdu",
-        "wing": "Balak",
-        "ur": "30",
-        "ews": "1 1",
-        "obc": "40",
-        "sc": "09",
-        "st": "0",
-        "total": 90
-      },
-      {
-        "subject": "Urdu",
-        "wing": "Balika",
-        "ur": "04",
-        "ews": "02",
-        "obc": "05",
-        "sc": "02",
-        "st": "0",
-        "total": 13
-      },
-      {
-        "subject": "Home Science",
-        "wing": "Balak",
-        "ur": "223",
-        "ews": "115",
-        "obc": "189",
-        "sc": "158",
-        "st": "01",
-        "total": 686
-      },
-      {
-        "subject": "Home Science",
-        "wing": "Balika",
-        "ur": "46",
-        "ews": "12",
-        "obc": "28",
-        "sc": "26",
-        "st": "0",
-        "total": 112
-      },
-      {
-        "subject": "Physical Education",
-        "wing": "Balak",
-        "ur": "328",
-        "ews": "114",
-        "obc": "205",
-        "sc": "137",
-        "st": "0",
-        "total": 784
-      },
-      {
-        "subject": "Physical Education",
-        "wing": "Balika",
-        "ur": "16",
-        "ews": "14",
-        "obc": "18",
-        "sc": "17",
-        "st": "0",
-        "total": 65
-      },
-      {
-        "subject": "Social Science",
-        "wing": "Balak",
-        "ur": "756",
-        "ews": "342",
-        "obc": "626",
-        "sc": "537",
-        "st": "04",
-        "total": 2265
-      },
-      {
-        "subject": "Social Science",
-        "wing": "Balika",
-        "ur": "70",
-        "ews": "31",
-        "obc": "54",
-        "sc": "62",
-        "st": "0",
-        "total": 217
-      },
-      {
-        "subject": "Drawing",
-        "wing": "Balak",
-        "ur": "229",
-        "ews": "102",
-        "obc": "177",
-        "sc": "179",
-        "st": "01",
-        "total": 688
-      },
-      {
-        "subject": "Drawing",
-        "wing": "Balika",
-        "ur": "28",
-        "ews": "11",
-        "obc": "29",
-        "sc": "19",
-        "st": "0",
-        "total": 87
-      },
-      {
-        "subject": "Agriculture",
-        "wing": "Balak",
-        "ur": "72",
-        "ews": "44",
-        "obc": "61",
-        "sc": "70",
-        "st": "0",
-        "total": 247
-      },
-      {
-        "subject": "Agriculture",
-        "wing": "Balika",
-        "ur": "01",
-        "ews": "0",
-        "obc": "0",
-        "sc": "0",
-        "st": "0",
-        "total": 1
-      },
-      {
-        "subject": "Stiching",
-        "wing": "Balak",
-        "ur": "03",
-        "ews": "01",
-        "obc": "04",
-        "sc": "06",
-        "st": "0",
-        "total": 14
-      },
-      {
-        "subject": "Stiching",
-        "wing": "Balika",
-        "ur": "02",
-        "ews": "0",
-        "obc": "02",
-        "sc": "03",
-        "st": "0",
-        "total": 7
-      },
-      {
-        "subject": "Painting Art",
-        "wing": "Balak",
-        "ur": "30",
-        "ews": "09",
-        "obc": "14",
-        "sc": "21",
-        "st": "0",
-        "total": 74
-      },
-      {
-        "subject": "Painting Art",
-        "wing": "Balika",
-        "ur": "03",
-        "ews": "0",
-        "obc": "02",
-        "sc": "0",
-        "st": "0",
-        "total": 5
-      },
-      {
-        "subject": "Science",
-        "wing": "Balak",
-        "ur": "883",
-        "ews": "355",
-        "obc": "582",
-        "sc": "457",
-        "st": "01",
-        "total": 2278
-      },
-      {
-        "subject": "Science",
-        "wing": "Balika",
-        "ur": "106",
-        "ews": "31",
-        "obc": "46",
-        "sc": "32",
-        "st": "0",
-        "total": 215
-      },
-      {
-        "subject": "Biology",
-        "wing": "Balak",
-        "ur": "228",
-        "ews": "116",
-        "obc": "161",
-        "sc": "127",
-        "st": "0",
-        "total": 632
-      },
-      {
-        "subject": "Biology",
-        "wing": "Balika",
-        "ur": "11",
-        "ews": "05",
-        "obc": "04",
-        "sc": "08",
-        "st": "0",
-        "total": 28
-      },
-      {
-        "subject": "Music Vadan",
-        "wing": "Balak",
-        "ur": "08",
-        "ews": "07",
-        "obc": "05",
-        "sc": "10",
-        "st": "0",
-        "total": 30
-      },
-      {
-        "subject": "Music Vadan",
-        "wing": "Balika",
-        "ur": "13",
-        "ews": "03",
-        "obc": "09",
-        "sc": "05",
-        "st": "0",
-        "total": 30
-      }
-    ]
+    "status": "Application Open"
   },
   {
     "id": "rrb-ntpc-graduate-level-06-2026",
@@ -1588,10 +1331,10 @@
     "source_url": "https://sarkariresult.com.cm/upsssc-inter-12th-level-2026/",
     "category_id": "latest_jobs",
     "title": "UPSSSC Inter (12th) Level Recruitment 2026",
-    "short_title": "UPSSSC Inter (12th) Level Recruitment 2026",
-    "organization": "SSC",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
+    "short_title": "UPSSSC Inter (12th) Level Online Form 2026",
+    "organization": "Staff Selection Commission (SSC)",
+    "post_date": "",
+    "update_date": "",
     "short_info": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC),has released anotificationon itsofficial websitefor the recruitment ofInter (12th) LevelPosts.This recruitment is for1784 posts.UPSSSCApplication Form will start on10 November 2026& the candidates can apply until01 December 2026. TheMinimum age required is 18 – 21 Years Post Wise & The Maximum Age Is 30 – 40 Years as on 01 July 2026.Candidates must check the complete details forUPSSSC Inter (12th) Level Recruitment 2026which has given below.(Advt. No. 26-Exam/2026)",
     "total_vacancies": "1784 Posts",
     "important_dates": {
@@ -1614,63 +1357,146 @@
       "For Maximum Age": "30 – 40 Years",
       "Age Rule": "Age Relaxation Extra As Per Rules Of UPSSSC Bharti 2026"
     },
-    "vacancies": [
-      [
-        "Category Name",
-        "No. Of Post"
-      ],
-      [
-        "General",
-        "840"
-      ],
-      [
-        "EWS",
-        "144"
-      ],
-      [
-        "OBC",
-        "448"
-      ],
-      [
-        "SC",
-        "326"
-      ],
-      [
-        "ST",
-        "26"
-      ]
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "General",
+        "total": "840",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + Intermediate (12th) or equivalent & CCC Degree from a recognized board + 3-Year Agriculture Experience from UP Board of Technical Education or an equivalent AICTE-approved qualification. For Post Wise Qualification Details Read Official Notification."
+      },
+      {
+        "post_name": "EWS",
+        "total": "144",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + Intermediate (12th) or equivalent & CCC Degree from a recognized board + 3-Year Agriculture Experience from UP Board of Technical Education or an equivalent AICTE-approved qualification. For Post Wise Qualification Details Read Official Notification."
+      },
+      {
+        "post_name": "OBC",
+        "total": "448",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + Intermediate (12th) or equivalent & CCC Degree from a recognized board + 3-Year Agriculture Experience from UP Board of Technical Education or an equivalent AICTE-approved qualification. For Post Wise Qualification Details Read Official Notification."
+      },
+      {
+        "post_name": "SC",
+        "total": "326",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + Intermediate (12th) or equivalent & CCC Degree from a recognized board + 3-Year Agriculture Experience from UP Board of Technical Education or an equivalent AICTE-approved qualification. For Post Wise Qualification Details Read Official Notification."
+      },
+      {
+        "post_name": "ST",
+        "total": "26",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + Intermediate (12th) or equivalent & CCC Degree from a recognized board + 3-Year Agriculture Experience from UP Board of Technical Education or an equivalent AICTE-approved qualification. For Post Wise Qualification Details Read Official Notification."
+      },
+      {
+        "post_name": "Gram Panchayat Adhikari",
+        "total": "508",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + Intermediate (12th) or equivalent & CCC Degree from a recognized board + 3-Year Agriculture Experience from UP Board of Technical Education or an equivalent AICTE-approved qualification. For Post Wise Qualification Details Read Official Notification."
+      },
+      {
+        "post_name": "Gram Vikas Adhikari (Samaj Kalyan)",
+        "total": "525",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + Intermediate (12th) or equivalent & CCC Degree from a recognized board + 3-Year Agriculture Experience from UP Board of Technical Education or an equivalent AICTE-approved qualification. For Post Wise Qualification Details Read Official Notification."
+      },
+      {
+        "post_name": "Vanijya Kar Sangrah Amin",
+        "total": "235",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + Intermediate (12th) or equivalent & CCC Degree from a recognized board + 3-Year Agriculture Experience from UP Board of Technical Education or an equivalent AICTE-approved qualification. For Post Wise Qualification Details Read Official Notification."
+      },
+      {
+        "post_name": "Bhandar Pal evam Lipik",
+        "total": "118",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + Intermediate (12th) or equivalent & CCC Degree from a recognized board + 3-Year Agriculture Experience from UP Board of Technical Education or an equivalent AICTE-approved qualification. For Post Wise Qualification Details Read Official Notification."
+      },
+      {
+        "post_name": "Saraniyak",
+        "total": "14",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + Intermediate (12th) or equivalent & CCC Degree from a recognized board + 3-Year Agriculture Experience from UP Board of Technical Education or an equivalent AICTE-approved qualification. For Post Wise Qualification Details Read Official Notification."
+      },
+      {
+        "post_name": "Farm Lipik",
+        "total": "02",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + Intermediate (12th) or equivalent & CCC Degree from a recognized board + 3-Year Agriculture Experience from UP Board of Technical Education or an equivalent AICTE-approved qualification. For Post Wise Qualification Details Read Official Notification."
+      },
+      {
+        "post_name": "Samaj Kalyan Paryavekshak",
+        "total": "137",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + Intermediate (12th) or equivalent & CCC Degree from a recognized board + 3-Year Agriculture Experience from UP Board of Technical Education or an equivalent AICTE-approved qualification. For Post Wise Qualification Details Read Official Notification."
+      },
+      {
+        "post_name": "Bhandar Pal evam Lipik (Special Selection)",
+        "total": "02",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + Intermediate (12th) or equivalent & CCC Degree from a recognized board + 3-Year Agriculture Experience from UP Board of Technical Education or an equivalent AICTE-approved qualification. For Post Wise Qualification Details Read Official Notification."
+      },
+      {
+        "post_name": "Bhumi Arjan Amin",
+        "total": "187",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + Intermediate (12th) or equivalent & CCC Degree from a recognized board + 3-Year Agriculture Experience from UP Board of Technical Education or an equivalent AICTE-approved qualification. For Post Wise Qualification Details Read Official Notification."
+      },
+      {
+        "post_name": "Sahkari Krishi Paryavekshak",
+        "total": "50",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + Intermediate (12th) or equivalent & CCC Degree from a recognized board + 3-Year Agriculture Experience from UP Board of Technical Education or an equivalent AICTE-approved qualification. For Post Wise Qualification Details Read Official Notification."
+      },
+      {
+        "post_name": "Grihmata",
+        "total": "05",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + Intermediate (12th) or equivalent & CCC Degree from a recognized board + 3-Year Agriculture Experience from UP Board of Technical Education or an equivalent AICTE-approved qualification. For Post Wise Qualification Details Read Official Notification."
+      },
+      {
+        "post_name": "Bikri Karta",
+        "total": "01",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + Intermediate (12th) or equivalent & CCC Degree from a recognized board + 3-Year Agriculture Experience from UP Board of Technical Education or an equivalent AICTE-approved qualification. For Post Wise Qualification Details Read Official Notification."
+      }
     ],
     "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC),has released anotificationon itsofficial websitefor the recruitment ofInter (12th) LevelPosts.This recruitment is for1784 posts.UPSSSCApplication Form will start on10 November 2026& the candidates can apply until01 December 2026. TheMinimum age required is 18 – 21 Years Post Wise & The Maximum Age Is 30 – 40 Years as on 01 July 2026.Candidates must check the complete details forUPSSSC Inter (12th) Level Recruitment 2026which has given below.(Advt. No. 26-Exam/2026)"
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
+    "eligibility_summary": [],
+    "how_to_apply": [],
     "important_links": {
-      "official_website": [
-        {
-          "label": "official website of UPSSSC",
-          "url": "https://upsssc.gov.in//default.aspx"
-        },
-        {
-          "label": "UPSSSC Official Website",
-          "url": "http://upsssc.gov.in/Default.aspx"
-        }
-      ],
+      "apply_online": [],
       "download_notification": [
         {
           "label": "Check Official Notification",
+          "text": "Download PDF",
           "url": "https://upsssc.gov.in/ViewPdf.aspx?A1uALP5dVk8G3ajXHXgxzRj3GO5Wz2DUNIJtsUuMY2I=",
-          "is_pdf": true
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of UPSSSC",
+          "text": "Click Here",
+          "url": "https://upsssc.gov.in//default.aspx",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "UPSSSC Official Website",
+          "text": "Click Here",
+          "url": "http://upsssc.gov.in/Default.aspx",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Check Syllabus & Exam Pattern",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/UPSSSC-Intermediate-Level-Recruitment-2026-Notification-PDF-18-27.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
         }
       ]
     },
     "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
       {
         "label": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
         "text": "Click Here",
@@ -1679,98 +1505,35 @@
         "is_official_portal": true
       },
       {
-        "label": "01 December 2026.",
+        "label": "official website of UPSSSC",
         "text": "Click Here",
         "url": "https://upsssc.gov.in//default.aspx",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "Click Here",
-        "text": "Click Here",
+        "label": "Check Official Notification",
+        "text": "Download PDF",
         "url": "https://upsssc.gov.in/ViewPdf.aspx?A1uALP5dVk8G3ajXHXgxzRj3GO5Wz2DUNIJtsUuMY2I=",
-        "is_pdf": false,
+        "is_pdf": true,
         "is_official_portal": true
       },
       {
-        "label": "Click Here",
+        "label": "Check Syllabus & Exam Pattern",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/UPSSSC-Intermediate-Level-Recruitment-2026-Notification-PDF-18-27.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "UPSSSC Official Website",
         "text": "Click Here",
         "url": "http://upsssc.gov.in/Default.aspx",
         "is_pdf": false,
         "is_official_portal": true
-      },
-      {
-        "label": "@YouTube",
-        "text": "Click Here",
-        "url": "https://www.youtube.com/@SarkariExam07",
-        "is_pdf": false,
-        "is_official_portal": true
       }
     ],
-    "status": "Application Open",
-    "vacancy_details": [
-      {
-        "post_name": "Gram Panchayat Adhikari",
-        "total": "508",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-      },
-      {
-        "post_name": "Gram Vikas Adhikari (Samaj Kalyan)",
-        "total": "525",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-      },
-      {
-        "post_name": "Vanijya Kar Sangrah Amin",
-        "total": "235",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-      },
-      {
-        "post_name": "Bhandar Pal evam Lipik",
-        "total": "118",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-      },
-      {
-        "post_name": "Saraniyak",
-        "total": "14",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-      },
-      {
-        "post_name": "Farm Lipik",
-        "total": "02",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-      },
-      {
-        "post_name": "Samaj Kalyan Paryavekshak",
-        "total": "137",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-      },
-      {
-        "post_name": "Bhandar Pal evam Lipik (Special Selection)",
-        "total": "02",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-      },
-      {
-        "post_name": "Bhumi Arjan Amin",
-        "total": "187",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-      },
-      {
-        "post_name": "Sahkari Krishi Paryavekshak",
-        "total": "50",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-      },
-      {
-        "post_name": "Grihmata",
-        "total": "05",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-      },
-      {
-        "post_name": "Bikri Karta",
-        "total": "01",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-      }
-    ],
-    "is_expired": false
+    "status": "Application Open"
   },
   {
     "id": "sib-junior-officer-operations-2026",
@@ -2091,7 +1854,15 @@
           "is_official_portal": true
         }
       ],
-      "download_notification": [],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/359.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
       "download_admit_card": [],
       "download_answer_key": [],
       "download_result": [],
@@ -2142,6 +1913,13 @@
         "url": "https://recruitment.itbpolice.nic.in/",
         "is_pdf": false,
         "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/359.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
       },
       {
         "label": "ITBP Official Website",
@@ -2212,7 +1990,15 @@
           "is_official_portal": true
         }
       ],
-      "download_notification": [],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/360.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
       "download_admit_card": [],
       "download_answer_key": [],
       "download_result": [],
@@ -2233,7 +2019,15 @@
           "is_official_portal": true
         }
       ],
-      "other_links": []
+      "other_links": [
+        {
+          "label": "Check Short Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/ITBP-HC-Motor-Mechanic-Short-Notice-2026.webp",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ]
     },
     "all_links": [
       {
@@ -2263,6 +2057,20 @@
         "url": "https://recruitment.itbpolice.nic.in/",
         "is_pdf": false,
         "is_official_portal": true
+      },
+      {
+        "label": "Check Short Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/ITBP-HC-Motor-Mechanic-Short-Notice-2026.webp",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/360.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
       },
       {
         "label": "ITBP Official Website",
@@ -5667,6 +5475,20 @@
       ],
       "download_notification": [
         {
+          "label": "Check Revised Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20notice_revised_dated_26_10_2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_01102026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
           "label": "Download Official Notification",
           "text": "Download PDF",
           "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf",
@@ -5689,18 +5511,11 @@
       ],
       "other_links": [
         {
-          "label": "Check Revised Exam Date Notice",
+          "label": "Check Syllabus & Exam Pattern",
           "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20notice_revised_dated_26_10_2026.pdf",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/SSC-CPO-SI-CAPF-Syllabus-Exam-Pattern-2026.pdf",
           "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_01102026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
+          "is_official_portal": false
         }
       ]
     },
@@ -5746,6 +5561,13 @@
         "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf",
         "is_pdf": true,
         "is_official_portal": true
+      },
+      {
+        "label": "Check Syllabus & Exam Pattern",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/SSC-CPO-SI-CAPF-Syllabus-Exam-Pattern-2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
       },
       {
         "label": "SSC Official Website",
@@ -5911,28 +5733,6 @@
       ],
       "download_notification": [
         {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_je_2026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "SSC Official Website",
-          "text": "Click Here",
-          "url": "https://ssc.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": [
-        {
           "label": "Check Revised Exam Date Notice",
           "text": "Download PDF",
           "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20notice_revised_dated_26_10_2026.pdf",
@@ -5959,6 +5759,35 @@
           "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_01102026.pdf",
           "is_pdf": true,
           "is_official_portal": true
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_je_2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "SSC Official Website",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Check Syllabus & Exam Pattern",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/SSC-Junior-Engineer-JE-Syllabus-Exam-Pattern-2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
         }
       ]
     },
@@ -6032,6 +5861,13 @@
         "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_je_2026.pdf",
         "is_pdf": true,
         "is_official_portal": true
+      },
+      {
+        "label": "Check Syllabus & Exam Pattern",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/SSC-Junior-Engineer-JE-Syllabus-Exam-Pattern-2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
       },
       {
         "label": "SSC Official Website",
@@ -7423,6 +7259,27 @@
       ],
       "download_notification": [
         {
+          "label": "Check Exam City Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1792763913591City_Intimation_alp_eng.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1789988819651ALP_NOTICE_ENGLISH.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Revised Application Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1791961353606revised_application_status.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
           "label": "Check Official Notification",
           "text": "Download PDF",
           "url": "https://rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf",
@@ -7445,25 +7302,18 @@
       ],
       "other_links": [
         {
-          "label": "Check Exam City Notice",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1792763913591City_Intimation_alp_eng.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
+          "label": "Check Short Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/03/9e6b6ba2-0683-48b5-a706-03c544b98509.jpg",
+          "is_pdf": false,
+          "is_official_portal": false
         },
         {
-          "label": "Check Exam Date Notice",
+          "label": "Check Syllabus & Exam Pattern",
           "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1789988819651ALP_NOTICE_ENGLISH.pdf/examsDocuments",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/Railway-RRB-ALP-Syllabus-Exam-Pattern-2026.pdf",
           "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Revised Application Notice",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1791961353606revised_application_status.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
+          "is_official_portal": false
         }
       ]
     },
@@ -7481,6 +7331,13 @@
         "url": "https://indianrailways.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
+      },
+      {
+        "label": "Assistant Loco Pilot (ALP)",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/CEN-01-2026-Eng-639143539720035538-24.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
       },
       {
         "label": "Download Exam City Details",
@@ -7532,11 +7389,25 @@
         "is_official_portal": true
       },
       {
+        "label": "Check Short Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/03/9e6b6ba2-0683-48b5-a706-03c544b98509.jpg",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
         "label": "Check Official Notification",
         "text": "Download PDF",
         "url": "https://rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf",
         "is_pdf": true,
         "is_official_portal": true
+      },
+      {
+        "label": "Check Syllabus & Exam Pattern",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/Railway-RRB-ALP-Syllabus-Exam-Pattern-2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
       },
       {
         "label": "Railway RRB ALP Official Website",
@@ -7728,6 +7599,34 @@
       ],
       "download_notification": [
         {
+          "label": "Check Exam Notice (Scientific Officer)",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/05/UPPSC_Scientific-Officer_Exam_Date.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Exam Notice (Unani Medical Officer)",
+          "text": "Download PDF",
+          "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagkNxw/xhxgU4gIco6jqJn2P",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam Notice (Homeopathic Residential Medical Officer)",
+          "text": "Download PDF",
+          "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagnYcFEkQEqdrMngQLO+Cez8",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam Notice (Dental Surgeon)",
+          "text": "Download PDF",
+          "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagnmopksIvDzSUzPFkmgKJo2",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
           "label": "Official Notification",
           "text": "Click Here",
           "url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=548&flag=H&FID=755",
@@ -7784,29 +7683,7 @@
           "is_official_portal": true
         }
       ],
-      "other_links": [
-        {
-          "label": "Check Exam Notice (Unani Medical Officer)",
-          "text": "Download PDF",
-          "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagkNxw/xhxgU4gIco6jqJn2P",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Exam Notice (Homeopathic Residential Medical Officer)",
-          "text": "Download PDF",
-          "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagnYcFEkQEqdrMngQLO+Cez8",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Exam Notice (Dental Surgeon)",
-          "text": "Download PDF",
-          "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagnmopksIvDzSUzPFkmgKJo2",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ]
+      "other_links": []
     },
     "all_links": [
       {
@@ -7843,6 +7720,13 @@
         "url": "https://uppsc.up.nic.in/CandidatePages/AdmitCard/AdmitCard_New.aspx?/8bFzGHgwwQ/BmApoXRflNanEVZXzJORwA2b/cbd0sz4D18t0BWhWtjkMTVjHSu7uZRs2UF3YVaq5efl9iH2KDVFkD+7p0j9jp0S4PkGLj9JLOR4ICDRMFCoDLGlYC2HoBYWxp2SaCOBio7K5LZCnQ==",
         "is_pdf": false,
         "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Notice (Scientific Officer)",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/05/UPPSC_Scientific-Officer_Exam_Date.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
       },
       {
         "label": "Download Admit Card (Unani Medical officer)",
@@ -9002,6 +8886,90 @@
       ],
       "download_notification": [
         {
+          "label": "Check CBAT Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1790854888697Tentative_dates_CEN__01-2025(ALP)_CBAT-English.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check CBT-II Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://www.rrbpatna.gov.in/pdf/Notice%20on%20Tentative%20date_CBT-2_English.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Revised Vacancy Notice",
+          "text": "Download PDF",
+          "url": "https://rrbbhopal.gov.in/2026/CEN%2001%202025%20Corrigendum%20No%202%20-%20HINDI.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Revised Vacancy Notice",
+          "text": "Download PDF",
+          "url": "https://rrbbhopal.gov.in/2026/CEN%2001-2025_Corrigendum%20No.2_English.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Answer Key Notice",
+          "text": "Download PDF",
+          "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2026/03/Notice-on-Answer-Key-and-Raising-of-Objection-CEN-No.-01_2025ALP_Hindi_18.03.2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Answer Key Notice",
+          "text": "Download PDF",
+          "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2026/03/Notice-on-Answer-Key-and-Raising-of-Objection-CEN-No.-01_2025ALP_English_18.03.2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Revised Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://rrbahmedabad.gov.in/wp-content/uploads/2025/04/Revised-Tentative-dates-ALP-01-2024-HINDI.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Revised Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://rrbahmedabad.gov.in/wp-content/uploads/2025/04/Revised-Notice-on-Tentative-dates_CEN-01-2025ALP_Eng.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2026/01/Tentative-dates_CEN-01-2025ALP.pdf-HINDI.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2026/01/Tentative-dates_CEN-01-2025ALP.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Application Status Notice",
+          "text": "Download PDF",
+          "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2025/12/CEN-01-2025ALP_Application_Status_Hindi-Notice.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Application Status Notice",
+          "text": "Download PDF",
+          "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2025/12/CEN-01-2025ALP__Application_StatuS__English-Notice.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
           "label": "Check Official Notification",
           "text": "Download PDF",
           "url": "https://www.rrbkolkata.gov.in/file/Revised_CEN_01-2025_ALP.pdf",
@@ -9180,13 +9148,6 @@
       ],
       "other_links": [
         {
-          "label": "Check CBAT Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1790854888697Tentative_dates_CEN__01-2025(ALP)_CBAT-English.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
           "label": "Download CBT-II Answer Key",
           "text": "Click Here",
           "url": "https://rrb.digialm.com//EForms/configuredHtml/33128/97789/login.html",
@@ -9194,88 +9155,11 @@
           "is_official_portal": false
         },
         {
-          "label": "Check CBT-II Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://www.rrbpatna.gov.in/pdf/Notice%20on%20Tentative%20date_CBT-2_English.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Revised Vacancy Notice",
-          "text": "Download PDF",
-          "url": "https://rrbbhopal.gov.in/2026/CEN%2001%202025%20Corrigendum%20No%202%20-%20HINDI.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Revised Vacancy Notice",
-          "text": "Download PDF",
-          "url": "https://rrbbhopal.gov.in/2026/CEN%2001-2025_Corrigendum%20No.2_English.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
           "label": "Download Answer Key",
           "text": "Click Here",
           "url": "https://rrb.digialm.com//EForms/configuredHtml/33128/97789/login.html",
           "is_pdf": false,
           "is_official_portal": false
-        },
-        {
-          "label": "Check Answer Key Notice",
-          "text": "Download PDF",
-          "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2026/03/Notice-on-Answer-Key-and-Raising-of-Objection-CEN-No.-01_2025ALP_Hindi_18.03.2026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Answer Key Notice",
-          "text": "Download PDF",
-          "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2026/03/Notice-on-Answer-Key-and-Raising-of-Objection-CEN-No.-01_2025ALP_English_18.03.2026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Revised Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://rrbahmedabad.gov.in/wp-content/uploads/2025/04/Revised-Tentative-dates-ALP-01-2024-HINDI.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Revised Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://rrbahmedabad.gov.in/wp-content/uploads/2025/04/Revised-Notice-on-Tentative-dates_CEN-01-2025ALP_Eng.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2026/01/Tentative-dates_CEN-01-2025ALP.pdf-HINDI.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2026/01/Tentative-dates_CEN-01-2025ALP.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Application Status Notice",
-          "text": "Download PDF",
-          "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2025/12/CEN-01-2025ALP_Application_Status_Hindi-Notice.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Application Status Notice",
-          "text": "Download PDF",
-          "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2025/12/CEN-01-2025ALP__Application_StatuS__English-Notice.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
         }
       ]
     },
@@ -9398,6 +9282,13 @@
         "url": "https://rrb.indianrailways.gov.in/-/image/179086688945615-BHOPAL-RRB_ALP_CBT2_Publishing_report-v1.0.pdf/examsDocuments",
         "is_pdf": true,
         "is_official_portal": true
+      },
+      {
+        "label": "RRB Bhopal",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/6e43f051-84c2-4b21-9611-f9cff41c5d68.jpg",
+        "is_pdf": false,
+        "is_official_portal": false
       },
       {
         "label": "RRB Ajmer",
@@ -10176,6 +10067,13 @@
       ],
       "download_notification": [
         {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1792295036161English_TS_Notice.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
           "label": "Check Official Notification",
           "text": "Download PDF",
           "url": "https://rrb.indianrailways.gov.in/-/image/1789382253677CEN_05_2026_Paramedical_Categories_English.pdf/examsDocuments",
@@ -10198,11 +10096,11 @@
       ],
       "other_links": [
         {
-          "label": "Check Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1792295036161English_TS_Notice.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
+          "label": "Check Short Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/rrb-paramedical-staff-052026-short-notice.webp",
+          "is_pdf": false,
+          "is_official_portal": false
         }
       ]
     },
@@ -10234,6 +10132,13 @@
         "url": "https://www.rrbapply.gov.in/#/auth/landing",
         "is_pdf": false,
         "is_official_portal": true
+      },
+      {
+        "label": "Check Short Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/rrb-paramedical-staff-052026-short-notice.webp",
+        "is_pdf": false,
+        "is_official_portal": false
       },
       {
         "label": "Check Official Notification",
@@ -10555,6 +10460,13 @@
       ],
       "download_notification": [
         {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://www.upsc.gov.in/sites/default/files/RT-Corrigendum-124-Prncpl-704-VcPrncpl-Engl-161026_0.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
           "label": "Check Official Notification",
           "text": "Download PDF",
           "url": "https://www.upsc.gov.in/sites/default/files/AdvtNo-51-2026-Special-Engl-240726.pdf",
@@ -10577,11 +10489,11 @@
       ],
       "other_links": [
         {
-          "label": "Check Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://www.upsc.gov.in/sites/default/files/RT-Corrigendum-124-Prncpl-704-VcPrncpl-Engl-161026_0.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
+          "label": "Check Short Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/UPSC-Principal-and-Vice-Principal-Short-Notice.jpg",
+          "is_pdf": false,
+          "is_official_portal": false
         }
       ]
     },
@@ -10613,6 +10525,13 @@
         "url": "https://upsconline.nic.in/ora/ora-candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fora%2Fora-candidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F4d6b2479-c887-0843-7de6-a5636f2fd869&response_type=code&scope=openid",
         "is_pdf": false,
         "is_official_portal": true
+      },
+      {
+        "label": "Check Short Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/UPSC-Principal-and-Vice-Principal-Short-Notice.jpg",
+        "is_pdf": false,
+        "is_official_portal": false
       },
       {
         "label": "Check Official Notification",
@@ -10848,6 +10767,27 @@
       ],
       "download_notification": [
         {
+          "label": "Check Interview Schedule Notice",
+          "text": "Download PDF",
+          "url": "https://www.upsc.gov.in/sites/default/files/Intv-IES-Exam-2026-Engl-151026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Interview Schedule Notice",
+          "text": "Download PDF",
+          "url": "https://www.upsc.gov.in/sites/default/files/Intv-ISS-Exam-2026-Engl-151026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://upsc.gov.in/sites/default/files/TT-IES-ISS-2026-Engl-020426.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
           "label": "Check Official Notification",
           "text": "Download PDF",
           "url": "https://upsc.gov.in/sites/default/files/Exam_Notification_IES_ISS_Eng_11022026.pdf",
@@ -10900,20 +10840,6 @@
       ],
       "other_links": [
         {
-          "label": "Check Interview Schedule Notice",
-          "text": "Download PDF",
-          "url": "https://www.upsc.gov.in/sites/default/files/Intv-IES-Exam-2026-Engl-151026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Interview Schedule Notice",
-          "text": "Download PDF",
-          "url": "https://www.upsc.gov.in/sites/default/files/Intv-ISS-Exam-2026-Engl-151026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
           "label": "Download ISS Answer Key",
           "text": "Download PDF",
           "url": "https://www.upsc.gov.in/sites/default/files/ProvAnsKey-Statistics-I-ISS-Examination-2026-240626.pdf",
@@ -10924,13 +10850,6 @@
           "label": "Download ISS Answer Key",
           "text": "Download PDF",
           "url": "https://www.upsc.gov.in/sites/default/files/ProvAnsKey-Statistics-II-ISS-Examination-2026-240626.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://upsc.gov.in/sites/default/files/TT-IES-ISS-2026-Engl-020426.pdf",
           "is_pdf": true,
           "is_official_portal": true
         }
@@ -11117,6 +11036,27 @@
       ],
       "download_notification": [
         {
+          "label": "Check Answer Key Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/179299755991426.10.2026_ENG_OBJECTION_TRACKER_NOTICE_FOR_CEN_03_2026_SC.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Application Status Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1789552281962ENG_HINDI_NOTICE_SC_03_2026.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1789113322014Section_Controller_CBT_Tentitive_Notice_CEN_03_2026.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
           "label": "Check Official Notification",
           "text": "Download PDF",
           "url": "https://rrb.indianrailways.gov.in/-/image/1784023647659FINAL_CEN_03_2026_SECTION_CONTROLLER.pdf/examsDocuments",
@@ -11154,25 +11094,11 @@
           "is_official_portal": false
         },
         {
-          "label": "Check Answer Key Notice",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/179299755991426.10.2026_ENG_OBJECTION_TRACKER_NOTICE_FOR_CEN_03_2026_SC.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Application Status Notice",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1789552281962ENG_HINDI_NOTICE_SC_03_2026.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1789113322014Section_Controller_CBT_Tentitive_Notice_CEN_03_2026.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
+          "label": "Check Short Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/06/rrb-section-controller.webp",
+          "is_pdf": false,
+          "is_official_portal": false
         }
       ]
     },
@@ -11239,6 +11165,13 @@
         "url": "https://www.rrbapply.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
+      },
+      {
+        "label": "Check Short Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/06/rrb-section-controller.webp",
+        "is_pdf": false,
+        "is_official_portal": false
       },
       {
         "label": "Check Official Notification",
@@ -13040,6 +12973,34 @@
       ],
       "download_notification": [
         {
+          "label": "Check Answer Key Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1792060256462Notice_on_viewing_of_obj_tracker_Tech_Grade-I_Signal.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Answer Key Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1792060491825Notice_on_viewing_of_obj_tracker__Tech_Grade_III.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam City Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1790508076412Notice_regarding_city_intimation_and_help_desk_link_dated_27_09.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1789044386892Tentative_schedule_tec_02_2026_ENGLISH.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
           "label": "Check Official Notification",
           "text": "Download PDF",
           "url": "https://www.rrbthiruvananthapuram.gov.in/assets/pdf/Detailed_CEN_02_20262.pdf",
@@ -13084,32 +13045,11 @@
           "is_official_portal": false
         },
         {
-          "label": "Check Answer Key Notice",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1792060256462Notice_on_viewing_of_obj_tracker_Tech_Grade-I_Signal.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Answer Key Notice",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1792060491825Notice_on_viewing_of_obj_tracker__Tech_Grade_III.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Exam City Notice",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1790508076412Notice_regarding_city_intimation_and_help_desk_link_dated_27_09.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1789044386892Tentative_schedule_tec_02_2026_ENGLISH.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
+          "label": "Check Short Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/Railway-RRB-Technician-CEN-022026-Short-Notice.jpeg",
+          "is_pdf": false,
+          "is_official_portal": false
         }
       ]
     },
@@ -13204,6 +13144,13 @@
         "url": "https://www.rrbapply.gov.in/#/auth/landing",
         "is_pdf": false,
         "is_official_portal": true
+      },
+      {
+        "label": "Check Short Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/Railway-RRB-Technician-CEN-022026-Short-Notice.jpeg",
+        "is_pdf": false,
+        "is_official_portal": false
       },
       {
         "label": "Check Official Notification",
@@ -15554,6 +15501,27 @@
       ],
       "download_notification": [
         {
+          "label": "Check Answer Key Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_rhq.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam City Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_for_selectionpost_08092026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/important_notice_21082026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
           "label": "Download Official Notification",
           "text": "Download PDF",
           "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_RHQ_2026_phase_xiv.pdf",
@@ -15588,27 +15556,6 @@
           "text": "Click Here",
           "url": "https://ssc.gov.in/login",
           "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Answer Key Notice",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_rhq.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Exam City Notice",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_for_selectionpost_08092026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/important_notice_21082026.pdf",
-          "is_pdf": true,
           "is_official_portal": true
         }
       ]

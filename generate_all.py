@@ -126,13 +126,15 @@ def extract_action_links(job):
         lbl_txt = f"{lbl} {txt}".lower()
         parsed_path = urlparse(u_lower).path
 
-        # Filter promotional spam & competitor links
+        # Filter promotional spam & competitor links (keep genuine document PDFs)
         if any(w in (lbl_txt + ' ' + u_lower) for w in promo_unwanted):
-            continue
+            if not is_pdf:
+                continue
 
-        # Strictly skip ANY competitor portal domain
+        # Strictly skip ANY competitor portal domain (unless it's a notification PDF document)
         if any(c in u_lower for c in ['sarkariresult', 'sarkariresults', 'sarkariexam', 'sarkari-result', 'sarkarinaukri']):
-            continue
+            if not is_pdf:
+                continue
 
         clean_lbl = clean_text(lbl or bucket.replace('_', ' ').title())
         clean_txt = clean_text(txt or ('Download PDF' if is_pdf else 'Click Here'))

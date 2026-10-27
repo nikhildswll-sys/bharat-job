@@ -53,6 +53,20 @@
     ],
     "download_notification": [
       {
+        "label": "Check Revised Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20notice_revised_dated_26_10_2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_01102026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
         "label": "Download Official Notification",
         "text": "Download PDF",
         "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf",
@@ -75,18 +89,11 @@
     ],
     "other_links": [
       {
-        "label": "Check Revised Exam Date Notice",
+        "label": "Check Syllabus & Exam Pattern",
         "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20notice_revised_dated_26_10_2026.pdf",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/SSC-CPO-SI-CAPF-Syllabus-Exam-Pattern-2026.pdf",
         "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_01102026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
+        "is_official_portal": false
       }
     ]
   },
@@ -132,6 +139,13 @@
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf",
       "is_pdf": true,
       "is_official_portal": true
+    },
+    {
+      "label": "Check Syllabus & Exam Pattern",
+      "text": "Download PDF",
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/SSC-CPO-SI-CAPF-Syllabus-Exam-Pattern-2026.pdf",
+      "is_pdf": true,
+      "is_official_portal": false
     },
     {
       "label": "SSC Official Website",
