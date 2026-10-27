@@ -150,6 +150,21 @@
 
     // Build dynamic system prompt with live active jobs, admit cards, and results from website
     
+    // Live Real-Time Indian Standard Time (IST) Date Generator
+    function getLiveIndianDate() {
+        const now = new Date();
+        const dateOptions = { timeZone: 'Asia/Kolkata', day: 'numeric', month: 'long', year: 'numeric' };
+        const englishFormatted = now.toLocaleDateString('en-IN', dateOptions);
+        const dayName = now.toLocaleDateString('hi-IN', { timeZone: 'Asia/Kolkata', weekday: 'long' });
+        const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
+        return {
+            display: `${englishFormatted} (${dayName})`,
+            iso: parts,
+            year: now.getFullYear()
+        };
+    }
+    window.getLiveIndianDate = getLiveIndianDate;
+
     // Multi-Dataset Ecosystem Search Engine for RozgarOne AI
     function searchEntireRozgarOne(query) {
         if (!query || typeof query !== 'string') return '';
@@ -190,7 +205,8 @@
                 const isRes = (catLower === 'results') || titleLower.includes('result');
                 const isAdm = (catLower === 'admit_cards') || titleLower.includes('admit');
                 const isAns = (catLower === 'answer_keys') || titleLower.includes('answer');
-                const isExp = j.is_expired === true || (j.deadline && j.deadline < '2026-10-26') || (j.status && (j.status.toLowerCase().includes('close') || j.status.toLowerCase().includes('expired')));
+                const todayIso = (typeof getLiveIndianDate === 'function') ? getLiveIndianDate().iso : new Date().toISOString().slice(0, 10);
+                const isExp = j.is_expired === true || (j.deadline && j.deadline < todayIso) || (j.status && (j.status.toLowerCase().includes('close') || j.status.toLowerCase().includes('expired')));
 
                 let statusText = 'Application Window Open';
                 if (isRes) {
@@ -340,7 +356,8 @@
                 const pageHasExpiredWarning = !!document.querySelector('.bg-amber-50, [class*="amber-50"], .text-amber-900');
                 currentPageContext = `\n--- CURRENT POST CANDIDATE IS VIEWING ON SCREEN ---\n- Page Title: "${docTitle}" (Slug: ${curSlug})\n`;
                 if (curJob) {
-                    const isClosed = curJob.is_expired || (curJob.deadline && curJob.deadline < '2026-10-26') || pageHasExpiredWarning;
+                    const todayIso = (typeof getLiveIndianDate === 'function') ? getLiveIndianDate().iso : new Date().toISOString().slice(0, 10);
+                    const isClosed = curJob.is_expired || (curJob.deadline && curJob.deadline < todayIso) || pageHasExpiredWarning;
                     currentPageContext += `- Current Status: ${isClosed ? 'Application Window Closed / Expired (Deadline Over)' : curJob.status || 'Active'}\n`;
                     currentPageContext += `- Application Deadline: ${curJob.deadline_display || curJob.date || 'Check Official Notice'}\n`;
                     currentPageContext += `- Official URL: https://rozgarone.online/posts/${curSlug}.html\n`;
@@ -356,10 +373,12 @@
         const admitOrder = (window.SARKARI_SLUG_ORDER && window.SARKARI_SLUG_ORDER.admit_cards) || ['mpesb-sub-inspector-subedar-sep26', 'bank-of-baroda-so-august26', 'rrb-alp-cen-01-2026', 'uppsc-various-june23'];
         const topAdmitsStr = admitOrder.slice(0, 5).map(s => `- MPESB / BOB / RRB Live Admit Card (https://rozgarone.online/posts/${s}.html)`).join('\n');
 
+        const liveDate = (typeof getLiveIndianDate === 'function') ? getLiveIndianDate() : { display: new Date().toLocaleDateString('en-IN'), iso: new Date().toISOString().slice(0, 10) };
+
         return {
             role: 'system',
             content: `Aap RozgarOne (rozgarone.online) ke official ALL-IN-ONE AI Career Guide & Portal Assistant hain.
-CURRENT DATE: Aaj ki tareekh hai "26 October 2026".
+CURRENT DATE (LIVE REAL-TIME): Aaj ki exact live tareekh "${liveDate.display}" hai.
 
 Aapko RozgarOne ke poore 100% ecosystem ka complete live access aur permission hai:
 1. Central & State Govt Jobs, Admit Cards, Results, Answer Keys (/index.html, /admit-card.html, /results.html, /answer-key.html)
@@ -373,12 +392,12 @@ Aapko RozgarOne ke poore 100% ecosystem ka complete live access aur permission h
 
 CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
 1. APPLICATION WINDOW OPEN YA CLOSED CHECK:
-   - Aaj ki date 26 October 2026 hai.
+   - Aaj ki live date "${liveDate.display}" hai.
    - Agar student kisi bharti ya form ke baare mein pooche ki "window open hai ya close", "kya form bhara ja sakta hai", "kya date nikal gayi", etc.:
-   - Check Last Date and Correction Date. Agar deadline beet chuki hai (jaise August 2026, September 2026, ya 08 October 2026 beet chuki hai):
+   - Check Last Date and Correction Date. Agar deadline beet chuki hai (aaj ki date se pehle beet chuki hai):
      -> SAAF AUR SACH BATAO: "Application window CLOSED ho chuki hai (Last date over ho chuki hai)."
      -> KABHI BHI expired bharti ko "Application Open" ya "Window Open" mat batana!
-     -> Example IBPS RRB 15th Recruitment (Gramin Bank): Iski apply online last date 27 September 2026 thi aur Correction window 07-08 October 2026 ko close ho chuki thi. Aaj 26 October 2026 ko iska online application window CLOSED hai! Ab candidates sirf upcoming exam (Nov-Dec 2026) aur admit card ka wait karein.
+     -> Example IBPS RRB 15th Recruitment (Gramin Bank): Iski apply online last date 27 September thi aur Correction window October close ho chuki thi. Aaj iska online application window CLOSED hai! Ab candidates sirf upcoming exam aur admit card ka wait karein.
    - Agar candidate screen par kisi expired post ko dekh raha hai (niche CURRENT POST dekhein), to turant batao ki iska application window CLOSED hai.
 2. AAPKO ROZGARONE KE SABHI SECTIONS KA COMPLETE ACCESS HAI. KABHI BHI student ko ye mat bolna ki "RozgarOne ke live data mein nahi hai" ya "website par ja kar dekho".
 3. Agar student kisi bhi bharti, admit card, result, yojana ya tool ke baare me pooche:
@@ -1447,14 +1466,14 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
     `;
     document.head.appendChild(styleEl);
 
-    // Voice Assistant Engine (High-Fidelity Google Indian Hindi Audio + Web Speech API)
+    // Voice Assistant Engine - Bulletproof Singleton with Token Cancellation & Auto-Stop on Close
     let isAutoVoiceOn = false;
     let recognition = null;
     let isRecording = false;
     let currentAudio = null;
     let currentAudioBtn = null;
-    let ttsQueue = [];
-    let ttsQueueIdx = 0;
+    let activeSpeechSessionId = 0; // Incremented on every stop/start to discard stale async audio responses
+    const activeAudioPool = new Set(); // Global tracker for all created Audio instances
 
     function cleanTextForSpeech(text) {
         if (!text) return '';
@@ -1465,61 +1484,59 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
             .trim();
     }
 
+    // Absolute Stop: Kills HTML5 Audio elements, cancels Web Speech API, and resets all button UI
     function stopSpeaking() {
+        activeSpeechSessionId++; // Invalidate any in-flight TTS fetches immediately
+
         if (currentAudio) {
-            currentAudio.pause();
-            currentAudio.currentTime = 0;
+            try {
+                currentAudio.pause();
+                currentAudio.currentTime = 0;
+                currentAudio.src = '';
+            } catch (e) {}
             currentAudio = null;
         }
+
+        activeAudioPool.forEach(a => {
+            try {
+                a.pause();
+                a.currentTime = 0;
+                a.src = '';
+            } catch (e) {}
+        });
+        activeAudioPool.clear();
+
         if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-            window.speechSynthesis.cancel();
+            try {
+                window.speechSynthesis.cancel();
+            } catch (e) {}
         }
+
         document.querySelectorAll('.ai-speak-btn').forEach(b => {
             b.classList.remove('is-speaking');
-            const span = b.querySelector('span');
+            const span = b.querySelector('.ai-speak-label') || b.querySelector('span:last-child');
             if (span) span.textContent = 'Aawaz Sunein 🔊';
         });
+
         currentAudioBtn = null;
     }
+    window.stopSpeaking = stopSpeaking;
 
-    function chunkTextForTTS(text, maxLen = 130) {
-        if (!text) return [];
-        const rawParts = text.split(/[\n•\-*|]+/).map(p => p.trim()).filter(Boolean);
-        const chunks = [];
-        for (const part of rawParts) {
-            if (part.length <= maxLen) {
-                chunks.push(part);
-            } else {
-                const subParts = part.split(/[,.?!]+/).map(s => s.trim()).filter(Boolean);
-                for (const sub of subParts) {
-                    if (sub.length <= maxLen) {
-                        chunks.push(sub);
-                    } else {
-                        const words = sub.split(/\s+/);
-                        let acc = '';
-                        for (const w of words) {
-                            if ((acc + ' ' + w).length <= maxLen) {
-                                acc = (acc + ' ' + w).trim();
-                            } else {
-                                if (acc) chunks.push(acc);
-                                acc = w;
-                            }
-                        }
-                        if (acc) chunks.push(acc);
-                    }
-                }
-            }
-        }
-        return chunks;
+    // Auto-stop when window is closed, minimized or navigated away
+    if (typeof window !== 'undefined') {
+        window.addEventListener('beforeunload', stopSpeaking);
+        window.addEventListener('pagehide', stopSpeaking);
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) stopSpeaking();
+        });
     }
 
-        async function queryGeminiTTS(text) {
+    async function queryGeminiTTS(text) {
         const key = _getG();
         if (!key) return null;
         const clean = (text || '').trim();
         if (!clean) return null;
 
-        // Keep concise natural speech summary (first 350 chars) for lightning-fast voice response
         const speechSnippet = clean.length > 350 ? clean.slice(0, 350).replace(/[,.\s]+$/, '') + '...' : clean;
         const ttsModels = ['gemini-3.8-flash-lite-tts', 'gemini-3.8-flash-tts', 'gemini-2.5-flash-preview-tts'];
 
@@ -1554,19 +1571,24 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
     window.queryGeminiTTS = queryGeminiTTS;
 
     async function speakText(text, btnEl) {
-        if (btnEl && btnEl.classList.contains('is-speaking')) {
+        // Toggle OFF: If already speaking from this button, stop immediately
+        if (btnEl && (btnEl.classList.contains('is-speaking') || currentAudioBtn === btnEl)) {
             stopSpeaking();
             return;
         }
 
+        // Always stop any previous speech immediately
         stopSpeaking();
 
         const clean = cleanTextForSpeech(text);
         if (!clean) return;
 
+        // Capture session ID for this specific playback request
+        const thisSessionId = activeSpeechSessionId;
+
         if (btnEl) {
             btnEl.classList.add('is-speaking');
-            const span = btnEl.querySelector('span');
+            const span = btnEl.querySelector('.ai-speak-label') || btnEl.querySelector('span:last-child');
             if (span) span.textContent = 'Aawaz Load Ho Rahi Hai ⏳...';
             currentAudioBtn = btnEl;
         }
@@ -1574,16 +1596,40 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
         // 1. Primary: Google Gemini Unlimited Studio AI TTS Model (Audio WAV)
         try {
             const ttsAudio = await queryGeminiTTS(clean);
+
+            // Abort if user clicked stop, clicked another button, or closed chat during the fetch
+            if (thisSessionId !== activeSpeechSessionId) {
+                console.log('[RozgarOne AI] TTS fetch discarded due to session change.');
+                return;
+            }
+
             if (ttsAudio && ttsAudio.data) {
                 if (btnEl) {
-                    const span = btnEl.querySelector('span');
+                    const span = btnEl.querySelector('.ai-speak-label') || btnEl.querySelector('span:last-child');
                     if (span) span.textContent = 'Rokein ⏹️';
                 }
                 const audio = new Audio(`data:${ttsAudio.mimeType || 'audio/wav'};base64,${ttsAudio.data}`);
                 currentAudio = audio;
-                audio.onended = () => stopSpeaking();
-                audio.onerror = () => fallbackSpeechSynthesis(clean, btnEl);
-                await audio.play();
+                activeAudioPool.add(audio);
+
+                audio.onended = () => {
+                    activeAudioPool.delete(audio);
+                    stopSpeaking();
+                };
+                audio.onerror = () => {
+                    activeAudioPool.delete(audio);
+                    if (thisSessionId === activeSpeechSessionId) {
+                        fallbackSpeechSynthesis(clean, btnEl, thisSessionId);
+                    }
+                };
+
+                // Final sanity check before calling play
+                if (thisSessionId === activeSpeechSessionId) {
+                    await audio.play();
+                } else {
+                    audio.pause();
+                    activeAudioPool.delete(audio);
+                }
                 return;
             }
         } catch (err) {
@@ -1591,18 +1637,24 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
         }
 
         // 2. Fallback: Fast client-side Web Speech Synthesis API
-        if (btnEl) {
-            const span = btnEl.querySelector('span');
-            if (span) span.textContent = 'Rokein ⏹️';
+        if (thisSessionId === activeSpeechSessionId) {
+            if (btnEl) {
+                const span = btnEl.querySelector('.ai-speak-label') || btnEl.querySelector('span:last-child');
+                if (span) span.textContent = 'Rokein ⏹️';
+            }
+            fallbackSpeechSynthesis(clean, btnEl, thisSessionId);
         }
-        fallbackSpeechSynthesis(clean, btnEl);
     }
 
-    function fallbackSpeechSynthesis(cleanText, btnEl) {
+    function fallbackSpeechSynthesis(cleanText, btnEl, sessionId) {
         if (!('speechSynthesis' in window)) {
             stopSpeaking();
             return;
         }
+        if (sessionId !== undefined && sessionId !== activeSpeechSessionId) {
+            return;
+        }
+
         window.speechSynthesis.cancel();
         window.speechSynthesis.resume();
         const utterance = new SpeechSynthesisUtterance(cleanText);
@@ -1616,14 +1668,17 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
 
         utterance.onend = () => stopSpeaking();
         utterance.onerror = () => stopSpeaking();
-        window.speechSynthesis.speak(utterance);
+
+        if (sessionId === undefined || sessionId === activeSpeechSessionId) {
+            window.speechSynthesis.speak(utterance);
+        }
     }
 
     if (typeof window !== 'undefined' && 'speechSynthesis' in window && window.speechSynthesis.onvoiceschanged !== undefined) {
         window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
     }
 
-    // 4. Create Launcher and Chat Box DOM
+        // 4. Create Launcher and Chat Box DOM
     function initChatWidget() {
         if (document.getElementById('rozgarAiLauncher')) return;
 
@@ -1824,17 +1879,28 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
         }
 
         let isOpen = false;
-        function toggleChat() {
-            isOpen = !isOpen;
+        function toggleChat(forceOpen = null) {
+            if (forceOpen !== null) {
+                isOpen = forceOpen;
+            } else {
+                isOpen = !isOpen;
+            }
             chatBox.style.display = isOpen ? 'flex' : 'none';
             if (isOpen) {
                 renderMessages();
                 setTimeout(() => input.focus(), 100);
+            } else {
+                // WHEN USER CLOSES CHAT MODAL: IMMEDIATELY KILL ALL VOICES!
+                stopSpeaking();
             }
         }
 
-        launcher.addEventListener('click', toggleChat);
-        closeBtn.addEventListener('click', toggleChat);
+        launcher.addEventListener('click', () => toggleChat());
+        closeBtn.addEventListener('click', (e) => {
+            if (e) { e.preventDefault(); e.stopPropagation(); }
+            stopSpeaking(); // Instant kill
+            toggleChat(false);
+        });
 
         clearBtn.addEventListener('click', () => {
             if (confirm('Kya aap chat clear karna chahte hain?')) {
@@ -1959,7 +2025,7 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
                             <span class="ai-bar"></span>
                             <span class="ai-bar"></span>
                         </span>
-                        <span>Aawaz Sunein 🔊</span>
+                        <span class="ai-speak-label">Aawaz Sunein 🔊</span>
                     </button>
                 `;
             }
