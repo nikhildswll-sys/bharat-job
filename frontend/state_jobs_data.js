@@ -79,6 +79,40 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-nielit-vacancy-2026-1-director-gene-27-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "27/10/2026",
+        "title": "NIELIT Vacancy 2026 - 1 Director General",
+        "post_name": "Director General",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate, Post Graduate, B.Tech/B.E, MBA/PGDM, M.Phil/Ph.D, M.Sc",
+        "last_date": "11-12-2026",
+        "notification_url": "https://www.meity.gov.in/static/uploads/2026/10/450d6da2e1a81c08d4b2fcdf8dd09567.pdf",
+        "apply_url": "http://www.meity.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-aiims-delhi-vacancy-2026-1-project--28-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "28/10/2026",
+        "title": "AIIMS Delhi Vacancy 2026 - 1 Project Technical Support III",
+        "post_name": "Project Technical Support III",
+        "vacancies": "1 Posts",
+        "qualification": "B.Sc, M.Sc",
+        "last_date": "10-11-2026",
+        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/psy-28-10-26.pdf",
+        "apply_url": "https://www.aiims.edu",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-aiims-vacancy-2026-1-project-techni-28-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -113,7 +147,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-aiims-delhi-vacancy-2026-1-project--28-10-2026",
+        "id": "delhi-aiims-delhi-vacancy-2026-1-project--28-10-2026-2",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
         "state_badge": "Delhi",
@@ -215,23 +249,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-nielit-vacancy-2026-1-director-gene-27-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "27/10/2026",
-        "title": "NIELIT Vacancy 2026 - 1 Director General",
-        "post_name": "Director General",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate, Post Graduate, B.Tech/B.E, MBA/PGDM, M.Phil/Ph.D, M.Sc",
-        "last_date": "11-12-2026",
-        "notification_url": "https://www.meity.gov.in/static/uploads/2026/10/450d6da2e1a81c08d4b2fcdf8dd09567.pdf",
-        "apply_url": "http://www.meity.gov.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "delhi-gnec-vacancy-2026-1-senior-resident-27-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -317,20 +334,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-aud-vacancy-2026-3-project-research-27-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
+        "id": "up-sgpgims-vacancy-2026-3-junior-resid-27-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
         "post_date": "27/10/2026",
-        "title": "AUD Vacancy 2026 - 3 Project Research Scientist-II (Non-Medical), Project Technical Support-I, and Project Tec...",
-        "post_name": "Project Research Scientist-II (Non-Medical), Project Technical Support-I, and Project Technical Support-II",
+        "title": "SGPGIMS Vacancy 2026 - 3 Junior Resident",
+        "post_name": "Junior Resident",
         "vacancies": "3 Posts",
-        "qualification": "M.Phil/Ph.D, M.Sc",
-        "last_date": "06-11-2026",
-        "notification_url": "https://aud.delhi.gov.in/sites/default/files/2026-10/project_position_advertisement_icmr-oct_2026.pdf",
-        "apply_url": "https://aud.delhi.gov.in/",
+        "qualification": "MBBS",
+        "last_date": "30-10-2026",
+        "notification_url": "https://sgpgims.org.in/Home/recruit/sr/2026/27.10.2026_%20JRNA%20Rolling%20Advt%20SUPPLIMENTARY.pdf",
+        "apply_url": "https://sgpgims.org.in/Home/Recruitment_activehtml",
         "status": "Application Open"
     },
     {
@@ -382,23 +399,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "18-11-2026",
         "notification_url": "https://allduniv.ac.in/upload/file_collection/Advertisement%20for%20Postdoc%20Position%202810.pdf",
         "apply_url": "https://www.allduniv.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-sgpgims-vacancy-2026-3-junior-resid-27-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "27/10/2026",
-        "title": "SGPGIMS Vacancy 2026 - 3 Junior Resident",
-        "post_name": "Junior Resident",
-        "vacancies": "3 Posts",
-        "qualification": "-",
-        "last_date": "30-10-2026",
-        "notification_url": "https://sgpgims.org.in/Home/recruit/sr/2026/27.10.2026_%20JRNA%20Rolling%20Advt%20SUPPLIMENTARY.pdf",
-        "apply_url": "https://sgpgims.org.in/Home/Recruitment_activehtml",
         "status": "Application Open"
     },
     {
@@ -586,6 +586,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "02-11-2026",
         "notification_url": "https://manage.gbu.ac.in/Content/uploads/Notices/General/RP-Adv-ProjectTechnicalsupportIII.pdf",
         "apply_url": "https://manage.gbu.ac.in/Content/uploads/Notices/General/RP-Adv-ProjectTechnicalsupportIII.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-bihar-law-department-vacancy-2026-1-28-10-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "28/10/2026",
+        "title": "Bihar Law Department Vacancy 2026 - 13 Additional Advocate General, Additional Standing Counsel",
+        "post_name": "Additional Advocate General, Additional Standing Counsel",
+        "vacancies": "13 Posts",
+        "qualification": "LLB",
+        "last_date": "16-11-2026",
+        "notification_url": "http://advocategeneral.bihar.gov.in/Uploads/Circulars/circular_56.pdf",
+        "apply_url": "http://advocategeneral.bihar.gov.in/Uploads/Circulars/circular_56.pdf",
         "status": "Application Open"
     },
     {
@@ -824,23 +841,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "07-11-2026",
         "notification_url": "https://iimbg.ac.in/wp-content/uploads/2026/10/RoR-Non-Faculty.pdf",
         "apply_url": "https://iimbg.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-collectorate-arwal-vacancy-2026-gov-16-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "16/10/2026",
-        "title": "Collectorate Arwal Vacancy 2026 - Government Pleader, Assistant Government Pleader",
-        "post_name": "Government Pleader, Assistant Government Pleader",
-        "vacancies": "Not Mentioned",
-        "qualification": "Other",
-        "last_date": "31-10-2026",
-        "notification_url": "https://cdn.s3waas.gov.in/s366808e327dc79d135ba18e051673d906/uploads/2026/10/17920548595454.pdf",
-        "apply_url": "https://arwal.nic.in/",
         "status": "Application Open"
     },
     {
@@ -1099,23 +1099,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-pdpm-iiitdm-jabalpur-vacancy-2026-1-27-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "27/10/2026",
-        "title": "PDPM IIITDM Jabalpur Vacancy 2026 - 1 Junior Research Fellow",
-        "post_name": "Junior Research Fellow",
-        "vacancies": "1 Posts",
-        "qualification": "Post Graduate, B.Tech/B.E, M.E/M.Tech",
-        "last_date": "09-11-2026",
-        "notification_url": "https://www.iiitdmj.ac.in/jobs/download/JRF/JRF_Advertizement_ANRF_NA_27102026.pdf",
-        "apply_url": "https://www.iiitdmj.ac.in",
-        "status": "Application Open"
-    },
-    {
         "id": "mp-aiims-bhopal-vacancy-2026-1-multita-27-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1130,6 +1113,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12-11-2026",
         "notification_url": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/jonUnderProject/Download/PRIMED_-Advt-MTS-V1.pdf",
         "apply_url": "https://www.aiimsbhopal.edu.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-pdpm-iiitdm-jabalpur-vacancy-2026-1-27-10-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "27/10/2026",
+        "title": "PDPM IIITDM Jabalpur Vacancy 2026 - 1 Junior Research Fellow",
+        "post_name": "Junior Research Fellow",
+        "vacancies": "1 Posts",
+        "qualification": "Post Graduate, B.Tech/B.E, M.E/M.Tech",
+        "last_date": "09-11-2026",
+        "notification_url": "https://www.iiitdmj.ac.in/jobs/download/JRF/JRF_Advertizement_ANRF_NA_27102026.pdf",
+        "apply_url": "https://www.iiitdmj.ac.in",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-bank-of-baroda-vacancy-2026-11-seni-28-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "28/10/2026",
+        "title": "Bank of Baroda Vacancy 2026 - 11 Senior Manager, Manager and More",
+        "post_name": "Senior Manager, Manager and More",
+        "vacancies": "11 Posts",
+        "qualification": "Graduate, Post Graduate, CA, CS, MBA/PGDM, MCA",
+        "last_date": "17-11-2026",
+        "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/SRD-Advertisement-28-10-2026-27-20.pdf",
+        "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/SRD-Advertisement-28-10-2026-27-20.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-kv-thane-vacancy-2026-3-tgt-primary-28-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "02-11-2026",
         "notification_url": "https://www.nabard.org/auth/writereaddata/CareerNotices/120281697Notification.pdf",
         "apply_url": "https://www.nabard.org/auth/writereaddata/CareerNotices/120281697Notification.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-district-court-sangli-vacancy-2026--27-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "27/10/2026",
-        "title": "District Court Sangli Vacancy 2026 - 1 Part-time Sweeper",
-        "post_name": "Part-time Sweeper",
-        "vacancies": "1 Posts",
-        "qualification": "-",
-        "last_date": "07-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0137e7897f62e8d91b1ce60515829c/uploads/2026/10/2026102754.pdf",
-        "apply_url": "https://cdnbbsr.s3waas.gov.in/s3ec0137e7897f62e8d91b1ce60515829c/uploads/2026/10/2026102754.pdf",
         "status": "Application Open"
     },
     {
@@ -2119,6 +2119,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-sail-vacancy-2026-10-consultant-spe-28-10-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "28/10/2026",
+        "title": "SAIL Vacancy 2026 - 10 Consultant (Specialist and GDMO)",
+        "post_name": "Consultant (Specialist and GDMO)",
+        "vacancies": "10 Posts",
+        "qualification": "MBBS, Post Graduate, Diploma, PG Diploma",
+        "last_date": "12-11-2026",
+        "notification_url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BSP_News%20&%20Jobs_28102026_095823.pdf",
+        "apply_url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BSP_News%20&%20Jobs_28102026_095823.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-jrhms-vacancy-2026-1-legal-retainer-27-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2354,23 +2371,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "30-10-2026",
         "notification_url": "https://cdn.s3waas.gov.in/s32bb232c0b13c774965ef8558f0fbd615/uploads/2026/10/17920645652660.pdf",
         "apply_url": "https://chaibasa.nic.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-iit-ism-dhanbad-vacancy-2026-1-anrf-15-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "15/10/2026",
-        "title": "IIT (ISM) Dhanbad Vacancy 2026 - 1 ANRF Junior Research Fellow",
-        "post_name": "ANRF Junior Research Fellow",
-        "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D",
-        "last_date": "03-11-2026",
-        "notification_url": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/1640/Project%20JRF_2026-10-15_16-42-48.pdf",
-        "apply_url": "https://www.iitism.ac.in/",
         "status": "Application Open"
     },
     {
