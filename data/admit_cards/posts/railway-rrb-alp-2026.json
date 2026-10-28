@@ -3,12 +3,12 @@
   "slug": "railway-rrb-alp-2026",
   "source_url": "https://sarkariresult.com.cm/railway-rrb-alp-2026/",
   "category_id": "admit_cards",
-  "title": "RRB ALP CBAT Exam City Details 2026",
-  "short_title": "RRB ALP CBAT Exam City Details 2026 - Out",
+  "title": "RRB ALP CBAT Admit Card 2026",
+  "short_title": "RRB ALP CBAT Admit Card 2026",
   "organization": "Railway Recruitment Board (RRB)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Railway Recruitment Board (RRB),has released theCBAT Exam City Detailson itsofficial websitefor the recruitment ofAssistant Loco Pilot (ALP)posts. The exam was conducted on28 July 2026, and the last date to submit the application form was19 May 2025. Candidates can check theirCBAT Exam City Detailsusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. Thedirect links are provided below.(CEN – 01/2025)",
+  "short_info": "Railway Recruitment Board (RRB),has released theCBAT Admit Cardon itsofficial websitefor the recruitment ofAssistant Loco Pilot (ALP)posts. The exam was conducted on28 July 2026, and the last date to submit the application form was19 May 2025. Candidates can check theirCBAT Admit Cardusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. Thedirect links are provided below.(CEN – 01/2025)",
   "total_vacancies": "10970 Post",
   "important_dates": {
     "Notification Date": "12 April 2025",
@@ -28,7 +28,7 @@
     "CBT-II Answer Key": "05 August 2026",
     "CBT-II Result": "01 October 2026",
     "CBAT Exam Date": "30 October 2026",
-    "CBAT Exam City Details": "20 October 2026 Available Now"
+    "CBAT Admit Card": "26 October 2026 Available Now"
   },
   "application_fee": {
     "General/ OBC Candidates": "₹ 500/",
@@ -272,6 +272,13 @@
       }
     ],
     "download_admit_card": [
+      {
+        "label": "Download CBAT Exam City / Admit Card",
+        "text": "Click Here",
+        "url": "https://rrb.digialm.com/EForms/loginAction.do?subAction=ViewLoginPage&formId=97789&orgId=33128",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
       {
         "label": "Download CBT-II Admit Card",
         "text": "Click Here",
@@ -732,7 +739,7 @@
       "is_official_portal": true
     },
     {
-      "label": "Download CBAT Exam City Details",
+      "label": "Download CBAT Exam City / Admit Card",
       "text": "Click Here",
       "url": "https://rrb.digialm.com/EForms/loginAction.do?subAction=ViewLoginPage&formId=97789&orgId=33128",
       "is_pdf": false,
