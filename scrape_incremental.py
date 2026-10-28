@@ -184,15 +184,29 @@ def run_incremental_update():
             time.sleep(random.uniform(1.2, 2.8))
             post_resp = requests.get(url, headers=get_stealth_headers(), timeout=10)
             if post_resp.status_code == 200:
-                parsed_data = parse_post_details(post_resp.text, url, "latest_jobs")
+                cat_id = "latest_jobs"
+                url_slug_str = (url + " " + slug).lower()
+                if any(w in url_slug_str for w in ["admit", "hall-ticket", "exam-date", "exam-city"]):
+                    cat_id = "admit_cards"
+                elif any(w in url_slug_str for w in ["result", "merit", "cutoff", "score-card"]):
+                    cat_id = "results"
+                elif "answer" in url_slug_str:
+                    cat_id = "answer_keys"
+                elif "syllabus" in url_slug_str:
+                    cat_id = "syllabus"
+                elif "admission" in url_slug_str:
+                    cat_id = "admission"
+
+                parsed_data = parse_post_details(post_resp.text, url, cat_id)
                 if parsed_data and parsed_data.get("title"):
                     parsed_data["id"] = slug
                     parsed_data["slug"] = slug
+                    parsed_data["category_id"] = cat_id
                     parsed_data["title"] = clean_text_field(parsed_data["title"])
                     parsed_data["short_title"] = clean_text_field(parsed_data.get("short_title", ""))
 
                     # Save post JSON
-                    post_dir = os.path.join(DATA_DIR, "latest_jobs", "posts")
+                    post_dir = os.path.join(DATA_DIR, cat_id, "posts")
                     os.makedirs(post_dir, exist_ok=True)
                     with open(os.path.join(post_dir, f"{slug}.json"), "w", encoding="utf-8") as f:
                         json.dump(parsed_data, f, indent=2, ensure_ascii=False)
@@ -204,80 +218,12 @@ def run_incremental_update():
             print(f"  [-] Failed scraping {slug}: {e}")
 
     if newly_added > 0:
-        print(f"[OK] Added {newly_added} new posts! Updating master index & generating HTML...")
+        print(f"[OK] Added {newly_added} new posts! Updating master index & syncing portal...")
         with open(MASTER_INDEX_FILE, "w", encoding="utf-8") as f:
             json.dump(master_posts, f, indent=2, ensure_ascii=False)
 
-        # Generate clean, optimized frontend/data.js
-        optimized = []
-        for p in master_posts:
-            slug = p.get('slug') or p.get('id')
-            title = p.get('title') or p.get('short_title') or 'Recruitment Notification'
-            org = p.get('organization') or p.get('org') or 'Government of India'
-            cat = p.get('category_id') or p.get('cat') or 'general'
-            date = p.get('post_date') or 'Recent'
-            vac = p.get('total_vacancies') or p.get('vac') or 'Multiple Posts'
-            status = p.get('status') or 'Application Open'
-
-            apply_url = p.get('apply_url') or p.get('official_url')
-            if not apply_url:
-                for l_list in p.get('important_links', {}).values():
-                    for l in l_list:
-                        if l.get('url'):
-                            apply_url = l['url']
-                            break
-                    if apply_url: break
-            if not apply_url:
-                apply_url = f"posts/{slug}.html"
-
-            optimized.append({
-                'id': slug,
-                'title': title,
-                'org': org,
-                'cat': cat,
-                'date': date,
-                'vac': vac,
-                'status': status,
-                'apply_url': apply_url,
-                'is_trending': bool(p.get('is_trending')),
-                'is_closing': bool(p.get('is_closing'))
-            })
-
-        with open(os.path.join("frontend", "data.js"), "w", encoding="utf-8") as f:
-            f.write("window.BHARAT_JOBS = " + json.dumps(optimized, ensure_ascii=False) + ";\n")
-
-        # Update lightweight home_data.js
-        latest = [j for j in master_posts if j.get('category_id') == 'latest_jobs'][:12]
-        trend = [j for j in master_posts if j.get('is_trending')][:10]
-        close = [j for j in master_posts if j.get('is_closing')][:10]
-        admit = [j for j in master_posts if j.get('category_id') == 'admit_cards'][:10]
-        results = [j for j in master_posts if j.get('category_id') == 'results'][:10]
-        home_jobs = []
-        seen = set()
-        for l in [latest, trend, close, admit, results]:
-            for it in l:
-                iid = it.get('slug') or it.get('id')
-                if iid and iid not in seen:
-                    seen.add(iid)
-                    if 'cat' not in it and 'category_id' in it:
-                        it['cat'] = it['category_id']
-                    home_jobs.append(it)
-        with open(os.path.join("frontend", "home_data.js"), "w", encoding="utf-8") as f:
-            f.write("window.BHARAT_HOME_JOBS = " + json.dumps(home_jobs, ensure_ascii=False) + ";\n")
-
-        # Generate HTML pages for newly added posts
-        for p in master_posts:
-            pslug = p.get('slug') or p.get('id')
-            if not pslug: continue
-            post_html_path = os.path.join("frontend", "posts", f"{pslug}.html")
-            if not os.path.exists(post_html_path):
-                try:
-                    html_p = generate_all.render_post_page(p)
-                    with open(post_html_path, "w", encoding="utf-8") as f:
-                        f.write(html_p)
-                except Exception as ex:
-                    print(f"Error rendering {pslug}: {ex}")
-
+        import sync_all_live_sarkari
+        sync_all_live_sarkari.sync_live_portal()
         generate_sitemap.generate_sitemap()
 
     # Refresh news, answer keys & syllabus

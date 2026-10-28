@@ -388,14 +388,15 @@
         const container = document.getElementById('latestJobsContainer');
         if (!container) return;
 
-        // SSR Preservation Guard: If server HTML already rendered 6 valid jobs, keep them intact!
-        if (container.children.length >= 6) {
-            return;
-        }
-
-        // Authentic SarkariResult jobs direct from curated home feed
         const displayItems = (items && items.length > 0) ? items.slice(0, 10) : [];
         if (displayItems.length === 0) return;
+
+        // Smart SSR Check: Only skip DOM rewrite if server HTML already has the exact newest job at top
+        const topLink = container.querySelector('a')?.getAttribute('href') || '';
+        const topNewSlug = displayItems[0].id || displayItems[0].slug || '';
+        if (container.children.length >= 6 && topNewSlug && topLink.includes(topNewSlug)) {
+            return;
+        }
 
         container.innerHTML = displayItems.slice(0, 10).map(j => {
             const logo = getRealLogo(j.category_id || j.cat, j.title);
@@ -472,8 +473,10 @@
         const container = document.getElementById('admitCardsContainer');
         if (!container || !items || items.length === 0) return;
 
-        // SSR Preservation Guard: If server HTML already rendered 6 valid admit cards, NEVER overwrite!
-        if (container.children.length >= 6) {
+        // Smart SSR Check: Only skip DOM rewrite if server HTML already has the exact newest admit card at top
+        const topLink = container.querySelector('a')?.getAttribute('href') || '';
+        const topNewSlug = items[0].slug || items[0].id || '';
+        if (container.children.length >= 6 && topNewSlug && topLink.includes(topNewSlug)) {
             return;
         }
 
@@ -500,8 +503,10 @@
         const container = document.getElementById('resultsContainer');
         if (!container || !items || items.length === 0) return;
 
-        // SSR Preservation Guard: If server HTML already rendered 6 valid results, NEVER overwrite!
-        if (container.children.length >= 6) {
+        // Smart SSR Check: Only skip DOM rewrite if server HTML already has the exact newest result at top
+        const topLink = container.querySelector('a')?.getAttribute('href') || '';
+        const topNewSlug = items[0].slug || items[0].id || '';
+        if (container.children.length >= 6 && topNewSlug && topLink.includes(topNewSlug)) {
             return;
         }
 
