@@ -955,16 +955,7 @@ def render_post_page(job):
     </button>
     """
 
-    story_file = os.path.join(STORIES_DIR, f"{slug}.html")
-    if os.path.exists(story_file):
-        action_btns_html += f"""
-        <a href="/stories/{slug}.html" target="_blank" 
-           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-gradient-to-r from-purple-600 via-pink-600 to-rose-500 hover:from-purple-700 hover:to-rose-600 shadow-sm transition-all hover:scale-[1.02]"
-           title="Watch visual Google Web Story for this post">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-            ⚡ View Web Story
-        </a>
-        """
+    pass
 
     # Dates
     dates = job.get('important_dates') or job.get('dates') or {}
@@ -1165,7 +1156,6 @@ def render_post_page(job):
     
     <!-- SEO Master Canonical & Social Tags -->
     <link rel="canonical" href="{post_canonical}">
-    <link rel="amphtml" href="https://rozgarone.online/stories/{slug}.html">
     <meta name="keywords" content="{title}, sarkari result, sarkari naukri 2026, {org} recruitment, online form, admit card, exam date, eligibility, rozgarone">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     

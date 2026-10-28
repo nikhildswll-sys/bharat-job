@@ -634,11 +634,5 @@ def update_admit_and_results_pages(cols, master_map):
                 f.write(new_results)
             print("[OK] Updated pre-rendered cards in results.html")
 
-    try:
-        import generate_web_stories
-        generate_web_stories.generate_all_web_stories(max_stories=50)
-    except Exception as e:
-        print("[-] Web Stories error in sync_live_portal:", e)
-
 if __name__ == '__main__':
     sync_live_portal()

@@ -46,7 +46,7 @@ def generate_sitemap():
     xml.append('</urlset>')
 
     sitemap_text = '\n'.join(xml)
-    robots_text = "User-agent: *\nAllow: /\n\nSitemap: https://rozgarone.online/sitemap.xml\nSitemap: https://rozgarone.online/stories-sitemap.xml\n"
+    robots_text = "User-agent: *\nAllow: /\n\nSitemap: https://rozgarone.online/sitemap.xml\n"
 
     # Write to frontend/
     with open('frontend/sitemap.xml', 'w', encoding='utf-8') as f:
