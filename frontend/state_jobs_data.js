@@ -334,23 +334,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-university-of-allahabad-vacancy-202-28-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "28/10/2026",
-        "title": "University of Allahabad Vacancy 2026 - 1 Postdoctoral Fellowship",
-        "post_name": "Postdoctoral Fellowship",
-        "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D",
-        "last_date": "18-11-2026",
-        "notification_url": "https://allduniv.ac.in/upload/file_collection/Advertisement%20for%20Postdoc%20Position%202810.pdf",
-        "apply_url": "https://www.allduniv.ac.in",
-        "status": "Application Open"
-    },
-    {
         "id": "up-iffco-vacancy-2026-1-trainee-transp-27-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -365,6 +348,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10-11-2026",
         "notification_url": "https://iffco-public-assets.s3.ap-south-1.amazonaws.com/s3fs-public/2026-10/Trainee-Transportation.pdf?VersionId=HoVKy0XfNHnx83sb18cyTELsDkYYY8Mj",
         "apply_url": "https://iffco-public-assets.s3.ap-south-1.amazonaws.com/s3fs-public/2026-10/Trainee-Transportation.pdf?VersionId=HoVKy0XfNHnx83sb18cyTELsDkYYY8Mj",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-university-of-allahabad-vacancy-202-28-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "28/10/2026",
+        "title": "University of Allahabad Vacancy 2026 - 1 Postdoctoral Fellowship",
+        "post_name": "Postdoctoral Fellowship",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D",
+        "last_date": "18-11-2026",
+        "notification_url": "https://allduniv.ac.in/upload/file_collection/Advertisement%20for%20Postdoc%20Position%202810.pdf",
+        "apply_url": "https://www.allduniv.ac.in",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-kv-thane-vacancy-2026-3-tgt-primary-28-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "28/10/2026",
+        "title": "KV Thane Vacancy 2026 - 3 TGT, Primary Teacher, Vocational Instructor",
+        "post_name": "TGT, Primary Teacher, Vocational Instructor",
+        "vacancies": "3 Posts",
+        "qualification": "B.Ed, B.El.Ed, B.Tech/B.E, D.El.Ed, M.Ed",
+        "last_date": "29-10-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv044adb27c0ec934609f40f047be970/uploads/2026/10/2026102757.pdf",
+        "apply_url": "https://samvida-sathi.kvs.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-bob-vacancy-2026-4-dy-chief-technol-28-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1708,23 +1725,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "29-10-2026",
         "notification_url": "https://thanecity.gov.in/tmc/cache/1/27-Oct-26/EIP/EIP_PUBLIC_NOTICES/HOME_PAGE/1793104539974/%E0%A4%AB%E0%A4%BF%E0%A4%9C%E0%A5%89%E0%A4%93%E0%A4%A5%E0%A5%87%E0%A4%B0%E0%A4%BF%E0%A4%AA%E0%A5%80.pdf",
         "apply_url": "https://thanecity.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-kv-thane-vacancy-2026-3-tgt-primary-28-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "28/10/2026",
-        "title": "KV Thane Vacancy 2026 - 3 TGT, Primary Teacher, Vocational Instructor",
-        "post_name": "TGT, Primary Teacher, Vocational Instructor",
-        "vacancies": "3 Posts",
-        "qualification": "B.Tech/B.E, Diploma, B.Ed, M.Ed, D.El.Ed, B.El.Ed, 12TH, Intermediate",
-        "last_date": "29-10-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv044adb27c0ec934609f40f047be970/uploads/2026/10/2026102757.pdf",
-        "apply_url": "https://samvida-sathi.kvs.gov.in/",
         "status": "Application Open"
     },
     {
