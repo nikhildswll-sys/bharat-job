@@ -5362,6 +5362,140 @@
     "status": "Application Open"
   },
   {
+    "id": "delhi-high-court-spa-pa-2026",
+    "slug": "delhi-high-court-spa-pa-2026",
+    "source_url": "https://sarkariresult.com.cm/delhi-high-court-spa-pa-2026/",
+    "category_id": "admit_cards",
+    "title": "Delhi High Court SPA Typing Test Date 2026",
+    "short_title": "Delhi High Court SPA Typing Test Date 2026",
+    "organization": "Delhi High Court SPA Typing Test Date 2026",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "High Court of Delhihas released theTyping Test Dateon itsofficial websitefor the recruitment ofSenior Personal Assistant (SPA) and Personal Assistant (PA) Posts.TheTyping Testwill be conducted on14 November 2026,and the last date to submit the application form was05 October 2026.Candidates can also check theirTyping Test Dateusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
+    "total_vacancies": "150 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "15 September 2026",
+      "Online Apply Last Date": "05 October 2026",
+      "Last Date For Fee Payment": "05 October 2026",
+      "Correction Date": "12 – 14 October 2026",
+      "Typing Test Date": "14 November 2026",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, OBC, EWS": "₹ 1500/",
+      "SC / ST / PwBD / Women": "₹ 1300/"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "32 Years",
+      "Age Rule": "Delhi High Court provides age relaxation for the SPA & PA position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Senior Personal Assistant (SPA)",
+        "total": "117",
+        "eligibility": "Candidates must have a Graduation with English Shorthand 110 WPM, English Typing 40 WPM, and Computer Knowledge."
+      },
+      {
+        "post_name": "Personal Assistant (PA)",
+        "total": "33",
+        "eligibility": "Candidates must have a Graduation with English Shorthand 100 WPM, English Typing 40 WPM, and Computer Knowledge."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "English Typing Test English Shorthand Test Main (Descriptive) Examination Personal Interview Document Verification",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://cdn.digialm.com/EForms/configuredHtml/33131/102306/Index.html",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Typing Test Date Notice",
+          "text": "Download PDF",
+          "url": "https://www.delhihighcourt.nic.in/files/2026-10/recuritment/92-exams-nj.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://www.delhihighcourt.nic.in/files/2026-09/recuritment/vacancy_circular_for_spa.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "Delhi High Court Official Website",
+          "text": "Click Here",
+          "url": "https://www.delhihighcourt.nic.in/web/job-openings",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "High Court of Delhi",
+        "text": "Click Here",
+        "url": "https://www.delhihighcourt.nic.in/web/job-openings",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Typing Test Date Notice",
+        "text": "Download PDF",
+        "url": "https://www.delhihighcourt.nic.in/files/2026-10/recuritment/92-exams-nj.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://cdn.digialm.com/EForms/configuredHtml/33131/102306/Index.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.delhihighcourt.nic.in/files/2026-09/recuritment/vacancy_circular_for_spa.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Delhi High Court Official Website",
+        "text": "Click Here",
+        "url": "https://www.delhihighcourt.nic.in/web/job-openings",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Admit Card Out"
+  },
+  {
     "id": "upsssc-pet-2026",
     "slug": "upsssc-pet-2026",
     "source_url": "https://sarkariresult.com.cm/upsssc-pet-2026/",
@@ -5721,7 +5855,7 @@
       {
         "post_name": "Junior Engineer",
         "total": "1699 Posts",
-        "eligibility": "Candidates who have passed their BE / B.Tech Degree in Related Trade OR Diploma in Related Trade with 2 Year Experience will be eligible for this recruitment."
+        "eligibility": "Candidates who have Degree in Related Trade OR Engineering Diploma in Related Trade with 2 Year Experience will be eligible for this recruitment."
       },
       {
         "post_name": "Border Roads Organization (For Male candidates only)",
@@ -6908,8 +7042,8 @@
     "vacancies": [],
     "vacancy_details": [
       {
-        "post_name": "CISF Constable Fire Exam Date 2026",
-        "total": "1130 Posts",
+        "post_name": "Constable / Fire Constable",
+        "total": "161 Posts",
         "eligibility": "Passed 10+2 (Intermediate) Exam from Recognized Board."
       }
     ],
@@ -8153,6 +8287,11 @@
     },
     "vacancies": [],
     "vacancy_details": [
+      {
+        "post_name": "Category Name",
+        "total": "No. Of Post",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
       {
         "post_name": "UR",
         "total": "4860",
@@ -10952,7 +11091,7 @@
       {
         "post_name": "Health & Malaria Inspector Gr II",
         "total": "43",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+        "eligibility": "Candidates must have a B.Sc. degree with Chemistry as a main or optional subject and must possess either a 1-year Diploma in Health/Sanitary Inspector or a 1-year National Trade Certificate (NTC) in Health Sanitary Inspector awarded by the National Council for Vocational Training (NCVT), Ministry of Labour and Employment, Government of India. Age Limit : 18-33 Years"
       },
       {
         "post_name": "Audiologist & Speech Therapist",
@@ -10967,7 +11106,7 @@
       {
         "post_name": "Radiographer X-Ray Technician",
         "total": "25",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+        "eligibility": "Candidates must have passed 10+2 with Physics and Chemistry and possess a 2-year Diploma in Radiography, X-Ray Technician, or Radiodiagnosis Technology from a recognized institute. Science graduates with the above 2-year Diploma will be preferred. Equivalent/acceptable qualifications include B.Sc. Medical Technology in Radiography, B.Sc. Medical Radiography and Imaging Technology, B.Sc. (Radiography), B.Sc. Medical Imaging Technology, B.Sc. Radiological & Image Techniques, 2-year Diploma in Radiation Technology, or 10+2 with Physics and Chemistry along with a Bachelor’s degree in Radiation Technology. Age Limit : 19-33 Years"
       },
       {
         "post_name": "ECG Technician",
@@ -10982,7 +11121,7 @@
       {
         "post_name": "Lab Assistant Gr. II",
         "total": "31",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+        "eligibility": "Candidates must have passed 12th (10+2) in Science and possess either a Diploma in Medical Laboratory Technology (DMLT) or a Certificate Course in Medical Laboratory Technology equivalent to DMLT. The course must be from a recognized institution, of at least 1 year duration, completed on a full-time basis, with a prescribed examination successfully passed. B.Sc. in Medical Lab Technology after 10+2 Science is also an equivalent/acceptable qualification. Approved qualifications obtained through recognized Open and Distance Learning (ODL) institutions are also acceptable. Age Limit : 18-33 Years"
       }
     ],
     "category_wise_vacancies": [],
@@ -11085,81 +11224,6 @@
         "label": "RRB Official Website",
         "text": "Click Here",
         "url": "https://rrb.indianrailways.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Admit Card Out"
-  },
-  {
-    "id": "up-board-class-10th-12th-2027",
-    "slug": "up-board-class-10th-12th-2027",
-    "source_url": "https://sarkariresult.com.cm/up-board-class-10th-12th-2027/",
-    "category_id": "admit_cards",
-    "title": "UP Board Class 10th & 12th Time Table 2027",
-    "short_title": "UP Board Class 10th & 12th Time Table 2027",
-    "organization": "UP Board Class 10th & 12th Time Table 2027",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Uttar Pradesh Madhyamik Shiksha Parishad (UPMSP),has released theExam Date Time Tableon itsofficial websitefor the examination ofClass 10 / 12th Session 2026 – 2027.UP Board Class 10thexam will be held from05 February 2027to24 February 2027and theUP Board Class 12thExams will be held from05 February 2027to24 February 2027. Candidates can Download theirUP Board Class 10th, 12th Time Table 2027which has given below.",
-    "total_vacancies": "NA",
-    "important_dates": {
-      "Time Table Issued": "13 October 2026",
-      "Class 10th High School Exam Date": "05 February 2027 to 24 February 2027",
-      "Class 12th Intermediate Exam Date": "05 February 2027 to 24 February 2027",
-      "Result Declared Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {},
-    "age_limit": {},
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "UP Board Class 10th & 12th Time Table 2027",
-        "total": "NA",
-        "eligibility": "UP Board 10th / 12th Time Table 2026-27 : Eligibility Criteria"
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "",
-    "important_links": {
-      "apply_online": [],
-      "download_notification": [],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "UPMSP Official Website",
-          "text": "Click Here",
-          "url": "https://upmsp.edu.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Time Table",
-        "text": "Download PDF",
-        "url": "https://upmsp.edu.in/Downloads/TimeTable_2027_Vigyapti.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "UPMSP Official Website",
-        "text": "Click Here",
-        "url": "https://upmsp.edu.in/",
         "is_pdf": false,
         "is_official_portal": true
       }
@@ -18731,6 +18795,81 @@
       }
     ],
     "is_expired": true
+  },
+  {
+    "id": "up-board-class-10th-12th-2027",
+    "slug": "up-board-class-10th-12th-2027",
+    "source_url": "https://sarkariresult.com.cm/up-board-class-10th-12th-2027/",
+    "category_id": "admit_cards",
+    "title": "UP Board Class 10th & 12th Time Table 2027",
+    "short_title": "UP Board Class 10th & 12th Time Table 2027",
+    "organization": "UP Board Class 10th & 12th Time Table 2027",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Uttar Pradesh Madhyamik Shiksha Parishad (UPMSP),has released theExam Date Time Tableon itsofficial websitefor the examination ofClass 10 / 12th Session 2026 – 2027.UP Board Class 10thexam will be held from05 February 2027to24 February 2027and theUP Board Class 12thExams will be held from05 February 2027to24 February 2027. Candidates can Download theirUP Board Class 10th, 12th Time Table 2027which has given below.",
+    "total_vacancies": "NA",
+    "important_dates": {
+      "Time Table Issued": "13 October 2026",
+      "Class 10th High School Exam Date": "05 February 2027 to 24 February 2027",
+      "Class 12th Intermediate Exam Date": "05 February 2027 to 24 February 2027",
+      "Result Declared Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {},
+    "age_limit": {},
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "UP Board Class 10th & 12th Time Table 2027",
+        "total": "NA",
+        "eligibility": "UP Board 10th / 12th Time Table 2026-27 : Eligibility Criteria"
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "",
+    "important_links": {
+      "apply_online": [],
+      "download_notification": [],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "UPMSP Official Website",
+          "text": "Click Here",
+          "url": "https://upmsp.edu.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Time Table",
+        "text": "Download PDF",
+        "url": "https://upmsp.edu.in/Downloads/TimeTable_2027_Vigyapti.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "UPMSP Official Website",
+        "text": "Click Here",
+        "url": "https://upmsp.edu.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Admit Card Out"
   },
   {
     "id": "india-post-gds-july-2026",

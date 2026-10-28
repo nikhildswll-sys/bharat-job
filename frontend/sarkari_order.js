@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-isolated-categories-2026"
   ],
   "admit_cards": [
+    "delhi-high-court-spa-pa-2026",
     "upsssc-pet-2026",
     "ntpc-assistant-officer-2026",
     "ssc-je-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-alp-2026",
     "bihar-stet-2026",
     "sbi-clerk-backlog-2026",
-    "rrb-paramedical-staff-05-2026",
-    "up-board-class-10th-12th-2027"
+    "rrb-paramedical-staff-05-2026"
   ],
   "results": [
     "upsssc-stenographer-2026",
