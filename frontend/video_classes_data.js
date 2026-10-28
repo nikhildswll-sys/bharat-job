@@ -128,7 +128,36 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "computer",
             "name": "Computer Awareness & Practical",
             "description": "Tier-2 qualifying computer marathons, MS Office shortcuts, hardware, and networking basics.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "comp-QymJ9saulHM",
+                    "title": "RRB NTPC 2026 | WANT TO SCORE GOOD IN GK ? DO THIS !!",
+                    "channel": "PARMAR SSC",
+                    "videoId": "QymJ9saulHM",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
+                    "tags": [
+                        "MS Office",
+                        "Networking",
+                        "Computer Theory"
+                    ]
+                },
+                {
+                    "id": "comp--4p3_YahNYw",
+                    "title": "RRB NTPC GRAD & UG | PYQ SERIES | POLITY | LEC : 6 | PARMAR SIR",
+                    "channel": "PARMAR RAILWAY",
+                    "videoId": "-4p3_YahNYw",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
+                    "tags": [
+                        "MS Office",
+                        "Networking",
+                        "Computer Theory"
+                    ]
+                }
+            ]
         },
         {
             "id": "physical",
