@@ -1,4 +1,3 @@
-// SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "bihar-bpsc-auditor-2026",
@@ -27,33 +26,6 @@ window.SARKARI_SLUG_ORDER = {
     "bhel-artisan-various-trade-post-2026",
     "dsssb-sweeper-chowkidar-2026"
   ],
-  "results": [
-    "upsssc-stenographer-2026",
-    "bpsc-aso-mains-2026",
-    "upsc-cds-2-2026",
-    "rrb-section-controller-03-2026",
-    "up-home-guard-2026",
-    "cci-various-post-2026",
-    "ssc-gd-constable-2026",
-    "haryana-hpsc-hcs-2026",
-    "upsc-geo-scientist-2026",
-    "rbi-officer-grade-b-2026",
-    "rrb-technician-2026",
-    "sbi-po-2026",
-    "up-police-constable-2026",
-    "ssb-hc-ministerial-2026",
-    "upsc-nda-2-2026",
-    "rpsc-2nd-grade-teacher-2025",
-    "dsssb-primary-teacher-prt-recruitment-2025-last-date",
-    "upessc-principal-2026",
-    "upsssc-cane-supervisor-2026",
-    "upsssc-moharir-2022",
-    "aiims-norcet-11th-nursing-officer-2026",
-    "bihar-police-csbc-constable-2026",
-    "ongc-geologists-and-engineers-e1-2026",
-    "ssc-stenographer-c-d-2026",
-    "uppsc-lt-grade-assistant-teacher-2026"
-  ],
   "admit_cards": [
     "nvs-class-6-2026",
     "upsssc-pet-2026",
@@ -81,22 +53,32 @@ window.SARKARI_SLUG_ORDER = {
     "mppsc-adpo-2026",
     "bsf-hc-ro-rm-2025"
   ],
-  "admission": [
-    "nta-jee-mains-session-i-2027",
-    "nta-csir-ugc-net-december-2026",
-    "clat-2026",
-    "nta-ugc-net-december-2026-2",
-    "nta-niftee-2027",
-    "nta-swayam-2026-2",
-    "bseb-slet-2026",
-    "bihar-bseb-deled-spot-admission-2025-27",
-    "bcece-online-mop-up-counselling-2025",
-    "bihar-iti-cat-2025-offline-mop-up-counselling-date-extended",
-    "up-polytechnic-jeecup-online-counseling-2025",
-    "muit-diploma-admissions-online-form-2025",
-    "muit-noida-majmc-bajmc-bachelor-of-animation-online-form-2025",
-    "central-sanskrit-university-csu-prak-shastri-online-form-2025",
-    "muit-admissions-online-form-2025"
+  "results": [
+    "upsssc-stenographer-2026",
+    "bpsc-aso-mains-2026",
+    "upsc-cds-2-2026",
+    "rrb-section-controller-03-2026",
+    "up-home-guard-2026",
+    "cci-various-post-2026",
+    "ssc-gd-constable-2026",
+    "haryana-hpsc-hcs-2026",
+    "upsc-geo-scientist-2026",
+    "rbi-officer-grade-b-2026",
+    "rrb-technician-2026",
+    "sbi-po-2026",
+    "up-police-constable-2026",
+    "ssb-hc-ministerial-2026",
+    "upsc-nda-2-2026",
+    "rpsc-2nd-grade-teacher-2025",
+    "dsssb-primary-teacher-prt-recruitment-2025-last-date",
+    "upessc-principal-2026",
+    "upsssc-cane-supervisor-2026",
+    "upsssc-moharir-2022",
+    "aiims-norcet-11th-nursing-officer-2026",
+    "bihar-police-csbc-constable-2026",
+    "ongc-geologists-and-engineers-e1-2026",
+    "ssc-stenographer-c-d-2026",
+    "uppsc-lt-grade-assistant-teacher-2026"
   ],
   "answer_keys": [
     "isro-assistant-2026",
@@ -114,5 +96,23 @@ window.SARKARI_SLUG_ORDER = {
     "patna-high-court-assistant-2026",
     "ssc-stenographer-2026",
     "upsssc-pharmacist-ayurvedic-2024"
+  ],
+  "syllabus": [],
+  "admission": [
+    "nta-jee-mains-session-i-2027",
+    "nta-csir-ugc-net-december-2026",
+    "clat-2026",
+    "nta-ugc-net-december-2026-2",
+    "nta-niftee-2027",
+    "nta-swayam-2026-2",
+    "bseb-slet-2026",
+    "bihar-bseb-deled-spot-admission-2025-27",
+    "bcece-online-mop-up-counselling-2025",
+    "bihar-iti-cat-2025-offline-mop-up-counselling-date-extended",
+    "up-polytechnic-jeecup-online-counseling-2025",
+    "muit-diploma-admissions-online-form-2025",
+    "muit-noida-majmc-bajmc-bachelor-of-animation-online-form-2025",
+    "central-sanskrit-university-csu-prak-shastri-online-form-2025",
+    "muit-admissions-online-form-2025"
   ]
 };

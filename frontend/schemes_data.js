@@ -1,7 +1,7 @@
 /**
  * RozgarOne Official Sarkari Yojana & Government Schemes Database
  * Auto-generated & verified periodically
- * Last Updated: 2026-10-28 12:11:03 UTC
+ * Last Updated: 2026-10-28 18:31:43 UTC
  */
 
 window.ROZGAR_SCHEMES_DATA = [
@@ -3260,5 +3260,265 @@ window.ROZGAR_SCHEMES_DATA = [
         "status_url": "https://kmut.tn.gov.in/",
         "guidelines_pdf": "https://kmut.tn.gov.in/",
         "ministry_url": "https://tn.gov.in/"
+    },
+    {
+        "id": "nielit-ccc-exam-2026",
+        "title": "NIELIT CCC Online Form, Admit Card, Result 2026",
+        "hindi_title": "NIELIT CCC Online Form, Admit Card, Result 2026",
+        "category": "youth",
+        "ministry": "Government of India / State Administration",
+        "badge": "Youth & Skills",
+        "stipend": "Government Scheme / Verification Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "NIELIT CCC Online Form, Admit Card, Result 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "youth",
+            "yojana",
+            "sarkari",
+            "nielit ccc exam 2026"
+        ]
+    },
+    {
+        "id": "up-scholarship-2026",
+        "title": "UP Scholarship Online Form 2026-27",
+        "hindi_title": "UP Scholarship Online Form 2026-27",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Annual Financial Assistance & Tuition Fee Waiver",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "UP Scholarship Online Form 2026-27 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "up scholarship 2026"
+        ]
+    },
+    {
+        "id": "rajasthan-uttar-matric-scholarship-2026",
+        "title": "Rajasthan Uttar Matric Scholarship 2026",
+        "hindi_title": "Rajasthan Uttar Matric Scholarship 2026",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Annual Financial Assistance & Tuition Fee Waiver",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "Rajasthan Uttar Matric Scholarship 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "rajasthan uttar matric scholarship 2026"
+        ]
+    },
+    {
+        "id": "up-income-cast-residential-certificate-online-verification-2026",
+        "title": "UP Income, Cast, Residential Certificate Online Verification 2026",
+        "hindi_title": "UP Income, Cast, Residential Certificate Online Verification 2026",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Official Online Certificate / Degree Download",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "UP Income, Cast, Residential Certificate Online Verification 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "up income cast residential certificate online verification 2026"
+        ]
+    },
+    {
+        "id": "bihar-income-cast-residential-certificate-online-apply-verification-2026",
+        "title": "Bihar Income, Cast, Residential Certificate Online Apply & Verification 2026",
+        "hindi_title": "Bihar Income, Cast, Residential Certificate Online Apply & Verification 2026",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Official Online Certificate / Degree Download",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "Bihar Income, Cast, Residential Certificate Online Apply & Verification 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "bihar income cast residential certificate online apply verification 2026"
+        ]
+    },
+    {
+        "id": "voter-id-registration-other-voter-service-2026",
+        "title": "Voter ID Registration & Other Voter Service 2026",
+        "hindi_title": "Voter ID Registration & Other Voter Service 2026",
+        "category": "all",
+        "ministry": "Government of India / State Administration",
+        "badge": "Public Service",
+        "stipend": "Free Digital EPIC Voter Identity Card Download",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "Voter ID Registration & Other Voter Service 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "all",
+            "yojana",
+            "sarkari",
+            "voter id registration other voter service 2026"
+        ]
+    },
+    {
+        "id": "delhi-laxmi-yojana-2026",
+        "title": "Delhi Laxmi Yojana Form 2026",
+        "hindi_title": "Delhi Laxmi Yojana Form 2026",
+        "category": "all",
+        "ministry": "Government of India / State Administration",
+        "badge": "Public Service",
+        "stipend": "Government Scheme / Verification Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "Delhi Laxmi Yojana Form 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "all",
+            "yojana",
+            "sarkari",
+            "delhi laxmi yojana 2026"
+        ]
+    },
+    {
+        "id": "up-police-upprpb-one-time-registration-otr-online-form-2025",
+        "title": "UP Police OTR Registration 2025",
+        "hindi_title": "UP Police OTR Registration 2025",
+        "category": "youth",
+        "ministry": "Government of India / State Administration",
+        "badge": "Youth & Skills",
+        "stipend": "Government Scheme / Verification Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "UP Police OTR Registration 2025 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "youth",
+            "yojana",
+            "sarkari",
+            "up police upprpb one time registration otr online form 2025"
+        ]
+    },
+    {
+        "id": "bihar-bseb-deled-spot-admission-2025-27",
+        "title": "Bihar BSEB DELED Spot Admission 2025-27",
+        "hindi_title": "Bihar BSEB DELED Spot Admission 2025-27",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Direct Central / State Entrance & Admission Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "Bihar BSEB DELED Spot Admission 2025-27 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "bihar bseb deled spot admission 2025 27"
+        ]
+    },
+    {
+        "id": "bcece-online-mop-up-counselling-2025",
+        "title": "BCECE Mop-Up Revised Counselling Schedule 2025",
+        "hindi_title": "BCECE Mop-Up Revised Counselling Schedule 2025",
+        "category": "all",
+        "ministry": "Government of India / State Administration",
+        "badge": "Public Service",
+        "stipend": "Government Scheme / Verification Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "BCECE Mop-Up Revised Counselling Schedule 2025 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "all",
+            "yojana",
+            "sarkari",
+            "bcece online mop up counselling 2025"
+        ]
+    },
+    {
+        "id": "bihar-iti-cat-2025-offline-mop-up-counselling-date-extended",
+        "title": "Bihar ITI CAT Offline Mop-Up Counselling 2025",
+        "hindi_title": "Bihar ITI CAT Offline Mop-Up Counselling 2025",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Government Scheme / Verification Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "Bihar ITI CAT Offline Mop-Up Counselling 2025 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "bihar iti cat 2025 offline mop up counselling date extended"
+        ]
+    },
+    {
+        "id": "muit-diploma-admissions-online-form-2025",
+        "title": "MUIT Diploma Admissions Online Form 2025",
+        "hindi_title": "MUIT Diploma Admissions Online Form 2025",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Direct Central / State Entrance & Admission Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "MUIT Diploma Admissions Online Form 2025 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "muit diploma admissions online form 2025"
+        ]
+    },
+    {
+        "id": "muit-admissions-online-form-2025",
+        "title": "MUIT Admissions Online Form 2025",
+        "hindi_title": "MUIT Admissions Online Form 2025",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Direct Central / State Entrance & Admission Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "MUIT Admissions Online Form 2025 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "muit admissions online form 2025"
+        ]
     }
 ];
