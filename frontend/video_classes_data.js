@@ -1,11 +1,11 @@
 /**
  * RozgarOne Official Video Classes, News Bulletins & Form Filling Guides Database
  * Auto-synced daily via YouTube Data API v3
- * Last Synced: 28 October 2026
+ * Last Synced: 29 October 2026
  */
 
 window.ROZGAR_VIDEO_CLASSES = {
-    "last_updated": "28 October 2026",
+    "last_updated": "29 October 2026",
     "newspaper_bulletins": [
         {
             "id": "news-1",
@@ -48,7 +48,7 @@ window.ROZGAR_VIDEO_CLASSES = {
         {
             "id": "current_affairs",
             "name": "Daily Current Affairs & GK",
-            "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 28 October 2026.",
+            "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 29 October 2026.",
             "videos": [
                 {
                     "id": "ca-cmDJ6R72T1A",
@@ -110,22 +110,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "gk",
             "name": "General Studies, Polity & Static GK",
             "description": "Indian Constitution, historical events, geography maps, and static general awareness.",
-            "videos": [
-                {
-                    "id": "gk-yzLh11PW8j8",
-                    "title": "संविधान के सभी संशोधन एक ही Class में ! | Polity by Khan Sir | KGS Railway Exams",
-                    "channel": "KGS Railway Exams",
-                    "videoId": "yzLh11PW8j8",
-                    "duration": "48:00",
-                    "views": "Top Class",
-                    "exam": "UPSC, SSC, State PSC, Police, Railways",
-                    "tags": [
-                        "Indian Polity",
-                        "Samvidhan",
-                        "Static GK"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "english",
@@ -137,23 +122,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "hindi",
             "name": "Hindi Vyakaran (General Hindi)",
             "description": "Special Hindi grammar coverage for UP Police, SSC GD, CTET, and State SI examinations.",
-            "videos": [
-                {
-                    "id": "hin-OYwCszNlJ00",
-                    "title": "UP CONSTABLE HINDI VYAKARAN MARATHON CLASS | UP POLICE HINDI VYAKARAN | UPP HINDI CLASS - VIVEK SIR",
-                    "channel": "Examपुर",
-                    "videoId": "OYwCszNlJ00",
-                    "duration": "50:00",
-                    "views": "Top Class",
-                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
-                    "tags": [
-                        "Hindi Vyakaran",
-                        "Sandhi",
-                        "Samas",
-                        "Ras Chhand"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "computer",
