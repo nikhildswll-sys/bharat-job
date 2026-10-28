@@ -589,6 +589,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "bihar-rpcau-vacancy-2026-2-senior-researc-28-10-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "28/10/2026",
+        "title": "RPCAU Vacancy 2026 - 2 Senior Research Fellow",
+        "post_name": "Senior Research Fellow",
+        "vacancies": "2 Posts",
+        "qualification": "Post Graduate, M.Sc",
+        "last_date": "31-10-2026",
+        "notification_url": "https://rpcau.ac.in/wp-content/uploads/2026/10/Advertisement-06_2026.pdf",
+        "apply_url": "https://rpcau.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "bihar-nabcons-vacancy-2026-3-pmu-lead-tec-27-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
@@ -824,23 +841,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "31-10-2026",
         "notification_url": "https://cdn.s3waas.gov.in/s366808e327dc79d135ba18e051673d906/uploads/2026/10/17920548595454.pdf",
         "apply_url": "https://arwal.nic.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-igims-vacancy-2026-2-senior-residen-15-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "15/10/2026",
-        "title": "IGIMS Vacancy 2026 - 2 Senior Resident",
-        "post_name": "Senior Resident",
-        "vacancies": "2 Posts",
-        "qualification": "DNB, MBBS, MS/MD",
-        "last_date": "28-10-2026",
-        "notification_url": "https://www.igims.org/resources/uploads/TenderManagement/179204992885.pdf",
-        "apply_url": "https://www.igims.org/resources/uploads/TenderManagement/179204992885.pdf",
         "status": "Application Open"
     },
     {
