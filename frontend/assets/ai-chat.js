@@ -340,32 +340,57 @@
     function getSystemPrompt(userQuery = '') {
         const ecosystemMatches = searchEntireRozgarOne(userQuery);
 
-        // Detect if candidate is currently viewing a specific job post or page
+        // Detect if candidate is currently viewing a specific job post or has selected a post
         let currentPageContext = '';
         try {
             const path = (window.location && window.location.pathname) || '';
             const docTitle = document.title || '';
             const matchSlug = path.match(/\/posts\/([^\/.]+)/);
-            if (matchSlug && matchSlug[1]) {
-                const curSlug = matchSlug[1];
+            const curSlug = (matchSlug && matchSlug[1]) || (window._selectedJobForAI && (window._selectedJobForAI.slug || window._selectedJobForAI.id));
+
+            if (curSlug) {
                 const allJobs = [
                     ...(Array.isArray(window.BHARAT_HOME_JOBS) ? window.BHARAT_HOME_JOBS : []),
                     ...(Array.isArray(window.BHARAT_JOBS) ? window.BHARAT_JOBS : [])
                 ];
-                const curJob = allJobs.find(j => (j.slug === curSlug || j.id === curSlug));
-                const pageHasExpiredWarning = !!document.querySelector('.bg-amber-50, [class*="amber-50"], .text-amber-900');
-                currentPageContext = `\n--- CURRENT POST CANDIDATE IS VIEWING ON SCREEN ---\n- Page Title: "${docTitle}" (Slug: ${curSlug})\n`;
+                const curJob = window._selectedJobForAI || allJobs.find(j => (j.slug === curSlug || j.id === curSlug));
+
+                // Real status determination
+                const todayIso = (typeof getLiveIndianDate === 'function') ? getLiveIndianDate().iso : new Date().toISOString().slice(0, 10);
+                
+                let isClosed = false;
                 if (curJob) {
-                    const todayIso = (typeof getLiveIndianDate === 'function') ? getLiveIndianDate().iso : new Date().toISOString().slice(0, 10);
-                    const isClosed = curJob.is_expired || (curJob.deadline && curJob.deadline < todayIso) || pageHasExpiredWarning;
-                    currentPageContext += `- Current Status: ${isClosed ? 'Application Window Closed / Expired (Deadline Over)' : curJob.status || 'Active'}\n`;
-                    currentPageContext += `- Application Deadline: ${curJob.deadline_display || curJob.date || 'Check Official Notice'}\n`;
-                    currentPageContext += `- Official URL: https://rozgarone.online/posts/${curSlug}.html\n`;
-                } else if (pageHasExpiredWarning) {
-                    currentPageContext += `- Current Status: Application Window Closed / Expired (Deadline Over)\n`;
-                    currentPageContext += `- Official URL: https://rozgarone.online/posts/${curSlug}.html\n`;
+                    const st = (curJob.status || '').toLowerCase();
+                    if (curJob.is_expired === true || curJob.close === true || st.includes('closed') || st.includes('expired')) {
+                        isClosed = true;
+                    } else if (curJob.deadline && curJob.deadline < todayIso && !st.includes('open')) {
+                        isClosed = true;
+                    }
                 }
-                currentPageContext += `---------------------------------------------------\n`;
+                
+                // Explicit text check on DOM only (never check generic amber class!)
+                if (typeof document !== 'undefined' && document.body) {
+                    const bodyText = document.body.innerText || '';
+                    if (bodyText.includes('Application Window Closed / Expired') || bodyText.includes('The online application deadline for this notification has passed.')) {
+                        isClosed = true;
+                    }
+                    if (bodyText.includes('Application Window is Currently OPEN') || bodyText.includes('Application Open')) {
+                        isClosed = false;
+                    }
+                }
+
+                const postTitle = (curJob && curJob.title) || docTitle || curSlug;
+                const org = (curJob && (curJob.org || curJob.organization)) || 'Government Commission';
+                const vac = (curJob && (curJob.vac || curJob.total_vacancies)) || 'Announced in Notice';
+                const deadline = (curJob && (curJob.deadline_display || curJob.date)) || 'Check Official Portal';
+                const qual = (curJob && (curJob.qualification || curJob.eligibility)) || 'See official notification for stream & criteria';
+                const age = (curJob && curJob.age_limit) ? (typeof curJob.age_limit === 'object' ? JSON.stringify(curJob.age_limit) : curJob.age_limit) : 'As per government recruitment norms';
+                const fee = (curJob && curJob.application_fee) ? (typeof curJob.application_fee === 'object' ? JSON.stringify(curJob.application_fee) : curJob.application_fee) : 'Check category fee on portal';
+                const statusStr = isClosed 
+                    ? 'APPLICATION WINDOW CLOSED (Last Date Over)' 
+                    : 'APPLICATION WINDOW IS OPEN & ACTIVE (Candidates can apply now)';
+
+                currentPageContext = `\n--- ACTIVE RECRUITMENT DETAILS (ACCURATE & VERIFIED) ---\n- Post Title: "${postTitle}" (Slug: ${curSlug})\n- Recruiting Board / Organization: ${org}\n- Current Window Status: ${statusStr}\n- Total Vacancies: ${vac}\n- Application Deadline: ${deadline}\n- Educational Qualification: ${qual}\n- Age Limit: ${age}\n- Application Fee: ${fee}\n- Official Post URL: https://rozgarone.online/posts/${curSlug}.html\n-------------------------------------------------------\n`;
             }
         } catch (e) {}
 
@@ -393,12 +418,24 @@ Aapko RozgarOne ke poore 100% ecosystem ka complete live access aur permission h
 CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
 1. APPLICATION WINDOW OPEN YA CLOSED CHECK:
    - Aaj ki live date "${liveDate.display}" hai.
-   - Agar student kisi bharti ya form ke baare mein pooche ki "window open hai ya close", "kya form bhara ja sakta hai", "kya date nikal gayi", etc.:
-   - Check Last Date and Correction Date. Agar deadline beet chuki hai (aaj ki date se pehle beet chuki hai):
-     -> SAAF AUR SACH BATAO: "Application window CLOSED ho chuki hai (Last date over ho chuki hai)."
-     -> KABHI BHI expired bharti ko "Application Open" ya "Window Open" mat batana!
-     -> Example IBPS RRB 15th Recruitment (Gramin Bank): Iski apply online last date 27 September thi aur Correction window October close ho chuki thi. Aaj iska online application window CLOSED hai! Ab candidates sirf upcoming exam aur admit card ka wait karein.
-   - Agar candidate screen par kisi expired post ko dekh raha hai (niche CURRENT POST dekhein), to turant batao ki iska application window CLOSED hai.
+   - Agar CURRENT POST ya search result me status "APPLICATION WINDOW IS OPEN & ACTIVE" hai ya deadline aage ki hai (e.g. Railway RRB Station Master, RRB NTPC, UP TGT, UP PRT, Rajasthan Safai Karmchari):
+     -> SAAF AUR POSITIVE BATAO: "Iska application window OPEN hai! Candidates online form bhar sakte hain."
+     -> Last date aur apply karne ka direct link batayein.
+     -> KABHI BHI active/open post ko "Closed" ya "Date nikal gayi" mat bolna!
+   - Agar post ka status "APPLICATION WINDOW CLOSED" hai (last date beet chuki hai, jaise IBPS RRB Gramin Bank ya purane exams):
+     -> SAAF BATAO: "Application window CLOSED ho chuki hai (Last date beet chuki hai)." Ab candidates admit card/exam date ka wait karein.
+2. JAB BHI CANDIDATE KISI POST KA ANALYSIS YA DETAILS MANGE (e.g. Ask AI click kiya gaya ho):
+   - Structured and visually appealing bullet points me complete information dein:
+     📌 Post & Department: Name & Recruiting Body
+     👥 Total Vacancies: Exact post count
+     🟢 Current Status: Application Open hai (ya Closed hai)
+     📅 Important Dates: Start date, Last date, Correction window
+     🎓 Qualification & Eligibility: Stream & criteria
+     🎂 Age Limit: Min/Max age & age relaxation
+     💰 Application Fee: General/OBC & SC/ST/Female
+     🎯 Selection Procedure: (CBT, Physical/PET, Skill Test, DV)
+     📝 How to Apply: Step-by-step guidance
+     🔗 Official Direct Link: Link to post on RozgarOne
 2. AAPKO ROZGARONE KE SABHI SECTIONS KA COMPLETE ACCESS HAI. KABHI BHI student ko ye mat bolna ki "RozgarOne ke live data mein nahi hai" ya "website par ja kar dekho".
 3. Agar student kisi bhi bharti, admit card, result, yojana ya tool ke baare me pooche:
    -> KHUD yahan chat mein hi exact eligibility, dates, benefits aur steps direct batayein.
@@ -1894,6 +1931,40 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
                 stopSpeaking();
             }
         }
+
+        window.openAIChat = function(forceOpen = true) {
+            toggleChat(forceOpen);
+        };
+
+        window.openAIChatWithJob = function(slugOrJob, titleHint, event) {
+            if (event) {
+                event.preventDefault();
+                event.stopPropagation();
+            }
+            toggleChat(true);
+
+            const allJobs = [
+                ...(Array.isArray(window.BHARAT_HOME_JOBS) ? window.BHARAT_HOME_JOBS : []),
+                ...(Array.isArray(window.BHARAT_JOBS) ? window.BHARAT_JOBS : [])
+            ];
+            let found = null;
+            if (typeof slugOrJob === 'object' && slugOrJob !== null) {
+                found = slugOrJob;
+            } else if (typeof slugOrJob === 'string') {
+                found = allJobs.find(j => (j.slug === slugOrJob || j.id === slugOrJob));
+            }
+
+            if (found) {
+                window._selectedJobForAI = found;
+            }
+
+            const postTitle = (found && found.title) || titleHint || slugOrJob || 'is bharti';
+            const prompt = `Kripya mujhe "${postTitle}" ki poori analysis aur eligibility, vacancy, application dates, status (open/closed), age limit aur selection process detail me batayein.`;
+
+            setTimeout(() => {
+                sendMessage(prompt);
+            }, 300);
+        };
 
         launcher.addEventListener('click', () => toggleChat());
         closeBtn.addEventListener('click', (e) => {

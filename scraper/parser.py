@@ -160,6 +160,7 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
         "category_wise_vacancies": [],
         "eligibility_summary": [],
         "how_to_apply": [],
+        "selection_procedure": "",
         "important_links": {
             "apply_online": [],
             "download_notification": [],
@@ -285,6 +286,15 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
         rows = table.find_all('tr')
         if len(rows) < 2:
             continue
+
+        # Check if table contains Mode of Selection
+        if any(w in t_text for w in ['mode of selection', 'selection process', 'selection procedure']):
+            for r in rows:
+                c_cells = [clean_text(td.get_text()) for td in r.find_all(['td', 'th'])]
+                for c in c_cells:
+                    if len(c) > 10 and not any(bad in c.lower() for bad in ['mode of selection', 'selection process', 'how to', 'disclaimer', 'question:']):
+                        if not post.get('selection_procedure'):
+                            post['selection_procedure'] = c
 
         # Skip promo, social, links, and FAQ tables entirely
         if any(bad in t_text for bad in [

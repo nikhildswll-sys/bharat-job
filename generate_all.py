@@ -43,29 +43,268 @@ def get_svg_logo(cat_id, title=""):
     t = (title or "").lower()
     full = f"{c} {t}"
 
-    # 1. Railways FIRST (Never misclassified by 'po' in Popular or Post)
-    if any(w in full for w in ["railway", "rrb", "rrc", "ntpc", "alp", "loco pilot"]):
+    # 1. Railways FIRST
+    if any(w in full for w in ["railway", "rrb", "rrc", "ntpc", "alp", "loco pilot", "station master"]):
         return "assets/logo-railway.png"
-    # 2. Police
-    if any(w in full for w in ["police", "constable", "sub inspector", "daroga", "cisf", "crpf", "bsf", "itbp", "ssb"]):
+    # 2. Police & Paramilitary
+    if any(w in full for w in ["police", "constable", "sub inspector", "daroga", "cisf", "crpf", "bsf", "itbp", "ssb", "home guard"]):
         return "assets/logo-police.png"
-    # 3. Defence
-    if any(w in full for w in ["defence", "army", "navy", "airforce", "air force", "agniveer", "nda", "cds", "afcat", "coast guard"]):
+    # 3. Defence & Armed Forces (including Assam Rifles)
+    if any(w in full for w in ["defence", "army", "navy", "airforce", "air force", "agniveer", "nda", "cds", "afcat", "coast guard", "assam rifles", "paramilitary"]):
         return "assets/logo-defence.svg"
-    # 4. SSC
+    # 4. Teaching & Education (UPESSC, TGT, PGT, PRT, TET, CTET, Teacher)
+    if any(w in full for w in ["teaching", "teacher", "tgt", "pgt", "prt", "upessc", "tet", "ctet", "uptet", "stet", "professor", "lecturer", "b.ed", "kvs", "nvs", "school", "faculty"]):
+        return "assets/logo-teaching.svg"
+    # 5. India Post / Postal Dept (GDS, Dak Sevak)
+    if any(w in full for w in ["post office", "india post", "dak sevak", "gds", "postal"]):
+        return "assets/logo-post.svg"
+    # 6. SSC (Staff Selection Commission)
     if c == "ssc" or re.search(r"\b(ssc|cgl|chsl|mts|stenographer)\b", full):
         return "assets/logo-ssc.png"
-    # 5. UPSC
-    if c == "upsc" or re.search(r"\b(upsc|civil service|civil services|ias|ips|ifs)\b", full):
+    # 7. UPSC & State Public Service Commissions (BPSC, UPPSC, MPPSC, RPSC)
+    if c == "upsc" or re.search(r"\b(upsc|civil service|civil services|ias|ips|ifs|bpsc|uppsc|mppsc|rpsc|jpsc|ukpsc|psc)\b", full):
         return "assets/logo-upsc.png"
-    # 6. Banking (word boundary only)
-    if "bank" in c or re.search(r"\b(bank|banking|ibps|sbi|pnb|rbi|nabard|sebi|bob)\b", full) or re.search(r"\bpo\b", t) or re.search(r"\bclerk\b", t):
+    # 8. Banking & Insurance
+    if "bank" in c or re.search(r"\b(bank|banking|ibps|sbi|pnb|rbi|nabard|sebi|bob|canara|uco|lic|niacl)\b", full) or re.search(r"\bpo\b", t) or re.search(r"\bclerk\b", t):
         if "sbi" in full: return "assets/logo-sbi.svg"
         return "assets/logo-ibps.png"
-    # 7. Court
-    if any(w in full for w in ["court", "judiciary", "sci", "high court"]):
+    # 9. Court & Judiciary
+    if any(w in full for w in ["court", "judiciary", "sci", "high court", "district court", "civil judge", "judge"]):
         return "assets/logo-court.svg"
+    # 10. Default: Authentic National Emblem of India (Ashoka Stambh)
     return "assets/logo-default.svg"
+
+def get_logo_path(job):
+    if isinstance(job, dict):
+        cat = job.get('category_id') or job.get('cat') or ''
+        title = job.get('title') or ''
+        org = job.get('organization') or job.get('org') or ''
+        return get_svg_logo(cat, f"{title} {org}")
+    return get_svg_logo(job)
+
+def get_selection_procedure(job):
+    scraped = job.get('selection_procedure') or job.get('mode_of_selection')
+    if scraped and isinstance(scraped, list) and len(scraped) > 0:
+        return [f"Stage {i+1}: {clean_text(s)}" for i, s in enumerate(scraped)]
+    if scraped and isinstance(scraped, str) and len(scraped.strip()) > 10:
+        parts = [p.strip() for p in re.split(r'[\r\n•·|;]+', scraped) if p.strip()]
+        if len(parts) >= 2:
+            return [f"Stage {i+1}: {clean_text(p)}" for i, p in enumerate(parts)]
+
+    title = (job.get('title') or '').lower()
+    cat = (job.get('category_id') or job.get('cat') or '').lower()
+    org = (job.get('organization') or job.get('org') or '').lower()
+    full = f"{title} {cat} {org}"
+
+    if 'apprentice' in full or 'trade apprentice' in full:
+        return [
+            "Stage 1: Shortlisting based on Merit (Class 10th & ITI Trade Marks Percentage)",
+            "Stage 2: Document Verification (Original Marksheets & Certificates)",
+            "Stage 3: Medical Fitness Test as per Apprenticeship Rules (No Written Exam)"
+        ]
+
+    if any(k in full for k in ['station master', 'traffic assistant']):
+        return [
+            "Stage 1: 1st Stage Computer Based Test (CBT-1 Screening)",
+            "Stage 2: 2nd Stage Computer Based Test (CBT-2 Core Exam)",
+            "Stage 3: Computer Based Aptitude Test (CBAT / Psycho Test)",
+            "Stage 4: Document Verification (DV) & Medical Fitness Examination (A-2 Medical Standard)"
+        ]
+
+    if any(k in full for k in ['rrb', 'railway', 'ntpc', 'technician', 'junior engineer', 'rrc']):
+        if 'technician' in full or 'alp' in full:
+            return [
+                "Stage 1: 1st Stage Computer Based Test (CBT-1)",
+                "Stage 2: 2nd Stage Computer Based Test (CBT-2 Part A & Part B Technical Trade)",
+                "Stage 3: Computer Based Aptitude Test (CBAT - for ALP only)",
+                "Stage 4: Document Verification & Medical Examination (Strict Vision Standard)"
+            ]
+        elif 'clerk' in full or 'typist' in full:
+            return [
+                "Stage 1: 1st Stage Computer Based Test (CBT-1)",
+                "Stage 2: 2nd Stage Computer Based Test (CBT-2)",
+                "Stage 3: Computer Typing Skill Test (Hindi / English)",
+                "Stage 4: Document Verification (DV) & Medical Fitness Test"
+            ]
+        else:
+            return [
+                "Stage 1: 1st Stage Computer Based Test (CBT-1)",
+                "Stage 2: 2nd Stage Computer Based Test (CBT-2)",
+                "Stage 3: Document Verification (DV)",
+                "Stage 4: Comprehensive Medical Examination"
+            ]
+
+    if any(k in full for k in ['police', 'constable', 'daroga', 'sub inspector', 'cisf', 'crpf', 'bsf', 'itbp', 'ssb', 'assam rifles', 'home guard']):
+        return [
+            "Stage 1: Computer Based Test (CBT) / Written Examination",
+            "Stage 2: Physical Standard Test (PST - Height & Chest Measurement)",
+            "Stage 3: Physical Efficiency Test (PET - Race & Physical Endurance)",
+            "Stage 4: Document Verification (DV) & Detailed Medical Examination (DME / RME)"
+        ]
+
+    if any(k in full for k in ['agniveer', 'army', 'navy', 'air force', 'airforce', 'nda', 'cds', 'afcat']):
+        return [
+            "Stage 1: Online Common Entrance Exam (CEE / CBT)",
+            "Stage 2: Physical Fitness Test (1.6 Km Run, Push-ups, Beam)",
+            "Stage 3: Adaptability Test / SSB Interview (for Officer Cadre)",
+            "Stage 4: Document Verification & Detailed Military Medical Examination"
+        ]
+
+    if any(k in full for k in ['tgt', 'pgt', 'prt', 'teacher', 'teaching', 'upessc', 'professor', 'lecturer', 'kvs', 'nvs', 'tet']):
+        if 'professor' in full or 'lecturer' in full:
+            return [
+                "Stage 1: Academic Screening & UGC NET / Ph.D Score Shortlisting",
+                "Stage 2: Domain Knowledge Written Test (if applicable)",
+                "Stage 3: Personal Interview & Teaching Demonstration",
+                "Stage 4: Document Verification & Selection List"
+            ]
+        else:
+            return [
+                "Stage 1: Written Examination / State Teacher Recruitment Test",
+                "Stage 2: Evaluation of State TET / CTET Scores & Academic Weightage",
+                "Stage 3: Document Verification (Educational & B.Ed / D.El.Ed Certificates)",
+                "Stage 4: Final Merit List & School Allotment"
+            ]
+
+    if any(k in full for k in ['stenographer', 'steno']):
+        return [
+            "Stage 1: Preliminary Written Examination (General Awareness, Reasoning & Language)",
+            "Stage 2: Stenography Skill / Dictation Test (80 WPM / 100 WPM Speed)",
+            "Stage 3: Computer Typing Test on Keyboards (Hindi / English)",
+            "Stage 4: Document Verification (DV) & Final Merit List"
+        ]
+
+    if any(k in full for k in ['upsc', 'civil service', 'ias', 'ips', 'bpsc', 'uppsc', 'civil judge', 'judicial', 'rpsc', 'mppsc']):
+        return [
+            "Stage 1: Preliminary Examination (Objective Type Screening Test)",
+            "Stage 2: Main Written Examination (Descriptive / Subjective Papers)",
+            "Stage 3: Personality Test & Viva-Voce Interview",
+            "Stage 4: Document Verification & Medical Examination"
+        ]
+
+    if any(k in full for k in ['bank', 'ibps', 'sbi', 'pnb', 'rbi', 'nabard', 'lic', 'niacl']):
+        if 'po' in full or 'officer' in full:
+            return [
+                "Stage 1: Preliminary Online Examination (Speed & Accuracy Test)",
+                "Stage 2: Main Online Examination + Descriptive English Test",
+                "Stage 3: Psychometric Test & Group Discussion / Interview",
+                "Stage 4: Document Verification & Provisional Allotment"
+            ]
+        else:
+            return [
+                "Stage 1: Preliminary Online Examination",
+                "Stage 2: Main Online Examination",
+                "Stage 3: Local Language Proficiency Test (LPT - State Specific)",
+                "Stage 4: Document Verification & Biometric Verification"
+            ]
+
+    if any(k in full for k in ['safai karmchari', 'driver', 'peon', 'group d', 'tradesman', 'attendant']):
+        if 'driver' in full:
+            return [
+                "Stage 1: Written Test / Traffic Rules & Vehicle Maintenance Exam",
+                "Stage 2: Practical Driving Skill Test on Light/Heavy Commercial Vehicles",
+                "Stage 3: Document Verification & Medical Fitness Test"
+            ]
+        else:
+            return [
+                "Stage 1: Screening of Applications / Merit List based on Basic Qualifications",
+                "Stage 2: Practical Trade Test / Work Assessment (Sanitation / Trade Knowledge)",
+                "Stage 3: Document Verification & Character Certificate Verification",
+                "Stage 4: Final Selection List & Medical Fitness Test"
+            ]
+
+    return [
+        "Stage 1: Computer Based Test (CBT) / Written Examination",
+        "Stage 2: Skill Test / Typing Test / Practical Assessment (if prescribed for post)",
+        "Stage 3: Document Verification (Original Educational & Category Certificates)",
+        "Stage 4: Pre-Employment Medical Examination as per Department Rules"
+    ]
+
+def get_how_to_apply(job):
+    title = (job.get('title') or '').lower()
+    org = (job.get('organization') or job.get('org') or '').lower()
+    full = f"{title} {org}"
+
+    # 1. UPSSSC & UPPSC (Uttar Pradesh) - Check before generic SSC!
+    if 'upsssc' in full or 'uppsc' in full:
+        return [
+            "Visit the official portal (upsssc.gov.in or uppsc.up.nic.in).",
+            "Authenticate using your UPSSSC PET Registration Number via OTP or Personal Details (for UPSSSC posts).",
+            "Verify pre-populated demographic data and enter additional post-specific qualifications.",
+            "Upload recent passport-size photograph, signature, and domicile/caste certificates if claiming reservation.",
+            "Pay the online processing fee / application fee through SBI e-Pay or debit/credit card/UPI.",
+            "Check all entered details in preview mode and click final Submit.",
+            "Download and print the completed application acknowledgment receipt."
+        ]
+
+    # 2. Railways (RRB)
+    if 'rrb' in full or 'railway' in full or 'ntpc' in full:
+        return [
+            "Visit the centralized Railway Recruitment Board portal (rrbapply.gov.in).",
+            "Create an account or login using your registered Mobile Number and Email ID with Aadhaar Authentication.",
+            "Fill in personal, educational, and community reservation details carefully.",
+            "Choose your designated Railway Recruitment Board (RRB zone) — note that RRB choice cannot be altered later.",
+            "Upload recent color photograph with white background and clear signature.",
+            "Pay the examination fee (₹500 for UR/OBC with ₹400 refund on appearing in CBT-1; ₹250 for reserved categories with full refund).",
+            "Submit the form and preserve your Registration Number and printout securely."
+        ]
+
+    # 3. SSC (Staff Selection Commission)
+    if 'ssc' in full:
+        return [
+            "Visit the official Staff Selection Commission portal (ssc.gov.in).",
+            "Complete One-Time Registration (OTR) with personal details and Aadhaar number.",
+            "Capture Live Photograph using the official 'mySSC' mobile application or desktop webcam.",
+            "Upload scanned signature in specified format (10 to 20 KB in JPEG format).",
+            "Select examination center preferences within your chosen SSC region.",
+            "Pay the online application fee of ₹100 (Exempted for Women, SC, ST, and PwD candidates).",
+            "Submit the application and download the final application preview PDF for future reference."
+        ]
+
+    if 'bpsc' in full or 'bihar' in full:
+        return [
+            "Access the official Bihar commission portal (onlinebpsc.bihar.gov.in).",
+            "Complete OTR registration and generate candidate login credentials.",
+            "Login to the candidate dashboard and select the active advertisement link.",
+            "Enter educational qualifications, marks percentages, and Bihar domicile reservation details.",
+            "Upload scanned documents, photo, and Hindi + English signatures as per official pixel dimensions.",
+            "Pay the requisite application fee via Net Banking or UPI.",
+            "Review the summary sheet, submit finally, and print out two copies of the application form."
+        ]
+
+    if any(k in full for k in ['ibps', 'sbi', 'bank', 'pnb', 'rbi']):
+        return [
+            "Open the official recruitment link on ibps.in or sbi.co.in/careers.",
+            "Click on 'Click here for New Registration' and enter your basic contact info.",
+            "Upload passport photograph (20-50 KB) and signature (10-20 KB) in clear resolution.",
+            "Upload Left Thumb Impression (LTI) and Hand-Written Declaration as per official notification wording.",
+            "Fill in educational qualifications, work experience, and state/circle bank preferences.",
+            "Preview entire application carefully as no changes are permitted after final submission.",
+            "Pay the application fee online through integrated payment gateway and save the fee e-receipt."
+        ]
+
+    if any(k in full for k in ['police', 'cisf', 'crpf', 'bsf', 'itbp', 'army', 'navy', 'air force', 'agniveer', 'assam rifles']):
+        return [
+            "Visit the official recruitment portal of the department.",
+            "Register with your mobile number, email, and 10th certificate roll number.",
+            "Fill in physical measurements (Height, Chest), category, and domicile state accurately.",
+            "Upload required documents: 10th/12th marksheet, category certificate, and clear photograph.",
+            "Select nearest physical test (PST/PET) center preference if applicable.",
+            "Pay the prescribed examination fee online.",
+            "Submit the application and print the admit card/registration confirmation slip."
+        ]
+
+    org_name = job.get('organization') or job.get('org') or 'official recruiting body'
+    return [
+        f"Visit the official portal link of {clean_text(org_name)} provided in the links table below.",
+        "Read the official advertisement notification thoroughly to ensure eligibility criteria.",
+        "Register as a new user with valid Mobile Number and Email ID to obtain Application Number.",
+        "Fill in personal details, educational qualifications, communication address, and category details.",
+        "Upload scanned copy of recent photograph, signature, and relevant academic/caste certificates.",
+        "Pay the applicable examination fee through Net Banking, Debit/Credit Card, or UPI gateway.",
+        "Verify all entered details in the Application Preview before final submission.",
+        "Take a printout of the submitted application form and fee payment receipt for future selection stages."
+    ]
 
 # Extract Best PDF & Action Links
 def extract_action_links(job):
@@ -784,6 +1023,13 @@ def render_post_page(job):
     # Clean Table
     vac_table_html = build_vacancy_tables(job)
 
+    # Dynamic Post-Specific Selection Procedure & How to Apply
+    sel_list = get_selection_procedure(job)
+    sel_steps_html = "".join([f'<li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-500 mt-1.5 shrink-0"></span><span>{s}</span></li>' for s in sel_list])
+
+    apply_list = get_how_to_apply(job)
+    apply_steps_html = "".join([f'<li class="leading-relaxed pl-1">{step}</li>' for step in apply_list])
+
     # Links table
     links_rows_str = ""
     for l in all_valid_links:
@@ -1050,9 +1296,7 @@ def render_post_page(job):
                     Selection Procedure
                 </h3>
                 <ul class="text-xs text-neutral-700 space-y-2">
-                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span> Stage 1: Computer Based Test (CBT) / Written Examination</li>
-                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span> Stage 2: Skill Test / Typing / Physical Test (if applicable)</li>
-                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span> Stage 3: Document Verification (DV) &amp; Medical Examination</li>
+                    {sel_steps_html}
                 </ul>
             </div>
             <div class="p-5 rounded-2xl border border-neutral-200 bg-white shadow-xs">
@@ -1061,11 +1305,7 @@ def render_post_page(job):
                     How to Apply Online
                 </h3>
                 <ol class="text-xs text-neutral-700 space-y-1.5 list-decimal list-inside">
-                    <li>Visit the official portal link provided in the table below.</li>
-                    <li>Complete One-Time Registration (OTR) if required by the commission.</li>
-                    <li>Upload scanned photo, signature, and educational certificates.</li>
-                    <li>Pay the applicable examination fee through online payment gateway.</li>
-                    <li>Submit the application form and keep a printed copy for future reference.</li>
+                    {apply_steps_html}
                 </ol>
             </div>
         </section>

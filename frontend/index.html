@@ -123,7 +123,7 @@
     </script>
     <link rel="stylesheet" href="assets/dark-mode.css">
     <script src="assets/theme.js" defer></script>
-    <script src="market_data.js?v=20261028_070150" defer></script>
+    <script src="market_data.js?v=20261028_123245" defer></script>
             <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
         /* Mobile horizontal overflow protection without breaking desktop position:sticky */
@@ -571,7 +571,7 @@
                     <div id="latestJobsContainer" class="flex flex-col divide-y divide-neutral-100">
             <div class="py-3 sm:py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-neutral-50/80 p-2.5 sm:p-3 rounded-2xl transition-all group border-b border-neutral-100 last:border-0">
                 <div class="flex items-start gap-3 flex-1 min-w-0">
-                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
+                    <img src="assets/logo-railway.png?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0 flex-1">
                         <div class="flex items-center gap-1.5 mb-1">
                             <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded-md text-[10px]">Active</span>
@@ -586,19 +586,23 @@
                         </div>
                     </div>
                 </div>
-                <div class="shrink-0 self-start sm:self-center flex items-center gap-2 mt-2 sm:mt-0">
-                    <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('railway-rrb-station-master-2026', 'Railway RRB Station Master Online Form 2026 - Start', '', event);}" class="px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
+                <div class="shrink-0 self-start sm:self-center flex items-center gap-1.5 sm:gap-2 mt-2 sm:mt-0">
+                    <button onclick="if(window.openAIChatWithJob){window.openAIChatWithJob('railway-rrb-station-master-2026', 'Railway RRB Station Master Online Form 2026 - Start', event);}else if(window.openAIChat){window.openAIChat();}" class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-violet-600 hover:bg-violet-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1 text-xs font-bold shrink-0 cursor-pointer" title="AI Analysis of Railway RRB Station Master Online Form 2026 - Start">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        <span>Ask AI</span>
+                    </button>
+                    <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('railway-rrb-station-master-2026', 'Railway RRB Station Master Online Form 2026 - Start', '', event);}" class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
                         <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
                         <span>Share</span>
                     </button>
-                    <a href="posts/railway-rrb-station-master-2026.html" class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-4 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
+                    <a href="posts/railway-rrb-station-master-2026.html" class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-3 sm:px-3.5 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
                         <span>Apply &gt;</span>
                     </a>
                 </div>
             </div>
             <div class="py-3 sm:py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-neutral-50/80 p-2.5 sm:p-3 rounded-2xl transition-all group border-b border-neutral-100 last:border-0">
                 <div class="flex items-start gap-3 flex-1 min-w-0">
-                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
+                    <img src="assets/logo-railway.png?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0 flex-1">
                         <div class="flex items-center gap-1.5 mb-1">
                             <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded-md text-[10px]">Active</span>
@@ -613,19 +617,23 @@
                         </div>
                     </div>
                 </div>
-                <div class="shrink-0 self-start sm:self-center flex items-center gap-2 mt-2 sm:mt-0">
-                    <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('rrb-ntpc-inter-level-07-2026', 'RRB NTPC 10+2 UG Online Form 2026 (1688 Posts)', '', event);}" class="px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
+                <div class="shrink-0 self-start sm:self-center flex items-center gap-1.5 sm:gap-2 mt-2 sm:mt-0">
+                    <button onclick="if(window.openAIChatWithJob){window.openAIChatWithJob('rrb-ntpc-inter-level-07-2026', 'RRB NTPC 10+2 UG Online Form 2026 (1688 Posts)', event);}else if(window.openAIChat){window.openAIChat();}" class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-violet-600 hover:bg-violet-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1 text-xs font-bold shrink-0 cursor-pointer" title="AI Analysis of RRB NTPC 10+2 UG Online Form 2026 (1688 Posts)">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        <span>Ask AI</span>
+                    </button>
+                    <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('rrb-ntpc-inter-level-07-2026', 'RRB NTPC 10+2 UG Online Form 2026 (1688 Posts)', '', event);}" class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
                         <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
                         <span>Share</span>
                     </button>
-                    <a href="posts/rrb-ntpc-inter-level-07-2026.html" class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-4 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
+                    <a href="posts/rrb-ntpc-inter-level-07-2026.html" class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-3 sm:px-3.5 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
                         <span>Apply &gt;</span>
                     </a>
                 </div>
             </div>
             <div class="py-3 sm:py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-neutral-50/80 p-2.5 sm:p-3 rounded-2xl transition-all group border-b border-neutral-100 last:border-0">
                 <div class="flex items-start gap-3 flex-1 min-w-0">
-                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
+                    <img src="assets/logo-teaching.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0 flex-1">
                         <div class="flex items-center gap-1.5 mb-1">
                             <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded-md text-[10px]">Active</span>
@@ -640,19 +648,23 @@
                         </div>
                     </div>
                 </div>
-                <div class="shrink-0 self-start sm:self-center flex items-center gap-2 mt-2 sm:mt-0">
-                    <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('upessc-up-tgt-2026', 'UPESSC UP TGT Online Form 2026 (17,735 Posts)', '', event);}" class="px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
+                <div class="shrink-0 self-start sm:self-center flex items-center gap-1.5 sm:gap-2 mt-2 sm:mt-0">
+                    <button onclick="if(window.openAIChatWithJob){window.openAIChatWithJob('upessc-up-tgt-2026', 'UPESSC UP TGT Online Form 2026 (17,735 Posts)', event);}else if(window.openAIChat){window.openAIChat();}" class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-violet-600 hover:bg-violet-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1 text-xs font-bold shrink-0 cursor-pointer" title="AI Analysis of UPESSC UP TGT Online Form 2026 (17,735 Posts)">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        <span>Ask AI</span>
+                    </button>
+                    <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('upessc-up-tgt-2026', 'UPESSC UP TGT Online Form 2026 (17,735 Posts)', '', event);}" class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
                         <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
                         <span>Share</span>
                     </button>
-                    <a href="posts/upessc-up-tgt-2026.html" class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-4 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
+                    <a href="posts/upessc-up-tgt-2026.html" class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-3 sm:px-3.5 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
                         <span>Apply &gt;</span>
                     </a>
                 </div>
             </div>
             <div class="py-3 sm:py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-neutral-50/80 p-2.5 sm:p-3 rounded-2xl transition-all group border-b border-neutral-100 last:border-0">
                 <div class="flex items-start gap-3 flex-1 min-w-0">
-                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
+                    <img src="assets/logo-teaching.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0 flex-1">
                         <div class="flex items-center gap-1.5 mb-1">
                             <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded-md text-[10px]">Active</span>
@@ -667,12 +679,16 @@
                         </div>
                     </div>
                 </div>
-                <div class="shrink-0 self-start sm:self-center flex items-center gap-2 mt-2 sm:mt-0">
-                    <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('upessc-prt-assistant-teacher-2026', 'UPESSC PRT Assistant Teacher Online Form 2026 (12405 Posts) - Last Date Today', '', event);}" class="px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
+                <div class="shrink-0 self-start sm:self-center flex items-center gap-1.5 sm:gap-2 mt-2 sm:mt-0">
+                    <button onclick="if(window.openAIChatWithJob){window.openAIChatWithJob('upessc-prt-assistant-teacher-2026', 'UPESSC PRT Assistant Teacher Online Form 2026 (12405 Posts) - Last Date Today', event);}else if(window.openAIChat){window.openAIChat();}" class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-violet-600 hover:bg-violet-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1 text-xs font-bold shrink-0 cursor-pointer" title="AI Analysis of UPESSC PRT Assistant Teacher Online Form 2026 (12405 Posts) - Last Date Today">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        <span>Ask AI</span>
+                    </button>
+                    <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('upessc-prt-assistant-teacher-2026', 'UPESSC PRT Assistant Teacher Online Form 2026 (12405 Posts) - Last Date Today', '', event);}" class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
                         <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
                         <span>Share</span>
                     </button>
-                    <a href="posts/upessc-prt-assistant-teacher-2026.html" class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-4 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
+                    <a href="posts/upessc-prt-assistant-teacher-2026.html" class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-3 sm:px-3.5 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
                         <span>Apply &gt;</span>
                     </a>
                 </div>
@@ -694,19 +710,23 @@
                         </div>
                     </div>
                 </div>
-                <div class="shrink-0 self-start sm:self-center flex items-center gap-2 mt-2 sm:mt-0">
-                    <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('rajasthan-safai-karmchari-2026', 'Rajasthan Safai Karmchari Online Form 2026 (24,752 posts) - Last Date Today', '', event);}" class="px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
+                <div class="shrink-0 self-start sm:self-center flex items-center gap-1.5 sm:gap-2 mt-2 sm:mt-0">
+                    <button onclick="if(window.openAIChatWithJob){window.openAIChatWithJob('rajasthan-safai-karmchari-2026', 'Rajasthan Safai Karmchari Online Form 2026 (24,752 posts) - Last Date Today', event);}else if(window.openAIChat){window.openAIChat();}" class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-violet-600 hover:bg-violet-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1 text-xs font-bold shrink-0 cursor-pointer" title="AI Analysis of Rajasthan Safai Karmchari Online Form 2026 (24,752 posts) - Last Date Today">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        <span>Ask AI</span>
+                    </button>
+                    <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('rajasthan-safai-karmchari-2026', 'Rajasthan Safai Karmchari Online Form 2026 (24,752 posts) - Last Date Today', '', event);}" class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
                         <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
                         <span>Share</span>
                     </button>
-                    <a href="posts/rajasthan-safai-karmchari-2026.html" class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-4 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
+                    <a href="posts/rajasthan-safai-karmchari-2026.html" class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-3 sm:px-3.5 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
                         <span>Apply &gt;</span>
                     </a>
                 </div>
             </div>
             <div class="py-3 sm:py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-neutral-50/80 p-2.5 sm:p-3 rounded-2xl transition-all group border-b border-neutral-100 last:border-0">
                 <div class="flex items-start gap-3 flex-1 min-w-0">
-                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
+                    <img src="assets/logo-defence.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0 flex-1">
                         <div class="flex items-center gap-1.5 mb-1">
                             <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded-md text-[10px]">Active</span>
@@ -721,12 +741,16 @@
                         </div>
                     </div>
                 </div>
-                <div class="shrink-0 self-start sm:self-center flex items-center gap-2 mt-2 sm:mt-0">
-                    <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('assam-rifles-technical-tradesman-2026', 'Assam Rifles Technical / Tradesman Online Form 2026 - Last Date Today', '', event);}" class="px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
+                <div class="shrink-0 self-start sm:self-center flex items-center gap-1.5 sm:gap-2 mt-2 sm:mt-0">
+                    <button onclick="if(window.openAIChatWithJob){window.openAIChatWithJob('assam-rifles-technical-tradesman-2026', 'Assam Rifles Technical / Tradesman Online Form 2026 - Last Date Today', event);}else if(window.openAIChat){window.openAIChat();}" class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-violet-600 hover:bg-violet-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1 text-xs font-bold shrink-0 cursor-pointer" title="AI Analysis of Assam Rifles Technical / Tradesman Online Form 2026 - Last Date Today">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        <span>Ask AI</span>
+                    </button>
+                    <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('assam-rifles-technical-tradesman-2026', 'Assam Rifles Technical / Tradesman Online Form 2026 - Last Date Today', '', event);}" class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
                         <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
                         <span>Share</span>
                     </button>
-                    <a href="posts/assam-rifles-technical-tradesman-2026.html" class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-4 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
+                    <a href="posts/assam-rifles-technical-tradesman-2026.html" class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-3 sm:px-3.5 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
                         <span>Apply &gt;</span>
                     </a>
                 </div>
@@ -799,7 +823,7 @@
             </div>
             <div class="py-3 flex items-center justify-between hover:bg-neutral-50 px-1 rounded-xl transition-colors group">
                 <a href="posts/ssc-je-2026.html" class="flex items-center gap-3 min-w-0 flex-1">
-                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
+                    <img src="assets/logo-ssc.png?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0">
                         <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 truncate">SSC Junior Engineer JE Exam City Details 2026</h4>
                         <span class="text-[10px] text-neutral-400">Admit Card Released</span>
@@ -811,7 +835,7 @@
             </div>
             <div class="py-3 flex items-center justify-between hover:bg-neutral-50 px-1 rounded-xl transition-colors group">
                 <a href="posts/cisf-constable-fire-dv-pet-pst-exam-date.html" class="flex items-center gap-3 min-w-0 flex-1">
-                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
+                    <img src="assets/logo-police.png?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0">
                         <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 truncate">CISF Constable Fire Exam Date 2026</h4>
                         <span class="text-[10px] text-neutral-400">Admit Card Released</span>
@@ -823,7 +847,7 @@
             </div>
             <div class="py-3 flex items-center justify-between hover:bg-neutral-50 px-1 rounded-xl transition-colors group">
                 <a href="posts/cisf-constable-driver-trade-test-dv-admit-card-2025.html" class="flex items-center gap-3 min-w-0 flex-1">
-                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
+                    <img src="assets/logo-police.png?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0">
                         <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 truncate">CISF Constable Driver Exam Date 2026</h4>
                         <span class="text-[10px] text-neutral-400">Admit Card Released</span>
@@ -835,7 +859,7 @@
             </div>
             <div class="py-3 flex items-center justify-between hover:bg-neutral-50 px-1 rounded-xl transition-colors group">
                 <a href="posts/cisf-constable-tradesmen-trade-test-dv-admit-card-2025.html" class="flex items-center gap-3 min-w-0 flex-1">
-                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
+                    <img src="assets/logo-police.png?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0">
                         <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 truncate">CISF Constable Tradesmen Exam Date 2026</h4>
                         <span class="text-[10px] text-neutral-400">Admit Card Released</span>
@@ -847,7 +871,7 @@
             </div>
             <div class="py-3 flex items-center justify-between hover:bg-neutral-50 px-1 rounded-xl transition-colors group">
                 <a href="posts/2026-ssc-cpo-si-sep26.html" class="flex items-center gap-3 min-w-0 flex-1">
-                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
+                    <img src="assets/logo-ssc.png?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0">
                         <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 truncate">SSC CPO SI CAPF Revised Exam Date 2026</h4>
                         <span class="text-[10px] text-neutral-400">Admit Card Released</span>
@@ -885,7 +909,7 @@
                             <div id="resultsContainer" class="flex flex-col divide-y divide-neutral-100 dark:divide-slate-800">
             <div class="py-3 flex items-center justify-between hover:bg-neutral-50 px-1 rounded-xl transition-colors group">
                 <a href="posts/upsssc-stenographer-2026.html" class="flex items-center gap-3 min-w-0 flex-1">
-                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
+                    <img src="assets/logo-ssc.png?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0">
                         <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 truncate">UPSSSC Stenographer Skill Test Result 2026 - Out</h4>
                         <span class="text-[10px] text-neutral-400">Result Declared</span>
@@ -897,7 +921,7 @@
             </div>
             <div class="py-3 flex items-center justify-between hover:bg-neutral-50 px-1 rounded-xl transition-colors group">
                 <a href="posts/bpsc-aso-mains-2026.html" class="flex items-center gap-3 min-w-0 flex-1">
-                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
+                    <img src="assets/logo-upsc.png?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0">
                         <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 truncate">BPSC ASO Mains Result 2026</h4>
                         <span class="text-[10px] text-neutral-400">Result Declared</span>
@@ -909,7 +933,7 @@
             </div>
             <div class="py-3 flex items-center justify-between hover:bg-neutral-50 px-1 rounded-xl transition-colors group">
                 <a href="posts/upsc-cds-2-2026.html" class="flex items-center gap-3 min-w-0 flex-1">
-                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
+                    <img src="assets/logo-defence.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0">
                         <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 truncate">UPSC CDS-II (Name Wise) Result 2026 - Out</h4>
                         <span class="text-[10px] text-neutral-400">Result Declared</span>
@@ -921,7 +945,7 @@
             </div>
             <div class="py-3 flex items-center justify-between hover:bg-neutral-50 px-1 rounded-xl transition-colors group">
                 <a href="posts/rrb-section-controller-03-2026.html" class="flex items-center gap-3 min-w-0 flex-1">
-                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
+                    <img src="assets/logo-railway.png?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0">
                         <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 truncate">RRB Section Controller Answer Key 2026 - Out</h4>
                         <span class="text-[10px] text-neutral-400">Result Declared</span>
@@ -945,7 +969,7 @@
             </div>
             <div class="py-3 flex items-center justify-between hover:bg-neutral-50 px-1 rounded-xl transition-colors group">
                 <a href="posts/up-home-guard-2026.html" class="flex items-center gap-3 min-w-0 flex-1">
-                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
+                    <img src="assets/logo-police.png?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0">
                         <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 truncate">UP Home Guard Final Marks 2026 - Out</h4>
                         <span class="text-[10px] text-neutral-400">Result Declared</span>
@@ -1145,7 +1169,7 @@
 
                     <!-- News Articles List (Live Scraped with Direct Redirect) -->
                     <div id="newspaperListContainer" class="flex flex-col divide-y divide-neutral-100 max-h-[520px] overflow-y-auto no-scrollbar pr-1">
-                        <!-- Populated dynamically by app.js?v=20261028_070150 from news.json -->
+                        <!-- Populated dynamically by app.js?v=20261028_123245 from news.json -->
                     </div>
                 </div>
 
@@ -2506,14 +2530,14 @@
     </footer>
 
     <!-- App Scripts (Synchronous Strict Order to Prevent Race Conditions & Blank Screens) -->
-    <script src="sarkari_order.js?v=20261028_070150"></script>
-    <script src="home_data.js?v=20261028_070150"></script>
-    <script src="data.js?v=20261028_070150" defer></script>
-    <script src="news_data.js?v=20261028_070150"></script>
-    <script src="answer_keys_data.js?v=20261028_070150"></script>
-    <script src="syllabus_data.js?v=20261028_070150"></script>
-    <script src="video_classes_data.js?v=20261028_070150"></script>
-    <script src="app.js?v=20261028_070150"></script>
+    <script src="sarkari_order.js?v=20261028_123245"></script>
+    <script src="home_data.js?v=20261028_123245"></script>
+    <script src="data.js?v=20261028_123245" defer></script>
+    <script src="news_data.js?v=20261028_123245"></script>
+    <script src="answer_keys_data.js?v=20261028_123245"></script>
+    <script src="syllabus_data.js?v=20261028_123245"></script>
+    <script src="video_classes_data.js?v=20261028_123245"></script>
+    <script src="app.js?v=20261028_123245"></script>
     <script src="playzora-promo.js?v=1"></script>
     <!-- Firebase SDK & Dynamic 3-Hour Bulletins Bar -->
     <script type="module" src="firebase-init.js"></script>

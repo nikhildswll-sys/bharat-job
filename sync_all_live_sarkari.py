@@ -434,9 +434,10 @@ def update_index_static_columns(cols, master_map):
     for it in cols['admit_cards'][:6]:
         s = it['slug']
         t = it['title']
+        logo = generate_all.get_svg_logo('admit_cards', t)
         admit_items_html.append(f'''            <div class="py-3 flex items-center justify-between hover:bg-neutral-50 px-1 rounded-xl transition-colors group">
                 <a href="posts/{s}.html" class="flex items-center gap-3 min-w-0 flex-1">
-                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
+                    <img src="{logo}?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0">
                         <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 truncate">{t}</h4>
                         <span class="text-[10px] text-neutral-400">Admit Card Released</span>
@@ -452,9 +453,10 @@ def update_index_static_columns(cols, master_map):
     for it in cols['results'][:6]:
         s = it['slug']
         t = it['title']
+        logo = generate_all.get_svg_logo('results', t)
         result_items_html.append(f'''            <div class="py-3 flex items-center justify-between hover:bg-neutral-50 px-1 rounded-xl transition-colors group">
                 <a href="posts/{s}.html" class="flex items-center gap-3 min-w-0 flex-1">
-                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
+                    <img src="{logo}?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0">
                         <h4 class="text-xs font-bold text-neutral-900 group-hover:text-blue-600 truncate">{t}</h4>
                         <span class="text-[10px] text-neutral-400">Result Declared</span>
@@ -483,9 +485,10 @@ def update_index_static_columns(cols, master_map):
         vac = p.get('total_vacancies') or p.get('vac') or 'Multiple Posts'
         date = p.get('post_date') or 'Recent'
         safe_title = t.replace("'", "")
+        logo = generate_all.get_svg_logo(p.get('category_id') or p.get('cat'), f"{t} {org}")
         jobs_items_html.append(f'''            <div class="py-3 sm:py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-neutral-50/80 p-2.5 sm:p-3 rounded-2xl transition-all group border-b border-neutral-100 last:border-0">
                 <div class="flex items-start gap-3 flex-1 min-w-0">
-                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
+                    <img src="{logo}?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0 flex-1">
                         <div class="flex items-center gap-1.5 mb-1">
                             <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded-md text-[10px]">Active</span>
@@ -500,12 +503,16 @@ def update_index_static_columns(cols, master_map):
                         </div>
                     </div>
                 </div>
-                <div class="shrink-0 self-start sm:self-center flex items-center gap-2 mt-2 sm:mt-0">
-                    <button onclick="if(window.sharePostDirectly){{window.sharePostDirectly('{s}', '{safe_title}', '', event);}}" class="px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
+                <div class="shrink-0 self-start sm:self-center flex items-center gap-1.5 sm:gap-2 mt-2 sm:mt-0">
+                    <button onclick="if(window.openAIChatWithJob){{window.openAIChatWithJob('{s}', '{safe_title}', event);}}else if(window.openAIChat){{window.openAIChat();}}" class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-violet-600 hover:bg-violet-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1 text-xs font-bold shrink-0 cursor-pointer" title="AI Analysis of {safe_title}">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        <span>Ask AI</span>
+                    </button>
+                    <button onclick="if(window.sharePostDirectly){{window.sharePostDirectly('{s}', '{safe_title}', '', event);}}" class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
                         <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
                         <span>Share</span>
                     </button>
-                    <a href="posts/{s}.html" class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-4 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
+                    <a href="posts/{s}.html" class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-3 sm:px-3.5 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
                         <span>Apply &gt;</span>
                     </a>
                 </div>

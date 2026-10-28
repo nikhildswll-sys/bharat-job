@@ -231,10 +231,10 @@
         const c = (cat || '').toLowerCase();
         const t = (title || '').toLowerCase();
         const full = `${c} ${t}`;
-        const v = '?v=20261020_7';
+        const v = '?v=20261028_1';
 
         // 1. Railways
-        if (full.includes('railway') || full.includes('rrb') || full.includes('rrc') || full.includes('ntpc') || full.includes('alp') || full.includes('loco pilot')) {
+        if (full.includes('railway') || full.includes('rrb') || full.includes('rrc') || full.includes('ntpc') || full.includes('alp') || full.includes('loco pilot') || full.includes('station master')) {
             return 'assets/logo-railway.png' + v;
         }
 
@@ -244,37 +244,37 @@
         }
 
         // 3. Court / Law / Judiciary / Bar Exam
-        if (full.includes('court') || full.includes('judiciary') || full.includes('sci') || full.includes('high court') || full.includes('district court') || full.includes('judge') || full.includes('bar examination') || full.includes('aibe') || full.includes('bar council')) {
+        if (full.includes('court') || full.includes('judiciary') || full.includes('sci') || full.includes('high court') || full.includes('district court') || full.includes('judge') || full.includes('civil judge') || full.includes('bar examination') || full.includes('aibe') || full.includes('bar council')) {
             return 'assets/logo-court.svg' + v;
         }
 
-        // 4. Police
-        if (full.includes('police') || full.includes('constable') || full.includes('sub inspector') || full.includes('daroga') || full.includes('cisf') || full.includes('crpf') || full.includes('bsf') || full.includes('itbp') || full.includes('ssb')) {
+        // 4. Police & Paramilitary
+        if (full.includes('police') || full.includes('constable') || full.includes('sub inspector') || full.includes('daroga') || full.includes('cisf') || full.includes('crpf') || full.includes('bsf') || full.includes('itbp') || full.includes('ssb') || full.includes('home guard')) {
             return 'assets/logo-police.png' + v;
         }
 
-        // 5. Defence & Paramilitary
-        if (full.includes('defence') || full.includes('army') || full.includes('navy') || full.includes('airforce') || full.includes('air force') || full.includes('agniveer') || full.includes('nda') || full.includes('cds') || full.includes('afcat') || full.includes('coast guard') || full.includes('assam rifles')) {
+        // 5. Defence & Paramilitary (including Assam Rifles)
+        if (full.includes('defence') || full.includes('army') || full.includes('navy') || full.includes('airforce') || full.includes('air force') || full.includes('agniveer') || full.includes('nda') || full.includes('cds') || full.includes('afcat') || full.includes('coast guard') || full.includes('assam rifles') || full.includes('paramilitary')) {
             return 'assets/logo-defence.svg' + v;
         }
 
-        // 6. Teaching & Education
-        if (c === 'teaching' || full.includes('teacher') || full.includes('teaching') || full.includes('tet') || full.includes('ctet') || full.includes('pgt') || full.includes('tgt') || full.includes('prt') || full.includes('professor') || full.includes('lecturer') || full.includes('school') || full.includes('dav')) {
+        // 6. Teaching & Education (UPESSC, TGT, PGT, PRT, TET, CTET, Teacher)
+        if (c === 'teaching' || full.includes('teacher') || full.includes('teaching') || full.includes('tet') || full.includes('ctet') || full.includes('pgt') || full.includes('tgt') || full.includes('prt') || full.includes('upessc') || full.includes('professor') || full.includes('lecturer') || full.includes('school') || full.includes('dav') || full.includes('b.ed')) {
             return 'assets/logo-teaching.svg' + v;
         }
 
         // 7. SSC
-        if (c === 'ssc' || /(ssc|cgl|chsl|mts|stenographer)/.test(full)) {
+        if (c === 'ssc' || full.includes('ssc') || full.includes('cgl') || full.includes('chsl') || full.includes('mts') || full.includes('stenographer')) {
             return 'assets/logo-ssc.png' + v;
         }
 
-        // 8. UPSC
-        if (c === 'upsc' || /(upsc|civil service|civil services|ias|ips|ifs)/.test(full)) {
+        // 8. UPSC & State PSC
+        if (c === 'upsc' || full.includes('upsc') || full.includes('civil service') || full.includes('ias') || full.includes('ips') || full.includes('ifs') || full.includes('bpsc') || full.includes('uppsc') || full.includes('mppsc') || full.includes('rpsc')) {
             return 'assets/logo-upsc.png' + v;
         }
 
-        // 9. Banking
-        if (c.includes('bank') || /(bank|banking|ibps|sbi|pnb|rbi|nabard|sebi|bob|canara|uco)/.test(full) || /po/.test(t) || /clerk/.test(t)) {
+        // 9. Banking & Insurance
+        if (c.includes('bank') || full.includes('bank') || full.includes('banking') || full.includes('ibps') || full.includes('sbi') || full.includes('pnb') || full.includes('rbi') || full.includes('nabard') || full.includes('sebi') || full.includes('bob') || full.includes('canara') || full.includes('uco') || full.includes('lic') || full.includes('niacl') || full.includes('clerk') || full.includes('po ')) {
             if (full.includes('sbi')) return 'assets/logo-sbi.svg' + v;
             return 'assets/logo-ibps.png' + v;
         }
@@ -434,6 +434,12 @@
                 </div>
 
                 <div class="shrink-0 flex items-center gap-1.5 self-start sm:self-center">
+                    <button onclick="if(window.openAIChatWithJob){window.openAIChatWithJob('${slug}', '${escapeHTML(title).replace(/'/g, "\\'")}', event);}else if(window.openAIChat){window.openAIChat();}" 
+                            class="px-2.5 py-1.5 rounded-xl bg-violet-600 hover:bg-violet-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1 text-xs font-bold shrink-0 cursor-pointer" 
+                            title="AI Analysis">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        <span>Ask AI</span>
+                    </button>
                     <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('${slug}', '${escapeHTML(title)}', '${escapeHTML(org)}', event);}" 
                             class="px-2.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold shrink-0 cursor-pointer" 
                             title="Share on WhatsApp">
@@ -1264,7 +1270,13 @@
                 </div>
 
                 <div class="pt-3 border-t border-neutral-100 flex items-center justify-between mt-auto gap-2">
-                    <div class="flex items-center gap-1.5">
+                    <div class="flex items-center gap-1.5 flex-wrap">
+                        <button onclick="if(window.openAIChatWithJob){window.openAIChatWithJob('${slug}', '${escapeHTML(title).replace(/'/g, "\\'")}', event);}else if(window.openAIChat){window.openAIChat();}" 
+                                class="px-2.5 py-1.5 rounded-xl bg-violet-600 hover:bg-violet-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1 text-xs font-bold cursor-pointer" 
+                                title="AI Analysis of ${escapeHTML(title)}">
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                            <span>Ask AI</span>
+                        </button>
                         <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('${slug}', '${escapeHTML(title)}', '${escapeHTML(org)}', event);}" 
                                 class="px-2.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold cursor-pointer" 
                                 title="Share on WhatsApp">
