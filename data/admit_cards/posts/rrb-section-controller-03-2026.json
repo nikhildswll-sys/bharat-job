@@ -38,13 +38,37 @@
     {
       "post_name": "Post Date / Update",
       "total": "26 October 2026 | 04:55 PM",
-      "eligibility": "Indian Railway Railway Recruitment Board RRB Section Controller CEN 03/2026 . Those candidates who are Enrolled with RRB Section Controller CEN 03/2026 Exam Can Download Exam Date Notice. Read the notification for RRB Section Controller Post eligibility, post information, selection procedure, Details, age limit, pay scale and all other information."
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Post Name",
+      "total": "Total Post",
+      "eligibility": "RRB Section Controller Exam Eligibility"
+    },
+    {
+      "post_name": "Railway RRB Section Controller Post",
+      "total": "119",
+      "eligibility": "Bachelor Degree in Any Stream from Any Recognized University in India. More Eligibility Details Read the Notification."
+    },
+    {
+      "post_name": "Android App",
+      "total": "Apple IOS App",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Signature Resizer, PDF Compress, Age Calculator and More Tools",
+      "total": "Tools",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Join  Channel",
+      "total": "Telegram | WhatsApp",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
     }
   ],
   "category_wise_vacancies": [],
   "eligibility_summary": [],
   "how_to_apply": [],
-  "selection_procedure": "Name Of Post",
   "important_links": {
     "apply_online": [
       {
@@ -55,36 +79,7 @@
         "is_official_portal": true
       }
     ],
-    "download_notification": [
-      {
-        "label": "Download Answer Key Notice",
-        "text": "Download PDF",
-        "url": "https://doc.sarkariresults.org.in/RRBStationController_AnswerKey.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Application Status Notice",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1789552281962ENG_HINDI_NOTICE_SC_03_2026.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Exam Notice",
-        "text": "Download PDF",
-        "url": "https://doc.sarkariresults.org.in/RRB_Section_Controller_Exam_Date_2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Notification",
-        "text": "Download PDF",
-        "url": "https://doc.sarkariresults.org.in/SarkariResult.COM_CEN03_2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      }
-    ],
+    "download_notification": [],
     "download_admit_card": [
       {
         "label": "Check Exam City / Admit Card",
@@ -95,15 +90,7 @@
       }
     ],
     "download_answer_key": [],
-    "download_result": [
-      {
-        "label": "Rojgar Result",
-        "text": "Click Here",
-        "url": "https://rojgarresult.com/",
-        "is_pdf": false,
-        "is_official_portal": false
-      }
-    ],
+    "download_result": [],
     "download_syllabus": [],
     "official_website": [
       {
@@ -134,6 +121,13 @@
         "text": "Click Here",
         "url": "https://www.rrbapply.gov.in/#/auth/landing",
         "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Application Status Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1789552281962ENG_HINDI_NOTICE_SC_03_2026.pdf/examsDocuments",
+        "is_pdf": true,
         "is_official_portal": true
       }
     ]
@@ -168,13 +162,6 @@
       "is_official_portal": false
     },
     {
-      "label": "Download Answer Key Notice",
-      "text": "Download PDF",
-      "url": "https://doc.sarkariresults.org.in/RRBStationController_AnswerKey.pdf",
-      "is_pdf": true,
-      "is_official_portal": true
-    },
-    {
       "label": "Check Exam City / Admit Card",
       "text": "Click Here",
       "url": "https://qa-efmprd.digialm.com//EForms/configuredHtml/33128/102721/yTOWT6zoDJDKpLRfP3/login.html",
@@ -203,24 +190,10 @@
       "is_official_portal": true
     },
     {
-      "label": "Download Exam Notice",
-      "text": "Download PDF",
-      "url": "https://doc.sarkariresults.org.in/RRB_Section_Controller_Exam_Date_2026.pdf",
-      "is_pdf": true,
-      "is_official_portal": true
-    },
-    {
       "label": "Apply Online",
       "text": "Click Here",
       "url": "https://www.rrbapply.gov.in/#/auth/home",
       "is_pdf": false,
-      "is_official_portal": true
-    },
-    {
-      "label": "Download Notification",
-      "text": "Download PDF",
-      "url": "https://doc.sarkariresults.org.in/SarkariResult.COM_CEN03_2026.pdf",
-      "is_pdf": true,
       "is_official_portal": true
     },
     {
@@ -229,13 +202,6 @@
       "url": "https://rrb.indianrailways.gov.in/",
       "is_pdf": false,
       "is_official_portal": true
-    },
-    {
-      "label": "Rojgar Result",
-      "text": "Click Here",
-      "url": "https://rojgarresult.com/",
-      "is_pdf": false,
-      "is_official_portal": false
     },
     {
       "label": "Linkedin",

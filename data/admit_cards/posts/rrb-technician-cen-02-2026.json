@@ -36,13 +36,57 @@
     {
       "post_name": "Post Date / Update",
       "total": "15 October 2026 | 04:36 PM",
-      "eligibility": "Indian Railway Railway Recruitment Board RRB Technician CEN 02/2026. Those candidates who are Enrolled with RRB Technician Grade I Signal and Grade III Posts CEN 02/2026 Exam Can Download Exam Notice. Read the notification for RRB Technician Grade I and Grade III eligibility, post information, selection procedure, Details, age limit, pay scale and all other information."
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Post Name",
+      "total": "Total Post",
+      "eligibility": "Railway RRB Technician Eligibility"
+    },
+    {
+      "post_name": "Technician Grade 1 Signal",
+      "total": "323",
+      "eligibility": "Bachelor Degree of Science in Physics / Electronics / Computer Science / Information Technology / Instrumentation OR B.SC in a Combination of Any Sub Stream of Physics / Electronics / Computer Science / IT / Instrumentation OR BE / B.Tech / 3 Year Engineering Polytechnic Diploma in Above Basic Stream. More Eligibility Details Read the Notification."
+    },
+    {
+      "post_name": "Technical Grade 3 Open Line",
+      "total": "6234",
+      "eligibility": "Class 10th with ITI Certificate from NCVT / SCVT in Related Trade / Branch. More Eligibility Details Read the Notification."
+    },
+    {
+      "post_name": "Android Apps",
+      "total": "Apple IOS Apps",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Download Answer Key",
+      "total": "Technician I | Technician III",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Download Admit Card",
+      "total": "Technician I | Technician III",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Download Old Syllabus",
+      "total": "Technician I | Technician III",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "PDF Tool Portal | Remove Background",
+      "total": "Portal",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+    },
+    {
+      "post_name": "Join  Channel",
+      "total": "Telegram | WhatsApp",
+      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
     }
   ],
   "category_wise_vacancies": [],
   "eligibility_summary": [],
   "how_to_apply": [],
-  "selection_procedure": "Name Of Post",
   "important_links": {
     "apply_online": [
       {
@@ -53,22 +97,7 @@
         "is_official_portal": true
       }
     ],
-    "download_notification": [
-      {
-        "label": "Download Exam Notice",
-        "text": "Download PDF",
-        "url": "https://doc.sarkariresults.org.in/RRB_Technician_CEN_06_2026_Exam_Date.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Notification",
-        "text": "Download PDF",
-        "url": "https://www.sarkariresult.com/wp-content/uploads/2026/06/SarkariResult-RRB_Technician_Detailed_CEN_02_20262.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      }
-    ],
+    "download_notification": [],
     "download_admit_card": [
       {
         "label": "Download Admit Card",
@@ -86,15 +115,7 @@
       }
     ],
     "download_answer_key": [],
-    "download_result": [
-      {
-        "label": "Rojgar Result",
-        "text": "Click Here",
-        "url": "https://rojgarresult.com/",
-        "is_pdf": false,
-        "is_official_portal": false
-      }
-    ],
+    "download_result": [],
     "download_syllabus": [],
     "official_website": [
       {
@@ -180,25 +201,11 @@
       "is_official_portal": false
     },
     {
-      "label": "Download Exam Notice",
-      "text": "Download PDF",
-      "url": "https://doc.sarkariresults.org.in/RRB_Technician_CEN_06_2026_Exam_Date.pdf",
-      "is_pdf": true,
-      "is_official_portal": true
-    },
-    {
       "label": "Apply Online",
       "text": "Click Here",
       "url": "https://rrbapply.gov.in/#/auth/home",
       "is_pdf": false,
       "is_official_portal": true
-    },
-    {
-      "label": "Download Notification",
-      "text": "Download PDF",
-      "url": "https://www.sarkariresult.com/wp-content/uploads/2026/06/SarkariResult-RRB_Technician_Detailed_CEN_02_20262.pdf",
-      "is_pdf": true,
-      "is_official_portal": false
     },
     {
       "label": "Download FAQ Details",
@@ -227,13 +234,6 @@
       "url": "https://indianrailways.gov.in/",
       "is_pdf": false,
       "is_official_portal": true
-    },
-    {
-      "label": "Rojgar Result",
-      "text": "Click Here",
-      "url": "https://rojgarresult.com/",
-      "is_pdf": false,
-      "is_official_portal": false
     },
     {
       "label": "Linkedin",

@@ -87,12 +87,12 @@ def run_incremental_update():
 
     # Fetch homepage to find latest job links (with multi-portal fallback for cloud/GitHub Actions)
     portal_urls = [
-        "https://www.sarkariresult.com",
         "https://sarkariresult.com.cm",
+        "https://www.sarkariresult.com",
         "https://www.sarkariresults.org.in"
     ]
     resp = None
-    active_portal = "https://www.sarkariresult.com"
+    active_portal = "https://sarkariresult.com.cm"
     for p_url in portal_urls:
         try:
             print(f"[*] Trying recruitment source: {p_url}...")

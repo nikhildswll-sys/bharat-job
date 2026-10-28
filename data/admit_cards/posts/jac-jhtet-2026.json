@@ -27,15 +27,19 @@
   "vacancies": [],
   "vacancy_details": [
     {
-      "post_name": "Jharkhand Teacher Eligibility Test JHTET 2026 Apply Online Form | Syllabus Download",
-      "total": "Check Notification",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+      "post_name": "Android Apps",
+      "total": "Apple IOS Apps",
+      "eligibility": "Primary Level Class 1-5"
+    },
+    {
+      "post_name": "Join  Channel Page",
+      "total": "Telegram | WhatsApp",
+      "eligibility": "Primary Level Class 1-5"
     }
   ],
   "category_wise_vacancies": [],
   "eligibility_summary": [],
   "how_to_apply": [],
-  "selection_procedure": "",
   "important_links": {
     "apply_online": [
       {
@@ -46,29 +50,7 @@
         "is_official_portal": false
       }
     ],
-    "download_notification": [
-      {
-        "label": "Download Date Extended Notice",
-        "text": "Download PDF",
-        "url": "https://jac-projects.s3.ap-south-1.amazonaws.com/JHTET_2026/PRODUCTION_CANDIDATE_DOCS/NOTICES/1782128382_d0ef1f2df4.pdf?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAYBPIGXBXP63UTJ4E%2F20260625%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260625T081039Z&X-Amz-SignedHeaders=host&X-Amz-Expires=3600&X-Amz-Signature=79a0a8ddb6c4e46bfa1015390ae6243b1230dcb36278a40eb26e47ef52360859",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Notification",
-        "text": "Download PDF",
-        "url": "https://doc.sarkariresults.org.in/Sarkari_Result_2026_JHTET_NOTIFICATION.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Advertisement",
-        "text": "Download PDF",
-        "url": "/upload/Sarkari_Result_2026_JHTET_PRESS_ADV.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      }
-    ],
+    "download_notification": [],
     "download_admit_card": [
       {
         "label": "Download Admit Card",
@@ -79,15 +61,7 @@
       }
     ],
     "download_answer_key": [],
-    "download_result": [
-      {
-        "label": "Rojgar Result",
-        "text": "Click Here",
-        "url": "https://rojgarresult.com/",
-        "is_pdf": false,
-        "is_official_portal": false
-      }
-    ],
+    "download_result": [],
     "download_syllabus": [],
     "official_website": [
       {
@@ -100,11 +74,11 @@
     ],
     "other_links": [
       {
-        "label": "Download Syllabus",
+        "label": "Download Date Extended Notice",
         "text": "Download PDF",
-        "url": "https://doc.sarkariresults.org.in/Sarkari_Result_2026_JHTET_SYLLABUS.pdf",
+        "url": "https://jac-projects.s3.ap-south-1.amazonaws.com/JHTET_2026/PRODUCTION_CANDIDATE_DOCS/NOTICES/1782128382_d0ef1f2df4.pdf?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAYBPIGXBXP63UTJ4E%2F20260625%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260625T081039Z&X-Amz-SignedHeaders=host&X-Amz-Expires=3600&X-Amz-Signature=79a0a8ddb6c4e46bfa1015390ae6243b1230dcb36278a40eb26e47ef52360859",
         "is_pdf": true,
-        "is_official_portal": true
+        "is_official_portal": false
       }
     ]
   },
@@ -152,20 +126,6 @@
       "is_official_portal": false
     },
     {
-      "label": "Download Syllabus",
-      "text": "Download PDF",
-      "url": "https://doc.sarkariresults.org.in/Sarkari_Result_2026_JHTET_SYLLABUS.pdf",
-      "is_pdf": true,
-      "is_official_portal": true
-    },
-    {
-      "label": "Download Notification",
-      "text": "Download PDF",
-      "url": "https://doc.sarkariresults.org.in/Sarkari_Result_2026_JHTET_NOTIFICATION.pdf",
-      "is_pdf": true,
-      "is_official_portal": true
-    },
-    {
       "label": "Download Advertisement",
       "text": "Download PDF",
       "url": "/upload/Sarkari_Result_2026_JHTET_PRESS_ADV.pdf",
@@ -176,13 +136,6 @@
       "label": "Official Website",
       "text": "Click Here",
       "url": "https://jacexamportal.in/",
-      "is_pdf": false,
-      "is_official_portal": false
-    },
-    {
-      "label": "Rojgar Result",
-      "text": "Click Here",
-      "url": "https://rojgarresult.com/",
       "is_pdf": false,
       "is_official_portal": false
     },

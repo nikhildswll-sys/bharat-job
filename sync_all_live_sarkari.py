@@ -34,16 +34,16 @@ HEADERS = {
 }
 
 def sync_live_portal():
-    print("[*] Fetching live homepage from https://www.sarkariresult.com...")
+    print("[*] Fetching live homepage from https://sarkariresult.com.cm...")
     try:
-        res = requests.get('https://www.sarkariresult.com', headers=HEADERS, timeout=15)
+        res = requests.get('https://sarkariresult.com.cm', headers=HEADERS, timeout=15)
         res.encoding = 'utf-8'
         soup = BeautifulSoup(res.text, 'html.parser')
         cols = extract_columns_from_soup(soup)
         if not cols.get('admit_cards') or len(cols['admit_cards']) == 0:
             raise ValueError("Empty admit cards from primary source")
     except Exception as e:
-        print(f"[-] Could not reach https://www.sarkariresult.com: {e}, fallback to https://www.sarkariresult.com...")
+        print(f"[-] Could not reach https://sarkariresult.com.cm: {e}, fallback to https://www.sarkariresult.com...")
         res = requests.get('https://www.sarkariresult.com', headers=HEADERS, timeout=15)
         res.encoding = 'utf-8'
         soup = BeautifulSoup(res.text, 'html.parser')
@@ -273,7 +273,7 @@ def sync_live_portal():
         json.dump(ordered_master, f, indent=2, ensure_ascii=False)
     print(f"[OK] Wrote {MASTER_INDEX_FILE}")
 
-    # 4. Generate frontend/sarkari_order.js strictly from www.sarkariresult.com
+    # 4. Generate frontend/sarkari_order.js strictly from sarkariresult.com.cm
     # Prioritize newly released CISF admit cards at top
     cisf_priority = [
         'cisf-constable-fire-dv-pet-pst-exam-date',
@@ -475,7 +475,7 @@ def update_index_static_columns(cols, master_map):
     result_pattern = r'(<div id="resultsContainer"[^>]*>).*?(</div>\s*</div>\s*<div class="pt-3\.5 mt-3)'
     new_html = re.sub(result_pattern, lambda m: m.group(1) + '\n' + '\n'.join(result_items_html) + '\n                            ' + m.group(2), new_html, count=1, flags=re.DOTALL)
 
-    # Latest Jobs HTML (Top 6 strictly from www.sarkariresult.com)
+    # Latest Jobs HTML (Top 6 strictly from sarkariresult.com.cm)
     jobs_items_html = []
     for it in cols.get('latest_jobs', [])[:6]:
         s = it['slug']

@@ -136,8 +136,8 @@ def scrape_homepage_live():
         'Referer': 'https://www.google.com/'
     }
     portal_sources = [
-        'https://www.sarkariresult.com',
         'https://sarkariresult.com.cm',
+        'https://www.sarkariresult.com',
         'https://www.sarkariresults.org.in'
     ]
     r = None
@@ -179,7 +179,7 @@ def sync_homepage_datasets(columns):
     try:
         with open(home_data_path, 'r', encoding='utf-8') as f:
             t = f.read()
-        prefix = '// RozgarOne Home Feed - Auto-synced strictly from www.sarkariresult.com\nwindow.BHARAT_HOME_JOBS = '
+        prefix = '// RozgarOne Home Feed - Auto-synced strictly from sarkariresult.com.cm\nwindow.BHARAT_HOME_JOBS = '
         existing_home = []
         p = t.find('[')
         rp = t.rfind(']')
