@@ -348,10 +348,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Tier-2 qualifying computer marathons, MS Office shortcuts, hardware, and networking basics.",
             "videos": [
                 {
-                    "id": "comp-GKVLzuRNcds",
-                    "title": "Computer Awareness Marathon | IBPS RRB PO/Clerk 2024 Computer Marathon | RRB Computer Marathon | GBO",
+                    "id": "comp-2z_yb_rcetM",
+                    "title": "SSC CGL 2023 | Computer Class | SSC CGL Computer Questions | SSC Computer Mock Test | SSC Computer |",
                     "channel": "Arora Educator",
-                    "videoId": "GKVLzuRNcds",
+                    "videoId": "2z_yb_rcetM",
                     "duration": "35:00",
                     "views": "Top Class",
                     "exam": "SSC CGL Tier-2, Delhi Police, RRB",
