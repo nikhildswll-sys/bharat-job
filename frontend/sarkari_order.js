@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-isolated-categories-2026"
   ],
   "admit_cards": [
+    "nvs-class-6-2026",
     "upsssc-pet-2026",
     "ssc-cgl-2026",
     "rrb-je-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-scientific-officer-2023-admit-card",
     "nicl-assistant-2026",
     "mppsc-adpo-2026",
-    "bsf-hc-ro-rm-2025",
-    "bihar-stet-2026"
+    "bsf-hc-ro-rm-2025"
   ],
   "results": [
     "upsssc-stenographer-2026",
