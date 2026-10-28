@@ -1,5 +1,5 @@
 {
-  "timestamp": "29 Oct 2026 | 01:33 AM IST",
+  "timestamp": "29 Oct 2026 | 02:03 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -101,7 +101,7 @@
       "name": "Singapore Dollar (SGD)",
       "code": "SGD",
       "symbol": "S$",
-      "rate": 74.22,
+      "rate": 74.23,
       "change": "-0.03",
       "percent": "-0.04%",
       "is_up": false
@@ -129,17 +129,17 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹143,660",
-      "raw_price": 143660.0,
-      "percent": "+0.03%",
+      "price": "₹142,840",
+      "raw_price": 142840.0,
+      "percent": "+0.11%",
       "is_up": true
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹131,590",
-      "raw_price": 131590.0,
-      "percent": "+0.03%",
+      "price": "₹130,840",
+      "raw_price": 130840.0,
+      "percent": "+0.11%",
       "is_up": true
     },
     {
@@ -147,15 +147,15 @@
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "-0.73%",
+      "percent": "-0.58%",
       "is_up": false
     },
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
-      "price": "$111.33 (₹10,600)",
-      "raw_price": 111.33,
-      "percent": "+1.75%",
+      "price": "$110.19 (₹10,491)",
+      "raw_price": 110.19,
+      "percent": "+0.71%",
       "is_up": true
     }
   ],

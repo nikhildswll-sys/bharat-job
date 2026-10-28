@@ -1094,8 +1094,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "2 Posts",
         "qualification": "Any Post Graduate, M.Phil/Ph.D",
         "last_date": "29-10-2026",
-        "notification_url": "https://rsmssb.rajasthan.gov.in",
-        "apply_url": "https://rsmssb.rajasthan.gov.in",
+        "notification_url": "https://www.sknau.ac.in/uploads/tenders/13/1792576813_doc.pdf",
+        "apply_url": "https://www.sknau.ac.in/uploads/tenders/13/1792576813_doc.pdf",
         "status": "Application Open"
     },
     {
