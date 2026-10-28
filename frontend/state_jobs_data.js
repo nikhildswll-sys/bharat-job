@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-aiims-vacancy-2026-1-project-techni-28-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "28/10/2026",
+        "title": "AIIMS Vacancy 2026 - 1 Project Technical Support III",
+        "post_name": "Project Technical Support III",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate",
+        "last_date": "10-11-2026",
+        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/psy-28-10-26.pdf",
+        "apply_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/psy-28-10-26.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-negd-vacancy-2026-4-ai-ml-lead-28-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "06-11-2026",
         "notification_url": "https://aud.delhi.gov.in/sites/default/files/2026-10/project_position_advertisement_icmr-oct_2026.pdf",
         "apply_url": "https://aud.delhi.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-aiims-vacancy-2026-1-clinical-resea-27-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "27/10/2026",
-        "title": "AIIMS Vacancy 2026 - 1 Clinical Research Coordinator",
-        "post_name": "Clinical Research Coordinator",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate, Post Graduate",
-        "last_date": "30-10-2026",
-        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/cardio-16-10-26.pdf",
-        "apply_url": "https://www.aiims.edu",
         "status": "Application Open"
     },
     {
@@ -1874,7 +1874,7 @@ window.ROZGAR_STATE_JOBS = [
         "title": "DLSA Barnala Vacancy 2026 - 1 Para-Legal Volunteer (Adhikar Mitra)",
         "post_name": "Para-Legal Volunteer (Adhikar Mitra)",
         "vacancies": "1 Posts",
-        "qualification": "-",
+        "qualification": "Retired Staff",
         "last_date": "30-10-2026",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec037371364b3d72ac9a3ed8638e6f0b/uploads/2026/10/2026102778.pdf",
         "apply_url": "https://barnala.dcourts.gov.in",
