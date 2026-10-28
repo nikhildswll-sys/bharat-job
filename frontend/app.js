@@ -38,7 +38,16 @@
             if (window.BHARAT_HOME_JOBS && Array.isArray(window.BHARAT_HOME_JOBS) && window.BHARAT_HOME_JOBS.length > 0) {
                 allJobs = cleanJobDataset(window.BHARAT_HOME_JOBS);
                 startApp();
-                loadFullDataset();
+                // Background lazy load deep 1.8MB dataset after critical render
+                if ('requestIdleCallback' in window) {
+                    requestIdleCallback(function() { setTimeout(loadFullDataset, 2500); });
+                } else {
+                    setTimeout(loadFullDataset, 3500);
+                }
+                const sInput = document.getElementById('mainSearchInput');
+                if (sInput) {
+                    sInput.addEventListener('focus', loadFullDataset, { once: true });
+                }
                 return true;
             } else if (window.BHARAT_JOBS && Array.isArray(window.BHARAT_JOBS) && window.BHARAT_JOBS.length > 0) {
                 allJobs = cleanJobDataset(window.BHARAT_JOBS);
@@ -224,7 +233,7 @@
         try { initNewspaper(); } catch (e) { console.error('initNewspaper error:', e); }
         try { initExplorer(); } catch (e) { console.error('initExplorer error:', e); }
         try { bindSearch(); } catch (e) { console.error('bindSearch error:', e); }
-        try { fetchHomeWeatherLive(currentHomeLat, currentHomeLon); } catch (e) { console.error('fetchHomeWeatherLive error:', e); }
+        setTimeout(function() { setTimeout(function() { try { fetchHomeWeatherLive(currentHomeLat, currentHomeLon); } catch(e){} }, 2000); // catch(e){} }, 2000); // catch (e) { console.error('fetchHomeWeatherLive error:', e); }
     }
 
     function getRealLogo(cat, title) {
@@ -235,7 +244,7 @@
 
         // 1. Railways
         if (full.includes('railway') || full.includes('rrb') || full.includes('rrc') || full.includes('ntpc') || full.includes('alp') || full.includes('loco pilot') || full.includes('station master')) {
-            return 'assets/logo-railway.png' + v;
+            return 'assets/logo-railway.svg' + v;
         }
 
         // 2. India Post / Postal Dept
@@ -250,7 +259,7 @@
 
         // 4. Police & Paramilitary
         if (full.includes('police') || full.includes('constable') || full.includes('sub inspector') || full.includes('daroga') || full.includes('cisf') || full.includes('crpf') || full.includes('bsf') || full.includes('itbp') || full.includes('ssb') || full.includes('home guard')) {
-            return 'assets/logo-police.png' + v;
+            return 'assets/logo-police.svg' + v;
         }
 
         // 5. Defence & Paramilitary (including Assam Rifles)
@@ -265,18 +274,18 @@
 
         // 7. SSC
         if (c === 'ssc' || full.includes('ssc') || full.includes('cgl') || full.includes('chsl') || full.includes('mts') || full.includes('stenographer')) {
-            return 'assets/logo-ssc.png' + v;
+            return 'assets/logo-ssc.svg' + v;
         }
 
         // 8. UPSC & State PSC
         if (c === 'upsc' || full.includes('upsc') || full.includes('civil service') || full.includes('ias') || full.includes('ips') || full.includes('ifs') || full.includes('bpsc') || full.includes('uppsc') || full.includes('mppsc') || full.includes('rpsc')) {
-            return 'assets/logo-upsc.png' + v;
+            return 'assets/logo-upsc.svg' + v;
         }
 
         // 9. Banking & Insurance
         if (c.includes('bank') || full.includes('bank') || full.includes('banking') || full.includes('ibps') || full.includes('sbi') || full.includes('pnb') || full.includes('rbi') || full.includes('nabard') || full.includes('sebi') || full.includes('bob') || full.includes('canara') || full.includes('uco') || full.includes('lic') || full.includes('niacl') || full.includes('clerk') || full.includes('po ')) {
             if (full.includes('sbi')) return 'assets/logo-sbi.svg' + v;
-            return 'assets/logo-ibps.png' + v;
+            return 'assets/logo-ibps.svg' + v;
         }
 
         // 10. Default: Authentic National Emblem of India (Ashoka Stambh)

@@ -11,11 +11,7 @@ if (window.location.hostname === 'rozgarone.web.app' || window.location.hostname
 (function () {
     const STORAGE_KEY = 'rozgar_theme';
 
-    // 1. Configure Tailwind for class-based dark mode
-    if (window.tailwind) {
-        window.tailwind.config = window.tailwind.config || {};
-        window.tailwind.config.darkMode = 'class';
-    }
+
 
     // 2. Get active theme
     function getStoredTheme() {
@@ -165,13 +161,4 @@ if (window.location.hostname === 'rozgarone.web.app' || window.location.hostname
     }
 })();
 
-// Auto-load RozgarOne AI Assistant Widget
-(function() {
-    if (!document.getElementById('rozgarAiScript')) {
-        const s = document.createElement('script');
-        s.id = 'rozgarAiScript';
-        s.src = '/assets/ai-chat.js';
-        s.defer = true;
-        document.head.appendChild(s);
-    }
-})();
+

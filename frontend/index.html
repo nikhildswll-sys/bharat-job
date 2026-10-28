@@ -108,17 +108,23 @@
             }
         })();
     </script>
-<!-- Tailwind CSS CDN -->
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-        tailwind.config = {
-            darkMode: 'class'
-        };
-    </script>
+
 <link href="assets/dark-mode.css" rel="stylesheet"/>
 <script defer="" src="assets/theme.js"></script>
-<script defer="" src="market_data.js?v=20261028_183129"></script>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<script defer="" src="market_data.js?v=20261028_235315"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/tailwind.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/tailwind.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
+<noscript><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/tailwind.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript></noscript>
 <style>
         /* Mobile horizontal overflow protection without breaking desktop position:sticky */
         @media (max-width: 1023px) {
@@ -135,7 +141,17 @@
         .no-scrollbar::-webkit-scrollbar { display: none; }
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     </style>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1086281363527230"></script>
+<script>
+window.addEventListener('load', function() {
+    setTimeout(function() {
+        var s = document.createElement('script');
+        s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1086281363527230";
+        s.crossOrigin = "anonymous";
+        s.async = true;
+        document.head.appendChild(s);
+    }, 3500);
+});
+</script>
 <meta content="ca-pub-1086281363527230" name="google-adsense-account"/>
 <style id="rozgar-kill-ads">
     .rozgar-ad, #rozgarTopRibbon, #rozgarBottomAnchor, #rozgarSlideDrawer, #rozgarFloatingBubble, #rozgarToastAlert, [id^="rozgarAd"], .rozgar-ad-slot {
@@ -356,7 +372,7 @@
 <!-- Right Artwork (5 Cols): Standalone Crisp Graphic -->
 <div class="hidden lg:flex lg:col-span-5 items-center justify-center">
 <div class="w-full rounded-2xl overflow-hidden shadow-sm border border-neutral-200/80 bg-neutral-50">
-<img alt="Indian Parliament Sansad Bhavan - RozgarOne" class="w-full h-auto max-h-[250px] object-cover" decoding="async" fetchpriority="high" loading="eager" src="assets/parliament-hero.jpg?v=2"/>
+<img alt="Indian Parliament Sansad Bhavan - RozgarOne" class="w-full h-auto max-h-[250px] object-cover" decoding="async" fetchpriority="high" loading="eager" src="assets/parliament-hero-opt.jpg?v=3" width="600" height="250"/>
 </div>
 </div>
 </div>
@@ -447,7 +463,7 @@
 </div>
 <h2 class="text-base sm:text-lg font-bold text-neutral-900 tracking-tight">Latest Government Jobs</h2>
 </div>
-<a class="text-xs font-bold text-blue-600 hover:text-blue-800 transition-colors flex items-center gap-1" href="javascript:void(0)" onclick="filterByTab('latest_jobs')">
+<a class="text-xs font-bold text-blue-600 hover:text-blue-800 transition-colors flex items-center gap-1" href="index.html#latest_jobs" onclick="filterByTab('latest_jobs'); return false;">
 <span>View All</span>
 <span>→</span>
 </a>
@@ -702,7 +718,7 @@
 </div>
 <h3 class="text-sm font-bold text-neutral-900">Admit Cards</h3>
 </div>
-<a class="text-xs font-bold text-blue-600 hover:text-blue-800 transition-colors flex items-center gap-0.5" href="javascript:void(0)" onclick="filterByTab('admit_cards')">
+<a class="text-xs font-bold text-blue-600 hover:text-blue-800 transition-colors flex items-center gap-0.5" href="admit-card.html">
                                     View All →
                                 </a>
 </div>
@@ -791,7 +807,7 @@
 </div>
 <h3 class="text-sm font-bold text-neutral-900">Results</h3>
 </div>
-<a class="text-xs font-bold text-blue-600 hover:text-blue-800 transition-colors flex items-center gap-0.5" href="javascript:void(0)" onclick="filterByTab('results')">
+<a class="text-xs font-bold text-blue-600 hover:text-blue-800 transition-colors flex items-center gap-0.5" href="results.html">
                                     View All →
                                 </a>
 </div>
@@ -1028,7 +1044,7 @@
 </div>
 <!-- News Articles List (Live Scraped with Direct Redirect) -->
 <div class="flex flex-col divide-y divide-neutral-100 max-h-[520px] overflow-y-auto no-scrollbar pr-1" id="newspaperListContainer">
-<!-- Populated dynamically by app.js?v=20261028_183129 from news.json -->
+<!-- Populated dynamically by app.js?v=20261028_235315 from news.json -->
 </div>
 </div>
 <!-- 2. BHARAT MARKET & COMMODITY PULSE CARD (Live market indicator) -->
@@ -1205,7 +1221,7 @@
 </div>
 <!-- Qualification & State Dropdowns -->
 <div class="flex items-center gap-2 flex-wrap">
-<select class="bg-white border border-neutral-200 rounded-xl px-2.5 py-1.5 text-xs font-semibold text-neutral-700 focus:outline-none focus:border-blue-600" onchange="setExplorerQualFilter(this.value)">
+<select class="bg-white border border-neutral-200 rounded-xl px-2.5 py-1.5 text-xs font-semibold text-neutral-700 focus:outline-none focus:border-blue-600" onchange="setExplorerQualFilter(this.value)" aria-label="Filter by Qualification" aria-label="Filter by Qualification">
 <option value="all">🎓 All Qualifications</option>
 <option value="10th">10th Pass (Matric)</option>
 <option value="12th">12th Pass (Inter)</option>
@@ -1213,7 +1229,7 @@
 <option value="graduate">Graduate Degree</option>
 <option value="post_graduate">Post Graduate</option>
 </select>
-<select class="bg-white border border-neutral-200 rounded-xl px-2.5 py-1.5 text-xs font-semibold text-neutral-700 focus:outline-none focus:border-blue-600" onchange="setExplorerStateFilter(this.value)">
+<select class="bg-white border border-neutral-200 rounded-xl px-2.5 py-1.5 text-xs font-semibold text-neutral-700 focus:outline-none focus:border-blue-600" onchange="setExplorerStateFilter(this.value)" aria-label="Filter by State" aria-label="Filter by State">
 <option value="all">📍 All India / States</option>
 <option value="Haryana">Haryana</option>
 <option value="Uttar Pradesh">Uttar Pradesh</option>
@@ -1279,12 +1295,12 @@
 <div class="flex flex-col lg:flex-row items-center gap-6 sm:gap-8 relative z-10">
 <!-- Left: Modern Video Player Box with Big Centered Play Trigger -->
 <div class="w-full lg:w-7/12 rounded-2xl overflow-hidden border-2 border-amber-400/50 shadow-2xl bg-black relative aspect-video flex items-center justify-center group">
-<video class="w-full h-full object-cover" controls="" id="rozgarPromoVideoPlayer" playsinline="" poster="assets/parliament-hero.jpg" preload="auto" webkit-playsinline="">
+<video class="w-full h-full object-cover" controls="" id="rozgarPromoVideoPlayer" playsinline="" poster="assets/parliament-hero-opt.jpg" preload="none" webkit-playsinline="">
 <source src="assets/rozgarone_tour_v2.mp4?v=2" type="video/mp4"/>
 <source src="assets/rozgarone_full_tour_3min.mp4?v=2" type="video/mp4"/>
 <source src="/assets/rozgarone_tour_v2.mp4" type="video/mp4"/>
                             Your browser does not support HTML5 video.
-                        </video>
+                        <track kind="captions" src="" label="English" default></video>
 <!-- Big Click-to-Play Overlay (Hides automatically on play) -->
 <div class="absolute inset-0 bg-slate-950/60 backdrop-blur-[2px] flex flex-col items-center justify-center gap-3 transition-opacity duration-300 group-hover:bg-slate-950/50 cursor-pointer z-20" id="rozgarVideoPlayOverlay" onclick="playRozgarTourVideo()">
 <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-tr from-amber-400 to-amber-500 text-slate-950 flex items-center justify-center shadow-xl transform group-hover:scale-110 transition-transform duration-300">
@@ -1507,7 +1523,7 @@
 <div class="w-[82vw] max-w-[320px] sm:w-auto shrink-0 snap-start bg-[#f8fafc] dark:bg-slate-800/60 border border-neutral-200/80 dark:border-slate-700/60 rounded-2xl overflow-hidden hover:shadow-md transition-all flex flex-col justify-between group">
 <div>
 <div class="relative aspect-video bg-slate-950 overflow-hidden cursor-pointer" onclick="window.location.href='prep.html?tab=videos'">
-<img alt="Daily Current Affairs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 opacity-90 group-hover:opacity-100" src="https://img.youtube.com/vi/EteIBNwNMjA/hqdefault.jpg"/>
+<img alt="Daily Current Affairs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 opacity-90 group-hover:opacity-100" src="https://img.youtube.com/vi/EteIBNwNMjA/hqdefault.jpg" loading="lazy" decoding="async" loading="lazy" decoding="async"/>
 <div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors flex items-center justify-center">
 <div class="w-11 h-11 rounded-full bg-red-600 text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
 <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
@@ -1534,7 +1550,7 @@
 <div class="w-[82vw] max-w-[320px] sm:w-auto shrink-0 snap-start bg-[#f8fafc] dark:bg-slate-800/60 border border-neutral-200/80 dark:border-slate-700/60 rounded-2xl overflow-hidden hover:shadow-md transition-all flex flex-col justify-between group">
 <div>
 <div class="relative aspect-video bg-slate-950 overflow-hidden cursor-pointer" onclick="window.location.href='prep.html?tab=videos'">
-<img alt="Speed Maths" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 opacity-90 group-hover:opacity-100" src="https://img.youtube.com/vi/ojX2MRpO0Yo/hqdefault.jpg"/>
+<img alt="Speed Maths" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 opacity-90 group-hover:opacity-100" src="https://img.youtube.com/vi/ojX2MRpO0Yo/hqdefault.jpg" loading="lazy" decoding="async" loading="lazy" decoding="async"/>
 <div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors flex items-center justify-center">
 <div class="w-11 h-11 rounded-full bg-red-600 text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
 <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
@@ -1561,7 +1577,7 @@
 <div class="w-[82vw] max-w-[320px] sm:w-auto shrink-0 snap-start bg-[#f8fafc] dark:bg-slate-800/60 border border-neutral-200/80 dark:border-slate-700/60 rounded-2xl overflow-hidden hover:shadow-md transition-all flex flex-col justify-between group">
 <div>
 <div class="relative aspect-video bg-slate-950 overflow-hidden cursor-pointer" onclick="window.location.href='prep.html?tab=videos'">
-<img alt="Reasoning Revision" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 opacity-90 group-hover:opacity-100" src="https://img.youtube.com/vi/juxmDrsuhak/hqdefault.jpg"/>
+<img alt="Reasoning Revision" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 opacity-90 group-hover:opacity-100" src="https://img.youtube.com/vi/juxmDrsuhak/hqdefault.jpg" loading="lazy" decoding="async" loading="lazy" decoding="async"/>
 <div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors flex items-center justify-center">
 <div class="w-11 h-11 rounded-full bg-red-600 text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
 <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
@@ -1588,7 +1604,7 @@
 <div class="w-[82vw] max-w-[320px] sm:w-auto shrink-0 snap-start bg-[#f8fafc] dark:bg-slate-800/60 border border-neutral-200/80 dark:border-slate-700/60 rounded-2xl overflow-hidden hover:shadow-md transition-all flex flex-col justify-between group">
 <div>
 <div class="relative aspect-video bg-slate-950 overflow-hidden cursor-pointer" onclick="window.location.href='prep.html?tab=videos'">
-<img alt="Indian Polity by Khan Sir" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 opacity-90 group-hover:opacity-100" src="https://img.youtube.com/vi/a8IQPZHwdKU/hqdefault.jpg"/>
+<img alt="Indian Polity by Khan Sir" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 opacity-90 group-hover:opacity-100" src="https://img.youtube.com/vi/a8IQPZHwdKU/hqdefault.jpg" loading="lazy" decoding="async" loading="lazy" decoding="async"/>
 <div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors flex items-center justify-center">
 <div class="w-11 h-11 rounded-full bg-red-600 text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
 <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
@@ -1646,7 +1662,7 @@
 <a class="w-[72vw] max-w-[260px] sm:w-auto shrink-0 snap-start bg-slate-900/90 border border-slate-800 hover:border-rose-500/80 rounded-2xl overflow-hidden p-3 transition-all flex flex-col justify-between group shadow-md hover:shadow-xl hover:-translate-y-1" href="live-tv.html?ch=aaj-tak">
 <div>
 <div class="relative aspect-video bg-black rounded-xl overflow-hidden mb-2.5">
-<img alt="Aaj Tak Live" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://img.youtube.com/vi/Nq2wYlWFucg/hqdefault.jpg"/>
+<img alt="Aaj Tak Live" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://img.youtube.com/vi/Nq2wYlWFucg/hqdefault.jpg" loading="lazy" decoding="async" loading="lazy" decoding="async"/>
 <div class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded bg-rose-600 text-white text-[9px] font-black uppercase tracking-wider flex items-center gap-1 shadow">
 <span class="w-1.5 h-1.5 rounded-full bg-white animate-ping"></span>
                                         LIVE
@@ -1666,7 +1682,7 @@
 <a class="w-[72vw] max-w-[260px] sm:w-auto shrink-0 snap-start bg-slate-900/90 border border-slate-800 hover:border-rose-500/80 rounded-2xl overflow-hidden p-3 transition-all flex flex-col justify-between group shadow-md hover:shadow-xl hover:-translate-y-1" href="live-tv.html?ch=ndtv-india">
 <div>
 <div class="relative aspect-video bg-black rounded-xl overflow-hidden mb-2.5">
-<img alt="NDTV India Live" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://img.youtube.com/vi/MN8p-Vrn6G0/hqdefault.jpg"/>
+<img alt="NDTV India Live" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://img.youtube.com/vi/MN8p-Vrn6G0/hqdefault.jpg" loading="lazy" decoding="async" loading="lazy" decoding="async"/>
 <div class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded bg-rose-600 text-white text-[9px] font-black uppercase tracking-wider flex items-center gap-1 shadow">
 <span class="w-1.5 h-1.5 rounded-full bg-white animate-ping"></span>
                                         LIVE
@@ -1686,7 +1702,7 @@
 <a class="w-[72vw] max-w-[260px] sm:w-auto shrink-0 snap-start bg-slate-900/90 border border-slate-800 hover:border-rose-500/80 rounded-2xl overflow-hidden p-3 transition-all flex flex-col justify-between group shadow-md hover:shadow-xl hover:-translate-y-1" href="live-tv.html?ch=zee-news">
 <div>
 <div class="relative aspect-video bg-black rounded-xl overflow-hidden mb-2.5">
-<img alt="Zee News Live" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://img.youtube.com/vi/FkwtmaSJh3k/hqdefault.jpg"/>
+<img alt="Zee News Live" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://img.youtube.com/vi/FkwtmaSJh3k/hqdefault.jpg" loading="lazy" decoding="async" loading="lazy" decoding="async"/>
 <div class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded bg-rose-600 text-white text-[9px] font-black uppercase tracking-wider flex items-center gap-1 shadow">
 <span class="w-1.5 h-1.5 rounded-full bg-white animate-ping"></span>
                                         LIVE
@@ -1706,7 +1722,7 @@
 <a class="w-[72vw] max-w-[260px] sm:w-auto shrink-0 snap-start bg-slate-900/90 border border-slate-800 hover:border-purple-500/80 rounded-2xl overflow-hidden p-3 transition-all flex flex-col justify-between group shadow-md hover:shadow-xl hover:-translate-y-1" href="live-tv.html?ch=lofi-girl">
 <div>
 <div class="relative aspect-video bg-black rounded-xl overflow-hidden mb-2.5">
-<img alt="Lofi Girl Study Music" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://img.youtube.com/vi/rFZHOHl-L8A/hqdefault.jpg"/>
+<img alt="Lofi Girl Study Music" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://img.youtube.com/vi/rFZHOHl-L8A/hqdefault.jpg" loading="lazy" decoding="async" loading="lazy" decoding="async"/>
 <div class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded bg-purple-600 text-white text-[9px] font-black uppercase tracking-wider flex items-center gap-1 shadow">
 <span class="w-1.5 h-1.5 rounded-full bg-white animate-ping"></span>
                                         STUDY
@@ -1726,7 +1742,7 @@
 <a class="w-[72vw] max-w-[260px] sm:w-auto shrink-0 snap-start bg-slate-900/90 border border-slate-800 hover:border-amber-500/80 rounded-2xl overflow-hidden p-3 transition-all flex flex-col justify-between group shadow-md hover:shadow-xl hover:-translate-y-1" href="live-tv.html?ch=tseries-hits">
 <div>
 <div class="relative aspect-video bg-black rounded-xl overflow-hidden mb-2.5">
-<img alt="T-Series Bollywood" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://img.youtube.com/vi/aIXV_HoK608/hqdefault.jpg"/>
+<img alt="T-Series Bollywood" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://img.youtube.com/vi/aIXV_HoK608/hqdefault.jpg" loading="lazy" decoding="async" loading="lazy" decoding="async"/>
 <div class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded bg-amber-500 text-slate-950 text-[9px] font-black uppercase tracking-wider flex items-center gap-1 shadow">
 <span class="w-1.5 h-1.5 rounded-full bg-black animate-ping"></span>
                                         MUSIC
@@ -1746,7 +1762,7 @@
 <a class="w-[72vw] max-w-[260px] sm:w-auto shrink-0 snap-start bg-slate-900/90 border border-slate-800 hover:border-emerald-500/80 rounded-2xl overflow-hidden p-3 transition-all flex flex-col justify-between group shadow-md hover:shadow-xl hover:-translate-y-1" href="live-tv.html?ch=sports-tak">
 <div>
 <div class="relative aspect-video bg-black rounded-xl overflow-hidden mb-2.5">
-<img alt="Sports Tak Live" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://img.youtube.com/vi/mDQBudRtpUs/hqdefault.jpg"/>
+<img alt="Sports Tak Live" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://img.youtube.com/vi/mDQBudRtpUs/hqdefault.jpg" loading="lazy" decoding="async" loading="lazy" decoding="async"/>
 <div class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded bg-emerald-600 text-white text-[9px] font-black uppercase tracking-wider flex items-center gap-1 shadow">
 <span class="w-1.5 h-1.5 rounded-full bg-white animate-ping"></span>
                                         SPORTS
@@ -2295,18 +2311,16 @@
 </div>
 </footer>
 <!-- App Scripts (Synchronous Strict Order to Prevent Race Conditions & Blank Screens) -->
-<script src="sarkari_order.js?v=20261028_183129"></script>
-<script src="home_data.js?v=20261028_183129"></script>
-<script defer="" src="data.js?v=20261028_183129"></script>
-<script src="news_data.js?v=20261028_183129"></script>
-<script src="answer_keys_data.js?v=20261028_183129"></script>
-<script src="syllabus_data.js?v=20261028_183129"></script>
-<script src="video_classes_data.js?v=20261028_183129"></script>
-<script src="app.js?v=20261028_183129"></script>
-<script src="playzora-promo.js?v=1"></script>
+<script src="sarkari_order.js?v=20261028_235315"></script>
+<script src="home_data.js?v=20261028_235315"></script>
+<script defer src="news_data.js?v=20261028_235315"></script>
+<script defer src="answer_keys_data.js?v=20261028_235315"></script>
+<script defer src="syllabus_data.js?v=20261028_235315"></script>
+<script defer src="video_classes_data.js?v=20261028_235315"></script>
+<script src="app.js?v=20261028_235315"></script>
+<script defer src="playzora-promo.js?v=1"></script>
 <!-- Firebase SDK & Dynamic 3-Hour Bulletins Bar -->
-<script src="firebase-init.js" type="module"></script>
-<script src="bulletin-bar.js?v=1"></script>
+<script defer src="bulletin-bar.js?v=1"></script>
 <!-- RozgarOne Smart Ads & Monetization Engine -->
 <script src="ads_config.js?v=OFF_9999"></script>
 <script defer="" src="ads-engine.js?v=OFF_9999"></script>

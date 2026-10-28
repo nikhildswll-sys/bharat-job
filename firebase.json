@@ -51,7 +51,7 @@
         "headers": [
           {
             "key": "Cache-Control",
-            "value": "public, max-age=86400"
+            "value": "public, max-age=31536000, immutable"
           }
         ]
       },
@@ -77,16 +77,16 @@
           },
           {
             "key": "Cache-Control",
-            "value": "public, max-age=86400"
+            "value": "public, max-age=31536000, immutable"
           }
         ]
       },
       {
-        "source": "**/*.@(jpg|jpeg|gif|png|svg|webp|woff2|ico)",
+        "source": "**/*.@(jpg|jpeg|gif|png|svg|webp|woff2|ico|css)",
         "headers": [
           {
             "key": "Cache-Control",
-            "value": "public, max-age=86400"
+            "value": "public, max-age=31536000, immutable"
           }
         ]
       },
