@@ -1383,8 +1383,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "9 Posts",
         "qualification": "10TH, 12TH, Graduate, Post Graduate, LLB",
         "last_date": "12-11-2026",
-        "notification_url": "https://hssc.gov.in",
-        "apply_url": "https://hssc.gov.in",
+        "notification_url": "https://gurugramuniversity.ac.in/Notice/Advertisement%20for%20the%20post%20of%20Assistant%20Registrar%20and%20Clerk-cum-D.E.O.%20(on%20deputation)_compressed.pdf",
+        "apply_url": "https://www.gurugramuniversity.ac.in",
         "status": "Application Open"
     },
     {

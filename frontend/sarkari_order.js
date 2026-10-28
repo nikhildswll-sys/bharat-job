@@ -1,5 +1,6 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "bihar-bpsc-auditor-2026",
     "upessc-prt-assistant-teacher-2026",
     "railway-rrb-station-master-2026",
     "upessc-up-tgt-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "lic-hfl-apprentice-2026",
     "rrc-nwr-apprentice-2026",
     "bhel-artisan-various-trade-post-2026",
-    "dsssb-sweeper-chowkidar-2026",
-    "rrb-isolated-categories-2026"
+    "dsssb-sweeper-chowkidar-2026"
   ],
   "admit_cards": [
     "nvs-class-6-2026",
