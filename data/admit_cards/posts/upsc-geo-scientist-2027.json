@@ -8,14 +8,14 @@
   "organization": "Union Public Service Commission (UPSC)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Union Public Service Commission (UPSC),has releasedExam Dateon itsofficial websitefor the Recruitment ofGeo Scientist Examination 2027.This recruitmentis being conducted for127 vacancies.TheUPSCApplication Form has started on02 September 2026& the candidates can apply until22 September 2026. The Minimum age required is21 Years &The Maximum Age Is32 Years as on 01 January 2027.Candidates must check the complete details forUPSC Geo Scientist Recruitment 2027which are given below.(Advt No. : 01/2027 GEOL)",
+  "short_info": "Union Public Service Commission (UPSC),has releasedExam Dateon itsofficial websitefor the Recruitment ofGeo Scientist Examination 2027.Theexamwill be conducted on10 January 2027,and thelast dateto submit the application form was22 September 2026.Candidates can also check theirExam Dateusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No. : 01/2027 GEOL)",
   "total_vacancies": "127 Posts",
   "important_dates": {
     "Online Apply Start Date": "02 September 2026",
     "Online Apply Last Date": "22 September 2026",
     "Last Date For Fee Payment": "22 September 2026",
     "Pre Exam Date": "10 January 2027",
-    "Pre Admit Card": "Before Exam",
+    "Pre Admit Card": "Available Soon",
     "Mains Exam Date": "19 – 20 June 2027",
     "Mains Admit Card": "Before Exam",
     "Mains Result": "Will Be Updated Here Soon"
@@ -123,13 +123,6 @@
     "download_syllabus": [],
     "official_website": [
       {
-        "label": "official website of UPPSC",
-        "text": "Click Here",
-        "url": "https://www.upsc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
         "label": "UPSC Official Website",
         "text": "Click Here",
         "url": "http://www.upsc.gov.in/",
@@ -159,13 +152,6 @@
       "label": "Union Public Service Commission (UPSC),",
       "text": "Click Here",
       "url": "https://upsc.gov.in/",
-      "is_pdf": false,
-      "is_official_portal": true
-    },
-    {
-      "label": "official website of UPPSC",
-      "text": "Click Here",
-      "url": "https://www.upsc.gov.in/",
       "is_pdf": false,
       "is_official_portal": true
     },

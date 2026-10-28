@@ -7241,14 +7241,14 @@
     "organization": "Union Public Service Commission (UPSC)",
     "post_date": "",
     "update_date": "",
-    "short_info": "Union Public Service Commission (UPSC),has releasedExam Dateon itsofficial websitefor the Recruitment ofGeo Scientist Examination 2027.This recruitmentis being conducted for127 vacancies.TheUPSCApplication Form has started on02 September 2026& the candidates can apply until22 September 2026. The Minimum age required is21 Years &The Maximum Age Is32 Years as on 01 January 2027.Candidates must check the complete details forUPSC Geo Scientist Recruitment 2027which are given below.(Advt No. : 01/2027 GEOL)",
+    "short_info": "Union Public Service Commission (UPSC),has releasedExam Dateon itsofficial websitefor the Recruitment ofGeo Scientist Examination 2027.Theexamwill be conducted on10 January 2027,and thelast dateto submit the application form was22 September 2026.Candidates can also check theirExam Dateusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No. : 01/2027 GEOL)",
     "total_vacancies": "127 Posts",
     "important_dates": {
       "Online Apply Start Date": "02 September 2026",
       "Online Apply Last Date": "22 September 2026",
       "Last Date For Fee Payment": "22 September 2026",
       "Pre Exam Date": "10 January 2027",
-      "Pre Admit Card": "Before Exam",
+      "Pre Admit Card": "Available Soon",
       "Mains Exam Date": "19 – 20 June 2027",
       "Mains Admit Card": "Before Exam",
       "Mains Result": "Will Be Updated Here Soon"
@@ -7356,13 +7356,6 @@
       "download_syllabus": [],
       "official_website": [
         {
-          "label": "official website of UPPSC",
-          "text": "Click Here",
-          "url": "https://www.upsc.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
           "label": "UPSC Official Website",
           "text": "Click Here",
           "url": "http://www.upsc.gov.in/",
@@ -7392,13 +7385,6 @@
         "label": "Union Public Service Commission (UPSC),",
         "text": "Click Here",
         "url": "https://upsc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of UPPSC",
-        "text": "Click Here",
-        "url": "https://www.upsc.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
@@ -15090,319 +15076,6 @@
     "is_expired": true
   },
   {
-    "id": "india-post-gds-july-2026",
-    "slug": "india-post-gds-july-2026",
-    "source_url": "https://sarkariresult.com.cm/india-post-gds-july-2026/",
-    "category_id": "results",
-    "title": "India Post GDS 1st Merit List 2026",
-    "short_title": "India Post GDS 1st Merit List 2026",
-    "organization": "India Post GDS 1st Merit List 2026",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Department of Post, India Posthas releasedthe 1st Merit Liston itsofficial websitefor the recruitment ofIndia Post Gramin Dak Sevak (GDS) Online Engagement Schedule-II, July-2026 Posts.A total of23,757 positionsare available. TheOne-Time Registrationprocess has started on31 August 2026, and candidates can register until19 September 2026. Theonline application submissionwas started on02 September 2026, and candidates were able to apply until21 September 2026.TheMinimum age required is 18 Years & The Maximum Age Is 40 Years as on 21 September 2026.Candidates must download theirIndia Post GDS 1st Merit List 2026which has given below.(Advt. No. : 17-12/2026)",
-    "total_vacancies": "23,757 Posts",
-    "important_dates": {
-      "Form Registration Start Date": "31 August 2026",
-      "Form Registration Last Date": "19 September 2026",
-      "Form Submission Start Date": "02 September 2026",
-      "Form Submission Last Date": "21 September 2026",
-      "Correction Date": "23 – 24 September 2026",
-      "Merit List": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General / OBC": "₹ 100/",
-      "SC / ST / PH": "₹ 0/",
-      "All Category Female": "₹ 0/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "Minimum Age": "18 Years",
-      "Maximum Age": "40 Years",
-      "Age Rule": "India Post provides age relaxation for the Gramin Dak Sevak GDS Recruitment 2026 position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "General",
-        "total": "10640",
-        "eligibility": "Candidates Must Have Passed Class 10 with Mathematics and English and must know the local language. Check the official notification for details."
-      },
-      {
-        "post_name": "EWS",
-        "total": "2160",
-        "eligibility": "Candidates Must Have Passed Class 10 with Mathematics and English and must know the local language. Check the official notification for details."
-      },
-      {
-        "post_name": "OBC",
-        "total": "4433",
-        "eligibility": "Candidates Must Have Passed Class 10 with Mathematics and English and must know the local language. Check the official notification for details."
-      },
-      {
-        "post_name": "SC",
-        "total": "3082",
-        "eligibility": "Candidates Must Have Passed Class 10 with Mathematics and English and must know the local language. Check the official notification for details."
-      },
-      {
-        "post_name": "ST",
-        "total": "2773",
-        "eligibility": "Candidates Must Have Passed Class 10 with Mathematics and English and must know the local language. Check the official notification for details."
-      },
-      {
-        "post_name": "PWD – A",
-        "total": "192",
-        "eligibility": "Candidates Must Have Passed Class 10 with Mathematics and English and must know the local language. Check the official notification for details."
-      },
-      {
-        "post_name": "PWD – B",
-        "total": "227",
-        "eligibility": "Candidates Must Have Passed Class 10 with Mathematics and English and must know the local language. Check the official notification for details."
-      },
-      {
-        "post_name": "PWD – C",
-        "total": "178",
-        "eligibility": "Candidates Must Have Passed Class 10 with Mathematics and English and must know the local language. Check the official notification for details."
-      },
-      {
-        "post_name": "PWD – DE",
-        "total": "72",
-        "eligibility": "Candidates Must Have Passed Class 10 with Mathematics and English and must know the local language. Check the official notification for details."
-      },
-      {
-        "post_name": "Uttar Pradesh",
-        "total": "Hindi",
-        "eligibility": "1691"
-      },
-      {
-        "post_name": "Bihar",
-        "total": "Hindi",
-        "eligibility": "1098"
-      },
-      {
-        "post_name": "Delhi",
-        "total": "Hindi",
-        "eligibility": "16"
-      },
-      {
-        "post_name": "Madhya Pradesh",
-        "total": "Hindi",
-        "eligibility": "1450"
-      },
-      {
-        "post_name": "Rajasthan",
-        "total": "Hindi",
-        "eligibility": "1009"
-      },
-      {
-        "post_name": "Haryana",
-        "total": "Hindi",
-        "eligibility": "87"
-      },
-      {
-        "post_name": "Uttarakhand",
-        "total": "Hindi",
-        "eligibility": "452"
-      },
-      {
-        "post_name": "Chhattisgarh",
-        "total": "Hindi",
-        "eligibility": "762"
-      },
-      {
-        "post_name": "Himachal Pradesh",
-        "total": "Hindi",
-        "eligibility": "335"
-      },
-      {
-        "post_name": "Jharkhand",
-        "total": "Hindi",
-        "eligibility": "1379"
-      },
-      {
-        "post_name": "Odisha",
-        "total": "Oriya",
-        "eligibility": "1353"
-      },
-      {
-        "post_name": "Gujarat",
-        "total": "Gujarati",
-        "eligibility": "499"
-      },
-      {
-        "post_name": "Karnataka",
-        "total": "Kannada",
-        "eligibility": "1116"
-      },
-      {
-        "post_name": "Kerala",
-        "total": "Malayalam",
-        "eligibility": "1373"
-      },
-      {
-        "post_name": "Andhra Pradesh",
-        "total": "Telugu",
-        "eligibility": "917"
-      },
-      {
-        "post_name": "Telangana",
-        "total": "Telugu",
-        "eligibility": "419"
-      },
-      {
-        "post_name": "Tamil Naidu",
-        "total": "Tamil",
-        "eligibility": "2118"
-      },
-      {
-        "post_name": "Maharashtra",
-        "total": "Konkani/Marathi",
-        "eligibility": "2431"
-      },
-      {
-        "post_name": "Punjab",
-        "total": "Punjabi / English / Hindi",
-        "eligibility": "122"
-      },
-      {
-        "post_name": "Assam",
-        "total": "Assamese/Asomiya / Bengali/Bangla / Bodo / Hindi / English",
-        "eligibility": "414"
-      },
-      {
-        "post_name": "West Bengal",
-        "total": "Bengali / Hindi / English / Nepali",
-        "eligibility": "1762"
-      },
-      {
-        "post_name": "North Eastern",
-        "total": "Bengali / Hindi / English / Manipuri / English / Mizo",
-        "eligibility": "2504"
-      },
-      {
-        "post_name": "Jammu / Kashmir",
-        "total": "Hindi / Urdu",
-        "eligibility": "340"
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Based On Merit List Document Verification Final Selection",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://app.indiapost.gov.in/gdscandidate",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Online Registration Form",
-          "text": "Click Here",
-          "url": "https://app.indiapost.gov.in/gdscandidate/registration",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Circle Wise Notification",
-          "text": "Download PDF",
-          "url": "https://indiapost.gov.in/gdsonlineengagement/pdf/Annexure-Ia.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://www.indiapost.gov.in/gdsonlineengagement/pdf/descriptive-notification.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "India Post GDS Official Website",
-          "text": "Click Here",
-          "url": "https://indiapostgdsonline.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Department of Post, India Post",
-        "text": "Click Here",
-        "url": "https://indiapostgdsonline.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download 1st Merit List",
-        "text": "Click Here",
-        "url": "https://www.indiapost.gov.in/gdsonlineengagement",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Online Correction Link",
-        "text": "Click Here",
-        "url": "https://gdsrect.indiapost.gov.in/gdscandidate",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://app.indiapost.gov.in/gdscandidate",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Online Registration Form",
-        "text": "Click Here",
-        "url": "https://app.indiapost.gov.in/gdscandidate/registration",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Circle Wise Notification",
-        "text": "Download PDF",
-        "url": "https://indiapost.gov.in/gdsonlineengagement/pdf/Annexure-Ia.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://www.indiapost.gov.in/gdsonlineengagement/pdf/descriptive-notification.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "India Post GDS Official Website",
-        "text": "Click Here",
-        "url": "https://indiapostgdsonline.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Result Declared"
-  },
-  {
     "id": "dsssb-primary-teacher-prt-recruitment-2025-last-date",
     "slug": "dsssb-primary-teacher-prt-recruitment-2025-last-date",
     "source_url": "https://sarkariresult.com.cm/dsssb-primary-teacher-prt-recruitment-2025-last-date/",
@@ -16590,6 +16263,167 @@
       }
     ],
     "status": "Result Declared"
+  },
+  {
+    "id": "ongc-geologists-and-engineers-e1-2026",
+    "slug": "ongc-geologists-and-engineers-e1-2026",
+    "source_url": "https://sarkariresult.com.cm/ongc-geologists-and-engineers-e1-2026/",
+    "category_id": "results",
+    "title": "ONGC Geologists and Engineers E1 Result 2026",
+    "short_title": "ONGC Geologists and Engineers E1 Result 2026",
+    "organization": "Official Conducting Body",
+    "post_date": "25 October 2026",
+    "update_date": "25 October 2026",
+    "short_info": "Oil and Natural Gas Corporation (ONGC)has releasedthe Resulton itsofficial websitefor the recruitment ofGeologists and Engineers E1 Posts.Theexamwill be conducted on06 September 2026.and thelast dateto submit the application form was31 July 2026.Candidates can also check theirResultby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. : 02/2026 (R&P))",
+    "total_vacancies": "52 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "17 July 2026",
+      "Online Apply Last Date": "31 July 2026",
+      "Last Date For Fee Payment": "31 July 2026",
+      "Exam Date": "06 September 2026",
+      "Admit Card": "22 August 2026",
+      "Result Date": "08 October 2026 Available Now"
+    },
+    "application_fee": {
+      "General, OBC, EWS": "₹ 1000/",
+      "SC, ST, PWD": "₹ 00/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Maximum Age": "31 Years (For SC / ST)"
+    },
+    "vacancies": [
+      [
+        "Category Wise Vacancy Details"
+      ],
+      [
+        "Post Name",
+        "General",
+        "EWS",
+        "OBC",
+        "SC",
+        "ST"
+      ],
+      [
+        "ONGC Geologists and Engineers E1",
+        "24",
+        "05",
+        "12",
+        "09",
+        "02"
+      ]
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [
+      "Oil and Natural Gas Corporation (ONGC)has releasedthe Resulton itsofficial websitefor the recruitment ofGeologists and Engineers E1 Posts.Theexamwill be conducted on06 September 2026.and thelast dateto submit the application form was31 July 2026.Candidates can also check theirResultby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. : 02/2026 (R&P))"
+    ],
+    "how_to_apply": [
+      "Visit the official website link provided below.",
+      "Read the official notification brochure carefully before filling the online form.",
+      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
+      "Pay the required application examination fee via online payment mode.",
+      "Review all submitted information and print the final confirmation page for future reference."
+    ],
+    "important_links": {
+      "download_result": [
+        {
+          "label": "Download Result",
+          "url": "https://www.ongcindia.com/web/eng/news-update?assetEntry=86767062&assetClassPK=86767057"
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Admit Card",
+          "url": "https://ibpsreg.ibps.in/ongcjul26/oecla_aug26/login.php?appid=745cec56006c5633e94bac152fe2ac80"
+        }
+      ],
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "url": "https://ibpsreg.ibps.in/ongcjul26/"
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "url": "https://www.ongcindia.com/web/eng/news-update?assetEntry=84777603&assetClassPK=84777498",
+          "is_pdf": true
+        }
+      ],
+      "official_website": [
+        {
+          "label": "ONGC Official Website",
+          "url": "https://ongcindia.com/web/eng"
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Oil and Natural Gas Corporation (ONGC)",
+        "text": "Click Here",
+        "url": "https://ongcindia.com/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://www.ongcindia.com/web/eng/news-update?assetEntry=86767062&assetClassPK=86767057",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/ongcjul26/intcla_oct26/login.php?appid=9fbc48c03d568af85a09030c6808b493",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/ongcjul26/oecla_aug26/login.php?appid=745cec56006c5633e94bac152fe2ac80",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/ongcjul26/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://www.ongcindia.com/web/eng/detail?assetEntry=84777603&assetClassPK=84777498",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://www.ongcindia.com/web/eng/news-update?assetEntry=84777603&assetClassPK=84777498",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://ongcindia.com/web/eng",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Result Declared",
+    "vacancy_details": [
+      {
+        "post_name": "ONGC Geologists and Engineers E1",
+        "total": "24",
+        "eligibility": "05"
+      }
+    ],
+    "is_expired": true
   },
   {
     "id": "nta-ugc-net-december-2026-2",
@@ -18899,6 +18733,319 @@
     "is_expired": true
   },
   {
+    "id": "india-post-gds-july-2026",
+    "slug": "india-post-gds-july-2026",
+    "source_url": "https://sarkariresult.com.cm/india-post-gds-july-2026/",
+    "category_id": "results",
+    "title": "India Post GDS 1st Merit List 2026",
+    "short_title": "India Post GDS 1st Merit List 2026",
+    "organization": "India Post GDS 1st Merit List 2026",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Department of Post, India Posthas releasedthe 1st Merit Liston itsofficial websitefor the recruitment ofIndia Post Gramin Dak Sevak (GDS) Online Engagement Schedule-II, July-2026 Posts.A total of23,757 positionsare available. TheOne-Time Registrationprocess has started on31 August 2026, and candidates can register until19 September 2026. Theonline application submissionwas started on02 September 2026, and candidates were able to apply until21 September 2026.TheMinimum age required is 18 Years & The Maximum Age Is 40 Years as on 21 September 2026.Candidates must download theirIndia Post GDS 1st Merit List 2026which has given below.(Advt. No. : 17-12/2026)",
+    "total_vacancies": "23,757 Posts",
+    "important_dates": {
+      "Form Registration Start Date": "31 August 2026",
+      "Form Registration Last Date": "19 September 2026",
+      "Form Submission Start Date": "02 September 2026",
+      "Form Submission Last Date": "21 September 2026",
+      "Correction Date": "23 – 24 September 2026",
+      "Merit List": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General / OBC": "₹ 100/",
+      "SC / ST / PH": "₹ 0/",
+      "All Category Female": "₹ 0/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "40 Years",
+      "Age Rule": "India Post provides age relaxation for the Gramin Dak Sevak GDS Recruitment 2026 position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "General",
+        "total": "10640",
+        "eligibility": "Candidates Must Have Passed Class 10 with Mathematics and English and must know the local language. Check the official notification for details."
+      },
+      {
+        "post_name": "EWS",
+        "total": "2160",
+        "eligibility": "Candidates Must Have Passed Class 10 with Mathematics and English and must know the local language. Check the official notification for details."
+      },
+      {
+        "post_name": "OBC",
+        "total": "4433",
+        "eligibility": "Candidates Must Have Passed Class 10 with Mathematics and English and must know the local language. Check the official notification for details."
+      },
+      {
+        "post_name": "SC",
+        "total": "3082",
+        "eligibility": "Candidates Must Have Passed Class 10 with Mathematics and English and must know the local language. Check the official notification for details."
+      },
+      {
+        "post_name": "ST",
+        "total": "2773",
+        "eligibility": "Candidates Must Have Passed Class 10 with Mathematics and English and must know the local language. Check the official notification for details."
+      },
+      {
+        "post_name": "PWD – A",
+        "total": "192",
+        "eligibility": "Candidates Must Have Passed Class 10 with Mathematics and English and must know the local language. Check the official notification for details."
+      },
+      {
+        "post_name": "PWD – B",
+        "total": "227",
+        "eligibility": "Candidates Must Have Passed Class 10 with Mathematics and English and must know the local language. Check the official notification for details."
+      },
+      {
+        "post_name": "PWD – C",
+        "total": "178",
+        "eligibility": "Candidates Must Have Passed Class 10 with Mathematics and English and must know the local language. Check the official notification for details."
+      },
+      {
+        "post_name": "PWD – DE",
+        "total": "72",
+        "eligibility": "Candidates Must Have Passed Class 10 with Mathematics and English and must know the local language. Check the official notification for details."
+      },
+      {
+        "post_name": "Uttar Pradesh",
+        "total": "Hindi",
+        "eligibility": "1691"
+      },
+      {
+        "post_name": "Bihar",
+        "total": "Hindi",
+        "eligibility": "1098"
+      },
+      {
+        "post_name": "Delhi",
+        "total": "Hindi",
+        "eligibility": "16"
+      },
+      {
+        "post_name": "Madhya Pradesh",
+        "total": "Hindi",
+        "eligibility": "1450"
+      },
+      {
+        "post_name": "Rajasthan",
+        "total": "Hindi",
+        "eligibility": "1009"
+      },
+      {
+        "post_name": "Haryana",
+        "total": "Hindi",
+        "eligibility": "87"
+      },
+      {
+        "post_name": "Uttarakhand",
+        "total": "Hindi",
+        "eligibility": "452"
+      },
+      {
+        "post_name": "Chhattisgarh",
+        "total": "Hindi",
+        "eligibility": "762"
+      },
+      {
+        "post_name": "Himachal Pradesh",
+        "total": "Hindi",
+        "eligibility": "335"
+      },
+      {
+        "post_name": "Jharkhand",
+        "total": "Hindi",
+        "eligibility": "1379"
+      },
+      {
+        "post_name": "Odisha",
+        "total": "Oriya",
+        "eligibility": "1353"
+      },
+      {
+        "post_name": "Gujarat",
+        "total": "Gujarati",
+        "eligibility": "499"
+      },
+      {
+        "post_name": "Karnataka",
+        "total": "Kannada",
+        "eligibility": "1116"
+      },
+      {
+        "post_name": "Kerala",
+        "total": "Malayalam",
+        "eligibility": "1373"
+      },
+      {
+        "post_name": "Andhra Pradesh",
+        "total": "Telugu",
+        "eligibility": "917"
+      },
+      {
+        "post_name": "Telangana",
+        "total": "Telugu",
+        "eligibility": "419"
+      },
+      {
+        "post_name": "Tamil Naidu",
+        "total": "Tamil",
+        "eligibility": "2118"
+      },
+      {
+        "post_name": "Maharashtra",
+        "total": "Konkani/Marathi",
+        "eligibility": "2431"
+      },
+      {
+        "post_name": "Punjab",
+        "total": "Punjabi / English / Hindi",
+        "eligibility": "122"
+      },
+      {
+        "post_name": "Assam",
+        "total": "Assamese/Asomiya / Bengali/Bangla / Bodo / Hindi / English",
+        "eligibility": "414"
+      },
+      {
+        "post_name": "West Bengal",
+        "total": "Bengali / Hindi / English / Nepali",
+        "eligibility": "1762"
+      },
+      {
+        "post_name": "North Eastern",
+        "total": "Bengali / Hindi / English / Manipuri / English / Mizo",
+        "eligibility": "2504"
+      },
+      {
+        "post_name": "Jammu / Kashmir",
+        "total": "Hindi / Urdu",
+        "eligibility": "340"
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Based On Merit List Document Verification Final Selection",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://app.indiapost.gov.in/gdscandidate",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Online Registration Form",
+          "text": "Click Here",
+          "url": "https://app.indiapost.gov.in/gdscandidate/registration",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Circle Wise Notification",
+          "text": "Download PDF",
+          "url": "https://indiapost.gov.in/gdsonlineengagement/pdf/Annexure-Ia.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://www.indiapost.gov.in/gdsonlineengagement/pdf/descriptive-notification.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "India Post GDS Official Website",
+          "text": "Click Here",
+          "url": "https://indiapostgdsonline.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Department of Post, India Post",
+        "text": "Click Here",
+        "url": "https://indiapostgdsonline.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download 1st Merit List",
+        "text": "Click Here",
+        "url": "https://www.indiapost.gov.in/gdsonlineengagement",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Online Correction Link",
+        "text": "Click Here",
+        "url": "https://gdsrect.indiapost.gov.in/gdscandidate",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://app.indiapost.gov.in/gdscandidate",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Online Registration Form",
+        "text": "Click Here",
+        "url": "https://app.indiapost.gov.in/gdscandidate/registration",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Circle Wise Notification",
+        "text": "Download PDF",
+        "url": "https://indiapost.gov.in/gdsonlineengagement/pdf/Annexure-Ia.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.indiapost.gov.in/gdsonlineengagement/pdf/descriptive-notification.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "India Post GDS Official Website",
+        "text": "Click Here",
+        "url": "https://indiapostgdsonline.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Result Declared"
+  },
+  {
     "id": "jhtet-online-form-2026",
     "slug": "jhtet-online-form-2026",
     "source_url": "https://sarkariresult.com.cm/jhtet-online-form-2026/",
@@ -20004,167 +20151,6 @@
       }
     ],
     "status": "Application Open"
-  },
-  {
-    "id": "ongc-geologists-and-engineers-e1-2026",
-    "slug": "ongc-geologists-and-engineers-e1-2026",
-    "source_url": "https://sarkariresult.com.cm/ongc-geologists-and-engineers-e1-2026/",
-    "category_id": "results",
-    "title": "ONGC Geologists and Engineers E1 Result 2026",
-    "short_title": "ONGC Geologists and Engineers E1 Result 2026",
-    "organization": "Official Conducting Body",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
-    "short_info": "Oil and Natural Gas Corporation (ONGC)has releasedthe Resulton itsofficial websitefor the recruitment ofGeologists and Engineers E1 Posts.Theexamwill be conducted on06 September 2026.and thelast dateto submit the application form was31 July 2026.Candidates can also check theirResultby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. : 02/2026 (R&P))",
-    "total_vacancies": "52 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "17 July 2026",
-      "Online Apply Last Date": "31 July 2026",
-      "Last Date For Fee Payment": "31 July 2026",
-      "Exam Date": "06 September 2026",
-      "Admit Card": "22 August 2026",
-      "Result Date": "08 October 2026 Available Now"
-    },
-    "application_fee": {
-      "General, OBC, EWS": "₹ 1000/",
-      "SC, ST, PWD": "₹ 00/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "Maximum Age": "31 Years (For SC / ST)"
-    },
-    "vacancies": [
-      [
-        "Category Wise Vacancy Details"
-      ],
-      [
-        "Post Name",
-        "General",
-        "EWS",
-        "OBC",
-        "SC",
-        "ST"
-      ],
-      [
-        "ONGC Geologists and Engineers E1",
-        "24",
-        "05",
-        "12",
-        "09",
-        "02"
-      ]
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Oil and Natural Gas Corporation (ONGC)has releasedthe Resulton itsofficial websitefor the recruitment ofGeologists and Engineers E1 Posts.Theexamwill be conducted on06 September 2026.and thelast dateto submit the application form was31 July 2026.Candidates can also check theirResultby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. : 02/2026 (R&P))"
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
-    "important_links": {
-      "download_result": [
-        {
-          "label": "Download Result",
-          "url": "https://www.ongcindia.com/web/eng/news-update?assetEntry=86767062&assetClassPK=86767057"
-        }
-      ],
-      "download_admit_card": [
-        {
-          "label": "Download Admit Card",
-          "url": "https://ibpsreg.ibps.in/ongcjul26/oecla_aug26/login.php?appid=745cec56006c5633e94bac152fe2ac80"
-        }
-      ],
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "url": "https://ibpsreg.ibps.in/ongcjul26/"
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "url": "https://www.ongcindia.com/web/eng/news-update?assetEntry=84777603&assetClassPK=84777498",
-          "is_pdf": true
-        }
-      ],
-      "official_website": [
-        {
-          "label": "ONGC Official Website",
-          "url": "https://ongcindia.com/web/eng"
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Oil and Natural Gas Corporation (ONGC)",
-        "text": "Click Here",
-        "url": "https://ongcindia.com/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://www.ongcindia.com/web/eng/news-update?assetEntry=86767062&assetClassPK=86767057",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/ongcjul26/intcla_oct26/login.php?appid=9fbc48c03d568af85a09030c6808b493",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/ongcjul26/oecla_aug26/login.php?appid=745cec56006c5633e94bac152fe2ac80",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/ongcjul26/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://www.ongcindia.com/web/eng/detail?assetEntry=84777603&assetClassPK=84777498",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://www.ongcindia.com/web/eng/news-update?assetEntry=84777603&assetClassPK=84777498",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://ongcindia.com/web/eng",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Result Declared",
-    "vacancy_details": [
-      {
-        "post_name": "ONGC Geologists and Engineers E1",
-        "total": "24",
-        "eligibility": "05"
-      }
-    ],
-    "is_expired": true
   },
   {
     "id": "ssc-stenographer-c-d-2026",
