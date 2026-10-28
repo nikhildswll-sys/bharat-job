@@ -38,15 +38,21 @@
             if (window.BHARAT_HOME_JOBS && Array.isArray(window.BHARAT_HOME_JOBS) && window.BHARAT_HOME_JOBS.length > 0) {
                 allJobs = cleanJobDataset(window.BHARAT_HOME_JOBS);
                 startApp();
-                // Background lazy load deep 1.8MB dataset after critical render
-                if ('requestIdleCallback' in window) {
-                    requestIdleCallback(function() { setTimeout(loadFullDataset, 2500); });
-                } else {
-                    setTimeout(loadFullDataset, 3500);
-                }
+                // Load deep 1.8MB dataset ONLY on user interaction or scroll
                 const sInput = document.getElementById('mainSearchInput');
                 if (sInput) {
                     sInput.addEventListener('focus', loadFullDataset, { once: true });
+                    sInput.addEventListener('input', loadFullDataset, { once: true });
+                }
+                const expEl = document.getElementById('allJobsExplorerSection');
+                if (expEl && 'IntersectionObserver' in window) {
+                    const obs = new IntersectionObserver((entries) => {
+                        if (entries[0].isIntersecting) {
+                            loadFullDataset();
+                            obs.disconnect();
+                        }
+                    }, { rootMargin: '300px' });
+                    obs.observe(expEl);
                 }
                 return true;
             } else if (window.BHARAT_JOBS && Array.isArray(window.BHARAT_JOBS) && window.BHARAT_JOBS.length > 0) {
