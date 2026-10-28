@@ -71,14 +71,14 @@ window.SARKARI_SLUG_ORDER = {
     "ssb-hc-ministerial-2026",
     "upsc-nda-2-2026",
     "rpsc-2nd-grade-teacher-2025",
-    "india-post-gds-july-2026",
     "dsssb-primary-teacher-prt-recruitment-2025-last-date",
     "upessc-principal-2026",
     "upsssc-cane-supervisor-2026",
     "upsssc-moharir-2022",
     "aiims-norcet-11th-nursing-officer-2026",
     "bihar-police-csbc-constable-2026",
-    "ssc-selection-phase-14-2026"
+    "ssc-selection-phase-14-2026",
+    "ongc-geologists-and-engineers-e1-2026"
   ],
   "answer_keys": [
     "rrb-section-controller-03-2026",

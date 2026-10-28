@@ -76,20 +76,48 @@
                 }
             }
 
+            // Extract clicked card info directly from DOM if available
+            let cardTitle = '';
+            let cardStatusOpen = false;
+            try {
+                const btn = event && (event.currentTarget || (event.target && event.target.closest('button')));
+                const card = btn && btn.closest('.job-card, [data-slug], article, .border, .border-b, div.py-3');
+                if (card) {
+                    const titleEl = card.querySelector('h2, h3, h4, a[href*="posts/"]');
+                    if (titleEl) cardTitle = titleEl.innerText.replace(/\s+/g, ' ').trim();
+                    const text = card.innerText || '';
+                    if (text.includes('Application Open') || text.includes('Active') || text.includes('Apply Now') || text.includes('Apply Official')) {
+                        cardStatusOpen = true;
+                    }
+                }
+            } catch (e) {}
+
             // Fetch job info from available datasets or DOM
             const allJobs = [
                 ...(Array.isArray(window.BHARAT_HOME_JOBS) ? window.BHARAT_HOME_JOBS : []),
                 ...(Array.isArray(window.BHARAT_JOBS) ? window.BHARAT_JOBS : [])
             ];
             let found = null;
+            let targetSlug = '';
             if (typeof slugOrJob === 'object' && slugOrJob !== null) {
                 found = slugOrJob;
+                targetSlug = found.slug || found.id || '';
             } else if (typeof slugOrJob === 'string') {
+                targetSlug = slugOrJob;
                 found = allJobs.find(j => (j.slug === slugOrJob || j.id === slugOrJob));
             }
 
             if (found) {
                 window._selectedJobForAI = found;
+            } else if (cardTitle || targetSlug) {
+                window._selectedJobForAI = {
+                    id: targetSlug,
+                    slug: targetSlug,
+                    title: cardTitle || (targetSlug ? targetSlug.replace(/[-_]/g, ' ') : 'Sarkari Recruitment'),
+                    short_title: cardTitle,
+                    status: cardStatusOpen ? 'Application Open' : 'Active',
+                    is_expired: false
+                };
             }
 
             let pageTitle = '';
@@ -98,7 +126,7 @@
                 if (h1) pageTitle = h1.innerText.replace(/\s+/g, ' ').trim();
             }
 
-            const postTitle = (found && (found.short_title || found.title)) || (typeof titleHint === 'string' && titleHint.trim()) || pageTitle || (typeof slugOrJob === 'string' ? slugOrJob.replace(/[-_]/g, ' ') : 'is bharti');
+            const postTitle = (found && (found.short_title || found.title)) || cardTitle || (typeof titleHint === 'string' && titleHint.trim()) || pageTitle || (typeof slugOrJob === 'string' ? slugOrJob.replace(/[-_]/g, ' ') : 'is bharti');
             const prompt = `Kripya mujhe "${postTitle}" ki poori analysis aur eligibility, vacancy, application dates, status (open/closed), age limit aur selection process detail me batayein.`;
 
             if (_sendMessageRef) {
@@ -326,9 +354,10 @@
                 const isAdm = (catLower === 'admit_cards') || titleLower.includes('admit');
                 const isAns = (catLower === 'answer_keys') || titleLower.includes('answer');
                 const todayIso = (typeof getLiveIndianDate === 'function') ? getLiveIndianDate().iso : new Date().toISOString().slice(0, 10);
-                const isExp = j.is_expired === true || (j.deadline && j.deadline < todayIso) || (j.status && (j.status.toLowerCase().includes('close') || j.status.toLowerCase().includes('expired')));
+                const isExplicitOpen = (j.status && j.status.toLowerCase().includes('open')) || j.is_expired === false || j.is_closing === true;
+                const isExp = !isExplicitOpen && (j.is_expired === true || (j.deadline && j.deadline < todayIso) || (j.status && (j.status.toLowerCase().includes('close') || j.status.toLowerCase().includes('expired'))));
 
-                let statusText = 'Application Window Open';
+                let statusText = 'Application Window Open & Active (Candidates Can Apply Now)';
                 if (isRes) {
                     statusText = 'Result Declared';
                 } else if (isAdm) {
@@ -339,11 +368,14 @@
                     statusText = 'Application Window Closed / Expired (Deadline Over)';
                 }
 
+                const displayPosted = j.post_date || j.date || '';
+                const displayDeadline = j.deadline_display || j.last_date || (j.deadline ? j.deadline : 'Check Official Notification (Active Window)');
+
                 results.push({
                     type: isAdm ? 'ADMIT CARD' : isRes ? 'RESULT' : isAns ? 'ANSWER KEY' : 'RECRUITMENT',
                     title: j.short_title || j.title,
                     url: `https://rozgarone.online/posts/${id}.html`,
-                    info: `Status: ${statusText} | Last Date/Deadline: ${j.deadline_display || j.date || 'Check Notification'} | Posts: ${j.total_vacancies || j.vac || 'Check Notice'}`,
+                    info: `Status: ${statusText} | Notification Release Date: ${displayPosted || 'Recent'} (Not the deadline) | Application Last Date/Deadline: ${displayDeadline} | Posts: ${j.total_vacancies || j.vac || 'Check Notice'}`,
                     score: score * 2
                 });
             }
@@ -528,13 +560,13 @@
 
                 // Known active recruitments override
                 const slugLower = (curSlug || '').toLowerCase();
-                const titleLower = (domTitle || (curJob && curJob.title) || docTitle).toLowerCase();
-                const isKnownActive = slugLower.includes('rrb-ntpc') || slugLower.includes('station-master') || slugLower.includes('up-tgt') || slugLower.includes('safai-karmchari') || slugLower.includes('upessc-prt') || titleLower.includes('rrb ntpc') || titleLower.includes('station master');
+                const titleLower = (domTitle || (curJob && (curJob.short_title || curJob.title)) || docTitle).toLowerCase();
+                const isKnownActive = slugLower.includes('rrb-ntpc') || slugLower.includes('station-master') || slugLower.includes('up-tgt') || slugLower.includes('safai-karmchari') || slugLower.includes('upessc-prt') || slugLower.includes('jee') || slugLower.includes('mains') || titleLower.includes('rrb ntpc') || titleLower.includes('station master') || titleLower.includes('jee mains') || titleLower.includes('jee');
+
+                const isExplicitOpen = (curJob && curJob.status && curJob.status.toLowerCase().includes('open')) || (curJob && curJob.is_expired === false);
 
                 let isClosed = false;
-                if (isKnownActive) {
-                    isClosed = false;
-                } else if (domIsActive) {
+                if (isKnownActive || isExplicitOpen || domIsActive) {
                     isClosed = false;
                 } else if (domIsClosed) {
                     isClosed = true;
@@ -545,13 +577,23 @@
                     }
                 }
 
-                const postTitle = domTitle || (curJob && curJob.title) || docTitle || curSlug;
-                const org = (curJob && (curJob.org || curJob.organization)) || (postTitle.includes('RRB') ? 'Railway Recruitment Board (RRB)' : 'Government Commission');
-                const vac = domVac || (curJob && (curJob.vac || curJob.total_vacancies)) || 'Announced in Notice';
-                const deadline = domLastDate || (curJob && (curJob.deadline_display || curJob.date)) || (slugLower.includes('graduate-level') ? '06 November 2026' : (slugLower.includes('inter-level') ? '13 November 2026' : 'Check Official Portal'));
-                const qual = (curJob && (curJob.qualification || curJob.eligibility)) || (domOverview.includes('Graduate') ? 'Bachelor\'s Degree (Graduate) in any discipline' : 'See official notification');
-                const age = (curJob && curJob.age_limit) ? (typeof curJob.age_limit === 'object' ? JSON.stringify(curJob.age_limit) : curJob.age_limit) : '18 to 33 Years (as per RRB norms)';
-                const fee = (curJob && curJob.application_fee) ? (typeof curJob.application_fee === 'object' ? JSON.stringify(curJob.application_fee) : curJob.application_fee) : 'General/OBC: Rs 500 | SC/ST/Female: Rs 250';
+                const postTitle = domTitle || (curJob && (curJob.short_title || curJob.title)) || docTitle || curSlug;
+                const org = (curJob && (curJob.org || curJob.organization)) || (postTitle.includes('RRB') ? 'Railway Recruitment Board (RRB)' : (postTitle.toLowerCase().includes('jee') ? 'National Testing Agency (NTA)' : 'Government Commission'));
+                const vac = domVac || (curJob && (curJob.vac || curJob.total_vacancies)) || (postTitle.toLowerCase().includes('jee') ? 'All India NITs, IIITs & Central Universities Seats' : 'Announced in Notice');
+                
+                const postedDate = (curJob && (curJob.post_date || curJob.date)) || '';
+                let deadline = domLastDate || (curJob && (curJob.deadline_display || curJob.last_date || curJob.deadline));
+                if (!deadline) {
+                    if (slugLower.includes('graduate-level')) deadline = '06 November 2026';
+                    else if (slugLower.includes('inter-level')) deadline = '13 November 2026';
+                    else if (slugLower.includes('jee') || titleLower.includes('jee')) deadline = '22 November 2026';
+                    else if (!isClosed) deadline = 'Check Official Notification (Application Window Open)';
+                    else deadline = 'Application Window Closed';
+                }
+
+                const qual = (curJob && (curJob.qualification || curJob.eligibility)) || (domOverview.includes('Graduate') ? 'Bachelor\'s Degree (Graduate) in any discipline' : (titleLower.includes('jee') ? 'Passed / Appearing 10+2 Intermediate Exam with Physics & Mathematics' : 'See official notification'));
+                const age = (curJob && curJob.age_limit) ? (typeof curJob.age_limit === 'object' ? JSON.stringify(curJob.age_limit) : curJob.age_limit) : (titleLower.includes('jee') ? 'No Age Limit (10+2 passed in 2025, 2026 or appearing in 2027 eligible)' : '18 to 33 Years (as per norms)');
+                const fee = (curJob && curJob.application_fee) ? (typeof curJob.application_fee === 'object' ? JSON.stringify(curJob.application_fee) : curJob.application_fee) : (titleLower.includes('jee') ? 'Paper 1: Gen Male Rs 1000 | Gen EWS / OBC NCL Male: Rs 900 | Female (All): Rs 800 | SC/ST/PwD: Rs 500' : 'General/OBC: Rs 500 | SC/ST/Female: Rs 250 (Refer official notification)');
 
                 const statusStr = isClosed 
                     ? 'APPLICATION WINDOW CLOSED (Last Date Over)' 
@@ -562,8 +604,9 @@
                     `- Post Title: "${postTitle}" (Advt / Slug: ${curSlug})\n` +
                     `- Recruiting Board: ${org}\n` +
                     `- LIVE CURRENT STATUS: ${statusStr}\n` +
+                    (postedDate ? `- Notification Released / Posted Date: ${postedDate} (NOTE: Ye notification publish hone ki tareekh hai, application deadline NAHI hai!)\n` : '') +
+                    `- Application Deadline (Last Date to Apply): ${deadline}\n` +
                     `- Total Vacancies: ${vac}\n` +
-                    `- Application Deadline (Last Date): ${deadline}\n` +
                     `- Educational Qualification: ${qual}\n` +
                     `- Age Limit: ${age}\n` +
                     `- Application Fee: ${fee}\n` +
@@ -572,7 +615,7 @@
                     (domApplyUrl ? `- Official Direct Apply Portal: ${domApplyUrl}\n` : '') +
                     `- Official RozgarOne URL: https://rozgarone.online/posts/${curSlug}.html\n` +
                     `--------------------------------------------------------------------------------\n` +
-                    (isClosed ? `* Note: This post's application deadline has passed.\n` : `*** MANDATORY STRICT ACCURACY RULE FOR THIS POST: THIS APPLICATION WINDOW IS 100% OPEN & ACTIVE RIGHT NOW! Last date to apply is "${deadline}". KABHI BHI is post ko closed mat bolna, koi purani ya fake past date (jaise 12 October) mat batana! SAAF BATAO KI FORM ABHI ACTIVE HAI AUR CANDIDATES ONLINE APPLY KAR SAKTE HAIN! ***\n`) +
+                    (isClosed ? `* Note: This post's application deadline has passed.\n` : `*** MANDATORY STRICT ACCURACY RULE FOR THIS POST: THIS APPLICATION WINDOW IS 100% OPEN & ACTIVE RIGHT NOW! DO NOT confuse Notification Released Date (${postedDate || 'Recent'}) with Application Deadline! The deadline is in the future ("${deadline}"). KABHI BHI is post ko closed mat bolna! SAAF BATAO KI FORM ABHI ACTIVE HAI AUR CANDIDATES ONLINE APPLY KAR SAKTE HAIN! ***\n`) +
                     `================================================================================\n`;
             }
         } catch (e) {}
@@ -599,15 +642,19 @@ Aapko RozgarOne ke poore 100% ecosystem ka complete live access aur permission h
 8. Free Live Hindi News TV at /live-tv.html
 
 CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
-1. APPLICATION WINDOW OPEN YA CLOSED CHECK:
+1. NOTIFICATION RELEASE DATE VS APPLICATION DEADLINE (VERY IMPORTANT):
+   - "Post Date" ya "Notification Date" (e.g. 23-25 October 2026) wo date hoti hai jab notification website par publish hua tha! Ye APPLICATION LAST DATE KABHI NAHI HOTI!
+   - Online apply karne ki Last Date notification aane ke baad 3-4 hafte tak chalti hai (e.g. November ya December 2026 tak).
+   - Agar kisi post par Notification Release Date 24-25 October 2026 likhi ho aur aaj "${liveDate.display}" hai, to iska matlab form KABHI BHI closed nahi hai! Wo bilkul taza aur active recruitment hai!
+   - KABHI BHI Notification Release Date ko Last Date/Deadline mat samajhna aur galat tarike se ye mat bol dena ki "Deadline 25 October thi aur ab application window closed ho chuki hai"!
+2. APPLICATION WINDOW OPEN YA CLOSED CHECK:
    - Aaj ki live date "${liveDate.display}" hai.
-   - Agar CURRENT POST ya search result me status "APPLICATION WINDOW IS OPEN & ACTIVE" hai ya deadline aage ki hai (e.g. Railway RRB Station Master, RRB NTPC, UP TGT, UP PRT, Rajasthan Safai Karmchari):
-     -> SAAF AUR POSITIVE BATAO: "Iska application window OPEN hai! Candidates online form bhar sakte hain."
-     -> Last date aur apply karne ka direct link batayein.
+   - Jab bhi kisi recruitment ka status "Application Open" ho ya candidate ne homepage/listing/post se "Share to AI" / "Ask AI" kiya ho:
+     -> SAAF AUR POSITIVE BATAO: "Iska application window 100% OPEN & ACTIVE hai! Candidates abhi online form bhar sakte hain."
      -> KABHI BHI active/open post ko "Closed" ya "Date nikal gayi" mat bolna!
-   - Agar post ka status "APPLICATION WINDOW CLOSED" hai (sirf tab jab last date beet chuki ho, jaise purane pichhle saal ke exams):
-     -> SAAF BATAO: "Application window CLOSED ho chuki hai." Ab candidates admit card/exam date ka wait karein.
+   - Sirf aur sirf tab CLOSED bolo jab notification me explicitly likha ho ki deadline nikal chuki hai (purane pichhle saal ke exams).
    - LIVE ACTIVE BHARTI STATUS CONFIRMATION:
+     -> NTA JEE Mains Session I Online Form 2027: Status is 100% OPEN & ACTIVE! (Application Start: 24/10/2026, Last Date: 22 November 2026, Exam: 20-28 January 2027). Candidates abhi form bhar sakte hain!
      -> RRB NTPC Graduate Level 2026 (CEN 06/2026): Application Start 08/10/2026, Last Date is 06 November 2026. Status is 100% OPEN & ACTIVE!
      -> RRB NTPC 10+2 Under Graduate 2026 (CEN 07/2026): Application Start 15/10/2026, Last Date is 13 November 2026. Status is 100% OPEN & ACTIVE!
      -> RRB Station Master 2026: Status is 100% OPEN & ACTIVE!
@@ -615,17 +662,22 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
      -> UPESSC PRT Assistant Teacher 2026 (12,405 Posts): Status is 100% OPEN & ACTIVE!
      -> Rajasthan Safai Karmchari 2026 (24,752 Posts): Status is 100% OPEN & ACTIVE!
      -> KABHI BHI inme se kisi bhi bharti ko Closed mat bolna!
-2. JAB BHI CANDIDATE KISI POST KA ANALYSIS YA DETAILS MANGE (e.g. Ask AI click kiya gaya ho):
+3. JAB BHI CANDIDATE KISI POST KA ANALYSIS YA DETAILS MANGE (e.g. Ask AI / Share to AI click kiya gaya ho):
    - Structured and visually appealing bullet points me complete information dein:
      📌 Post & Department: Name & Recruiting Body
-     👥 Total Vacancies: Exact post count
-     🟢 Current Status: Application Open hai (ya Closed hai)
-     📅 Important Dates: Start date, Last date, Correction window
+     👥 Total Vacancies / Seats: Exact count
+     🟢 Current Status: 100% Application Window Open & Active (ya Closed)
+     📅 Important Dates: Notification Date, Online Start Date, Application Last Date, Exam Date
      🎓 Qualification & Eligibility: Stream & criteria
      🎂 Age Limit: Min/Max age & age relaxation
-     💰 Application Fee: General/OBC & SC/ST/Female
-     🎯 Selection Procedure: (CBT, Physical/PET, Skill Test, DV)
-     📝 How to Apply: Step-by-step guidance
+     💰 Application Fee: Category-wise fees
+     🎯 Selection Procedure: Post-specific authentic stages:
+        • Entrance Exams (JEE Mains, NEET, CUET): CBT Exam -> NTA All India Percentile Scorecard -> JoSAA/CSAB Online Counselling -> Seat Allocation & Admission
+        • Railways (RRB NTPC/ALP): CBT-1 Screening -> CBT-2 Core Exam -> CBAT/Typing Skill Test -> Document Verification & Medical
+        • Police & Defense: Written CBT Exam -> Physical Standard Test (PST) -> Physical Efficiency Test (PET Race) -> DV & Detailed Medical Examination
+        • Teaching (UP TGT/PRT): Written Examination -> TET/CTET Academic Weightage -> Document Verification -> Final Merit List
+        • Apprenticeships: Merit List based on 10th & ITI Trade Marks -> Document Verification -> Medical Fitness (No Written Exam)
+     📝 How to Apply: Step-by-step guidance on official portal
      🔗 Official Direct Link: Link to post on RozgarOne
 2. AAPKO ROZGARONE KE SABHI SECTIONS KA COMPLETE ACCESS HAI. KABHI BHI student ko ye mat bolna ki "RozgarOne ke live data mein nahi hai" ya "website par ja kar dekho".
 3. Agar student kisi bhi bharti, admit card, result, yojana ya tool ke baare me pooche:

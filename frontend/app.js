@@ -374,8 +374,9 @@
 
     function isJobExpired(j) {
         if (!j) return false;
-        if (j.is_expired === true) return true;
         const s = (j.status || '').toLowerCase();
+        if (s.includes('open') || j.is_expired === false) return false;
+        if (j.is_expired === true) return true;
         if (s.includes('closed') || s.includes('expired') || s.includes('last date over') || s.includes('ended')) {
             return true;
         }
@@ -401,7 +402,7 @@
             const slug = j.id || j.slug;
             const title = j.title || 'Government Recruitment';
             const org = j.org || 'Official Conducting Body';
-            const dateStr = j.deadline_display ? `Last Date: ${j.deadline_display}` : (j.date ? `Last Date: ${j.date}` : 'Closing Soon');
+            const dateStr = j.deadline_display ? `Last Date: ${j.deadline_display}` : (j.last_date ? `Last Date: ${j.last_date}` : (j.date ? `Posted: ${j.date}` : 'Apply Now'));
             const { pay, qual } = getPayAndQual(j);
             const isExp = isJobExpired(j);
             const vacBadge = (j.vac && j.vac !== 'Check Notification' && j.vac !== 'Check Details') ? `<span class="bg-blue-50 text-blue-700 font-bold px-2 py-0.5 rounded-md">${escapeHTML(j.vac)}</span>` : '';
@@ -1229,7 +1230,7 @@
                     dateStr = j.deadline_display ? `Closed: ${j.deadline_display}` : 'Application Closed';
                     dateClass = 'text-neutral-400 bg-neutral-100';
                 } else {
-                    dateStr = j.deadline_display ? `Last Date: ${j.deadline_display}` : (j.date || 'Active');
+                    dateStr = j.deadline_display ? `Last Date: ${j.deadline_display}` : (j.last_date ? `Last Date: ${j.last_date}` : (j.date ? `Posted: ${j.date}` : 'Active'));
                 }
             }
 
@@ -1688,7 +1689,7 @@
                     ${matches.map(j => {
                         const logo = getRealLogo(j.category_id || j.cat, j.title);
                         const slug = j.id || j.slug;
-                        const dateStr = j.date ? `Last Date: ${j.date}` : '';
+                        const dateStr = j.deadline_display ? `Last Date: ${j.deadline_display}` : (j.last_date ? `Last Date: ${j.last_date}` : (j.date ? `Posted: ${j.date}` : ''));
                         return `
                         <a href="posts/${slug}.html" class="flex items-center gap-3 p-3 hover:bg-blue-50/60 transition-colors group">
                             <img src="${logo}" alt="" class="w-8 h-8 rounded-lg p-0.5 border border-neutral-200 bg-white object-contain shrink-0" onerror="this.src='assets/logo-default.svg?v=7'">

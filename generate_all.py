@@ -96,6 +96,29 @@ def get_selection_procedure(job):
     org = (job.get('organization') or job.get('org') or '').lower()
     full = f"{title} {cat} {org}"
 
+    if any(k in full for k in ['jee', 'neet', 'cuet', 'clat', 'cat', 'gate', 'admission', 'entrance']):
+        if 'jee' in full:
+            return [
+                "Stage 1: Computer Based Test (CBT - Paper 1 for B.E./B.Tech, Paper 2A for B.Arch, Paper 2B for B.Planning)",
+                "Stage 2: NTA All India Rank (AIR) & Percentile Scorecard Declaration (Cutoff for JEE Advanced)",
+                "Stage 3: Centralized Online Counselling & Seat Allocation (JoSAA / CSAB Counselling)",
+                "Stage 4: Document Verification & Reporting at Allotted Institute (NITs, IIITs, GFTIs)"
+            ]
+        elif 'neet' in full:
+            return [
+                "Stage 1: National Eligibility cum Entrance Test (NEET UG Pen & Paper OMR Exam)",
+                "Stage 2: All India Rank (AIR) & Category Cutoff Percentile Declaration",
+                "Stage 3: Online Centralized & State Quota Medical Counselling (MCC & State DGME)",
+                "Stage 4: Document Verification & Medical College Admission Reporting"
+            ]
+        else:
+            return [
+                "Stage 1: National / State Level Entrance Examination (CBT / Written Test)",
+                "Stage 2: Scorecard & Merit List Declaration as per Category Norms",
+                "Stage 3: Centralized Online Seat Allotment / Counselling Rounds",
+                "Stage 4: Document Verification & University / College Admission Confirmation"
+            ]
+
     if 'apprentice' in full or 'trade apprentice' in full:
         return [
             "Stage 1: Shortlisting based on Merit (Class 10th & ITI Trade Marks Percentage)",
@@ -224,6 +247,18 @@ def get_how_to_apply(job):
     title = (job.get('title') or '').lower()
     org = (job.get('organization') or job.get('org') or '').lower()
     full = f"{title} {org}"
+
+    # 0. Entrance & Admissions (NTA JEE, NEET, CUET)
+    if any(k in full for k in ['jee', 'neet', 'cuet', 'nta', 'entrance', 'admission']):
+        return [
+            "Visit the official testing authority portal (e.g. jeemain.nta.nic.in / nta.ac.in).",
+            "Click on 'New Candidate Registration' and authenticate via DigiLocker or Aadhaar Number.",
+            "Fill in candidate profile, academic details, and select desired Paper(s) & Exam City choices.",
+            "Upload recent passport photograph (with 80% face visible) and signature in specified formats.",
+            "Pay the examination fee online via Debit Card, Credit Card, Net Banking, or UPI.",
+            "Review the final application preview and click Submit.",
+            "Download and safely print the Confirmation Page for JoSAA/CSAB counselling."
+        ]
 
     # 1. UPSSSC & UPPSC (Uttar Pradesh) - Check before generic SSC!
     if 'upsssc' in full or 'uppsc' in full:
