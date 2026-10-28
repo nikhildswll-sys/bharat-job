@@ -3,12 +3,12 @@ RozgarOne Automated Google Web Stories Engine
 Generates 100% Valid Google AMP Web Stories for Sarkari Jobs & Results.
 Features:
 - Valid AMP Boilerplate & amp-story 1.0 specifications
+- Real Application Fee extraction directly from post data (no hardcoding, no false zeros)
+- Clean, entity-safe titles (fixes any code/attribute leakage in mobile header)
 - Discover & Search Console optimized metadata & canonical tags
-- High-CTR mobile visual presentation
 - Auto-generates frontend/stories/{slug}.html
 - Injects Web Stories Carousel Tray into frontend/index.html
-- Generates frontend/stories_data.js for frontend consumption
-- Generates frontend/stories-sitemap.xml
+- Generates frontend/stories_data.js & stories-sitemap.xml
 """
 
 import os
@@ -37,6 +37,14 @@ def clean_txt(s):
     s = re.sub(r'Sarkari\s*Result', 'RozgarOne', s, flags=re.IGNORECASE)
     return s.strip()
 
+def clean_attr(s):
+    """Clean string strictly for HTML attributes (eliminates any code leaking in mobile header)"""
+    if not s: return ""
+    s = clean_txt(s)
+    s = re.sub(r'["\']', '', s)
+    s = re.sub(r'[<>&]', '', s)
+    return s.strip()[:70]
+
 def get_org_logo_url(org_name, title):
     comb = (org_name + " " + title).lower()
     if any(k in comb for k in ["railway", "rrb", "rrc"]):
@@ -51,10 +59,36 @@ def get_org_logo_url(org_name, title):
         return "https://rozgarone.online/assets/logo-police.png"
     return "https://rozgarone.online/assets/icon-192x192.png"
 
+def extract_real_fees(fee_dict):
+    """Extract 100% authentic application fee details from the post data"""
+    if not isinstance(fee_dict, dict) or not fee_dict:
+        return [("Application Fee", "Check Notification Details")]
+
+    fees = []
+    payment_mode = ""
+
+    for k, v in fee_dict.items():
+        k_str = clean_txt(k)
+        v_str = clean_txt(v)
+        if not v_str or not k_str:
+            continue
+        k_lower = k_str.lower()
+        if "payment mode" in k_lower or "pay through" in k_lower:
+            payment_mode = v_str
+            continue
+        if any(bad in k_lower for bad in ["note", "instruction"]):
+            continue
+        fees.append((k_str, v_str))
+
+    if not fees:
+        return [("Application Fee", "Check Notification Details")]
+    return fees[:4]
+
 def render_amp_story(post):
     slug = post.get("slug") or post.get("id")
-    title = clean_txt(post.get("title", ""))
-    short_title = clean_txt(post.get("short_title", "")) or title
+    raw_title = clean_txt(post.get("title", ""))
+    safe_story_title = clean_attr(raw_title)
+    short_title = clean_txt(post.get("short_title", "")) or raw_title
     org = clean_txt(post.get("organization", "")) or "Government of India"
     vacancies = clean_txt(post.get("total_vacancies", "")) or "Multiple Vacancies"
     
@@ -64,14 +98,15 @@ def render_amp_story(post):
     last_date = imp_dates.get("Apply Online Last Date") or imp_dates.get("Last Date for Apply Online") or imp_dates.get("Last Date") or "Closing Soon"
     fee_date = imp_dates.get("Last Date For Fee Payment") or imp_dates.get("Last Date Fee Payment") or last_date
 
-    # Age & Fee
+    # Age Details
     age_dict = post.get("age_limit") or {}
     min_age = age_dict.get("Minimum Age") or "18 Years"
     max_age = age_dict.get("Maximum Age") or "35 Years"
+    age_rule = clean_txt(age_dict.get("Age Rule") or "Age Relaxation as per rules.")
 
+    # REAL Application Fees extraction
     fee_dict = post.get("application_fee") or {}
-    gen_fee = fee_dict.get("General / OBC / EWS") or fee_dict.get("General / OBC") or "₹ 0/-"
-    sc_fee = fee_dict.get("SC / ST / PH") or fee_dict.get("SC / ST") or fee_dict.get("SC / ST / EBC") or "₹ 0/-"
+    real_fees = extract_real_fees(fee_dict)
 
     # Qualification & breakdown
     vac_details = post.get("vacancy_details") or []
@@ -82,7 +117,7 @@ def render_amp_story(post):
             break
     
     canonical_url = f"https://rozgarone.online/posts/{slug}.html"
-    logo_url = get_org_logo_url(org, title)
+    logo_url = get_org_logo_url(org, raw_title)
 
     # Pick background images
     bg_1 = "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=720&q=80"
@@ -91,11 +126,23 @@ def render_amp_story(post):
     bg_4 = "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=720&q=80"
     bg_5 = "https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=720&q=80"
 
+    # Generate Fee Cards HTML
+    fee_cards_html = []
+    for cat_name, amt in real_fees:
+        fee_cards_html.append(f"""
+          <div class="date-card">
+            <div>
+              <div class="lbl">{escape_xml(cat_name)}</div>
+              <div class="val" style="color: #facc15;">{escape_xml(amt)}</div>
+            </div>
+          </div>""")
+    fee_cards_str = "\n".join(fee_cards_html)
+
     html_content = f"""<!doctype html>
 <html ⚡ lang="hi">
 <head>
   <meta charset="utf-8">
-  <title>{escape_xml(title)} | Web Story</title>
+  <title>{escape_xml(safe_story_title)} | Web Story</title>
   <link rel="canonical" href="{canonical_url}">
   <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1">
   
@@ -288,7 +335,7 @@ def render_amp_story(post):
 <body>
 
   <amp-story standalone
-    title="{escape_xml(title)}"
+    title="{escape_xml(safe_story_title)}"
     publisher="RozgarOne"
     publisher-logo-src="{PUBLISHER_LOGO}"
     poster-portrait-src="{DEFAULT_POSTER}">
@@ -296,7 +343,7 @@ def render_amp_story(post):
     <!-- PAGE 1: COVER -->
     <amp-story-page id="page-cover">
       <amp-story-grid-layer template="fill">
-        <amp-img src="{bg_1}" width="720" height="1280" layout="responsive" alt="{escape_xml(title)}"></amp-img>
+        <amp-img src="{bg_1}" width="720" height="1280" layout="responsive" alt="{escape_xml(safe_story_title)}"></amp-img>
       </amp-story-grid-layer>
       <amp-story-grid-layer template="vertical" class="layer-content">
         <div>
@@ -377,18 +424,9 @@ def render_amp_story(post):
               <div class="stat-num">{escape_xml(max_age)}</div>
             </div>
           </div>
-          <div class="date-card">
-            <div>
-              <div class="lbl">General / OBC / EWS Fee</div>
-              <div class="val" style="color: #facc15;">{escape_xml(gen_fee)}</div>
-            </div>
-          </div>
-          <div class="date-card">
-            <div>
-              <div class="lbl">SC / ST / Reserved Fee</div>
-              <div class="val" style="color: #34d399;">{escape_xml(sc_fee)}</div>
-            </div>
-          </div>
+
+          <!-- 100% Real Fee Details from Post -->
+          {fee_cards_str}
         </div>
 
         <div class="tap-hint">👉 Tap right for Qualification</div>
@@ -469,7 +507,7 @@ def update_homepage_stories_tray(stories):
         display_title = s['short_title'].replace('Recruitment', '').replace('Online Form', '').strip()
         cards.append(f'''<a href="{s['story_url']}" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="{escape_xml(s['title'])}">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="{s['logo']}" alt="{escape_xml(s['org'])}" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>

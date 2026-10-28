@@ -247,89 +247,6 @@
 </div>
 </div>
 </div>
-<script>
-                    function toggleNavMore(e) {
-                        if (e) {
-                            e.preventDefault();
-                            e.stopPropagation();
-                        }
-                        var menu = document.getElementById('moreDropdownMenu');
-                        var arrow = document.getElementById('moreNavArrowSvg');
-                        var btn = document.getElementById('moreDropdownBtn');
-                        if (!menu) return;
-                        var isClosed = menu.classList.contains('hidden');
-                        if (isClosed) {
-                            menu.classList.remove('hidden');
-                            if (arrow) arrow.classList.add('rotate-180');
-                            if (btn) btn.setAttribute('aria-expanded', 'true');
-                        } else {
-                            menu.classList.add('hidden');
-                            if (arrow) arrow.classList.remove('rotate-180');
-                            if (btn) btn.setAttribute('aria-expanded', 'false');
-                        }
-                    }
-                    window.toggleNavMore = toggleNavMore;
-
-                    // Hover with leave buffer
-                    (function() {
-                        var container = document.getElementById('moreDropdownContainer');
-                        var leaveTimer = null;
-                        if (container) {
-                            container.addEventListener('mouseenter', function() {
-                                clearTimeout(leaveTimer);
-                                var menu = document.getElementById('moreDropdownMenu');
-                                var arrow = document.getElementById('moreNavArrowSvg');
-                                var btn = document.getElementById('moreDropdownBtn');
-                                if (menu) {
-                                    menu.classList.remove('hidden');
-                                    if (arrow) arrow.classList.add('rotate-180');
-                                    if (btn) btn.setAttribute('aria-expanded', 'true');
-                                }
-                            });
-                            container.addEventListener('mouseleave', function() {
-                                leaveTimer = setTimeout(function() {
-                                    var menu = document.getElementById('moreDropdownMenu');
-                                    var arrow = document.getElementById('moreNavArrowSvg');
-                                    var btn = document.getElementById('moreDropdownBtn');
-                                    if (menu) {
-                                        menu.classList.add('hidden');
-                                        if (arrow) arrow.classList.remove('rotate-180');
-                                        if (btn) btn.setAttribute('aria-expanded', 'false');
-                                    }
-                                }, 180);
-                            });
-                        }
-
-                        // Close dropdown on outside click
-                        document.addEventListener('click', function(e) {
-                            var container = document.getElementById('moreDropdownContainer');
-                            var menu = document.getElementById('moreDropdownMenu');
-                            var arrow = document.getElementById('moreNavArrowSvg');
-                            var btn = document.getElementById('moreDropdownBtn');
-                            if (menu && !menu.classList.contains('hidden')) {
-                                if (!container || !container.contains(e.target)) {
-                                    menu.classList.add('hidden');
-                                    if (arrow) arrow.classList.remove('rotate-180');
-                                    if (btn) btn.setAttribute('aria-expanded', 'false');
-                                }
-                            }
-                        });
-
-                        // Close on Escape key
-                        document.addEventListener('keydown', function(e) {
-                            if (e.key === 'Escape') {
-                                var menu = document.getElementById('moreDropdownMenu');
-                                var arrow = document.getElementById('moreNavArrowSvg');
-                                var btn = document.getElementById('moreDropdownBtn');
-                                if (menu && !menu.classList.contains('hidden')) {
-                                    menu.classList.add('hidden');
-                                    if (arrow) arrow.classList.remove('rotate-180');
-                                    if (btn) btn.setAttribute('aria-expanded', 'false');
-                                }
-                            }
-                        });
-                    })();
-                </script>
 </nav>
 <!-- Right Controls: Game Zone Button + Search Icon -->
 <div class="flex items-center gap-2 shrink-0">
@@ -466,7 +383,7 @@
   <div class="flex items-center gap-3 sm:gap-4 overflow-x-auto pb-1 no-scrollbar scroll-smooth">
     <a href="/stories/bihar-bpsc-auditor-2026.html" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="BPSC Auditor Mains Online Form 2026">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="https://rozgarone.online/assets/logo-police.png" alt="Bihar Public Service Commission (BPSC)" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>
@@ -480,7 +397,7 @@
 </a>
 <a href="/stories/upessc-prt-assistant-teacher-2026.html" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="UPESSC PRT Assistant Teacher Recruitment 2026">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="https://rozgarone.online/assets/logo-ssc.png" alt="UPESSC" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>
@@ -494,7 +411,7 @@
 </a>
 <a href="/stories/railway-rrb-station-master-2026.html" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="Railway RRB Station Master Recruitment 2026">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="https://rozgarone.online/assets/logo-railway.png" alt="Railway Recruitment Board (RRB)" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>
@@ -508,7 +425,7 @@
 </a>
 <a href="/stories/upessc-up-tgt-2026.html" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="UPESSC UP TGT Recruitment 2026">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="https://rozgarone.online/assets/logo-ssc.png" alt="Staff Selection Commission (SSC)" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>
@@ -522,7 +439,7 @@
 </a>
 <a href="/stories/nta-jee-mains-session-i-2027.html" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="NTA JEE Mains Session I Online Form 2027">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="https://rozgarone.online/assets/logo-police.png" alt="NTA" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>
@@ -536,7 +453,7 @@
 </a>
 <a href="/stories/rrb-ntpc-inter-level-07-2026.html" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="RRB NTPC 10+2 UG Recruitment 2026">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="https://rozgarone.online/assets/logo-railway.png" alt="RRB" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>
@@ -550,7 +467,7 @@
 </a>
 <a href="/stories/indian-coast-guard-cgept-01-2027-02-2027.html" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="Indian Coast Guard CGEPT 01/2027 &amp; 02/2027 Correction Form">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="https://rozgarone.online/assets/icon-192x192.png" alt="Indian Coast Guard CGEPT 01/2027 &amp; 02/2027 Correction Form" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>
@@ -564,7 +481,7 @@
 </a>
 <a href="/stories/rajasthan-safai-karmchari-2026.html" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="Rajasthan Safai Karmchari Recruitment 2026">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="https://rozgarone.online/assets/icon-192x192.png" alt="Rajasthan" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>
@@ -578,7 +495,7 @@
 </a>
 <a href="/stories/assam-rifles-technical-tradesman-2026.html" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="Assam Rifles Technical / Tradesman Recruitment 2026">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="https://rozgarone.online/assets/icon-192x192.png" alt="Assam Rifles Technical / Tradesman" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>
@@ -592,7 +509,7 @@
 </a>
 <a href="/stories/uppsc-ro-aro-oct26.html" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="UPPSC RO / ARO Recruitment 2026">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="https://rozgarone.online/assets/logo-police.png" alt="Uttar Pradesh Public Service Commission (UPPSC)" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>
@@ -606,7 +523,7 @@
 </a>
 <a href="/stories/upsssc-inter-12th-level-2026.html" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="UPSSSC Inter (12th) Level Recruitment 2026">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="https://rozgarone.online/assets/logo-ssc.png" alt="Staff Selection Commission (SSC)" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>
@@ -620,7 +537,7 @@
 </a>
 <a href="/stories/rrb-ntpc-graduate-level-06-2026.html" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="RRB NTPC Graduate Level Recruitment 2026">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="https://rozgarone.online/assets/logo-railway.png" alt="RRB" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>
@@ -634,7 +551,7 @@
 </a>
 <a href="/stories/bpsc-school-teacher-tre-4-0-2026.html" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="BPSC School Teacher TRE 4.0 Recruitment 2026">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="https://rozgarone.online/assets/logo-police.png" alt="Bihar Public Service Commission (BPSC)" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>
@@ -648,7 +565,7 @@
 </a>
 <a href="/stories/hpsc-fso-2026.html" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="HPSC Food Safety Officer (FSO) Recruitment 2026">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="https://rozgarone.online/assets/icon-192x192.png" alt="HPSC" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>
@@ -662,7 +579,7 @@
 </a>
 <a href="/stories/supreme-court-junior-court-assistant-2026.html" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="Supreme Court of India Junior Court Assistant Recruitment 2026">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="https://rozgarone.online/assets/logo-police.png" alt="Supreme Court of India (SCI)" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>
@@ -676,7 +593,7 @@
 </a>
 <a href="/stories/nicl-ao-2026.html" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="NICL Administrative Officer Recruitment 2026">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="https://rozgarone.online/assets/icon-192x192.png" alt="NICL Administrative Officer" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>
@@ -690,7 +607,7 @@
 </a>
 <a href="/stories/upessc-up-principal-inter-level-2026.html" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="UPESSC UP Principal Inter Level Recruitment 2026">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="https://rozgarone.online/assets/logo-ssc.png" alt="UPESSC" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>
@@ -704,7 +621,7 @@
 </a>
 <a href="/stories/upessc-up-headmaster-2026.html" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="UPESSC UP Headmaster Recruitment 2026">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="https://rozgarone.online/assets/logo-ssc.png" alt="UPESSC" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>
@@ -718,7 +635,7 @@
 </a>
 <a href="/stories/isro-ursc-various-post-2026.html" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="ISRO URSC Various Post Recruitment 2026">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="https://rozgarone.online/assets/icon-192x192.png" alt="Indian Space Research Organisation (ISRO)" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>
@@ -732,7 +649,7 @@
 </a>
 <a href="/stories/up-anganwadi-bharti-2026.html" target="_blank" class="flex flex-col items-center gap-1.5 shrink-0 group w-[74px] sm:w-[82px] text-center" title="UP Anganwadi Bharti Recruitment 2026">
   <div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 group-hover:scale-105 transition-transform shadow-xs">
-    <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white dark:bg-slate-800 p-1 flex items-center justify-center overflow-hidden">
       <img src="https://rozgarone.online/assets/icon-192x192.png" alt="Official Conducting Body" class="w-full h-full object-contain rounded-full" onerror="this.src='/assets/favicon-48x48.png'">
     </div>
     <span class="absolute -bottom-1 -right-1 bg-rose-600 text-[8px] font-black text-white px-1.5 py-0.2 rounded-full border border-white">STORY</span>
@@ -2852,5 +2769,88 @@
 <script defer="" src="assets/app-install-banner.js"></script>
 <script defer="" src="/assets/ai-chat.js?v=26_fix_post_date_deadline"></script>
 <script defer="" src="assets/live-rates.js?v=20261026_live"></script>
+<script>
+                    function toggleNavMore(e) {
+                        if (e) {
+                            e.preventDefault();
+                            e.stopPropagation();
+                        }
+                        var menu = document.getElementById('moreDropdownMenu');
+                        var arrow = document.getElementById('moreNavArrowSvg');
+                        var btn = document.getElementById('moreDropdownBtn');
+                        if (!menu) return;
+                        var isClosed = menu.classList.contains('hidden');
+                        if (isClosed) {
+                            menu.classList.remove('hidden');
+                            if (arrow) arrow.classList.add('rotate-180');
+                            if (btn) btn.setAttribute('aria-expanded', 'true');
+                        } else {
+                            menu.classList.add('hidden');
+                            if (arrow) arrow.classList.remove('rotate-180');
+                            if (btn) btn.setAttribute('aria-expanded', 'false');
+                        }
+                    }
+                    window.toggleNavMore = toggleNavMore;
+
+                    // Hover with leave buffer
+                    (function() {
+                        var container = document.getElementById('moreDropdownContainer');
+                        var leaveTimer = null;
+                        if (container) {
+                            container.addEventListener('mouseenter', function() {
+                                clearTimeout(leaveTimer);
+                                var menu = document.getElementById('moreDropdownMenu');
+                                var arrow = document.getElementById('moreNavArrowSvg');
+                                var btn = document.getElementById('moreDropdownBtn');
+                                if (menu) {
+                                    menu.classList.remove('hidden');
+                                    if (arrow) arrow.classList.add('rotate-180');
+                                    if (btn) btn.setAttribute('aria-expanded', 'true');
+                                }
+                            });
+                            container.addEventListener('mouseleave', function() {
+                                leaveTimer = setTimeout(function() {
+                                    var menu = document.getElementById('moreDropdownMenu');
+                                    var arrow = document.getElementById('moreNavArrowSvg');
+                                    var btn = document.getElementById('moreDropdownBtn');
+                                    if (menu) {
+                                        menu.classList.add('hidden');
+                                        if (arrow) arrow.classList.remove('rotate-180');
+                                        if (btn) btn.setAttribute('aria-expanded', 'false');
+                                    }
+                                }, 180);
+                            });
+                        }
+
+                        // Close dropdown on outside click
+                        document.addEventListener('click', function(e) {
+                            var container = document.getElementById('moreDropdownContainer');
+                            var menu = document.getElementById('moreDropdownMenu');
+                            var arrow = document.getElementById('moreNavArrowSvg');
+                            var btn = document.getElementById('moreDropdownBtn');
+                            if (menu && !menu.classList.contains('hidden')) {
+                                if (!container || !container.contains(e.target)) {
+                                    menu.classList.add('hidden');
+                                    if (arrow) arrow.classList.remove('rotate-180');
+                                    if (btn) btn.setAttribute('aria-expanded', 'false');
+                                }
+                            }
+                        });
+
+                        // Close on Escape key
+                        document.addEventListener('keydown', function(e) {
+                            if (e.key === 'Escape') {
+                                var menu = document.getElementById('moreDropdownMenu');
+                                var arrow = document.getElementById('moreNavArrowSvg');
+                                var btn = document.getElementById('moreDropdownBtn');
+                                if (menu && !menu.classList.contains('hidden')) {
+                                    menu.classList.add('hidden');
+                                    if (arrow) arrow.classList.remove('rotate-180');
+                                    if (btn) btn.setAttribute('aria-expanded', 'false');
+                                }
+                            }
+                        });
+                    })();
+                </script>
 </body>
 </html>

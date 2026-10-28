@@ -248,7 +248,7 @@
         if (!bar) {
             bar = document.createElement('div');
             bar.id = 'topBulletinsBar';
-            bar.className = 'w-full max-w-full text-xs py-1.5 sm:py-2 px-2.5 sm:px-6 relative z-[60] flex items-center justify-between overflow-hidden shadow-xs';
+            bar.className = 'w-full max-w-full text-xs py-1.5 sm:py-2 px-2.5 sm:px-6 relative z-[60] hidden md:flex items-center justify-between overflow-hidden shadow-xs';
             
             // Inject before header or at top of body
             const header = document.querySelector('header');
