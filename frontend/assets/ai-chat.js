@@ -1814,7 +1814,7 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
 
     // Auto-stop when window is closed, minimized or navigated away
     if (typeof window !== 'undefined') {
-        window.addEventListener('beforeunload', stopSpeaking);
+        // beforeunload deprecated - pagehide handles it
         window.addEventListener('pagehide', stopSpeaking);
         document.addEventListener('visibilitychange', () => {
             if (document.hidden) stopSpeaking();
