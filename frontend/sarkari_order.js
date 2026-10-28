@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-isolated-categories-2026"
   ],
   "admit_cards": [
+    "isro-icrb-scientist-engineer-2026",
     "upsssc-pet-2026",
     "ntpc-assistant-officer-2026",
     "ssc-cgl-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "nicl-assistant-2026",
     "mppsc-adpo-2026",
     "bsf-hc-ro-rm-2025",
-    "bihar-stet-2026",
-    "rrb-paramedical-staff-05-2026"
+    "bihar-stet-2026"
   ],
   "results": [
     "upsssc-stenographer-2026",
@@ -77,14 +77,13 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-moharir-2022",
     "aiims-norcet-11th-nursing-officer-2026",
     "bihar-police-csbc-constable-2026",
-    "ssc-selection-phase-14-2026",
-    "ongc-geologists-and-engineers-e1-2026"
+    "ongc-geologists-and-engineers-e1-2026",
+    "ssc-stenographer-c-d-2026"
   ],
   "answer_keys": [
     "rrb-section-controller-03-2026",
     "rrb-technician-2026",
     "bpsc-apo-2026",
-    "ssc-selection-phase-14-2026",
     "mpesb-group-2-sub-group-4-patwari-2026",
     "rajasthan-set-2026",
     "utet-2026",
@@ -95,7 +94,8 @@ window.SARKARI_SLUG_ORDER = {
     "indian-airforce-agniveer-vayu-intake-02-2027",
     "patna-high-court-assistant-2026",
     "ssc-stenographer-2026",
-    "upsssc-pharmacist-ayurvedic-2024"
+    "upsssc-pharmacist-ayurvedic-2024",
+    "upsssc-excise-constable-2026"
   ],
   "syllabus": [],
   "admission": [
