@@ -1449,8 +1449,9 @@ def render_post_page(job):
     <script src="../playzora-promo.js?v=1"></script>
     <script src="../ads_config.js?v=1"></script>
     <script src="../ads-engine.js?v=1" defer></script>
+    <script src="../home_data.js" defer></script>
     <script src="/affiliate_books.js" defer></script>
-    <script src="/assets/ai-chat.js?v=23_ask_ai_instant" defer></script>\n</body>
+    <script src="/assets/ai-chat.js?v=24_rrb_ntpc_live_fix" defer></script>\n</body>
 </html>
 """
 
