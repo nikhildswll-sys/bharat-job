@@ -333,11 +333,25 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
 
         headers = [clean_text(th.get_text()).lower() for th in rows[0].find_all(['td', 'th'])]
         start_idx = 1
-        if len(rows) > 1 and any(w in headers[0] for w in ['recruitment', 'education qualification', 'vacancy details', 'details']):
+        r0_text = ' '.join(headers)
+        if len(rows) > 1 and len(rows[0].find_all(['td', 'th'])) == 1:
+            r1_cells = [clean_text(th.get_text()).lower() for th in rows[1].find_all(['td', 'th'])]
+            # True column header rows contain short label cells, not long qualification text
+            is_r1_header = False
+            if all(len(c) < 40 for c in r1_cells):
+                if any(w in ' '.join(r1_cells) for w in ['post name', 'name of post', 'eligibility', 'qualification', 'total post', 'total vacancy']):
+                    is_r1_header = True
+            if is_r1_header:
+                start_idx = 2
+                headers = r1_cells
+            else:
+                start_idx = 1
+                headers = []
+        elif len(rows) > 1 and any(w in r0_text for w in ['recruitment', 'education qualification', 'vacancy details']):
             headers = [clean_text(th.get_text()).lower() for th in rows[1].find_all(['td', 'th'])]
             start_idx = 2
 
-        is_elig_table = any(w in ' '.join(headers) for w in ['eligibility', 'qualification', 'criteria'])
+        is_elig_table = any(w in ' '.join(headers) or w in r0_text for w in ['eligibility', 'qualification', 'criteria'])
 
         for tr in rows[start_idx:]:
             cols = [clean_text(td.get_text()) for td in tr.find_all(['td', 'th'])]
@@ -376,6 +390,45 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
     if category_breakdown:
         post["category_wise_vacancies"] = category_breakdown
 
+    # If vacancy table has no granular posts, generate from category_breakdown
+    if len(vac_table_entries) <= 1 and category_breakdown:
+        cat_posts = []
+        seen_posts = set()
+        for r in category_breakdown:
+            if not isinstance(r, list) or len(r) < 3:
+                continue
+            r_lower = [str(x).lower().strip() for x in r]
+            if any(k in r_lower for k in ['post name', 'name of post', 'category', 'total', 'ur', 'obc', 'sc', 'st']):
+                continue
+            p_name = clean_text(r[0])
+            total_seats = clean_text(r[-1])
+            if p_name and total_seats and p_name not in seen_posts and not is_invalid_vacancy(p_name, total_seats):
+                seen_posts.add(p_name)
+                # Match eligibility
+                matched_elig = ''
+                if p_name in elig_table_entries:
+                    matched_elig = elig_table_entries[p_name]
+                else:
+                    p_tokens = set(re.findall(r'[a-zA-Z]+', p_name.lower()))
+                    best_match = None
+                    best_score = 0
+                    for ek, ev in elig_table_entries.items():
+                        e_tokens = set(re.findall(r'[a-zA-Z]+', ek.lower()))
+                        common = len(p_tokens.intersection(e_tokens))
+                        if common > best_score:
+                            best_score = common
+                            best_match = ev
+                    if best_match and best_score >= 1:
+                        matched_elig = best_match
+
+                cat_posts.append({
+                    'post_name': p_name,
+                    'total': f"{total_seats} Posts" if not total_seats.endswith('Posts') else total_seats,
+                    'eligibility': matched_elig or standalone_elig or ''
+                })
+        if cat_posts:
+            vac_table_entries = cat_posts
+
     # Merge eligibility into vac_table_entries
     for entry in vac_table_entries:
         p_name = entry['post_name']
@@ -385,10 +438,17 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
             if p_name in elig_table_entries:
                 cur_elig = elig_table_entries[p_name]
             else:
+                p_tokens = set(re.findall(r'[a-zA-Z]+', p_name.lower()))
+                best_match = None
+                best_score = 0
                 for ek, ev in elig_table_entries.items():
-                    if ek.lower() in p_name.lower() or p_name.lower() in ek.lower():
-                        cur_elig = ev
-                        break
+                    e_tokens = set(re.findall(r'[a-zA-Z]+', ek.lower()))
+                    common = len(p_tokens.intersection(e_tokens))
+                    if common > best_score:
+                        best_score = common
+                        best_match = ev
+                if best_match and best_score >= 1:
+                    cur_elig = best_match
             if not cur_elig and len(vac_table_entries) == 1 and len(elig_table_entries) == 1:
                 cur_elig = list(elig_table_entries.values())[0]
 

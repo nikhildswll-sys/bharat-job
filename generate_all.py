@@ -694,6 +694,53 @@ def build_vacancy_tables(job):
         </div>
         """
 
+    # 1.5 Category-Wise Breakdown Tables from category_wise_vacancies
+    cat_vacancies = job.get('category_wise_vacancies', [])
+    if cat_vacancies and isinstance(cat_vacancies, list):
+        current_header = []
+        current_rows = []
+        batch_tables = []
+        for row in cat_vacancies:
+            if not isinstance(row, list) or len(row) < 3:
+                continue
+            row_lower = [str(c).lower().strip() for c in row]
+            if any(k in row_lower for k in ['post name', 'name of post', 'category', 'cadre', 'trade']) and any(k in row_lower for k in ['total', 'ur', 'sc', 'st', 'obc']):
+                if current_header and current_rows:
+                    batch_tables.append((current_header, current_rows))
+                current_header = row
+                current_rows = []
+            else:
+                if not current_header:
+                    current_header = ['Post Name', 'UR', 'EWS', 'OBC', 'SC', 'ST', 'Total']
+                current_rows.append(row)
+        if current_header and current_rows:
+            batch_tables.append((current_header, current_rows))
+
+        for b_idx, (b_hdr, b_rows) in enumerate(batch_tables):
+            hdr_cells = "".join([f'<th class="py-2.5 px-3 text-center first:text-left last:font-black last:text-neutral-900">{clean_text(h)}</th>' for h in b_hdr])
+            rows_html = ""
+            for r in b_rows:
+                cells_html = "".join([f'<td class="py-2 px-3 text-xs text-center first:text-left first:font-bold first:text-neutral-900 last:font-bold last:text-blue-700">{clean_text(c)}</td>' for c in r])
+                rows_html += f'<tr class="border-b border-neutral-100 hover:bg-neutral-50/60 transition-colors">{cells_html}</tr>\n'
+
+            batch_title = f"Category-Wise Post Details (Batch {b_idx + 1})" if len(batch_tables) > 1 else "Category-Wise Vacancy Breakdown"
+            output_html += f"""
+            <div class="mt-6 mb-6">
+                <h3 class="text-xs sm:text-sm font-bold uppercase tracking-wider text-neutral-900 mb-2 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+                    {batch_title}
+                </h3>
+                <div class="overflow-x-auto border border-neutral-200 rounded-2xl bg-white shadow-xs">
+                    <table class="w-full text-left border-collapse min-w-[620px]">
+                        <thead class="bg-neutral-50 border-b border-neutral-200 text-[11px] font-bold text-neutral-500 uppercase tracking-wider">
+                            <tr>{hdr_cells}</tr>
+                        </thead>
+                        <tbody>{rows_html}</tbody>
+                    </table>
+                </div>
+            </div>
+            """
+
     # 2. Zone/Category-wise Table (e.g. for RRB NTPC, SSC GD)
     if zone_rows:
         rows_str = ""
