@@ -1,10 +1,10 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "indian-coast-guard-cgept-01-2027-02-2027",
     "railway-rrb-station-master-2026",
     "rrb-ntpc-inter-level-07-2026",
     "upessc-up-tgt-2026",
     "upessc-prt-assistant-teacher-2026",
+    "indian-coast-guard-cgept-01-2027-02-2027",
     "rajasthan-safai-karmchari-2026",
     "assam-rifles-technical-tradesman-2026",
     "hpsc-fso-2026",
@@ -28,12 +28,13 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "admit_cards": [
     "upsssc-pet-2026",
+    "ntpc-assistant-officer-2026",
     "ssc-je-2026",
-    "cisf-constable-fire-dv-pet-pst-exam-date",
-    "cisf-constable-driver-trade-test-dv-admit-card-2025",
-    "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
-    "2026-ssc-cpo-si-sep26",
     "ssc-cgl-2026",
+    "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
+    "cisf-constable-driver-trade-test-dv-admit-card-2025",
+    "cisf-constable-fire-dv-pet-pst-exam-date",
+    "2026-ssc-cpo-si-sep26",
     "upsc-geo-scientist-2027",
     "rrb-je-2026",
     "mp-police-si-subedar-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-stet-2026",
     "sbi-clerk-backlog-2026",
     "rrb-paramedical-staff-05-2026",
-    "up-board-class-10th-12th-2027",
-    "jhtet-online-form-2026"
+    "up-board-class-10th-12th-2027"
   ],
   "results": [
     "upsssc-stenographer-2026",

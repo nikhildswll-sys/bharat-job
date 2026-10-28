@@ -27,9 +27,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-3",
-            "title": "Current Affairs Today | 28 October 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
+            "title": "Current Affairs Today | 29 October 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
             "channel": "Testbook",
-            "videoId": "nprW30sxpkM",
+            "videoId": "sOEBrKeYe80",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
@@ -65,10 +65,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-nprW30sxpkM",
-                    "title": "Current Affairs Today | 28 October 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
+                    "id": "ca-sOEBrKeYe80",
+                    "title": "Current Affairs Today | 29 October 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
                     "channel": "Testbook",
-                    "videoId": "nprW30sxpkM",
+                    "videoId": "sOEBrKeYe80",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
