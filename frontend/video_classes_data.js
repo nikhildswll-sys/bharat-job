@@ -36,9 +36,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-4",
-            "title": "Insight: Internet Right & Children Safety | 19 October, 2026",
+            "title": "Suprabhat | सुप्रभात | 22 October, 2026",
             "channel": "Sansad TV",
-            "videoId": "KOdsEpi0kvM",
+            "videoId": "ubcG98Lx0oY",
             "duration": "25:40",
             "badge": "CABINET & BILLS",
             "description": "Special analytical coverage on government welfare schemes, economic reforms, and parliamentary updates."
