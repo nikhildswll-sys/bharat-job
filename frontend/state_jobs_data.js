@@ -1109,10 +1109,10 @@ window.ROZGAR_STATE_JOBS = [
         "title": "PDPM IIITDM Jabalpur Vacancy 2026 - 1 Junior Research Fellow",
         "post_name": "Junior Research Fellow",
         "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E, M.E/M.Tech, Post Graduate",
+        "qualification": "Post Graduate, B.Tech/B.E, M.E/M.Tech",
         "last_date": "09-11-2026",
         "notification_url": "https://www.iiitdmj.ac.in/jobs/download/JRF/JRF_Advertizement_ANRF_NA_27102026.pdf",
-        "apply_url": "https://www.iiitdmj.ac.in/jobs/download/JRF/JRF_Advertizement_ANRF_NA_27102026.pdf",
+        "apply_url": "https://www.iiitdmj.ac.in",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-bob-vacancy-2026-4-dy-chief-technol-28-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "28/10/2026",
+        "title": "BOB Vacancy 2026 - 4 Dy. Chief Technology Officer, Head AI and More",
+        "post_name": "Dy. Chief Technology Officer, Head AI and More",
+        "vacancies": "4 Posts",
+        "qualification": "B.Tech/B.E, MCA",
+        "last_date": "17-11-2026",
+        "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-28-10-2026-27-21.pdf",
+        "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-28-10-2026-27-21.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-tmc-vacancy-2026-1-assistant-coach-27-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1655,8 +1672,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "1 Posts",
         "qualification": "Other",
         "last_date": "29-10-2026",
-        "notification_url": "https://mpsc.gov.in",
-        "apply_url": "https://mpsc.gov.in",
+        "notification_url": "https://thanecity.gov.in/tmc/cache/1/27-Oct-26/EIP/EIP_PUBLIC_NOTICES/HOME_PAGE/1793104638068/%E0%A4%B8%E0%A4%82%E0%A4%98%20%20%E0%A4%AE%E0%A4%BE%E0%A4%B2%E0%A4%95.pdf",
+        "apply_url": "https://thanecity.gov.in",
         "status": "Application Open"
     },
     {
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "07-11-2026",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0137e7897f62e8d91b1ce60515829c/uploads/2026/10/2026102754.pdf",
         "apply_url": "https://cdnbbsr.s3waas.gov.in/s3ec0137e7897f62e8d91b1ce60515829c/uploads/2026/10/2026102754.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-csir-neeri-vacancy-2026-1-project-a-27-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "27/10/2026",
-        "title": "CSIR-NEERI Vacancy 2026 - 1 Project Associate-I",
-        "post_name": "Project Associate-I",
-        "vacancies": "1 Posts",
-        "qualification": "10TH, ITI",
-        "last_date": "03-11-2026",
-        "notification_url": "https://recruitment.neeri.res.in/appform/Recruit/RECRUIT_RC_4C_Kolkata_27102026.pdf",
-        "apply_url": "https://www.neeri.res.in",
         "status": "Application Open"
     },
     {
