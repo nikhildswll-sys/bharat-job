@@ -274,13 +274,6 @@ def sync_live_portal():
     print(f"[OK] Wrote {MASTER_INDEX_FILE}")
 
     # 4. Generate frontend/sarkari_order.js strictly from sarkariresult.com.cm
-    # Prioritize newly released CISF admit cards at top
-    cisf_priority = [
-        'cisf-constable-fire-dv-pet-pst-exam-date',
-        'cisf-constable-driver-trade-test-dv-admit-card-2025',
-        'cisf-constable-tradesmen-trade-test-dv-admit-card-2025'
-    ]
-    admit_slugs_in_order = [s for s in cisf_priority if s in admit_slugs_in_order] + [s for s in admit_slugs_in_order if s not in cisf_priority]
 
     sarkari_order = {
         'latest_jobs': latest_slugs_in_order,
