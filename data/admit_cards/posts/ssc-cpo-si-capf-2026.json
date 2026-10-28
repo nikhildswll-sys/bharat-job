@@ -35,110 +35,19 @@
     {
       "post_name": "Post Date / Update",
       "total": "26 October 2026 | 08:20 PM",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "Post Name",
-      "total": "Total Post",
-      "eligibility": "SSC CHSL Exam Eligibility"
-    },
-    {
-      "post_name": "Sub-Inspector in Delhi Police and Central Armed Police Forces",
-      "total": "1871",
-      "eligibility": "Sub Inspector CAPF Post : Bachelor Degree in Any Stream in Any Recognized University in India Sub Inspector Delhi Police : Bachelor Degree in Any Stream with LMV Driving License (Male Only) Sub Inspector Fire : Bachelor Degree in Science with PCM OR Degree / Diploma in Mechanical / Civil / Electrical / Automobiles / Chemical / Mining / Aeronautical / Telecommunication Engineering"
-    },
-    {
-      "post_name": "SSC CPO SI CAPF Online Form 2026 | Post Wise Vacancy Post Name UR EWS OBC SC ST Total Post Sub Inspector SI (Exe) in Delhi Police Male 87 20 54 30 14 205 Sub Inspector SI (Exe) in Delhi Police Female 47 11 30 16 08 112 CRPF Sub Inspector GD Male 90 23 61 34 17 225 CRPF Sub Inspector GD Female 12 03 08 04 02 29 BSF Sub Inspector GD Male 178 43 117 65 32 435 BSF Sub Inspector GD Female 09 02 06 03 02 22 ITBP Sub Inspector GD Male 89 21 30 18 01 159 ITBP Sub Inspector GD Female 16 04 05 03 0 28 CISF Sub Inspector GD Male 82 20 54 30 14 200 CISF Sub Inspector GD Female 21 05 13 07 04 50 SSB Sub Inspector GD Male 103 11 18 16 06 154 SSB Sub Inspector GD Female 01 06 07 03 01 18 CISF Sub Inspector Fire Male 74 17 75 52 16 234",
-      "total": "Post Name",
-      "eligibility": "UR"
-    },
-    {
-      "post_name": "Post Name",
-      "total": "UR",
-      "eligibility": "EWS"
-    },
-    {
-      "post_name": "Sub Inspector SI (Exe) in Delhi Police Male",
-      "total": "87",
-      "eligibility": "20"
-    },
-    {
-      "post_name": "Sub Inspector SI (Exe) in Delhi Police Female",
-      "total": "47",
-      "eligibility": "11"
-    },
-    {
-      "post_name": "CRPF Sub Inspector GD Male",
-      "total": "90",
-      "eligibility": "23"
-    },
-    {
-      "post_name": "CRPF Sub Inspector GD Female",
-      "total": "12",
-      "eligibility": "03"
-    },
-    {
-      "post_name": "BSF Sub Inspector GD Male",
-      "total": "178",
-      "eligibility": "43"
-    },
-    {
-      "post_name": "BSF Sub Inspector GD Female",
-      "total": "09",
-      "eligibility": "02"
-    },
-    {
-      "post_name": "ITBP Sub Inspector GD Male",
-      "total": "89",
-      "eligibility": "21"
-    },
-    {
-      "post_name": "ITBP Sub Inspector GD Female",
-      "total": "16",
-      "eligibility": "04"
-    },
-    {
-      "post_name": "CISF Sub Inspector GD Male",
-      "total": "82",
-      "eligibility": "20"
-    },
-    {
-      "post_name": "CISF Sub Inspector GD Female",
-      "total": "21",
-      "eligibility": "05"
-    },
-    {
-      "post_name": "SSB Sub Inspector GD Male",
-      "total": "103",
-      "eligibility": "11"
-    },
-    {
-      "post_name": "SSB Sub Inspector GD Female",
-      "total": "01",
-      "eligibility": "06"
-    },
-    {
-      "post_name": "CISF Sub Inspector Fire Male",
-      "total": "74",
-      "eligibility": "17"
-    },
-    {
-      "post_name": "Android App",
-      "total": "Apple IOS App",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "Signature Resizer, PDF Compress, Age Calculator and More Tools",
-      "total": "Tools",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "Join  Channel",
-      "total": "Telegram | WhatsApp",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+      "eligibility": "Staff Selection Commission SSC has released the notification for Sub-Inspector in Delhi Police and Central Armed Police Forces SSC CPO SI Examination 2026. Those Candidate Are Interested with SSC Sub-Inspector in Delhi Police and Central Armed Police Forces Vacancy 2026 Can Apply Online from 10/09/2026 to 30/09/2026. Before applying, candidates must read the complete advertisement in which selection procedure, exam syllabus, pattern, exam date and other information will be available."
     }
   ],
   "category_wise_vacancies": [
+    [
+      "Post Name",
+      "UR",
+      "EWS",
+      "OBC",
+      "SC",
+      "ST",
+      "Total Post"
+    ],
     [
       "Sub Inspector SI (Exe) in Delhi Police Male",
       "87",
@@ -259,6 +168,7 @@
   ],
   "eligibility_summary": [],
   "how_to_apply": [],
+  "selection_procedure": "Name Of Post",
   "important_links": {
     "apply_online": [
       {
@@ -287,7 +197,15 @@
     ],
     "download_admit_card": [],
     "download_answer_key": [],
-    "download_result": [],
+    "download_result": [
+      {
+        "label": "Rojgar Result",
+        "text": "Click Here",
+        "url": "https://rojgarresult.com/",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
     "download_syllabus": [],
     "official_website": [
       {
@@ -378,6 +296,13 @@
       "url": "https://ssc.gov.in/",
       "is_pdf": false,
       "is_official_portal": true
+    },
+    {
+      "label": "Rojgar Result",
+      "text": "Click Here",
+      "url": "https://rojgarresult.com/",
+      "is_pdf": false,
+      "is_official_portal": false
     },
     {
       "label": "Linkedin",
