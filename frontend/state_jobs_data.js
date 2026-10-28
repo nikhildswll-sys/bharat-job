@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-abvims-rml-hospital-vacancy-2026-2--28-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "28/10/2026",
+        "title": "ABVIMS & RML Hospital Vacancy 2026 - 2 Consultant (Legal)",
+        "post_name": "Consultant (Legal)",
+        "vacancies": "2 Posts",
+        "qualification": "Graduate",
+        "last_date": "16-11-2026",
+        "notification_url": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/vacancy45bf9acf-0a33-4e0e-ae6a-dbfa4166d2ae.pdf",
+        "apply_url": "https://rmlh.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-gipmer-vacancy-2026-2-senior-reside-28-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "13-11-2026",
         "notification_url": "https://diccdnmedia.digitalindiacorporation.in/wp-content/uploads/2026/10/Vacancy-Advert.-AI-Team-NeGD-27.10.2026.pdf",
         "apply_url": "https://diccdnmedia.digitalindiacorporation.in/wp-content/uploads/2026/10/Vacancy-Advert.-AI-Team-NeGD-27.10.2026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-iit-delhi-vacancy-2026-3-project-as-27-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "27/10/2026",
-        "title": "IIT Delhi Vacancy 2026 - 3 Project Assistant, Research Associate and More",
-        "post_name": "Project Assistant, Research Associate and More",
-        "vacancies": "3 Posts",
-        "qualification": "Graduate, B.Tech/B.E, M.E/M.Tech, M.Phil/Ph.D",
-        "last_date": "18-11-2026",
-        "notification_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1793085133254_2566vgf.pdf",
-        "apply_url": "http://ird.iitd.ac.in/rec",
         "status": "Application Open"
     },
     {
