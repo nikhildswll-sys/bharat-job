@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-dfccil-vacancy-2026-1-manager-assis-28-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "28/10/2026",
+        "title": "DFCCIL Vacancy 2026 - 1 Manager / Assistant Manager / Jr. Manager (HR)",
+        "post_name": "Manager / Assistant Manager / Jr. Manager (HR)",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate",
+        "last_date": "27-11-2026",
+        "notification_url": "https://dfccil.com/upload/VN_44_2026_281026_WA22.pdf",
+        "apply_url": "https://dfccil.com/upload/VN_44_2026_281026_WA22.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-bsnl-vacancy-2026-advocates-law-fir-28-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "18-11-2026",
         "notification_url": "https://allduniv.ac.in/upload/file_collection/Advertisement%20for%20Postdoc%20Position%202810.pdf",
         "apply_url": "https://www.allduniv.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-sgpgims-vacancy-2026-3-senior-resid-27-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "27/10/2026",
-        "title": "SGPGIMS Vacancy 2026 - 3 Senior Resident and Junior Resident",
-        "post_name": "Senior Resident and Junior Resident",
-        "vacancies": "3 Posts",
-        "qualification": "MBBS",
-        "last_date": "30-10-2026",
-        "notification_url": "https://sgpgims.org.in/Home/recruit/sr/2026/26.10.2026_SRHS%20JRNA%20Rolling%20Advt%20SUPPLIMENTARY.pdf",
-        "apply_url": "https://sgpgims.org.in/",
         "status": "Application Open"
     },
     {
