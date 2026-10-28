@@ -1099,6 +1099,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-nitttr-bhopal-vacancy-2026-1-post-d-28-10-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "28/10/2026",
+        "title": "NITTTR Bhopal Vacancy 2026 - 1 Post Doctoral Fellow",
+        "post_name": "Post Doctoral Fellow",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D, Other",
+        "last_date": "10-11-2026",
+        "notification_url": "https://nitttrbpl.ac.in/vacancy26_27/advertisement%20for%20the%20Postdoctoral%20Fellowships%20in%20Bhartiy%20Gyan%20Parampra.pdf",
+        "apply_url": "https://nitttrbpl.ac.in/vacancy26_27/advertisement%20for%20the%20Postdoctoral%20Fellowships%20in%20Bhartiy%20Gyan%20Parampra.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-mppgcl-vacancy-2026-2-civil-enginee-28-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1334,23 +1351,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "06-11-2026",
         "notification_url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1792734596_yps_eng.pdf",
         "apply_url": "https://nirth.res.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-railtel-vacancy-2026-1-cyber-securi-23-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "23/10/2026",
-        "title": "RailTel Vacancy 2026 - 1 Cyber Security Expert",
-        "post_name": "Cyber Security Expert",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E, MCA",
-        "last_date": "30-10-2026",
-        "notification_url": "https://www.railtel.in/images/careers/Vacancy%20Notification%20Dt-22.10.2026.pdf",
-        "apply_url": "https://www.railtel.in/images/careers/Vacancy%20Notification%20Dt-22.10.2026.pdf",
         "status": "Application Open"
     },
     {
@@ -2119,6 +2119,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-iit-ism-dhanbad-vacancy-2026-2-depu-28-10-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "28/10/2026",
+        "title": "IIT(ISM) Dhanbad Vacancy 2026 - 2 Deputy Registrar",
+        "post_name": "Deputy Registrar",
+        "vacancies": "2 Posts",
+        "qualification": "Post Graduate",
+        "last_date": "11-12-2026",
+        "notification_url": "https://iitism.ac.in/storage/notice-documents/notice_6ae1f4c77b7381793193159.pdf",
+        "apply_url": "https://www.iitism.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-jbvnl-vacancy-2026-4-second-member-28-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2354,23 +2371,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "20-11-2026",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec05845f3cb43a07259b2e4724dfa5c5/uploads/2026/10/2026102240.pdf",
         "apply_url": "https://palamu.dcourts.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-cmpdi-vacancy-2026-advocates-23-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "23/10/2026",
-        "title": "CMPDI Vacancy 2026 - Advocates",
-        "post_name": "Advocates",
-        "vacancies": "Not Mentioned",
-        "qualification": "LLB",
-        "last_date": "15-11-2026",
-        "notification_url": "https://www.cmpdi.co.in/sites/default/files/2026-10/Advertisement_Eligibility_Criteria.pdf",
-        "apply_url": "https://www.cmpdi.co.in/sites/default/files/2026-10/Advertisement_Eligibility_Criteria.pdf",
         "status": "Application Open"
     },
     {
