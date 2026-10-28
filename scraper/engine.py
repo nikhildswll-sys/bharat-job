@@ -64,7 +64,7 @@ class BharatJobEngine:
             href = a.get('href', '').strip()
             title = a.get_text(' ', strip=True)
 
-            if not href.startswith('https://www.sarkariresult.com/'):
+            if not href.startswith('https://sarkariresult.com.cm/'):
                 continue
             
             # Post links usually have path structure like /category/slug/

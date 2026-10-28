@@ -64,7 +64,7 @@ def filter_promotions(links_dict):
             combined = f"{u} {lbl} {txt}"
             if any(w in combined for w in unwanted):
                 continue
-            if u.strip('/') in ['https://www.sarkariresult.com', 'http://www.sarkariresult.com']:
+            if u.strip('/') in ['https://sarkariresult.com.cm', 'http://www.sarkariresult.com']:
                 continue
             l['label'] = clean_text_field(l.get('label'))
             l['text'] = clean_text_field(l.get('text'))
@@ -102,22 +102,22 @@ class MasterRecruitmentScraper:
         seen_urls = set()
 
         sources = [
-            ("homepage", "https://www.sarkariresult.com/"),
-            ("latest_jobs", "https://www.sarkariresult.com/latestjob/"),
-            ("admissions", "https://www.sarkariresult.com/admission/"),
-            ("outsourcing", "https://www.sarkariresult.com/outsourcing/"),
-            ("syllabus", "https://www.sarkariresult.com/syllabus/"),
-            ("important", "https://www.sarkariresult.com/important/"),
-            ("board", "https://www.sarkariresult.com/board/"),
-            ("cbse", "https://www.sarkariresult.com/cbse/"),
-            ("hbse", "https://www.sarkariresult.com/hbse/"),
-            ("upboard", "https://www.sarkariresult.com/upboard/"),
-            ("bseb", "https://www.sarkariresult.com/bseb/"),
-            ("mpboard", "https://www.sarkariresult.com/mpboard/"),
-            ("banking", "https://www.sarkariresult.com/ibpsall/"),
-            ("admit_cards", "https://www.sarkariresult.com/admitcard/"),
-            ("results", "https://www.sarkariresult.com/result/"),
-            ("answer_keys", "https://www.sarkariresult.com/answerkey/")
+            ("homepage", "https://sarkariresult.com.cm/"),
+            ("latest_jobs", "https://sarkariresult.com.cm/latestjob/"),
+            ("admissions", "https://sarkariresult.com.cm/admission/"),
+            ("outsourcing", "https://sarkariresult.com.cm/outsourcing/"),
+            ("syllabus", "https://sarkariresult.com.cm/syllabus/"),
+            ("important", "https://sarkariresult.com.cm/important/"),
+            ("board", "https://sarkariresult.com.cm/board/"),
+            ("cbse", "https://sarkariresult.com.cm/cbse/"),
+            ("hbse", "https://sarkariresult.com.cm/hbse/"),
+            ("upboard", "https://sarkariresult.com.cm/upboard/"),
+            ("bseb", "https://sarkariresult.com.cm/bseb/"),
+            ("mpboard", "https://sarkariresult.com.cm/mpboard/"),
+            ("banking", "https://sarkariresult.com.cm/ibpsall/"),
+            ("admit_cards", "https://sarkariresult.com.cm/admitcard/"),
+            ("results", "https://sarkariresult.com.cm/result/"),
+            ("answer_keys", "https://sarkariresult.com.cm/answerkey/")
         ]
 
         for section_name, source_url in sources:
@@ -132,11 +132,11 @@ class MasterRecruitmentScraper:
                 href = a['href'].strip()
                 title = a.get_text(' ', strip=True)
 
-                if not href.startswith('https://www.sarkariresult.com/'):
+                if not href.startswith('https://sarkariresult.com.cm/'):
                     continue
 
                 # Filter out top index pages
-                if href.rstrip('/') in ['https://www.sarkariresult.com', 'https://www.sarkariresult.com/latestjob', 'https://www.sarkariresult.com/admitcard', 'https://www.sarkariresult.com/result', 'https://www.sarkariresult.com/answerkey', 'https://www.sarkariresult.com/syllabus', 'https://www.sarkariresult.com/admission', 'https://www.sarkariresult.com/outsourcing', 'https://www.sarkariresult.com/important']:
+                if href.rstrip('/') in ['https://sarkariresult.com.cm', 'https://sarkariresult.com.cm/latestjob', 'https://sarkariresult.com.cm/admitcard', 'https://sarkariresult.com.cm/result', 'https://sarkariresult.com.cm/answerkey', 'https://sarkariresult.com.cm/syllabus', 'https://sarkariresult.com.cm/admission', 'https://sarkariresult.com.cm/outsourcing', 'https://sarkariresult.com.cm/important']:
                     continue
 
                 path_parts = [p for p in urlparse(href).path.split('/') if p]

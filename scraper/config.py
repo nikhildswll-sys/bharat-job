@@ -26,7 +26,7 @@ CATEGORIES = {
         "name": "UPSC (Union Public Service Commission)",
         "short_name": "UPSC",
         "icon": "award",
-        "url": "https://www.sarkariresult.com/upscall/",
+        "url": "https://sarkariresult.com.cm/upscall/",
         "official_portal": "https://upsc.gov.in/",
         "folder": "upsc",
         "tags": ["ias", "ips", "ifs", "nda", "cds", "capf", "cms", "ies", "civil services"]
@@ -36,7 +36,7 @@ CATEGORIES = {
         "name": "SSC (Staff Selection Commission)",
         "short_name": "SSC",
         "icon": "briefcase",
-        "url": "https://www.sarkariresult.com/sscall/",
+        "url": "https://sarkariresult.com.cm/sscall/",
         "official_portal": "https://ssc.gov.in/",
         "folder": "ssc",
         "tags": ["cgl", "chsl", "gd constable", "mts", "cpo si", "stenographer", "je"]
@@ -46,7 +46,7 @@ CATEGORIES = {
         "name": "Indian Army Recruitment",
         "short_name": "Army",
         "icon": "shield",
-        "url": "https://www.sarkariresult.com/latestjob/",
+        "url": "https://sarkariresult.com.cm/latestjob/",
         "official_portal": "https://joinindianarmy.nic.in/",
         "folder": "defence",
         "keyword_filter": ["army", "agniveer gd", "tgc", "nda army", "cds ima", "military", "tes"],
@@ -57,7 +57,7 @@ CATEGORIES = {
         "name": "Indian Navy Recruitment",
         "short_name": "Navy",
         "icon": "anchor",
-        "url": "https://www.sarkariresult.com/indian-navy/",
+        "url": "https://sarkariresult.com.cm/indian-navy/",
         "official_portal": "https://www.joinindiannavy.gov.in/",
         "folder": "defence",
         "tags": ["agniveer ssr", "mr", "inet", "naval officer", "tradesman"]
@@ -67,7 +67,7 @@ CATEGORIES = {
         "name": "Indian Air Force (IAF)",
         "short_name": "Air Force",
         "icon": "plane",
-        "url": "https://www.sarkariresult.com/indian-air-force/",
+        "url": "https://sarkariresult.com.cm/indian-air-force/",
         "official_portal": "https://agnipathvayu.cdac.in/",
         "folder": "defence",
         "tags": ["agniveer vayu", "afcat", "group x", "group y", "flying officer"]
@@ -77,7 +77,7 @@ CATEGORIES = {
         "name": "Indian Coast Guard (ICG)",
         "short_name": "Coast Guard",
         "icon": "compass",
-        "url": "https://www.sarkariresult.com/latestjob/",
+        "url": "https://sarkariresult.com.cm/latestjob/",
         "official_portal": "https://joinindiancoastguard.cdac.in/",
         "folder": "defence",
         "keyword_filter": ["coast guard", "navik gd", "navik db", "yantrik"],
@@ -88,7 +88,7 @@ CATEGORIES = {
         "name": "Railway Recruitment (RRB / RRC)",
         "short_name": "Railways",
         "icon": "train",
-        "url": "https://www.sarkariresult.com/railwayall/",
+        "url": "https://sarkariresult.com.cm/railwayall/",
         "official_portal": "https://indianrailways.gov.in/",
         "folder": "railways",
         "tags": ["rrb ntpc", "group d", "alp", "technician", "rpf si", "rpf constable", "je"]
@@ -98,7 +98,7 @@ CATEGORIES = {
         "name": "Banking & Financial (IBPS / SBI / RBI)",
         "short_name": "Banking",
         "icon": "landmark",
-        "url": "https://www.sarkariresult.com/ibpsall/",
+        "url": "https://sarkariresult.com.cm/ibpsall/",
         "official_portal": "https://ibps.in/",
         "folder": "banking",
         "tags": ["ibps po", "clerk", "so", "sbi po", "sbi clerk", "rbi grade b"]
@@ -108,7 +108,7 @@ CATEGORIES = {
         "name": "Police & State Constabulary",
         "short_name": "Police",
         "icon": "shield-alert",
-        "url": "https://www.sarkariresult.com/policeall/",
+        "url": "https://sarkariresult.com.cm/policeall/",
         "official_portal": "https://uppbpb.gov.in/",
         "folder": "police",
         "tags": ["up police", "delhi police", "bihar police", "mp police", "sub inspector", "constable"]
@@ -118,7 +118,7 @@ CATEGORIES = {
         "name": "Paramilitary & CAPF (CRPF, BSF, CISF, ITBP, SSB)",
         "short_name": "Paramilitary",
         "icon": "target",
-        "url": "https://www.sarkariresult.com/latestjob/",
+        "url": "https://sarkariresult.com.cm/latestjob/",
         "official_portal": "https://crpf.gov.in/",
         "folder": "defence",
         "keyword_filter": ["crpf", "bsf", "cisf", "itbp", "ssb", "assam rifles"],
@@ -129,7 +129,7 @@ CATEGORIES = {
         "name": "Teaching & Education (TET, KVS, NVS, NET)",
         "short_name": "Teaching",
         "icon": "graduation-cap",
-        "url": "https://www.sarkariresult.com/tetall/",
+        "url": "https://sarkariresult.com.cm/tetall/",
         "official_portal": "https://ctet.nic.in/",
         "folder": "teaching",
         "tags": ["ctet", "uptet", "kvs", "nvs", "ugc net", "pgt", "tgt", "prt"]
@@ -139,7 +139,7 @@ CATEGORIES = {
         "name": "BPSC (Bihar Public Service Commission)",
         "short_name": "BPSC",
         "icon": "file-text",
-        "url": "https://www.sarkariresult.com/bpsc/",
+        "url": "https://sarkariresult.com.cm/bpsc/",
         "official_portal": "https://bpsc.bih.nic.in/",
         "folder": "state_psc",
         "tags": ["bpsc cce", "bihar teacher", "tre", "bpsc ae"]
@@ -149,7 +149,7 @@ CATEGORIES = {
         "name": "UPSSSC (Uttar Pradesh Subordinate Services)",
         "short_name": "UPSSSC",
         "icon": "file-check",
-        "url": "https://www.sarkariresult.com/upsssc/",
+        "url": "https://sarkariresult.com.cm/upsssc/",
         "official_portal": "http://upsssc.gov.in/",
         "folder": "state_psc",
         "tags": ["pet", "lekhpal", "vdo", "junior assistant"]
@@ -159,7 +159,7 @@ CATEGORIES = {
         "name": "RPSC (Rajasthan Public Service Commission)",
         "short_name": "RPSC",
         "icon": "bookmark",
-        "url": "https://www.sarkariresult.com/rpsc/",
+        "url": "https://sarkariresult.com.cm/rpsc/",
         "official_portal": "https://rpsc.rajasthan.gov.in/",
         "folder": "state_psc",
         "tags": ["ras", "rts", "1st grade teacher", "si"]
@@ -169,7 +169,7 @@ CATEGORIES = {
         "name": "Haryana HSSC & HPSC",
         "short_name": "Haryana",
         "icon": "map-pin",
-        "url": "https://www.sarkariresult.com/haryana-hssc/",
+        "url": "https://sarkariresult.com.cm/haryana-hssc/",
         "official_portal": "https://hssc.gov.in/",
         "folder": "state_psc",
         "tags": ["cet group c", "group d", "hcs", "police"]
@@ -179,7 +179,7 @@ CATEGORIES = {
         "name": "Delhi DSSSB Recruitment",
         "short_name": "DSSSB",
         "icon": "building",
-        "url": "https://www.sarkariresult.com/delhi-dsssb/",
+        "url": "https://sarkariresult.com.cm/delhi-dsssb/",
         "official_portal": "https://dsssb.delhi.gov.in/",
         "folder": "state_psc",
         "tags": ["dsssb teacher", "warder", "clerk", "je"]
@@ -189,8 +189,8 @@ CATEGORIES = {
         "name": "All India Latest Govt Vacancies",
         "short_name": "Latest Jobs",
         "icon": "sparkles",
-        "url": "https://www.sarkariresult.com/latestjob/",
-        "official_portal": "https://www.sarkariresult.com/",
+        "url": "https://sarkariresult.com.cm/latestjob/",
+        "official_portal": "https://sarkariresult.com.cm/",
         "folder": "all_jobs",
         "tags": ["10th pass", "12th pass", "graduate", "diploma", "engineer"]
     },
@@ -199,8 +199,8 @@ CATEGORIES = {
         "name": "Govt Exam Results & Merit Lists",
         "short_name": "Results",
         "icon": "check-circle-2",
-        "url": "https://www.sarkariresult.com/result/",
-        "official_portal": "https://www.sarkariresult.com/",
+        "url": "https://sarkariresult.com.cm/result/",
+        "official_portal": "https://sarkariresult.com.cm/",
         "folder": "results",
         "tags": ["merit list", "cut off", "scorecard", "written result"]
     },
@@ -209,8 +209,8 @@ CATEGORIES = {
         "name": "Exam Admit Cards & Hall Tickets",
         "short_name": "Admit Cards",
         "icon": "ticket",
-        "url": "https://www.sarkariresult.com/admitcard/",
-        "official_portal": "https://www.sarkariresult.com/",
+        "url": "https://sarkariresult.com.cm/admitcard/",
+        "official_portal": "https://sarkariresult.com.cm/",
         "folder": "admit_cards",
         "tags": ["hall ticket", "call letter", "exam city", "exam date"]
     },
@@ -219,8 +219,8 @@ CATEGORIES = {
         "name": "Official Answer Keys & Objections",
         "short_name": "Answer Keys",
         "icon": "key",
-        "url": "https://www.sarkariresult.com/answerkey/",
-        "official_portal": "https://www.sarkariresult.com/",
+        "url": "https://sarkariresult.com.cm/answerkey/",
+        "official_portal": "https://sarkariresult.com.cm/",
         "folder": "answer_keys",
         "tags": ["provisional key", "final key", "question paper", "objection"]
     },
@@ -229,8 +229,8 @@ CATEGORIES = {
         "name": "Exam Syllabus & Exam Pattern PDFs",
         "short_name": "Syllabus",
         "icon": "book-open",
-        "url": "https://www.sarkariresult.com/syllabus/",
-        "official_portal": "https://www.sarkariresult.com/",
+        "url": "https://sarkariresult.com.cm/syllabus/",
+        "official_portal": "https://sarkariresult.com.cm/",
         "folder": "syllabus",
         "tags": ["exam pattern", "syllabus pdf", "marking scheme"]
     },
@@ -239,7 +239,7 @@ CATEGORIES = {
         "name": "Entrance Exam Admissions (NTA, NEET, CUET)",
         "short_name": "Admission",
         "icon": "school",
-        "url": "https://www.sarkariresult.com/admission/",
+        "url": "https://sarkariresult.com.cm/admission/",
         "official_portal": "https://nta.ac.in/",
         "folder": "admissions",
         "tags": ["jee main", "neet ug", "cuet", "clat", "polytechnic"]

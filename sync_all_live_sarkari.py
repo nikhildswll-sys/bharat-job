@@ -34,20 +34,23 @@ HEADERS = {
 }
 
 def sync_live_portal():
-    print("[*] Fetching live homepage from https://sarkariresult.com.cm...")
-    try:
-        res = requests.get('https://sarkariresult.com.cm', headers=HEADERS, timeout=15)
-        res.encoding = 'utf-8'
-        soup = BeautifulSoup(res.text, 'html.parser')
-        cols = extract_columns_from_soup(soup)
-        if not cols.get('admit_cards') or len(cols['admit_cards']) == 0:
-            raise ValueError("Empty admit cards from primary source")
-    except Exception as e:
-        print(f"[-] Could not reach https://sarkariresult.com.cm: {e}, fallback to https://www.sarkariresult.com...")
-        res = requests.get('https://www.sarkariresult.com', headers=HEADERS, timeout=15)
-        res.encoding = 'utf-8'
-        soup = BeautifulSoup(res.text, 'html.parser')
-        cols = extract_columns_from_soup(soup)
+    print("[*] Fetching live homepage strictly from primary source https://sarkariresult.com.cm...")
+    cols = None
+    for attempt in range(3):
+        try:
+            res = requests.get('https://sarkariresult.com.cm', headers=HEADERS, timeout=15)
+            res.encoding = 'utf-8'
+            soup = BeautifulSoup(res.text, 'html.parser')
+            cols = extract_columns_from_soup(soup)
+            if cols.get('admit_cards') and len(cols['admit_cards']) > 0:
+                break
+        except Exception as e:
+            print(f"[-] Attempt {attempt+1} failed reaching https://sarkariresult.com.cm: {e}")
+            time.sleep(2)
+
+    if not cols or not cols.get('admit_cards'):
+        print("[-] Primary source https://sarkariresult.com.cm temporary network pause.")
+        return
 
     print(f"[OK] Live extracted: Admit Cards: {len(cols['admit_cards'])}, Results: {len(cols['results'])}, Latest Jobs: {len(cols['latest_jobs'])}")
 
