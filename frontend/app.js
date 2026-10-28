@@ -434,11 +434,11 @@
                 </div>
 
                 <div class="shrink-0 flex items-center gap-1.5 self-start sm:self-center">
-                    <button onclick="if(window.openAIChatWithJob){window.openAIChatWithJob('${slug}', '${escapeHTML(title).replace(/'/g, "\\'")}', event);}else if(window.openAIChat){window.openAIChat();}" 
-                            class="px-2.5 py-1.5 rounded-xl bg-violet-600 hover:bg-violet-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1 text-xs font-bold shrink-0 cursor-pointer" 
-                            title="AI Analysis">
+                    <button onclick="if(window.openAIChatWithJob){window.openAIChatWithJob('${slug}', '', event);}else if(window.openAIChat){window.openAIChat();}" 
+                            class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-violet-600 hover:bg-violet-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold shrink-0 cursor-pointer" 
+                            title="Share with AI for complete analysis">
                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-                        <span>Ask AI</span>
+                        <span>Share to AI</span>
                     </button>
                     <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('${slug}', '${escapeHTML(title)}', '${escapeHTML(org)}', event);}" 
                             class="px-2.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold shrink-0 cursor-pointer" 
@@ -1271,11 +1271,11 @@
 
                 <div class="pt-3 border-t border-neutral-100 flex items-center justify-between mt-auto gap-2">
                     <div class="flex items-center gap-1.5 flex-wrap">
-                        <button onclick="if(window.openAIChatWithJob){window.openAIChatWithJob('${slug}', '${escapeHTML(title).replace(/'/g, "\\'")}', event);}else if(window.openAIChat){window.openAIChat();}" 
-                                class="px-2.5 py-1.5 rounded-xl bg-violet-600 hover:bg-violet-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1 text-xs font-bold cursor-pointer" 
-                                title="AI Analysis of ${escapeHTML(title)}">
+                        <button onclick="if(window.openAIChatWithJob){window.openAIChatWithJob('${slug}', '', event);}else if(window.openAIChat){window.openAIChat();}" 
+                                class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-violet-600 hover:bg-violet-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold cursor-pointer" 
+                                title="Share with AI for complete analysis">
                             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-                            <span>Ask AI</span>
+                            <span>Share to AI</span>
                         </button>
                         <button onclick="if(window.sharePostDirectly){window.sharePostDirectly('${slug}', '${escapeHTML(title)}', '${escapeHTML(org)}', event);}" 
                                 class="px-2.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold cursor-pointer" 

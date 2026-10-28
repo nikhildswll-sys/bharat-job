@@ -27,7 +27,7 @@
         }
     };
 
-    window.openAIChatWithJob = function(slugOrJob, titleHint, event) {
+    function triggerOpenAIChatWithJob(slugOrJob, titleHint, event) {
         if (event) {
             try {
                 if (typeof event.preventDefault === 'function') event.preventDefault();
@@ -35,11 +35,48 @@
             } catch (e) {}
         }
 
+        // Immediate visual feedback on clicked button so user KNOWS it was triggered
+        try {
+            const btn = event && (event.currentTarget || (event.target && event.target.closest('button')));
+            if (btn && !btn.dataset.aiLoading) {
+                btn.dataset.aiLoading = 'true';
+                const origHtml = btn.innerHTML;
+                btn.innerHTML = '<svg class="w-3.5 h-3.5 animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"></path></svg><span>AI Khol Raha Hai...</span>';
+                setTimeout(() => {
+                    btn.innerHTML = origHtml;
+                    delete btn.dataset.aiLoading;
+                }, 2200);
+            }
+        } catch (e) {}
+
         const handleShare = () => {
             if (typeof initChatWidget === 'function') initChatWidget();
-            if (_toggleChatRef) _toggleChatRef(true);
 
-            // Fetch job info from available datasets
+            if (_toggleChatRef) {
+                _toggleChatRef(true);
+            }
+
+            const box = document.getElementById('rozgarAiBox');
+            if (box) {
+                box.style.display = 'flex';
+                box.style.visibility = 'visible';
+                box.style.opacity = '1';
+                box.style.pointerEvents = 'auto';
+                box.style.zIndex = '99999999';
+                box.classList.add('ai-modal-open');
+
+                if (window.innerWidth <= 640) {
+                    box.style.bottom = '12px';
+                    box.style.right = '10px';
+                    box.style.left = '10px';
+                    box.style.width = 'auto';
+                    box.style.height = '85vh';
+                    box.style.maxHeight = '85vh';
+                    box.style.borderRadius = '20px';
+                }
+            }
+
+            // Fetch job info from available datasets or DOM
             const allJobs = [
                 ...(Array.isArray(window.BHARAT_HOME_JOBS) ? window.BHARAT_HOME_JOBS : []),
                 ...(Array.isArray(window.BHARAT_JOBS) ? window.BHARAT_JOBS : [])
@@ -55,7 +92,13 @@
                 window._selectedJobForAI = found;
             }
 
-            const postTitle = (found && (found.short_title || found.title)) || (typeof titleHint === 'string' && titleHint.trim()) || (typeof slugOrJob === 'string' ? slugOrJob.replace(/[-_]/g, ' ') : 'is bharti');
+            let pageTitle = '';
+            if (typeof document !== 'undefined') {
+                const h1 = document.querySelector('h1');
+                if (h1) pageTitle = h1.innerText.replace(/\s+/g, ' ').trim();
+            }
+
+            const postTitle = (found && (found.short_title || found.title)) || (typeof titleHint === 'string' && titleHint.trim()) || pageTitle || (typeof slugOrJob === 'string' ? slugOrJob.replace(/[-_]/g, ' ') : 'is bharti');
             const prompt = `Kripya mujhe "${postTitle}" ki poori analysis aur eligibility, vacancy, application dates, status (open/closed), age limit aur selection process detail me batayein.`;
 
             if (_sendMessageRef) {
@@ -65,6 +108,11 @@
                     if (_sendMessageRef) _sendMessageRef(prompt);
                 }, 200);
             }
+
+            setTimeout(() => {
+                const inp = document.getElementById('rozgarAiInput');
+                if (inp) inp.focus();
+            }, 150);
         };
 
         if (document.readyState === 'loading') {
@@ -72,7 +120,9 @@
         } else {
             handleShare();
         }
-    };
+    }
+
+    window.openAIChatWithJob = triggerOpenAIChatWithJob;
 
     // Preload entire RozgarOne Ecosystem Data (Schemes, State Jobs, Market, Answer Keys)
     function preloadAllRozgarOneData() {
@@ -949,6 +999,16 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
                 bottom: 155px !important;
                 height: 480px !important;
             }
+        }
+
+        @keyframes aiPopIn {
+            0% { transform: scale(0.92) translateY(24px); opacity: 0; }
+            70% { transform: scale(1.02) translateY(-4px); opacity: 1; }
+            100% { transform: scale(1) translateY(0); opacity: 1; }
+        }
+        #rozgarAiBox.ai-modal-open {
+            display: flex !important;
+            animation: aiPopIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
         }
 
         /* Chat Modal Container */
@@ -2065,9 +2125,21 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
             }
             chatBox.style.display = isOpen ? 'flex' : 'none';
             if (isOpen) {
+                chatBox.classList.add('ai-modal-open');
+                if (window.innerWidth <= 640) {
+                    chatBox.style.bottom = '12px';
+                    chatBox.style.right = '10px';
+                    chatBox.style.left = '10px';
+                    chatBox.style.width = 'auto';
+                    chatBox.style.height = '85vh';
+                    chatBox.style.maxHeight = '85vh';
+                    chatBox.style.borderRadius = '20px';
+                    chatBox.style.zIndex = '99999999';
+                }
                 renderMessages();
-                setTimeout(() => input.focus(), 100);
+                setTimeout(() => input && input.focus(), 100);
             } else {
+                chatBox.classList.remove('ai-modal-open');
                 // WHEN USER CLOSES CHAT MODAL: IMMEDIATELY KILL ALL VOICES!
                 stopSpeaking();
             }
@@ -2078,35 +2150,7 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
             toggleChat(forceOpen);
         };
 
-        window.openAIChatWithJob = function(slugOrJob, titleHint, event) {
-            if (event) {
-                event.preventDefault();
-                event.stopPropagation();
-            }
-            toggleChat(true);
-
-            const allJobs = [
-                ...(Array.isArray(window.BHARAT_HOME_JOBS) ? window.BHARAT_HOME_JOBS : []),
-                ...(Array.isArray(window.BHARAT_JOBS) ? window.BHARAT_JOBS : [])
-            ];
-            let found = null;
-            if (typeof slugOrJob === 'object' && slugOrJob !== null) {
-                found = slugOrJob;
-            } else if (typeof slugOrJob === 'string') {
-                found = allJobs.find(j => (j.slug === slugOrJob || j.id === slugOrJob));
-            }
-
-            if (found) {
-                window._selectedJobForAI = found;
-            }
-
-            const postTitle = (found && found.title) || titleHint || slugOrJob || 'is bharti';
-            const prompt = `Kripya mujhe "${postTitle}" ki poori analysis aur eligibility, vacancy, application dates, status (open/closed), age limit aur selection process detail me batayein.`;
-
-            setTimeout(() => {
-                sendMessage(prompt);
-            }, 300);
-        };
+        window.openAIChatWithJob = triggerOpenAIChatWithJob;
 
         launcher.addEventListener('click', () => toggleChat());
         closeBtn.addEventListener('click', (e) => {
