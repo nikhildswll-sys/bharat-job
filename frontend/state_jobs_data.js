@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-gipmer-vacancy-2026-2-senior-reside-28-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "28/10/2026",
+        "title": "GIPMER Vacancy 2026 - 2 Senior Resident (Adhoc)",
+        "post_name": "Senior Resident (Adhoc)",
+        "vacancies": "2 Posts",
+        "qualification": "MBBS, Post Graduate, Diploma",
+        "last_date": "02-11-2026",
+        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wgpimr_6.pdf",
+        "apply_url": "https://gbpant.delhigovt.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-icsil-vacancy-2026-4-supervisor-roo-28-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "18-11-2026",
         "notification_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1793085133254_2566vgf.pdf",
         "apply_url": "http://ird.iitd.ac.in/rec",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-aiims-vacancy-2026-1-clinical-resea-27-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "27/10/2026",
-        "title": "AIIMS Vacancy 2026 - 1 Clinical Research Coordinator",
-        "post_name": "Clinical Research Coordinator",
-        "vacancies": "1 Posts",
-        "qualification": "B.Sc, M.Sc",
-        "last_date": "30-10-2026",
-        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/cardio-16-10-26.pdf",
-        "apply_url": "https://www.aiims.edu",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-diat-vacancy-2026-2-senior-project--28-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "28/10/2026",
+        "title": "DIAT Vacancy 2026 - 2 Senior Project Associate, Junior Research Fellow",
+        "post_name": "Senior Project Associate, Junior Research Fellow",
+        "vacancies": "2 Posts",
+        "qualification": "B.Tech/B.E, M.E/M.Tech, M.Sc",
+        "last_date": "04-11-2026",
+        "notification_url": "https://diat.ac.in/wp-content/uploads/2026/10/Advt-No.33-2026-SP-JRF-Walk-In-Interview-1.pdf",
+        "apply_url": "https://diat.ac.in/wp-content/uploads/2026/10/Advt-No.33-2026-SP-JRF-Walk-In-Interview-1.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-mpkv-vacancy-2026-2-senior-research-28-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "15-11-2026",
         "notification_url": "https://maharashtra.gov.in/Site/Upload/PDF/Marathwada-Advt-26-10-2026.pdf",
         "apply_url": "https://maharashtra.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-district-court-sangli-vacancy-2026--27-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "27/10/2026",
-        "title": "District Court Sangli Vacancy 2026 - 1 Part-time Sweeper",
-        "post_name": "Part-time Sweeper",
-        "vacancies": "1 Posts",
-        "qualification": "Other",
-        "last_date": "07-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0137e7897f62e8d91b1ce60515829c/uploads/2026/10/2026102754.pdf",
-        "apply_url": "https://sangli.dcourts.gov.in/",
         "status": "Application Open"
     },
     {
@@ -2119,6 +2119,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-jbvnl-vacancy-2026-4-second-member-28-10-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "28/10/2026",
+        "title": "JBVNL Vacancy 2026 - 4 Second Member",
+        "post_name": "Second Member",
+        "vacancies": "4 Posts",
+        "qualification": "B.Tech/B.E, CA, ICWA, MBA/PGDM",
+        "last_date": "06-11-2026",
+        "notification_url": "https://jbvnl.co.in/notice/careers/Advertisement%20No.%20012026%20(VUSNF)%20%E2%80%93%20Notice%20for%20Requirement281026.pdf",
+        "apply_url": "https://jbvnl.co.in/notice/careers/Advertisement%20No.%20012026%20(VUSNF)%20%E2%80%93%20Notice%20for%20Requirement281026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-jrhms-vacancy-2026-1038-community-h-28-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2167,23 +2184,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "04-11-2026",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2025/11/2025111348.pdf",
         "apply_url": "https://meghahatuburu.kvs.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-jbvnl-vacancy-2026-4-second-member-28-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "28/10/2026",
-        "title": "JBVNL Vacancy 2026 - 4 Second Member",
-        "post_name": "Second Member",
-        "vacancies": "4 Posts",
-        "qualification": "B.Tech/B.E, MBA/PGDM, CA, ICWA",
-        "last_date": "06-11-2026",
-        "notification_url": "https://jbvnl.co.in/notice/careers/Advertisement%20No.%20012026%20(VUSNF)%20%E2%80%93%20Notice%20for%20Requirement281026.pdf",
-        "apply_url": "https://jbvnl.co.in/notice/careers/Advertisement%20No.%20012026%20(VUSNF)%20%E2%80%93%20Notice%20for%20Requirement281026.pdf",
         "status": "Application Open"
     },
     {
