@@ -233,7 +233,9 @@
         try { initNewspaper(); } catch (e) { console.error('initNewspaper error:', e); }
         try { initExplorer(); } catch (e) { console.error('initExplorer error:', e); }
         try { bindSearch(); } catch (e) { console.error('bindSearch error:', e); }
-        setTimeout(function() { setTimeout(function() { try { fetchHomeWeatherLive(currentHomeLat, currentHomeLon); } catch(e){} }, 2000); // catch(e){} }, 2000); // catch (e) { console.error('fetchHomeWeatherLive error:', e); }
+        setTimeout(function() {
+            try { fetchHomeWeatherLive(currentHomeLat, currentHomeLon); } catch (e) { console.error('fetchHomeWeatherLive error:', e); }
+        }, 2000);
     }
 
     function getRealLogo(cat, title) {

@@ -378,7 +378,10 @@ window.addEventListener('load', function() {
 <!-- Right Artwork (5 Cols): Standalone Crisp Graphic -->
 <div class="hidden lg:flex lg:col-span-5 items-center justify-center">
 <div class="w-full rounded-2xl overflow-hidden shadow-sm border border-neutral-200/80 bg-neutral-50">
-<img alt="Indian Parliament Sansad Bhavan - RozgarOne" class="w-full h-auto max-h-[250px] object-cover" decoding="async" fetchpriority="high" loading="eager" src="assets/parliament-hero-opt.jpg?v=3" width="600" height="250"/>
+<picture>
+<source srcset="assets/parliament-hero.webp" type="image/webp"/>
+<img alt="Indian Parliament Sansad Bhavan - RozgarOne" class="w-full h-auto max-h-[250px] object-cover" decoding="async" fetchpriority="high" loading="lazy" src="assets/parliament-hero.webp" width="600" height="250"/>
+</picture>
 </div>
 </div>
 </div>
@@ -1301,7 +1304,7 @@ window.addEventListener('load', function() {
 <div class="flex flex-col lg:flex-row items-center gap-6 sm:gap-8 relative z-10">
 <!-- Left: Modern Video Player Box with Big Centered Play Trigger -->
 <div class="w-full lg:w-7/12 rounded-2xl overflow-hidden border-2 border-amber-400/50 shadow-2xl bg-black relative aspect-video flex items-center justify-center group">
-<video class="w-full h-full object-cover" controls="" id="rozgarPromoVideoPlayer" playsinline="" poster="assets/parliament-hero-opt.jpg" preload="none" webkit-playsinline="">
+<video class="w-full h-full object-cover" controls="" id="rozgarPromoVideoPlayer" playsinline="" poster="assets/parliament-hero.webp" preload="none" webkit-playsinline="">
 <source src="assets/rozgarone_tour_v2.mp4?v=2" type="video/mp4"/>
 <source src="assets/rozgarone_full_tour_3min.mp4?v=2" type="video/mp4"/>
 <source src="/assets/rozgarone_tour_v2.mp4" type="video/mp4"/>
@@ -2323,10 +2326,10 @@ window.addEventListener('load', function() {
 <script defer src="answer_keys_data.js?v=20261028_235315"></script>
 <script defer src="syllabus_data.js?v=20261028_235315"></script>
 <script defer src="video_classes_data.js?v=20261028_235315"></script>
-<script src="app.js?v=20261028_235315"></script>
+<script src="app.min.js?v=20261029_1"></script>
 <script defer src="playzora-promo.js?v=1"></script>
 <!-- Firebase SDK & Dynamic 3-Hour Bulletins Bar -->
-<script defer src="bulletin-bar.js?v=1"></script>
+<script defer src="bulletin-bar.min.js?v=20261029_1"></script>
 <!-- RozgarOne Smart Ads & Monetization Engine -->
 <script src="ads_config.js?v=OFF_9999"></script>
 <script defer="" src="ads-engine.js?v=OFF_9999"></script>
@@ -2484,7 +2487,7 @@ window.addEventListener('load', function() {
     }
     </script>
 <script defer="" src="assets/app-install-banner.js"></script>
-<script defer="" src="/assets/ai-chat.js?v=26_fix_post_date_deadline"></script>
+<script defer="" src="/assets/ai-chat.min.js?v=20261029_1"></script>
 <script defer="" src="assets/live-rates.js?v=20261026_live"></script>
 <script>
                     function toggleNavMore(e) {
