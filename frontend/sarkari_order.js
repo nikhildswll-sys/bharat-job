@@ -1,7 +1,7 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "railway-rrb-station-master-2026",
     "upessc-prt-assistant-teacher-2026",
+    "railway-rrb-station-master-2026",
     "upessc-up-tgt-2026",
     "nta-jee-mains-session-i-2027",
     "rrb-ntpc-inter-level-07-2026",
