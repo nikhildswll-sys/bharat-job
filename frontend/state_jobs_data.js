@@ -1145,8 +1145,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "1 Posts",
         "qualification": "B.Tech/B.E, M.E/M.Tech, B.Sc, M.Sc",
         "last_date": "03-11-2026",
-        "notification_url": "https://esb.mp.gov.in",
-        "apply_url": "https://esb.mp.gov.in",
+        "notification_url": "https://www.iiserb.ac.in/assets_external/vacancy/r&d/5b698d4b62b87f312ff97736658919ed.pdf",
+        "apply_url": "https://www.iiserb.ac.in",
         "status": "Application Open"
     },
     {
