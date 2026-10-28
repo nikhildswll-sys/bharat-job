@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-mgkvp-vacancy-2026-3-guest-teacher--29-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "29/10/2026",
+        "title": "MGKVP Vacancy 2026 - 3 Guest Teacher, Subject Expert and More",
+        "post_name": "Guest Teacher, Subject Expert and More",
+        "vacancies": "3 Posts",
+        "qualification": "-",
+        "last_date": "03-11-2026",
+        "notification_url": "https://mgkvp.ac.in/Uploads/Notifications/Recruitment_232183376.pdf",
+        "apply_url": "https://mgkvp.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-dfccil-vacancy-2026-1-manager-assis-28-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10-11-2026",
         "notification_url": "https://iffco-public-assets.s3.ap-south-1.amazonaws.com/s3fs-public/2026-10/Trainee-Transportation.pdf?VersionId=HoVKy0XfNHnx83sb18cyTELsDkYYY8Mj",
         "apply_url": "https://iffco-public-assets.s3.ap-south-1.amazonaws.com/s3fs-public/2026-10/Trainee-Transportation.pdf?VersionId=HoVKy0XfNHnx83sb18cyTELsDkYYY8Mj",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-university-of-allahabad-vacancy-202-28-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "28/10/2026",
-        "title": "University of Allahabad Vacancy 2026 - 1 Postdoctoral Fellowship",
-        "post_name": "Postdoctoral Fellowship",
-        "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D",
-        "last_date": "18-11-2026",
-        "notification_url": "https://allduniv.ac.in/upload/file_collection/Advertisement%20for%20Postdoc%20Position%202810.pdf",
-        "apply_url": "https://www.allduniv.ac.in",
         "status": "Application Open"
     },
     {
