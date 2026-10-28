@@ -6,6 +6,74 @@
 
 (function () {
 
+    // Global references for chat functions
+    let _toggleChatRef = null;
+    let _sendMessageRef = null;
+
+    // Global AI Triggers (Available immediately, even before DOM completes loading)
+    window.openAIChat = function(forceOpen = true) {
+        if (_toggleChatRef) {
+            _toggleChatRef(forceOpen);
+        } else {
+            const doOpen = () => {
+                if (typeof initChatWidget === 'function') initChatWidget();
+                if (_toggleChatRef) _toggleChatRef(forceOpen);
+            };
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', doOpen, { once: true });
+            } else {
+                doOpen();
+            }
+        }
+    };
+
+    window.openAIChatWithJob = function(slugOrJob, titleHint, event) {
+        if (event) {
+            try {
+                if (typeof event.preventDefault === 'function') event.preventDefault();
+                if (typeof event.stopPropagation === 'function') event.stopPropagation();
+            } catch (e) {}
+        }
+
+        const handleShare = () => {
+            if (typeof initChatWidget === 'function') initChatWidget();
+            if (_toggleChatRef) _toggleChatRef(true);
+
+            // Fetch job info from available datasets
+            const allJobs = [
+                ...(Array.isArray(window.BHARAT_HOME_JOBS) ? window.BHARAT_HOME_JOBS : []),
+                ...(Array.isArray(window.BHARAT_JOBS) ? window.BHARAT_JOBS : [])
+            ];
+            let found = null;
+            if (typeof slugOrJob === 'object' && slugOrJob !== null) {
+                found = slugOrJob;
+            } else if (typeof slugOrJob === 'string') {
+                found = allJobs.find(j => (j.slug === slugOrJob || j.id === slugOrJob));
+            }
+
+            if (found) {
+                window._selectedJobForAI = found;
+            }
+
+            const postTitle = (found && (found.short_title || found.title)) || (typeof titleHint === 'string' && titleHint.trim()) || (typeof slugOrJob === 'string' ? slugOrJob.replace(/[-_]/g, ' ') : 'is bharti');
+            const prompt = `Kripya mujhe "${postTitle}" ki poori analysis aur eligibility, vacancy, application dates, status (open/closed), age limit aur selection process detail me batayein.`;
+
+            if (_sendMessageRef) {
+                _sendMessageRef(prompt);
+            } else {
+                setTimeout(() => {
+                    if (_sendMessageRef) _sendMessageRef(prompt);
+                }, 200);
+            }
+        };
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', handleShare, { once: true });
+        } else {
+            handleShare();
+        }
+    };
+
     // Preload entire RozgarOne Ecosystem Data (Schemes, State Jobs, Market, Answer Keys)
     function preloadAllRozgarOneData() {
         const toLoad = [
@@ -50,9 +118,9 @@
 
     // Auto-Failover Priority List (Qwen primary, GPT-OSS reasoning fallbacks)
     const MODELS_POOL = [
-        { model: 'qwen/qwen3.8-27b', maxTokens: 450 },     // 1. Primary: Lightning-fast (0.6s), 100% reliable Hindi & English
-        { model: 'openai/gpt-oss-120b', maxTokens: 800 },  // 2. High Intelligence 120B fallback
-        { model: 'openai/gpt-oss-20b', maxTokens: 800 }    // 3. 20B fallback
+        { model: 'qwen/qwen3.8-27b', maxTokens: 1200 },    // 1. Primary: Lightning-fast (0.6s), 100% reliable Hindi & English
+        { model: 'openai/gpt-oss-120b', maxTokens: 1200 }, // 2. High Intelligence 120B fallback
+        { model: 'openai/gpt-oss-20b', maxTokens: 1200 }   // 3. 20B fallback
     ];
     const MAX_HISTORY = 6;
     const STORAGE_KEY = 'rozgar_ai_chat_history';
@@ -571,12 +639,12 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
             contents: contents,
             generationConfig: {
                 temperature: 0.6,
-                maxOutputTokens: 450
+                maxOutputTokens: 1200
             }
         };
 
         const startTime = performance.now();
-        const geminiModels = ['gemini-3-flash-preview', 'gemini-3.1-flash-lite', 'gemini-3.5-flash-lite', 'gemini-3.8-flash', 'gemini-3.6-flash'];
+        const geminiModels = ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-3-flash-preview', 'gemini-3.5-flash-lite', 'gemini-3.8-flash'];
         for (const m of geminiModels) {
             try {
                 console.log('[RozgarOne AI] Querying Google Gemini model:', m);
@@ -1931,6 +1999,7 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
                 stopSpeaking();
             }
         }
+        _toggleChatRef = toggleChat;
 
         window.openAIChat = function(forceOpen = true) {
             toggleChat(forceOpen);
@@ -2189,6 +2258,7 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
     window.formatMarkdown = formatMarkdown;
 
     // 6. Send Message to Groq API with Auto-Failover
+    _sendMessageRef = sendMessage;
     async function sendMessage(userText) {
         const input = document.getElementById('rozgarAiInput');
         const sendBtn = document.getElementById('rozgarAiSendBtn');
@@ -2212,7 +2282,7 @@ CRITICAL ACCURACY RULES (APPLICATION WINDOW & DATES):
                 <div class="ai-typing-dot"></div>
                 <div class="ai-typing-dot"></div>
             </div>
-            <span>RozgarOne AI soch raha hai... ⏳</span>
+            <span>RozgarOne AI analysis taiyar kar raha hai... ⏳</span>
         `;
         body.appendChild(typingEl);
         body.scrollTop = body.scrollHeight;

@@ -173,7 +173,14 @@
 
             <!-- Big Direct Action Buttons Bar -->
             <div class="flex flex-wrap items-center gap-3 pt-6">
-                <p class="text-xs text-neutral-400 italic">Direct links available below</p>
+                
+    <button onclick="if(window.openAIChatWithJob){window.openAIChatWithJob('MHA_IB_MTS_Final_Result_05102026.pdf', '', event);}else if(window.openAIChat){window.openAIChat();}"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-violet-600 hover:bg-violet-700 shadow-sm transition-all hover:scale-[1.02] cursor-pointer"
+            title="Share with RozgarOne AI for complete analysis">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        🤖 Share to AI Analysis
+    </button>
+    
             </div>
         </div>
 
@@ -407,6 +414,6 @@
     <script src="../ads_config.js?v=1"></script>
     <script src="../ads-engine.js?v=1" defer></script>
     <script src="/affiliate_books.js" defer></script>
-    <script src="/assets/ai-chat.js?v=16_expiry_check" defer></script>
+    <script src="/assets/ai-chat.js?v=23_ask_ai_instant" defer></script>
 </body>
 </html>

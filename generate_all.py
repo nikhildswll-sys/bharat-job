@@ -861,6 +861,16 @@ def render_post_page(job):
             </a>
             """
 
+
+    action_btns_html += f"""
+    <button onclick="if(window.openAIChatWithJob){{window.openAIChatWithJob('{slug}', '', event);}}else if(window.openAIChat){{window.openAIChat();}}"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-violet-600 hover:bg-violet-700 shadow-sm transition-all hover:scale-[1.02] cursor-pointer"
+            title="Share with RozgarOne AI for complete analysis">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        🤖 Share to AI Analysis
+    </button>
+    """
+
     # Dates
     dates = job.get('important_dates') or job.get('dates') or {}
     dates_html = ""
@@ -1440,7 +1450,7 @@ def render_post_page(job):
     <script src="../ads_config.js?v=1"></script>
     <script src="../ads-engine.js?v=1" defer></script>
     <script src="/affiliate_books.js" defer></script>
-    <script src="/assets/ai-chat.js?v=16_expiry_check" defer></script>\n</body>
+    <script src="/assets/ai-chat.js?v=23_ask_ai_instant" defer></script>\n</body>
 </html>
 """
 

@@ -152,7 +152,7 @@
         <div class="bg-white border border-neutral-200 rounded-3xl p-6 sm:p-8 mb-6 shadow-xs">
             <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-6 border-b border-neutral-100">
                 <div class="flex items-start gap-4">
-                    <img src="../assets/logo-ssc.png" alt="Logo" class="w-14 h-14 object-contain rounded-2xl p-1 bg-neutral-50 border border-neutral-200 shrink-0">
+                    <img src="../assets/logo-teaching.svg" alt="Logo" class="w-14 h-14 object-contain rounded-2xl p-1 bg-neutral-50 border border-neutral-200 shrink-0">
                     <div>
                         <div class="flex flex-wrap items-center gap-2 mb-2">
                             <span class="text-[11px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-lg bg-neutral-900 text-white">SCHOOL_BOARD</span>
@@ -180,6 +180,13 @@
                 Official Website
             </a>
             
+    <button onclick="if(window.openAIChatWithJob){window.openAIChatWithJob('maharashtra10thresult', '', event);}else if(window.openAIChat){window.openAIChat();}"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-violet-600 hover:bg-violet-700 shadow-sm transition-all hover:scale-[1.02] cursor-pointer"
+            title="Share with RozgarOne AI for complete analysis">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        🤖 Share to AI Analysis
+    </button>
+    
             </div>
         </div>
 
@@ -298,9 +305,23 @@
                 <span class="text-xs font-bold text-neutral-600 bg-neutral-100 px-3 py-1 rounded-lg">Multiple Posts</span>
             </div>
             
-        <div class="p-6 bg-white border border-neutral-200 rounded-2xl text-center shadow-xs">
-            <p class="text-sm font-bold text-neutral-800">Total Announced Vacancies: Multiple Posts</p>
-            <p class="text-neutral-400 text-xs mt-1">Please refer to the official notification document below for detailed sub-category breakdown.</p>
+        <div class="overflow-x-auto border border-neutral-200 rounded-2xl bg-white shadow-xs mb-6">
+            <table class="w-full text-left border-collapse">
+                <thead class="bg-neutral-50 border-b border-neutral-200 text-[11px] font-bold text-neutral-500 uppercase tracking-wider">
+                    <tr>
+                        <th class="py-3 px-4">Post Name</th>
+                        <th class="py-3 px-4">Total Vacancies</th>
+                        <th class="py-3 px-4">Eligibility &amp; Qualification</th>
+                    </tr>
+                </thead>
+                <tbody>
+            <tr class="border-b border-neutral-100 hover:bg-neutral-50/60 transition-colors">
+                <td class="py-3 px-4 text-xs font-bold text-neutral-900 align-top">Maharashtra Board Class 10th SSC Results 2022</td>
+                <td class="py-3 px-4 text-xs font-bold text-blue-700 whitespace-nowrap align-top">Multiple Posts</td>
+                <td class="py-3 px-4 text-xs text-neutral-600 leading-relaxed align-top">Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details).</td>
+            </tr>
+            </tbody>
+            </table>
         </div>
         
         </section>
@@ -313,9 +334,7 @@
                     Selection Procedure
                 </h3>
                 <ul class="text-xs text-neutral-700 space-y-2">
-                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span> Stage 1: Computer Based Test (CBT) / Written Examination</li>
-                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span> Stage 2: Skill Test / Typing / Physical Test (if applicable)</li>
-                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span> Stage 3: Document Verification (DV) &amp; Medical Examination</li>
+                    <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-500 mt-1.5 shrink-0"></span><span>Stage 1: Computer Based Test (CBT) / Written Examination</span></li><li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-500 mt-1.5 shrink-0"></span><span>Stage 2: Skill Test / Typing Test / Practical Assessment (if prescribed for post)</span></li><li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-500 mt-1.5 shrink-0"></span><span>Stage 3: Document Verification (Original Educational & Category Certificates)</span></li><li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-500 mt-1.5 shrink-0"></span><span>Stage 4: Pre-Employment Medical Examination as per Department Rules</span></li>
                 </ul>
             </div>
             <div class="p-5 rounded-2xl border border-neutral-200 bg-white shadow-xs">
@@ -324,11 +343,7 @@
                     How to Apply Online
                 </h3>
                 <ol class="text-xs text-neutral-700 space-y-1.5 list-decimal list-inside">
-                    <li>Visit the official portal link provided in the table below.</li>
-                    <li>Complete One-Time Registration (OTR) if required by the commission.</li>
-                    <li>Upload scanned photo, signature, and educational certificates.</li>
-                    <li>Pay the applicable examination fee through online payment gateway.</li>
-                    <li>Submit the application form and keep a printed copy for future reference.</li>
+                    <li class="leading-relaxed pl-1">Visit the official Staff Selection Commission portal (ssc.gov.in).</li><li class="leading-relaxed pl-1">Complete One-Time Registration (OTR) with personal details and Aadhaar number.</li><li class="leading-relaxed pl-1">Capture Live Photograph using the official 'mySSC' mobile application or desktop webcam.</li><li class="leading-relaxed pl-1">Upload scanned signature in specified format (10 to 20 KB in JPEG format).</li><li class="leading-relaxed pl-1">Select examination center preferences within your chosen SSC region.</li><li class="leading-relaxed pl-1">Pay the online application fee of ₹100 (Exempted for Women, SC, ST, and PwD candidates).</li><li class="leading-relaxed pl-1">Submit the application and download the final application preview PDF for future reference.</li>
                 </ol>
             </div>
         </section>
@@ -499,6 +514,6 @@
     <script src="../ads_config.js?v=1"></script>
     <script src="../ads-engine.js?v=1" defer></script>
     <script src="/affiliate_books.js" defer></script>
-    <script src="/assets/ai-chat.js?v=16_expiry_check" defer></script>
+    <script src="/assets/ai-chat.js?v=23_ask_ai_instant" defer></script>
 </body>
 </html>
