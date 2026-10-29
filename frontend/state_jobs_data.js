@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-shri-shastrarth-mahavidyalaya-vacan-29-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "29/10/2026",
+        "title": "Shri Shastrarth Mahavidyalaya Vacancy 2026 - 9 Principal, Lecturer and More",
+        "post_name": "Principal, Lecturer and More",
+        "vacancies": "9 Posts",
+        "qualification": "-",
+        "last_date": "04-11-2026",
+        "notification_url": "https://www.ssvv.ac.in/download/advt/advt-2026/shashtrarth_mv_advt.pdf",
+        "apply_url": "https://www.ssvv.ac.in/download/advt/advt-2026/shashtrarth_mv_advt.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-cmo-raebareli-vacancy-2026-18-medic-29-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "30-11-2026",
         "notification_url": "https://www.nchm.gov.in/",
         "apply_url": "https://www.nchm.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-bhu-vacancy-2026-11-computer-operat-27-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "27/10/2026",
-        "title": "BHU Vacancy 2026 - 11 Computer Operator, System Engineer and More",
-        "post_name": "Computer Operator, System Engineer and More",
-        "vacancies": "11 Posts",
-        "qualification": "10TH, 12TH, BCA, B.Sc, B.Tech/B.E, CS, Intermediate, ITI, MCA, M.E/M.Tech, M.Sc, PGDCA",
-        "last_date": "25-11-2026",
-        "notification_url": "https://bhu.ac.in/Images/files/Advt_%20No_03_26-27%20for%20Computer%20Center.pdf",
-        "apply_url": "http://www.bhu.ac.in/rac",
         "status": "Application Open"
     },
     {
@@ -2119,14 +2119,14 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-government-of-jharkhand-vacancy-202-29-10-2026",
+        "id": "jharkhand-daahc-jharkhand-vacancy-2026-8-crop-29-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
         "state_badge": "Jharkhand",
         "state_color": "teal",
         "official_portal": "https://jssc.nic.in",
         "post_date": "29/10/2026",
-        "title": "Government of Jharkhand Vacancy 2026 - 8 Crop Guard (Kamdar)",
+        "title": "DAAHC Jharkhand Vacancy 2026 - 8 Crop Guard (Kamdar)",
         "post_name": "Crop Guard (Kamdar)",
         "vacancies": "8 Posts",
         "qualification": "10TH",
