@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-dowr-rd-gr-vacancy-2026-senior-join-29-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "29/10/2026",
+        "title": "DoWR RD & GR Vacancy 2026 - Senior Joint Commissioner",
+        "post_name": "Senior Joint Commissioner",
+        "vacancies": "Not Mentioned",
+        "qualification": "Graduate, Post Graduate, B.Tech/B.E",
+        "last_date": "28-11-2026",
+        "notification_url": "http://mowr.nic.in/core/Circulars/2026/Admin_29-10-2026_1450.pdf",
+        "apply_url": "http://mowr.nic.in/core/Circulars/2026/Admin_29-10-2026_1450.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-pfi-vacancy-2026-1-sr-associate-29-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "31-10-2026",
         "notification_url": "https://rrpdocuments.aiimsexams.ac.in/1793254057250-829762556.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261029%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261029T061709Z&X-Amz-Expires=604800&X-Amz-Signature=3b41afbaa62f4b91553e42c253638de7d9f28f81bb71e8218220f832d0052181&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
         "apply_url": "https://rrpdocuments.aiimsexams.ac.in/1793254057250-829762556.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261029%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261029T061709Z&X-Amz-Expires=604800&X-Amz-Signature=3b41afbaa62f4b91553e42c253638de7d9f28f81bb71e8218220f832d0052181&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-abvims-rml-hospital-vacancy-2026-2--28-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "28/10/2026",
-        "title": "ABVIMS & RML Hospital Vacancy 2026 - 2 Consultant (Legal)",
-        "post_name": "Consultant (Legal)",
-        "vacancies": "2 Posts",
-        "qualification": "LLB",
-        "last_date": "16-11-2026",
-        "notification_url": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/vacancy45bf9acf-0a33-4e0e-ae6a-dbfa4166d2ae.pdf",
-        "apply_url": "https://rmlh.nic.in",
         "status": "Application Open"
     },
     {
