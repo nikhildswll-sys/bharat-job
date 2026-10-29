@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-rrb-vacancy-2026-junior-clerk-cum-t-22-09-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "22/09/2026",
+        "title": "RRB Vacancy 2026 - Junior Clerk Cum Typist, Accounts Clerk Cum Typist and More",
+        "post_name": "Junior Clerk Cum Typist, Accounts Clerk Cum Typist and More",
+        "vacancies": "Not Mentioned",
+        "qualification": "12TH",
+        "last_date": "13-11-2026",
+        "notification_url": "https://www.rrbapply.gov.in/assets/forms/CEN_07_2026_NTPC_UG.pdf",
+        "apply_url": "https://www.rrbapply.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-aiims-delhi-vacancy-2026-4-project--29-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -317,20 +334,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-aud-vacancy-2026-1-research-assista-29-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
+        "id": "up-iit-kanpur-vacancy-2026-1-research--29-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
         "post_date": "29/10/2026",
-        "title": "AUD Vacancy 2026 - 1 Research Assistant",
-        "post_name": "Research Assistant",
+        "title": "IIT Kanpur Vacancy 2026 - 1 Research Analyst",
+        "post_name": "Research Analyst",
         "vacancies": "1 Posts",
-        "qualification": "M.A, M.Phil/Ph.D",
-        "last_date": "06-11-2026",
-        "notification_url": "https://aud.delhi.gov.in/sites/default/files/2026-10/adobe_scan_29-oct-2026_1.pdf",
-        "apply_url": "https://aud.delhi.gov.in/",
+        "qualification": "M.E/M.Tech",
+        "last_date": "10-11-2026",
+        "notification_url": "https://www.iitk.ac.in/dord/project/naf-ra-29-10-26.html",
+        "apply_url": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
         "status": "Application Open"
     },
     {
@@ -348,23 +365,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "05-11-2026",
         "notification_url": "https://www.bhatkhandeuniversity.ac.in/downloadmedia/UploadNews/pdf/C_202610291617024678.pdf",
         "apply_url": "https://www.bhatkhandeuniversity.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-iit-kanpur-vacancy-2026-1-research--29-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "29/10/2026",
-        "title": "IIT Kanpur Vacancy 2026 - 1 Research Analyst",
-        "post_name": "Research Analyst",
-        "vacancies": "1 Posts",
-        "qualification": "-",
-        "last_date": "10-11-2026",
-        "notification_url": "https://www.iitk.ac.in/dord/project/naf-ra-29-10-26.html",
-        "apply_url": "https://www.iitk.ac.in/dord/scientific-and-research-staff",
         "status": "Application Open"
     },
     {
