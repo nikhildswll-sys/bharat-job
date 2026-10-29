@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "bsf-hc-ro-rm-2025"
   ],
   "results": [
+    "ssc-cpo-si-paper-i-2025",
     "rpsc-2nd-grade-teacher-2025",
     "uppsc-lt-grade-assistant-teacher-2026",
     "upsssc-stenographer-2026",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-moharir-2022",
     "aiims-norcet-11th-nursing-officer-2026",
     "bihar-police-csbc-constable-2026",
-    "ongc-geologists-and-engineers-e1-2026",
-    "ssc-stenographer-c-d-2026"
+    "ongc-geologists-and-engineers-e1-2026"
   ],
   "answer_keys": [
     "isro-assistant-2026",
