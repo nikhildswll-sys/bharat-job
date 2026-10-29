@@ -2,8 +2,9 @@ window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "indian-army-tgc-145-2026",
     "mp-police-constable-driver-2026",
-    "upessc-prt-assistant-teacher-2026",
     "railway-rrb-station-master-2026",
+    "upessc-prt-assistant-teacher-2026",
+    "rajasthan-safai-karmchari-2026",
     "upessc-up-tgt-2026",
     "rrb-ntpc-inter-level-07-2026",
     "uppsc-ro-aro-oct26",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "dsssb-sweeper-chowkidar-2026",
     "rrb-isolated-categories-2026",
     "isro-sdsc-shar-various-post-2026",
-    "supreme-court-spa-2026",
-    "cwc-assistant-manager-junior-executive-2026"
+    "supreme-court-spa-2026"
   ],
   "admit_cards": [
     "upsssc-pet-2026",
@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "bsf-hc-ro-rm-2025"
   ],
   "results": [
+    "uppsc-lt-grade-assistant-teacher-2026",
     "upsssc-stenographer-2026",
     "bpsc-aso-mains-2026",
     "upsc-cds-2-2026",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "aiims-norcet-11th-nursing-officer-2026",
     "bihar-police-csbc-constable-2026",
     "ongc-geologists-and-engineers-e1-2026",
-    "ssc-stenographer-c-d-2026",
-    "uppsc-lt-grade-assistant-teacher-2026"
+    "ssc-stenographer-c-d-2026"
   ],
   "answer_keys": [
     "isro-assistant-2026",

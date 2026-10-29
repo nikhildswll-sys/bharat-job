@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-mca-vacancy-2026-1-full-time-member-29-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "29/10/2026",
+        "title": "MCA Vacancy 2026 - 1 Full-Time Member",
+        "post_name": "Full-Time Member",
+        "vacancies": "1 Posts",
+        "qualification": "-",
+        "last_date": "16-11-2026",
+        "notification_url": "https://csharyana.gov.in/wp-content/uploads/2026/10/NFRA.pdf",
+        "apply_url": "https://www.mca.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-aud-vacancy-2026-1-research-assista-29-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -317,20 +334,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-aiims-delhi-vacancy-2026-1-project--28-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
+        "id": "up-dfccil-vacancy-2026-1-manager-assis-28-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
         "post_date": "28/10/2026",
-        "title": "AIIMS Delhi Vacancy 2026 - 1 Project Technical Support III",
-        "post_name": "Project Technical Support III",
+        "title": "DFCCIL Vacancy 2026 - 1 Manager / Assistant Manager / Jr. Manager (HR)",
+        "post_name": "Manager / Assistant Manager / Jr. Manager (HR)",
         "vacancies": "1 Posts",
-        "qualification": "Graduate",
-        "last_date": "10-11-2026",
-        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/psy-28-10-26.pdf",
-        "apply_url": "https://www.aiims.edu/",
+        "qualification": "Retired Staff",
+        "last_date": "27-11-2026",
+        "notification_url": "https://dfccil.com/upload/VN_44_2026_281026_WA22.pdf",
+        "apply_url": "https://dfccil.com/upload/VN_44_2026_281026_WA22.pdf",
         "status": "Application Open"
     },
     {
@@ -399,23 +416,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "03-11-2026",
         "notification_url": "https://mgkvp.ac.in/Uploads/Notifications/Recruitment_232183376.pdf",
         "apply_url": "https://mgkvp.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-dfccil-vacancy-2026-1-manager-assis-28-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "28/10/2026",
-        "title": "DFCCIL Vacancy 2026 - 1 Manager / Assistant Manager / Jr. Manager (HR)",
-        "post_name": "Manager / Assistant Manager / Jr. Manager (HR)",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate",
-        "last_date": "27-11-2026",
-        "notification_url": "https://dfccil.com/upload/VN_44_2026_281026_WA22.pdf",
-        "apply_url": "https://dfccil.com/upload/VN_44_2026_281026_WA22.pdf",
         "status": "Application Open"
     },
     {
