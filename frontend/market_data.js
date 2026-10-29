@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "30 Oct 2026 | 03:20 AM IST",
+    "timestamp": "30 Oct 2026 | 03:21 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -88,18 +88,18 @@ window.ROZGAR_MARKET = {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 68.05,
-            "change": "+0.03",
-            "percent": "+0.04%",
+            "rate": 68.04,
+            "change": "+0.01",
+            "percent": "+0.02%",
             "is_up": true
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 66.96,
-            "change": "-0.24",
-            "percent": "-0.35%",
+            "rate": 66.94,
+            "change": "-0.26",
+            "percent": "-0.38%",
             "is_up": false
         },
         {
@@ -160,8 +160,8 @@ window.ROZGAR_MARKET = {
             "unit": "1 Barrel",
             "price": "$111.54 (₹10,620)",
             "raw_price": 111.54,
-            "percent": "-0.09%",
-            "is_up": false
+            "percent": "+0.67%",
+            "is_up": true
         }
     ],
     "stocks": [
