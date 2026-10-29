@@ -599,10 +599,27 @@ window.ROZGAR_STATE_JOBS = [
         "title": "IGIMS Vacancy 2026 - 6 Senior Resident",
         "post_name": "Senior Resident",
         "vacancies": "6 Posts",
-        "qualification": "MBBS, MS/MD, DNB",
+        "qualification": "DNB, MBBS, MS/MD",
         "last_date": "05-11-2026",
         "notification_url": "https://www.igims.org/resources/uploads/TenderManagement/179326586124.pdf",
         "apply_url": "https://www.igims.org/resources/uploads/TenderManagement/179326586124.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-nit-patna-vacancy-2026-1-project-as-29-10-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "29/10/2026",
+        "title": "NIT Patna Vacancy 2026 - 1 Project Associate / Junior Research Fellow",
+        "post_name": "Project Associate / Junior Research Fellow",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D, M.Sc, Other",
+        "last_date": "20-11-2026",
+        "notification_url": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/notices/default/1793256697600-9060bf7f7cb7205b.pdf",
+        "apply_url": "https://www.nitp.ac.in/Notices/JobsNITP",
         "status": "Application Open"
     },
     {
@@ -827,23 +844,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-dlsa-sheohar-vacancy-2026-100-para--17-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "17/10/2026",
-        "title": "DLSA Sheohar Vacancy 2026 - 100 Para Legal Volunteer",
-        "post_name": "Para Legal Volunteer",
-        "vacancies": "100 Posts",
-        "qualification": "10TH",
-        "last_date": "30-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0407211688a0869d995947a8fb11b2/uploads/2026/10/2026101655.pdf",
-        "apply_url": "https://sheohar.dcourts.gov.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "rajasthan-u-o-r-vacancy-2026-4-post-doctoral--29-10-2026",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
@@ -854,10 +854,10 @@ window.ROZGAR_STATE_JOBS = [
         "title": "U.O.R Vacancy 2026 - 4 Post Doctoral Fellow and Project Assistant",
         "post_name": "Post Doctoral Fellow and Project Assistant",
         "vacancies": "4 Posts",
-        "qualification": "M.Phil/Ph.D, MBA/PGDM",
+        "qualification": "M.A, M.Phil/Ph.D, MBA/PGDM, MPH, MSW",
         "last_date": "13-11-2026",
         "notification_url": "https://www.uniraj.ac.in/circular/notice/643-29.10.2026.pdf",
-        "apply_url": "https://www.uniraj.ac.in/circular/notice/643-29.10.2026.pdf",
+        "apply_url": "https://www.uniraj.ac.in/",
         "status": "Application Open"
     },
     {
