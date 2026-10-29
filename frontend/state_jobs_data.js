@@ -2119,6 +2119,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-dao-gumla-vacancy-2026-11-crop-guar-29-10-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "29/10/2026",
+        "title": "DAO Gumla Vacancy 2026 - 11 Crop Guard (Kamdar)",
+        "post_name": "Crop Guard (Kamdar)",
+        "vacancies": "11 Posts",
+        "qualification": "10TH",
+        "last_date": "06-11-2026",
+        "notification_url": "https://cdn.s3waas.gov.in/s3389bc7bb1e1c2a5e7e147703232a88f6/uploads/2026/10/17932745758246.pdf",
+        "apply_url": "https://www.gumla.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-daahc-jharkhand-vacancy-2026-8-crop-29-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2354,23 +2371,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "20-11-2026",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec05845f3cb43a07259b2e4724dfa5c5/uploads/2026/10/2026102482.pdf",
         "apply_url": "https://palamu.dcourts.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-nit-jamshedpur-vacancy-2026-1-junio-26-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "26/10/2026",
-        "title": "NIT Jamshedpur Vacancy 2026 - 1 Junior Research Fellow",
-        "post_name": "Junior Research Fellow",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E, M.E/M.Tech",
-        "last_date": "10-11-2026",
-        "notification_url": "https://nitjsr.ac.in/backend/uploads/recruitments/10969710-6e79-49fd-a9ca-914a854f885e-Advertisement%20for%20Recruitment%20of%20JRF_%20ANRF%20funded%20project%20in%20EE%20Deptt.-ANRFARG2025010608ENS.pdf",
-        "apply_url": "https://www.nitjsr.ac.in",
         "status": "Application Open"
     },
     {
