@@ -1099,6 +1099,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-mppgcl-vacancy-2026-29-electrician--30-10-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "30/10/2026",
+        "title": "MPPGCL Vacancy 2026 - 29 Electrician, Fitter and More",
+        "post_name": "Electrician, Fitter and More",
+        "vacancies": "29 Posts",
+        "qualification": "ITI",
+        "last_date": "20-11-2026",
+        "notification_url": "https://mppgcl.mp.gov.in/CAREER/ITI_APPRENTICE_ADVT_ATPS_MPPGCL_CHACHAI_441_21102026.pdf",
+        "apply_url": "https://apprenticeshipindia.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-iim-indore-vacancy-2026-1-research--29-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1334,23 +1351,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "08-11-2026",
         "notification_url": "https://www.iiitdmj.ac.in/jobs/download/JRF/Project_Assistant.pdf",
         "apply_url": "https://www.iiitdmj.ac.in/jobs/download/JRF/Project_Assistant.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-aiims-bhopal-vacancy-2026-2-project-26-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "26/10/2026",
-        "title": "AIIMS Bhopal Vacancy 2026 - 2 Project Technical Assistant",
-        "post_name": "Project Technical Assistant",
-        "vacancies": "2 Posts",
-        "qualification": "M.Phil/Ph.D, Any Post Graduate",
-        "last_date": "10-11-2026",
-        "notification_url": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/jonUnderProject/Download/DHR_HTA_AMS_IPC_Dr._Sagar_26_Oct_2026_.pdf",
-        "apply_url": "https://www.aiimsbhopal.edu.in",
         "status": "Application Open"
     },
     {
