@@ -1,5 +1,5 @@
 {
-  "timestamp": "30 Oct 2026 | 03:11 AM IST",
+  "timestamp": "30 Oct 2026 | 03:20 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -131,23 +131,23 @@
       "unit": "10 Grams",
       "price": "₹141,600",
       "raw_price": 141600.0,
-      "percent": "-0.45%",
-      "is_up": false
+      "percent": "+0.05%",
+      "is_up": true
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
       "price": "₹129,710",
       "raw_price": 129710.0,
-      "percent": "-0.45%",
-      "is_up": false
+      "percent": "+0.05%",
+      "is_up": true
     },
     {
       "name": "Silver (99.9% Fine)",
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "-2.69%",
+      "percent": "-0.31%",
       "is_up": false
     },
     {
