@@ -1354,6 +1354,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-cuh-vacancy-2026-2-technical-assist-29-10-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "29/10/2026",
+        "title": "CUH Vacancy 2026 - 2 Technical Assistant (Computer)",
+        "post_name": "Technical Assistant (Computer)",
+        "vacancies": "2 Posts",
+        "qualification": "B.Tech/B.E, Graduate, Post Graduate, MCA",
+        "last_date": "27-11-2026",
+        "notification_url": "https://file.cuh.ac.in/recruitment/advt_no_6ae316df2b1e9.pdf",
+        "apply_url": "https://admin.cuh.ac.in/recruitment-nonteaching",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-nbrc-vacancy-2026-1-project-associa-28-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1589,23 +1606,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "21-11-2026",
         "notification_url": "https://iiitsonepat.ac.in/uploads/bfcd1036a2ce66443c61ebd557d9a0ea.pdf",
         "apply_url": "https://iiitsonepatrec.samarth.edu.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-thsti-vacancy-2026-1-unskilled-lab--22-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "22/10/2026",
-        "title": "THSTI Vacancy 2026 - 1 Unskilled (Lab Attendant)",
-        "post_name": "Unskilled (Lab Attendant)",
-        "vacancies": "1 Posts",
-        "qualification": "12TH",
-        "last_date": "03-11-2026",
-        "notification_url": "https://recruitment.thsti.in/public/upload/job_pdf/Advertisement%20Dr.%20Amit%20Awasthi%20Oct%202026.pdf",
-        "apply_url": "https://recruitment.thsti.in/public/upload/job_pdf/Advertisement%20Dr.%20Amit%20Awasthi%20Oct%202026.pdf",
         "status": "Application Open"
     },
     {
@@ -1864,6 +1864,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "punjab-hbch-rc-vacancy-2026-4-it-assistant-29-10-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "29/10/2026",
+        "title": "HBCH&RC Vacancy 2026 - 4 IT Assistant, Scientific Officer and More",
+        "post_name": "IT Assistant, Scientific Officer and More",
+        "vacancies": "4 Posts",
+        "qualification": "B.Tech/B.E, Diploma, Graduate, B.Sc, BCA",
+        "last_date": "17-11-2026",
+        "notification_url": "https://tmc.gov.in/postmaster/Careers",
+        "apply_url": "https://tmc.gov.in/postmaster/Careers",
+        "status": "Application Open"
+    },
+    {
         "id": "punjab-muktisar-institute-of-higher-educat-29-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -2099,23 +2116,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "04-11-2026",
         "notification_url": "https://cdn3.digialm.com/EForms/configuredHtml/32046/100408/8QbduJv6oSbKw2p7dK/Index.html",
         "apply_url": "https://www.sssc.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-scl-vacancy-2026-83-technician-tech-21-10-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "21/10/2026",
-        "title": "SCL Vacancy 2026 - 83 Technician, Technical Assistant and More",
-        "post_name": "Technician, Technical Assistant and More",
-        "vacancies": "83 Posts",
-        "qualification": "Any Graduate, BCA, B.Sc, Diploma, ITI, 12TH, Any Post Graduate, MBA/PGDM",
-        "last_date": "30-11-2026",
-        "notification_url": "https://www.scl.gov.in/career/Advertisement22102026.pdf",
-        "apply_url": "https://www.scl.gov.in/career.html",
         "status": "Application Open"
     },
     {
