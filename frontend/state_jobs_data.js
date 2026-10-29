@@ -1354,6 +1354,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-jerc-vacancy-2026-1-principal-priva-29-10-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "29/10/2026",
+        "title": "JERC Vacancy 2026 - 1 Principal Private Secretary",
+        "post_name": "Principal Private Secretary",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate",
+        "last_date": "04-01-2027",
+        "notification_url": "https://jercuts.gov.in/wp-content/uploads/2026/10/final-website-pps_merged.pdf",
+        "apply_url": "https://www.jercuts.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-cuh-vacancy-2026-2-technical-assist-29-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1589,23 +1606,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12-11-2026",
         "notification_url": "https://niftem.ac.in/storage/careers/openings/NUDzF9gUYTpsDtfoB1uAx4uigRvuotsBEg5dCN8v.pdf",
         "apply_url": "https://niftem.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-iiit-sonepat-vacancy-2026-7-associa-23-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "23/10/2026",
-        "title": "IIIT Sonepat Vacancy 2026 - 7 Associate Professor, Assistant Professor",
-        "post_name": "Associate Professor, Assistant Professor",
-        "vacancies": "7 Posts",
-        "qualification": "M.Phil/Ph.D",
-        "last_date": "21-11-2026",
-        "notification_url": "https://iiitsonepat.ac.in/uploads/bfcd1036a2ce66443c61ebd557d9a0ea.pdf",
-        "apply_url": "https://iiitsonepatrec.samarth.edu.in/",
         "status": "Application Open"
     },
     {
