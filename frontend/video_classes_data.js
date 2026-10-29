@@ -348,10 +348,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Tier-2 qualifying computer marathons, MS Office shortcuts, hardware, and networking basics.",
             "videos": [
                 {
-                    "id": "comp-GKVLzuRNcds",
-                    "title": "Computer Awareness Marathon | IBPS RRB PO/Clerk 2024 Computer Marathon | RRB Computer Marathon | GBO",
+                    "id": "comp-2z_yb_rcetM",
+                    "title": "SSC CGL 2023 | Computer Class | SSC CGL Computer Questions | SSC Computer Mock Test | SSC Computer |",
                     "channel": "Arora Educator",
-                    "videoId": "GKVLzuRNcds",
+                    "videoId": "2z_yb_rcetM",
                     "duration": "35:00",
                     "views": "Top Class",
                     "exam": "SSC CGL Tier-2, Delhi Police, RRB",
@@ -411,10 +411,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "phys-2jNpsET14gA",
-                    "title": "#edit #",
-                    "channel": "S.s civil police",
-                    "videoId": "2jNpsET14gA",
+                    "id": "phys-Zj24YzS-zEQ",
+                    "title": "🔥 #constablerecruitment Odisha Police Long Jump के लिए Best Exercises 💪 | Physical Test 2026 🏃🇮🇳",
+                    "channel": "One Life Defence Jeypore",
+                    "videoId": "Zj24YzS-zEQ",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
@@ -425,10 +425,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "phys-iNe7gPNLOG4",
-                    "title": "WBP Lady Constable Physical Training 2026 | Kalyani Physical Academy | Female 800 &1600mtr running",
-                    "channel": "KALYANI PHYSICAL ACADEMY (WB) WBP |SSCGD |ARMY",
-                    "videoId": "iNe7gPNLOG4",
+                    "id": "phys-2jNpsET14gA",
+                    "title": "#success #girls.....🔥🔥🔥",
+                    "channel": "S.s civil police",
+                    "videoId": "2jNpsET14gA",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
