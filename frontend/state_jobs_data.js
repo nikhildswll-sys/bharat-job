@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-mvh-vacancy-2026-2-junior-resident-29-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "29/10/2026",
+        "title": "MVH Vacancy 2026 - 2 Junior Resident",
+        "post_name": "Junior Resident",
+        "vacancies": "2 Posts",
+        "qualification": "MBBS",
+        "last_date": "17-11-2026",
+        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wmvh_29.pdf",
+        "apply_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wmvh_29.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-rrb-vacancy-2026-junior-clerk-cum-t-22-09-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "23-11-2026",
         "notification_url": "https://iari.res.in/files/jobs/YP_II_PPVFRA_28102026.pdf",
         "apply_url": "https://iari.res.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-mca-vacancy-2026-1-full-time-member-29-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "29/10/2026",
-        "title": "MCA Vacancy 2026 - 1 Full-Time Member",
-        "post_name": "Full-Time Member",
-        "vacancies": "1 Posts",
-        "qualification": "Other",
-        "last_date": "16-11-2026",
-        "notification_url": "https://csharyana.gov.in/wp-content/uploads/2026/10/NFRA.pdf",
-        "apply_url": "https://www.mca.gov.in",
         "status": "Application Open"
     },
     {
