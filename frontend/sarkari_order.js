@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "supreme-court-spa-2026"
   ],
   "admit_cards": [
+    "upsssc-stenographer-2025",
     "upsssc-pet-2026",
     "nvs-class-6-2026",
     "ssc-cgl-2026",
@@ -50,15 +51,14 @@ window.SARKARI_SLUG_ORDER = {
     "bob-so-2026",
     "uppsc-scientific-officer-2023-admit-card",
     "nicl-assistant-2026",
-    "mppsc-adpo-2026",
-    "bsf-hc-ro-rm-2025"
+    "mppsc-adpo-2026"
   ],
   "results": [
+    "upsssc-stenographer-2026",
     "rssb-driver-2026",
     "ssc-cpo-si-paper-i-2025",
     "rpsc-2nd-grade-teacher-2025",
     "uppsc-lt-grade-assistant-teacher-2026",
-    "upsssc-stenographer-2026",
     "bpsc-aso-mains-2026",
     "upsc-cds-2-2026",
     "rrb-section-controller-03-2026",
