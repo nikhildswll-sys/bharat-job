@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-zilla-parishad-chandrapur-vacancy-2-30-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "30/10/2026",
+        "title": "Zilla Parishad Chandrapur Vacancy 2026 - 2 Nutritionist",
+        "post_name": "Nutritionist",
+        "vacancies": "2 Posts",
+        "qualification": "Graduate, B.Sc",
+        "last_date": "06-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s307a9d3fed4c5ea6b17e80258dee231fa/uploads/2026/10/202610291168033771.pdf",
+        "apply_url": "https://zpchandrapur.maharashtra.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-dlsa-wardha-vacancy-2026-100-legal--29-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "04-11-2026",
         "notification_url": "https://diat.ac.in/wp-content/uploads/2026/10/Advt-No.33-2026-SP-JRF-Walk-In-Interview-1.pdf",
         "apply_url": "https://diat.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-icmr-nirwoh-vacancy-2026-1-senior-c-28-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "28/10/2026",
-        "title": "ICMR-NIRWoH Vacancy 2026 - 1 Senior Consultant - Hindi/Rajbhashya",
-        "post_name": "Senior Consultant - Hindi/Rajbhashya",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate, Post Graduate",
-        "last_date": "13-11-2026",
-        "notification_url": "https://nirrch.res.in/wp-content/uploads/2026/10/Hindi-Consultant-Adv-2026.pdf",
-        "apply_url": "https://nirrch.res.in",
         "status": "Application Open"
     },
     {
