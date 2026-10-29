@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-abvims-rml-hospital-vacancy-2026-2--28-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "28/10/2026",
+        "title": "ABVIMS & RML Hospital Vacancy 2026 - 2 Consultant (Legal)",
+        "post_name": "Consultant (Legal)",
+        "vacancies": "2 Posts",
+        "qualification": "LLB",
+        "last_date": "16-11-2026",
+        "notification_url": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/vacancy45bf9acf-0a33-4e0e-ae6a-dbfa4166d2ae.pdf",
+        "apply_url": "https://rmlh.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-mca-vacancy-2026-1-full-time-member-29-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -144,23 +161,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "02-11-2026",
         "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wgpimr_6.pdf",
         "apply_url": "https://gbpant.delhigovt.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-abvims-rml-hospital-vacancy-2026-2--28-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "28/10/2026",
-        "title": "ABVIMS & RML Hospital Vacancy 2026 - 2 Consultant (Legal)",
-        "post_name": "Consultant (Legal)",
-        "vacancies": "2 Posts",
-        "qualification": "Graduate",
-        "last_date": "16-11-2026",
-        "notification_url": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/vacancy45bf9acf-0a33-4e0e-ae6a-dbfa4166d2ae.pdf",
-        "apply_url": "https://rmlh.nic.in",
         "status": "Application Open"
     },
     {
@@ -334,20 +334,37 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-dfccil-vacancy-2026-1-manager-assis-28-10-2026",
+        "id": "up-bhu-vacancy-2026-7-associate-profes-29-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
         "state_badge": "UP",
         "state_color": "amber",
         "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "28/10/2026",
-        "title": "DFCCIL Vacancy 2026 - 1 Manager / Assistant Manager / Jr. Manager (HR)",
-        "post_name": "Manager / Assistant Manager / Jr. Manager (HR)",
-        "vacancies": "1 Posts",
-        "qualification": "Retired Staff",
-        "last_date": "27-11-2026",
-        "notification_url": "https://dfccil.com/upload/VN_44_2026_281026_WA22.pdf",
-        "apply_url": "https://dfccil.com/upload/VN_44_2026_281026_WA22.pdf",
+        "post_date": "29/10/2026",
+        "title": "BHU Vacancy 2026 - 7 Associate Professor, Assistant Professor and More",
+        "post_name": "Associate Professor, Assistant Professor and More",
+        "vacancies": "7 Posts",
+        "qualification": "M.Phil/Ph.D, B.Tech/B.E, M.E/M.Tech, Post Graduate, M.Sc, MCA",
+        "last_date": "12-11-2026",
+        "notification_url": "https://www.bhu.ac.in/Images/files/Advt%20N0%2009-2025-26%20(VVK-Teaching%20and%20Non-teaching%20post)_28_10_2026(1).pdf",
+        "apply_url": "https://www.bhu.ac.in/rac",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-mgkvp-vacancy-2026-3-guest-teacher--29-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "29/10/2026",
+        "title": "MGKVP Vacancy 2026 - 3 Guest Teacher, Subject Expert and More",
+        "post_name": "Guest Teacher, Subject Expert and More",
+        "vacancies": "3 Posts",
+        "qualification": "B.A, LLB",
+        "last_date": "03-11-2026",
+        "notification_url": "https://mgkvp.ac.in/Uploads/Notifications/Recruitment_232183376.pdf",
+        "apply_url": "https://mgkvp.ac.in",
         "status": "Application Open"
     },
     {
@@ -363,8 +380,25 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Not Mentioned",
         "qualification": "Other",
         "last_date": "01-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv051afd8254013a7c563846bfcfff26/uploads/2026/10/2026102898.pdf",
-        "apply_url": "https://cdnbbsr.s3waas.gov.in/s3kv051afd8254013a7c563846bfcfff26/uploads/2026/10/2026102898.pdf",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv051afd8254013a7c563846bfcfff26/uploads/2026/03/2026030956.pdf",
+        "apply_url": "https://afschandinagar.kvs.ac.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-dfccil-vacancy-2026-1-manager-assis-28-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "28/10/2026",
+        "title": "DFCCIL Vacancy 2026 - 1 Manager / Assistant Manager / Jr. Manager (HR)",
+        "post_name": "Manager / Assistant Manager / Jr. Manager (HR)",
+        "vacancies": "1 Posts",
+        "qualification": "Retired Staff",
+        "last_date": "27-11-2026",
+        "notification_url": "https://dfccil.com/upload/VN_44_2026_281026_WA22.pdf",
+        "apply_url": "https://dfccil.com/upload/VN_44_2026_281026_WA22.pdf",
         "status": "Application Open"
     },
     {
@@ -399,23 +433,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "04-11-2026",
         "notification_url": "https://www.upessc.up.gov.in/Notice/a429-726e-4862-f3dc-8a6f.pdf",
         "apply_url": "https://www.upessc.up.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-mgkvp-vacancy-2026-3-guest-teacher--29-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "29/10/2026",
-        "title": "MGKVP Vacancy 2026 - 3 Guest Teacher, Subject Expert and More",
-        "post_name": "Guest Teacher, Subject Expert and More",
-        "vacancies": "3 Posts",
-        "qualification": "-",
-        "last_date": "03-11-2026",
-        "notification_url": "https://mgkvp.ac.in/Uploads/Notifications/Recruitment_232183376.pdf",
-        "apply_url": "https://mgkvp.ac.in",
         "status": "Application Open"
     },
     {
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "04-11-2026",
         "notification_url": "https://api.amu.ac.in/storage/file/8003/jobs/1793083998.pdf",
         "apply_url": "https://careers.amuonline.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-kvs-39-bn-ssb-gadania-vacancy-2026--28-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "28/10/2026",
-        "title": "KVS 39 Bn SSB Gadania Vacancy 2026 - 1 PGT (English)",
-        "post_name": "PGT (English)",
-        "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D, Post Graduate, B.Ed, M.Ed",
-        "last_date": "03-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv05a94e15d2591837ed8815bdd539e4/uploads/2026/10/2026102737.pdf",
-        "apply_url": "https://ssbpaliakalan.kvs.ac.in",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-zilla-parishad-nagpur-vacancy-2026--29-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "29/10/2026",
+        "title": "Zilla Parishad Nagpur Vacancy 2026 - 1 Medical Officer",
+        "post_name": "Medical Officer",
+        "vacancies": "1 Posts",
+        "qualification": "BAMS",
+        "last_date": "13-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s32aaaddf27344ee54058548dc081c6541/uploads/2026/10/20261028456739605.pdf",
+        "apply_url": "https://zpnagpur.maharashtra.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-medical-education-department-vacanc-29-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "03-11-2026",
         "notification_url": "https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Chief%20Personnel%20Officer/Recruitment%20Notice/SR%20Radiology%20Corrigendum.pdf",
         "apply_url": "https://www.mcgm.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-divisional-administrative-training--28-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "28/10/2026",
-        "title": "Divisional Administrative Training Institute, Nashik Vacancy 2026 - 10 Assistant Professor",
-        "post_name": "Assistant Professor",
-        "vacancies": "10 Posts",
-        "qualification": "-",
-        "last_date": "16-11-2026",
-        "notification_url": "https://maharashtra.gov.in/Site/Upload/PDF/Nashik-Advt_0001.pdf",
-        "apply_url": "https://maharashtra.gov.in",
         "status": "Application Open"
     },
     {
