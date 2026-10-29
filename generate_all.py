@@ -811,9 +811,10 @@ def render_post_page(job):
     cat_id = clean_text(job.get('category_id') or job.get('cat') or '').lower()
     title_lower = clean_text(job.get('title') or '').lower()
 
-    is_result_post = (cat_id == 'results') or any(w in title_lower for w in ['final result', 'result declared', 'exam result', 'score card', 'merit list', 'marks'])
-    is_admit_post = (cat_id == 'admit_cards') or any(w in title_lower for w in ['admit card', 'hall ticket', 'call letter', 'exam city'])
-    is_answer_post = (cat_id == 'answer_keys') or any(w in title_lower for w in ['answer key', 'response sheet', 'objection link'])
+    is_result_post = (cat_id == 'results') or ('result' in title_lower and 'admit' not in title_lower) or any(w in title_lower for w in ['final result', 'result declared', 'exam result', 'score card', 'merit list', 'marks'])
+    is_admit_post = (cat_id == 'admit_cards') or ('admit' in title_lower) or ('hall ticket' in title_lower) or ('call letter' in title_lower) or ('exam city' in title_lower)
+    is_answer_post = (cat_id == 'answer_keys') or ('answer key' in title_lower) or any(w in title_lower for w in ['response sheet', 'objection link'])
+    is_syllabus_post = (cat_id == 'syllabus') or ('syllabus' in title_lower)
 
     # Accurate Status and Badge Styling
     if is_result_post:
@@ -835,6 +836,68 @@ def render_post_page(job):
         else:
             status = 'Application Open'
             status_badge_class = 'bg-emerald-50 text-emerald-700 border-emerald-200'
+
+    # Category-Appropriate Advisory Banner
+    if is_result_post:
+        banner_html = '''
+        <div class="p-4 bg-blue-50 border border-blue-200 rounded-2xl text-xs sm:text-sm text-blue-900 leading-relaxed mb-5 flex items-start gap-3 shadow-xs">
+            <span class="text-xl shrink-0">🎉</span>
+            <div>
+                <strong class="font-bold">Examination Result Declared:</strong> 
+                The official recruitment board has announced the exam result / scorecard. Candidates can check their scores, download merit list, and view cutoff marks using the direct links below.
+            </div>
+        </div>
+        '''
+    elif is_admit_post:
+        banner_html = '''
+        <div class="p-4 bg-indigo-50 border border-indigo-200 rounded-2xl text-xs sm:text-sm text-indigo-900 leading-relaxed mb-5 flex items-start gap-3 shadow-xs">
+            <span class="text-xl shrink-0">🎫</span>
+            <div>
+                <strong class="font-bold">Admit Card / Hall Ticket Released:</strong> 
+                The official examination hall ticket is now active for download. Candidates must print their admit card and verify their exam date, shift timings, and exam center details.
+            </div>
+        </div>
+        '''
+    elif is_answer_post:
+        banner_html = '''
+        <div class="p-4 bg-cyan-50 border border-cyan-200 rounded-2xl text-xs sm:text-sm text-cyan-900 leading-relaxed mb-5 flex items-start gap-3 shadow-xs">
+            <span class="text-xl shrink-0">📝</span>
+            <div>
+                <strong class="font-bold">Answer Key &amp; Objection Window Live:</strong> 
+                The official question paper, answer key, and candidate response sheet have been released. Candidates can verify answers and submit online objections if applicable.
+            </div>
+        </div>
+        '''
+    elif is_syllabus_post:
+        banner_html = '''
+        <div class="p-4 bg-purple-50 border border-purple-200 rounded-2xl text-xs sm:text-sm text-purple-900 leading-relaxed mb-5 flex items-start gap-3 shadow-xs">
+            <span class="text-xl shrink-0">📚</span>
+            <div>
+                <strong class="font-bold">Official Syllabus &amp; Exam Pattern:</strong> 
+                The complete scheme of examination, subject-wise topics, and marks distribution are provided below for candidate preparation.
+            </div>
+        </div>
+        '''
+    elif is_expired:
+        banner_html = '''
+        <div class="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-xs sm:text-sm text-amber-900 leading-relaxed mb-5 flex items-start gap-3 shadow-xs">
+            <span class="text-xl shrink-0">⚠️</span>
+            <div>
+                <strong class="font-bold">Application Window Closed / Expired:</strong> 
+                The online application deadline for this notification has passed. This record is preserved for candidate reference, exam dates, admit cards, and result verification.
+            </div>
+        </div>
+        '''
+    else:
+        banner_html = '''
+        <div class="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-xs sm:text-sm text-emerald-900 leading-relaxed mb-5 flex items-start gap-3 shadow-xs">
+            <span class="text-xl shrink-0">✅</span>
+            <div>
+                <strong class="font-bold">Application Window Active:</strong> 
+                Online applications are currently being accepted. Candidates are advised to submit forms well before the closing date.
+            </div>
+        </div>
+        '''
 
     action_btns_html = ""
 
@@ -1276,23 +1339,7 @@ def render_post_page(job):
         </nav>
 
         <!-- Expiry Status & Candidate Advisory Banners -->
-        {'''
-        <div class="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-xs sm:text-sm text-amber-900 leading-relaxed mb-5 flex items-start gap-3 shadow-xs">
-            <span class="text-xl shrink-0">⚠️</span>
-            <div>
-                <strong class="font-bold">Application Window Closed / Expired:</strong> 
-                The online application deadline for this notification has passed. This record is preserved for candidate reference, exam dates, admit cards, and result verification.
-            </div>
-        </div>
-        ''' if is_expired else '''
-        <div class="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-xs sm:text-sm text-emerald-900 leading-relaxed mb-5 flex items-start gap-3 shadow-xs">
-            <span class="text-xl shrink-0">✅</span>
-            <div>
-                <strong class="font-bold">Application Window Active:</strong> 
-                Online applications are currently being accepted. Candidates are advised to submit forms well before the closing date.
-            </div>
-        </div>
-        '''}
+        {banner_html}
 
         <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-2xl text-xs text-slate-600 leading-relaxed mb-6 flex items-start gap-2.5">
             <span class="text-sm shrink-0">📢</span>
