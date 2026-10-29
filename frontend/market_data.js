@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "29 Oct 2026 | 09:41 PM IST",
+    "timestamp": "29 Oct 2026 | 09:51 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -70,9 +70,9 @@ window.ROZGAR_MARKET = {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 127.41,
-            "change": "+0.55",
-            "percent": "+0.43%",
+            "rate": 127.4,
+            "change": "+0.54",
+            "percent": "+0.42%",
             "is_up": true
         },
         {
@@ -97,9 +97,9 @@ window.ROZGAR_MARKET = {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 67.07,
-            "change": "-0.13",
-            "percent": "-0.19%",
+            "rate": 67.05,
+            "change": "-0.14",
+            "percent": "-0.21%",
             "is_up": false
         },
         {
@@ -136,7 +136,7 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹141,460",
             "raw_price": 141460.0,
-            "percent": "-0.46%",
+            "percent": "-0.63%",
             "is_up": false
         },
         {
@@ -144,7 +144,7 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹129,580",
             "raw_price": 129580.0,
-            "percent": "-0.46%",
+            "percent": "-0.63%",
             "is_up": false
         },
         {
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-2.07%",
+            "percent": "-2.33%",
             "is_up": false
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$109.95 (₹10,473)",
-            "raw_price": 109.95,
-            "percent": "-1.51%",
+            "price": "$109.88 (₹10,466)",
+            "raw_price": 109.88,
+            "percent": "-1.58%",
             "is_up": false
         }
     ],
