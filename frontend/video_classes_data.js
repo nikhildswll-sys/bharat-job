@@ -27,9 +27,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-3",
-            "title": "Current Affairs Today | 29 October 2026 | Daily Current Affairs | By Asish Goutam",
-            "channel": "SP ExamNiti",
-            "videoId": "hH4LY6reofg",
+            "title": "Current Affairs Today | Daily Current Affairs by Krati Ma'am",
+            "channel": "Testbook",
+            "videoId": "xJY72569gwQ",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
@@ -79,10 +79,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-GQ-Eosgj334",
-                    "title": "परीक्षा में यहीं से आएगा! पिछले हफ़्ते के Top 35 Current Affairs | 19 October - 25 October",
-                    "channel": "S.K. Books",
-                    "videoId": "GQ-Eosgj334",
+                    "id": "ca-IVsvl6K6Bps",
+                    "title": "Daily Current Affairs | Current Affairs Today | Crazy Gk Trick",
+                    "channel": "Crazy GkTrick",
+                    "videoId": "IVsvl6K6Bps",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
