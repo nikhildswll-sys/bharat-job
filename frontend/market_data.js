@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "30 Oct 2026 | 02:41 AM IST",
+    "timestamp": "30 Oct 2026 | 02:52 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -70,9 +70,9 @@ window.ROZGAR_MARKET = {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 127.34,
-            "change": "+0.48",
-            "percent": "+0.38%",
+            "rate": 127.33,
+            "change": "+0.47",
+            "percent": "+0.37%",
             "is_up": true
         },
         {
@@ -97,9 +97,9 @@ window.ROZGAR_MARKET = {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 66.97,
-            "change": "-0.23",
-            "percent": "-0.34%",
+            "rate": 66.96,
+            "change": "-0.24",
+            "percent": "-0.35%",
             "is_up": false
         },
         {
