@@ -114,10 +114,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "math-keSCwiBzy2E",
-                    "title": "Gagan Pratap Sir की Maths Formula Pocket Book 😱 खरीदें या नहीं? | Honest Review",
+                    "id": "math-VtrX1aoH8LA",
+                    "title": "🔥 Gagan Pratap Sir की Maths Formula Pocket Book कैसी है? 😱 | Full Review #shorts",
                     "channel": "Unbox The Book",
-                    "videoId": "keSCwiBzy2E",
+                    "videoId": "VtrX1aoH8LA",
                     "duration": "35:00",
                     "views": "Top Class",
                     "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
@@ -128,10 +128,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "math-JwfnbvsqHEw",
-                    "title": "RRB NTPC 2026 - 27 | MATHS STRATEGY | 2 MONTHS COMPLETE REVISION PLAN",
-                    "channel": "PARMAR RAILWAY",
-                    "videoId": "JwfnbvsqHEw",
+                    "id": "math-keSCwiBzy2E",
+                    "title": "Gagan Pratap Sir की Maths Formula Pocket Book 😱 खरीदें या नहीं? | Honest Review",
+                    "channel": "Unbox The Book",
+                    "videoId": "keSCwiBzy2E",
                     "duration": "35:00",
                     "views": "Top Class",
                     "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
@@ -411,10 +411,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "phys-iNe7gPNLOG4",
-                    "title": "WBP Lady Constable Physical Training 2026 | Kalyani Physical Academy | Female 800 &1600mtr running",
-                    "channel": "KALYANI PHYSICAL ACADEMY (WB) WBP |SSCGD |ARMY",
-                    "videoId": "iNe7gPNLOG4",
+                    "id": "phys-2jNpsET14gA",
+                    "title": "#edit #",
+                    "channel": "S.s civil police",
+                    "videoId": "2jNpsET14gA",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
@@ -425,10 +425,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "phys-DX1ZfIysijE",
-                    "title": "Hp police bharti hamirpur | day 2 high jump police bharti hamirpur",
-                    "channel": "Himachal Se Munda",
-                    "videoId": "DX1ZfIysijE",
+                    "id": "phys-iNe7gPNLOG4",
+                    "title": "WBP Lady Constable Physical Training 2026 | Kalyani Physical Academy | Female 800 &1600mtr running",
+                    "channel": "KALYANI PHYSICAL ACADEMY (WB) WBP |SSCGD |ARMY",
+                    "videoId": "iNe7gPNLOG4",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
