@@ -1,9 +1,9 @@
 name: Auto Scraper & Portal Refresh
 
 on:
-  schedule:
-    # Runs automatically every 30 minutes with off-peak minute offset to eliminate queue delays
-    - cron: '17,47 * * * *'
+  # Schedule moved to public runner (system-perf-metrics) for UNLIMITED free minutes
+  # schedule:
+  #   - cron: '17,47 * * * *'
   workflow_dispatch:
   repository_dispatch:
     types: [auto_ping, live_sync]
