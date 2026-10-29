@@ -1,12 +1,12 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "railway-rrb-station-master-2026",
+    "rrb-ntpc-inter-level-07-2026",
     "indian-army-tgc-145-2026",
     "mp-police-constable-driver-2026",
-    "railway-rrb-station-master-2026",
     "upessc-prt-assistant-teacher-2026",
     "rajasthan-safai-karmchari-2026",
     "upessc-up-tgt-2026",
-    "rrb-ntpc-inter-level-07-2026",
     "uppsc-ro-aro-oct26",
     "rrb-ntpc-graduate-level-06-2026",
     "upsssc-inter-12th-level-2026",

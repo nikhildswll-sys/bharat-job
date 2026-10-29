@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-wdra-vacancy-2026-1-under-secretary-29-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "29/10/2026",
+        "title": "WDRA Vacancy 2026 - 1 Under Secretary",
+        "post_name": "Under Secretary",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate",
+        "last_date": "18-11-2026",
+        "notification_url": "https://wdra.gov.in/documents/d/wdra/US_(AF)_vacancy_advertisement_29-10-2026",
+        "apply_url": "https://wdra.gov.in/documents/d/wdra/US_(AF)_vacancy_advertisement_29-10-2026",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ignca-vacancy-2026-2-project-associ-29-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "18-11-2026",
         "notification_url": "https://aud.delhi.gov.in/sites/default/files/2026-10/advt_for_psychotherapist.pdf",
         "apply_url": "https://aud.delhi.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-aiims-vacancy-2026-1-project-resear-29-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "29/10/2026",
-        "title": "AIIMS Vacancy 2026 - 1 Project Research Scientist-III (Medical)",
-        "post_name": "Project Research Scientist-III (Medical)",
-        "vacancies": "1 Posts",
-        "qualification": "Master of Dental Surgery",
-        "last_date": "11-11-2026",
-        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/cder-29-10-26.pdf",
-        "apply_url": "https://www.aiims.edu/",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-iig-vacancy-2026-8-stenographer-tec-29-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "29/10/2026",
+        "title": "IIG Vacancy 2026 - 8 Stenographer, Technical Assistant and More",
+        "post_name": "Stenographer, Technical Assistant and More",
+        "vacancies": "8 Posts",
+        "qualification": "Graduate, Post Graduate, B.Tech/B.E, Diploma",
+        "last_date": "10-11-2026",
+        "notification_url": "https://iigm.res.in/sites/default/files/Advt.%20for%20recruitment%20of%20administrative,technical%20and%20academic%20staff-17.10.2026_1.pdf",
+        "apply_url": "https://iigm.res.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-iim-mumbai-vacancy-2026-1-research--29-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "02-11-2026",
         "notification_url": "https://diat.ac.in/wp-content/uploads/2026/10/Advt-No.34-2026-JRF-SRF-Walk-In-Interview-1.pdf",
         "apply_url": "https://diat.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-tiss-vacancy-2026-1-senior-research-28-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "28/10/2026",
-        "title": "TISS Vacancy 2026 - 1 Senior Research Associate",
-        "post_name": "Senior Research Associate",
-        "vacancies": "1 Posts",
-        "qualification": "Post Graduate",
-        "last_date": "08-11-2026",
-        "notification_url": "https://tiss.ac.in/uploads/files/Senior_Research_Associate.pdf",
-        "apply_url": "https://tiss.ac.in",
         "status": "Application Open"
     },
     {
