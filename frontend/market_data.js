@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "29 Oct 2026 | 03:55 PM IST",
+    "timestamp": "29 Oct 2026 | 03:57 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -61,18 +61,18 @@ window.ROZGAR_MARKET = {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 106.14,
-            "change": "-0.09",
-            "percent": "-0.08%",
+            "rate": 106.15,
+            "change": "-0.08",
+            "percent": "-0.07%",
             "is_up": false
         },
         {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 126.84,
-            "change": "-0.02",
-            "percent": "-0.02%",
+            "rate": 126.85,
+            "change": "-0.01",
+            "percent": "-0.01%",
             "is_up": false
         },
         {
@@ -81,7 +81,7 @@ window.ROZGAR_MARKET = {
             "symbol": "د.إ",
             "rate": 25.89,
             "change": "+0.01",
-            "percent": "+0.03%",
+            "percent": "+0.04%",
             "is_up": true
         },
         {
@@ -90,16 +90,16 @@ window.ROZGAR_MARKET = {
             "symbol": "C$",
             "rate": 68.06,
             "change": "+0.03",
-            "percent": "+0.05%",
+            "percent": "+0.04%",
             "is_up": true
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 66.98,
+            "rate": 66.99,
             "change": "-0.21",
-            "percent": "-0.32%",
+            "percent": "-0.31%",
             "is_up": false
         },
         {
@@ -108,7 +108,7 @@ window.ROZGAR_MARKET = {
             "symbol": "S$",
             "rate": 74.35,
             "change": "+0.03",
-            "percent": "+0.05%",
+            "percent": "+0.04%",
             "is_up": true
         },
         {
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹142,000",
-            "raw_price": 142000.0,
-            "percent": "-0.18%",
+            "price": "₹142,400",
+            "raw_price": 142400.0,
+            "percent": "-0.20%",
             "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹130,070",
-            "raw_price": 130070.0,
-            "percent": "-0.18%",
+            "price": "₹130,440",
+            "raw_price": 130440.0,
+            "percent": "-0.20%",
             "is_up": false
         },
         {

@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-pfi-vacancy-2026-1-sr-associate-29-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "29/10/2026",
+        "title": "PFI Vacancy 2026 - 1 Sr. Associate",
+        "post_name": "Sr. Associate",
+        "vacancies": "1 Posts",
+        "qualification": "B.Sc, MBA/PGDM",
+        "last_date": "29-10-2026",
+        "notification_url": "https://www.powerfoundation.org.in/assets/careers/sr_associate_technolog_jd-23-10-26.pdf",
+        "apply_url": "https://www.powerfoundation.org.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-pfi-vacancy-2026-2-analyst-research-29-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/vacancy45bf9acf-0a33-4e0e-ae6a-dbfa4166d2ae.pdf",
         "apply_url": "https://rmlh.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-gipmer-vacancy-2026-2-senior-reside-28-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "28/10/2026",
-        "title": "GIPMER Vacancy 2026 - 2 Senior Resident (Adhoc)",
-        "post_name": "Senior Resident (Adhoc)",
-        "vacancies": "2 Posts",
-        "qualification": "Post Graduate, Diploma, MBBS",
-        "last_date": "02-11-2026",
-        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wgpimr_6.pdf",
-        "apply_url": "https://gbpant.delhigovt.nic.in",
         "status": "Application Open"
     },
     {
