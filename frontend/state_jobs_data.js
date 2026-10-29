@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-upessc-vacancy-2026-12405-primary-a-16-09-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "16/09/2026",
+        "title": "UPESSC Vacancy 2026 - 12405 Primary Assistant Teacher",
+        "post_name": "Primary Assistant Teacher",
+        "vacancies": "12405 Posts",
+        "qualification": "B.Ed, D.El.Ed",
+        "last_date": "04-11-2026",
+        "notification_url": "https://www.upessc.up.gov.in/Notice/a429-726e-4862-f3dc-8a6f.pdf",
+        "apply_url": "https://www.upessc.up.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-mgkvp-vacancy-2026-3-guest-teacher--29-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10-11-2026",
         "notification_url": "https://iffco-public-assets.s3.ap-south-1.amazonaws.com/s3fs-public/2026-10/Advertisement-Welder-Rigger.pdf?VersionId=Glb7rN5QtUGHcDKBdr9nUziKmuGHXfe.",
         "apply_url": "https://iffco-public-assets.s3.ap-south-1.amazonaws.com/s3fs-public/2026-10/Advertisement-Welder-Rigger.pdf?VersionId=Glb7rN5QtUGHcDKBdr9nUziKmuGHXfe.",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-iffco-vacancy-2026-1-trainee-transp-27-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "27/10/2026",
-        "title": "IFFCO Vacancy 2026 - 1 Trainee (Transportation)",
-        "post_name": "Trainee (Transportation)",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate, Diploma",
-        "last_date": "10-11-2026",
-        "notification_url": "https://iffco-public-assets.s3.ap-south-1.amazonaws.com/s3fs-public/2026-10/Trainee-Transportation.pdf?VersionId=HoVKy0XfNHnx83sb18cyTELsDkYYY8Mj",
-        "apply_url": "https://iffco-public-assets.s3.ap-south-1.amazonaws.com/s3fs-public/2026-10/Trainee-Transportation.pdf?VersionId=HoVKy0XfNHnx83sb18cyTELsDkYYY8Mj",
         "status": "Application Open"
     },
     {
