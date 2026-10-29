@@ -266,23 +266,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-pfi-vacancy-2026-1-sr-associate-29-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "29/10/2026",
-        "title": "PFI Vacancy 2026 - 1 Sr. Associate",
-        "post_name": "Sr. Associate",
-        "vacancies": "1 Posts",
-        "qualification": "B.Sc, MBA/PGDM",
-        "last_date": "29-10-2026",
-        "notification_url": "https://www.powerfoundation.org.in/assets/careers/sr_associate_technolog_jd-23-10-26.pdf",
-        "apply_url": "https://www.powerfoundation.org.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "delhi-pfi-vacancy-2026-2-analyst-research-29-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -331,6 +314,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "22-11-2026",
         "notification_url": "https://nti.gov.in/wp-content/uploads/2026/10/9051e0f89d771f330b3e7c9f6339aa2a.pdf",
         "apply_url": "https://nti.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-civil-defence-delhi-vacancy-2026-59-29-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "29/10/2026",
+        "title": "Civil Defence Delhi Vacancy 2026 - 59 Civil Defence Volunteer",
+        "post_name": "Civil Defence Volunteer",
+        "vacancies": "59 Posts",
+        "qualification": "Other",
+        "last_date": "30-10-2026",
+        "notification_url": "https://cdn.s3waas.gov.in/s3c06d06da9666a219db15cf575aff2824/uploads/2026/10/17932579962494.pdf",
+        "apply_url": "https://dmcentralnorth.delhi.gov.in",
         "status": "Application Open"
     },
     {
