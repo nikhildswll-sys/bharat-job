@@ -589,6 +589,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "bihar-igims-vacancy-2026-6-senior-residen-29-10-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "29/10/2026",
+        "title": "IGIMS Vacancy 2026 - 6 Senior Resident",
+        "post_name": "Senior Resident",
+        "vacancies": "6 Posts",
+        "qualification": "MBBS, MS/MD, DNB",
+        "last_date": "05-11-2026",
+        "notification_url": "https://www.igims.org/resources/uploads/TenderManagement/179326586124.pdf",
+        "apply_url": "https://www.igims.org/resources/uploads/TenderManagement/179326586124.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "bihar-dcpu-saran-vacancy-2026-20-support--28-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
@@ -824,23 +841,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "30-11-2026",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0407211688a0869d995947a8fb11b2/uploads/2026/10/2026101655.pdf",
         "apply_url": "https://sheohar.dcourts.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-hbchrc-muzaffarpur-vacancy-2026-1-p-21-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "21/10/2026",
-        "title": "HBCHRC Muzaffarpur Vacancy 2026 - 1 Project Research Scientist",
-        "post_name": "Project Research Scientist",
-        "vacancies": "1 Posts",
-        "qualification": "Any Masters Degree",
-        "last_date": "31-10-2026",
-        "notification_url": "https://tmc.gov.in/postmaster/ViewFile?FileId=Q3NnSZZsKtYLdZvOS+7q3Q==",
-        "apply_url": "https://tmc.gov.in/",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-iim-mumbai-vacancy-2026-1-research--29-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "29/10/2026",
+        "title": "IIM Mumbai Vacancy 2026 - 1 Research Associate",
+        "post_name": "Research Associate",
+        "vacancies": "1 Posts",
+        "qualification": "B.Tech/B.E, Graduate, M.Phil/Ph.D, M.E/M.Tech, B.Sc, M.Sc",
+        "last_date": "15-11-2026",
+        "notification_url": "https://iimmumbai.ac.in/storage/uploads/careers/2425/1793266436100.pdf",
+        "apply_url": "https://iimmumbai.ac.in/careers",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-actrec-vacancy-2026-junior-research-29-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "08-11-2026",
         "notification_url": "https://tiss.ac.in/uploads/files/Senior_Research_Associate.pdf",
         "apply_url": "https://tiss.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-sndt-vacancy-2026-1-assistant-regis-28-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "28/10/2026",
-        "title": "SNDT Vacancy 2026 - 1 Assistant Registrar",
-        "post_name": "Assistant Registrar",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate",
-        "last_date": "19-11-2026",
-        "notification_url": "https://www.sndt.ac.in/pdf/vacancies/2026/advertisement-dated-19-12-26-for-the-post-of-assistant-registrar-on-contractual-basis-on-fixed-honorarium-at-sndtwu.pdf",
-        "apply_url": "https://sndt.ac.in",
         "status": "Application Open"
     },
     {
