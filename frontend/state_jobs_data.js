@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-gipmer-vacancy-2026-2-senior-reside-28-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "28/10/2026",
+        "title": "GIPMER Vacancy 2026 - 2 Senior Resident (Adhoc)",
+        "post_name": "Senior Resident (Adhoc)",
+        "vacancies": "2 Posts",
+        "qualification": "Post Graduate, Diploma, MBBS",
+        "last_date": "02-11-2026",
+        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wgpimr_6.pdf",
+        "apply_url": "https://gbpant.delhigovt.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-abvims-rml-hospital-vacancy-2026-2--28-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -93,23 +110,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/vacancy45bf9acf-0a33-4e0e-ae6a-dbfa4166d2ae.pdf",
         "apply_url": "https://rmlh.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-gipmer-vacancy-2026-2-senior-reside-28-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "28/10/2026",
-        "title": "GIPMER Vacancy 2026 - 2 Senior Resident (Adhoc)",
-        "post_name": "Senior Resident (Adhoc)",
-        "vacancies": "2 Posts",
-        "qualification": "MBBS, Post Graduate, Diploma",
-        "last_date": "02-11-2026",
-        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wgpimr_6.pdf",
-        "apply_url": "https://gbpant.delhigovt.nic.in",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-diat-vacancy-2026-2-senior-project--28-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "28/10/2026",
+        "title": "DIAT Vacancy 2026 - 2 Senior Project Associate, Junior Research Fellow",
+        "post_name": "Senior Project Associate, Junior Research Fellow",
+        "vacancies": "2 Posts",
+        "qualification": "B.Tech/B.E, M.E/M.Tech, M.Sc",
+        "last_date": "04-11-2026",
+        "notification_url": "https://diat.ac.in/wp-content/uploads/2026/10/Advt-No.33-2026-SP-JRF-Walk-In-Interview-1.pdf",
+        "apply_url": "https://diat.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-icmr-nirwoh-vacancy-2026-1-senior-c-28-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1623,23 +1640,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "13-11-2026",
         "notification_url": "https://nirrch.res.in/wp-content/uploads/2026/10/Hindi-Consultant-Adv-2026.pdf",
         "apply_url": "https://nirrch.res.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-diat-vacancy-2026-2-senior-project--28-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "28/10/2026",
-        "title": "DIAT Vacancy 2026 - 2 Senior Project Associate, Junior Research Fellow",
-        "post_name": "Senior Project Associate, Junior Research Fellow",
-        "vacancies": "2 Posts",
-        "qualification": "B.Tech/B.E, M.E/M.Tech, M.Sc",
-        "last_date": "04-11-2026",
-        "notification_url": "https://diat.ac.in/wp-content/uploads/2026/10/Advt-No.33-2026-SP-JRF-Walk-In-Interview-1.pdf",
-        "apply_url": "https://diat.ac.in/wp-content/uploads/2026/10/Advt-No.33-2026-SP-JRF-Walk-In-Interview-1.pdf",
         "status": "Application Open"
     },
     {
@@ -2384,7 +2384,7 @@ window.ROZGAR_STATE_JOBS = [
         "title": "IIT Roorkee Vacancy 2026 - 1 Junior Research Fellow",
         "post_name": "Junior Research Fellow",
         "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E, M.Phil/Ph.D, Post Graduate",
+        "qualification": "Post Graduate, B.Tech/B.E, M.Phil/Ph.D",
         "last_date": "10-11-2026",
         "notification_url": "https://iitr.ac.in/Careers/static/Project_Jobs/MI/2026/adv28102026.pdf",
         "apply_url": "https://www.iitr.ac.in",
