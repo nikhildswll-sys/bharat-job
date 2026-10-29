@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-dgma-vacancy-2026-30-management-sup-21-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "21/10/2026",
+        "title": "DGMA Vacancy 2026 - 30 Management Support Associate",
+        "post_name": "Management Support Associate",
+        "vacancies": "30 Posts",
+        "qualification": "Any Graduate",
+        "last_date": "19-11-2026",
+        "notification_url": "https://dgma.gov.in/download/1792574135_6ad882b70941b_recruitment-notice-for-management-support-associat-msu-on-contractual-basis-in-the-directorate-and-its-allied-offices-in-mumbai.pdf",
+        "apply_url": "https://dgma.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-iig-vacancy-2026-8-stenographer-tec-29-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "04-11-2026",
         "notification_url": "https://mpkv.ac.in/Uploads/AKMU/20261028_113510_a301eab13215f354be8fc8791ed9bf5c.pdf",
         "apply_url": "https://mpkv.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-diat-vacancy-2026-3-senior-research-28-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "28/10/2026",
-        "title": "DIAT Vacancy 2026 - 3 Senior Research Fellow & Junior Research Fellow",
-        "post_name": "Senior Research Fellow & Junior Research Fellow",
-        "vacancies": "3 Posts",
-        "qualification": "B.Tech/B.E, M.E/M.Tech, M.Sc",
-        "last_date": "02-11-2026",
-        "notification_url": "https://diat.ac.in/wp-content/uploads/2026/10/Advt-No.34-2026-JRF-SRF-Walk-In-Interview-1.pdf",
-        "apply_url": "https://diat.ac.in",
         "status": "Application Open"
     },
     {
