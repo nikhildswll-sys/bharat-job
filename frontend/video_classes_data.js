@@ -51,10 +51,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 29 October 2026.",
             "videos": [
                 {
-                    "id": "ca-o3x5P5LjKz4",
-                    "title": "🔥29 October 2026 | Daily Current Affairs | Top 10 Most Important Questions | Current Affairs Today",
-                    "channel": "KD Current Affairs",
-                    "videoId": "o3x5P5LjKz4",
+                    "id": "ca-De6cuTq_v-M",
+                    "title": "Next Dose 16 | 28 Oct 2026 General Science | Genaral Science in Hindi",
+                    "channel": "RK Vivek Class",
+                    "videoId": "De6cuTq_v-M",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -79,10 +79,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-tT_-G0hKAKY",
-                    "title": "@CrazyGkTrick @unacademyupscprep",
-                    "channel": "सरकारी नौकरी GK",
-                    "videoId": "tT_-G0hKAKY",
+                    "id": "ca-GQ-Eosgj334",
+                    "title": "परीक्षा में यहीं से आएगा! पिछले हफ़्ते के Top 35 Current Affairs | 19 October - 25 October",
+                    "channel": "S.K. Books",
+                    "videoId": "GQ-Eosgj334",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -100,10 +100,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Vedic maths calculation speed, simplification short tricks, and chapterwise concept marathons.",
             "videos": [
                 {
-                    "id": "math-McufPbw1Jbw",
-                    "title": "Simplification / सरलीकरण | Part 02 | Class 11 | Daftar Series for SSC CGL 2026 | Aditya Ranjan Sir 🔥",
-                    "channel": "Vidyagram",
-                    "videoId": "McufPbw1Jbw",
+                    "id": "math-dSfMbrVeOKA",
+                    "title": "Maths Tricks 🔥|| Simplification Trick || Aditya Ranjan Sir Maths | Rankers gurukul #shorts #maths",
+                    "channel": "Aditya Ranjan Talks",
+                    "videoId": "dSfMbrVeOKA",
                     "duration": "35:00",
                     "views": "Top Class",
                     "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
