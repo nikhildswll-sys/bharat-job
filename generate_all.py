@@ -1059,51 +1059,111 @@ def render_post_page(job):
     if not dates_html:
         dates_html = '<p class="text-neutral-400 text-xs py-2 italic">Refer to notification PDF</p>'
 
-    # Fees
+    # Fees & Smart Separation of Misplaced Dates
+    def is_date_entry(k, v):
+        k_l = str(k).lower()
+        v_l = str(v).lower()
+        if any(w in k_l for w in ['date', 'available', 'released', 'score card', 'result', 'admit', 'exam', 'answer key', 'omr', 'city']):
+            return True
+        if re.search(r'\d{1,2}[/-]\d{1,2}[/-]\d{2,4}', v_l):
+            return True
+        if any(m in v_l for m in ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december']):
+            return True
+        return False
+
+    def format_fee_value(val):
+        val_clean = str(val).strip()
+        if not val_clean:
+            return "N/A"
+        if re.search(r'\d{1,2}[/-]\d{1,2}[/-]\d{2,4}', val_clean) or any(m in val_clean.lower() for m in ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec']):
+            return val_clean
+        if val_clean.isdigit():
+            return f"₹{val_clean}/-"
+        if val_clean.startswith('₹') or val_clean.lower().startswith('rs'):
+            return val_clean
+        if re.match(r'^\d+\s*/-$', val_clean):
+            return f"₹{val_clean}"
+        if val_clean.lower() in ['0', 'nil', 'no fee', 'free', 'exempted', 'zero']:
+            return "₹0/- (Exempted)"
+        m_num = re.match(r'^(\d+)(?:\s*(?:Rs|INR))?$', val_clean, re.I)
+        if m_num:
+            return f"₹{m_num.group(1)}/-"
+        return val_clean
+
     fees = job.get('application_fee') or job.get('fees') or {}
-    fees_html = ""
+    real_fees = {}
+    misplaced_dates = {}
+
     if fees and isinstance(fees, dict):
         for k, v in fees.items():
-            val = str(v)
-            if val.isdigit():
-                val = f"₹{val}/-"
-            elif not val.startswith('₹') and any(c.isdigit() for c in val):
-                val = f"₹{val}"
-            fees_html += f"""
-            <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
-                <span class="text-neutral-500 text-xs font-medium">{clean_text(k)}</span>
-                <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(val)}</span>
-            </div>
-            """
+            if is_date_entry(k, v):
+                misplaced_dates[k] = v
+            else:
+                real_fees[k] = v
     elif fees and isinstance(fees, list):
         for item in fees:
             if isinstance(item, dict):
                 for k, v in item.items():
-                    val = str(v)
-                    if val.isdigit(): val = f"₹{val}/-"
-                    fees_html += f"""
-                    <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
-                        <span class="text-neutral-500 text-xs font-medium">{clean_text(k)}</span>
-                        <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(val)}</span>
-                    </div>
-                    """
-            else:
-                fees_html += f'<div class="py-1 text-xs text-neutral-800 font-medium">{clean_text(item)}</div>'
-    elif fees and isinstance(fees, str):
-        lines = [ln.strip() for ln in fees.replace('<br>', '\n').split('\n') if ln.strip()]
-        for ln in lines:
-            if ':' in ln:
-                k, v = ln.split(':', 1)
-                fees_html += f"""
-                <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
-                    <span class="text-neutral-500 text-xs font-medium">{clean_text(k)}</span>
-                    <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(v)}</span>
-                </div>
-                """
-            else:
-                fees_html += f'<div class="py-1 text-xs text-neutral-800 font-medium">{clean_text(ln)}</div>'
-    if not fees_html:
-        fees_html = '<p class="text-neutral-400 text-xs py-2 italic">As per recruitment rules</p>'
+                    if is_date_entry(k, v):
+                        misplaced_dates[k] = v
+                    else:
+                        real_fees[k] = v
+
+    # Append misplaced dates to dates_html so they show properly in IMPORTANT DATES
+    for k, v in misplaced_dates.items():
+        if clean_text(k) not in dates_html:
+            dates_html += f"""
+            <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
+                <span class="text-neutral-500 text-xs font-medium">{clean_text(k)}</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(v)}</span>
+            </div>
+            """
+
+    fees_html = ""
+    if real_fees:
+        for k, v in real_fees.items():
+            fees_html += f"""
+            <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
+                <span class="text-neutral-500 text-xs font-medium">{clean_text(k)}</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(format_fee_value(v))}</span>
+            </div>
+            """
+    else:
+        if is_result_post:
+            fees_html = """
+            <div class="flex items-center justify-between py-2 border-b border-neutral-100">
+                <span class="text-neutral-500 text-xs font-medium">Result / Scorecard</span>
+                <span class="text-emerald-700 text-xs font-bold text-right">Available Online</span>
+            </div>
+            <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
+                <span class="text-neutral-500 text-xs font-medium">Download Fee</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">₹0/- (Free of Cost)</span>
+            </div>
+            """
+        elif is_admit_post:
+            fees_html = """
+            <div class="flex items-center justify-between py-2 border-b border-neutral-100">
+                <span class="text-neutral-500 text-xs font-medium">Admit Card / Hall Ticket</span>
+                <span class="text-indigo-700 text-xs font-bold text-right">Downloadable Online</span>
+            </div>
+            <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
+                <span class="text-neutral-500 text-xs font-medium">Download Fee</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">₹0/- (Free of Cost)</span>
+            </div>
+            """
+        elif is_answer_post:
+            fees_html = """
+            <div class="flex items-center justify-between py-2 border-b border-neutral-100">
+                <span class="text-neutral-500 text-xs font-medium">Official Answer Key</span>
+                <span class="text-cyan-700 text-xs font-bold text-right">Free PDF Download</span>
+            </div>
+            <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
+                <span class="text-neutral-500 text-xs font-medium">Objection Fee</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">As per board rules</span>
+            </div>
+            """
+        else:
+            fees_html = '<p class="text-neutral-400 text-xs py-2 italic">As per recruitment rules</p>'
 
     # SarkariResult Authentic Payment Method
     pay_mode = "Pay the Examination Fee Through Online Debit Card, Credit Card, Net Banking, UPI or E-Challan Offline Fee Mode Only."
@@ -1120,16 +1180,18 @@ def render_post_page(job):
     # Fix typo 'Through Cast' to 'Through Cash'
     pay_mode = pay_mode.replace('Through Cast at', 'Through Cash at').replace('Through Cast', 'Through Cash')
 
-    fees_html += f'''
-    <div class="mt-3.5 pt-3 border-t border-neutral-200">
-        <div class="p-2.5 rounded-xl bg-blue-50/70 border border-blue-200/80 flex items-start gap-2.5">
-            <span class="text-base leading-none shrink-0 mt-0.5">💳</span>
-            <div class="text-xs leading-relaxed text-blue-950 font-medium">
-                <strong class="font-bold text-blue-900">Payment Mode:</strong> {clean_text(pay_mode)}
+    # Only show Payment Mode card on active application forms with real fees
+    if real_fees and not is_result_post and not is_admit_post and not is_answer_post:
+        fees_html += f'''
+        <div class="mt-3.5 pt-3 border-t border-neutral-200">
+            <div class="p-2.5 rounded-xl bg-blue-50/70 border border-blue-200/80 flex items-start gap-2.5">
+                <span class="text-base leading-none shrink-0 mt-0.5">💳</span>
+                <div class="text-xs leading-relaxed text-blue-950 font-medium">
+                    <strong class="font-bold text-blue-900">Payment Mode:</strong> {clean_text(pay_mode)}
+                </div>
             </div>
         </div>
-    </div>
-    '''
+        '''
 
     # Age limit
     age = job.get('age_limit') or job.get('age') or {}
