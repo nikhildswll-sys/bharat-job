@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-dslsa-vacancy-2026-1-law-clerk-cum--29-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "29/10/2026",
+        "title": "DSLSA Vacancy 2026 - 1 Law Clerk-cum-Research Assistant",
+        "post_name": "Law Clerk-cum-Research Assistant",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate",
+        "last_date": "16-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s395b7a6d9a47c56ff9118bb45379fc884/uploads/2026/10/20261029232182536.pdf",
+        "apply_url": "https://cdnbbsr.s3waas.gov.in/s395b7a6d9a47c56ff9118bb45379fc884/uploads/2026/10/20261029232182536.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ilbs-vacancy-2026-3-consultant-radi-29-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "22-11-2026",
         "notification_url": "https://nti.gov.in/wp-content/uploads/2026/10/9051e0f89d771f330b3e7c9f6339aa2a.pdf",
         "apply_url": "https://nti.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-civil-defence-delhi-vacancy-2026-59-29-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "29/10/2026",
-        "title": "Civil Defence Delhi Vacancy 2026 - 59 Civil Defence Volunteer",
-        "post_name": "Civil Defence Volunteer",
-        "vacancies": "59 Posts",
-        "qualification": "Other",
-        "last_date": "30-10-2026",
-        "notification_url": "https://cdn.s3waas.gov.in/s3c06d06da9666a219db15cf575aff2824/uploads/2026/10/17932579962494.pdf",
-        "apply_url": "https://dmcentralnorth.delhi.gov.in",
         "status": "Application Open"
     },
     {
