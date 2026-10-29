@@ -18,9 +18,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-2",
-            "title": "The Hindu Editorial & Current Affairs Analysis | UPSC Atul Jain",
-            "channel": "UPSC Hindi Atul Jain",
-            "videoId": "njvhbG8tZp0",
+            "title": "29 October 2026 | The Hindu Analysis in Hindi | Daily Current Affairs Analysis | UPSC Atul Jain",
+            "channel": "Let's Crack UPSC CSE Hindi",
+            "videoId": "biGnllxv3-c",
             "duration": "55:30",
             "badge": "EDITORIAL ANALYSIS",
             "description": "Deep dive into today's major editorial columns, international relations, economic policies, and governance developments."
@@ -36,8 +36,8 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-4",
-            "title": "Suprabhat | सुप्रभात | 22 October, 2026",
-            "channel": "Sansad TV",
+            "title": "Sansad TV Vishesh: Cabinet Decisions & Parliamentary Analysis",
+            "channel": "Sansad TV Official",
             "videoId": "ubcG98Lx0oY",
             "duration": "25:40",
             "badge": "CABINET & BILLS",
@@ -51,10 +51,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 29 October 2026.",
             "videos": [
                 {
-                    "id": "ca-De6cuTq_v-M",
-                    "title": "Next Dose 16 | 28 Oct 2026 General Science | Genaral Science in Hindi",
-                    "channel": "RK Vivek Class",
-                    "videoId": "De6cuTq_v-M",
+                    "id": "ca-cmDJ6R72T1A",
+                    "title": "Next Dose | 26 October 2026 Current Affairs | Daily Current Affairs | Next Exam",
+                    "channel": "Next Exam",
+                    "videoId": "cmDJ6R72T1A",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -79,10 +79,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-GQ-Eosgj334",
-                    "title": "परीक्षा में यहीं से आएगा! पिछले हफ़्ते के Top 35 Current Affairs | 19 October - 25 October",
-                    "channel": "S.K. Books",
-                    "videoId": "GQ-Eosgj334",
+                    "id": "ca-IVsvl6K6Bps",
+                    "title": "Daily Current Affairs | Current Affairs Today | Crazy Gk Trick",
+                    "channel": "Crazy GkTrick",
+                    "videoId": "IVsvl6K6Bps",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -104,50 +104,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "reasoning",
             "name": "Reasoning Ability & Logic Puzzles",
             "description": "High-scoring syllogisms, blood relations, seating arrangements, and speed tricks.",
-            "videos": [
-                {
-                    "id": "reas-u4ZfnXijxPM",
-                    "title": "ALP CBT-1 2026 REASONING TOP 75 Best PYQ जो 100 % Exam में आयेगे !! Alp Reasoning By Deepak Sir #alp",
-                    "channel": "Reasoning Life By Deepak Sir",
-                    "videoId": "u4ZfnXijxPM",
-                    "duration": "40:00",
-                    "views": "Top Class",
-                    "exam": "RRB NTPC, Group D, SSC CGL, Police",
-                    "tags": [
-                        "Reasoning",
-                        "Puzzles",
-                        "Logical Tricks"
-                    ]
-                },
-                {
-                    "id": "reas-CFBcafSfmaY",
-                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC Reasoning Marathon Class 2026 | NTPC Reasoning by Vinay Sir",
-                    "channel": "Railway Testbook",
-                    "videoId": "CFBcafSfmaY",
-                    "duration": "40:00",
-                    "views": "Top Class",
-                    "exam": "RRB NTPC, Group D, SSC CGL, Police",
-                    "tags": [
-                        "Reasoning",
-                        "Puzzles",
-                        "Logical Tricks"
-                    ]
-                },
-                {
-                    "id": "reas-iZmJQlS6xtM",
-                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC 12th Level Reasoning Marathon 2026 | Reasoning by Vinay Sir",
-                    "channel": "Railway Testbook",
-                    "videoId": "iZmJQlS6xtM",
-                    "duration": "40:00",
-                    "views": "Top Class",
-                    "exam": "RRB NTPC, Group D, SSC CGL, Police",
-                    "tags": [
-                        "Reasoning",
-                        "Puzzles",
-                        "Logical Tricks"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "gk",
@@ -165,38 +122,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "hindi",
             "name": "Hindi Vyakaran (General Hindi)",
             "description": "Special Hindi grammar coverage for UP Police, SSC GD, CTET, and State SI examinations.",
-            "videos": [
-                {
-                    "id": "hin-sgtPTrcSX2Q",
-                    "title": "UPSSSC PET 2026 Hindi | Divyastra Series | Complete Hindi Grammer  Revision | Theory + PYQ + MCQ",
-                    "channel": "UPSSSC EXAMS RWA",
-                    "videoId": "sgtPTrcSX2Q",
-                    "duration": "50:00",
-                    "views": "Top Class",
-                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
-                    "tags": [
-                        "Hindi Vyakaran",
-                        "Sandhi",
-                        "Samas",
-                        "Ras Chhand"
-                    ]
-                },
-                {
-                    "id": "hin-EGpklFqiSZ8",
-                    "title": "गैरों से गिला क्या..💔 | Naveen Sir Shayari | Naveen Sir GK #naveensir #shayari #sad #rwa #shorts #yt",
-                    "channel": "RWA Tech Clips",
-                    "videoId": "EGpklFqiSZ8",
-                    "duration": "50:00",
-                    "views": "Top Class",
-                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
-                    "tags": [
-                        "Hindi Vyakaran",
-                        "Sandhi",
-                        "Samas",
-                        "Ras Chhand"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "computer",
