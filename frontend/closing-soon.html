@@ -345,8 +345,29 @@
             allJobs.forEach(j => {
                 if (isJobExpired(j)) return;
                 let dStr = j.deadline;
-                if (!dStr && j.date) {
-                    const m = j.date.match(/(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4})/);
+                let rawDisplayDate = j.deadline_display || '';
+
+                if (!dStr && j.important_dates && typeof j.important_dates === 'object') {
+                    for (let k in j.important_dates) {
+                        const kl = k.toLowerCase();
+                        if (kl.includes('last date') && (kl.includes('apply') || kl.includes('registration') || kl.includes('online') || kl.includes('form'))) {
+                            rawDisplayDate = j.important_dates[k];
+                            break;
+                        }
+                    }
+                    if (!rawDisplayDate) {
+                        for (let k in j.important_dates) {
+                            if (k.toLowerCase().includes('last date')) {
+                                rawDisplayDate = j.important_dates[k];
+                                break;
+                            }
+                        }
+                    }
+                }
+
+                if (!dStr && (rawDisplayDate || j.date)) {
+                    const targetText = rawDisplayDate || j.date;
+                    const m = targetText.match(/(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4})/);
                     if (m) dStr = `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}`;
                 }
                 if (!dStr) return;

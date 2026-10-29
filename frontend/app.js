@@ -599,16 +599,39 @@
         const today = new Date();
         const todayDateOnly = new Date(today.getFullYear(), today.getMonth(), today.getDate());
 
-        // Find genuine jobs closing within 7 days (0 to 7 days left)
+        // Find genuine jobs closing within 12 days (0 to 12 days left)
         const closingCandidates = [];
 
         items.forEach(j => {
             if (isJobExpired(j)) return;
             let dStr = j.deadline;
-            if (!dStr && j.date) {
-                const m = j.date.match(/(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4})/);
+            let rawDisplayDate = j.deadline_display || '';
+
+            // Extract last date from important_dates dictionary if available
+            if (!dStr && j.important_dates && typeof j.important_dates === 'object') {
+                for (let k in j.important_dates) {
+                    const kl = k.toLowerCase();
+                    if (kl.includes('last date') && (kl.includes('apply') || kl.includes('registration') || kl.includes('online') || kl.includes('form'))) {
+                        rawDisplayDate = j.important_dates[k];
+                        break;
+                    }
+                }
+                if (!rawDisplayDate) {
+                    for (let k in j.important_dates) {
+                        if (k.toLowerCase().includes('last date')) {
+                            rawDisplayDate = j.important_dates[k];
+                            break;
+                        }
+                    }
+                }
+            }
+
+            if (!dStr && (rawDisplayDate || j.date)) {
+                const targetText = rawDisplayDate || j.date;
+                const m = targetText.match(/(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4})/);
                 if (m) dStr = `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}`;
             }
+
             if (dStr) {
                 const parts = dStr.split('-');
                 let diffDays;
@@ -620,9 +643,11 @@
                     if (isNaN(dDate.getTime())) return;
                     diffDays = Math.round((dDate.getTime() - todayDateOnly.getTime()) / (1000 * 60 * 60 * 24));
                 }
-                if (diffDays >= 0 && diffDays <= 7) {
-                    closingCandidates.push({ job: j, diffDays: diffDays, deadlineStr: dStr });
+                if (diffDays >= 0 && diffDays <= 12) {
+                    closingCandidates.push({ job: j, diffDays: diffDays, deadlineStr: dStr, displayDate: rawDisplayDate || j.date || dStr });
                 }
+            } else if (j.is_closing === true || j.close === true) {
+                closingCandidates.push({ job: j, diffDays: 2, deadlineStr: '', displayDate: 'Closing Soon' });
             }
         });
 
@@ -636,9 +661,9 @@
             return;
         }
 
-        container.innerHTML = displayList.map(({ job: j, diffDays }) => {
+        container.innerHTML = displayList.map(({ job: j, diffDays, displayDate }) => {
             let title = j.title || 'Government Recruitment';
-            let rawDate = j.deadline_display || j.date || '';
+            let rawDate = displayDate || j.deadline_display || j.date || '';
 
             let shortTitle = title.replace(/Recruitment\s*20\d\d.*/i, '')
                                  .replace(/Apply Online.*/i, '')
