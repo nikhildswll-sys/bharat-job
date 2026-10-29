@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "bsf-hc-ro-rm-2025"
   ],
   "results": [
+    "rpsc-2nd-grade-teacher-2025",
     "uppsc-lt-grade-assistant-teacher-2026",
     "upsssc-stenographer-2026",
     "bpsc-aso-mains-2026",
@@ -70,7 +71,6 @@ window.SARKARI_SLUG_ORDER = {
     "up-police-constable-2026",
     "ssb-hc-ministerial-2026",
     "upsc-nda-2-2026",
-    "rpsc-2nd-grade-teacher-2025",
     "dsssb-primary-teacher-prt-recruitment-2025-last-date",
     "upessc-principal-2026",
     "upsssc-cane-supervisor-2026",
