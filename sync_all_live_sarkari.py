@@ -463,13 +463,18 @@ def update_index_static_columns(cols, master_map):
                 </div>
             </div>''')
 
-    # Replace admitCardsContainer inner HTML safely using lambda
-    admit_pattern = r'(<div[^>]*id="admitCardsContainer"[^>]*>).*?(</div>\s*</div>\s*</div>\s*<div[^>]*class="pt-3\.5)'
-    new_html = re.sub(admit_pattern, lambda m: m.group(1) + '\n' + '\n'.join(admit_items_html) + '\n                            ' + m.group(2), html, count=1, flags=re.DOTALL)
+    def replace_container_inner(full_html, start_marker, end_marker, replacement_content):
+        pos_start = full_html.find(start_marker)
+        if pos_start == -1:
+            return full_html
+        content_start = pos_start + len(start_marker)
+        pos_end = full_html.find(end_marker, content_start)
+        if pos_end == -1:
+            return full_html
+        return full_html[:content_start] + '\n' + replacement_content + '\n' + full_html[pos_end:]
 
-    # Replace resultsContainer inner HTML safely using lambda
-    result_pattern = r'(<div[^>]*id="resultsContainer"[^>]*>).*?(</div>\s*</div>\s*</div>\s*<div[^>]*class="pt-3\.5)'
-    new_html = re.sub(result_pattern, lambda m: m.group(1) + '\n' + '\n'.join(result_items_html) + '\n                            ' + m.group(2), new_html, count=1, flags=re.DOTALL)
+    new_html = replace_container_inner(html, 'id="admitCardsContainer">', '</div>\n</div>\n<div class="pt-3.5 mt-3', '\n'.join(admit_items_html))
+    new_html = replace_container_inner(new_html, 'id="resultsContainer">', '</div>\n</div>\n<div class="pt-3.5 mt-3', '\n'.join(result_items_html))
 
     # Latest Jobs HTML (Top 6 strictly from sarkariresult.com.cm)
     jobs_items_html = []
@@ -514,8 +519,7 @@ def update_index_static_columns(cols, master_map):
                 </div>
             </div>''')
 
-    jobs_pattern = r'(<div[^>]*id="latestJobsContainer"[^>]*>).*?(</div>\s*<noscript>)'
-    new_html = re.sub(jobs_pattern, lambda m: m.group(1) + '\n' + '\n'.join(jobs_items_html) + '\n                    ' + m.group(2), new_html, count=1, flags=re.DOTALL)
+    new_html = replace_container_inner(new_html, 'id="latestJobsContainer">', '</div>\n<noscript>', '\n'.join(jobs_items_html))
 
     # Bump script cache-busters to ensure browser immediately loads fresh dynamic data
     v_timestamp = time.strftime("%Y%m%d_%H%M%S")
