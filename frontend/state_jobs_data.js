@@ -1009,8 +1009,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Not Mentioned",
         "qualification": "Other",
         "last_date": "21-11-2026",
-        "notification_url": "https://rsmssb.rajasthan.gov.in",
-        "apply_url": "https://rsmssb.rajasthan.gov.in",
+        "notification_url": "https://curaj.ac.in/sites/default/files/Bilingual%20(CU%20Rajasthan)-Approved%20Advertisement.pdf",
+        "apply_url": "https://vcrec.samarth.ac.in/index.php/",
         "status": "Application Open"
     },
     {
