@@ -589,6 +589,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "bihar-dlsa-bhojpur-vacancy-2026-140-para--29-10-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "29/10/2026",
+        "title": "DLSA Bhojpur Vacancy 2026 - 140 Para Legal Volunteer",
+        "post_name": "Para Legal Volunteer",
+        "vacancies": "140 Posts",
+        "qualification": "10TH",
+        "last_date": "19-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec012bb0502c80b7432eee4c5847a5fd/uploads/2026/10/2026102942.pdf",
+        "apply_url": "https://bhojpur.dcourts.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "bihar-nit-patna-vacancy-2026-1-project-as-29-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
@@ -824,23 +841,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "23-11-2026",
         "notification_url": "https://www.igims.org/resources/uploads/TenderManagement/179266285174.pdf",
         "apply_url": "https://www.igims.org/resources/uploads/TenderManagement/179266285174.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-dlsa-gaya-vacancy-2026-55-panel-law-16-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "16/10/2026",
-        "title": "DLSA Gaya Vacancy 2026 - 55 Panel Lawyer",
-        "post_name": "Panel Lawyer",
-        "vacancies": "55 Posts",
-        "qualification": "Other",
-        "last_date": "05-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec05fd4c2dc64ccb8496e6f1f94c85f3/uploads/2026/10/2026101640-1.pdf",
-        "apply_url": "https://gaya.dcourts.gov.in",
         "status": "Application Open"
     },
     {
@@ -1099,6 +1099,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-iim-indore-vacancy-2026-1-research--29-10-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "29/10/2026",
+        "title": "IIM Indore Vacancy 2026 - 1 Research Associate",
+        "post_name": "Research Associate",
+        "vacancies": "1 Posts",
+        "qualification": "-",
+        "last_date": "09-11-2026",
+        "notification_url": "https://iimidr.ac.in/wp-content/uploads/2026/10/Application-Form-Research-Associate-Ref-No-072026.doc",
+        "apply_url": "https://iimidr.ac.in/wp-content/uploads/2026/10/Application-Form-Research-Associate-Ref-No-072026.doc",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-iit-indore-vacancy-2026-2-assistant-29-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1334,23 +1351,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10-11-2026",
         "notification_url": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/jonUnderProject/Download/DHR_HTA_AMS_IPC_Dr._Sagar_26_Oct_2026_.pdf",
         "apply_url": "https://www.aiimsbhopal.edu.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-igntu-vacancy-2026-2-research-assis-23-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "23/10/2026",
-        "title": "IGNTU Vacancy 2026 - 2 Research Assistant, Field Investigator",
-        "post_name": "Research Assistant, Field Investigator",
-        "vacancies": "2 Posts",
-        "qualification": "M.A, M.Phil/Ph.D",
-        "last_date": "12-11-2026",
-        "notification_url": "https://portal.igntu.ac.in/upload/notices/Recruitment_Notice/73e316b9-1ff5-4f5c-a1c0-31fccb796fc1.pdf",
-        "apply_url": "https://www.igntu.ac.in/",
         "status": "Application Open"
     },
     {
@@ -2114,8 +2114,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "1270 Posts",
         "qualification": "Any Graduate",
         "last_date": "04-11-2026",
-        "notification_url": "https://sssb.punjab.gov.in",
-        "apply_url": "https://sssb.punjab.gov.in",
+        "notification_url": "https://cdn3.digialm.com/EForms/configuredHtml/32046/100408/8QbduJv6oSbKw2p7dK/Index.html",
+        "apply_url": "https://www.sssc.gov.in/",
         "status": "Application Open"
     },
     {
