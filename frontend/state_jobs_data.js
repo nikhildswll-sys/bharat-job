@@ -397,8 +397,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Not Mentioned",
         "qualification": "Other",
         "last_date": "01-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv051afd8254013a7c563846bfcfff26/uploads/2026/10/2026102898.pdf",
-        "apply_url": "https://cdnbbsr.s3waas.gov.in/s3kv051afd8254013a7c563846bfcfff26/uploads/2026/10/2026102898.pdf",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv051afd8254013a7c563846bfcfff26/uploads/2026/03/2026030956.pdf",
+        "apply_url": "https://afschandinagar.kvs.ac.in/",
         "status": "Application Open"
     },
     {
