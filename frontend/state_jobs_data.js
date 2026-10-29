@@ -572,20 +572,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-dlsa-balrampur-vacancy-2026-17-para-28-10-2026",
+        "id": "up-mnnit-allahabad-vacancy-2026-1-juni-28-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
         "state_badge": "UP",
         "state_color": "amber",
         "official_portal": "https://uppsc.up.nic.in",
         "post_date": "28/10/2026",
-        "title": "DLSA Balrampur Vacancy 2026 - 17 Para Legal Volunteer",
-        "post_name": "Para Legal Volunteer",
-        "vacancies": "17 Posts",
-        "qualification": "10TH, 12TH, MSW, Retired Staff",
-        "last_date": "29-10-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0514678db82874f1456031fcc05a3a/uploads/2026/10/2026102881.pdf",
-        "apply_url": "https://balrampur.dcourts.gov.in/",
+        "title": "MNNIT Allahabad Vacancy 2026 - 1 Junior Research Fellow",
+        "post_name": "Junior Research Fellow",
+        "vacancies": "1 Posts",
+        "qualification": "M.E/M.Tech, M.Pharma, M.Sc",
+        "last_date": "18-11-2026",
+        "notification_url": "https://mnnit.ac.in/images/newstories/2026/Project_Project/DBT.pdf",
+        "apply_url": "https://www.mnnit.ac.in",
         "status": "Application Open"
     },
     {
