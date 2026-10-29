@@ -1301,8 +1301,8 @@
         let displayedCount = 24;
 
         function initAnswerKeys() {
-            if (window.ROZGAR_ANSWER_KEYS && window.ROZGAR_ANSWER_KEYS.answer_keys) {
-                allAnswerKeys = window.ROZGAR_ANSWER_KEYS.answer_keys;
+            if (window.ROZGAR_ANSWER_KEYS) {
+                allAnswerKeys = window.ROZGAR_ANSWER_KEYS.keys || window.ROZGAR_ANSWER_KEYS.answer_keys || [];
             }
             if (allAnswerKeys.length > 0) {
                 renderAnswerKeyCards();
