@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-dlsa-wardha-vacancy-2026-100-legal--29-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "29/10/2026",
+        "title": "DLSA Wardha Vacancy 2026 - 100 Legal Volunteer",
+        "post_name": "Legal Volunteer",
+        "vacancies": "100 Posts",
+        "qualification": "10TH",
+        "last_date": "06-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0429ddbdb402491a6aa97964a8139a/uploads/2026/10/2026102996.pdf",
+        "apply_url": "https://wardha.dcourts.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-dgma-vacancy-2026-30-management-sup-21-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "13-11-2026",
         "notification_url": "https://nirrch.res.in/wp-content/uploads/2026/10/Hindi-Consultant-Adv-2026.pdf",
         "apply_url": "https://nirrch.res.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-mpkv-vacancy-2026-2-senior-research-28-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "28/10/2026",
-        "title": "MPKV Vacancy 2026 - 2 Senior Research Fellow, Laboratory Assistant",
-        "post_name": "Senior Research Fellow, Laboratory Assistant",
-        "vacancies": "2 Posts",
-        "qualification": "B.Sc, M.Sc",
-        "last_date": "04-11-2026",
-        "notification_url": "https://mpkv.ac.in/Uploads/AKMU/20261028_113510_a301eab13215f354be8fc8791ed9bf5c.pdf",
-        "apply_url": "https://mpkv.ac.in",
         "status": "Application Open"
     },
     {
