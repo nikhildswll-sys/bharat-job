@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ilbs-vacancy-2026-3-consultant-radi-29-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "29/10/2026",
+        "title": "ILBS Vacancy 2026 - 3 Consultant (Radiology/Clinical Genetics/Nuclear Medicine) Grade IV",
+        "post_name": "Consultant (Radiology/Clinical Genetics/Nuclear Medicine) Grade IV",
+        "vacancies": "3 Posts",
+        "qualification": "-",
+        "last_date": "30-10-2026",
+        "notification_url": "https://www.ilbs.in/images/media/faculty-form.pdf",
+        "apply_url": "https://www.ilbs.in/images/media/faculty-form.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-icsil-vacancy-2026-3-attendant-and--29-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "30-10-2026",
         "notification_url": "https://cdn.s3waas.gov.in/s3c06d06da9666a219db15cf575aff2824/uploads/2026/10/17932579962494.pdf",
         "apply_url": "https://dmcentralnorth.delhi.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-istm-vacancy-2026-2-joint-director--29-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "29/10/2026",
-        "title": "ISTM Vacancy 2026 - 2 Joint Director, Deputy Director",
-        "post_name": "Joint Director, Deputy Director",
-        "vacancies": "2 Posts",
-        "qualification": "Graduate, Post Graduate",
-        "last_date": "30-12-2026",
-        "notification_url": "https://master-dopt.digifootprint.gov.in/static/uploads/2026/10/e11d93cecf8e43bb1008ee7df38252d1.pdf",
-        "apply_url": "https://www.istm.gov.in",
         "status": "Application Open"
     },
     {
