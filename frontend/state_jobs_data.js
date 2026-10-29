@@ -2114,8 +2114,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "1270 Posts",
         "qualification": "Any Graduate",
         "last_date": "04-11-2026",
-        "notification_url": "https://cdn3.digialm.com/EForms/configuredHtml/32046/100408/8QbduJv6oSbKw2p7dK/Index.html",
-        "apply_url": "https://www.sssc.gov.in/",
+        "notification_url": "https://sssb.punjab.gov.in",
+        "apply_url": "https://sssb.punjab.gov.in",
         "status": "Application Open"
     },
     {
