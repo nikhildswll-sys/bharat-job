@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-aiims-vacancy-2026-4-project-resear-29-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "29/10/2026",
+        "title": "AIIMS Vacancy 2026 - 4 Project Research Scientist, Project Nurse and More",
+        "post_name": "Project Research Scientist, Project Nurse and More",
+        "vacancies": "4 Posts",
+        "qualification": "-",
+        "last_date": "13-11-2026",
+        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/readiationonco-29-10-26.pdf",
+        "apply_url": "https://www.icmr.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-wdra-vacancy-2026-1-under-secretary-29-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -313,23 +330,6 @@ window.ROZGAR_STATE_JOBS = [
         "qualification": "M.A, M.Phil/Ph.D",
         "last_date": "06-11-2026",
         "notification_url": "https://aud.delhi.gov.in/sites/default/files/2026-10/adobe_scan_29-oct-2026_1.pdf",
-        "apply_url": "https://aud.delhi.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-aud-delhi-vacancy-2026-3-psychother-29-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "29/10/2026",
-        "title": "AUD Delhi Vacancy 2026 - 3 Psychotherapist",
-        "post_name": "Psychotherapist",
-        "vacancies": "3 Posts",
-        "qualification": "M.A, M.Phil/Ph.D, Diploma",
-        "last_date": "18-11-2026",
-        "notification_url": "https://aud.delhi.gov.in/sites/default/files/2026-10/advt_for_psychotherapist.pdf",
         "apply_url": "https://aud.delhi.gov.in/",
         "status": "Application Open"
     },
@@ -589,6 +589,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "bihar-nit-patna-vacancy-2026-1-project-as-29-10-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "29/10/2026",
+        "title": "NIT Patna Vacancy 2026 - 1 Project Associate / Junior Research Fellow",
+        "post_name": "Project Associate / Junior Research Fellow",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D, M.Sc",
+        "last_date": "20-11-2026",
+        "notification_url": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/notices/default/1793256697600-9060bf7f7cb7205b.pdf",
+        "apply_url": "https://www.nitp.ac.in/Notices/JobsNITP",
+        "status": "Application Open"
+    },
+    {
         "id": "bihar-igims-vacancy-2026-6-senior-residen-29-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
@@ -603,23 +620,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "05-11-2026",
         "notification_url": "https://www.igims.org/resources/uploads/TenderManagement/179326586124.pdf",
         "apply_url": "https://www.igims.org/resources/uploads/TenderManagement/179326586124.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-nit-patna-vacancy-2026-1-project-as-29-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "29/10/2026",
-        "title": "NIT Patna Vacancy 2026 - 1 Project Associate / Junior Research Fellow",
-        "post_name": "Project Associate / Junior Research Fellow",
-        "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D, M.Sc, Other",
-        "last_date": "20-11-2026",
-        "notification_url": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/notices/default/1793256697600-9060bf7f7cb7205b.pdf",
-        "apply_url": "https://www.nitp.ac.in/Notices/JobsNITP",
         "status": "Application Open"
     },
     {
@@ -2374,6 +2374,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-wii-vacancy-2026-12-senior-project--29-10-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "29/10/2026",
+        "title": "WII Vacancy 2026 - 12 Senior Project Associate, Project Associate, Administrative Assistant, Principal Project...",
+        "post_name": "Senior Project Associate, Project Associate, Administrative Assistant, Principal Project Associate",
+        "vacancies": "12 Posts",
+        "qualification": "B.Tech/B.E, M.Phil/Ph.D, Post Graduate",
+        "last_date": "13-11-2026",
+        "notification_url": "https://wii.gov.in/uploads/media/pdf/recruitment/Advertisement2_RPCell_October_2026.pdf",
+        "apply_url": "https://wii.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-iit-roorkee-vacancy-2026-post-docto-29-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -2609,23 +2626,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "13-11-2026",
         "notification_url": "https://www.railtel.in/images/careers/nocallpdfnotice.pdf",
         "apply_url": "https://www.railtel.in/images/careers/nocallpdfnotice.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-usac-vacancy-2026-5-junior-project--26-10-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "26/10/2026",
-        "title": "USAC Vacancy 2026 - 5 Junior Project Fellow, Field Assistant",
-        "post_name": "Junior Project Fellow, Field Assistant",
-        "vacancies": "5 Posts",
-        "qualification": "Any Graduate, Any Post Graduate",
-        "last_date": "04-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s39a806fdb0e5a5e6f973bfe985cae67a2/uploads/2026/10/20261024169755194.pdf",
-        "apply_url": "https://usac.uk.gov.in/",
         "status": "Application Open"
     }
 ];
