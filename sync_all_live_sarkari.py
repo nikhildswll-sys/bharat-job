@@ -464,11 +464,11 @@ def update_index_static_columns(cols, master_map):
             </div>''')
 
     # Replace admitCardsContainer inner HTML safely using lambda
-    admit_pattern = r'(<div id="admitCardsContainer"[^>]*>).*?(</div>\s*</div>\s*<div class="pt-3\.5 mt-3)'
+    admit_pattern = r'(<div[^>]*id="admitCardsContainer"[^>]*>).*?(</div>\s*</div>\s*</div>\s*<div[^>]*class="pt-3\.5)'
     new_html = re.sub(admit_pattern, lambda m: m.group(1) + '\n' + '\n'.join(admit_items_html) + '\n                            ' + m.group(2), html, count=1, flags=re.DOTALL)
 
     # Replace resultsContainer inner HTML safely using lambda
-    result_pattern = r'(<div id="resultsContainer"[^>]*>).*?(</div>\s*</div>\s*<div class="pt-3\.5 mt-3)'
+    result_pattern = r'(<div[^>]*id="resultsContainer"[^>]*>).*?(</div>\s*</div>\s*</div>\s*<div[^>]*class="pt-3\.5)'
     new_html = re.sub(result_pattern, lambda m: m.group(1) + '\n' + '\n'.join(result_items_html) + '\n                            ' + m.group(2), new_html, count=1, flags=re.DOTALL)
 
     # Latest Jobs HTML (Top 6 strictly from sarkariresult.com.cm)
@@ -514,7 +514,7 @@ def update_index_static_columns(cols, master_map):
                 </div>
             </div>''')
 
-    jobs_pattern = r'(<div id="latestJobsContainer"[^>]*>).*?(</div>\s*<noscript>)'
+    jobs_pattern = r'(<div[^>]*id="latestJobsContainer"[^>]*>).*?(</div>\s*<noscript>)'
     new_html = re.sub(jobs_pattern, lambda m: m.group(1) + '\n' + '\n'.join(jobs_items_html) + '\n                    ' + m.group(2), new_html, count=1, flags=re.DOTALL)
 
     # Bump script cache-busters to ensure browser immediately loads fresh dynamic data

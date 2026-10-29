@@ -1,3 +1,4 @@
+// SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "indian-army-tgc-145-2026",
@@ -26,33 +27,6 @@ window.SARKARI_SLUG_ORDER = {
     "isro-sdsc-shar-various-post-2026",
     "supreme-court-spa-2026"
   ],
-  "admit_cards": [
-    "upsssc-pet-2026",
-    "nvs-class-6-2026",
-    "ssc-cgl-2026",
-    "rrb-je-2026",
-    "ssc-je-2026",
-    "isro-icrb-scientist-engineer-2026",
-    "ntpc-assistant-officer-2026",
-    "delhi-high-court-spa-pa-2026",
-    "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
-    "cisf-constable-fire-dv-pet-pst-exam-date",
-    "cisf-constable-driver-trade-test-dv-admit-card-2025",
-    "upsc-geo-scientist-2027",
-    "up-special-tet-2026",
-    "rrb-alp-2026",
-    "delhi-dcb-ae-and-je-2026",
-    "ibps-so-xvi-2026",
-    "railway-rrb-alp-2026",
-    "sbi-clerk-backlog-2026",
-    "2026-ssc-cpo-si-sep26",
-    "mp-police-si-subedar-2026",
-    "bob-so-2026",
-    "uppsc-scientific-officer-2023-admit-card",
-    "nicl-assistant-2026",
-    "mppsc-adpo-2026",
-    "bsf-hc-ro-rm-2025"
-  ],
   "results": [
     "ssc-cpo-si-paper-i-2025",
     "rpsc-2nd-grade-teacher-2025",
@@ -80,24 +54,33 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-police-csbc-constable-2026",
     "ongc-geologists-and-engineers-e1-2026"
   ],
-  "answer_keys": [
-    "isro-assistant-2026",
-    "rrb-section-controller-03-2026",
-    "rrb-technician-2026",
-    "bpsc-apo-2026",
-    "mpesb-group-2-sub-group-4-patwari-2026",
-    "rajasthan-set-2026",
-    "utet-2026",
-    "nbems-various-post-2026",
-    "upsssc-fsl-2026",
-    "upsssc-forest-guard-wildlife-guard-2026",
-    "airforce-group-y-medical-assistant-airmen-intake-02-2027",
-    "indian-airforce-agniveer-vayu-intake-02-2027",
-    "patna-high-court-assistant-2026",
-    "ssc-stenographer-2026",
-    "upsssc-pharmacist-ayurvedic-2024"
+  "admit_cards": [
+    "upsssc-pet-2026",
+    "nvs-class-6-2026",
+    "ssc-cgl-2026",
+    "rrb-je-2026",
+    "ssc-je-2026",
+    "isro-icrb-scientist-engineer-2026",
+    "ntpc-assistant-officer-2026",
+    "delhi-high-court-spa-pa-2026",
+    "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
+    "cisf-constable-fire-dv-pet-pst-exam-date",
+    "cisf-constable-driver-trade-test-dv-admit-card-2025",
+    "upsc-geo-scientist-2027",
+    "up-special-tet-2026",
+    "rrb-alp-2026",
+    "delhi-dcb-ae-and-je-2026",
+    "ibps-so-xvi-2026",
+    "railway-rrb-alp-2026",
+    "sbi-clerk-backlog-2026",
+    "2026-ssc-cpo-si-sep26",
+    "mp-police-si-subedar-2026",
+    "bob-so-2026",
+    "uppsc-scientific-officer-2023-admit-card",
+    "nicl-assistant-2026",
+    "mppsc-adpo-2026",
+    "bsf-hc-ro-rm-2025"
   ],
-  "syllabus": [],
   "admission": [
     "nta-jee-mains-session-i-2027",
     "nta-csir-ugc-net-december-2026",
@@ -114,5 +97,22 @@ window.SARKARI_SLUG_ORDER = {
     "muit-noida-majmc-bajmc-bachelor-of-animation-online-form-2025",
     "central-sanskrit-university-csu-prak-shastri-online-form-2025",
     "muit-admissions-online-form-2025"
+  ],
+  "answer_keys": [
+    "isro-assistant-2026",
+    "rrb-section-controller-03-2026",
+    "rrb-technician-2026",
+    "bpsc-apo-2026",
+    "mpesb-group-2-sub-group-4-patwari-2026",
+    "rajasthan-set-2026",
+    "utet-2026",
+    "nbems-various-post-2026",
+    "upsssc-fsl-2026",
+    "upsssc-forest-guard-wildlife-guard-2026",
+    "airforce-group-y-medical-assistant-airmen-intake-02-2027",
+    "indian-airforce-agniveer-vayu-intake-02-2027",
+    "patna-high-court-assistant-2026",
+    "ssc-stenographer-2026",
+    "upsssc-pharmacist-ayurvedic-2024"
   ]
 };
