@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ignca-vacancy-2026-2-project-associ-29-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "29/10/2026",
+        "title": "IGNCA Vacancy 2026 - 2 Project Associate, Project Assistant",
+        "post_name": "Project Associate, Project Assistant",
+        "vacancies": "2 Posts",
+        "qualification": "-",
+        "last_date": "05-11-2026",
+        "notification_url": "https://ignca.gov.in/vaccancy/29102026-Adv-Adi_Drishya-Project.pdf",
+        "apply_url": "https://ignca.gov.in/vaccancy/29102026-Adv-Adi_Drishya-Project.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-dowr-rd-gr-vacancy-2026-senior-join-29-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "11-11-2026",
         "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/cder-29-10-26.pdf",
         "apply_url": "https://www.aiims.edu/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-aiims-vacancy-2026-1-junior-residen-29-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "29/10/2026",
-        "title": "AIIMS Vacancy 2026 - 1 Junior Resident",
-        "post_name": "Junior Resident",
-        "vacancies": "1 Posts",
-        "qualification": "MBBS",
-        "last_date": "31-10-2026",
-        "notification_url": "https://rrpdocuments.aiimsexams.ac.in/1793254057250-829762556.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261029%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261029T061709Z&X-Amz-Expires=604800&X-Amz-Signature=3b41afbaa62f4b91553e42c253638de7d9f28f81bb71e8218220f832d0052181&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
-        "apply_url": "https://rrpdocuments.aiimsexams.ac.in/1793254057250-829762556.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261029%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261029T061709Z&X-Amz-Expires=604800&X-Amz-Signature=3b41afbaa62f4b91553e42c253638de7d9f28f81bb71e8218220f832d0052181&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
         "status": "Application Open"
     },
     {
