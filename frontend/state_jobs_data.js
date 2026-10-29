@@ -844,6 +844,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "rajasthan-kv-no-1-jodhpur-vacancy-2026-2-pgt--29-10-2026",
+        "state_id": "rajasthan",
+        "state_name": "Rajasthan",
+        "state_badge": "Rajasthan",
+        "state_color": "orange",
+        "official_portal": "https://rsmssb.rajasthan.gov.in",
+        "post_date": "29/10/2026",
+        "title": "KV No. 1 Jodhpur Vacancy 2026 - 2 PGT, TGT",
+        "post_name": "PGT, TGT",
+        "vacancies": "2 Posts",
+        "qualification": "Post Graduate, M.Sc, B.Ed",
+        "last_date": "04-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv0442856620e9553855286c0e7f0539/uploads/2026/10/2026102882.pdf",
+        "apply_url": "https://no1jodhpurafs.kvs.ac.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "rajasthan-aiims-jodhpur-vacancy-2026-1-projec-28-10-2026",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
@@ -1079,23 +1096,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "06-11-2026",
         "notification_url": "https://jankalyanfile.rajasthan.gov.in/Files//Content/UploadFolder/OrderEntry/RRECL/2026/Recruitment_Related/O_211026_7da11a6a-7c71-4bd5-b875-feca12622473.pdf",
         "apply_url": "https://energy.rajasthan.gov.in/rrecl",
-        "status": "Application Open"
-    },
-    {
-        "id": "rajasthan-sknau-vacancy-2026-2-guest-faculty-21-10-2026",
-        "state_id": "rajasthan",
-        "state_name": "Rajasthan",
-        "state_badge": "Rajasthan",
-        "state_color": "orange",
-        "official_portal": "https://rsmssb.rajasthan.gov.in",
-        "post_date": "21/10/2026",
-        "title": "SKNAU Vacancy 2026 - 2 Guest Faculty",
-        "post_name": "Guest Faculty",
-        "vacancies": "2 Posts",
-        "qualification": "Any Post Graduate, M.Phil/Ph.D",
-        "last_date": "29-10-2026",
-        "notification_url": "https://www.sknau.ac.in/uploads/tenders/13/1792576813_doc.pdf",
-        "apply_url": "https://www.sknau.ac.in/uploads/tenders/13/1792576813_doc.pdf",
         "status": "Application Open"
     },
     {
