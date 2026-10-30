@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-iim-lucknow-vacancy-2026-1-research-30-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "30/10/2026",
+        "title": "IIM Lucknow Vacancy 2026 - 1 Research Associate / Senior Research Associate",
+        "post_name": "Research Associate / Senior Research Associate",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D, MBA/PGDM, B.Tech/B.E, M.E/M.Tech",
+        "last_date": "08-11-2026",
+        "notification_url": "https://www.iiml.ac.in/sites/default/files/upload/jobs/401228266Advertisement%20for%20Research%20Staff_Prof%20Yash%20Daultani.pdf",
+        "apply_url": "https://www.iiml.ac.in/sites/default/files/upload/jobs/401228266Advertisement%20for%20Research%20Staff_Prof%20Yash%20Daultani.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-bbau-vacancy-2026-1-consultant-leve-30-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "17-11-2026",
         "notification_url": "https://cdn.s3waas.gov.in/s3e3796ae838835da0b6f6ea37bcf8bcb7/uploads/2026/10/17931893901048.pdf",
         "apply_url": "https://raebareli.nic.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-bhu-vacancy-2026-7-associate-profes-29-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "29/10/2026",
-        "title": "BHU Vacancy 2026 - 7 Associate Professor, Assistant Professor and More",
-        "post_name": "Associate Professor, Assistant Professor and More",
-        "vacancies": "7 Posts",
-        "qualification": "M.Phil/Ph.D, B.Tech/B.E, M.E/M.Tech, Post Graduate, M.Sc, MCA",
-        "last_date": "12-11-2026",
-        "notification_url": "https://www.bhu.ac.in/Images/files/Advt%20N0%2009-2025-26%20(VVK-Teaching%20and%20Non-teaching%20post)_28_10_2026(1).pdf",
-        "apply_url": "https://www.bhu.ac.in/rac",
         "status": "Application Open"
     },
     {
@@ -1864,6 +1864,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "punjab-bfuhs-vacancy-2026-1-retired-deputy-30-10-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "30/10/2026",
+        "title": "BFUHS Vacancy 2026 - 1 Retired Deputy Controller Finance & Accounts (DCFA)",
+        "post_name": "Retired Deputy Controller Finance & Accounts (DCFA)",
+        "vacancies": "1 Posts",
+        "qualification": "-",
+        "last_date": "05-11-2026",
+        "notification_url": "https://bfuhs.ggsmch.org/wp-content/uploads/2026/10/Advt-BFU-26-28.pdf",
+        "apply_url": "https://www.bfuhs.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "punjab-echs-barnala-vacancy-2026-9-pharmac-30-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -2099,23 +2116,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "02-11-2026",
         "notification_url": "https://www.punjabiuniversity.ac.in/Pages/SF/TQR/PC8B7D283.pdf",
         "apply_url": "https://www.punjabiuniversity.ac.in/Pages/SF/TQR/PC8B7D283.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-hbch-rc-vacancy-2026-1-one-year-fel-22-10-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "22/10/2026",
-        "title": "HBCH&RC Vacancy 2026 - 1 One Year Fellow",
-        "post_name": "One Year Fellow",
-        "vacancies": "1 Posts",
-        "qualification": "MS/MD",
-        "last_date": "03-11-2026",
-        "notification_url": "https://tmc.gov.in/postmaster/ViewFile?FileId=sJwrG8IlkIobMny6NHw3wA==",
-        "apply_url": "https://tmc.gov.in",
         "status": "Application Open"
     },
     {
