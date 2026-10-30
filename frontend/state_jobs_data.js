@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-aiims-vacancy-2026-1-project-resear-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "AIIMS Vacancy 2026 - 1 Project Research Scientist-II (Non-Medical)",
+        "post_name": "Project Research Scientist-II (Non-Medical)",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D, Post Graduate",
+        "last_date": "31-10-2026",
+        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/psy-16-10-26.pdf",
+        "apply_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/psy-16-10-26.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ilbs-vacancy-2026-3-consultant-29-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s395b7a6d9a47c56ff9118bb45379fc884/uploads/2026/10/20261029232182536.pdf",
         "apply_url": "https://cdnbbsr.s3waas.gov.in/s395b7a6d9a47c56ff9118bb45379fc884/uploads/2026/10/20261029232182536.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-crcs-vacancy-2026-1-consultant-29-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "29/10/2026",
-        "title": "CRCS Vacancy 2026 - 1 Consultant",
-        "post_name": "Consultant",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate",
-        "last_date": "15-11-2026",
-        "notification_url": "https://crcs.gov.in/public/uploads/society_notification/6ae330f5d39c2_advertisementforhiringofoneconsultant.pdf",
-        "apply_url": "https://crcs.gov.in/public/uploads/society_notification/6ae330f5d39c2_advertisementforhiringofoneconsultant.pdf",
         "status": "Application Open"
     },
     {
@@ -1099,6 +1099,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-iim-indore-vacancy-2026-1-research--29-10-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "29/10/2026",
+        "title": "IIM Indore Vacancy 2026 - 1 Research Associate",
+        "post_name": "Research Associate",
+        "vacancies": "1 Posts",
+        "qualification": "MBA/PGDM",
+        "last_date": "09-11-2026",
+        "notification_url": "https://iimidr.ac.in/careers/recruitment-notification-no-07-2026-hiring-of-research-associate-for-the-research-project-weaving-tenets-of-third-place-evangelism/",
+        "apply_url": "https://iimidr.ac.in/careers/recruitment-notification-no-07-2026-hiring-of-research-associate-for-the-research-project-weaving-tenets-of-third-place-evangelism/",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-mppgcl-vacancy-2026-29-electrician--30-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1113,23 +1130,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "20-11-2026",
         "notification_url": "https://mppgcl.mp.gov.in/CAREER/ITI_APPRENTICE_ADVT_ATPS_MPPGCL_CHACHAI_441_21102026.pdf",
         "apply_url": "https://apprenticeshipindia.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-iim-indore-vacancy-2026-1-research--29-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "29/10/2026",
-        "title": "IIM Indore Vacancy 2026 - 1 Research Associate",
-        "post_name": "Research Associate",
-        "vacancies": "1 Posts",
-        "qualification": "-",
-        "last_date": "09-11-2026",
-        "notification_url": "https://iimidr.ac.in/wp-content/uploads/2026/10/Application-Form-Research-Associate-Ref-No-072026.doc",
-        "apply_url": "https://iimidr.ac.in/wp-content/uploads/2026/10/Application-Form-Research-Associate-Ref-No-072026.doc",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,40 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-tiss-vacancy-2026-1-data-officer-30-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "30/10/2026",
+        "title": "TISS Vacancy 2026 - 1 Data Officer",
+        "post_name": "Data Officer",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D",
+        "last_date": "10-11-2026",
+        "notification_url": "https://tiss.ac.in/uploads/files/JD_Data_Officer_advertisement_30th_Oct.pdf",
+        "apply_url": "https://tiss.ac.in/uploads/files/JD_Data_Officer_advertisement_30th_Oct.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-dlsa-wardha-vacancy-2026-100-legal--29-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "29/10/2026",
+        "title": "DLSA Wardha Vacancy 2026 - 100 Legal Volunteer",
+        "post_name": "Legal Volunteer",
+        "vacancies": "100 Posts",
+        "qualification": "10TH",
+        "last_date": "06-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0429ddbdb402491a6aa97964a8139a/uploads/2026/10/2026102996.pdf",
+        "apply_url": "https://wardha.dcourts.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-csir-neeri-vacancy-2026-1-project-a-30-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1762,23 +1796,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-dlsa-wardha-vacancy-2026-100-legal--29-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "29/10/2026",
-        "title": "DLSA Wardha Vacancy 2026 - 100 Legal Volunteer",
-        "post_name": "Legal Volunteer",
-        "vacancies": "100 Posts",
-        "qualification": "10TH",
-        "last_date": "06-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0429ddbdb402491a6aa97964a8139a/uploads/2026/10/2026102996.pdf",
-        "apply_url": "https://wardha.dcourts.gov.in",
-        "status": "Application Open"
-    },
-    {
         "id": "maharashtra-dgma-vacancy-2026-30-management-sup-21-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "03-11-2026",
         "notification_url": "https://actrec.gov.in/sites/default/files/2026-10/Advertisement%20(37).pdf",
         "apply_url": "https://actrec.gov.in/sites/default/files/2026-10/Advertisement%20(37).pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-bel-vacancy-2026-350-probationary-e-27-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "27/10/2026",
-        "title": "BEL Vacancy 2026 - 350 Probationary Engineer",
-        "post_name": "Probationary Engineer",
-        "vacancies": "350 Posts",
-        "qualification": "B.Sc, B.Tech/B.E",
-        "last_date": "18-11-2026",
-        "notification_url": "https://bel-india.in/wp-content/uploads/2026/10/External-Ad-2026-English-1.pdf",
-        "apply_url": "https://bel-india.in/wp-content/uploads/2026/10/External-Ad-2026-English-1.pdf",
         "status": "Application Open"
     },
     {
