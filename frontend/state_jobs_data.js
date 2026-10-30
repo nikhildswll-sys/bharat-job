@@ -1354,6 +1354,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-thsti-vacancy-2026-2-data-manager-p-30-10-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "30/10/2026",
+        "title": "THSTI Vacancy 2026 - 2 Data Manager, Project Research Scientist",
+        "post_name": "Data Manager, Project Research Scientist",
+        "vacancies": "2 Posts",
+        "qualification": "Post Graduate, Graduate",
+        "last_date": "17-11-2026",
+        "notification_url": "https://recruitment.thsti.in/public/upload/job_pdf/Project%20Post_JD%20(1).pdf",
+        "apply_url": "https://www.thsti.res.in",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-jerc-vacancy-2026-1-principal-priva-29-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1589,23 +1606,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10-11-2026",
         "notification_url": "https://hssc.gov.in",
         "apply_url": "https://hssc.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-niftem-vacancy-2026-1-assistant-pro-23-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "23/10/2026",
-        "title": "NIFTEM Vacancy 2026 - 1 Assistant Professor",
-        "post_name": "Assistant Professor",
-        "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D, Any Post Graduate",
-        "last_date": "12-11-2026",
-        "notification_url": "https://niftem.ac.in/storage/careers/openings/NUDzF9gUYTpsDtfoB1uAx4uigRvuotsBEg5dCN8v.pdf",
-        "apply_url": "https://niftem.ac.in",
         "status": "Application Open"
     },
     {
