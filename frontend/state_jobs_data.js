@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-hci-vacancy-2026-7-manager-purchase-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "HCI Vacancy 2026 - 7 Manager (Purchase), Commis-1 (Indian), Junior Sous Chef, Commis-1 (Bakery & Confectionery...",
+        "post_name": "Manager (Purchase), Commis-1 (Indian), Junior Sous Chef, Commis-1 (Bakery & Confectionery), Associate (Engineering)",
+        "vacancies": "7 Posts",
+        "qualification": "-",
+        "last_date": "12-11-2026",
+        "notification_url": "https://plone.allianceair.in/allianceair/en/assets/careers/advertisement-for-hci-29-10-2026.pdf",
+        "apply_url": "https://plone.allianceair.in/allianceair/en/assets/careers/advertisement-for-hci-29-10-2026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-echs-vacancy-2026-1-medical-officer-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "17-11-2026",
         "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wmvh_29.pdf",
         "apply_url": "https://health.delhi.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-rrb-vacancy-2026-junior-clerk-cum-t-22-09-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "22/09/2026",
-        "title": "RRB Vacancy 2026 - Junior Clerk Cum Typist, Accounts Clerk Cum Typist and More",
-        "post_name": "Junior Clerk Cum Typist, Accounts Clerk Cum Typist and More",
-        "vacancies": "Not Mentioned",
-        "qualification": "12TH",
-        "last_date": "13-11-2026",
-        "notification_url": "https://www.rrbapply.gov.in/assets/forms/CEN_07_2026_NTPC_UG.pdf",
-        "apply_url": "https://www.rrbapply.gov.in/",
         "status": "Application Open"
     },
     {
