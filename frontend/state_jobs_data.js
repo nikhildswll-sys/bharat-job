@@ -79,6 +79,40 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-icar-nbpgr-vacancy-2026-2-young-pro-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "ICAR-NBPGR Vacancy 2026 - 2 Young Professional-II",
+        "post_name": "Young Professional-II",
+        "vacancies": "2 Posts",
+        "qualification": "Diploma, Graduate",
+        "last_date": "27-11-2026",
+        "notification_url": "https://nbpgr.org.in/nbpgr2023/wp-content/uploads/2026/10/CRP-Genomics-Advt-YP-2_website-1.pdf#scrollbar=1&toolbar=1",
+        "apply_url": "https://nbpgr.org.in/nbpgr2023/wp-content/uploads/2026/10/CRP-Genomics-Advt-YP-2_website-1.pdf#scrollbar=1&toolbar=1",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-icsil-vacancy-2026-3-attendant-and--29-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "29/10/2026",
+        "title": "ICSIL Vacancy 2026 - 3 Attendant and Kitchen Helper",
+        "post_name": "Attendant and Kitchen Helper",
+        "vacancies": "3 Posts",
+        "qualification": "8TH",
+        "last_date": "02-11-2026",
+        "notification_url": "https://icsil.in/sites/default/files/2026-10/DSIIDC-Attendant%20%20Kichen%20Helper%20(02.11.2026).pdf",
+        "apply_url": "https://icsil.in/sites/default/files/2026-10/DSIIDC-Attendant%20%20Kichen%20Helper%20(02.11.2026).pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-hci-vacancy-2026-7-manager-purchase-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -283,23 +317,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-icsil-vacancy-2026-3-attendant-and--29-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "29/10/2026",
-        "title": "ICSIL Vacancy 2026 - 3 Attendant and Kitchen Helper",
-        "post_name": "Attendant and Kitchen Helper",
-        "vacancies": "3 Posts",
-        "qualification": "8TH",
-        "last_date": "02-11-2026",
-        "notification_url": "https://icsil.in/sites/default/files/2026-10/DSIIDC-Attendant%20%20Kichen%20Helper%20(02.11.2026).pdf",
-        "apply_url": "https://icsil.in/sites/default/files/2026-10/DSIIDC-Attendant%20%20Kichen%20Helper%20(02.11.2026).pdf",
-        "status": "Application Open"
-    },
-    {
         "id": "delhi-crcs-vacancy-2026-1-consultant-29-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "15-11-2026",
         "notification_url": "https://crcs.gov.in/public/uploads/society_notification/6ae330f5d39c2_advertisementforhiringofoneconsultant.pdf",
         "apply_url": "https://crcs.gov.in/public/uploads/society_notification/6ae330f5d39c2_advertisementforhiringofoneconsultant.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ggsgh-vacancy-2026-9-senior-residen-29-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "29/10/2026",
-        "title": "GGSGH Vacancy 2026 - 9 Senior Resident",
-        "post_name": "Senior Resident",
-        "vacancies": "9 Posts",
-        "qualification": "DNB, MS/MD, PG Diploma",
-        "last_date": "Daily Walkin",
-        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wggsg_90.pdf",
-        "apply_url": "http://www.health.delhigovt.nic.in",
         "status": "Application Open"
     },
     {
@@ -1864,6 +1864,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "punjab-bbmb-vacancy-2026-58-fitter-electri-30-10-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "30/10/2026",
+        "title": "BBMB Vacancy 2026 - 58 Fitter, Electrician and More",
+        "post_name": "Fitter, Electrician and More",
+        "vacancies": "58 Posts",
+        "qualification": "ITI, Diploma, Graduate, B.Sc, B.Com, B.A, 10TH",
+        "last_date": "30-11-2026",
+        "notification_url": "https://bbmb.gov.in/writereaddata/Portal/JobOpening/130_1_Apprenticeship_training_Canal_Power_House.pdf",
+        "apply_url": "https://apprenticeshipindia.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "punjab-family-court-sri-muktsar-sahib-vaca-30-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -2099,23 +2116,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "04-11-2026",
         "notification_url": "https://jobs.puchd.ac.in/includes/jobs/2026/20261022154412-security%20guard%20interview.pdf",
         "apply_url": "https://forms.puchd.ac.in/forms/class-c-NT-position.pdf?124810171424",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-iit-ropar-vacancy-2026-1-junior-res-22-10-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "22/10/2026",
-        "title": "IIT Ropar Vacancy 2026 - 1 Junior Research Fellow (JRF) / Project Assistant",
-        "post_name": "Junior Research Fellow (JRF) / Project Assistant",
-        "vacancies": "1 Posts",
-        "qualification": "M.Sc",
-        "last_date": "20-11-2026",
-        "notification_url": "https://www.iitrpr.ac.in/api/v2/files/download/225",
-        "apply_url": "https://www.iitrpr.ac.in",
         "status": "Application Open"
     },
     {
