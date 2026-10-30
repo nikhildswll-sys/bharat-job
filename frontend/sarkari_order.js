@@ -27,13 +27,13 @@ window.SARKARI_SLUG_ORDER = {
     "supreme-court-spa-2026"
   ],
   "admit_cards": [
+    "ssc-je-2026",
     "upsssc-pet-2026",
     "jhtet-online-form-2026",
     "ssc-cgl-2026",
     "nvs-class-6-2026",
     "rrb-je-2026",
     "isro-icrb-scientist-engineer-2026",
-    "ssc-je-2026",
     "ntpc-assistant-officer-2026",
     "delhi-high-court-spa-pa-2026",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
