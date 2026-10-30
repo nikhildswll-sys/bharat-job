@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-aees-vacancy-2026-254-pgt-tgt-prt-a-27-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "27/10/2026",
+        "title": "AEES Vacancy 2026 - 254 PGT, TGT, PRT and More",
+        "post_name": "PGT, TGT, PRT and More",
+        "vacancies": "254 Posts",
+        "qualification": "B.Ed, 12TH, Any Masters Degree, M.Ed, M.E/M.Tech, MCA",
+        "last_date": "22-11-2026",
+        "notification_url": "https://www.aees.gov.in/",
+        "apply_url": "https://www.aees.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-csir-neeri-vacancy-2026-1-project-a-30-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "06-11-2026",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s307a9d3fed4c5ea6b17e80258dee231fa/uploads/2026/10/202610291168033771.pdf",
         "apply_url": "https://zpchandrapur.maharashtra.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-dgma-vacancy-2026-30-management-sup-21-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "21/10/2026",
-        "title": "DGMA Vacancy 2026 - 30 Management Support Associate",
-        "post_name": "Management Support Associate",
-        "vacancies": "30 Posts",
-        "qualification": "Any Graduate",
-        "last_date": "19-11-2026",
-        "notification_url": "https://dgma.gov.in/download/1792574135_6ad882b70941b_recruitment-notice-for-management-support-associat-msu-on-contractual-basis-in-the-directorate-and-its-allied-offices-in-mumbai.pdf",
-        "apply_url": "https://dgma.gov.in",
         "status": "Application Open"
     },
     {
