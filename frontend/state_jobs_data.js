@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ilbs-vacancy-2026-3-consultant-29-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "29/10/2026",
+        "title": "ILBS Vacancy 2026 - 3 Consultant",
+        "post_name": "Consultant",
+        "vacancies": "3 Posts",
+        "qualification": "Other",
+        "last_date": "30-10-2026",
+        "notification_url": "https://www.ilbs.in/images/media/faculty-form.pdf",
+        "apply_url": "https://www.ilbs.in/images/media/faculty-form.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-icar-nbpgr-vacancy-2026-2-young-pro-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -297,23 +314,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s395b7a6d9a47c56ff9118bb45379fc884/uploads/2026/10/20261029232182536.pdf",
         "apply_url": "https://cdnbbsr.s3waas.gov.in/s395b7a6d9a47c56ff9118bb45379fc884/uploads/2026/10/20261029232182536.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ilbs-vacancy-2026-3-consultant-radi-29-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "29/10/2026",
-        "title": "ILBS Vacancy 2026 - 3 Consultant (Radiology/Clinical Genetics/Nuclear Medicine) Grade IV",
-        "post_name": "Consultant (Radiology/Clinical Genetics/Nuclear Medicine) Grade IV",
-        "vacancies": "3 Posts",
-        "qualification": "-",
-        "last_date": "30-10-2026",
-        "notification_url": "https://www.ilbs.in/images/media/faculty-form.pdf",
-        "apply_url": "https://www.ilbs.in/images/media/faculty-form.pdf",
         "status": "Application Open"
     },
     {
