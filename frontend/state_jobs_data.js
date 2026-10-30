@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-mamc-vacancy-2026-3-senior-resident-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "MAMC Vacancy 2026 - 3 Senior Resident",
+        "post_name": "Senior Resident",
+        "vacancies": "3 Posts",
+        "qualification": "MBBS",
+        "last_date": "05-11-2026",
+        "notification_url": "https://mamc.delhi.gov.in/sites/default/files/mamc/circulars-orders/2026p_0001.pdf",
+        "apply_url": "https://www.mamc.delhi.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-jmi-vacancy-2026-3-research-assista-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "13-11-2026",
         "notification_url": "https://maids.delhi.gov.in/sites/default/files/maids/circulars-orders/icmr_project_research_scientist_i.pdf",
         "apply_url": "https://maids.delhi.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-vmmc-safdarjung-hospital-vacancy-20-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "VMMC & Safdarjung Hospital Vacancy 2026 - Project Technical Staff",
-        "post_name": "Project Technical Staff",
-        "vacancies": "Not Mentioned",
-        "qualification": "Graduate, B.Sc",
-        "last_date": "03-11-2026",
-        "notification_url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2029.10.2026%20-%20Advertisement%20for%20the%20post%20of%20Project%20Technical%20Staff-1%20on%20Contract%20basis%20in%20the%20Department%20of%20Obst%20&%20Gynae.pdf",
-        "apply_url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2029.10.2026%20-%20Advertisement%20for%20the%20post%20of%20Project%20Technical%20Staff-1%20on%20Contract%20basis%20in%20the%20Department%20of%20Obst%20&%20Gynae.pdf",
         "status": "Application Open"
     },
     {
