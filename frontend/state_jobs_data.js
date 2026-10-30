@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-iim-mumbai-vacancy-2026-1-research--30-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "30/10/2026",
+        "title": "IIM Mumbai Vacancy 2026 - 1 Research Associate",
+        "post_name": "Research Associate",
+        "vacancies": "1 Posts",
+        "qualification": "Post Graduate, MBA/PGDM",
+        "last_date": "13-11-2026",
+        "notification_url": "https://iimmumbai.ac.in/storage/uploads/careers/2426/179335150150.pdf",
+        "apply_url": "https://iimmumbai.ac.in/careers",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-shipping-corporation-of-india-vacan-09-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "17-11-2026",
         "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/SRD-Advertisement-28-10-2026-27-20.pdf",
         "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/SRD-Advertisement-28-10-2026-27-20.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-mnlu-mumbai-vacancy-2026-4-hostel-c-30-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "30/10/2026",
-        "title": "MNLU Mumbai Vacancy 2026 - 4 Hostel Caretaker cum Driver, Hostel Caretaker",
-        "post_name": "Hostel Caretaker cum Driver, Hostel Caretaker",
-        "vacancies": "4 Posts",
-        "qualification": "12TH",
-        "last_date": "15-11-2026",
-        "notification_url": "https://mnlumumbai.edu.in/pdf/Vacancies/Recruitment%20advertisement%20Hostel%20Caretaker.pdf",
-        "apply_url": "https://www.mnlumumbai.edu.in",
         "status": "Application Open"
     },
     {
@@ -2374,6 +2374,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-udd-uttarakhand-vacancy-2026-3-wast-30-10-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "30/10/2026",
+        "title": "UDD Uttarakhand Vacancy 2026 - 3 Waste Water Expert, Procurement Specialist and More",
+        "post_name": "Waste Water Expert, Procurement Specialist and More",
+        "vacancies": "3 Posts",
+        "qualification": "B.Tech/B.E, M.Phil/Ph.D, M.E/M.Tech",
+        "last_date": "13-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s38208974663db80265e9bfe7b222dcb18/uploads/2026/10/20261030508166597.pdf",
+        "apply_url": "http://www.udd.uk.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-udd-uttarakhand-vacancy-2026-15-gis-30-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -2609,23 +2626,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "03-11-2026",
         "notification_url": "https://iitr.ac.in/Careers/static/Project_Jobs/BSBE/2026/adv261020261.pdf",
         "apply_url": "https://iitr.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-geu-dehradun-vacancy-2026-1-researc-26-10-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "26/10/2026",
-        "title": "GEU Dehradun Vacancy 2026 - 1 Research Associate",
-        "post_name": "Research Associate",
-        "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D",
-        "last_date": "15-11-2026",
-        "notification_url": "https://geu.ac.in/careers/research-associate-01",
-        "apply_url": "https://www.geu.ac.in",
         "status": "Application Open"
     }
 ];

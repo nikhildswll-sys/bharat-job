@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "mppsc-adpo-2026"
   ],
   "results": [
+    "rrb-ntpc-inter-level-2025",
     "upsssc-stenographer-2025",
     "upsssc-stenographer-2026",
     "rssb-driver-2026",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "dsssb-primary-teacher-prt-recruitment-2025-last-date",
     "upessc-principal-2026",
     "upsssc-cane-supervisor-2026",
-    "upsssc-moharir-2022",
-    "aiims-norcet-11th-nursing-officer-2026"
+    "upsssc-moharir-2022"
   ],
   "answer_keys": [
     "isro-assistant-2026",
