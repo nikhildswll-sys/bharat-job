@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-icgeb-vacancy-2026-3-senior-project-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "ICGEB Vacancy 2026 - 3 Senior Project Scientist, Senior Research Fellow",
+        "post_name": "Senior Project Scientist, Senior Research Fellow",
+        "vacancies": "3 Posts",
+        "qualification": "M.Phil/Ph.D, M.E/M.Tech, Post Graduate",
+        "last_date": "10-11-2026",
+        "notification_url": "https://www.icgeb.org/wp-content/uploads/2026/10/TBG-Vacancy-13.07.2026.pdf",
+        "apply_url": "https://apexbtic.icgeb.res.in/btisnet/adv-oct-2026-submission/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-maids-vacancy-2026-1-icmr-project-r-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "30-10-2026",
         "notification_url": "https://www.ilbs.in/images/media/faculty-form.pdf",
         "apply_url": "https://www.ilbs.in/images/media/faculty-form.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-icsil-vacancy-2026-3-attendant-and--29-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "29/10/2026",
-        "title": "ICSIL Vacancy 2026 - 3 Attendant and Kitchen Helper",
-        "post_name": "Attendant and Kitchen Helper",
-        "vacancies": "3 Posts",
-        "qualification": "8TH",
-        "last_date": "02-11-2026",
-        "notification_url": "https://icsil.in/sites/default/files/2026-10/DSIIDC-Attendant%20%20Kichen%20Helper%20(02.11.2026).pdf",
-        "apply_url": "https://icsil.in/sites/default/files/2026-10/DSIIDC-Attendant%20%20Kichen%20Helper%20(02.11.2026).pdf",
         "status": "Application Open"
     },
     {
