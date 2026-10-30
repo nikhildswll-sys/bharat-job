@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-jmi-vacancy-2026-3-research-assista-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "JMI Vacancy 2026 - 3 Research Assistant, Field Investigator",
+        "post_name": "Research Assistant, Field Investigator",
+        "vacancies": "3 Posts",
+        "qualification": "Graduate, M.Phil/Ph.D",
+        "last_date": "10-11-2026",
+        "notification_url": "https://jmi.ac.in/upload/advertisement/jobs_sociology_2026oct30.pdf",
+        "apply_url": "https://jmi.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-cerc-vacancy-2026-1-sr-advisor-law-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "03-11-2026",
         "notification_url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2029.10.2026%20-%20Advertisement%20for%20the%20post%20of%20Project%20Technical%20Staff-1%20on%20Contract%20basis%20in%20the%20Department%20of%20Obst%20&%20Gynae.pdf",
         "apply_url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2029.10.2026%20-%20Advertisement%20for%20the%20post%20of%20Project%20Technical%20Staff-1%20on%20Contract%20basis%20in%20the%20Department%20of%20Obst%20&%20Gynae.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-apeda-vacancy-2026-7-director-secre-08-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "08/10/2026",
-        "title": "APEDA Vacancy 2026 - 7 Director, Secretary & More",
-        "post_name": "Director, Secretary & More",
-        "vacancies": "7 Posts",
-        "qualification": "Any Post Graduate, MBA/PGDM",
-        "last_date": "02-12-2026",
-        "notification_url": "https://apeda.gov.in/sites/default/files/announcements/Addendum_Filling_up_post_Director_Secretary_GM_and_AGM.pdf",
-        "apply_url": "https://apeda.gov.in/",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-iiser-pune-vacancy-2026-3-technical-30-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "30/10/2026",
+        "title": "IISER Pune Vacancy 2026 - 3 Technical Officer / Lead (Science Communication & Technical Writing)",
+        "post_name": "Technical Officer / Lead (Science Communication & Technical Writing)",
+        "vacancies": "3 Posts",
+        "qualification": "Graduate, Diploma, Post Graduate",
+        "last_date": "18-11-2026",
+        "notification_url": "https://www.iiserpune.ac.in/storage/recruitment/job-posts/2315/documents/c90d5b54-a560-4789-b2fb-4ccae7f8b91a.pdf",
+        "apply_url": "https://www.iiserpune.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-rasnanipra-vacancy-2026-2-panel-adv-30-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "06-11-2026",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0429ddbdb402491a6aa97964a8139a/uploads/2026/10/2026102996.pdf",
         "apply_url": "https://wardha.dcourts.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-tiss-vacancy-2026-1-programme-manag-30-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "30/10/2026",
-        "title": "TISS Vacancy 2026 - 1 Programme Manager (Part-time)",
-        "post_name": "Programme Manager (Part-time)",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate",
-        "last_date": "10-11-2026",
-        "notification_url": "https://tiss.ac.in/uploads/files/Advertisement-_Pm__Parzor_Studies.pdf",
-        "apply_url": "https://tiss.ac.in/uploads/files/Advertisement-_Pm__Parzor_Studies.pdf",
         "status": "Application Open"
     },
     {
