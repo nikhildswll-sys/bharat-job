@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-vmmc-safdarjung-hospital-vacancy-20-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "VMMC & Safdarjung Hospital Vacancy 2026 - Project Technical Staff",
+        "post_name": "Project Technical Staff",
+        "vacancies": "Not Mentioned",
+        "qualification": "Graduate, B.Sc",
+        "last_date": "03-11-2026",
+        "notification_url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2029.10.2026%20-%20Advertisement%20for%20the%20post%20of%20Project%20Technical%20Staff-1%20on%20Contract%20basis%20in%20the%20Department%20of%20Obst%20&%20Gynae.pdf",
+        "apply_url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2029.10.2026%20-%20Advertisement%20for%20the%20post%20of%20Project%20Technical%20Staff-1%20on%20Contract%20basis%20in%20the%20Department%20of%20Obst%20&%20Gynae.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-apeda-vacancy-2026-7-director-secre-08-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12-11-2026",
         "notification_url": "https://plone.allianceair.in/allianceair/en/assets/careers/revised-criteria-final-hci-29-10-2026.pdf",
         "apply_url": "https://plone.allianceair.in/allianceair/en/assets/careers/revised-criteria-final-hci-29-10-2026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-hci-vacancy-2026-7-manager-purchase-30-10-2026-2",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "HCI Vacancy 2026 - 7 Manager (Purchase), Commis-1 (Indian), Junior Sous Chef, Commis-1 (Bakery & Confectionery...",
-        "post_name": "Manager (Purchase), Commis-1 (Indian), Junior Sous Chef, Commis-1 (Bakery & Confectionery), Associate (Engineering)",
-        "vacancies": "7 Posts",
-        "qualification": "-",
-        "last_date": "12-11-2026",
-        "notification_url": "https://plone.allianceair.in/allianceair/en/assets/careers/advertisement-for-hci-29-10-2026.pdf",
-        "apply_url": "https://plone.allianceair.in/allianceair/en/assets/careers/advertisement-for-hci-29-10-2026.pdf",
         "status": "Application Open"
     },
     {
@@ -1354,6 +1354,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-thsti-vacancy-2026-1-staff-nurse-30-10-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "30/10/2026",
+        "title": "THSTI Vacancy 2026 - 1 Staff Nurse",
+        "post_name": "Staff Nurse",
+        "vacancies": "1 Posts",
+        "qualification": "Diploma, B.Sc, GNM",
+        "last_date": "13-11-2026",
+        "notification_url": "https://recruitment.thsti.in/public/upload/job_pdf/179333643126advt-RN-02-10-II-walkin.pdf",
+        "apply_url": "https://thsti.res.in",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-thsti-vacancy-2026-2-data-manager-p-30-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1592,20 +1609,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-pnb-bank-rohtak-vacancy-2026-2-facu-23-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "23/10/2026",
-        "title": "PNB Bank Rohtak Vacancy 2026 - 2 Faculty, Watchman / Gardener",
-        "post_name": "Faculty, Watchman / Gardener",
-        "vacancies": "2 Posts",
-        "qualification": "Any Graduate, 7th",
-        "last_date": "10-11-2026",
-        "notification_url": "https://hssc.gov.in",
-        "apply_url": "https://hssc.gov.in",
+        "id": "maharashtra-icar-nbss-lup-vacancy-2026-1-young--30-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "30/10/2026",
+        "title": "ICAR NBSS&LUP Vacancy 2026 - 1 Young Professional-II (RS&GIS)",
+        "post_name": "Young Professional-II (RS&GIS)",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate, Post Graduate",
+        "last_date": "16-11-2026",
+        "notification_url": "https://icar-nbsslup.org.in/wp-content/uploads/2026/Recruitment/Recruit_Ngp_30102026.pdf",
+        "apply_url": "https://icar-nbsslup.org.in/wp-content/uploads/2026/Recruitment/Recruit_Ngp_30102026.pdf",
         "status": "Application Open"
     },
     {
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10-11-2026",
         "notification_url": "https://iigm.res.in/sites/default/files/Advt.%20for%20recruitment%20of%20administrative,technical%20and%20academic%20staff-17.10.2026_1.pdf",
         "apply_url": "https://iigm.res.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-bob-vacancy-2026-4-dy-chief-technol-28-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "28/10/2026",
-        "title": "BOB Vacancy 2026 - 4 Dy. Chief Technology Officer, Head AI and More",
-        "post_name": "Dy. Chief Technology Officer, Head AI and More",
-        "vacancies": "4 Posts",
-        "qualification": "B.Tech/B.E, MCA",
-        "last_date": "17-11-2026",
-        "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-28-10-2026-27-21.pdf",
-        "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-28-10-2026-27-21.pdf",
         "status": "Application Open"
     },
     {
