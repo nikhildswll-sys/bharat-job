@@ -1099,6 +1099,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-iiitm-gwalior-vacancy-2026-13-junio-30-10-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "30/10/2026",
+        "title": "IIITM Gwalior Vacancy 2026 - 13 Junior Assistant, Junior Technician",
+        "post_name": "Junior Assistant, Junior Technician",
+        "vacancies": "13 Posts",
+        "qualification": "ITI, Diploma, Graduate",
+        "last_date": "25-11-2026",
+        "notification_url": "https://iiitm.ac.in/public/recruitments/attachments/o5auhsxYdOjfVjfCknuU6YmrvmZc7Lj5xfvwrlLs.pdf",
+        "apply_url": "https://recruitment.iiitm.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-railtel-vacancy-2026-1-server-exper-09-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1334,23 +1351,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "19-11-2026",
         "notification_url": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/Download/Advertisement_JR_27102026.pdf",
         "apply_url": "http://www.aiimsbhopal.edu.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-dlsa-barwani-vacancy-2026-1-part-ti-27-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "27/10/2026",
-        "title": "DLSA Barwani Vacancy 2026 - 1 Part-Time Sweeper",
-        "post_name": "Part-Time Sweeper",
-        "vacancies": "1 Posts",
-        "qualification": "8TH",
-        "last_date": "16-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec05a8166da05c5a094f7dc03724b418/uploads/2026/10/2026102652.pdf",
-        "apply_url": "https://barwani.dcourts.gov.in/",
         "status": "Application Open"
     },
     {
