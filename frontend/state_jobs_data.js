@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-jpch-delhi-vacancy-2026-1-centre-ad-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "JPCH Delhi Vacancy 2026 - 1 Centre Administrator",
+        "post_name": "Centre Administrator",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D",
+        "last_date": "10-11-2026",
+        "notification_url": "https://cdn.s3waas.gov.in/s35b8add2a5d98b1a652ea7fd72d942dac/uploads/2026/10/17932751087959.pdf",
+        "apply_url": "https://dmnortheast.delhi.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-aiims-vacancy-2026-1-project-resear-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "07-11-2026",
         "notification_url": "https://nipgr.ac.in/nipgrv4/wp-content/uploads/2026/10/Advt_Dr._Gopaljee-_Jha_23-10-2026.pdf",
         "apply_url": "https://nipgr.ac.in/nipgrv4/latest-vacancies/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-dslsa-vacancy-2026-1-law-clerk-cum--29-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "29/10/2026",
-        "title": "DSLSA Vacancy 2026 - 1 Law Clerk-cum-Research Assistant",
-        "post_name": "Law Clerk-cum-Research Assistant",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate",
-        "last_date": "16-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s395b7a6d9a47c56ff9118bb45379fc884/uploads/2026/10/20261029232182536.pdf",
-        "apply_url": "https://cdnbbsr.s3waas.gov.in/s395b7a6d9a47c56ff9118bb45379fc884/uploads/2026/10/20261029232182536.pdf",
         "status": "Application Open"
     },
     {
