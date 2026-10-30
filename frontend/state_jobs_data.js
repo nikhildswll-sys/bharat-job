@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-hal-vacancy-2026-apprentice-30-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "30/10/2026",
+        "title": "HAL Vacancy 2026 - Apprentice",
+        "post_name": "Apprentice",
+        "vacancies": "Not Mentioned",
+        "qualification": "B.Tech/B.E, Graduate, Diploma, B.Sc, B.Com, B.A, BCA, GNM",
+        "last_date": "13-11-2026",
+        "notification_url": "https://hal-india.co.in/backend//wp-content/uploads/career/Advertisement%20for%20Selection%20of%20Graduate%20and%20Diploma%20Apprentices%202026-27_1793253542.pdf",
+        "apply_url": "https://nats.education.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-bel-vacancy-2026-11-management-indu-29-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "05-11-2026",
         "notification_url": "https://api.amu.ac.in/storage/file/8003/jobs/1793181216.pdf",
         "apply_url": "https://careers.amuonline.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-mnnit-allahabad-vacancy-2026-1-juni-28-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "28/10/2026",
-        "title": "MNNIT Allahabad Vacancy 2026 - 1 Junior Research Fellow",
-        "post_name": "Junior Research Fellow",
-        "vacancies": "1 Posts",
-        "qualification": "M.E/M.Tech, M.Pharma, M.Sc",
-        "last_date": "18-11-2026",
-        "notification_url": "https://mnnit.ac.in/images/newstories/2026/Project_Project/DBT.pdf",
-        "apply_url": "https://www.mnnit.ac.in",
         "status": "Application Open"
     },
     {
@@ -1354,6 +1354,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-jerc-vacancy-2026-1-principal-priva-29-10-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "29/10/2026",
+        "title": "JERC Vacancy 2026 - 1 Principal Private Secretary",
+        "post_name": "Principal Private Secretary",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate",
+        "last_date": "04-01-2027",
+        "notification_url": "https://jercuts.gov.in/wp-content/uploads/2026/10/final-website-pps_merged.pdf",
+        "apply_url": "https://www.jercuts.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-thsti-vacancy-2026-2-data-manager-p-30-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1385,23 +1402,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "17-11-2026",
         "notification_url": "https://recruitment.thsti.in/public/upload/job_pdf/179292768678web-advt-RN-22.pdf",
         "apply_url": "https://thsti.res.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-jerc-vacancy-2026-1-principal-priva-29-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "29/10/2026",
-        "title": "JERC Vacancy 2026 - 1 Principal Private Secretary",
-        "post_name": "Principal Private Secretary",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate",
-        "last_date": "04-01-2027",
-        "notification_url": "https://jercuts.gov.in/wp-content/uploads/2026/10/final-website-pps_merged.pdf",
-        "apply_url": "https://www.jercuts.gov.in",
         "status": "Application Open"
     },
     {
