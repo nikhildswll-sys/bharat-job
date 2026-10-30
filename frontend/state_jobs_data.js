@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-cbmr-vacancy-2026-1-project-researc-31-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "31/10/2026",
+        "title": "CBMR Vacancy 2026 - 1 Project Research Scientist-I",
+        "post_name": "Project Research Scientist-I",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D, Post Graduate",
+        "last_date": "10-11-2026",
+        "notification_url": "http://cbmr.res.in/images/notice_circular/notice-circular-pdf-6138327.pdf",
+        "apply_url": "https://cbmr.res.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-university-of-lucknow-vacancy-2026--30-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "20-11-2026",
         "notification_url": "https://cdn.s3waas.gov.in/s3db8e1af0cb3aca1ae2d0018624204529/uploads/2026/10/17933502386439.pdf",
         "apply_url": "https://sonbhadra.nic.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-ksssci-vacancy-2026-5-senior-reside-30-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "30/10/2026",
-        "title": "KSSSCI Vacancy 2026 - 5 Senior Resident, Medical Physics Resident",
-        "post_name": "Senior Resident, Medical Physics Resident",
-        "vacancies": "5 Posts",
-        "qualification": "MBBS, MS/MD, DNB, M.Sc, Diploma, PG Diploma",
-        "last_date": "02-11-2026",
-        "notification_url": "https://cancerinstitute.edu.in/public/uploads/1793271113_97a7832813b4158673cd.pdf",
-        "apply_url": "https://cancerinstitute.edu.in/",
         "status": "Application Open"
     },
     {
@@ -1218,23 +1218,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-iit-indore-vacancy-2026-2-assistant-29-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "29/10/2026",
-        "title": "IIT Indore Vacancy 2026 - 2 Assistant General Manager, Senior Manager",
-        "post_name": "Assistant General Manager, Senior Manager",
-        "vacancies": "2 Posts",
-        "qualification": "Post Graduate",
-        "last_date": "30-10-2026",
-        "notification_url": "https://www.iiti.ac.in/uploads/career/2026/Oct/0c57a91a6a93ed3f8ad0df1ed9775923.pdf",
-        "apply_url": "https://www.iiti.ac.in",
-        "status": "Application Open"
-    },
-    {
         "id": "mp-rvskvv-vacancy-2026-28-chief-scient-29-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1351,6 +1334,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12-11-2026",
         "notification_url": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/jonUnderProject/Download/PRIMED_-Advt-MTS-V1.pdf",
         "apply_url": "https://www.aiimsbhopal.edu.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-pdpm-iiitdm-jabalpur-vacancy-2026-1-27-10-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "27/10/2026",
+        "title": "PDPM IIITDM Jabalpur Vacancy 2026 - 1 Junior Research Fellow",
+        "post_name": "Junior Research Fellow",
+        "vacancies": "1 Posts",
+        "qualification": "Post Graduate, B.Tech/B.E, M.E/M.Tech",
+        "last_date": "09-11-2026",
+        "notification_url": "https://www.iiitdmj.ac.in/jobs/download/JRF/JRF_Advertizement_ANRF_NA_27102026.pdf",
+        "apply_url": "https://www.iiitdmj.ac.in",
         "status": "Application Open"
     },
     {
