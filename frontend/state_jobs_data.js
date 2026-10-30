@@ -992,8 +992,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "1 Posts",
         "qualification": "Graduate",
         "last_date": "03-11-2026",
-        "notification_url": "https://aiimsjodhpur.edu.in/recruitment/Research/2026/1793093853_Adobe%20Scan%2027%20Oct%202026%20(1).pdf",
-        "apply_url": "https://aiimsjodhpur.edu.in",
+        "notification_url": "https://rsmssb.rajasthan.gov.in",
+        "apply_url": "https://rsmssb.rajasthan.gov.in",
         "status": "Application Open"
     },
     {
