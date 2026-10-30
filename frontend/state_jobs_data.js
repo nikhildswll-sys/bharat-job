@@ -1983,23 +1983,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-dlsa-barnala-vacancy-2026-1-para-le-27-10-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "27/10/2026",
-        "title": "DLSA Barnala Vacancy 2026 - 1 Para-Legal Volunteer (Adhikar Mitra)",
-        "post_name": "Para-Legal Volunteer (Adhikar Mitra)",
-        "vacancies": "1 Posts",
-        "qualification": "Retired Staff",
-        "last_date": "30-10-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec037371364b3d72ac9a3ed8638e6f0b/uploads/2026/10/2026102778.pdf",
-        "apply_url": "https://barnala.dcourts.gov.in",
-        "status": "Application Open"
-    },
-    {
         "id": "punjab-hbch-vacancy-2026-2-psychologist-tu-26-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -2085,23 +2068,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-pau-vacancy-2026-1-field-assistant-23-10-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "23/10/2026",
-        "title": "PAU Vacancy 2026 - 1 Field Assistant",
-        "post_name": "Field Assistant",
-        "vacancies": "1 Posts",
-        "qualification": "B.Sc",
-        "last_date": "30-10-2026",
-        "notification_url": "https://pau.edu/index.php?_act=manageVacancy&DO=viewVacancyDetail&intID=7625",
-        "apply_url": "https://pau.edu/",
-        "status": "Application Open"
-    },
-    {
         "id": "punjab-punjabi-university-vacancy-2026-10--23-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -2116,6 +2082,40 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "02-11-2026",
         "notification_url": "https://www.punjabiuniversity.ac.in/Pages/SF/TQR/PC8B7D283.pdf",
         "apply_url": "https://www.punjabiuniversity.ac.in/Pages/SF/TQR/PC8B7D283.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-hbch-rc-vacancy-2026-1-one-year-fel-22-10-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "22/10/2026",
+        "title": "HBCH&RC Vacancy 2026 - 1 One Year Fellow",
+        "post_name": "One Year Fellow",
+        "vacancies": "1 Posts",
+        "qualification": "MS/MD",
+        "last_date": "03-11-2026",
+        "notification_url": "https://tmc.gov.in/postmaster/ViewFile?FileId=sJwrG8IlkIobMny6NHw3wA==",
+        "apply_url": "https://tmc.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-panjab-university-constituent-colle-22-10-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "22/10/2026",
+        "title": "Panjab University Constituent College Vacancy 2026 - 1 Security Guard",
+        "post_name": "Security Guard",
+        "vacancies": "1 Posts",
+        "qualification": "Other",
+        "last_date": "04-11-2026",
+        "notification_url": "https://jobs.puchd.ac.in/includes/jobs/2026/20261022154412-security%20guard%20interview.pdf",
+        "apply_url": "https://forms.puchd.ac.in/forms/class-c-NT-position.pdf?124810171424",
         "status": "Application Open"
     },
     {
