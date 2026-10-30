@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-apeda-vacancy-2026-7-director-secre-08-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "08/10/2026",
+        "title": "APEDA Vacancy 2026 - 7 Director, Secretary & More",
+        "post_name": "Director, Secretary & More",
+        "vacancies": "7 Posts",
+        "qualification": "Any Post Graduate, MBA/PGDM",
+        "last_date": "02-12-2026",
+        "notification_url": "https://apeda.gov.in/sites/default/files/announcements/Addendum_Filling_up_post_Director_Secretary_GM_and_AGM.pdf",
+        "apply_url": "https://apeda.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-becil-vacancy-2026-1-executive-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -317,20 +334,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-gem-vacancy-2026-manager-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
+        "id": "up-bbau-vacancy-2026-project-associate-30-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
         "post_date": "30/10/2026",
-        "title": "GeM Vacancy 2026 - Manager",
-        "post_name": "Manager",
+        "title": "BBAU Vacancy 2026 - Project Associate - I / Junior Research Fellow (JRF)",
+        "post_name": "Project Associate - I / Junior Research Fellow (JRF)",
         "vacancies": "Not Mentioned",
-        "qualification": "Graduate",
-        "last_date": "08-11-2026",
-        "notification_url": "https://assets-bg.gem.gov.in/resources/upload/shared_doc/jd-manager-buyer-management-mod-and-mha_1793263263.pdf",
-        "apply_url": "https://gem.gov.in/",
+        "qualification": "M.Sc",
+        "last_date": "18-11-2026",
+        "notification_url": "https://www.bbau.ac.in/Docs/Career/Project/Advt_JRF_ARG_2026.pdf",
+        "apply_url": "http://www.bbau.ac.in",
         "status": "Application Open"
     },
     {
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "18-11-2026",
         "notification_url": "https://www.npcilcareers.co.in/NAPSA20262910/documents/advt.pdf",
         "apply_url": "https://www.npcil.nic.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-upessc-vacancy-2026-12405-primary-a-16-09-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "16/09/2026",
-        "title": "UPESSC Vacancy 2026 - 12405 Primary Assistant Teacher",
-        "post_name": "Primary Assistant Teacher",
-        "vacancies": "12405 Posts",
-        "qualification": "B.Ed, D.El.Ed",
-        "last_date": "04-11-2026",
-        "notification_url": "https://www.upessc.up.gov.in/Notice/a429-726e-4862-f3dc-8a6f.pdf",
-        "apply_url": "https://www.upessc.up.gov.in/",
         "status": "Application Open"
     },
     {
