@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-ksssci-vacancy-2026-5-senior-reside-30-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "30/10/2026",
+        "title": "KSSSCI Vacancy 2026 - 5 Senior Resident, Medical Physics Resident",
+        "post_name": "Senior Resident, Medical Physics Resident",
+        "vacancies": "5 Posts",
+        "qualification": "MBBS, MS/MD, DNB, M.Sc, Diploma, PG Diploma",
+        "last_date": "02-11-2026",
+        "notification_url": "https://cancerinstitute.edu.in/public/uploads/1793271113_97a7832813b4158673cd.pdf",
+        "apply_url": "https://cancerinstitute.edu.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-hal-vacancy-2026-apprentice-30-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "07-11-2026",
         "notification_url": "https://www.iitk.ac.in/dord/project/ee-jrf-28-10-26.html",
         "apply_url": "https://www.iitk.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-amu-vacancy-2026-5-senior-resident--28-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "28/10/2026",
-        "title": "AMU Vacancy 2026 - 5 Senior Resident/Tutor",
-        "post_name": "Senior Resident/Tutor",
-        "vacancies": "5 Posts",
-        "qualification": "Other",
-        "last_date": "05-11-2026",
-        "notification_url": "https://api.amu.ac.in/storage/file/8003/jobs/1793181216.pdf",
-        "apply_url": "https://careers.amuonline.ac.in",
         "status": "Application Open"
     },
     {
@@ -844,6 +844,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "rajasthan-echs-ajmer-bhilwara-vacancy-2026-5--30-10-2026",
+        "state_id": "rajasthan",
+        "state_name": "Rajasthan",
+        "state_badge": "Rajasthan",
+        "state_color": "orange",
+        "official_portal": "https://rsmssb.rajasthan.gov.in",
+        "post_date": "30/10/2026",
+        "title": "ECHS Ajmer & Bhilwara Vacancy 2026 - 5 Lab Technician, Medical Officer and More",
+        "post_name": "Lab Technician, Medical Officer and More",
+        "vacancies": "5 Posts",
+        "qualification": "MBBS, B.Sc, B.Pharma, 12TH, Diploma, DMLT, MLT",
+        "last_date": "08-11-2026",
+        "notification_url": "https://www.echs.gov.in/assets/advertisement/Advt%20for%20Ajmer,%20Bhilwara%2008%20Nov%202026.pdf",
+        "apply_url": "https://www.echs.gov.in/assets/advertisement/Advt%20for%20Ajmer,%20Bhilwara%2008%20Nov%202026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "rajasthan-iim-udaipur-vacancy-2026-2-intern-30-10-2026",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
@@ -1079,23 +1096,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "02-11-2026",
         "notification_url": "https://aiimsjodhpur.edu.in/recruitment/Research/2026/1792740630_ICMR-%20RECRUITMENT%20-1%20(1).pdf",
         "apply_url": "https://aiimsjodhpur.edu.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "rajasthan-curaj-vacancy-2026-8-sports-coach-23-10-2026",
-        "state_id": "rajasthan",
-        "state_name": "Rajasthan",
-        "state_badge": "Rajasthan",
-        "state_color": "orange",
-        "official_portal": "https://rsmssb.rajasthan.gov.in",
-        "post_date": "23/10/2026",
-        "title": "CURAJ Vacancy 2026 - 8 Sports Coach",
-        "post_name": "Sports Coach",
-        "vacancies": "8 Posts",
-        "qualification": "Diploma, PG Diploma, M.P.Ed",
-        "last_date": "21-11-2026",
-        "notification_url": "https://curaj.ac.in/sites/default/files/Advt.No.%207268%20%20dated%2021.10.2026%20%20for%20the%20post%20of%20Sports%20Coaches%20(contractual%20basis)%20(1).pdf",
-        "apply_url": "http://www.curaj.ac.in/",
         "status": "Application Open"
     },
     {
