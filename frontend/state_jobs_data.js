@@ -691,23 +691,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-hbchrc-vacancy-2026-50-nurse-28-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "28/10/2026",
-        "title": "HBCHRC Vacancy 2026 - 50 Nurse",
-        "post_name": "Nurse",
-        "vacancies": "50 Posts",
-        "qualification": "B.Sc, GNM",
-        "last_date": "30-10-2026",
-        "notification_url": "https://tmc.gov.in/postmaster/Careers",
-        "apply_url": "https://tmc.gov.in/postmaster/Careers",
-        "status": "Application Open"
-    },
-    {
         "id": "bihar-iim-bodh-gaya-vacancy-2026-faculty--28-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
@@ -841,6 +824,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "11-11-2026",
         "notification_url": "https://www.aai.aero/sites/default/files/examdashboard_advertisement/Advt%20No%2014-2026-CHQ-SSCOs%20for%20engagement%20of%20Short%20Service%20Commission%20Officers%20in%20AAI.pdf",
         "apply_url": "https://www.aai.aero/sites/default/files/examdashboard_advertisement/Advt%20No%2014-2026-CHQ-SSCOs%20for%20engagement%20of%20Short%20Service%20Commission%20Officers%20in%20AAI.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-nit-patna-vacancy-2026-2-project-as-23-10-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "23/10/2026",
+        "title": "NIT Patna Vacancy 2026 - 2 Project Assistant, Field Worker",
+        "post_name": "Project Assistant, Field Worker",
+        "vacancies": "2 Posts",
+        "qualification": "Any Graduate, B.Sc, Diploma",
+        "last_date": "06-11-2026",
+        "notification_url": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/notices/default/1792667049515-faf025325b08063c.pdf",
+        "apply_url": "https://www.nitp.ac.in",
         "status": "Application Open"
     },
     {
