@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-delhi-university-vacancy-2026-8-tra-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "Delhi University Vacancy 2026 - 8 Trained Graduate Teacher (TGT) and Assistant Teacher (Primary)",
+        "post_name": "Trained Graduate Teacher (TGT) and Assistant Teacher (Primary)",
+        "vacancies": "8 Posts",
+        "qualification": "B.Ed, B.El.Ed, Diploma, M.Ed",
+        "last_date": "18-11-2026",
+        "notification_url": "https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19103&cntnt01returnid=219",
+        "apply_url": "https://www.du.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-icar-nbpgr-vacancy-2026-2-young-pro-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "30-11-2026",
         "notification_url": "https://www.powerfoundation.org.in/assets/careers/senior_analyst_research_jd-23-10-26.pdf",
         "apply_url": "https://www.powerfoundation.org.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-negd-vacancy-2026-1-mlops-engineer-28-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "28/10/2026",
-        "title": "NeGD Vacancy 2026 - 1 MLOps Engineer",
-        "post_name": "MLOps Engineer",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E, M.E/M.Tech",
-        "last_date": "13-11-2026",
-        "notification_url": "https://diccdnmedia.digitalindiacorporation.in/wp-content/uploads/2026/10/Vacancy-Advert.-AI-Team-NeGD-27.10.2026.pdf",
-        "apply_url": "https://diccdnmedia.digitalindiacorporation.in/wp-content/uploads/2026/10/Vacancy-Advert.-AI-Team-NeGD-27.10.2026.pdf",
         "status": "Application Open"
     },
     {
