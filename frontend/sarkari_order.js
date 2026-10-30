@@ -27,9 +27,10 @@ window.SARKARI_SLUG_ORDER = {
     "supreme-court-spa-2026"
   ],
   "admit_cards": [
-    "rrb-alp-2026",
-    "ssc-je-2026",
     "upsssc-pet-2026",
+    "rrb-alp-2026",
+    "ssb-hc-ministerial-2026",
+    "ssc-je-2026",
     "ssc-cgl-2026",
     "delhi-high-court-spa-pa-2026",
     "jhtet-online-form-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "mp-police-si-subedar-2026",
     "bob-so-2026",
     "uppsc-scientific-officer-2023-admit-card",
-    "nicl-assistant-2026",
-    "mppsc-adpo-2026"
+    "nicl-assistant-2026"
   ],
   "results": [
     "up-co-operative-bank-various-post-2026",
@@ -75,10 +75,10 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-technician-2026",
     "sbi-po-2026",
     "up-police-constable-2026",
-    "ssb-hc-ministerial-2026",
     "upsc-nda-2-2026",
     "dsssb-primary-teacher-prt-recruitment-2025-last-date",
-    "upessc-principal-2026"
+    "upessc-principal-2026",
+    "upsssc-cane-supervisor-2026"
   ],
   "answer_keys": [
     "isro-assistant-2026",

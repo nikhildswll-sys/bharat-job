@@ -3,12 +3,12 @@
   "slug": "rrb-alp-2026",
   "source_url": "https://sarkariresult.com.cm/rrb-alp-2026/",
   "category_id": "admit_cards",
-  "title": "Railway RRB ALP Exam City Details 2026",
+  "title": "Railway RRB ALP Admit Card 2026",
   "short_title": "Railway RRB ALP Admit Card 2026 - Out",
   "organization": "Railway Recruitment Board (RRB)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Railway Recruitment Board (RRB)has released theExam City Detailsonits official websitefor the recruitment ofAssistant Loco Pilot (ALP) posts.Theexamwill be conducted on03 – 05 November 2026, and the last date to submit the application form was15 May 2026. Candidates can also check theirExam City Detailsusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. Thedirect linkis provided below.(CEN – 01/2026)",
+  "short_info": "Railway Recruitment Board (RRB)has released theAdmit Cardonits official websitefor the recruitment ofAssistant Loco Pilot (ALP) posts.Theexamwill be conducted on03 – 05 November 2026, and the last date to submit the application form was15 May 2026. Candidates can also check theirAdmit Cardusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. Thedirect linkis provided below.(CEN – 01/2026)",
   "total_vacancies": "11,127 Posts",
   "important_dates": {
     "Official Notification": "13 May 2026",
@@ -19,7 +19,7 @@
     "Application Status": "22 August 2026",
     "Exam Date": "03 – 05 November 2026",
     "Exam City Details": "24 October 2026 Available Now",
-    "Admit Card": "04 Days Before Exam",
+    "Admit Card": "30 October 2026 Available Now",
     "Result Date": "Will Be Updated Here Soon"
   },
   "application_fee": {
@@ -108,7 +108,15 @@
         "is_official_portal": true
       }
     ],
-    "download_admit_card": [],
+    "download_admit_card": [
+      {
+        "label": "Download Exam City / Admit Card",
+        "text": "Click Here",
+        "url": "https://rrb.digialm.com/EForms/configuredHtml/33244/102956/cOPXnjiLXCY5nEw5Vt/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
     "download_answer_key": [],
     "download_result": [],
     "download_syllabus": [],
@@ -161,7 +169,7 @@
       "is_official_portal": false
     },
     {
-      "label": "Download Exam City Details",
+      "label": "Download Exam City / Admit Card",
       "text": "Click Here",
       "url": "https://rrb.digialm.com/EForms/configuredHtml/33244/102956/cOPXnjiLXCY5nEw5Vt/login.html",
       "is_pdf": false,

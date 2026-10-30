@@ -5546,16 +5546,192 @@
     "is_expired": false
   },
   {
+    "id": "upsssc-pet-2026",
+    "slug": "upsssc-pet-2026",
+    "source_url": "https://sarkariresult.com.cm/upsssc-pet-2026/",
+    "category_id": "admit_cards",
+    "title": "UPSSSC PET Admit Card 2026",
+    "short_title": "UPSSSC PET Admit Card 2026",
+    "organization": "SSC",
+    "post_date": "25 October 2026",
+    "update_date": "25 October 2026",
+    "short_info": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC), has released theAdmit Cardfor the examination ofPreliminary Eligibility Test UPSSSC PETon itsofficial website.Theexamwill be conducted on25 October, 30 October & 01 November 2026.and the last date to submit the application form was07 September 2026.Candidates can also check theirAdmit Cardby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No : 16 Exam/2026)",
+    "total_vacancies": "N/A",
+    "important_dates": {
+      "Application Start": "03 August 2026",
+      "Last Date for Apply Online": "07 September 2026 Extended",
+      "Last Date Pay Exam Fee": "07 September 2026",
+      "Last Date Correction": "08 September 2026",
+      "Exam Date": "23 , 24 & 25 October 2026",
+      "Revised Exam Date": "25 & 30 October & 01 November 2026",
+      "Exam City Details": "12 October 2026",
+      "Admit Card": "17 October 2026 Available Now",
+      "Result Declared Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, OBC": "₹ 185/",
+      "SC, ST": "₹ 95/",
+      "PH": "₹ 25/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "For Minimum Age": "18 Years",
+      "For Maximum Age": "40 Years",
+      "Age Rule": "UPSSSC provides age relaxation for the PET Examination as per their regulations."
+    },
+    "vacancies": [
+      [
+        "Exam Name",
+        "Eligibility Criteria"
+      ],
+      [
+        "Pre Examination Test UPSSSC PET 2026",
+        "Candidates must have passed at least the Class 10 (High School) exam from any recognized board, or hold any higher qualification from a recognized university in India."
+      ]
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [
+      "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC), has released theAdmit Cardfor the examination ofPreliminary Eligibility Test UPSSSC PETon itsofficial website.Theexamwill be conducted on25 October, 30 October & 01 November 2026.and the last date to submit the application form was07 September 2026.Candidates can also check theirAdmit Cardby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No : 16 Exam/2026)"
+    ],
+    "how_to_apply": [
+      "Visit the official website link provided below.",
+      "Read the official notification brochure carefully before filling the online form.",
+      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
+      "Pay the required application examination fee via online payment mode.",
+      "Review all submitted information and print the final confirmation page for future reference."
+    ],
+    "important_links": {
+      "download_admit_card": [
+        {
+          "label": "Download Admit Card",
+          "url": "https://upsssc.gov.in/upssscadmitcard/AdmitCard.aspx?ID=P"
+        },
+        {
+          "label": "Check Admit Card Notice",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?iG0Zfa4y7fT3vRXqIArvYWS5qM//wpyiAseG+tYaZTo="
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Check Exam City Notice",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?jAU6hktxazvm4Lxx+kRM7RO6W5+P3HdSzrpMn1pW3TI="
+        },
+        {
+          "label": "Check Revised Exam Date Notice",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?NJbKyTiDxAqQnRYKCqojRTHwngIdnR5KGQXPSU/8zc0="
+        },
+        {
+          "label": "Check Exam Date Notice",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?PA/fJh/lxObOB7cITC5EX8On43KGKg8R7nLWBSVT5Kg="
+        },
+        {
+          "label": "Online Correction Link",
+          "url": "https://upsssc.gov.in/Modify/ModificationPage.aspx?DtquIJn5M+N4EujAnaUoYnPo7sEX1zeQ"
+        },
+        {
+          "label": "Check Date Extend Notice",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?LJ0+xev5beONonuJqHYqzalkDoiHjXjUT+IVyXzTJGE="
+        }
+      ],
+      "apply_online": [
+        {
+          "label": "Apply Online",
+          "url": "https://upsssc.gov.in/AllNotifications.aspx"
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?mQakfo5LrW2Cdx4YG2/st+GVGmBBNX8aG1X69whn6lU=",
+          "is_pdf": true
+        }
+      ],
+      "official_website": [
+        {
+          "label": "Official Website",
+          "url": "https://upsssc.gov.in/"
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/upssscadmitcard/AdmitCard.aspx?ID=P",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?iG0Zfa4y7fT3vRXqIArvYWS5qM//wpyiAseG+tYaZTo=",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/upssscadvdistinti/AdmitCard_wc.aspx?ID=P&L=ac",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?jAU6hktxazvm4Lxx+kRM7RO6W5+P3HdSzrpMn1pW3TI=",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?NJbKyTiDxAqQnRYKCqojRTHwngIdnR5KGQXPSU/8zc0=",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?PA/fJh/lxObOB7cITC5EX8On43KGKg8R7nLWBSVT5Kg=",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/Modify/ModificationPage.aspx?DtquIJn5M+N4EujAnaUoYnPo7sEX1zeQ",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Admit Card Out",
+    "vacancy_details": [
+      {
+        "post_name": "Pre Examination Test UPSSSC PET 2026",
+        "total": "N/A",
+        "eligibility": "Candidates must have passed at least the Class 10 (High School) exam from any recognized board, or hold any higher qualification from a recognized university in India."
+      }
+    ],
+    "is_expired": true
+  },
+  {
     "id": "rrb-alp-2026",
     "slug": "rrb-alp-2026",
     "source_url": "https://sarkariresult.com.cm/rrb-alp-2026/",
     "category_id": "admit_cards",
-    "title": "Railway RRB ALP Exam City Details 2026",
+    "title": "Railway RRB ALP Admit Card 2026",
     "short_title": "Railway RRB ALP Admit Card 2026 - Out",
     "organization": "Railway Recruitment Board (RRB)",
     "post_date": "",
     "update_date": "",
-    "short_info": "Railway Recruitment Board (RRB)has released theExam City Detailsonits official websitefor the recruitment ofAssistant Loco Pilot (ALP) posts.Theexamwill be conducted on03 – 05 November 2026, and the last date to submit the application form was15 May 2026. Candidates can also check theirExam City Detailsusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. Thedirect linkis provided below.(CEN – 01/2026)",
+    "short_info": "Railway Recruitment Board (RRB)has released theAdmit Cardonits official websitefor the recruitment ofAssistant Loco Pilot (ALP) posts.Theexamwill be conducted on03 – 05 November 2026, and the last date to submit the application form was15 May 2026. Candidates can also check theirAdmit Cardusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. Thedirect linkis provided below.(CEN – 01/2026)",
     "total_vacancies": "11,127 Posts",
     "important_dates": {
       "Official Notification": "13 May 2026",
@@ -5566,7 +5742,7 @@
       "Application Status": "22 August 2026",
       "Exam Date": "03 – 05 November 2026",
       "Exam City Details": "24 October 2026 Available Now",
-      "Admit Card": "04 Days Before Exam",
+      "Admit Card": "30 October 2026 Available Now",
       "Result Date": "Will Be Updated Here Soon"
     },
     "application_fee": {
@@ -5655,7 +5831,15 @@
           "is_official_portal": true
         }
       ],
-      "download_admit_card": [],
+      "download_admit_card": [
+        {
+          "label": "Download Exam City / Admit Card",
+          "text": "Click Here",
+          "url": "https://rrb.digialm.com/EForms/configuredHtml/33244/102956/cOPXnjiLXCY5nEw5Vt/login.html",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
       "download_answer_key": [],
       "download_result": [],
       "download_syllabus": [],
@@ -5708,7 +5892,7 @@
         "is_official_portal": false
       },
       {
-        "label": "Download Exam City Details",
+        "label": "Download Exam City / Admit Card",
         "text": "Click Here",
         "url": "https://rrb.digialm.com/EForms/configuredHtml/33244/102956/cOPXnjiLXCY5nEw5Vt/login.html",
         "is_pdf": false,
@@ -5781,6 +5965,311 @@
         "label": "Railway RRB ALP Official Website",
         "text": "Click Here",
         "url": "https://rrb.indianrailways.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Admit Card Out"
+  },
+  {
+    "id": "ssb-hc-ministerial-2026",
+    "slug": "ssb-hc-ministerial-2026",
+    "source_url": "https://sarkariresult.com.cm/ssb-hc-ministerial-2026/",
+    "category_id": "admit_cards",
+    "title": "SSB HC (Ministerial) Skill Test Date 2026",
+    "short_title": "SSB HC (Ministerial) Skill Test Date 2026 - Out",
+    "organization": "SSB HC (Ministerial) Skill Test Date 2026",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Sashastra Seema Bal (SSB),has released theSkill Test Dateon itsofficial websitefor the Recruitment ofHC (Ministerial) Examination 2026.TheExamwas conducted on07 July 2026,TheSSBapplication process started on24 July 2021, and candidates were able to submit their applications until22 August 2021. Candidates can check theirResultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. The direct link is provided below.(338/RC/SSB/HC(Min)/2020)",
+    "total_vacancies": "115 Post",
+    "important_dates": {
+      "Online Apply Start Date": "24 July 2021",
+      "Online Apply Last Date": "22 August 2021",
+      "Last Date For Fee Payment": "22 August 2021",
+      "PET/PST Exam Date": "28 January 2026",
+      "Admit Card": "03 July 2026",
+      "PET / PST Date": "09 February 2026 (Remaining Candidates)",
+      "PET / PST Admit Card": "04 February 2026",
+      "Written Exam Date": "07 July 2026",
+      "Answer Key": "09 July 2026",
+      "Result Date": "14 October 2026",
+      "Skill Test Date": "16 – 18 November 2026"
+    },
+    "application_fee": {
+      "General, EWS, OBC": "₹ 100/",
+      "SC, ST, ESM": "₹ 00/",
+      "All Female": "₹ 00/"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "25 Years",
+      "Age Rule": "SSB provides age relaxation for the HC (Ministerial) position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "SSB HC (Ministerial)",
+        "total": "115",
+        "eligibility": "Candidates must have passed 12th (Intermediate) from a recognized board and should possess typing proficiency with a minimum speed of 35 words per minute in English or 30 words per minute in Hindi."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://ssb.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Skill Test Date Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Circular0__2026_10_30_19_23_53_072.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Answer Key Re-Open Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/Circular0__2026_07_13_19_32_08_434.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Written Exam Date Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/02/Circular0__2026_06_09_19_12_10_467-1.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check PET/PST Date Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/Circular0__2025_12_22_16_14_28_125.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/Notification-SSB-Head-Constable-Ministerial-Posts.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Admit Card",
+          "text": "Click Here",
+          "url": "https://cdn.digialm.com//EForms/configuredHtml/1258/101413/login.html",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download (Remaining Candidates) PET/PST Admit Card",
+          "text": "Click Here",
+          "url": "https://applyssb.com/ssb_hcmin_pet_admitcardsv1/applicationHome",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check PET/PST Admit Card Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/RNoti_040226_103625.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download PET/PST Admit Card",
+          "text": "Click Here",
+          "url": "https://applyssb.com/ssb_hcmin_pet_admitcardsv1/applicationHome",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Admit Card Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/RNoti_130126_193530.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Download Result",
+          "text": "Click Here",
+          "url": "https://cdn.digialm.com//EForms/configuredHtml/1258/101413/login.html",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Result Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/Circular0__2026_10_14_12_00_16_957.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "SSB Official Website",
+          "text": "Click Here",
+          "url": "https://ssb.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Download Answer Key",
+          "text": "Click Here",
+          "url": "https://cdn.digialm.com//EForms/configuredHtml/1258/101413/login.html",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Answer Key Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/RNoti_080726_194708.png",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Sashastra Seema Bal (SSB),",
+        "text": "Click Here",
+        "url": "https://ssb.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Skill Test Date Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Circular0__2026_10_30_19_23_53_072.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Result",
+        "text": "Click Here",
+        "url": "https://cdn.digialm.com//EForms/configuredHtml/1258/101413/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Result Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/Circular0__2026_10_14_12_00_16_957.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Answer Key",
+        "text": "Click Here",
+        "url": "https://cdn.digialm.com//EForms/configuredHtml/1258/101413/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Answer Key Re-Open Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/Circular0__2026_07_13_19_32_08_434.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Answer Key Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/RNoti_080726_194708.png",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://cdn.digialm.com//EForms/configuredHtml/1258/101413/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Written Exam Date Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/02/Circular0__2026_06_09_19_12_10_467-1.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download (Remaining Candidates) PET/PST Admit Card",
+        "text": "Click Here",
+        "url": "https://applyssb.com/ssb_hcmin_pet_admitcardsv1/applicationHome",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check PET/PST Admit Card Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/RNoti_040226_103625.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download PET/PST Admit Card",
+        "text": "Click Here",
+        "url": "https://applyssb.com/ssb_hcmin_pet_admitcardsv1/applicationHome",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Admit Card Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/RNoti_130126_193530.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check PET/PST Date Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/Circular0__2025_12_22_16_14_28_125.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://ssb.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/Notification-SSB-Head-Constable-Ministerial-Posts.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "SSB Official Website",
+        "text": "Click Here",
+        "url": "https://ssb.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       }
@@ -6102,182 +6591,6 @@
       }
     ],
     "status": "Admit Card Out"
-  },
-  {
-    "id": "upsssc-pet-2026",
-    "slug": "upsssc-pet-2026",
-    "source_url": "https://sarkariresult.com.cm/upsssc-pet-2026/",
-    "category_id": "admit_cards",
-    "title": "UPSSSC PET Admit Card 2026",
-    "short_title": "UPSSSC PET Admit Card 2026",
-    "organization": "SSC",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
-    "short_info": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC), has released theAdmit Cardfor the examination ofPreliminary Eligibility Test UPSSSC PETon itsofficial website.Theexamwill be conducted on25 October, 30 October & 01 November 2026.and the last date to submit the application form was07 September 2026.Candidates can also check theirAdmit Cardby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No : 16 Exam/2026)",
-    "total_vacancies": "N/A",
-    "important_dates": {
-      "Application Start": "03 August 2026",
-      "Last Date for Apply Online": "07 September 2026 Extended",
-      "Last Date Pay Exam Fee": "07 September 2026",
-      "Last Date Correction": "08 September 2026",
-      "Exam Date": "23 , 24 & 25 October 2026",
-      "Revised Exam Date": "25 & 30 October & 01 November 2026",
-      "Exam City Details": "12 October 2026",
-      "Admit Card": "17 October 2026 Available Now",
-      "Result Declared Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General, OBC": "₹ 185/",
-      "SC, ST": "₹ 95/",
-      "PH": "₹ 25/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "For Minimum Age": "18 Years",
-      "For Maximum Age": "40 Years",
-      "Age Rule": "UPSSSC provides age relaxation for the PET Examination as per their regulations."
-    },
-    "vacancies": [
-      [
-        "Exam Name",
-        "Eligibility Criteria"
-      ],
-      [
-        "Pre Examination Test UPSSSC PET 2026",
-        "Candidates must have passed at least the Class 10 (High School) exam from any recognized board, or hold any higher qualification from a recognized university in India."
-      ]
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC), has released theAdmit Cardfor the examination ofPreliminary Eligibility Test UPSSSC PETon itsofficial website.Theexamwill be conducted on25 October, 30 October & 01 November 2026.and the last date to submit the application form was07 September 2026.Candidates can also check theirAdmit Cardby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No : 16 Exam/2026)"
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
-    "important_links": {
-      "download_admit_card": [
-        {
-          "label": "Download Admit Card",
-          "url": "https://upsssc.gov.in/upssscadmitcard/AdmitCard.aspx?ID=P"
-        },
-        {
-          "label": "Check Admit Card Notice",
-          "url": "https://upsssc.gov.in/ViewPdf.aspx?iG0Zfa4y7fT3vRXqIArvYWS5qM//wpyiAseG+tYaZTo="
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Check Exam City Notice",
-          "url": "https://upsssc.gov.in/ViewPdf.aspx?jAU6hktxazvm4Lxx+kRM7RO6W5+P3HdSzrpMn1pW3TI="
-        },
-        {
-          "label": "Check Revised Exam Date Notice",
-          "url": "https://upsssc.gov.in/ViewPdf.aspx?NJbKyTiDxAqQnRYKCqojRTHwngIdnR5KGQXPSU/8zc0="
-        },
-        {
-          "label": "Check Exam Date Notice",
-          "url": "https://upsssc.gov.in/ViewPdf.aspx?PA/fJh/lxObOB7cITC5EX8On43KGKg8R7nLWBSVT5Kg="
-        },
-        {
-          "label": "Online Correction Link",
-          "url": "https://upsssc.gov.in/Modify/ModificationPage.aspx?DtquIJn5M+N4EujAnaUoYnPo7sEX1zeQ"
-        },
-        {
-          "label": "Check Date Extend Notice",
-          "url": "https://upsssc.gov.in/ViewPdf.aspx?LJ0+xev5beONonuJqHYqzalkDoiHjXjUT+IVyXzTJGE="
-        }
-      ],
-      "apply_online": [
-        {
-          "label": "Apply Online",
-          "url": "https://upsssc.gov.in/AllNotifications.aspx"
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "url": "https://upsssc.gov.in/ViewPdf.aspx?mQakfo5LrW2Cdx4YG2/st+GVGmBBNX8aG1X69whn6lU=",
-          "is_pdf": true
-        }
-      ],
-      "official_website": [
-        {
-          "label": "Official Website",
-          "url": "https://upsssc.gov.in/"
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/upssscadmitcard/AdmitCard.aspx?ID=P",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/ViewPdf.aspx?iG0Zfa4y7fT3vRXqIArvYWS5qM//wpyiAseG+tYaZTo=",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/upssscadvdistinti/AdmitCard_wc.aspx?ID=P&L=ac",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/ViewPdf.aspx?jAU6hktxazvm4Lxx+kRM7RO6W5+P3HdSzrpMn1pW3TI=",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/ViewPdf.aspx?NJbKyTiDxAqQnRYKCqojRTHwngIdnR5KGQXPSU/8zc0=",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/ViewPdf.aspx?PA/fJh/lxObOB7cITC5EX8On43KGKg8R7nLWBSVT5Kg=",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/Modify/ModificationPage.aspx?DtquIJn5M+N4EujAnaUoYnPo7sEX1zeQ",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Admit Card Out",
-    "vacancy_details": [
-      {
-        "post_name": "Pre Examination Test UPSSSC PET 2026",
-        "total": "N/A",
-        "eligibility": "Candidates must have passed at least the Class 10 (High School) exam from any recognized board, or hold any higher qualification from a recognized university in India."
-      }
-    ],
-    "is_expired": true
   },
   {
     "id": "ssc-cgl-2026",
@@ -11265,160 +11578,6 @@
         "eligibility": "38"
       }
     ],
-    "is_expired": true
-  },
-  {
-    "id": "mppsc-adpo-2026",
-    "slug": "mppsc-adpo-2026",
-    "source_url": "https://www.sarkariresult.com/mp/mppsc-adpo-2026/",
-    "category_id": "admit_cards",
-    "title": "Madhya Pradesh State Service Exam Assistant District Prosecution Officer Recruitment 2026 Admit Card for 107 Post",
-    "short_title": "MPPSC ADPO Admit Card 2026",
-    "organization": "Madhya Pradesh State Service Exam Assistant District Prosecution Officer",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Madhya Pradesh Public Service Commission MPPSC Released Notification for Assistant District Prosecution Officer ADPO Exam 2026. Those candidates who are Enrolled in this MPPSC ADPO Exam can Download Admit Card. Read the MPPSC Assistant District Prosecution Officer ADPO Post notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information",
-    "total_vacancies": "Check Notification",
-    "important_dates": {
-      "Application Begin": "10/07/2026 Re-Open",
-      "Last Date for Apply Online": "24/07/2026",
-      "Last Date Pay Exam Fee": "24/07/2026",
-      "Form Correction Last Date": "10-26 July 2026",
-      "With Late Fee Phase I Last Date": "25/07/2026 to 31/07/2026",
-      "With Late Fee Phase II Last Date": "01/08/2026 to 23/09/2026",
-      "Exam Date": "04/11/2026",
-      "Admit Card Available": "21/10/2026"
-    },
-    "application_fee": {
-      "General / Other State": "540/",
-      "OBC / EWS / SC / ST": "Rs. 290/–",
-      "Note": "Portal Charges Include: Rs. 40/",
-      "Correction Charge": "Rs. 50/",
-      "Phase I": "3000/- + Portal Fee",
-      "Phase II": "25000/- + Portal Fee"
-    },
-    "age_limit": {
-      "Minimum Age": "21 Years",
-      "Maximum Age": "40 Years",
-      "Age Rule": "Age Relaxation Extra as per MPPSC ADPO Recruitment Rules 2026."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Post Date / Update",
-        "total": "21 October 2026 | 07:20 PM",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-      },
-      {
-        "post_name": "Short Information",
-        "total": "Check Notification",
-        "eligibility": "Madhya Pradesh Public Service Commission MPPSC Released Notification for Assistant District Prosecution Officer ADPO Exam 2026. Those candidates who are Enrolled in this MPPSC ADPO Exam can Download Admit Card. Read the MPPSC Assistant District Prosecution Officer ADPO Post notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information"
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online",
-          "text": "Click Here",
-          "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Download Notification",
-          "text": "Download PDF",
-          "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_ADPO_Exam_2026_Dated_10_03_2026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [
-        {
-          "label": "Download Admit Card",
-          "text": "Click Here",
-          "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/2026/AdmitCard/PO26Login.aspx",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "Official Website",
-          "text": "Click Here",
-          "url": "https://mppsc.mp.gov.in/Applyonline",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Follow",
-        "text": "Click Here",
-        "url": "https://x.com/srofficial2012",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Admit Card",
-        "text": "Click Here",
-        "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/2026/AdmitCard/PO26Login.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online",
-        "text": "Click Here",
-        "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Candidate Login",
-        "text": "Click Here",
-        "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/2026/PO26/UNPaidApplications.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Notification",
-        "text": "Download PDF",
-        "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_ADPO_Exam_2026_Dated_10_03_2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Official Website",
-        "text": "Click Here",
-        "url": "https://mppsc.mp.gov.in/Applyonline",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Linkedin",
-        "text": "Click Here",
-        "url": "https://www.linkedin.com/company/sarkariresult-com/",
-        "is_pdf": false,
-        "is_official_portal": false
-      }
-    ],
-    "status": "Admit Card Out",
     "is_expired": true
   },
   {
@@ -17619,169 +17778,6 @@
     "is_expired": true
   },
   {
-    "id": "ssb-hc-ministerial-2026",
-    "slug": "ssb-hc-ministerial-2026",
-    "source_url": "https://sarkariresult.com.cm/ssb-hc-ministerial-2026/",
-    "category_id": "results",
-    "title": "SSB HC (Ministerial) Result 2026",
-    "short_title": "SSB HC (Ministerial) Result 2026",
-    "organization": "Official Conducting Body",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
-    "short_info": "Sashastra Seema Bal (SSB),has released theResulton itsofficial websitefor the Recruitment ofHC (Ministerial) Examination 2026.TheExamwas conducted on07 July 2026,TheSSBapplication process started on24 July 2021, and candidates were able to submit their applications until22 August 2021. Candidates can check theirResultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. The direct link is provided below.(338/RC/SSB/HC(Min)/2020)",
-    "total_vacancies": "115 Post",
-    "important_dates": {
-      "Online Apply Start Date": "24 July 2021",
-      "Online Apply Last Date": "22 August 2021",
-      "Last Date For Fee Payment": "22 August 2021",
-      "PET/PST Exam Date": "28 January 2026",
-      "Admit Card": "03 July 2026",
-      "PET / PST Date": "09 February 2026 (Remaining Candidates)",
-      "PET / PST Admit Card": "04 February 2026",
-      "Written Exam Date": "07 July 2026",
-      "Answer Key": "09 July 2026",
-      "Result Date": "14 October 2026 Available Now"
-    },
-    "application_fee": {
-      "General, EWS, OBC": "₹ 100/",
-      "SC, ST, ESM": "₹ 00/",
-      "All Female": "₹ 00/"
-    },
-    "age_limit": {
-      "Minimum Age": "18 Years",
-      "Maximum Age": "25 Years",
-      "Age Rule": "SSB provides age relaxation for the HC (Ministerial) position as per their regulations."
-    },
-    "vacancies": [
-      [
-        "Post Name",
-        "No. Of Post"
-      ],
-      [
-        "SSB HC (Ministerial)",
-        "115"
-      ]
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Sashastra Seema Bal (SSB),has released theResulton itsofficial websitefor the Recruitment ofHC (Ministerial) Examination 2026.TheExamwas conducted on07 July 2026,TheSSBapplication process started on24 July 2021, and candidates were able to submit their applications until22 August 2021. Candidates can check theirResultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. The direct link is provided below.(338/RC/SSB/HC(Min)/2020)"
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
-    "important_links": {
-      "download_result": [
-        {
-          "label": "Download Result",
-          "url": "https://cdn.digialm.com//EForms/configuredHtml/1258/101413/login.html"
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Download Answer Key",
-          "url": "https://cdn.digialm.com//EForms/configuredHtml/1258/101413/login.html"
-        }
-      ],
-      "download_admit_card": [
-        {
-          "label": "Download Admit Card",
-          "url": "https://cdn.digialm.com//EForms/configuredHtml/1258/101413/login.html"
-        },
-        {
-          "label": "Download (Remaining Candidates) PET/PST Admit Card",
-          "url": "https://applyssb.com/ssb_hcmin_pet_admitcardsv1/applicationHome"
-        },
-        {
-          "label": "Download PET/PST Admit Card",
-          "url": "https://applyssb.com/ssb_hcmin_pet_admitcardsv1/applicationHome"
-        }
-      ],
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "url": "https://ssb.gov.in/"
-        }
-      ],
-      "official_website": [
-        {
-          "label": "SSB Official Website",
-          "url": "https://ssb.gov.in/"
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Sashastra Seema Bal (SSB)",
-        "text": "Click Here",
-        "url": "https://ssb.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://cdn.digialm.com//EForms/configuredHtml/1258/101413/login.html",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://cdn.digialm.com//EForms/configuredHtml/1258/101413/login.html",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://cdn.digialm.com//EForms/configuredHtml/1258/101413/login.html",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://applyssb.com/ssb_hcmin_pet_admitcardsv1/applicationHome",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://applyssb.com/ssb_hcmin_pet_admitcardsv1/applicationHome",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://ssb.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://ssb.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Result Declared",
-    "vacancy_details": [
-      {
-        "post_name": "SSB HC (Ministerial)",
-        "total": "115",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-      }
-    ],
-    "is_expired": true
-  },
-  {
     "id": "upsc-nda-2-2026",
     "slug": "upsc-nda-2-2026",
     "source_url": "https://sarkariresult.com.cm/upsc-nda-2-2026/",
@@ -18294,6 +18290,153 @@
         "post_name": "UPESSC Principal",
         "total": "111",
         "eligibility": "Candidates must have a Ph.D. Degree with 15 years experience. Check the official notification for full details."
+      }
+    ],
+    "is_expired": true
+  },
+  {
+    "id": "upsssc-cane-supervisor-2026",
+    "slug": "upsssc-cane-supervisor-2026",
+    "source_url": "https://sarkariresult.com.cm/upsssc-cane-supervisor-2026/",
+    "category_id": "results",
+    "title": "UPSSSC Cane Supervisor Eligibility Result 2026",
+    "short_title": "UPSSSC Cane Supervisor Eligibility Result 2026",
+    "organization": "SSC",
+    "post_date": "25 October 2026",
+    "update_date": "25 October 2026",
+    "short_info": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)hasreleased the Eligibility Resultonits official websitefor the recruitment ofCane Supervisor posts.This recruitment is for1182 posts.The UPSSSC application formhas started on 07 July 2026,and candidates canapply until 28 July 2026.Theminimum age required is 21 years,while themaximum age limit is 40 yearsas on 01 July 2026. Candidates are advised to check the complete details for theUPSSSC Cane Supervisor Recruitment 2026provided below.(Advt. No. 13 Exam 2026)",
+    "total_vacancies": "1182 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "07 July 2026",
+      "Online Apply Last Date": "28 July 2026",
+      "Last Date For Fee Payment": "28 July 2026",
+      "Correction Last Date": "04 August 2026",
+      "Eligibility Result": "12 October 2026 Available Now",
+      "Exam Date": "Notify Later",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, OBC, EWS": "₹ 25/",
+      "SC / ST": "₹ 25/",
+      "PH Candidates": "₹ 25/"
+    },
+    "age_limit": {
+      "Minimum Age": "21 Years",
+      "Maximum Age": "40 Years.",
+      "Age Rule": "Age Relaxation Extra as per UPSSSC Examination 2026"
+    },
+    "vacancies": [
+      [
+        "Post Name",
+        "No. Of Post",
+        "Eligibility Criteria"
+      ],
+      [
+        "Cane Supervisor",
+        "1182",
+        "Candidates must have a Bachelor’s Degree in Agriculture Science from a university established by law in India. Additionally, candidates should also have a CCC Certificate in Computer Operations awarded by DOEACC Society (NIELIT)."
+      ]
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [
+      "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)hasreleased the Eligibility Resultonits official websitefor the recruitment ofCane Supervisor posts.This recruitment is for1182 posts.The UPSSSC application formhas started on 07 July 2026,and candidates canapply until 28 July 2026.Theminimum age required is 21 years,while themaximum age limit is 40 yearsas on 01 July 2026. Candidates are advised to check the complete details for theUPSSSC Cane Supervisor Recruitment 2026provided below.(Advt. No. 13 Exam 2026)"
+    ],
+    "how_to_apply": [
+      "Visit the official website link provided below.",
+      "Read the official notification brochure carefully before filling the online form.",
+      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
+      "Pay the required application examination fee via online payment mode.",
+      "Review all submitted information and print the final confirmation page for future reference."
+    ],
+    "important_links": {
+      "download_result": [
+        {
+          "label": "Download Eligibility Result",
+          "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=167&Result_Type=P&Exam_Code=5&Advt_Code=575&Dept_Code=610&Post_Code=1&OnlyIntview=No"
+        },
+        {
+          "label": "Check Eligibility Result Notice",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?uwPx94r7m1xpoMoRdZu/bTPJQBwGIsy0OzbpkXyai0c="
+        }
+      ],
+      "apply_online": [
+        {
+          "label": "Apply Online",
+          "url": "https://upsssc.gov.in//AllNotifications.aspx"
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "url": "https://upsssc.gov.in//ViewPdf.aspx?G/yeFT+5YAm8RlpyrTdvA4RFSeQvuw+5fq0YpRjOkSQ=",
+          "is_pdf": true
+        }
+      ],
+      "official_website": [
+        {
+          "label": "UPSSSC Official Website",
+          "url": "https://upsssc.gov.in/"
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=167&Result_Type=P&Exam_Code=5&Advt_Code=575&Dept_Code=610&Post_Code=1&OnlyIntview=No",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?uwPx94r7m1xpoMoRdZu/bTPJQBwGIsy0OzbpkXyai0c=",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in//AllNotifications.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in//ViewPdf.aspx?G/yeFT+5YAm8RlpyrTdvA4RFSeQvuw+5fq0YpRjOkSQ=",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "@YouTube",
+        "text": "Click Here",
+        "url": "https://www.youtube.com/@SarkariExam07",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Result Declared",
+    "vacancy_details": [
+      {
+        "post_name": "Cane Supervisor",
+        "total": "1182",
+        "eligibility": "Candidates must have a Bachelor’s Degree in Agriculture Science from a university established by law in India. Additionally, candidates should also have a CCC Certificate in Computer Operations awarded by DOEACC Society (NIELIT)."
       }
     ],
     "is_expired": true
@@ -20635,150 +20778,157 @@
     "status": "Admission Open"
   },
   {
-    "id": "upsssc-cane-supervisor-2026",
-    "slug": "upsssc-cane-supervisor-2026",
-    "source_url": "https://sarkariresult.com.cm/upsssc-cane-supervisor-2026/",
-    "category_id": "results",
-    "title": "UPSSSC Cane Supervisor Eligibility Result 2026",
-    "short_title": "UPSSSC Cane Supervisor Eligibility Result 2026",
-    "organization": "SSC",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
-    "short_info": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)hasreleased the Eligibility Resultonits official websitefor the recruitment ofCane Supervisor posts.This recruitment is for1182 posts.The UPSSSC application formhas started on 07 July 2026,and candidates canapply until 28 July 2026.Theminimum age required is 21 years,while themaximum age limit is 40 yearsas on 01 July 2026. Candidates are advised to check the complete details for theUPSSSC Cane Supervisor Recruitment 2026provided below.(Advt. No. 13 Exam 2026)",
-    "total_vacancies": "1182 Posts",
+    "id": "mppsc-adpo-2026",
+    "slug": "mppsc-adpo-2026",
+    "source_url": "https://www.sarkariresult.com/mp/mppsc-adpo-2026/",
+    "category_id": "admit_cards",
+    "title": "Madhya Pradesh State Service Exam Assistant District Prosecution Officer Recruitment 2026 Admit Card for 107 Post",
+    "short_title": "MPPSC ADPO Admit Card 2026",
+    "organization": "Madhya Pradesh State Service Exam Assistant District Prosecution Officer",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Madhya Pradesh Public Service Commission MPPSC Released Notification for Assistant District Prosecution Officer ADPO Exam 2026. Those candidates who are Enrolled in this MPPSC ADPO Exam can Download Admit Card. Read the MPPSC Assistant District Prosecution Officer ADPO Post notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information",
+    "total_vacancies": "Check Notification",
     "important_dates": {
-      "Online Apply Start Date": "07 July 2026",
-      "Online Apply Last Date": "28 July 2026",
-      "Last Date For Fee Payment": "28 July 2026",
-      "Correction Last Date": "04 August 2026",
-      "Eligibility Result": "12 October 2026 Available Now",
-      "Exam Date": "Notify Later",
-      "Admit Card": "Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
+      "Application Begin": "10/07/2026 Re-Open",
+      "Last Date for Apply Online": "24/07/2026",
+      "Last Date Pay Exam Fee": "24/07/2026",
+      "Form Correction Last Date": "10-26 July 2026",
+      "With Late Fee Phase I Last Date": "25/07/2026 to 31/07/2026",
+      "With Late Fee Phase II Last Date": "01/08/2026 to 23/09/2026",
+      "Exam Date": "04/11/2026",
+      "Admit Card Available": "21/10/2026"
     },
     "application_fee": {
-      "General, OBC, EWS": "₹ 25/",
-      "SC / ST": "₹ 25/",
-      "PH Candidates": "₹ 25/"
+      "General / Other State": "540/",
+      "OBC / EWS / SC / ST": "Rs. 290/–",
+      "Note": "Portal Charges Include: Rs. 40/",
+      "Correction Charge": "Rs. 50/",
+      "Phase I": "3000/- + Portal Fee",
+      "Phase II": "25000/- + Portal Fee"
     },
     "age_limit": {
       "Minimum Age": "21 Years",
-      "Maximum Age": "40 Years.",
-      "Age Rule": "Age Relaxation Extra as per UPSSSC Examination 2026"
+      "Maximum Age": "40 Years",
+      "Age Rule": "Age Relaxation Extra as per MPPSC ADPO Recruitment Rules 2026."
     },
-    "vacancies": [
-      [
-        "Post Name",
-        "No. Of Post",
-        "Eligibility Criteria"
-      ],
-      [
-        "Cane Supervisor",
-        "1182",
-        "Candidates must have a Bachelor’s Degree in Agriculture Science from a university established by law in India. Additionally, candidates should also have a CCC Certificate in Computer Operations awarded by DOEACC Society (NIELIT)."
-      ]
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Post Date / Update",
+        "total": "21 October 2026 | 07:20 PM",
+        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+      },
+      {
+        "post_name": "Short Information",
+        "total": "Check Notification",
+        "eligibility": "Madhya Pradesh Public Service Commission MPPSC Released Notification for Assistant District Prosecution Officer ADPO Exam 2026. Those candidates who are Enrolled in this MPPSC ADPO Exam can Download Admit Card. Read the MPPSC Assistant District Prosecution Officer ADPO Post notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information"
+      }
     ],
     "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)hasreleased the Eligibility Resultonits official websitefor the recruitment ofCane Supervisor posts.This recruitment is for1182 posts.The UPSSSC application formhas started on 07 July 2026,and candidates canapply until 28 July 2026.Theminimum age required is 21 years,while themaximum age limit is 40 yearsas on 01 July 2026. Candidates are advised to check the complete details for theUPSSSC Cane Supervisor Recruitment 2026provided below.(Advt. No. 13 Exam 2026)"
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
+    "eligibility_summary": [],
+    "how_to_apply": [],
     "important_links": {
-      "download_result": [
-        {
-          "label": "Download Eligibility Result",
-          "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=167&Result_Type=P&Exam_Code=5&Advt_Code=575&Dept_Code=610&Post_Code=1&OnlyIntview=No"
-        },
-        {
-          "label": "Check Eligibility Result Notice",
-          "url": "https://upsssc.gov.in/ViewPdf.aspx?uwPx94r7m1xpoMoRdZu/bTPJQBwGIsy0OzbpkXyai0c="
-        }
-      ],
       "apply_online": [
         {
           "label": "Apply Online",
-          "url": "https://upsssc.gov.in//AllNotifications.aspx"
+          "text": "Click Here",
+          "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
+          "is_pdf": false,
+          "is_official_portal": true
         }
       ],
       "download_notification": [
         {
-          "label": "Check Official Notification",
-          "url": "https://upsssc.gov.in//ViewPdf.aspx?G/yeFT+5YAm8RlpyrTdvA4RFSeQvuw+5fq0YpRjOkSQ=",
-          "is_pdf": true
+          "label": "Download Notification",
+          "text": "Download PDF",
+          "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_ADPO_Exam_2026_Dated_10_03_2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
         }
       ],
+      "download_admit_card": [
+        {
+          "label": "Download Admit Card",
+          "text": "Click Here",
+          "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/2026/AdmitCard/PO26Login.aspx",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
       "official_website": [
         {
-          "label": "UPSSSC Official Website",
-          "url": "https://upsssc.gov.in/"
+          "label": "Official Website",
+          "text": "Click Here",
+          "url": "https://mppsc.mp.gov.in/Applyonline",
+          "is_pdf": false,
+          "is_official_portal": true
         }
-      ]
+      ],
+      "other_links": []
     },
     "all_links": [
       {
-        "label": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
+        "label": "Skip to content",
         "text": "Click Here",
-        "url": "https://upsssc.gov.in/",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Follow",
+        "text": "Click Here",
+        "url": "https://x.com/srofficial2012",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/2026/AdmitCard/PO26Login.aspx",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "Click Here",
+        "label": "Apply Online",
         "text": "Click Here",
-        "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=167&Result_Type=P&Exam_Code=5&Advt_Code=575&Dept_Code=610&Post_Code=1&OnlyIntview=No",
+        "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "Click Here",
+        "label": "Candidate Login",
         "text": "Click Here",
-        "url": "https://upsssc.gov.in/ViewPdf.aspx?uwPx94r7m1xpoMoRdZu/bTPJQBwGIsy0OzbpkXyai0c=",
+        "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/2026/PO26/UNPaidApplications.aspx",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "Click Here",
+        "label": "Download Notification",
+        "text": "Download PDF",
+        "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_ADPO_Exam_2026_Dated_10_03_2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Official Website",
         "text": "Click Here",
-        "url": "https://upsssc.gov.in//AllNotifications.aspx",
+        "url": "https://mppsc.mp.gov.in/Applyonline",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "Click Here",
+        "label": "Linkedin",
         "text": "Click Here",
-        "url": "https://upsssc.gov.in//ViewPdf.aspx?G/yeFT+5YAm8RlpyrTdvA4RFSeQvuw+5fq0YpRjOkSQ=",
+        "url": "https://www.linkedin.com/company/sarkariresult-com/",
         "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "@YouTube",
-        "text": "Click Here",
-        "url": "https://www.youtube.com/@SarkariExam07",
-        "is_pdf": false,
-        "is_official_portal": true
+        "is_official_portal": false
       }
     ],
-    "status": "Result Declared",
-    "vacancy_details": [
-      {
-        "post_name": "Cane Supervisor",
-        "total": "1182",
-        "eligibility": "Candidates must have a Bachelor’s Degree in Agriculture Science from a university established by law in India. Additionally, candidates should also have a CCC Certificate in Computer Operations awarded by DOEACC Society (NIELIT)."
-      }
-    ],
+    "status": "Admit Card Out",
     "is_expired": true
   },
   {
