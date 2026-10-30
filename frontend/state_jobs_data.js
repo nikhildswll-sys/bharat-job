@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-sonbhadra-district-vacancy-2026-19--30-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "30/10/2026",
+        "title": "Sonbhadra District Vacancy 2026 - 19 Yoga Assistant, Yoga Instructor",
+        "post_name": "Yoga Assistant, Yoga Instructor",
+        "vacancies": "19 Posts",
+        "qualification": "10TH, 12TH, M.Sc, B.A, M.A, Diploma, PG Diploma, Intermediate",
+        "last_date": "20-11-2026",
+        "notification_url": "https://cdn.s3waas.gov.in/s3db8e1af0cb3aca1ae2d0018624204529/uploads/2026/10/17933502386439.pdf",
+        "apply_url": "https://sonbhadra.nic.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-ksssci-vacancy-2026-5-senior-reside-30-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://bsnl.co.in/documents/career/Notification_Empanelment_Advocates_LawFirms_UP(W)_281026.pdf",
         "apply_url": "https://bsnl.co.in/documents/career/Notification_Empanelment_Advocates_LawFirms_UP(W)_281026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-iit-kanpur-vacancy-2026-1-junior-re-28-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "28/10/2026",
-        "title": "IIT Kanpur Vacancy 2026 - 1 Junior Research Fellow",
-        "post_name": "Junior Research Fellow",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E, M.Phil/Ph.D, M.E/M.Tech",
-        "last_date": "07-11-2026",
-        "notification_url": "https://www.iitk.ac.in/dord/project/ee-jrf-28-10-26.html",
-        "apply_url": "https://www.iitk.ac.in",
         "status": "Application Open"
     },
     {
