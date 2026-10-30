@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "supreme-court-spa-2026"
   ],
   "admit_cards": [
+    "rrb-alp-2026",
     "ssc-je-2026",
     "upsssc-pet-2026",
     "ssc-cgl-2026",
@@ -41,7 +42,6 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
     "upsc-geo-scientist-2027",
     "up-special-tet-2026",
-    "rrb-alp-2026",
     "delhi-dcb-ae-and-je-2026",
     "ibps-so-xvi-2026",
     "railway-rrb-alp-2026",
