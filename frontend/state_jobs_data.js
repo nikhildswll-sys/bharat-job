@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-echs-vacancy-2026-1-medical-officer-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "ECHS Vacancy 2026 - 1 Medical Officer",
+        "post_name": "Medical Officer",
+        "vacancies": "1 Posts",
+        "qualification": "MBBS",
+        "last_date": "12-11-2026",
+        "notification_url": "https://www.echs.gov.in/assets/advertisement/Advt%20for%20AF%20Stn%20Tughlakabad%20on%2012%20Nov.pdf",
+        "apply_url": "https://www.echs.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-nit-delhi-vacancy-2026-1-project-as-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -212,23 +229,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12-11-2026",
         "notification_url": "https://plone.allianceair.in/allianceair/en/assets/careers/advertisement-for-hci-29-10-2026.pdf",
         "apply_url": "https://plone.allianceair.in/allianceair/en/assets/careers/advertisement-for-hci-29-10-2026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-echs-vacancy-2026-1-medical-officer-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "ECHS Vacancy 2026 - 1 Medical Officer",
-        "post_name": "Medical Officer",
-        "vacancies": "1 Posts",
-        "qualification": "MBBS",
-        "last_date": "12-11-2026",
-        "notification_url": "https://www.echs.gov.in/assets/advertisement/Advt%20for%20AF%20Stn%20Tughlakabad%20on%2012%20Nov.pdf",
-        "apply_url": "https://www.echs.gov.in",
         "status": "Application Open"
     },
     {
@@ -1354,23 +1354,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-jerc-vacancy-2026-1-principal-priva-29-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "29/10/2026",
-        "title": "JERC Vacancy 2026 - 1 Principal Private Secretary",
-        "post_name": "Principal Private Secretary",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate",
-        "last_date": "04-01-2027",
-        "notification_url": "https://jercuts.gov.in/wp-content/uploads/2026/10/final-website-pps_merged.pdf",
-        "apply_url": "https://www.jercuts.gov.in",
-        "status": "Application Open"
-    },
-    {
         "id": "haryana-thsti-vacancy-2026-2-data-manager-p-30-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1385,6 +1368,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "17-11-2026",
         "notification_url": "https://recruitment.thsti.in/public/upload/job_pdf/Project%20Post_JD%20(1).pdf",
         "apply_url": "https://www.thsti.res.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-jerc-vacancy-2026-1-principal-priva-29-10-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "29/10/2026",
+        "title": "JERC Vacancy 2026 - 1 Principal Private Secretary",
+        "post_name": "Principal Private Secretary",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate",
+        "last_date": "04-01-2027",
+        "notification_url": "https://jercuts.gov.in/wp-content/uploads/2026/10/final-website-pps_merged.pdf",
+        "apply_url": "https://www.jercuts.gov.in",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-csir-neeri-vacancy-2026-1-project-a-30-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "30/10/2026",
+        "title": "CSIR-NEERI Vacancy 2026 - 1 Project Associate-II",
+        "post_name": "Project Associate-II",
+        "vacancies": "1 Posts",
+        "qualification": "B.Tech/B.E, M.E/M.Tech, M.Sc",
+        "last_date": "17-11-2026",
+        "notification_url": "https://recruitment.neeri.res.in/appform/Recruit/1793337345_RECRUIT_SMG_5F_IT&DIU_30102026.pdf",
+        "apply_url": "https://recruitment.neeri.res.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-dlsa-wardha-vacancy-2026-100-legal--29-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1691,23 +1708,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10-11-2026",
         "notification_url": "https://tiss.ac.in/uploads/files/JD_Data_Officer_advertisement_30th_Oct.pdf",
         "apply_url": "https://tiss.ac.in/uploads/files/JD_Data_Officer_advertisement_30th_Oct.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-csir-neeri-vacancy-2026-1-project-a-30-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "30/10/2026",
-        "title": "CSIR-NEERI Vacancy 2026 - 1 Project Associate-II",
-        "post_name": "Project Associate-II",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E, M.E/M.Tech, M.Sc",
-        "last_date": "17-11-2026",
-        "notification_url": "https://recruitment.neeri.res.in/appform/Recruit/1793337345_RECRUIT_SMG_5F_IT&DIU_30102026.pdf",
-        "apply_url": "https://recruitment.neeri.res.in/appform/Recruit/1793337345_RECRUIT_SMG_5F_IT&DIU_30102026.pdf",
         "status": "Application Open"
     },
     {
