@@ -589,6 +589,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "bihar-bceceb-vacancy-2026-575-senior-resi-30-10-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "30/10/2026",
+        "title": "BCECEB Vacancy 2026 - 575 Senior Resident / Tutor",
+        "post_name": "Senior Resident / Tutor",
+        "vacancies": "575 Posts",
+        "qualification": "Post Graduate, DNB, M.Phil/Ph.D, M.Sc, MBBS",
+        "last_date": "23-11-2026",
+        "notification_url": "https://bceceboard.bihar.gov.in/pdf_Pros/PROS_3SR26.pdf",
+        "apply_url": "https://bceceboard.bihar.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "bihar-dlsa-bhojpur-vacancy-2026-140-para--29-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
@@ -824,23 +841,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "06-11-2026",
         "notification_url": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/notices/default/1792667049515-faf025325b08063c.pdf",
         "apply_url": "https://www.nitp.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-igims-vacancy-2026-2-senior-residen-22-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "22/10/2026",
-        "title": "IGIMS Vacancy 2026 - 2 Senior Resident",
-        "post_name": "Senior Resident",
-        "vacancies": "2 Posts",
-        "qualification": "MBBS, MS/MD, DNB",
-        "last_date": "23-11-2026",
-        "notification_url": "https://www.igims.org/resources/uploads/TenderManagement/179266285174.pdf",
-        "apply_url": "https://www.igims.org/resources/uploads/TenderManagement/179266285174.pdf",
         "status": "Application Open"
     },
     {
@@ -1099,6 +1099,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-railtel-vacancy-2026-1-server-exper-09-10-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "09/10/2026",
+        "title": "RailTel Vacancy 2026 - 1 Server Expert",
+        "post_name": "Server Expert",
+        "vacancies": "1 Posts",
+        "qualification": "B.Tech/B.E, MCA",
+        "last_date": "04-11-2026",
+        "notification_url": "https://www.railtel.in/images/careers/Annexure-3%20Dt%2009.10.2026.pdf",
+        "apply_url": "https://www.railtel.in/images/careers/Annexure-3%20Dt%2009.10.2026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-aiims-bhopal-vacancy-2026-7-office--30-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1334,23 +1351,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec05a8166da05c5a094f7dc03724b418/uploads/2026/10/2026102652.pdf",
         "apply_url": "https://barwani.dcourts.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-iit-indore-vacancy-2026-1-project-e-27-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "27/10/2026",
-        "title": "IIT Indore Vacancy 2026 - 1 Project Executive",
-        "post_name": "Project Executive",
-        "vacancies": "1 Posts",
-        "qualification": "Post Graduate",
-        "last_date": "10-11-2026",
-        "notification_url": "https://www.iiti.ac.in/uploads/career/2026/Oct/7b965e7d1ad8830b1c4ccfcc3558139e.pdf",
-        "apply_url": "https://iiti.ac.in",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-shipping-corporation-of-india-vacan-09-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "09/10/2026",
+        "title": "Shipping Corporation of India Vacancy 2026 - 4 Assistant Medical Officer",
+        "post_name": "Assistant Medical Officer",
+        "vacancies": "4 Posts",
+        "qualification": "MBBS",
+        "last_date": "09-11-2026",
+        "notification_url": "https://www.shipindia.com/upload/Adv/Detailed_ad_HR_062026_final.pdf",
+        "apply_url": "https://www.shipindia.com/upload/Adv/Detailed_ad_HR_062026_final.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-tiss-vacancy-2026-1-data-officer-30-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "15-11-2026",
         "notification_url": "https://mnlumumbai.edu.in/pdf/Vacancies/Recruitment%20advertisement%20Hostel%20Caretaker.pdf",
         "apply_url": "https://www.mnlumumbai.edu.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-zilla-parishad-chandrapur-vacancy-2-30-10-2026-2",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "30/10/2026",
-        "title": "Zilla Parishad Chandrapur Vacancy 2026 - 2 Nutritionist",
-        "post_name": "Nutritionist",
-        "vacancies": "2 Posts",
-        "qualification": "Graduate, B.Sc",
-        "last_date": "06-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s307a9d3fed4c5ea6b17e80258dee231fa/uploads/2026/10/202610291168033771.pdf",
-        "apply_url": "https://zpchandrapur.maharashtra.gov.in/",
         "status": "Application Open"
     },
     {
