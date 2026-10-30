@@ -2374,6 +2374,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-nih-vacancy-2026-2-junior-research--30-10-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "30/10/2026",
+        "title": "NIH Vacancy 2026 - 2 Junior Research Fellow",
+        "post_name": "Junior Research Fellow",
+        "vacancies": "2 Posts",
+        "qualification": "B.Tech/B.E, M.E/M.Tech, Post Graduate",
+        "last_date": "18-11-2026",
+        "notification_url": "https://nihroorkee.gov.in/job29102026.pdf",
+        "apply_url": "https://www.nihroorkee.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-wii-vacancy-2026-12-senior-project--29-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -2609,23 +2626,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "23-11-2026",
         "notification_url": "https://aiimsrishikesh.edu.in/images/upload_documents/DEPUTATION%20ADVT%20FOR%20SAO%20POST.pdf",
         "apply_url": "https://aiimsrishikesh.edu.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-railtel-vacancy-2026-3-consultant-e-26-10-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "26/10/2026",
-        "title": "RailTel Vacancy 2026 - 3 Consultant Engineer (Contractual)",
-        "post_name": "Consultant Engineer (Contractual)",
-        "vacancies": "3 Posts",
-        "qualification": "B.Tech/B.E, Diploma, M.Sc",
-        "last_date": "13-11-2026",
-        "notification_url": "https://www.railtel.in/images/careers/nocallpdfnotice.pdf",
-        "apply_url": "https://www.railtel.in/images/careers/nocallpdfnotice.pdf",
         "status": "Application Open"
     }
 ];
