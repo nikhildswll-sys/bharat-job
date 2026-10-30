@@ -589,6 +589,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "bihar-bspp-vacancy-2026-advocate-30-10-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "30/10/2026",
+        "title": "BSPP Vacancy 2026 - Advocate",
+        "post_name": "Advocate",
+        "vacancies": "Not Mentioned",
+        "qualification": "LLB",
+        "last_date": "11-11-2026",
+        "notification_url": "https://bepcssa.in/en/dt/56860357_Letter_No.MGT-01_Dated_27-10-2026_ADV.pdf",
+        "apply_url": "https://bepcssa.in/en/dt/56860357_Letter_No.MGT-01_Dated_27-10-2026_ADV.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "bihar-bceceb-vacancy-2026-575-senior-resi-30-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
@@ -824,23 +841,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "11-11-2026",
         "notification_url": "https://www.aai.aero/sites/default/files/examdashboard_advertisement/Advt%20No%2014-2026-CHQ-SSCOs%20for%20engagement%20of%20Short%20Service%20Commission%20Officers%20in%20AAI.pdf",
         "apply_url": "https://www.aai.aero/sites/default/files/examdashboard_advertisement/Advt%20No%2014-2026-CHQ-SSCOs%20for%20engagement%20of%20Short%20Service%20Commission%20Officers%20in%20AAI.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-nit-patna-vacancy-2026-2-project-as-23-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "23/10/2026",
-        "title": "NIT Patna Vacancy 2026 - 2 Project Assistant, Field Worker",
-        "post_name": "Project Assistant, Field Worker",
-        "vacancies": "2 Posts",
-        "qualification": "Any Graduate, B.Sc, Diploma",
-        "last_date": "06-11-2026",
-        "notification_url": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/notices/default/1792667049515-faf025325b08063c.pdf",
-        "apply_url": "https://www.nitp.ac.in",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-dgma-vacancy-2026-30-management-sup-21-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "21/10/2026",
+        "title": "DGMA Vacancy 2026 - 30 Management Support Associate",
+        "post_name": "Management Support Associate",
+        "vacancies": "30 Posts",
+        "qualification": "Any Graduate",
+        "last_date": "19-11-2026",
+        "notification_url": "https://dgma.gov.in/download/1793268900_6ae31ca4a3491_corrigendum.pdf",
+        "apply_url": "https://dgma.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-iim-mumbai-vacancy-2026-1-research--30-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "17-11-2026",
         "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-28-10-2026-27-21.pdf",
         "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-28-10-2026-27-21.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-bank-of-baroda-vacancy-2026-11-seni-28-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "28/10/2026",
-        "title": "Bank of Baroda Vacancy 2026 - 11 Senior Manager, Manager and More",
-        "post_name": "Senior Manager, Manager and More",
-        "vacancies": "11 Posts",
-        "qualification": "CA, CS, MBA/PGDM, MCA",
-        "last_date": "17-11-2026",
-        "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/SRD-Advertisement-28-10-2026-27-20.pdf",
-        "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/SRD-Advertisement-28-10-2026-27-20.pdf",
         "status": "Application Open"
     },
     {
@@ -2374,6 +2374,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-president-s-secretariat-vacancy-202-30-10-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "30/10/2026",
+        "title": "President's Secretariat Vacancy 2026 - 1 Park Superintendent",
+        "post_name": "Park Superintendent",
+        "vacancies": "1 Posts",
+        "qualification": "Any Bachelors Degree",
+        "last_date": "09-11-2026",
+        "notification_url": "https://rashtrapatibhavan.gov.in/files/2026-10/park_superintendent.pdf",
+        "apply_url": "http://rashtrapatibhavan.gov.in/vacancy-circulars",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-udd-uttarakhand-vacancy-2026-3-wast-30-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -2609,23 +2626,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://nihroorkee.gov.in/job27102026.pdf",
         "apply_url": "https://www.nihroorkee.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-iit-roorkee-vacancy-2026-1-project--26-10-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "26/10/2026",
-        "title": "IIT Roorkee Vacancy 2026 - 1 Project Attendant",
-        "post_name": "Project Attendant",
-        "vacancies": "1 Posts",
-        "qualification": "Any Graduate",
-        "last_date": "03-11-2026",
-        "notification_url": "https://iitr.ac.in/Careers/static/Project_Jobs/BSBE/2026/adv261020261.pdf",
-        "apply_url": "https://iitr.ac.in",
         "status": "Application Open"
     }
 ];
