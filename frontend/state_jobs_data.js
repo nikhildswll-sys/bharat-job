@@ -1864,6 +1864,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "punjab-echs-barnala-vacancy-2026-9-pharmac-30-10-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "30/10/2026",
+        "title": "ECHS Barnala Vacancy 2026 - 9 Pharmacist, Clerk, Driver and More",
+        "post_name": "Pharmacist, Clerk, Driver and More",
+        "vacancies": "9 Posts",
+        "qualification": "12TH, 8TH, Graduate, B.Pharma, D.Pharm, Diploma, MBBS",
+        "last_date": "20-11-2026",
+        "notification_url": "https://www.echs.gov.in/assets/advertisement/Advt%20for%20Barnala%20RC%20Chandimandir%20on%2020%20Nov.pdf",
+        "apply_url": "https://www.echs.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "punjab-bbmb-vacancy-2026-58-apprentice-30-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -2099,23 +2116,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "03-11-2026",
         "notification_url": "https://tmc.gov.in/postmaster/ViewFile?FileId=sJwrG8IlkIobMny6NHw3wA==",
         "apply_url": "https://tmc.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-panjab-university-constituent-colle-22-10-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "22/10/2026",
-        "title": "Panjab University Constituent College Vacancy 2026 - 1 Security Guard",
-        "post_name": "Security Guard",
-        "vacancies": "1 Posts",
-        "qualification": "Other",
-        "last_date": "04-11-2026",
-        "notification_url": "https://jobs.puchd.ac.in/includes/jobs/2026/20261022154412-security%20guard%20interview.pdf",
-        "apply_url": "https://forms.puchd.ac.in/forms/class-c-NT-position.pdf?124810171424",
         "status": "Application Open"
     },
     {
