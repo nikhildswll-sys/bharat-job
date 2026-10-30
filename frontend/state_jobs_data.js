@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-mnlu-mumbai-vacancy-2026-4-hostel-c-30-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "30/10/2026",
+        "title": "MNLU Mumbai Vacancy 2026 - 4 Hostel Caretaker cum Driver, Hostel Caretaker",
+        "post_name": "Hostel Caretaker cum Driver, Hostel Caretaker",
+        "vacancies": "4 Posts",
+        "qualification": "12TH",
+        "last_date": "15-11-2026",
+        "notification_url": "https://mnlumumbai.edu.in/pdf/Vacancies/Recruitment%20advertisement%20Hostel%20Caretaker.pdf",
+        "apply_url": "https://www.mnlumumbai.edu.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-zilla-parishad-chandrapur-vacancy-2-30-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12-11-2026",
         "notification_url": "https://www.ibps.in/wp-content/uploads/Advertisement-for-Server-Administrator-Programming-Assistant-and-Assistant-Oct._Nov.-2026.pdf",
         "apply_url": "https://www.ibps.in/wp-content/uploads/Advertisement-for-Server-Administrator-Programming-Assistant-and-Assistant-Oct._Nov.-2026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-diat-vacancy-2026-2-senior-project--28-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "28/10/2026",
-        "title": "DIAT Vacancy 2026 - 2 Senior Project Associate, Junior Research Fellow",
-        "post_name": "Senior Project Associate, Junior Research Fellow",
-        "vacancies": "2 Posts",
-        "qualification": "B.Tech/B.E, M.E/M.Tech, M.Sc",
-        "last_date": "04-11-2026",
-        "notification_url": "https://diat.ac.in/wp-content/uploads/2026/10/Advt-No.33-2026-SP-JRF-Walk-In-Interview-1.pdf",
-        "apply_url": "https://diat.ac.in",
         "status": "Application Open"
     },
     {
