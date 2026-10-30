@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-delhi-university-vacancy-2026-215-a-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "Delhi University Vacancy 2026 - 215 Assistant",
+        "post_name": "Assistant",
+        "vacancies": "215 Posts",
+        "qualification": "Any Bachelors Degree",
+        "last_date": "19-11-2026",
+        "notification_url": "https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19105&cntnt01returnid=219",
+        "apply_url": "https://www.du.ac.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-echs-vacancy-2026-1-medical-officer-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "13-11-2026",
         "notification_url": "https://diccdnmedia.digitalindiacorporation.in/wp-content/uploads/2026/10/Vacancy-Advert.-AI-Team-NeGD-27.10.2026.pdf",
         "apply_url": "https://diccdnmedia.digitalindiacorporation.in/wp-content/uploads/2026/10/Vacancy-Advert.-AI-Team-NeGD-27.10.2026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-nmet-vacancy-2026-1-consultant-acco-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "NMET Vacancy 2026 - 1 Consultant (Accountant)",
-        "post_name": "Consultant (Accountant)",
-        "vacancies": "1 Posts",
-        "qualification": "Retired Staff",
-        "last_date": "25-11-2026",
-        "notification_url": "https://nmet.gov.in/upload/press_release/29102026.pdf",
-        "apply_url": "https://nmet.gov.in/upload/press_release/29102026.pdf",
         "status": "Application Open"
     },
     {
@@ -2384,7 +2384,7 @@ window.ROZGAR_STATE_JOBS = [
         "title": "NIH Vacancy 2026 - 2 Junior Research Fellow",
         "post_name": "Junior Research Fellow",
         "vacancies": "2 Posts",
-        "qualification": "B.Tech/B.E, M.E/M.Tech, Post Graduate",
+        "qualification": "Post Graduate, B.Tech/B.E, M.E/M.Tech",
         "last_date": "18-11-2026",
         "notification_url": "https://nihroorkee.gov.in/job29102026.pdf",
         "apply_url": "https://www.nihroorkee.gov.in",
