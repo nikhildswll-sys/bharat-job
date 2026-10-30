@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "30 Oct 2026 | 12:32 PM IST",
+    "timestamp": "30 Oct 2026 | 12:41 PM IST",
     "market_status": {
         "status": "OPEN",
         "badge_color": "emerald",
@@ -13,30 +13,30 @@ window.ROZGAR_MARKET = {
     "indices": [
         {
             "name": "BSE SENSEX",
-            "price": "74,650.09",
-            "change": "+499.05",
-            "percent": "+0.67%",
+            "price": "74,671.10",
+            "change": "+1,425.10",
+            "percent": "+1.95%",
             "is_up": true
         },
         {
             "name": "NIFTY 50",
-            "price": "23,077.80",
-            "change": "+141.05",
-            "percent": "+0.61%",
+            "price": "23,092.80",
+            "change": "+394.00",
+            "percent": "+1.74%",
             "is_up": true
         },
         {
             "name": "BANK NIFTY",
-            "price": "54,920.90",
-            "change": "+11.25",
-            "percent": "+0.02%",
+            "price": "54,922.65",
+            "change": "+655.25",
+            "percent": "+1.21%",
             "is_up": true
         },
         {
             "name": "NIFTY IT",
-            "price": "32,520.25",
-            "change": "+653.85",
-            "percent": "+2.05%",
+            "price": "32,566.40",
+            "change": "+1,013.00",
+            "percent": "+3.21%",
             "is_up": true
         },
         {
@@ -52,18 +52,18 @@ window.ROZGAR_MARKET = {
             "name": "US Dollar (USD)",
             "code": "USD",
             "symbol": "$",
-            "rate": 95.18,
-            "change": "-0.03",
-            "percent": "-0.03%",
+            "rate": 95.14,
+            "change": "-0.07",
+            "percent": "-0.07%",
             "is_up": false
         },
         {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 106.41,
-            "change": "-0.02",
-            "percent": "-0.02%",
+            "rate": 106.43,
+            "change": "-0.00",
+            "percent": "-0.00%",
             "is_up": false
         },
         {
@@ -106,16 +106,16 @@ window.ROZGAR_MARKET = {
             "name": "Singapore Dollar (SGD)",
             "code": "SGD",
             "symbol": "S$",
-            "rate": 74.47,
-            "change": "+0.09",
-            "percent": "+0.12%",
+            "rate": 74.46,
+            "change": "+0.08",
+            "percent": "+0.10%",
             "is_up": true
         },
         {
             "name": "Saudi Riyal (SAR)",
             "code": "SAR",
             "symbol": "﷼",
-            "rate": 25.38,
+            "rate": 25.37,
             "change": "-0.08",
             "percent": "-0.32%",
             "is_up": false
@@ -124,7 +124,7 @@ window.ROZGAR_MARKET = {
             "name": "Kuwaiti Dinar (KWD)",
             "code": "KWD",
             "symbol": "KD",
-            "rate": 309.34,
+            "rate": 309.2,
             "change": "-1.05",
             "percent": "-0.34%",
             "is_up": false
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹140,200",
-            "raw_price": 140200.0,
-            "percent": "-0.93%",
+            "price": "₹140,180",
+            "raw_price": 140180.0,
+            "percent": "-0.98%",
             "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹128,420",
-            "raw_price": 128420.0,
-            "percent": "-0.93%",
+            "price": "₹128,400",
+            "raw_price": 128400.0,
+            "percent": "-0.98%",
             "is_up": false
         },
         {
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-2.79%",
+            "percent": "-3.04%",
             "is_up": false
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$111.99 (₹10,659)",
-            "raw_price": 111.99,
-            "percent": "+1.07%",
+            "price": "$112.02 (₹10,658)",
+            "raw_price": 112.02,
+            "percent": "+1.10%",
             "is_up": true
         }
     ],
@@ -168,41 +168,41 @@ window.ROZGAR_MARKET = {
         {
             "name": "State Bank of India",
             "sector": "Banking / PSU",
-            "price": "₹965.45",
-            "change": "-6.45",
-            "percent": "-0.66%",
+            "price": "₹965.55",
+            "change": "-6.35",
+            "percent": "-0.65%",
             "is_up": false
         },
         {
             "name": "Reliance Industries",
             "sector": "Energy & Telecom",
-            "price": "₹1,157.10",
-            "change": "-10.30",
-            "percent": "-0.88%",
+            "price": "₹1,157.20",
+            "change": "-10.20",
+            "percent": "-0.87%",
             "is_up": false
         },
         {
             "name": "Tata Consultancy Services",
             "sector": "IT Services",
-            "price": "₹2,511.80",
-            "change": "+33.80",
-            "percent": "+1.36%",
+            "price": "₹2,510.70",
+            "change": "+32.70",
+            "percent": "+1.32%",
             "is_up": true
         },
         {
             "name": "HDFC Bank",
             "sector": "Banking / Finance",
-            "price": "₹692.95",
-            "change": "+9.65",
-            "percent": "+1.41%",
+            "price": "₹693.25",
+            "change": "+9.95",
+            "percent": "+1.46%",
             "is_up": true
         },
         {
             "name": "IRCTC (Indian Railway)",
             "sector": "Railway PSU",
-            "price": "₹439.00",
-            "change": "-5.05",
-            "percent": "-1.14%",
+            "price": "₹439.10",
+            "change": "-4.95",
+            "percent": "-1.11%",
             "is_up": false
         }
     ],
