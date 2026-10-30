@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-m-h-shinde-mahavidyalaya-tisangi-va-30-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "30/10/2026",
+        "title": "M.H. Shinde Mahavidyalaya, Tisangi Vacancy 2026 - 1 Teacher on Clock Hour Basis (CHB) - Botany",
+        "post_name": "Teacher on Clock Hour Basis (CHB) - Botany",
+        "vacancies": "1 Posts",
+        "qualification": "-",
+        "last_date": "04-11-2026",
+        "notification_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Oct/30-Oct/Tisangi.pdf",
+        "apply_url": "https://www.unishivaji.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-collectorate-beed-vacancy-2026-24-n-30-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "19-11-2026",
         "notification_url": "https://iiitn.ac.in/media/552ce26bde9f47a7a9508d9d75c14545.pdf",
         "apply_url": "https://iiitn.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-zilla-parishad-chandrapur-vacancy-2-30-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "30/10/2026",
-        "title": "Zilla Parishad Chandrapur Vacancy 2026 - 3 Gynecologist, Pediatrician and More",
-        "post_name": "Gynecologist, Pediatrician and More",
-        "vacancies": "3 Posts",
-        "qualification": "DNB, MS/MD",
-        "last_date": "09-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s307a9d3fed4c5ea6b17e80258dee231fa/uploads/2026/10/20261029800058169.pdf",
-        "apply_url": "https://zpchandrapur.maharashtra.gov.in/",
         "status": "Application Open"
     },
     {
