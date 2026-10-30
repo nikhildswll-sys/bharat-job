@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-cerc-vacancy-2026-1-sr-advisor-law-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "CERC Vacancy 2026 - 1 Sr. Advisor (Law)",
+        "post_name": "Sr. Advisor (Law)",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate",
+        "last_date": "20-11-2026",
+        "notification_url": "https://www.cercind.gov.in/2026/vacancy/TOR%20SR%20Adv%20Law%2030.10.26.pdf",
+        "apply_url": "http://vacancy.cercind.gov.in/cerc/public",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-iiit-delhi-vacancy-2026-1-junior-su-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "02-12-2026",
         "notification_url": "https://apeda.gov.in/sites/default/files/announcements/Addendum_Filling_up_post_Director_Secretary_GM_and_AGM.pdf",
         "apply_url": "https://apeda.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-becil-vacancy-2026-1-executive-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "BECIL Vacancy 2026 - 1 Executive",
-        "post_name": "Executive",
-        "vacancies": "1 Posts",
-        "qualification": "B.B.A, MBA/PGDM",
-        "last_date": "13-11-2026",
-        "notification_url": "https://www.becil.com/uploads/topics/17933432526029.pdf",
-        "apply_url": "https://www.becil.com/uploads/topics/17933432526029.pdf",
         "status": "Application Open"
     },
     {
