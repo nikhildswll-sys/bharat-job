@@ -2238,23 +2238,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-jsbccl-vacancy-2026-1-assistant-man-29-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "29/10/2026",
-        "title": "JSBCCL Vacancy 2026 - 1 Assistant Manager (Electrical)",
-        "post_name": "Assistant Manager (Electrical)",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E",
-        "last_date": "30-10-2026",
-        "notification_url": "https://jsbccl.jharkhand.gov.in/assets/admin/uploads/career/Asst_Manager_(ST).pdf",
-        "apply_url": "https://jsbccl.jharkhand.gov.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "jharkhand-esic-ranchi-vacancy-2026-87-profess-29-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2371,6 +2354,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "04-01-2027",
         "notification_url": "https://jhalsa.org/pdfs/notice_15-10-2026.pdf",
         "apply_url": "https://jhalsa.org/pdfs/notice_15-10-2026.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "jharkhand-sail-vacancy-2026-10-consultant-spe-28-10-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "28/10/2026",
+        "title": "SAIL Vacancy 2026 - 10 Consultant (Specialist and GDMO)",
+        "post_name": "Consultant (Specialist and GDMO)",
+        "vacancies": "10 Posts",
+        "qualification": "MBBS, Post Graduate, Diploma, PG Diploma",
+        "last_date": "12-11-2026",
+        "notification_url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BSP_News%20&%20Jobs_28102026_095823.pdf",
+        "apply_url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BSP_News%20&%20Jobs_28102026_095823.pdf",
         "status": "Application Open"
     },
     {
