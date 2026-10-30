@@ -2374,6 +2374,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-udd-uttarakhand-vacancy-2026-15-gis-30-10-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "30/10/2026",
+        "title": "UDD Uttarakhand Vacancy 2026 - 15 GIS Planner, Lead Consultant and More",
+        "post_name": "GIS Planner, Lead Consultant and More",
+        "vacancies": "15 Posts",
+        "qualification": "B.Tech/B.E, MBA/PGDM, M.E/M.Tech, Post Graduate, M.Sc, MCA",
+        "last_date": "13-11-2026",
+        "notification_url": "https://udd.uk.gov.in/notice/urban-development-directorate-recruitment-gis-urban-planning/",
+        "apply_url": "https://udd.uk.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-nih-vacancy-2026-2-junior-research--30-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -2609,23 +2626,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "15-11-2026",
         "notification_url": "https://geu.ac.in/careers/research-associate-01",
         "apply_url": "https://www.geu.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-aiims-rishikesh-vacancy-2026-1-seni-26-10-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "26/10/2026",
-        "title": "AIIMS Rishikesh Vacancy 2026 - 1 Senior Administrative Officer",
-        "post_name": "Senior Administrative Officer",
-        "vacancies": "1 Posts",
-        "qualification": "Other",
-        "last_date": "23-11-2026",
-        "notification_url": "https://aiimsrishikesh.edu.in/images/upload_documents/DEPUTATION%20ADVT%20FOR%20SAO%20POST.pdf",
-        "apply_url": "https://aiimsrishikesh.edu.in/",
         "status": "Application Open"
     }
 ];
