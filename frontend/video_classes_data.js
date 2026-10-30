@@ -18,9 +18,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-2",
-            "title": "The Hindu Editorial & Current Affairs Analysis | UPSC Atul Jain",
-            "channel": "UPSC Hindi Atul Jain",
-            "videoId": "njvhbG8tZp0",
+            "title": "How to revise for upsc prelims | Atul Jain, Madhukar Kotawe #upsc #madhukarsir",
+            "channel": "Unacademy UPSC Hindi",
+            "videoId": "Xd5eO3_FtUU",
             "duration": "55:30",
             "badge": "EDITORIAL ANALYSIS",
             "description": "Deep dive into today's major editorial columns, international relations, economic policies, and governance developments."
@@ -36,8 +36,8 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-4",
-            "title": "Sansad TV Vishesh: Cabinet Decisions & Parliamentary Analysis",
-            "channel": "Sansad TV Official",
+            "title": "Suprabhat | सुप्रभात | 22 October, 2026",
+            "channel": "Sansad TV",
             "videoId": "ubcG98Lx0oY",
             "duration": "25:40",
             "badge": "CABINET & BILLS",
@@ -79,10 +79,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-IVsvl6K6Bps",
-                    "title": "Daily Current Affairs | Current Affairs Today | Crazy Gk Trick",
+                    "id": "ca-4ATmELwRPZg",
+                    "title": "30 October 2026 | Daily Current Affairs | Current Affairs Today | Current News | Crazy Gk Trick",
                     "channel": "Crazy GkTrick",
-                    "videoId": "IVsvl6K6Bps",
+                    "videoId": "4ATmELwRPZg",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -98,7 +98,36 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "maths",
             "name": "Speed Maths & Quantitative Aptitude",
             "description": "Vedic maths calculation speed, simplification short tricks, and chapterwise concept marathons.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "math-_VBnq3CUdfY",
+                    "title": "(06) 3D Mensuration Prism (प्रिज्म) Complete Concept Series | SSC Maths by Gagan Pratap Sir",
+                    "channel": "Champion Publication",
+                    "videoId": "_VBnq3CUdfY",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Maths",
+                        "Calculation Speed",
+                        "Short Tricks"
+                    ]
+                },
+                {
+                    "id": "math-VtrX1aoH8LA",
+                    "title": "🔥 Gagan Pratap Sir की Maths Formula Pocket Book कैसी है? 😱 | Full Review #shorts",
+                    "channel": "Unbox The Book",
+                    "videoId": "VtrX1aoH8LA",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Maths",
+                        "Calculation Speed",
+                        "Short Tricks"
+                    ]
+                }
+            ]
         },
         {
             "id": "reasoning",
@@ -106,24 +135,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "High-scoring syllogisms, blood relations, seating arrangements, and speed tricks.",
             "videos": [
                 {
-                    "id": "reas-CFBcafSfmaY",
-                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC Reasoning Marathon Class 2026 | NTPC Reasoning by Vinay Sir",
-                    "channel": "Railway Testbook",
-                    "videoId": "CFBcafSfmaY",
-                    "duration": "40:00",
-                    "views": "Top Class",
-                    "exam": "RRB NTPC, Group D, SSC CGL, Police",
-                    "tags": [
-                        "Reasoning",
-                        "Puzzles",
-                        "Logical Tricks"
-                    ]
-                },
-                {
-                    "id": "reas-iZmJQlS6xtM",
-                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC 12th Level Reasoning Marathon 2026 | Reasoning by Vinay Sir",
-                    "channel": "Railway Testbook",
-                    "videoId": "iZmJQlS6xtM",
+                    "id": "reas-d4iMS_azjlI",
+                    "title": "Time Speed and Distance | SSC GD Maths Class 2027 | SSC GD Maths Practice Set 15,SSC GD Maths MCQs",
+                    "channel": "Rojgar with Ankit",
+                    "videoId": "d4iMS_azjlI",
                     "duration": "40:00",
                     "views": "Top Class",
                     "exam": "RRB NTPC, Group D, SSC CGL, Police",
@@ -145,36 +160,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "english",
             "name": "English Grammar, Vocab & Comprehension",
             "description": "Essential 120 grammar rules, cloze tests, error detection, and daily root words vocabulary.",
-            "videos": [
-                {
-                    "id": "eng-Z9-iO0YQKsQ",
-                    "title": "SSC Stenographer 2026 | Fill in the Blanks  | By Neetu Ma'am",
-                    "channel": "English by Neetu Mam",
-                    "videoId": "Z9-iO0YQKsQ",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
-                },
-                {
-                    "id": "eng-7Yb-9E1LuUQ",
-                    "title": "SSC CHSL 2026 English | Top 100 Concepts & PYQs |Class-01| Neetu Singh Maam",
-                    "channel": "KD LIVE",
-                    "videoId": "7Yb-9E1LuUQ",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "hindi",
