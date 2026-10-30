@@ -100,10 +100,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Vedic maths calculation speed, simplification short tricks, and chapterwise concept marathons.",
             "videos": [
                 {
-                    "id": "math-dSfMbrVeOKA",
-                    "title": "Maths Tricks 🔥|| Simplification Trick || Aditya Ranjan Sir Maths | Rankers gurukul #shorts #maths",
-                    "channel": "Aditya Ranjan Talks",
-                    "videoId": "dSfMbrVeOKA",
+                    "id": "math-VYOM71ByWn4",
+                    "title": "Simplification : All Types in 1 Video 🔥 by Aditya Ranjan Sir Maths | Series Questions",
+                    "channel": "Maths WIZARD Aditya Ranjan",
+                    "videoId": "VYOM71ByWn4",
                     "duration": "35:00",
                     "views": "Top Class",
                     "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
@@ -401,34 +401,6 @@ window.ROZGAR_VIDEO_CLASSES = {
                     "title": "ARMY 1600 Meter Trial Running 4:30 Second में Complete कैसे करे ?",
                     "channel": "Berhampur Physical Academy",
                     "videoId": "IAVLukLClW0",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                },
-                {
-                    "id": "phys-qTlLr7zntx8",
-                    "title": "Hp police constable bharti hamirpur day 3 | 1500 mtr running second batch 👮‍♂️",
-                    "channel": "Himachal Se Munda",
-                    "videoId": "qTlLr7zntx8",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                },
-                {
-                    "id": "phys-XVsKm60LLzg",
-                    "title": "Hp police constable bharti hamirpur day 3 first batch 1500 mtr running",
-                    "channel": "Himachal Se Munda",
-                    "videoId": "XVsKm60LLzg",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
