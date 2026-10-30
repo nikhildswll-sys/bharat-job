@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-rasnanipra-vacancy-2026-2-panel-adv-30-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "30/10/2026",
+        "title": "RASNANIPRA Vacancy 2026 - 2 Panel Advocate",
+        "post_name": "Panel Advocate",
+        "vacancies": "2 Posts",
+        "qualification": "Graduate",
+        "last_date": "16-11-2026",
+        "notification_url": "https://scea.maharashtra.gov.in/Upload/PDF/SCI_Advocate_Advt.pdf",
+        "apply_url": "https://scea.maharashtra.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-m-h-shinde-mahavidyalaya-tisangi-va-30-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10-11-2026",
         "notification_url": "https://tiss.ac.in/uploads/files/Advertisement-_Pm__Parzor_Studies.pdf",
         "apply_url": "https://tiss.ac.in/uploads/files/Advertisement-_Pm__Parzor_Studies.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-iiit-nagpur-vacancy-2026-10-senior--30-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "30/10/2026",
-        "title": "IIIT Nagpur Vacancy 2026 - 10 Senior Officer, Student Counsellor and More",
-        "post_name": "Senior Officer, Student Counsellor and More",
-        "vacancies": "10 Posts",
-        "qualification": "Graduate, B.Tech/B.E, MBBS, B.Sc, M.Sc, B.A, Diploma",
-        "last_date": "19-11-2026",
-        "notification_url": "https://iiitn.ac.in/media/552ce26bde9f47a7a9508d9d75c14545.pdf",
-        "apply_url": "https://iiitn.ac.in",
         "status": "Application Open"
     },
     {
