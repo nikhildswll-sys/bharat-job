@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "30 Oct 2026 | 06:41 PM IST",
+    "timestamp": "30 Oct 2026 | 06:51 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -61,9 +61,9 @@ window.ROZGAR_MARKET = {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 106.08,
-            "change": "-0.35",
-            "percent": "-0.33%",
+            "rate": 106.04,
+            "change": "-0.39",
+            "percent": "-0.37%",
             "is_up": false
         },
         {
@@ -71,7 +71,7 @@ window.ROZGAR_MARKET = {
             "code": "GBP",
             "symbol": "£",
             "rate": 127.19,
-            "change": "-0.14",
+            "change": "-0.15",
             "percent": "-0.11%",
             "is_up": false
         },
@@ -88,18 +88,18 @@ window.ROZGAR_MARKET = {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 67.95,
+            "rate": 67.94,
             "change": "-0.09",
-            "percent": "-0.13%",
+            "percent": "-0.14%",
             "is_up": false
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 66.7,
-            "change": "-0.24",
-            "percent": "-0.35%",
+            "rate": 66.69,
+            "change": "-0.25",
+            "percent": "-0.37%",
             "is_up": false
         },
         {
@@ -107,7 +107,7 @@ window.ROZGAR_MARKET = {
             "code": "SGD",
             "symbol": "S$",
             "rate": 74.28,
-            "change": "-0.11",
+            "change": "-0.10",
             "percent": "-0.14%",
             "is_up": false
         },
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹138,350",
-            "raw_price": 138350.0,
-            "percent": "-1.77%",
+            "price": "₹138,500",
+            "raw_price": 138500.0,
+            "percent": "-2.11%",
             "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹126,730",
-            "raw_price": 126730.0,
-            "percent": "-1.77%",
+            "price": "₹126,870",
+            "raw_price": 126870.0,
+            "percent": "-2.11%",
             "is_up": false
         },
         {
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-4.42%",
+            "percent": "-5.01%",
             "is_up": false
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$113.07 (₹10,735)",
-            "raw_price": 113.07,
-            "percent": "+2.05%",
+            "price": "$113.08 (₹10,736)",
+            "raw_price": 113.08,
+            "percent": "+2.06%",
             "is_up": true
         }
     ],
