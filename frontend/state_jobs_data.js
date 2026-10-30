@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-bbau-vacancy-2026-1-consultant-leve-30-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "30/10/2026",
+        "title": "BBAU Vacancy 2026 - 1 Consultant (Level-I) (Sports, Physical Education and Coaching)",
+        "post_name": "Consultant (Level-I) (Sports, Physical Education and Coaching)",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D, Post Graduate, Diploma, M.P.Ed",
+        "last_date": "05-11-2026",
+        "notification_url": "https://www.bbau.ac.in/Office%20Notice/off%20note/oct26/EST48249-L.pdf",
+        "apply_url": "https://www.bbau.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-allahabad-high-court-vacancy-2026-1-30-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12-11-2026",
         "notification_url": "https://www.bhu.ac.in/Images/files/Advt%20N0%2009-2025-26%20(VVK-Teaching%20and%20Non-teaching%20post)_28_10_2026(1).pdf",
         "apply_url": "https://www.bhu.ac.in/rac",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-mgkvp-vacancy-2026-3-guest-teacher--29-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "29/10/2026",
-        "title": "MGKVP Vacancy 2026 - 3 Guest Teacher, Subject Expert and More",
-        "post_name": "Guest Teacher, Subject Expert and More",
-        "vacancies": "3 Posts",
-        "qualification": "B.A, LLB",
-        "last_date": "03-11-2026",
-        "notification_url": "https://mgkvp.ac.in/Uploads/Notifications/Recruitment_232183376.pdf",
-        "apply_url": "https://mgkvp.ac.in",
         "status": "Application Open"
     },
     {
@@ -1354,6 +1354,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-jc-bose-ust-vacancy-2026-1-senior-r-30-10-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "30/10/2026",
+        "title": "JC Bose UST Vacancy 2026 - 1 Senior Research Fellow",
+        "post_name": "Senior Research Fellow",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D, Post Graduate",
+        "last_date": "10-11-2026",
+        "notification_url": "https://jcboseust.ac.in/assets/files/Advertisement_for_Senior_Research_Fellow_for_research_proj_NHYG1Nc._of_CSA_Funded_by_HSHEC.pdf",
+        "apply_url": "https://jcboseust.ac.in/assets/files/Advertisement_for_Senior_Research_Fellow_for_research_proj_NHYG1Nc._of_CSA_Funded_by_HSHEC.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-ppqs-vacancy-2026-1-consultant-lega-30-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1589,23 +1606,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "02-11-2026",
         "notification_url": "https://skau.ac.in/downloads/files/n6ae081f5327bf.pdf",
         "apply_url": "https://skau.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-nhpc-vacancy-2026-1-consultant-safe-27-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "27/10/2026",
-        "title": "NHPC Vacancy 2026 - 1 Consultant (Safety)",
-        "post_name": "Consultant (Safety)",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E, Diploma",
-        "last_date": "23-11-2026",
-        "notification_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1793084987_4256.pdf",
-        "apply_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1793084987_4256.pdf",
         "status": "Application Open"
     },
     {
