@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-echs-vacancy-2026-1-medical-officer-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "ECHS Vacancy 2026 - 1 Medical Officer",
+        "post_name": "Medical Officer",
+        "vacancies": "1 Posts",
+        "qualification": "MBBS",
+        "last_date": "12-11-2026",
+        "notification_url": "https://www.echs.gov.in/assets/advertisement/Advt%20for%20AF%20Stn%20Tughlakabad%20on%2012%20Nov.pdf",
+        "apply_url": "https://www.echs.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-gem-vacancy-2026-manager-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "13-11-2026",
         "notification_url": "https://www.rrbapply.gov.in/assets/forms/CEN_07_2026_NTPC_UG.pdf",
         "apply_url": "https://www.rrbapply.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-aiims-delhi-vacancy-2026-4-project--29-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "29/10/2026",
-        "title": "AIIMS Delhi Vacancy 2026 - 4 Project Research Scientist, Project Nurse and More",
-        "post_name": "Project Research Scientist, Project Nurse and More",
-        "vacancies": "4 Posts",
-        "qualification": "B.Sc",
-        "last_date": "13-11-2026",
-        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/readiationonco-29-10-26.pdf",
-        "apply_url": "https://www.icmr.gov.in",
         "status": "Application Open"
     },
     {
@@ -1354,6 +1354,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-thsti-vacancy-2026-2-data-manager-p-30-10-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "30/10/2026",
+        "title": "THSTI Vacancy 2026 - 2 Data Manager, Project Research Scientist",
+        "post_name": "Data Manager, Project Research Scientist",
+        "vacancies": "2 Posts",
+        "qualification": "Graduate, Post Graduate",
+        "last_date": "17-11-2026",
+        "notification_url": "https://recruitment.thsti.in/public/upload/job_pdf/Project%20Post_JD%20(1).pdf",
+        "apply_url": "https://www.thsti.res.in",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-thsti-vacancy-2026-7-lab-technician-26-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1368,23 +1385,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "17-11-2026",
         "notification_url": "https://recruitment.thsti.in/public/upload/job_pdf/179292768678web-advt-RN-22.pdf",
         "apply_url": "https://thsti.res.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-thsti-vacancy-2026-2-data-manager-p-30-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "30/10/2026",
-        "title": "THSTI Vacancy 2026 - 2 Data Manager, Project Research Scientist",
-        "post_name": "Data Manager, Project Research Scientist",
-        "vacancies": "2 Posts",
-        "qualification": "Post Graduate, Graduate",
-        "last_date": "17-11-2026",
-        "notification_url": "https://recruitment.thsti.in/public/upload/job_pdf/Project%20Post_JD%20(1).pdf",
-        "apply_url": "https://www.thsti.res.in",
         "status": "Application Open"
     },
     {
@@ -1606,6 +1606,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10-11-2026",
         "notification_url": "https://hssc.gov.in",
         "apply_url": "https://hssc.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-csir-neeri-vacancy-2026-1-project-a-30-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "30/10/2026",
+        "title": "CSIR-NEERI Vacancy 2026 - 1 Project Associate-II",
+        "post_name": "Project Associate-II",
+        "vacancies": "1 Posts",
+        "qualification": "B.Tech/B.E, M.E/M.Tech, M.Sc",
+        "last_date": "17-11-2026",
+        "notification_url": "https://recruitment.neeri.res.in/appform/Recruit/1793337345_RECRUIT_SMG_5F_IT&DIU_30102026.pdf",
+        "apply_url": "https://recruitment.neeri.res.in/appform/Recruit/1793337345_RECRUIT_SMG_5F_IT&DIU_30102026.pdf",
         "status": "Application Open"
     },
     {
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "18-11-2026",
         "notification_url": "https://bel-india.in/wp-content/uploads/2026/10/External-Ad-2026-English-1.pdf",
         "apply_url": "https://bel-india.in/wp-content/uploads/2026/10/External-Ad-2026-English-1.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-medical-education-department-vacanc-29-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "29/10/2026",
-        "title": "Medical Education Department Vacancy 2026 - 5 Section Officer, Senior Grade Stenographer and More",
-        "post_name": "Section Officer, Senior Grade Stenographer and More",
-        "vacancies": "5 Posts",
-        "qualification": "Retired Staff",
-        "last_date": "05-11-2026",
-        "notification_url": "https://maharashtra.gov.in/Site/Upload/PDF/Medical-Education-Department-29-10-2026.pdf",
-        "apply_url": "https://maharashtra.gov.in/",
         "status": "Application Open"
     },
     {
