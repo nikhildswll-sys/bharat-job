@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-icar-nbpgr-vacancy-2026-2-young-pro-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "ICAR-NBPGR Vacancy 2026 - 2 Young Professional-II",
+        "post_name": "Young Professional-II",
+        "vacancies": "2 Posts",
+        "qualification": "Graduate, Diploma",
+        "last_date": "27-11-2026",
+        "notification_url": "https://nbpgr.org.in/nbpgr2023/wp-content/uploads/2026/10/CRP-Genomics-Advt-YP-2_website-1.pdf#scrollbar=1&toolbar=1",
+        "apply_url": "https://nbpgr.org.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-delhi-university-vacancy-2026-215-a-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -178,23 +195,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "30-10-2026",
         "notification_url": "https://www.ilbs.in/images/media/faculty-form.pdf",
         "apply_url": "https://www.ilbs.in/images/media/faculty-form.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-icar-nbpgr-vacancy-2026-2-young-pro-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "ICAR-NBPGR Vacancy 2026 - 2 Young Professional-II",
-        "post_name": "Young Professional-II",
-        "vacancies": "2 Posts",
-        "qualification": "Diploma, Graduate",
-        "last_date": "27-11-2026",
-        "notification_url": "https://nbpgr.org.in/nbpgr2023/wp-content/uploads/2026/10/CRP-Genomics-Advt-YP-2_website-1.pdf#scrollbar=1&toolbar=1",
-        "apply_url": "https://nbpgr.org.in/nbpgr2023/wp-content/uploads/2026/10/CRP-Genomics-Advt-YP-2_website-1.pdf#scrollbar=1&toolbar=1",
         "status": "Application Open"
     },
     {
