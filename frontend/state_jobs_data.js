@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-maids-vacancy-2026-1-icmr-project-r-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "MAIDS Vacancy 2026 - 1 ICMR Project Research Scientist-I (Non-Medical)",
+        "post_name": "ICMR Project Research Scientist-I (Non-Medical)",
+        "vacancies": "1 Posts",
+        "qualification": "B.Des, B.Tech/B.E",
+        "last_date": "13-11-2026",
+        "notification_url": "https://maids.delhi.gov.in/sites/default/files/maids/circulars-orders/icmr_project_research_scientist_i.pdf",
+        "apply_url": "https://maids.delhi.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-vmmc-safdarjung-hospital-vacancy-20-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "02-11-2026",
         "notification_url": "https://icsil.in/sites/default/files/2026-10/DSIIDC-Attendant%20%20Kichen%20Helper%20(02.11.2026).pdf",
         "apply_url": "https://icsil.in/sites/default/files/2026-10/DSIIDC-Attendant%20%20Kichen%20Helper%20(02.11.2026).pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-hci-vacancy-2026-7-manager-purchase-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "HCI Vacancy 2026 - 7 Manager (Purchase), Junior Sous Chef, Commis-I (Indian), Commis-I (Bakery & Confectionery...",
-        "post_name": "Manager (Purchase), Junior Sous Chef, Commis-I (Indian), Commis-I (Bakery & Confectionery), Associate-Engineering",
-        "vacancies": "7 Posts",
-        "qualification": "Graduate, B.Tech/B.E, Diploma, ITI, 12TH, Other",
-        "last_date": "12-11-2026",
-        "notification_url": "https://plone.allianceair.in/allianceair/en/assets/careers/revised-criteria-final-hci-29-10-2026.pdf",
-        "apply_url": "https://plone.allianceair.in/allianceair/en/assets/careers/revised-criteria-final-hci-29-10-2026.pdf",
         "status": "Application Open"
     },
     {
