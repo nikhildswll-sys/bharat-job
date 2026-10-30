@@ -98,7 +98,36 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "maths",
             "name": "Speed Maths & Quantitative Aptitude",
             "description": "Vedic maths calculation speed, simplification short tricks, and chapterwise concept marathons.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "math-_VBnq3CUdfY",
+                    "title": "(06) 3D Mensuration Prism (प्रिज्म) Complete Concept Series | SSC Maths by Gagan Pratap Sir",
+                    "channel": "Champion Publication",
+                    "videoId": "_VBnq3CUdfY",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Maths",
+                        "Calculation Speed",
+                        "Short Tricks"
+                    ]
+                },
+                {
+                    "id": "math-VtrX1aoH8LA",
+                    "title": "🔥 Gagan Pratap Sir की Maths Formula Pocket Book कैसी है? 😱 | Full Review #shorts",
+                    "channel": "Unbox The Book",
+                    "videoId": "VtrX1aoH8LA",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Maths",
+                        "Calculation Speed",
+                        "Short Tricks"
+                    ]
+                }
+            ]
         },
         {
             "id": "reasoning",
