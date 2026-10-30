@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-sbc-exports-ltd-vacancy-2026-1-scie-30-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "30/10/2026",
+        "title": "SBC Exports Ltd. Vacancy 2026 - 1 Scientific Assistant (Biomedical Waste)",
+        "post_name": "Scientific Assistant (Biomedical Waste)",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate, B.Sc, Diploma, DMLT",
+        "last_date": "06-11-2026",
+        "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2534",
+        "apply_url": "https://tmc.gov.in/postmaster/Careers",
+        "status": "Application Open"
+    },
+    {
         "id": "up-iim-lucknow-vacancy-2026-1-research-30-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "04-11-2026",
         "notification_url": "https://www.ssvv.ac.in/download/advt/advt-2026/shashtrarth_mv_advt.pdf",
         "apply_url": "https://www.ssvv.ac.in/download/advt/advt-2026/shashtrarth_mv_advt.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-cmo-raebareli-vacancy-2026-18-medic-29-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "29/10/2026",
-        "title": "CMO Raebareli Vacancy 2026 - 18 Medical Officer",
-        "post_name": "Medical Officer",
-        "vacancies": "18 Posts",
-        "qualification": "MBBS",
-        "last_date": "17-11-2026",
-        "notification_url": "https://cdn.s3waas.gov.in/s3e3796ae838835da0b6f6ea37bcf8bcb7/uploads/2026/10/17931893901048.pdf",
-        "apply_url": "https://raebareli.nic.in/",
         "status": "Application Open"
     },
     {
