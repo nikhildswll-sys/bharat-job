@@ -89,7 +89,7 @@ window.ROZGAR_STATE_JOBS = [
         "title": "NIPGR Vacancy 2026 - 2 Research Associate-I",
         "post_name": "Research Associate-I",
         "vacancies": "2 Posts",
-        "qualification": "M.Phil/Ph.D, M.E/M.Tech",
+        "qualification": "M.E/M.Tech, M.Phil/Ph.D",
         "last_date": "07-11-2026",
         "notification_url": "https://nipgr.ac.in/nipgrv4/wp-content/uploads/2026/10/Advt_Dr._Gopaljee-_Jha_23-10-2026.pdf",
         "apply_url": "https://nipgr.ac.in/nipgrv4/latest-vacancies/",
