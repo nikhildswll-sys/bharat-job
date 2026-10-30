@@ -2561,23 +2561,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "uttarakhand-iit-roorkee-vacancy-2026-1-junior-r-28-10-2026-2",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "28/10/2026",
-        "title": "IIT Roorkee Vacancy 2026 - 1 Junior Research Fellow",
-        "post_name": "Junior Research Fellow",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E, M.E/M.Tech, M.Sc",
-        "last_date": "30-10-2026",
-        "notification_url": "https://iitr.ac.in/Careers/static/Project_Jobs/CSE/2026/adv27102026.pdf",
-        "apply_url": "https://iitr.ac.in",
-        "status": "Application Open"
-    },
-    {
         "id": "uttarakhand-iit-roorkee-vacancy-2026-1-post-doc-27-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -2626,6 +2609,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "15-11-2026",
         "notification_url": "https://iitr.ac.in/Careers/static/Post_Doctoral_Fellowship/MI/2026/adv261020262.pdf",
         "apply_url": "https://www.iitr.ac.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "uttarakhand-nih-vacancy-2026-1-project-associat-27-10-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "27/10/2026",
+        "title": "NIH Vacancy 2026 - 1 Project Associate-I",
+        "post_name": "Project Associate-I",
+        "vacancies": "1 Posts",
+        "qualification": "Any Post Graduate",
+        "last_date": "16-11-2026",
+        "notification_url": "https://nihroorkee.gov.in/job27102026.pdf",
+        "apply_url": "https://www.nihroorkee.gov.in",
         "status": "Application Open"
     }
 ];
