@@ -1,13 +1,9 @@
 name: Auto Scraper & Portal Refresh
 
 on:
-  # Schedule moved to public runner (system-perf-metrics) for UNLIMITED free minutes
-  # schedule:
-  #   - cron: '17,47 * * * *'
   workflow_dispatch:
   repository_dispatch:
     types: [auto_ping, live_sync]
-    # Allows you to manually trigger the scraper anytime with one click in GitHub Actions tab
 
 permissions:
   contents: write
@@ -55,7 +51,7 @@ jobs:
         run: |
           python scripts/sync_youtube_classes.py || true
 
-            - name: Auto-Update Daily Interactive Newspaper & News Feed
+      - name: Auto-Update Daily Interactive Newspaper & News Feed
         run: |
           python scripts/auto_update_newspaper.py || true
 
@@ -81,5 +77,3 @@ jobs:
             git push || true
             echo "has_changes=true" >> $GITHUB_OUTPUT
           fi
-
-# Migrated to Cloudflare Pages (Auto-deploys on git push)
