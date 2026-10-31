@@ -2374,6 +2374,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-nainital-bank-vacancy-2026-1-hr-adv-31-10-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "31/10/2026",
+        "title": "Nainital Bank Vacancy 2026 - 1 HR Advisor",
+        "post_name": "HR Advisor",
+        "vacancies": "1 Posts",
+        "qualification": "-",
+        "last_date": "07-11-2026",
+        "notification_url": "https://www.nainitalbank.bank.in/admin/Uploads/Careers/Attachements/4f9def2638c446f28937d5fc799b2a4a.pdf",
+        "apply_url": "https://www.nainitalbank.bank.in/admin/Uploads/Careers/Attachements/4f9def2638c446f28937d5fc799b2a4a.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-udd-vacancy-2026-8-urban-infrastruc-31-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -2609,23 +2626,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "06-11-2026",
         "notification_url": "https://geu.ac.in/careers/professor-associate-assistant-professor-ten",
         "apply_url": "https://www.geu.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-iit-roorkee-vacancy-2026-1-post-doc-27-10-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "27/10/2026",
-        "title": "IIT Roorkee Vacancy 2026 - 1 Post-Doctoral Fellow",
-        "post_name": "Post-Doctoral Fellow",
-        "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D",
-        "last_date": "30-11-2026",
-        "notification_url": "https://iitr.ac.in/Careers/static/Post_Doctoral_Fellowship/IIC/2026/adv26102026.pdf",
-        "apply_url": "https://iitr.ac.in/Careers/static/Post_Doctoral_Fellowship/IIC/2026/adv26102026.pdf",
         "status": "Application Open"
     }
 ];
