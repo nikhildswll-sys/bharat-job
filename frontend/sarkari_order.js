@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "nicl-assistant-2026"
   ],
   "results": [
+    "upsc-geo-scientist-2026",
     "up-co-operative-bank-various-post-2026",
     "bihar-bpsc-aes-2025",
     "rrb-ntpc-inter-level-2025",
@@ -70,7 +71,6 @@ window.SARKARI_SLUG_ORDER = {
     "cci-various-post-2026",
     "ssc-gd-constable-2026",
     "haryana-hpsc-hcs-2026",
-    "upsc-geo-scientist-2026",
     "rbi-officer-grade-b-2026",
     "rrb-technician-2026",
     "sbi-po-2026",
