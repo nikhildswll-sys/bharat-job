@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-aps-kamptee-vacancy-2026-1-principa-31-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "31/10/2026",
+        "title": "APS Kamptee Vacancy 2026 - 1 Principal",
+        "post_name": "Principal",
+        "vacancies": "1 Posts",
+        "qualification": "Post Graduate, MS/MD, B.Ed",
+        "last_date": "25-11-2026",
+        "notification_url": "https://www.apskamptee.in/upload/news/news-20109.pdf",
+        "apply_url": "https://www.apskamptee.in/upload/news/news-20109.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-central-railway-vacancy-2026-2-thea-31-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "13-11-2026",
         "notification_url": "https://iimmumbai.ac.in/storage/uploads/careers/2426/179335150150.pdf",
         "apply_url": "https://iimmumbai.ac.in/careers",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-shipping-corporation-of-india-vacan-09-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "09/10/2026",
-        "title": "Shipping Corporation of India Vacancy 2026 - 4 Assistant Medical Officer",
-        "post_name": "Assistant Medical Officer",
-        "vacancies": "4 Posts",
-        "qualification": "MBBS",
-        "last_date": "09-11-2026",
-        "notification_url": "https://www.shipindia.com/upload/Adv/Detailed_ad_HR_062026_final.pdf",
-        "apply_url": "https://www.shipindia.com/upload/Adv/Detailed_ad_HR_062026_final.pdf",
         "status": "Application Open"
     },
     {
