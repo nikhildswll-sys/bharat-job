@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-uppcl-vacancy-2026-7-director-01-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "01/11/2026",
+        "title": "UPPCL Vacancy 2026 - 7 Director",
+        "post_name": "Director",
+        "vacancies": "7 Posts",
+        "qualification": "B.Tech/B.E, Graduate, MBA/PGDM, B.Sc, B.A, ICWA",
+        "last_date": "21-11-2026",
+        "notification_url": "https://uppcl.org/site/writereaddata/siteContent/202610312347281408ADVT%20Directors.pdf",
+        "apply_url": "https://uppcl.org/site/writereaddata/siteContent/202610312347281408ADVT%20Directors.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-mmmut-vacancy-2026-2-chief-executiv-31-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "05-11-2026",
         "notification_url": "https://www.bbau.ac.in/Office%20Notice/off%20note/oct26/EST48249-L.pdf",
         "apply_url": "https://www.bbau.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-iim-lucknow-vacancy-2026-1-research-30-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "30/10/2026",
-        "title": "IIM Lucknow Vacancy 2026 - 1 Research Associate / Senior Research Associate",
-        "post_name": "Research Associate / Senior Research Associate",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E, MBA/PGDM, M.E/M.Tech, M.Phil/Ph.D",
-        "last_date": "08-11-2026",
-        "notification_url": "https://www.iiml.ac.in/sites/default/files/upload/jobs/401228266Advertisement%20for%20Research%20Staff_Prof%20Yash%20Daultani.pdf",
-        "apply_url": "https://www.iiml.ac.in",
         "status": "Application Open"
     },
     {
