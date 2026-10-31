@@ -306,12 +306,14 @@
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
 <!-- Left Content (7 Cols) -->
 <div class="lg:col-span-7 flex flex-col justify-center">
-<h1 class="text-2xl sm:text-3xl lg:text-[40px] font-black text-slate-900 tracking-tight leading-[1.15] mb-1.5 sm:mb-2">
-                                Find Your <br/>Government Job
-                            </h1>
-<p class="text-slate-600 text-xs sm:text-sm font-medium mb-4 sm:mb-6">
-                                Latest Government Jobs, Admit Cards, Results, News and Updates – All in One Place
-                            </p>
+<div id="dynamicHeroContainer" class="cursor-default select-none mb-4 sm:mb-6" title="Dynamic Govt Job Updates">
+    <h1 id="dynamicHeroHeading" class="text-2xl sm:text-3xl lg:text-[40px] font-black text-slate-900 tracking-tight leading-[1.15] mb-1.5 sm:mb-2 min-h-[58px] sm:min-h-[82px] lg:min-h-[92px] flex items-center transition-all duration-400 ease-out opacity-100 transform translate-y-0">
+        Find Your <br class="hidden sm:inline"/>Government Job
+    </h1>
+    <p id="dynamicHeroSubheading" class="text-slate-600 text-xs sm:text-sm font-medium min-h-[34px] sm:min-h-[40px] transition-all duration-400 ease-out opacity-100 transform translate-y-0 line-clamp-2">
+        Latest Government Jobs, Admit Cards, Results, News and Updates – All in One Place
+    </p>
+</div>
 <!-- Large Floating Search Bar with Live Suggestions Dropdown -->
 <div class="relative max-w-lg mb-4 sm:mb-6">
 <div class="bg-white rounded-2xl p-1 sm:p-1.5 shadow-sm border border-neutral-200 flex items-center gap-1.5 sm:gap-2 focus-within:ring-2 focus-within:ring-blue-600 transition-all">
@@ -959,39 +961,6 @@
 </div>
 </div>
 <!-- 1.5 FEATURED EXAM NOTICE CARD -->
-<div class="bg-gradient-to-r from-orange-50 via-amber-50 to-red-50 dark:from-slate-900 dark:via-orange-950/20 dark:to-slate-900 border border-orange-200/90 dark:border-orange-900/40 rounded-2xl p-4 sm:p-5 shadow-xs transition-all hover:shadow-md">
-<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-<div class="flex items-start gap-3">
-<div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-500 to-orange-500 text-white flex items-center justify-center font-black text-lg shadow-sm shrink-0">
-                                🔥
-                            </div>
-<div>
-<div class="flex items-center gap-2 mb-1 flex-wrap">
-<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-red-600 text-white shadow-2xs">
-<span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
-                                        Featured Exam Guide
-                                    </span>
-<span class="text-[11px] font-bold text-amber-800 dark:text-amber-400 bg-amber-100/80 dark:bg-amber-950/60 px-2 py-0.5 rounded-md">High Demand Topic</span>
-<span class="text-xs text-neutral-500 dark:text-neutral-400">LOC Closed Oct 21 • Expected Nov/Dec</span>
-</div>
-<a class="group" href="posts/cbse-class-10-date-sheet-2027.html">
-<h2 class="text-base sm:text-lg font-black text-slate-900 dark:text-white group-hover:text-blue-600 transition-colors leading-snug">
-                                        🚀 CBSE Class 10 Date Sheet 2027 (Expected): Timetable, LOC Updates &amp; Preparation Tips
-                                    </h2>
-</a>
-<p class="text-xs text-neutral-600 dark:text-slate-300 mt-1 line-clamp-1 sm:line-clamp-none">
-                                    Official cbse.gov.in status, expected start date (Mid-Feb 2027), step-by-step PDF download guide &amp; NCERT revision hacks.
-                                </p>
-</div>
-</div>
-<div class="flex items-center gap-2 shrink-0 self-start md:self-center">
-<a class="bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-xs transition-transform active:scale-95 flex items-center gap-2 whitespace-nowrap" href="posts/cbse-class-10-date-sheet-2027.html">
-<span>Read Full Guide →</span>
-</a>
-</div>
-</div>
-</div>
-</div>
 <!-- RIGHT COLUMN: MULTI-MODULE HUB (Span 4 out of 12) -->
 <div class="lg:col-span-4 flex flex-col gap-6">
 <!-- 1. NEWSPAPER & DIGITAL E-PAPER SECTION -->
@@ -2559,5 +2528,68 @@
                         });
                     })();
                 </script>
+<script>
+// Dynamic Hero Headline Rotating Animation (Option A)
+(function() {
+    const punchlines = [
+        { title: "Find Your <br class='hidden sm:inline'/>Government Job", sub: "Latest Government Jobs, Admit Cards, Results, News and Updates – All in One Place" },
+        { title: "Find Your <br class='hidden sm:inline'/>Dream Govt Job", sub: "100% Verified Vacancies, Official Application Portals & Real-Time Alerts." },
+        { title: "Crack Your <br class='hidden sm:inline'/>Next Sarkari Exam", sub: "Admit Cards, Exam City Slips & Answer Keys Available with 1-Click Direct Links." },
+        { title: "Apni Manpasand <br class='hidden sm:inline'/>Sarkari Naukri Pao", sub: "SSC, Railway, Banking, Police & Defence Bharti ki Sabse Tez aur Asali Jankari." },
+        { title: "Official Results <br class='hidden sm:inline'/>& Scorecards Live", sub: "Cut-Off Marks, Merit Lists aur Direct Scorecard Download Links Bina Kisi Spam Ke." },
+        { title: "Taiyari Se Lekar <br class='hidden sm:inline'/>Selection Tak", sub: "Daily E-Paper, Video Classes, Current Affairs aur Exam Utilities Ek Hi Jagah." },
+        { title: "Never Miss A <br class='hidden sm:inline'/>Govt Exam Deadline", sub: "Closing Soon Forms, Correction Windows aur Admit Cards ke Real-Time Alerts." },
+        { title: "10th, 12th & <br class='hidden sm:inline'/>Graduate Vacancies", sub: "Har Qualification ke Liye All-India Central aur State Government Recruitment." },
+        { title: "RozgarOne: Bharat Ka <br class='hidden sm:inline'/>Apna Job Portal", sub: "Tez, Vishwasniya aur Asali Sarkari Notification — Seedhe Departmental Portals Se." },
+        { title: "Direct Online <br class='hidden sm:inline'/>Application Links", sub: "No Pop-up Ads, No Confusion — 1-Click Official Online Apply Portals." },
+        { title: "Defence, Police & <br class='hidden sm:inline'/>Paramilitary Bharti", sub: "Army, Airforce, Navy, CISF, CRPF & State Police GD/SI Recruitment Updates." },
+        { title: "Railway RRB & <br class='hidden sm:inline'/>NTPC Zone Alerts", sub: "Station Master, Technician, ALP, Group D & Level-1 Recruitment Hub." },
+        { title: "SSC CGL, CHSL <br class='hidden sm:inline'/>& MTS Corner", sub: "Exam Calendars, Tier-1 & Tier-2 Answer Keys, Objection Tracker aur Scorecards." },
+        { title: "Free Tools For <br class='hidden sm:inline'/>Govt Form Filling", sub: "Passport Photo Resizer strictly 20KB-50KB, Name-Date on Photo & Age Calculator." },
+        { title: "State-Wise Bharti <br class='hidden sm:inline'/>& Rozgar Samachar", sub: "UP, Bihar, Rajasthan, MP, Haryana aur Sabhi Rajyon ki Taaza Vacancies." },
+        { title: "Instant Live <br class='hidden sm:inline'/>Telegram & WhatsApp Alerts", sub: "Har naye recruitment notification ka verified PDF aur direct apply link sabse pehle." }
+    ];
+
+    let currentIndex = 0;
+    let isPaused = false;
+    const h1 = document.getElementById('dynamicHeroHeading');
+    const p = document.getElementById('dynamicHeroSubheading');
+    const container = document.getElementById('dynamicHeroContainer');
+
+    if (!h1 || !p || !container) return;
+
+    container.addEventListener('mouseenter', () => { isPaused = true; });
+    container.addEventListener('mouseleave', () => { isPaused = false; });
+    container.addEventListener('touchstart', () => { isPaused = true; }, { passive: true });
+    container.addEventListener('touchend', () => { setTimeout(() => { isPaused = false; }, 4000); }, { passive: true });
+
+    function rotateHero() {
+        if (isPaused) return;
+        currentIndex = (currentIndex + 1) % punchlines.length;
+        const next = punchlines[currentIndex];
+
+        // Smooth fade out
+        h1.classList.remove('opacity-100', 'translate-y-0');
+        h1.classList.add('opacity-0', '-translate-y-2');
+        p.classList.remove('opacity-100', 'translate-y-0');
+        p.classList.add('opacity-0', '-translate-y-1');
+
+        setTimeout(() => {
+            h1.innerHTML = next.title;
+            p.textContent = next.sub;
+
+            // Smooth fade in
+            h1.classList.remove('opacity-0', '-translate-y-2');
+            h1.classList.add('opacity-100', 'translate-y-0');
+            p.classList.remove('opacity-0', '-translate-y-1');
+            p.classList.add('opacity-100', 'translate-y-0');
+        }, 350);
+    }
+
+    // Change every 5 seconds (5000ms)
+    setInterval(rotateHero, 5000);
+})();
+</script>
+
 </body>
 </html>
