@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-jamia-hamdard-vacancy-2026-1-regist-31-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "31/10/2026",
+        "title": "Jamia Hamdard Vacancy 2026 - 1 Registrar",
+        "post_name": "Registrar",
+        "vacancies": "1 Posts",
+        "qualification": "Post Graduate, M.Phil/Ph.D",
+        "last_date": "20-11-2026",
+        "notification_url": "https://www.jamiahamdard.ac.in/uploads/files/Detailed_Advt__for_the_Post_of_Registrar_Jamia_Hamdard_(1).pdf",
+        "apply_url": "https://www.Jamiahamdard.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ongc-vacancy-2026-3047-apprentice-31-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "19-11-2026",
         "notification_url": "https://crcs.gov.in/public/uploads/society_notification/6ae443c39ed09_scan_20261030(3)_compressed.pdf",
         "apply_url": "https://crcs.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-supreme-court-vacancy-2026-15-court-13-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "13/10/2026",
-        "title": "Supreme Court Vacancy 2026 - 15 Court Master",
-        "post_name": "Court Master",
-        "vacancies": "15 Posts",
-        "qualification": "Any Graduate",
-        "last_date": "15-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026103035.pdf",
-        "apply_url": "https://www.sci.gov.in/",
         "status": "Application Open"
     },
     {
@@ -2384,7 +2384,7 @@ window.ROZGAR_STATE_JOBS = [
         "title": "UDD Vacancy 2026 - 8 Urban Infrastructure Expert, Urban Planner and More",
         "post_name": "Urban Infrastructure Expert, Urban Planner and More",
         "vacancies": "8 Posts",
-        "qualification": "Graduate, Diploma, B.Tech/B.E, M.E/M.Tech, MBA/PGDM, MCA",
+        "qualification": "Graduate, B.Tech/B.E, Diploma, MBA/PGDM, MCA, M.E/M.Tech",
         "last_date": "16-11-2026",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s38208974663db80265e9bfe7b222dcb18/uploads/2026/10/20261031240538056.pdf",
         "apply_url": "https://www.udd.uk.gov.in",
