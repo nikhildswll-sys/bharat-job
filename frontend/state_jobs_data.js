@@ -2374,6 +2374,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-udd-vacancy-2026-8-urban-infrastruc-31-10-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "31/10/2026",
+        "title": "UDD Vacancy 2026 - 8 Urban Infrastructure Expert, Urban Planner and More",
+        "post_name": "Urban Infrastructure Expert, Urban Planner and More",
+        "vacancies": "8 Posts",
+        "qualification": "Graduate, Diploma, B.Tech/B.E, M.E/M.Tech, MBA/PGDM, MCA",
+        "last_date": "16-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s38208974663db80265e9bfe7b222dcb18/uploads/2026/10/20261031240538056.pdf",
+        "apply_url": "https://www.udd.uk.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-udd-uttarakhand-vacancy-2026-8-urba-31-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -2609,23 +2626,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "30-11-2026",
         "notification_url": "https://iitr.ac.in/Careers/static/Post_Doctoral_Fellowship/IIC/2026/adv26102026.pdf",
         "apply_url": "https://iitr.ac.in/Careers/static/Post_Doctoral_Fellowship/IIC/2026/adv26102026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-nih-vacancy-2026-4-consultant-young-27-10-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "27/10/2026",
-        "title": "NIH Vacancy 2026 - 4 Consultant, Young Professional",
-        "post_name": "Consultant, Young Professional",
-        "vacancies": "4 Posts",
-        "qualification": "Graduate, Post Graduate, B.Tech/B.E, MBA/PGDM",
-        "last_date": "13-11-2026",
-        "notification_url": "https://nihroorkee.gov.in/job26102026.pdf",
-        "apply_url": "https://www.nihroorkee.gov.in",
         "status": "Application Open"
     }
 ];
