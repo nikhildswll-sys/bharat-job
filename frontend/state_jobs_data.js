@@ -2119,6 +2119,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-itda-sahibganj-vacancy-2026-13-tgt--30-10-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "30/10/2026",
+        "title": "ITDA Sahibganj Vacancy 2026 - 13 TGT Librarian, Hindi Teacher and More",
+        "post_name": "TGT Librarian, Hindi Teacher and More",
+        "vacancies": "13 Posts",
+        "qualification": "Graduate, BCA, B.Ed, B.Sc, B.Tech/B.E, Diploma",
+        "last_date": "20-11-2026",
+        "notification_url": "https://cdn.s3waas.gov.in/s369421f032498c97020180038fddb8e24/uploads/2026/10/17933617585006.pdf",
+        "apply_url": "https://www.sahibganj.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-iit-ism-dhanbad-vacancy-2026-1-juni-31-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2167,23 +2184,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "15-11-2026",
         "notification_url": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/964/Project%20JRF_2026-10-30_21-25-58.pdf",
         "apply_url": "https://people.iitism.ac.in/~research/Projectopening.php",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-itda-sahibganj-vacancy-2026-13-tgt--30-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "30/10/2026",
-        "title": "ITDA Sahibganj Vacancy 2026 - 13 TGT Librarian, Hindi Teacher and More",
-        "post_name": "TGT Librarian, Hindi Teacher and More",
-        "vacancies": "13 Posts",
-        "qualification": "B.Tech/B.E, B.Sc, BCA, B.Ed, Diploma, Graduate",
-        "last_date": "20-11-2026",
-        "notification_url": "https://cdn.s3waas.gov.in/s369421f032498c97020180038fddb8e24/uploads/2026/10/17933617585006.pdf",
-        "apply_url": "https://www.sahibganj.nic.in",
         "status": "Application Open"
     },
     {
