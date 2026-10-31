@@ -54,7 +54,6 @@ window.SARKARI_SLUG_ORDER = {
     "bob-so-2026"
   ],
   "results": [
-    "isro-assistant-2026",
     "rrb-ntpc-inter-level-2025",
     "upsc-geo-scientist-2026",
     "up-co-operative-bank-various-post-2026",
@@ -82,6 +81,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-cane-supervisor-2026"
   ],
   "answer_keys": [
+    "isro-assistant-2026",
     "bpsc-apo-2026",
     "rrb-section-controller-03-2026",
     "rrb-technician-2026",
