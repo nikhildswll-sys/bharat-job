@@ -1099,20 +1099,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-aiims-bhopal-vacancy-2026-1-senior--31-10-2026",
+        "id": "mp-aiims-bhopal-vacancy-2026-92-senior-31-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
         "state_badge": "MP",
         "state_color": "emerald",
         "official_portal": "https://esb.mp.gov.in",
         "post_date": "31/10/2026",
-        "title": "AIIMS Bhopal Vacancy 2026 - 1 Senior Resident (Non-Academic)",
+        "title": "AIIMS Bhopal Vacancy 2026 - 92 Senior Resident (Non-Academic)",
         "post_name": "Senior Resident (Non-Academic)",
-        "vacancies": "1 Posts",
-        "qualification": "MS/MD, DNB, DM",
+        "vacancies": "92 Posts",
+        "qualification": "DM, DNB, Master of Dental Surgery, MS/MD",
         "last_date": "15-11-2026",
         "notification_url": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/Download/Advertisement_details31102026.pdf",
-        "apply_url": "http://www.aiimsbhopal.edu.in",
+        "apply_url": "https://www.aiimsbhopal.edu.in/",
         "status": "Application Open"
     },
     {

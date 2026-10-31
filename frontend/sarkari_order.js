@@ -1,5 +1,6 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "armed-forces-afms-ssc-medical-officer-2026",
     "bihar-bceceb-sr-resident-tutor-phase-3-2026",
     "nta-jee-mains-session-i-2027",
     "bihar-bssc-field-assistant-pre-result-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrc-nwr-apprentice-2026",
     "bhel-artisan-various-trade-post-2026",
     "dsssb-sweeper-chowkidar-2026",
-    "rrb-isolated-categories-2026",
-    "isro-sdsc-shar-various-post-2026"
+    "rrb-isolated-categories-2026"
   ],
   "admit_cards": [
     "upsssc-pet-2026",
