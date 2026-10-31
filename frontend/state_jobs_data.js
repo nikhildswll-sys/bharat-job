@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ilbs-vacancy-2026-8-faculty-and-con-31-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "31/10/2026",
+        "title": "ILBS Vacancy 2026 - 8 Faculty and Consultant",
+        "post_name": "Faculty and Consultant Posts",
+        "vacancies": "8 Posts",
+        "qualification": "M.Phil/Ph.D, Graduate",
+        "last_date": "03-11-2026",
+        "notification_url": "https://www.ilbs.in/images/media/faculty-form.pdf",
+        "apply_url": "https://www.ilbs.in/images/media/faculty-form.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ongc-vacancy-2026-3047-apprentice-31-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -317,20 +334,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-crcs-vacancy-2026-4-young-professio-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "CRCS Vacancy 2026 - 4 Young Professionals (Finance)",
-        "post_name": "Young Professionals (Finance)",
-        "vacancies": "4 Posts",
-        "qualification": "ICMAI, ICSI, MBA/PGDM, Member of ICAI",
-        "last_date": "19-11-2026",
-        "notification_url": "https://crcs.gov.in/public/uploads/society_notification/6ae443c39ed09_scan_20261030(3)_compressed.pdf",
-        "apply_url": "https://crcs.gov.in",
+        "id": "up-amu-vacancy-2026-6-senior-resident-31-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "31/10/2026",
+        "title": "AMU Vacancy 2026 - 6 Senior Resident",
+        "post_name": "Senior Resident",
+        "vacancies": "6 Posts",
+        "qualification": "-",
+        "last_date": "07-11-2026",
+        "notification_url": "https://api.amu.ac.in/storage/file/8003/jobs/1793440897.pdf",
+        "apply_url": "https://careers.amuonline.ac.in",
         "status": "Application Open"
     },
     {
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "14-11-2026",
         "notification_url": "https://lkouniv.ac.in/site/writereaddata/siteContent/202610301731384677dep-anthropology_301026.pdf",
         "apply_url": "https://lkouniv.ac.in/en/page/current-openings",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-allahabad-high-court-vacancy-2026-1-30-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "30/10/2026",
-        "title": "Allahabad High Court Vacancy 2026 - 1 Panel of Learned Advocates to argue/appear as Amicus Curiae for the crim...",
-        "post_name": "Panel of Learned Advocates to argue/appear as Amicus Curiae for the criminal cases",
-        "vacancies": "1 Posts",
-        "qualification": "-",
-        "last_date": "31-10-2026",
-        "notification_url": "https://www.allahabadhighcourt.in/event/event_27254_14-10-2026.pdf",
-        "apply_url": "https://www.allahabadhighcourt.in/event/event_27254_14-10-2026.pdf",
         "status": "Application Open"
     },
     {
@@ -2132,7 +2132,7 @@ window.ROZGAR_STATE_JOBS = [
         "qualification": "10TH, 7th",
         "last_date": "01-12-2026",
         "notification_url": "https://cdn.s3waas.gov.in/s3ba2fd310dcaa8781a9a652a31baf3c68/uploads/2026/10/17934359329247.pdf",
-        "apply_url": "https://recruitment.jharkhand.gov.in",
+        "apply_url": "https://recruitment.jharkhand.gov.in/",
         "status": "Application Open"
     },
     {
