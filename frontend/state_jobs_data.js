@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-mgug-vacancy-2026-1-professor-assoc-31-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "31/10/2026",
+        "title": "MGUG Vacancy 2026 - 1 Professor, Associate Professor, Assistant Professor, Senior Resident",
+        "post_name": "Professor, Associate Professor, Assistant Professor, Senior Resident",
+        "vacancies": "1 Posts",
+        "qualification": "Post Graduate, M.Phil/Ph.D, MS/MD",
+        "last_date": "16-11-2026",
+        "notification_url": "https://mgug.ac.in/admin/uploads/pdfs/MGUG_6ae5cd733312f.pdf",
+        "apply_url": "https://web.mgug.ac.in/jobs",
+        "status": "Application Open"
+    },
+    {
         "id": "up-mgug-vacancy-2026-professor-associa-31-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "03-11-2026",
         "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2519",
         "apply_url": "https://tmc.gov.in/postmaster/Careers",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-atal-awasiya-vidyalaya-vacancy-2026-31-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "31/10/2026",
-        "title": "Atal Awasiya Vidyalaya Vacancy 2026 - 1 Guest Faculty Computer Teacher (TGT)",
-        "post_name": "Guest Faculty Computer Teacher (TGT)",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate, Post Graduate, B.Sc, B.Tech/B.E, BCA, MCA",
-        "last_date": "18-11-2026",
-        "notification_url": "https://cdn.s3waas.gov.in/s382161242827b703e6acf9c726942a1e4/uploads/2026/10/17933604833262.pdf",
-        "apply_url": "https://moradabad.nic.in/",
         "status": "Application Open"
     },
     {
