@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-pm-shri-kv-afs-chandinagar-vacancy--31-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "31/10/2026",
+        "title": "PM Shri KV AFS Chandinagar Vacancy 2026 - Special Educator",
+        "post_name": "Special Educator",
+        "vacancies": "Not Mentioned",
+        "qualification": "Other",
+        "last_date": "03-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv051afd8254013a7c563846bfcfff26/uploads/2026/10/2026103163.pdf",
+        "apply_url": "https://afschandinagar.kvs.ac.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-amu-vacancy-2026-6-senior-resident-31-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10-11-2026",
         "notification_url": "http://cbmr.res.in/images/notice_circular/notice-circular-pdf-6138327.pdf",
         "apply_url": "https://cbmr.res.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-university-of-lucknow-vacancy-2026--30-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "30/10/2026",
-        "title": "University of Lucknow Vacancy 2026 - 2 Field Investigator",
-        "post_name": "Field Investigator",
-        "vacancies": "2 Posts",
-        "qualification": "Graduate",
-        "last_date": "14-11-2026",
-        "notification_url": "https://lkouniv.ac.in/site/writereaddata/siteContent/202610301731384677dep-anthropology_301026.pdf",
-        "apply_url": "https://lkouniv.ac.in/en/page/current-openings",
         "status": "Application Open"
     },
     {
