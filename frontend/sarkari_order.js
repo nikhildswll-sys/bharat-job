@@ -27,10 +27,10 @@ window.SARKARI_SLUG_ORDER = {
     "supreme-court-spa-2026"
   ],
   "admit_cards": [
-    "bihar-board-class-10th-12th-2027",
-    "upsc-epfo-result-2025",
     "upsssc-pet-2026",
     "rrb-alp-2026",
+    "bihar-board-class-10th-12th-2027",
+    "upsc-epfo-result-2025",
     "ssb-hc-ministerial-2026",
     "ssc-je-2026",
     "ssc-cgl-2026",

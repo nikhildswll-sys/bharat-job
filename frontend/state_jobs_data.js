@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-department-of-commerce-vacancy-2026-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "Department of Commerce Vacancy 2026 - 1 Deputy Development Commissioner",
+        "post_name": "Deputy Development Commissioner",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate",
+        "last_date": "29-11-2026",
+        "notification_url": "https://seepz.gov.in/uploads/17933772616ae4c3edaf241_Vacancy%20Circular%2030.10.2026.pdf",
+        "apply_url": "http://sezindia.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-aiims-vacancy-2026-17-project-resea-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -210,7 +227,7 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "15 Posts",
         "qualification": "Any Graduate",
         "last_date": "15-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026103035.pdf",
+        "notification_url": "https://patnahighcourt.gov.in/getfile/MTExNzA=-XELcJ77i--am1--A0=",
         "apply_url": "https://www.sci.gov.in/",
         "status": "Application Open"
     },
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "13-11-2026",
         "notification_url": "https://maids.delhi.gov.in/sites/default/files/maids/circulars-orders/dst_project_scientist_i.pdf",
         "apply_url": "https://maids.delhi.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-du-vacancy-2026-3-junior-hindi-tran-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "DU Vacancy 2026 - 3 Junior Hindi Translator, Legal Assistant",
-        "post_name": "Junior Hindi Translator, Legal Assistant",
-        "vacancies": "3 Posts",
-        "qualification": "Graduate",
-        "last_date": "20-11-2026",
-        "notification_url": "https://www.du.ac.in/uploads/new-web/30102026-2Advt.%20326%20Vacancy.pdf",
-        "apply_url": "https://www.du.ac.in",
         "status": "Application Open"
     },
     {
@@ -2374,6 +2374,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-usrlm-vacancy-2026-8-business-promo-31-10-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "31/10/2026",
+        "title": "USRLM Vacancy 2026 - 8 Business Promoter, Group Mobiliser and Accountant cum Data Entry Operator",
+        "post_name": "Business Promoter, Group Mobiliser and Accountant cum Data Entry Operator",
+        "vacancies": "8 Posts",
+        "qualification": "12TH, Graduate",
+        "last_date": "05-11-2026",
+        "notification_url": "https://cdn.s3waas.gov.in/s3e6b4b2a746ed40e1af829d1fa82daa10/uploads/2026/10/17931684895746.pdf",
+        "apply_url": "https://usrlm.uk.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-gbpnihe-vacancy-2026-1-junior-resea-30-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -2609,23 +2626,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "15-11-2026",
         "notification_url": "https://iitr.ac.in/Careers/static/Post_Doctoral_Fellowship/MI/2026/adv261020262.pdf",
         "apply_url": "https://www.iitr.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-nih-vacancy-2026-1-project-associat-27-10-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "27/10/2026",
-        "title": "NIH Vacancy 2026 - 1 Project Associate-I",
-        "post_name": "Project Associate-I",
-        "vacancies": "1 Posts",
-        "qualification": "Any Post Graduate",
-        "last_date": "16-11-2026",
-        "notification_url": "https://nihroorkee.gov.in/job27102026.pdf",
-        "apply_url": "https://www.nihroorkee.gov.in",
         "status": "Application Open"
     }
 ];
