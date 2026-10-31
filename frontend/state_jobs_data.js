@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-nzp-vacancy-2026-3-zoo-design-consu-31-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "31/10/2026",
+        "title": "NZP Vacancy 2026 - 3 Zoo Design Consultant, Animal Health and Welfare Consultant and More",
+        "post_name": "Zoo Design Consultant, Animal Health and Welfare Consultant and More",
+        "vacancies": "3 Posts",
+        "qualification": "M.Phil/Ph.D, B.Tech/B.E, M.E/M.Tech, M.Sc, B.Arch, M.Arch",
+        "last_date": "22-11-2026",
+        "notification_url": "https://nzpnewdelhi.gov.in/system/tenders/document_ens/000/000/058/original/Circular.pdf?1793442536=",
+        "apply_url": "https://nzpnewdelhi.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-mamc-vacancy-2026-1-senior-resident-31-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "18-11-2026",
         "notification_url": "https://join.afms.gov.in/",
         "apply_url": "https://join.afms.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-moef-cc-vacancy-2026-2-scientific-c-31-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "31/10/2026",
-        "title": "MoEF&CC Vacancy 2026 - 2 Scientific Consultant",
-        "post_name": "Scientific Consultant",
-        "vacancies": "2 Posts",
-        "qualification": "B.Tech/B.E, M.Sc",
-        "last_date": "20-11-2026",
-        "notification_url": "https://moef.gov.in/storage/tender/1793360158.pdf",
-        "apply_url": "https://moef.gov.in",
         "status": "Application Open"
     },
     {
