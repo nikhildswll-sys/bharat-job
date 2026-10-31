@@ -79,6 +79,40 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-dic-vacancy-2026-1-cloud-engineer-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "DIC Vacancy 2026 - 1 Cloud Engineer",
+        "post_name": "Cloud Engineer",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate, B.Sc, B.Tech/B.E, CS, MBA/PGDM",
+        "last_date": "15-11-2026",
+        "notification_url": "https://www.meity.gov.in/static/uploads/2026/10/fc620c9d3cbee30f8840725fc1515150.pdf",
+        "apply_url": "https://BHASHINI.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-csir-tkdl-vacancy-2026-2-project-as-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "CSIR-TKDL Vacancy 2026 - 2 Project Associate-I (PAT-I)",
+        "post_name": "Project Associate-I (PAT-I)",
+        "vacancies": "2 Posts",
+        "qualification": "M.E/M.Tech, M.Sc",
+        "last_date": "12-11-2026",
+        "notification_url": "https://www.csir.res.in/sites/default/files/2026-10/advt-tkdl_30102026.pdf",
+        "apply_url": "https://www.csir.res.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-department-of-commerce-vacancy-2026-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -227,7 +261,7 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "15 Posts",
         "qualification": "Any Graduate",
         "last_date": "15-11-2026",
-        "notification_url": "https://patnahighcourt.gov.in/getfile/MTExNzA=-XELcJ77i--am1--A0=",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026103035.pdf",
         "apply_url": "https://www.sci.gov.in/",
         "status": "Application Open"
     },
@@ -297,40 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "20-11-2026",
         "notification_url": "https://www.cercind.gov.in/2026/vacancy/TOR%20SR%20Adv%20Law%2030.10.26.pdf",
         "apply_url": "http://vacancy.cercind.gov.in/cerc/public",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-iiit-delhi-vacancy-2026-1-junior-su-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "IIIT-Delhi Vacancy 2026 - 1 Junior Support Assistant",
-        "post_name": "Junior Support Assistant",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate, MBA/PGDM",
-        "last_date": "31-10-2026",
-        "notification_url": "https://iiitd.ac.in/sites/default/files/docs/positions/2026/Advt_39-2026_JSA(Senior%20Admin%20Office).pdf",
-        "apply_url": "https://www.iiitd.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-maids-vacancy-2026-1-project-scient-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "MAIDS Vacancy 2026 - 1 Project Scientist-I",
-        "post_name": "Project Scientist-I",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E",
-        "last_date": "13-11-2026",
-        "notification_url": "https://maids.delhi.gov.in/sites/default/files/maids/circulars-orders/dst_project_scientist_i.pdf",
-        "apply_url": "https://maids.delhi.gov.in",
         "status": "Application Open"
     },
     {
@@ -1354,6 +1354,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-npcc-vacancy-2026-12-general-manage-30-10-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "30/10/2026",
+        "title": "NPCC Vacancy 2026 - 12 General Manager, Manager, and Dy. Manager",
+        "post_name": "General Manager, Manager, and Dy. Manager",
+        "vacancies": "12 Posts",
+        "qualification": "B.Tech/B.E, LLB, Diploma, CA, CS, ICWA, M.A, MBA/PGDM, MCA, PG Diploma",
+        "last_date": "22-11-2026",
+        "notification_url": "http://npcc.gov.in/writereaddata/others/Advertisement%20Final301026.pdf",
+        "apply_url": "https://www.npcc.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-svsu-vacancy-2026-45-skill-instruct-31-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1589,23 +1606,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "17-11-2026",
         "notification_url": "https://www.recpdcl.in/assets/data/vacancy/Detailed_Advertisement_English_HR_2026_03_Dated_27102026.pdf",
         "apply_url": "https://www.recindia.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-gjus-t-vacancy-2026-1-field-staff-27-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "27/10/2026",
-        "title": "GJUS&T Vacancy 2026 - 1 Field Staff",
-        "post_name": "Field Staff",
-        "vacancies": "1 Posts",
-        "qualification": "B.Sc",
-        "last_date": "10-11-2026",
-        "notification_url": "https://gjust.ac.in/portal/upload/DocScanner%20Oct%2027,%202026%204-48%20PM_27October2026_16-50-06-25.pdf",
-        "apply_url": "https://www.gjust.ac.in",
         "status": "Application Open"
     },
     {

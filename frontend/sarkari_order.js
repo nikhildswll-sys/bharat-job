@@ -54,10 +54,10 @@ window.SARKARI_SLUG_ORDER = {
     "bob-so-2026"
   ],
   "results": [
+    "rrb-ntpc-inter-level-2025",
     "upsc-geo-scientist-2026",
     "up-co-operative-bank-various-post-2026",
     "bihar-bpsc-aes-2025",
-    "rrb-ntpc-inter-level-2025",
     "upsssc-stenographer-2025",
     "upsssc-stenographer-2026",
     "rssb-driver-2026",
