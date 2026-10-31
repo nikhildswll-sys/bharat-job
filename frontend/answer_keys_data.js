@@ -318,15 +318,6 @@ window.ROZGAR_ANSWER_KEYS = {
       "is_live": true
     },
     {
-      "title": "BPSC AES Final Answer Key 2026",
-      "category": "General",
-      "url": "https://sarkariresult.com.cm/bihar-bpsc-aes-2025/",
-      "slug": "bpsc-aes-final-answer-key-2026",
-      "status": "Final Answer Key",
-      "date": "October 2026",
-      "is_live": true
-    },
-    {
       "title": "Bihar BPSC Stenographer Final Answer Key 2026 – Out",
       "category": "General",
       "url": "https://sarkariresult.com.cm/bihar-bpsc-stenographer-2026/",
@@ -358,6 +349,15 @@ window.ROZGAR_ANSWER_KEYS = {
       "category": "General",
       "url": "https://sarkariresult.com.cm/bsnl-senior-executive-trainee-2026/",
       "slug": "bsnl-senior-executive-trainee-answer-key-2026-out",
+      "status": "Active & Live",
+      "date": "October 2026",
+      "is_live": true
+    },
+    {
+      "title": "MPESB Hospital Assistant Answer Key 2026 – Out",
+      "category": "Police / Defence",
+      "url": "https://sarkariresult.com.cm/mpesb-hospital-assistant-2026/",
+      "slug": "mpesb-hospital-assistant-answer-key-2026-out",
       "status": "Active & Live",
       "date": "October 2026",
       "is_live": true

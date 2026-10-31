@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-du-vacancy-2026-3-junior-hindi-tran-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "DU Vacancy 2026 - 3 Junior Hindi Translator, Legal Assistant",
+        "post_name": "Junior Hindi Translator, Legal Assistant",
+        "vacancies": "3 Posts",
+        "qualification": "Any Masters Degree, Diploma, LLB",
+        "last_date": "20-11-2026",
+        "notification_url": "https://www.du.ac.in/uploads/new-web/30102026-3Advt.%20%20326%20Qualification.pdf",
+        "apply_url": "https://www.du.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-dic-vacancy-2026-1-cloud-engineer-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10-11-2026",
         "notification_url": "https://jmi.ac.in/upload/advertisement/jobs_sociology_2026oct30.pdf",
         "apply_url": "https://jmi.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-cerc-vacancy-2026-1-sr-advisor-law-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "CERC Vacancy 2026 - 1 Sr. Advisor (Law)",
-        "post_name": "Sr. Advisor (Law)",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate",
-        "last_date": "20-11-2026",
-        "notification_url": "https://www.cercind.gov.in/2026/vacancy/TOR%20SR%20Adv%20Law%2030.10.26.pdf",
-        "apply_url": "http://vacancy.cercind.gov.in/cerc/public",
         "status": "Application Open"
     },
     {
