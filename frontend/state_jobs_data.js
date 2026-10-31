@@ -1609,6 +1609,40 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-shivaji-university-vacancy-2026-dai-31-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "31/10/2026",
+        "title": "Shivaji University Vacancy 2026 - Daily Wage Junior Clerk, Daily Wage Peon",
+        "post_name": "Daily Wage Junior Clerk, Daily Wage Peon",
+        "vacancies": "Not Mentioned",
+        "qualification": "Graduate, 7th",
+        "last_date": "04-11-2026",
+        "notification_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Oct/31-oct/11-MAHINE.pdf",
+        "apply_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Oct/31-oct/11-MAHINE.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-gad-vacancy-2026-2-state-right-to-p-30-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "30/10/2026",
+        "title": "GAD Vacancy 2026 - 2 State Right to Public Services Commissioner",
+        "post_name": "State Right to Public Services Commissioner",
+        "vacancies": "2 Posts",
+        "qualification": "Graduate",
+        "last_date": "16-11-2026",
+        "notification_url": "https://maharashtra.gov.in/Site/Upload/PDF/advertisement-nashik-sambhaji-nagar-commissioner-30-10-2026.pdf",
+        "apply_url": "https://www.maharashtra.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-college-of-agriculture-gadchiroli-v-30-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1745,23 +1779,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-gad-vacancy-2026-2-state-right-to-p-30-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "30/10/2026",
-        "title": "GAD Vacancy 2026 - 2 State Right to Public Services Commissioner",
-        "post_name": "State Right to Public Services Commissioner",
-        "vacancies": "2 Posts",
-        "qualification": "Graduate",
-        "last_date": "16-11-2026",
-        "notification_url": "https://maharashtra.gov.in/Site/Upload/PDF/advertisement-nashik-sambhaji-nagar-commissioner-30-10-2026.pdf",
-        "apply_url": "https://www.maharashtra.gov.in",
-        "status": "Application Open"
-    },
-    {
         "id": "maharashtra-icar-nbss-lup-vacancy-2026-1-young--30-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10-11-2026",
         "notification_url": "https://tiss.ac.in/uploads/files/JD_Data_Officer_advertisement_30th_Oct.pdf",
         "apply_url": "https://tiss.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-aees-vacancy-2026-254-pgt-tgt-prt-a-27-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "27/10/2026",
-        "title": "AEES Vacancy 2026 - 254 PGT, TGT, PRT and More",
-        "post_name": "PGT, TGT, PRT and More",
-        "vacancies": "254 Posts",
-        "qualification": "B.Ed, 12TH, Any Masters Degree, M.Ed, M.E/M.Tech, MCA",
-        "last_date": "22-11-2026",
-        "notification_url": "https://www.aees.gov.in/",
-        "apply_url": "https://www.aees.gov.in/",
         "status": "Application Open"
     },
     {
