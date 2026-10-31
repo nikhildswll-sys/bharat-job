@@ -2119,6 +2119,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-atma-simdega-vacancy-2026-15-block--31-10-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "31/10/2026",
+        "title": "ATMA Simdega Vacancy 2026 - 15 Block Technology Manager, Assistant Technology Manager",
+        "post_name": "Block Technology Manager, Assistant Technology Manager",
+        "vacancies": "15 Posts",
+        "qualification": "B.Tech/B.E, M.Phil/Ph.D",
+        "last_date": "25-11-2026",
+        "notification_url": "https://cdn.s3waas.gov.in/s30fcbc61acd0479dc77e3cccc0f5ffca7/uploads/2026/10/17934474925879.pdf",
+        "apply_url": "https://www.simdega.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-jharkhand-home-guard-vacancy-2026-4-31-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2354,23 +2371,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "06-11-2026",
         "notification_url": "https://jbvnl.co.in/notice/careers/Advertisement%20No.%20012026%20(VUSNF)%20%E2%80%93%20Notice%20for%20Requirement281026.pdf",
         "apply_url": "https://jbvnl.co.in/notice/careers/Advertisement%20No.%20012026%20(VUSNF)%20%E2%80%93%20Notice%20for%20Requirement281026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-jrhms-vacancy-2026-1038-community-h-28-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "28/10/2026",
-        "title": "JRHMS Vacancy 2026 - 1038 Community Health Officer",
-        "post_name": "Community Health Officer",
-        "vacancies": "1038 Posts",
-        "qualification": "Graduate, B.Sc",
-        "last_date": "22-11-2026",
-        "notification_url": "https://jrhms.jharkhand.gov.in/uploads/reports/a06bf5c1-c60c-49f8-b1dd-d18759428df7.pdf",
-        "apply_url": "http://jrhms.jharkhand.gov.in",
         "status": "Application Open"
     },
     {
