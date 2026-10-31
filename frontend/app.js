@@ -833,7 +833,7 @@
             return `
             <a href="${item.url}" target="_blank" rel="noopener noreferrer" 
                class="py-3 flex items-start gap-3 hover:bg-neutral-50/90 p-1.5 rounded-xl transition-all group">
-                <img src="${img}" alt="News Photo" loading="lazy" decoding="async" class="w-16 h-14 sm:w-20 sm:h-16 rounded-xl object-cover bg-neutral-100 shrink-0 border border-neutral-200 shadow-2xs" onerror="this.src='assets/news-1.svg'">
+                <img src="${img}" alt="News Photo" loading="lazy" decoding="async" class="w-16 h-14 sm:w-20 sm:h-16 rounded-xl object-contain p-1.5 bg-slate-50 dark:bg-slate-800 shrink-0 border border-neutral-200 dark:border-slate-700 shadow-2xs" onerror="this.src='assets/parliament-hero-opt.jpg'">
                 <div class="flex-1 min-w-0">
                     <h4 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-blue-600 line-clamp-2 leading-snug transition-colors">
                         ${item.title}

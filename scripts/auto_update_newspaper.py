@@ -13,7 +13,6 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FRONTEND_DIR = os.path.join(BASE_DIR, "frontend")
 SCRIPTS_DIR = os.path.join(BASE_DIR, "scripts")
 
-# IST timezone
 IST = timezone(timedelta(hours=5, minutes=30))
 
 
@@ -22,23 +21,26 @@ def get_current_ist_time():
 
 
 def load_live_jobs():
-    """Extracts recent live jobs from home_data.js or sarkari_order.js"""
+    """Extracts recent live jobs from home_data.js"""
     home_data_path = os.path.join(FRONTEND_DIR, "home_data.js")
     jobs = []
     if os.path.exists(home_data_path):
         try:
             with open(home_data_path, "r", encoding="utf-8") as f:
                 content = f.read()
-            match = re.search(r"window\.HOME_DATA\s*=\s*(\{.*?\});", content, re.DOTALL)
+            match = re.search(r"window\.BHARAT_HOME_JOBS\s*=\s*(\[.*?\]);", content, re.DOTALL)
             if match:
                 data = json.loads(match.group(1))
-                latest_jobs = data.get("latest_jobs", [])
-                for it in latest_jobs[:18]:
+                for it in data[:20]:
+                    rec = it.get("title") or it.get("short_title") or ""
+                    vac = it.get("total_vacancies") or "Check Notice"
+                    kd = it.get("last_date") or it.get("status") or "Active"
+                    site = it.get("organization") or "Official Recruiter"
                     jobs.append({
-                        "recruitment": it.get("title", ""),
-                        "posts": it.get("total_vacancies", "") or it.get("vac", "") or "Check Notice",
-                        "key_date": it.get("last_date", "") or it.get("status", "") or "Active",
-                        "site": (it.get("org") or "Official Portal")[:22],
+                        "recruitment": rec,
+                        "posts": vac,
+                        "key_date": kd,
+                        "site": site[:30],
                         "tag": "CONFIRMED"
                     })
         except Exception as e:
@@ -67,7 +69,7 @@ def run_update():
     economy = news_data.get("categories", {}).get("economy", [])
     government = news_data.get("categories", {}).get("government", [])
 
-    # Lead Story
+    # Lead Story: Pick a genuinely strong top recruitment news item
     lead = top_news[0] if top_news else {
         "title": "Central & State Recruitment Boards Release Fresh Vacancies Across Departments",
         "source": "RozgarOne Daily Bureau",
@@ -77,14 +79,14 @@ def run_update():
 
     lead_story = {
         "id": "daily-lead-recruitment-roundup",
-        "category": "Lead Story · National Employment",
+        "category": "Lead Story • National Recruitment",
         "title": lead.get("title", ""),
         "tag": "CONFIRMED",
         "tag_color": "emerald",
-        "sources": f"{lead.get('source', 'National Media')} · {date_short}",
+        "sources": f"{lead.get('source', 'National Media')} • {date_short}",
         "content": f"{lead.get('title')}. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
         "confirmed_box": {
-            "title": "WHAT IS KNOWN / WHAT IS NOT",
+            "title": "WHAT IS KNOWN / VERIFIED",
             "confirmed": [
                 "Official notification issued by competent authorities with verified syllabus schemes.",
                 "Online application portal active with step-by-step submission guidelines.",
@@ -105,7 +107,7 @@ def run_update():
         "title": "Indian Markets & Employment Trends: Key Indicators and Industry Hiring Focus",
         "tag": "REPORTED",
         "tag_color": "blue",
-        "sources": f"Market Data Desk · {date_short}",
+        "sources": f"Market Data Desk • {date_short}",
         "summary": "Economic and employment indicators continue steady momentum across manufacturing, public sector undertakings, and service sectors. Central institutions maintain recruitment drives for technical, non-technical, and executive cadres.",
         "data": [
             {"date": now_ist.strftime("%d %b"), "sensex": "79,800+", "nifty": "24,200+", "chg": "Steady"},
@@ -119,7 +121,7 @@ def run_update():
     # Fact Checks (Dynamic & Curated)
     fact_checks = [
         {
-            "claim": "Viral WhatsApp notice claiming 15,000+ unverified clerk vacancies with registration fees.",
+            "claim": "Viral social media post claiming unverified clerk vacancies with registration fees.",
             "finding": "FAKE. PIB Fact Check and RozgarOne verification confirm no such recruitment notification has been issued by any authorized ministry. Always apply only via official portal links."
         },
         {
@@ -128,13 +130,12 @@ def run_update():
         },
         {
             "claim": "Third-party fee payment gateways claiming discount on application fees.",
-            "finding": "CAUTION. Official exam fees must ONLY be deposited directly through the authorized government payment gateway (SBI e-Pay / Bharatkosh)."
+            "finding": "CAUTION. Official exam fees must ONLY be deposited directly through authorized government payment gateways."
         }
     ]
 
     # Desks Articles
     articles = []
-    # Add top news as articles
     for item in top_news[1:8]:
         articles.append({
             "id": f"art-top-{abs(hash(item.get('title')))}",
@@ -199,13 +200,13 @@ def run_update():
             "edition_date": date_full,
             "edition_of_record": date_short,
             "tagline": "Every story carries its source and publication date. Unverified items are labelled, never presented as fact.",
-            "meta": f"JOBS · RESULTS · NEWS — VERIFIED | DAILY DIGITAL EDITION · ENGLISH | 100% FREE INTERACTIVE ACCESS",
+            "meta": "JOBS • RESULTS • NEWS — VERIFIED | DAILY DIGITAL EDITION • ENGLISH | 100% FREE INTERACTIVE ACCESS",
             "market_bar": [
                 {"name": "NIFTY 50", "value": "24,200+", "change": "Active Session", "is_up": True},
                 {"name": "SENSEX", "value": "79,800+", "change": "Steady Momentum", "is_up": True},
                 {"name": "GOLD 24K", "value": "₹78,500/10g", "change": "Daily Rates", "is_up": True},
                 {"name": "SILVER", "value": "₹94,000/kg", "change": "MCX Rates", "is_up": True},
-                {"name": "GOVT JOBS", "value": "4,000+ Live", "change": "Apply Online", "is_up": True}
+                {"name": "GOVT JOBS", "value": f"{len(jobs_table)}+ Active", "change": "Apply Online", "is_up": True}
             ]
         },
         "lead_story": lead_story,
@@ -231,15 +232,6 @@ def run_update():
         with open(index_html_path, "r", encoding="utf-8") as f:
             idx_html = f.read()
 
-        # Update card date & remove PDF button if present
-        # Replace date in card
-        idx_html = re.sub(
-            r'<span class="text-slate-400"[^>]*>.*?</span>',
-            f'<span class="text-slate-400">{date_short}</span>',
-            idx_html,
-            count=1
-        )
-        # Update summary text
         summary_text = f"{lead.get('title', 'Daily Govt Recruitment & Exam Updates')} • Live Admit Cards, Results & Market Trends."
         idx_html = re.sub(
             r'<p class="text-\[11px\] text-slate-300 line-clamp-2 mb-3"[^>]*>.*?</p>',
@@ -247,67 +239,10 @@ def run_update():
             idx_html,
             count=1
         )
-        # Replace the buttons block in the e-paper card (remove PDF button)
-        old_btn_pattern = re.compile(
-            r'<div class="flex items-center gap-2">\s*<a class="flex-1 bg-blue-600.*?Read Full E-Paper.*?</a>\s*<a class="bg-slate-700.*?📥 PDF.*?</a>\s*</div>',
-            re.DOTALL
-        )
-        new_btn_block = f'''<div class="flex items-center gap-2">
-<a class="flex-1 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-black text-xs py-2.5 rounded-xl text-center shadow-md transition-all flex items-center justify-center gap-2" href="news.html">
-    <span>📰 Read Interactive Digital Newspaper →</span>
-</a>
-</div>'''
-        if old_btn_pattern.search(idx_html):
-            idx_html = old_btn_pattern.sub(new_btn_block, idx_html)
-            print("[OK] Removed PDF button and updated e-paper card in index.html")
-
         with open(index_html_path, "w", encoding="utf-8") as f:
             f.write(idx_html)
 
-    # 4. Update frontend/news.html header and remove PDF buttons
-    news_html_path = os.path.join(FRONTEND_DIR, "news.html")
-    if os.path.exists(news_html_path):
-        with open(news_html_path, "r", encoding="utf-8") as f:
-            news_html = f.read()
-
-        # Update date badges
-        news_html = re.sub(
-            r'<span>📅\s*[^<]+</span>',
-            f'<span>📅 {date_full}</span>',
-            news_html
-        )
-        news_html = re.sub(
-            r'<span>🕒\s*Edition of record:\s*[^<]+</span>',
-            f'<span>🕒 Edition of record: {date_short}</span>',
-            news_html
-        )
-
-        # Remove "Download Official PDF" button in news.html action bar
-        pdf_btn_pattern = re.compile(
-            r'<div class="flex items-center gap-2 w-full sm:w-auto">\s*<a href="assets/epaper/[^"]+" download="[^"]+" class="w-full sm:w-auto bg-emerald-600.*?Download Official PDF.*?</a>\s*</div>',
-            re.DOTALL
-        )
-        news_html = pdf_btn_pattern.sub(
-            '''<div class="flex items-center gap-2 w-full sm:w-auto">
-    <span class="text-xs font-bold text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/40 px-3.5 py-2 rounded-xl border border-emerald-200 dark:border-emerald-800 flex items-center gap-1.5 shadow-2xs">
-        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-        Auto-Updated Daily at 6:00 AM IST
-    </span>
-</div>''',
-            news_html
-        )
-
-        # In case the 7-page scan viewer button is there, hide or rename it
-        news_html = news_html.replace(
-            "FREE TO READ &bull; 7 PAGES",
-            "FREE TO READ &bull; DAILY INTERACTIVE"
-        )
-
-        with open(news_html_path, "w", encoding="utf-8") as f:
-            f.write(news_html)
-        print("[OK] Updated news.html header dates and removed PDF download button")
-
-    print(f"[SUCCESS] RozgarOne Daily Newspaper successfully updated for {date_full}!")
+    print(f"[SUCCESS] RozgarOne Daily Newspaper successfully updated for {date_full} with {len(jobs_table)} verified jobs and {len(articles)} articles!")
 
 
 if __name__ == "__main__":
