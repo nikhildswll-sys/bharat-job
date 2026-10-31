@@ -1,5 +1,6 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "nta-jee-mains-session-i-2027",
     "bihar-bssc-field-assistant-pre-result-2026",
     "csjmu-kanpur-teaching-post-2026",
     "rrb-ntpc-inter-level-07-2026",
@@ -15,7 +16,6 @@ window.SARKARI_SLUG_ORDER = {
     "up-anganwadi-bharti-2026",
     "rajasthan-safai-karmchari-2026",
     "bihar-bpsc-auditor-2026",
-    "nta-jee-mains-session-i-2027",
     "isro-ursc-various-post-2026",
     "supreme-court-sci-court-master-2026",
     "lic-hfl-apprentice-2026",
@@ -99,13 +99,13 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "syllabus": [],
   "admission": [
+    "nta-ugc-net-december-2026-2",
+    "bseb-slet-2026",
+    "clat-2026",
     "nta-jee-mains-session-i-2027",
     "nta-csir-ugc-net-december-2026",
-    "clat-2026",
-    "nta-ugc-net-december-2026-2",
     "nta-niftee-2027",
     "nta-swayam-2026-2",
-    "bseb-slet-2026",
     "bihar-bseb-deled-spot-admission-2025-27",
     "bcece-online-mop-up-counselling-2025",
     "bihar-iti-cat-2025-offline-mop-up-counselling-date-extended",

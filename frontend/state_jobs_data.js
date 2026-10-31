@@ -79,6 +79,40 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-moef-cc-vacancy-2026-2-scientific-c-31-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "31/10/2026",
+        "title": "MoEF&CC Vacancy 2026 - 2 Scientific Consultant",
+        "post_name": "Scientific Consultant",
+        "vacancies": "2 Posts",
+        "qualification": "B.Tech/B.E, M.Sc",
+        "last_date": "20-11-2026",
+        "notification_url": "https://moef.gov.in/storage/tender/1793360158.pdf",
+        "apply_url": "https://moef.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-department-of-pharmaceuticals-vacan-31-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "31/10/2026",
+        "title": "Department of Pharmaceuticals Vacancy 2026 - 5 Technical Consultant",
+        "post_name": "Technical Consultant",
+        "vacancies": "5 Posts",
+        "qualification": "Post Graduate, B.Tech/B.E, M.Pharma, M.Sc",
+        "last_date": "20-11-2026",
+        "notification_url": "https://pharma-dept.gov.in/sites/default/files/tc2026.pdf",
+        "apply_url": "https://pharma-dept.gov.in/recruitment",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-aiims-vacancy-2026-12-project-resea-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -297,40 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12-11-2026",
         "notification_url": "https://www.csir.res.in/sites/default/files/2026-10/advt-tkdl_30102026.pdf",
         "apply_url": "https://www.csir.res.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-aiims-vacancy-2026-17-project-resea-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "AIIMS Vacancy 2026 - 17 Project Research Scientist, Project Technical Support and More",
-        "post_name": "Project Research Scientist, Project Technical Support and More",
-        "vacancies": "17 Posts",
-        "qualification": "Post Graduate, M.Phil/Ph.D, BSW",
-        "last_date": "11-11-2026",
-        "notification_url": "https://aiims.edu",
-        "apply_url": "https://aiims.edu",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-aiims-vacancy-2026-2-deo-mts-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "AIIMS Vacancy 2026 - 2 DEO, MTS",
-        "post_name": "DEO, MTS",
-        "vacancies": "2 Posts",
-        "qualification": "12TH, 10TH, Intermediate",
-        "last_date": "11-11-2026",
-        "notification_url": "https://www.aiims.edu",
-        "apply_url": "https://www.aiims.edu",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-mmrcl-vacancy-2026-35-junior-engine-31-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "31/10/2026",
+        "title": "MMRCL Vacancy 2026 - 35 Junior Engineer, Assistant Engineer and More",
+        "post_name": "Junior Engineer, Assistant Engineer and More",
+        "vacancies": "35 Posts",
+        "qualification": "Graduate, B.Tech/B.E, CA, Diploma, MCA",
+        "last_date": "30-11-2026",
+        "notification_url": "https://mmrcl-private.s3.amazonaws.com/media/private/hr/advertisement/Advt_04-2026_kOHebu8.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6ODU52H5SW2BT6CA%2F20261031%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261031T042140Z&X-Amz-Expires=10800&X-Amz-SignedHeaders=host&X-Amz-Signature=1d7495fc55e3d7168072dc132d0d86ac8677ed68134deeb7ae559c0ad86ca9d4",
+        "apply_url": "https://mmrcl-private.s3.amazonaws.com/media/private/hr/advertisement/Advt_04-2026_kOHebu8.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6ODU52H5SW2BT6CA%2F20261031%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261031T042140Z&X-Amz-Expires=10800&X-Amz-SignedHeaders=host&X-Amz-Signature=1d7495fc55e3d7168072dc132d0d86ac8677ed68134deeb7ae559c0ad86ca9d4",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-rcf-ltd-vacancy-2026-1-assistant-of-31-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "22-11-2026",
         "notification_url": "https://www.aees.gov.in/",
         "apply_url": "https://www.aees.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-csir-neeri-vacancy-2026-1-project-a-30-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "30/10/2026",
-        "title": "CSIR-NEERI Vacancy 2026 - 1 Project Associate-II",
-        "post_name": "Project Associate-II",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E, M.E/M.Tech, M.Sc",
-        "last_date": "17-11-2026",
-        "notification_url": "https://recruitment.neeri.res.in/appform/Recruit/1793337345_RECRUIT_SMG_5F_IT&DIU_30102026.pdf",
-        "apply_url": "https://recruitment.neeri.res.in/",
         "status": "Application Open"
     },
     {
@@ -2119,6 +2119,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-iit-ism-dhanbad-vacancy-2026-1-juni-31-10-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "31/10/2026",
+        "title": "IIT (ISM) Dhanbad Vacancy 2026 - 1 Junior Research Fellow (JRF) / Project Associate-I",
+        "post_name": "Junior Research Fellow (JRF) / Project Associate-I",
+        "vacancies": "1 Posts",
+        "qualification": "Post Graduate",
+        "last_date": "09-11-2026",
+        "notification_url": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/922/Project%20JRF_2026-10-31_00-13-02.pdf",
+        "apply_url": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/922/Project%20JRF_2026-10-31_00-13-02.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-dmft-dhanbad-vacancy-2026-74-medica-30-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2354,23 +2371,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "04-01-2027",
         "notification_url": "https://jhalsa.org/pdfs/notice_15-10-2026.pdf",
         "apply_url": "https://jhalsa.org/pdfs/notice_15-10-2026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-sail-vacancy-2026-10-consultant-spe-28-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "28/10/2026",
-        "title": "SAIL Vacancy 2026 - 10 Consultant (Specialist and GDMO)",
-        "post_name": "Consultant (Specialist and GDMO)",
-        "vacancies": "10 Posts",
-        "qualification": "MBBS, Post Graduate, Diploma, PG Diploma",
-        "last_date": "12-11-2026",
-        "notification_url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BSP_News%20&%20Jobs_28102026_095823.pdf",
-        "apply_url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BSP_News%20&%20Jobs_28102026_095823.pdf",
         "status": "Application Open"
     },
     {
