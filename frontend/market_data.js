@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "31 Oct 2026 | 08:41 AM IST",
+    "timestamp": "31 Oct 2026 | 08:51 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -13,8 +13,8 @@ window.ROZGAR_MARKET = {
     "indices": [
         {
             "name": "BSE SENSEX",
-            "price": "74,459.50",
-            "change": "+308.50",
+            "price": "74,459.53",
+            "change": "+308.53",
             "percent": "+0.42%",
             "is_up": true
         },
@@ -27,8 +27,8 @@ window.ROZGAR_MARKET = {
         },
         {
             "name": "BANK NIFTY",
-            "price": "54,686.90",
-            "change": "-222.70",
+            "price": "54,686.95",
+            "change": "-222.65",
             "percent": "-0.41%",
             "is_up": false
         },
