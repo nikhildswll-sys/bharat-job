@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-icar-nbpgr-vacancy-2026-1-young-pro-31-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "31/10/2026",
+        "title": "ICAR-NBPGR Vacancy 2026 - 1 Young Professional II",
+        "post_name": "Young Professional II",
+        "vacancies": "1 Posts",
+        "qualification": "Post Graduate",
+        "last_date": "23-11-2026",
+        "notification_url": "https://nbpgr.org.in/nbpgr2023/wp-content/uploads/2026/10/Advertisement-website-YPII.pdf#scrollbar=1&toolbar=1",
+        "apply_url": "https://nbpgr.org.in/nbpgr2023/wp-content/uploads/2026/10/Advertisement-website-YPII.pdf#scrollbar=1&toolbar=1",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ilbs-vacancy-2026-9-assistant-profe-31-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -317,23 +334,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-aiims-vacancy-2026-12-project-resea-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "AIIMS Vacancy 2026 - 12 Project Research Scientist-II (Medical - MDS)",
-        "post_name": "Project Research Scientist-II (Medical - MDS)",
-        "vacancies": "12 Posts",
-        "qualification": "BDS, Master of Dental Surgery, MBBS",
-        "last_date": "11-11-2026",
-        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/CDER%20PRS%2030-10-26.pdf",
-        "apply_url": "https://www.aiims.edu",
-        "status": "Application Open"
-    },
-    {
         "id": "up-amu-vacancy-2026-6-senior-resident-31-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -344,7 +344,7 @@ window.ROZGAR_STATE_JOBS = [
         "title": "AMU Vacancy 2026 - 6 Senior Resident",
         "post_name": "Senior Resident",
         "vacancies": "6 Posts",
-        "qualification": "-",
+        "qualification": "MS/MD",
         "last_date": "07-11-2026",
         "notification_url": "https://api.amu.ac.in/storage/file/8003/jobs/1793440897.pdf",
         "apply_url": "https://careers.amuonline.ac.in",
@@ -2119,6 +2119,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-rims-vacancy-2026-113-ayushman-mitr-30-10-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "30/10/2026",
+        "title": "RIMS Vacancy 2026 - 113 Ayushman Mitra, Operational Manager and More",
+        "post_name": "Ayushman Mitra, Operational Manager and More",
+        "vacancies": "113 Posts",
+        "qualification": "12TH, MBA/PGDM",
+        "last_date": "n/a",
+        "notification_url": "https://rimsranchi.ac.in/",
+        "apply_url": "https://rimsranchi.ac.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-jhdc-latehar-vacancy-2026-457-rural-31-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2354,23 +2371,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "22-11-2026",
         "notification_url": "https://jrhms.jharkhand.gov.in/uploads/reports/a06bf5c1-c60c-49f8-b1dd-d18759428df7.pdf",
         "apply_url": "http://jrhms.jharkhand.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-jrhms-vacancy-2026-306-specialist-m-03-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "03/10/2026",
-        "title": "JRHMS Vacancy 2026 - 306 Specialist Medical Officer",
-        "post_name": "Specialist Medical Officer",
-        "vacancies": "306 Posts",
-        "qualification": "DNB, PG Diploma, MS/MD",
-        "last_date": "15-11-2026",
-        "notification_url": "https://jrhms.jharkhand.gov.in/uploads/reports/cb18acc6-cff0-40f7-89ef-0b9475689e94.pdf",
-        "apply_url": "https://recruitment.jharkhand.gov.in/",
         "status": "Application Open"
     },
     {
