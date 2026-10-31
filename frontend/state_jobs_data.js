@@ -89,10 +89,10 @@ window.ROZGAR_STATE_JOBS = [
         "title": "ICAR-NBPGR Vacancy 2026 - 1 Young Professional II",
         "post_name": "Young Professional II",
         "vacancies": "1 Posts",
-        "qualification": "Post Graduate",
+        "qualification": "M.Sc",
         "last_date": "23-11-2026",
         "notification_url": "https://nbpgr.org.in/nbpgr2023/wp-content/uploads/2026/10/Advertisement-website-YPII.pdf#scrollbar=1&toolbar=1",
-        "apply_url": "https://nbpgr.org.in/nbpgr2023/wp-content/uploads/2026/10/Advertisement-website-YPII.pdf#scrollbar=1&toolbar=1",
+        "apply_url": "https://nbpgr.org.in/",
         "status": "Application Open"
     },
     {
@@ -599,7 +599,7 @@ window.ROZGAR_STATE_JOBS = [
         "title": "RPCAU Vacancy 2026 - 1 Officer on Special Duty to the Vice Chancellor",
         "post_name": "Officer on Special Duty to the Vice Chancellor",
         "vacancies": "1 Posts",
-        "qualification": "Graduate",
+        "qualification": "Any Bachelors Degree",
         "last_date": "23-11-2026",
         "notification_url": "https://rpcau.ac.in/wp-content/uploads/2026/10/Advertisement-Notice-for-the-post-of-OSD.pdf",
         "apply_url": "https://rpcau.ac.in/job-opportunities/",
@@ -941,8 +941,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "4 Posts",
         "qualification": "M.A, M.Phil/Ph.D, MBA/PGDM, MPH, MSW",
         "last_date": "13-11-2026",
-        "notification_url": "https://www.uniraj.ac.in/circular/notice/643-29.10.2026.pdf",
-        "apply_url": "https://www.uniraj.ac.in/",
+        "notification_url": "https://rsmssb.rajasthan.gov.in",
+        "apply_url": "https://rsmssb.rajasthan.gov.in",
         "status": "Application Open"
     },
     {
