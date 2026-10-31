@@ -1,5 +1,5 @@
 {
-  "timestamp": "01 Nov 2026 | 03:51 AM IST",
+  "timestamp": "01 Nov 2026 | 04:01 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -129,16 +129,16 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹136,880",
-      "raw_price": 136880.0,
+      "price": "₹136,090",
+      "raw_price": 136090.0,
       "percent": "-3.29%",
       "is_up": false
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹125,380",
-      "raw_price": 125380.0,
+      "price": "₹124,660",
+      "raw_price": 124660.0,
       "percent": "-3.29%",
       "is_up": false
     },
