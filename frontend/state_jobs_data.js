@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-atal-awasiya-vidyalaya-vacancy-2026-31-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "31/10/2026",
+        "title": "Atal Awasiya Vidyalaya Vacancy 2026 - 1 Guest Faculty Computer Teacher (TGT)",
+        "post_name": "Guest Faculty Computer Teacher (TGT)",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate, Post Graduate, B.Sc, B.Tech/B.E, BCA, MCA",
+        "last_date": "18-11-2026",
+        "notification_url": "https://cdn.s3waas.gov.in/s382161242827b703e6acf9c726942a1e4/uploads/2026/10/17933604833262.pdf",
+        "apply_url": "https://moradabad.nic.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-iet-lucknow-vacancy-2026-1-senior-r-31-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "18-11-2026",
         "notification_url": "https://www.bbau.ac.in/Docs/Career/Project/Advt_JRF_ARG_2026.pdf",
         "apply_url": "http://www.bbau.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-aiims-gorakhpur-vacancy-2026-2-proj-30-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "30/10/2026",
-        "title": "AIIMS Gorakhpur Vacancy 2026 - 2 Project Research Scientist, Project Technical Support",
-        "post_name": "Project Research Scientist, Project Technical Support",
-        "vacancies": "2 Posts",
-        "qualification": "Graduate, Post Graduate",
-        "last_date": "15-11-2026",
-        "notification_url": "https://aiimsgorakhpur.edu.in/wp-content/uploads/2026/10/AIIMS-Gorakhpur_Research-staff-2026-Nov.pdf",
-        "apply_url": "https://aiimsgorakhpur.edu.in/",
         "status": "Application Open"
     },
     {
@@ -844,6 +844,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "rajasthan-rites-vacancy-2026-10-assistant-man-31-10-2026",
+        "state_id": "rajasthan",
+        "state_name": "Rajasthan",
+        "state_badge": "Rajasthan",
+        "state_color": "orange",
+        "official_portal": "https://rsmssb.rajasthan.gov.in",
+        "post_date": "31/10/2026",
+        "title": "RITES Vacancy 2026 - 10 Assistant Manager, Manager and More",
+        "post_name": "Assistant Manager, Manager and More",
+        "vacancies": "10 Posts",
+        "qualification": "B.Tech/B.E, Diploma",
+        "last_date": "19-11-2026",
+        "notification_url": "https://rites.com/Upload/Career/RES_advt_301026_pdf-2026-Oct-30-16-53-54.pdf",
+        "apply_url": "https://rites.com/Upload/Career/RES_advt_301026_pdf-2026-Oct-30-16-53-54.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "rajasthan-curaj-vacancy-2026-1-junior-researc-30-10-2026",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
@@ -1079,23 +1096,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "21-11-2026",
         "notification_url": "https://curaj.ac.in/sites/default/files/Bilingual%20(CU%20Rajasthan)-Approved%20Advertisement.pdf",
         "apply_url": "https://vcrec.samarth.ac.in/index.php/",
-        "status": "Application Open"
-    },
-    {
-        "id": "rajasthan-aiims-jodhpur-vacancy-2026-1-scient-23-10-2026",
-        "state_id": "rajasthan",
-        "state_name": "Rajasthan",
-        "state_badge": "Rajasthan",
-        "state_color": "orange",
-        "official_portal": "https://rsmssb.rajasthan.gov.in",
-        "post_date": "23/10/2026",
-        "title": "AIIMS Jodhpur Vacancy 2026 - 1 Scientist C",
-        "post_name": "Scientist C",
-        "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D, Any Post Graduate, M.Sc",
-        "last_date": "02-11-2026",
-        "notification_url": "https://aiimsjodhpur.edu.in/recruitment/Research/2026/1792740700_Adv-231026.pdf",
-        "apply_url": "https://www.aiimsjodhpur.edu.in",
         "status": "Application Open"
     },
     {
