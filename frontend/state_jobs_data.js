@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-crcs-vacancy-2026-4-young-professio-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "CRCS Vacancy 2026 - 4 Young Professionals (Finance)",
+        "post_name": "Young Professionals (Finance)",
+        "vacancies": "4 Posts",
+        "qualification": "ICMAI, ICSI, MBA/PGDM, Member of ICAI",
+        "last_date": "19-11-2026",
+        "notification_url": "https://crcs.gov.in/public/uploads/society_notification/6ae443c39ed09_scan_20261030(3)_compressed.pdf",
+        "apply_url": "https://crcs.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-supreme-court-vacancy-2026-15-court-13-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "11-11-2026",
         "notification_url": "https://www.aiims.edu",
         "apply_url": "https://www.aiims.edu",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-crcs-vacancy-2026-4-young-professio-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "CRCS Vacancy 2026 - 4 Young Professionals (Finance)",
-        "post_name": "Young Professionals (Finance)",
-        "vacancies": "4 Posts",
-        "qualification": "MBA/PGDM, Member of ICAI, ICSI, ICMAI",
-        "last_date": "19-11-2026",
-        "notification_url": "https://crcs.gov.in/public/uploads/society_notification/6ae443c39ed09_scan_20261030(3)_compressed.pdf",
-        "apply_url": "https://crcs.gov.in",
         "status": "Application Open"
     },
     {
@@ -1099,6 +1099,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-rcil-vacancy-2026-1-cyber-security--23-10-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "23/10/2026",
+        "title": "RCIL Vacancy 2026 - 1 Cyber Security Expert",
+        "post_name": "Cyber Security Expert",
+        "vacancies": "1 Posts",
+        "qualification": "B.Tech/B.E, MCA",
+        "last_date": "04-11-2026",
+        "notification_url": "https://www.railtel.in/images/careers/Corrigendum-1%20CSE%20Dt%2030.10.2026.pdf",
+        "apply_url": "https://www.railtel.in/images/careers/Corrigendum-1%20CSE%20Dt%2030.10.2026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-csir-ampri-vacancy-2026-14-technica-07-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1334,23 +1351,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "15-11-2026",
         "notification_url": "https://www.iiti.ac.in/uploads/career/2026/Oct/83b15e8c7a146047072a025cb56005e6.pdf",
         "apply_url": "https://www.iiti.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-aiims-bhopal-vacancy-2026-1-multita-27-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "27/10/2026",
-        "title": "AIIMS Bhopal Vacancy 2026 - 1 Multitasking Staff",
-        "post_name": "Multitasking Staff",
-        "vacancies": "1 Posts",
-        "qualification": "10TH",
-        "last_date": "12-11-2026",
-        "notification_url": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/jonUnderProject/Download/PRIMED_-Advt-MTS-V1.pdf",
-        "apply_url": "https://www.aiimsbhopal.edu.in",
         "status": "Application Open"
     },
     {
