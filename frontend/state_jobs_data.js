@@ -79,6 +79,40 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-supreme-court-vacancy-2026-15-court-13-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "13/10/2026",
+        "title": "Supreme Court Vacancy 2026 - 15 Court Master",
+        "post_name": "Court Master",
+        "vacancies": "15 Posts",
+        "qualification": "Any Graduate",
+        "last_date": "15-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026103035.pdf",
+        "apply_url": "https://www.sci.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-icgeb-vacancy-2026-3-senior-project-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "ICGEB Vacancy 2026 - 3 Senior Project Scientist, Senior Research Fellow",
+        "post_name": "Senior Project Scientist, Senior Research Fellow",
+        "vacancies": "3 Posts",
+        "qualification": "Post Graduate, M.E/M.Tech, M.Phil/Ph.D",
+        "last_date": "10-11-2026",
+        "notification_url": "https://www.icgeb.org/wp-content/uploads/2026/10/TBG-Vacancy-13.07.2026.pdf",
+        "apply_url": "https://apexbtic.icgeb.res.in/btisnet/adv-oct-2026-submission/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-mamc-vacancy-2026-3-senior-resident-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -297,40 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "19-11-2026",
         "notification_url": "https://crcs.gov.in/public/uploads/society_notification/6ae443c39ed09_scan_20261030(3)_compressed.pdf",
         "apply_url": "https://crcs.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-icgeb-vacancy-2026-3-senior-project-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "ICGEB Vacancy 2026 - 3 Senior Project Scientist, Senior Research Fellow",
-        "post_name": "Senior Project Scientist, Senior Research Fellow",
-        "vacancies": "3 Posts",
-        "qualification": "M.Phil/Ph.D, M.E/M.Tech, Post Graduate",
-        "last_date": "10-11-2026",
-        "notification_url": "https://www.icgeb.org/wp-content/uploads/2026/10/TBG-Vacancy-13.07.2026.pdf",
-        "apply_url": "https://apexbtic.icgeb.res.in/btisnet/adv-oct-2026-submission/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-maids-vacancy-2026-1-icmr-project-r-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "MAIDS Vacancy 2026 - 1 ICMR Project Research Scientist-I (Non-Medical)",
-        "post_name": "ICMR Project Research Scientist-I (Non-Medical)",
-        "vacancies": "1 Posts",
-        "qualification": "B.Des, B.Tech/B.E",
-        "last_date": "13-11-2026",
-        "notification_url": "https://maids.delhi.gov.in/sites/default/files/maids/circulars-orders/icmr_project_research_scientist_i.pdf",
-        "apply_url": "https://maids.delhi.gov.in/",
         "status": "Application Open"
     },
     {
@@ -1099,6 +1099,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-csir-ampri-vacancy-2026-14-technica-07-10-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "07/10/2026",
+        "title": "CSIR AMPRI Vacancy 2026 - 14 Technical Officer, Multi-Tasking Staff and More",
+        "post_name": "Technical Officer, Multi-Tasking Staff and More",
+        "vacancies": "14 Posts",
+        "qualification": "Any Graduate, B.Tech/B.E, Diploma, ITI",
+        "last_date": "23-11-2026",
+        "notification_url": "https://ampri.res.in/hi/wp-content/uploads/2026/10/NOTICE-3010226-Corri-date-02-2026.pdf",
+        "apply_url": "https://ampri.res.in",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-dhgsv-vacancy-2026-1-curator-30-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1334,23 +1351,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12-11-2026",
         "notification_url": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/jonUnderProject/Download/PRIMED_-Advt-MTS-V1.pdf",
         "apply_url": "https://www.aiimsbhopal.edu.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-pdpm-iiitdm-jabalpur-vacancy-2026-1-27-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "27/10/2026",
-        "title": "PDPM IIITDM Jabalpur Vacancy 2026 - 1 Junior Research Fellow",
-        "post_name": "Junior Research Fellow",
-        "vacancies": "1 Posts",
-        "qualification": "Post Graduate, B.Tech/B.E, M.E/M.Tech",
-        "last_date": "09-11-2026",
-        "notification_url": "https://www.iiitdmj.ac.in/jobs/download/JRF/JRF_Advertizement_ANRF_NA_27102026.pdf",
-        "apply_url": "https://www.iiitdmj.ac.in",
         "status": "Application Open"
     },
     {
@@ -2119,6 +2119,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-dmft-dhanbad-vacancy-2026-74-medica-30-10-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "30/10/2026",
+        "title": "DMFT Dhanbad Vacancy 2026 - 74 Medical Officer, General Physician and More",
+        "post_name": "Medical Officer, General Physician and More",
+        "vacancies": "74 Posts",
+        "qualification": "Post Graduate, Diploma, DNB, MBBS, MS/MD",
+        "last_date": "21-11-2026",
+        "notification_url": "https://cdn.s3waas.gov.in/s337f0e884fbad9667e38940169d0a3c95/uploads/17933632561062.pdf",
+        "apply_url": "https://cdn.s3waas.gov.in/s337f0e884fbad9667e38940169d0a3c95/uploads/17933632561062.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-iit-ism-dhanbad-vacancy-2026-1-juni-30-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2150,23 +2167,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "20-11-2026",
         "notification_url": "https://cdn.s3waas.gov.in/s369421f032498c97020180038fddb8e24/uploads/2026/10/17933617585006.pdf",
         "apply_url": "https://www.sahibganj.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-dmft-dhanbad-vacancy-2026-74-medica-30-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "30/10/2026",
-        "title": "DMFT Dhanbad Vacancy 2026 - 74 Medical Officer, General Physician and More",
-        "post_name": "Medical Officer, General Physician and More",
-        "vacancies": "74 Posts",
-        "qualification": "MBBS, Post Graduate, MS/MD, DNB, Diploma",
-        "last_date": "21-11-2026",
-        "notification_url": "https://cdn.s3waas.gov.in/s337f0e884fbad9667e38940169d0a3c95/uploads/17933632561062.pdf",
-        "apply_url": "https://cdn.s3waas.gov.in/s337f0e884fbad9667e38940169d0a3c95/uploads/17933632561062.pdf",
         "status": "Application Open"
     },
     {
