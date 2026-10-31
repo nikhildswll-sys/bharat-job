@@ -589,6 +589,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "bihar-rpcau-vacancy-2026-1-consultant-31-10-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "31/10/2026",
+        "title": "RPCAU Vacancy 2026 - 1 Consultant",
+        "post_name": "Consultant",
+        "vacancies": "1 Posts",
+        "qualification": "Any Masters Degree",
+        "last_date": "24-11-2026",
+        "notification_url": "https://rpcau.ac.in/wp-content/uploads/2026/10/Notice-for-the-Post-of-IT-Consultant.pdf",
+        "apply_url": "https://www.rpcau.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "bihar-rpcau-vacancy-2026-1-officer-on-spe-31-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
@@ -827,23 +844,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-tmc-vacancy-2026-7-medical-officer--27-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "27/10/2026",
-        "title": "TMC Vacancy 2026 - 7 Medical Officer (Junior Resident)",
-        "post_name": "Medical Officer (Junior Resident)",
-        "vacancies": "7 Posts",
-        "qualification": "MBBS",
-        "last_date": "04-11-2026",
-        "notification_url": "https://tmc.gov.in/",
-        "apply_url": "https://tmc.gov.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "rajasthan-rites-vacancy-2026-10-assistant-man-31-10-2026",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
@@ -941,8 +941,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "4 Posts",
         "qualification": "M.A, M.Phil/Ph.D, MBA/PGDM, MPH, MSW",
         "last_date": "13-11-2026",
-        "notification_url": "https://rsmssb.rajasthan.gov.in",
-        "apply_url": "https://rsmssb.rajasthan.gov.in",
+        "notification_url": "https://www.uniraj.ac.in/circular/notice/643-29.10.2026.pdf",
+        "apply_url": "https://www.uniraj.ac.in/",
         "status": "Application Open"
     },
     {
@@ -2119,6 +2119,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-jharkhand-home-guard-vacancy-2026-4-31-10-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "31/10/2026",
+        "title": "Jharkhand Home Guard Vacancy 2026 - 457 Rural Home Guard, Urban Home Guard",
+        "post_name": "Rural Home Guard, Urban Home Guard",
+        "vacancies": "457 Posts",
+        "qualification": "10TH, 7th",
+        "last_date": "01-12-2026",
+        "notification_url": "https://cdn.s3waas.gov.in/s3ba2fd310dcaa8781a9a652a31baf3c68/uploads/2026/10/17934359329247.pdf",
+        "apply_url": "https://recruitment.jharkhand.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-rims-vacancy-2026-113-ayushman-mitr-30-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2133,23 +2150,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "n/a",
         "notification_url": "https://rimsranchi.ac.in/",
         "apply_url": "https://rimsranchi.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-jhdc-latehar-vacancy-2026-457-rural-31-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "31/10/2026",
-        "title": "JHDC Latehar Vacancy 2026 - 457 Rural Home Guard, Urban Home Guard",
-        "post_name": "Rural Home Guard, Urban Home Guard",
-        "vacancies": "457 Posts",
-        "qualification": "10TH, 7th",
-        "last_date": "01-12-2026",
-        "notification_url": "https://cdn.s3waas.gov.in/s3ba2fd310dcaa8781a9a652a31baf3c68/uploads/2026/10/17934359329247.pdf",
-        "apply_url": "https://recruitment.jharkhand.gov.in/",
         "status": "Application Open"
     },
     {
