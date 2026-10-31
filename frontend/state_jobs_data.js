@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-kvs-vacancy-2026-1-special-educator-31-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "31/10/2026",
+        "title": "KVS Vacancy 2026 - 1 Special Educator",
+        "post_name": "Special Educator",
+        "vacancies": "1 Posts",
+        "qualification": "-",
+        "last_date": "02-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv051afd8254013a7c563846bfcfff26/uploads/2026/10/2026103121.pdf",
+        "apply_url": "https://afschandinagar.kvs.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-sbc-exports-vacancy-2026-2-technici-30-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "31-10-2026",
         "notification_url": "https://www.kgmu.org/upload_file/user_download/22730a329cb15dcd809de058753bdda6.pdf",
         "apply_url": "https://www.kgmu.org/upload_file/user_download/22730a329cb15dcd809de058753bdda6.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-bbau-vacancy-2026-project-associate-30-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "30/10/2026",
-        "title": "BBAU Vacancy 2026 - Project Associate - I / Junior Research Fellow (JRF)",
-        "post_name": "Project Associate - I / Junior Research Fellow (JRF)",
-        "vacancies": "Not Mentioned",
-        "qualification": "M.Sc",
-        "last_date": "18-11-2026",
-        "notification_url": "https://www.bbau.ac.in/Docs/Career/Project/Advt_JRF_ARG_2026.pdf",
-        "apply_url": "http://www.bbau.ac.in",
         "status": "Application Open"
     },
     {
@@ -2374,6 +2374,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-udd-uttarakhand-vacancy-2026-8-urba-31-10-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "31/10/2026",
+        "title": "UDD Uttarakhand Vacancy 2026 - 8 Urban Infrastructure Expert, Urban Planner and More",
+        "post_name": "Urban Infrastructure Expert, Urban Planner and More",
+        "vacancies": "8 Posts",
+        "qualification": "Graduate",
+        "last_date": "16-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s38208974663db80265e9bfe7b222dcb18/uploads/2026/10/20261031457150099.pdf",
+        "apply_url": "https://www.udd.uk.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-usrlm-vacancy-2026-8-business-promo-31-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -2609,23 +2626,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "13-11-2026",
         "notification_url": "https://nihroorkee.gov.in/job26102026.pdf",
         "apply_url": "https://www.nihroorkee.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-iit-roorkee-vacancy-2026-1-institut-27-10-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "27/10/2026",
-        "title": "IIT Roorkee Vacancy 2026 - 1 Institute Post-Doctoral Fellow",
-        "post_name": "Institute Post-Doctoral Fellow",
-        "vacancies": "1 Posts",
-        "qualification": "M.E/M.Tech, M.Phil/Ph.D, M.Sc",
-        "last_date": "15-11-2026",
-        "notification_url": "https://iitr.ac.in/Careers/static/Post_Doctoral_Fellowship/MI/2026/adv261020262.pdf",
-        "apply_url": "https://www.iitr.ac.in",
         "status": "Application Open"
     }
 ];
