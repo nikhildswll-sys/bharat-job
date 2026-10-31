@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-aiims-vacancy-2026-12-project-resea-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "AIIMS Vacancy 2026 - 12 Project Research Scientist-II (Medical - MDS)",
+        "post_name": "Project Research Scientist-II (Medical - MDS)",
+        "vacancies": "12 Posts",
+        "qualification": "BDS, Master of Dental Surgery, MBBS",
+        "last_date": "11-11-2026",
+        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/CDER%20PRS%2030-10-26.pdf",
+        "apply_url": "https://www.aiims.edu",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-crcs-vacancy-2026-4-young-professio-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -311,23 +328,6 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "DEO, MTS",
         "vacancies": "2 Posts",
         "qualification": "12TH, 10TH, Intermediate",
-        "last_date": "11-11-2026",
-        "notification_url": "https://www.aiims.edu",
-        "apply_url": "https://www.aiims.edu",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-aiims-vacancy-2026-12-project-resea-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "AIIMS Vacancy 2026 - 12 Project Research Scientist-II (Medical - MDS)",
-        "post_name": "Project Research Scientist-II (Medical - MDS)",
-        "vacancies": "12 Posts",
-        "qualification": "MBBS, BDS, Master of Dental Surgery",
         "last_date": "11-11-2026",
         "notification_url": "https://www.aiims.edu",
         "apply_url": "https://www.aiims.edu",
@@ -1099,6 +1099,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-davv-vacancy-2026-2-visiting-facult-30-10-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "30/10/2026",
+        "title": "DAVV Vacancy 2026 - 2 Visiting Faculty",
+        "post_name": "Visiting Faculty",
+        "vacancies": "2 Posts",
+        "qualification": "Graduate, Post Graduate, M.Phil/Ph.D",
+        "last_date": "16-11-2026",
+        "notification_url": "https://www.dauniv.ac.in/public/frontassets/notices/VF-Advt-30-10-26.pdf",
+        "apply_url": "https://scs.dauniv.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-rcil-vacancy-2026-1-cyber-security--23-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1147,23 +1164,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "30-11-2026",
         "notification_url": "https://dhsgsu.edu.in/images/2026/October-26/30/Advertisement-Curator---2026-Final.pdf",
         "apply_url": "https://www.dhsgsu.edu.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-davv-vacancy-2026-2-visiting-facult-30-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "30/10/2026",
-        "title": "DAVV Vacancy 2026 - 2 Visiting Faculty",
-        "post_name": "Visiting Faculty",
-        "vacancies": "2 Posts",
-        "qualification": "M.Phil/Ph.D",
-        "last_date": "16-11-2026",
-        "notification_url": "https://www.dauniv.ac.in/public/frontassets/notices/VF-Advt-30-10-26.pdf",
-        "apply_url": "https://scs.dauniv.ac.in",
         "status": "Application Open"
     },
     {
