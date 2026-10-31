@@ -589,6 +589,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "bihar-dcpu-buxar-vacancy-2026-15-support--31-10-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "31/10/2026",
+        "title": "DCPU Buxar Vacancy 2026 - 15 Support Person",
+        "post_name": "Support Person",
+        "vacancies": "15 Posts",
+        "qualification": "M.Phil/Ph.D, Diploma, MSW",
+        "last_date": "21-11-2026",
+        "notification_url": "https://cdn.s3waas.gov.in/s34f4adcbf8c6f66dcfc8a3282ac2bf10a/uploads/2026/10/17934470763994.pdf",
+        "apply_url": "https://buxar.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "bihar-hbch-rc-vacancy-2026-1-project-rese-31-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
@@ -824,23 +841,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "02-11-2026",
         "notification_url": "https://nabcons.com/uploads/career/NABCONS1793103793Advertisement_B_F_2026.pdf",
         "apply_url": "https://nabcons.com/uploads/career/NABCONS1793103793Advertisement_B_F_2026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-igims-vacancy-2026-3-senior-residen-27-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "27/10/2026",
-        "title": "IGIMS Vacancy 2026 - 3 Senior Resident",
-        "post_name": "Senior Resident",
-        "vacancies": "3 Posts",
-        "qualification": "MS",
-        "last_date": "23-11-2026",
-        "notification_url": "https://www.igims.org/resources/uploads/TenderManagement/179308936991.pdf",
-        "apply_url": "https://www.igims.org/resources/uploads/TenderManagement/179308936991.pdf",
         "status": "Application Open"
     },
     {
