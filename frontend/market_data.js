@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "31 Oct 2026 | 09:11 AM IST",
+    "timestamp": "31 Oct 2026 | 09:21 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -21,14 +21,14 @@ window.ROZGAR_MARKET = {
         {
             "name": "NIFTY 50",
             "price": "23,053.10",
-            "change": "+116.30",
+            "change": "+116.35",
             "percent": "+0.51%",
             "is_up": true
         },
         {
             "name": "BANK NIFTY",
             "price": "54,686.95",
-            "change": "-222.65",
+            "change": "-222.70",
             "percent": "-0.41%",
             "is_up": false
         },
