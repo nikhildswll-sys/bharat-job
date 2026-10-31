@@ -105,7 +105,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7393132876782271288",
+      "id": "art-top-4807201510383716730",
       "category": "Jobs & Recruitment Desk",
       "title": "India Post TN Staff Car Driver Recruitment 2026 Out for 24 Vacancy, Apply Offline",
       "tag": "CONFIRMED",
@@ -118,7 +118,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2178471896201343541",
+      "id": "art-top-2959960487629431449",
       "category": "Jobs & Recruitment Desk",
       "title": "Kolkata Police Vacancy 2026 Out For 5893 Posts, Notification Soon",
       "tag": "CONFIRMED",
@@ -131,7 +131,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6143340819552195680",
+      "id": "art-top-9138560388838044871",
       "category": "Jobs & Recruitment Desk",
       "title": "Delhi University Assistant Recruitment 2026 Notification Out For 215 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -139,12 +139,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Delhi University Assistant Recruitment 2026 Notification Out For 215 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 21 hours ago",
+        "Reported: 22 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3751099936578906404",
+      "id": "art-top-2062798409702407868",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA SDA FDA Recruitment 2026 Notification Out For 5431 Posts, Apply Online On 30 Oct",
       "tag": "CONFIRMED",
@@ -157,7 +157,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6648830926108243728",
+      "id": "art-top-7506509730734698118",
       "category": "Jobs & Recruitment Desk",
       "title": "PGIMER Recruitment 2026: Apply Online For 139 Senior Residents And Others, Check Eligibility",
       "tag": "CONFIRMED",
@@ -170,7 +170,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4802808642657237069",
+      "id": "art-top-6889253024737671102",
       "category": "Jobs & Recruitment Desk",
       "title": "India Post Staff Car Driver Recruitment 2026 - Apply Offline for 24 Posts",
       "tag": "CONFIRMED",
@@ -183,7 +183,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2144779837042524572",
+      "id": "art-top-8477421001254990869",
       "category": "Jobs & Recruitment Desk",
       "title": "Job Opening: Railways Invites Applications for Station Master Post",
       "tag": "CONFIRMED",
@@ -196,19 +196,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1399438878444111619",
+      "id": "art-edt-4280193423382082677",
       "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET 2026 English and Commerce Re-Exam on Sept 9; Admit Card Available, Check Details",
+      "title": "RRB ALP Admit Card 2026 Released for CBT 1; Download E-Call Letter for November 3, 4 and 5 Exam",
       "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "UGC NET 2026 English and Commerce Re-Exam on Sept 9; Admit Card Available, Check Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Moneycontrol.com",
+      "body": "RRB ALP Admit Card 2026 Released for CBT 1; Download E-Call Letter for November 3, 4 and 5 Exam. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Shiksha.com",
-        "Published: 7 hours ago"
+        "Source: Moneycontrol.com",
+        "Published: 12 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8964924046496116573",
+      "id": "art-edt-1070038271820016473",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB ALP admit card 2026 released for CBT 1 exam; download e-call letter for November 3-5 test: Check dire",
       "tag": "REPORTED",
@@ -220,43 +220,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8868272431183082564",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RRB ALP Admit Card 2026 Released: Download Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Sakshi Education",
-      "body": "RRB ALP Admit Card 2026 Released: Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Published: 41 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-464912050230802995",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Odisha CT Exam Date 2026 Out, Check Exam Schedule Here",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "Odisha CT Exam Date 2026 Out, Check Exam Schedule Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8100058857938800452",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Special TET 2026 Admit Card Expected On This Date; Exams To Be Held On November 3 in Two Shifts",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "UP Special TET 2026 Admit Card Expected On This Date; Exams To Be Held On November 3 in Two Shifts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-1126196690786693696",
+      "id": "art-edt-7095720180065418613",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSE, ISC Improvement Exam 2026 Admit Card Soon; Check cisce.org 10th, 12th Supplementary Date Sheet Here",
       "tag": "REPORTED",
@@ -268,7 +232,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8880838677554626623",
+      "id": "art-edt-5481397714098633861",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RRB ALP Admit Card 2026 Released: Download Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "Sakshi Education",
+      "body": "RRB ALP Admit Card 2026 Released: Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Published: 49 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-5001432361087188217",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Odisha CT Exam Date 2026 Out, Check Exam Schedule Here",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "Odisha CT Exam Date 2026 Out, Check Exam Schedule Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3080054890317988510",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Special TET 2026 Admit Card Expected On This Date; Exams To Be Held On November 3 in Two Shifts",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "UP Special TET 2026 Admit Card Expected On This Date; Exams To Be Held On November 3 in Two Shifts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV Profit",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-4534496047800157673",
       "category": "Economy & Industry Hiring",
       "title": "What Piyush Goyal and Harsh Goenka didn’t say: India is putting its employees’ evenings up for sale",
       "tag": "REPORTED",
@@ -276,11 +276,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "What Piyush Goyal and Harsh Goenka didn’t say: India is putting its employees’ evenings up for sale. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Indian Express",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-4015413703118050620",
+      "id": "art-eco-4198554646475023136",
       "category": "Economy & Industry Hiring",
       "title": "India Expands Social Security Coverage to Protect Over One Billion People: Key Reforms Explained",
       "tag": "REPORTED",
@@ -288,11 +288,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India Expands Social Security Coverage to Protect Over One Billion People: Key Reforms Explained. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD News",
-        "Timeline: 36 minutes ago"
+        "Timeline: 44 minutes ago"
       ]
     },
     {
-      "id": "art-eco-7487242836046023374",
+      "id": "art-eco-3132252039632901599",
       "category": "Economy & Industry Hiring",
       "title": "Paid to hire, paid to work: Inside India’s Rs 99,446 cr plan to reshape the formal workforce",
       "tag": "REPORTED",
@@ -300,11 +300,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Paid to hire, paid to work: Inside India’s Rs 99,446 cr plan to reshape the formal workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 20 hours ago"
+        "Timeline: 21 hours ago"
       ]
     },
     {
-      "id": "art-eco-2904087690763015538",
+      "id": "art-eco-6035524182503297127",
       "category": "Economy & Industry Hiring",
       "title": "Innodata India may have laid off 90% of staff, Meta connection emerges",
       "tag": "REPORTED",
@@ -316,7 +316,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5471224538419247785",
+      "id": "art-eco-3655993807467115694",
       "category": "Economy & Industry Hiring",
       "title": "AAP Claims Government Jobs Halting Punjab Migration, BJP Blames Visa Rules",
       "tag": "REPORTED",
@@ -328,7 +328,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1507310109967388409",
+      "id": "art-eco-999199151362003932",
       "category": "Economy & Industry Hiring",
       "title": "India's Poverty Declines Dramatically, but Employment Quality and Regional Inequality Remain Major Challenges: World Bank",
       "tag": "REPORTED",
@@ -340,43 +340,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4442632551321096869",
-      "category": "Governance & Schemes Desk",
-      "title": "India Post Jobs 2026: 24 Driver Openings",
-      "tag": "CONFIRMED",
-      "sources": "jeevanutsahnews.in",
-      "body": "India Post Jobs 2026: 24 Driver Openings. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: jeevanutsahnews.in",
-        "Update: 18 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-8480780136075328575",
-      "category": "Governance & Schemes Desk",
-      "title": "Army's New Employment Hub Combines More Than 100 Hiring Systems",
-      "tag": "CONFIRMED",
-      "sources": "Military.com",
-      "body": "Army's New Employment Hub Combines More Than 100 Hiring Systems. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Military.com",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2644917017201788685",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8143397240835717390",
+      "id": "art-gov-4953026285424208915",
       "category": "Governance & Schemes Desk",
       "title": "UKMSSB Recruitment 2026 Out, Apply Online for 54 Professor and Associate Professor Posts",
       "tag": "CONFIRMED",
@@ -388,19 +352,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4967369243899463690",
+      "id": "art-gov-3817558984491349451",
       "category": "Governance & Schemes Desk",
-      "title": "DSSSB PGT Vacancy 2026 Notification PDF Out Soon, Check Subject Wise Posts",
+      "title": "India Post Jobs 2026: 24 Driver Openings",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "DSSSB PGT Vacancy 2026 Notification PDF Out Soon, Check Subject Wise Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "jeevanutsahnews.in",
+      "body": "India Post Jobs 2026: 24 Driver Openings. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
+        "Source: jeevanutsahnews.in",
+        "Update: 26 minutes ago"
       ]
     },
     {
-      "id": "art-gov-566719502280993123",
+      "id": "art-gov-5870070169040969234",
       "category": "Governance & Schemes Desk",
       "title": "IOL Chairman & Managing Director Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -408,7 +372,43 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IOL Chairman & Managing Director Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4836279311307990972",
+      "category": "Governance & Schemes Desk",
+      "title": "OHPC Managing Director Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "OHPC Managing Director Recruitment 2026 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7777790422902190327",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB NTPC Graduate Recruitment 2026: Only 7 Days Left to Apply for 3,548 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "Udaipur Kiran",
+      "body": "RRB NTPC Graduate Recruitment 2026: Only 7 Days Left to Apply for 3,548 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Udaipur Kiran",
+        "Update: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5622111916515515400",
+      "category": "Governance & Schemes Desk",
+      "title": "Himachal Pradesh Approves Hiring of 3,100 Teachers for CBSE-Affiliated Government Schools",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Himachal Pradesh Approves Hiring of 3,100 Teachers for CBSE-Affiliated Government Schools. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
       ]
     }
   ]
