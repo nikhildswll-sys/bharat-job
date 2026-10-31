@@ -27,18 +27,18 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-3",
-            "title": "Current Affairs Today | Daily Current Affairs by Krati Ma'am",
+            "title": "SSC Exam 2026 | GK GS Top 100 Questions | SSC CHSL, GD, MTS, CGL Marathon | GK GS by Krati Ma'am",
             "channel": "Testbook",
-            "videoId": "xJY72569gwQ",
+            "videoId": "_v76Mq8kQXo",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
         },
         {
             "id": "news-4",
-            "title": "Suprabhat | सुप्रभात | 28 October, 2026",
-            "channel": "Sansad TV",
-            "videoId": "ePQNtAOO2l4",
+            "title": "Sansad TV Vishesh: Cabinet Decisions & Parliamentary Analysis",
+            "channel": "Sansad TV Official",
+            "videoId": "ubcG98Lx0oY",
             "duration": "25:40",
             "badge": "CABINET & BILLS",
             "description": "Special analytical coverage on government welfare schemes, economic reforms, and parliamentary updates."
@@ -79,10 +79,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-IVsvl6K6Bps",
-                    "title": "Daily Current Affairs | Current Affairs Today | Crazy Gk Trick",
-                    "channel": "Crazy GkTrick",
-                    "videoId": "IVsvl6K6Bps",
+                    "id": "ca-MfySyXYQwjI",
+                    "title": "31 October 2026 Current Affairs//Daily Current Affairs #important #currentaffairs//Vikram Kumar #yt",
+                    "channel": "Shankar Study Adda357",
+                    "videoId": "MfySyXYQwjI",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -140,36 +140,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "gk",
             "name": "General Studies, Polity & Static GK",
             "description": "Indian Constitution, historical events, geography maps, and static general awareness.",
-            "videos": [
-                {
-                    "id": "gk-4SSK-lubFys",
-                    "title": "Weekly Current Affairs 2026 | October 2026 Week 4 | Parcham Classes Current Affairs",
-                    "channel": "Parcham Classes",
-                    "videoId": "4SSK-lubFys",
-                    "duration": "48:00",
-                    "views": "Top Class",
-                    "exam": "UPSC, SSC, State PSC, Police, Railways",
-                    "tags": [
-                        "Indian Polity",
-                        "Samvidhan",
-                        "Static GK"
-                    ]
-                },
-                {
-                    "id": "gk-WVqdJ0-nb3o",
-                    "title": "UPSSSC PET 2026 | UPSSSC PET GK CLASS | UPSSSC PET GK MARATHON | UPSSSC PET MARATHON CLASS",
-                    "channel": "Examपुर",
-                    "videoId": "WVqdJ0-nb3o",
-                    "duration": "48:00",
-                    "views": "Top Class",
-                    "exam": "UPSC, SSC, State PSC, Police, Railways",
-                    "tags": [
-                        "Indian Polity",
-                        "Samvidhan",
-                        "Static GK"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "english",
@@ -181,44 +152,28 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "hindi",
             "name": "Hindi Vyakaran (General Hindi)",
             "description": "Special Hindi grammar coverage for UP Police, SSC GD, CTET, and State SI examinations.",
-            "videos": [
-                {
-                    "id": "hin-B7um0N07CzM",
-                    "title": "Super TET Hindi Classes | UP Primary Hindi Grammar | UP Super TET Hindi Most Expected Questions",
-                    "channel": "Teaching by Rojgar with Ankit",
-                    "videoId": "B7um0N07CzM",
-                    "duration": "50:00",
-                    "views": "Top Class",
-                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
-                    "tags": [
-                        "Hindi Vyakaran",
-                        "Sandhi",
-                        "Samas",
-                        "Ras Chhand"
-                    ]
-                },
-                {
-                    "id": "hin-sgtPTrcSX2Q",
-                    "title": "UPSSSC PET 2026 Hindi | Divyastra Series | Complete Hindi Grammer  Revision | Theory + PYQ + MCQ",
-                    "channel": "UPSSSC EXAMS RWA",
-                    "videoId": "sgtPTrcSX2Q",
-                    "duration": "50:00",
-                    "views": "Top Class",
-                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
-                    "tags": [
-                        "Hindi Vyakaran",
-                        "Sandhi",
-                        "Samas",
-                        "Ras Chhand"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "computer",
             "name": "Computer Awareness & Practical",
             "description": "Tier-2 qualifying computer marathons, MS Office shortcuts, hardware, and networking basics.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "comp-GKVLzuRNcds",
+                    "title": "Computer Awareness Marathon | IBPS RRB PO/Clerk 2024 Computer Marathon | RRB Computer Marathon | GBO",
+                    "channel": "Arora Educator",
+                    "videoId": "GKVLzuRNcds",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
+                    "tags": [
+                        "MS Office",
+                        "Networking",
+                        "Computer Theory"
+                    ]
+                }
+            ]
         },
         {
             "id": "physical",
