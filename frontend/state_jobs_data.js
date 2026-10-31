@@ -79,23 +79,6 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
-        "id": "delhi-jamia-hamdard-vacancy-2026-1-regist-31-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "31/10/2026",
-        "title": "Jamia Hamdard Vacancy 2026 - 1 Registrar",
-        "post_name": "Registrar",
-        "vacancies": "1 Posts",
-        "qualification": "Post Graduate, M.Phil/Ph.D",
-        "last_date": "20-11-2026",
-        "notification_url": "https://www.jamiahamdard.ac.in/uploads/files/Detailed_Advt__for_the_Post_of_Registrar_Jamia_Hamdard_(1).pdf",
-        "apply_url": "https://www.Jamiahamdard.ac.in",
-        "status": "Application Open"
-    },
-    {
         "id": "delhi-ongc-vacancy-2026-3047-apprentice-31-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -110,6 +93,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "20-11-2026",
         "notification_url": "https://ongcindia.com/documents/77751/2660534/Advertisement-engagement-Apprentices2026-27.pdf/e926a825-c08b-6403-60f1-ea0232bcaab8",
         "apply_url": "https://apprenticeshipindia.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-jamia-hamdard-vacancy-2026-1-regist-31-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "31/10/2026",
+        "title": "Jamia Hamdard Vacancy 2026 - 1 Registrar",
+        "post_name": "Registrar",
+        "vacancies": "1 Posts",
+        "qualification": "Post Graduate, M.Phil/Ph.D",
+        "last_date": "20-11-2026",
+        "notification_url": "https://www.jamiahamdard.ac.in/uploads/files/Detailed_Advt__for_the_Post_of_Registrar_Jamia_Hamdard_(1).pdf",
+        "apply_url": "https://www.Jamiahamdard.ac.in",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,40 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-vnmkv-vacancy-2026-3-assistant-prof-31-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "31/10/2026",
+        "title": "VNMKV Vacancy 2026 - 3 Assistant Professor",
+        "post_name": "Assistant Professor",
+        "vacancies": "3 Posts",
+        "qualification": "M.E/M.Tech, M.Phil/Ph.D",
+        "last_date": "05-11-2026",
+        "notification_url": "https://www.vnmkv.ac.in/uploads/advertise/6ae575b7cc978_1793422775.pdf",
+        "apply_url": "https://www.vnmkv.ac.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-ongc-vacancy-2026-3047-apprentice-31-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "31/10/2026",
+        "title": "ONGC Vacancy 2026 - 3047 Apprentice",
+        "post_name": "Apprentice",
+        "vacancies": "3047 Posts",
+        "qualification": "Diploma, ITI, 12TH, 10TH",
+        "last_date": "20-11-2026",
+        "notification_url": "https://ongcindia.com/documents/77751/2660534/Advertisement-engagement-Apprentices2026-27.pdf/e926a825-c08b-6403-60f1-ea0232bcaab8",
+        "apply_url": "https://apprenticeshipindia.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-vnmkv-vacancy-2026-2-field-assistan-31-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1674,23 +1708,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "25-11-2026",
         "notification_url": "https://www.apskamptee.in/upload/news/news-20109.pdf",
         "apply_url": "https://www.apskamptee.in/upload/news/news-20109.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-ongc-vacancy-2026-3047-apprentice-31-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "31/10/2026",
-        "title": "ONGC Vacancy 2026 - 3047 Apprentice",
-        "post_name": "Apprentice",
-        "vacancies": "3047 Posts",
-        "qualification": "Diploma, ITI, 12TH, 10TH",
-        "last_date": "20-11-2026",
-        "notification_url": "https://ongcindia.com/documents/77751/2660534/Advertisement-engagement-Apprentices2026-27.pdf/e926a825-c08b-6403-60f1-ea0232bcaab8",
-        "apply_url": "https://apprenticeshipindia.gov.in/",
         "status": "Application Open"
     },
     {
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://scea.maharashtra.gov.in/Upload/PDF/SCI_Advocate_Advt.pdf",
         "apply_url": "https://scea.maharashtra.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-collectorate-beed-vacancy-2026-24-n-30-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "30/10/2026",
-        "title": "Collectorate Beed Vacancy 2026 - 24 Non-Official Member",
-        "post_name": "Non-Official Member",
-        "vacancies": "24 Posts",
-        "qualification": "-",
-        "last_date": "29-11-2026",
-        "notification_url": "https://cdn.s3waas.gov.in/s353c3bce66e43be4f209556518c2fcb54/uploads/2026/10/17933458092432.pdf",
-        "apply_url": "https://beed.gov.in",
         "status": "Application Open"
     },
     {
