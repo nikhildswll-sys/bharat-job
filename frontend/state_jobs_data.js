@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-rcf-ltd-vacancy-2026-1-assistant-of-31-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "31/10/2026",
+        "title": "RCF Ltd Vacancy 2026 - 1 Assistant Officer (IPD) Compliance",
+        "post_name": "Assistant Officer (IPD) Compliance",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate",
+        "last_date": "16-11-2026",
+        "notification_url": "https://www.rcfltd.com/files/ADVERTISEMENTIPD.pdf",
+        "apply_url": "http://www.ccdisabilities.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-iiser-pune-vacancy-2026-3-technical-30-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "17-11-2026",
         "notification_url": "https://recruitment.neeri.res.in/appform/Recruit/1793337345_RECRUIT_SMG_5F_IT&DIU_30102026.pdf",
         "apply_url": "https://recruitment.neeri.res.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-dlsa-wardha-vacancy-2026-100-legal--29-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "29/10/2026",
-        "title": "DLSA Wardha Vacancy 2026 - 100 Legal Volunteer",
-        "post_name": "Legal Volunteer",
-        "vacancies": "100 Posts",
-        "qualification": "10TH",
-        "last_date": "06-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0429ddbdb402491a6aa97964a8139a/uploads/2026/10/2026102996.pdf",
-        "apply_url": "https://wardha.dcourts.gov.in",
         "status": "Application Open"
     },
     {
