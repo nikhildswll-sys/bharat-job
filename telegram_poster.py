@@ -113,106 +113,235 @@ def get_font(size, bold=False):
 
 def generate_post_banner_card(job, out_path):
     """
-    Creates a unique, high-definition 1200x675 graphic card tailored to the job's
+    Creates an ultra-modern, executive-class 1200x675 graphic card tailored to the job's
     exact category (Result, Admit Card, Answer Key, or Recruitment).
+    Features frosted glassmorphism, official agency emblem badges (Railway, SSC, UPSC, Police, Bank),
+    bento-grid key metrics, ambient lighting glows, and direct RozgarOne branding.
     """
     try:
-        from PIL import Image, ImageDraw
+        from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-        title = (job.get("title") or "Government Recruitment Notification 2026").strip()
-        org = (job.get("org") or job.get("organization") or "Government of India").strip()
-        vac = (job.get("vac") or job.get("total_vacancies") or "Official Vacancy").strip()
-        status = (job.get("status") or "Application Open").strip()
+        title = clean_html(job.get("title") or "Government Recruitment Notification 2026")
+        org = clean_html(job.get("org") or job.get("organization") or "Government of India")
+        vac = clean_html(job.get("vac") or job.get("total_vacancies") or "Official Notification")
+        status = clean_html(job.get("status") or "Application Open")
         cat = (job.get("category_id") or job.get("cat") or "").lower()
         status_lower = status.lower()
+        title_l = title.lower()
 
-        # Category styling
-        if 'result' in status_lower or 'result' in cat:
-            badge_text = "🏆 EXAM RESULT DECLARED"
-            badge_bg = "#9333ea"
-            accent_color = "#fde047"
-            bg_top = "#3b0764"
-            bg_bot = "#0f172a"
-        elif 'admit' in status_lower or 'admit' in cat:
-            badge_text = "🎫 ADMIT CARD / HALL TICKET OUT"
-            badge_bg = "#059669"
-            accent_color = "#6ee7b7"
-            bg_top = "#064e3b"
-            bg_bot = "#022c22"
-        elif 'answer' in status_lower or 'answer' in cat:
-            badge_text = "🔑 ANSWER KEY & OBJECTIONS LIVE"
-            badge_bg = "#0284c7"
-            accent_color = "#7dd3fc"
-            bg_top = "#083344"
-            bg_bot = "#0f172a"
-        elif 'admission' in status_lower or 'admission' in cat:
-            badge_text = "🎓 ADMISSION NOTIFICATION 2026"
-            badge_bg = "#d97706"
-            accent_color = "#fcd34d"
-            bg_top = "#78350f"
-            bg_bot = "#18181b"
+        assets_dir = os.path.join(BASE_DIR, "frontend", "assets")
+        w, h = 1200, 675
+
+        # 1. Base Background with cinematic blur
+        bg_img_path = os.path.join(assets_dir, "parliament-hero.jpg")
+        if not os.path.exists(bg_img_path):
+            bg_img_path = os.path.join(assets_dir, "hero-banner.jpg")
+
+        if os.path.exists(bg_img_path):
+            bg = Image.open(bg_img_path).convert("RGBA").resize((w, h))
+            bg = bg.filter(ImageFilter.GaussianBlur(radius=6))
         else:
-            badge_text = "🚨 NEW GOVT RECRUITMENT 2026"
-            badge_bg = "#e11d48"
-            accent_color = "#fda4af"
-            bg_top = "#1e1b4b"
-            bg_bot = "#0f172a"
+            bg = Image.new("RGBA", (w, h), (15, 23, 42, 255))
 
-        width, height = 1200, 675
-        img = Image.new("RGB", (width, height), color=bg_top)
-        draw = ImageDraw.Draw(img)
+        # 2. Dynamic Theme Styling based on Category
+        if "result" in status_lower or "result" in cat or "result" in title_l:
+            theme_glow = (168, 85, 247)
+            badge_text = "EXAM RESULT DECLARED"
+            badge_bg = (147, 51, 234)
+            accent_color = (250, 204, 21)
+            cta_text = "CHECK SCORECARD >>"
+        elif "admit" in status_lower or "admit" in cat or "admit" in title_l:
+            theme_glow = (16, 185, 129)
+            badge_text = "ADMIT CARD / HALL TICKET"
+            badge_bg = (5, 150, 105)
+            accent_color = (52, 211, 153)
+            cta_text = "DOWNLOAD ADMIT CARD >>"
+        elif "answer" in status_lower or "answer" in cat or "answer" in title_l:
+            theme_glow = (14, 165, 233)
+            badge_text = "ANSWER KEY & OBJECTIONS"
+            badge_bg = (2, 132, 199)
+            accent_color = (125, 211, 252)
+            cta_text = "VIEW ANSWER KEY >>"
+        elif "admission" in status_lower or "admission" in cat:
+            theme_glow = (245, 158, 11)
+            badge_text = "ADMISSION NOTIFICATION 2026"
+            badge_bg = (217, 119, 6)
+            accent_color = (252, 211, 77)
+            cta_text = "ADMISSION DETAILS >>"
+        else:
+            theme_glow = (239, 68, 68)
+            badge_text = "NEW RECRUITMENT 2026"
+            badge_bg = (225, 29, 72)
+            accent_color = (253, 164, 175)
+            cta_text = "CHECK & APPLY >>"
 
-        # Subtle vertical gradient
-        for y_step in range(150, height):
-            ratio = (y_step - 150) / (height - 150)
-            r = int(15 * ratio + 30 * (1 - ratio))
-            g = int(23 * ratio + 27 * (1 - ratio))
-            b = int(42 * ratio + 75 * (1 - ratio))
-            draw.line([(0, y_step), (width, y_step)], fill=(r, g, b))
+        # 3. Ambient Lighting & High-Contrast Scrim
+        overlay = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        ov_draw = ImageDraw.Draw(overlay)
 
-        # Top Accent Strip
-        draw.rectangle([(0, 0), (width, 18)], fill=badge_bg)
+        for y in range(h):
+            alpha = int(165 + (y / h) * 75)
+            ov_draw.line([(0, y), (w, y)], fill=(8, 12, 22, alpha))
 
-        font_badge = get_font(26, bold=True)
-        font_title = get_font(42, bold=True)
-        font_meta = get_font(28, bold=True)
-        font_footer = get_font(22, bold=False)
+        for r in range(400, 0, -8):
+            alpha = int(35 * (1 - r / 400))
+            ov_draw.ellipse(
+                [(-120 - r, -120 - r), (-120 + r, -120 + r)],
+                fill=(theme_glow[0], theme_glow[1], theme_glow[2], alpha)
+            )
 
-        # Badge Pill
-        badge_w = len(badge_text) * 16 + 50
-        draw.rounded_rectangle([(70, 50), (70 + badge_w, 115)], radius=16, fill=badge_bg)
+        bg = Image.alpha_composite(bg, overlay)
+        draw = ImageDraw.Draw(bg)
+
+        # 4. Outer Glassmorphism Frame
+        draw.rounded_rectangle([(35, 30), (w - 35, h - 30)], radius=24, outline=(255, 255, 255, 35), width=2)
+
+        font_brand = get_font(24, bold=True)
+        font_sub = get_font(12, bold=True)
+        font_badge = get_font(15, bold=True)
+        font_title = get_font(40, bold=True)
+        font_label = get_font(13, bold=True)
+        font_val = get_font(20, bold=True)
+        font_btn = get_font(15, bold=True)
+        font_cta = get_font(18, bold=False)
+
+        # 5. Header Brand Logo + Verified Text
+        logo_path = os.path.join(assets_dir, "logo-icon-512.png")
+        if os.path.exists(logo_path):
+            try:
+                logo_img = Image.open(logo_path).convert("RGBA").resize((52, 52))
+                bg.paste(logo_img, (60, 52), logo_img)
+            except Exception:
+                pass
+
+        if font_brand:
+            draw.text((124, 52), "ROZGARONE", font=font_brand, fill=(255, 255, 255))
+        else:
+            draw.text((124, 52), "ROZGARONE", fill=(255, 255, 255))
+
+        if font_sub:
+            draw.text((124, 82), "BHARAT GOVT JOBS & RESULTS PORTAL", font=font_sub, fill=(52, 211, 153))
+        else:
+            draw.text((124, 82), "BHARAT GOVT JOBS & RESULTS PORTAL", fill=(52, 211, 153))
+
+        # 6. Category Pill Badge (Top Right)
+        badge_w = len(badge_text) * 11 + 65
+        badge_x = w - 60 - badge_w
+        draw.rounded_rectangle([(badge_x, 52), (badge_x + badge_w, 98)], radius=12, fill=badge_bg)
+        draw.ellipse([(badge_x + 18, 70), (badge_x + 28, 80)], fill=(255, 255, 255))
         if font_badge:
-            draw.text((95, 68), badge_text, font=font_badge, fill="#ffffff")
+            draw.text((badge_x + 36, 65), badge_text, font=font_badge, fill=(255, 255, 255))
         else:
-            draw.text((95, 75), badge_text, fill="#ffffff")
+            draw.text((badge_x + 36, 65), badge_text, fill=(255, 255, 255))
 
-        # Clean wrapped Title
-        wrapped = textwrap.wrap(title, width=38)
-        y = 150
-        for line in wrapped[:4]:
+        draw.line([(60, 120), (w - 60, 120)], fill=(255, 255, 255, 25), width=1)
+
+        # 7. Official Department / Board Logo Emblem
+        agency_logo = None
+        if "railway" in title_l or "rrb" in title_l or "rrc" in title_l:
+            agency_logo = "logo-railway.png"
+        elif "ssc" in title_l or "cgl" in title_l or "chsl" in title_l or "cpo" in title_l:
+            agency_logo = "logo-ssc.png"
+        elif "police" in title_l or "constable" in title_l or "si" in title_l:
+            agency_logo = "logo-police.png"
+        elif "upsc" in title_l or "ias" in title_l or "nda" in title_l:
+            agency_logo = "logo-upsc.png"
+        elif "ibps" in title_l or "bank" in title_l or "sbi" in title_l:
+            agency_logo = "logo-ibps.png"
+
+        if agency_logo:
+            al_path = os.path.join(assets_dir, agency_logo)
+            if os.path.exists(al_path):
+                try:
+                    al_raw = Image.open(al_path).convert("RGBA")
+                    plate_size = 140
+                    plate = Image.new("RGBA", (plate_size, plate_size), (0, 0, 0, 0))
+                    p_draw = ImageDraw.Draw(plate)
+                    p_draw.ellipse([(0, 0), (plate_size, plate_size)], fill=(255, 255, 255, 250), outline=(255, 255, 255, 255), width=3)
+                    logo_fit = 110
+                    al_scaled = al_raw.resize((logo_fit, logo_fit))
+                    offset = (plate_size - logo_fit) // 2
+                    plate.paste(al_scaled, (offset, offset), al_scaled)
+                    # Perfect circular clipping
+                    circle_mask = Image.new("L", (plate_size, plate_size), 0)
+                    cm_draw = ImageDraw.Draw(circle_mask)
+                    cm_draw.ellipse([(0, 0), (plate_size, plate_size)], fill=255)
+                    plate.putalpha(circle_mask)
+
+                    px, py = w - 210, 160
+                    draw.ellipse([(px - 4, py - 2), (px + plate_size + 4, py + plate_size + 6)], fill=(0, 0, 0, 140))
+                    bg.paste(plate, (px, py), plate)
+                except Exception:
+                    agency_logo = None
+
+        # 8. Post Title (High Readability with Drop Shadow)
+        wrap_w = 34 if agency_logo else 42
+        wrapped = textwrap.wrap(title, width=wrap_w)
+        ty = 155
+        for line in wrapped[:3]:
             if font_title:
-                draw.text((70, y), line, font=font_title, fill="#ffffff")
+                draw.text((63, ty + 2), line, font=font_title, fill=(0, 0, 0, 200))
+                draw.text((60, ty), line, font=font_title, fill=(255, 255, 255))
             else:
-                draw.text((70, y), line, fill="#ffffff")
-            y += 58
+                draw.text((60, ty), line, fill=(255, 255, 255))
+            ty += 54
 
-        # Meta Details Card
-        draw.rounded_rectangle([(70, 420), (width - 70, 550)], radius=20, fill="#1e293b", outline="#334155", width=2)
-        if font_meta:
-            draw.text((100, 445), f"Recruiter: {org[:52]}", font=font_meta, fill=accent_color)
-            draw.text((100, 495), f"Vacancies / Status: {vac[:40]}  •  {status}", font=font_meta, fill="#e2e8f0")
+        # 9. Bento Grid: 3 Metric Cards
+        cards_y = 365
+        gap = 18
+        card_w = (w - 120 - (gap * 2)) // 3
+        card_h = 135
+
+        items = [
+            ("ORGANIZATION", org[:45], badge_bg),
+            ("TOTAL VACANCIES", vac[:35], (245, 158, 11)),
+            ("CURRENT STATUS", status[:35], (16, 185, 129))
+        ]
+
+        for i, (lbl, val, col) in enumerate(items):
+            cx = 60 + i * (card_w + gap)
+            draw.rounded_rectangle([(cx, cards_y), (cx + card_w, cards_y + card_h)], radius=16, fill=(19, 27, 46, 230), outline=(255, 255, 255, 25), width=1)
+            draw.rounded_rectangle([(cx + 14, cards_y + 14), (cx + 50, cards_y + 18)], radius=2, fill=col)
+            if font_label:
+                draw.text((cx + 14, cards_y + 26), lbl, font=font_label, fill=(148, 163, 184))
+            else:
+                draw.text((cx + 14, cards_y + 26), lbl, fill=(148, 163, 184))
+
+            v_lines = textwrap.wrap(str(val), width=19)
+            vy = cards_y + 54
+            for vl in v_lines[:2]:
+                if font_val:
+                    draw.text((cx + 14, vy), vl, font=font_val, fill=(255, 255, 255))
+                else:
+                    draw.text((cx + 14, vy), vl, fill=(255, 255, 255))
+                vy += 28
+
+        # 10. Bottom Action Strip
+        bar_y = 525
+        draw.rounded_rectangle([(60, bar_y), (w - 60, bar_y + 78)], radius=16, fill=(13, 20, 36, 245), outline=(255, 255, 255, 35), width=1)
+
+        if font_cta:
+            draw.text((85, bar_y + 26), "Direct Link:", font=font_cta, fill=(148, 163, 184))
         else:
-            draw.text((100, 450), f"Recruiter: {org[:52]}", fill=accent_color)
-            draw.text((100, 495), f"Vacancies: {vac}  |  Status: {status}", fill="#e2e8f0")
+            draw.text((85, bar_y + 26), "Direct Link:", fill=(148, 163, 184))
 
-        # Footer with official website URL
-        draw.rectangle([(0, height - 60), (width, height)], fill="#020617")
-        if font_footer:
-            draw.text((70, height - 44), "ROZGARONE.ONLINE  •  Bharat's Fastest Govt Jobs & Result Portal", font=font_footer, fill="#94a3b8")
+        font_link = get_font(20, bold=True)
+        if font_link:
+            draw.text((195, bar_y + 24), "https://rozgarone.online", font=font_link, fill=(96, 165, 250))
         else:
-            draw.text((70, height - 44), "ROZGARONE.ONLINE  •  Bharat's Fastest Govt Jobs & Result Portal", fill="#94a3b8")
+            draw.text((195, bar_y + 24), "https://rozgarone.online", fill=(96, 165, 250))
 
-        img.save(out_path, format="JPEG", quality=92)
+        btn_w = 260
+        btn_h = 52
+        bx = w - 60 - btn_w - 14
+        by = bar_y + 13
+        draw.rounded_rectangle([(bx, by), (bx + btn_w, by + btn_h)], radius=12, fill=(37, 99, 235))
+        if font_btn:
+            draw.text((bx + 26, by + 16), cta_text, font=font_btn, fill=(255, 255, 255))
+        else:
+            draw.text((bx + 26, by + 16), cta_text, fill=(255, 255, 255))
+
+        bg.convert("RGB").save(out_path, format="JPEG", quality=94)
         return True
     except Exception as e:
         print(f"[!] Pillow card generation fallback: {e}")
