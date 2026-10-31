@@ -1,5 +1,7 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "bihar-bssc-field-assistant-pre-result-2026",
+    "csjmu-kanpur-teaching-post-2026",
     "rrb-ntpc-inter-level-07-2026",
     "railway-rrb-station-master-2026",
     "bpsc-school-teacher-tre-4-0-2026",
@@ -11,8 +13,6 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-up-principal-inter-level-2026",
     "upessc-up-headmaster-2026",
     "up-anganwadi-bharti-2026",
-    "bihar-bssc-field-assistant-pre-result-2026",
-    "csjmu-kanpur-teaching-post-2026",
     "rajasthan-safai-karmchari-2026",
     "bihar-bpsc-auditor-2026",
     "nta-jee-mains-session-i-2027",
