@@ -1864,6 +1864,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "punjab-pesco-vacancy-2026-deputy-general-m-31-10-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "31/10/2026",
+        "title": "PESCO Vacancy 2026 - Deputy General Manager",
+        "post_name": "Deputy General Manager",
+        "vacancies": "Not Mentioned",
+        "qualification": "Post Graduate, MBA/PGDM",
+        "last_date": "24-11-2026",
+        "notification_url": "https://pesco.punjab.gov.in/media/documents/Website15_Recruitment_Notice_dated_30.10.2026.pdf",
+        "apply_url": "https://pesco.punjab.gov.in/media/documents/Website15_Recruitment_Notice_dated_30.10.2026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "punjab-bfuhs-vacancy-2026-1-retired-deputy-30-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -2099,23 +2116,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "03-11-2026",
         "notification_url": "https://tmc.gov.in/postmaster/ViewFile?FileId=sJwrG8IlkIobMny6NHw3wA==",
         "apply_url": "https://tmc.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-panjab-university-constituent-colle-22-10-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "22/10/2026",
-        "title": "Panjab University Constituent College Vacancy 2026 - 1 Security Guard",
-        "post_name": "Security Guard",
-        "vacancies": "1 Posts",
-        "qualification": "Other",
-        "last_date": "04-11-2026",
-        "notification_url": "https://jobs.puchd.ac.in/includes/jobs/2026/20261022154412-security%20guard%20interview.pdf",
-        "apply_url": "https://forms.puchd.ac.in/forms/class-c-NT-position.pdf?124810171424",
         "status": "Application Open"
     },
     {
