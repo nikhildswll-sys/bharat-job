@@ -134,7 +134,36 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "physical",
             "name": "Physical Efficiency (PET) & Medical Guide",
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "phys-uDd2z5U26FU",
+                    "title": "Police bharti hamirpur day 4 girls third batch 800 mtr running 👮‍♂️",
+                    "channel": "Himachal Se Munda",
+                    "videoId": "uDd2z5U26FU",
+                    "duration": "15:00",
+                    "views": "Top Class",
+                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
+                    "tags": [
+                        "1600m Running",
+                        "Physical Test",
+                        "Medical Prep"
+                    ]
+                },
+                {
+                    "id": "phys-l1qs_iO8M-8",
+                    "title": "Odisha Police Constable Recruitment 2026 | BIG UPDATE BEFORE APPLY | OISF Constable Recruitment 2026",
+                    "channel": "Tarini Coaching Point",
+                    "videoId": "l1qs_iO8M-8",
+                    "duration": "15:00",
+                    "views": "Top Class",
+                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
+                    "tags": [
+                        "1600m Running",
+                        "Physical Test",
+                        "Medical Prep"
+                    ]
+                }
+            ]
         },
         {
             "id": "form_guides",
