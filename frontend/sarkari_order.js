@@ -82,11 +82,9 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "answer_keys": [
     "isro-assistant-2026",
-    "bpsc-apo-2026",
     "rrb-section-controller-03-2026",
     "rrb-technician-2026",
-    "ssc-selection-phase-14-2026",
-    "patna-high-court-assistant-2026",
+    "bpsc-apo-2026",
     "mpesb-group-2-sub-group-4-patwari-2026",
     "rajasthan-set-2026",
     "utet-2026",
@@ -95,6 +93,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-forest-guard-wildlife-guard-2026",
     "airforce-group-y-medical-assistant-airmen-intake-02-2027",
     "indian-airforce-agniveer-vayu-intake-02-2027",
+    "patna-high-court-assistant-2026",
     "ssc-stenographer-2026",
     "upsssc-pharmacist-ayurvedic-2024"
   ],
