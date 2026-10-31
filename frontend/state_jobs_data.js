@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-sbc-exports-vacancy-2026-2-technici-30-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "30/10/2026",
+        "title": "SBC Exports Vacancy 2026 - 2 Technician (Biochemistry)",
+        "post_name": "Technician (Biochemistry)",
+        "vacancies": "2 Posts",
+        "qualification": "12TH, Diploma",
+        "last_date": "06-11-2026",
+        "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2532",
+        "apply_url": "https://tmc.gov.in/postmaster/Careers",
+        "status": "Application Open"
+    },
+    {
         "id": "up-sbc-exports-vacancy-2026-1-research-30-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -518,23 +535,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "14-11-2026",
         "notification_url": "https://lkouniv.ac.in/site/writereaddata/siteContent/202610301731384677dep-anthropology_301026.pdf",
         "apply_url": "https://lkouniv.ac.in/en/page/current-openings",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-sbc-exports-vacancy-2026-2-technici-30-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "30/10/2026",
-        "title": "SBC Exports Vacancy 2026 - 2 Technician (Biochemistry)",
-        "post_name": "Technician (Biochemistry)",
-        "vacancies": "2 Posts",
-        "qualification": "12TH, Diploma",
-        "last_date": "06-11-2026",
-        "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2532",
-        "apply_url": "https://tmc.gov.in/postmaster/Careers",
         "status": "Application Open"
     },
     {
