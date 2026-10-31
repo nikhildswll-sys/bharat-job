@@ -56,7 +56,7 @@ def load_posted_history():
 def sync_git_pull():
     try:
         import subprocess
-        subprocess.run("git pull origin main --quiet", cwd=BASE_DIR, shell=True, timeout=30)
+        subprocess.run("git pull --rebase origin main --quiet", cwd=BASE_DIR, shell=True, timeout=30)
     except Exception:
         pass
 
@@ -763,7 +763,37 @@ def post_closing_alerts(max_items=5, gap_seconds=600):
     return posted_count
 
 
-def post_next_batch(count=1):
+def post_next_batch(count=1, category=None):
+    """
+    Finds the next genuinely unposted live jobs and broadcasts them to Telegram.
+    If category is specified, only picks unposted jobs from that category.
+    """
+    sync_git_pull()
+    history = load_posted_history()
+    live_jobs = load_candidate_jobs()
+
+    if category:
+        target_cat = category.lower().replace("-", "_")
+        filtered = []
+        for j in live_jobs:
+            c = (j.get("cat") or j.get("category_id") or "").lower()
+            t = (j.get("title") or "").lower()
+            s = (j.get("status") or "").lower()
+            if target_cat in c:
+                filtered.append(j)
+            elif target_cat in ("answer_keys", "answer_key") and ("answer key" in t or "answer key" in s):
+                filtered.append(j)
+            elif target_cat in ("results", "result") and ("result" in t or "result" in s):
+                filtered.append(j)
+            elif target_cat in ("admit_cards", "admit_card") and ("admit" in t or "admit" in s):
+                filtered.append(j)
+            elif target_cat in ("latest_jobs", "jobs") and ("recruitment" in t or "online form" in t or "open" in s):
+                filtered.append(j)
+        live_jobs = filtered
+
+    if not live_jobs:
+        print(f"[!] No live candidate jobs available for category: {category or 'all'}")
+        return 0
     """
     Finds the next genuinely unposted live jobs and broadcasts them to Telegram.
     STRICT: If all live items are already posted, DOES NOT POST ANYTHING.
@@ -804,6 +834,7 @@ def post_next_batch(count=1):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="RozgarOne Telegram Auto-Poster")
     parser.add_argument("--batch", type=int, default=1, help="Number of new jobs to post (default: 1)")
+    parser.add_argument("--category", type=str, default=None, help="Filter by category (answer_keys, results, admit_cards, latest_jobs)")
     parser.add_argument("--closing-alert", action="store_true", help="Broadcast jobs closing within 3 days (spaced 10m apart)")
     parser.add_argument("--post-closing-now", action="store_true", help="Immediately post 1 job closing today/soon for verification")
     parser.add_argument("--gap-minutes", type=int, default=10, help="Minutes to wait between multiple closing alerts (default: 10)")
@@ -838,10 +869,10 @@ if __name__ == "__main__":
                 # 1. First check and send closing alerts (if any due today)
                 post_closing_alerts(max_items=1, gap_seconds=args.gap_minutes * 60)
                 # 2. Then check and send new live jobs
-                post_next_batch(count=args.batch)
+                post_next_batch(count=args.batch, category=args.category)
             except Exception as e:
                 print(f"[!] Error in poster cycle: {e}")
             print(f"[*] Sleeping for {args.loop} minutes...")
             time.sleep(args.loop * 60)
     else:
-        post_next_batch(count=args.batch)
+        post_next_batch(count=args.batch, category=args.category)
