@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ongc-vacancy-2026-3047-apprentice-31-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "31/10/2026",
+        "title": "ONGC Vacancy 2026 - 3047 Apprentice",
+        "post_name": "Apprentice",
+        "vacancies": "3047 Posts",
+        "qualification": "Diploma, ITI, 12TH, 10TH",
+        "last_date": "20-11-2026",
+        "notification_url": "https://ongcindia.com/documents/77751/2660534/Advertisement-engagement-Apprentices2026-27.pdf/e926a825-c08b-6403-60f1-ea0232bcaab8",
+        "apply_url": "https://apprenticeshipindia.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-cerc-vacancy-2026-1-sr-advisor-law-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -317,20 +334,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-icgeb-vacancy-2026-3-senior-project-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "ICGEB Vacancy 2026 - 3 Senior Project Scientist, Senior Research Fellow",
-        "post_name": "Senior Project Scientist, Senior Research Fellow",
-        "vacancies": "3 Posts",
-        "qualification": "Post Graduate, M.E/M.Tech, M.Phil/Ph.D",
-        "last_date": "10-11-2026",
-        "notification_url": "https://www.icgeb.org/wp-content/uploads/2026/10/TBG-Vacancy-13.07.2026.pdf",
-        "apply_url": "https://apexbtic.icgeb.res.in/btisnet/adv-oct-2026-submission/",
+        "id": "up-kendriya-vidyalaya-chandinagar-vaca-31-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "31/10/2026",
+        "title": "Kendriya Vidyalaya Chandinagar Vacancy 2026 - 1 Special Educator",
+        "post_name": "Special Educator",
+        "vacancies": "1 Posts",
+        "qualification": "-",
+        "last_date": "02-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv051afd8254013a7c563846bfcfff26/uploads/2026/10/2026103121.pdf",
+        "apply_url": "https://afschandinagar.kvs.ac.in",
         "status": "Application Open"
     },
     {
@@ -348,23 +365,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "17-11-2026",
         "notification_url": "https://www.rmlau.ac.in/news/RMLCareer_311026110342.pdf",
         "apply_url": "https://www.rmlau.ac.in/news/RMLCareer_311026110342.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-kvs-vacancy-2026-1-special-educator-31-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "31/10/2026",
-        "title": "KVS Vacancy 2026 - 1 Special Educator",
-        "post_name": "Special Educator",
-        "vacancies": "1 Posts",
-        "qualification": "-",
-        "last_date": "02-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv051afd8254013a7c563846bfcfff26/uploads/2026/10/2026103121.pdf",
-        "apply_url": "https://afschandinagar.kvs.ac.in",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-ongc-vacancy-2026-3047-apprentice-31-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "31/10/2026",
+        "title": "ONGC Vacancy 2026 - 3047 Apprentice",
+        "post_name": "Apprentice",
+        "vacancies": "3047 Posts",
+        "qualification": "Diploma, ITI, 12TH, 10TH",
+        "last_date": "20-11-2026",
+        "notification_url": "https://ongcindia.com/documents/77751/2660534/Advertisement-engagement-Apprentices2026-27.pdf/e926a825-c08b-6403-60f1-ea0232bcaab8",
+        "apply_url": "https://apprenticeshipindia.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-aiims-nagpur-vacancy-2026-1-project-31-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://icar-nbsslup.org.in/wp-content/uploads/2026/Recruitment/Recruit_Ngp_30102026.pdf",
         "apply_url": "https://icar-nbsslup.org.in/wp-content/uploads/2026/Recruitment/Recruit_Ngp_30102026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-dgma-vacancy-2026-30-management-sup-21-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "21/10/2026",
-        "title": "DGMA Vacancy 2026 - 30 Management Support Associate",
-        "post_name": "Management Support Associate",
-        "vacancies": "30 Posts",
-        "qualification": "Any Graduate",
-        "last_date": "19-11-2026",
-        "notification_url": "https://dgma.gov.in/download/1793268900_6ae31ca4a3491_corrigendum.pdf",
-        "apply_url": "https://dgma.gov.in",
         "status": "Application Open"
     },
     {
@@ -2119,6 +2119,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-jhdc-latehar-vacancy-2026-457-rural-31-10-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "31/10/2026",
+        "title": "JHDC Latehar Vacancy 2026 - 457 Rural Home Guard, Urban Home Guard",
+        "post_name": "Rural Home Guard, Urban Home Guard",
+        "vacancies": "457 Posts",
+        "qualification": "10TH, 7th",
+        "last_date": "01-12-2026",
+        "notification_url": "https://cdn.s3waas.gov.in/s3ba2fd310dcaa8781a9a652a31baf3c68/uploads/2026/10/17934359329247.pdf",
+        "apply_url": "https://recruitment.jharkhand.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-iit-ism-dhanbad-vacancy-2026-1-juni-30-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2354,23 +2371,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "15-11-2026",
         "notification_url": "https://jrhms.jharkhand.gov.in/uploads/reports/cb18acc6-cff0-40f7-89ef-0b9475689e94.pdf",
         "apply_url": "https://recruitment.jharkhand.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-kv-meghahatuburu-vacancy-2026-1-pos-28-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "28/10/2026",
-        "title": "KV Meghahatuburu Vacancy 2026 - 1 Post Graduate Teacher (History)",
-        "post_name": "Post Graduate Teacher (History)",
-        "vacancies": "1 Posts",
-        "qualification": "B.Ed, M.Ed",
-        "last_date": "04-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2025/11/2025111348.pdf",
-        "apply_url": "https://meghahatuburu.kvs.ac.in/",
         "status": "Application Open"
     },
     {
