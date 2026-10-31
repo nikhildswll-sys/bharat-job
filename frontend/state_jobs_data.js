@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-rmlau-vacancy-2026-1-field-assistan-31-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "31/10/2026",
+        "title": "RMLAU Vacancy 2026 - 1 Field Assistant",
+        "post_name": "Field Assistant",
+        "vacancies": "1 Posts",
+        "qualification": "12TH",
+        "last_date": "17-11-2026",
+        "notification_url": "https://www.rmlau.ac.in/news/RMLCareer_311026110342.pdf",
+        "apply_url": "https://www.rmlau.ac.in/news/RMLCareer_311026110342.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-kvs-vacancy-2026-1-special-educator-31-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "31-10-2026",
         "notification_url": "https://www.allahabadhighcourt.in/event/event_27254_14-10-2026.pdf",
         "apply_url": "https://www.allahabadhighcourt.in/event/event_27254_14-10-2026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-kgmu-vacancy-2026-1-clinical-psycho-30-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "30/10/2026",
-        "title": "KGMU Vacancy 2026 - 1 Clinical Psychologist",
-        "post_name": "Clinical Psychologist",
-        "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D",
-        "last_date": "31-10-2026",
-        "notification_url": "https://www.kgmu.org/upload_file/user_download/22730a329cb15dcd809de058753bdda6.pdf",
-        "apply_url": "https://www.kgmu.org/upload_file/user_download/22730a329cb15dcd809de058753bdda6.pdf",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-aiims-nagpur-vacancy-2026-1-project-31-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "31/10/2026",
+        "title": "AIIMS Nagpur Vacancy 2026 - 1 Project Technical Support-II (Accountant)",
+        "post_name": "Project Technical Support-II (Accountant)",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate, B.Com",
+        "last_date": "09-11-2026",
+        "notification_url": "https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_PTS_II_Accounts_ICMR_FOT.pdf",
+        "apply_url": "https://aiimsnagpur.edu.in/recruitment",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-aps-kamptee-vacancy-2026-1-principa-31-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "19-11-2026",
         "notification_url": "https://dgma.gov.in/download/1793268900_6ae31ca4a3491_corrigendum.pdf",
         "apply_url": "https://dgma.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-iim-mumbai-vacancy-2026-1-research--30-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "30/10/2026",
-        "title": "IIM Mumbai Vacancy 2026 - 1 Research Associate",
-        "post_name": "Research Associate",
-        "vacancies": "1 Posts",
-        "qualification": "Post Graduate, MBA/PGDM",
-        "last_date": "13-11-2026",
-        "notification_url": "https://iimmumbai.ac.in/storage/uploads/careers/2426/179335150150.pdf",
-        "apply_url": "https://iimmumbai.ac.in/careers",
         "status": "Application Open"
     },
     {
