@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-afms-vacancy-2026-120-medical-offic-31-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "31/10/2026",
+        "title": "AFMS Vacancy 2026 - 120 Medical Officer (Short Service Commission)",
+        "post_name": "Medical Officer (Short Service Commission)",
+        "vacancies": "120 Posts",
+        "qualification": "MBBS, MS/MD",
+        "last_date": "18-11-2026",
+        "notification_url": "https://join.afms.gov.in/",
+        "apply_url": "https://join.afms.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-moef-cc-vacancy-2026-2-scientific-c-31-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "15-11-2026",
         "notification_url": "https://www.meity.gov.in/static/uploads/2026/10/fc620c9d3cbee30f8840725fc1515150.pdf",
         "apply_url": "https://BHASHINI.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-csir-tkdl-vacancy-2026-2-project-as-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "CSIR-TKDL Vacancy 2026 - 2 Project Associate-I (PAT-I)",
-        "post_name": "Project Associate-I (PAT-I)",
-        "vacancies": "2 Posts",
-        "qualification": "Post Graduate",
-        "last_date": "12-11-2026",
-        "notification_url": "https://www.csir.res.in/sites/default/files/2026-10/advt-tkdl_30102026.pdf",
-        "apply_url": "https://www.csir.res.in",
         "status": "Application Open"
     },
     {
