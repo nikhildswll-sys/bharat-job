@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-vnmkv-vacancy-2026-3-senior-researc-31-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "31/10/2026",
+        "title": "VNMKV Vacancy 2026 - 3 Senior Research Fellow & Field Assistant",
+        "post_name": "Senior Research Fellow & Field Assistant",
+        "vacancies": "3 Posts",
+        "qualification": "Graduate, Post Graduate, Diploma, M.Phil/Ph.D",
+        "last_date": "05-11-2026",
+        "notification_url": "https://www.vnmkv.ac.in/uploads/advertise/6ae57b8b77463_1793424267.pdf",
+        "apply_url": "https://www.vnmkv.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-vnmkv-vacancy-2026-3-assistant-prof-31-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "18-11-2026",
         "notification_url": "https://www.iiserpune.ac.in/storage/recruitment/job-posts/2315/documents/c90d5b54-a560-4789-b2fb-4ccae7f8b91a.pdf",
         "apply_url": "https://www.iiserpune.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-rasnanipra-vacancy-2026-2-panel-adv-30-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "30/10/2026",
-        "title": "RASNANIPRA Vacancy 2026 - 2 Panel Advocate",
-        "post_name": "Panel Advocate",
-        "vacancies": "2 Posts",
-        "qualification": "Graduate",
-        "last_date": "16-11-2026",
-        "notification_url": "https://scea.maharashtra.gov.in/Upload/PDF/SCI_Advocate_Advt.pdf",
-        "apply_url": "https://scea.maharashtra.gov.in",
         "status": "Application Open"
     },
     {
