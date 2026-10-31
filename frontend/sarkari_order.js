@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "supreme-court-spa-2026"
   ],
   "admit_cards": [
+    "bihar-board-class-10th-12th-2027",
     "upsc-epfo-result-2025",
     "upsssc-pet-2026",
     "rrb-alp-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "sbi-clerk-backlog-2026",
     "2026-ssc-cpo-si-sep26",
     "mp-police-si-subedar-2026",
-    "bob-so-2026",
-    "uppsc-scientific-officer-2023-admit-card"
+    "bob-so-2026"
   ],
   "results": [
     "upsc-geo-scientist-2026",
