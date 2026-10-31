@@ -1099,6 +1099,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-iit-indore-vacancy-2026-5-junior-re-01-11-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "01/11/2026",
+        "title": "IIT Indore Vacancy 2026 - 5 Junior Research Fellow",
+        "post_name": "Junior Research Fellow",
+        "vacancies": "5 Posts",
+        "qualification": "B.Tech/B.E, M.Phil/Ph.D, Graduate",
+        "last_date": "10-11-2026",
+        "notification_url": "https://vikramuniv.ac.in/uploads/gallery/media/1793463852-6017100206ae6162c7ead9!jrf%20adv%2030%20oct%20(1)%20(1).pdf?1793463852=",
+        "apply_url": "https://iiti.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-aiims-bhopal-vacancy-2026-1-project-31-10-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1334,23 +1351,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "18-11-2026",
         "notification_url": "https://mppgcl.mp.gov.in/CAREER/EOI_EXPERT_CIVIL_ENGG_CEC_05.pdf",
         "apply_url": "https://www.mppgcl.mp.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-iiser-bhopal-vacancy-2026-1-junior--28-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "28/10/2026",
-        "title": "IISER Bhopal Vacancy 2026 - 1 Junior Research Fellow",
-        "post_name": "Junior Research Fellow",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E, M.E/M.Tech, B.Sc, M.Sc",
-        "last_date": "03-11-2026",
-        "notification_url": "https://www.iiserb.ac.in/assets_external/vacancy/r&d/5b698d4b62b87f312ff97736658919ed.pdf",
-        "apply_url": "https://www.iiserb.ac.in",
         "status": "Application Open"
     },
     {
