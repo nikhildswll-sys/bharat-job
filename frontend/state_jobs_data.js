@@ -589,6 +589,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "bihar-wcdc-munger-vacancy-2026-5-case-wor-31-10-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "31/10/2026",
+        "title": "WCDC Munger Vacancy 2026 - 5 Case Worker, Psycho-Social Counselor, Para Legal Person, Para Medical Person",
+        "post_name": "Case Worker, Psycho-Social Counselor, Para Legal Person, Para Medical Person",
+        "vacancies": "5 Posts",
+        "qualification": "Diploma, Graduate, Professional Degree",
+        "last_date": "16-11-2026",
+        "notification_url": "https://cdn.s3waas.gov.in/s3e0c641195b27425bb056ac56f8953d24/uploads/2026/10/17934374602340.pdf",
+        "apply_url": "https://munger.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "bihar-dcpu-buxar-vacancy-2026-15-support--31-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
@@ -824,23 +841,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "31-10-2026",
         "notification_url": "https://rpcau.ac.in/wp-content/uploads/2026/10/Advertisement-06_2026.pdf",
         "apply_url": "https://rpcau.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-nabcons-vacancy-2026-3-pmu-lead-tec-27-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "27/10/2026",
-        "title": "NABCONS Vacancy 2026 - 3 PMU Lead, Tech/Digital Expert and More",
-        "post_name": "PMU Lead, Tech/Digital Expert and More",
-        "vacancies": "3 Posts",
-        "qualification": "Graduate, B.Tech/B.E, CA, CS, LLB, MBA/PGDM, M.E/M.Tech",
-        "last_date": "02-11-2026",
-        "notification_url": "https://nabcons.com/uploads/career/NABCONS1793103793Advertisement_B_F_2026.pdf",
-        "apply_url": "https://nabcons.com/uploads/career/NABCONS1793103793Advertisement_B_F_2026.pdf",
         "status": "Application Open"
     },
     {
