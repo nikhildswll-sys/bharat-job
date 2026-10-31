@@ -1109,7 +1109,7 @@ window.ROZGAR_STATE_JOBS = [
         "title": "AIIMS Bhopal Vacancy 2026 - 1 Project Research Scientist-I (Non-Medical)",
         "post_name": "Project Research Scientist-I (Non-Medical)",
         "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D, Post Graduate",
+        "qualification": "Post Graduate, M.Phil/Ph.D",
         "last_date": "16-11-2026",
         "notification_url": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/jonUnderProject/Download/Ad_TB-HIV_merged.pdf",
         "apply_url": "https://www.aiimsbhopal.edu.in",
@@ -1354,6 +1354,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-nbrc-vacancy-2026-1-research-associ-30-10-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "30/10/2026",
+        "title": "NBRC Vacancy 2026 - 1 Research Associate-I",
+        "post_name": "Research Associate-I",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D, MS/MD",
+        "last_date": "22-11-2026",
+        "notification_url": "https://www.nbrc.ac.in/newweb/wp-content/uploads/2026/10/Dr-Dhananjay-Research-Associate-I-Advt.pdf",
+        "apply_url": "https://www.nbrc.ac.in/newweb/careers/current-openings/",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-npcc-vacancy-2026-12-general-manage-30-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1436,23 +1453,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "09-11-2026",
         "notification_url": "https://ppqs.gov.in/sites/default/files/consultantlegal.pdf",
         "apply_url": "https://ppqs.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-nbrc-vacancy-2026-1-research-associ-30-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "30/10/2026",
-        "title": "NBRC Vacancy 2026 - 1 Research Associate-I",
-        "post_name": "Research Associate-I",
-        "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D",
-        "last_date": "22-11-2026",
-        "notification_url": "https://www.nbrc.ac.in/newweb/wp-content/uploads/2026/10/Dr-Dhananjay-Research-Associate-I-Advt.pdf",
-        "apply_url": "https://www.nbrc.ac.in/newweb/careers/current-openings/",
         "status": "Application Open"
     },
     {
@@ -2119,6 +2119,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-district-ayush-society-dhanbad-vaca-31-10-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "31/10/2026",
+        "title": "District AYUSH Society Dhanbad Vacancy 2026 - 1 District Program Manager",
+        "post_name": "District Program Manager",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate, MBA/PGDM, Diploma, Post Graduate",
+        "last_date": "28-11-2026",
+        "notification_url": "https://recruitment.jharkhand.gov.in/Home/fileDownload/206",
+        "apply_url": "https://recruitment.jharkhand.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-itda-sahibganj-vacancy-2026-13-tgt--30-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2354,23 +2371,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "04-11-2026",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2025/11/2025111348.pdf",
         "apply_url": "https://meghahatuburu.kvs.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-jhalsa-vacancy-2026-chairman-perman-27-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "27/10/2026",
-        "title": "JHALSA Vacancy 2026 - Chairman, Permanent Lok Adalat",
-        "post_name": "Chairman, Permanent Lok Adalat",
-        "vacancies": "Not Mentioned",
-        "qualification": "Retired Staff",
-        "last_date": "04-01-2027",
-        "notification_url": "https://jhalsa.org/pdfs/notice_15-10-2026.pdf",
-        "apply_url": "https://jhalsa.org/pdfs/notice_15-10-2026.pdf",
         "status": "Application Open"
     },
     {
