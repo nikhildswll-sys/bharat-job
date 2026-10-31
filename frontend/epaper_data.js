@@ -9,7 +9,7 @@ window.ROZGAR_EPAPER_DATA = {
     "edition_date": "Saturday, 31 October 2026",
     "edition_of_record": "31 October 2026",
     "tagline": "Every story carries its source and publication date. Unverified items are labelled, never presented as fact.",
-    "meta": "JOBS · RESULTS · NEWS — VERIFIED | DAILY DIGITAL EDITION · ENGLISH | 100% FREE INTERACTIVE ACCESS",
+    "meta": "JOBS • RESULTS • NEWS — VERIFIED | DAILY DIGITAL EDITION • ENGLISH | 100% FREE INTERACTIVE ACCESS",
     "market_bar": [
       {
         "name": "NIFTY 50",
@@ -37,7 +37,7 @@ window.ROZGAR_EPAPER_DATA = {
       },
       {
         "name": "GOVT JOBS",
-        "value": "4,000+ Live",
+        "value": "20+ Active",
         "change": "Apply Online",
         "is_up": true
       }
@@ -45,14 +45,14 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
-    "category": "Lead Story · National Employment",
-    "title": "Is KRDP recruitment 2026 notification circulated fake - 12878 group B and C vacancies",
+    "category": "Lead Story • National Recruitment",
+    "title": "India Post TN Staff Car Driver Recruitment 2026 Out for 24 Vacancy, Apply Offline",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Careers360 · 31 October 2026",
-    "content": "Is KRDP recruitment 2026 notification circulated fake - 12878 group B and C vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 31 October 2026",
+    "content": "India Post TN Staff Car Driver Recruitment 2026 Out for 24 Vacancy, Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
-      "title": "WHAT IS KNOWN / WHAT IS NOT",
+      "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
         "Official notification issued by competent authorities with verified syllabus schemes.",
         "Online application portal active with step-by-step submission guidelines.",
@@ -71,7 +71,7 @@ window.ROZGAR_EPAPER_DATA = {
     "title": "Indian Markets & Employment Trends: Key Indicators and Industry Hiring Focus",
     "tag": "REPORTED",
     "tag_color": "blue",
-    "sources": "Market Data Desk · 31 October 2026",
+    "sources": "Market Data Desk • 31 October 2026",
     "summary": "Economic and employment indicators continue steady momentum across manufacturing, public sector undertakings, and service sectors. Central institutions maintain recruitment drives for technical, non-technical, and executive cadres.",
     "data": [
       {
@@ -88,10 +88,151 @@ window.ROZGAR_EPAPER_DATA = {
       }
     ]
   },
-  "jobs_table": [],
+  "jobs_table": [
+    {
+      "recruitment": "Armed Forces AFMS SSC Medical Officer Recruitment 2026",
+      "posts": "120 Posts",
+      "key_date": "18 November 2026",
+      "site": "Staff Selection Commission (SS",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "Bihar BCECEB Sr. Resident/ Tutor Phase-III Recruitment 2026",
+      "posts": "575 Posts",
+      "key_date": "23 November 2026",
+      "site": "Bihar BCECEB Sr. Resident/ Tut",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "Railway RRB Station Master Recruitment 2026",
+      "posts": "1265 Posts",
+      "key_date": "25 November 2026",
+      "site": "Railway Recruitment Board (RRB",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "CSJMU Kanpur Teaching Post Recruitment 2026",
+      "posts": "36 Posts",
+      "key_date": "31 October 2026",
+      "site": "CSJMU Kanpur Teaching Post",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UPESSC UP TGT Recruitment 2026",
+      "posts": "17,735 Posts",
+      "key_date": "23 November 2026",
+      "site": "Staff Selection Commission (SS",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UPESSC PRT Assistant Teacher Recruitment 2026",
+      "posts": "12,405 Posts",
+      "key_date": "28 October 2026 Extended",
+      "site": "UPESSC",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "Bihar BSSC Field Assistant Mains Online Form 2026",
+      "posts": "201 Posts",
+      "key_date": "21 May 2025",
+      "site": "Staff Selection Commission (SS",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "RRB NTPC 10+2 UG Recruitment 2026",
+      "posts": "1688 Posts",
+      "key_date": "13 November 2026",
+      "site": "RRB",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "BPSC School Teacher TRE 4.0 Recruitment 2026",
+      "posts": "33,320 Posts",
+      "key_date": "03 November 2026 Extended",
+      "site": "Bihar Public Service Commissio",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "RRB NTPC Graduate Level Recruitment 2026",
+      "posts": "3548 Posts",
+      "key_date": "06 November 2026",
+      "site": "RRB",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "NTA JEE Mains Session I Online Form 2027",
+      "posts": "Entrance Exam",
+      "key_date": "22 November 2026",
+      "site": "NTA",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UPPSC RO / ARO Recruitment 2026",
+      "posts": "501 Posts",
+      "key_date": "26 November 2026",
+      "site": "Uttar Pradesh Public Service C",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UPSSSC Inter (12th) Level Recruitment 2026",
+      "posts": "1784 Posts",
+      "key_date": "01 December 2026",
+      "site": "Staff Selection Commission (SS",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UPESSC UP Principal Inter Level Recruitment 2026",
+      "posts": "1475 Posts",
+      "key_date": "22 November 2026",
+      "site": "UPESSC",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UPESSC UP Headmaster Recruitment 2026",
+      "posts": "1172 Posts",
+      "key_date": "22 November 2026",
+      "site": "UPESSC",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UP Anganwadi Bharti Recruitment 2026",
+      "posts": "60000+ Posts",
+      "key_date": "District Wise",
+      "site": "Official Conducting Body",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "Rajasthan Safai Karmchari Recruitment 2026",
+      "posts": "24,752 Posts",
+      "key_date": "28 October 2026 Extended",
+      "site": "Rajasthan",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "BPSC Auditor Mains Online Form 2026",
+      "posts": "102 Posts",
+      "key_date": "26 February 2026",
+      "site": "Bihar Public Service Commissio",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "ISRO URSC Various Post Recruitment 2026",
+      "posts": "61 Posts",
+      "key_date": "13 November 2026",
+      "site": "Indian Space Research Organisa",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "Supreme Court SCI Court Master Recruitment 2026",
+      "posts": "20 Posts",
+      "key_date": "15 November 2026",
+      "site": "Supreme Court",
+      "tag": "CONFIRMED"
+    }
+  ],
   "fact_checks": [
     {
-      "claim": "Viral WhatsApp notice claiming 15,000+ unverified clerk vacancies with registration fees.",
+      "claim": "Viral social media post claiming unverified clerk vacancies with registration fees.",
       "finding": "FAKE. PIB Fact Check and RozgarOne verification confirm no such recruitment notification has been issued by any authorized ministry. Always apply only via official portal links."
     },
     {
@@ -100,56 +241,30 @@ window.ROZGAR_EPAPER_DATA = {
     },
     {
       "claim": "Third-party fee payment gateways claiming discount on application fees.",
-      "finding": "CAUTION. Official exam fees must ONLY be deposited directly through the authorized government payment gateway (SBI e-Pay / Bharatkosh)."
+      "finding": "CAUTION. Official exam fees must ONLY be deposited directly through authorized government payment gateways."
     }
   ],
   "articles": [
     {
-      "id": "art-top-4807201510383716730",
+      "id": "art-top-8823124295976970029",
       "category": "Jobs & Recruitment Desk",
-      "title": "India Post TN Staff Car Driver Recruitment 2026 Out for 24 Vacancy, Apply Offline",
+      "title": "Is KRDP recruitment 2026 notification circulated fake - 12878 group B and C vacancies",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "India Post TN Staff Car Driver Recruitment 2026 Out for 24 Vacancy, Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Careers360",
+      "body": "Is KRDP recruitment 2026 notification circulated fake - 12878 group B and C vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2959960487629431449",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Kolkata Police Vacancy 2026 Out For 5893 Posts, Notification Soon",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Kolkata Police Vacancy 2026 Out For 5893 Posts, Notification Soon. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: Careers360",
         "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-9138560388838044871",
+      "id": "art-top-7007404471003742472",
       "category": "Jobs & Recruitment Desk",
-      "title": "Delhi University Assistant Recruitment 2026 Notification Out For 215 Posts, Apply Online",
+      "title": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "Delhi University Assistant Recruitment 2026 Notification Out For 215 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 22 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2062798409702407868",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KEA SDA FDA Recruitment 2026 Notification Out For 5431 Posts, Apply Online On 30 Oct",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KEA SDA FDA Recruitment 2026 Notification Out For 5431 Posts, Apply Online On 30 Oct. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
         "Reported: 1 hour ago",
@@ -157,46 +272,120 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7506509730734698118",
+      "id": "art-top-8376576737274571284",
       "category": "Jobs & Recruitment Desk",
-      "title": "PGIMER Recruitment 2026: Apply Online For 139 Senior Residents And Others, Check Eligibility",
+      "title": "CONCOR Exam Date 2026 Out for 77 Management Trainee and Assistant Officer Posts",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "PGIMER Recruitment 2026: Apply Online For 139 Senior Residents And Others, Check Eligibility. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "CONCOR Exam Date 2026 Out for 77 Management Trainee and Assistant Officer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Jagran Josh",
+        "Source: Adda247",
         "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6889253024737671102",
+      "id": "art-top-5169674948951488090",
       "category": "Jobs & Recruitment Desk",
-      "title": "India Post Staff Car Driver Recruitment 2026 - Apply Offline for 24 Posts",
+      "title": "BPSC scraps recruitment for 1,711 assistant professor posts in Bihar medical colleges; fresh notice expected",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "India Post Staff Car Driver Recruitment 2026 - Apply Offline for 24 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Careers360",
+      "body": "BPSC scraps recruitment for 1,711 assistant professor posts in Bihar medical colleges; fresh notice expected. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Careers360",
         "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8477421001254990869",
+      "id": "art-top-9064093571126929123",
       "category": "Jobs & Recruitment Desk",
-      "title": "Job Opening: Railways Invites Applications for Station Master Post",
+      "title": "Delhi University Assistant Recruitment 2026 Notification Out For 215 Posts, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "UdaipurTimes.com",
-      "body": "Job Opening: Railways Invites Applications for Station Master Post. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "Delhi University Assistant Recruitment 2026 Notification Out For 215 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: UdaipurTimes.com",
-        "Reported: 23 hours ago",
+        "Source: Adda247",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-4280193423382082677",
+      "id": "art-top-7721013288983658884",
+      "category": "Jobs & Recruitment Desk",
+      "title": "OAVS Teacher Recruitment 2026 Notification Out - Apply Online for 815 Principals and Teachers Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "OAVS Teacher Recruitment 2026 Notification Out - Apply Online for 815 Principals and Teachers Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-930737009582728995",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KEA SDA FDA Recruitment 2026 Notification Out For 5431 Posts, Apply Online On 30 Oct",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "KEA SDA FDA Recruitment 2026 Notification Out For 5431 Posts, Apply Online On 30 Oct. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 57 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-2516610330509132493",
+      "category": "Admit Cards & Exam Desk",
+      "title": "BSEB dummy admit card 2027 released for Class 10, 12 exams: Check direct link to download hall ticket her",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "BSEB dummy admit card 2027 released for Class 10, 12 exams: Check direct link to download hall ticket her. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8768474084567114154",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Railway Assistant Loco Pilot Exam Admit Card 2026 Out, Here's Direct Link To Download",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Railway Assistant Loco Pilot Exam Admit Card 2026 Out, Here's Direct Link To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1044930702118979852",
+      "category": "Admit Cards & Exam Desk",
+      "title": "JEE Mains Session 2 Admit Card 2026 Releasing Today or Tomorrow? Know Current Update Here",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "JEE Mains Session 2 Admit Card 2026 Releasing Today or Tomorrow? Know Current Update Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7670874380391718556",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar Board Dummy Admit Card 2027: BSEB issues Class 10, 12 hall tickets; correction window from Nov 1",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "Bihar Board Dummy Admit Card 2027: BSEB issues Class 10, 12 hall tickets; correction window from Nov 1. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-400364729506188073",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB ALP Admit Card 2026 Released for CBT 1; Download E-Call Letter for November 3, 4 and 5 Exam",
       "tag": "REPORTED",
@@ -204,47 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB ALP Admit Card 2026 Released for CBT 1; Download E-Call Letter for November 3, 4 and 5 Exam. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 12 minutes ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-1070038271820016473",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RRB ALP admit card 2026 released for CBT 1 exam; download e-call letter for November 3-5 test: Check dire",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "RRB ALP admit card 2026 released for CBT 1 exam; download e-call letter for November 3-5 test: Check dire. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7095720180065418613",
-      "category": "Admit Cards & Exam Desk",
-      "title": "ICSE, ISC Improvement Exam 2026 Admit Card Soon; Check cisce.org 10th, 12th Supplementary Date Sheet Here",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "ICSE, ISC Improvement Exam 2026 Admit Card Soon; Check cisce.org 10th, 12th Supplementary Date Sheet Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5481397714098633861",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RRB ALP Admit Card 2026 Released: Download Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Sakshi Education",
-      "body": "RRB ALP Admit Card 2026 Released: Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Published: 49 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-5001432361087188217",
+      "id": "art-edt-3694587276828346139",
       "category": "Admit Cards & Exam Desk",
       "title": "Odisha CT Exam Date 2026 Out, Check Exam Schedule Here",
       "tag": "REPORTED",
@@ -252,23 +405,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Odisha CT Exam Date 2026 Out, Check Exam Schedule Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 12 hours ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-3080054890317988510",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Special TET 2026 Admit Card Expected On This Date; Exams To Be Held On November 3 in Two Shifts",
+      "id": "art-eco-117388250695405079",
+      "category": "Economy & Industry Hiring",
+      "title": "Finance & Insurance Leads India's Q4 Hiring Outlook: The Skills BFSI Employers Want",
       "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "UP Special TET 2026 Admit Card Expected On This Date; Exams To Be Held On November 3 in Two Shifts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NewsGram",
+      "body": "Finance & Insurance Leads India's Q4 Hiring Outlook: The Skills BFSI Employers Want. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV Profit",
-        "Published: Yesterday"
+        "Source: NewsGram",
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-4534496047800157673",
+      "id": "art-eco-5517137869546131932",
       "category": "Economy & Industry Hiring",
       "title": "What Piyush Goyal and Harsh Goenka didn’t say: India is putting its employees’ evenings up for sale",
       "tag": "REPORTED",
@@ -276,35 +429,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "What Piyush Goyal and Harsh Goenka didn’t say: India is putting its employees’ evenings up for sale. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Indian Express",
-        "Timeline: 3 hours ago"
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-4198554646475023136",
+      "id": "art-eco-1353423277008686653",
+      "category": "Economy & Industry Hiring",
+      "title": "UP plans Sardar Patel employment zones in 75 districts: CM",
+      "tag": "REPORTED",
+      "sources": "Awaz The Voice",
+      "body": "UP plans Sardar Patel employment zones in 75 districts: CM. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Awaz The Voice",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2821899821105297627",
       "category": "Economy & Industry Hiring",
       "title": "India Expands Social Security Coverage to Protect Over One Billion People: Key Reforms Explained",
       "tag": "REPORTED",
-      "sources": "DD News",
+      "sources": "DD India",
       "body": "India Expands Social Security Coverage to Protect Over One Billion People: Key Reforms Explained. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: DD News",
-        "Timeline: 44 minutes ago"
+        "Source: DD India",
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-3132252039632901599",
-      "category": "Economy & Industry Hiring",
-      "title": "Paid to hire, paid to work: Inside India’s Rs 99,446 cr plan to reshape the formal workforce",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Paid to hire, paid to work: Inside India’s Rs 99,446 cr plan to reshape the formal workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6035524182503297127",
+      "id": "art-eco-8143546689785433086",
       "category": "Economy & Industry Hiring",
       "title": "Innodata India may have laid off 90% of staff, Meta connection emerges",
       "tag": "REPORTED",
@@ -316,31 +469,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3655993807467115694",
+      "id": "art-eco-8214885328362682554",
       "category": "Economy & Industry Hiring",
-      "title": "AAP Claims Government Jobs Halting Punjab Migration, BJP Blames Visa Rules",
+      "title": "Paid to hire, paid to work: Inside India’s Rs 99,446 cr plan to reshape the formal workforce",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "AAP Claims Government Jobs Halting Punjab Migration, BJP Blames Visa Rules. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "Paid to hire, paid to work: Inside India’s Rs 99,446 cr plan to reshape the formal workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV",
-        "Timeline: 15 hours ago"
+        "Source: The Times of India",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-999199151362003932",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Poverty Declines Dramatically, but Employment Quality and Regional Inequality Remain Major Challenges: World Bank",
-      "tag": "REPORTED",
-      "sources": "IBG News",
-      "body": "India's Poverty Declines Dramatically, but Employment Quality and Regional Inequality Remain Major Challenges: World Bank. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "id": "art-gov-5453927897608961484",
+      "category": "Governance & Schemes Desk",
+      "title": "India Post Jobs 2026: 24 Driver Openings",
+      "tag": "CONFIRMED",
+      "sources": "jeevanutsahnews.in",
+      "body": "India Post Jobs 2026: 24 Driver Openings. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: IBG News",
-        "Timeline: 2 hours ago"
+        "Source: jeevanutsahnews.in",
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-4953026285424208915",
+      "id": "art-gov-1173968649198764034",
+      "category": "Governance & Schemes Desk",
+      "title": "Army's New Employment Hub Combines More Than 100 Hiring Systems",
+      "tag": "CONFIRMED",
+      "sources": "Military.com",
+      "body": "Army's New Employment Hub Combines More Than 100 Hiring Systems. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Military.com",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4324571466107153039",
       "category": "Governance & Schemes Desk",
       "title": "UKMSSB Recruitment 2026 Out, Apply Online for 54 Professor and Associate Professor Posts",
       "tag": "CONFIRMED",
@@ -352,19 +517,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3817558984491349451",
+      "id": "art-gov-1735589402392487925",
       "category": "Governance & Schemes Desk",
-      "title": "India Post Jobs 2026: 24 Driver Openings",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
-      "sources": "jeevanutsahnews.in",
-      "body": "India Post Jobs 2026: 24 Driver Openings. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: jeevanutsahnews.in",
-        "Update: 26 minutes ago"
+        "Source: Adda247",
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-5870070169040969234",
+      "id": "art-gov-6122285123506571675",
       "category": "Governance & Schemes Desk",
       "title": "IOL Chairman & Managing Director Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -372,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IOL Chairman & Managing Director Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 2 hours ago"
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-4836279311307990972",
+      "id": "art-gov-4095165734556757089",
       "category": "Governance & Schemes Desk",
       "title": "OHPC Managing Director Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -384,31 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OHPC Managing Director Recruitment 2026 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7777790422902190327",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB NTPC Graduate Recruitment 2026: Only 7 Days Left to Apply for 3,548 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "Udaipur Kiran",
-      "body": "RRB NTPC Graduate Recruitment 2026: Only 7 Days Left to Apply for 3,548 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Udaipur Kiran",
-        "Update: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5622111916515515400",
-      "category": "Governance & Schemes Desk",
-      "title": "Himachal Pradesh Approves Hiring of 3,100 Teachers for CBSE-Affiliated Government Schools",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Himachal Pradesh Approves Hiring of 3,100 Teachers for CBSE-Affiliated Government Schools. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
+        "Update: 9 hours ago"
       ]
     }
   ]
