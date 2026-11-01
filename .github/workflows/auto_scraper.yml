@@ -55,6 +55,11 @@ jobs:
         run: |
           python scripts/auto_update_newspaper.py || true
 
+      - name: Generate Pre-computed Closing & Trending Datasets
+        run: |
+          python scripts/generate_closing_and_trending.py || true
+          python scripts/inject_preloaded_pages.py || true
+
       - name: Broadcast New Jobs to Telegram Channel
         run: |
           python telegram_poster.py
