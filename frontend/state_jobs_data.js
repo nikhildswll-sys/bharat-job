@@ -2119,6 +2119,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-cip-vacancy-2026-3-psychiatric-soci-01-11-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "01/11/2026",
+        "title": "CIP Vacancy 2026 - 3 Psychiatric Social Work Tutor, Clinical Psychology Tutor",
+        "post_name": "Psychiatric Social Work Tutor, Clinical Psychology Tutor",
+        "vacancies": "3 Posts",
+        "qualification": "Post Graduate, M.Sc, M.A, M.Phil/Ph.D",
+        "last_date": "01-11-2026",
+        "notification_url": "https://www.cipranchi.nic.in/sites/default/files/Vacancy%20Attachment/Clinial%20Psychology%20Tutor%20%26%20Psychiatric%20Social%20Work%20Tutor%20Advertisement_compressed.pdf",
+        "apply_url": "https://www.cipranchi.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-iit-ism-dhanbad-vacancy-2026-1-rese-01-11-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2354,23 +2371,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "02-11-2026",
         "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Recruitment_of_Teaching_Faculty_Professor_Associate_Professor_Assistant_Professor_Senior_Residents_on_a_contract_basis_at_ESIC_Medical_College_and_Hospital_Ranchi_Jharkhand_1793247072.pdf",
         "apply_url": "https://esic.gov.in/recruitments",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-iit-ism-dhanbad-vacancy-2026-2-depu-28-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "28/10/2026",
-        "title": "IIT(ISM) Dhanbad Vacancy 2026 - 2 Deputy Registrar",
-        "post_name": "Deputy Registrar",
-        "vacancies": "2 Posts",
-        "qualification": "Post Graduate",
-        "last_date": "11-12-2026",
-        "notification_url": "https://iitism.ac.in/storage/notice-documents/notice_6ae1f4c77b7381793193159.pdf",
-        "apply_url": "https://www.iitism.ac.in",
         "status": "Application Open"
     },
     {
