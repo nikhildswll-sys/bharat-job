@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "01 Nov 2026 | 11:41 PM IST",
+    "timestamp": "01 Nov 2026 | 11:51 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -14,21 +14,21 @@ window.ROZGAR_MARKET = {
         {
             "name": "BSE SENSEX",
             "price": "74,459.53",
-            "change": "+308.49",
+            "change": "+308.53",
             "percent": "+0.42%",
             "is_up": true
         },
         {
             "name": "NIFTY 50",
             "price": "23,053.10",
-            "change": "+116.35",
+            "change": "+116.30",
             "percent": "+0.51%",
             "is_up": true
         },
         {
             "name": "BANK NIFTY",
             "price": "54,686.95",
-            "change": "-222.70",
+            "change": "-222.65",
             "percent": "-0.41%",
             "is_up": false
         },
@@ -200,9 +200,9 @@ window.ROZGAR_MARKET = {
         {
             "name": "IRCTC (Indian Railway)",
             "sector": "Railway PSU",
-            "price": "₹436.20",
-            "change": "-7.85",
-            "percent": "-1.77%",
+            "price": "₹435.90",
+            "change": "-8.15",
+            "percent": "-1.84%",
             "is_up": false
         }
     ],
