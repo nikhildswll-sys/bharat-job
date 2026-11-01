@@ -288,18 +288,174 @@
             <p class="text-neutral-500 text-xs sm:text-sm mt-1">High priority national recruitments and popular announcements</p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 w-full">
-            <!-- Dynamically populated from data -->
+        <!-- Filter & Search Controls -->
+        <div class="mb-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+            <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar w-full sm:w-auto" id="trendingTabs">
+                <button onclick="setTrendingFilter('all')" id="tabAll" class="trending-tab px-4 py-2 rounded-xl text-xs font-black transition-all bg-amber-500 text-white shadow-xs cursor-pointer">
+                    🔥 All Trending
+                </button>
+                <button onclick="setTrendingFilter('latest_jobs')" id="tabJobs" class="trending-tab px-4 py-2 rounded-xl text-xs font-bold transition-all bg-white dark:bg-slate-900 border border-neutral-200 dark:border-slate-800 text-neutral-700 dark:text-neutral-300 hover:bg-neutral-100 cursor-pointer">
+                    💼 Top Jobs
+                </button>
+                <button onclick="setTrendingFilter('admit_cards')" id="tabAdmit" class="trending-tab px-4 py-2 rounded-xl text-xs font-bold transition-all bg-white dark:bg-slate-900 border border-neutral-200 dark:border-slate-800 text-neutral-700 dark:text-neutral-300 hover:bg-neutral-100 cursor-pointer">
+                    🎫 Admit Cards
+                </button>
+                <button onclick="setTrendingFilter('results')" id="tabResults" class="trending-tab px-4 py-2 rounded-xl text-xs font-bold transition-all bg-white dark:bg-slate-900 border border-neutral-200 dark:border-slate-800 text-neutral-700 dark:text-neutral-300 hover:bg-neutral-100 cursor-pointer">
+                    🏆 Results
+                </button>
+            </div>
+            <div class="relative w-full sm:w-72">
+                <input type="text" id="trendingSearchInput" oninput="renderTrendingCards()" placeholder="Search trending jobs..." class="w-full bg-white dark:bg-slate-900 border border-neutral-200 dark:border-slate-800 rounded-xl px-3.5 py-2 text-xs text-neutral-900 dark:text-white placeholder-neutral-400 focus:outline-none focus:border-amber-500 shadow-2xs">
+            </div>
+        </div>
+
+        <div id="trendingGridContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 w-full">
+            <div class="col-span-full py-16 text-center text-neutral-400 text-xs">Loading trending announcements...</div>
         </div>
     </main>
 
-    <footer class="border-t border-neutral-200 bg-white py-6 mt-auto">
+    <footer class="border-t border-neutral-200 dark:border-slate-800 bg-white dark:bg-slate-900 py-6 mt-auto">
         <div class="max-w-[1400px] mx-auto px-4 sm:px-6 flex items-center justify-between text-xs text-neutral-500">
-            <div><strong class="font-bold text-neutral-800">RozgarOne Portal</strong> &mdash; Modern, verified government data.</div>
+            <div><strong class="font-bold text-neutral-800 dark:text-neutral-200">RozgarOne Portal</strong> &mdash; Modern, verified government data.</div>
             <a href="index.html" class="hover:text-blue-600 font-medium">Home</a>
         </div>
     </footer>
 
+    <script src="data.js?v=20261101_LIVE"></script>
+    <script src="sarkari_order.js?v=20261101_LIVE"></script>
+    <script>
+        (function() {
+            let activeFilter = 'all';
+
+            window.setTrendingFilter = function(filter) {
+                activeFilter = filter;
+                document.querySelectorAll('.trending-tab').forEach(b => {
+                    b.className = 'trending-tab px-4 py-2 rounded-xl text-xs font-bold transition-all bg-white dark:bg-slate-900 border border-neutral-200 dark:border-slate-800 text-neutral-700 dark:text-neutral-300 hover:bg-neutral-100 cursor-pointer';
+                });
+                const activeBtn = document.getElementById(filter === 'all' ? 'tabAll' : (filter === 'latest_jobs' ? 'tabJobs' : (filter === 'admit_cards' ? 'tabAdmit' : 'tabResults')));
+                if (activeBtn) {
+                    activeBtn.className = 'trending-tab px-4 py-2 rounded-xl text-xs font-black transition-all bg-amber-500 text-white shadow-xs cursor-pointer';
+                }
+                renderTrendingCards();
+            };
+
+            function getTrendingList() {
+                const allJobs = window.BHARAT_JOBS || [];
+                const orderData = window.SARKARI_SLUG_ORDER || {};
+                const topSlugs = new Set();
+
+                // Add top 10 from each primary category of sarkari_order
+                ['latest_jobs', 'admit_cards', 'results', 'answer_keys'].forEach(cat => {
+                    (orderData[cat] || []).slice(0, 10).forEach(s => topSlugs.add(s));
+                });
+
+                // Match jobs
+                const trendingList = [];
+                const seen = new Set();
+
+                // 1. First add explicit is_trending or top priority
+                allJobs.forEach(j => {
+                    const jid = j.id || j.slug;
+                    if ((j.is_trending === true || topSlugs.has(jid)) && !seen.has(jid)) {
+                        seen.add(jid);
+                        trendingList.push(j);
+                    }
+                });
+
+                // 2. If less than 24, fill with recent active jobs
+                if (trendingList.length < 24) {
+                    allJobs.forEach(j => {
+                        const jid = j.id || j.slug;
+                        if (!seen.has(jid) && (j.status || '').toLowerCase().includes('open')) {
+                            seen.add(jid);
+                            trendingList.push(j);
+                        }
+                    });
+                }
+
+                return trendingList.slice(0, 36);
+            }
+
+            window.renderTrendingCards = function() {
+                const container = document.getElementById('trendingGridContainer');
+                if (!container) return;
+
+                const search = (document.getElementById('trendingSearchInput')?.value || '').toLowerCase().trim();
+                let list = getTrendingList();
+
+                if (activeFilter !== 'all') {
+                    list = list.filter(j => {
+                        const c = (j.cat || j.category_id || '').toLowerCase();
+                        return c.includes(activeFilter) || (activeFilter === 'latest_jobs' && (c === 'jobs' || c === 'latest_jobs'));
+                    });
+                }
+
+                if (search) {
+                    list = list.filter(j => {
+                        const t = (j.title || '').toLowerCase();
+                        const o = (j.org || '').toLowerCase();
+                        return t.includes(search) || o.includes(search);
+                    });
+                }
+
+                if (list.length === 0) {
+                    container.innerHTML = '<div class="col-span-full py-16 text-center text-neutral-400 text-xs">No trending notifications match your search.</div>';
+                    return;
+                }
+
+                container.innerHTML = list.map(j => {
+                    const slug = j.id || j.slug;
+                    const title = j.title || 'Government Notification';
+                    const org = j.org || 'Government of India';
+                    const vac = (j.vac && j.vac !== 'Check Notification') ? j.vac : 'Official Vacancy';
+                    const cat = (j.cat || j.category_id || 'Trending').toUpperCase();
+                    const status = j.status || 'Active';
+                    const dateStr = j.deadline_display ? 'Last Date: ' + j.deadline_display : (j.date || 'Recent');
+                    const applyUrl = j.apply_url || ('posts/' + slug + '.html');
+
+                    return `
+                    <div class="bg-white dark:bg-slate-900 border border-neutral-200/90 dark:border-slate-800 hover:border-amber-500 dark:hover:border-amber-500 rounded-2xl p-5 hover:shadow-md transition-all flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="text-[10px] font-bold text-neutral-400 dark:text-neutral-500 uppercase tracking-wider truncate max-w-[180px]">${org}</span>
+                                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-amber-50 text-amber-700 dark:bg-amber-950/40 dark:text-amber-300 border border-amber-200 dark:border-amber-900/60 flex items-center gap-1">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
+                                    TRENDING
+                                </span>
+                            </div>
+                            <h3 class="text-xs sm:text-sm font-bold text-neutral-900 dark:text-white group-hover:text-amber-600 transition-colors line-clamp-2 leading-snug mb-3">
+                                <a href="posts/${slug}.html">${title}</a>
+                            </h3>
+                            <div class="flex flex-wrap items-center gap-1.5 mb-4 text-[10px] font-semibold">
+                                <span class="bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 px-2 py-0.5 rounded-md font-bold">${vac}</span>
+                                <span class="bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 px-2 py-0.5 rounded-md font-bold">${status}</span>
+                            </div>
+                        </div>
+                        <div class="pt-3 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-1.5 text-xs text-neutral-500 dark:text-neutral-400 font-medium font-mono">
+                                <span>${dateStr}</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <a href="${applyUrl}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-bold text-xs transition-colors shadow-2xs">
+                                    Apply &rarr;
+                                </a>
+                                <a href="posts/${slug}.html" class="px-2.5 py-1.5 rounded-xl bg-neutral-100 hover:bg-neutral-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-neutral-700 dark:text-neutral-300 font-semibold text-xs transition-colors">
+                                    Details
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    `;
+                }).join('');
+            };
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', renderTrendingCards);
+            } else {
+                renderTrendingCards();
+            }
+        })();
+    </script>
     <script src="playzora-promo.js?v=1"></script>
     <script type="module" src="firebase-init.js"></script>
     <script src="bulletin-bar.js?v=1"></script>
