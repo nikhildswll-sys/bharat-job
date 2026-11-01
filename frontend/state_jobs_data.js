@@ -589,6 +589,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "bihar-iiit-bhagalpur-vacancy-2026-2-execu-01-11-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "01/11/2026",
+        "title": "IIIT Bhagalpur Vacancy 2026 - 2 Executive Engineer, Assistant Engineer",
+        "post_name": "Executive Engineer, Assistant Engineer",
+        "vacancies": "2 Posts",
+        "qualification": "B.Tech/B.E, Diploma",
+        "last_date": "20-11-2026",
+        "notification_url": "https://www.iiitbh.ac.in/sites/default/files/2026/Advertisement%20for%20Engagement%20of%20retired%20Government%20Officials%20on%20contract%20basis%20in%20IIIT%20Bhagalpur.pdf",
+        "apply_url": "https://www.iiitbh.ac.in/recruitment",
+        "status": "Application Open"
+    },
+    {
         "id": "bihar-collectorate-begusarai-vacancy-2026-31-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
@@ -824,23 +841,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "18-11-2026",
         "notification_url": "https://iimbg.ac.in/wp-content/uploads/2026/10/RoR-Faculty-Advertisement-28-10-2026.pdf",
         "apply_url": "https://iimbg.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-bihar-law-department-vacancy-2026-1-28-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "28/10/2026",
-        "title": "Bihar Law Department Vacancy 2026 - 13 Additional Advocate General, Additional Standing Counsel",
-        "post_name": "Additional Advocate General, Additional Standing Counsel",
-        "vacancies": "13 Posts",
-        "qualification": "LLB",
-        "last_date": "16-11-2026",
-        "notification_url": "http://advocategeneral.bihar.gov.in/Uploads/Circulars/circular_56.pdf",
-        "apply_url": "http://advocategeneral.bihar.gov.in/Uploads/Circulars/circular_56.pdf",
         "status": "Application Open"
     },
     {

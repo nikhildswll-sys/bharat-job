@@ -1,15 +1,14 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "armed-forces-afms-ssc-medical-officer-2026",
-    "bihar-bceceb-sr-resident-tutor-phase-3-2026",
+    "lic-hfl-apprentice-2026",
+    "rrb-ntpc-inter-level-07-2026",
     "railway-rrb-station-master-2026",
-    "csjmu-kanpur-teaching-post-2026",
+    "armed-forces-afms-ssc-medical-officer-2026",
+    "rrb-ntpc-graduate-level-06-2026",
+    "bpsc-school-teacher-tre-4-0-2026",
     "upessc-up-tgt-2026",
     "upessc-prt-assistant-teacher-2026",
-    "bihar-bssc-field-assistant-pre-result-2026",
-    "rrb-ntpc-inter-level-07-2026",
-    "bpsc-school-teacher-tre-4-0-2026",
-    "rrb-ntpc-graduate-level-06-2026",
+    "bihar-bceceb-sr-resident-tutor-phase-3-2026",
     "nta-jee-mains-session-i-2027",
     "uppsc-ro-aro-oct26",
     "upsssc-inter-12th-level-2026",
@@ -20,19 +19,20 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-bpsc-auditor-2026",
     "isro-ursc-various-post-2026",
     "supreme-court-sci-court-master-2026",
-    "lic-hfl-apprentice-2026",
     "rrc-nwr-apprentice-2026",
     "bhel-artisan-various-trade-post-2026",
     "dsssb-sweeper-chowkidar-2026",
-    "rrb-isolated-categories-2026"
+    "rrb-isolated-categories-2026",
+    "isro-sdsc-shar-various-post-2026",
+    "supreme-court-spa-2026"
   ],
   "admit_cards": [
     "upsssc-pet-2026",
+    "ssc-je-2026",
     "rrb-alp-2026",
     "bihar-board-class-10th-12th-2027",
     "upsc-epfo-result-2025",
     "ssb-hc-ministerial-2026",
-    "ssc-je-2026",
     "ssc-cgl-2026",
     "delhi-high-court-spa-pa-2026",
     "jhtet-online-form-2026",
@@ -98,10 +98,10 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-pharmacist-ayurvedic-2024"
   ],
   "syllabus": [
-    "upessc-prt-assistant-teacher-2026",
     "rrb-ntpc-inter-level-07-2026",
-    "bpsc-school-teacher-tre-4-0-2026",
     "rrb-ntpc-graduate-level-06-2026",
+    "bpsc-school-teacher-tre-4-0-2026",
+    "upessc-prt-assistant-teacher-2026",
     "rrb-je-2026",
     "isro-icrb-scientist-engineer-2026",
     "bihar-stet-2026",
@@ -115,9 +115,6 @@ window.SARKARI_SLUG_ORDER = {
     "ctet-september-2026"
   ],
   "admission": [
-    "nta-ugc-net-december-2026-2",
-    "bseb-slet-2026",
-    "clat-2026",
     "nta-jee-mains-session-i-2027",
     "nta-csir-ugc-net-december-2026",
     "nta-niftee-2027",
@@ -129,6 +126,9 @@ window.SARKARI_SLUG_ORDER = {
     "muit-diploma-admissions-online-form-2025",
     "muit-noida-majmc-bajmc-bachelor-of-animation-online-form-2025",
     "central-sanskrit-university-csu-prak-shastri-online-form-2025",
-    "muit-admissions-online-form-2025"
+    "muit-admissions-online-form-2025",
+    "rajasthan-b-ed-2025-online-form",
+    "mp-rojgar-panjiyan-online-form-2025",
+    "updeled-2024-online-counseling"
   ]
 };
