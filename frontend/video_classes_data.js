@@ -18,18 +18,18 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-2",
-            "title": "2 November 2026 | The Hindu Analysis in Hindi | Daily Current Affairs Analysis | UPSC Atul Jain",
-            "channel": "Let's Crack UPSC CSE Hindi",
-            "videoId": "bYF5OwnUzqY",
+            "title": "The Hindu Editorial & Current Affairs Analysis | UPSC Atul Jain",
+            "channel": "UPSC Hindi Atul Jain",
+            "videoId": "njvhbG8tZp0",
             "duration": "55:30",
             "badge": "EDITORIAL ANALYSIS",
             "description": "Deep dive into today's major editorial columns, international relations, economic policies, and governance developments."
         },
         {
             "id": "news-3",
-            "title": "Monthly Current Affairs 2026 | October Current Affairs 2026 | Current Affairs by Komal Chaudhary Sir",
-            "channel": "GS Pathshala",
-            "videoId": "AzOConRFfxs",
+            "title": "Current Affairs Today | Daily Current Affairs by Krati Ma'am",
+            "channel": "Testbook",
+            "videoId": "xJY72569gwQ",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
@@ -51,10 +51,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 01 November 2026.",
             "videos": [
                 {
-                    "id": "ca-38Aoh2Lqc6M",
-                    "title": "Next Dose 18 | 01 Nov 2026 Current Affairs | Current Affairs in Hindi",
-                    "channel": "RK Vivek Class",
-                    "videoId": "38Aoh2Lqc6M",
+                    "id": "ca-cmDJ6R72T1A",
+                    "title": "Next Dose | 26 October 2026 Current Affairs | Daily Current Affairs | Next Exam",
+                    "channel": "Next Exam",
+                    "videoId": "cmDJ6R72T1A",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -98,36 +98,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "maths",
             "name": "Speed Maths & Quantitative Aptitude",
             "description": "Vedic maths calculation speed, simplification short tricks, and chapterwise concept marathons.",
-            "videos": [
-                {
-                    "id": "math-_VBnq3CUdfY",
-                    "title": "(06) 3D Mensuration Prism (प्रिज्म) Complete Concept Series | SSC Maths by Gagan Pratap Sir",
-                    "channel": "Champion Publication",
-                    "videoId": "_VBnq3CUdfY",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
-                    "tags": [
-                        "Maths",
-                        "Calculation Speed",
-                        "Short Tricks"
-                    ]
-                },
-                {
-                    "id": "math-VtrX1aoH8LA",
-                    "title": "🔥 Gagan Pratap Sir की Maths Formula Pocket Book कैसी है? 😱 | Full Review #shorts",
-                    "channel": "Unbox The Book",
-                    "videoId": "VtrX1aoH8LA",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
-                    "tags": [
-                        "Maths",
-                        "Calculation Speed",
-                        "Short Tricks"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "reasoning",
@@ -188,22 +159,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "computer",
             "name": "Computer Awareness & Practical",
             "description": "Tier-2 qualifying computer marathons, MS Office shortcuts, hardware, and networking basics.",
-            "videos": [
-                {
-                    "id": "comp-GKVLzuRNcds",
-                    "title": "Computer Awareness Marathon | IBPS RRB PO/Clerk 2024 Computer Marathon | RRB Computer Marathon | GBO",
-                    "channel": "Arora Educator",
-                    "videoId": "GKVLzuRNcds",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
-                    "tags": [
-                        "MS Office",
-                        "Networking",
-                        "Computer Theory"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "physical",
