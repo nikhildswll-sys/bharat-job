@@ -51,10 +51,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 02 November 2026.",
             "videos": [
                 {
-                    "id": "ca-D_nI9SSYx60",
-                    "title": "Next Dose 19 | 01 NOV 2026 General Science | Genaral Science in Hindi",
-                    "channel": "RK Vivek Class",
-                    "videoId": "D_nI9SSYx60",
+                    "id": "ca-cmDJ6R72T1A",
+                    "title": "Next Dose | 26 October 2026 Current Affairs | Daily Current Affairs | Next Exam",
+                    "channel": "Next Exam",
+                    "videoId": "cmDJ6R72T1A",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
