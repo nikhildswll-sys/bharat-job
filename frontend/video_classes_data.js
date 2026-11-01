@@ -425,10 +425,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "phys-rgwVUMflh8g",
+                    "id": "phys-ugZgIB6odZI",
                     "title": "🔥 Bihar Police New Vacancy 2026 | Physical Test में Running, High Jump, Long Jump & Gola Fek 2026",
-                    "channel": "All Defence Academy",
-                    "videoId": "rgwVUMflh8g",
+                    "channel": "Yudh Defence Academy",
+                    "videoId": "ugZgIB6odZI",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
