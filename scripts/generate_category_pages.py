@@ -1,4 +1,7 @@
+import sys
 import os
+sys.path.insert(0, os.path.abspath("."))
+from scraper.parser import resolve_org_and_meta
 import json
 import re
 
@@ -164,10 +167,12 @@ CATEGORY_CONFIGS = [
 def make_card_html(item, category_key, default_status, action_label):
     slug = item.get('slug') or item.get('id')
     title = item.get('title') or item.get('short_title') or 'Government Notification'
-    org = item.get('organization') or item.get('org') or 'Official Conducting Authority'
-    vac = item.get('vacancies') or item.get('vac') or ('Official Scheme' if category_key in ['documents', 'syllabus'] else 'Check Notification')
+    raw_org = item.get('organization') or item.get('org')
+    raw_vac = item.get('vacancies') or item.get('vac') or item.get('total_vacancies')
+    org, vac, _ = resolve_org_and_meta(slug, title, category_key, raw_org, raw_vac, '')
     status = item.get('status') or default_status
-    deadline = item.get('deadline_display') or item.get('date') or 'Active'
+    raw_dl = item.get('deadline_display') or item.get('date') or 'Active'
+    deadline = ('Ongoing Service' if category_key == 'documents' else 'Active') if (not raw_dl or raw_dl.lower() in ['not available', 'n/a', 'na', 'none']) else raw_dl
     apply_url = item.get('apply_url') or f'posts/{slug}.html'
     search_data = f"{title} {org}".lower()
 

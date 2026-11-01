@@ -1,4 +1,4 @@
-window.SARKARI_SLUG_ORDER = {
+window.sarkariOrder = {
   "latest_jobs": [
     "lic-hfl-apprentice-2026",
     "rrb-ntpc-inter-level-07-2026",
@@ -98,23 +98,19 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-pharmacist-ayurvedic-2024"
   ],
   "syllabus": [
-    "rrb-ntpc-inter-level-07-2026",
-    "rrb-ntpc-graduate-level-06-2026",
-    "bpsc-school-teacher-tre-4-0-2026",
     "upessc-prt-assistant-teacher-2026",
-    "rrb-je-2026",
+    "rrb-ntpc-inter-level-07-2026",
+    "bpsc-school-teacher-tre-4-0-2026",
+    "rrb-ntpc-graduate-level-06-2026",
     "isro-icrb-scientist-engineer-2026",
-    "bihar-stet-2026",
-    "aai-junior-executive-manager-2026",
+    "ssc-chsl-10-2-online-form-2026",
     "nielit-ccc-exam-2026",
-    "ssc-chsl-sep-2026",
-    "ibps-rrb-15th-2026",
-    "upessc-ap-sep-2026",
-    "2026-mp-police-constable-sep26",
-    "2026-bank-of-baroda-lbo-aug26",
-    "ctet-september-2026"
+    "ibps-rrb-15th-officer-assistant-2026"
   ],
   "admission": [
+    "nta-ugc-net-december-2026-2",
+    "blet-september26",
+    "clat-2026",
     "nta-jee-mains-session-i-2027",
     "nta-csir-ugc-net-december-2026",
     "nta-niftee-2027",
@@ -123,12 +119,48 @@ window.SARKARI_SLUG_ORDER = {
     "bcece-online-mop-up-counselling-2025",
     "bihar-iti-cat-2025-offline-mop-up-counselling-date-extended",
     "up-polytechnic-jeecup-online-counseling-2025",
-    "muit-diploma-admissions-online-form-2025",
-    "muit-noida-majmc-bajmc-bachelor-of-animation-online-form-2025",
-    "central-sanskrit-university-csu-prak-shastri-online-form-2025",
-    "muit-admissions-online-form-2025",
-    "rajasthan-b-ed-2025-online-form",
-    "mp-rojgar-panjiyan-online-form-2025",
-    "updeled-2024-online-counseling"
+    "muit-diploma-admissions-online-form-2025"
+  ],
+  "documents": [
+    "nielit-ccc-exam-2026",
+    "up-scholarship-2026",
+    "rajasthan-uttar-matric-scholarship-2026",
+    "aadhar-card-download-correction-status-2026",
+    "pan-card-registration-correction-other-service-2026",
+    "up-income-cast-residential-certificate-online-verification-2026",
+    "bihar-income-cast-residential-certificate-online-apply-verification-2026",
+    "voter-id-registration-other-voter-service-2026",
+    "bihar-dakhil-kharij-registration-online-2026",
+    "up-dakhil-kharij-registration-online-2026",
+    "delhi-laxmi-yojana-2026",
+    "up-police-upprpb-one-time-registration-otr-online-form-2025"
+  ],
+  "tenth_iti_jobs": [
+    "rrb-ntpc-inter-level-07-2026",
+    "upsssc-inter-12th-level-2026",
+    "mp-police-constable-driver-2026",
+    "rajasthan-safai-karmchari-2026",
+    "mpesb-group-3-sub-engineer-2026",
+    "itbp-hc-motor-mechanic-2026",
+    "lic-hfl-apprentice-2026",
+    "rrc-nwr-apprentice-2026",
+    "uksssc-group-c-scaler-2026",
+    "upsssc-junior-engineer-je-electrical-2026",
+    "upsssc-junior-engineer-je-mechanical-2026"
+  ],
+  "outsourcing_jobs": [
+    "up-meerut-ecce-educator-2026",
+    "up-kasganj-ecce-educator-2026",
+    "up-kushinagar-ecce-educator-2026",
+    "up-budaun-ecce-educator-2026",
+    "up-hamirpur-ecce-educator-2026",
+    "up-shahjahanpur-ecce-educator-2026-2",
+    "up-fatehpur-ecce-educator-2026",
+    "up-kanpur-ecce-educator-2026",
+    "up-rampur-ecce-educator-2026-2",
+    "up-mathura-ecce-educator-2026",
+    "up-hapur-ecce-educator-2026",
+    "up-jhansi-ecce-educator-2026"
   ]
 };
+window.SARKARI_SLUG_ORDER = window.sarkariOrder;

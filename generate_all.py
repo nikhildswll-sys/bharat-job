@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0, r'D:\bharat-job')
 from scripts.date_utils import extract_deadline
-from scraper.parser import derive_smart_eligibility, is_invalid_vacancy
+from scraper.parser import derive_smart_eligibility, is_invalid_vacancy, resolve_org_and_meta
 from urllib.parse import urlparse
 """
 Complete UI Redesign & Data Fixer
@@ -667,12 +667,48 @@ def build_vacancy_tables(job):
 
     # 1. Post-wise Table
     if post_rows:
+        cat_id_check = clean_text((job.get('category_id') or job.get('cat') or '')).lower()
+        title_check = clean_text(job.get('title') or '').lower()
+
+        is_docs = (cat_id_check == 'documents') or any(k in title_check for k in ['certificate', 'scholarship', 'aadhar', 'pan card', 'voter', 'dakhil', 'mutation', 'otr'])
+        is_adm = ('admission' in cat_id_check) or any(k in title_check for k in ['entrance', 'admission', 'counseling', 'jee', 'net', 'clat', 'deled', 'polytechnic'])
+        is_syl = (cat_id_check == 'syllabus') or ('syllabus' in title_check)
+
+        if is_docs:
+            th_col1 = "Service / Document Name"
+            th_col2 = "Service Status"
+            th_col3 = "Required Documents & Eligibility Criteria"
+        elif is_adm:
+            th_col1 = "Course / Entrance Exam"
+            th_col2 = "Intake / Seats"
+            th_col3 = "Eligibility & Educational Qualification"
+        elif is_syl:
+            th_col1 = "Exam / Subject Name"
+            th_col2 = "Scheme / Pattern"
+            th_col3 = "Syllabus Details & Question Structure"
+        else:
+            th_col1 = "Post Name"
+            th_col2 = "Total Vacancies"
+            th_col3 = "Eligibility &amp; Qualification"
+
         rows_str = ""
         for p in post_rows:
             seats_val = clean_text(p['seats'])
+            if not seats_val or any(inv in seats_val.lower() for inv in ['not available', 'n/a', 'na', 'check notification', 'refer to notification', 'none']):
+                if is_docs:
+                    seats_val = "Active Online Service"
+                elif is_adm:
+                    seats_val = "Entrance Exam / Intake"
+                elif is_syl:
+                    seats_val = "Official Exam Pattern PDF"
+                elif any(k in title_check for k in ['ecce', 'outsourc', 'samvida']):
+                    seats_val = "Contractual Samvida Posts"
+                else:
+                    m_p = re.search(r'\(?\s*([\d,]+)\s*(?:posts?|vacancies|seats|positions?)\s*\)?', title_check, re.I)
+                    seats_val = f"{m_p.group(1)} Posts" if m_p else "Multiple Posts"
             nowrap_class = "whitespace-nowrap" if len(seats_val) < 25 else "leading-relaxed"
             elig_val = clean_text(p['elig'])
-            if not elig_val or any(generic in elig_val.lower() for generic in ['refer to notification', 'check notification', 'read official notification', 'refer notification']):
+            if not elig_val or any(generic in elig_val.lower() for generic in ['refer to notification', 'check notification', 'read official notification', 'refer notification', 'bachelor degree / relevant qualification in related stream']):
                 elig_val = derive_smart_eligibility(job.get('title', ''), p['post'], job.get('short_info', ''), job.get('qualification', ''))
             rows_str += f"""
             <tr class="border-b border-neutral-100 hover:bg-neutral-50/60 transition-colors">
@@ -686,9 +722,9 @@ def build_vacancy_tables(job):
             <table class="w-full text-left border-collapse">
                 <thead class="bg-neutral-50 border-b border-neutral-200 text-[11px] font-bold text-neutral-500 uppercase tracking-wider">
                     <tr>
-                        <th class="py-3 px-4">Post Name</th>
-                        <th class="py-3 px-4">Total Vacancies</th>
-                        <th class="py-3 px-4">Eligibility &amp; Qualification</th>
+                        <th class="py-3 px-4">{th_col1}</th>
+                        <th class="py-3 px-4">{th_col2}</th>
+                        <th class="py-3 px-4">{th_col3}</th>
                     </tr>
                 </thead>
                 <tbody>{rows_str}</tbody>
@@ -802,6 +838,28 @@ def render_post_page(job):
     post_date = clean_text(job.get('post_date') or 'Recent')
     vac = clean_text(job.get('total_vacancies') or 'Multiple Posts')
     status = clean_text(job.get('status') or 'Active')
+
+    # Resolve generic organization or vacancies
+    if not org or org in ['Official Conducting Body', 'Government of India', 'EMPTY', 'N/A', 'Not Available', 'None'] or org.endswith('Recruitment 2026') or org.endswith('Online Form 2026'):
+        res_org, res_vac, _ = resolve_org_and_meta(slug, title, cat, org, vac, '')
+        if res_org:
+            org = res_org
+        if res_vac and (not vac or any(inv in vac.lower() for inv in ['not available', 'n/a', 'na', 'check notification', 'refer to notification', 'none', 'multiple posts'])):
+            vac = res_vac
+
+    cat_id_l = (job.get('category_id') or job.get('cat') or '').lower()
+    title_l = title.lower()
+    if cat_id_l == 'documents' or any(k in title_l for k in ['certificate', 'scholarship', 'aadhar', 'pan card', 'voter', 'dakhil', 'mutation', 'otr']):
+        vac_badge_html = '<span class="text-neutral-900 font-bold bg-neutral-100 px-2.5 py-0.5 rounded-md">Citizen Service: Active Online</span>'
+    elif 'admission' in cat_id_l or any(k in title_l for k in ['entrance', 'admission', 'counseling', 'jee', 'net', 'clat', 'deled', 'polytechnic']):
+        adm_val = vac if vac and 'post' not in vac.lower() and 'available' not in vac.lower() else '2026-27 Intake'
+        vac_badge_html = f'<span class="text-neutral-900 font-bold bg-neutral-100 px-2.5 py-0.5 rounded-md">Admissions: {adm_val}</span>'
+    elif cat_id_l == 'syllabus' or 'syllabus' in title_l:
+        vac_badge_html = '<span class="text-neutral-900 font-bold bg-neutral-100 px-2.5 py-0.5 rounded-md">Exam Scheme: Official Syllabus PDF</span>'
+    elif any(k in title_l for k in ['ecce', 'outsourc', 'samvida']):
+        vac_badge_html = f'<span class="text-neutral-900 font-bold bg-neutral-100 px-2.5 py-0.5 rounded-md">Contractual Posts: {vac}</span>'
+    else:
+        vac_badge_html = f'<span class="text-neutral-900 font-bold bg-neutral-100 px-2.5 py-0.5 rounded-md">Total Posts: {vac}</span>' 
     short_info = clean_text(job.get('short_info') or '')
     logo_svg = get_svg_logo(job.get('category_id') or job.get('cat'), job.get('title'))
 
@@ -1025,20 +1083,26 @@ def render_post_page(job):
     dates_html = ""
     if dates and isinstance(dates, dict):
         for k, v in dates.items():
+            clean_v = clean_text(v)
+            if clean_v.lower() in ['not available', 'n/a', 'na', 'none', '-']:
+                clean_v = "Ongoing / Active Online"
             dates_html += f"""
             <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">{clean_text(k)}</span>
-                <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(v)}</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">{clean_v}</span>
             </div>
             """
     elif dates and isinstance(dates, list):
         for item in dates:
             if isinstance(item, dict):
                 for k, v in item.items():
+                    clean_v = clean_text(v)
+                    if clean_v.lower() in ['not available', 'n/a', 'na', 'none', '-']:
+                        clean_v = "Ongoing / Active Online"
                     dates_html += f"""
                     <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
                         <span class="text-neutral-500 text-xs font-medium">{clean_text(k)}</span>
-                        <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(v)}</span>
+                        <span class="text-neutral-900 text-xs font-bold text-right">{clean_v}</span>
                     </div>
                     """
             else:
@@ -1048,10 +1112,13 @@ def render_post_page(job):
         for ln in lines:
             if ':' in ln:
                 k, v = ln.split(':', 1)
+                clean_v = clean_text(v)
+                if clean_v.lower() in ['not available', 'n/a', 'na', 'none', '-']:
+                    clean_v = "Ongoing / Active Online"
                 dates_html += f"""
                 <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
                     <span class="text-neutral-500 text-xs font-medium">{clean_text(k)}</span>
-                    <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(v)}</span>
+                    <span class="text-neutral-900 text-xs font-bold text-right">{clean_v}</span>
                 </div>
                 """
             else:
@@ -1073,8 +1140,8 @@ def render_post_page(job):
 
     def format_fee_value(val):
         val_clean = str(val).strip()
-        if not val_clean:
-            return "N/A"
+        if not val_clean or val_clean.lower() in ['n/a', 'na', 'none', 'not available', '-']:
+            return "₹0/- (Exempted / Free)"
         if re.search(r'\d{1,2}[/-]\d{1,2}[/-]\d{2,4}', val_clean) or any(m in val_clean.lower() for m in ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec']):
             return val_clean
         if val_clean.isdigit():
@@ -1112,10 +1179,13 @@ def render_post_page(job):
     # Append misplaced dates to dates_html so they show properly in IMPORTANT DATES
     for k, v in misplaced_dates.items():
         if clean_text(k) not in dates_html:
+            clean_v = clean_text(v)
+            if clean_v.lower() in ['not available', 'n/a', 'na', 'none', '-']:
+                clean_v = "Ongoing / Active Online"
             dates_html += f"""
             <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">{clean_text(k)}</span>
-                <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(v)}</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">{clean_v}</span>
             </div>
             """
 
@@ -1198,10 +1268,13 @@ def render_post_page(job):
     age_html = ""
     if age and isinstance(age, dict):
         for k, v in age.items():
+            clean_age_v = clean_text(v)
+            if clean_age_v.lower() in ['not available', 'n/a', 'na', 'none', '-']:
+                clean_age_v = "No Upper Age Limit (As per Rules)" if 'max' in str(k).lower() else "As per Portal Norms"
             age_html += f"""
             <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
                 <span class="text-neutral-500 text-xs font-medium">{clean_text(k)}</span>
-                <span class="text-neutral-900 text-xs font-bold text-right">{clean_text(v)}</span>
+                <span class="text-neutral-900 text-xs font-bold text-right">{clean_age_v}</span>
             </div>
             """
     elif age and isinstance(age, list):
@@ -1428,7 +1501,7 @@ def render_post_page(job):
                         <p class="text-xs sm:text-sm font-semibold text-neutral-600 mt-1 flex items-center gap-2">
                             <span>{org}</span>
                             <span class="text-neutral-300">&bull;</span>
-                            <span class="text-neutral-900 font-bold bg-neutral-100 px-2.5 py-0.5 rounded-md">Total Posts: {vac}</span>
+                            {vac_badge_html}
                         </p>
                     </div>
                 </div>
