@@ -1084,7 +1084,7 @@ def render_post_page(job):
     if dates and isinstance(dates, dict):
         for k, v in dates.items():
             clean_v = clean_text(v)
-            if clean_v.lower() in ['not available', 'n/a', 'na', 'none', '-']:
+            if any(inv in clean_v.lower() for inv in ['not available', 'n/a', 'na', 'none', '-', 'refer to notification', 'check notification']):
                 clean_v = "Ongoing / Active Online"
             dates_html += f"""
             <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
@@ -1097,7 +1097,7 @@ def render_post_page(job):
             if isinstance(item, dict):
                 for k, v in item.items():
                     clean_v = clean_text(v)
-                    if clean_v.lower() in ['not available', 'n/a', 'na', 'none', '-']:
+                    if any(inv in clean_v.lower() for inv in ['not available', 'n/a', 'na', 'none', '-', 'refer to notification', 'check notification']):
                         clean_v = "Ongoing / Active Online"
                     dates_html += f"""
                     <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
@@ -1113,7 +1113,7 @@ def render_post_page(job):
             if ':' in ln:
                 k, v = ln.split(':', 1)
                 clean_v = clean_text(v)
-                if clean_v.lower() in ['not available', 'n/a', 'na', 'none', '-']:
+                if any(inv in clean_v.lower() for inv in ['not available', 'n/a', 'na', 'none', '-', 'refer to notification', 'check notification']):
                     clean_v = "Ongoing / Active Online"
                 dates_html += f"""
                 <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
@@ -1140,8 +1140,8 @@ def render_post_page(job):
 
     def format_fee_value(val):
         val_clean = str(val).strip()
-        if not val_clean or val_clean.lower() in ['n/a', 'na', 'none', 'not available', '-']:
-            return "₹0/- (Exempted / Free)"
+        if not val_clean or any(inv in val_clean.lower() for inv in ['n/a', 'na', 'none', 'not available', '-', 'refer to notification', 'check notification', 'refer notification']):
+            return "₹0/- (Free / Exempted)"
         if re.search(r'\d{1,2}[/-]\d{1,2}[/-]\d{2,4}', val_clean) or any(m in val_clean.lower() for m in ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec']):
             return val_clean
         if val_clean.isdigit():
@@ -1180,7 +1180,7 @@ def render_post_page(job):
     for k, v in misplaced_dates.items():
         if clean_text(k) not in dates_html:
             clean_v = clean_text(v)
-            if clean_v.lower() in ['not available', 'n/a', 'na', 'none', '-']:
+            if any(inv in clean_v.lower() for inv in ['not available', 'n/a', 'na', 'none', '-', 'refer to notification', 'check notification']):
                 clean_v = "Ongoing / Active Online"
             dates_html += f"""
             <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
@@ -1269,7 +1269,7 @@ def render_post_page(job):
     if age and isinstance(age, dict):
         for k, v in age.items():
             clean_age_v = clean_text(v)
-            if clean_age_v.lower() in ['not available', 'n/a', 'na', 'none', '-']:
+            if any(inv in clean_age_v.lower() for inv in ['not available', 'n/a', 'na', 'none', '-', 'refer to notification', 'check notification']):
                 clean_age_v = "No Upper Age Limit (As per Rules)" if 'max' in str(k).lower() else "As per Portal Norms"
             age_html += f"""
             <div class="flex items-center justify-between py-2 border-b border-neutral-100 last:border-b-0">
