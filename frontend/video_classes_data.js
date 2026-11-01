@@ -18,18 +18,18 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-2",
-            "title": "The Hindu Editorial & Current Affairs Analysis | UPSC Atul Jain",
-            "channel": "UPSC Hindi Atul Jain",
-            "videoId": "njvhbG8tZp0",
+            "title": "2 November 2026 | The Hindu Analysis in Hindi | Daily Current Affairs Analysis | UPSC Atul Jain",
+            "channel": "Let's Crack UPSC CSE Hindi",
+            "videoId": "bYF5OwnUzqY",
             "duration": "55:30",
             "badge": "EDITORIAL ANALYSIS",
             "description": "Deep dive into today's major editorial columns, international relations, economic policies, and governance developments."
         },
         {
             "id": "news-3",
-            "title": "Current Affairs Today | Daily Current Affairs by Krati Ma'am",
-            "channel": "Testbook",
-            "videoId": "xJY72569gwQ",
+            "title": "Monthly Current Affairs 2026 | October Current Affairs 2026 | Current Affairs by Komal Chaudhary Sir",
+            "channel": "GS Pathshala",
+            "videoId": "AzOConRFfxs",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
@@ -51,10 +51,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 01 November 2026.",
             "videos": [
                 {
-                    "id": "ca-cmDJ6R72T1A",
-                    "title": "Next Dose | 26 October 2026 Current Affairs | Daily Current Affairs | Next Exam",
-                    "channel": "Next Exam",
-                    "videoId": "cmDJ6R72T1A",
+                    "id": "ca-38Aoh2Lqc6M",
+                    "title": "Next Dose 18 | 01 Nov 2026 Current Affairs | Current Affairs in Hindi",
+                    "channel": "RK Vivek Class",
+                    "videoId": "38Aoh2Lqc6M",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -98,28 +98,42 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "maths",
             "name": "Speed Maths & Quantitative Aptitude",
             "description": "Vedic maths calculation speed, simplification short tricks, and chapterwise concept marathons.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "math-_VBnq3CUdfY",
+                    "title": "(06) 3D Mensuration Prism (प्रिज्म) Complete Concept Series | SSC Maths by Gagan Pratap Sir",
+                    "channel": "Champion Publication",
+                    "videoId": "_VBnq3CUdfY",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Maths",
+                        "Calculation Speed",
+                        "Short Tricks"
+                    ]
+                },
+                {
+                    "id": "math-VtrX1aoH8LA",
+                    "title": "🔥 Gagan Pratap Sir की Maths Formula Pocket Book कैसी है? 😱 | Full Review #shorts",
+                    "channel": "Unbox The Book",
+                    "videoId": "VtrX1aoH8LA",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Maths",
+                        "Calculation Speed",
+                        "Short Tricks"
+                    ]
+                }
+            ]
         },
         {
             "id": "reasoning",
             "name": "Reasoning Ability & Logic Puzzles",
             "description": "High-scoring syllogisms, blood relations, seating arrangements, and speed tricks.",
-            "videos": [
-                {
-                    "id": "reas-G6PKNsS41Rk",
-                    "title": "Coding-Decoding की सबसे आसान Trick 😱 | Reasoning by Deepak Sir | MP Wale Educators #Shorts",
-                    "channel": "MP wale educators",
-                    "videoId": "G6PKNsS41Rk",
-                    "duration": "40:00",
-                    "views": "Top Class",
-                    "exam": "RRB NTPC, Group D, SSC CGL, Police",
-                    "tags": [
-                        "Reasoning",
-                        "Puzzles",
-                        "Logical Tricks"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "gk",
@@ -131,34 +145,65 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "english",
             "name": "English Grammar, Vocab & Comprehension",
             "description": "Essential 120 grammar rules, cloze tests, error detection, and daily root words vocabulary.",
-            "videos": [
-                {
-                    "id": "eng-OBGS4We9Ybw",
-                    "title": "120 RULES OF GRAMMAR | पूरी GRAMMAR अब ​मुट्ठी में | सारे RULES एक ही VIDEO में | Nimisha Bansal",
-                    "channel": "NIMISHA BANSAL",
-                    "videoId": "OBGS4We9Ybw",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "hindi",
             "name": "Hindi Vyakaran (General Hindi)",
             "description": "Special Hindi grammar coverage for UP Police, SSC GD, CTET, and State SI examinations.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "hin-z-Sh9Rf4wHg",
+                    "title": "UPSSSC PET Hindi 2026 | PET Hindi गागर में सागर Marathon | Hindi + Gadyansh Marathon By Sachin Sir",
+                    "channel": "UPSSSC EXAMS RWA",
+                    "videoId": "z-Sh9Rf4wHg",
+                    "duration": "50:00",
+                    "views": "Top Class",
+                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
+                    "tags": [
+                        "Hindi Vyakaran",
+                        "Sandhi",
+                        "Samas",
+                        "Ras Chhand"
+                    ]
+                },
+                {
+                    "id": "hin-B7um0N07CzM",
+                    "title": "Super TET Hindi Classes | UP Primary Hindi Grammar | UP Super TET Hindi Most Expected Questions",
+                    "channel": "Teaching by Rojgar with Ankit",
+                    "videoId": "B7um0N07CzM",
+                    "duration": "50:00",
+                    "views": "Top Class",
+                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
+                    "tags": [
+                        "Hindi Vyakaran",
+                        "Sandhi",
+                        "Samas",
+                        "Ras Chhand"
+                    ]
+                }
+            ]
         },
         {
             "id": "computer",
             "name": "Computer Awareness & Practical",
             "description": "Tier-2 qualifying computer marathons, MS Office shortcuts, hardware, and networking basics.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "comp-GKVLzuRNcds",
+                    "title": "Computer Awareness Marathon | IBPS RRB PO/Clerk 2024 Computer Marathon | RRB Computer Marathon | GBO",
+                    "channel": "Arora Educator",
+                    "videoId": "GKVLzuRNcds",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
+                    "tags": [
+                        "MS Office",
+                        "Networking",
+                        "Computer Theory"
+                    ]
+                }
+            ]
         },
         {
             "id": "physical",
