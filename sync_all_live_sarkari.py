@@ -442,7 +442,8 @@ def sync_live_portal():
     # Re-generate instant pre-loaded closing soon and trending files
     try:
         subprocess.run(["python", os.path.join(BASE_DIR, "scripts", "generate_closing_and_trending.py")], check=True)
-        subprocess.run(["python", os.path.join(BASE_DIR, "scripts", "inject_preloaded_pages.py")], check=True)
+        subprocess.run([sys.executable, os.path.join(BASE_DIR, "scripts", "fix_mobile_trending_and_closing.py")], check=True)
+        subprocess.run([sys.executable, os.path.join(BASE_DIR, "scripts", "generate_category_pages.py")], check=True)
         print("[OK] Fresh closing_data.js and trending_data.js generated and injected.")
     except Exception as e:
         print(f"[-] Error re-generating closing/trending files: {e}")
@@ -560,11 +561,11 @@ def update_index_static_columns(cols, master_map):
     # Replace 5 Specialized Desks Containers
     if 'id="documentsContainer"' in new_html:
         doc_html = '\n'.join([make_desk_card(it, 'documents', 'Active Service', 'Apply') for it in cols.get('documents', [])[:6]])
-        new_html = replace_container_inner(new_html, 'id="documentsContainer" class="divide-y divide-neutral-100/80 dark:divide-slate-800/60">', '</div>\n            </div>\n            <div class="pt-3 mt-2 border-t border-neutral-100 dark:border-slate-800 text-center">\n                <a href="tools.html"', doc_html)
+        new_html = replace_container_inner(new_html, 'id="documentsContainer" class="divide-y divide-neutral-100/80 dark:divide-slate-800/60">', '</div>\n            </div>\n            <div class="pt-3 mt-2 border-t border-neutral-100 dark:border-slate-800 text-center">\n                <a href="documents.html"', doc_html)
 
     if 'id="admissionContainer"' in new_html:
         adm_html = '\n'.join([make_desk_card(it, 'admissions', 'Admission Open', 'Apply') for it in cols.get('admission', [])[:6]])
-        new_html = replace_container_inner(new_html, 'id="admissionContainer" class="divide-y divide-neutral-100/80 dark:divide-slate-800/60">', '</div>\n            </div>\n            <div class="pt-3 mt-2 border-t border-neutral-100 dark:border-slate-800 text-center">\n                <a href="latest-jobs.html"', adm_html)
+        new_html = replace_container_inner(new_html, 'id="admissionContainer" class="divide-y divide-neutral-100/80 dark:divide-slate-800/60">', '</div>\n            </div>\n            <div class="pt-3 mt-2 border-t border-neutral-100 dark:border-slate-800 text-center">\n                <a href="admission.html"', adm_html)
 
     if 'id="tenthItiContainer"' in new_html:
         tenth_html = '\n'.join([make_desk_card(it, '10th_iti_jobs', '10th/ITI Pass', 'Apply') for it in cols.get('tenth_iti_jobs', [])[:6]])
@@ -572,11 +573,11 @@ def update_index_static_columns(cols, master_map):
 
     if 'id="outsourcingContainer"' in new_html:
         outsourcing_html = '\n'.join([make_desk_card(it, 'outsourcing_jobs', 'Contractual', 'Apply') for it in cols.get('outsourcing_jobs', [])[:6]])
-        new_html = replace_container_inner(new_html, 'id="outsourcingContainer" class="divide-y divide-neutral-100/80 dark:divide-slate-800/60">', '</div>\n            </div>\n            <div class="pt-3 mt-2 border-t border-neutral-100 dark:border-slate-800 text-center">\n                <a href="latest-jobs.html"', outsourcing_html)
+        new_html = replace_container_inner(new_html, 'id="outsourcingContainer" class="divide-y divide-neutral-100/80 dark:divide-slate-800/60">', '</div>\n            </div>\n            <div class="pt-3 mt-2 border-t border-neutral-100 dark:border-slate-800 text-center">\n                <a href="outsourcing-jobs.html"', outsourcing_html)
 
     if 'id="syllabusContainer"' in new_html:
         syl_html = '\n'.join([make_desk_card(it, 'syllabus', 'Syllabus PDF', 'View') for it in cols.get('syllabus', [])[:6]])
-        new_html = replace_container_inner(new_html, 'id="syllabusContainer" class="divide-y divide-neutral-100/80 dark:divide-slate-800/60">', '</div>\n            </div>\n            <div class="pt-3 mt-2 border-t border-neutral-100 dark:border-slate-800 text-center">\n                <a href="prep.html"', syl_html)
+        new_html = replace_container_inner(new_html, 'id="syllabusContainer" class="divide-y divide-neutral-100/80 dark:divide-slate-800/60">', '</div>\n            </div>\n            <div class="pt-3 mt-2 border-t border-neutral-100 dark:border-slate-800 text-center">\n                <a href="syllabus.html"', syl_html)
 
     # Bump script cache-busters
     v_timestamp = time.strftime("%Y%m%d_%H%M%S")

@@ -1,9 +1,9 @@
 /**
- * RozgarOne Official Service Worker (v17-live)
+ * RozgarOne Official Service Worker (v19-live)
  * Bulletproof offline handling, instant live data updates, zero caching of stale job data
  */
 
-const CACHE_NAME = 'rozgarone-pwa-v17-20261028-live';
+const CACHE_NAME = 'rozgarone-pwa-v19-20261101-live';
 
 const PRECACHE_ASSETS = [
   '/favicon.ico',
