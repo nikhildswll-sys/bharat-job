@@ -621,9 +621,12 @@ def load_candidate_jobs():
                 end = c.rfind("}") + 1
                 if start != -1 and end != -1:
                     order_data = json.loads(c[start:end])
-                    max_depth = 25
-                    for i in range(max_depth):
-                        for cat in ["results", "admit_cards", "latest_jobs", "answer_keys"]:
+                    # STRICT RULE: ONLY top 6 genuine fresh live notices of the 4 primary categories.
+                    # NEVER dig deeper into old archives or backlogs!
+                    MAX_FRESH_DEPTH = 6
+                    ALLOWED_PRIMARY_CATS = ["results", "admit_cards", "latest_jobs", "answer_keys"]
+                    for i in range(MAX_FRESH_DEPTH):
+                        for cat in ALLOWED_PRIMARY_CATS:
                             cat_list = order_data.get(cat, [])
                             if i < len(cat_list):
                                 s = cat_list[i]

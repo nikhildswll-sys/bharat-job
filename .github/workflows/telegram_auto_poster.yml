@@ -1,4 +1,4 @@
-name: Telegram Auto Poster (Live & Closing Alerts)
+name: Telegram Auto Poster (Live Updates)
 
 on:
   workflow_dispatch:
@@ -30,23 +30,9 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests pillow
 
-      - name: Broadcast Urgent Closing Alerts (<= 3 Days Left)
+      - name: Broadcast Genuinely New Updates to Telegram (Only Fresh Top-6)
         run: |
-          python telegram_poster.py --closing-alert --batch 3 --gap-minutes 10
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-
-      - name: Broadcast Latest Answer Key
-        run: |
-          python telegram_poster.py --category answer_keys --batch 1
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-
-      - name: Broadcast Genuinely New Live Updates
-        run: |
-          python telegram_poster.py --batch 2
+          python telegram_poster.py --batch 1
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
