@@ -2119,6 +2119,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-iit-ism-dhanbad-vacancy-2026-1-rese-01-11-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "01/11/2026",
+        "title": "IIT (ISM) Dhanbad Vacancy 2026 - 1 Research Associate",
+        "post_name": "Research Associate",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D",
+        "last_date": "08-11-2026",
+        "notification_url": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/1258/Research%20Associate_2026-11-01_11-16-59.pdf",
+        "apply_url": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/1258/Research%20Associate_2026-11-01_11-16-59.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-atma-simdega-vacancy-2026-15-block--31-10-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2354,23 +2371,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "11-12-2026",
         "notification_url": "https://iitism.ac.in/storage/notice-documents/notice_6ae1f4c77b7381793193159.pdf",
         "apply_url": "https://www.iitism.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-jbvnl-vacancy-2026-4-second-member-28-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "28/10/2026",
-        "title": "JBVNL Vacancy 2026 - 4 Second Member",
-        "post_name": "Second Member",
-        "vacancies": "4 Posts",
-        "qualification": "B.Tech/B.E, CA, ICWA, MBA/PGDM",
-        "last_date": "06-11-2026",
-        "notification_url": "https://jbvnl.co.in/notice/careers/Advertisement%20No.%20012026%20(VUSNF)%20%E2%80%93%20Notice%20for%20Requirement281026.pdf",
-        "apply_url": "https://jbvnl.co.in/notice/careers/Advertisement%20No.%20012026%20(VUSNF)%20%E2%80%93%20Notice%20for%20Requirement281026.pdf",
         "status": "Application Open"
     },
     {
