@@ -100,162 +100,106 @@ def clean_text(s):
 
 
 def extract_columns_from_soup(soup):
-
     columns = {
-
         'results': [],
-
         'admit_cards': [],
-
         'latest_jobs': [],
-
         'answer_keys': [],
-
-        'syllabus': [],
-
-        'admission': []
-
+        'documents': [],
+        'admission': [],
+        'tenth_iti_jobs': [],
+        'outsourcing_jobs': [],
+        'syllabus': []
     }
 
-
-
     # Strategy 1: GenerateBlocks / WordPress Block Columns (modern SarkariResult layout)
-
     cols = soup.find_all('div', class_=lambda c: c and ('gb-grid-column' in c or 'wp-block-column' in c))
-
     for col in cols:
-
-        h = col.find(['h2', 'h3', 'h4', 'div', 'p', 'strong', 'b'])
-
-        if not h: continue
-
-        h_txt = h.get_text(strip=True).lower()
-
-
-
-        target_key = None
-
-        if 'result' in h_txt and 'admit' not in h_txt:
-
-            target_key = 'results'
-
-        elif 'admit' in h_txt:
-
-            target_key = 'admit_cards'
-
-        elif 'latest' in h_txt and 'job' in h_txt:
-
-            target_key = 'latest_jobs'
-
-        elif 'answer' in h_txt and 'key' in h_txt:
-
-            target_key = 'answer_keys'
-
-        elif 'syllabus' in h_txt:
-
-            target_key = 'syllabus'
-
-        elif 'admission' in h_txt:
-
-            target_key = 'admission'
-
-
-
-        if not target_key or len(columns[target_key]) > 0:
-
+        h = col.find(['p', 'h1', 'h2', 'h3', 'h4', 'strong', 'b'], class_=lambda c: c and 'headline' in c)
+        if not h:
+            for tag in col.find_all(['p', 'h2', 'h3', 'h4', 'strong', 'b', 'div']):
+                t = tag.get_text(' ', strip=True).lower()
+                if any(k in t for k in ['result', 'admit', 'latest job', 'answer key', 'document', 'certificate', 'admission', '10th', 'iti', 'outsourcing', 'syllabus']):
+                    h = tag
+                    break
+        if not h:
             continue
 
+        h_txt = h.get_text(' ', strip=True).lower()
 
+        target_key = None
+        if 'document' in h_txt or 'certificate' in h_txt:
+            target_key = 'documents'
+        elif '10th' in h_txt or 'iti' in h_txt:
+            target_key = 'tenth_iti_jobs'
+        elif 'outsourcing' in h_txt:
+            target_key = 'outsourcing_jobs'
+        elif 'admission' in h_txt:
+            target_key = 'admission'
+        elif 'syllabus' in h_txt:
+            target_key = 'syllabus'
+        elif 'answer' in h_txt and 'key' in h_txt:
+            target_key = 'answer_keys'
+        elif 'result' in h_txt and 'admit' not in h_txt:
+            target_key = 'results'
+        elif 'admit' in h_txt:
+            target_key = 'admit_cards'
+        elif 'latest' in h_txt and 'job' in h_txt:
+            target_key = 'latest_jobs'
+
+        if not target_key or len(columns[target_key]) > 0:
+            continue
 
         for a in col.find_all('a', href=True):
-
             raw_title = clean_text(a.get_text(strip=True))
-
             href = a['href'].strip()
-
-            if not raw_title or len(raw_title) < 4: continue
-
-            if raw_title.lower() in ['result', 'admit card', 'latest job', 'latest jobs', 'answer key', 'syllabus', 'admission', 'view more', 'view all', 'more', 'click here']:
-
+            if not raw_title or len(raw_title) < 4:
+                continue
+            if raw_title.lower() in ['result', 'admit card', 'latest job', 'latest jobs', 'answer key', 'syllabus', 'admission', 'documents', 'view more', 'view all', 'more', 'click here']:
                 continue
 
-
-
             parsed = urlparse(href)
-
             path_slug = re.sub(r'\.html?$', '', os.path.basename(parsed.path.strip('/')))
-
             if not path_slug or len(path_slug) < 3:
-
                 path_slug = re.sub(r'[^a-zA-Z0-9]+', '-', raw_title.lower()).strip('-')[:70]
 
-
-
             columns[target_key].append({
-
                 'title': raw_title,
-
                 'href': href,
-
                 'slug': path_slug
-
             })
 
-
-
     # Strategy 2: Legacy fallback (lists with ul.sarkari-quick-list)
-
     if not any(len(v) > 0 for v in columns.values()):
-
         lists = soup.find_all('ul', class_='sarkari-quick-list')
-
         for ul in lists:
-
             heading = ul.find_previous(['h2', 'h1', 'div', 'b', 'strong'])
-
             heading_text = heading.text.strip().lower() if heading else ''
-
             target_key = None
-
-            if 'result' in heading_text: target_key = 'results'
-
+            if 'document' in heading_text or 'certificate' in heading_text: target_key = 'documents'
+            elif '10th' in heading_text or 'iti' in heading_text: target_key = 'tenth_iti_jobs'
+            elif 'outsourcing' in heading_text: target_key = 'outsourcing_jobs'
+            elif 'result' in heading_text: target_key = 'results'
             elif 'admit' in heading_text: target_key = 'admit_cards'
-
             elif 'latest job' in heading_text: target_key = 'latest_jobs'
-
             elif 'answer key' in heading_text: target_key = 'answer_keys'
-
             elif 'syllabus' in heading_text: target_key = 'syllabus'
-
             elif 'admission' in heading_text: target_key = 'admission'
 
-
-
-            if not target_key: continue
-
+            if not target_key:
+                continue
             for a in ul.find_all('a', href=True):
-
                 raw_title = clean_text(a.text.strip())
-
                 href = a['href'].strip()
-
-                if not raw_title or len(raw_title) < 5: continue
-
+                if not raw_title or len(raw_title) < 4:
+                    continue
                 parsed = urlparse(href)
-
                 path_slug = re.sub(r'\.html?$', '', os.path.basename(parsed.path.strip('/')))
-
                 if not path_slug or len(path_slug) < 3:
-
                     path_slug = re.sub(r'[^a-zA-Z0-9]+', '-', raw_title.lower()).strip('-')[:70]
-
                 columns[target_key].append({'title': raw_title, 'href': href, 'slug': path_slug})
 
-
-
     return columns
-
-
 
 def scrape_homepage_live():
 

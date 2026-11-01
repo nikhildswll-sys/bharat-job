@@ -1,11 +1,15 @@
 """
 Live Sync for SarkariResult (RozgarOne Engine)
-Syncs:
-1. Admit Cards (including MP Police SI, BOB SO, RRB ALP, UPPSC, etc.)
+Syncs strictly from primary source https://sarkariresult.com.cm:
+1. Admit Cards
 2. Results
 3. Latest Jobs
-4. Answer Keys & Syllabus
-5. Home Data, Sarkari Order JS, and Post HTML Pages
+4. Answer Keys
+5. Documents & Citizen Services (NIELIT, Scholarship, Aadhar, PAN, Caste/Income)
+6. Admission & Entrance Exams (NTA UGC NET, CLAT, JEE Mains, BLET)
+7. 10th & ITI Jobs (RRB NTPC 10+2, UPSSSC Inter Level, MP Police, Safai Karmchari)
+8. Outsourcing & Contract Jobs (UP ECCE Educators, Contract Vacancies)
+9. Exam Syllabus & Pattern (UPESSC, RRB NTPC, BPSC Teacher)
 """
 
 import os
@@ -14,6 +18,7 @@ import json
 import time
 import random
 import requests
+import subprocess
 from bs4 import BeautifulSoup
 from urllib.parse import urlparse
 
@@ -52,7 +57,7 @@ def sync_live_portal():
         print("[-] Primary source https://sarkariresult.com.cm temporary network pause.")
         return
 
-    print(f"[OK] Live extracted: Admit Cards: {len(cols['admit_cards'])}, Results: {len(cols['results'])}, Latest Jobs: {len(cols['latest_jobs'])}")
+    print(f"[OK] Live extracted: Admit Cards: {len(cols['admit_cards'])}, Results: {len(cols['results'])}, Latest Jobs: {len(cols['latest_jobs'])}, Documents: {len(cols.get('documents', []))}, Admission: {len(cols.get('admission', []))}, 10th/ITI: {len(cols.get('tenth_iti_jobs', []))}, Outsourcing: {len(cols.get('outsourcing_jobs', []))}, Syllabus: {len(cols.get('syllabus', []))}")
 
     # Load master index
     master_posts = []
@@ -74,24 +79,21 @@ def sync_live_portal():
 
         existing = master_map.get(slug)
         needs_fetch = False
-
         if not existing:
             needs_fetch = True
-            print(f"[+] Missing Admit Card: {slug} ({title})")
+            print(f"[+] Missing Admit Card: {slug} ({title[:50]})")
         else:
             cat = existing.get('category_id') or existing.get('cat')
             ex_title = existing.get('title') or ''
             imp_links = existing.get('important_links', {})
             has_admit_link = bool(imp_links.get('download_admit_card')) if isinstance(imp_links, dict) else False
-
-            # Check if title or status does not reflect Admit Card
             if cat != 'admit_cards' or not has_admit_link or 'admit' not in ex_title.lower():
                 needs_fetch = True
                 print(f"[!] Upgrading existing post to Admit Card: {slug}")
 
         if needs_fetch:
             try:
-                time.sleep(random.uniform(0.5, 1.2))
+                time.sleep(random.uniform(0.4, 0.9))
                 post_r = requests.get(href, headers=HEADERS, timeout=12)
                 if post_r.status_code == 200:
                     parsed = parse_post_details(post_r.text, href, "admit_cards")
@@ -99,18 +101,15 @@ def sync_live_portal():
                     parsed["slug"] = slug
                     parsed["category_id"] = "admit_cards"
                     parsed["status"] = "Admit Card Out"
-                    # Preserve or enhance title
                     if not parsed.get("title") or len(parsed["title"]) < 5:
                         parsed["title"] = title
                     parsed["short_title"] = title
 
-                    # Save into data/admit_cards/posts/
                     p_dir = os.path.join(DATA_DIR, "admit_cards", "posts")
                     os.makedirs(p_dir, exist_ok=True)
                     with open(os.path.join(p_dir, f"{slug}.json"), "w", encoding="utf-8") as pf:
                         json.dump(parsed, pf, indent=2, ensure_ascii=False)
 
-                    # Update master_map
                     master_map[slug] = parsed
                     updated_or_added_slugs.add(slug)
                     print(f"  [OK] Successfully saved admit card: {parsed['title'][:70]}")
@@ -128,23 +127,21 @@ def sync_live_portal():
 
         existing = master_map.get(slug)
         needs_fetch = False
-
         if not existing:
             needs_fetch = True
-            print(f"[+] Missing Result: {slug} ({title})")
+            print(f"[+] Missing Result: {slug} ({title[:50]})")
         else:
             cat = existing.get('category_id') or existing.get('cat')
             ex_title = existing.get('title') or ''
             imp_links = existing.get('important_links', {})
             has_result_link = bool(imp_links.get('download_result')) if isinstance(imp_links, dict) else False
-
             if cat != 'results' or not has_result_link or ('result' not in ex_title.lower() and 'marks' not in ex_title.lower() and 'score' not in ex_title.lower()):
                 needs_fetch = True
                 print(f"[!] Upgrading existing post to Result: {slug}")
 
         if needs_fetch:
             try:
-                time.sleep(random.uniform(0.5, 1.2))
+                time.sleep(random.uniform(0.4, 0.9))
                 post_r = requests.get(href, headers=HEADERS, timeout=12)
                 if post_r.status_code == 200:
                     parsed = parse_post_details(post_r.text, href, "results")
@@ -167,7 +164,7 @@ def sync_live_portal():
             except Exception as e:
                 print(f"  [-] Failed fetching {href}: {e}")
 
-    # 3. Process Latest Jobs (Top 20)
+    # 3. Process Latest Jobs (Top 25)
     print("\n--- Processing Live Latest Jobs ---")
     latest_slugs_in_order = []
     for it in cols['latest_jobs'][:25]:
@@ -180,18 +177,17 @@ def sync_live_portal():
         needs_fetch = False
         if not existing:
             needs_fetch = True
-            print(f"[+] Missing Job: {slug} ({title})")
+            print(f"[+] Missing Job: {slug} ({title[:50]})")
         else:
             imp_links = existing.get('important_links', {})
             has_apply = bool(imp_links.get('apply_online')) if isinstance(imp_links, dict) else False
             has_notif = bool(imp_links.get('download_notification')) if isinstance(imp_links, dict) else False
             if not has_apply or not has_notif:
                 needs_fetch = True
-                print(f"[!] Re-fetching Job to update Apply/Notification links: {slug} (apply={has_apply}, notif={has_notif})")
 
         if needs_fetch:
             try:
-                time.sleep(random.uniform(0.5, 1.2))
+                time.sleep(random.uniform(0.4, 0.9))
                 post_r = requests.get(href, headers=HEADERS, timeout=12)
                 if post_r.status_code == 200:
                     parsed = parse_post_details(post_r.text, href, "latest_jobs")
@@ -214,46 +210,82 @@ def sync_live_portal():
             except Exception as e:
                 print(f"  [-] Failed fetching {href}: {e}")
 
-    # 4. Process Admissions (from cols['admission'])
-    print("\n--- Processing Live Admissions ---")
-    admission_slugs_in_order = []
-    for it in cols.get('admission', []):
-        slug = it['slug']
-        href = it['href']
-        title = it['title']
-        admission_slugs_in_order.append(slug)
+    # Helper function for new sections
+    def process_generic_category(cat_key, category_id, default_status, max_items=25):
+        print(f"\n--- Processing Live {cat_key} ({category_id}) ---")
+        slugs_in_order = []
+        for it in cols.get(cat_key, [])[:max_items]:
+            slug = it['slug']
+            href = it['href']
+            title = it['title']
+            slugs_in_order.append(slug)
 
-        if slug not in master_map:
-            print(f"[+] Missing Admission: {slug} ({title})")
-            try:
-                time.sleep(random.uniform(0.5, 1.2))
-                post_r = requests.get(href, headers=HEADERS, timeout=12)
-                if post_r.status_code == 200:
-                    parsed = parse_post_details(post_r.text, href, "admissions")
-                    parsed["id"] = slug
-                    parsed["slug"] = slug
-                    parsed["category_id"] = "admissions"
-                    parsed["status"] = "Admission Open"
-                    if not parsed.get("title") or len(parsed["title"]) < 5:
-                        parsed["title"] = title
-                    parsed["short_title"] = title
+            existing = master_map.get(slug)
+            needs_fetch = False
+            if not existing:
+                needs_fetch = True
+                print(f"[+] Missing {cat_key}: {slug} ({title[:50]})")
+            else:
+                if not existing.get('category_id'):
+                    existing['category_id'] = category_id
+                if not existing.get('status'):
+                    existing['status'] = default_status
 
-                    p_dir = os.path.join(DATA_DIR, "admissions", "posts")
-                    os.makedirs(p_dir, exist_ok=True)
-                    with open(os.path.join(p_dir, f"{slug}.json"), "w", encoding="utf-8") as pf:
-                        json.dump(parsed, pf, indent=2, ensure_ascii=False)
+            if needs_fetch:
+                try:
+                    time.sleep(random.uniform(0.3, 0.8))
+                    post_r = requests.get(href, headers=HEADERS, timeout=12)
+                    if post_r.status_code == 200:
+                        parsed = parse_post_details(post_r.text, href, category_id)
+                        parsed["id"] = slug
+                        parsed["slug"] = slug
+                        parsed["category_id"] = category_id
+                        parsed["status"] = default_status
+                        if not parsed.get("title") or len(parsed["title"]) < 5:
+                            parsed["title"] = title
+                        parsed["short_title"] = title
 
-                    master_map[slug] = parsed
-                    updated_or_added_slugs.add(slug)
-                    print(f"  [OK] Successfully saved admission: {parsed['title'][:70]}")
-            except Exception as e:
-                print(f"  [-] Failed fetching {href}: {e}")
+                        p_dir = os.path.join(DATA_DIR, category_id, "posts")
+                        os.makedirs(p_dir, exist_ok=True)
+                        with open(os.path.join(p_dir, f"{slug}.json"), "w", encoding="utf-8") as pf:
+                            json.dump(parsed, pf, indent=2, ensure_ascii=False)
+
+                        master_map[slug] = parsed
+                        updated_or_added_slugs.add(slug)
+                        print(f"  [OK] Saved {cat_key}: {parsed['title'][:60]}")
+                except Exception as e:
+                    print(f"  [-] Failed fetching {href}: {e}")
+        return slugs_in_order
+
+    # 4. Process Admission
+    admission_slugs_in_order = process_generic_category('admission', 'admissions', 'Admission Open')
+
+    # 5. Process Documents & Citizen Services
+    documents_slugs_in_order = process_generic_category('documents', 'documents', 'Active Service')
+
+    # 6. Process 10th / ITI Jobs
+    tenth_slugs_in_order = process_generic_category('tenth_iti_jobs', '10th_iti_jobs', 'Application Open')
+
+    # 7. Process Outsourcing Jobs
+    outsourcing_slugs_in_order = process_generic_category('outsourcing_jobs', 'outsourcing_jobs', 'Application Open')
+
+    # 8. Process Exam Syllabus
+    syllabus_slugs_in_order = process_generic_category('syllabus', 'syllabus', 'Syllabus Available')
 
     # Reassemble master_posts
-    # Strict ordering: live latest, live admit, live results, live admission first, then remaining
+    # Strict ordering: priority slugs first, then remaining
     ordered_master = []
     seen = set()
-    priority_slugs = latest_slugs_in_order + admit_slugs_in_order + result_slugs_in_order + admission_slugs_in_order
+    priority_slugs = (
+        latest_slugs_in_order +
+        admit_slugs_in_order +
+        result_slugs_in_order +
+        tenth_slugs_in_order +
+        outsourcing_slugs_in_order +
+        admission_slugs_in_order +
+        documents_slugs_in_order +
+        syllabus_slugs_in_order
+    )
     for s in priority_slugs:
         if s in master_map and s not in seen:
             ordered_master.append(master_map[s])
@@ -265,7 +297,6 @@ def sync_live_portal():
             ordered_master.append(master_map[s])
             seen.add(s)
 
-    # Any remaining in master_map
     for s, p in master_map.items():
         if s not in seen:
             ordered_master.append(p)
@@ -276,14 +307,17 @@ def sync_live_portal():
         json.dump(ordered_master, f, indent=2, ensure_ascii=False)
     print(f"[OK] Wrote {MASTER_INDEX_FILE}")
 
-    # 4. Generate frontend/sarkari_order.js strictly from sarkariresult.com.cm
-
+    # Generate frontend/sarkari_order.js strictly from sarkariresult.com.cm
     sarkari_order = {
         'latest_jobs': latest_slugs_in_order,
         'results': result_slugs_in_order,
         'admit_cards': admit_slugs_in_order,
         'admission': admission_slugs_in_order,
-        'answer_keys': [item['slug'] for item in cols.get('answer_keys', [])]
+        'answer_keys': [item['slug'] for item in cols.get('answer_keys', [])],
+        'documents': documents_slugs_in_order,
+        'tenth_iti_jobs': tenth_slugs_in_order,
+        'outsourcing_jobs': outsourcing_slugs_in_order,
+        'syllabus': syllabus_slugs_in_order
     }
     order_js_path = os.path.join(FRONTEND_DIR, 'sarkari_order.js')
     with open(order_js_path, 'w', encoding='utf-8') as f:
@@ -291,7 +325,7 @@ def sync_live_portal():
         f.write(f"window.SARKARI_SLUG_ORDER = {json.dumps(sarkari_order, ensure_ascii=False, indent=2)};\n")
     print(f"[OK] Wrote {order_js_path}")
 
-    # 5. Generate frontend/data.js (Clean, full dataset)
+    # Generate frontend/data.js (Clean, full dataset with preserved deadlines)
     optimized = []
     for p in ordered_master:
         slug = p.get('slug') or p.get('id')
@@ -316,6 +350,18 @@ def sync_live_portal():
         if not apply_url:
             apply_url = f"posts/{slug}.html"
 
+        # Deadline computation fallback
+        d_str = p.get('deadline')
+        d_disp = p.get('deadline_display')
+        if not d_str and isinstance(p.get('important_dates'), dict):
+            for k, v in p['important_dates'].items():
+                if 'last date' in k.lower():
+                    d_disp = v
+                    m = re.search(r'(\d{1,2})[\/\.-](\d{1,2})[\/\.-](\d{4})', str(v))
+                    if m:
+                        d_str = f"{m.group(3)}-{m.group(2).zfill(2)}-{m.group(1).zfill(2)}"
+                    break
+
         optimized.append({
             'id': slug,
             'title': title,
@@ -326,7 +372,9 @@ def sync_live_portal():
             'status': status,
             'apply_url': apply_url,
             'is_trending': bool(p.get('is_trending')),
-            'is_closing': bool(p.get('is_closing'))
+            'is_closing': bool(p.get('is_closing')),
+            'deadline': d_str,
+            'deadline_display': d_disp
         })
 
     data_js_path = os.path.join(FRONTEND_DIR, 'data.js')
@@ -334,13 +382,13 @@ def sync_live_portal():
         f.write("window.BHARAT_JOBS = " + json.dumps(optimized, ensure_ascii=False) + ";\n")
     print(f"[OK] Wrote {data_js_path} with {len(optimized)} jobs")
 
-    # 6. Generate frontend/home_data.js (Ultra-Lightweight 50KB feed for instant loading)
+    # Generate frontend/home_data.js
     def sanitize_home_job(j):
         keys_to_keep = [
             'id', 'slug', 'title', 'short_title', 'organization', 'cat', 'category_id',
             'total_vacancies', 'post_date', 'update_date', 'status', 'last_date',
             'is_trending', 'is_closing', 'is_expired', 'official_url',
-            'apply_online', 'download_notification', 'source_url'
+            'apply_online', 'download_notification', 'source_url', 'deadline', 'deadline_display'
         ]
         cleaned = {k: j[k] for k in keys_to_keep if k in j and j[k] is not None}
         if 'cat' not in cleaned and 'category_id' in cleaned:
@@ -354,9 +402,8 @@ def sync_live_portal():
             home_feed.append(sanitize_home_job(master_map[s]))
             seen_home.add(s)
 
-    # Top up to 120 with remaining active jobs
     for p in ordered_master:
-        if len(home_feed) >= 120: break
+        if len(home_feed) >= 150: break
         s = p.get('slug') or p.get('id')
         if s and s not in seen_home:
             home_feed.append(sanitize_home_job(p))
@@ -368,17 +415,14 @@ def sync_live_portal():
         f.write("window.BHARAT_HOME_JOBS = " + json.dumps(home_feed, separators=(',', ':'), ensure_ascii=False) + ";\n")
     print(f"[OK] Wrote {home_data_path} with {len(home_feed)} priority items")
 
-    # 7. Render HTML for updated/added slugs (and check missing post HTML)
+    # Regenerate Post HTML Pages for newly added or updated items
     print(f"\n--- Regenerating Post HTML Pages ({len(updated_or_added_slugs)} updated/added) ---")
     rendered_count = 0
-    # Also check all top 25 admit cards and results
-    must_render = updated_or_added_slugs.union(set(admit_slugs_in_order[:25])).union(set(result_slugs_in_order[:25])).union(set(latest_slugs_in_order[:25]))
+    must_render = updated_or_added_slugs.union(set(priority_slugs[:50]))
     for s in must_render:
-        if not s:
-            continue
+        if not s: continue
         p = master_map.get(s)
-        if not p:
-            continue
+        if not p: continue
         try:
             html_p = generate_all.render_post_page(p)
             post_file = os.path.join(POSTS_DIR, f"{s}.html")
@@ -389,33 +433,21 @@ def sync_live_portal():
             print(f"[-] Failed rendering HTML for {s}: {e}")
     print(f"[OK] Regenerated {rendered_count} post HTML pages.")
 
-    # 8. Update Top 6 HTML in frontend/index.html
+    # Update HTML containers in index.html (Primary 3 columns + 5 Specialized Category Desks)
     update_index_static_columns(cols, master_map)
 
-    # 9. Update Pre-rendered Cards in admit-card.html and results.html
+    # Update Pre-rendered Cards in admit-card.html and results.html
     update_admit_and_results_pages(cols, master_map)
 
-    # 10. Update answer_keys_data.js
-    if 'answer_keys' in cols and cols['answer_keys']:
-        formatted_ak = []
-        for it in cols['answer_keys']:
-            slug = it['slug']
-            title = it['title']
-            formatted_ak.append({
-                'id': slug,
-                'slug': slug,
-                'title': title,
-                'date': 'October 2026',
-                'url': f"posts/{slug}.html" if os.path.exists(os.path.join(POSTS_DIR, f"{slug}.html")) else it['href'],
-                'official_url': it['href'],
-                'category': 'Answer Key'
-            })
-        ak_data_path = os.path.join(FRONTEND_DIR, 'answer_keys_data.js')
-        with open(ak_data_path, 'w', encoding='utf-8') as f:
-            f.write("window.ROZGAR_ANSWER_KEYS = " + json.dumps({'answer_keys': formatted_ak, 'keys': formatted_ak}, ensure_ascii=False) + ";\n")
-        print(f"[OK] Updated {ak_data_path} with {len(formatted_ak)} live answer keys")
+    # Re-generate instant pre-loaded closing soon and trending files
+    try:
+        subprocess.run(["python", os.path.join(BASE_DIR, "scripts", "generate_closing_and_trending.py")], check=True)
+        subprocess.run(["python", os.path.join(BASE_DIR, "scripts", "inject_preloaded_pages.py")], check=True)
+        print("[OK] Fresh closing_data.js and trending_data.js generated and injected.")
+    except Exception as e:
+        print(f"[-] Error re-generating closing/trending files: {e}")
 
-    print("\n[SUCCESS] Comprehensive SarkariResult Sync Complete!")
+    print("\n[SUCCESS] Live sync cycle completed successfully!")
 
 def update_index_static_columns(cols, master_map):
     index_path = os.path.join(FRONTEND_DIR, 'index.html')
@@ -425,9 +457,9 @@ def update_index_static_columns(cols, master_map):
     with open(index_path, 'r', encoding='utf-8') as f:
         html = f.read()
 
-    # Admit card HTML
+    # 1. Admit card HTML
     admit_items_html = []
-    for it in cols['admit_cards'][:6]:
+    for it in cols.get('admit_cards', [])[:6]:
         s = it['slug']
         t = it['title']
         logo = generate_all.get_svg_logo('admit_cards', t)
@@ -444,9 +476,9 @@ def update_index_static_columns(cols, master_map):
                 </div>
             </div>''')
 
-    # Results HTML
+    # 2. Results HTML
     result_items_html = []
-    for it in cols['results'][:6]:
+    for it in cols.get('results', [])[:6]:
         s = it['slug']
         t = it['title']
         logo = generate_all.get_svg_logo('results', t)
@@ -463,6 +495,54 @@ def update_index_static_columns(cols, master_map):
                 </div>
             </div>''')
 
+    # 3. Latest Jobs HTML
+    jobs_items_html = []
+    for it in cols.get('latest_jobs', [])[:6]:
+        s = it['slug']
+        t = it['title']
+        p = master_map.get(s, {})
+        org = p.get('organization') or p.get('org') or 'Official Conducting Body'
+        vac = p.get('total_vacancies') or p.get('vac') or 'Multiple Posts'
+        date = p.get('post_date') or 'Recent'
+        logo = generate_all.get_svg_logo(p.get('category_id') or p.get('cat'), f"{t} {org}")
+        jobs_items_html.append(f'''            <div class="py-3 sm:py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-neutral-50/80 p-2.5 sm:p-3 rounded-2xl transition-all group">
+                <a href="posts/{s}.html" class="flex items-start gap-3.5 min-w-0 flex-1">
+                    <img src="{logo}?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl p-1 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
+                    <div class="min-w-0">
+                        <span class="text-[10px] font-extrabold uppercase tracking-wider text-blue-700 bg-blue-50 px-2 py-0.5 rounded-md inline-block mb-1">{org}</span>
+                        <h4 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-blue-600 leading-snug truncate">{t}</h4>
+                        <div class="flex items-center gap-2 mt-1 text-[11px] text-neutral-500">
+                            <span class="font-bold text-neutral-700">{vac}</span>
+                            <span>&bull;</span>
+                            <span class="text-neutral-400">{date}</span>
+                        </div>
+                    </div>
+                </a>
+                <div class="flex items-center gap-2 self-end sm:self-center shrink-0">
+                    <a href="posts/{s}.html" class="px-3.5 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition-colors shadow-xs">Apply Now &rarr;</a>
+                </div>
+            </div>''')
+
+    # Helper for 5 specialized desk columns
+    def make_desk_card(it, default_cat, badge_text, action_text):
+        slug = it['slug']
+        title = it['title']
+        p = master_map.get(slug, {})
+        org = p.get('organization') or p.get('org') or 'Govt of India'
+        logo = generate_all.get_svg_logo(p.get('category_id') or default_cat, f"{title} {org}")
+        return f'''                    <div class="py-2.5 flex items-center justify-between hover:bg-neutral-50 dark:hover:bg-slate-800/60 px-1 rounded-xl transition-colors group">
+                        <a href="posts/{slug}.html" class="flex items-center gap-2.5 min-w-0 flex-1">
+                            <img src="{logo}?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-7 h-7 rounded-lg p-0.5 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
+                            <div class="min-w-0">
+                                <h4 class="text-xs font-bold text-neutral-900 dark:text-neutral-100 group-hover:text-blue-600 truncate">{title}</h4>
+                                <span class="text-[10px] text-neutral-400 font-medium truncate block max-w-[160px]">{org}</span>
+                            </div>
+                        </a>
+                        <div class="flex items-center gap-1 shrink-0 ml-2">
+                            <a href="posts/{slug}.html" class="px-2 py-0.5 rounded-lg bg-neutral-100 hover:bg-neutral-200 dark:bg-slate-800 text-neutral-700 dark:text-neutral-300 text-[11px] font-bold transition-colors">{action_text}</a>
+                        </div>
+                    </div>'''
+
     def replace_container_inner(full_html, start_marker, end_marker, replacement_content):
         pos_start = full_html.find(start_marker)
         if pos_start == -1:
@@ -475,61 +555,38 @@ def update_index_static_columns(cols, master_map):
 
     new_html = replace_container_inner(html, 'id="admitCardsContainer">', '</div>\n</div>\n<div class="pt-3.5 mt-3', '\n'.join(admit_items_html))
     new_html = replace_container_inner(new_html, 'id="resultsContainer">', '</div>\n</div>\n<div class="pt-3.5 mt-3', '\n'.join(result_items_html))
-
-    # Latest Jobs HTML (Top 6 strictly from sarkariresult.com.cm)
-    jobs_items_html = []
-    for it in cols.get('latest_jobs', [])[:6]:
-        s = it['slug']
-        t = it['title']
-        p = master_map.get(s, {})
-        org = p.get('organization') or p.get('org') or 'Official Conducting Body'
-        vac = p.get('total_vacancies') or p.get('vac') or 'Multiple Posts'
-        date = p.get('post_date') or 'Recent'
-        safe_title = t.replace("'", "")
-        logo = generate_all.get_svg_logo(p.get('category_id') or p.get('cat'), f"{t} {org}")
-        jobs_items_html.append(f'''            <div class="py-3 sm:py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-neutral-50/80 p-2.5 sm:p-3 rounded-2xl transition-all group border-b border-neutral-100 last:border-0">
-                <div class="flex items-start gap-3 flex-1 min-w-0">
-                    <img src="{logo}?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
-                    <div class="min-w-0 flex-1">
-                        <div class="flex items-center gap-1.5 mb-1">
-                            <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded-md text-[10px]">Active</span>
-                            <span class="bg-blue-50 text-blue-700 font-bold px-2 py-0.5 rounded-md text-[10px]">{vac}</span>
-                        </div>
-                        <h3 class="text-xs sm:text-sm font-bold text-neutral-900 group-hover:text-blue-600 transition-colors leading-snug line-clamp-2">
-                            <a href="posts/{s}.html">{t}</a>
-                        </h3>
-                        <p class="text-[11px] text-neutral-500 font-medium truncate mt-0.5">{org}</p>
-                        <div class="flex flex-wrap items-center gap-1.5 mt-1.5 text-[10px] font-semibold text-neutral-600">
-                            <span class="text-neutral-700 bg-neutral-100 px-2 py-0.5 rounded-md font-mono">{date}</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="shrink-0 self-start sm:self-center flex items-center gap-1.5 sm:gap-2 mt-2 sm:mt-0">
-                    <button onclick="if(window.openAIChatWithJob){{window.openAIChatWithJob('{s}', '', event);}}else if(window.openAIChat){{window.openAIChat();}}" class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-violet-600 hover:bg-violet-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1.5 text-xs font-bold shrink-0 cursor-pointer" title="Share with AI for complete analysis">
-                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-                        <span>Share to AI</span>
-                    </button>
-                    <button onclick="if(window.sharePostDirectly){{window.sharePostDirectly('{s}', '{safe_title}', '', event);}}" class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-xs transition-all flex items-center gap-1 text-xs font-bold shrink-0 cursor-pointer" title="Share on WhatsApp">
-                        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.531 1.77.813 2.796.814 3.184 0 5.78-2.587 5.781-5.767 0-3.18-2.597-5.766-5.782-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.802 0-3.488-.482-4.947-1.325l-5.053 1.325 1.35-4.929c-.933-1.499-1.35-3.21-1.35-5.071 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/></svg>
-                        <span>Share</span>
-                    </button>
-                    <a href="posts/{s}.html" class="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-3 sm:px-3.5 py-1.5 rounded-xl transition-all shadow-2xs whitespace-nowrap">
-                        <span>Apply &gt;</span>
-                    </a>
-                </div>
-            </div>''')
-
     new_html = replace_container_inner(new_html, 'id="latestJobsContainer">', '</div>\n<noscript>', '\n'.join(jobs_items_html))
 
-    # Bump script cache-busters to ensure browser immediately loads fresh dynamic data
+    # Replace 5 Specialized Desks Containers
+    if 'id="documentsContainer"' in new_html:
+        doc_html = '\n'.join([make_desk_card(it, 'documents', 'Active Service', 'Apply') for it in cols.get('documents', [])[:6]])
+        new_html = replace_container_inner(new_html, 'id="documentsContainer" class="divide-y divide-neutral-100/80 dark:divide-slate-800/60">', '</div>\n            </div>\n            <div class="pt-3 mt-2 border-t border-neutral-100 dark:border-slate-800 text-center">\n                <a href="tools.html"', doc_html)
+
+    if 'id="admissionContainer"' in new_html:
+        adm_html = '\n'.join([make_desk_card(it, 'admissions', 'Admission Open', 'Apply') for it in cols.get('admission', [])[:6]])
+        new_html = replace_container_inner(new_html, 'id="admissionContainer" class="divide-y divide-neutral-100/80 dark:divide-slate-800/60">', '</div>\n            </div>\n            <div class="pt-3 mt-2 border-t border-neutral-100 dark:border-slate-800 text-center">\n                <a href="latest-jobs.html"', adm_html)
+
+    if 'id="tenthItiContainer"' in new_html:
+        tenth_html = '\n'.join([make_desk_card(it, '10th_iti_jobs', '10th/ITI Pass', 'Apply') for it in cols.get('tenth_iti_jobs', [])[:6]])
+        new_html = replace_container_inner(new_html, 'id="tenthItiContainer" class="divide-y divide-neutral-100/80 dark:divide-slate-800/60">', '</div>\n            </div>\n            <div class="pt-3 mt-2 border-t border-neutral-100 dark:border-slate-800 text-center">\n                <a href="10th-pass-jobs.html"', tenth_html)
+
+    if 'id="outsourcingContainer"' in new_html:
+        outsourcing_html = '\n'.join([make_desk_card(it, 'outsourcing_jobs', 'Contractual', 'Apply') for it in cols.get('outsourcing_jobs', [])[:6]])
+        new_html = replace_container_inner(new_html, 'id="outsourcingContainer" class="divide-y divide-neutral-100/80 dark:divide-slate-800/60">', '</div>\n            </div>\n            <div class="pt-3 mt-2 border-t border-neutral-100 dark:border-slate-800 text-center">\n                <a href="latest-jobs.html"', outsourcing_html)
+
+    if 'id="syllabusContainer"' in new_html:
+        syl_html = '\n'.join([make_desk_card(it, 'syllabus', 'Syllabus PDF', 'View') for it in cols.get('syllabus', [])[:6]])
+        new_html = replace_container_inner(new_html, 'id="syllabusContainer" class="divide-y divide-neutral-100/80 dark:divide-slate-800/60">', '</div>\n            </div>\n            <div class="pt-3 mt-2 border-t border-neutral-100 dark:border-slate-800 text-center">\n                <a href="prep.html"', syl_html)
+
+    # Bump script cache-busters
     v_timestamp = time.strftime("%Y%m%d_%H%M%S")
-    for script_name in ['sarkari_order', 'home_data', 'data', 'news_data', 'answer_keys_data', 'syllabus_data', 'app']:
+    for script_name in ['sarkari_order', 'home_data', 'data', 'news_data', 'answer_keys_data', 'syllabus_data', 'app', 'closing_data', 'trending_data']:
         new_html = re.sub(re.escape(script_name) + "\\.js(?:\\?v=[^\"\'\\s>]+)?", f"{script_name}.js?v={v_timestamp}", new_html)
 
     if new_html != html:
         with open(index_path, 'w', encoding='utf-8') as f:
             f.write(new_html)
-        print("[OK] Updated frontend/index.html top 6 Latest Jobs, Admit Cards, Results and script version tags")
+        print("[OK] Updated frontend/index.html with static 3 primary columns + 5 Specialized Category Desks")
     else:
         print("[*] frontend/index.html top containers already identical to latest state")
 
@@ -547,7 +604,7 @@ def update_admit_and_results_pages(cols, master_map):
             title = p.get('short_title') or p.get('title') or it.get('title') or s
             org = p.get('organization') or p.get('org') or 'Government Recruitment'
             cat = (p.get('category_id') or p.get('cat') or 'ADMIT CARD').upper()
-            date = p.get('post_date') or 'October 2026'
+            date = p.get('post_date') or 'Recent'
 
             cards.append(f'''        <div class="bg-white dark:bg-[#131b2e] border border-neutral-200/90 dark:border-slate-800 hover:border-emerald-400 rounded-2xl p-5 flex flex-col justify-between transition-all hover:shadow-sm group w-full">
             <div>
@@ -556,8 +613,8 @@ def update_admit_and_results_pages(cols, master_map):
                     <span class="text-[10px] font-bold px-2 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-900/40">Admit Card Out</span>
                 </div>
                 <div class="flex items-start gap-3 mb-3">
-                    <div class="w-10 h-10 rounded-xl bg-blue-50 dark:bg-slate-800 border border-neutral-200 dark:border-slate-700 flex items-center justify-center text-lg shrink-0">🎫</div>
-                    <h3 class="text-sm font-bold text-neutral-900 dark:text-neutral-100 group-hover:text-blue-600 transition-colors line-clamp-2 leading-snug">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-50 dark:bg-slate-800 border border-neutral-200 dark:border-slate-700 flex items-center justify-center text-lg shrink-0">🎫</div>
+                    <h3 class="text-sm font-bold text-neutral-900 dark:text-neutral-100 group-hover:text-emerald-600 transition-colors line-clamp-2 leading-snug">
                         <a href="posts/{s}.html">{title}</a>
                     </h3>
                 </div>
@@ -568,9 +625,9 @@ def update_admit_and_results_pages(cols, master_map):
                 </div>
             </div>
             <div class="pt-4 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between gap-2">
-                <span class="text-[11px] font-bold text-emerald-600 dark:text-emerald-400 flex items-center gap-1"><span>⚡</span> Verified Live</span>
-                <a href="posts/{s}.html" class="bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-4 py-2 rounded-xl transition-colors shadow-xs">
-                    View Details &rarr;
+                <span class="text-[11px] font-bold text-emerald-600 dark:text-emerald-400 flex items-center gap-1"><span>⚡</span> Available</span>
+                <a href="posts/{s}.html" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-4 py-2 rounded-xl transition-colors shadow-xs">
+                    Download &rarr;
                 </a>
             </div>
         </div>''')
@@ -579,7 +636,7 @@ def update_admit_and_results_pages(cols, master_map):
         rep = r'\1\n' + '\n'.join(cards) + '\n        ' + r'\2'
         new_admit = re.sub(pat, rep, admit_html, count=1, flags=re.DOTALL)
         v_timestamp = time.strftime("%Y%m%d_%H%M%S")
-        for script_name in ['sarkari_order', 'home_data', 'data', 'app']:
+        for script_name in ['sarkari_order', 'home_data', 'data', 'app', 'closing_data', 'trending_data']:
             new_admit = re.sub(re.escape(script_name) + "\\.js(?:\\?v=[^\"\'\\s>]+)?", f"{script_name}.js?v={v_timestamp}", new_admit)
         if new_admit != admit_html:
             with open(admit_path, 'w', encoding='utf-8') as f:
@@ -598,8 +655,8 @@ def update_admit_and_results_pages(cols, master_map):
             p = master_map.get(s, {})
             title = p.get('short_title') or p.get('title') or it.get('title') or s
             org = p.get('organization') or p.get('org') or 'Government Recruitment'
-            cat = (p.get('category_id') or p.get('cat') or 'RESULTS').upper()
-            date = p.get('post_date') or 'October 2026'
+            cat = (p.get('category_id') or p.get('cat') or 'RESULT').upper()
+            date = p.get('post_date') or 'Recent'
 
             cards.append(f'''        <div class="bg-white dark:bg-[#131b2e] border border-neutral-200/90 dark:border-slate-800 hover:border-blue-400 rounded-2xl p-5 flex flex-col justify-between transition-all hover:shadow-sm group w-full">
             <div>
@@ -631,7 +688,7 @@ def update_admit_and_results_pages(cols, master_map):
         rep = r'\1\n' + '\n'.join(cards) + '\n        ' + r'\2'
         new_results = re.sub(pat, rep, results_html, count=1, flags=re.DOTALL)
         v_timestamp = time.strftime("%Y%m%d_%H%M%S")
-        for script_name in ['sarkari_order', 'home_data', 'data', 'app']:
+        for script_name in ['sarkari_order', 'home_data', 'data', 'app', 'closing_data', 'trending_data']:
             new_results = re.sub(re.escape(script_name) + "\\.js(?:\\?v=[^\"\'\\s>]+)?", f"{script_name}.js?v={v_timestamp}", new_results)
         if new_results != results_html:
             with open(results_path, 'w', encoding='utf-8') as f:
