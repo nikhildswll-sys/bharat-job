@@ -27,18 +27,18 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-3",
-            "title": "Monthly Current Affairs 2026 | October Current Affairs 2026 | Current Affairs by Komal Chaudhary Sir",
-            "channel": "GS Pathshala",
-            "videoId": "AzOConRFfxs",
+            "title": "Current Affairs Today | Daily Current Affairs by Krati Ma'am",
+            "channel": "Testbook",
+            "videoId": "xJY72569gwQ",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
         },
         {
             "id": "news-4",
-            "title": "Suprabhat | सुप्रभात | 28 October, 2026",
-            "channel": "Sansad TV",
-            "videoId": "ePQNtAOO2l4",
+            "title": "Sansad TV Vishesh: Cabinet Decisions & Parliamentary Analysis",
+            "channel": "Sansad TV Official",
+            "videoId": "ubcG98Lx0oY",
             "duration": "25:40",
             "badge": "CABINET & BILLS",
             "description": "Special analytical coverage on government welfare schemes, economic reforms, and parliamentary updates."
@@ -51,10 +51,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 01 November 2026.",
             "videos": [
                 {
-                    "id": "ca-cmDJ6R72T1A",
-                    "title": "Next Dose | 26 October 2026 Current Affairs | Daily Current Affairs | Next Exam",
-                    "channel": "Next Exam",
-                    "videoId": "cmDJ6R72T1A",
+                    "id": "ca-38Aoh2Lqc6M",
+                    "title": "Next Dose 18 | 01 Nov 2026 Current Affairs | Current Affairs in Hindi",
+                    "channel": "RK Vivek Class",
+                    "videoId": "38Aoh2Lqc6M",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -79,10 +79,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-czxYBWttR3Y",
-                    "title": "MONTHLY CURRENT AFFAIRS 2026 | OCTOBER 2026 CURRENT AFFAIRS RIVISION | DAILY CURRENT AFFAIRS 2026 |",
-                    "channel": "Sarkari Rojgar",
-                    "videoId": "czxYBWttR3Y",
+                    "id": "ca-IVsvl6K6Bps",
+                    "title": "Daily Current Affairs | Current Affairs Today | Crazy Gk Trick",
+                    "channel": "Crazy GkTrick",
+                    "videoId": "IVsvl6K6Bps",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -116,36 +116,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "english",
             "name": "English Grammar, Vocab & Comprehension",
             "description": "Essential 120 grammar rules, cloze tests, error detection, and daily root words vocabulary.",
-            "videos": [
-                {
-                    "id": "eng-cfYBvFHge94",
-                    "title": "अनोखा app 😱❤️ #neetumam #english #spokenenglish #learnenglish #ytshorts #viralshorts #ytviral #ssc",
-                    "channel": "KD SUCCESS ZONE",
-                    "videoId": "cfYBvFHge94",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
-                },
-                {
-                    "id": "eng-s4bEQVN5vu8",
-                    "title": "🔥Neetu Singh English Class Notes 2026 edition Free PDF👍#cgl #ssc #motivation#neetumam #shorts",
-                    "channel": "FACT ZONETUBE",
-                    "videoId": "s4bEQVN5vu8",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "hindi",
