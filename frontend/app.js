@@ -784,6 +784,149 @@
         });
         const sortedResults = getOrderedItems(resultItems, resultOrder);
         renderResults(sortedResults);
+        renderSpecializedDesks();
+    }
+
+    function renderSpecializedDesks() {
+        let section = document.getElementById('specializedDesksSection');
+        if (!section) {
+            const resultsSection = document.getElementById('resultsContainer')?.closest('section');
+            if (resultsSection) {
+                section = document.createElement('section');
+                section.id = 'specializedDesksSection';
+                section.className = 'max-w-[1400px] mx-auto px-3 sm:px-6 mt-8 mb-8';
+                section.innerHTML = `
+                <div class="mb-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-neutral-200/80 dark:border-slate-800 pb-3">
+                    <div>
+                        <h2 class="text-xl sm:text-2xl font-black text-neutral-900 dark:text-white flex items-center gap-2 tracking-tight">
+                            <span>🏛️</span> Specialized Portals &amp; Category Desks
+                        </h2>
+                        <p class="text-xs text-neutral-500 dark:text-neutral-400 mt-0.5">Verified certificates, technical ITI vacancies, admissions, syllabus &amp; contractual notices</p>
+                    </div>
+                    <div class="flex items-center gap-2 text-xs">
+                        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-bold border border-emerald-200 dark:bg-emerald-950/40 dark:text-emerald-400">
+                            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Auto-Sync Enabled
+                        </span>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
+                    <div class="bg-white dark:bg-slate-900 border border-neutral-200/90 dark:border-slate-800 rounded-2xl p-4 flex flex-col justify-between shadow-2xs hover:shadow-md transition-all">
+                        <div>
+                            <div class="flex items-center justify-between pb-3 mb-3 border-b border-neutral-100 dark:border-slate-800">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-7 h-7 rounded-xl bg-amber-500/10 text-amber-600 flex items-center justify-center text-sm font-bold">📄</span>
+                                    <h3 class="text-xs font-black uppercase tracking-wider text-neutral-800 dark:text-neutral-200">Documents &amp; Certificates</h3>
+                                </div>
+                                <span class="text-[10px] font-extrabold bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300 px-2 py-0.5 rounded-full">Services</span>
+                            </div>
+                            <div id="documentsContainer" class="divide-y divide-neutral-100/80 dark:divide-slate-800/60"></div>
+                        </div>
+                        <div class="pt-3 mt-2 border-t border-neutral-100 dark:border-slate-800 text-center">
+                            <a href="tools.html" class="text-[11px] font-bold text-amber-600 hover:text-amber-700 dark:text-amber-400 inline-flex items-center gap-1">All Documents &amp; Forms &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="bg-white dark:bg-slate-900 border border-neutral-200/90 dark:border-slate-800 rounded-2xl p-4 flex flex-col justify-between shadow-2xs hover:shadow-md transition-all">
+                        <div>
+                            <div class="flex items-center justify-between pb-3 mb-3 border-b border-neutral-100 dark:border-slate-800">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-7 h-7 rounded-xl bg-indigo-500/10 text-indigo-600 flex items-center justify-center text-sm font-bold">🎓</span>
+                                    <h3 class="text-xs font-black uppercase tracking-wider text-neutral-800 dark:text-neutral-200">Admission &amp; Entrance</h3>
+                                </div>
+                                <span class="text-[10px] font-extrabold bg-indigo-100 text-indigo-800 dark:bg-indigo-950 dark:text-indigo-300 px-2 py-0.5 rounded-full">Exams</span>
+                            </div>
+                            <div id="admissionContainer" class="divide-y divide-neutral-100/80 dark:divide-slate-800/60"></div>
+                        </div>
+                        <div class="pt-3 mt-2 border-t border-neutral-100 dark:border-slate-800 text-center">
+                            <a href="latest-jobs.html" class="text-[11px] font-bold text-indigo-600 hover:text-indigo-700 dark:text-indigo-400 inline-flex items-center gap-1">All Admissions &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="bg-white dark:bg-slate-900 border border-neutral-200/90 dark:border-slate-800 rounded-2xl p-4 flex flex-col justify-between shadow-2xs hover:shadow-md transition-all">
+                        <div>
+                            <div class="flex items-center justify-between pb-3 mb-3 border-b border-neutral-100 dark:border-slate-800">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-7 h-7 rounded-xl bg-emerald-500/10 text-emerald-600 flex items-center justify-center text-sm font-bold">🛠️</span>
+                                    <h3 class="text-xs font-black uppercase tracking-wider text-neutral-800 dark:text-neutral-200">10th &amp; ITI Recruitments</h3>
+                                </div>
+                                <span class="text-[10px] font-extrabold bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300 px-2 py-0.5 rounded-full">Govt Jobs</span>
+                            </div>
+                            <div id="tenthItiContainer" class="divide-y divide-neutral-100/80 dark:divide-slate-800/60"></div>
+                        </div>
+                        <div class="pt-3 mt-2 border-t border-neutral-100 dark:border-slate-800 text-center">
+                            <a href="10th-pass-jobs.html" class="text-[11px] font-bold text-emerald-600 hover:text-emerald-700 dark:text-emerald-400 inline-flex items-center gap-1">All 10th &amp; ITI Jobs &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="bg-white dark:bg-slate-900 border border-neutral-200/90 dark:border-slate-800 rounded-2xl p-4 flex flex-col justify-between shadow-2xs hover:shadow-md transition-all">
+                        <div>
+                            <div class="flex items-center justify-between pb-3 mb-3 border-b border-neutral-100 dark:border-slate-800">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-7 h-7 rounded-xl bg-orange-500/10 text-orange-600 flex items-center justify-center text-sm font-bold">🏢</span>
+                                    <h3 class="text-xs font-black uppercase tracking-wider text-neutral-800 dark:text-neutral-200">Outsourcing &amp; Contract</h3>
+                                </div>
+                                <span class="text-[10px] font-extrabold bg-orange-100 text-orange-800 dark:bg-orange-950 dark:text-orange-300 px-2 py-0.5 rounded-full">Vacancies</span>
+                            </div>
+                            <div id="outsourcingContainer" class="divide-y divide-neutral-100/80 dark:divide-slate-800/60"></div>
+                        </div>
+                        <div class="pt-3 mt-2 border-t border-neutral-100 dark:border-slate-800 text-center">
+                            <a href="latest-jobs.html" class="text-[11px] font-bold text-orange-600 hover:text-orange-700 dark:text-orange-400 inline-flex items-center gap-1">All Contract Jobs &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="bg-white dark:bg-slate-900 border border-neutral-200/90 dark:border-slate-800 rounded-2xl p-4 flex flex-col justify-between shadow-2xs hover:shadow-md transition-all">
+                        <div>
+                            <div class="flex items-center justify-between pb-3 mb-3 border-b border-neutral-100 dark:border-slate-800">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-7 h-7 rounded-xl bg-blue-500/10 text-blue-600 flex items-center justify-center text-sm font-bold">📚</span>
+                                    <h3 class="text-xs font-black uppercase tracking-wider text-neutral-800 dark:text-neutral-200">Exam Syllabus &amp; Pattern</h3>
+                                </div>
+                                <span class="text-[10px] font-extrabold bg-blue-100 text-blue-800 dark:bg-blue-950 dark:text-blue-300 px-2 py-0.5 rounded-full">Syllabus</span>
+                            </div>
+                            <div id="syllabusContainer" class="divide-y divide-neutral-100/80 dark:divide-slate-800/60"></div>
+                        </div>
+                        <div class="pt-3 mt-2 border-t border-neutral-100 dark:border-slate-800 text-center">
+                            <a href="prep.html" class="text-[11px] font-bold text-blue-600 hover:text-blue-700 dark:text-blue-400 inline-flex items-center gap-1">Prep Zone &amp; Syllabus &rarr;</a>
+                        </div>
+                    </div>
+                </div>`;
+                resultsSection.parentNode.insertBefore(section, resultsSection.nextSibling);
+            }
+        }
+
+        const order = window.SARKARI_SLUG_ORDER || {};
+        const jobsMap = {};
+        (allJobs || []).forEach(j => { jobsMap[j.id || j.slug] = j; });
+        (window.BHARAT_HOME_JOBS || []).forEach(j => { if (!jobsMap[j.id || j.slug]) jobsMap[j.id || j.slug] = j; });
+
+        function fillDeskContainer(cId, slugList, actionText) {
+            const container = document.getElementById(cId);
+            if (!container) return;
+            if (container.children.length > 0 && container.querySelector('a')) return;
+            const items = (slugList || []).map(s => jobsMap[s]).filter(Boolean).slice(0, 6);
+            if (!items.length) return;
+            container.innerHTML = items.map(j => {
+                const s = j.id || j.slug;
+                const title = j.short_title || j.title || s;
+                const org = j.org || j.organization || 'Govt of India';
+                const logo = getRealLogo(j);
+                return `
+                <div class="py-2.5 flex items-center justify-between hover:bg-neutral-50 dark:hover:bg-slate-800/60 px-1 rounded-xl transition-colors group">
+                    <a href="posts/${s}.html" class="flex items-center gap-2.5 min-w-0 flex-1">
+                        <img src="${logo}" alt="Emblem" loading="lazy" class="w-7 h-7 rounded-lg p-0.5 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
+                        <div class="min-w-0">
+                            <h4 class="text-xs font-bold text-neutral-900 dark:text-neutral-100 group-hover:text-blue-600 truncate">${escapeHTML(title)}</h4>
+                            <span class="text-[10px] text-neutral-400 font-medium truncate block max-w-[160px]">${escapeHTML(org)}</span>
+                        </div>
+                    </a>
+                    <div class="flex items-center gap-1 shrink-0 ml-2">
+                        <a href="posts/${s}.html" class="px-2 py-0.5 rounded-lg bg-neutral-100 hover:bg-neutral-200 dark:bg-slate-800 text-neutral-700 dark:text-neutral-300 text-[11px] font-bold transition-colors">${actionText}</a>
+                    </div>
+                </div>`;
+            }).join('');
+        }
+
+        fillDeskContainer('documentsContainer', order.documents, 'Apply');
+        fillDeskContainer('admissionContainer', order.admission, 'Apply');
+        fillDeskContainer('tenthItiContainer', order.tenth_iti_jobs, 'Apply');
+        fillDeskContainer('outsourcingContainer', order.outsourcing_jobs, 'Apply');
+        fillDeskContainer('syllabusContainer', order.syllabus, 'View');
     }
 
     // ==========================================
