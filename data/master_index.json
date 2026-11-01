@@ -1317,7 +1317,7 @@
       {
         "post_name": "Bihar BCECEB Sr. Resident/ Tutor Phase-III Recruitment 2026",
         "total": "575 Posts",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+        "eligibility": "Qualified BCECE entrance examination; 10+2 pass with Physics, Chemistry & Biology/Maths."
       }
     ],
     "category_wise_vacancies": [],
@@ -1727,15 +1727,93 @@
     "vacancies": [],
     "vacancy_details": [
       {
-        "post_name": "UPSSSC Inter (12th) Level Online Form 2026",
-        "total": "1784 Posts",
-        "eligibility": "Bachelor Degree / Relevant Educational Qualification in Related Stream."
+        "post_name": "General",
+        "total": "840",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "EWS",
+        "total": "144",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "OBC",
+        "total": "448",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "SC",
+        "total": "326",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "ST",
+        "total": "26",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Gram Panchayat Adhikari",
+        "total": "508",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Gram Vikas Adhikari (Samaj Kalyan)",
+        "total": "525",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Vanijya Kar Sangrah Amin",
+        "total": "235",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Bhandar Pal evam Lipik",
+        "total": "118",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Saraniyak",
+        "total": "14",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Farm Lipik",
+        "total": "02",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Samaj Kalyan Paryavekshak",
+        "total": "137",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Bhandar Pal evam Lipik (Special Selection)",
+        "total": "02",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Bhumi Arjan Amin",
+        "total": "187",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Sahkari Krishi Paryavekshak",
+        "total": "50",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Grihmata",
+        "total": "05",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Bikri Karta",
+        "total": "01",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
       }
     ],
     "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Bachelor Degree / Relevant Educational Qualification in Related Stream."
-    ],
+    "eligibility_summary": [],
     "how_to_apply": [],
     "selection_procedure": "UP PET 2025 Shortlisting Mains Examination Document Verification Final Merit List",
     "important_links": {
@@ -1823,10 +1901,7 @@
         "is_official_portal": true
       }
     ],
-    "status": "Application Open",
-    "org": "Staff Selection Commission (SSC)",
-    "vac": "1784 Posts",
-    "qualification": "Bachelor Degree / Relevant Educational Qualification in Related Stream."
+    "status": "Application Open"
   },
   {
     "id": "upessc-up-principal-inter-level-2026",
@@ -4941,7 +5016,7 @@
       {
         "post_name": "Railway RRB Isolated Categories Recruitment 2026",
         "total": "195 Posts Tentative",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+        "eligibility": "Educational Qualification / Eligibility Criteria as prescribed by the Official Conducting Authority."
       }
     ],
     "category_wise_vacancies": [],
@@ -15389,22 +15464,22 @@
       {
         "post_name": "EWS",
         "total": "09",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+        "eligibility": "Educational Qualification / Eligibility Criteria as prescribed by the Official Conducting Authority."
       },
       {
         "post_name": "OBC",
         "total": "29",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+        "eligibility": "Educational Qualification / Eligibility Criteria as prescribed by the Official Conducting Authority."
       },
       {
         "post_name": "SC",
         "total": "19",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+        "eligibility": "Educational Qualification / Eligibility Criteria as prescribed by the Official Conducting Authority."
       },
       {
         "post_name": "ST",
         "total": "12",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+        "eligibility": "Educational Qualification / Eligibility Criteria as prescribed by the Official Conducting Authority."
       }
     ],
     "category_wise_vacancies": [],
