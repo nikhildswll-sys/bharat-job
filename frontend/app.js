@@ -596,6 +596,94 @@
         const container = document.getElementById('closingSoonContainer');
         if (!container) return;
 
+        // Priority 1: Use pre-computed verified closing notices if available
+        if (window.CLOSING_SOON_JOBS && Array.isArray(window.CLOSING_SOON_JOBS) && window.CLOSING_SOON_JOBS.length > 0) {
+            const displayList = window.CLOSING_SOON_JOBS.slice(0, 4);
+            container.innerHTML = displayList.map(({ job: j, diffDays, deadlineDisplay }) => {
+                let title = j.title || 'Government Recruitment';
+                let shortTitle = title.replace(/Recruitment\s*20\d\d.*/i, '')
+                                     .replace(/Apply Online.*/i, '')
+                                     .replace(/for\s*\d+\s*Post.*/i, '')
+                                     .replace(/:.*/, '')
+                                     .trim();
+                if (shortTitle.length > 28) shortTitle = shortTitle.slice(0, 26) + '...';
+                let dateDisplay = deadlineDisplay || j.deadline_display || j.date || 'Closing Soon';
+
+                let daysText = '';
+                let badgeColor = '';
+                if (diffDays === 0) {
+                    daysText = '🚨 Last Day Today!';
+                    badgeColor = 'bg-rose-100 text-rose-800 border-rose-300 animate-pulse';
+                } else if (diffDays === 1) {
+                    daysText = '🔥 1 Day Left';
+                    badgeColor = 'bg-rose-50 text-rose-700 border-rose-200';
+                } else {
+                    daysText = `⏳ ${diffDays} Days Left`;
+                    badgeColor = diffDays <= 3 
+                        ? 'bg-rose-50 text-rose-700 border-rose-200' 
+                        : 'bg-amber-50 text-amber-700 border-amber-200';
+                }
+
+                return `
+                <a href="posts/${j.id || j.slug}.html" class="py-2 sm:py-2.5 flex items-center justify-between hover:bg-neutral-50 dark:hover:bg-slate-800/60 px-1 rounded transition-colors group" title="${escapeHTML(j.title)}">
+                    <div class="flex items-center gap-1.5 sm:gap-2 min-w-0 pr-2">
+                        <svg class="w-3.5 h-3.5 text-rose-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        <span class="truncate text-xs font-semibold text-neutral-800 dark:text-neutral-200 group-hover:text-rose-600 transition-colors">${escapeHTML(shortTitle)}</span>
+                    </div>
+                    <div class="flex items-center gap-1.5 shrink-0">
+                        <span class="text-[10px] text-neutral-400 font-mono hidden sm:inline">${escapeHTML(dateDisplay)}</span>
+                        <span class="text-[10px] font-black px-2 py-0.5 rounded-full border shadow-2xs whitespace-nowrap ${badgeColor}">${daysText}</span>
+                    </div>
+                </a>
+                `;
+            }).join('');
+            return;
+        }
+
+        // Priority 1: Use pre-computed verified closing notices if available
+        if (window.CLOSING_SOON_JOBS && Array.isArray(window.CLOSING_SOON_JOBS) && window.CLOSING_SOON_JOBS.length > 0) {
+            const displayList = window.CLOSING_SOON_JOBS.slice(0, 4);
+            container.innerHTML = displayList.map(({ job: j, diffDays, deadlineDisplay }) => {
+                let title = j.title || 'Government Recruitment';
+                let shortTitle = title.replace(/Recruitment\s*20\d\d.*/i, '')
+                                     .replace(/Apply Online.*/i, '')
+                                     .replace(/for\s*\d+\s*Post.*/i, '')
+                                     .replace(/:.*/, '')
+                                     .trim();
+                if (shortTitle.length > 28) shortTitle = shortTitle.slice(0, 26) + '...';
+                let dateDisplay = deadlineDisplay || j.deadline_display || j.date || 'Closing Soon';
+
+                let daysText = '';
+                let badgeColor = '';
+                if (diffDays === 0) {
+                    daysText = '🚨 Last Day Today!';
+                    badgeColor = 'bg-rose-100 text-rose-800 border-rose-300 animate-pulse';
+                } else if (diffDays === 1) {
+                    daysText = '🔥 1 Day Left';
+                    badgeColor = 'bg-rose-50 text-rose-700 border-rose-200';
+                } else {
+                    daysText = `⏳ ${diffDays} Days Left`;
+                    badgeColor = diffDays <= 3 
+                        ? 'bg-rose-50 text-rose-700 border-rose-200' 
+                        : 'bg-amber-50 text-amber-700 border-amber-200';
+                }
+
+                return `
+                <a href="posts/${j.id || j.slug}.html" class="py-2 sm:py-2.5 flex items-center justify-between hover:bg-neutral-50 dark:hover:bg-slate-800/60 px-1 rounded transition-colors group" title="${escapeHTML(j.title)}">
+                    <div class="flex items-center gap-1.5 sm:gap-2 min-w-0 pr-2">
+                        <svg class="w-3.5 h-3.5 text-rose-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        <span class="truncate text-xs font-semibold text-neutral-800 dark:text-neutral-200 group-hover:text-rose-600 transition-colors">${escapeHTML(shortTitle)}</span>
+                    </div>
+                    <div class="flex items-center gap-1.5 shrink-0">
+                        <span class="text-[10px] text-neutral-400 font-mono hidden sm:inline">${escapeHTML(dateDisplay)}</span>
+                        <span class="text-[10px] font-black px-2 py-0.5 rounded-full border shadow-2xs whitespace-nowrap ${badgeColor}">${daysText}</span>
+                    </div>
+                </a>
+                `;
+            }).join('');
+            return;
+        }
+
         const today = new Date();
         const todayDateOnly = new Date(today.getFullYear(), today.getMonth(), today.getDate());
 
@@ -657,7 +745,9 @@
         const displayList = closingCandidates.slice(0, 4);
 
         if (displayList.length === 0) {
-            container.innerHTML = '<div class="py-4 text-center text-xs text-neutral-400">No active applications closing in the next 7 days.</div>';
+            if (!container.children || container.children.length === 0) {
+                container.innerHTML = '<div class="py-4 text-center text-xs text-neutral-400">No active applications closing in the next 7 days.</div>';
+            }
             return;
         }
 
