@@ -1354,6 +1354,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-gug-vacancy-2026-3-adjunct-faculty-01-11-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "01/11/2026",
+        "title": "GUG Vacancy 2026 - 3 Adjunct Faculty",
+        "post_name": "Adjunct Faculty",
+        "vacancies": "3 Posts",
+        "qualification": "M.Phil/Ph.D",
+        "last_date": "12-11-2026",
+        "notification_url": "https://gurugramuniversity.ac.in/Notice/AdvtNo._AFT-3_2026.pdf",
+        "apply_url": "https://www.gurugramuniversity.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-jc-bose-ust-vacancy-2026-1-senior-r-30-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1589,23 +1606,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "03-12-2026",
         "notification_url": "https://bbmb.gov.in/writereaddata/Portal/JobOpening/129_1_Apprenticeship_Training_Dhulkote_2026-27.pdf",
         "apply_url": "https://apprenticeshipindia.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-recpdcl-vacancy-2026-32-senior-exec-28-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "28/10/2026",
-        "title": "RECPDCL Vacancy 2026 - 32 Senior Executive, Deputy Executive, and Assistant Executive",
-        "post_name": "Senior Executive, Deputy Executive, and Assistant Executive",
-        "vacancies": "32 Posts",
-        "qualification": "B.Sc, B.Tech/B.E, CA, MBA/PGDM",
-        "last_date": "17-11-2026",
-        "notification_url": "https://www.recpdcl.in/assets/data/vacancy/Detailed_Advertisement_English_HR_2026_03_Dated_27102026.pdf",
-        "apply_url": "https://www.recindia.nic.in",
         "status": "Application Open"
     },
     {
