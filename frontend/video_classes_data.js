@@ -104,22 +104,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "reasoning",
             "name": "Reasoning Ability & Logic Puzzles",
             "description": "High-scoring syllogisms, blood relations, seating arrangements, and speed tricks.",
-            "videos": [
-                {
-                    "id": "reas-vMVYlCuT65k",
-                    "title": "SSC GD 2027 Maths Day 8 | Percentage (प्रतिशत) Class 08 | Deepak Sir | Maths By Deepak Sir",
-                    "channel": "RWA SSC GD 2027",
-                    "videoId": "vMVYlCuT65k",
-                    "duration": "40:00",
-                    "views": "Top Class",
-                    "exam": "RRB NTPC, Group D, SSC CGL, Police",
-                    "tags": [
-                        "Reasoning",
-                        "Puzzles",
-                        "Logical Tricks"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "gk",
