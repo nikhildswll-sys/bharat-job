@@ -18,9 +18,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-2",
-            "title": "The Hindu Editorial & Current Affairs Analysis | UPSC Atul Jain",
-            "channel": "UPSC Hindi Atul Jain",
-            "videoId": "njvhbG8tZp0",
+            "title": "3 November 2026 | The Hindu Analysis in Hindi | Daily Current Affairs Analysis | UPSC Atul Jain",
+            "channel": "Let's Crack UPSC CSE Hindi",
+            "videoId": "6x87pqNIQEw",
             "duration": "55:30",
             "badge": "EDITORIAL ANALYSIS",
             "description": "Deep dive into today's major editorial columns, international relations, economic policies, and governance developments."
@@ -98,7 +98,22 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "maths",
             "name": "Speed Maths & Quantitative Aptitude",
             "description": "Vedic maths calculation speed, simplification short tricks, and chapterwise concept marathons.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "math-VYOM71ByWn4",
+                    "title": "Simplification : All Types in 1 Video 🔥 by Aditya Ranjan Sir Maths | Series Questions",
+                    "channel": "Maths WIZARD Aditya Ranjan",
+                    "videoId": "VYOM71ByWn4",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Maths",
+                        "Calculation Speed",
+                        "Short Tricks"
+                    ]
+                }
+            ]
         },
         {
             "id": "reasoning",
@@ -110,7 +125,36 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "gk",
             "name": "General Studies, Polity & Static GK",
             "description": "Indian Constitution, historical events, geography maps, and static general awareness.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "gk-1oZ0bydb290",
+                    "title": "Asian Para Games 2026 With Memory Hints & Static GK | Daily Current Affairs Burning Issues",
+                    "channel": "Parcham Classes",
+                    "videoId": "1oZ0bydb290",
+                    "duration": "48:00",
+                    "views": "Top Class",
+                    "exam": "UPSC, SSC, State PSC, Police, Railways",
+                    "tags": [
+                        "Indian Polity",
+                        "Samvidhan",
+                        "Static GK"
+                    ]
+                },
+                {
+                    "id": "gk-4SSK-lubFys",
+                    "title": "Weekly Current Affairs 2026 | October 2026 Week 4 | Parcham Classes Current Affairs",
+                    "channel": "Parcham Classes",
+                    "videoId": "4SSK-lubFys",
+                    "duration": "48:00",
+                    "views": "Top Class",
+                    "exam": "UPSC, SSC, State PSC, Police, Railways",
+                    "tags": [
+                        "Indian Polity",
+                        "Samvidhan",
+                        "Static GK"
+                    ]
+                }
+            ]
         },
         {
             "id": "english",
