@@ -1,5 +1,5 @@
 {
-  "timestamp": "03 Nov 2026 | 12:21 AM IST",
+  "timestamp": "03 Nov 2026 | 12:32 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -56,18 +56,18 @@
       "name": "Euro (EUR)",
       "code": "EUR",
       "symbol": "€",
-      "rate": 106.25,
-      "change": "+0.18",
-      "percent": "+0.17%",
+      "rate": 106.27,
+      "change": "+0.20",
+      "percent": "+0.19%",
       "is_up": true
     },
     {
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 127.18,
-      "change": "+0.00",
-      "percent": "+0.00%",
+      "rate": 127.2,
+      "change": "+0.02",
+      "percent": "+0.02%",
       "is_up": true
     },
     {
@@ -75,17 +75,17 @@
       "code": "AED",
       "symbol": "د.إ",
       "rate": 25.79,
-      "change": "-0.02",
-      "percent": "-0.06%",
+      "change": "-0.01",
+      "percent": "-0.05%",
       "is_up": false
     },
     {
       "name": "Canadian Dollar (CAD)",
       "code": "CAD",
       "symbol": "C$",
-      "rate": 67.87,
-      "change": "-0.07",
-      "percent": "-0.10%",
+      "rate": 67.86,
+      "change": "-0.08",
+      "percent": "-0.11%",
       "is_up": false
     },
     {
@@ -94,7 +94,7 @@
       "symbol": "A$",
       "rate": 66.46,
       "change": "-0.34",
-      "percent": "-0.50%",
+      "percent": "-0.51%",
       "is_up": false
     },
     {
@@ -103,7 +103,7 @@
       "symbol": "S$",
       "rate": 74.2,
       "change": "-0.11",
-      "percent": "-0.15%",
+      "percent": "-0.14%",
       "is_up": false
     },
     {
@@ -129,17 +129,17 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹138,780",
-      "raw_price": 138780.0,
-      "percent": "+1.69%",
+      "price": "₹138,720",
+      "raw_price": 138720.0,
+      "percent": "+1.65%",
       "is_up": true
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹127,120",
-      "raw_price": 127120.0,
-      "percent": "+1.69%",
+      "price": "₹127,070",
+      "raw_price": 127070.0,
+      "percent": "+1.65%",
       "is_up": true
     },
     {
@@ -147,7 +147,7 @@
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "+2.91%",
+      "percent": "+2.82%",
       "is_up": true
     },
     {

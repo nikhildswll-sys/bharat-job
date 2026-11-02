@@ -538,23 +538,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-kendriya-vidyalaya-chandinagar-vaca-31-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "31/10/2026",
-        "title": "Kendriya Vidyalaya Chandinagar Vacancy 2026 - 1 Special Educator",
-        "post_name": "Special Educator",
-        "vacancies": "1 Posts",
-        "qualification": "-",
-        "last_date": "02-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv051afd8254013a7c563846bfcfff26/uploads/2026/10/2026103121.pdf",
-        "apply_url": "https://afschandinagar.kvs.ac.in",
-        "status": "Application Open"
-    },
-    {
         "id": "up-sbc-exports-vacancy-2026-2-technici-30-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -585,6 +568,23 @@ window.ROZGAR_STATE_JOBS = [
         "qualification": "Graduate, Diploma, M.Phil/Ph.D, M.Sc, PG Diploma",
         "last_date": "06-11-2026",
         "notification_url": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=s7l9IdK7TfSEpI/FK3mvYg==",
+        "apply_url": "https://tmc.gov.in/postmaster/Careers",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-hbch-mpmmcc-vacancy-2026-1-genetic--30-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "30/10/2026",
+        "title": "HBCH MPMMCC Vacancy 2026 - 1 Genetic Counsellor",
+        "post_name": "Genetic Counsellor",
+        "vacancies": "1 Posts",
+        "qualification": "M.Sc, MSW",
+        "last_date": "06-11-2026",
+        "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2537",
         "apply_url": "https://tmc.gov.in/postmaster/Careers",
         "status": "Application Open"
     },
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-gmc-hingoli-vacancy-2026-1-visiting-03-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "03/11/2026",
+        "title": "GMC Hingoli Vacancy 2026 - 1 Visiting Faculty",
+        "post_name": "Visiting Faculty",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D",
+        "last_date": "17-11-2026",
+        "notification_url": "https://cdn.s3waas.gov.in/s306409663226af2f3114485aa4e0a23b4/uploads/2026/11/17935975684737.pdf",
+        "apply_url": "https://cdn.s3waas.gov.in/s306409663226af2f3114485aa4e0a23b4/uploads/2026/11/17935975684737.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-sbi-vacancy-2026-7-chief-manager-pr-03-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "13-11-2026",
         "notification_url": "https://www.irel.co.in/documents/20126/167125/Updated+Annx-2_Draft+Full+Advt.+-+36-2026+-+Final+%281%29.pdf/71ce0a05-b782-a651-c7ff-26e40da05979?t=1792824581621",
         "apply_url": "https://www.irel.co.in/documents/20126/167125/Updated+Annx-2_Draft+Full+Advt.+-+36-2026+-+Final+%281%29.pdf/71ce0a05-b782-a651-c7ff-26e40da05979?t=1792824581621",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-ongc-vacancy-2026-3047-apprentice-31-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "31/10/2026",
-        "title": "ONGC Vacancy 2026 - 3047 Apprentice",
-        "post_name": "Apprentice",
-        "vacancies": "3047 Posts",
-        "qualification": "Diploma, ITI, 12TH, 10TH",
-        "last_date": "20-11-2026",
-        "notification_url": "https://apprenticeshipindia.gov.in/",
-        "apply_url": "https://apprenticeshipindia.gov.in/",
         "status": "Application Open"
     },
     {
