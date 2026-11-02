@@ -2170,6 +2170,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-wii-vacancy-2026-3-scientist-c-02-11-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "02/11/2026",
+        "title": "WII Vacancy 2026 - 3 Scientist-C",
+        "post_name": "Scientist-C",
+        "vacancies": "3 Posts",
+        "qualification": "M.Phil/Ph.D",
+        "last_date": "02-12-2026",
+        "notification_url": "https://wii.gov.in/uploads/media/pdf/recruitment/Advertisement_WII_ADM_2026_27_38_204.pdf",
+        "apply_url": "https://www.wii.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-iit-roorkee-vacancy-2026-2-project--02-11-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -2405,23 +2422,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10-11-2026",
         "notification_url": "https://iitr.ac.in/Careers/static/Project_Jobs/MI/2026/adv28102026.pdf",
         "apply_url": "https://www.iitr.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-geu-vacancy-2026-2-facilitator-ios--28-10-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "28/10/2026",
-        "title": "GEU Vacancy 2026 - 2 Facilitator (iOS Development Centre)",
-        "post_name": "Facilitator (iOS Development Centre)",
-        "vacancies": "2 Posts",
-        "qualification": "-",
-        "last_date": "07-11-2026",
-        "notification_url": "https://geu.ac.in/careers/facilitator-02-ios-development-centre",
-        "apply_url": "https://www.geu.ac.in",
         "status": "Application Open"
     }
 ];
