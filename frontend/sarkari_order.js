@@ -1,4 +1,3 @@
-// SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "rrb-ntpc-inter-level-07-2026",
