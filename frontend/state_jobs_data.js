@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-mjpru-vacancy-2026-2-research-inves-02-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "02/11/2026",
+        "title": "MJPRU Vacancy 2026 - 2 Research Investigators/ Field Investigator, Data Entry Operators (DEO)",
+        "post_name": "Research Investigators/ Field Investigator, Data Entry Operators (DEO)",
+        "vacancies": "2 Posts",
+        "qualification": "Graduate, Diploma",
+        "last_date": "15-11-2026",
+        "notification_url": "https://mjpru.ac.in/NoticeBoard/Vacancy/2026/AdvertisementPostResearch02112026.pdf",
+        "apply_url": "https://mjpru.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-tmc-vacancy-2026-1-tmc-fellow-in-mo-02-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -568,23 +585,6 @@ window.ROZGAR_STATE_JOBS = [
         "qualification": "Graduate, Diploma, M.Phil/Ph.D, M.Sc, PG Diploma",
         "last_date": "06-11-2026",
         "notification_url": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=s7l9IdK7TfSEpI/FK3mvYg==",
-        "apply_url": "https://tmc.gov.in/postmaster/Careers",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-hbch-mpmmcc-vacancy-2026-1-genetic--30-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "30/10/2026",
-        "title": "HBCH MPMMCC Vacancy 2026 - 1 Genetic Counsellor",
-        "post_name": "Genetic Counsellor",
-        "vacancies": "1 Posts",
-        "qualification": "M.Sc, MSW",
-        "last_date": "06-11-2026",
-        "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2537",
         "apply_url": "https://tmc.gov.in/postmaster/Careers",
         "status": "Application Open"
     },
