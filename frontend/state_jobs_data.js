@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-aiims-nagpur-vacancy-2026-1-project-02-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/11/2026",
+        "title": "AIIMS Nagpur Vacancy 2026 - 1 Project Research Scientist-I (Non-Medical)",
+        "post_name": "Project Research Scientist-I (Non-Medical)",
+        "vacancies": "1 Posts",
+        "qualification": "B.Tech/B.E, Post Graduate",
+        "last_date": "16-11-2026",
+        "notification_url": "https://aiimsnagpur.edu.in/upload/recruitment/SMRITI_PRS_I_Advertisement_Project_Scientist.pdf",
+        "apply_url": "https://aiimsnagpur.edu.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-csir-vacancy-2026-1-director-02-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "09-11-2026",
         "notification_url": "https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_PTS_II_Accounts_ICMR_FOT.pdf",
         "apply_url": "https://aiimsnagpur.edu.in/recruitment",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-aps-kamptee-vacancy-2026-1-principa-31-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "31/10/2026",
-        "title": "APS Kamptee Vacancy 2026 - 1 Principal",
-        "post_name": "Principal",
-        "vacancies": "1 Posts",
-        "qualification": "Post Graduate, B.Ed, M.Phil/Ph.D, MS/MD",
-        "last_date": "25-11-2026",
-        "notification_url": "https://www.apskamptee.in/upload/news/news-20109.pdf",
-        "apply_url": "https://www.apskamptee.in/upload/news/news-20109.pdf",
         "status": "Application Open"
     },
     {
