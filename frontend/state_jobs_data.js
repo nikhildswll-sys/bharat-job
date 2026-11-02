@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-becil-vacancy-2026-23-data-entry-op-02-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "02/11/2026",
+        "title": "BECIL Vacancy 2026 - 23 Data Entry Operator",
+        "post_name": "Data Entry Operator",
+        "vacancies": "23 Posts",
+        "qualification": "12TH",
+        "last_date": "17-11-2026",
+        "notification_url": "https://www.becil.com/uploads/topics/17935969829646.pdf",
+        "apply_url": "https://www.becil.com/uploads/topics/17935969829646.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ilbs-vacancy-2026-2-project-researc-02-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -110,23 +127,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10-11-2026",
         "notification_url": "https://www.incometaxdelhi.gov.in/",
         "apply_url": "https://www.incometaxdelhi.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-becil-vacancy-2026-23-data-entry-op-02-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "02/11/2026",
-        "title": "BECIL Vacancy 2026 - 23 Data Entry Operator",
-        "post_name": "Data Entry Operator",
-        "vacancies": "23 Posts",
-        "qualification": "12TH",
-        "last_date": "17-11-2026",
-        "notification_url": "https://www.becil.com/uploads/topics/17935969829646.pdf",
-        "apply_url": "https://www.becil.com/uploads/topics/17935969829646.pdf",
         "status": "Application Open"
     },
     {
