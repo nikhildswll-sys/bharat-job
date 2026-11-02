@@ -89,7 +89,7 @@ window.ROZGAR_STATE_JOBS = [
         "title": "IAF Vacancy 2026 - 3 Commissioned Officers in Flying and Ground Duty (Technical and Non-Technical) Branches",
         "post_name": "Commissioned Officers in Flying and Ground Duty (Technical and Non-Technical) Branches",
         "vacancies": "3 Posts",
-        "qualification": "B.Tech/B.E, MBA/PGDM, Post Graduate, 12TH",
+        "qualification": "B.Tech/B.E, 12TH, MBA/PGDM",
         "last_date": "11-12-2026",
         "notification_url": "https://careerairforce.gov.in/",
         "apply_url": "https://careerairforce.gov.in/",
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-csir-vacancy-2026-1-director-csir-n-02-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/11/2026",
+        "title": "CSIR Vacancy 2026 - 1 Director, CSIR-National Chemical Laboratory (CSIR-NCL), Pune",
+        "post_name": "Director, CSIR-National Chemical Laboratory (CSIR-NCL), Pune",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D, Post Graduate",
+        "last_date": "30-11-2026",
+        "notification_url": "https://www.indembassybern.gov.in/content/Nominations-Letter-Advt.Hndi-and-english.pdf",
+        "apply_url": "http://www.ncl.res.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-iim-nagpur-vacancy-2026-1-library-t-02-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "04-11-2026",
         "notification_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Oct/30-Oct/Tisangi.pdf",
         "apply_url": "https://www.unishivaji.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-shivaji-university-vacancy-2026-dai-31-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "31/10/2026",
-        "title": "Shivaji University Vacancy 2026 - Daily Wage Junior Clerk, Daily Wage Peon",
-        "post_name": "Daily Wage Junior Clerk, Daily Wage Peon",
-        "vacancies": "Not Mentioned",
-        "qualification": "Graduate, 7th",
-        "last_date": "04-11-2026",
-        "notification_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Oct/31-oct/11-MAHINE.pdf",
-        "apply_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Oct/31-oct/11-MAHINE.pdf",
         "status": "Application Open"
     },
     {
