@@ -1,11 +1,12 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "bihar-bceceb-sr-resident-tutor-phase-3-2026",
+    "aees-teaching-various-post-2026",
     "afcat-01-2027-nov26",
     "bpsc-school-teacher-tre-4-0-2026",
     "rrb-ntpc-inter-level-07-2026",
     "railway-rrb-station-master-2026",
     "rrb-ntpc-graduate-level-06-2026",
-    "bihar-bceceb-sr-resident-tutor-phase-3-2026",
     "upessc-up-tgt-2026",
     "upessc-prt-assistant-teacher-2026",
     "armed-forces-afms-ssc-medical-officer-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "bhel-artisan-various-trade-post-2026",
     "dsssb-sweeper-chowkidar-2026",
     "rrb-isolated-categories-2026",
-    "isro-sdsc-shar-various-post-2026",
-    "supreme-court-spa-2026"
+    "isro-sdsc-shar-various-post-2026"
   ],
   "admit_cards": [
     "rrb-ntpc-inter-level-2025",

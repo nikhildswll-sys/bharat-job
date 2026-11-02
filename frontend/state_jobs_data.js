@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ongc-vacancy-2026-3047-apprentice-31-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "31/10/2026",
+        "title": "ONGC Vacancy 2026 - 3047 Apprentice",
+        "post_name": "Apprentice",
+        "vacancies": "3047 Posts",
+        "qualification": "Diploma, ITI, 12TH, 10TH",
+        "last_date": "20-11-2026",
+        "notification_url": "https://apprenticeshipindia.gov.in/",
+        "apply_url": "https://apprenticeshipindia.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-msde-vacancy-2026-1-chairman-chairp-02-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -246,23 +263,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "22-11-2026",
         "notification_url": "https://nzpnewdelhi.gov.in/system/tenders/document_ens/000/000/058/original/Circular.pdf?1793442536=",
         "apply_url": "https://nzpnewdelhi.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ongc-vacancy-2026-3047-apprentice-31-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "31/10/2026",
-        "title": "ONGC Vacancy 2026 - 3047 Apprentice",
-        "post_name": "Apprentice",
-        "vacancies": "3047 Posts",
-        "qualification": "Diploma, ITI, 12TH, 10TH",
-        "last_date": "20-11-2026",
-        "notification_url": "https://apprenticeshipindia.gov.in/",
-        "apply_url": "https://apprenticeshipindia.gov.in/",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-ongc-vacancy-2026-3047-apprentice-31-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "31/10/2026",
+        "title": "ONGC Vacancy 2026 - 3047 Apprentice",
+        "post_name": "Apprentice",
+        "vacancies": "3047 Posts",
+        "qualification": "Diploma, ITI, 12TH, 10TH",
+        "last_date": "20-11-2026",
+        "notification_url": "https://apprenticeshipindia.gov.in/",
+        "apply_url": "https://apprenticeshipindia.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-tiss-vacancy-2026-1-female-social-w-02-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1745,23 +1762,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-ongc-vacancy-2026-3047-apprentice-31-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "31/10/2026",
-        "title": "ONGC Vacancy 2026 - 3047 Apprentice",
-        "post_name": "Apprentice",
-        "vacancies": "3047 Posts",
-        "qualification": "Diploma, ITI, 12TH, 10TH",
-        "last_date": "20-11-2026",
-        "notification_url": "https://apprenticeshipindia.gov.in/",
-        "apply_url": "https://apprenticeshipindia.gov.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "maharashtra-lic-hfl-vacancy-2026-50-management--10-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1861,6 +1861,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "05-11-2026",
         "notification_url": "https://www.vnmkv.ac.in/uploads/advertise/6ae5794a5e6d0_1793423690.pdf",
         "apply_url": "https://www.vnmkv.ac.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-dlsa-sangrur-vacancy-2026-1-para-le-02-11-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "02/11/2026",
+        "title": "DLSA Sangrur Vacancy 2026 - 1 Para Legal Volunteer",
+        "post_name": "Para Legal Volunteer",
+        "vacancies": "1 Posts",
+        "qualification": "10TH",
+        "last_date": "10-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec03ac73001b1d44f4925449ce09d9f5/uploads/2026/10/2026103146.pdf",
+        "apply_url": "https://sangrur.dcourts.gov.in/",
         "status": "Application Open"
     },
     {
@@ -2102,20 +2119,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-psou-vacancy-2026-10-superintendent-24-10-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "24/10/2026",
-        "title": "PSOU Vacancy 2026 - 10 Superintendent, Senior Assistant and More",
-        "post_name": "Superintendent, Senior Assistant and More",
-        "vacancies": "10 Posts",
-        "qualification": "10TH, Any Bachelors Degree, Any Post Graduate, B.Tech/B.E, CS, LLB, M.Phil/Ph.D, M.Sc, MCA",
-        "last_date": "15-11-2026",
-        "notification_url": "https://jobst.psou.ac.in/Download_Format/Advertisement_01_2026.pdf",
-        "apply_url": "https://www.psou.ac.in/",
+        "id": "jharkhand-jshps-vacancy-2026-637-assistant-bl-02-11-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "02/11/2026",
+        "title": "JSHPS Vacancy 2026 - 637 Assistant, Block Assistant and More",
+        "post_name": "Assistant, Block Assistant and More",
+        "vacancies": "637 Posts",
+        "qualification": "MBA/PGDM, B.Tech/B.E, Post Graduate, B.Sc, M.Sc, M.Com, BCA, MCA, CA, Graduate",
+        "last_date": "04-12-2026",
+        "notification_url": "https://recruitment.jharkhand.gov.in/RecruitmentDoc/Public/02-11-2026/02112026013436351JSHPS.PDF",
+        "apply_url": "https://recruitment.jharkhand.gov.in/",
         "status": "Application Open"
     },
     {
@@ -2354,23 +2371,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "03-11-2026",
         "notification_url": "https://cuj.ac.in/file/WALK-IN-INTERVIEW%20-ASSISTANT%20PROFESSOR%20(TEMPORARY)ENGLISH.pdf",
         "apply_url": "https://cuj.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-iit-ism-dhanbad-vacancy-2026-1-proj-30-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "30/10/2026",
-        "title": "IIT (ISM) Dhanbad Vacancy 2026 - 1 Project Associate-I",
-        "post_name": "Project Associate-I",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E",
-        "last_date": "06-11-2026",
-        "notification_url": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/1739/Project%20Associate_2026-10-29_20-30-37.pdf",
-        "apply_url": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/1739/Project%20Associate_2026-10-29_20-30-37.pdf",
         "status": "Application Open"
     },
     {
