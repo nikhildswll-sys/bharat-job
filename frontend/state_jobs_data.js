@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-iitm-vacancy-2026-1-m-sc-m-tech-pro-02-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/11/2026",
+        "title": "IITM Vacancy 2026 - 1 M.Sc/M.Tech Project",
+        "post_name": "M.Sc/M.Tech Project",
+        "vacancies": "1 Posts",
+        "qualification": "M.E/M.Tech, MS/MD, M.Sc",
+        "last_date": "22-11-2026",
+        "notification_url": "https://iitmjobs.tropmet.res.in/msc-mtech/instruction-Jan_2027.pdf",
+        "apply_url": "https://www.tropmet.res.in/scientists.php",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-suk-vacancy-2026-1-s-r-p-d-coordina-02-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "27-11-2026",
         "notification_url": "https://www.echs.gov.in/assets/advertisement/Advt%20for%20Stn%20HQ%20INS%20Angra%20on%2027%20Nov.pdf",
         "apply_url": "https://www.echs.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-aees-vacancy-2026-254-pgt-tgt-prt-a-27-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "27/10/2026",
-        "title": "AEES Vacancy 2026 - 254 PGT, TGT, PRT and More",
-        "post_name": "PGT, TGT, PRT and More",
-        "vacancies": "254 Posts",
-        "qualification": "B.Ed, 12TH, Any Masters Degree, M.Ed, M.E/M.Tech, MCA",
-        "last_date": "22-11-2026",
-        "notification_url": "https://aees.gov.in/",
-        "apply_url": "https://aees.gov.in/",
         "status": "Application Open"
     },
     {
