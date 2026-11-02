@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-csir-nbri-vacancy-2026-35-research--03-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "03/11/2026",
+        "title": "CSIR-NBRI Vacancy 2026 - 35 Research Associate, Senior Research Fellow, Young Professional II, Young Professio...",
+        "post_name": "Research Associate, Senior Research Fellow, Young Professional II, Young Professional I",
+        "vacancies": "35 Posts",
+        "qualification": "Graduate, Diploma, M.Phil/Ph.D, M.Sc, B.A",
+        "last_date": "17-11-2026",
+        "notification_url": "https://nbri.res.in/uploads/RecruitmentFile/1793365556.pdf",
+        "apply_url": "http://www.nbri.res.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-dei-vacancy-2026-1-research-staff-03-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -568,23 +585,6 @@ window.ROZGAR_STATE_JOBS = [
         "qualification": "12TH, Diploma",
         "last_date": "06-11-2026",
         "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2532",
-        "apply_url": "https://tmc.gov.in/postmaster/Careers",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-sbc-exports-vacancy-2026-1-research-30-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "30/10/2026",
-        "title": "SBC Exports Vacancy 2026 - 1 Research Project Manager",
-        "post_name": "Research Project Manager",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate, Diploma, M.Phil/Ph.D, M.Sc, PG Diploma",
-        "last_date": "06-11-2026",
-        "notification_url": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=s7l9IdK7TfSEpI/FK3mvYg==",
         "apply_url": "https://tmc.gov.in/postmaster/Careers",
         "status": "Application Open"
     },
