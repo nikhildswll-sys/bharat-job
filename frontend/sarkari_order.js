@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "cwc-assistant-manager-junior-executive-2026"
   ],
   "admit_cards": [
+    "concor-mt-assistant-officer-2026",
     "bihar-board-class-10th-12th-2027",
     "bseb-slet-2026",
     "ssc-je-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "sbi-clerk-backlog-2026",
     "2026-ssc-cpo-si-sep26",
     "mp-police-si-subedar-2026",
-    "bob-so-2026",
-    "uppsc-scientific-officer-2023-admit-card"
+    "bob-so-2026"
   ],
   "results": [
     "rrb-ntpc-inter-level-2025",
@@ -115,6 +115,7 @@ window.SARKARI_SLUG_ORDER = {
     "ctet-september-2026"
   ],
   "admission": [
+    "nta-ugc-net-december-2026-2",
     "nta-jee-mains-session-i-2027",
     "nta-csir-ugc-net-december-2026",
     "nta-niftee-2027",
@@ -128,7 +129,6 @@ window.SARKARI_SLUG_ORDER = {
     "central-sanskrit-university-csu-prak-shastri-online-form-2025",
     "muit-admissions-online-form-2025",
     "rajasthan-b-ed-2025-online-form",
-    "mp-rojgar-panjiyan-online-form-2025",
-    "updeled-2024-online-counseling"
+    "mp-rojgar-panjiyan-online-form-2025"
   ]
 };

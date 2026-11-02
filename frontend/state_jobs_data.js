@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ugc-vacancy-2026-6-domain-professio-02-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "02/11/2026",
+        "title": "UGC Vacancy 2026 - 6 Domain Professional, Hindi Translator and More",
+        "post_name": "Domain Professional, Hindi Translator and More",
+        "vacancies": "6 Posts",
+        "qualification": "B.Tech/B.E, M.Phil/Ph.D, Post Graduate, M.Sc, B.A, MCA, Diploma, CS, Graduate",
+        "last_date": "20-11-2026",
+        "notification_url": "https://www.ugc.gov.in/pdfnews/5588860_Detail-Advertisment-English-2026.pdf",
+        "apply_url": "https://www.ugc.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-tcil-vacancy-2026-5-system-administ-02-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -317,20 +334,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-csir-tkdl-vacancy-2026-2-project-as-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "CSIR-TKDL Vacancy 2026 - 2 Project Associate-I (PAT-I)",
-        "post_name": "Project Associate-I (PAT-I)",
+        "id": "up-aiims-gorakhpur-vacancy-2026-2-rese-02-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "02/11/2026",
+        "title": "AIIMS Gorakhpur Vacancy 2026 - 2 Research Scientist, Technical Support",
+        "post_name": "Research Scientist, Technical Support",
         "vacancies": "2 Posts",
-        "qualification": "M.E/M.Tech, M.Sc",
-        "last_date": "12-11-2026",
-        "notification_url": "https://www.csir.res.in/sites/default/files/2026-10/advt-tkdl_30102026.pdf",
-        "apply_url": "https://www.csir.res.in",
+        "qualification": "M.Phil/Ph.D, Post Graduate, M.Sc, MSW, MPH",
+        "last_date": "05-11-2026",
+        "notification_url": "https://aiimsgorakhpur.edu.in/wp-content/uploads/2026/10/Annexure-2-Advertisement-notice-05-11-2026-revised-1.pdf",
+        "apply_url": "https://aiimsgorakhpur.edu.in",
         "status": "Application Open"
     },
     {
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "06-11-2026",
         "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2534",
         "apply_url": "https://tmc.gov.in/postmaster/Careers",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-bbau-vacancy-2026-1-consultant-30-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "30/10/2026",
-        "title": "BBAU Vacancy 2026 - 1 Consultant",
-        "post_name": "Consultant",
-        "vacancies": "1 Posts",
-        "qualification": "M.P.Ed",
-        "last_date": "05-11-2026",
-        "notification_url": "https://www.bbau.ac.in/Office%20Notice/off%20note/oct26/EST48249-L.pdf",
-        "apply_url": "https://www.bbau.ac.in",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-iim-nagpur-vacancy-2026-1-library-t-02-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/11/2026",
+        "title": "IIM Nagpur Vacancy 2026 - 1 Library Trainee",
+        "post_name": "Library Trainee",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate, Post Graduate",
+        "last_date": "17-11-2026",
+        "notification_url": "https://www.iimnagpur.ac.in",
+        "apply_url": "https://www.iimnagpur.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-echs-mumbai-vacancy-2026-36-clerk-d-02-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "04-11-2026",
         "notification_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Oct/31-oct/11-MAHINE.pdf",
         "apply_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Oct/31-oct/11-MAHINE.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-gad-vacancy-2026-2-state-right-to-p-30-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "30/10/2026",
-        "title": "GAD Vacancy 2026 - 2 State Right to Public Services Commissioner",
-        "post_name": "State Right to Public Services Commissioner",
-        "vacancies": "2 Posts",
-        "qualification": "Graduate",
-        "last_date": "16-11-2026",
-        "notification_url": "https://maharashtra.gov.in/Site/Upload/PDF/advertisement-nashik-sambhaji-nagar-commissioner-30-10-2026.pdf",
-        "apply_url": "https://www.maharashtra.gov.in",
         "status": "Application Open"
     },
     {
@@ -2374,6 +2374,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-nainital-bank-vacancy-2026-1-hr-adv-02-11-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "02/11/2026",
+        "title": "Nainital Bank Vacancy 2026 - 1 HR Advisor",
+        "post_name": "HR Advisor",
+        "vacancies": "1 Posts",
+        "qualification": "Retired Staff",
+        "last_date": "07-11-2026",
+        "notification_url": "https://www.nainitalbank.bank.in/admin/Uploads/Careers/Attachements/40649c34ca014031a670b2bda05b08a7.pdf",
+        "apply_url": "https://www.nainitalbank.bank.in/admin/Uploads/Careers/Attachements/40649c34ca014031a670b2bda05b08a7.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-nainital-bank-vacancy-2026-1-hr-adv-31-10-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -2609,23 +2626,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "08-11-2026",
         "notification_url": "https://iitr.ac.in/Careers/static/Project_Jobs/ECE/2026/adv281020261.pdf",
         "apply_url": "https://www.iitr.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-geu-vacancy-2026-10-professor-assoc-28-10-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "28/10/2026",
-        "title": "GEU Vacancy 2026 - 10 Professor/Associate Professor/Assistant Professor",
-        "post_name": "Professor/Associate Professor/Assistant Professor",
-        "vacancies": "10 Posts",
-        "qualification": "M.Phil/Ph.D",
-        "last_date": "06-11-2026",
-        "notification_url": "https://geu.ac.in/careers/professor-associate-assistant-professor-ten",
-        "apply_url": "https://www.geu.ac.in",
         "status": "Application Open"
     }
 ];
