@@ -1,6 +1,5 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "lic-hfl-apprentice-2026",
     "rrb-ntpc-inter-level-07-2026",
     "railway-rrb-station-master-2026",
     "armed-forces-afms-ssc-medical-officer-2026",
@@ -24,7 +23,8 @@ window.SARKARI_SLUG_ORDER = {
     "dsssb-sweeper-chowkidar-2026",
     "rrb-isolated-categories-2026",
     "isro-sdsc-shar-various-post-2026",
-    "supreme-court-spa-2026"
+    "supreme-court-spa-2026",
+    "cwc-assistant-manager-junior-executive-2026"
   ],
   "admit_cards": [
     "upsssc-pet-2026",
