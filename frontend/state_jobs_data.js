@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-zp-nagpur-vacancy-2026-3-ayush-medi-02-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/11/2026",
+        "title": "ZP Nagpur Vacancy 2026 - 3 AYUSH Medical Officer (PG), Yoga and Naturopathy Expert, Dietician",
+        "post_name": "AYUSH Medical Officer (PG), Yoga and Naturopathy Expert, Dietician",
+        "vacancies": "3 Posts",
+        "qualification": "MBBS, MS/MD, B.Sc, M.Sc, Diploma, PG Diploma, Graduate",
+        "last_date": "13-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s32aaaddf27344ee54058548dc081c6541/uploads/2026/11/20261102637407431.pdf",
+        "apply_url": "https://cdnbbsr.s3waas.gov.in/s32aaaddf27344ee54058548dc081c6541/uploads/2026/11/20261102637407431.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-sppu-vacancy-2026-1-director-02-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://www.vnmkv.ac.in/uploads/advertise/6ae845ce00824_1793607118.pdf",
         "apply_url": "https://www.vnmkv.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-csir-vacancy-2026-1-director-02-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "02/11/2026",
-        "title": "CSIR Vacancy 2026 - 1 Director",
-        "post_name": "Director",
-        "vacancies": "1 Posts",
-        "qualification": "Post Graduate, M.Phil/Ph.D",
-        "last_date": "30-11-2026",
-        "notification_url": "https://www.indembassybern.gov.in/content/Nominations-Letter-Advt.Hndi-and-english.pdf",
-        "apply_url": "http://www.ncl.res.in",
         "status": "Application Open"
     },
     {
