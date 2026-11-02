@@ -147,46 +147,163 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "reasoning",
             "name": "Reasoning Ability & Logic Puzzles",
             "description": "High-scoring syllogisms, blood relations, seating arrangements, and speed tricks.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "reas-HeVJYSVn-AU",
+                    "title": "LIVE Reasoning English Alphabet Test | अंग्रेजी वर्णमाला परीक्षण | All Exams 2026 | Deepak Sir",
+                    "channel": "TARGET BATCHES ACADEMY SAHARANPUR",
+                    "videoId": "HeVJYSVn-AU",
+                    "duration": "40:00",
+                    "views": "Top Class",
+                    "exam": "RRB NTPC, Group D, SSC CGL, Police",
+                    "tags": [
+                        "Reasoning",
+                        "Puzzles",
+                        "Logical Tricks"
+                    ]
+                },
+                {
+                    "id": "reas-iZmJQlS6xtM",
+                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC 12th Level Reasoning Marathon 2026 | Reasoning by Vinay Sir",
+                    "channel": "Railway Testbook",
+                    "videoId": "iZmJQlS6xtM",
+                    "duration": "40:00",
+                    "views": "Top Class",
+                    "exam": "RRB NTPC, Group D, SSC CGL, Police",
+                    "tags": [
+                        "Reasoning",
+                        "Puzzles",
+                        "Logical Tricks"
+                    ]
+                },
+                {
+                    "id": "reas-CFBcafSfmaY",
+                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC Reasoning Marathon Class 2026 | NTPC Reasoning by Vinay Sir",
+                    "channel": "Railway Testbook",
+                    "videoId": "CFBcafSfmaY",
+                    "duration": "40:00",
+                    "views": "Top Class",
+                    "exam": "RRB NTPC, Group D, SSC CGL, Police",
+                    "tags": [
+                        "Reasoning",
+                        "Puzzles",
+                        "Logical Tricks"
+                    ]
+                }
+            ]
         },
         {
             "id": "gk",
             "name": "General Studies, Polity & Static GK",
             "description": "Indian Constitution, historical events, geography maps, and static general awareness.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "gk-1oZ0bydb290",
+                    "title": "Asian Para Games 2026 With Memory Hints & Static GK | Daily Current Affairs Burning Issues",
+                    "channel": "Parcham Classes",
+                    "videoId": "1oZ0bydb290",
+                    "duration": "48:00",
+                    "views": "Top Class",
+                    "exam": "UPSC, SSC, State PSC, Police, Railways",
+                    "tags": [
+                        "Indian Polity",
+                        "Samvidhan",
+                        "Static GK"
+                    ]
+                },
+                {
+                    "id": "gk-4SSK-lubFys",
+                    "title": "Weekly Current Affairs 2026 | October 2026 Week 4 | Parcham Classes Current Affairs",
+                    "channel": "Parcham Classes",
+                    "videoId": "4SSK-lubFys",
+                    "duration": "48:00",
+                    "views": "Top Class",
+                    "exam": "UPSC, SSC, State PSC, Police, Railways",
+                    "tags": [
+                        "Indian Polity",
+                        "Samvidhan",
+                        "Static GK"
+                    ]
+                }
+            ]
         },
         {
             "id": "english",
             "name": "English Grammar, Vocab & Comprehension",
             "description": "Essential 120 grammar rules, cloze tests, error detection, and daily root words vocabulary.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "eng-cfYBvFHge94",
+                    "title": "अनोखा app 😱❤️ #neetumam #english #spokenenglish #learnenglish #ytshorts #viralshorts #ytviral #ssc",
+                    "channel": "KD SUCCESS ZONE",
+                    "videoId": "cfYBvFHge94",
+                    "duration": "45:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
+                    "tags": [
+                        "Grammar Rules",
+                        "Error Detection",
+                        "Vocabulary"
+                    ]
+                },
+                {
+                    "id": "eng-s4bEQVN5vu8",
+                    "title": "🔥Neetu Singh English Class Notes 2026 edition Free PDF👍#cgl #ssc #motivation#neetumam #shorts",
+                    "channel": "FACT ZONETUBE",
+                    "videoId": "s4bEQVN5vu8",
+                    "duration": "45:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
+                    "tags": [
+                        "Grammar Rules",
+                        "Error Detection",
+                        "Vocabulary"
+                    ]
+                }
+            ]
         },
         {
             "id": "hindi",
             "name": "Hindi Vyakaran (General Hindi)",
             "description": "Special Hindi grammar coverage for UP Police, SSC GD, CTET, and State SI examinations.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "hin-z-Sh9Rf4wHg",
+                    "title": "UPSSSC PET Hindi 2026 | PET Hindi गागर में सागर Marathon | Hindi + Gadyansh Marathon By Sachin Sir",
+                    "channel": "UPSSSC EXAMS RWA",
+                    "videoId": "z-Sh9Rf4wHg",
+                    "duration": "50:00",
+                    "views": "Top Class",
+                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
+                    "tags": [
+                        "Hindi Vyakaran",
+                        "Sandhi",
+                        "Samas",
+                        "Ras Chhand"
+                    ]
+                },
+                {
+                    "id": "hin-B7um0N07CzM",
+                    "title": "Super TET Hindi Classes | UP Primary Hindi Grammar | UP Super TET Hindi Most Expected Questions",
+                    "channel": "Teaching by Rojgar with Ankit",
+                    "videoId": "B7um0N07CzM",
+                    "duration": "50:00",
+                    "views": "Top Class",
+                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
+                    "tags": [
+                        "Hindi Vyakaran",
+                        "Sandhi",
+                        "Samas",
+                        "Ras Chhand"
+                    ]
+                }
+            ]
         },
         {
             "id": "computer",
             "name": "Computer Awareness & Practical",
             "description": "Tier-2 qualifying computer marathons, MS Office shortcuts, hardware, and networking basics.",
-            "videos": [
-                {
-                    "id": "comp-GKVLzuRNcds",
-                    "title": "Computer Awareness Marathon | IBPS RRB PO/Clerk 2024 Computer Marathon | RRB Computer Marathon | GBO",
-                    "channel": "Arora Educator",
-                    "videoId": "GKVLzuRNcds",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
-                    "tags": [
-                        "MS Office",
-                        "Networking",
-                        "Computer Theory"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "physical",
