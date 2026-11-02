@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-dei-vacancy-2026-1-research-staff-03-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "03/11/2026",
+        "title": "DEI Vacancy 2026 - 1 Research Staff",
+        "post_name": "Research Staff",
+        "vacancies": "1 Posts",
+        "qualification": "B.Tech/B.E, M.E/M.Tech, M.Sc",
+        "last_date": "16-11-2026",
+        "notification_url": "https://www.dei.ac.in/dei/files/notices/2026/career/NRB%20Bearing%20Vacancy%20Noticification-1.pdf",
+        "apply_url": "https://www.dei.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-mjpru-vacancy-2026-2-research-inves-02-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -568,23 +585,6 @@ window.ROZGAR_STATE_JOBS = [
         "qualification": "Graduate, Diploma, M.Phil/Ph.D, M.Sc, PG Diploma",
         "last_date": "06-11-2026",
         "notification_url": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=s7l9IdK7TfSEpI/FK3mvYg==",
-        "apply_url": "https://tmc.gov.in/postmaster/Careers",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-hbch-mpmmcc-vacancy-2026-1-genetic--30-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "30/10/2026",
-        "title": "HBCH MPMMCC Vacancy 2026 - 1 Genetic Counsellor",
-        "post_name": "Genetic Counsellor",
-        "vacancies": "1 Posts",
-        "qualification": "M.Sc, MSW",
-        "last_date": "06-11-2026",
-        "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2537",
         "apply_url": "https://tmc.gov.in/postmaster/Careers",
         "status": "Application Open"
     },
