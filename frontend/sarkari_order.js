@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "cwc-assistant-manager-junior-executive-2026"
   ],
   "admit_cards": [
+    "rrb-ntpc-inter-level-2025",
     "concor-mt-assistant-officer-2026",
     "bihar-board-class-10th-12th-2027",
     "bseb-slet-2026",
@@ -50,11 +51,9 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-alp-2026",
     "sbi-clerk-backlog-2026",
     "2026-ssc-cpo-si-sep26",
-    "mp-police-si-subedar-2026",
-    "bob-so-2026"
+    "mp-police-si-subedar-2026"
   ],
   "results": [
-    "rrb-ntpc-inter-level-2025",
     "upsc-geo-scientist-2026",
     "up-co-operative-bank-various-post-2026",
     "bihar-bpsc-aes-2025",
@@ -78,7 +77,8 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-nda-2-2026",
     "dsssb-primary-teacher-prt-recruitment-2025-last-date",
     "upessc-principal-2026",
-    "upsssc-cane-supervisor-2026"
+    "upsssc-cane-supervisor-2026",
+    "upsssc-moharir-2022"
   ],
   "answer_keys": [
     "isro-assistant-2026",
