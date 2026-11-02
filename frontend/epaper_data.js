@@ -1,13 +1,13 @@
 /**
- * RozgarOne Daily — Digital Interactive Edition: Monday, 02 November 2026
+ * RozgarOne Daily — Digital Interactive Edition: Tuesday, 03 November 2026
  * Auto-Generated Daily at 6:00 AM IST
  */
 
 window.ROZGAR_EPAPER_DATA = {
   "edition": {
     "title": "ROZGARONE DAILY",
-    "edition_date": "Monday, 02 November 2026",
-    "edition_of_record": "02 November 2026",
+    "edition_date": "Tuesday, 03 November 2026",
+    "edition_of_record": "03 November 2026",
     "tagline": "Every story carries its source and publication date. Unverified items are labelled, never presented as fact.",
     "meta": "JOBS • RESULTS • NEWS — VERIFIED | DAILY DIGITAL EDITION • ENGLISH | 100% FREE INTERACTIVE ACCESS",
     "market_bar": [
@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "ना कोई परीक्षा, ना इंटरव्यू, आवेदन भी FREE | Latest govt jobs | New vacancy 2026 | Job vacancy 2026",
+    "title": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "YouTube • 02 November 2026",
-    "content": "ना कोई परीक्षा, ना इंटरव्यू, आवेदन भी FREE | Latest govt jobs | New vacancy 2026 | Job vacancy 2026. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 03 November 2026",
+    "content": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -71,11 +71,11 @@ window.ROZGAR_EPAPER_DATA = {
     "title": "Indian Markets & Employment Trends: Key Indicators and Industry Hiring Focus",
     "tag": "REPORTED",
     "tag_color": "blue",
-    "sources": "Market Data Desk • 02 November 2026",
+    "sources": "Market Data Desk • 03 November 2026",
     "summary": "Economic and employment indicators continue steady momentum across manufacturing, public sector undertakings, and service sectors. Central institutions maintain recruitment drives for technical, non-technical, and executive cadres.",
     "data": [
       {
-        "date": "02 Nov",
+        "date": "03 Nov",
         "sensex": "79,800+",
         "nifty": "24,200+",
         "chg": "Steady"
@@ -90,17 +90,17 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
-      "recruitment": "BPSC School Teacher TRE 4.0 Recruitment 2026",
-      "posts": "33,320 Posts",
-      "key_date": "03 November 2026 Extended",
-      "site": "Bihar Public Service Commissio",
-      "tag": "CONFIRMED"
-    },
-    {
       "recruitment": "RRB NTPC 10+2 UG Recruitment 2026",
       "posts": "1688 Posts",
       "key_date": "13 November 2026",
       "site": "Railway Recruitment Board (RRB",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "BPSC School Teacher TRE 4.0 Recruitment 2026",
+      "posts": "33,320 Posts",
+      "key_date": "03 November 2026 Extended",
+      "site": "Bihar Public Service Commissio",
       "tag": "CONFIRMED"
     },
     {
@@ -111,10 +111,38 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Armed Forces AFMS SSC Medical Officer Recruitment 2026",
-      "posts": "120 Posts",
-      "key_date": "18 November 2026",
-      "site": "Staff Selection Commission (SS",
+      "recruitment": "UPESSC PRT Assistant Teacher Recruitment 2026",
+      "posts": "12,405 Posts",
+      "key_date": "28 October 2026 Extended",
+      "site": "UPESSC",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "ONGC Apprentice Recruitment 2026",
+      "posts": "3047 Posts",
+      "key_date": "20 November 2026",
+      "site": "ONGC Apprentice",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "Bihar BCECEB Sr. Resident/ Tutor Phase-III Recruitment 2026",
+      "posts": "575 Posts",
+      "key_date": "23 November 2026",
+      "site": "Bihar BCECEB Sr. Resident/ Tut",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "AEES Teaching Various Post Recruitment 2026",
+      "posts": "254 Posts",
+      "key_date": "22 November 2026",
+      "site": "AEES Teaching Various Post",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "AFCAT 01/2027 Recruitment 2026",
+      "posts": "379 Posts",
+      "key_date": "11 December 2026",
+      "site": "AFCAT 01/2027",
       "tag": "CONFIRMED"
     },
     {
@@ -132,17 +160,10 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UPESSC PRT Assistant Teacher Recruitment 2026",
-      "posts": "12,405 Posts",
-      "key_date": "28 October 2026 Extended",
-      "site": "UPESSC",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "Bihar BCECEB Sr. Resident/ Tutor Phase-III Recruitment 2026",
-      "posts": "575 Posts",
-      "key_date": "23 November 2026",
-      "site": "Bihar BCECEB Sr. Resident/ Tut",
+      "recruitment": "Armed Forces AFMS SSC Medical Officer Recruitment 2026",
+      "posts": "120 Posts",
+      "key_date": "18 November 2026",
+      "site": "Staff Selection Commission (SS",
       "tag": "CONFIRMED"
     },
     {
@@ -207,27 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "13 November 2026",
       "site": "Indian Space Research Organisa",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "Supreme Court SCI Court Master Recruitment 2026",
-      "posts": "20 Posts",
-      "key_date": "15 November 2026",
-      "site": "Supreme Court",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "Railway RRC NWR Apprentice Recruitment 2026",
-      "posts": "2008 Posts",
-      "key_date": "22 November 2026",
-      "site": "North Western Railway (RRC NWR",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "BHEL Artisan Various Trade Post Recruitment 2026",
-      "posts": "660 Posts",
-      "key_date": "18 November 2026",
-      "site": "Official Conducting Body",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,33 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6501879087077125080",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2699103317317955210",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JRHMS Community Health Officer Recruitment 2026 Notification Out for 1038 Posts",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JRHMS Community Health Officer Recruitment 2026 Notification Out for 1038 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-48360270463378976",
+      "id": "art-top-5211995079213684100",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA FDA SDA 2026 Recruitment - 5431 First and Second Division posts announced",
       "tag": "CONFIRMED",
@@ -280,12 +254,38 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KEA FDA SDA 2026 Recruitment - 5431 First and Second Division posts announced. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Careers360",
-        "Reported: 2 hours ago",
+        "Reported: 16 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4724350640763541071",
+      "id": "art-top-4940518944209419480",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AIIMS CAPFIMS DEO Recruitment 2026 Notification Out, Apply Online for 23 Posts",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "AIIMS CAPFIMS DEO Recruitment 2026 Notification Out, Apply Online for 23 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 10 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2003492633993348012",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ONGC Apprentice Recruitment 2026 - Apply online till November 20",
+      "tag": "CONFIRMED",
+      "sources": "Careers360",
+      "body": "ONGC Apprentice Recruitment 2026 - Apply online till November 20. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Careers360",
+        "Reported: 14 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6518657582245191835",
       "category": "Jobs & Recruitment Desk",
       "title": "BCECEB Senior Resident Recruitment 2026: Notification, Vacancy, Apply Online",
       "tag": "CONFIRMED",
@@ -293,51 +293,51 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BCECEB Senior Resident Recruitment 2026: Notification, Vacancy, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Careers360",
-        "Reported: 30 minutes ago",
+        "Reported: 14 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8141494382125435218",
+      "id": "art-top-3147910083964299554",
       "category": "Jobs & Recruitment Desk",
-      "title": "TSCSCL Recruitment 2026, 166 Vacancies Approved, Check Post-Wise Details",
+      "title": "LIC HFL Apprentice Exam Date 2026 Out, Online Exam on 7 November",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "TSCSCL Recruitment 2026, 166 Vacancies Approved, Check Post-Wise Details. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "LIC HFL Apprentice Exam Date 2026 Out, Online Exam on 7 November. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: Yesterday",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-439582267217305684",
+      "id": "art-top-573361590022621378",
       "category": "Jobs & Recruitment Desk",
-      "title": "CONCOR Exam Date 2026 Out for 77 Management Trainee and Assistant Officer Posts",
+      "title": "RRB ALP Exam Postponed 2026, Check Official Notice For Specific Centre",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "CONCOR Exam Date 2026 Out for 77 Management Trainee and Assistant Officer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "RRB ALP Exam Postponed 2026, Check Official Notice For Specific Centre. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: Yesterday",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-723962921149928450",
+      "id": "art-top-9206623940404859993",
       "category": "Jobs & Recruitment Desk",
-      "title": "APPSC ASO Recruitment 2026: Apply Online Last Date Tomorrow for 196 Posts, Check Eligibility and Direct Link Here",
+      "title": "BHEL Artisan Recruitment 2026 Notification Out – Apply Online for 660 Posts",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "APPSC ASO Recruitment 2026: Apply Online Last Date Tomorrow for 196 Posts, Check Eligibility and Direct Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "BHEL Artisan Recruitment 2026 Notification Out – Apply Online for 660 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 21 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-2422115285231182827",
+      "id": "art-edt-3701551381678129905",
       "category": "Admit Cards & Exam Desk",
       "title": "Up Special TET Admit Card 2026 Out, Download Here",
       "tag": "REPORTED",
@@ -345,11 +345,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Up Special TET Admit Card 2026 Out, Download Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 1 hour ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-7353588658692180451",
+      "id": "art-edt-7090063269898129299",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CAT 2026 Admit Card To Release On November 4; Check Exam Timings And Download Process",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "CAT 2026 Admit Card To Release On November 4; Check Exam Timings And Download Process. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV Profit",
+        "Published: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7386223138939529035",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar School Librarian Eligibility Test Dummy Admit card 2026 Out: Know Exam Details",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Bihar School Librarian Eligibility Test Dummy Admit card 2026 Out: Know Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1252031207349994846",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSE, ISC Improvement Exam 2026 Admit Card Soon; Check cisce.org 10th, 12th Supplementary Date Sheet Here",
       "tag": "REPORTED",
@@ -357,11 +381,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICSE, ISC Improvement Exam 2026 Admit Card Soon; Check cisce.org 10th, 12th Supplementary Date Sheet Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 3 hours ago"
+        "Published: 17 hours ago"
       ]
     },
     {
-      "id": "art-edt-1773469242640215652",
+      "id": "art-edt-2449608584505747331",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar SLET 2026 dummy admit card released; candidates can make corrections until November 5",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "Bihar SLET 2026 dummy admit card released; candidates can make corrections until November 5. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Published: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-9220609663099767099",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar SLET dummy admit card 2026 to be released today; check steps to download",
       "tag": "REPORTED",
@@ -369,47 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar SLET dummy admit card 2026 to be released today; check steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 4 hours ago"
+        "Published: 18 hours ago"
       ]
     },
     {
-      "id": "art-edt-6768859669035268267",
-      "category": "Admit Cards & Exam Desk",
-      "title": "BSEB: Bihar SLET dummy admit card 2026 today",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "BSEB: Bihar SLET dummy admit card 2026 today. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-454937283983119327",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Special Teacher Eligibility Test 2026 Admit Card Out; Exam On November 3, Check Details",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "UP Special Teacher Eligibility Test 2026 Admit Card Out; Exam On November 3, Check Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Published: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4923440037967441132",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Uttar Pradesh Special TET 2026 Admit Card Released: Check Examination Guidelines",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Uttar Pradesh Special TET 2026 Admit Card Released: Check Examination Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8330555057937228825",
+      "id": "art-eco-6929292195983805442",
       "category": "Economy & Industry Hiring",
       "title": "Jobs are growing in India, but where and what kind matters too",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9163367210929819271",
+      "id": "art-eco-5391504019189301328",
       "category": "Economy & Industry Hiring",
       "title": "Even as unemployment falls, lack of ‘decent work’ in India",
       "tag": "REPORTED",
@@ -429,71 +429,83 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Even as unemployment falls, lack of ‘decent work’ in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Hindu",
-        "Timeline: 11 hours ago"
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-440000785312779155",
+      "id": "art-eco-281787821999943873",
       "category": "Economy & Industry Hiring",
-      "title": "Challenge is wages, not jobs. Expanding Jan Vishwas interventions can help",
+      "title": "More women are working in India, but are they getting better jobs?",
       "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "Challenge is wages, not jobs. Expanding Jan Vishwas interventions can help. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "YourStory.com",
+      "body": "More women are working in India, but are they getting better jobs?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Indian Express",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7726748056928623351",
-      "category": "Economy & Industry Hiring",
-      "title": "More women at work in India, but on worse terms, says Icrier study",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "More women at work in India, but on worse terms, says Icrier study. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
+        "Source: YourStory.com",
         "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-7993643350876803066",
+      "id": "art-eco-6547665786596281664",
       "category": "Economy & Industry Hiring",
-      "title": "India's Top IT Firms Add 16,055 Employees",
+      "title": "India's economic growth generating many jobs, but little employment: Dreze",
       "tag": "REPORTED",
-      "sources": "Rediff",
-      "body": "India's Top IT Firms Add 16,055 Employees. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "EdexLive",
+      "body": "India's economic growth generating many jobs, but little employment: Dreze. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Rediff",
-        "Timeline: 2 hours ago"
+        "Source: EdexLive",
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-592993208353173491",
+      "id": "art-eco-3582560123682420244",
       "category": "Economy & Industry Hiring",
-      "title": "91% of Microsoft India employees got hikes of 5% or less as buyout concerns grow: Survey",
+      "title": "Pro-Kannada Activists Enter IT Parks In Bengaluru, Demand Jobs For Locals",
       "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "91% of Microsoft India employees got hikes of 5% or less as buyout concerns grow: Survey. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "Pro-Kannada Activists Enter IT Parks In Bengaluru, Demand Jobs For Locals. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 16 hours ago"
+        "Source: NDTV",
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-4764384725304180384",
+      "id": "art-eco-3263515857646045518",
+      "category": "Economy & Industry Hiring",
+      "title": "Pro-Kannada outfit pushes for jobs for locals, seeks recruitment data from IT firms",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Pro-Kannada outfit pushes for jobs for locals, seeks recruitment data from IT firms. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3262981501537118423",
       "category": "Governance & Schemes Desk",
-      "title": "1,172 candidates receive offer letters at job fair held in Villupuram",
+      "title": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "The Hindu",
-      "body": "1,172 candidates receive offer letters at job fair held in Villupuram. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Hindu",
-        "Update: Yesterday"
+        "Source: Adda247",
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-1522030933608215325",
+      "id": "art-gov-2816759267093243583",
+      "category": "Governance & Schemes Desk",
+      "title": "IISER Tirupati Recruitment 2026: Project Associate Jobs, Fellowship Up to Rs.37,000 Per Month!",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "IISER Tirupati Recruitment 2026: Project Associate Jobs, Fellowship Up to Rs.37,000 Per Month!. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7073119293173894899",
       "category": "Governance & Schemes Desk",
       "title": "1,172 Job Seekers Receive Offer Letters at Villupuram Private Sector Fair",
       "tag": "CONFIRMED",
@@ -505,19 +517,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9395152692901402",
+      "id": "art-gov-4435729249026299736",
       "category": "Governance & Schemes Desk",
-      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
+      "title": "Himachal Pradesh Approves 3,100 Teacher Vacancies in CBSE-Affiliated Government Schools",
       "tag": "CONFIRMED",
-      "sources": "ABC News - Breaking News, Latest News and Videos",
-      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Himachal Pradesh Approves 3,100 Teacher Vacancies in CBSE-Affiliated Government Schools. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: ABC News - Breaking News, Latest News and Videos",
-        "Update: Yesterday"
+        "Source: Adda247",
+        "Update: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-141781234634610029",
+      "id": "art-gov-7586194741031186431",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -525,31 +537,19 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 5 hours ago"
+        "Update: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-6962227908550239803",
+      "id": "art-gov-8468238960343342094",
       "category": "Governance & Schemes Desk",
-      "title": "UP TGT Notification 2026 Out For 17,735 Vacancies, Check Official PDF and Apply Online Link",
+      "title": "CWC Recruitment 2026 – Apply Online for 327 Assistant Manager, Junior Executive Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP TGT Notification 2026 Out For 17,735 Vacancies, Check Official PDF and Apply Online Link. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "CWC Recruitment 2026 – Apply Online for 327 Assistant Manager, Junior Executive Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-6172497738314928382",
-      "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 18 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Update: 8 hours ago"
       ]
     }
   ]
