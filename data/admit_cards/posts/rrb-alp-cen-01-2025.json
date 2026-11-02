@@ -42,269 +42,15 @@
   "vacancies": [],
   "vacancy_details": [
     {
-      "post_name": "Post Date / Update",
-      "total": "20 October 2026 | 06:14 PM",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "Post Name",
-      "total": "Total Post",
-      "eligibility": "Railway RRB ALP Eligibility 2025"
-    },
-    {
-      "post_name": "Assistant Loco Pilot",
-      "total": "10970",
-      "eligibility": "Class 10th Matric with ITI from NCVT / SCVT Certificate in Fitter, Electrician, Instrument Mechanic, Millwright/Maintenance Mechanic, Mechanic (Radio & TV), Electronics Mechanic, Mechanic (Motor Vehicle), Wireman, Tractor Mechanic, Armature & Coil Winder, Mechanic (Diesel), Heat Engine, Turner, Machinist, Refrigeration & Air- Conditioning Mechanic. OR Class 10th with Diploma in Mechanical / Electrical / Electronics / Automobile Engineering (OR) combination of various streams of these Engineering disciplines from a recognised Institution in lieu of ITI. OR BE / B.Tech Degree in Mechanical / Electrical / Electronics / Automobile Engineering. More Eligibility Details Read the Notification."
-    },
-    {
-      "post_name": "RRB Name",
-      "total": "UR",
-      "eligibility": "EWS"
-    },
-    {
-      "post_name": "RRB Ahemdabad WR",
-      "total": "223",
-      "eligibility": "33"
-    },
-    {
-      "post_name": "RRB Ajmer NWR",
-      "total": "162",
-      "eligibility": "49"
-    },
-    {
-      "post_name": "RRB Ajmer WCR",
-      "total": "109",
-      "eligibility": "14"
-    },
-    {
-      "post_name": "RRB Bangalore SWR",
-      "total": "NA",
-      "eligibility": "NA"
-    },
-    {
-      "post_name": "RRB Bhopal WR",
-      "total": "23",
-      "eligibility": "0"
-    },
-    {
-      "post_name": "RRB Bhopal WCR",
-      "total": "221",
-      "eligibility": "111"
-    },
-    {
-      "post_name": "RRB Bhubaneswar ECOR",
-      "total": "646",
-      "eligibility": "92"
-    },
-    {
-      "post_name": "RRB Bilaspur CR",
-      "total": "435",
-      "eligibility": "106"
-    },
-    {
-      "post_name": "RRB Chandigarh NR",
-      "total": "188",
-      "eligibility": "44"
-    },
-    {
-      "post_name": "RRB Chennai SR",
-      "total": "155",
-      "eligibility": "41"
-    },
-    {
-      "post_name": "RRB Gorakhpur NER",
-      "total": "32",
-      "eligibility": "7"
-    },
-    {
-      "post_name": "RRB Guwahati NFR",
-      "total": "13",
-      "eligibility": "3"
-    },
-    {
-      "post_name": "RRB Jammu and Srinagar NR",
-      "total": "4",
-      "eligibility": "0"
-    },
-    {
-      "post_name": "RRB Kolkata ER",
-      "total": "194",
-      "eligibility": "51"
-    },
-    {
-      "post_name": "RRB Kolkata SER",
-      "total": "95",
-      "eligibility": "48"
-    },
-    {
-      "post_name": "RRB Malda ER",
-      "total": "171",
-      "eligibility": "33"
-    },
-    {
-      "post_name": "RRB Malda SER",
-      "total": "10",
-      "eligibility": "2"
-    },
-    {
-      "post_name": "RRB Mumbai SCR",
-      "total": "9",
-      "eligibility": "2"
-    },
-    {
-      "post_name": "RRB Mumbai CR",
-      "total": "152",
-      "eligibility": "38"
-    },
-    {
-      "post_name": "RRB Mumbai WR",
-      "total": "138",
-      "eligibility": "34"
-    },
-    {
-      "post_name": "RRB Muzaffarpur ECR",
-      "total": "36",
-      "eligibility": "9"
-    },
-    {
-      "post_name": "RRB Patna ECR",
-      "total": "14",
-      "eligibility": "3"
-    },
-    {
-      "post_name": "RRB Prayagraj NR",
-      "total": "33",
-      "eligibility": "8"
-    },
-    {
-      "post_name": "RRB Prayagraj NCR",
-      "total": "218",
-      "eligibility": "58"
-    },
-    {
-      "post_name": "RRB Ranchi ECR",
-      "total": "234",
-      "eligibility": "58"
-    },
-    {
-      "post_name": "RRB Ranchi SER",
-      "total": "255",
-      "eligibility": "66"
-    },
-    {
-      "post_name": "RRB Secunderabad SCR",
-      "total": "435",
-      "eligibility": "110"
-    },
-    {
-      "post_name": "RRB Secunderabad ECOR",
-      "total": "246",
-      "eligibility": "60"
-    },
-    {
-      "post_name": "RRB Siliuguri NFR",
-      "total": "39",
-      "eligibility": "10"
-    },
-    {
-      "post_name": "RRB Thiruvanathapuram SR",
-      "total": "55",
-      "eligibility": "21"
-    },
-    {
-      "post_name": "Android Apps",
-      "total": "Apple IOS Apps",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "Download RRB Prayagraj CBT II Result",
-      "total": "Result | Cutoff",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "Download RRB Mumbai CBT II Result",
-      "total": "Result & Cutoff",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "Download RRB Jammu CBT II Result",
-      "total": "Result & Cutoff",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "Download RRB Ajmer Result",
-      "total": "Result | Cutoff",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "Download RRB Malad Result",
-      "total": "Result | Cutoff",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "Download RRB Bhopal Result",
-      "total": "Result | Cutoff",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "Download RRB Patna Result",
-      "total": "Result & Cutoff",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "Download RRB Secunderabad Result",
-      "total": "Result | Cutoff",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "Download RRB Ranchi Result",
-      "total": "Result | Cutoff",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "Download RRB Chennai Result",
-      "total": "Result | Cutoff",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "Download RRB Ahmedabad Result",
-      "total": "Result | Cutoff",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "Download RRB Prayagraj Result",
-      "total": "Result & Cutoff",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "Download Vacancy Increase Notice",
-      "total": "English | Hindi",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "Download Date Extended Notice",
-      "total": "English",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "Download FAQ",
-      "total": "English | Hindi",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "RRB Photo Resizer, Marriage Bio Data Maker and More Tools",
-      "total": "Tools",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-    },
-    {
-      "post_name": "Join  Channel",
-      "total": "Telegram | WhatsApp",
-      "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+      "post_name": "Railway RRB Assistant Loco Pilot ALP CEN 01/2025 Recruitment 2025 CBAT Exam City / Admit Card",
+      "total": "Check Notification",
+      "eligibility": "Educational Qualification / Eligibility Criteria as prescribed by the Official Conducting Authority."
     }
   ],
   "category_wise_vacancies": [],
   "eligibility_summary": [],
   "how_to_apply": [],
+  "selection_procedure": "Name Of Post",
   "important_links": {
     "apply_online": [
       {
@@ -315,7 +61,85 @@
         "is_official_portal": true
       }
     ],
-    "download_notification": [],
+    "download_notification": [
+      {
+        "label": "Download CBAT Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://doc.sarkariresults.org.in/RRB_ALP_CBAT_ExamDate_01102026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download CBT II Exam Notice",
+        "text": "Download PDF",
+        "url": "https://www.rrbpatna.gov.in/pdf/Notice%20on%20Tentative%20date_CBT-2_English.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Vacancy Increase Notice",
+        "text": "Download PDF",
+        "url": "https://rrbbhopal.gov.in/2026/CEN%2001-2025_Corrigendum%20No.2_English.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Vacancy Increase Notice",
+        "text": "Download PDF",
+        "url": "https://rrbbhopal.gov.in/2026/CEN%2001%202025%20Corrigendum%20No%202%20-%20HINDI.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Answer Key Notice",
+        "text": "Download PDF",
+        "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2026/03/Notice-on-Answer-Key-and-Raising-of-Objection-CEN-No.-01_2025ALP_Hindi_18.03.2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Re Schedule Candidate Exam Notice",
+        "text": "Download PDF",
+        "url": "https://rrbajmer.gov.in/Upload_PDF/Notice_on_Rescheduled_CBT_Patna_centre_English-639082337162118135.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Revised Exam Notice",
+        "text": "Download PDF",
+        "url": "https://www.rrbsiliguri.gov.in/hindi/downloads/2026_jan/notice_29a.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Exam Notice",
+        "text": "Download PDF",
+        "url": "https://rrbajmer.gov.in/Upload_PDF/Tentative%20dates_CEN%2001-2025(ALP)-639034683221181908.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Date Extended Notice",
+        "text": "Download PDF",
+        "url": "https://doc.sarkariresults.org.in/CorrigendumCEN012025ALPEnglish-638824224301710145.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Notification (English)",
+        "text": "Download PDF",
+        "url": "https://doc.sarkariresults.org.in/RRB_ALP_CEN_01_2025.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Notification (Hindi)",
+        "text": "Download PDF",
+        "url": "https://doc.sarkariresults.org.in/Final_CEN_01_2025_ALP.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      }
+    ],
     "download_admit_card": [
       {
         "label": "Download CBAT Exam City / Admit Card",
@@ -347,6 +171,27 @@
         "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/97789/login.html",
         "is_pdf": false,
         "is_official_portal": false
+      },
+      {
+        "label": "Download RRB Prayagraj CBT II Result",
+        "text": "Download PDF",
+        "url": "https://doc.sarkariresults.org.in/RRB_Prayagraj_CBT_Result_01102026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download RRB Mumbai CBT II Result",
+        "text": "Download PDF",
+        "url": "https://doc.sarkariresults.org.in/RRB_Mumbai_ALP_CBT_II_Result_2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download RRB Jammu CBT II Result",
+        "text": "Download PDF",
+        "url": "https://doc.sarkariresults.org.in/RRB_Jammu_ALP_CBT_II_01102026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
       },
       {
         "label": "Download RRB Ajmer Result",
@@ -452,6 +297,20 @@
         "url": "https://rrbahmedabad.gov.in/wp-content/uploads/2026/06/Cut-off-CBT-1-CEN-01-2025-shortlisting-of-candidates-for-CBT-2.pdf",
         "is_pdf": true,
         "is_official_portal": true
+      },
+      {
+        "label": "Download RRB Prayagraj Result",
+        "text": "Download PDF",
+        "url": "https://www.sarkariresult.com/wp-content/uploads/2026/06/rrb-prayagraj.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Rojgar Result",
+        "text": "Click Here",
+        "url": "https://rojgarresult.com/",
+        "is_pdf": false,
+        "is_official_portal": false
       }
     ],
     "download_syllabus": [],
@@ -473,27 +332,6 @@
         "is_official_portal": false
       },
       {
-        "label": "Download CBT II Exam Notice",
-        "text": "Download PDF",
-        "url": "https://www.rrbpatna.gov.in/pdf/Notice%20on%20Tentative%20date_CBT-2_English.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Vacancy Increase Notice",
-        "text": "Download PDF",
-        "url": "https://rrbbhopal.gov.in/2026/CEN%2001-2025_Corrigendum%20No.2_English.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Vacancy Increase Notice",
-        "text": "Download PDF",
-        "url": "https://rrbbhopal.gov.in/2026/CEN%2001%202025%20Corrigendum%20No%202%20-%20HINDI.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
         "label": "Download Answer Key",
         "text": "Click Here",
         "url": "https://rrb.digialm.com//EForms/configuredHtml/33128/97789/login.html",
@@ -506,34 +344,6 @@
         "url": "https://youtu.be/uyJyJ-LV8TQ",
         "is_pdf": false,
         "is_official_portal": false
-      },
-      {
-        "label": "Download Answer Key Notice",
-        "text": "Download PDF",
-        "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2026/03/Notice-on-Answer-Key-and-Raising-of-Objection-CEN-No.-01_2025ALP_Hindi_18.03.2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Re Schedule Candidate Exam Notice",
-        "text": "Download PDF",
-        "url": "https://rrbajmer.gov.in/Upload_PDF/Notice_on_Rescheduled_CBT_Patna_centre_English-639082337162118135.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Revised Exam Notice",
-        "text": "Download PDF",
-        "url": "https://www.rrbsiliguri.gov.in/hindi/downloads/2026_jan/notice_29a.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Exam Notice",
-        "text": "Download PDF",
-        "url": "https://rrbajmer.gov.in/Upload_PDF/Tentative%20dates_CEN%2001-2025(ALP)-639034683221181908.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
       }
     ]
   },
@@ -565,6 +375,34 @@
       "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/97789/login.html",
       "is_pdf": false,
       "is_official_portal": false
+    },
+    {
+      "label": "Download CBAT Exam Date Notice",
+      "text": "Download PDF",
+      "url": "https://doc.sarkariresults.org.in/RRB_ALP_CBAT_ExamDate_01102026.pdf",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "Download RRB Prayagraj CBT II Result",
+      "text": "Download PDF",
+      "url": "https://doc.sarkariresults.org.in/RRB_Prayagraj_CBT_Result_01102026.pdf",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "Download RRB Mumbai CBT II Result",
+      "text": "Download PDF",
+      "url": "https://doc.sarkariresults.org.in/RRB_Mumbai_ALP_CBT_II_Result_2026.pdf",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "Download RRB Jammu CBT II Result",
+      "text": "Download PDF",
+      "url": "https://doc.sarkariresults.org.in/RRB_Jammu_ALP_CBT_II_01102026.pdf",
+      "is_pdf": true,
+      "is_official_portal": true
     },
     {
       "label": "Download CBT II Answer Key",
@@ -707,6 +545,13 @@
       "is_official_portal": true
     },
     {
+      "label": "Download RRB Prayagraj Result",
+      "text": "Download PDF",
+      "url": "https://www.sarkariresult.com/wp-content/uploads/2026/06/rrb-prayagraj.pdf",
+      "is_pdf": true,
+      "is_official_portal": false
+    },
+    {
       "label": "Download Vacancy Increase Notice",
       "text": "Download PDF",
       "url": "https://rrbbhopal.gov.in/2026/CEN%2001-2025_Corrigendum%20No.2_English.pdf",
@@ -791,11 +636,53 @@
       "is_official_portal": true
     },
     {
+      "label": "Download Date Extended Notice",
+      "text": "Download PDF",
+      "url": "https://doc.sarkariresults.org.in/CorrigendumCEN012025ALPEnglish-638824224301710145.pdf",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "Download FAQ",
+      "text": "Download PDF",
+      "url": "https://doc.sarkariresults.org.in/FAQ%20CEN%2001-2025%20(ALP)_English.pdf",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "Download FAQ",
+      "text": "Download PDF",
+      "url": "https://doc.sarkariresults.org.in/RRBA_LP_FAQ_Hindi_2025.pdf",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "Download Notification (English)",
+      "text": "Download PDF",
+      "url": "https://doc.sarkariresults.org.in/RRB_ALP_CEN_01_2025.pdf",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "Download Notification (Hindi)",
+      "text": "Download PDF",
+      "url": "https://doc.sarkariresults.org.in/Final_CEN_01_2025_ALP.pdf",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
       "label": "Official Website",
       "text": "Click Here",
       "url": "https://indianrailways.gov.in/",
       "is_pdf": false,
       "is_official_portal": true
+    },
+    {
+      "label": "Rojgar Result",
+      "text": "Click Here",
+      "url": "https://rojgarresult.com/",
+      "is_pdf": false,
+      "is_official_portal": false
     },
     {
       "label": "Linkedin",

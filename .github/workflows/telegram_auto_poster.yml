@@ -45,6 +45,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "No history change to commit."
           else
-            git commit -m "Auto: Update Telegram posted history [skip ci]"
+            git commit -m "Auto: Update Telegram posted history"
             git push
           fi

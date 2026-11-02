@@ -39,26 +39,91 @@ HEADERS = {
     'Accept-Language': 'en-US,en;q=0.9,hi;q=0.8'
 }
 
-def sync_live_portal():
-    print("[*] Fetching live homepage strictly from primary source https://sarkariresult.com.cm...")
-    cols = None
-    for attempt in range(3):
-        try:
-            res = requests.get('https://sarkariresult.com.cm', headers=HEADERS, timeout=15)
-            res.encoding = 'utf-8'
-            soup = BeautifulSoup(res.text, 'html.parser')
-            cols = extract_columns_from_soup(soup)
-            if cols.get('admit_cards') and len(cols['admit_cards']) > 0:
+def fetch_category_links(section_url, max_items=30):
+    try:
+        r = requests.get(section_url, headers=HEADERS, timeout=12)
+        if r.status_code != 200:
+            return []
+        soup = BeautifulSoup(r.text, 'html.parser')
+        content = soup.find('div', id='content') or soup
+        items = []
+        seen_slugs = set()
+        
+        for a in content.find_all('a', href=True):
+            raw_title = clean_text(a.get_text(strip=True))
+            href = a['href'].strip()
+            if not raw_title or len(raw_title) < 5:
+                continue
+            if any(k in raw_title.lower() for k in ['sarkari result', 'telegram', 'whatsapp', 'youtube', 'apple', 'android', 'view more', 'click here', 'home', 'contact']):
+                continue
+            if not any(k in href for k in ['sarkariresult.com', '/2026/', '/2025/', '/2027/', '/ssc/', '/upsc/', '/railway/', '/force/', '/bank/']):
+                continue
+
+            parsed = urlparse(href)
+            slug = re.sub(r'\.html?$', '', os.path.basename(parsed.path.rstrip('/')))
+            if not slug or slug in seen_slugs or slug in ['latestjob', 'admitcard', 'result', 'answerkey', 'syllabus', 'admission', 'important']:
+                continue
+
+            clean_title = re.sub(r'\s*\|\s*Last Date\s*:\s*[\d/]+', '', raw_title, flags=re.I).strip()
+            seen_slugs.add(slug)
+            items.append({
+                'title': clean_title,
+                'href': href if href.startswith('http') else ('https://www.sarkariresult.com' + href),
+                'slug': slug
+            })
+            if len(items) >= max_items:
                 break
-        except Exception as e:
-            print(f"[-] Attempt {attempt+1} failed reaching https://sarkariresult.com.cm: {e}")
-            time.sleep(2)
+        return items
+    except Exception as e:
+        print(f"[-] Error fetching {section_url}: {e}")
+        return []
+
+def sync_live_portal():
+    print("[*] Fetching live homepage strictly from official source https://www.sarkariresult.com...")
+    cols = None
+    try:
+        official_jobs = fetch_category_links('https://www.sarkariresult.com/latestjob/', 30)
+        official_admits = fetch_category_links('https://www.sarkariresult.com/admitcard/', 30)
+        official_results = fetch_category_links('https://www.sarkariresult.com/result/', 30)
+        
+        if official_jobs and official_admits:
+            cols = {
+                'latest_jobs': official_jobs,
+                'admit_cards': official_admits,
+                'results': official_results,
+                'admission': fetch_category_links('https://www.sarkariresult.com/admission/', 20),
+                'syllabus': fetch_category_links('https://www.sarkariresult.com/syllabus/', 20),
+                'answer_keys': fetch_category_links('https://www.sarkariresult.com/answerkey/', 20),
+                'documents': fetch_category_links('https://www.sarkariresult.com/important/', 20),
+                'tenth_iti_jobs': [],
+                'outsourcing_jobs': []
+            }
+            for it in cols['latest_jobs']:
+                t_low = it['title'].lower()
+                if any(k in t_low for k in ['10th', '12th', 'iti', 'apprentice', 'driver', 'constable', 'safai', 'tradesman']):
+                    cols['tenth_iti_jobs'].append(it)
+                if any(k in t_low for k in ['ecce', 'educator', 'outsourcing', 'contract', 'contractual', 'guest teacher']):
+                    cols['outsourcing_jobs'].append(it)
+            print(f"[OK] Live official extracted: Admit Cards: {len(cols['admit_cards'])}, Results: {len(cols['results'])}, Latest Jobs: {len(cols['latest_jobs'])}, Documents: {len(cols.get('documents', []))}, Admission: {len(cols.get('admission', []))}, 10th/ITI: {len(cols.get('tenth_iti_jobs', []))}, Outsourcing: {len(cols.get('outsourcing_jobs', []))}, Syllabus: {len(cols.get('syllabus', []))}")
+    except Exception as e:
+        print(f"[-] Error reaching official www.sarkariresult.com: {e}")
 
     if not cols or not cols.get('admit_cards'):
-        print("[-] Primary source https://sarkariresult.com.cm temporary network pause.")
-        return
+        print("[*] Falling back to backup source https://sarkariresult.com.cm...")
+        for attempt in range(3):
+            try:
+                res = requests.get('https://sarkariresult.com.cm', headers=HEADERS, timeout=15)
+                res.encoding = 'utf-8'
+                soup = BeautifulSoup(res.text, 'html.parser')
+                cols = extract_columns_from_soup(soup)
+                if cols.get('admit_cards') and len(cols['admit_cards']) > 0:
+                    break
+            except Exception as e:
+                time.sleep(2)
 
-    print(f"[OK] Live extracted: Admit Cards: {len(cols['admit_cards'])}, Results: {len(cols['results'])}, Latest Jobs: {len(cols['latest_jobs'])}, Documents: {len(cols.get('documents', []))}, Admission: {len(cols.get('admission', []))}, 10th/ITI: {len(cols.get('tenth_iti_jobs', []))}, Outsourcing: {len(cols.get('outsourcing_jobs', []))}, Syllabus: {len(cols.get('syllabus', []))}")
+    if not cols or not cols.get('admit_cards'):
+        print("[-] Primary sources temporary network pause.")
+        return
 
     # Load master index
     master_posts = []
