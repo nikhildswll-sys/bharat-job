@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-nzp-vacancy-2026-3-consultant-31-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "31/10/2026",
+        "title": "NZP Vacancy 2026 - 3 Consultant",
+        "post_name": "Consultant",
+        "vacancies": "3 Posts",
+        "qualification": "B.Arch, B.Tech/B.E, M.Arch, M.E/M.Tech, M.Phil/Ph.D, M.Sc",
+        "last_date": "22-11-2026",
+        "notification_url": "https://nzpnewdelhi.gov.in/system/tenders/document_ens/000/000/058/original/Circular.pdf?1793442536=",
+        "apply_url": "https://nzpnewdelhi.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ongc-vacancy-2026-3047-apprentice-31-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -93,23 +110,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "20-11-2026",
         "notification_url": "https://apprenticeshipindia.gov.in/",
         "apply_url": "https://apprenticeshipindia.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-nzp-vacancy-2026-3-zoo-design-consu-31-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "31/10/2026",
-        "title": "NZP Vacancy 2026 - 3 Zoo Design Consultant, Animal Health and Welfare Consultant and More",
-        "post_name": "Zoo Design Consultant, Animal Health and Welfare Consultant and More",
-        "vacancies": "3 Posts",
-        "qualification": "M.Phil/Ph.D, B.Tech/B.E, M.E/M.Tech, M.Sc, B.Arch, M.Arch",
-        "last_date": "22-11-2026",
-        "notification_url": "https://nzpnewdelhi.gov.in/system/tenders/document_ens/000/000/058/original/Circular.pdf?1793442536=",
-        "apply_url": "https://nzpnewdelhi.gov.in",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-aees-vacancy-2026-254-pgt-tgt-prt-a-27-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "27/10/2026",
+        "title": "AEES Vacancy 2026 - 254 PGT, TGT, PRT and More",
+        "post_name": "PGT, TGT, PRT and More",
+        "vacancies": "254 Posts",
+        "qualification": "B.Ed, 12TH, Any Masters Degree, M.Ed, M.E/M.Tech, MCA",
+        "last_date": "22-11-2026",
+        "notification_url": "https://aees.gov.in/",
+        "apply_url": "https://aees.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-ongc-vacancy-2026-3047-apprentice-31-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "17-11-2026",
         "notification_url": "https://www.pdkv.ac.in/Recruitment/adcoagadchiroli_advt_1244_301026.pdf",
         "apply_url": "https://coasonapur.pdkv.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-mmrcl-vacancy-2026-35-junior-engine-31-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "31/10/2026",
-        "title": "MMRCL Vacancy 2026 - 35 Junior Engineer, Assistant Engineer and More",
-        "post_name": "Junior Engineer, Assistant Engineer and More",
-        "vacancies": "35 Posts",
-        "qualification": "Graduate, B.Tech/B.E, CA, Diploma, MCA",
-        "last_date": "30-11-2026",
-        "notification_url": "https://mmrcl-private.s3.amazonaws.com/media/private/hr/advertisement/Advt_04-2026_kOHebu8.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6ODU52H5SW2BT6CA%2F20261031%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261031T042140Z&X-Amz-Expires=10800&X-Amz-SignedHeaders=host&X-Amz-Signature=1d7495fc55e3d7168072dc132d0d86ac8677ed68134deeb7ae559c0ad86ca9d4",
-        "apply_url": "https://mmrcl-private.s3.amazonaws.com/media/private/hr/advertisement/Advt_04-2026_kOHebu8.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6ODU52H5SW2BT6CA%2F20261031%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261031T042140Z&X-Amz-Expires=10800&X-Amz-SignedHeaders=host&X-Amz-Signature=1d7495fc55e3d7168072dc132d0d86ac8677ed68134deeb7ae559c0ad86ca9d4",
         "status": "Application Open"
     },
     {
