@@ -48,7 +48,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "No video updates to commit."
           else
-            git commit -m "Auto: Daily 11:00 AM IST YouTube classes & news sync [skip ci]"
+            git commit -m "Auto: Daily 11:00 AM IST YouTube classes & news sync"
             git push
           fi
 

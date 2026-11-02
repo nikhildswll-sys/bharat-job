@@ -42,7 +42,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "No newspaper changes to commit."
           else
-            git commit -m "Auto: Daily 6:00 AM IST Interactive Newspaper & Headlines Update [skip ci]"
+            git commit -m "Auto: Daily 6:00 AM IST Interactive Newspaper & Headlines Update"
             git pull --rebase origin main || true
             git push || true
           fi
