@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-income-tax-delhi-vacancy-2026-119-m-14-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "14/10/2026",
+        "title": "Income Tax Delhi Vacancy 2026 - 119 MTS, Stenographer and More",
+        "post_name": "MTS, Stenographer and More",
+        "vacancies": "119 Posts",
+        "qualification": "Any Graduate, 12TH, 10TH",
+        "last_date": "10-11-2026",
+        "notification_url": "https://www.incometaxdelhi.gov.in/",
+        "apply_url": "https://www.incometaxdelhi.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ilbs-vacancy-2026-2-project-researc-02-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "29-11-2026",
         "notification_url": "https://seepz.gov.in/uploads/17933772616ae4c3edaf241_Vacancy%20Circular%2030.10.2026.pdf",
         "apply_url": "http://sezindia.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-aiims-vacancy-2026-17-project-resea-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "AIIMS Vacancy 2026 - 17 Project Research Scientist, Project Technical Support and More",
-        "post_name": "Project Research Scientist, Project Technical Support and More",
-        "vacancies": "17 Posts",
-        "qualification": "Post Graduate, BSW, M.A, M.Phil/Ph.D, M.Sc",
-        "last_date": "11-11-2026",
-        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/CDER%20PM%20&%20PTS%2030-10-26.pdf",
-        "apply_url": "https://aiims.edu",
         "status": "Application Open"
     },
     {
@@ -844,6 +844,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "rajasthan-aiims-jodhpur-vacancy-2026-1-projec-02-11-2026",
+        "state_id": "rajasthan",
+        "state_name": "Rajasthan",
+        "state_badge": "Rajasthan",
+        "state_color": "orange",
+        "official_portal": "https://rsmssb.rajasthan.gov.in",
+        "post_date": "02/11/2026",
+        "title": "AIIMS Jodhpur Vacancy 2026 - 1 Project staff Nurse (Project Nurse-II)",
+        "post_name": "Project staff Nurse (Project Nurse-II)",
+        "vacancies": "1 Posts",
+        "qualification": "Diploma, GNM",
+        "last_date": "10-11-2026",
+        "notification_url": "https://aiimsjodhpur.edu.in/recruitment/Research/2026/1793597230_Project%20Nurse%20Staff%20recruitment%2002%20Nov%202026_261102_101556.pdf",
+        "apply_url": "http://aiimsjodhpur.edu.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "rajasthan-rites-vacancy-2026-10-assistant-man-31-10-2026",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
@@ -1079,23 +1096,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "07-11-2026",
         "notification_url": "https://www.rashtriyamilitaryschools.edu.in/",
         "apply_url": "https://www.rashtriyamilitaryschools.edu.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "rajasthan-curaj-vacancy-2026-vice-chancellor-23-10-2026",
-        "state_id": "rajasthan",
-        "state_name": "Rajasthan",
-        "state_badge": "Rajasthan",
-        "state_color": "orange",
-        "official_portal": "https://rsmssb.rajasthan.gov.in",
-        "post_date": "23/10/2026",
-        "title": "CURAJ Vacancy 2026 - Vice-Chancellor",
-        "post_name": "Vice-Chancellor",
-        "vacancies": "Not Mentioned",
-        "qualification": "Other",
-        "last_date": "21-11-2026",
-        "notification_url": "https://curaj.ac.in/sites/default/files/Bilingual%20(CU%20Rajasthan)-Approved%20Advertisement.pdf",
-        "apply_url": "https://vcrec.samarth.ac.in/index.php/",
         "status": "Application Open"
     },
     {
