@@ -18,9 +18,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-2",
-            "title": "2 November 2026 | The Hindu Analysis in Hindi | Daily Current Affairs Analysis | UPSC Atul Jain",
-            "channel": "Let's Crack UPSC CSE Hindi",
-            "videoId": "bYF5OwnUzqY",
+            "title": "The Hindu Editorial & Current Affairs Analysis | UPSC Atul Jain",
+            "channel": "UPSC Hindi Atul Jain",
+            "videoId": "njvhbG8tZp0",
             "duration": "55:30",
             "badge": "EDITORIAL ANALYSIS",
             "description": "Deep dive into today's major editorial columns, international relations, economic policies, and governance developments."
@@ -116,93 +116,19 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "english",
             "name": "English Grammar, Vocab & Comprehension",
             "description": "Essential 120 grammar rules, cloze tests, error detection, and daily root words vocabulary.",
-            "videos": [
-                {
-                    "id": "eng-cfYBvFHge94",
-                    "title": "अनोखा app 😱❤️ #neetumam #english #spokenenglish #learnenglish #ytshorts #viralshorts #ytviral #ssc",
-                    "channel": "KD SUCCESS ZONE",
-                    "videoId": "cfYBvFHge94",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
-                },
-                {
-                    "id": "eng-s4bEQVN5vu8",
-                    "title": "🔥Neetu Singh English Class Notes 2026 edition Free PDF👍#cgl #ssc #motivation#neetumam #shorts",
-                    "channel": "FACT ZONETUBE",
-                    "videoId": "s4bEQVN5vu8",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "hindi",
             "name": "Hindi Vyakaran (General Hindi)",
             "description": "Special Hindi grammar coverage for UP Police, SSC GD, CTET, and State SI examinations.",
-            "videos": [
-                {
-                    "id": "hin-OYwCszNlJ00",
-                    "title": "UP CONSTABLE HINDI VYAKARAN MARATHON CLASS | UP POLICE HINDI VYAKARAN | UPP HINDI CLASS - VIVEK SIR",
-                    "channel": "Examपुर",
-                    "videoId": "OYwCszNlJ00",
-                    "duration": "50:00",
-                    "views": "Top Class",
-                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
-                    "tags": [
-                        "Hindi Vyakaran",
-                        "Sandhi",
-                        "Samas",
-                        "Ras Chhand"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "computer",
             "name": "Computer Awareness & Practical",
             "description": "Tier-2 qualifying computer marathons, MS Office shortcuts, hardware, and networking basics.",
-            "videos": [
-                {
-                    "id": "comp-edFzb1IMelA",
-                    "title": "RRB NTPC GRAD & UG | PYQ SERIES | GEOGRAPHY | LEC : 1 | PARMAR SIR",
-                    "channel": "PARMAR RAILWAY",
-                    "videoId": "edFzb1IMelA",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
-                    "tags": [
-                        "MS Office",
-                        "Networking",
-                        "Computer Theory"
-                    ]
-                },
-                {
-                    "id": "comp-lkC02qm0_lo",
-                    "title": "RRB NTPC | GK PYQ SERIES | अब GEOGRAPHY की बारी",
-                    "channel": "PARMAR RAILWAY",
-                    "videoId": "lkC02qm0_lo",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
-                    "tags": [
-                        "MS Office",
-                        "Networking",
-                        "Computer Theory"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "physical",
