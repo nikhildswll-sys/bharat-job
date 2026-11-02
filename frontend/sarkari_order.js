@@ -1,14 +1,15 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "rrb-ntpc-inter-level-07-2026",
+    "bpsc-school-teacher-tre-4-0-2026",
+    "railway-rrb-station-master-2026",
+    "upessc-prt-assistant-teacher-2026",
+    "ongc-apprentice-2026",
     "bihar-bceceb-sr-resident-tutor-phase-3-2026",
     "aees-teaching-various-post-2026",
     "afcat-01-2027-nov26",
-    "bpsc-school-teacher-tre-4-0-2026",
-    "rrb-ntpc-inter-level-07-2026",
-    "railway-rrb-station-master-2026",
     "rrb-ntpc-graduate-level-06-2026",
     "upessc-up-tgt-2026",
-    "upessc-prt-assistant-teacher-2026",
     "armed-forces-afms-ssc-medical-officer-2026",
     "nta-jee-mains-session-i-2027",
     "uppsc-ro-aro-oct26",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrc-nwr-apprentice-2026",
     "bhel-artisan-various-trade-post-2026",
     "dsssb-sweeper-chowkidar-2026",
-    "rrb-isolated-categories-2026",
-    "isro-sdsc-shar-various-post-2026"
+    "rrb-isolated-categories-2026"
   ],
   "admit_cards": [
     "rrb-ntpc-inter-level-2025",
@@ -98,10 +98,10 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-pharmacist-ayurvedic-2024"
   ],
   "syllabus": [
-    "bpsc-school-teacher-tre-4-0-2026",
     "rrb-ntpc-inter-level-07-2026",
-    "rrb-ntpc-graduate-level-06-2026",
+    "bpsc-school-teacher-tre-4-0-2026",
     "upessc-prt-assistant-teacher-2026",
+    "rrb-ntpc-graduate-level-06-2026",
     "rrb-je-2026",
     "isro-icrb-scientist-engineer-2026",
     "bihar-stet-2026",

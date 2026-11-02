@@ -2119,6 +2119,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-bccl-vacancy-2026-1-full-time-advis-02-11-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "02/11/2026",
+        "title": "BCCL Vacancy 2026 - 1 Full-time Advisor (Excavation)",
+        "post_name": "Full-time Advisor (Excavation)",
+        "vacancies": "1 Posts",
+        "qualification": "B.Tech/B.E",
+        "last_date": "16-11-2026",
+        "notification_url": "https://secl-cil.in/writereaddata/aeee6e126c15241d2032826c8401afd6a7783d6d47ed0e92dbe3199ccffd4bb5.pdf",
+        "apply_url": "https://secl-cil.in/writereaddata/aeee6e126c15241d2032826c8401afd6a7783d6d47ed0e92dbe3199ccffd4bb5.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-jshps-vacancy-2026-637-assistant-bl-02-11-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2354,23 +2371,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "21-11-2026",
         "notification_url": "https://cdn.s3waas.gov.in/s337f0e884fbad9667e38940169d0a3c95/uploads/17933632561062.pdf",
         "apply_url": "https://cdn.s3waas.gov.in/s337f0e884fbad9667e38940169d0a3c95/uploads/17933632561062.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-cuj-vacancy-2026-1-assistant-profes-30-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "30/10/2026",
-        "title": "CUJ Vacancy 2026 - 1 Assistant Professor (Temporary)",
-        "post_name": "Assistant Professor (Temporary)",
-        "vacancies": "1 Posts",
-        "qualification": "Post Graduate, M.Phil/Ph.D",
-        "last_date": "03-11-2026",
-        "notification_url": "https://cuj.ac.in/file/WALK-IN-INTERVIEW%20-ASSISTANT%20PROFESSOR%20(TEMPORARY)ENGLISH.pdf",
-        "apply_url": "https://cuj.ac.in",
         "status": "Application Open"
     },
     {
