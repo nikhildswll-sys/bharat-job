@@ -1400,8 +1400,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "1 Posts",
         "qualification": "B.Tech/B.E, MBA/PGDM",
         "last_date": "17-11-2026",
-        "notification_url": "https://hssc.gov.in",
-        "apply_url": "https://hssc.gov.in",
+        "notification_url": "https://www.recpdcl.in/assets/data/vacancy/EoI_Engagement_of_01_Consultant_RE_29102026.pdf",
+        "apply_url": "https://www.recpdcl.in/assets/data/vacancy/EoI_Engagement_of_01_Consultant_RE_29102026.pdf",
         "status": "Application Open"
     },
     {

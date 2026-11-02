@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "mp-police-si-subedar-2026"
   ],
   "results": [
+    "upsssc-pet-2026",
     "upsc-geo-scientist-2026",
     "up-co-operative-bank-various-post-2026",
     "bihar-bpsc-aes-2025",
@@ -77,10 +78,10 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-nda-2-2026",
     "dsssb-primary-teacher-prt-recruitment-2025-last-date",
     "upessc-principal-2026",
-    "upsssc-cane-supervisor-2026",
-    "upsssc-moharir-2022"
+    "upsssc-cane-supervisor-2026"
   ],
   "answer_keys": [
+    "upsssc-pet-2026",
     "isro-assistant-2026",
     "rrb-section-controller-03-2026",
     "rrb-technician-2026",
@@ -94,8 +95,7 @@ window.SARKARI_SLUG_ORDER = {
     "airforce-group-y-medical-assistant-airmen-intake-02-2027",
     "indian-airforce-agniveer-vayu-intake-02-2027",
     "patna-high-court-assistant-2026",
-    "ssc-stenographer-2026",
-    "upsssc-pharmacist-ayurvedic-2024"
+    "ssc-stenographer-2026"
   ],
   "syllabus": [
     "rrb-ntpc-inter-level-07-2026",
