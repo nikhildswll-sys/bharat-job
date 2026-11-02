@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-sbi-vacancy-2026-7-chief-manager-pr-03-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "03/11/2026",
+        "title": "SBI Vacancy 2026 - 7 Chief Manager (Product & Research - Forex & Rupee Derivatives), Manager (Product & Resear...",
+        "post_name": "Chief Manager (Product & Research - Forex & Rupee Derivatives), Manager (Product & Research Analyst)",
+        "vacancies": "7 Posts",
+        "qualification": "MBA/PGDM, CA, ICWA, PGDBM, PGDBA, PGDM",
+        "last_date": "23-11-2026",
+        "notification_url": "https://sbi.bank.in/documents/77530/57941334/FINAL+ADVT+CRPD+_SCO_2026-27_26_GMU.pdf/ade1acc4-609b-5c9a-ed89-670e70d0a82c?t=1793600742622",
+        "apply_url": "https://sbi.bank.in/documents/77530/57941334/FINAL+ADVT+CRPD+_SCO_2026-27_26_GMU.pdf/ade1acc4-609b-5c9a-ed89-670e70d0a82c?t=1793600742622",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-echs-vacancy-2026-1-officer-in-char-02-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "20-11-2026",
         "notification_url": "https://apprenticeshipindia.gov.in/",
         "apply_url": "https://apprenticeshipindia.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-tiss-vacancy-2026-1-female-social-w-02-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "02/11/2026",
-        "title": "TISS Vacancy 2026 - 1 Female Social Worker",
-        "post_name": "Female Social Worker",
-        "vacancies": "1 Posts",
-        "qualification": "MSW",
-        "last_date": "15-11-2026",
-        "notification_url": "https://tiss.ac.in/uploads/files/Advt__Female_Social_Worker__Chhatrapati_Sambhaji_Nagar_Prison__Prayas.pdf",
-        "apply_url": "https://tiss.ac.in/",
         "status": "Application Open"
     },
     {
