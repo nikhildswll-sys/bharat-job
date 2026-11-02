@@ -1099,6 +1099,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-abv-iiitm-vacancy-2026-1-research-a-02-11-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "02/11/2026",
+        "title": "ABV-IIITM Vacancy 2026 - 1 Research Assistant/Intern",
+        "post_name": "Research Assistant/Intern",
+        "vacancies": "1 Posts",
+        "qualification": "B.Tech/B.E",
+        "last_date": "10-11-2026",
+        "notification_url": "https://iiitm.ac.in/public/recruitments/attachments/rnEpZ6iGgBYjtRWllSqvbKBAPBS1vbohGvkBzdvJ.pdf",
+        "apply_url": "https://iiitm.ac.in/public/recruitments/attachments/rnEpZ6iGgBYjtRWllSqvbKBAPBS1vbohGvkBzdvJ.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-iit-indore-vacancy-2026-1-project-a-02-11-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1334,23 +1351,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "09-11-2026",
         "notification_url": "https://iimidr.ac.in/careers/recruitment-notification-no-07-2026-hiring-of-research-associate-for-the-research-project-weaving-tenets-of-third-place-evangelism/",
         "apply_url": "https://iimidr.ac.in/careers/recruitment-notification-no-07-2026-hiring-of-research-associate-for-the-research-project-weaving-tenets-of-third-place-evangelism/",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-mppgcl-vacancy-2026-29-electrician--30-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "30/10/2026",
-        "title": "MPPGCL Vacancy 2026 - 29 Electrician, Fitter and More",
-        "post_name": "Electrician, Fitter and More",
-        "vacancies": "29 Posts",
-        "qualification": "ITI",
-        "last_date": "20-11-2026",
-        "notification_url": "https://mppgcl.mp.gov.in/CAREER/ITI_APPRENTICE_ADVT_ATPS_MPPGCL_CHACHAI_441_21102026.pdf",
-        "apply_url": "https://apprenticeshipindia.gov.in",
         "status": "Application Open"
     },
     {
