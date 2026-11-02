@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ilbs-vacancy-2026-2-project-researc-02-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "02/11/2026",
+        "title": "ILBS Vacancy 2026 - 2 Project research Scientist-III (Non-Medical)",
+        "post_name": "Project research Scientist-III (Non-Medical)",
+        "vacancies": "2 Posts",
+        "qualification": "Post Graduate, M.Phil/Ph.D",
+        "last_date": "18-11-2026",
+        "notification_url": "https://www.ilbs.in/images/media/advt_for_various_post_under_project_02_11_2026.pdf",
+        "apply_url": "https://www.ilbs.in/images/media/advt_for_various_post_under_project_02_11_2026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-income-tax-delhi-vacancy-2026-119-m-14-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -93,23 +110,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10-11-2026",
         "notification_url": "https://www.incometaxdelhi.gov.in/",
         "apply_url": "https://www.incometaxdelhi.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ilbs-vacancy-2026-2-project-researc-02-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "02/11/2026",
-        "title": "ILBS Vacancy 2026 - 2 Project research Scientist-III (Non-Medical)",
-        "post_name": "Project research Scientist-III (Non-Medical)",
-        "vacancies": "2 Posts",
-        "qualification": "M.Phil/Ph.D, Post Graduate",
-        "last_date": "18-11-2026",
-        "notification_url": "https://www.ilbs.in/images/media/advt_for_various_post_under_project_02_11_2026.pdf",
-        "apply_url": "https://www.ilbs.in/images/media/advt_for_various_post_under_project_02_11_2026.pdf",
         "status": "Application Open"
     },
     {
@@ -1619,7 +1619,7 @@ window.ROZGAR_STATE_JOBS = [
         "title": "ECHS Mumbai Vacancy 2026 - 36 Clerk, DEO and More",
         "post_name": "Clerk, DEO and More",
         "vacancies": "36 Posts",
-        "qualification": "10TH, 12TH, 8TH, Graduate, Post Graduate, B.Pharma, B.Sc, BDS, BPT, Diploma, DMLT, GNM, MBBS, MS/MD",
+        "qualification": "BDS, B.Pharma, B.Sc, MBBS, Diploma, 12TH, 10TH, GNM, 8TH, BPT, MS/MD, DMLT",
         "last_date": "27-11-2026",
         "notification_url": "https://www.echs.gov.in/assets/advertisement/Advt%20for%20Stn%20HQ%20INS%20Angra%20on%2027%20Nov.pdf",
         "apply_url": "https://www.echs.gov.in",
@@ -1864,6 +1864,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "punjab-scl-vacancy-2026-83-technician-tech-21-10-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "21/10/2026",
+        "title": "SCL Vacancy 2026 - 83 Technician, Technical Assistant and More",
+        "post_name": "Technician, Technical Assistant and More",
+        "vacancies": "83 Posts",
+        "qualification": "Any Graduate, BCA, B.Sc, Diploma, ITI, 12TH, Any Post Graduate, MBA/PGDM",
+        "last_date": "30-11-2026",
+        "notification_url": "https://www.scl.gov.in/career/Advertisement30102026.pdf",
+        "apply_url": "https://www.scl.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "punjab-pesco-vacancy-2026-deputy-general-m-31-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -2099,23 +2116,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "02-11-2026",
         "notification_url": "https://www.punjabiuniversity.ac.in/Pages/SF/TQR/PC8B7D283.pdf",
         "apply_url": "https://www.punjabiuniversity.ac.in/Pages/SF/TQR/PC8B7D283.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-hbch-rc-vacancy-2026-1-one-year-fel-22-10-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "22/10/2026",
-        "title": "HBCH&RC Vacancy 2026 - 1 One Year Fellow",
-        "post_name": "One Year Fellow",
-        "vacancies": "1 Posts",
-        "qualification": "MS/MD",
-        "last_date": "03-11-2026",
-        "notification_url": "https://tmc.gov.in/postmaster/ViewFile?FileId=sJwrG8IlkIobMny6NHw3wA==",
-        "apply_url": "https://tmc.gov.in",
         "status": "Application Open"
     },
     {
