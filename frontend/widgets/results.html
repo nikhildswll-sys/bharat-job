@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>RozgarOne 🏆 Sarkari Results Radar Widget</title>
+    <link rel="manifest" href="/manifest.json">
+    <link rel="stylesheet" href="../assets/tailwind.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: transparent;
+            margin: 0;
+            padding: 8px;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+        .widget-card {
+            background: linear-gradient(135deg, #064e3b 0%, #065f46 100%);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.4);
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen sm:min-h-0">
+    <div class="widget-card w-full max-w-sm rounded-3xl p-4 text-white overflow-hidden flex flex-col justify-between">
+        <!-- Widget Header -->
+        <div class="flex items-center justify-between pb-2.5 mb-2.5 border-b border-white/10">
+            <div class="flex items-center gap-2">
+                <div class="w-7 h-7 rounded-xl bg-emerald-600 flex items-center justify-center text-xs font-black shadow-xs">
+                    🏆
+                </div>
+                <div>
+                    <h1 class="text-xs font-black tracking-wide uppercase text-white flex items-center gap-1.5">
+                        Results Radar <span class="w-1.5 h-1.5 rounded-full bg-emerald-300 animate-pulse"></span>
+                    </h1>
+                    <span class="text-[9px] text-emerald-200 font-bold">Declared Merit Lists & Scores</span>
+                </div>
+            </div>
+            <a href="../results.html" target="_top" class="text-[10px] font-extrabold bg-emerald-500/20 hover:bg-emerald-500/40 text-emerald-200 border border-emerald-400/30 px-2.5 py-1 rounded-full transition-all">
+                All Results &rarr;
+            </a>
+        </div>
+
+        <!-- Dynamic Live Results Feed -->
+        <div id="resultsList" class="flex flex-col gap-2 min-h-[160px]">
+            <div class="animate-pulse flex flex-col gap-2">
+                <div class="h-9 bg-white/5 rounded-xl"></div>
+                <div class="h-9 bg-white/5 rounded-xl"></div>
+                <div class="h-9 bg-white/5 rounded-xl"></div>
+                <div class="h-9 bg-white/5 rounded-xl"></div>
+            </div>
+        </div>
+
+        <!-- Widget Footer -->
+        <div class="pt-2.5 mt-2.5 border-t border-white/10 flex items-center justify-between text-[10px] text-slate-300 font-bold">
+            <span id="updateTime">Syncing...</span>
+            <a href="../results.html" target="_top" class="text-emerald-300 hover:text-white transition-colors">
+                Scorecards &bull; Cut-Offs
+            </a>
+        </div>
+    </div>
+
+    <!-- Data Ingestion -->
+    <script src="../home_data.js"></script>
+    <script src="../sarkari_order.js"></script>
+    <script>
+        (function() {
+            function render() {
+                var container = document.getElementById('resultsList');
+                var items = [];
+                if (typeof window.SARKARI_ORDER !== 'undefined' && window.SARKARI_ORDER.results) {
+                    items = window.SARKARI_ORDER.results.slice(0, 4);
+                } else if (typeof window.HOME_DATA !== 'undefined' && window.HOME_DATA.results) {
+                    items = window.HOME_DATA.results.slice(0, 4);
+                }
+
+                if (items.length === 0) {
+                    items = [
+                        { title: "UPSSSC Stenographer 09/2023 Skill Test Result", link: "posts/upsssc-stenographer-2025.html" },
+                        { title: "RRB Section Controller Answer Key 2026", link: "posts/rrb-section-controller-03-2026.html" },
+                        { title: "Railway RRB Technician Answer Key 2026", link: "posts/rrb-technician-2026.html" },
+                        { title: "Supreme Court SPA Final Result 2026", link: "posts/supreme-court-spa-2026.html" }
+                    ];
+                }
+
+                var html = '';
+                items.forEach(function(item) {
+                    var title = item.title || item.name || '';
+                    var link = item.link || ('posts/' + item.slug + '.html');
+                    if (!link.startsWith('/') && !link.startsWith('http') && !link.startsWith('../')) {
+                        link = '../' + link;
+                    }
+                    html += '<a href="' + link + '" target="_top" class="group flex items-center justify-between p-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/5 hover:border-emerald-400/30 transition-all">' +
+                        '<div class="min-w-0 pr-2">' +
+                            '<h2 class="text-[11px] font-bold text-slate-100 group-hover:text-emerald-200 truncate">' + title + '</h2>' +
+                            '<span class="text-[9px] text-emerald-300 font-extrabold uppercase">Declared Online</span>' +
+                        '</div>' +
+                        '<span class="shrink-0 text-xs text-emerald-300 group-hover:translate-x-0.5 transition-transform">&rarr;</span>' +
+                    '</a>';
+                });
+
+                container.innerHTML = html;
+                var now = new Date();
+                document.getElementById('updateTime').innerText = 'Live ' + now.toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+            }
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', render);
+            } else {
+                render();
+            }
+        })();
+    </script>
+</body>
+</html>

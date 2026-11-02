@@ -52,5 +52,99 @@
       "type": "image/png",
       "purpose": "maskable"
     }
+  ],
+  "shortcuts": [
+    {
+      "name": "⚡ Latest Govt Jobs",
+      "short_name": "Latest Jobs",
+      "description": "Browse today's new Sarkari recruitment notices",
+      "url": "/?tab=jobs&source=shortcut",
+      "icons": [{ "src": "/assets/icon-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "🎟️ Admit Cards",
+      "short_name": "Admit Cards",
+      "description": "Download exam hall tickets and check city intimation",
+      "url": "/admit-card.html?source=shortcut",
+      "icons": [{ "src": "/assets/icon-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "🏆 Sarkari Results",
+      "short_name": "Results",
+      "description": "Check declared exam results and merit cut-offs",
+      "url": "/results.html?source=shortcut",
+      "icons": [{ "src": "/assets/icon-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "🎯 Prep Zone CBT Mock",
+      "short_name": "CBT Mock",
+      "description": "Take 100% free CBT mock tests & daily classes",
+      "url": "/prep.html?source=shortcut",
+      "icons": [{ "src": "/assets/icon-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "⏰ Closing Soon Alerts",
+      "short_name": "Closing Soon",
+      "description": "Forms closing in the next 24 to 72 hours",
+      "url": "/closing-soon.html?source=shortcut",
+      "icons": [{ "src": "/assets/icon-192x192.png", "sizes": "192x192" }]
+    }
+  ],
+  "widgets": [
+    {
+      "name": "⚡ Latest Sarkari Jobs Widget",
+      "short_name": "Jobs Widget",
+      "description": "Live top recruitment alerts on your home screen",
+      "tag": "rozgarone-jobs",
+      "template": "widgets/jobs.html",
+      "ms_ac_template": "widgets/jobs.html",
+      "data": "home_data.js",
+      "type": "text/html",
+      "screenshots": [{ "src": "/assets/icon-192x192.png", "sizes": "192x192", "label": "Jobs Widget" }]
+    },
+    {
+      "name": "🎟️ Admit Cards Radar Widget",
+      "short_name": "Admit Widget",
+      "description": "Hall tickets & exam dates released today",
+      "tag": "rozgarone-admit",
+      "template": "widgets/admit.html",
+      "ms_ac_template": "widgets/admit.html",
+      "data": "sarkari_order.js",
+      "type": "text/html",
+      "screenshots": [{ "src": "/assets/icon-192x192.png", "sizes": "192x192", "label": "Admit Widget" }]
+    },
+    {
+      "name": "🏆 Exam Results Radar Widget",
+      "short_name": "Results Widget",
+      "description": "Freshly declared results with direct score links",
+      "tag": "rozgarone-results",
+      "template": "widgets/results.html",
+      "ms_ac_template": "widgets/results.html",
+      "data": "sarkari_order.js",
+      "type": "text/html",
+      "screenshots": [{ "src": "/assets/icon-192x192.png", "sizes": "192x192", "label": "Results Widget" }]
+    },
+    {
+      "name": "🎯 Prep Zone CBT Quiz Widget",
+      "short_name": "Prep Widget",
+      "description": "Daily 10-Q CBT test & speed maths launcher",
+      "tag": "rozgarone-prep",
+      "template": "widgets/prep.html",
+      "ms_ac_template": "widgets/prep.html",
+      "data": "video_classes_data.js",
+      "type": "text/html",
+      "screenshots": [{ "src": "/assets/icon-192x192.png", "sizes": "192x192", "label": "Prep Widget" }]
+    },
+    {
+      "name": "⏰ 48-Hour Deadline Alert Widget",
+      "short_name": "Closing Widget",
+      "description": "Urgent recruitment notices ending within 48h",
+      "tag": "rozgarone-closing",
+      "template": "widgets/closing.html",
+      "ms_ac_template": "widgets/closing.html",
+      "data": "closing_data.js",
+      "type": "text/html",
+      "screenshots": [{ "src": "/assets/icon-192x192.png", "sizes": "192x192", "label": "Closing Widget" }]
+    }
   ]
 }

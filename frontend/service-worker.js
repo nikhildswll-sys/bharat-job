@@ -3,11 +3,17 @@
  * Bulletproof offline handling, instant live data updates, zero caching of stale job data
  */
 
-const CACHE_NAME = 'rozgarone-pwa-v20-20261101-live';
+const CACHE_NAME = 'rozgarone-pwa-v21-20261102-widgets-live';
 
 const PRECACHE_ASSETS = [
   '/favicon.ico',
   '/download-app.html',
+  '/widgets.html',
+  '/widgets/jobs.html',
+  '/widgets/admit.html',
+  '/widgets/results.html',
+  '/widgets/prep.html',
+  '/widgets/closing.html',
   '/manifest.json',
   '/assets/favicon-32x32.png',
   '/assets/favicon-48x48.png',
