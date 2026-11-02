@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-echs-vacancy-2026-1-officer-in-char-02-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/11/2026",
+        "title": "ECHS Vacancy 2026 - 1 Officer-In-Charge",
+        "post_name": "Officer-In-Charge",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate, M.Ed, Other",
+        "last_date": "20-11-2026",
+        "notification_url": "https://www.echs.gov.in/assets/advertisement/Advt%20for%20Stn%20CH%20Sambhajinagar%20on%2020%20Nov.pdf",
+        "apply_url": "https://www.echs.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-zp-nagpur-vacancy-2026-3-ayush-medi-02-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "15-11-2026",
         "notification_url": "https://tiss.ac.in/uploads/files/Advt__Female_Social_Worker__Chhatrapati_Sambhaji_Nagar_Prison__Prayas.pdf",
         "apply_url": "https://tiss.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-vnmkv-vacancy-2026-6-ai-ml-and-data-02-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "02/11/2026",
-        "title": "VNMKV Vacancy 2026 - 6 AI/ML and Data Science Lead, Geospatial and Remote Sensing Specialist and More",
-        "post_name": "AI/ML and Data Science Lead, Geospatial and Remote Sensing Specialist and More",
-        "vacancies": "6 Posts",
-        "qualification": "Graduate, B.Tech/B.E, Diploma, MBA/PGDM, M.E/M.Tech, M.Phil/Ph.D, MS/MD, PG Diploma",
-        "last_date": "16-11-2026",
-        "notification_url": "https://www.vnmkv.ac.in/uploads/advertise/6ae845ce00824_1793607118.pdf",
-        "apply_url": "https://www.vnmkv.ac.in",
         "status": "Application Open"
     },
     {
