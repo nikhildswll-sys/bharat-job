@@ -344,7 +344,7 @@ window.ROZGAR_STATE_JOBS = [
         "title": "UPPCL Vacancy 2026 - 7 Director",
         "post_name": "Director",
         "vacancies": "7 Posts",
-        "qualification": "B.Tech/B.E, Graduate, MBA/PGDM, B.Sc, B.A, ICWA",
+        "qualification": "Graduate, B.A, B.Sc, B.Tech/B.E, CA, ICWA, MBA/PGDM",
         "last_date": "21-11-2026",
         "notification_url": "https://uppcl.org/site/writereaddata/siteContent/202610312347281408ADVT%20Directors.pdf",
         "apply_url": "https://uppcl.org/site/writereaddata/siteContent/202610312347281408ADVT%20Directors.pdf",
