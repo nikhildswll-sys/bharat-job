@@ -1864,6 +1864,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "punjab-prsc-vacancy-2026-26-research-assoc-02-11-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "02/11/2026",
+        "title": "PRSC Vacancy 2026 - 26 Research Associate, Research Fellow and More",
+        "post_name": "Research Associate, Research Fellow and More",
+        "vacancies": "26 Posts",
+        "qualification": "Graduate, B.Sc, B.Tech/B.E, Diploma, M.Phil/Ph.D, PG Diploma",
+        "last_date": "17-11-2026",
+        "notification_url": "https://prsc.punjab.gov.in/images/Advertisements/Advt_5_2026DT1112026_GRAM_GROUP.pdf",
+        "apply_url": "https://www.prsc.punjab.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "punjab-iit-ropar-vacancy-2026-1-postdoctor-02-11-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -1878,23 +1895,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "15-11-2026",
         "notification_url": "https://www.iitrpr.ac.in/api/v2/files/download/229",
         "apply_url": "https://www.iitrpr.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-prsc-vacancy-2026-26-principal-proj-02-11-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "02/11/2026",
-        "title": "PRSC Vacancy 2026 - 26 Principal Project Associate, Research Scientist, Research Associate, Research Fellow, J...",
-        "post_name": "Principal Project Associate, Research Scientist, Research Associate, Research Fellow, Jr. Research Fellow, Geospatial Assistant and Project Assistant",
-        "vacancies": "26 Posts",
-        "qualification": "Diploma, B.Tech/B.E, M.Phil/Ph.D, B.Sc, PG Diploma, Graduate",
-        "last_date": "17-11-2026",
-        "notification_url": "https://prsc.punjab.gov.in/images/Advertisements/Advt_5_2026DT1112026_GRAM_GROUP.pdf",
-        "apply_url": "https://www.prsc.punjab.gov.in",
         "status": "Application Open"
     },
     {
