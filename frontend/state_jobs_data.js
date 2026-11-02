@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ncw-vacancy-2026-1-junior-technical-02-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "02/11/2026",
+        "title": "NCW Vacancy 2026 - 1 Junior Technical Experts (Legal)",
+        "post_name": "Junior Technical Experts (Legal)",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate, LLB, LLM",
+        "last_date": "03-12-2026",
+        "notification_url": "https://cdn.ncw.gov.in/wp-content/uploads/2026/11/NCW_Vacancy_Notice_03rd_November_2026.pdf",
+        "apply_url": "https://cdn.ncw.gov.in/wp-content/uploads/2026/11/NCW_Vacancy_Notice_03rd_November_2026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-anh-vacancy-2026-4-senior-resident-02-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "15-11-2026",
         "notification_url": "https://cabsec.gov.in/",
         "apply_url": "https://cabsec.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-dsssb-vacancy-2026-641-peon-persona-01-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "01/10/2026",
-        "title": "DSSSB Vacancy 2026 - 641 Peon, Personal Assistant and More",
-        "post_name": "Peon, Personal Assistant and More",
-        "vacancies": "641 Posts",
-        "qualification": "Any Graduate, 10TH",
-        "last_date": "04-11-2026",
-        "notification_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_adv_1.pdf",
-        "apply_url": "https://dsssbonline.nic.in/",
         "status": "Application Open"
     },
     {
