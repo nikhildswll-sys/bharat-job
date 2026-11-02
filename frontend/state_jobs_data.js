@@ -79,6 +79,40 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ilbs-vacancy-2026-2-project-researc-02-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "02/11/2026",
+        "title": "ILBS Vacancy 2026 - 2 Project research Scientist-III (Non-Medical)",
+        "post_name": "Project research Scientist-III (Non-Medical)",
+        "vacancies": "2 Posts",
+        "qualification": "M.Phil/Ph.D, Post Graduate",
+        "last_date": "18-11-2026",
+        "notification_url": "https://www.ilbs.in/images/media/advt_for_various_post_under_project_02_11_2026.pdf",
+        "apply_url": "https://www.ilbs.in/images/media/advt_for_various_post_under_project_02_11_2026.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-becil-vacancy-2026-23-data-entry-op-02-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "02/11/2026",
+        "title": "BECIL Vacancy 2026 - 23 Data Entry Operator",
+        "post_name": "Data Entry Operator",
+        "vacancies": "23 Posts",
+        "qualification": "12TH",
+        "last_date": "17-11-2026",
+        "notification_url": "https://www.becil.com/uploads/topics/17935969829646.pdf",
+        "apply_url": "https://www.becil.com/uploads/topics/17935969829646.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-nzp-vacancy-2026-3-consultant-31-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -297,40 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "11-11-2026",
         "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/CDER%20PM%20&%20PTS%2030-10-26.pdf",
         "apply_url": "https://aiims.edu",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-aiims-vacancy-2026-2-deo-mts-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "AIIMS Vacancy 2026 - 2 DEO, MTS",
-        "post_name": "DEO, MTS",
-        "vacancies": "2 Posts",
-        "qualification": "10TH, 12TH, Intermediate",
-        "last_date": "11-11-2026",
-        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/CDER%20DEO-30-10-26.pdf",
-        "apply_url": "https://www.aiims.edu",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-afms-vacancy-2026-120-medical-offic-31-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "31/10/2026",
-        "title": "AFMS Vacancy 2026 - 120 Medical Officer (Short Service Commission)",
-        "post_name": "Medical Officer (Short Service Commission)",
-        "vacancies": "120 Posts",
-        "qualification": "MBBS, MS/MD",
-        "last_date": "18-11-2026",
-        "notification_url": "https://join.afms.gov.in/",
-        "apply_url": "https://join.afms.gov.in/",
         "status": "Application Open"
     },
     {
@@ -589,6 +589,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "bihar-dcpu-buxar-vacancy-2026-15-support--31-10-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "31/10/2026",
+        "title": "DCPU Buxar Vacancy 2026 - 15 Support Person",
+        "post_name": "Support Person",
+        "vacancies": "15 Posts",
+        "qualification": "Graduate, Diploma, M.Phil/Ph.D, MSW",
+        "last_date": "21-11-2026",
+        "notification_url": "https://cdn.s3waas.gov.in/s34f4adcbf8c6f66dcfc8a3282ac2bf10a/uploads/2026/10/17934470763994.pdf",
+        "apply_url": "https://buxar.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "bihar-iiit-bhagalpur-vacancy-2026-2-execu-01-11-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
@@ -637,23 +654,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://cdn.s3waas.gov.in/s3e0c641195b27425bb056ac56f8953d24/uploads/2026/10/17934374602340.pdf",
         "apply_url": "https://munger.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-dcpu-buxar-vacancy-2026-15-support--31-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "31/10/2026",
-        "title": "DCPU Buxar Vacancy 2026 - 15 Support Person",
-        "post_name": "Support Person",
-        "vacancies": "15 Posts",
-        "qualification": "M.Phil/Ph.D, Diploma, MSW",
-        "last_date": "21-11-2026",
-        "notification_url": "https://cdn.s3waas.gov.in/s34f4adcbf8c6f66dcfc8a3282ac2bf10a/uploads/2026/10/17934470763994.pdf",
-        "apply_url": "https://buxar.nic.in",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-echs-vacancy-2026-36-clerk-deo-and--02-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/11/2026",
+        "title": "ECHS Vacancy 2026 - 36 Clerk, DEO and More",
+        "post_name": "Clerk, DEO and More",
+        "vacancies": "36 Posts",
+        "qualification": "10TH, 12TH, Diploma, Graduate, MBBS, MS/MD, BDS, B.Sc, 8TH, GNM, DMLT, Post Graduate",
+        "last_date": "27-11-2026",
+        "notification_url": "https://www.echs.gov.in/assets/advertisement/Advt%20for%20Stn%20HQ%20INS%20Angra%20on%2027%20Nov.pdf",
+        "apply_url": "https://www.echs.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-aees-vacancy-2026-254-pgt-tgt-prt-a-27-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://maharashtra.gov.in/Site/Upload/PDF/advertisement-nashik-sambhaji-nagar-commissioner-30-10-2026.pdf",
         "apply_url": "https://www.maharashtra.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-college-of-agriculture-gadchiroli-v-30-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "30/10/2026",
-        "title": "College of Agriculture, Gadchiroli Vacancy 2026 - 3 Assistant Professor",
-        "post_name": "Assistant Professor",
-        "vacancies": "3 Posts",
-        "qualification": "M.Phil/Ph.D, M.Sc",
-        "last_date": "17-11-2026",
-        "notification_url": "https://www.pdkv.ac.in/Recruitment/adcoagadchiroli_advt_1244_301026.pdf",
-        "apply_url": "https://coasonapur.pdkv.ac.in/",
         "status": "Application Open"
     },
     {
