@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-icar-nbpgr-vacancy-2026-2-young-pro-02-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "02/11/2026",
+        "title": "ICAR-NBPGR Vacancy 2026 - 2 Young Professional-II",
+        "post_name": "Young Professional-II",
+        "vacancies": "2 Posts",
+        "qualification": "M.Phil/Ph.D, Diploma, Graduate",
+        "last_date": "30-11-2026",
+        "notification_url": "https://nbpgr.org.in/nbpgr2023/a-walk-in-interview-for-recruitment-of-two-young-professional-ii-under-the-icar-crpgenomics-entitled-project-genomics-of-black-pepper-green-cardamom-and-fenugreek-forrelating-genes-to-traits/",
+        "apply_url": "https://nbpgr.org.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-bric-nipgr-vacancy-2026-2-yoga-and--02-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "25-11-2026",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101560.pdf",
         "apply_url": "https://www.sci.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ongc-vacancy-2026-3047-apprentice-31-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "31/10/2026",
-        "title": "ONGC Vacancy 2026 - 3047 Apprentice",
-        "post_name": "Apprentice",
-        "vacancies": "3047 Posts",
-        "qualification": "Diploma, ITI, 12TH, 10TH",
-        "last_date": "20-11-2026",
-        "notification_url": "https://apprenticeshipindia.gov.in/",
-        "apply_url": "https://apprenticeshipindia.gov.in/",
         "status": "Application Open"
     },
     {
