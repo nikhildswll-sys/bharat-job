@@ -1915,6 +1915,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-junior-plant-protection-officer-gir-02-11-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "02/11/2026",
+        "title": "Junior Plant Protection Officer, Giridih Vacancy 2026 - 6 Fasal Rakshak (Kamdar)",
+        "post_name": "Fasal Rakshak (Kamdar)",
+        "vacancies": "6 Posts",
+        "qualification": "10TH",
+        "last_date": "16-11-2026",
+        "notification_url": "https://cdn.s3waas.gov.in/s39b72e31dac81715466cd580a448cf823/uploads/2026/11/17936021877476.pdf",
+        "apply_url": "https://www.giridih.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-iit-ism-dhanbad-vacancy-2026-1-anrf-02-11-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2150,23 +2167,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "20-11-2026",
         "notification_url": "https://cdn.s3waas.gov.in/s369421f032498c97020180038fddb8e24/uploads/2026/10/17933617585006.pdf",
         "apply_url": "https://www.sahibganj.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-iit-ism-dhanbad-vacancy-2026-1-juni-31-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "31/10/2026",
-        "title": "IIT (ISM) Dhanbad Vacancy 2026 - 1 Junior Research Fellow (JRF) / Project Associate-I",
-        "post_name": "Junior Research Fellow (JRF) / Project Associate-I",
-        "vacancies": "1 Posts",
-        "qualification": "Post Graduate",
-        "last_date": "09-11-2026",
-        "notification_url": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/922/Project%20JRF_2026-10-31_00-13-02.pdf",
-        "apply_url": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/922/Project%20JRF_2026-10-31_00-13-02.pdf",
         "status": "Application Open"
     },
     {
