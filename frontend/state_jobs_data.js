@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ongc-vacancy-2026-3047-apprentice-31-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "31/10/2026",
+        "title": "ONGC Vacancy 2026 - 3047 Apprentice",
+        "post_name": "Apprentice",
+        "vacancies": "3047 Posts",
+        "qualification": "Diploma, ITI, 12TH, 10TH",
+        "last_date": "20-11-2026",
+        "notification_url": "https://apprenticeshipindia.gov.in/",
+        "apply_url": "https://apprenticeshipindia.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-nzp-vacancy-2026-3-zoo-design-consu-31-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -144,23 +161,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "03-11-2026",
         "notification_url": "https://www.ilbs.in/images/media/faculty-form.pdf",
         "apply_url": "https://www.ilbs.in/images/media/faculty-form.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ongc-vacancy-2026-3047-apprentice-31-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "31/10/2026",
-        "title": "ONGC Vacancy 2026 - 3047 Apprentice",
-        "post_name": "Apprentice",
-        "vacancies": "3047 Posts",
-        "qualification": "Diploma, ITI, 12TH, 10TH",
-        "last_date": "20-11-2026",
-        "notification_url": "https://ongcindia.com/documents/77751/2660534/Advertisement-engagement-Apprentices2026-27.pdf/e926a825-c08b-6403-60f1-ea0232bcaab8",
-        "apply_url": "https://apprenticeshipindia.gov.in/",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-ongc-vacancy-2026-3047-apprentice-31-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "31/10/2026",
+        "title": "ONGC Vacancy 2026 - 3047 Apprentice",
+        "post_name": "Apprentice",
+        "vacancies": "3047 Posts",
+        "qualification": "Diploma, ITI, 12TH, 10TH",
+        "last_date": "20-11-2026",
+        "notification_url": "https://apprenticeshipindia.gov.in/",
+        "apply_url": "https://apprenticeshipindia.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-lic-hfl-vacancy-2026-50-management--10-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1708,23 +1725,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "05-11-2026",
         "notification_url": "https://www.vnmkv.ac.in/uploads/advertise/6ae5794a5e6d0_1793423690.pdf",
         "apply_url": "https://www.vnmkv.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-ongc-vacancy-2026-3047-apprentice-31-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "31/10/2026",
-        "title": "ONGC Vacancy 2026 - 3047 Apprentice",
-        "post_name": "Apprentice",
-        "vacancies": "3047 Posts",
-        "qualification": "Diploma, ITI, 12TH, 10TH",
-        "last_date": "20-11-2026",
-        "notification_url": "https://ongcindia.com/documents/77751/2660534/Advertisement-engagement-Apprentices2026-27.pdf/e926a825-c08b-6403-60f1-ea0232bcaab8",
-        "apply_url": "https://apprenticeshipindia.gov.in/",
         "status": "Application Open"
     },
     {
@@ -2384,7 +2384,7 @@ window.ROZGAR_STATE_JOBS = [
         "title": "Nainital Bank Vacancy 2026 - 1 HR Advisor",
         "post_name": "HR Advisor",
         "vacancies": "1 Posts",
-        "qualification": "-",
+        "qualification": "Retired Staff",
         "last_date": "07-11-2026",
         "notification_url": "https://www.nainitalbank.bank.in/admin/Uploads/Careers/Attachements/4f9def2638c446f28937d5fc799b2a4a.pdf",
         "apply_url": "https://www.nainitalbank.bank.in/admin/Uploads/Careers/Attachements/4f9def2638c446f28937d5fc799b2a4a.pdf",

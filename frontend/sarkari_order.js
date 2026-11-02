@@ -1,10 +1,10 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "bpsc-school-teacher-tre-4-0-2026",
     "rrb-ntpc-inter-level-07-2026",
     "railway-rrb-station-master-2026",
     "armed-forces-afms-ssc-medical-officer-2026",
     "rrb-ntpc-graduate-level-06-2026",
-    "bpsc-school-teacher-tre-4-0-2026",
     "upessc-up-tgt-2026",
     "upessc-prt-assistant-teacher-2026",
     "bihar-bceceb-sr-resident-tutor-phase-3-2026",
@@ -98,9 +98,9 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-pharmacist-ayurvedic-2024"
   ],
   "syllabus": [
+    "bpsc-school-teacher-tre-4-0-2026",
     "rrb-ntpc-inter-level-07-2026",
     "rrb-ntpc-graduate-level-06-2026",
-    "bpsc-school-teacher-tre-4-0-2026",
     "upessc-prt-assistant-teacher-2026",
     "rrb-je-2026",
     "isro-icrb-scientist-engineer-2026",
