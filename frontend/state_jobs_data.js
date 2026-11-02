@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-bbau-vacancy-2026-1-retired-profess-02-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "02/11/2026",
+        "title": "BBAU Vacancy 2026 - 1 Retired Professor",
+        "post_name": "Retired Professor",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D, Other",
+        "last_date": "08-11-2026",
+        "notification_url": "https://www.bbau.ac.in/Docs/Career/Resourseperson/2026/Advertisement%20Dnt%20of%20Pharmaceutical%20Science,.pdf",
+        "apply_url": "https://www.bbau.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-aiims-gorakhpur-vacancy-2026-2-rese-02-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -568,23 +585,6 @@ window.ROZGAR_STATE_JOBS = [
         "qualification": "B.Sc",
         "last_date": "06-11-2026",
         "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2536",
-        "apply_url": "https://tmc.gov.in/postmaster/Careers",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-hbch-mpmmcc-vacancy-2026-1-scientif-30-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "30/10/2026",
-        "title": "HBCH MPMMCC Vacancy 2026 - 1 Scientific Assistant (Biomedical Waste)",
-        "post_name": "Scientific Assistant (Biomedical Waste)",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate, B.Sc, Diploma, DMLT",
-        "last_date": "06-11-2026",
-        "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2534",
         "apply_url": "https://tmc.gov.in/postmaster/Careers",
         "status": "Application Open"
     },
