@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-iaf-vacancy-2026-3-commissioned-off-02-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "02/11/2026",
+        "title": "IAF Vacancy 2026 - 3 Commissioned Officers in Flying and Ground Duty (Technical and Non-Technical) Branches",
+        "post_name": "Commissioned Officers in Flying and Ground Duty (Technical and Non-Technical) Branches",
+        "vacancies": "3 Posts",
+        "qualification": "B.Tech/B.E, MBA/PGDM, Post Graduate, 12TH",
+        "last_date": "11-12-2026",
+        "notification_url": "https://careerairforce.gov.in/",
+        "apply_url": "https://careerairforce.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ugc-vacancy-2026-6-domain-professio-02-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "20-11-2026",
         "notification_url": "https://www.du.ac.in/uploads/new-web/30102026-3Advt.%20%20326%20Qualification.pdf",
         "apply_url": "https://www.du.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-dic-vacancy-2026-1-cloud-engineer-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "DIC Vacancy 2026 - 1 Cloud Engineer",
-        "post_name": "Cloud Engineer",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate, B.Sc, B.Tech/B.E, CS, MBA/PGDM",
-        "last_date": "15-11-2026",
-        "notification_url": "https://www.meity.gov.in/static/uploads/2026/10/fc620c9d3cbee30f8840725fc1515150.pdf",
-        "apply_url": "https://BHASHINI.gov.in/",
         "status": "Application Open"
     },
     {
@@ -1099,6 +1099,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-iit-indore-vacancy-2026-1-project-a-02-11-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "02/11/2026",
+        "title": "IIT Indore Vacancy 2026 - 1 Project Assistant",
+        "post_name": "Project Assistant",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D, M.E/M.Tech, M.Sc, Other",
+        "last_date": "08-11-2026",
+        "notification_url": "https://www.iiti.ac.in/uploads/career/2026/Nov/0f2c048a0060d0805d738683d6f4114a.pdf",
+        "apply_url": "https://www.iiti.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-iit-indore-vacancy-2026-2-assistant-02-11-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1334,23 +1351,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "20-11-2026",
         "notification_url": "https://mppgcl.mp.gov.in/CAREER/ITI_APPRENTICE_ADVT_ATPS_MPPGCL_CHACHAI_441_21102026.pdf",
         "apply_url": "https://apprenticeshipindia.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-rvskvv-vacancy-2026-28-chief-scient-29-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "29/10/2026",
-        "title": "RVSKVV Vacancy 2026 - 28 Chief Scientist, Senior Scientist and More",
-        "post_name": "Chief Scientist, Senior Scientist and More",
-        "vacancies": "28 Posts",
-        "qualification": "Post Graduate, B.Tech/B.E, M.E/M.Tech, M.Pharma, M.Sc",
-        "last_date": "16-11-2026",
-        "notification_url": "https://rvskvv.net/images/Vacancies/Advt.%20No%2040-%20AICRP.pdf",
-        "apply_url": "https://chayan.mponline.gov.in",
         "status": "Application Open"
     },
     {
