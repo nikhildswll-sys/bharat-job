@@ -1099,6 +1099,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-iit-indore-vacancy-2026-5-junior-re-01-11-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "01/11/2026",
+        "title": "IIT Indore Vacancy 2026 - 5 Junior Research Fellow",
+        "post_name": "Junior Research Fellow",
+        "vacancies": "5 Posts",
+        "qualification": "M.E/M.Tech, M.Pharma, M.Sc",
+        "last_date": "10-11-2026",
+        "notification_url": "https://vikramuniv.ac.in/uploads/gallery/media/1793463852-6017100206ae6162c7ead9!jrf%20adv%2030%20oct%20(1)%20(1).pdf?1793463852=",
+        "apply_url": "https://iiti.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-kvs-vacancy-2026-3-tgt-yoga-teacher-01-11-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1113,23 +1130,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "05-11-2026",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv036e74da7ea2cc4d3f7a5536fd2a60/uploads/2026/11/2026110120.pdf",
         "apply_url": "https://murena.kvs.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-iit-indore-vacancy-2026-5-junior-re-01-11-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "01/11/2026",
-        "title": "IIT Indore Vacancy 2026 - 5 Junior Research Fellow",
-        "post_name": "Junior Research Fellow",
-        "vacancies": "5 Posts",
-        "qualification": "B.Tech/B.E, M.Phil/Ph.D, Graduate",
-        "last_date": "10-11-2026",
-        "notification_url": "https://vikramuniv.ac.in/uploads/gallery/media/1793463852-6017100206ae6162c7ead9!jrf%20adv%2030%20oct%20(1)%20(1).pdf?1793463852=",
-        "apply_url": "https://iiti.ac.in",
         "status": "Application Open"
     },
     {
