@@ -27,9 +27,10 @@ window.SARKARI_SLUG_ORDER = {
     "cwc-assistant-manager-junior-executive-2026"
   ],
   "admit_cards": [
+    "bihar-board-class-10th-12th-2027",
+    "bseb-slet-2026",
     "ssc-je-2026",
     "rrb-alp-2026",
-    "bihar-board-class-10th-12th-2027",
     "delhi-high-court-spa-pa-2026",
     "ssb-hc-ministerial-2026",
     "upsc-epfo-result-2025",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "2026-ssc-cpo-si-sep26",
     "mp-police-si-subedar-2026",
     "bob-so-2026",
-    "uppsc-scientific-officer-2023-admit-card",
-    "nicl-assistant-2026"
+    "uppsc-scientific-officer-2023-admit-card"
   ],
   "results": [
     "rrb-ntpc-inter-level-2025",

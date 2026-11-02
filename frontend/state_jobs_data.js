@@ -1354,6 +1354,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-iica-vacancy-2026-2-chief-program-e-02-11-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "02/11/2026",
+        "title": "IICA Vacancy 2026 - 2 Chief Program Executive",
+        "post_name": "Chief Program Executive",
+        "vacancies": "2 Posts",
+        "qualification": "CS",
+        "last_date": "08-11-2026",
+        "notification_url": "https://iica.nic.in/Images/Vacancy-2026/VACANCY-CIRCULAR.pdf",
+        "apply_url": "https://iica.nic.in/Images/Vacancy-2026/VACANCY-CIRCULAR.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-iica-vacancy-2026-3-project-assista-01-11-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1589,23 +1606,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "27-11-2026",
         "notification_url": "https://file.cuh.ac.in/recruitment/advt_no_6ae316df2b1e9.pdf",
         "apply_url": "https://admin.cuh.ac.in/recruitment-nonteaching",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-nbrc-vacancy-2026-1-project-associa-28-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "28/10/2026",
-        "title": "NBRC Vacancy 2026 - 1 Project Associate-I",
-        "post_name": "Project Associate-I",
-        "vacancies": "1 Posts",
-        "qualification": "M.Sc",
-        "last_date": "20-11-2026",
-        "notification_url": "https://www.nbrc.ac.in/newweb/wp-content/uploads/2026/10/Dr-Dhananjay-lab-Project-Associate-28-10-26.pdf",
-        "apply_url": "https://www.nbrc.ac.in/newweb/careers/current-openings/",
         "status": "Application Open"
     },
     {
