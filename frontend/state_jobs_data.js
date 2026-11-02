@@ -1915,6 +1915,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-iit-ism-dhanbad-vacancy-2026-1-anrf-02-11-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "02/11/2026",
+        "title": "IIT (ISM) Dhanbad Vacancy 2026 - 1 ANRF Project Assistant",
+        "post_name": "ANRF Project Assistant",
+        "vacancies": "1 Posts",
+        "qualification": "Diploma",
+        "last_date": "13-11-2026",
+        "notification_url": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/1448/Project%20Assistant_2026-11-02_19-04-54.pdf",
+        "apply_url": "https://www.iitism.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-bccl-vacancy-2026-1-full-time-advis-02-11-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2150,23 +2167,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "09-11-2026",
         "notification_url": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/922/Project%20JRF_2026-10-31_00-13-02.pdf",
         "apply_url": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/922/Project%20JRF_2026-10-31_00-13-02.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-dmft-dhanbad-vacancy-2026-74-medica-30-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "30/10/2026",
-        "title": "DMFT Dhanbad Vacancy 2026 - 74 Medical Officer, General Physician and More",
-        "post_name": "Medical Officer, General Physician and More",
-        "vacancies": "74 Posts",
-        "qualification": "Post Graduate, Diploma, DNB, MBBS, MS/MD",
-        "last_date": "21-11-2026",
-        "notification_url": "https://cdn.s3waas.gov.in/s337f0e884fbad9667e38940169d0a3c95/uploads/17933632561062.pdf",
-        "apply_url": "https://cdn.s3waas.gov.in/s337f0e884fbad9667e38940169d0a3c95/uploads/17933632561062.pdf",
         "status": "Application Open"
     },
     {
