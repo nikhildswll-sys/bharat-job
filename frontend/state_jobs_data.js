@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-iit-delhi-vacancy-2026-2-principal--02-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "02/11/2026",
+        "title": "IIT Delhi Vacancy 2026 - 2 Principal Project Scientist",
+        "post_name": "Principal Project Scientist",
+        "vacancies": "2 Posts",
+        "qualification": "M.Phil/Ph.D",
+        "last_date": "16-11-2026",
+        "notification_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1793621390394_i0lw4yl.pdf",
+        "apply_url": "http://ird.iitd.ac.in/rec",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ncw-vacancy-2026-1-junior-technical-02-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://epi.gov.in/admin/image/1793619572_Corrigendum_for_Consultant-IT.pdf",
         "apply_url": "https://epi.gov.in/career-opening/advt-no-hrm-rec-08-2026-dt-24-10-2026-corrigendum-corrigendum-for-advt-no-hrm-rec-08-2026-for-engagement-of-consultant-expert-it-at-e-8-level-in-epi/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-cabinet-secretariat-vacancy-2026-25-13-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "13/10/2026",
-        "title": "Cabinet Secretariat Vacancy 2026 - 250 Deputy Field Officer (Technical)",
-        "post_name": "Deputy Field Officer (Technical)",
-        "vacancies": "250 Posts",
-        "qualification": "B.Tech/B.E, M.Sc",
-        "last_date": "15-11-2026",
-        "notification_url": "https://cabsec.gov.in/",
-        "apply_url": "https://cabsec.gov.in/",
         "status": "Application Open"
     },
     {

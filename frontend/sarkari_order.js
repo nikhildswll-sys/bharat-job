@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "mp-police-si-subedar-2026"
   ],
   "results": [
+    "upsc-cds-i-2026",
     "upsssc-pet-2026",
     "upsc-geo-scientist-2026",
     "up-co-operative-bank-various-post-2026",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "up-police-constable-2026",
     "upsc-nda-2-2026",
     "dsssb-primary-teacher-prt-recruitment-2025-last-date",
-    "upessc-principal-2026",
-    "upsssc-cane-supervisor-2026"
+    "upessc-principal-2026"
   ],
   "answer_keys": [
     "upsssc-pet-2026",
