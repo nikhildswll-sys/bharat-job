@@ -1099,6 +1099,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-iit-indore-vacancy-2026-1-project-a-02-11-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "02/11/2026",
+        "title": "IIT Indore Vacancy 2026 - 1 Project Assistant",
+        "post_name": "Project Assistant",
+        "vacancies": "1 Posts",
+        "qualification": "M.E/M.Tech, M.Phil/Ph.D, M.Sc",
+        "last_date": "08-11-2026",
+        "notification_url": "https://www.iiti.ac.in/uploads/career/2026/Nov/0f2c048a0060d0805d738683d6f4114a.pdf",
+        "apply_url": "https://www.iiti.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-abv-iiitm-vacancy-2026-1-research-a-02-11-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1113,23 +1130,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10-11-2026",
         "notification_url": "https://iiitm.ac.in/public/recruitments/attachments/rnEpZ6iGgBYjtRWllSqvbKBAPBS1vbohGvkBzdvJ.pdf",
         "apply_url": "https://iiitm.ac.in/public/recruitments/attachments/rnEpZ6iGgBYjtRWllSqvbKBAPBS1vbohGvkBzdvJ.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-iit-indore-vacancy-2026-1-project-a-02-11-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "02/11/2026",
-        "title": "IIT Indore Vacancy 2026 - 1 Project Assistant",
-        "post_name": "Project Assistant",
-        "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D, M.E/M.Tech, M.Sc, Other",
-        "last_date": "08-11-2026",
-        "notification_url": "https://www.iiti.ac.in/uploads/career/2026/Nov/0f2c048a0060d0805d738683d6f4114a.pdf",
-        "apply_url": "https://www.iiti.ac.in",
         "status": "Application Open"
     },
     {
