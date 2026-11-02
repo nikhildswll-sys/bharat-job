@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-moef-cc-vacancy-2026-2-scientific-c-31-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "31/10/2026",
+        "title": "MoEF&CC Vacancy 2026 - 2 Scientific Consultant",
+        "post_name": "Scientific Consultant",
+        "vacancies": "2 Posts",
+        "qualification": "B.Tech/B.E, M.Sc",
+        "last_date": "20-11-2026",
+        "notification_url": "https://moef.gov.in/storage/tender/1793360158.pdf",
+        "apply_url": "https://moef.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-iaf-vacancy-2026-3-commissioned-off-02-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "01-12-2026",
         "notification_url": "https://www.ddpmod.gov.in/sites/default/files/3238711f4fafbfcd3fcd8b70187cc403edb5025b71232cedb0e7f9ff82af97ff/82b85b67243ceef346e6e7a9925f49f5fba8d42b4d7f1ea6044a9874f5eb3c34.pdf",
         "apply_url": "https://www.ddpmod.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-du-vacancy-2026-3-junior-hindi-tran-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "DU Vacancy 2026 - 3 Junior Hindi Translator, Legal Assistant",
-        "post_name": "Junior Hindi Translator, Legal Assistant",
-        "vacancies": "3 Posts",
-        "qualification": "Any Masters Degree, Diploma, LLB",
-        "last_date": "20-11-2026",
-        "notification_url": "https://www.du.ac.in/uploads/new-web/30102026-3Advt.%20%20326%20Qualification.pdf",
-        "apply_url": "https://www.du.ac.in",
         "status": "Application Open"
     },
     {
@@ -589,6 +589,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "bihar-rpcau-vacancy-2026-1-consultant-31-10-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "31/10/2026",
+        "title": "RPCAU Vacancy 2026 - 1 Consultant",
+        "post_name": "Consultant",
+        "vacancies": "1 Posts",
+        "qualification": "Any Masters Degree",
+        "last_date": "24-11-2026",
+        "notification_url": "https://rpcau.ac.in/wp-content/uploads/2026/10/Notice-for-the-Post-of-IT-Consultant.pdf",
+        "apply_url": "https://www.rpcau.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "bihar-dcpu-buxar-vacancy-2026-15-support--31-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
@@ -671,23 +688,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "07-11-2026",
         "notification_url": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=WLHZkAWsz4mfMAXdPeccqg==",
         "apply_url": "https://tmc.gov.in/postmaster/Careers",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-rpcau-vacancy-2026-1-consultant-31-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "31/10/2026",
-        "title": "RPCAU Vacancy 2026 - 1 Consultant",
-        "post_name": "Consultant",
-        "vacancies": "1 Posts",
-        "qualification": "Any Masters Degree",
-        "last_date": "24-11-2026",
-        "notification_url": "https://rpcau.ac.in/wp-content/uploads/2026/10/Notice-for-the-Post-of-IT-Consultant.pdf",
-        "apply_url": "https://www.rpcau.ac.in",
         "status": "Application Open"
     },
     {
@@ -1354,6 +1354,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-recpdcl-vacancy-2026-1-senior-consu-30-10-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "30/10/2026",
+        "title": "RECPDCL Vacancy 2026 - 1 Senior Consultant (Renewable Energy)",
+        "post_name": "Senior Consultant (Renewable Energy)",
+        "vacancies": "1 Posts",
+        "qualification": "B.Tech/B.E, MBA/PGDM",
+        "last_date": "17-11-2026",
+        "notification_url": "https://www.recpdcl.in/assets/data/vacancy/EoI_Engagement_of_01_Consultant_RE_29102026.pdf",
+        "apply_url": "https://www.recpdcl.in/assets/data/vacancy/EoI_Engagement_of_01_Consultant_RE_29102026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-iica-vacancy-2026-2-chief-program-e-02-11-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1589,23 +1606,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "17-11-2026",
         "notification_url": "https://recruitment.thsti.in/public/upload/job_pdf/179292768678web-advt-RN-22.pdf",
         "apply_url": "https://thsti.res.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-cuh-vacancy-2026-2-technical-assist-29-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "29/10/2026",
-        "title": "CUH Vacancy 2026 - 2 Technical Assistant (Computer)",
-        "post_name": "Technical Assistant (Computer)",
-        "vacancies": "2 Posts",
-        "qualification": "B.Tech/B.E, M.Sc, MCA",
-        "last_date": "27-11-2026",
-        "notification_url": "https://file.cuh.ac.in/recruitment/advt_no_6ae316df2b1e9.pdf",
-        "apply_url": "https://admin.cuh.ac.in/recruitment-nonteaching",
         "status": "Application Open"
     },
     {
