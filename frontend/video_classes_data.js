@@ -18,18 +18,18 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-2",
-            "title": "2 November 2026 | The Hindu Analysis in Hindi | Daily Current Affairs Analysis | UPSC Atul Jain",
-            "channel": "Let's Crack UPSC CSE Hindi",
-            "videoId": "bYF5OwnUzqY",
+            "title": "The Hindu Editorial & Current Affairs Analysis | UPSC Atul Jain",
+            "channel": "UPSC Hindi Atul Jain",
+            "videoId": "njvhbG8tZp0",
             "duration": "55:30",
             "badge": "EDITORIAL ANALYSIS",
             "description": "Deep dive into today's major editorial columns, international relations, economic policies, and governance developments."
         },
         {
             "id": "news-3",
-            "title": "Current Affairs Today | 3 November 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
+            "title": "Current Affairs Today | Daily Current Affairs by Krati Ma'am",
             "channel": "Testbook",
-            "videoId": "v-Ji037orI4",
+            "videoId": "xJY72569gwQ",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
@@ -116,36 +116,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "english",
             "name": "English Grammar, Vocab & Comprehension",
             "description": "Essential 120 grammar rules, cloze tests, error detection, and daily root words vocabulary.",
-            "videos": [
-                {
-                    "id": "eng-cfYBvFHge94",
-                    "title": "अनोखा app 😱❤️ #neetumam #english #spokenenglish #learnenglish #ytshorts #viralshorts #ytviral #ssc",
-                    "channel": "KD SUCCESS ZONE",
-                    "videoId": "cfYBvFHge94",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
-                },
-                {
-                    "id": "eng-s4bEQVN5vu8",
-                    "title": "🔥Neetu Singh English Class Notes 2026 edition Free PDF👍#cgl #ssc #motivation#neetumam #shorts",
-                    "channel": "FACT ZONETUBE",
-                    "videoId": "s4bEQVN5vu8",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "hindi",

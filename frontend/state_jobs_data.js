@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-bric-nipgr-vacancy-2026-2-yoga-and--02-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "02/11/2026",
+        "title": "BRIC-NIPGR Vacancy 2026 - 2 Yoga and Pranayam Instructor, Aerobic Instructor",
+        "post_name": "Yoga and Pranayam Instructor, Aerobic Instructor",
+        "vacancies": "2 Posts",
+        "qualification": "Diploma",
+        "last_date": "16-11-2026",
+        "notification_url": "https://nipgr.ac.in/nipgrv4/wp-content/uploads/2026/11/Advt-yogaaerobic-instructor-30.10.2026.pdf",
+        "apply_url": "https://nipgr.ac.in/nipgrv4/wp-content/uploads/2026/11/Advt-yogaaerobic-instructor-30.10.2026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-moef-cc-vacancy-2026-2-scientific-c-31-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "20-11-2026",
         "notification_url": "https://www.cercind.gov.in/2026/vacancy/TOR%20SR%20Adv%20Law%2030.10.26.pdf",
         "apply_url": "http://vacancy.cercind.gov.in/cerc/public",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-iol-vacancy-2026-chairman-managing--31-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "31/10/2026",
-        "title": "IOL Vacancy 2026 - Chairman & Managing Director",
-        "post_name": "Chairman & Managing Director",
-        "vacancies": "Not Mentioned",
-        "qualification": "Graduate, Post Graduate, B.Tech/B.E, CA, MBA/PGDM",
-        "last_date": "01-12-2026",
-        "notification_url": "https://www.ddpmod.gov.in/sites/default/files/3238711f4fafbfcd3fcd8b70187cc403edb5025b71232cedb0e7f9ff82af97ff/82b85b67243ceef346e6e7a9925f49f5fba8d42b4d7f1ea6044a9874f5eb3c34.pdf",
-        "apply_url": "https://www.ddpmod.gov.in",
         "status": "Application Open"
     },
     {
@@ -854,7 +854,7 @@ window.ROZGAR_STATE_JOBS = [
         "title": "CBI-SUAPS Vacancy 2026 - 1 Office Assistant",
         "post_name": "Office Assistant",
         "vacancies": "1 Posts",
-        "qualification": "Graduate, B.Com, B.A, BSW",
+        "qualification": "Graduate, B.A, B.Com, BSW",
         "last_date": "17-11-2026",
         "notification_url": "https://centralbank.bank.in/sites/default/files/application%20Watchman-cum-Gardener%20.zip",
         "apply_url": "https://centralbank.bank.in/sites/default/files/application%20Watchman-cum-Gardener%20.zip",
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-vnmkv-vacancy-2026-6-ai-ml-and-data-02-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/11/2026",
+        "title": "VNMKV Vacancy 2026 - 6 AI/ML and Data Science Lead, Geospatial and Remote Sensing Specialist and More",
+        "post_name": "AI/ML and Data Science Lead, Geospatial and Remote Sensing Specialist and More",
+        "vacancies": "6 Posts",
+        "qualification": "Graduate, B.Tech/B.E, Diploma, MBA/PGDM, M.E/M.Tech, M.Phil/Ph.D, MS/MD, PG Diploma",
+        "last_date": "16-11-2026",
+        "notification_url": "https://www.vnmkv.ac.in/uploads/advertise/6ae845ce00824_1793607118.pdf",
+        "apply_url": "https://www.vnmkv.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-aiims-nagpur-vacancy-2026-1-project-02-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1640,23 +1657,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "30-11-2026",
         "notification_url": "https://www.indembassybern.gov.in/content/Nominations-Letter-Advt.Hndi-and-english.pdf",
         "apply_url": "http://www.ncl.res.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-vnmkv-vacancy-2026-6-ai-ml-and-data-02-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "02/11/2026",
-        "title": "VNMKV Vacancy 2026 - 6 AI/ML and Data Science Lead, Geospatial and Remote Sensing Specialist, Robotics and IoT...",
-        "post_name": "AI/ML and Data Science Lead, Geospatial and Remote Sensing Specialist, Robotics and IoT/Edge Computing Specialist, Industry and Startup Liaison, Junior Technical Fellow/ Project Associates",
-        "vacancies": "6 Posts",
-        "qualification": "B.Tech/B.E, MBA/PGDM, M.Phil/Ph.D, M.E/M.Tech, MS/MD, Diploma, PG Diploma, Graduate",
-        "last_date": "16-11-2026",
-        "notification_url": "https://www.vnmkv.ac.in/uploads/advertise/6ae845ce00824_1793607118.pdf",
-        "apply_url": "https://www.vnmkv.ac.in",
         "status": "Application Open"
     },
     {
