@@ -79,51 +79,25 @@ def fetch_category_links(section_url, max_items=30):
         return []
 
 def sync_live_portal():
-    print("[*] Fetching live homepage strictly from official source https://www.sarkariresult.com...")
+    print("[*] Fetching live homepage strictly from primary source https://sarkariresult.com.cm...")
     cols = None
-    try:
-        official_jobs = fetch_category_links('https://www.sarkariresult.com/latestjob/', 30)
-        official_admits = fetch_category_links('https://www.sarkariresult.com/admitcard/', 30)
-        official_results = fetch_category_links('https://www.sarkariresult.com/result/', 30)
-        
-        if official_jobs and official_admits:
-            cols = {
-                'latest_jobs': official_jobs,
-                'admit_cards': official_admits,
-                'results': official_results,
-                'admission': fetch_category_links('https://www.sarkariresult.com/admission/', 20),
-                'syllabus': fetch_category_links('https://www.sarkariresult.com/syllabus/', 20),
-                'answer_keys': fetch_category_links('https://www.sarkariresult.com/answerkey/', 20),
-                'documents': fetch_category_links('https://www.sarkariresult.com/important/', 20),
-                'tenth_iti_jobs': [],
-                'outsourcing_jobs': []
-            }
-            for it in cols['latest_jobs']:
-                t_low = it['title'].lower()
-                if any(k in t_low for k in ['10th', '12th', 'iti', 'apprentice', 'driver', 'constable', 'safai', 'tradesman']):
-                    cols['tenth_iti_jobs'].append(it)
-                if any(k in t_low for k in ['ecce', 'educator', 'outsourcing', 'contract', 'contractual', 'guest teacher']):
-                    cols['outsourcing_jobs'].append(it)
-            print(f"[OK] Live official extracted: Admit Cards: {len(cols['admit_cards'])}, Results: {len(cols['results'])}, Latest Jobs: {len(cols['latest_jobs'])}, Documents: {len(cols.get('documents', []))}, Admission: {len(cols.get('admission', []))}, 10th/ITI: {len(cols.get('tenth_iti_jobs', []))}, Outsourcing: {len(cols.get('outsourcing_jobs', []))}, Syllabus: {len(cols.get('syllabus', []))}")
-    except Exception as e:
-        print(f"[-] Error reaching official www.sarkariresult.com: {e}")
+    for attempt in range(3):
+        try:
+            res = requests.get('https://sarkariresult.com.cm', headers=HEADERS, timeout=15)
+            res.encoding = 'utf-8'
+            soup = BeautifulSoup(res.text, 'html.parser')
+            cols = extract_columns_from_soup(soup)
+            if cols.get('admit_cards') and len(cols['admit_cards']) > 0:
+                break
+        except Exception as e:
+            print(f"[-] Attempt {attempt+1} failed reaching https://sarkariresult.com.cm: {e}")
+            time.sleep(2)
 
     if not cols or not cols.get('admit_cards'):
-        print("[*] Falling back to backup source https://sarkariresult.com.cm...")
-        for attempt in range(3):
-            try:
-                res = requests.get('https://sarkariresult.com.cm', headers=HEADERS, timeout=15)
-                res.encoding = 'utf-8'
-                soup = BeautifulSoup(res.text, 'html.parser')
-                cols = extract_columns_from_soup(soup)
-                if cols.get('admit_cards') and len(cols['admit_cards']) > 0:
-                    break
-            except Exception as e:
-                time.sleep(2)
-
-    if not cols or not cols.get('admit_cards'):
-        print("[-] Primary sources temporary network pause.")
+        print("[-] Primary source https://sarkariresult.com.cm temporary network pause.")
         return
+
+    print(f"[OK] Live extracted from sarkariresult.com.cm: Admit Cards: {len(cols['admit_cards'])}, Results: {len(cols['results'])}, Latest Jobs: {len(cols['latest_jobs'])}, Documents: {len(cols.get('documents', []))}, Admission: {len(cols.get('admission', []))}, 10th/ITI: {len(cols.get('tenth_iti_jobs', []))}, Outsourcing: {len(cols.get('outsourcing_jobs', []))}, Syllabus: {len(cols.get('syllabus', []))}")
 
     # Load master index
     master_posts = []
