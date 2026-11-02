@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-suk-vacancy-2026-1-s-r-p-d-coordina-02-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/11/2026",
+        "title": "SUK Vacancy 2026 - 1 S.R.P.D. Coordinator",
+        "post_name": "S.R.P.D. Coordinator",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate",
+        "last_date": "13-11-2026",
+        "notification_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Nov/Walk-in-interview.pdf",
+        "apply_url": "https://www.unishivaji.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-dr-pdkv-vacancy-2026-1-young-person-02-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "22-11-2026",
         "notification_url": "https://aees.gov.in/",
         "apply_url": "https://aees.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-lic-hfl-vacancy-2026-50-management--10-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "10/10/2026",
-        "title": "LIC HFL Vacancy 2026 - 50 Management Trainee",
-        "post_name": "Management Trainee",
-        "vacancies": "50 Posts",
-        "qualification": "MBA/PGDM",
-        "last_date": "12-11-2026",
-        "notification_url": "https://mpsc.gov.in",
-        "apply_url": "https://mpsc.gov.in",
         "status": "Application Open"
     },
     {
