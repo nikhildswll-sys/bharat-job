@@ -134,36 +134,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "physical",
             "name": "Physical Efficiency (PET) & Medical Guide",
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
-            "videos": [
-                {
-                    "id": "phys-FqoDC5ZyWPA",
-                    "title": "40+ Marks ಬಂದ್ರೆ CAR/DAR JOB Fix? 😳 | ಎಷ್ಟು ಜನ FAIL ಆದ್ರು ಗೊತ್ತಾ? 40+ ಬಂದವರು Safe? ಎಷ್ಟು ಜನ Out?",
-                    "channel": "CREATIVE-COP",
-                    "videoId": "FqoDC5ZyWPA",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                },
-                {
-                    "id": "phys-2zRthyLdVJk",
-                    "title": "3rd batch DK physical test Mangala stadium mangalore #physical #test",
-                    "channel": "CREATIVE-COP",
-                    "videoId": "2zRthyLdVJk",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "form_guides",
