@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-tcil-vacancy-2026-5-system-administ-02-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "02/11/2026",
+        "title": "TCIL Vacancy 2026 - 5 System Administrator, Resident Engineer and More",
+        "post_name": "System Administrator, Resident Engineer and More",
+        "vacancies": "5 Posts",
+        "qualification": "B.Tech/B.E, CS, MCA, M.Sc",
+        "last_date": "16-11-2026",
+        "notification_url": "https://www.tcil.net.in/docs/career/02112026.pdf",
+        "apply_url": "https://www.tcil.net.in/docs/career/02112026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-becil-vacancy-2026-23-data-entry-op-02-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12-11-2026",
         "notification_url": "https://www.csir.res.in/sites/default/files/2026-10/advt-tkdl_30102026.pdf",
         "apply_url": "https://www.csir.res.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-department-of-commerce-vacancy-2026-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "Department of Commerce Vacancy 2026 - 1 Deputy Development Commissioner",
-        "post_name": "Deputy Development Commissioner",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate",
-        "last_date": "29-11-2026",
-        "notification_url": "https://seepz.gov.in/uploads/17933772616ae4c3edaf241_Vacancy%20Circular%2030.10.2026.pdf",
-        "apply_url": "http://sezindia.gov.in",
         "status": "Application Open"
     },
     {

@@ -6142,133 +6142,95 @@
     "deadline_display": "14 August 2026"
   },
   {
-    "id": "upsc-epfo-result-2025",
-    "slug": "upsc-epfo-result-2025",
-    "source_url": "https://sarkariresult.com.cm/upsc-epfo-result-2025/",
+    "id": "delhi-high-court-spa-pa-2026",
+    "slug": "delhi-high-court-spa-pa-2026",
+    "source_url": "https://sarkariresult.com.cm/delhi-high-court-spa-pa-2026/",
     "category_id": "admit_cards",
-    "title": "UPSC EPFO Interview Schedule 2026",
-    "short_title": "UPSC EPFO Interview Schedule 2026",
-    "organization": "Union Public Service Commission (UPSC)",
+    "title": "Delhi High Court SPA & PA Typing Test Date 2026",
+    "short_title": "Delhi High Court SPA & PA Typing Test Date 2026",
+    "organization": "Delhi High Court SPA & PA Typing Test Date 2026",
     "post_date": "",
     "update_date": "",
-    "short_info": "Union Public Service Commission (UPSC),has released theInterview Scheduleon its official website for the Recruitment of Examination ofAccount Officer & Assistant Provident Fund Commissioner 2025.The exam was conducted in30 November 2025,and the last date to submit the application form was22 August 2025.Candidates can check theirInterview Scheduleusing their Enrollment Number, Registration Number, or Date of Birth by logging into the portal. The direct link is provided below.Advt No : 52/2025",
-    "total_vacancies": "230 Post",
+    "short_info": "High Court of Delhihas released theTyping Test Dateon itsofficial websitefor the recruitment ofSenior Personal Assistant (SPA) and Personal Assistant (PA) Posts.TheTyping Testwill be conducted on14 November 2026,and the last date to submit the application form was05 October 2026.Candidates can also check theirTyping Test Dateusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
+    "total_vacancies": "150 Posts",
     "important_dates": {
-      "Online Apply Start Date": "29 July 2025",
-      "Online Apply Last Date": "22 August 2025",
-      "Last Date For Fee Payment": "22 August 2025",
-      "Exam Date": "30 November 2025",
-      "Admit Card": "25 November 2025",
-      "Result Date": "22 December 2025",
-      "Interview Schedule": "16 – 27 November 2026"
+      "Online Apply Start Date": "15 September 2026",
+      "Online Apply Last Date": "05 October 2026",
+      "Last Date For Fee Payment": "05 October 2026",
+      "Correction Date": "12 – 14 October 2026",
+      "SPA Typing Test Date": "14 November 2026",
+      "PA Typing Test Date": "27 November 2026",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
     },
     "application_fee": {
-      "General / OBC / EWS": "₹ 25/",
-      "SC / ST": "₹ 00/",
-      "PH": "₹ 00/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+      "General, OBC, EWS": "₹ 1500/",
+      "SC / ST / PwBD / Women": "₹ 1300/"
     },
     "age_limit": {
       "Minimum Age": "18 Years",
-      "Maximum Age": "35 Years (For APFC Post)",
-      "Age Rule": "UPSC provides age relaxation for the EPFO EO / AO / APFC position as per their regulations."
+      "Maximum Age": "32 Years",
+      "Age Rule": "Delhi High Court provides age relaxation for the SPA & PA position as per their regulations."
     },
     "vacancies": [],
     "vacancy_details": [
       {
-        "post_name": "Enforcement Officer / Accounts Officer",
-        "total": "156 Post",
-        "eligibility": "Candidates must have a Bachelor’s degree from a recognized university."
+        "post_name": "Senior Personal Assistant (SPA)",
+        "total": "117",
+        "eligibility": "Candidates must have a Graduation with English Shorthand 110 WPM, English Typing 40 WPM, and Computer Knowledge."
       },
       {
-        "post_name": "Assistant Provident Fund Commissioner",
-        "total": "74 Post",
-        "eligibility": "Candidates must have a Bachelor’s degree from any recognized university."
+        "post_name": "Personal Assistant (PA)",
+        "total": "33",
+        "eligibility": "Candidates must have a Graduation with English Shorthand 100 WPM, English Typing 40 WPM, and Computer Knowledge."
       }
     ],
     "category_wise_vacancies": [],
     "eligibility_summary": [],
     "how_to_apply": [],
-    "selection_procedure": "Written Exam Interview Document Verification Medical Examination",
+    "selection_procedure": "English Typing Test English Shorthand Test Main (Descriptive) Examination Personal Interview Document Verification",
     "important_links": {
       "apply_online": [
         {
           "label": "Apply Online Link",
           "text": "Click Here",
-          "url": "https://upsconline.nic.in/",
+          "url": "https://cdn.digialm.com/EForms/configuredHtml/33131/102306/Index.html",
           "is_pdf": false,
-          "is_official_portal": true
+          "is_official_portal": false
         }
       ],
       "download_notification": [
         {
-          "label": "Check Interview Schedule Notice",
+          "label": "Check PA Typing Test Date Notice",
           "text": "Download PDF",
-          "url": "https://www.upsc.gov.in/sites/default/files/RT-Intv-74-APFC-EPFO-Engl-301026.pdf",
+          "url": "http://delhihighcourt.nic.in/files/2026-10/recuritment/93-exams-nj.pdf",
           "is_pdf": true,
           "is_official_portal": true
         },
         {
-          "label": "Check Exam Date Notice",
+          "label": "Check SPA Typing Test Date Notice",
           "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/08/UPSC-EPFO-EO-AO-and-APFC-2025-Exam-Date-Notice.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Date Extend Notice",
-          "text": "Download PDF",
-          "url": "https://upsc.gov.in/sites/default/files/ExtnNotice-APFC-EOAO-engl-180825.pdf",
+          "url": "https://www.delhihighcourt.nic.in/files/2026-10/recuritment/92-exams-nj.pdf",
           "is_pdf": true,
           "is_official_portal": true
         },
         {
           "label": "Check Official Notification",
           "text": "Download PDF",
-          "url": "https://upsc.gov.in/sites/default/files/SpecialAdvtNo-52-2025-Engl-290725.pdf",
+          "url": "https://www.delhihighcourt.nic.in/files/2026-09/recuritment/vacancy_circular_for_spa.pdf",
           "is_pdf": true,
           "is_official_portal": true
         }
       ],
-      "download_admit_card": [
-        {
-          "label": "Download Admit Card",
-          "text": "Click Here",
-          "url": "https://upsconline.nic.in/login",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Admit Card Notice",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/TT-156-74-Posts-Engl-241125.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ],
+      "download_admit_card": [],
       "download_answer_key": [],
-      "download_result": [
-        {
-          "label": "Download EO / AA Result",
-          "text": "Download PDF",
-          "url": "https://upsc.gov.in/sites/default/files/WR_156_EO-AO_EPFO_Eng_22122025.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download APFC Result",
-          "text": "Download PDF",
-          "url": "https://upsc.gov.in/sites/default/files/WR_74_APFC_EPFO_Eng_22122025.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
+      "download_result": [],
       "download_syllabus": [],
       "official_website": [
         {
-          "label": "UPSC Official Website",
+          "label": "Delhi High Court Official Website",
           "text": "Click Here",
-          "url": "https://upsc.gov.in/",
+          "url": "https://www.delhihighcourt.nic.in/web/job-openings",
           "is_pdf": false,
           "is_official_portal": true
         }
@@ -6284,79 +6246,44 @@
         "is_official_portal": false
       },
       {
-        "label": "Union Public Service Commission (UPSC),",
+        "label": "High Court of Delhi",
         "text": "Click Here",
-        "url": "https://upsc.gov.in/",
+        "url": "https://www.delhihighcourt.nic.in/web/job-openings",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "Check Interview Schedule Notice",
+        "label": "Check PA Typing Test Date Notice",
         "text": "Download PDF",
-        "url": "https://www.upsc.gov.in/sites/default/files/RT-Intv-74-APFC-EPFO-Engl-301026.pdf",
+        "url": "http://delhihighcourt.nic.in/files/2026-10/recuritment/93-exams-nj.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
-        "label": "Download EO / AA Result",
+        "label": "Check SPA Typing Test Date Notice",
         "text": "Download PDF",
-        "url": "https://upsc.gov.in/sites/default/files/WR_156_EO-AO_EPFO_Eng_22122025.pdf",
+        "url": "https://www.delhihighcourt.nic.in/files/2026-10/recuritment/92-exams-nj.pdf",
         "is_pdf": true,
         "is_official_portal": true
-      },
-      {
-        "label": "Download APFC Result",
-        "text": "Download PDF",
-        "url": "https://upsc.gov.in/sites/default/files/WR_74_APFC_EPFO_Eng_22122025.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Admit Card",
-        "text": "Click Here",
-        "url": "https://upsconline.nic.in/login",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Admit Card Notice",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/TT-156-74-Posts-Engl-241125.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Exam Date Notice",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/08/UPSC-EPFO-EO-AO-and-APFC-2025-Exam-Date-Notice.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
       },
       {
         "label": "Apply Online Link",
         "text": "Click Here",
-        "url": "https://upsconline.nic.in/",
+        "url": "https://cdn.digialm.com/EForms/configuredHtml/33131/102306/Index.html",
         "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Date Extend Notice",
-        "text": "Download PDF",
-        "url": "https://upsc.gov.in/sites/default/files/ExtnNotice-APFC-EOAO-engl-180825.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
+        "is_official_portal": false
       },
       {
         "label": "Check Official Notification",
         "text": "Download PDF",
-        "url": "https://upsc.gov.in/sites/default/files/SpecialAdvtNo-52-2025-Engl-290725.pdf",
+        "url": "https://www.delhihighcourt.nic.in/files/2026-09/recuritment/vacancy_circular_for_spa.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
-        "label": "UPSC Official Website",
+        "label": "Delhi High Court Official Website",
         "text": "Click Here",
-        "url": "https://upsc.gov.in/",
+        "url": "https://www.delhihighcourt.nic.in/web/job-openings",
         "is_pdf": false,
         "is_official_portal": true
       }
@@ -6369,7 +6296,7 @@
     "source_url": "https://sarkariresult.com.cm/ssb-hc-ministerial-2026/",
     "category_id": "admit_cards",
     "title": "SSB HC (Ministerial) Skill Test Date 2026",
-    "short_title": "SSB HC (Ministerial) Skill Test Date 2026 - Out",
+    "short_title": "SSB HC (Ministerial) Skill Test Date 2026",
     "organization": "SSB HC (Ministerial) Skill Test Date 2026",
     "post_date": "",
     "update_date": "",
@@ -6669,95 +6596,133 @@
     "status": "Admit Card Out"
   },
   {
-    "id": "delhi-high-court-spa-pa-2026",
-    "slug": "delhi-high-court-spa-pa-2026",
-    "source_url": "https://sarkariresult.com.cm/delhi-high-court-spa-pa-2026/",
+    "id": "upsc-epfo-result-2025",
+    "slug": "upsc-epfo-result-2025",
+    "source_url": "https://sarkariresult.com.cm/upsc-epfo-result-2025/",
     "category_id": "admit_cards",
-    "title": "Delhi High Court SPA & PA Typing Test Date 2026",
-    "short_title": "Delhi High Court SPA & PA Typing Test Date 2026",
-    "organization": "Delhi High Court SPA & PA Typing Test Date 2026",
+    "title": "UPSC EPFO Interview Schedule 2026",
+    "short_title": "UPSC EPFO Interview Schedule 2026",
+    "organization": "Union Public Service Commission (UPSC)",
     "post_date": "",
     "update_date": "",
-    "short_info": "High Court of Delhihas released theTyping Test Dateon itsofficial websitefor the recruitment ofSenior Personal Assistant (SPA) and Personal Assistant (PA) Posts.TheTyping Testwill be conducted on14 November 2026,and the last date to submit the application form was05 October 2026.Candidates can also check theirTyping Test Dateusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
-    "total_vacancies": "150 Posts",
+    "short_info": "Union Public Service Commission (UPSC),has released theInterview Scheduleon its official website for the Recruitment of Examination ofAccount Officer & Assistant Provident Fund Commissioner 2025.The exam was conducted in30 November 2025,and the last date to submit the application form was22 August 2025.Candidates can check theirInterview Scheduleusing their Enrollment Number, Registration Number, or Date of Birth by logging into the portal. The direct link is provided below.Advt No : 52/2025",
+    "total_vacancies": "230 Post",
     "important_dates": {
-      "Online Apply Start Date": "15 September 2026",
-      "Online Apply Last Date": "05 October 2026",
-      "Last Date For Fee Payment": "05 October 2026",
-      "Correction Date": "12 – 14 October 2026",
-      "SPA Typing Test Date": "14 November 2026",
-      "PA Typing Test Date": "27 November 2026",
-      "Admit Card": "Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
+      "Online Apply Start Date": "29 July 2025",
+      "Online Apply Last Date": "22 August 2025",
+      "Last Date For Fee Payment": "22 August 2025",
+      "Exam Date": "30 November 2025",
+      "Admit Card": "25 November 2025",
+      "Result Date": "22 December 2025",
+      "Interview Schedule": "16 – 27 November 2026"
     },
     "application_fee": {
-      "General, OBC, EWS": "₹ 1500/",
-      "SC / ST / PwBD / Women": "₹ 1300/"
+      "General / OBC / EWS": "₹ 25/",
+      "SC / ST": "₹ 00/",
+      "PH": "₹ 00/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
     },
     "age_limit": {
       "Minimum Age": "18 Years",
-      "Maximum Age": "32 Years",
-      "Age Rule": "Delhi High Court provides age relaxation for the SPA & PA position as per their regulations."
+      "Maximum Age": "35 Years (For APFC Post)",
+      "Age Rule": "UPSC provides age relaxation for the EPFO EO / AO / APFC position as per their regulations."
     },
     "vacancies": [],
     "vacancy_details": [
       {
-        "post_name": "Senior Personal Assistant (SPA)",
-        "total": "117",
-        "eligibility": "Candidates must have a Graduation with English Shorthand 110 WPM, English Typing 40 WPM, and Computer Knowledge."
+        "post_name": "Enforcement Officer / Accounts Officer",
+        "total": "156 Post",
+        "eligibility": "Candidates must have a Bachelor’s degree from a recognized university."
       },
       {
-        "post_name": "Personal Assistant (PA)",
-        "total": "33",
-        "eligibility": "Candidates must have a Graduation with English Shorthand 100 WPM, English Typing 40 WPM, and Computer Knowledge."
+        "post_name": "Assistant Provident Fund Commissioner",
+        "total": "74 Post",
+        "eligibility": "Candidates must have a Bachelor’s degree from any recognized university."
       }
     ],
     "category_wise_vacancies": [],
     "eligibility_summary": [],
     "how_to_apply": [],
-    "selection_procedure": "English Typing Test English Shorthand Test Main (Descriptive) Examination Personal Interview Document Verification",
+    "selection_procedure": "Written Exam Interview Document Verification Medical Examination",
     "important_links": {
       "apply_online": [
         {
           "label": "Apply Online Link",
           "text": "Click Here",
-          "url": "https://cdn.digialm.com/EForms/configuredHtml/33131/102306/Index.html",
+          "url": "https://upsconline.nic.in/",
           "is_pdf": false,
-          "is_official_portal": false
+          "is_official_portal": true
         }
       ],
       "download_notification": [
         {
-          "label": "Check PA Typing Test Date Notice",
+          "label": "Check Interview Schedule Notice",
           "text": "Download PDF",
-          "url": "http://delhihighcourt.nic.in/files/2026-10/recuritment/93-exams-nj.pdf",
+          "url": "https://www.upsc.gov.in/sites/default/files/RT-Intv-74-APFC-EPFO-Engl-301026.pdf",
           "is_pdf": true,
           "is_official_portal": true
         },
         {
-          "label": "Check SPA Typing Test Date Notice",
+          "label": "Check Exam Date Notice",
           "text": "Download PDF",
-          "url": "https://www.delhihighcourt.nic.in/files/2026-10/recuritment/92-exams-nj.pdf",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/08/UPSC-EPFO-EO-AO-and-APFC-2025-Exam-Date-Notice.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Date Extend Notice",
+          "text": "Download PDF",
+          "url": "https://upsc.gov.in/sites/default/files/ExtnNotice-APFC-EOAO-engl-180825.pdf",
           "is_pdf": true,
           "is_official_portal": true
         },
         {
           "label": "Check Official Notification",
           "text": "Download PDF",
-          "url": "https://www.delhihighcourt.nic.in/files/2026-09/recuritment/vacancy_circular_for_spa.pdf",
+          "url": "https://upsc.gov.in/sites/default/files/SpecialAdvtNo-52-2025-Engl-290725.pdf",
           "is_pdf": true,
           "is_official_portal": true
         }
       ],
-      "download_admit_card": [],
+      "download_admit_card": [
+        {
+          "label": "Download Admit Card",
+          "text": "Click Here",
+          "url": "https://upsconline.nic.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Admit Card Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/TT-156-74-Posts-Engl-241125.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
       "download_answer_key": [],
-      "download_result": [],
+      "download_result": [
+        {
+          "label": "Download EO / AA Result",
+          "text": "Download PDF",
+          "url": "https://upsc.gov.in/sites/default/files/WR_156_EO-AO_EPFO_Eng_22122025.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download APFC Result",
+          "text": "Download PDF",
+          "url": "https://upsc.gov.in/sites/default/files/WR_74_APFC_EPFO_Eng_22122025.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
       "download_syllabus": [],
       "official_website": [
         {
-          "label": "Delhi High Court Official Website",
+          "label": "UPSC Official Website",
           "text": "Click Here",
-          "url": "https://www.delhihighcourt.nic.in/web/job-openings",
+          "url": "https://upsc.gov.in/",
           "is_pdf": false,
           "is_official_portal": true
         }
@@ -6773,44 +6738,79 @@
         "is_official_portal": false
       },
       {
-        "label": "High Court of Delhi",
+        "label": "Union Public Service Commission (UPSC),",
         "text": "Click Here",
-        "url": "https://www.delhihighcourt.nic.in/web/job-openings",
+        "url": "https://upsc.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "Check PA Typing Test Date Notice",
+        "label": "Check Interview Schedule Notice",
         "text": "Download PDF",
-        "url": "http://delhihighcourt.nic.in/files/2026-10/recuritment/93-exams-nj.pdf",
+        "url": "https://www.upsc.gov.in/sites/default/files/RT-Intv-74-APFC-EPFO-Engl-301026.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
-        "label": "Check SPA Typing Test Date Notice",
+        "label": "Download EO / AA Result",
         "text": "Download PDF",
-        "url": "https://www.delhihighcourt.nic.in/files/2026-10/recuritment/92-exams-nj.pdf",
+        "url": "https://upsc.gov.in/sites/default/files/WR_156_EO-AO_EPFO_Eng_22122025.pdf",
         "is_pdf": true,
         "is_official_portal": true
+      },
+      {
+        "label": "Download APFC Result",
+        "text": "Download PDF",
+        "url": "https://upsc.gov.in/sites/default/files/WR_74_APFC_EPFO_Eng_22122025.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://upsconline.nic.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Admit Card Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/TT-156-74-Posts-Engl-241125.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/08/UPSC-EPFO-EO-AO-and-APFC-2025-Exam-Date-Notice.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
       },
       {
         "label": "Apply Online Link",
         "text": "Click Here",
-        "url": "https://cdn.digialm.com/EForms/configuredHtml/33131/102306/Index.html",
+        "url": "https://upsconline.nic.in/",
         "is_pdf": false,
-        "is_official_portal": false
+        "is_official_portal": true
       },
       {
-        "label": "Check Official Notification",
+        "label": "Check Date Extend Notice",
         "text": "Download PDF",
-        "url": "https://www.delhihighcourt.nic.in/files/2026-09/recuritment/vacancy_circular_for_spa.pdf",
+        "url": "https://upsc.gov.in/sites/default/files/ExtnNotice-APFC-EOAO-engl-180825.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
-        "label": "Delhi High Court Official Website",
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://upsc.gov.in/sites/default/files/SpecialAdvtNo-52-2025-Engl-290725.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "UPSC Official Website",
         "text": "Click Here",
-        "url": "https://www.delhihighcourt.nic.in/web/job-openings",
+        "url": "https://upsc.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       }
