@@ -1099,6 +1099,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-igntu-vacancy-2026-4-field-investig-02-11-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "02/11/2026",
+        "title": "IGNTU Vacancy 2026 - 4 Field Investigator",
+        "post_name": "Field Investigator",
+        "vacancies": "4 Posts",
+        "qualification": "Graduate",
+        "last_date": "23-11-2026",
+        "notification_url": "https://portal.igntu.ac.in/upload/notices/Recruitment_Notice/e7ab6e06-50c9-4d21-875e-80573e4e75f2.pdf",
+        "apply_url": "https://www.igntu.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-iit-indore-vacancy-2026-1-project-a-02-11-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1334,23 +1351,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "19-11-2026",
         "notification_url": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/jonUnderProject/Download/Advertisement_for_Zoonotic_Staff.pdf",
         "apply_url": "https://www.aiimsbhopal.edu.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-iim-indore-vacancy-2026-1-research--29-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "29/10/2026",
-        "title": "IIM Indore Vacancy 2026 - 1 Research Associate",
-        "post_name": "Research Associate",
-        "vacancies": "1 Posts",
-        "qualification": "MBA/PGDM",
-        "last_date": "09-11-2026",
-        "notification_url": "https://iimidr.ac.in/careers/recruitment-notification-no-07-2026-hiring-of-research-associate-for-the-research-project-weaving-tenets-of-third-place-evangelism/",
-        "apply_url": "https://iimidr.ac.in/careers/recruitment-notification-no-07-2026-hiring-of-research-associate-for-the-research-project-weaving-tenets-of-third-place-evangelism/",
         "status": "Application Open"
     },
     {
@@ -1864,23 +1864,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-prsc-vacancy-2026-26-principal-proj-02-11-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "02/11/2026",
-        "title": "PRSC Vacancy 2026 - 26 Principal Project Associate, Research Scientist, Research Associate, Research Fellow, J...",
-        "post_name": "Principal Project Associate, Research Scientist, Research Associate, Research Fellow, Jr. Research Fellow, Geospatial Assistant and Project Assistant",
-        "vacancies": "26 Posts",
-        "qualification": "Diploma, B.Tech/B.E, M.Phil/Ph.D, B.Sc, PG Diploma, Graduate",
-        "last_date": "17-11-2026",
-        "notification_url": "https://prsc.punjab.gov.in/images/Advertisements/Advt_5_2026DT1112026_GRAM_GROUP.pdf",
-        "apply_url": "https://www.prsc.punjab.gov.in",
-        "status": "Application Open"
-    },
-    {
         "id": "punjab-iit-ropar-vacancy-2026-1-postdoctor-02-11-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -1895,6 +1878,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "15-11-2026",
         "notification_url": "https://www.iitrpr.ac.in/api/v2/files/download/229",
         "apply_url": "https://www.iitrpr.ac.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-prsc-vacancy-2026-26-principal-proj-02-11-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "02/11/2026",
+        "title": "PRSC Vacancy 2026 - 26 Principal Project Associate, Research Scientist, Research Associate, Research Fellow, J...",
+        "post_name": "Principal Project Associate, Research Scientist, Research Associate, Research Fellow, Jr. Research Fellow, Geospatial Assistant and Project Assistant",
+        "vacancies": "26 Posts",
+        "qualification": "Diploma, B.Tech/B.E, M.Phil/Ph.D, B.Sc, PG Diploma, Graduate",
+        "last_date": "17-11-2026",
+        "notification_url": "https://prsc.punjab.gov.in/images/Advertisements/Advt_5_2026DT1112026_GRAM_GROUP.pdf",
+        "apply_url": "https://www.prsc.punjab.gov.in",
         "status": "Application Open"
     },
     {
