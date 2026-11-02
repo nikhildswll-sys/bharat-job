@@ -54,8 +54,8 @@ window.SARKARI_SLUG_ORDER = {
     "mp-police-si-subedar-2026"
   ],
   "results": [
-    "upsc-cds-i-2026",
     "upsssc-pet-2026",
+    "upsc-cds-i-2026",
     "upsc-geo-scientist-2026",
     "up-co-operative-bank-various-post-2026",
     "bihar-bpsc-aes-2025",
