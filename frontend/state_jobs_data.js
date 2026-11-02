@@ -1864,6 +1864,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "punjab-iit-ropar-vacancy-2026-1-postdoctor-02-11-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "02/11/2026",
+        "title": "IIT Ropar Vacancy 2026 - 1 Postdoctoral Fellow",
+        "post_name": "Postdoctoral Fellow",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D",
+        "last_date": "15-11-2026",
+        "notification_url": "https://www.iitrpr.ac.in/api/v2/files/download/229",
+        "apply_url": "https://www.iitrpr.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "punjab-scl-vacancy-2026-83-technician-tech-21-10-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -2099,23 +2116,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "23-11-2026",
         "notification_url": "https://www.dcmsme.gov.in",
         "apply_url": "https://www.dcmsme.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-punjabi-university-vacancy-2026-10--23-10-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "23/10/2026",
-        "title": "Punjabi University Vacancy 2026 - 10 Guest Faculty",
-        "post_name": "Guest Faculty",
-        "vacancies": "10 Posts",
-        "qualification": "M.Phil/Ph.D",
-        "last_date": "02-11-2026",
-        "notification_url": "https://www.punjabiuniversity.ac.in/Pages/SF/TQR/PC8B7D283.pdf",
-        "apply_url": "https://www.punjabiuniversity.ac.in/Pages/SF/TQR/PC8B7D283.pdf",
         "status": "Application Open"
     },
     {
