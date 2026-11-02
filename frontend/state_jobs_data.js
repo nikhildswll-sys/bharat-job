@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-dr-pdkv-vacancy-2026-1-young-person-02-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/11/2026",
+        "title": "Dr. PDKV Vacancy 2026 - 1 Young Personnel",
+        "post_name": "Young Personnel",
+        "vacancies": "1 Posts",
+        "qualification": "Post Graduate, M.Sc",
+        "last_date": "16-11-2026",
+        "notification_url": "https://www.pdkv.ac.in/Recruitment/srspulses_advt_488_021126.pdf",
+        "apply_url": "https://www.pdkv.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-aiims-nagpur-vacancy-2026-1-project-02-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1843,23 +1860,6 @@ window.ROZGAR_STATE_JOBS = [
         "qualification": "B.Sc, Graduate",
         "last_date": "05-11-2026",
         "notification_url": "https://www.vnmkv.ac.in/uploads/advertise/6ae577d7d6779_1793423319.pdf",
-        "apply_url": "https://www.vnmkv.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-vnmkv-vacancy-2026-3-senior-researc-31-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "31/10/2026",
-        "title": "VNMKV Vacancy 2026 - 3 Senior Research Fellow & Field Assistant",
-        "post_name": "Senior Research Fellow & Field Assistant",
-        "vacancies": "3 Posts",
-        "qualification": "Graduate, Post Graduate, Diploma, M.Phil/Ph.D",
-        "last_date": "05-11-2026",
-        "notification_url": "https://www.vnmkv.ac.in/uploads/advertise/6ae57b8b77463_1793424267.pdf",
         "apply_url": "https://www.vnmkv.ac.in",
         "status": "Application Open"
     },
