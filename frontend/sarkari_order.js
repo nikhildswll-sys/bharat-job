@@ -33,7 +33,6 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-board-class-10th-12th-2027",
     "upsc-epfo-result-2025",
     "ssb-hc-ministerial-2026",
-    "ssc-cgl-2026",
     "delhi-high-court-spa-pa-2026",
     "jhtet-online-form-2026",
     "nvs-class-6-2026",
@@ -51,7 +50,8 @@ window.SARKARI_SLUG_ORDER = {
     "sbi-clerk-backlog-2026",
     "2026-ssc-cpo-si-sep26",
     "mp-police-si-subedar-2026",
-    "bob-so-2026"
+    "bob-so-2026",
+    "uppsc-scientific-officer-2023-admit-card"
   ],
   "results": [
     "rrb-ntpc-inter-level-2025",
