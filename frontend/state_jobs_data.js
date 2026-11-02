@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-msde-vacancy-2026-1-chairman-chairp-02-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "02/11/2026",
+        "title": "MSDE Vacancy 2026 - 1 Chairman (Chairperson), National Council for Vocational Education and Training (NCVET)",
+        "post_name": "Chairman (Chairperson), National Council for Vocational Education and Training (NCVET)",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D",
+        "last_date": "02-11-2026",
+        "notification_url": "https://ncvet.gov.in/hi/wp-content/uploads/2026/09/Advt.-dt-8.9.2026-Chairperson-NCVET-Hindi.pdf",
+        "apply_url": "http://www.msde.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-bric-nipgr-vacancy-2026-2-yoga-and--02-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "20-11-2026",
         "notification_url": "https://www.jamiahamdard.ac.in/uploads/files/Detailed_Advt__for_the_Post_of_Registrar_Jamia_Hamdard_(1).pdf",
         "apply_url": "https://www.Jamiahamdard.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-cerc-vacancy-2026-1-sr-advisor-law-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "CERC Vacancy 2026 - 1 Sr. Advisor (Law)",
-        "post_name": "Sr. Advisor (Law)",
-        "vacancies": "1 Posts",
-        "qualification": "LLB",
-        "last_date": "20-11-2026",
-        "notification_url": "https://www.cercind.gov.in/2026/vacancy/TOR%20SR%20Adv%20Law%2030.10.26.pdf",
-        "apply_url": "http://vacancy.cercind.gov.in/cerc/public",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-tiss-vacancy-2026-1-female-social-w-02-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/11/2026",
+        "title": "TISS Vacancy 2026 - 1 Female Social Worker",
+        "post_name": "Female Social Worker",
+        "vacancies": "1 Posts",
+        "qualification": "MSW",
+        "last_date": "15-11-2026",
+        "notification_url": "https://tiss.ac.in/uploads/files/Advt__Female_Social_Worker__Chhatrapati_Sambhaji_Nagar_Prison__Prayas.pdf",
+        "apply_url": "https://tiss.ac.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-vnmkv-vacancy-2026-6-ai-ml-and-data-02-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "05-11-2026",
         "notification_url": "https://www.vnmkv.ac.in/uploads/advertise/6ae5794a5e6d0_1793423690.pdf",
         "apply_url": "https://www.vnmkv.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-aiims-nagpur-vacancy-2026-1-project-31-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "31/10/2026",
-        "title": "AIIMS Nagpur Vacancy 2026 - 1 Project Technical Support-II (Accountant)",
-        "post_name": "Project Technical Support-II (Accountant)",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate, B.Com",
-        "last_date": "09-11-2026",
-        "notification_url": "https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_PTS_II_Accounts_ICMR_FOT.pdf",
-        "apply_url": "https://aiimsnagpur.edu.in/recruitment",
         "status": "Application Open"
     },
     {
@@ -2119,6 +2119,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-jrhms-vacancy-2026-1038-community-h-28-10-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "28/10/2026",
+        "title": "JRHMS Vacancy 2026 - 1038 Community Health Officer",
+        "post_name": "Community Health Officer",
+        "vacancies": "1038 Posts",
+        "qualification": "B.Sc",
+        "last_date": "22-11-2026",
+        "notification_url": "https://jrhms.jharkhand.gov.in/uploads/reports/a06bf5c1-c60c-49f8-b1dd-d18759428df7.pdf",
+        "apply_url": "http://jrhms.jharkhand.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-jserc-vacancy-2026-1-director-02-11-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2354,23 +2371,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "06-11-2026",
         "notification_url": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/1739/Project%20Associate_2026-10-29_20-30-37.pdf",
         "apply_url": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/1739/Project%20Associate_2026-10-29_20-30-37.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-dao-gumla-vacancy-2026-11-crop-guar-29-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "29/10/2026",
-        "title": "DAO Gumla Vacancy 2026 - 11 Crop Guard (Kamdar)",
-        "post_name": "Crop Guard (Kamdar)",
-        "vacancies": "11 Posts",
-        "qualification": "10TH",
-        "last_date": "06-11-2026",
-        "notification_url": "https://cdn.s3waas.gov.in/s3389bc7bb1e1c2a5e7e147703232a88f6/uploads/2026/10/17932745758246.pdf",
-        "apply_url": "https://www.gumla.nic.in",
         "status": "Application Open"
     },
     {
