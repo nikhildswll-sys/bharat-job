@@ -1626,23 +1626,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-aiims-nagpur-vacancy-2026-1-project-02-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "02/11/2026",
-        "title": "AIIMS Nagpur Vacancy 2026 - 1 Project Research Scientist-I (Non-Medical)",
-        "post_name": "Project Research Scientist-I (Non-Medical)",
-        "vacancies": "1 Posts",
-        "qualification": "Post Graduate, B.Tech/B.E",
-        "last_date": "16-11-2026",
-        "notification_url": "https://aiimsnagpur.edu.in/upload/recruitment/SMRITI_PRS_I_Advertisement_Project_Scientist.pdf",
-        "apply_url": "https://aiimsnagpur.edu.in",
-        "status": "Application Open"
-    },
-    {
         "id": "maharashtra-actrec-vacancy-2026-1-trial-coordin-02-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1657,6 +1640,40 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://actrec.gov.in/sites/default/files/2026-11/Final%20Advt%20-%20216-%20Trial%20Coordinator.pdf",
         "apply_url": "http://www.actrec.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-rcfl-vacancy-2026-1-advisor-02-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/11/2026",
+        "title": "RCFL Vacancy 2026 - 1 Advisor",
+        "post_name": "Advisor",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate",
+        "last_date": "16-11-2026",
+        "notification_url": "https://www.rcfltd.com/files/Advt%20Advisor%20-%20Electrical%2001112026.pdf",
+        "apply_url": "https://www.rcfltd.com/files/Advt%20Advisor%20-%20Electrical%2001112026.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-aiims-nagpur-vacancy-2026-1-project-02-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/11/2026",
+        "title": "AIIMS Nagpur Vacancy 2026 - 1 Project Research Scientist-I (Non-Medical)",
+        "post_name": "Project Research Scientist-I (Non-Medical)",
+        "vacancies": "1 Posts",
+        "qualification": "Post Graduate, B.Tech/B.E",
+        "last_date": "16-11-2026",
+        "notification_url": "https://aiimsnagpur.edu.in/upload/recruitment/SMRITI_PRS_I_Advertisement_Project_Scientist.pdf",
+        "apply_url": "https://aiimsnagpur.edu.in",
         "status": "Application Open"
     },
     {
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12-11-2026",
         "notification_url": "https://mpsc.gov.in",
         "apply_url": "https://mpsc.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-vnmkv-vacancy-2026-3-field-assistan-31-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "31/10/2026",
-        "title": "VNMKV Vacancy 2026 - 3 Field Assistant, Computer Operator",
-        "post_name": "Field Assistant, Computer Operator",
-        "vacancies": "3 Posts",
-        "qualification": "B.Sc, Graduate",
-        "last_date": "05-11-2026",
-        "notification_url": "https://www.vnmkv.ac.in/uploads/advertise/6ae577d7d6779_1793423319.pdf",
-        "apply_url": "https://www.vnmkv.ac.in",
         "status": "Application Open"
     },
     {
