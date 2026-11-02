@@ -1099,6 +1099,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-iit-indore-vacancy-2026-2-assistant-02-11-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "02/11/2026",
+        "title": "IIT Indore Vacancy 2026 - 2 Assistant General Manager / Chief Manager (Engagement) and Senior Manager (Operati...",
+        "post_name": "Assistant General Manager / Chief Manager (Engagement) and Senior Manager (Operations)",
+        "vacancies": "2 Posts",
+        "qualification": "B.Tech/B.E, MBA/PGDM, Post Graduate",
+        "last_date": "15-11-2026",
+        "notification_url": "https://www.iiti.ac.in/uploads/career/2026/Nov/b2014364e4483250c14f728e96807436.pdf",
+        "apply_url": "https://www.iiti.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-kvs-morena-vacancy-2026-3-tgt-yoga--01-11-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1334,23 +1351,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://rvskvv.net/images/Vacancies/Advt.%20No%2040-%20AICRP.pdf",
         "apply_url": "https://chayan.mponline.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-nitttr-bhopal-vacancy-2026-1-post-d-28-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "28/10/2026",
-        "title": "NITTTR Bhopal Vacancy 2026 - 1 Post Doctoral Fellow",
-        "post_name": "Post Doctoral Fellow",
-        "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D, Other",
-        "last_date": "10-11-2026",
-        "notification_url": "https://nitttrbpl.ac.in/vacancy26_27/advertisement%20for%20the%20Postdoctoral%20Fellowships%20in%20Bhartiy%20Gyan%20Parampra.pdf",
-        "apply_url": "https://nitttrbpl.ac.in/vacancy26_27/advertisement%20for%20the%20Postdoctoral%20Fellowships%20in%20Bhartiy%20Gyan%20Parampra.pdf",
         "status": "Application Open"
     },
     {
