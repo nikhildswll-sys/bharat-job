@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-sppu-vacancy-2026-1-director-02-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/11/2026",
+        "title": "SPPU Vacancy 2026 - 1 Director",
+        "post_name": "Director",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D",
+        "last_date": "17-11-2026",
+        "notification_url": "http://collegecirculars.unipune.ac.in/sites/documents/Job%20Openings/Advt.No.23,%20dated%2003.11.2026-%20Advt.-%20Director,%20International%20Centre_02112026.pdf",
+        "apply_url": "http://admin.unipune.ac.in/recruitment",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-vnmkv-vacancy-2026-2-senior-researc-02-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1844,23 +1861,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "30-11-2026",
         "notification_url": "https://www.indembassybern.gov.in/content/Nominations-Letter-Advt.Hndi-and-english.pdf",
         "apply_url": "http://www.ncl.res.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-coa-mul-vacancy-2026-2-assistant-pr-02-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "02/11/2026",
-        "title": "COA Mul Vacancy 2026 - 2 Assistant Professor",
-        "post_name": "Assistant Professor",
-        "vacancies": "2 Posts",
-        "qualification": "M.Phil/Ph.D, M.Sc, M.P.Ed",
-        "last_date": "16-11-2026",
-        "notification_url": "https://www.pdkv.ac.in/Recruitment/adcoamul_advt_984_021126.pdf",
-        "apply_url": "https://www.pdkv.ac.in",
         "status": "Application Open"
     },
     {
@@ -2170,6 +2170,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-gbpuat-vacancy-2026-1-senior-resear-02-11-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "02/11/2026",
+        "title": "GBPUAT Vacancy 2026 - 1 Senior Research Fellow",
+        "post_name": "Senior Research Fellow",
+        "vacancies": "1 Posts",
+        "qualification": "Post Graduate",
+        "last_date": "12-11-2026",
+        "notification_url": "https://www.gbpuat.ac.in/employments/adv-2-11-26.pdf",
+        "apply_url": "https://www.gbpuat.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-wii-vacancy-2026-3-scientist-c-02-11-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -2405,23 +2422,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12-11-2026",
         "notification_url": "https://iitr.ac.in/Careers/static/Post_Doctoral_Fellowship/MI/2026/adv281020262.pdf",
         "apply_url": "https://iitr.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-iit-roorkee-vacancy-2026-1-junior-r-28-10-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "28/10/2026",
-        "title": "IIT Roorkee Vacancy 2026 - 1 Junior Research Fellow",
-        "post_name": "Junior Research Fellow",
-        "vacancies": "1 Posts",
-        "qualification": "Post Graduate, B.Tech/B.E, M.Phil/Ph.D",
-        "last_date": "10-11-2026",
-        "notification_url": "https://iitr.ac.in/Careers/static/Project_Jobs/MI/2026/adv28102026.pdf",
-        "apply_url": "https://www.iitr.ac.in",
         "status": "Application Open"
     }
 ];
