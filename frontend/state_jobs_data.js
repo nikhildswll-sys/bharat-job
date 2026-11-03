@@ -431,8 +431,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "1 Posts",
         "qualification": "Other",
         "last_date": "03-11-2026",
-        "notification_url": "https://uppsc.up.nic.in",
-        "apply_url": "https://uppsc.up.nic.in",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv051afd8254013a7c563846bfcfff26/uploads/2026/10/2026103163.pdf",
+        "apply_url": "https://afschandinagar.kvs.ac.in/",
         "status": "Application Open"
     },
     {
