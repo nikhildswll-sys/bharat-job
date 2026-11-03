@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-pilibhit-district-court-vacancy-202-03-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "03/11/2026",
+        "title": "Pilibhit District Court Vacancy 2026 - 5 Oath Commissioner, Survey Commissioner, General Commissioner, Evidenc...",
+        "post_name": "Oath Commissioner, Survey Commissioner, General Commissioner, Evidence Commissioner, Accounts Commissioner",
+        "vacancies": "5 Posts",
+        "qualification": "-",
+        "last_date": "20-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec05cf1cf43cba274ae7f413e864682b/uploads/2026/11/2026110355.pdf",
+        "apply_url": "https://pilibhit.dcourts.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-mjpru-vacancy-2026-2-research-inves-02-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "03-11-2026",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv051afd8254013a7c563846bfcfff26/uploads/2026/10/2026103163.pdf",
         "apply_url": "https://afschandinagar.kvs.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-amu-vacancy-2026-6-senior-resident-31-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "31/10/2026",
-        "title": "AMU Vacancy 2026 - 6 Senior Resident",
-        "post_name": "Senior Resident",
-        "vacancies": "6 Posts",
-        "qualification": "MS/MD",
-        "last_date": "07-11-2026",
-        "notification_url": "https://api.amu.ac.in/storage/file/8003/jobs/1793440897.pdf",
-        "apply_url": "https://careers.amuonline.ac.in",
         "status": "Application Open"
     },
     {
