@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-suk-vacancy-2026-1-s-r-p-d-coordina-02-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/11/2026",
+        "title": "SUK Vacancy 2026 - 1 S.R.P.D. Coordinator",
+        "post_name": "S.R.P.D. Coordinator",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate",
+        "last_date": "13-11-2026",
+        "notification_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Nov/Walk-in-interview.pdf",
+        "apply_url": "https://www.unishivaji.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-gmc-hingoli-vacancy-2026-1-visiting-03-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1742,23 +1759,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "22-11-2026",
         "notification_url": "https://iitmjobs.tropmet.res.in/msc-mtech/instruction-Jan_2027.pdf",
         "apply_url": "https://www.tropmet.res.in/scientists.php",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-suk-vacancy-2026-1-s-r-p-d-coordina-02-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "02/11/2026",
-        "title": "SUK Vacancy 2026 - 1 S.R.P.D. Coordinator",
-        "post_name": "S.R.P.D. Coordinator",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate",
-        "last_date": "13-11-2026",
-        "notification_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Nov/Walk-in-interview.pdf",
-        "apply_url": "https://www.unishivaji.ac.in",
         "status": "Application Open"
     },
     {
