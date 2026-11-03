@@ -163,10 +163,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "reas-CFBcafSfmaY",
-                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC Reasoning Marathon Class 2026 | NTPC Reasoning by Vinay Sir",
+                    "id": "reas-iZmJQlS6xtM",
+                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC 12th Level Reasoning Marathon 2026 | Reasoning by Vinay Sir",
                     "channel": "Railway Testbook",
-                    "videoId": "CFBcafSfmaY",
+                    "videoId": "iZmJQlS6xtM",
                     "duration": "40:00",
                     "views": "Top Class",
                     "exam": "RRB NTPC, Group D, SSC CGL, Police",
@@ -177,10 +177,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "reas-iZmJQlS6xtM",
-                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC 12th Level Reasoning Marathon 2026 | Reasoning by Vinay Sir",
+                    "id": "reas-CFBcafSfmaY",
+                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC Reasoning Marathon Class 2026 | NTPC Reasoning by Vinay Sir",
                     "channel": "Railway Testbook",
-                    "videoId": "iZmJQlS6xtM",
+                    "videoId": "CFBcafSfmaY",
                     "duration": "40:00",
                     "views": "Top Class",
                     "exam": "RRB NTPC, Group D, SSC CGL, Police",
@@ -411,10 +411,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "phys-5g1LdEAT8Vs",
-                    "title": "ಎಚ್ಚರ! CAR/DAR Physical 2026 | 45+ ಬಂದವರು ಕೂಡ FAIL ಆಗ್ತಿದ್ದಾರೆ? 😭 Chikmagalur CAR/DAR pc physical",
+                    "id": "phys-TRHdTAc4oxE",
+                    "title": "Mangalore city CAR ಎಚ್ಚರ! CAR/DAR Physical 2026 | 40+ ಬಂದವರು ಕೂಡ FAIL ಆಗ್ತಿದ್ದಾರೆ? 😭",
                     "channel": "CREATIVE-COP",
-                    "videoId": "5g1LdEAT8Vs",
+                    "videoId": "TRHdTAc4oxE",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
@@ -425,10 +425,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "phys-c6mI4ecAg7k",
-                    "title": "🤬 CAR/DAR Physical Ground Reality | 40+ ಸಾಕಾ? ಎಷ್ಟು ಜನ Pass?Physical FAIL ಆಗೋದು ಯಾಕೆ? 😭  Must Watch!",
+                    "id": "phys-5g1LdEAT8Vs",
+                    "title": "ಎಚ್ಚರ! CAR/DAR Physical 2026 | 45+ ಬಂದವರು ಕೂಡ FAIL ಆಗ್ತಿದ್ದಾರೆ? 😭 Chikmagalur CAR/DAR pc physical",
                     "channel": "CREATIVE-COP",
-                    "videoId": "c6mI4ecAg7k",
+                    "videoId": "5g1LdEAT8Vs",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
