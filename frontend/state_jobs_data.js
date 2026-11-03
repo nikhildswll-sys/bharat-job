@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ncw-vacancy-2026-1-junior-technical-02-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "02/11/2026",
+        "title": "NCW Vacancy 2026 - 1 Junior Technical Experts (Legal)",
+        "post_name": "Junior Technical Experts (Legal)",
+        "vacancies": "1 Posts",
+        "qualification": "LLB, LLM",
+        "last_date": "03-12-2026",
+        "notification_url": "https://cdn.ncw.gov.in/wp-content/uploads/2026/11/NCW_Vacancy_Notice_03rd_November_2026.pdf",
+        "apply_url": "https://www.ncw.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-hci-vacancy-2026-7-manager-purchase-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -215,23 +232,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-ncw-vacancy-2026-1-junior-technical-02-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "02/11/2026",
-        "title": "NCW Vacancy 2026 - 1 Junior Technical Experts (Legal)",
-        "post_name": "Junior Technical Experts (Legal)",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate, LLB, LLM",
-        "last_date": "03-12-2026",
-        "notification_url": "https://cdn.ncw.gov.in/wp-content/uploads/2026/11/NCW_Vacancy_Notice_03rd_November_2026.pdf",
-        "apply_url": "https://cdn.ncw.gov.in/wp-content/uploads/2026/11/NCW_Vacancy_Notice_03rd_November_2026.pdf",
-        "status": "Application Open"
-    },
-    {
         "id": "delhi-icar-nbpgr-vacancy-2026-2-young-pro-02-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -331,6 +331,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "25-11-2026",
         "notification_url": "https://www.rrbapply.gov.in/",
         "apply_url": "https://www.rrbapply.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-pm-shri-kv-afs-chandinagar-vacancy--03-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "03/11/2026",
+        "title": "PM Shri KV AFS Chandinagar Vacancy 2026 - 1 Special Educator",
+        "post_name": "Special Educator",
+        "vacancies": "1 Posts",
+        "qualification": "-",
+        "last_date": "04-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv051afd8254013a7c563846bfcfff26/uploads/2026/10/2026110335.pdf",
+        "apply_url": "https://afschandinagar.kvs.ac.in",
         "status": "Application Open"
     },
     {
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "07-11-2026",
         "notification_url": "https://api.amu.ac.in/storage/file/8003/jobs/1793440897.pdf",
         "apply_url": "https://careers.amuonline.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-rmlau-vacancy-2026-field-assistant-31-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "31/10/2026",
-        "title": "RMLAU Vacancy 2026 - Field Assistant",
-        "post_name": "Field Assistant",
-        "vacancies": "Not Mentioned",
-        "qualification": "12TH",
-        "last_date": "17-11-2026",
-        "notification_url": "https://www.rmlau.ac.in/news/RMLCareer_311026110342.pdf",
-        "apply_url": "https://www.rmlau.ac.in",
         "status": "Application Open"
     },
     {
