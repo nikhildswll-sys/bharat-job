@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "supreme-court-sci-court-master-2026"
   ],
   "admit_cards": [
+    "upsssc-junior-assistant-2026",
     "rrb-alp-2026",
     "indian-coast-guard-cgept-01-2027-02-2027",
     "ssc-cpo-si-paper-i-2025",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-geo-scientist-2027",
     "delhi-dcb-ae-and-je-2026",
     "ibps-so-xvi-2026",
-    "railway-rrb-alp-2026",
-    "sbi-clerk-backlog-2026"
+    "railway-rrb-alp-2026"
   ],
   "results": [
     "indian-bank-so-2026",

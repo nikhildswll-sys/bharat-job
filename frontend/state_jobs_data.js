@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-supreme-court-of-india-vacancy-2026-16-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "16/10/2026",
+        "title": "Supreme Court of India Vacancy 2026 - 130 Junior Court Attendant",
+        "post_name": "Junior Court Attendant",
+        "vacancies": "130 Posts",
+        "qualification": "12TH, 10TH",
+        "last_date": "25-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101560.pdf",
+        "apply_url": "https://www.sci.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-iol-vacancy-2026-1-chairman-managin-31-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -317,20 +334,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-delhi-university-vacancy-2026-1-res-03-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
+        "id": "up-pilibhit-district-court-vacancy-202-03-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
         "post_date": "03/11/2026",
-        "title": "Delhi University Vacancy 2026 - 1 Research Assistant/ Field Investigator",
-        "post_name": "Research Assistant/ Field Investigator",
-        "vacancies": "1 Posts",
-        "qualification": "M.A",
-        "last_date": "10-11-2026",
-        "notification_url": "https://www.du.ac.in/uploads/new-web/03112026-Advt-IOE-history-research%20Position.pdf",
-        "apply_url": "https://www.du.ac.in",
+        "title": "Pilibhit District Court Vacancy 2026 - 5 Oath Commissioner, Survey Commissioner and More",
+        "post_name": "Oath Commissioner, Survey Commissioner and More",
+        "vacancies": "5 Posts",
+        "qualification": "Other",
+        "last_date": "20-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec05cf1cf43cba274ae7f413e864682b/uploads/2026/11/2026110355.pdf",
+        "apply_url": "https://pilibhit.dcourts.gov.in/",
         "status": "Application Open"
     },
     {
@@ -518,23 +535,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "25-11-2026",
         "notification_url": "https://upsssc.gov.in//ViewPdf.aspx?tOQhA8AoFpX1hbV8LrZksgD0m5bycco4YBnJ4U0rztw=",
         "apply_url": "https://upsssc.gov.in//AllNotifications.aspx",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-pilibhit-district-court-vacancy-202-03-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "03/11/2026",
-        "title": "Pilibhit District Court Vacancy 2026 - 5 Oath Commissioner, Survey Commissioner, General Commissioner, Evidenc...",
-        "post_name": "Oath Commissioner, Survey Commissioner, General Commissioner, Evidence Commissioner, Accounts Commissioner",
-        "vacancies": "5 Posts",
-        "qualification": "-",
-        "last_date": "20-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec05cf1cf43cba274ae7f413e864682b/uploads/2026/11/2026110355.pdf",
-        "apply_url": "https://pilibhit.dcourts.gov.in/",
         "status": "Application Open"
     },
     {
@@ -1218,6 +1218,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-c-r-college-of-education-vacancy-20-03-11-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "03/11/2026",
+        "title": "C.R. College of Education Vacancy 2026 - 1 Principal (General)",
+        "post_name": "Principal (General)",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D",
+        "last_date": "23-11-2026",
+        "notification_url": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Nov/4_11-03-2026_16-05-45_JES-G.CRCE-103%20dt.%2002.11.2026%20To%20Dir.%20UCC%20MDU.pdf",
+        "apply_url": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Nov/4_11-03-2026_16-05-45_JES-G.CRCE-103%20dt.%2002.11.2026%20To%20Dir.%20UCC%20MDU.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-nit-kurukshetra-vacancy-2026-2-adju-31-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1456,20 +1473,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-thsti-vacancy-2026-1-staff-nurse-30-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "30/10/2026",
-        "title": "THSTI Vacancy 2026 - 1 Staff Nurse",
-        "post_name": "Staff Nurse",
-        "vacancies": "1 Posts",
-        "qualification": "Diploma, B.Sc, GNM",
-        "last_date": "13-11-2026",
-        "notification_url": "https://recruitment.thsti.in/public/upload/job_pdf/179333643126advt-RN-02-10-II-walkin.pdf",
-        "apply_url": "https://thsti.res.in",
+        "id": "maharashtra-aiims-nagpur-vacancy-2026-2-project-03-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "03/11/2026",
+        "title": "AIIMS Nagpur Vacancy 2026 - 2 Project Nurse-II, Project Technical Support-III",
+        "post_name": "Project Nurse-II, Project Technical Support-III",
+        "vacancies": "2 Posts",
+        "qualification": "Diploma, GNM",
+        "last_date": "16-11-2026",
+        "notification_url": "https://aiimsnagpur.edu.in/upload/recruitment/SMRITI_PRS_I_Advertisement_Project_Nurse_-_II_(1).pdf",
+        "apply_url": "https://aiimsnagpur.edu.in",
         "status": "Application Open"
     },
     {
@@ -1691,23 +1708,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "23-11-2026",
         "notification_url": "https://sbi.bank.in/documents/77530/57941334/FINAL+ADVT+CRPD+_SCO_2026-27_26_GMU.pdf/ade1acc4-609b-5c9a-ed89-670e70d0a82c?t=1793600742622",
         "apply_url": "https://sbi.bank.in/documents/77530/57941334/FINAL+ADVT+CRPD+_SCO_2026-27_26_GMU.pdf/ade1acc4-609b-5c9a-ed89-670e70d0a82c?t=1793600742622",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-aiims-nagpur-vacancy-2026-2-project-03-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "03/11/2026",
-        "title": "AIIMS Nagpur Vacancy 2026 - 2 Project Nurse-II, Project Technical Support-III",
-        "post_name": "Project Nurse-II, Project Technical Support-III",
-        "vacancies": "2 Posts",
-        "qualification": "Diploma",
-        "last_date": "16-11-2026",
-        "notification_url": "https://aiimsnagpur.edu.in/upload/recruitment/SMRITI_PRS_I_Advertisement_Project_Nurse_-_II_(1).pdf",
-        "apply_url": "https://aiimsnagpur.edu.in",
         "status": "Application Open"
     },
     {
@@ -2034,6 +2034,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-wii-vacancy-2026-2-scientific-consu-03-11-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "03/11/2026",
+        "title": "WII Vacancy 2026 - 2 Scientific Consultant (Young Professional), Non-Scientific Consultant (Research Associate...",
+        "post_name": "Scientific Consultant (Young Professional), Non-Scientific Consultant (Research Associate)",
+        "vacancies": "2 Posts",
+        "qualification": "Post Graduate",
+        "last_date": "18-11-2026",
+        "notification_url": "https://wii.gov.in/uploads/media/pdf/recruitment/Advertisement2_RPCell_July_2026.pdf",
+        "apply_url": "https://wii.gov.in/news",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-aiims-rishikesh-vacancy-2026-1-rese-03-11-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -2269,23 +2286,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "13-11-2026",
         "notification_url": "https://udd.uk.gov.in/notice/urban-development-directorate-recruitment-gis-urban-planning/",
         "apply_url": "https://udd.uk.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-nih-vacancy-2026-2-junior-research--30-10-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "30/10/2026",
-        "title": "NIH Vacancy 2026 - 2 Junior Research Fellow",
-        "post_name": "Junior Research Fellow",
-        "vacancies": "2 Posts",
-        "qualification": "Post Graduate, B.Tech/B.E, M.E/M.Tech",
-        "last_date": "18-11-2026",
-        "notification_url": "https://nihroorkee.gov.in/job29102026.pdf",
-        "apply_url": "https://www.nihroorkee.gov.in",
         "status": "Application Open"
     }
 ];

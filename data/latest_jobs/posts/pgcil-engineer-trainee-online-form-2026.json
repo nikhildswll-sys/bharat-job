@@ -8,7 +8,7 @@
   "organization": "PGCIL Engineer Trainee",
   "post_date": "",
   "update_date": "",
-  "short_info": "Power Grid Corporation of India Limited (PGCIL)has released ashort noticeon itsofficial websitefor the recruitment ofEngineer Trainee (Electrical, Civil & Computer Science)posts. This recruitment is for319 positions.ThePGCILapplication form will start on03 November 2026,and candidates can apply until18 November 2026.The minimum age isN/A & the maximum age is 28 years as on 11 May 2026.Candidates must check the complete details for thePGCIL Engineer Trainee Recruitment 2026provided below.(Advt. No. CC/04/2026)",
+  "short_info": "Power Grid Corporation of India Limited (PGCIL)has released anotificationon itsofficial websitefor the recruitment ofEngineer Trainee (Electrical, Civil & Computer Science)posts. This recruitment is for319 positions.ThePGCILapplication form has started on03 November 2026,and candidates can apply until18 November 2026.The minimum age isN/A & the maximum age is 28 years as on 11 May 2026.Candidates must check the complete details for thePGCIL Engineer Trainee Recruitment 2026provided below.(Advt. No. CC/04/2026)",
   "total_vacancies": "319 Posts",
   "important_dates": {
     "Online Apply Start Date": "03 November 2026",
@@ -51,8 +51,24 @@
   "how_to_apply": [],
   "selection_procedure": "Online Exam Interview (Viva-Voce) Document Verification Medical Examination",
   "important_links": {
-    "apply_online": [],
-    "download_notification": [],
+    "apply_online": [
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://careers.powergrid.in/recruitment-nextgen/h/login.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
+    "download_notification": [
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.powergrid.in/sites/default/files/job_opportunities_document/Notice_2_2.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      }
+    ],
     "download_admit_card": [],
     "download_answer_key": [],
     "download_result": [],
@@ -102,6 +118,20 @@
       "text": "Click Here",
       "url": "https://www.powergrid.in/",
       "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Apply Online",
+      "text": "Click Here",
+      "url": "https://careers.powergrid.in/recruitment-nextgen/h/login.aspx",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Check Official Notification",
+      "text": "Download PDF",
+      "url": "https://www.powergrid.in/sites/default/files/job_opportunities_document/Notice_2_2.pdf",
+      "is_pdf": true,
       "is_official_portal": false
     },
     {

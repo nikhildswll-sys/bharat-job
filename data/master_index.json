@@ -1324,7 +1324,7 @@
     "organization": "PGCIL Engineer Trainee",
     "post_date": "",
     "update_date": "",
-    "short_info": "Power Grid Corporation of India Limited (PGCIL)has released ashort noticeon itsofficial websitefor the recruitment ofEngineer Trainee (Electrical, Civil & Computer Science)posts. This recruitment is for319 positions.ThePGCILapplication form will start on03 November 2026,and candidates can apply until18 November 2026.The minimum age isN/A & the maximum age is 28 years as on 11 May 2026.Candidates must check the complete details for thePGCIL Engineer Trainee Recruitment 2026provided below.(Advt. No. CC/04/2026)",
+    "short_info": "Power Grid Corporation of India Limited (PGCIL)has released anotificationon itsofficial websitefor the recruitment ofEngineer Trainee (Electrical, Civil & Computer Science)posts. This recruitment is for319 positions.ThePGCILapplication form has started on03 November 2026,and candidates can apply until18 November 2026.The minimum age isN/A & the maximum age is 28 years as on 11 May 2026.Candidates must check the complete details for thePGCIL Engineer Trainee Recruitment 2026provided below.(Advt. No. CC/04/2026)",
     "total_vacancies": "319 Posts",
     "important_dates": {
       "Online Apply Start Date": "03 November 2026",
@@ -1367,8 +1367,24 @@
     "how_to_apply": [],
     "selection_procedure": "Online Exam Interview (Viva-Voce) Document Verification Medical Examination",
     "important_links": {
-      "apply_online": [],
-      "download_notification": [],
+      "apply_online": [
+        {
+          "label": "Apply Online",
+          "text": "Click Here",
+          "url": "https://careers.powergrid.in/recruitment-nextgen/h/login.aspx",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://www.powergrid.in/sites/default/files/job_opportunities_document/Notice_2_2.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
       "download_admit_card": [],
       "download_answer_key": [],
       "download_result": [],
@@ -1418,6 +1434,20 @@
         "text": "Click Here",
         "url": "https://www.powergrid.in/",
         "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://careers.powergrid.in/recruitment-nextgen/h/login.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.powergrid.in/sites/default/files/job_opportunities_document/Notice_2_2.pdf",
+        "is_pdf": true,
         "is_official_portal": false
       },
       {
@@ -5407,6 +5437,378 @@
     "is_expired": false,
     "deadline": "2026-11-15",
     "deadline_display": "15 November 2026"
+  },
+  {
+    "id": "upsssc-junior-assistant-2026",
+    "slug": "upsssc-junior-assistant-2026",
+    "source_url": "https://sarkariresult.com.cm/upsssc-junior-assistant-2026/",
+    "category_id": "admit_cards",
+    "title": "UPSSSC Junior Assistant Typing Test Admit Card 2026",
+    "short_title": "UPSSSC Junior Assistant Typing Test Admit Card 2026",
+    "organization": "Staff Selection Commission (SSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC), has released theTyping Test Admit Cardon itsofficial websitefor the Recruitment ofJunior Assistant Examination 2025.The exam was conducted on01 February 2026, and the last date to submit the application form was22 January 2025. Candidates can check theirTyping Test Admit Cardusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. The direct link is provided below.(Advt No. : 12-Exam/2024)",
+    "total_vacancies": "3284 Post",
+    "important_dates": {
+      "Application Start": "23 December 2024",
+      "Last Date for Apply Online": "22 January 2025",
+      "Last Date Pay Exam Fee": "22 January 2025",
+      "Last Date Correction": "29 January 2025",
+      "Eligibility Result": "09 October 2025",
+      "Exam Date": "01 February 2026",
+      "Exam City Details": "22 January 2026",
+      "Admit Card": "03 November 2026 Available Now",
+      "Answer Key": "02 February 2026",
+      "Revised Answer Key": "13 June 2026",
+      "Result Declared Date": "15 September 2026",
+      "Typing Test Exam Date": "13 November 2026"
+    },
+    "application_fee": {
+      "General, OBC, EWS": "₹ 25/",
+      "SC, ST, PH": "₹ 25/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "For Minimum Age": "18 Years",
+      "For Maximum Age": "40 Years",
+      "Age Rule": "UPSSSC provides age relaxation for the Junior Assistant position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Junior Assistant",
+        "total": "73 Posts",
+        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
+      }
+    ],
+    "category_wise_vacancies": [
+      [
+        "Post Name",
+        "General",
+        "EWS",
+        "OBC",
+        "SC",
+        "ST"
+      ],
+      [
+        "Junior Assistant",
+        "1341",
+        "273",
+        "854",
+        "729",
+        "73"
+      ]
+    ],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Written Exam. Typing Test. Document Verification. Medical Examination.",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online",
+          "text": "Click Here",
+          "url": "https://upsssc.gov.in/AllNotifications.aspx",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check New Typing Test Date Notice",
+          "text": "Download PDF",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?oz18p+5dX7Gl2bLH1y/LKVVGP7bJW1DuKFWKGArP0PU=",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Typing Test Date Notice",
+          "text": "Download PDF",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?L/1Ec2tv4vLUHnJWRCVmf/3MsTATpAn/1Gvy9g+boWs=",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Vacancy Correction Notice",
+          "text": "Download PDF",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?9Z2KwDz1iY71NxRNes2aAbdTXHn5vLQMlLmlK52kzkA=",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Answer Key Notice",
+          "text": "Download PDF",
+          "url": "https://upsssc.gov.in//ViewPdf.aspx?tIQcLR2u3lihmaz/bUhg5gTIajeJujr6qj1giK0iyhU=",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam City Notice",
+          "text": "Download PDF",
+          "url": "https://upsssc.gov.in//ViewPdf.aspx?wm3vVyEX1Oj5mv510X3IGV1ZQaTWC2JSHOyp9Ez9yao=",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?B5kYoudxjd9k7wojcARcQD+v732F7l+qmk+SVLs57Es=",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Vacancy Increase Notice",
+          "text": "Download PDF",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?wRgtKHnNDKVZxVLbosbQ/p6NWTm5nfMMoX2cDurcsDo=",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Official Notification",
+          "text": "Download PDF",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?3zEZ/RcS2jXg8CATr3fB6GXIirYjuclSkFl6jGDuv2M=",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Typing Test Admit Card",
+          "text": "Click Here",
+          "url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=INTRIM",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Typing Test Admit Card Notice",
+          "text": "Download PDF",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?ac6O9w3lhlchc+l3v/OHF86ejpE2NV42YO5LdNhc9iI=",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Admit Card",
+          "text": "Click Here",
+          "url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Download Result",
+          "text": "Click Here",
+          "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=164&Result_Type=M&Exam_Code=5&Advt_Code=566&Dept_Code=554&Post_Code=1&OnlyIntview=No",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Result Notice",
+          "text": "Download PDF",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?/DpsKxifiHGCgyzYKGIlffuTlgpMZaz/vC+PjP6V6Pw=",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Eligibility Result",
+          "text": "Click Here",
+          "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=135&Result_Type=P&Exam_Code=5&Advt_Code=566&Dept_Code=554&Post_Code=1&OnlyIntview=No",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "Official Website",
+          "text": "Click Here",
+          "url": "https://upsssc.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Download Revised Answer Key",
+          "text": "Download PDF",
+          "url": "https://upsssc.gov.in//ViewPdf.aspx?Th5pjtpsOqjEsS8JwaHQwIv7OWMDoSsFY1/GMj346y4=",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Answer Key",
+          "text": "Click Here",
+          "url": "https://drive.google.com/file/d/1yb8SyvJ5vROHSTiXahYviDqpCMQWuBsn/view",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Typing Test Admit Card",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=INTRIM",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Typing Test Admit Card Notice",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?ac6O9w3lhlchc+l3v/OHF86ejpE2NV42YO5LdNhc9iI=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check New Typing Test Date Notice",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?oz18p+5dX7Gl2bLH1y/LKVVGP7bJW1DuKFWKGArP0PU=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Typing Test Date Notice",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?L/1Ec2tv4vLUHnJWRCVmf/3MsTATpAn/1Gvy9g+boWs=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Result",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=164&Result_Type=M&Exam_Code=5&Advt_Code=566&Dept_Code=554&Post_Code=1&OnlyIntview=No",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Result Notice",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?/DpsKxifiHGCgyzYKGIlffuTlgpMZaz/vC+PjP6V6Pw=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Vacancy Correction Notice",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?9Z2KwDz1iY71NxRNes2aAbdTXHn5vLQMlLmlK52kzkA=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Revised Answer Key",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in//ViewPdf.aspx?Th5pjtpsOqjEsS8JwaHQwIv7OWMDoSsFY1/GMj346y4=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Answer Key",
+        "text": "Click Here",
+        "url": "https://drive.google.com/file/d/1yb8SyvJ5vROHSTiXahYviDqpCMQWuBsn/view",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Answer Key Notice",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in//ViewPdf.aspx?tIQcLR2u3lihmaz/bUhg5gTIajeJujr6qj1giK0iyhU=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Exam City Details",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/upssscadvdistinti/AdmitCard_wc.aspx?ID=MAIN&L=ac",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam City Notice",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in//ViewPdf.aspx?wm3vVyEX1Oj5mv510X3IGV1ZQaTWC2JSHOyp9Ez9yao=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Online Pay Mains Exam Fee Link",
+        "text": "Click Here",
+        "url": "http://upsssc.gov.in/Interface/Authentication.aspx?NO/WElvPxNJJ/MszfbTUoiya6+j+60nloRK/wJ+Hma/peo+LypGARxykN88mZ0GWnpIBcPHGPx6XKnMmy76dwCXeE3KYnOjOH3riGr1fN9P9B2Efupj9zX0CKJSMG6ToGn9MH0ABA3Sd9Ni7A20mRA==",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?B5kYoudxjd9k7wojcARcQD+v732F7l+qmk+SVLs57Es=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Eligibility Result",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=135&Result_Type=P&Exam_Code=5&Advt_Code=566&Dept_Code=554&Post_Code=1&OnlyIntview=No",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Eligibility Cutoff",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?AKKS5NJczQEROSzm7gthqvfC/66BkzJs776FWoIOrM4=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/AllNotifications.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Vacancy Increase Notice",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?wRgtKHnNDKVZxVLbosbQ/p6NWTm5nfMMoX2cDurcsDo=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Official Notification",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?3zEZ/RcS2jXg8CATr3fB6GXIirYjuclSkFl6jGDuv2M=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Official Website",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Admit Card Out"
   },
   {
     "id": "rrb-alp-2026",
@@ -11911,170 +12313,6 @@
     "status": "Admit Card Out",
     "deadline": "2025-05-19",
     "deadline_display": "19 May 2025"
-  },
-  {
-    "id": "sbi-clerk-backlog-2026",
-    "slug": "sbi-clerk-backlog-2026",
-    "source_url": "https://sarkariresult.com.cm/sbi-clerk-backlog-2026/",
-    "category_id": "admit_cards",
-    "title": "SBI Junior Associates Clerk Backlog Mains Admit Card 2026",
-    "short_title": "SBI Junior Associates Clerk Backlog Mains Admit Card 2026",
-    "organization": "Official Conducting Body",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
-    "short_info": "State Bank of India (SBI)has releasedthe Mains Admit Cardon itsofficial websitefor the recruitment ofJunior Associates Clerk Backlog Posts.Themainsexamwas conducted on29 October 2026.and thelast dateto submit the application form was27 August 2026.Candidates can also check theirmains admit cardby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No. CRPD/CR/SPLDrive/2026-27/16)",
-    "total_vacancies": "1538 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "07 August 2026",
-      "Online Apply Last Date": "27 August 2026",
-      "Last Date For Fee Payment": "27 August 2026",
-      "Exam Date": "16 September 2026",
-      "Admit Card": "09 September 2026",
-      "Result Declared Date": "17 October 2026",
-      "Mains Exam Date": "29 October 2026",
-      "Mains Admit Card": "19 October 2026",
-      "Mains Result Declared Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "OBC": "₹ 750/",
-      "SC / ST, PH": "₹ 00/"
-    },
-    "age_limit": {
-      "Minimum Age": "20 Years",
-      "Maximum Age": "28 Years",
-      "Age Rule": "SBI provides age relaxation for the Junior Associates Clerk Backlog position as per their regulations."
-    },
-    "vacancies": [
-      [
-        "Category Wise Vacancy Details"
-      ],
-      [
-        "Post Name",
-        "UR",
-        "EWS",
-        "OBC",
-        "SC",
-        "ST"
-      ],
-      [
-        "Junior Associates Clerk Backlog",
-        "—",
-        "—",
-        "112",
-        "207",
-        "1219"
-      ]
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "State Bank of India (SBI)has releasedthe Mains Admit Cardon itsofficial websitefor the recruitment ofJunior Associates Clerk Backlog Posts.Themainsexamwas conducted on29 October 2026.and thelast dateto submit the application form was27 August 2026.Candidates can also check theirmains admit cardby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No. CRPD/CR/SPLDrive/2026-27/16)"
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
-    "important_links": {
-      "download_admit_card": [
-        {
-          "label": "Download Mains Admit Card",
-          "url": "https://ibpsreg.ibps.in/sbijasrdjl26/oecla_oct26/login.php?appid=04e9489a07d6ad26422f6cd271a26ea2"
-        },
-        {
-          "label": "Download Admit Card",
-          "url": "https://ibpsreg.ibps.in/sbijasrdjl26/oecla_sep26/login.php?appid=59aa359ce90f3aa7138427a0a18efaa7"
-        }
-      ],
-      "download_result": [
-        {
-          "label": "Download Result",
-          "url": "https://sbi.bank.in/web/careers/ja-spldrive-pre-2026"
-        }
-      ],
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "url": "https://ibpsreg.ibps.in/sbijasrdjl26/"
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "url": "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Backlog_Detailed_Advt_ENG.pdf",
-          "is_pdf": true
-        }
-      ],
-      "official_website": [
-        {
-          "label": "SBI Official Website",
-          "url": "https://sbi.bank.in/web/careers/current-openings"
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "State Bank of India (SBI)",
-        "text": "Click Here",
-        "url": "https://sbi.bank.in/web/careers/current-openings",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/sbijasrdjl26/oecla_oct26/login.php?appid=04e9489a07d6ad26422f6cd271a26ea2",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://sbi.bank.in/web/careers/ja-spldrive-pre-2026",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/sbijasrdjl26/oecla_sep26/login.php?appid=59aa359ce90f3aa7138427a0a18efaa7",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/sbijasrdjl26/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Backlog_Detailed_Advt_ENG.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://sbi.bank.in/web/careers/current-openings",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Admit Card Out",
-    "vacancy_details": [
-      {
-        "post_name": "Junior Associates Clerk Backlog",
-        "total": "—",
-        "eligibility": "—"
-      }
-    ],
-    "is_expired": true,
-    "deadline": "2026-08-27",
-    "deadline_display": "27 August 2026"
   },
   {
     "id": "indian-bank-so-2026",
@@ -26935,6 +27173,170 @@
     "is_expired": true,
     "deadline": "2026-06-10",
     "deadline_display": "10/06/2026"
+  },
+  {
+    "id": "sbi-clerk-backlog-2026",
+    "slug": "sbi-clerk-backlog-2026",
+    "source_url": "https://sarkariresult.com.cm/sbi-clerk-backlog-2026/",
+    "category_id": "admit_cards",
+    "title": "SBI Junior Associates Clerk Backlog Mains Admit Card 2026",
+    "short_title": "SBI Junior Associates Clerk Backlog Mains Admit Card 2026",
+    "organization": "Official Conducting Body",
+    "post_date": "25 October 2026",
+    "update_date": "25 October 2026",
+    "short_info": "State Bank of India (SBI)has releasedthe Mains Admit Cardon itsofficial websitefor the recruitment ofJunior Associates Clerk Backlog Posts.Themainsexamwas conducted on29 October 2026.and thelast dateto submit the application form was27 August 2026.Candidates can also check theirmains admit cardby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No. CRPD/CR/SPLDrive/2026-27/16)",
+    "total_vacancies": "1538 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "07 August 2026",
+      "Online Apply Last Date": "27 August 2026",
+      "Last Date For Fee Payment": "27 August 2026",
+      "Exam Date": "16 September 2026",
+      "Admit Card": "09 September 2026",
+      "Result Declared Date": "17 October 2026",
+      "Mains Exam Date": "29 October 2026",
+      "Mains Admit Card": "19 October 2026",
+      "Mains Result Declared Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "OBC": "₹ 750/",
+      "SC / ST, PH": "₹ 00/"
+    },
+    "age_limit": {
+      "Minimum Age": "20 Years",
+      "Maximum Age": "28 Years",
+      "Age Rule": "SBI provides age relaxation for the Junior Associates Clerk Backlog position as per their regulations."
+    },
+    "vacancies": [
+      [
+        "Category Wise Vacancy Details"
+      ],
+      [
+        "Post Name",
+        "UR",
+        "EWS",
+        "OBC",
+        "SC",
+        "ST"
+      ],
+      [
+        "Junior Associates Clerk Backlog",
+        "—",
+        "—",
+        "112",
+        "207",
+        "1219"
+      ]
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [
+      "State Bank of India (SBI)has releasedthe Mains Admit Cardon itsofficial websitefor the recruitment ofJunior Associates Clerk Backlog Posts.Themainsexamwas conducted on29 October 2026.and thelast dateto submit the application form was27 August 2026.Candidates can also check theirmains admit cardby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No. CRPD/CR/SPLDrive/2026-27/16)"
+    ],
+    "how_to_apply": [
+      "Visit the official website link provided below.",
+      "Read the official notification brochure carefully before filling the online form.",
+      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
+      "Pay the required application examination fee via online payment mode.",
+      "Review all submitted information and print the final confirmation page for future reference."
+    ],
+    "important_links": {
+      "download_admit_card": [
+        {
+          "label": "Download Mains Admit Card",
+          "url": "https://ibpsreg.ibps.in/sbijasrdjl26/oecla_oct26/login.php?appid=04e9489a07d6ad26422f6cd271a26ea2"
+        },
+        {
+          "label": "Download Admit Card",
+          "url": "https://ibpsreg.ibps.in/sbijasrdjl26/oecla_sep26/login.php?appid=59aa359ce90f3aa7138427a0a18efaa7"
+        }
+      ],
+      "download_result": [
+        {
+          "label": "Download Result",
+          "url": "https://sbi.bank.in/web/careers/ja-spldrive-pre-2026"
+        }
+      ],
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "url": "https://ibpsreg.ibps.in/sbijasrdjl26/"
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "url": "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Backlog_Detailed_Advt_ENG.pdf",
+          "is_pdf": true
+        }
+      ],
+      "official_website": [
+        {
+          "label": "SBI Official Website",
+          "url": "https://sbi.bank.in/web/careers/current-openings"
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "State Bank of India (SBI)",
+        "text": "Click Here",
+        "url": "https://sbi.bank.in/web/careers/current-openings",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/sbijasrdjl26/oecla_oct26/login.php?appid=04e9489a07d6ad26422f6cd271a26ea2",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://sbi.bank.in/web/careers/ja-spldrive-pre-2026",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/sbijasrdjl26/oecla_sep26/login.php?appid=59aa359ce90f3aa7138427a0a18efaa7",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/sbijasrdjl26/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Backlog_Detailed_Advt_ENG.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://sbi.bank.in/web/careers/current-openings",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Admit Card Out",
+    "vacancy_details": [
+      {
+        "post_name": "Junior Associates Clerk Backlog",
+        "total": "—",
+        "eligibility": "—"
+      }
+    ],
+    "is_expired": true,
+    "deadline": "2026-08-27",
+    "deadline_display": "27 August 2026"
   },
   {
     "id": "mp-rojgar-panjiyan-online-form-2025",
