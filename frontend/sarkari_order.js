@@ -1,14 +1,14 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "pgcil-engineer-trainee-online-form-2026",
-    "upsssc-junior-engineer-je-mechanical-2026",
     "bpsc-school-teacher-tre-4-0-2026",
     "rrb-ntpc-inter-level-07-2026",
+    "upsssc-junior-engineer-je-mechanical-2026",
     "rrb-ntpc-graduate-level-06-2026",
-    "bihar-bceceb-sr-resident-tutor-phase-3-2026",
     "afcat-01-2027-nov26",
+    "bihar-bceceb-sr-resident-tutor-phase-3-2026",
     "upessc-prt-assistant-teacher-2026",
     "upessc-up-tgt-2026",
+    "pgcil-engineer-trainee-online-form-2026",
     "semi-conductor-scl-various-post-2026",
     "supreme-court-assistant-2026",
     "railway-rrb-station-master-2026",
@@ -115,6 +115,7 @@ window.SARKARI_SLUG_ORDER = {
     "ctet-september-2026"
   ],
   "admission": [
+    "nta-aissee-2027",
     "nta-ugc-net-december-2026-2",
     "nta-jee-mains-session-i-2027",
     "nta-csir-ugc-net-december-2026",
@@ -128,7 +129,6 @@ window.SARKARI_SLUG_ORDER = {
     "muit-noida-majmc-bajmc-bachelor-of-animation-online-form-2025",
     "central-sanskrit-university-csu-prak-shastri-online-form-2025",
     "muit-admissions-online-form-2025",
-    "rajasthan-b-ed-2025-online-form",
-    "mp-rojgar-panjiyan-online-form-2025"
+    "rajasthan-b-ed-2025-online-form"
   ]
 };

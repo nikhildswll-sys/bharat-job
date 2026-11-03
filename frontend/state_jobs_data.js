@@ -973,7 +973,7 @@ window.ROZGAR_STATE_JOBS = [
         "title": "IIT Indore Vacancy 2026 - 1 Junior Research Fellow",
         "post_name": "Junior Research Fellow",
         "vacancies": "1 Posts",
-        "qualification": "Post Graduate",
+        "qualification": "M.Sc",
         "last_date": "22-11-2026",
         "notification_url": "https://www.iiti.ac.in/uploads/career/2026/Nov/d058b123715a165153e195a29bcd7553.pdf",
         "apply_url": "https://iiti.ac.in",
