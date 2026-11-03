@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-anduat-vacancy-2026-15-assistant-pr-04-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "04/11/2026",
+        "title": "ANDUAT Vacancy 2026 - 15 Assistant Professor",
+        "post_name": "Assistant Professor",
+        "vacancies": "15 Posts",
+        "qualification": "B.Tech/B.E, M.Phil/Ph.D, M.E/M.Tech, Post Graduate, B.Sc, M.Sc",
+        "last_date": "05-12-2026",
+        "notification_url": "https://nduat.org/pdf/Adv.no.15%2026.pdf",
+        "apply_url": "https://nduat.org/pdf/Adv.no.15%2026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-iit-kanpur-vacancy-2026-1-senior-pr-03-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "25-11-2026",
         "notification_url": "https://upsssc.gov.in//ViewPdf.aspx?tOQhA8AoFpX1hbV8LrZksgD0m5bycco4YBnJ4U0rztw=",
         "apply_url": "https://upsssc.gov.in//AllNotifications.aspx",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-mjpru-vacancy-2026-2-research-inves-02-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "02/11/2026",
-        "title": "MJPRU Vacancy 2026 - 2 Research Investigators/ Field Investigator, Data Entry Operators (DEO)",
-        "post_name": "Research Investigators/ Field Investigator, Data Entry Operators (DEO)",
-        "vacancies": "2 Posts",
-        "qualification": "Graduate, M.A",
-        "last_date": "15-11-2026",
-        "notification_url": "https://mjpru.ac.in/NoticeBoard/Vacancy/2026/AdvertisementPostResearch02112026.pdf",
-        "apply_url": "https://mjpru.ac.in",
         "status": "Application Open"
     },
     {
