@@ -1473,6 +1473,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-sbi-vacancy-2026-60-manager-securit-03-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "03/11/2026",
+        "title": "SBI Vacancy 2026 - 60 Manager (Security), Deputy Manager (Security)",
+        "post_name": "Manager (Security), Deputy Manager (Security)",
+        "vacancies": "60 Posts",
+        "qualification": "Graduate",
+        "last_date": "25-11-2026",
+        "notification_url": "https://sbi.bank.in/documents/77530/57941334/03112026_1_ADV_Security+Officer.pdf/69e017fe-5e1c-6312-c285-8855f9882102?t=1793713497818",
+        "apply_url": "https://sbi.bank.in/documents/77530/57941334/03112026_1_ADV_Security+Officer.pdf/69e017fe-5e1c-6312-c285-8855f9882102?t=1793713497818",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-mssc-vacancy-2026-10-office-assista-03-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1708,23 +1725,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "17-11-2026",
         "notification_url": "https://cdn.s3waas.gov.in/s306409663226af2f3114485aa4e0a23b4/uploads/2026/11/17935975684737.pdf",
         "apply_url": "https://cdn.s3waas.gov.in/s306409663226af2f3114485aa4e0a23b4/uploads/2026/11/17935975684737.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-sbi-vacancy-2026-3-risk-specialist-03-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "03/11/2026",
-        "title": "SBI Vacancy 2026 - 3 Risk Specialist",
-        "post_name": "Risk Specialist",
-        "vacancies": "3 Posts",
-        "qualification": "CA, MBA/PGDM",
-        "last_date": "23-11-2026",
-        "notification_url": "https://sbi.bank.in/documents/77530/57941334/DETAILED+ADV_RMD_SCO_2026-27_27.pdf/fff268f5-f55d-3ec8-b1ca-b7a51e705e0e?t=1793599952659",
-        "apply_url": "https://sbi.bank.in/documents/77530/57941334/DETAILED+ADV_RMD_SCO_2026-27_27.pdf/fff268f5-f55d-3ec8-b1ca-b7a51e705e0e?t=1793599952659",
         "status": "Application Open"
     },
     {
