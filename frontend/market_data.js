@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "03 Nov 2026 | 06:02 AM IST",
+    "timestamp": "03 Nov 2026 | 06:11 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -134,33 +134,33 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹138,940",
-            "raw_price": 138940.0,
-            "percent": "-0.10%",
-            "is_up": false
+            "price": "₹138,830",
+            "raw_price": 138830.0,
+            "percent": "+0.04%",
+            "is_up": true
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹127,270",
-            "raw_price": 127270.0,
-            "percent": "-0.10%",
-            "is_up": false
+            "price": "₹127,170",
+            "raw_price": 127170.0,
+            "percent": "+0.04%",
+            "is_up": true
         },
         {
             "name": "Silver (99.9% Fine)",
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-0.10%",
+            "percent": "-0.06%",
             "is_up": false
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$104.24 (₹9,891)",
-            "raw_price": 104.24,
-            "percent": "-0.51%",
+            "price": "$104.32 (₹9,899)",
+            "raw_price": 104.32,
+            "percent": "-0.43%",
             "is_up": false
         }
     ],
@@ -200,9 +200,9 @@ window.ROZGAR_MARKET = {
         {
             "name": "IRCTC (Indian Railway)",
             "sector": "Railway PSU",
-            "price": "₹447.55",
-            "change": "+11.35",
-            "percent": "+2.60%",
+            "price": "₹448.10",
+            "change": "+11.90",
+            "percent": "+2.73%",
             "is_up": true
         }
     ],
