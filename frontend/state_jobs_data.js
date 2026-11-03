@@ -79,6 +79,40 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-sai-vacancy-2026-17-high-performanc-03-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "03/11/2026",
+        "title": "SAI Vacancy 2026 - 17 High Performance Coach",
+        "post_name": "High Performance Coach",
+        "vacancies": "17 Posts",
+        "qualification": "Diploma",
+        "last_date": "01-12-2026",
+        "notification_url": "https://sportsauthorityofindia.nic.in/",
+        "apply_url": "https://sportsauthorityofindia.nic.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-delhi-university-vacancy-2026-1-res-03-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "03/11/2026",
+        "title": "Delhi University Vacancy 2026 - 1 Research Assistant/ Field Investigator",
+        "post_name": "Research Assistant/ Field Investigator",
+        "vacancies": "1 Posts",
+        "qualification": "M.A",
+        "last_date": "10-11-2026",
+        "notification_url": "https://www.du.ac.in/uploads/new-web/03112026-Advt-IOE-history-research%20Position.pdf",
+        "apply_url": "https://www.du.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-npc-vacancy-2026-1-training-officer-03-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -297,40 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-12-2026",
         "notification_url": "https://dor.gov.in/files/vacancy_documents/members.pdf",
         "apply_url": "https://dor.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-aiims-delhi-vacancy-2026-1-project--03-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "03/11/2026",
-        "title": "AIIMS Delhi Vacancy 2026 - 1 Project Nurse- II",
-        "post_name": "Project Nurse- II",
-        "vacancies": "1 Posts",
-        "qualification": "GNM",
-        "last_date": "10-11-2026",
-        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/obs%20&%20gyne-2-11-26.pdf",
-        "apply_url": "https://www.aiims.edu",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ministry-of-heavy-industries-vacanc-03-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "03/11/2026",
-        "title": "Ministry of Heavy Industries Vacancy 2026 - 1 Consultant Grade-II",
-        "post_name": "Consultant Grade-II",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E",
-        "last_date": "17-11-2026",
-        "notification_url": "https://heavyindustries.gov.in/sites/default/files/2026-11/final_advertisement_consultant_compressed.pdf",
-        "apply_url": "https://heavyindustries.gov.in",
         "status": "Application Open"
     },
     {
@@ -1473,6 +1473,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-scea-maharashtra-vacancy-2026-3-acc-03-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "03/11/2026",
+        "title": "SCEA Maharashtra Vacancy 2026 - 3 Accounts Officer and Cash Accountant, Assistant Administrative Officer",
+        "post_name": "Accounts Officer and Cash Accountant, Assistant Administrative Officer",
+        "vacancies": "3 Posts",
+        "qualification": "Retired Staff",
+        "last_date": "18-11-2026",
+        "notification_url": "https://scea.maharashtra.gov.in/Upload/PDF/Advertise_02Nov2026.pdf",
+        "apply_url": "https://www.maharashtra.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-nabfid-vacancy-2026-1-evp-head-mark-03-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1708,23 +1725,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://actrec.gov.in/sites/default/files/2026-11/Final%20Advt%20-%20216-%20Trial%20Coordinator.pdf",
         "apply_url": "http://www.actrec.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-rcfl-vacancy-2026-1-advisor-02-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "02/11/2026",
-        "title": "RCFL Vacancy 2026 - 1 Advisor",
-        "post_name": "Advisor",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate",
-        "last_date": "16-11-2026",
-        "notification_url": "https://www.rcfltd.com/files/Advt%20Advisor%20-%20Electrical%2001112026.pdf",
-        "apply_url": "https://www.rcfltd.com/files/Advt%20Advisor%20-%20Electrical%2001112026.pdf",
         "status": "Application Open"
     },
     {
@@ -2034,6 +2034,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-nhm-uttarakhand-vacancy-2026-4-obst-03-11-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "03/11/2026",
+        "title": "NHM Uttarakhand Vacancy 2026 - 4 Obstetrician & Gynaecologist, Paediatrician and More",
+        "post_name": "Obstetrician & Gynaecologist, Paediatrician and More",
+        "vacancies": "4 Posts",
+        "qualification": "Post Graduate, MBBS, Diploma",
+        "last_date": "17-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s37993e11204b215b27694b6f139e34ce8/uploads/2026/11/202611021927162340.pdf",
+        "apply_url": "https://www.nhm.uk.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-gbpuat-vacancy-2026-1-senior-resear-02-11-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -2269,23 +2286,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "13-11-2026",
         "notification_url": "https://wii.gov.in/uploads/media/pdf/recruitment/Advertisement2_RPCell_October_2026.pdf",
         "apply_url": "https://wii.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-iit-roorkee-vacancy-2026-post-docto-29-10-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "29/10/2026",
-        "title": "IIT Roorkee Vacancy 2026 - Post Doctoral Fellow",
-        "post_name": "Post Doctoral Fellow",
-        "vacancies": "Not Mentioned",
-        "qualification": "M.Phil/Ph.D",
-        "last_date": "12-11-2026",
-        "notification_url": "https://iitr.ac.in/Careers/static/Post_Doctoral_Fellowship/MI/2026/adv281020262.pdf",
-        "apply_url": "https://iitr.ac.in",
         "status": "Application Open"
     }
 ];
