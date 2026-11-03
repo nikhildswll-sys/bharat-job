@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-vnmkv-vacancy-2026-2-field-assistan-02-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/11/2026",
+        "title": "VNMKV Vacancy 2026 - 2 Field Assistant/Lab Assistant",
+        "post_name": "Field Assistant/Lab Assistant",
+        "vacancies": "2 Posts",
+        "qualification": "B.Sc",
+        "last_date": "06-11-2026",
+        "notification_url": "https://www.vnmkv.ac.in/uploads/advertise/6ae882fc73c53_1793622780.pdf",
+        "apply_url": "https://www.vnmkv.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-vnmkv-vacancy-2026-3-field-assistan-03-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1741,23 +1758,6 @@ window.ROZGAR_STATE_JOBS = [
         "qualification": "Diploma, B.Sc, M.Sc",
         "last_date": "06-11-2026",
         "notification_url": "https://www.vnmkv.ac.in/uploads/advertise/6ae8835dacc7a_1793622877.pdf",
-        "apply_url": "https://www.vnmkv.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-vnmkv-vacancy-2026-2-field-assistan-02-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "02/11/2026",
-        "title": "VNMKV Vacancy 2026 - 2 Field Assistant/Lab Assistant",
-        "post_name": "Field Assistant/Lab Assistant",
-        "vacancies": "2 Posts",
-        "qualification": "Graduate, B.Sc",
-        "last_date": "06-11-2026",
-        "notification_url": "https://www.vnmkv.ac.in/uploads/advertise/6ae882fc73c53_1793622780.pdf",
         "apply_url": "https://www.vnmkv.ac.in",
         "status": "Application Open"
     },
