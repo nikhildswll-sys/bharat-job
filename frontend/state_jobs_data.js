@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-dei-vacancy-2026-1-research-staff-03-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "03/11/2026",
+        "title": "DEI Vacancy 2026 - 1 Research Staff",
+        "post_name": "Research Staff",
+        "vacancies": "1 Posts",
+        "qualification": "B.Tech/B.E, M.E/M.Tech, M.Sc",
+        "last_date": "16-11-2026",
+        "notification_url": "https://www.dei.ac.in/dei/files/notices/2026/career/NRB%20Bearing%20Vacancy%20Noticification-1.pdf",
+        "apply_url": "https://www.dei.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-csir-nbri-vacancy-2026-35-research--03-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -484,23 +501,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "13-11-2026",
         "notification_url": "https://www.gbu.ac.in/Content/gbudata/jobs/WalkIn-Adv-AP-OCFD-Education-Training-SoHSS.pdf",
         "apply_url": "http://www.gbu.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-dei-vacancy-2026-1-research-staff-03-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "03/11/2026",
-        "title": "DEI Vacancy 2026 - 1 Research Staff",
-        "post_name": "Research Staff",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E, M.E/M.Tech, M.Sc",
-        "last_date": "16-11-2026",
-        "notification_url": "https://www.dei.ac.in/dei/files/notices/2026/career/NRB%20Bearing%20Vacancy%20Noticification-1.pdf",
-        "apply_url": "https://www.dei.ac.in",
         "status": "Application Open"
     },
     {
