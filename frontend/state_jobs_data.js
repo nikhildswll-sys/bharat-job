@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-upsssc-vacancy-2026-1156-junior-eng-12-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "12/10/2026",
+        "title": "UPSSSC Vacancy 2026 - 1156 Junior Engineer, Technical Assistant and More",
+        "post_name": "Junior Engineer, Technical Assistant and More",
+        "vacancies": "1156 Posts",
+        "qualification": "Diploma",
+        "last_date": "25-11-2026",
+        "notification_url": "https://upsssc.gov.in//ViewPdf.aspx?tOQhA8AoFpX1hbV8LrZksgD0m5bycco4YBnJ4U0rztw=",
+        "apply_url": "https://upsssc.gov.in//AllNotifications.aspx",
+        "status": "Application Open"
+    },
+    {
         "id": "up-pilibhit-district-court-vacancy-202-03-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://mgug.ac.in/admin/uploads/pdfs/MGUG_6ae5cd2918bd5.pdf",
         "apply_url": "https://web.mgug.ac.in/jobs",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-pm-shri-kv-afs-chandinagar-vacancy--31-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "31/10/2026",
-        "title": "PM Shri KV AFS Chandinagar Vacancy 2026 - Special Educator",
-        "post_name": "Special Educator",
-        "vacancies": "Not Mentioned",
-        "qualification": "Other",
-        "last_date": "03-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv051afd8254013a7c563846bfcfff26/uploads/2026/10/2026103163.pdf",
-        "apply_url": "https://afschandinagar.kvs.ac.in/",
         "status": "Application Open"
     },
     {
