@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-zp-nagpur-vacancy-2026-3-ayush-medi-02-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/11/2026",
+        "title": "ZP Nagpur Vacancy 2026 - 3 AYUSH Medical Officer (PG), Yoga and Naturopathy Expert, Dietician",
+        "post_name": "AYUSH Medical Officer (PG), Yoga and Naturopathy Expert, Dietician",
+        "vacancies": "3 Posts",
+        "qualification": "Graduate, B.Sc, Diploma, MBBS, MS/MD, M.Sc, PG Diploma",
+        "last_date": "13-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s32aaaddf27344ee54058548dc081c6541/uploads/2026/11/20261102637407431.pdf",
+        "apply_url": "https://zpnagpur.maharashtra.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-sppu-vacancy-2026-1-director-02-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1759,23 +1776,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "20-11-2026",
         "notification_url": "https://www.echs.gov.in/assets/advertisement/Advt%20for%20Stn%20CH%20Sambhajinagar%20on%2020%20Nov.pdf",
         "apply_url": "https://www.echs.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-zp-nagpur-vacancy-2026-3-ayush-medi-02-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "02/11/2026",
-        "title": "ZP Nagpur Vacancy 2026 - 3 AYUSH Medical Officer (PG), Yoga and Naturopathy Expert, Dietician",
-        "post_name": "AYUSH Medical Officer (PG), Yoga and Naturopathy Expert, Dietician",
-        "vacancies": "3 Posts",
-        "qualification": "MBBS, MS/MD, B.Sc, M.Sc, Diploma, PG Diploma, Graduate",
-        "last_date": "13-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s32aaaddf27344ee54058548dc081c6541/uploads/2026/11/20261102637407431.pdf",
-        "apply_url": "https://cdnbbsr.s3waas.gov.in/s32aaaddf27344ee54058548dc081c6541/uploads/2026/11/20261102637407431.pdf",
         "status": "Application Open"
     },
     {
