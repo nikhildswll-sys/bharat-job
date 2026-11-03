@@ -4,11 +4,11 @@
   "source_url": "https://sarkariresult.com.cm/upsssc-junior-engineer-je-mechanical-2026/",
   "category_id": "latest_jobs",
   "title": "UPSSSC Junior Engineer JE (Mechanical) Recruitment 2026",
-  "short_title": "UPSSSC Junior Engineer JE (Mechanical) Online Form 2026 (1156 Posts)",
+  "short_title": "UPSSSC Junior Engineer JE (Mechanical) Online Form 2026 (1156 Posts) - Start",
   "organization": "Staff Selection Commission (SSC)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC),has released anotificationon itsofficial websitefor the recruitment ofJunior Engineer JE (Mechanical)Posts.This recruitment is for1156 posts.UPSSSCApplication Form will start on03 November 2026& the candidates can apply until25 November 2026. TheMinimum age required is 18 – 21 Years Post Wise & The Maximum Age Is 40 Years as on 01 July 2026.Candidates must check the complete details forUPSSSC Junior Engineer JE (Mechanical) Recruitment 2026which has given below.(Advt. No. 24-Exam/2026)",
+  "short_info": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC),has released anotificationon itsofficial websitefor the recruitment ofJunior Engineer JE (Mechanical)Posts.This recruitment is for1156 posts.UPSSSCApplication Form has started on03 November 2026& the candidates can apply until25 November 2026. TheMinimum age required is 18 – 21 Years Post Wise & The Maximum Age Is 40 Years as on 01 July 2026.Candidates must check the complete details forUPSSSC Junior Engineer JE (Mechanical) Recruitment 2026which has given below.(Advt. No. 24-Exam/2026)",
   "total_vacancies": "1156 Posts",
   "important_dates": {
     "Online Apply Start Date": "03 November 2026",
@@ -83,7 +83,15 @@
   "how_to_apply": [],
   "selection_procedure": "UP PET 2025 Shortlisting Mains Examination Document Verification Final Merit List",
   "important_links": {
-    "apply_online": [],
+    "apply_online": [
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in//AllNotifications.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
     "download_notification": [
       {
         "label": "Check Official Notification",
@@ -134,6 +142,13 @@
       "label": "official website of UPSSSC",
       "text": "Click Here",
       "url": "https://upsssc.gov.in//default.aspx",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Apply Online Link",
+      "text": "Click Here",
+      "url": "https://upsssc.gov.in//AllNotifications.aspx",
       "is_pdf": false,
       "is_official_portal": true
     },

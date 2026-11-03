@@ -1,7 +1,7 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "bpsc-school-teacher-tre-4-0-2026",
     "upsssc-junior-engineer-je-mechanical-2026",
+    "bpsc-school-teacher-tre-4-0-2026",
     "rrb-ntpc-inter-level-07-2026",
     "rrb-ntpc-graduate-level-06-2026",
     "bihar-bceceb-sr-resident-tutor-phase-3-2026",
@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "sbi-clerk-backlog-2026"
   ],
   "results": [
+    "indian-bank-so-2026",
     "upsssc-pet-2026",
     "upsc-cds-i-2026",
     "upsc-geo-scientist-2026",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "up-police-constable-2026",
     "upsc-nda-2-2026",
     "dsssb-primary-teacher-prt-recruitment-2025-last-date",
-    "upessc-principal-2026",
-    "upsssc-cane-supervisor-2026"
+    "upessc-principal-2026"
   ],
   "answer_keys": [
     "bsf-hc-ro-rm-2025",
