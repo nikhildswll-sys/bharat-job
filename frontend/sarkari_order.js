@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "bhel-artisan-various-trade-post-2026"
   ],
   "admit_cards": [
+    "indian-coast-guard-cgept-01-2027-02-2027",
     "ssc-cpo-si-paper-i-2025",
     "rrb-ntpc-inter-level-2025",
     "concor-mt-assistant-officer-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "delhi-dcb-ae-and-je-2026",
     "ibps-so-xvi-2026",
     "railway-rrb-alp-2026",
-    "sbi-clerk-backlog-2026",
-    "2026-ssc-cpo-si-sep26"
+    "sbi-clerk-backlog-2026"
   ],
   "results": [
     "upsssc-pet-2026",
