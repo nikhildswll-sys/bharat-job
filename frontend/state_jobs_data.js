@@ -79,6 +79,40 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ministry-of-culture-vacancy-2026-2--03-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "03/11/2026",
+        "title": "Ministry of Culture Vacancy 2026 - 2 Consultant",
+        "post_name": "Consultant",
+        "vacancies": "2 Posts",
+        "qualification": "Any Bachelors Degree",
+        "last_date": "12-11-2026",
+        "notification_url": "https://culture.gov.in/files/vacancies_documents/Re_Advertisement_for_consultant_02112026.pdf",
+        "apply_url": "https://culture.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-aiims-new-delhi-vacancy-2026-1-proj-03-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "03/11/2026",
+        "title": "AIIMS New Delhi Vacancy 2026 - 1 Project Research Scientist- I (Medical)",
+        "post_name": "Project Research Scientist- I (Medical)",
+        "vacancies": "1 Posts",
+        "qualification": "BDS, MBBS",
+        "last_date": "12-11-2026",
+        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/psy-3-11-26.pdf",
+        "apply_url": "https://www.aiims.edu",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-sai-vacancy-2026-17-high-performanc-03-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -178,23 +212,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "13-11-2026",
         "notification_url": "https://www.rrbapply.gov.in/assets/forms/CEN_07_2026_NTPC_UG.pdf",
         "apply_url": "https://www.rrbapply.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-aiims-new-delhi-vacancy-2026-1-proj-03-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "03/11/2026",
-        "title": "AIIMS New Delhi Vacancy 2026 - 1 Project Research Scientist- I (Medical)",
-        "post_name": "Project Research Scientist- I (Medical)",
-        "vacancies": "1 Posts",
-        "qualification": "MBBS, BDS",
-        "last_date": "12-11-2026",
-        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/psy-3-11-26.pdf",
-        "apply_url": "https://www.aiims.edu",
         "status": "Application Open"
     },
     {
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12-11-2026",
         "notification_url": "https://plone.allianceair.in/allianceair/en/assets/careers/revised-criteria-final-hci-29-10-2026.pdf",
         "apply_url": "https://plone.allianceair.in/allianceair/en/assets/careers/revised-criteria-final-hci-29-10-2026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-cestat-vacancy-2026-9-member-02-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "02/11/2026",
-        "title": "CESTAT Vacancy 2026 - 9 Member",
-        "post_name": "Member",
-        "vacancies": "9 Posts",
-        "qualification": "Other",
-        "last_date": "16-12-2026",
-        "notification_url": "https://dor.gov.in/files/vacancy_documents/members.pdf",
-        "apply_url": "https://dor.gov.in",
         "status": "Application Open"
     },
     {
@@ -1473,6 +1473,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-zilla-parishad-chandrapur-vacancy-2-03-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "03/11/2026",
+        "title": "Zilla Parishad Chandrapur Vacancy 2026 - 1 Yoga Trainer",
+        "post_name": "Yoga Trainer",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate, Diploma",
+        "last_date": "17-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s307a9d3fed4c5ea6b17e80258dee231fa/uploads/2026/11/20261103429188822.pdf",
+        "apply_url": "https://zpchandrapur.maharashtra.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-pdcc-bank-vacancy-2026-7-driver-03-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1707,23 +1724,6 @@ window.ROZGAR_STATE_JOBS = [
         "qualification": "B.Sc",
         "last_date": "06-11-2026",
         "notification_url": "https://www.vnmkv.ac.in/uploads/advertise/6ae882fc73c53_1793622780.pdf",
-        "apply_url": "https://www.vnmkv.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-vnmkv-vacancy-2026-3-field-assistan-03-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "03/11/2026",
-        "title": "VNMKV Vacancy 2026 - 3 Field Assistant, Computer Operator",
-        "post_name": "Field Assistant, Computer Operator",
-        "vacancies": "3 Posts",
-        "qualification": "Graduate, B.Sc",
-        "last_date": "06-11-2026",
-        "notification_url": "https://www.vnmkv.ac.in/uploads/advertise/6ae8c6ea3da2e_1793640170.pdf",
         "apply_url": "https://www.vnmkv.ac.in",
         "status": "Application Open"
     },
@@ -2034,6 +2034,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-aiims-rishikesh-vacancy-2026-1-rese-03-11-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "03/11/2026",
+        "title": "AIIMS Rishikesh Vacancy 2026 - 1 Research Assistant",
+        "post_name": "Research Assistant",
+        "vacancies": "1 Posts",
+        "qualification": "Post Graduate",
+        "last_date": "15-11-2026",
+        "notification_url": "https://aiimsrishikesh.edu.in/images/upload_documents/suprabrain%20advertisement%20final.pdf",
+        "apply_url": "https://aiimsrishikesh.edu.in",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-nhm-uttarakhand-vacancy-2026-4-obst-03-11-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -2269,23 +2286,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "18-11-2026",
         "notification_url": "https://nihroorkee.gov.in/job29102026.pdf",
         "apply_url": "https://www.nihroorkee.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-wii-vacancy-2026-12-senior-project--29-10-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "29/10/2026",
-        "title": "WII Vacancy 2026 - 12 Senior Project Associate, Project Associate, Administrative Assistant, Principal Project...",
-        "post_name": "Senior Project Associate, Project Associate, Administrative Assistant, Principal Project Associate",
-        "vacancies": "12 Posts",
-        "qualification": "Graduate, Post Graduate, B.Tech/B.E, M.Phil/Ph.D, M.Sc",
-        "last_date": "13-11-2026",
-        "notification_url": "https://wii.gov.in/uploads/media/pdf/recruitment/Advertisement2_RPCell_October_2026.pdf",
-        "apply_url": "https://wii.gov.in",
         "status": "Application Open"
     }
 ];

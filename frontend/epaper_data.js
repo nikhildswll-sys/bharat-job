@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2478618207235494484",
+      "id": "art-top-3466987463381767852",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2237080386394943318",
+      "id": "art-top-232602538209960425",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS CAPFIMS DEO Recruitment 2026 Notification Out, Apply Online for 23 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9133690705397370151",
+      "id": "art-top-3287597315436807505",
       "category": "Jobs & Recruitment Desk",
       "title": "CG Police Fighter Constable Recruitment 2026 Notification out for 375 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1580853892768022174",
+      "id": "art-top-4368163958942440372",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Notification Out - Apply Online for 1215 Posts",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Station Master Recruitment 2026 Notification Out - Apply Online for 1215 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-631089028377807272",
+      "id": "art-top-5132179822794111087",
       "category": "Jobs & Recruitment Desk",
       "title": "UPESSC PRT Recruitment 2026: Last Date Tomorrow; Apply Online for 12,405 Assistant Teacher Posts - Get Direct Link Here",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1979139091324869381",
+      "id": "art-top-3600439070912602284",
       "category": "Jobs & Recruitment Desk",
       "title": "CMAAA Society Assam Chief Minister's Fellow Recruitment 2026, Apply Online for 256 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1360373305340514550",
+      "id": "art-top-104469521334528721",
       "category": "Jobs & Recruitment Desk",
       "title": "AUD Delhi Non Teaching Recruitment 2026 - Apply Online for 56 Staff Nurse, Section Officer and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2738837553305152589",
+      "id": "art-edt-44944394284861793",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card On November 4: Check Download Link, Exam Timings",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8127082057204220615",
+      "id": "art-edt-6271556874401554683",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card releasing tomorrow; where to download",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3206873007575868209",
+      "id": "art-edt-6276705480661643200",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT admit card 2026: IIM Indore to release hall tickets tomorrow, check hall ticket download steps",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4427928758743451804",
+      "id": "art-edt-6987358245399960855",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT Admit Card 2026: Check How to Download Hall Ticket",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CAT Admit Card 2026: Check How to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Sakshi Education",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-32014906379629589",
+      "id": "art-edt-454033197928338305",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 hall ticket releasing tomorrow at iimcat.ac.in, where and how to download",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1471918050788449081",
+      "id": "art-edt-5894521946560853899",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card release date and time: Check download steps, exam timings and other details",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8877238731591657138",
+      "id": "art-eco-3528548720188303673",
       "category": "Economy & Industry Hiring",
       "title": "Is AI about to destroy India’s great technology jobs machine?",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Is AI about to destroy India’s great technology jobs machine?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Telegraph India",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-1011532650640042547",
+      "id": "art-eco-6440248735779926965",
       "category": "Economy & Industry Hiring",
       "title": "India’s female workforce doubles, but quality of employment remains a concern",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India’s female workforce doubles, but quality of employment remains a concern. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: HR Katha",
-        "Timeline: 40 minutes ago"
+        "Timeline: 51 minutes ago"
       ]
     },
     {
-      "id": "art-eco-5495123541577422343",
+      "id": "art-eco-1245367676280156946",
       "category": "Economy & Industry Hiring",
       "title": "The challenge is more productive, non-farm employment",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7961184432066293651",
-      "category": "Economy & Industry Hiring",
-      "title": "Fairfax's $5.5 billion deal for India's IDBI Bank faces employee, political opposition",
-      "tag": "REPORTED",
-      "sources": "Reuters",
-      "body": "Fairfax's $5.5 billion deal for India's IDBI Bank faces employee, political opposition. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Reuters",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-7940820337156836792",
+      "id": "art-eco-4418009575084835019",
       "category": "Economy & Industry Hiring",
       "title": "India’s AI Employment Paradox",
       "tag": "REPORTED",
@@ -469,19 +457,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-837723656288830107",
+      "id": "art-eco-2891824128896962216",
       "category": "Economy & Industry Hiring",
-      "title": "India is adding jobs, but formality and location still define who gains",
+      "title": "Fairfax's $5.5 billion deal for India's IDBI Bank faces employee, political opposition",
       "tag": "REPORTED",
-      "sources": "Wocult",
-      "body": "India is adding jobs, but formality and location still define who gains. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Reuters",
+      "body": "Fairfax's $5.5 billion deal for India's IDBI Bank faces employee, political opposition. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Wocult",
-        "Timeline: 3 hours ago"
+        "Source: Reuters",
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-2234273888792189132",
+      "id": "art-eco-7630584062869077909",
+      "category": "Economy & Industry Hiring",
+      "title": "Jobs are growing in India, but where and what kind matters too",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Jobs are growing in India, but where and what kind matters too. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 2 days ago"
+      ]
+    },
+    {
+      "id": "art-gov-171206600387552100",
       "category": "Governance & Schemes Desk",
       "title": "Himachal to Recruit 2,423 Teachers for CBSE-Affiliated Government Schools; Applications from November 10",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Himachal to Recruit 2,423 Teachers for CBSE-Affiliated Government Schools; Applications from November 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The News Himachal",
-        "Update: 5 hours ago"
+        "Update: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-4112714759436944568",
+      "id": "art-gov-8576028708318483322",
       "category": "Governance & Schemes Desk",
       "title": "A commission under scrutiny: Kerala PSC needs a revamp, say experts",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2094305005011744271",
+      "id": "art-gov-8070208084642191617",
       "category": "Governance & Schemes Desk",
       "title": "Himachal Pradesh Approves 3,100 Teacher Vacancies in CBSE-Affiliated Government Schools",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4166747458401959128",
+      "id": "art-gov-9006922346382936425",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 9 hours ago"
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-4857799676872455755",
+      "id": "art-gov-223864812393552636",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6701356363336905459",
+      "id": "art-gov-5462262370643554657",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
