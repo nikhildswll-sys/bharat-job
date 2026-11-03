@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-pm-shri-kv-afs-chandinagar-vacancy--03-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "03/11/2026",
+        "title": "PM Shri KV AFS Chandinagar Vacancy 2026 - 1 Special Educator",
+        "post_name": "Special Educator",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate",
+        "last_date": "04-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv051afd8254013a7c563846bfcfff26/uploads/2026/10/2026110335.pdf",
+        "apply_url": "https://afschandinagar.kvs.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-nsb-vacancy-2026-1-director-03-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -484,23 +501,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "08-11-2026",
         "notification_url": "https://www.bbau.ac.in/Docs/Career/Resourseperson/2026/Advertisement%20Dnt%20of%20Pharmaceutical%20Science,.pdf",
         "apply_url": "https://www.bbau.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-pm-shri-kv-afs-chandinagar-vacancy--03-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "03/11/2026",
-        "title": "PM Shri KV AFS Chandinagar Vacancy 2026 - 1 Special Educator",
-        "post_name": "Special Educator",
-        "vacancies": "1 Posts",
-        "qualification": "-",
-        "last_date": "04-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv051afd8254013a7c563846bfcfff26/uploads/2026/10/2026110335.pdf",
-        "apply_url": "https://afschandinagar.kvs.ac.in",
         "status": "Application Open"
     },
     {
@@ -1473,6 +1473,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-krcl-vacancy-2026-1-chief-project-m-03-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "03/11/2026",
+        "title": "KRCL Vacancy 2026 - 1 Chief Project Manager",
+        "post_name": "Chief Project Manager",
+        "vacancies": "1 Posts",
+        "qualification": "Retired Staff",
+        "last_date": "18-11-2026",
+        "notification_url": "https://konkanrailway.com/sites/default/files/2026-11/Notification-for-the-post-of-Chief-Project-Manager-on-RE-08.pdf",
+        "apply_url": "https://konkanrailway.com/sites/default/files/2026-11/Notification-for-the-post-of-Chief-Project-Manager-on-RE-08.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-icmr-nirwoh-vacancy-2026-1-project--03-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1708,23 +1725,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "17-11-2026",
         "notification_url": "http://collegecirculars.unipune.ac.in/sites/documents/Job%20Openings/Advt.No.23,%20dated%2003.11.2026-%20Advt.-%20Director,%20International%20Centre_02112026.pdf",
         "apply_url": "http://admin.unipune.ac.in/recruitment",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-imu-vacancy-2026-20-faculty-lab-ass-03-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "03/11/2026",
-        "title": "IMU Vacancy 2026 - 20 Faculty, Lab Assistant and More",
-        "post_name": "Faculty, Lab Assistant and More",
-        "vacancies": "20 Posts",
-        "qualification": "Post Graduate, B.Sc, Diploma",
-        "last_date": "30-11-2026",
-        "notification_url": "https://www.imu.edu.in/imunew///uploads/files/recruitments/2026/Web_Advt-Final_MPC.pdf",
-        "apply_url": "https://www.imu.edu.in",
         "status": "Application Open"
     },
     {
