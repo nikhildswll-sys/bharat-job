@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8401994411522982607",
+      "id": "art-top-5319619236270107607",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7139594759026162403",
+      "id": "art-top-3128696406001357521",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS CAPFIMS DEO Recruitment 2026 Notification Out, Apply Online for 23 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8629230851662311261",
+      "id": "art-top-2559075781209438930",
       "category": "Jobs & Recruitment Desk",
       "title": "BCECEB Senior Resident Recruitment 2026: Notification, Vacancy, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8570698369332236197",
+      "id": "art-top-7354570320235931666",
       "category": "Jobs & Recruitment Desk",
       "title": "CG Police Fighter Constable Recruitment 2026 Notification out for 375 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8908325622000432627",
+      "id": "art-top-7023325906523681938",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Notification Out - Apply Online for 1215 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8231551456157430218",
+      "id": "art-top-5984611714804888046",
       "category": "Jobs & Recruitment Desk",
       "title": "UPESSC PRT Recruitment 2026: Last Date Tomorrow; Apply Online for 12,405 Assistant Teacher Posts - Get Direct Link Here",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7419568875949924440",
+      "id": "art-top-8618327891411621051",
       "category": "Jobs & Recruitment Desk",
       "title": "LIC HFL Apprentice Exam Date 2026 Out, Online Exam on 7 November",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2059618941762029721",
+      "id": "art-edt-672499585246228344",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card On November 4: Check Download Link, Exam Timings",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CAT 2026 Admit Card On November 4: Check Download Link, Exam Timings. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-2269489523682688941",
+      "id": "art-edt-460319391486692987",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card releasing tomorrow; where to download",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2330885119724897484",
+      "id": "art-edt-8827598190689108440",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT admit card 2026: IIM Indore to release hall tickets tomorrow, check hall ticket download steps",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1118792412478209573",
+      "id": "art-edt-7145404045239507975",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT Admit Card 2026: Check How to Download Hall Ticket",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4827584802050097798",
+      "id": "art-edt-128193853452060345",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 hall ticket releasing tomorrow at iimcat.ac.in, where and how to download",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-157100804142976269",
+      "id": "art-edt-6877155016018209192",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card release date and time: Check download steps, exam timings and other details",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3133357869594988587",
+      "id": "art-eco-5048563808873607486",
       "category": "Economy & Industry Hiring",
       "title": "Is AI about to destroy India’s great technology jobs machine?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4959567351111956803",
+      "id": "art-eco-2359158370345804643",
       "category": "Economy & Industry Hiring",
       "title": "India’s female workforce doubles, but quality of employment remains a concern",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India’s female workforce doubles, but quality of employment remains a concern. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: HR Katha",
-        "Timeline: 26 minutes ago"
+        "Timeline: 30 minutes ago"
       ]
     },
     {
-      "id": "art-eco-5251588144747215917",
+      "id": "art-eco-4424215194476657570",
       "category": "Economy & Industry Hiring",
       "title": "The challenge is more productive, non-farm employment",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-239291645366945025",
+      "id": "art-eco-7098784231509189227",
       "category": "Economy & Industry Hiring",
       "title": "India’s AI Employment Paradox",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5468661052103339370",
+      "id": "art-eco-5500750146549804874",
       "category": "Economy & Industry Hiring",
       "title": "Jobs are growing in India, but where and what kind matters too",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6890144549206546177",
+      "id": "art-eco-7690799275021359570",
       "category": "Economy & Industry Hiring",
       "title": "Fairfax's $5.5 billion deal for India's IDBI Bank faces employee, political opposition",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5168470138029676802",
+      "id": "art-gov-1947840976642893178",
       "category": "Governance & Schemes Desk",
       "title": "Himachal to Recruit 2,423 Teachers for CBSE-Affiliated Government Schools; Applications from November 10",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-832845274591363",
-      "category": "Governance & Schemes Desk",
-      "title": "A commission under scrutiny: Kerala PSC needs a revamp, say experts",
-      "tag": "CONFIRMED",
-      "sources": "The New Indian Express",
-      "body": "A commission under scrutiny: Kerala PSC needs a revamp, say experts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The New Indian Express",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8763436164767742416",
+      "id": "art-gov-4348025829349826303",
       "category": "Governance & Schemes Desk",
       "title": "Himachal Pradesh Approves 3,100 Teacher Vacancies in CBSE-Affiliated Government Schools",
       "tag": "CONFIRMED",
@@ -517,39 +505,51 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2660456690609939516",
+      "id": "art-gov-6981624790374544247",
       "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "title": "Health and care sector latest developments",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The NHS Alliance",
+      "body": "Health and care sector latest developments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1002318372800429572",
-      "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: The NHS Alliance",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7587712784988593162",
+      "id": "art-gov-6609466150360972319",
       "category": "Governance & Schemes Desk",
-      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "title": "Himachal Opens Recruitment for 2,423 Teachers in CBSE Government Schools",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "HIMACHAL HEADLINES",
+      "body": "Himachal Opens Recruitment for 2,423 Teachers in CBSE Government Schools. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
+        "Source: HIMACHAL HEADLINES",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6646106989808736778",
+      "category": "Governance & Schemes Desk",
+      "title": "CWC Recruitment 2026 – Apply Online for 327 Assistant Manager, Junior Executive Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CWC Recruitment 2026 – Apply Online for 327 Assistant Manager, Junior Executive Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4001609144187012981",
+      "category": "Governance & Schemes Desk",
+      "title": "CDB Recruitment 2026 - Apply Offline for 10 Senior Auditor, Assistant and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CDB Recruitment 2026 - Apply Offline for 10 Senior Auditor, Assistant and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 21 hours ago"
       ]
     }
   ]
