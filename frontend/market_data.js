@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "04 Nov 2026 | 03:51 AM IST",
+    "timestamp": "04 Nov 2026 | 04:02 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -79,9 +79,9 @@ window.ROZGAR_MARKET = {
             "name": "UAE Dirham (AED)",
             "code": "AED",
             "symbol": "د.إ",
-            "rate": 25.8,
-            "change": "-0.07",
-            "percent": "-0.28%",
+            "rate": 25.75,
+            "change": "-0.04",
+            "percent": "-0.17%",
             "is_up": false
         },
         {
