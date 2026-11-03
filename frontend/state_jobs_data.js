@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 7
+        "count": 6
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -637,23 +637,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec012bb0502c80b7432eee4c5847a5fd/uploads/2026/10/2026102942.pdf",
         "apply_url": "https://bhojpur.dcourts.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-bpsc-27-10-2627-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "27/10/2627/10/2026",
-        "title": "BPSC",
-        "post_name": "BPSC Vacancy 2026 - 32388 Primary Teacher, Middle School Teacher and More PostsBPSC Vacancy 2026",
-        "vacancies": "Primary Teacher, Middle School Teacher and More – 32388 Posts",
-        "qualification": "32388 Posts",
-        "last_date": "B.Ed, B.El.Ed, D.El.Ed",
-        "notification_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-142026-TRE-4.0_BPSC-20260818-jwk5si.pdf",
-        "apply_url": "https://bpsconline.bihar.gov.in/",
         "status": "Application Open"
     },
     {
