@@ -249,23 +249,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-vmmc-safdarjung-hospital-vacancy-20-30-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/10/2026",
-        "title": "VMMC & Safdarjung Hospital Vacancy 2026 - 1 Project Technical Staff",
-        "post_name": "Project Technical Staff",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate, B.Sc",
-        "last_date": "03-11-2026",
-        "notification_url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2029.10.2026%20-%20Advertisement%20for%20the%20post%20of%20Project%20Technical%20Staff-1%20on%20Contract%20basis%20in%20the%20Department%20of%20Obst%20&%20Gynae.pdf",
-        "apply_url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2029.10.2026%20-%20Advertisement%20for%20the%20post%20of%20Project%20Technical%20Staff-1%20on%20Contract%20basis%20in%20the%20Department%20of%20Obst%20&%20Gynae.pdf",
-        "status": "Application Open"
-    },
-    {
         "id": "delhi-gem-vacancy-2026-1-manager-30-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -331,6 +314,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "03-12-2026",
         "notification_url": "https://iiidem.eci.gov.in/uploads/vacancy/vpdf/1793697334770.pdf",
         "apply_url": "https://iiidem.eci.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-gail-vacancy-2026-1-chief-general-m-03-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "03/11/2026",
+        "title": "GAIL Vacancy 2026 - 1 Chief General Manager (Law)",
+        "post_name": "Chief General Manager (Law)",
+        "vacancies": "1 Posts",
+        "qualification": "LLB, LLM",
+        "last_date": "02-12-2026",
+        "notification_url": "https://www.gailonline.com/careers/currentOpnning/CGM-Law-Advertisement-03-11-2026.pdf",
+        "apply_url": "https://www.gailonline.com/careers/currentOpnning/CGM-Law-Advertisement-03-11-2026.pdf",
         "status": "Application Open"
     },
     {
