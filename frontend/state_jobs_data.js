@@ -1354,6 +1354,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-rites-vacancy-2026-31-senior-techni-02-11-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "02/11/2026",
+        "title": "RITES Vacancy 2026 - 31 Senior Technical Assistant",
+        "post_name": "Senior Technical Assistant",
+        "vacancies": "31 Posts",
+        "qualification": "Diploma",
+        "last_date": "22-11-2026",
+        "notification_url": "https://rites.com/Upload/Career/CL_12_26_pdf-2026-Nov-02-17-43-47.pdf",
+        "apply_url": "https://rites.com/Upload/Career/CL_12_26_pdf-2026-Nov-02-17-43-47.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-esic-gurugram-vacancy-2026-39-full--02-11-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1589,23 +1606,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "13-11-2026",
         "notification_url": "https://recruitment.thsti.in/public/upload/job_pdf/179333643126advt-RN-02-10-II-walkin.pdf",
         "apply_url": "https://thsti.res.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-thsti-vacancy-2026-2-data-manager-p-30-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "30/10/2026",
-        "title": "THSTI Vacancy 2026 - 2 Data Manager, Project Research Scientist",
-        "post_name": "Data Manager, Project Research Scientist",
-        "vacancies": "2 Posts",
-        "qualification": "Graduate, Post Graduate",
-        "last_date": "17-11-2026",
-        "notification_url": "https://recruitment.thsti.in/public/upload/job_pdf/Project%20Post_JD%20(1).pdf",
-        "apply_url": "https://www.thsti.res.in",
         "status": "Application Open"
     },
     {
