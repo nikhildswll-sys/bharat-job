@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-nihfw-vacancy-2026-9-accounts-offic-03-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "03/11/2026",
+        "title": "NIHFW Vacancy 2026 - 9 Accounts Officer, Accountant and Programmer",
+        "post_name": "Accounts Officer, Accountant and Programmer",
+        "vacancies": "9 Posts",
+        "qualification": "Post Graduate, B.Tech/B.E, M.Sc",
+        "last_date": "30-11-2026",
+        "notification_url": "https://nihfw.ac.in/upload/recruitment/6ad83be74746eDetail%20Advt%20ACO%20Acctt%20Prog..pdf",
+        "apply_url": "https://nihfw.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-aiims-vacancy-2026-1-research-assoc-03-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "11-12-2026",
         "notification_url": "https://careerairforce.gov.in/",
         "apply_url": "https://careerairforce.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-rrb-vacancy-2026-junior-clerk-cum-t-22-09-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "22/09/2026",
-        "title": "RRB Vacancy 2026 - Junior Clerk Cum Typist, Accounts Clerk Cum Typist and More",
-        "post_name": "Junior Clerk Cum Typist, Accounts Clerk Cum Typist and More",
-        "vacancies": "Not Mentioned",
-        "qualification": "12TH",
-        "last_date": "13-11-2026",
-        "notification_url": "https://www.rrbapply.gov.in/assets/forms/CEN_07_2026_NTPC_UG.pdf",
-        "apply_url": "https://www.rrbapply.gov.in/",
         "status": "Application Open"
     },
     {
