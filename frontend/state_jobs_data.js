@@ -1473,23 +1473,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-mssc-vacancy-2026-10-office-assista-03-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "03/11/2026",
-        "title": "MSSC Vacancy 2026 - 10 Office Assistant",
-        "post_name": "Office Assistant",
-        "vacancies": "10 Posts",
-        "qualification": "Graduate, MBA/PGDM",
-        "last_date": "09-11-2026",
-        "notification_url": "https://maharashtra.gov.in/Site/Upload/PDF/Advertisement-Ministerial-Assistant-03-11-2026.pdf",
-        "apply_url": "https://maharashtra.gov.in",
-        "status": "Application Open"
-    },
-    {
         "id": "maharashtra-bapu-lad-mahavidyalaya-vacancy-2026-03-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1725,6 +1708,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "23-11-2026",
         "notification_url": "https://sbi.bank.in/documents/77530/57941334/DETAILED+ADV_RMD_SCO_2026-27_27.pdf/fff268f5-f55d-3ec8-b1ca-b7a51e705e0e?t=1793599952659",
         "apply_url": "https://sbi.bank.in/documents/77530/57941334/DETAILED+ADV_RMD_SCO_2026-27_27.pdf/fff268f5-f55d-3ec8-b1ca-b7a51e705e0e?t=1793599952659",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-sbi-vacancy-2026-7-chief-manager-03-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "03/11/2026",
+        "title": "SBI Vacancy 2026 - 7 Chief Manager",
+        "post_name": "Chief Manager",
+        "vacancies": "7 Posts",
+        "qualification": "CA, ICWA, MBA/PGDM, PGDBA, PGDBM, PGDM",
+        "last_date": "23-11-2026",
+        "notification_url": "https://sbi.bank.in/documents/77530/57941334/FINAL+ADVT+CRPD+_SCO_2026-27_26_GMU.pdf/ade1acc4-609b-5c9a-ed89-670e70d0a82c?t=1793600742622",
+        "apply_url": "https://sbi.bank.in/documents/77530/57941334/FINAL+ADVT+CRPD+_SCO_2026-27_26_GMU.pdf/ade1acc4-609b-5c9a-ed89-670e70d0a82c?t=1793600742622",
         "status": "Application Open"
     },
     {
