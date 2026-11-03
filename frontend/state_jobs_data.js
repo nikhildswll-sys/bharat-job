@@ -1473,6 +1473,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-aiims-nagpur-vacancy-2026-2-project-03-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "03/11/2026",
+        "title": "AIIMS Nagpur Vacancy 2026 - 2 Project Nurse-II, Project Technical Support-III",
+        "post_name": "Project Nurse-II, Project Technical Support-III",
+        "vacancies": "2 Posts",
+        "qualification": "Diploma",
+        "last_date": "16-11-2026",
+        "notification_url": "https://aiimsnagpur.edu.in/upload/recruitment/SMRITI_PRS_I_Advertisement_Project_Nurse_-_II_(1).pdf",
+        "apply_url": "https://aiimsnagpur.edu.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-scea-maharashtra-vacancy-2026-3-acc-03-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1708,23 +1725,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://www.pdkv.ac.in/Recruitment/srspulses_advt_488_021126.pdf",
         "apply_url": "https://www.pdkv.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-actrec-vacancy-2026-1-trial-coordin-02-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "02/11/2026",
-        "title": "ACTREC Vacancy 2026 - 1 Trial Coordinator",
-        "post_name": "Trial Coordinator",
-        "vacancies": "1 Posts",
-        "qualification": "B.Sc, Diploma",
-        "last_date": "16-11-2026",
-        "notification_url": "https://actrec.gov.in/sites/default/files/2026-11/Final%20Advt%20-%20216-%20Trial%20Coordinator.pdf",
-        "apply_url": "http://www.actrec.gov.in/",
         "status": "Application Open"
     },
     {

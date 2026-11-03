@@ -27,9 +27,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-3",
-            "title": "Current Affairs Today | 3 November 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
-            "channel": "Testbook",
-            "videoId": "v-Ji037orI4",
+            "title": "Current Affairs 2026 | Current Affairs for SSC CHSL 2026 | SSC CHSL Current Affairs by Krati Mam",
+            "channel": "SSC Testbook",
+            "videoId": "OqSpuoPFozA",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
@@ -65,10 +65,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-v-Ji037orI4",
-                    "title": "Current Affairs Today | 3 November 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
-                    "channel": "Testbook",
-                    "videoId": "v-Ji037orI4",
+                    "id": "ca-OqSpuoPFozA",
+                    "title": "Current Affairs 2026 | Current Affairs for SSC CHSL 2026 | SSC CHSL Current Affairs by Krati Mam",
+                    "channel": "SSC Testbook",
+                    "videoId": "OqSpuoPFozA",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -163,10 +163,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "reas-iZmJQlS6xtM",
-                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC 12th Level Reasoning Marathon 2026 | Reasoning by Vinay Sir",
+                    "id": "reas-CFBcafSfmaY",
+                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC Reasoning Marathon Class 2026 | NTPC Reasoning by Vinay Sir",
                     "channel": "Railway Testbook",
-                    "videoId": "iZmJQlS6xtM",
+                    "videoId": "CFBcafSfmaY",
                     "duration": "40:00",
                     "views": "Top Class",
                     "exam": "RRB NTPC, Group D, SSC CGL, Police",
@@ -177,10 +177,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "reas-CFBcafSfmaY",
-                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC Reasoning Marathon Class 2026 | NTPC Reasoning by Vinay Sir",
+                    "id": "reas-iZmJQlS6xtM",
+                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC 12th Level Reasoning Marathon 2026 | Reasoning by Vinay Sir",
                     "channel": "Railway Testbook",
-                    "videoId": "CFBcafSfmaY",
+                    "videoId": "iZmJQlS6xtM",
                     "duration": "40:00",
                     "views": "Top Class",
                     "exam": "RRB NTPC, Group D, SSC CGL, Police",
