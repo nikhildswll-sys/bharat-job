@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8519341823579036073",
+      "id": "art-top-7061302890504551091",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -259,20 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3695755639029557093",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KEA FDA SDA 2026 Recruitment - 5431 First and Second Division posts announced",
-      "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "KEA FDA SDA 2026 Recruitment - 5431 First and Second Division posts announced. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Careers360",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-84195518045881545",
+      "id": "art-top-3971031062506005625",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB Sweeper & Chowkidar Recruitment 2026: Apply Online from 13 October",
       "tag": "CONFIRMED",
@@ -285,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9094282688367293973",
+      "id": "art-top-2693658176937104106",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS CAPFIMS DEO Recruitment 2026 Notification Out, Apply Online for 23 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6421637224816441009",
+      "id": "art-top-1810350531455972305",
       "category": "Jobs & Recruitment Desk",
       "title": "BCECEB Senior Resident Recruitment 2026: Notification, Vacancy, Apply Online",
       "tag": "CONFIRMED",
@@ -311,12 +298,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4086699170560857693",
+      "id": "art-top-8062737887212679451",
       "category": "Jobs & Recruitment Desk",
-      "title": "ONGC Apprentice Recruitment 2026 - Apply online till November 20",
+      "title": "KEA FDA SDA 2026 Recruitment - 5431 First and Second Division posts announced",
       "tag": "CONFIRMED",
       "sources": "Careers360",
-      "body": "ONGC Apprentice Recruitment 2026 - Apply online till November 20. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "KEA FDA SDA 2026 Recruitment - 5431 First and Second Division posts announced. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Careers360",
         "Reported: Yesterday",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6343916797330736824",
+      "id": "art-top-6076714023024621355",
       "category": "Jobs & Recruitment Desk",
       "title": "HPRCA Radiographer Recruitment 2026 Notification Out For 43 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8823127766118168742",
+      "id": "art-top-8629446576366960597",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BHEL Artisan Recruitment 2026 Notification Out – Apply Online for 660 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BHEL Artisan Recruitment 2026 Notification Out – Apply Online for 660 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-763665585710636678",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card On November 4: Check Download Link, Exam Timings",
       "tag": "REPORTED",
@@ -349,7 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6923524140978691874",
+      "id": "art-edt-241165354254992372",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CG SAGES Admit Card 2026 Out, Download Link, Exam Date and Latest Updates",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "CG SAGES Admit Card 2026 Out, Download Link, Exam Date and Latest Updates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8540032138725416269",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card releasing tomorrow; where to download",
       "tag": "REPORTED",
@@ -361,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6440635689362202019",
+      "id": "art-edt-1444837532027288290",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT admit card 2026: IIM Indore to release hall tickets tomorrow, check hall ticket download steps",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6010194797447513767",
+      "id": "art-edt-5151640508958465348",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT Admit Card 2026: Check How to Download Hall Ticket",
       "tag": "REPORTED",
@@ -381,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CAT Admit Card 2026: Check How to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Sakshi Education",
-        "Published: 14 hours ago"
+        "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-edt-8238209408663583565",
+      "id": "art-edt-1902990700461277300",
       "category": "Admit Cards & Exam Desk",
       "title": "How to Download CAT Admit Card? Download Link Out on Nov 4, 2026",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8781977131331131043",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CAT 2026 admit card release date and time: Check download steps, exam timings and other details",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "CAT 2026 admit card release date and time: Check download steps, exam timings and other details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5891741939951730008",
+      "id": "art-eco-9040942459490786720",
       "category": "Economy & Industry Hiring",
       "title": "India’s female workforce doubles, but quality of employment remains a concern",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2673493166774297652",
+      "id": "art-eco-7129796648952841992",
       "category": "Economy & Industry Hiring",
       "title": "Fairfax's $5.5 billion deal for India's IDBI Bank faces employee, political opposition",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Fairfax's $5.5 billion deal for India's IDBI Bank faces employee, political opposition. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Reuters",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-1238042122103707441",
+      "id": "art-eco-9211908940339388751",
       "category": "Economy & Industry Hiring",
       "title": "Is AI about to destroy India’s great technology jobs machine?",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Is AI about to destroy India’s great technology jobs machine?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Telegraph India",
-        "Timeline: 14 hours ago"
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-4691992920004963357",
+      "id": "art-eco-802014418856463898",
       "category": "Economy & Industry Hiring",
       "title": "Assam to get Skill India International Centre for overseas job opportunities",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Assam to get Skill India International Centre for overseas job opportunities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ET Education",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-7119474793609464849",
+      "id": "art-eco-3799438775163775887",
       "category": "Economy & Industry Hiring",
       "title": "Even as unemployment falls, lack of ‘decent work’ in India",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5903892912702561056",
+      "id": "art-eco-5839567897688151681",
       "category": "Economy & Industry Hiring",
       "title": "The challenge is more productive, non-farm employment",
       "tag": "REPORTED",
@@ -481,31 +481,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2606203539271824084",
+      "id": "art-gov-4882304051554737551",
       "category": "Governance & Schemes Desk",
-      "title": "UPSSSC Junior Engineer Recruitment 2026 at Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
+      "title": "SAI Technical Officials Recruitment 2026 at Sports Authority of India (SAI)",
       "tag": "CONFIRMED",
       "sources": "Elets eGov",
-      "body": "UPSSSC Junior Engineer Recruitment 2026 at Uttar Pradesh Subordinate Services Selection Commission (UPSSSC). Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "SAI Technical Officials Recruitment 2026 at Sports Authority of India (SAI). Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Elets eGov",
-        "Update: 9 hours ago"
+        "Update: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-6699718900825690718",
-      "category": "Governance & Schemes Desk",
-      "title": "Himachal to Recruit 2,423 Teachers for CBSE-Affiliated Government Schools; Applications from November 10",
-      "tag": "CONFIRMED",
-      "sources": "The News Himachal",
-      "body": "Himachal to Recruit 2,423 Teachers for CBSE-Affiliated Government Schools; Applications from November 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The News Himachal",
-        "Update: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6479371378655884837",
+      "id": "art-gov-3846653918879742393",
       "category": "Governance & Schemes Desk",
       "title": "A commission under scrutiny: Kerala PSC needs a revamp, say experts",
       "tag": "CONFIRMED",
@@ -517,7 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-391889792953502810",
+      "id": "art-gov-8738367277252610938",
+      "category": "Governance & Schemes Desk",
+      "title": "Himachal to Recruit 2,423 Teachers for CBSE-Affiliated Government Schools; Applications from November 10",
+      "tag": "CONFIRMED",
+      "sources": "The News Himachal",
+      "body": "Himachal to Recruit 2,423 Teachers for CBSE-Affiliated Government Schools; Applications from November 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The News Himachal",
+        "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7555721132543671096",
       "category": "Governance & Schemes Desk",
       "title": "Himachal Pradesh Approves 3,100 Teacher Vacancies in CBSE-Affiliated Government Schools",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-515389615110223479",
+      "id": "art-gov-2271346525778670508",
       "category": "Governance & Schemes Desk",
       "title": "100 AI, chip, biotech firms to recruit young talent at Seoul Job Fair",
       "tag": "CONFIRMED",
@@ -537,19 +537,19 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "100 AI, chip, biotech firms to recruit young talent at Seoul Job Fair. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The Korea Times",
-        "Update: 11 hours ago"
+        "Update: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-2398185720374279320",
+      "id": "art-gov-856869530755555837",
       "category": "Governance & Schemes Desk",
-      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "title": "UPSSSC JE Recruitment 2026 Out for 1,536 Vacancies, Apply Online Starts for 1,156 Mechanical Posts",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "UPSSSC JE Recruitment 2026 Out for 1,536 Vacancies, Apply Online Starts for 1,156 Mechanical Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 8 hours ago"
+        "Update: 9 hours ago"
       ]
     }
   ]
