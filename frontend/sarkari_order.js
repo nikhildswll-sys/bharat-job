@@ -1,5 +1,7 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "upsssc-junior-engineer-je-mechanical-2026",
+    "supreme-court-assistant-2026",
     "rrb-ntpc-inter-level-07-2026",
     "bpsc-school-teacher-tre-4-0-2026",
     "railway-rrb-station-master-2026",
@@ -22,9 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "isro-ursc-various-post-2026",
     "supreme-court-sci-court-master-2026",
     "rrc-nwr-apprentice-2026",
-    "bhel-artisan-various-trade-post-2026",
-    "dsssb-sweeper-chowkidar-2026",
-    "rrb-isolated-categories-2026"
+    "bhel-artisan-various-trade-post-2026"
   ],
   "admit_cards": [
     "rrb-ntpc-inter-level-2025",

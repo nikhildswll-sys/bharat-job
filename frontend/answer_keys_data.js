@@ -12,6 +12,15 @@ window.ROZGAR_ANSWER_KEYS = {
       "is_live": true
     },
     {
+      "title": "UPSSSC PET Answer Key 2026 – Out",
+      "category": "SSC",
+      "url": "https://sarkariresult.com.cm/upsssc-pet-2026/",
+      "slug": "upsssc-pet-answer-key-2026-out",
+      "status": "Active & Live",
+      "date": "October 2026",
+      "is_live": true
+    },
+    {
       "title": "ISRO Assistant, JPA, UDC & Stenographer Revised Answer Key 2026",
       "category": "Police / Defence",
       "url": "https://sarkariresult.com.cm/isro-assistant-2026/",
@@ -349,15 +358,6 @@ window.ROZGAR_ANSWER_KEYS = {
       "category": "General",
       "url": "https://sarkariresult.com.cm/bsnl-senior-executive-trainee-2026/",
       "slug": "bsnl-senior-executive-trainee-answer-key-2026-out",
-      "status": "Active & Live",
-      "date": "October 2026",
-      "is_live": true
-    },
-    {
-      "title": "MPESB Hospital Assistant Answer Key 2026 – Out",
-      "category": "Police / Defence",
-      "url": "https://sarkariresult.com.cm/mpesb-hospital-assistant-2026/",
-      "slug": "mpesb-hospital-assistant-answer-key-2026-out",
       "status": "Active & Live",
       "date": "October 2026",
       "is_live": true

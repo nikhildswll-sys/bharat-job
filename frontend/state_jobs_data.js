@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-hci-vacancy-2026-7-manager-purchase-30-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/10/2026",
+        "title": "HCI Vacancy 2026 - 7 Manager (Purchase), Junior Sous Chef, Commis-I (Indian), Commis-I (Bakery & Confectionery...",
+        "post_name": "Manager (Purchase), Junior Sous Chef, Commis-I (Indian), Commis-I (Bakery & Confectionery), Associate-Engineering",
+        "vacancies": "7 Posts",
+        "qualification": "B.Tech/B.E, Diploma, Other, ITI, 12TH",
+        "last_date": "12-11-2026",
+        "notification_url": "https://plone.allianceair.in/allianceair/en/assets/careers/revised-criteria-final-hci-29-10-2026.pdf",
+        "apply_url": "https://plone.allianceair.in/allianceair/en/assets/careers/revised-criteria-final-hci-29-10-2026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-cestat-vacancy-2026-9-member-02-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "25-11-2026",
         "notification_url": "https://www.rrbapply.gov.in/",
         "apply_url": "https://www.rrbapply.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-cwc-vacancy-2026-327-assistant-mana-16-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "16/10/2026",
-        "title": "CWC Vacancy 2026 - 327 Assistant Manager and Junior Executive",
-        "post_name": "Assistant Manager and Junior Executive",
-        "vacancies": "327 Posts",
-        "qualification": "B.Sc, B.Tech/B.E, Any Post Graduate, CA, MBA/PGDM, PG Diploma",
-        "last_date": "15-11-2026",
-        "notification_url": "https://cwceportal.com/Careers/Guidelines/45/IMPORTANT%20NOTICE.pdf",
-        "apply_url": "https://www.cewacor.nic.in",
         "status": "Application Open"
     },
     {
