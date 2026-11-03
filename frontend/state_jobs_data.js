@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-iit-delhi-vacancy-2026-1-research-a-03-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "03/11/2026",
+        "title": "IIT Delhi Vacancy 2026 - 1 Research Associate",
+        "post_name": "Research Associate",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D, M.E/M.Tech",
+        "last_date": "16-11-2026",
+        "notification_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1793696600136_0n6qmfy.pdf",
+        "apply_url": "http://ird.iitd.ac.in/rec",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-dic-vacancy-2026-1-qa-tester-03-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "03-12-2026",
         "notification_url": "https://iiidem.eci.gov.in/uploads/vacancy/vpdf/1793697334770.pdf",
         "apply_url": "https://iiidem.eci.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-gail-vacancy-2026-1-chief-general-m-03-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "03/11/2026",
-        "title": "GAIL Vacancy 2026 - 1 Chief General Manager (Law)",
-        "post_name": "Chief General Manager (Law)",
-        "vacancies": "1 Posts",
-        "qualification": "LLB, LLM",
-        "last_date": "02-12-2026",
-        "notification_url": "https://www.gailonline.com/careers/currentOpnning/CGM-Law-Advertisement-03-11-2026.pdf",
-        "apply_url": "https://www.gailonline.com/careers/currentOpnning/CGM-Law-Advertisement-03-11-2026.pdf",
         "status": "Application Open"
     },
     {
