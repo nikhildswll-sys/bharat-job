@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ctil-vacancy-2026-1-consultant-cost-03-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "03/11/2026",
+        "title": "CTIL Vacancy 2026 - 1 Consultant (Cost Accountant)",
+        "post_name": "Consultant (Cost Accountant)",
+        "vacancies": "1 Posts",
+        "qualification": "Post Graduate, CA, ICWA",
+        "last_date": "18-11-2026",
+        "notification_url": "https://www.iift.ac.in/uploads/manage-files/2026/11/advertisement-for-consultant-cost-accountant-november-2026.pdf",
+        "apply_url": "https://docs.iift.ac.in/recruit/solo.asp?jcode=Consultant_Nov2026",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-rrb-vacancy-2026-junior-clerk-cum-t-22-09-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "09-11-2026",
         "notification_url": "https://nabcons.com/uploads/career/NABCONS1793622447Advertisement_CCS-_2026.pdf",
         "apply_url": "https://nabcons.com/uploads/career/NABCONS1793622447Advertisement_CCS-_2026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-anh-vacancy-2026-1-senior-resident-02-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "02/11/2026",
-        "title": "ANH Vacancy 2026 - 1 Senior Resident",
-        "post_name": "Senior Resident",
-        "vacancies": "1 Posts",
-        "qualification": "Post Graduate, MBBS, PG Diploma",
-        "last_date": "03-11-2026",
-        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wanh_52.pdf",
-        "apply_url": "https://anh.delhi.gov.in",
         "status": "Application Open"
     },
     {
