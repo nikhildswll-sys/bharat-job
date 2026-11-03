@@ -1,7 +1,7 @@
 /**
  * RozgarOne Official Sarkari Yojana & Government Schemes Database
  * Auto-generated & verified periodically
- * Last Updated: 2026-11-03 03:31:30 UTC
+ * Last Updated: 2026-11-03 03:41:24 UTC
  */
 
 window.ROZGAR_SCHEMES_DATA = [
@@ -3271,9 +3271,9 @@ window.ROZGAR_SCHEMES_DATA = [
         "stipend": "Government Scheme / Verification Portal",
         "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
         "summary": "NIELIT CCC Online Form, Admit Card, Result 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
-        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
-        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "apply_url": "https://sarkariresult.com.cm/nielit-ccc-exam-2026/",
+        "status_url": "https://sarkariresult.com.cm/nielit-ccc-exam-2026/",
+        "guidelines_pdf": "https://sarkariresult.com.cm/nielit-ccc-exam-2026/",
         "tags": [
             "youth",
             "yojana",
