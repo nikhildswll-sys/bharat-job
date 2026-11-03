@@ -8,6 +8,7 @@ window.SARKARI_SLUG_ORDER = {
     "afcat-01-2027-nov26",
     "upessc-prt-assistant-teacher-2026",
     "upessc-up-tgt-2026",
+    "semi-conductor-scl-various-post-2026",
     "supreme-court-assistant-2026",
     "railway-rrb-station-master-2026",
     "ongc-apprentice-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-bpsc-auditor-2026",
     "isro-ursc-various-post-2026",
     "supreme-court-sci-court-master-2026",
-    "rrc-nwr-apprentice-2026",
-    "bhel-artisan-various-trade-post-2026"
+    "rrc-nwr-apprentice-2026"
   ],
   "admit_cards": [
     "rrb-alp-2026",
