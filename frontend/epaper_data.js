@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6894244941727080127",
+      "id": "art-top-8992523727849451867",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 1 hour ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7841811591754379850",
+      "id": "art-top-7028308684055901459",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB Sweeper & Chowkidar Recruitment 2026: Apply Online from 13 October",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1491370561931081636",
+      "id": "art-top-7375349610146939956",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS CAPFIMS DEO Recruitment 2026 Notification Out, Apply Online for 23 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4335645014246186399",
+      "id": "art-top-4236920175052438961",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BCECEB Senior Resident Recruitment 2026: Notification, Vacancy, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "Careers360",
+      "body": "BCECEB Senior Resident Recruitment 2026: Notification, Vacancy, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Careers360",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1222685967316884413",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA FDA SDA 2026 Recruitment - 5431 First and Second Division posts announced",
       "tag": "CONFIRMED",
@@ -298,20 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3669979585653710542",
+      "id": "art-top-2747202872537640863",
       "category": "Jobs & Recruitment Desk",
-      "title": "CG Police Fighter Constable Recruitment 2026 Notification out for 375 Posts",
+      "title": "HPRCA Radiographer Recruitment 2026 Notification Out For 43 Posts, Apply Online",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "CG Police Fighter Constable Recruitment 2026 Notification out for 375 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "HPRCA Radiographer Recruitment 2026 Notification Out For 43 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 17 hours ago",
+        "Reported: 10 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-394365877340781373",
+      "id": "art-top-4311138721751092300",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Artisan Recruitment 2026 Notification Out – Apply Online for 660 Posts",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9170192888543304351",
-      "category": "Jobs & Recruitment Desk",
-      "title": "UPESSC PRT Recruitment 2026: Last Date Tomorrow; Apply Online for 12,405 Assistant Teacher Posts - Get Direct Link Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UPESSC PRT Recruitment 2026: Last Date Tomorrow; Apply Online for 12,405 Assistant Teacher Posts - Get Direct Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 15 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1087138820140478396",
+      "id": "art-edt-4655803318697116462",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card On November 4: Check Download Link, Exam Timings",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4196767138600108121",
+      "id": "art-edt-1242010041927922113",
       "category": "Admit Cards & Exam Desk",
       "title": "CG SAGES Admit Card 2026 Out, Download Link, Exam Date and Latest Updates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2971932472906888299",
+      "id": "art-edt-2733235781800347453",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card releasing tomorrow; where to download",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1711879989826283871",
+      "id": "art-edt-8438535214118543571",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT admit card 2026: IIM Indore to release hall tickets tomorrow, check hall ticket download steps",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4247414515077704533",
+      "id": "art-edt-4744794165130880540",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT Admit Card 2026: Check How to Download Hall Ticket",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7154603353220166113",
+      "id": "art-edt-3651503897120129621",
       "category": "Admit Cards & Exam Desk",
       "title": "How to Download CAT Admit Card? Download Link Out on Nov 4, 2026",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5501299143200973499",
+      "id": "art-eco-31053574702038240",
       "category": "Economy & Industry Hiring",
       "title": "India’s female workforce doubles, but quality of employment remains a concern",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3237442710083658398",
+      "id": "art-eco-4036102758713032241",
       "category": "Economy & Industry Hiring",
       "title": "Fairfax's $5.5 billion deal for India's IDBI Bank faces employee, political opposition",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6670558754963575437",
+      "id": "art-eco-6579367940229888262",
       "category": "Economy & Industry Hiring",
       "title": "Is AI about to destroy India’s great technology jobs machine?",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5306699307228466479",
+      "id": "art-eco-1216781237140149431",
       "category": "Economy & Industry Hiring",
       "title": "Assam to get Skill India International Centre for overseas job opportunities",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7752711030835587886",
+      "id": "art-eco-2071739546160531189",
       "category": "Economy & Industry Hiring",
       "title": "Even as unemployment falls, lack of ‘decent work’ in India",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3692846487942060814",
+      "id": "art-eco-8805834435403162608",
       "category": "Economy & Industry Hiring",
       "title": "Hospitality major offers 400 jobs through Mandi employment office",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8085092327879641051",
+      "id": "art-gov-621581771479208754",
       "category": "Governance & Schemes Desk",
       "title": "SAI Technical Officials Recruitment 2026 at Sports Authority of India (SAI)",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6425428904616624675",
+      "id": "art-gov-4078112736908984912",
       "category": "Governance & Schemes Desk",
       "title": "Himachal to Recruit 2,423 Teachers for CBSE-Affiliated Government Schools; Applications from November 10",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-704611160325116287",
+      "id": "art-gov-6690849044807294018",
       "category": "Governance & Schemes Desk",
       "title": "A commission under scrutiny: Kerala PSC needs a revamp, say experts",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "A commission under scrutiny: Kerala PSC needs a revamp, say experts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The New Indian Express",
-        "Update: 14 hours ago"
+        "Update: 15 hours ago"
       ]
     },
     {
-      "id": "art-gov-8124279919829093815",
+      "id": "art-gov-4424570969469880209",
       "category": "Governance & Schemes Desk",
       "title": "Himachal Pradesh Approves 3,100 Teacher Vacancies in CBSE-Affiliated Government Schools",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8967088228470831503",
+      "id": "art-gov-2750018060756466051",
       "category": "Governance & Schemes Desk",
       "title": "100 AI, chip, biotech firms to recruit young talent at Seoul Job Fair",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6463774485373344881",
+      "id": "art-gov-5271242064392019333",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
