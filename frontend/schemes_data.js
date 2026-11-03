@@ -1,7 +1,7 @@
 /**
  * RozgarOne Official Sarkari Yojana & Government Schemes Database
  * Auto-generated & verified periodically
- * Last Updated: 2026-11-03 14:21:16 UTC
+ * Last Updated: 2026-11-03 14:31:45 UTC
  */
 
 window.ROZGAR_SCHEMES_DATA = [
@@ -3431,9 +3431,9 @@ window.ROZGAR_SCHEMES_DATA = [
         "stipend": "Direct Central / State Entrance & Admission Portal",
         "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
         "summary": "Bihar BSEB DELED Spot Admission 2025-27 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
-        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
-        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "apply_url": "https://sarkariresult.com.cm/bihar-bseb-deled-spot-admission-2025-27/",
+        "status_url": "https://sarkariresult.com.cm/bihar-bseb-deled-spot-admission-2025-27/",
+        "guidelines_pdf": "https://sarkariresult.com.cm/bihar-bseb-deled-spot-admission-2025-27/",
         "tags": [
             "student",
             "yojana",
