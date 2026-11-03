@@ -963,6 +963,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-iit-indore-vacancy-2026-1-junior-re-03-11-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "03/11/2026",
+        "title": "IIT Indore Vacancy 2026 - 1 Junior Research Fellow",
+        "post_name": "Junior Research Fellow",
+        "vacancies": "1 Posts",
+        "qualification": "Post Graduate",
+        "last_date": "22-11-2026",
+        "notification_url": "https://www.iiti.ac.in/uploads/career/2026/Nov/d058b123715a165153e195a29bcd7553.pdf",
+        "apply_url": "https://iiti.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-irma-tsu-vacancy-2026-1-field-inves-02-11-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1198,23 +1215,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "30-11-2026",
         "notification_url": "https://dhsgsu.edu.in/images/2026/October-26/30/Advertisement-Curator---2026-Final.pdf",
         "apply_url": "https://www.dhsgsu.edu.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-iiitm-gwalior-vacancy-2026-13-junio-30-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "30/10/2026",
-        "title": "IIITM Gwalior Vacancy 2026 - 13 Junior Assistant, Junior Technician",
-        "post_name": "Junior Assistant, Junior Technician",
-        "vacancies": "13 Posts",
-        "qualification": "ITI, Diploma, Graduate",
-        "last_date": "25-11-2026",
-        "notification_url": "https://iiitm.ac.in/public/recruitments/attachments/o5auhsxYdOjfVjfCknuU6YmrvmZc7Lj5xfvwrlLs.pdf",
-        "apply_url": "https://recruitment.iiitm.ac.in",
         "status": "Application Open"
     },
     {
