@@ -41,6 +41,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "No new postings or changes to commit."
           else
-            git commit -m "Auto-update: New recruitment notices, admit cards, and live news [skip ci]"
+            git commit -m "Auto-update: New recruitment notices, admit cards, and live news"
             git push
           fi

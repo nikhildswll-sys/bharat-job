@@ -70,7 +70,7 @@ def task_scrape_and_deploy():
 
     # Step 3: Git commit & push
     run_cmd("git add -A")
-    commit_code, _, _ = run_cmd('git commit -m "Auto: Update portal vacancies, live Google News, and Telegram history [skip ci]"')
+    commit_code, _, _ = run_cmd('git commit -m "Auto: Update portal vacancies, live Google News, and Telegram history"')
     if commit_code == 0:
         run_cmd("git push origin main")
         log_and_print("[Git] Changes pushed to GitHub origin/main.")

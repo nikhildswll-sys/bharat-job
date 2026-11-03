@@ -65,7 +65,7 @@ def sync_git_push():
     try:
         import subprocess
         subprocess.run("git add posted_telegram.json", cwd=BASE_DIR, shell=True, timeout=20)
-        subprocess.run('git commit -m "Auto: Update Telegram posted history [skip ci]"', cwd=BASE_DIR, shell=True, timeout=20)
+        subprocess.run('git commit -m "Auto: Update Telegram posted history"', cwd=BASE_DIR, shell=True, timeout=20)
         subprocess.run("git push origin main --quiet", cwd=BASE_DIR, shell=True, timeout=30)
     except Exception:
         pass
