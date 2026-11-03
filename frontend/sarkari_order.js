@@ -1,5 +1,6 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "pgcil-engineer-trainee-online-form-2026",
     "upsssc-junior-engineer-je-mechanical-2026",
     "bpsc-school-teacher-tre-4-0-2026",
     "rrb-ntpc-inter-level-07-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "rajasthan-safai-karmchari-2026",
     "bihar-bpsc-auditor-2026",
     "isro-ursc-various-post-2026",
-    "supreme-court-sci-court-master-2026",
-    "rrc-nwr-apprentice-2026"
+    "supreme-court-sci-court-master-2026"
   ],
   "admit_cards": [
     "rrb-alp-2026",
