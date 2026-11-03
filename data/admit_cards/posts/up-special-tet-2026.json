@@ -3,12 +3,12 @@
   "slug": "up-special-tet-2026",
   "source_url": "https://sarkariresult.com.cm/up-special-tet-2026/",
   "category_id": "admit_cards",
-  "title": "UP Special TET Exam City Details 2026",
-  "short_title": "UP Special TET Exam City Details 2026",
-  "organization": "UP Special TET Exam City Details 2026",
+  "title": "UP Special TET Admit Card 2026",
+  "short_title": "UP Special TET Admit Card 2026",
+  "organization": "UP Special TET Admit Card 2026",
   "post_date": "",
   "update_date": "",
-  "short_info": "Uttar Pradesh Education Service Selection Commission (UPESSC)has released theExam City Detailson itsofficial websitefor theUttar Pradesh Teacher Eligibility Test (UP Special TET) 2026. Theexamwill be conducted on03 November 2026,and the last date to submit the application form was04 October 2026.Candidates can also check theirExam City Detailsusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Adv. No. 03/UPTET/2026)",
+  "short_info": "Uttar Pradesh Education Service Selection Commission (UPESSC)has released theAdmit Cardon itsofficial websitefor theUttar Pradesh Teacher Eligibility Test (UP Special TET) 2026. Theexamwill be conducted on03 November 2026,and the last date to submit the application form was04 October 2026.Candidates can also check theirAdmit Cardusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Adv. No. 03/UPTET/2026)",
   "total_vacancies": "N/A",
   "important_dates": {
     "Online Apply Start Date": "05 September 2026",
@@ -16,8 +16,8 @@
     "Fee Payment Last Date": "04 October 2026",
     "Form Correction Last Date": "08 October 2026",
     "Exam Date (Special TET)": "03 November 2026",
-    "Exam City Details": "23 October 2026 Available Now",
-    "Admit Card": "Before Exam",
+    "Exam City Details": "23 October 2026",
+    "Admit Card": "Available Now",
     "Result Date": "Will Be Updated Here Soon"
   },
   "application_fee": {
@@ -33,7 +33,7 @@
   "vacancies": [],
   "vacancy_details": [
     {
-      "post_name": "UP Special TET Exam City Details 2026",
+      "post_name": "UP Special TET Admit Card 2026",
       "total": "N/A",
       "eligibility": "UPESSC Uttar Pradesh TET Examination 2026 : Eligibility Criteria"
     }
@@ -62,6 +62,13 @@
       }
     ],
     "download_admit_card": [
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://apply.upessc.org/login",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
       {
         "label": "Check Exam City / Admit Card Notice",
         "text": "Download PDF",
@@ -120,6 +127,13 @@
       "url": "https://www.upessc.up.gov.in/",
       "is_pdf": false,
       "is_official_portal": true
+    },
+    {
+      "label": "Download Admit Card",
+      "text": "Click Here",
+      "url": "https://apply.upessc.org/login",
+      "is_pdf": false,
+      "is_official_portal": false
     },
     {
       "label": "Download Exam City Details",

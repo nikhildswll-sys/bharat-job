@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "bhel-artisan-various-trade-post-2026"
   ],
   "admit_cards": [
+    "up-special-tet-2026",
     "indian-coast-guard-cgept-01-2027-02-2027",
     "ssc-cpo-si-paper-i-2025",
     "rrb-ntpc-inter-level-2025",
@@ -47,7 +48,6 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-fire-dv-pet-pst-exam-date",
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
     "upsc-geo-scientist-2027",
-    "up-special-tet-2026",
     "delhi-dcb-ae-and-je-2026",
     "ibps-so-xvi-2026",
     "railway-rrb-alp-2026",
