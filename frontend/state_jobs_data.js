@@ -2170,6 +2170,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-gbpuat-vacancy-2026-1-senior-resear-02-11-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "02/11/2026",
+        "title": "GBPUAT Vacancy 2026 - 1 Senior Research Fellow",
+        "post_name": "Senior Research Fellow",
+        "vacancies": "1 Posts",
+        "qualification": "M.Sc",
+        "last_date": "12-11-2026",
+        "notification_url": "https://www.gbpuat.ac.in/employments/adv-2-11-26.pdf",
+        "apply_url": "https://www.gbpuat.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-wii-vacancy-2026-3-scientist-c-02-11-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -2184,23 +2201,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "02-12-2026",
         "notification_url": "https://wii.gov.in/uploads/media/pdf/recruitment/Advertisement_WII_ADM_2026_27_38_204.pdf",
         "apply_url": "https://www.wii.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-gbpuat-vacancy-2026-1-senior-resear-02-11-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "02/11/2026",
-        "title": "GBPUAT Vacancy 2026 - 1 Senior Research Fellow",
-        "post_name": "Senior Research Fellow",
-        "vacancies": "1 Posts",
-        "qualification": "Post Graduate",
-        "last_date": "12-11-2026",
-        "notification_url": "https://www.gbpuat.ac.in/employments/adv-2-11-26.pdf",
-        "apply_url": "https://www.gbpuat.ac.in",
         "status": "Application Open"
     },
     {

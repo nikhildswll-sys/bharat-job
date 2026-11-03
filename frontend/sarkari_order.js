@@ -81,6 +81,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-cane-supervisor-2026"
   ],
   "answer_keys": [
+    "bsf-hc-ro-rm-2025",
     "upsssc-pet-2026",
     "isro-assistant-2026",
     "rrb-section-controller-03-2026",
@@ -94,8 +95,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-forest-guard-wildlife-guard-2026",
     "airforce-group-y-medical-assistant-airmen-intake-02-2027",
     "indian-airforce-agniveer-vayu-intake-02-2027",
-    "patna-high-court-assistant-2026",
-    "ssc-stenographer-2026"
+    "patna-high-court-assistant-2026"
   ],
   "syllabus": [
     "bpsc-school-teacher-tre-4-0-2026",
