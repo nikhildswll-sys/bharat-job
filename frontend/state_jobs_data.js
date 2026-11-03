@@ -1473,6 +1473,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-nabfid-vacancy-2026-1-evp-head-03-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "03/11/2026",
+        "title": "NaBFID Vacancy 2026 - 1 EVP & Head",
+        "post_name": "EVP & Head",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate, Post Graduate",
+        "last_date": "24-11-2026",
+        "notification_url": "https://nabfid.org/page/PAcces/GAkzHAQHAUoSNgcACkI4OwUAEQYMBzoGABcZXG1DIDUiSCYWOC4mIxYpVldTQlZaLw8D",
+        "apply_url": "https://nabfid.org/page/PAcces/GAkzHAQHAUoSNgcACkI4OwUAEQYMBzoGABcZXG1DIDUiSCYWOC4mIxYpVldTQlZaLw8D",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-aiims-nagpur-vacancy-2026-2-project-03-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1708,23 +1725,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "23-11-2026",
         "notification_url": "https://sbi.bank.in/documents/77530/57941334/FINAL+ADVT+CRPD+_SCO_2026-27_26_GMU.pdf/ade1acc4-609b-5c9a-ed89-670e70d0a82c?t=1793600742622",
         "apply_url": "https://sbi.bank.in/documents/77530/57941334/FINAL+ADVT+CRPD+_SCO_2026-27_26_GMU.pdf/ade1acc4-609b-5c9a-ed89-670e70d0a82c?t=1793600742622",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-scea-maharashtra-vacancy-2026-3-acc-03-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "03/11/2026",
-        "title": "SCEA Maharashtra Vacancy 2026 - 3 Accounts Officer and Cash Accountant, Assistant Administrative Officer",
-        "post_name": "Accounts Officer and Cash Accountant, Assistant Administrative Officer",
-        "vacancies": "3 Posts",
-        "qualification": "Retired Staff",
-        "last_date": "18-11-2026",
-        "notification_url": "https://scea.maharashtra.gov.in/Upload/PDF/Advertise_02Nov2026.pdf",
-        "apply_url": "https://www.maharashtra.gov.in",
         "status": "Application Open"
     },
     {
