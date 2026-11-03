@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-cestat-vacancy-2026-9-member-02-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "02/11/2026",
+        "title": "CESTAT Vacancy 2026 - 9 Member",
+        "post_name": "Member",
+        "vacancies": "9 Posts",
+        "qualification": "Other",
+        "last_date": "16-12-2026",
+        "notification_url": "https://dor.gov.in/files/vacancy_documents/members.pdf",
+        "apply_url": "https://dor.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-aiims-delhi-vacancy-2026-1-project--03-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "15-11-2026",
         "notification_url": "https://cwceportal.com/Careers/Guidelines/45/IMPORTANT%20NOTICE.pdf",
         "apply_url": "https://www.cewacor.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-rrb-vacancy-2026-non-technical-popu-21-09-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "21/09/2026",
-        "title": "RRB Vacancy 2026 - Non-Technical Popular Categories",
-        "post_name": "Non-Technical Popular Categories",
-        "vacancies": "Not Mentioned",
-        "qualification": "Any Graduate",
-        "last_date": "06-11-2026",
-        "notification_url": "https://www.rrbapply.gov.in/assets/forms/CEN_06_2026_NTPC_G.pdf",
-        "apply_url": "https://www.rrbapply.gov.in/",
         "status": "Application Open"
     },
     {
