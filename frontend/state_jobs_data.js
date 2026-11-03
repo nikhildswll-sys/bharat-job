@@ -1473,6 +1473,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-bapu-lad-mahavidyalaya-vacancy-2026-03-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "03/11/2026",
+        "title": "Bapu Lad Mahavidyalaya Vacancy 2026 - 1 Principal",
+        "post_name": "Principal",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D",
+        "last_date": "18-11-2026",
+        "notification_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Nov/03-Nov/kundal.pdf",
+        "apply_url": "http://www.unishivaji.ac.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-mpkv-vacancy-2026-1-medical-officer-03-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1708,23 +1725,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "18-11-2026",
         "notification_url": "https://scea.maharashtra.gov.in/Upload/PDF/Advertise_02Nov2026.pdf",
         "apply_url": "https://www.maharashtra.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-nabfid-vacancy-2026-1-evp-head-mark-03-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "03/11/2026",
-        "title": "NaBFID Vacancy 2026 - 1 EVP & Head- Market Risk, ALM & Enterprise Risk",
-        "post_name": "EVP & Head- Market Risk, ALM & Enterprise Risk",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate",
-        "last_date": "24-11-2026",
-        "notification_url": "https://nabfid.org/page/PAcces/GAkzHAQHAUoSNgcACkI4OwUAEQYMBzoGABcZXG1DIDUiSCYWOC4mIxYpVldTQlZaLw8D",
-        "apply_url": "https://nabfid.org/page/PAcces/GAkzHAQHAUoSNgcACkI4OwUAEQYMBzoGABcZXG1DIDUiSCYWOC4mIxYpVldTQlZaLw8D",
         "status": "Application Open"
     },
     {
