@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-rrb-vacancy-2026-junior-clerk-cum-t-22-09-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "22/09/2026",
+        "title": "RRB Vacancy 2026 - Junior Clerk Cum Typist, Accounts Clerk Cum Typist and More",
+        "post_name": "Junior Clerk Cum Typist, Accounts Clerk Cum Typist and More",
+        "vacancies": "Not Mentioned",
+        "qualification": "12TH",
+        "last_date": "13-11-2026",
+        "notification_url": "https://www.rrbapply.gov.in/assets/forms/CEN_07_2026_NTPC_UG.pdf",
+        "apply_url": "https://www.rrbapply.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-aiims-new-delhi-vacancy-2026-1-proj-03-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "03-11-2026",
         "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wanh_52.pdf",
         "apply_url": "https://anh.delhi.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-icar-nbpgr-vacancy-2026-2-young-pro-02-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "02/11/2026",
-        "title": "ICAR-NBPGR Vacancy 2026 - 2 Young Professional-II",
-        "post_name": "Young Professional-II",
-        "vacancies": "2 Posts",
-        "qualification": "M.Phil/Ph.D, Diploma, Graduate",
-        "last_date": "30-11-2026",
-        "notification_url": "https://nbpgr.org.in/nbpgr2023/a-walk-in-interview-for-recruitment-of-two-young-professional-ii-under-the-icar-crpgenomics-entitled-project-genomics-of-black-pepper-green-cardamom-and-fenugreek-forrelating-genes-to-traits/",
-        "apply_url": "https://nbpgr.org.in",
         "status": "Application Open"
     },
     {
