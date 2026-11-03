@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "bhel-artisan-various-trade-post-2026"
   ],
   "admit_cards": [
+    "ssc-cpo-si-paper-i-2025",
     "rrb-ntpc-inter-level-2025",
     "concor-mt-assistant-officer-2026",
     "bihar-board-class-10th-12th-2027",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "ibps-so-xvi-2026",
     "railway-rrb-alp-2026",
     "sbi-clerk-backlog-2026",
-    "2026-ssc-cpo-si-sep26",
-    "mp-police-si-subedar-2026"
+    "2026-ssc-cpo-si-sep26"
   ],
   "results": [
     "upsssc-pet-2026",
@@ -62,7 +62,6 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-stenographer-2025",
     "upsssc-stenographer-2026",
     "rssb-driver-2026",
-    "ssc-cpo-si-paper-i-2025",
     "rpsc-2nd-grade-teacher-2025",
     "uppsc-lt-grade-assistant-teacher-2026",
     "bpsc-aso-mains-2026",
@@ -78,7 +77,8 @@ window.SARKARI_SLUG_ORDER = {
     "up-police-constable-2026",
     "upsc-nda-2-2026",
     "dsssb-primary-teacher-prt-recruitment-2025-last-date",
-    "upessc-principal-2026"
+    "upessc-principal-2026",
+    "upsssc-cane-supervisor-2026"
   ],
   "answer_keys": [
     "upsssc-pet-2026",

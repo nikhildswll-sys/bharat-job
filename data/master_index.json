@@ -5470,6 +5470,440 @@
     "deadline_display": "18 November 2026"
   },
   {
+    "id": "ssc-cpo-si-paper-i-2025",
+    "slug": "ssc-cpo-si-paper-i-2025",
+    "source_url": "https://sarkariresult.com.cm/ssc-cpo-si-paper-i-2025/",
+    "category_id": "admit_cards",
+    "title": "SSC CPO SI Paper-II Exam Date 2026",
+    "short_title": "SSC CPO SI Paper-II Exam Date 2026",
+    "organization": "Staff Selection Commission (SSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Staff Selection Commission (SSC),has released thePaper-II Exam Dateon itsofficial websitefor the Recruitment ofCPO SIExamination 2025.ThePaper-II Examwill be conduct on28 November 2026, and the last date to submit the application form was16 October 2025. Candidates can check theirPaper-II Exam Dateusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal.Thedirect linkis provided below.",
+    "total_vacancies": "2861 Post",
+    "important_dates": {
+      "Online Apply Start Date": "26 September 2025",
+      "Online Apply Last Date": "16 October 2025",
+      "Last Date For Fee Payment": "17 October 2025",
+      "Correction Date": "03 – 05 November 2025",
+      "Self Slot Booking": "17-21 November 2025",
+      "Exam Date": "09-12 December 2025",
+      "Exam City Details": "29 November 2025",
+      "Admit Card": "14 July 2026",
+      "Answer Key": "24 December 2025",
+      "Final Answer Key": "21 April 2026",
+      "Marks": "21 April 2026",
+      "PET / PST Date": "21 – 28 July 2026",
+      "PET / PST Result": "29 October 2026",
+      "Paper-II Exam Date": "28 November 2026"
+    },
+    "application_fee": {
+      "General/ OBC/ EWS": "₹ 100/",
+      "SC/ ST/ Female": "₹ 0/",
+      "PH Candidates": "₹ 0/"
+    },
+    "age_limit": {
+      "Minimum Age": "20 Years",
+      "Maximum Age": "25 Years",
+      "Age Rule": "SSC provides age relaxation for the CPO SI position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "SSC CPO SI",
+        "total": "2861",
+        "eligibility": "Candidates must have a Bachelor’s Degree in any discipline. Male candidates applying for Sub Inspector (Executive) in Delhi Police must also have a valid LMV driving license (motorcycle and car) on the day of the physical test."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Paper 1 (Computer-Based Exam) Physical Standard Test (PST) / Physical Endurance Test (PET) Paper 2 (Computer-Based Exam) Medical Examination",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Paper-II Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Exams_notice_02112026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check PET / PST Date Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/04/Notice_reg_rescheuling_pet-pst_date.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download Answer Key Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_24122025.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam City Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/11/notice_29112025.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/11/Notice_10112025.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Self Slot Booking Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Self_Slot_Notice_07112025.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Correction Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/important_notice_22102025.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Official Notification",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2025.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download PET / PST Admit Card",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Admit Card",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Download PET / PST Result",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_1_29102026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download PET / PST Result",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_2_29102026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Paper-I Marks",
+          "text": "Click Here",
+          "url": "https://sscexams.cbexams.com/sicpo2025FinalkeykdjsfLandingpagedd/loginnew.aspx",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Final Answer Key / Marks Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_21042026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Paper-I Result",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/sicpo_25_LIST-1.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Paper-I Result",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/sicpo_25_LIST-2.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Paper-I Result",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/sicpo_25_LIST-3.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "SSC Official Website",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Download Final Answer Key",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Answer Key",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Syllabus & Exam Pattern",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/Notice_of_adv_capf_2025-15-20.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Staff Selection Commission (SSC),",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Paper-II Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Exams_notice_02112026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download PET / PST Result",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_1_29102026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download PET / PST Result",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_2_29102026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Cutoff",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_29102026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download PET / PST Admit Card",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check PET / PST Date Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/04/Notice_reg_rescheuling_pet-pst_date.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Paper-I Marks",
+        "text": "Click Here",
+        "url": "https://sscexams.cbexams.com/sicpo2025FinalkeykdjsfLandingpagedd/loginnew.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Final Answer Key",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Final Answer Key / Marks Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_21042026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Paper-I Result",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/sicpo_25_LIST-1.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Paper-I Result",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/sicpo_25_LIST-2.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Paper-I Result",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/sicpo_25_LIST-3.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Paper-I Cutoff",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/write-up%20CPO%202025.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Tentative Vacancy Details",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative%20Vacancies-%20SI%20CPO,%202025.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Answer Key",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Answer Key Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_24122025.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam City Details",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam City Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/11/notice_29112025.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/11/Notice_10112025.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Self Slot Booking Link",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Self Slot Booking Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Self_Slot_Notice_07112025.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Online Correction Link",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Correction Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/important_notice_22102025.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Official Notification",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2025.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Syllabus & Exam Pattern",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/Notice_of_adv_capf_2025-15-20.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "SSC Official Website",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Admit Card Out"
+  },
+  {
     "id": "rrb-ntpc-inter-level-2025",
     "slug": "rrb-ntpc-inter-level-2025",
     "source_url": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-2025/",
@@ -11548,190 +11982,6 @@
     "status": "Admit Card Out"
   },
   {
-    "id": "mp-police-si-subedar-2026",
-    "slug": "mp-police-si-subedar-2026",
-    "source_url": "https://sarkariresult.com.cm/mp-police-si-subedar-2026/",
-    "category_id": "admit_cards",
-    "title": "MPESB MP Police SI, Subedar Admit Card 2026",
-    "short_title": "MPESB MP Police SI, Subedar Admit Card 2026",
-    "organization": "MPESB MP Police SI, Subedar Admit Card 2026",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Madhya Pradesh Employees Selection Board (MPESB),has releasedthe Admit Cardon itsofficial websitefor the recruitment ofSub Inspector SI & SubedarPosts.This Recruitment is for507 Positions.The Examination will be conducted on 28 October 2026 & the candidates were able apply until23 September 2026.Minimum agerequired is 18 Years & The Maximum Age Is 33 – 38 Years Category Wise as on 01 January 2026.Candidates must download theirMPESB MP Police Sub Inspector SI & Subedar Admit Card 2026.which has given below.",
-    "total_vacancies": "507 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "09 September 2026",
-      "Online Apply Last Date": "23 September 2026",
-      "Last Date For Fee Payment": "23 September 2026",
-      "Correction Last Date": "28 September 2026",
-      "Exam Date": "28 October 2026",
-      "Admit Card": "25 October 2026 Available Now",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General / Other State": "Rs. 500/",
-      "SC / ST/ OBC": "Rs. 250/",
-      "Portal Charge Extra": "Rs. 60/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "Minimum Age": "18 Years",
-      "Maximum Age": "38 Years (Female)",
-      "Age Rule": "MPESB provides age relaxation for the MP Police Sub Inspector SI & Subedar as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Subedar",
-        "total": "81",
-        "eligibility": "Candidates must have completed their Graduation in any stream from a recognized university will be eligible for the posts."
-      },
-      {
-        "post_name": "Sub Inspector (Special Force)",
-        "total": "69",
-        "eligibility": "Candidates must have completed their Graduation in any stream from a recognized university will be eligible for the posts."
-      },
-      {
-        "post_name": "Sub Inspector (Civil Police)",
-        "total": "312",
-        "eligibility": "Candidates must have completed their Graduation in any stream from a recognized university will be eligible for the posts."
-      },
-      {
-        "post_name": "Sub Inspector (Ayudh)",
-        "total": "10",
-        "eligibility": "Candidates must have completed their Diploma in Mechanical Engineering from a recognized university will be eligible for the posts."
-      },
-      {
-        "post_name": "Sub Inspector (Photo)",
-        "total": "09",
-        "eligibility": "Candidates must have completed their Graduation in Physics, Chemistry, Mathematics as a Subject from a recognized university will be eligible for the posts."
-      },
-      {
-        "post_name": "Sub Inspector Q.D",
-        "total": "04",
-        "eligibility": "Candidates must have completed their Graduation in any stream from a recognized university will be eligible for the posts."
-      },
-      {
-        "post_name": "Sub Inspector (Finger Print)",
-        "total": "22",
-        "eligibility": "Candidates must have completed their Graduation in any stream from a recognized university will be eligible for the posts."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online",
-          "text": "Click Here",
-          "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://esb.mp.gov.in/Rulebooks/RB_2026/SI_Rulebook_2026_01092026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [
-        {
-          "label": "Download Admit Card",
-          "text": "Click Here",
-          "url": "https://esb.mp.gov.in/tacs/tac_2026/SUBEDAR_SI_RES_TAC26/default_tac.htm",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of MPESB",
-          "text": "Click Here",
-          "url": "https://esb.mp.gov.in/e_default.html",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "MPESB Official Website",
-          "text": "Click Here",
-          "url": "https://esb.mp.gov.in/e_default.html",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Madhya Pradesh Employees Selection Board (MPESB),",
-        "text": "Click Here",
-        "url": "https://esb.mp.gov.in/e_default.html",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of MPESB",
-        "text": "Click Here",
-        "url": "https://esb.mp.gov.in/e_default.html",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Admit Card",
-        "text": "Click Here",
-        "url": "https://esb.mp.gov.in/tacs/tac_2026/SUBEDAR_SI_RES_TAC26/default_tac.htm",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Online Form Correction Link",
-        "text": "Click Here",
-        "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online",
-        "text": "Click Here",
-        "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://esb.mp.gov.in/Rulebooks/RB_2026/SI_Rulebook_2026_01092026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "MPESB Official Website",
-        "text": "Click Here",
-        "url": "https://esb.mp.gov.in/e_default.html",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Admit Card Out",
-    "deadline": "2026-09-23",
-    "deadline_display": "23 September 2026"
-  },
-  {
     "id": "upsssc-pet-2026",
     "slug": "upsssc-pet-2026",
     "source_url": "https://sarkariresult.com.cm/upsssc-pet-2026/",
@@ -13909,427 +14159,6 @@
       }
     ],
     "status": "Result Declared"
-  },
-  {
-    "id": "ssc-cpo-si-paper-i-2025",
-    "slug": "ssc-cpo-si-paper-i-2025",
-    "source_url": "https://sarkariresult.com.cm/ssc-cpo-si-paper-i-2025/",
-    "category_id": "results",
-    "title": "SSC CPO SI PET / PST Result 2026",
-    "short_title": "SSC CPO SI PET / PST Result 2026 - Out",
-    "organization": "Staff Selection Commission (SSC)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Staff Selection Commission (SSC),has released thePET / PST Resulton itsofficial websitefor the Recruitment ofCPO SIExamination 2025.Theexamwas conducted in09-12 December 2025, and the last date to submit the application form was16 October 2025. Candidates can check theirPET / PST Resultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal.Thedirect linkis provided below.",
-    "total_vacancies": "2861 Post",
-    "important_dates": {
-      "Online Apply Start Date": "26 September 2025",
-      "Online Apply Last Date": "16 October 2025",
-      "Last Date For Fee Payment": "17 October 2025",
-      "Correction Date": "03 – 05 November 2025",
-      "Self Slot Booking": "17-21 November 2025",
-      "Exam Date": "09-12 December 2025",
-      "Exam City Details": "29 November 2025",
-      "Admit Card": "14 July 2026",
-      "Answer Key": "24 December 2025",
-      "Final Answer Key": "21 April 2026",
-      "Marks": "21 April 2026",
-      "PET / PST Date": "21 – 28 July 2026",
-      "PET / PST Result": "29 October 2026 Available Now"
-    },
-    "application_fee": {
-      "General/ OBC/ EWS": "₹ 100/",
-      "SC/ ST/ Female": "₹ 0/",
-      "PH Candidates": "₹ 0/"
-    },
-    "age_limit": {
-      "Minimum Age": "20 Years",
-      "Maximum Age": "25 Years",
-      "Age Rule": "SSC provides age relaxation for the CPO SI position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "SSC CPO SI",
-        "total": "2861",
-        "eligibility": "Candidates must have a Bachelor’s Degree in any discipline. Male candidates applying for Sub Inspector (Executive) in Delhi Police must also have a valid LMV driving license (motorcycle and car) on the day of the physical test."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Paper 1 (Computer-Based Exam) Physical Standard Test (PST) / Physical Endurance Test (PET) Paper 2 (Computer-Based Exam) Medical Examination",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://ssc.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check PET / PST Date Notice",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/04/Notice_reg_rescheuling_pet-pst_date.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        },
-        {
-          "label": "Download Answer Key Notice",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_24122025.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Exam City Notice",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/11/notice_29112025.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Exam Date Notice",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/11/Notice_10112025.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Self Slot Booking Notice",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Self_Slot_Notice_07112025.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Correction Notice",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/important_notice_22102025.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download Official Notification",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2025.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [
-        {
-          "label": "Download PET / PST Admit Card",
-          "text": "Click Here",
-          "url": "https://ssc.gov.in/login",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download Admit Card",
-          "text": "Click Here",
-          "url": "https://ssc.gov.in/login",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_answer_key": [],
-      "download_result": [
-        {
-          "label": "Download PET / PST Result",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_1_29102026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download PET / PST Result",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_2_29102026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download Paper-I Marks",
-          "text": "Click Here",
-          "url": "https://sscexams.cbexams.com/sicpo2025FinalkeykdjsfLandingpagedd/loginnew.aspx",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Final Answer Key / Marks Notice",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_21042026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Paper-I Result",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/sicpo_25_LIST-1.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Paper-I Result",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/sicpo_25_LIST-2.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Paper-I Result",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/sicpo_25_LIST-3.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "SSC Official Website",
-          "text": "Click Here",
-          "url": "https://ssc.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Download Final Answer Key",
-          "text": "Click Here",
-          "url": "https://ssc.gov.in/login",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download Answer Key",
-          "text": "Click Here",
-          "url": "https://ssc.gov.in/login",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Syllabus & Exam Pattern",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/Notice_of_adv_capf_2025-15-20.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Staff Selection Commission (SSC),",
-        "text": "Click Here",
-        "url": "https://ssc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download PET / PST Result",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_1_29102026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download PET / PST Result",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_2_29102026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Cutoff",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_29102026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download PET / PST Admit Card",
-        "text": "Click Here",
-        "url": "https://ssc.gov.in/login",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check PET / PST Date Notice",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/04/Notice_reg_rescheuling_pet-pst_date.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Paper-I Marks",
-        "text": "Click Here",
-        "url": "https://sscexams.cbexams.com/sicpo2025FinalkeykdjsfLandingpagedd/loginnew.aspx",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Final Answer Key",
-        "text": "Click Here",
-        "url": "https://ssc.gov.in/login",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Final Answer Key / Marks Notice",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_21042026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Paper-I Result",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/sicpo_25_LIST-1.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Paper-I Result",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/sicpo_25_LIST-2.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Paper-I Result",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/sicpo_25_LIST-3.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Paper-I Cutoff",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/write-up%20CPO%202025.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Tentative Vacancy Details",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative%20Vacancies-%20SI%20CPO,%202025.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Answer Key",
-        "text": "Click Here",
-        "url": "https://ssc.gov.in/login",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Answer Key Notice",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_24122025.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Admit Card",
-        "text": "Click Here",
-        "url": "https://ssc.gov.in/login",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Exam City Details",
-        "text": "Click Here",
-        "url": "https://ssc.gov.in/login",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Exam City Notice",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/11/notice_29112025.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Exam Date Notice",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/11/Notice_10112025.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Self Slot Booking Link",
-        "text": "Click Here",
-        "url": "https://ssc.gov.in/login",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Self Slot Booking Notice",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Self_Slot_Notice_07112025.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Online Correction Link",
-        "text": "Click Here",
-        "url": "https://ssc.gov.in/login",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Correction Notice",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/important_notice_22102025.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://ssc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Official Notification",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2025.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Syllabus & Exam Pattern",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/Notice_of_adv_capf_2025-15-20.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "SSC Official Website",
-        "text": "Click Here",
-        "url": "https://ssc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Result Declared",
-    "deadline": "2025-10-16",
-    "deadline_display": "16 October 2025"
   },
   {
     "id": "rpsc-2nd-grade-teacher-2025",
@@ -18500,6 +18329,155 @@
     "is_expired": true,
     "deadline": "2026-08-20",
     "deadline_display": "20 August 2026"
+  },
+  {
+    "id": "upsssc-cane-supervisor-2026",
+    "slug": "upsssc-cane-supervisor-2026",
+    "source_url": "https://sarkariresult.com.cm/upsssc-cane-supervisor-2026/",
+    "category_id": "results",
+    "title": "UPSSSC Cane Supervisor Eligibility Result 2026",
+    "short_title": "UPSSSC Cane Supervisor Eligibility Result 2026",
+    "organization": "SSC",
+    "post_date": "25 October 2026",
+    "update_date": "25 October 2026",
+    "short_info": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)hasreleased the Eligibility Resultonits official websitefor the recruitment ofCane Supervisor posts.This recruitment is for1182 posts.The UPSSSC application formhas started on 07 July 2026,and candidates canapply until 28 July 2026.Theminimum age required is 21 years,while themaximum age limit is 40 yearsas on 01 July 2026. Candidates are advised to check the complete details for theUPSSSC Cane Supervisor Recruitment 2026provided below.(Advt. No. 13 Exam 2026)",
+    "total_vacancies": "1182 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "07 July 2026",
+      "Online Apply Last Date": "28 July 2026",
+      "Last Date For Fee Payment": "28 July 2026",
+      "Correction Last Date": "04 August 2026",
+      "Eligibility Result": "12 October 2026 Available Now",
+      "Exam Date": "Notify Later",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, OBC, EWS": "₹ 25/",
+      "SC / ST": "₹ 25/",
+      "PH Candidates": "₹ 25/"
+    },
+    "age_limit": {
+      "Minimum Age": "21 Years",
+      "Maximum Age": "40 Years.",
+      "Age Rule": "Age Relaxation Extra as per UPSSSC Examination 2026"
+    },
+    "vacancies": [
+      [
+        "Post Name",
+        "No. Of Post",
+        "Eligibility Criteria"
+      ],
+      [
+        "Cane Supervisor",
+        "1182",
+        "Candidates must have a Bachelor’s Degree in Agriculture Science from a university established by law in India. Additionally, candidates should also have a CCC Certificate in Computer Operations awarded by DOEACC Society (NIELIT)."
+      ]
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [
+      "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)hasreleased the Eligibility Resultonits official websitefor the recruitment ofCane Supervisor posts.This recruitment is for1182 posts.The UPSSSC application formhas started on 07 July 2026,and candidates canapply until 28 July 2026.Theminimum age required is 21 years,while themaximum age limit is 40 yearsas on 01 July 2026. Candidates are advised to check the complete details for theUPSSSC Cane Supervisor Recruitment 2026provided below.(Advt. No. 13 Exam 2026)"
+    ],
+    "how_to_apply": [
+      "Visit the official website link provided below.",
+      "Read the official notification brochure carefully before filling the online form.",
+      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
+      "Pay the required application examination fee via online payment mode.",
+      "Review all submitted information and print the final confirmation page for future reference."
+    ],
+    "important_links": {
+      "download_result": [
+        {
+          "label": "Download Eligibility Result",
+          "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=167&Result_Type=P&Exam_Code=5&Advt_Code=575&Dept_Code=610&Post_Code=1&OnlyIntview=No"
+        },
+        {
+          "label": "Check Eligibility Result Notice",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?uwPx94r7m1xpoMoRdZu/bTPJQBwGIsy0OzbpkXyai0c="
+        }
+      ],
+      "apply_online": [
+        {
+          "label": "Apply Online",
+          "url": "https://upsssc.gov.in//AllNotifications.aspx"
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "url": "https://upsssc.gov.in//ViewPdf.aspx?G/yeFT+5YAm8RlpyrTdvA4RFSeQvuw+5fq0YpRjOkSQ=",
+          "is_pdf": true
+        }
+      ],
+      "official_website": [
+        {
+          "label": "UPSSSC Official Website",
+          "url": "https://upsssc.gov.in/"
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=167&Result_Type=P&Exam_Code=5&Advt_Code=575&Dept_Code=610&Post_Code=1&OnlyIntview=No",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?uwPx94r7m1xpoMoRdZu/bTPJQBwGIsy0OzbpkXyai0c=",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in//AllNotifications.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in//ViewPdf.aspx?G/yeFT+5YAm8RlpyrTdvA4RFSeQvuw+5fq0YpRjOkSQ=",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "@YouTube",
+        "text": "Click Here",
+        "url": "https://www.youtube.com/@SarkariExam07",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Result Declared",
+    "vacancy_details": [
+      {
+        "post_name": "Cane Supervisor",
+        "total": "1182",
+        "eligibility": "Candidates must have a Bachelor’s Degree in Agriculture Science from a university established by law in India. Additionally, candidates should also have a CCC Certificate in Computer Operations awarded by DOEACC Society (NIELIT)."
+      }
+    ],
+    "is_expired": true,
+    "deadline": "2026-07-28",
+    "deadline_display": "28 July 2026"
   },
   {
     "id": "mp-police-constable-driver-2026",
@@ -26663,6 +26641,190 @@
     "is_expired": true,
     "deadline": "2026-06-10",
     "deadline_display": "10/06/2026"
+  },
+  {
+    "id": "mp-police-si-subedar-2026",
+    "slug": "mp-police-si-subedar-2026",
+    "source_url": "https://sarkariresult.com.cm/mp-police-si-subedar-2026/",
+    "category_id": "admit_cards",
+    "title": "MPESB MP Police SI, Subedar Admit Card 2026",
+    "short_title": "MPESB MP Police SI, Subedar Admit Card 2026",
+    "organization": "MPESB MP Police SI, Subedar Admit Card 2026",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Madhya Pradesh Employees Selection Board (MPESB),has releasedthe Admit Cardon itsofficial websitefor the recruitment ofSub Inspector SI & SubedarPosts.This Recruitment is for507 Positions.The Examination will be conducted on 28 October 2026 & the candidates were able apply until23 September 2026.Minimum agerequired is 18 Years & The Maximum Age Is 33 – 38 Years Category Wise as on 01 January 2026.Candidates must download theirMPESB MP Police Sub Inspector SI & Subedar Admit Card 2026.which has given below.",
+    "total_vacancies": "507 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "09 September 2026",
+      "Online Apply Last Date": "23 September 2026",
+      "Last Date For Fee Payment": "23 September 2026",
+      "Correction Last Date": "28 September 2026",
+      "Exam Date": "28 October 2026",
+      "Admit Card": "25 October 2026 Available Now",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General / Other State": "Rs. 500/",
+      "SC / ST/ OBC": "Rs. 250/",
+      "Portal Charge Extra": "Rs. 60/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "38 Years (Female)",
+      "Age Rule": "MPESB provides age relaxation for the MP Police Sub Inspector SI & Subedar as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Subedar",
+        "total": "81",
+        "eligibility": "Candidates must have completed their Graduation in any stream from a recognized university will be eligible for the posts."
+      },
+      {
+        "post_name": "Sub Inspector (Special Force)",
+        "total": "69",
+        "eligibility": "Candidates must have completed their Graduation in any stream from a recognized university will be eligible for the posts."
+      },
+      {
+        "post_name": "Sub Inspector (Civil Police)",
+        "total": "312",
+        "eligibility": "Candidates must have completed their Graduation in any stream from a recognized university will be eligible for the posts."
+      },
+      {
+        "post_name": "Sub Inspector (Ayudh)",
+        "total": "10",
+        "eligibility": "Candidates must have completed their Diploma in Mechanical Engineering from a recognized university will be eligible for the posts."
+      },
+      {
+        "post_name": "Sub Inspector (Photo)",
+        "total": "09",
+        "eligibility": "Candidates must have completed their Graduation in Physics, Chemistry, Mathematics as a Subject from a recognized university will be eligible for the posts."
+      },
+      {
+        "post_name": "Sub Inspector Q.D",
+        "total": "04",
+        "eligibility": "Candidates must have completed their Graduation in any stream from a recognized university will be eligible for the posts."
+      },
+      {
+        "post_name": "Sub Inspector (Finger Print)",
+        "total": "22",
+        "eligibility": "Candidates must have completed their Graduation in any stream from a recognized university will be eligible for the posts."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online",
+          "text": "Click Here",
+          "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://esb.mp.gov.in/Rulebooks/RB_2026/SI_Rulebook_2026_01092026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Admit Card",
+          "text": "Click Here",
+          "url": "https://esb.mp.gov.in/tacs/tac_2026/SUBEDAR_SI_RES_TAC26/default_tac.htm",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of MPESB",
+          "text": "Click Here",
+          "url": "https://esb.mp.gov.in/e_default.html",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "MPESB Official Website",
+          "text": "Click Here",
+          "url": "https://esb.mp.gov.in/e_default.html",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Madhya Pradesh Employees Selection Board (MPESB),",
+        "text": "Click Here",
+        "url": "https://esb.mp.gov.in/e_default.html",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "official website of MPESB",
+        "text": "Click Here",
+        "url": "https://esb.mp.gov.in/e_default.html",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://esb.mp.gov.in/tacs/tac_2026/SUBEDAR_SI_RES_TAC26/default_tac.htm",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Online Form Correction Link",
+        "text": "Click Here",
+        "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://esb.mp.gov.in/Rulebooks/RB_2026/SI_Rulebook_2026_01092026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "MPESB Official Website",
+        "text": "Click Here",
+        "url": "https://esb.mp.gov.in/e_default.html",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Admit Card Out",
+    "deadline": "2026-09-23",
+    "deadline_display": "23 September 2026"
   },
   {
     "id": "dsssb-sweeper-chowkidar-2026",
@@ -59235,155 +59397,6 @@
     "is_trending": false,
     "is_closing": false,
     "is_expired": true
-  },
-  {
-    "id": "upsssc-cane-supervisor-2026",
-    "slug": "upsssc-cane-supervisor-2026",
-    "source_url": "https://sarkariresult.com.cm/upsssc-cane-supervisor-2026/",
-    "category_id": "results",
-    "title": "UPSSSC Cane Supervisor Eligibility Result 2026",
-    "short_title": "UPSSSC Cane Supervisor Eligibility Result 2026",
-    "organization": "SSC",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
-    "short_info": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)hasreleased the Eligibility Resultonits official websitefor the recruitment ofCane Supervisor posts.This recruitment is for1182 posts.The UPSSSC application formhas started on 07 July 2026,and candidates canapply until 28 July 2026.Theminimum age required is 21 years,while themaximum age limit is 40 yearsas on 01 July 2026. Candidates are advised to check the complete details for theUPSSSC Cane Supervisor Recruitment 2026provided below.(Advt. No. 13 Exam 2026)",
-    "total_vacancies": "1182 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "07 July 2026",
-      "Online Apply Last Date": "28 July 2026",
-      "Last Date For Fee Payment": "28 July 2026",
-      "Correction Last Date": "04 August 2026",
-      "Eligibility Result": "12 October 2026 Available Now",
-      "Exam Date": "Notify Later",
-      "Admit Card": "Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General, OBC, EWS": "₹ 25/",
-      "SC / ST": "₹ 25/",
-      "PH Candidates": "₹ 25/"
-    },
-    "age_limit": {
-      "Minimum Age": "21 Years",
-      "Maximum Age": "40 Years.",
-      "Age Rule": "Age Relaxation Extra as per UPSSSC Examination 2026"
-    },
-    "vacancies": [
-      [
-        "Post Name",
-        "No. Of Post",
-        "Eligibility Criteria"
-      ],
-      [
-        "Cane Supervisor",
-        "1182",
-        "Candidates must have a Bachelor’s Degree in Agriculture Science from a university established by law in India. Additionally, candidates should also have a CCC Certificate in Computer Operations awarded by DOEACC Society (NIELIT)."
-      ]
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)hasreleased the Eligibility Resultonits official websitefor the recruitment ofCane Supervisor posts.This recruitment is for1182 posts.The UPSSSC application formhas started on 07 July 2026,and candidates canapply until 28 July 2026.Theminimum age required is 21 years,while themaximum age limit is 40 yearsas on 01 July 2026. Candidates are advised to check the complete details for theUPSSSC Cane Supervisor Recruitment 2026provided below.(Advt. No. 13 Exam 2026)"
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
-    "important_links": {
-      "download_result": [
-        {
-          "label": "Download Eligibility Result",
-          "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=167&Result_Type=P&Exam_Code=5&Advt_Code=575&Dept_Code=610&Post_Code=1&OnlyIntview=No"
-        },
-        {
-          "label": "Check Eligibility Result Notice",
-          "url": "https://upsssc.gov.in/ViewPdf.aspx?uwPx94r7m1xpoMoRdZu/bTPJQBwGIsy0OzbpkXyai0c="
-        }
-      ],
-      "apply_online": [
-        {
-          "label": "Apply Online",
-          "url": "https://upsssc.gov.in//AllNotifications.aspx"
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "url": "https://upsssc.gov.in//ViewPdf.aspx?G/yeFT+5YAm8RlpyrTdvA4RFSeQvuw+5fq0YpRjOkSQ=",
-          "is_pdf": true
-        }
-      ],
-      "official_website": [
-        {
-          "label": "UPSSSC Official Website",
-          "url": "https://upsssc.gov.in/"
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=167&Result_Type=P&Exam_Code=5&Advt_Code=575&Dept_Code=610&Post_Code=1&OnlyIntview=No",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/ViewPdf.aspx?uwPx94r7m1xpoMoRdZu/bTPJQBwGIsy0OzbpkXyai0c=",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in//AllNotifications.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in//ViewPdf.aspx?G/yeFT+5YAm8RlpyrTdvA4RFSeQvuw+5fq0YpRjOkSQ=",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "@YouTube",
-        "text": "Click Here",
-        "url": "https://www.youtube.com/@SarkariExam07",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Result Declared",
-    "vacancy_details": [
-      {
-        "post_name": "Cane Supervisor",
-        "total": "1182",
-        "eligibility": "Candidates must have a Bachelor’s Degree in Agriculture Science from a university established by law in India. Additionally, candidates should also have a CCC Certificate in Computer Operations awarded by DOEACC Society (NIELIT)."
-      }
-    ],
-    "is_expired": true,
-    "deadline": "2026-07-28",
-    "deadline_display": "28 July 2026"
   },
   {
     "id": "upsssc-moharir-2022",
