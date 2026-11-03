@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "04 Nov 2026 | 02:02 AM IST",
+    "timestamp": "04 Nov 2026 | 02:12 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -81,16 +81,16 @@ window.ROZGAR_MARKET = {
             "symbol": "د.إ",
             "rate": 25.75,
             "change": "-0.04",
-            "percent": "-0.17%",
+            "percent": "-0.16%",
             "is_up": false
         },
         {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 67.63,
-            "change": "-0.17",
-            "percent": "-0.26%",
+            "rate": 67.62,
+            "change": "-0.18",
+            "percent": "-0.27%",
             "is_up": false
         },
         {
@@ -134,16 +134,16 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹137,390",
-            "raw_price": 137390.0,
+            "price": "₹137,360",
+            "raw_price": 137360.0,
             "percent": "-0.96%",
             "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹125,850",
-            "raw_price": 125850.0,
+            "price": "₹125,820",
+            "raw_price": 125820.0,
             "percent": "-0.96%",
             "is_up": false
         },
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-2.55%",
+            "percent": "-2.50%",
             "is_up": false
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$104.32 (₹9,882)",
-            "raw_price": 104.32,
-            "percent": "-0.43%",
+            "price": "$104.41 (₹9,891)",
+            "raw_price": 104.41,
+            "percent": "-0.34%",
             "is_up": false
         }
     ],
