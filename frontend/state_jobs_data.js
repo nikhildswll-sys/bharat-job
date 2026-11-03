@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-district-magistrate-office-shravast-03-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "03/11/2026",
+        "title": "District Magistrate Office, Shravasti Vacancy 2026 - 1 District Government Advocate (Revenue)",
+        "post_name": "District Government Advocate (Revenue)",
+        "vacancies": "1 Posts",
+        "qualification": "-",
+        "last_date": "23-11-2026",
+        "notification_url": "https://cdn.s3waas.gov.in/s338af86134b65d0f10fe33d30dd76442e/uploads/2026/11/17937043936065.pdf",
+        "apply_url": "https://shravasti.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-pilibhit-district-court-vacancy-202-03-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "15-11-2026",
         "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2548",
         "apply_url": "https://tmc.gov.in/postmaster/Careers",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-bbau-vacancy-2026-1-retired-profess-02-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "02/11/2026",
-        "title": "BBAU Vacancy 2026 - 1 Retired Professor",
-        "post_name": "Retired Professor",
-        "vacancies": "1 Posts",
-        "qualification": "Retired Staff",
-        "last_date": "08-11-2026",
-        "notification_url": "https://www.bbau.ac.in/Docs/Career/Resourseperson/2026/Advertisement%20Dnt%20of%20Pharmaceutical%20Science,.pdf",
-        "apply_url": "https://www.bbau.ac.in",
         "status": "Application Open"
     },
     {
@@ -1218,6 +1218,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-aiims-jhajjar-vacancy-2026-1-projec-03-11-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "03/11/2026",
+        "title": "AIIMS Jhajjar Vacancy 2026 - 1 Project Technical Staff III",
+        "post_name": "Project Technical Staff III",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate",
+        "last_date": "18-11-2026",
+        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/NCI-3-11-26.pdf",
+        "apply_url": "https://www.aiims.edu",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-c-r-college-of-education-vacancy-20-03-11-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1453,23 +1470,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "23-11-2026",
         "notification_url": "https://svsu.ac.in/wp-content/uploads/2026/10/Advt%20for%20Skill%20Instructor.pdf",
         "apply_url": "https://svsu.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-ppqs-vacancy-2026-1-consultant-lega-30-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "30/10/2026",
-        "title": "PPQS Vacancy 2026 - 1 Consultant (Legal)",
-        "post_name": "Consultant (Legal)",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate",
-        "last_date": "09-11-2026",
-        "notification_url": "https://ppqs.gov.in/sites/default/files/consultantlegal.pdf",
-        "apply_url": "https://ppqs.gov.in",
         "status": "Application Open"
     },
     {

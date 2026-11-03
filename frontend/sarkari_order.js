@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-alp-2026"
   ],
   "results": [
+    "ssc-constable-gd-2025",
     "indian-bank-so-2026",
     "upsssc-pet-2026",
     "upsc-cds-i-2026",
@@ -77,10 +78,10 @@ window.SARKARI_SLUG_ORDER = {
     "sbi-po-2026",
     "up-police-constable-2026",
     "upsc-nda-2-2026",
-    "dsssb-primary-teacher-prt-recruitment-2025-last-date",
-    "upessc-principal-2026"
+    "dsssb-primary-teacher-prt-recruitment-2025-last-date"
   ],
   "answer_keys": [
+    "ssc-constable-gd-2025",
     "bsf-hc-ro-rm-2025",
     "upsssc-pet-2026",
     "isro-assistant-2026",
@@ -94,8 +95,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-fsl-2026",
     "upsssc-forest-guard-wildlife-guard-2026",
     "airforce-group-y-medical-assistant-airmen-intake-02-2027",
-    "indian-airforce-agniveer-vayu-intake-02-2027",
-    "patna-high-court-assistant-2026"
+    "indian-airforce-agniveer-vayu-intake-02-2027"
   ],
   "syllabus": [
     "bpsc-school-teacher-tre-4-0-2026",
