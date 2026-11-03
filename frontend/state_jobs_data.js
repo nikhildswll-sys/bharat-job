@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-tmc-vacancy-2026-1-tmc-fellow-02-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "02/11/2026",
+        "title": "TMC Vacancy 2026 - 1 TMC Fellow",
+        "post_name": "TMC Fellow",
+        "vacancies": "1 Posts",
+        "qualification": "MS/MD",
+        "last_date": "15-11-2026",
+        "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2548",
+        "apply_url": "https://tmc.gov.in/postmaster/Careers",
+        "status": "Application Open"
+    },
+    {
         "id": "up-bbau-vacancy-2026-1-retired-profess-02-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -433,23 +450,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "15-11-2026",
         "notification_url": "https://mjpru.ac.in/NoticeBoard/Vacancy/2026/AdvertisementPostResearch02112026.pdf",
         "apply_url": "https://mjpru.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-tmc-vacancy-2026-1-tmc-fellow-in-mo-02-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "02/11/2026",
-        "title": "TMC Vacancy 2026 - 1 TMC Fellow in Molecular Pathology",
-        "post_name": "TMC Fellow in Molecular Pathology",
-        "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D",
-        "last_date": "15-11-2026",
-        "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2548",
-        "apply_url": "https://tmc.gov.in/postmaster/Careers",
         "status": "Application Open"
     },
     {
@@ -1609,6 +1609,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-vnmkv-vacancy-2026-2-senior-researc-02-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/11/2026",
+        "title": "VNMKV Vacancy 2026 - 2 Senior Research Fellow, Young Professional I",
+        "post_name": "Senior Research Fellow, Young Professional I",
+        "vacancies": "2 Posts",
+        "qualification": "B.Sc, Diploma, M.Sc",
+        "last_date": "06-11-2026",
+        "notification_url": "https://www.vnmkv.ac.in/uploads/advertise/6ae8835dacc7a_1793622877.pdf",
+        "apply_url": "https://www.vnmkv.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-vnmkv-vacancy-2026-2-field-assistan-02-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1742,23 +1759,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "17-11-2026",
         "notification_url": "http://collegecirculars.unipune.ac.in/sites/documents/Job%20Openings/Advt.No.23,%20dated%2003.11.2026-%20Advt.-%20Director,%20International%20Centre_02112026.pdf",
         "apply_url": "http://admin.unipune.ac.in/recruitment",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-vnmkv-vacancy-2026-2-senior-researc-02-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "02/11/2026",
-        "title": "VNMKV Vacancy 2026 - 2 Senior Research Fellow, Young Professional-1",
-        "post_name": "Senior Research Fellow, Young Professional-1",
-        "vacancies": "2 Posts",
-        "qualification": "Diploma, B.Sc, M.Sc",
-        "last_date": "06-11-2026",
-        "notification_url": "https://www.vnmkv.ac.in/uploads/advertise/6ae8835dacc7a_1793622877.pdf",
-        "apply_url": "https://www.vnmkv.ac.in",
         "status": "Application Open"
     },
     {
@@ -1915,6 +1915,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-iit-ism-dhanbad-vacancy-2026-1-anrf-02-11-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "02/11/2026",
+        "title": "IIT (ISM) Dhanbad Vacancy 2026 - 1 ANRF Project Assistant",
+        "post_name": "ANRF Project Assistant",
+        "vacancies": "1 Posts",
+        "qualification": "B.Sc, Diploma",
+        "last_date": "13-11-2026",
+        "notification_url": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/1448/Project%20Assistant_2026-11-02_19-04-54.pdf",
+        "apply_url": "https://www.iitism.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-junior-plant-protection-officer-gir-02-11-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -1929,23 +1946,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://cdn.s3waas.gov.in/s39b72e31dac81715466cd580a448cf823/uploads/2026/11/17936021877476.pdf",
         "apply_url": "https://www.giridih.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-iit-ism-dhanbad-vacancy-2026-1-anrf-02-11-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "02/11/2026",
-        "title": "IIT (ISM) Dhanbad Vacancy 2026 - 1 ANRF Project Assistant",
-        "post_name": "ANRF Project Assistant",
-        "vacancies": "1 Posts",
-        "qualification": "Diploma",
-        "last_date": "13-11-2026",
-        "notification_url": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/1448/Project%20Assistant_2026-11-02_19-04-54.pdf",
-        "apply_url": "https://www.iitism.ac.in",
         "status": "Application Open"
     },
     {
