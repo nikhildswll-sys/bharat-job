@@ -276,6 +276,13 @@
     "download_answer_key": [],
     "download_result": [
       {
+        "label": "RRB Mumbai",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1793514266238NTPC_UG_CBT-2_RESULT_30.10.2026.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
         "label": "RRB Ranchi",
         "text": "Download PDF",
         "url": "https://rrb.indianrailways.gov.in/-/image/1793418776123072025_CBTST-combined.pdf/examsDocuments",
@@ -360,6 +367,13 @@
         "is_official_portal": true
       },
       {
+        "label": "RRB Bhubneshwar",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1793443041302Result_of_CBT-II_and_shortlisting_for_CBTST_CEN-07-2025_NTPC_UG.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
         "label": "RRB Bangalore",
         "text": "Download PDF",
         "url": "https://rrb.indianrailways.gov.in/-/image/179336130341907-2025-CBTST_Eligibilty_list.pdf/examsDocuments",
@@ -436,6 +450,20 @@
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/10/CEN-07-2025-NTPC-UnderGraduate-English-1-31-37.pdf",
       "is_pdf": true,
       "is_official_portal": false
+    },
+    {
+      "label": "RRB Mumbai",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1793514266238NTPC_UG_CBT-2_RESULT_30.10.2026.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "RRB Mumbai",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1793514266238NTPC_UG_CBT-2_RESULT_30.10.2026.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
     },
     {
       "label": "RRB Ranchi",
@@ -595,6 +623,20 @@
       "label": "RRB Malda",
       "text": "Download PDF",
       "url": "https://rrb.indianrailways.gov.in/-/image/1793432426617Cutoff_Marks_(Out_of_100)_of_candidates_shortlisted_for_NTPC_(UG)_CBTST_under_CEN_07-2025.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "RRB Bhubneshwar",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1793443041302Result_of_CBT-II_and_shortlisting_for_CBTST_CEN-07-2025_NTPC_UG.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "RRB Bhubneshwar",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1793443041302Result_of_CBT-II_and_shortlisting_for_CBTST_CEN-07-2025_NTPC_UG.pdf/examsDocuments",
       "is_pdf": true,
       "is_official_portal": true
     },

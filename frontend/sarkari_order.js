@@ -27,15 +27,15 @@ window.SARKARI_SLUG_ORDER = {
     "bhel-artisan-various-trade-post-2026"
   ],
   "admit_cards": [
-    "up-special-tet-2026",
+    "rrb-alp-2026",
     "indian-coast-guard-cgept-01-2027-02-2027",
     "ssc-cpo-si-paper-i-2025",
+    "up-special-tet-2026",
     "rrb-ntpc-inter-level-2025",
     "concor-mt-assistant-officer-2026",
     "bihar-board-class-10th-12th-2027",
     "bseb-slet-2026",
     "ssc-je-2026",
-    "rrb-alp-2026",
     "delhi-high-court-spa-pa-2026",
     "ssb-hc-ministerial-2026",
     "upsc-epfo-result-2025",

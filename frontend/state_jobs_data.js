@@ -589,6 +589,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "bihar-irma-tsu-vacancy-2026-1-field-inves-02-11-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "02/11/2026",
+        "title": "IRMA TSU Vacancy 2026 - 1 Field Investigator / Field Enumerator",
+        "post_name": "Field Investigator / Field Enumerator",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate, M.Phil/Ph.D",
+        "last_date": "14-11-2026",
+        "notification_url": "https://tsu.ac.in/pdf/career_pdf/529_27049.pdf",
+        "apply_url": "https://www.tsu.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "bihar-rpcau-vacancy-2026-1-consultant-31-10-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
@@ -824,23 +841,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "08-11-2026",
         "notification_url": "https://cdn.s3waas.gov.in/s3a49e9411d64ff53eccfdd09ad10a15b3/uploads/2026/10/17931747713863.pdf",
         "apply_url": "https://saran.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-iim-bodh-gaya-vacancy-2026-faculty--28-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "28/10/2026",
-        "title": "IIM Bodh Gaya Vacancy 2026 - Faculty, Professor of Practice and More",
-        "post_name": "Faculty, Professor of Practice and More",
-        "vacancies": "Not Mentioned",
-        "qualification": "Any Post Graduate, M.Phil/Ph.D",
-        "last_date": "18-11-2026",
-        "notification_url": "https://iimbg.ac.in/wp-content/uploads/2026/10/RoR-Faculty-Advertisement-28-10-2026.pdf",
-        "apply_url": "https://iimbg.ac.in/",
         "status": "Application Open"
     },
     {
@@ -1099,6 +1099,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-irma-tsu-vacancy-2026-1-field-inves-02-11-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "02/11/2026",
+        "title": "IRMA TSU Vacancy 2026 - 1 Field Investigator / Field Enumerator",
+        "post_name": "Field Investigator / Field Enumerator",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate, M.Phil/Ph.D",
+        "last_date": "14-11-2026",
+        "notification_url": "https://tsu.ac.in/pdf/career_pdf/529_27049.pdf",
+        "apply_url": "https://www.tsu.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-kv-agar-malwa-vacancy-2026-3-tgt-pr-03-11-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1334,23 +1351,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "25-11-2026",
         "notification_url": "https://iiitm.ac.in/public/recruitments/attachments/o5auhsxYdOjfVjfCknuU6YmrvmZc7Lj5xfvwrlLs.pdf",
         "apply_url": "https://recruitment.iiitm.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-railtel-vacancy-2026-1-server-exper-09-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "09/10/2026",
-        "title": "RailTel Vacancy 2026 - 1 Server Expert",
-        "post_name": "Server Expert",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E, MCA",
-        "last_date": "04-11-2026",
-        "notification_url": "https://www.railtel.in/images/careers/Annexure-3%20Dt%2009.10.2026.pdf",
-        "apply_url": "https://www.railtel.in/images/careers/Annexure-3%20Dt%2009.10.2026.pdf",
         "status": "Application Open"
     },
     {

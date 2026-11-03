@@ -12,6 +12,15 @@ window.ROZGAR_ANSWER_KEYS = {
       "is_live": true
     },
     {
+      "title": "BSF HC RO / RM Answer Key 2026",
+      "category": "General",
+      "url": "https://sarkariresult.com.cm/bsf-hc-ro-rm-2025/",
+      "slug": "bsf-hc-ro-rm-answer-key-2026",
+      "status": "Active & Live",
+      "date": "October 2026",
+      "is_live": true
+    },
+    {
       "title": "UPSSSC PET Answer Key 2026 – Out",
       "category": "SSC",
       "url": "https://sarkariresult.com.cm/upsssc-pet-2026/",
@@ -349,15 +358,6 @@ window.ROZGAR_ANSWER_KEYS = {
       "category": "General",
       "url": "https://sarkariresult.com.cm/ncl-various-post-2026/",
       "slug": "ncl-various-post-answer-key-2026-out",
-      "status": "Active & Live",
-      "date": "October 2026",
-      "is_live": true
-    },
-    {
-      "title": "BSNL Senior Executive Trainee Answer Key 2026 – Out",
-      "category": "General",
-      "url": "https://sarkariresult.com.cm/bsnl-senior-executive-trainee-2026/",
-      "slug": "bsnl-senior-executive-trainee-answer-key-2026-out",
       "status": "Active & Live",
       "date": "October 2026",
       "is_live": true

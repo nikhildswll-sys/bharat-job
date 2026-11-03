@@ -5470,82 +5470,122 @@
     "deadline_display": "18 November 2026"
   },
   {
-    "id": "up-special-tet-2026",
-    "slug": "up-special-tet-2026",
-    "source_url": "https://sarkariresult.com.cm/up-special-tet-2026/",
+    "id": "rrb-alp-2026",
+    "slug": "rrb-alp-2026",
+    "source_url": "https://sarkariresult.com.cm/rrb-alp-2026/",
     "category_id": "admit_cards",
-    "title": "UP Special TET Admit Card 2026",
-    "short_title": "UP Special TET Admit Card 2026",
-    "organization": "UP Special TET Admit Card 2026",
+    "title": "Railway RRB ALP Admit Card 2026",
+    "short_title": "Railway RRB ALP Admit Card 2026 - Out",
+    "organization": "Railway Recruitment Board (RRB)",
     "post_date": "",
     "update_date": "",
-    "short_info": "Uttar Pradesh Education Service Selection Commission (UPESSC)has released theAdmit Cardon itsofficial websitefor theUttar Pradesh Teacher Eligibility Test (UP Special TET) 2026. Theexamwill be conducted on03 November 2026,and the last date to submit the application form was04 October 2026.Candidates can also check theirAdmit Cardusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Adv. No. 03/UPTET/2026)",
-    "total_vacancies": "N/A",
+    "short_info": "Railway Recruitment Board (RRB)has released theAdmit Cardonits official websitefor the recruitment ofAssistant Loco Pilot (ALP) posts.Theexamwill be conducted on03 – 05 November 2026, and the last date to submit the application form was15 May 2026. Candidates can also check theirAdmit Cardusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. Thedirect linkis provided below.(CEN – 01/2026)",
+    "total_vacancies": "11,127 Posts",
     "important_dates": {
-      "Online Apply Start Date": "05 September 2026",
-      "Online Apply Last Date": "04 October 2026",
-      "Fee Payment Last Date": "04 October 2026",
-      "Form Correction Last Date": "08 October 2026",
-      "Exam Date (Special TET)": "03 November 2026",
-      "Exam City Details": "23 October 2026",
-      "Admit Card": "Available Now",
+      "Official Notification": "13 May 2026",
+      "Online Apply Start Date": "15 May 2026",
+      "Online Apply Last Date": "14 June 2026",
+      "Last Date For Fee Payment": "16 June 2026",
+      "Correction Date": "17 – 26 June 2026",
+      "Application Status": "22 August 2026",
+      "Exam Date": "03 – 05 November 2026",
+      "Exam City Details": "24 October 2026 Available Now",
+      "Admit Card": "30 October 2026 Available Now",
       "Result Date": "Will Be Updated Here Soon"
     },
     "application_fee": {
-      "General/ EWS/ OBC": "₹ 1000/",
-      "SC/ ST": "₹ 500/",
-      "PH Candidates": "₹ 300/"
+      "General/ OBC Candidates": "₹ 500/",
+      "SC/ ST/ PwBD Ex-Serviceman Candidates": "₹ 250/"
     },
     "age_limit": {
-      "Minimum Age": "N/A",
-      "Maximum Age": "60 Years",
-      "Age Rule": "UPESSC provides age relaxation for the UP Special TET position as per their regulations."
+      "Minimum Age": "18 Years",
+      "Maximum Age": "30 Years",
+      "Age Rule": "Railway provides age relaxation for the Railway RRB ALP position as per their regulations."
     },
     "vacancies": [],
     "vacancy_details": [
       {
-        "post_name": "UP Special TET Admit Card 2026",
-        "total": "N/A",
-        "eligibility": "UPESSC Uttar Pradesh TET Examination 2026 : Eligibility Criteria"
+        "post_name": "Category Name",
+        "total": "No. Of Post",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "UR",
+        "total": "4860",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "OBC",
+        "total": "2598",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "EWS",
+        "total": "1004",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "SC",
+        "total": "1746",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "ST",
+        "total": "919",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
       }
     ],
     "category_wise_vacancies": [],
     "eligibility_summary": [],
     "how_to_apply": [],
-    "selection_procedure": "Written Examination",
+    "selection_procedure": "CBT 1 (Computer-Based Test ) CBT 2 (Computer-Based Test ) CBAT (Computer-Based Aptitude Test) Document Verification & Medical Examination",
     "important_links": {
       "apply_online": [
         {
-          "label": "Apply Online Link",
+          "label": "Apply Online",
           "text": "Click Here",
-          "url": "https://apply.upessc.org/",
+          "url": "https://www.rrbapply.gov.in/#/auth/home",
           "is_pdf": false,
-          "is_official_portal": false
+          "is_official_portal": true
         }
       ],
       "download_notification": [
         {
+          "label": "Check Exam City Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1792763913591City_Intimation_alp_eng.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1789988819651ALP_NOTICE_ENGLISH.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Revised Application Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1791961353606revised_application_status.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
           "label": "Check Official Notification",
           "text": "Download PDF",
-          "url": "https://www.upessc.up.gov.in/Notice/badc-2f84-4983-44c3-12bf.pdf",
+          "url": "https://rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf",
           "is_pdf": true,
           "is_official_portal": true
         }
       ],
       "download_admit_card": [
         {
-          "label": "Download Admit Card",
+          "label": "Download Exam City / Admit Card",
           "text": "Click Here",
-          "url": "https://apply.upessc.org/login",
+          "url": "https://rrb.digialm.com/EForms/configuredHtml/33244/102956/cOPXnjiLXCY5nEw5Vt/login.html",
           "is_pdf": false,
           "is_official_portal": false
-        },
-        {
-          "label": "Check Exam City / Admit Card Notice",
-          "text": "Download PDF",
-          "url": "https://www.upessc.up.gov.in/Notice/f526-5468-4f53-d8b8-9ce1.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
         }
       ],
       "download_answer_key": [],
@@ -5553,34 +5593,27 @@
       "download_syllabus": [],
       "official_website": [
         {
-          "label": "UPESSC Official Website",
+          "label": "Railway RRB ALP Official Website",
           "text": "Click Here",
-          "url": "https://www.upessc.up.gov.in/",
+          "url": "https://rrb.indianrailways.gov.in/",
           "is_pdf": false,
           "is_official_portal": true
         }
       ],
       "other_links": [
         {
-          "label": "Check Super TET Syllabus / Exam Pattern",
-          "text": "Download PDF",
-          "url": "https://www.upessc.up.gov.in/syllabus/3c14a64c-793d-4b65-9d67-5cc75d255c84.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
+          "label": "Check Short Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/03/9e6b6ba2-0683-48b5-a706-03c544b98509.jpg",
+          "is_pdf": false,
+          "is_official_portal": false
         },
         {
-          "label": "Check Senior Level Syllabus / Exam Pattern",
+          "label": "Check Syllabus & Exam Pattern",
           "text": "Download PDF",
-          "url": "https://www.upessc.up.gov.in/syllabus/6f31864c-e9ce-4e7c-aa44-77924ddc8213.pdf",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/Railway-RRB-ALP-Syllabus-Exam-Pattern-2026.pdf",
           "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Junior Level Syllabus / Exam Pattern",
-          "text": "Download PDF",
-          "url": "https://www.upessc.up.gov.in/syllabus/ede204de-908b-435f-9028-5fe87a4d460c.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
+          "is_official_portal": false
         }
       ]
     },
@@ -5593,77 +5626,100 @@
         "is_official_portal": false
       },
       {
-        "label": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
+        "label": "Railway Recruitment Board (RRB)",
         "text": "Click Here",
-        "url": "https://www.upessc.up.gov.in/",
+        "url": "https://indianrailways.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "Download Admit Card",
-        "text": "Click Here",
-        "url": "https://apply.upessc.org/login",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Exam City Details",
-        "text": "Click Here",
-        "url": "https://apply.upessc.org/login",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Exam City / Admit Card Notice",
+        "label": "Assistant Loco Pilot (ALP)",
         "text": "Download PDF",
-        "url": "https://www.upessc.up.gov.in/Notice/f526-5468-4f53-d8b8-9ce1.pdf",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/CEN-01-2026-Eng-639143539720035538-24.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Exam City / Admit Card",
+        "text": "Click Here",
+        "url": "https://rrb.digialm.com/EForms/configuredHtml/33244/102956/cOPXnjiLXCY5nEw5Vt/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Exam City Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1792763913591City_Intimation_alp_eng.pdf/examsDocuments",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
-        "label": "Apply Online Link",
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1789988819651ALP_NOTICE_ENGLISH.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Application Status",
         "text": "Click Here",
-        "url": "https://apply.upessc.org/",
+        "url": "https://www.rrbapply.gov.in/#/auth/home",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Revised Application Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1791961353606revised_application_status.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Online Correction Link",
+        "text": "Click Here",
+        "url": "https://www.rrbapply.gov.in/#/auth/home",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://www.rrbapply.gov.in/#/auth/home",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Short Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/03/9e6b6ba2-0683-48b5-a706-03c544b98509.jpg",
         "is_pdf": false,
         "is_official_portal": false
       },
       {
         "label": "Check Official Notification",
         "text": "Download PDF",
-        "url": "https://www.upessc.up.gov.in/Notice/badc-2f84-4983-44c3-12bf.pdf",
+        "url": "https://rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
-        "label": "Check Super TET Syllabus / Exam Pattern",
+        "label": "Check Syllabus & Exam Pattern",
         "text": "Download PDF",
-        "url": "https://www.upessc.up.gov.in/syllabus/3c14a64c-793d-4b65-9d67-5cc75d255c84.pdf",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/Railway-RRB-ALP-Syllabus-Exam-Pattern-2026.pdf",
         "is_pdf": true,
-        "is_official_portal": true
+        "is_official_portal": false
       },
       {
-        "label": "Check Senior Level Syllabus / Exam Pattern",
-        "text": "Download PDF",
-        "url": "https://www.upessc.up.gov.in/syllabus/6f31864c-e9ce-4e7c-aa44-77924ddc8213.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Junior Level Syllabus / Exam Pattern",
-        "text": "Download PDF",
-        "url": "https://www.upessc.up.gov.in/syllabus/ede204de-908b-435f-9028-5fe87a4d460c.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "UPESSC Official Website",
+        "label": "Railway RRB ALP Official Website",
         "text": "Click Here",
-        "url": "https://www.upessc.up.gov.in/",
+        "url": "https://rrb.indianrailways.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       }
     ],
-    "status": "Admit Card Out"
+    "status": "Admit Card Out",
+    "deadline": "2026-06-14",
+    "deadline_display": "14 June 2026"
   },
   {
     "id": "indian-coast-guard-cgept-01-2027-02-2027",
@@ -6360,6 +6416,202 @@
     "status": "Admit Card Out"
   },
   {
+    "id": "up-special-tet-2026",
+    "slug": "up-special-tet-2026",
+    "source_url": "https://sarkariresult.com.cm/up-special-tet-2026/",
+    "category_id": "admit_cards",
+    "title": "UP Special TET Admit Card 2026",
+    "short_title": "UP Special TET Admit Card 2026",
+    "organization": "UP Special TET Admit Card 2026",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Uttar Pradesh Education Service Selection Commission (UPESSC)has released theAdmit Cardon itsofficial websitefor theUttar Pradesh Teacher Eligibility Test (UP Special TET) 2026. Theexamwill be conducted on03 November 2026,and the last date to submit the application form was04 October 2026.Candidates can also check theirAdmit Cardusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Adv. No. 03/UPTET/2026)",
+    "total_vacancies": "N/A",
+    "important_dates": {
+      "Online Apply Start Date": "05 September 2026",
+      "Online Apply Last Date": "04 October 2026",
+      "Fee Payment Last Date": "04 October 2026",
+      "Form Correction Last Date": "08 October 2026",
+      "Exam Date (Special TET)": "03 November 2026",
+      "Exam City Details": "23 October 2026",
+      "Admit Card": "Available Now",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General/ EWS/ OBC": "₹ 1000/",
+      "SC/ ST": "₹ 500/",
+      "PH Candidates": "₹ 300/"
+    },
+    "age_limit": {
+      "Minimum Age": "N/A",
+      "Maximum Age": "60 Years",
+      "Age Rule": "UPESSC provides age relaxation for the UP Special TET position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "UP Special TET Admit Card 2026",
+        "total": "N/A",
+        "eligibility": "UPESSC Uttar Pradesh TET Examination 2026 : Eligibility Criteria"
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Written Examination",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://apply.upessc.org/",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://www.upessc.up.gov.in/Notice/badc-2f84-4983-44c3-12bf.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Admit Card",
+          "text": "Click Here",
+          "url": "https://apply.upessc.org/login",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Exam City / Admit Card Notice",
+          "text": "Download PDF",
+          "url": "https://www.upessc.up.gov.in/Notice/f526-5468-4f53-d8b8-9ce1.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "UPESSC Official Website",
+          "text": "Click Here",
+          "url": "https://www.upessc.up.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Check Super TET Syllabus / Exam Pattern",
+          "text": "Download PDF",
+          "url": "https://www.upessc.up.gov.in/syllabus/3c14a64c-793d-4b65-9d67-5cc75d255c84.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Senior Level Syllabus / Exam Pattern",
+          "text": "Download PDF",
+          "url": "https://www.upessc.up.gov.in/syllabus/6f31864c-e9ce-4e7c-aa44-77924ddc8213.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Junior Level Syllabus / Exam Pattern",
+          "text": "Download PDF",
+          "url": "https://www.upessc.up.gov.in/syllabus/ede204de-908b-435f-9028-5fe87a4d460c.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
+        "text": "Click Here",
+        "url": "https://www.upessc.up.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://apply.upessc.org/login",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Exam City Details",
+        "text": "Click Here",
+        "url": "https://apply.upessc.org/login",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Exam City / Admit Card Notice",
+        "text": "Download PDF",
+        "url": "https://www.upessc.up.gov.in/Notice/f526-5468-4f53-d8b8-9ce1.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://apply.upessc.org/",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.upessc.up.gov.in/Notice/badc-2f84-4983-44c3-12bf.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Super TET Syllabus / Exam Pattern",
+        "text": "Download PDF",
+        "url": "https://www.upessc.up.gov.in/syllabus/3c14a64c-793d-4b65-9d67-5cc75d255c84.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Senior Level Syllabus / Exam Pattern",
+        "text": "Download PDF",
+        "url": "https://www.upessc.up.gov.in/syllabus/6f31864c-e9ce-4e7c-aa44-77924ddc8213.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Junior Level Syllabus / Exam Pattern",
+        "text": "Download PDF",
+        "url": "https://www.upessc.up.gov.in/syllabus/ede204de-908b-435f-9028-5fe87a4d460c.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "UPESSC Official Website",
+        "text": "Click Here",
+        "url": "https://www.upessc.up.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Admit Card Out"
+  },
+  {
     "id": "rrb-ntpc-inter-level-2025",
     "slug": "rrb-ntpc-inter-level-2025",
     "source_url": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-2025/",
@@ -6637,6 +6889,13 @@
       "download_answer_key": [],
       "download_result": [
         {
+          "label": "RRB Mumbai",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1793514266238NTPC_UG_CBT-2_RESULT_30.10.2026.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
           "label": "RRB Ranchi",
           "text": "Download PDF",
           "url": "https://rrb.indianrailways.gov.in/-/image/1793418776123072025_CBTST-combined.pdf/examsDocuments",
@@ -6721,6 +6980,13 @@
           "is_official_portal": true
         },
         {
+          "label": "RRB Bhubneshwar",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1793443041302Result_of_CBT-II_and_shortlisting_for_CBTST_CEN-07-2025_NTPC_UG.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
           "label": "RRB Bangalore",
           "text": "Download PDF",
           "url": "https://rrb.indianrailways.gov.in/-/image/179336130341907-2025-CBTST_Eligibilty_list.pdf/examsDocuments",
@@ -6797,6 +7063,20 @@
         "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/10/CEN-07-2025-NTPC-UnderGraduate-English-1-31-37.pdf",
         "is_pdf": true,
         "is_official_portal": false
+      },
+      {
+        "label": "RRB Mumbai",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1793514266238NTPC_UG_CBT-2_RESULT_30.10.2026.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Mumbai",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1793514266238NTPC_UG_CBT-2_RESULT_30.10.2026.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
       },
       {
         "label": "RRB Ranchi",
@@ -6956,6 +7236,20 @@
         "label": "RRB Malda",
         "text": "Download PDF",
         "url": "https://rrb.indianrailways.gov.in/-/image/1793432426617Cutoff_Marks_(Out_of_100)_of_candidates_shortlisted_for_NTPC_(UG)_CBTST_under_CEN_07-2025.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Bhubneshwar",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1793443041302Result_of_CBT-II_and_shortlisting_for_CBTST_CEN-07-2025_NTPC_UG.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Bhubneshwar",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1793443041302Result_of_CBT-II_and_shortlisting_for_CBTST_CEN-07-2025_NTPC_UG.pdf/examsDocuments",
         "is_pdf": true,
         "is_official_portal": true
       },
@@ -7943,258 +8237,6 @@
     "status": "Admit Card Out",
     "deadline": "2026-09-22",
     "deadline_display": "22 September 2026"
-  },
-  {
-    "id": "rrb-alp-2026",
-    "slug": "rrb-alp-2026",
-    "source_url": "https://sarkariresult.com.cm/rrb-alp-2026/",
-    "category_id": "admit_cards",
-    "title": "Railway RRB ALP Admit Card 2026",
-    "short_title": "Railway RRB ALP Admit Card 2026 - Out",
-    "organization": "Railway Recruitment Board (RRB)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Railway Recruitment Board (RRB)has released theAdmit Cardonits official websitefor the recruitment ofAssistant Loco Pilot (ALP) posts.Theexamwill be conducted on03 – 05 November 2026, and the last date to submit the application form was15 May 2026. Candidates can also check theirAdmit Cardusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. Thedirect linkis provided below.(CEN – 01/2026)",
-    "total_vacancies": "11,127 Posts",
-    "important_dates": {
-      "Official Notification": "13 May 2026",
-      "Online Apply Start Date": "15 May 2026",
-      "Online Apply Last Date": "14 June 2026",
-      "Last Date For Fee Payment": "16 June 2026",
-      "Correction Date": "17 – 26 June 2026",
-      "Application Status": "22 August 2026",
-      "Exam Date": "03 – 05 November 2026",
-      "Exam City Details": "24 October 2026 Available Now",
-      "Admit Card": "30 October 2026 Available Now",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General/ OBC Candidates": "₹ 500/",
-      "SC/ ST/ PwBD Ex-Serviceman Candidates": "₹ 250/"
-    },
-    "age_limit": {
-      "Minimum Age": "18 Years",
-      "Maximum Age": "30 Years",
-      "Age Rule": "Railway provides age relaxation for the Railway RRB ALP position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Category Name",
-        "total": "No. Of Post",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "UR",
-        "total": "4860",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "OBC",
-        "total": "2598",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "EWS",
-        "total": "1004",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "SC",
-        "total": "1746",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "ST",
-        "total": "919",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "CBT 1 (Computer-Based Test ) CBT 2 (Computer-Based Test ) CBAT (Computer-Based Aptitude Test) Document Verification & Medical Examination",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online",
-          "text": "Click Here",
-          "url": "https://www.rrbapply.gov.in/#/auth/home",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Exam City Notice",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1792763913591City_Intimation_alp_eng.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1789988819651ALP_NOTICE_ENGLISH.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Revised Application Notice",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1791961353606revised_application_status.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [
-        {
-          "label": "Download Exam City / Admit Card",
-          "text": "Click Here",
-          "url": "https://rrb.digialm.com/EForms/configuredHtml/33244/102956/cOPXnjiLXCY5nEw5Vt/login.html",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "Railway RRB ALP Official Website",
-          "text": "Click Here",
-          "url": "https://rrb.indianrailways.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Check Short Notice",
-          "text": "Click Here",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/03/9e6b6ba2-0683-48b5-a706-03c544b98509.jpg",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Syllabus & Exam Pattern",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/Railway-RRB-ALP-Syllabus-Exam-Pattern-2026.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Railway Recruitment Board (RRB)",
-        "text": "Click Here",
-        "url": "https://indianrailways.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Assistant Loco Pilot (ALP)",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/CEN-01-2026-Eng-639143539720035538-24.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Exam City / Admit Card",
-        "text": "Click Here",
-        "url": "https://rrb.digialm.com/EForms/configuredHtml/33244/102956/cOPXnjiLXCY5nEw5Vt/login.html",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Exam City Notice",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1792763913591City_Intimation_alp_eng.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1789988819651ALP_NOTICE_ENGLISH.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Application Status",
-        "text": "Click Here",
-        "url": "https://www.rrbapply.gov.in/#/auth/home",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Revised Application Notice",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1791961353606revised_application_status.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Online Correction Link",
-        "text": "Click Here",
-        "url": "https://www.rrbapply.gov.in/#/auth/home",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online",
-        "text": "Click Here",
-        "url": "https://www.rrbapply.gov.in/#/auth/home",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Short Notice",
-        "text": "Click Here",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/03/9e6b6ba2-0683-48b5-a706-03c544b98509.jpg",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Syllabus & Exam Pattern",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/Railway-RRB-ALP-Syllabus-Exam-Pattern-2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Railway RRB ALP Official Website",
-        "text": "Click Here",
-        "url": "https://rrb.indianrailways.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Admit Card Out",
-    "deadline": "2026-06-14",
-    "deadline_display": "14 June 2026"
   },
   {
     "id": "delhi-high-court-spa-pa-2026",
