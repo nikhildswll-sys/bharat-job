@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ptc-india-vacancy-2026-1-executive--04-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "04/11/2026",
+        "title": "PTC India Vacancy 2026 - 1 Executive Vice President",
+        "post_name": "Executive Vice President",
+        "vacancies": "1 Posts",
+        "qualification": "Other",
+        "last_date": "11-11-2026",
+        "notification_url": "https://www.mpez.co.in/media/career/EVP_in_PTC_INDIA_1.pdf#toolbar=1&navpanes=0&scrollbar=0&view=FitH",
+        "apply_url": "https://www.mpez.co.in/media/career/EVP_in_PTC_INDIA_1.pdf#toolbar=1&navpanes=0&scrollbar=0&view=FitH",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-aiims-new-delhi-vacancy-2026-5-proj-03-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "09-11-2026",
         "notification_url": "https://nrida.dord.gov.in/sites/default/files/vacancy/corrigendum%20Advt%2003-2026.pdf",
         "apply_url": "https://nrida.dord.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-iiidem-vacancy-2026-1-consultant-ar-03-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "03/11/2026",
-        "title": "IIIDEM Vacancy 2026 - 1 Consultant (Artificial Intelligence)",
-        "post_name": "Consultant (Artificial Intelligence)",
-        "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E, M.E/M.Tech, M.Sc, MCA",
-        "last_date": "03-12-2026",
-        "notification_url": "https://iiidem.eci.gov.in/uploads/vacancy/vpdf/1793697334770.pdf",
-        "apply_url": "https://iiidem.eci.gov.in",
         "status": "Application Open"
     },
     {
