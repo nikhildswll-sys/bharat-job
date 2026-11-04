@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3584482622627481845",
+      "id": "art-top-7210801888136274239",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3568912439972621843",
+      "id": "art-top-8545663229459510488",
       "category": "Jobs & Recruitment Desk",
       "title": "SBI SO Wealth Management Recruitment 2026, Check Selection Process, Interview Date, and More",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-899958133151795429",
+      "id": "art-top-6233341126571370002",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB Sweeper & Chowkidar Recruitment 2026: Apply Online from 13 October",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4224290314812052274",
+      "id": "art-top-8582277900879708633",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS CAPFIMS DEO Recruitment 2026 Notification Out, Apply Online for 23 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6015665015969184913",
+      "id": "art-top-3594582394741883556",
       "category": "Jobs & Recruitment Desk",
       "title": "BCECEB Senior Resident Recruitment 2026: Notification, Vacancy, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1929404374996768029",
+      "id": "art-top-1755355572133541922",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA FDA SDA 2026 Recruitment - 5431 First and Second Division posts announced",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KEA FDA SDA 2026 Recruitment - 5431 First and Second Division posts announced. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Careers360",
-        "Reported: Yesterday",
+        "Reported: 2 days ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-9167094233607513031",
+      "id": "art-top-5140743739375954921",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Apply Online Started - 1265 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1190107115881528694",
+      "id": "art-edt-7128737335745738449",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card to be released today at iimcat.ac.in: Check exam schedule and steps to download hall",
       "tag": "REPORTED",
@@ -349,7 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3588556839656924787",
+      "id": "art-edt-774893994703689425",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CAT 2026 Admit Card to be OUT TODAY @iimcat.ac.in; Check release time, download link and steps",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "CAT 2026 Admit Card to be OUT TODAY @iimcat.ac.in; Check release time, download link and steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 16 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-5516829319752883327",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card On November 4: Check Download Link, Exam Timings",
       "tag": "REPORTED",
@@ -361,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7870217051762476097",
+      "id": "art-edt-1244855435040889004",
       "category": "Admit Cards & Exam Desk",
       "title": "CG SAGES Admit Card 2026 Out, Download Link, Exam Date and Latest Updates",
       "tag": "REPORTED",
@@ -369,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CG SAGES Admit Card 2026 Out, Download Link, Exam Date and Latest Updates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 12 hours ago"
+        "Published: 13 hours ago"
       ]
     },
     {
-      "id": "art-edt-2857313032107279999",
+      "id": "art-edt-2300048391603533970",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card releasing tomorrow; where to download",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3577592245172527925",
+      "id": "art-edt-9118276747876040748",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card To Release On November 4; Check Exam Timings And Download Process",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1450982681415733816",
-      "category": "Admit Cards & Exam Desk",
-      "title": "How to Download CAT Admit Card? Download Link Out on Nov 4, 2026",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "How to Download CAT Admit Card? Download Link Out on Nov 4, 2026. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7757768082666279391",
+      "id": "art-eco-8665280910238921144",
       "category": "Economy & Industry Hiring",
       "title": "India's Solar Manufacturing Sector Could Create 32 Lakh Jobs By 2047",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's Solar Manufacturing Sector Could Create 32 Lakh Jobs By 2047. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Sarkaritel.com",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-3087107042789457254",
+      "id": "art-eco-4022001021482906133",
       "category": "Economy & Industry Hiring",
       "title": "India’s female workforce doubles, but quality of employment remains a concern",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8465311243367803209",
+      "id": "art-eco-2322454981115513765",
       "category": "Economy & Industry Hiring",
       "title": "Fairfax's $5.5 billion deal for India's IDBI Bank faces employee, political opposition",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5099548270074894498",
+      "id": "art-eco-720156045802270844",
       "category": "Economy & Industry Hiring",
       "title": "Dick’s Sporting Goods scores B’luru GCC, eyes 400 tech jobs",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9034250141636427945",
+      "id": "art-eco-4960350545946400012",
       "category": "Economy & Industry Hiring",
       "title": "Even as unemployment falls, lack of ‘decent work’ in India",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5505547495125658422",
+      "id": "art-eco-7934991518277721106",
       "category": "Economy & Industry Hiring",
       "title": "Is AI about to destroy India’s great technology jobs machine?",
       "tag": "REPORTED",
@@ -477,23 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Is AI about to destroy India’s great technology jobs machine?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Telegraph India",
-        "Timeline: 22 hours ago"
+        "Timeline: 23 hours ago"
       ]
     },
     {
-      "id": "art-gov-6233486385684497042",
-      "category": "Governance & Schemes Desk",
-      "title": "Himachal Pradesh Approves 3,100 Teacher Vacancies in CBSE-Affiliated Government Schools",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Himachal Pradesh Approves 3,100 Teacher Vacancies in CBSE-Affiliated Government Schools. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-3163108440793686672",
+      "id": "art-gov-6105315631281438703",
       "category": "Governance & Schemes Desk",
       "title": "UPSSSC Junior Engineer Recruitment 2026 at Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
       "tag": "CONFIRMED",
@@ -505,19 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3549956270601529247",
+      "id": "art-gov-3918301092963039026",
       "category": "Governance & Schemes Desk",
-      "title": "Himachal to Recruit 2,423 Teachers for CBSE-Affiliated Government Schools; Applications from November 10",
+      "title": "Himachal Pradesh Approves 3,100 Teacher Vacancies in CBSE-Affiliated Government Schools",
       "tag": "CONFIRMED",
-      "sources": "The News Himachal",
-      "body": "Himachal to Recruit 2,423 Teachers for CBSE-Affiliated Government Schools; Applications from November 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Himachal Pradesh Approves 3,100 Teacher Vacancies in CBSE-Affiliated Government Schools. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The News Himachal",
-        "Update: 23 hours ago"
+        "Source: Adda247",
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-7074336168200414126",
+      "id": "art-gov-3748676303307691562",
       "category": "Governance & Schemes Desk",
       "title": "A commission under scrutiny: Kerala PSC needs a revamp, say experts",
       "tag": "CONFIRMED",
@@ -529,26 +517,38 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8392083756448878272",
+      "id": "art-gov-2959573785066827544",
       "category": "Governance & Schemes Desk",
-      "title": "Health and care sector latest developments",
+      "title": "Himachal to Recruit 2,423 Teachers for CBSE-Affiliated Government Schools; Applications from November 10",
       "tag": "CONFIRMED",
-      "sources": "The NHS Alliance",
-      "body": "Health and care sector latest developments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The News Himachal",
+      "body": "Himachal to Recruit 2,423 Teachers for CBSE-Affiliated Government Schools; Applications from November 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The NHS Alliance",
+        "Source: The News Himachal",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7648293065047046166",
+      "id": "art-gov-5564050845690129617",
       "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "title": "100 AI, chip, biotech firms to recruit young talent at Seoul Job Fair",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Korea Times",
+      "body": "100 AI, chip, biotech firms to recruit young talent at Seoul Job Fair. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
+        "Source: The Korea Times",
+        "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3307645318530688968",
+      "category": "Governance & Schemes Desk",
+      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
+      "tag": "CONFIRMED",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ABC News - Breaking News, Latest News and Videos",
         "Update: Yesterday"
       ]
     }

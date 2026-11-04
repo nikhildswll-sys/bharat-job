@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-aiims-new-delhi-vacancy-2026-5-proj-03-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "03/11/2026",
+        "title": "AIIMS New Delhi Vacancy 2026 - 5 Project Nurse, Project Research Scientist & More",
+        "post_name": "Project Nurse, Project Research Scientist & More",
+        "vacancies": "5 Posts",
+        "qualification": "12TH, ANM, BDS, Diploma, DMLT, MBBS, MLT, MVSC",
+        "last_date": "17-11-2026",
+        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/obs%20&%20gyne-3-11-26.pdf",
+        "apply_url": "https://www.aiims.edu",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-dtu-vacancy-2026-1-project-staff-03-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -212,23 +229,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://npcindia.gov.in/api/v1/careers/files/career_20261103070437_c7958f5809ae4547ab400eafe43670aa.pdf",
         "apply_url": "https://npcindia.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-aiims-new-delhi-vacancy-2026-5-proj-03-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "03/11/2026",
-        "title": "AIIMS New Delhi Vacancy 2026 - 5 Project Research Scientist I (Medical), Project Technical Support III, Projec...",
-        "post_name": "Project Research Scientist I (Medical), Project Technical Support III, Project Technical Support II, Project Nurse I",
-        "vacancies": "5 Posts",
-        "qualification": "MBBS, Diploma, 12TH, BDS, ANM, DMLT, MVSC, MLT",
-        "last_date": "17-11-2026",
-        "notification_url": "https://www.aiims.edu",
-        "apply_url": "https://www.aiims.edu",
         "status": "Application Open"
     },
     {
@@ -1456,6 +1456,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-bob-vacancy-2026-837-group-head-hea-04-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "04/11/2026",
+        "title": "BOB Vacancy 2026 - 837 Group Head, Head Investment, Territory Head, Investment Product Manager, Senior Relatio...",
+        "post_name": "Group Head, Head Investment, Territory Head, Investment Product Manager, Senior Relationship Manager",
+        "vacancies": "837 Posts",
+        "qualification": "Any Graduate, MBA/PGDM",
+        "last_date": "24-11-2026",
+        "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-Contractual-04-11-2026-03-18.pdf",
+        "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-Contractual-04-11-2026-03-18.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-rrc-central-railway-vacancy-2026-28-04-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1470,23 +1487,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "02-12-2026",
         "notification_url": "https://rrccr.com/rrwc/Files/7131ab94-6fc8-45c1-a2ed-f9191914dcbd.pdf",
         "apply_url": "https://rrccr.com/rrwc/Files/7131ab94-6fc8-45c1-a2ed-f9191914dcbd.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-bob-vacancy-2026-837-group-head-hea-04-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "04/11/2026",
-        "title": "BOB Vacancy 2026 - 837 Group Head, Head Investment, Territory Head, Investment Product Manager, Senior Relatio...",
-        "post_name": "Group Head, Head Investment, Territory Head, Investment Product Manager, Senior Relationship Manager",
-        "vacancies": "837 Posts",
-        "qualification": "Graduate, Post Graduate, MBA/PGDM, Diploma",
-        "last_date": "24-11-2026",
-        "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-Contractual-04-11-2026-03-18.pdf",
-        "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-Contractual-04-11-2026-03-18.pdf",
         "status": "Application Open"
     },
     {
