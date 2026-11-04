@@ -1201,23 +1201,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-aiims-jhajjar-vacancy-2026-1-projec-03-11-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "03/11/2026",
-        "title": "AIIMS Jhajjar Vacancy 2026 - 1 Project Technical Staff III",
-        "post_name": "Project Technical Staff III",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate, Post Graduate",
-        "last_date": "18-11-2026",
-        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/NCI-3-11-26.pdf",
-        "apply_url": "https://www.aiims.edu",
-        "status": "Application Open"
-    },
-    {
         "id": "haryana-niftem-vacancy-2026-1-research-asso-04-11-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1245,10 +1228,27 @@ window.ROZGAR_STATE_JOBS = [
         "title": "NIFTEM Vacancy 2026 - 1 Senior Accountant",
         "post_name": "Senior Accountant",
         "vacancies": "1 Posts",
-        "qualification": "MBA/PGDM, Post Graduate, B.Com, M.Com",
+        "qualification": "Post Graduate, B.Com, MBA/PGDM, M.Com",
         "last_date": "12-11-2026",
         "notification_url": "https://niftem.ac.in/storage/careers/openings/CK7ii3MBMjY7xqaPtwrZIrz9ZLhQYKKUkRVHiRhB.pdf",
         "apply_url": "https://www.niftem.ac.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-aiims-jhajjar-vacancy-2026-1-projec-03-11-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "03/11/2026",
+        "title": "AIIMS Jhajjar Vacancy 2026 - 1 Project Technical Staff III",
+        "post_name": "Project Technical Staff III",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate, Post Graduate",
+        "last_date": "18-11-2026",
+        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/NCI-3-11-26.pdf",
+        "apply_url": "https://www.aiims.edu",
         "status": "Application Open"
     },
     {
