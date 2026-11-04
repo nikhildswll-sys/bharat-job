@@ -1201,6 +1201,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-niftem-vacancy-2026-1-research-asso-04-11-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "04/11/2026",
+        "title": "NIFTEM Vacancy 2026 - 1 Research Associate",
+        "post_name": "Research Associate",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D",
+        "last_date": "10-11-2026",
+        "notification_url": "https://niftem.ac.in/storage/careers/openings/llStcjBHjF1302mpJpdL0ltwN8T6KjKl5w7GAtB1.pdf",
+        "apply_url": "http://www.niftem.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-niftem-vacancy-2026-1-senior-accoun-04-11-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1436,23 +1453,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10-11-2026",
         "notification_url": "https://jcboseust.ac.in/assets/files/Advertisement_for_Senior_Research_Fellow_for_research_proj_NHYG1Nc._of_CSA_Funded_by_HSHEC.pdf",
         "apply_url": "https://jcboseust.ac.in/assets/files/Advertisement_for_Senior_Research_Fellow_for_research_proj_NHYG1Nc._of_CSA_Funded_by_HSHEC.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-nbrc-vacancy-2026-1-research-associ-30-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "30/10/2026",
-        "title": "NBRC Vacancy 2026 - 1 Research Associate-I",
-        "post_name": "Research Associate-I",
-        "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D, MS/MD",
-        "last_date": "22-11-2026",
-        "notification_url": "https://www.nbrc.ac.in/newweb/wp-content/uploads/2026/10/Dr-Dhananjay-Research-Associate-I-Advt.pdf",
-        "apply_url": "https://www.nbrc.ac.in/newweb/careers/current-openings/",
         "status": "Application Open"
     },
     {
