@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-uidai-vacancy-2026-1-director-04-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "04/11/2026",
+        "title": "UIDAI Vacancy 2026 - 1 Director",
+        "post_name": "Director",
+        "vacancies": "1 Posts",
+        "qualification": "-",
+        "last_date": "22-12-2026",
+        "notification_url": "https://career.uidai.gov.in/en/opportunities",
+        "apply_url": "https://career.uidai.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-icgeb-vacancy-2026-1-research-assoc-04-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "18-11-2026",
         "notification_url": "https://dic.gov.in/jobs/platform-security-engineer/",
         "apply_url": "https://dic.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-iit-delhi-vacancy-2026-1-research-a-03-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "03/11/2026",
-        "title": "IIT Delhi Vacancy 2026 - 1 Research Associate",
-        "post_name": "Research Associate",
-        "vacancies": "1 Posts",
-        "qualification": "M.E/M.Tech, M.Phil/Ph.D",
-        "last_date": "16-11-2026",
-        "notification_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1793696600136_0n6qmfy.pdf",
-        "apply_url": "http://ird.iitd.ac.in/rec",
         "status": "Application Open"
     },
     {

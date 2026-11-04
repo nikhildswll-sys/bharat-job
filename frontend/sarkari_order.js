@@ -1,5 +1,6 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "bihar-vidhan-sabha-office-attendant-2026",
     "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026",
     "rajasthan-safai-karmchari-2026",
     "upessc-prt-assistant-teacher-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-ro-aro-oct26",
     "upsssc-inter-12th-level-2026",
     "upessc-up-principal-inter-level-2026",
-    "upessc-up-headmaster-2026",
-    "up-anganwadi-bharti-2026"
+    "upessc-up-headmaster-2026"
   ],
   "admit_cards": [
     "upsssc-junior-assistant-2026",
