@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-iit-delhi-vacancy-2026-1-jr-project-04-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "04/11/2026",
+        "title": "IIT Delhi Vacancy 2026 - 1 Jr. Project Assistant (Tech.)",
+        "post_name": "Jr. Project Assistant (Tech.)",
+        "vacancies": "1 Posts",
+        "qualification": "Post Graduate",
+        "last_date": "17-11-2026",
+        "notification_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1793697198026_ff8yr94.pdf",
+        "apply_url": "https://ird.iitd.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-iit-delhi-vacancy-2026-1-sr-project-04-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "23-11-2026",
         "notification_url": "https://dtu.ac.in/Web/upload/jobs/2026/nov/file1102.pdf",
         "apply_url": "https://dtu.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-icar-iari-vacancy-2026-1-senior-res-03-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "03/11/2026",
-        "title": "ICAR-IARI Vacancy 2026 - 1 Senior Research Fellow",
-        "post_name": "Senior Research Fellow",
-        "vacancies": "1 Posts",
-        "qualification": "Post Graduate, M.Phil/Ph.D",
-        "last_date": "26-11-2026",
-        "notification_url": "https://iari.res.in/files/jobs/Website_matter_03112026.pdf",
-        "apply_url": "https://iari.res.in",
         "status": "Application Open"
     },
     {
@@ -1456,6 +1456,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-diat-vacancy-2026-1-part-time-gener-04-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "04/11/2026",
+        "title": "DIAT Vacancy 2026 - 1 Part-time General Duty Assistant (female)",
+        "post_name": "Part-time General Duty Assistant (female)",
+        "vacancies": "1 Posts",
+        "qualification": "Other",
+        "last_date": "12-11-2026",
+        "notification_url": "https://diat.ac.in/wp-content/uploads/2026/11/Advt.No_.DIAT_02_GDA.pdf",
+        "apply_url": "https://diat.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-vnmkv-vacancy-2026-2-senior-researc-04-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1504,23 +1521,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "01-12-2026",
         "notification_url": "https://litu.edu.in/data/photos/noticeBoard/1793684933-220-noticeBoard.pdf",
         "apply_url": "https://litu.edu.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-diat-vacancy-2026-1-part-time-gener-04-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "04/11/2026",
-        "title": "DIAT Vacancy 2026 - 1 Part-time General Duty Assistant (female)",
-        "post_name": "Part-time General Duty Assistant (female)",
-        "vacancies": "1 Posts",
-        "qualification": "Diploma",
-        "last_date": "12-11-2026",
-        "notification_url": "https://diat.ac.in/wp-content/uploads/2026/11/Advt.No_.DIAT_02_GDA.pdf",
-        "apply_url": "https://diat.ac.in",
         "status": "Application Open"
     },
     {
