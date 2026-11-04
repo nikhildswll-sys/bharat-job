@@ -453,23 +453,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-upessc-29-10-2629-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "29/10/2629/10/2026",
-        "title": "UPESSC",
-        "post_name": "UPESSC Vacancy 2026 - 12405 Primary Assistant Teacher PostsUPESSC Primary Assistant Teacher Vacancy 2026",
-        "vacancies": "Primary Assistant Teacher – 12405 Posts",
-        "qualification": "12405 Posts",
-        "last_date": "B.Ed, D.El.Ed",
-        "notification_url": "https://www.upessc.up.gov.in/Notice/a429-726e-4862-f3dc-8a6f.pdf",
-        "apply_url": "https://www.upessc.up.gov.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "up-district-basic-education-office-lak-28-10-2628-10-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -586,6 +569,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Masters Degree, M.Phil/Ph.D",
         "notification_url": "https://rgnau.ac.in/sites/default/files/inline-files/Advertisemnt-Faculty%20(including%20backlog)-Oct%202026-Final%20-22.10.2026.pdf",
         "apply_url": "https://www.rgnau.ac.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-asmc-bahraich-22-10-2622-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "22/10/2622/10/2026",
+        "title": "ASMC Bahraich",
+        "post_name": "ASMC Bahraich Vacancy 2026 - 56 Professor, Associate Professor, and Assistant Professor PostsASMC Bahraich Vacancy 2026",
+        "vacancies": "Professor, Associate Professor, and Assistant Professor – 56 Posts",
+        "qualification": "56 Posts",
+        "last_date": "Any Post Graduate",
+        "notification_url": "https://cdn.s3waas.gov.in/s3e96ed478dab8595a7dbda4cbcbee168f/uploads/2026/10/17926502502762.pdf",
+        "apply_url": "https://www.asmcbrh.edu.in/",
         "status": "Application Open"
     },
     {
