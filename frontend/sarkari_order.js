@@ -1,5 +1,6 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "uppsc-various-posts-2026",
     "rajasthan-safai-karmchari-2026",
     "upessc-prt-assistant-teacher-2026",
     "delhi-district-court-various-post-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "aees-teaching-various-post-2026",
     "armed-forces-afms-ssc-medical-officer-2026",
     "nta-jee-mains-session-i-2027",
-    "uppsc-ro-aro-oct26",
-    "upsssc-inter-12th-level-2026"
+    "uppsc-ro-aro-oct26"
   ],
   "admit_cards": [
     "upsssc-junior-assistant-2026",
@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-alp-2026"
   ],
   "results": [
+    "ssc-cgl-2026",
     "rbi-bank-office-attendant-2026",
     "bsf-hc-ro-rm-2025",
     "ssc-constable-gd-2025",
@@ -77,10 +78,10 @@ window.SARKARI_SLUG_ORDER = {
     "haryana-hpsc-hcs-2026",
     "rbi-officer-grade-b-2026",
     "rrb-technician-2026",
-    "sbi-po-2026",
-    "up-police-constable-2026"
+    "sbi-po-2026"
   ],
   "answer_keys": [
+    "ssc-cgl-2026",
     "bsf-hc-ro-rm-2025",
     "ssc-constable-gd-2025",
     "upsssc-pet-2026",
@@ -94,8 +95,7 @@ window.SARKARI_SLUG_ORDER = {
     "nbems-various-post-2026",
     "upsssc-fsl-2026",
     "upsssc-forest-guard-wildlife-guard-2026",
-    "airforce-group-y-medical-assistant-airmen-intake-02-2027",
-    "indian-airforce-agniveer-vayu-intake-02-2027"
+    "airforce-group-y-medical-assistant-airmen-intake-02-2027"
   ],
   "syllabus": [
     "upessc-prt-assistant-teacher-2026",
