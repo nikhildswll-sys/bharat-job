@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-nielit-vacancy-2026-6-asst-programm-04-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "04/11/2026",
+        "title": "NIELIT Vacancy 2026 - 6 Asst Programmer, Senior Programmer and More",
+        "post_name": "Asst Programmer, Senior Programmer and More",
+        "vacancies": "6 Posts",
+        "qualification": "B.Tech/B.E, Graduate, M.E/M.Tech, B.Sc, MCA",
+        "last_date": "17-11-2026",
+        "notification_url": "https://www.nielit.gov.in/blog?blogName=Empanelment-of-Asst-Programmer-B-C-Sr-Programmer-C-Sr-System-Analyst-C-to-be-10866&center=DEL",
+        "apply_url": "https://www.nielit.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-iit-delhi-vacancy-2026-1-jr-project-04-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -317,20 +334,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-dtu-vacancy-2026-1-project-staff-03-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "03/11/2026",
-        "title": "DTU Vacancy 2026 - 1 Project Staff",
-        "post_name": "Project Staff",
-        "vacancies": "1 Posts",
-        "qualification": "M.E/M.Tech, M.Sc",
-        "last_date": "23-11-2026",
-        "notification_url": "https://dtu.ac.in/Web/upload/jobs/2026/nov/file1102.pdf",
-        "apply_url": "https://dtu.ac.in",
+        "id": "up-echs-meerut-vacancy-2026-2-medical--04-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "04/11/2026",
+        "title": "ECHS Meerut Vacancy 2026 - 2 Medical Officer, Pharmacist",
+        "post_name": "Medical Officer, Pharmacist",
+        "vacancies": "2 Posts",
+        "qualification": "Diploma, BAMS",
+        "last_date": "13-11-2026",
+        "notification_url": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20Stn%20hq%20(echs%20Cell)%20Meerut.pdf",
+        "apply_url": "https://www.echs.gov.in",
         "status": "Application Open"
     },
     {
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "18-11-2026",
         "notification_url": "https://www.bbau.ac.in/Docs/Career/Project/Advt_JRF_ARG_2026.pdf",
         "apply_url": "http://www.bbau.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-hal-vacancy-2026-1-apprentice-30-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "30/10/2026",
-        "title": "HAL Vacancy 2026 - 1 Apprentice",
-        "post_name": "Apprentice",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate, B.A, BCA, B.Com, B.Sc, B.Tech/B.E, Diploma, GNM",
-        "last_date": "13-11-2026",
-        "notification_url": "https://hal-india.co.in/backend//wp-content/uploads/career/Advertisement%20for%20Selection%20of%20Graduate%20and%20Diploma%20Apprentices%202026-27_1793253542.pdf",
-        "apply_url": "https://nats.education.gov.in/",
         "status": "Application Open"
     },
     {
