@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-915344926337141946",
+      "id": "art-top-571072352378650129",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026: Notification Released for 1,500 Apprentice Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4524822794653093956",
+      "id": "art-top-3701830003503502484",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SBI SO Wealth Management Recruitment 2026, Check Selection Process, Interview Date, and More",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "SBI SO Wealth Management Recruitment 2026, Check Selection Process, Interview Date, and More. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 16 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3117473543914734184",
       "category": "Jobs & Recruitment Desk",
       "title": "Bihar Librarian SLET Dummy Admit Card 2026 Out, पुस्तकालय अध्यक्ष पात्रता ​​एडमिट कार्ड डाउनलोड करें",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6342238412310148914",
+      "id": "art-top-4117734023048864952",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -285,20 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4240085749223139471",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 14 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2567670781063505016",
+      "id": "art-top-3157182757135706045",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced",
       "tag": "CONFIRMED",
@@ -311,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2068095228586141844",
+      "id": "art-top-2800453721739484081",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 14 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1039392167073223335",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB Sweeper & Chowkidar Recruitment 2026: Apply Online from 13 October",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5269363360476643163",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JSHPS Recruitment 2026 - 637 Vacancies in Program Manager, Accountant, and other posts announced",
-      "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "JSHPS Recruitment 2026 - 637 Vacancies in Program Manager, Accountant, and other posts announced. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Careers360",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-395288384292609472",
+      "id": "art-edt-3873073960108173123",
       "category": "Admit Cards & Exam Desk",
       "title": "KTET admit card 2026 released for November 14, 15 exams: Check direct link to download hall tickets here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3093586204755034712",
+      "id": "art-edt-5033394241751351738",
       "category": "Admit Cards & Exam Desk",
       "title": "Why CAT 2026 Admit Card Release Date Has Been Postponed To November 6? Check how to download hall ticket",
       "tag": "REPORTED",
@@ -361,19 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6847176050832203009",
-      "category": "Admit Cards & Exam Desk",
-      "title": "ICSE, ISC Improvement Exam 2026 Admit Card Soon; Check cisce.org 10th, 12th Supplementary Date Sheet Here",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "ICSE, ISC Improvement Exam 2026 Admit Card Soon; Check cisce.org 10th, 12th Supplementary Date Sheet Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4267090142928742336",
+      "id": "art-edt-3498264122977944570",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore postpones hall ticket release to November 6",
       "tag": "REPORTED",
@@ -385,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5081877888190697463",
+      "id": "art-edt-881458674768460524",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: Hall ticket download begins November 6, check steps and exam details here",
       "tag": "REPORTED",
@@ -397,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3961846176058941928",
+      "id": "art-edt-4972632193364683724",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4",
       "tag": "REPORTED",
@@ -405,11 +393,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 15 hours ago"
+        "Published: 16 hours ago"
       ]
     },
     {
-      "id": "art-eco-5097578545055352990",
+      "id": "art-edt-4260450166913075123",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CAT 2026 admit card release postponed, check details here",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "CAT 2026 admit card release postponed, check details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7716980649181823769",
       "category": "Economy & Industry Hiring",
       "title": "Five years or nothing? India's gratuity rules need to catch up with evolving job market",
       "tag": "REPORTED",
@@ -421,31 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6975889374157125088",
-      "category": "Economy & Industry Hiring",
-      "title": "Canva layoffs: From free MacBooks to LinkedIn Premium, here is all laid-off employees are getting",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Canva layoffs: From free MacBooks to LinkedIn Premium, here is all laid-off employees are getting. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8511364739271263743",
-      "category": "Economy & Industry Hiring",
-      "title": "India’s female workforce doubles, but quality of employment remains a concern",
-      "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "India’s female workforce doubles, but quality of employment remains a concern. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: HR Katha",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-6903918437421451783",
+      "id": "art-eco-5158548143834240558",
       "category": "Economy & Industry Hiring",
       "title": "Is AI about to destroy India’s great technology jobs machine?",
       "tag": "REPORTED",
@@ -457,7 +433,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7224798238884450397",
+      "id": "art-eco-680891575752240200",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s female workforce doubles, but quality of employment remains a concern",
+      "tag": "REPORTED",
+      "sources": "HR Katha",
+      "body": "India’s female workforce doubles, but quality of employment remains a concern. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: HR Katha",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-2750528086441386713",
+      "category": "Economy & Industry Hiring",
+      "title": "Canva layoffs: From free MacBooks to LinkedIn Premium, here is all laid-off employees are getting",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Canva layoffs: From free MacBooks to LinkedIn Premium, here is all laid-off employees are getting. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7161611610646035273",
       "category": "Economy & Industry Hiring",
       "title": "‘India needs tourism, India needs jobs’: Puneet Chhatwal",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6976999795839644298",
+      "id": "art-eco-7458213941267163918",
       "category": "Economy & Industry Hiring",
       "title": "Google expands voluntary buyouts to 5 more countries after hiring spree: Is India included?",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4521690978366130170",
+      "id": "art-gov-2445872198469883442",
       "category": "Governance & Schemes Desk",
       "title": "Big Update For Teachers Eyeing Govt Jobs: NCTE Plans To Change Eligibility Tests Criteria",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3374358668372836016",
+      "id": "art-gov-5635989122901996448",
       "category": "Governance & Schemes Desk",
       "title": "Mega recruitment for 1,237 posts in Subordinate Services Selection Board: Opportunity to earn ₹49,600 salar...",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5170834334086177805",
+      "id": "art-gov-4930075428999092299",
       "category": "Governance & Schemes Desk",
       "title": "UPSSSC Junior Engineer Recruitment 2026 at Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3376075642879712883",
+      "id": "art-gov-8839675993483677369",
       "category": "Governance & Schemes Desk",
       "title": "Himachal to Recruit 2,423 Teachers for CBSE-Affiliated Government Schools; Applications from November 10",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3557207410891729580",
+      "id": "art-gov-5496231546257053111",
       "category": "Governance & Schemes Desk",
       "title": "Health and care sector latest developments",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6763142637299251997",
+      "id": "art-gov-9175588026672436453",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Jal Board Member Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Delhi Jal Board Member Recruitment 2026 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 10 hours ago"
+        "Update: 11 hours ago"
       ]
     }
   ]
