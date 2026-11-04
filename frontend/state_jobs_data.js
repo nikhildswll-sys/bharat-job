@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-aiims-delhi-vacancy-2026-5-project--04-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "04/11/2026",
+        "title": "AIIMS Delhi Vacancy 2026 - 5 Project Research Scientist, Project Technical Support and More",
+        "post_name": "Project Research Scientist, Project Technical Support and More",
+        "vacancies": "5 Posts",
+        "qualification": "ANM, Graduate, Post Graduate, MS/MD",
+        "last_date": "16-11-2026",
+        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/nddtc-4-11-26.pdf",
+        "apply_url": "https://www.aiims.edu",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-nielit-vacancy-2026-6-asst-programm-04-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "11-11-2026",
         "notification_url": "https://www.mpez.co.in/media/career/EVP_in_PTC_INDIA_1.pdf#toolbar=1&navpanes=0&scrollbar=0&view=FitH",
         "apply_url": "https://www.mpez.co.in/media/career/EVP_in_PTC_INDIA_1.pdf#toolbar=1&navpanes=0&scrollbar=0&view=FitH",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-aiims-new-delhi-vacancy-2026-5-proj-03-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "03/11/2026",
-        "title": "AIIMS New Delhi Vacancy 2026 - 5 Project Nurse, Project Research Scientist & More",
-        "post_name": "Project Nurse, Project Research Scientist & More",
-        "vacancies": "5 Posts",
-        "qualification": "12TH, ANM, BDS, Diploma, DMLT, MBBS, MLT, MVSC",
-        "last_date": "17-11-2026",
-        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/obs%20&%20gyne-3-11-26.pdf",
-        "apply_url": "https://www.aiims.edu",
         "status": "Application Open"
     },
     {
