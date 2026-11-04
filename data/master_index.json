@@ -1,95 +1,392 @@
 [
   {
-    "id": "bpsc-school-teacher-tre-4-0-2026",
-    "slug": "bpsc-school-teacher-tre-4-0-2026",
-    "source_url": "https://sarkariresult.com.cm/bpsc-school-teacher-tre-4-0-2026/",
+    "id": "rajasthan-safai-karmchari-2026",
+    "slug": "rajasthan-safai-karmchari-2026",
+    "source_url": "https://sarkariresult.com.cm/rajasthan-safai-karmchari-2026/",
     "category_id": "latest_jobs",
-    "title": "BPSC School Teacher TRE 4.0 Recruitment 2026",
-    "short_title": "BPSC School Teacher TRE 4.0 Online Form 2026 (33,320 Posts) - Date Extend",
-    "organization": "Bihar Public Service Commission (BPSC)",
+    "title": "Rajasthan Safai Karmchari Recruitment 2026",
+    "short_title": "Rajasthan Safai Karmchari Recruitment 2026",
+    "organization": "Local Self Government Department (LSG), Rajasthan",
+    "post_date": "25 October 2026",
+    "update_date": "25 October 2026",
+    "short_info": "Local Self Government Department, Rajasthan,has releaseda notificationon itsofficial websitefor the recruitment ofSafai KarmchariPosts.This Recruitment is for24,752 Positions.This Application Form has started on15 August 2026& the candidates can apply until28 October 2026.Minimum agerequired is 21 Years & The Maximum Age Is 40 Years as on 01 January 2027.Candidates must check the complete details forRajasthan Safai Karmchari Recruitment2026.which has given below.(Advt. No. 01/2026)",
+    "total_vacancies": "24,752 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "15 August 2026",
+      "Online Apply Last Date": "28 October 2026 Extended",
+      "Last Date For Fee Payment": "28 October 2026",
+      "Exam Date": "Notify Soon",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, Other State": "₹ 600/",
+      "OBC, BC, SC, ST": "₹ 400/",
+      "Correction Charge": "₹ 100/"
+    },
+    "age_limit": {
+      "Minimum Age": "21 Years.",
+      "Maximum Age": "40 Years.",
+      "Age Rule": "Age Relaxation as per Rajasthan Safai Karmchari Recruitment Rules."
+    },
+    "vacancies": [
+      [
+        "Post Name",
+        "No. Of Post"
+      ],
+      [
+        "Safai Karmchari Non TSP Area",
+        "24,277 Posts"
+      ],
+      [
+        "Safai Karmchari TSP Area",
+        "475 Posts"
+      ]
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [
+      "Class 8th / 10th Pass with 1-Year Practical Cleaning / Sanitation Experience in Rajasthan."
+    ],
+    "how_to_apply": [
+      "Visit the official website link provided below.",
+      "Read the official notification brochure carefully before filling the online form.",
+      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
+      "Pay the required application examination fee via online payment mode.",
+      "Review all submitted information and print the final confirmation page for future reference."
+    ],
+    "important_links": {
+      "official_website": [
+        {
+          "label": "official website of Rajasthan Safai Karmchari",
+          "url": "https://lsg.rajasthan.gov.in/lsg/#/home/dptHome"
+        },
+        {
+          "label": "Rajasthan Safai Karmchari Official Website",
+          "url": "https://lsg.rajasthan.gov.in/lsg/#/home/dptHome"
+        }
+      ],
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "url": "https://sso.rajasthan.gov.in/signin?encq=6JkTF7D/fPuyiLpqlTuv+tsssIL22cKEce/qYZMZKsM="
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Check Date Extend Notice",
+          "url": "https://jankalyanfile.rajasthan.gov.in/WebMyWayFiles/OrderEntry/LSG/2026/Recruitment_Related/O_121026_21f279cb-8cb1-4083-bf57-13327064f4ea.pdf"
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "url": "https://jankalyanfile.rajasthan.gov.in/WebMyWayFiles/OrderEntry/LSG/2026/Recruitment_Related/O_270726_b3f2c06b-6021-49a2-9661-14cdb0f93dd0.pdf",
+          "is_pdf": true
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Local Self Government Department, Rajasthan,",
+        "text": "Click Here",
+        "url": "https://lsg.rajasthan.gov.in/lsg/#/home/dptHome",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "28 October 2026.",
+        "text": "Click Here",
+        "url": "https://lsg.rajasthan.gov.in/lsg/#/home/dptHome",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://sso.rajasthan.gov.in/signin?encq=6JkTF7D/fPuyiLpqlTuv+tsssIL22cKEce/qYZMZKsM=",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://jankalyanfile.rajasthan.gov.in/WebMyWayFiles/OrderEntry/LSG/2026/Recruitment_Related/O_121026_21f279cb-8cb1-4083-bf57-13327064f4ea.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://jankalyanfile.rajasthan.gov.in/WebMyWayFiles/OrderEntry/LSG/2026/Recruitment_Related/O_270726_b3f2c06b-6021-49a2-9661-14cdb0f93dd0.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://lsg.rajasthan.gov.in/lsg/#/home/dptHome",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "@YouTube",
+        "text": "Click Here",
+        "url": "https://www.youtube.com/@SarkariExam07",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open",
+    "vacancy_details": [
+      {
+        "post_name": "Rajasthan Safai Karmchari Recruitment 2026",
+        "total": "24,752 Posts",
+        "eligibility": "Class 8th / 10th Pass with 1-Year Practical Cleaning / Sanitation Experience in Rajasthan."
+      }
+    ],
+    "is_expired": false,
+    "deadline": "2026-10-28",
+    "deadline_display": "28 October 2026 Extended",
+    "org": "Local Self Government Department (LSG), Rajasthan",
+    "vac": "24,752 Posts",
+    "qualification": "Class 8th / 10th Pass with 1-Year Practical Cleaning / Sanitation Experience in Rajasthan."
+  },
+  {
+    "id": "upessc-prt-assistant-teacher-2026",
+    "slug": "upessc-prt-assistant-teacher-2026",
+    "source_url": "https://sarkariresult.com.cm/upessc-prt-assistant-teacher-2026/",
+    "category_id": "latest_jobs",
+    "title": "UPESSC PRT Assistant Teacher Recruitment 2026",
+    "short_title": "UPESSC PRT Assistant Teacher Recruitment 2026",
+    "organization": "UPESSC",
+    "post_date": "25 October 2026",
+    "update_date": "25 October 2026",
+    "short_info": "Uttar Pradesh Education Service Selection Commission UPESSC,has releaseda notificationon itsofficial websitefor the recruitment ofAssistant Teacher (Primary Teacher PRT) Posts.This recruitment is for12405positions.UPESSC Application Formhas started on16 September 2026& the candidates can apply until the28 October 2026 Extended. Minimum age is21 Years& The Maximum Age Is 40 Yearsas on01 July 2026.Candidates must check the complete details forUPESSC PRT Assistant Teacher Recruitment 2026.Link are given below.(Advt. No. 05/2026)",
+    "total_vacancies": "12,405 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "16 September 2026",
+      "Online Apply Last Date": "28 October 2026 Extended",
+      "Last Date For Fee Payment": "28 October 2026",
+      "Correction Last Date": "31 October 2026",
+      "Exam Date": "03 – 04 December 2026",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, EWS, OBC": "₹ 1000/",
+      "SC, ST": "₹ 500/",
+      "PH": "₹ 300/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "21 Years",
+      "Maximum Age": "62 Years For Assistant Teacher (Attached Primary)",
+      "Age Rule": "UPESSC provides age relaxation for the UP PRT Assistant Teacher position as per their regulations."
+    },
+    "vacancies": [
+      [
+        "Post Name",
+        "Eligibility Criteria"
+      ],
+      [
+        "Assistant Teacher (Primary – Urban)",
+        "Candidates must have a Graduation degree from a university established by law in India or an equivalent qualification recognized by the Government. They must also possess a recognized teacher-training qualification such as BTC, BTC (Urdu), Special BTC, 2-year Diploma in Special Education approved by the Rehabilitation Council of India (RCI), 4-year B.El.Ed., or a 2-year Diploma in Elementary Education (D.El.Ed.) recognized under the NCTE Regulations, 2002. Candidates must also have passed the Teacher Eligibility Test (TET) conducted by the State Government or Government of India. Note: The BTC course is currently conducted under the name D.El.Ed."
+      ],
+      [
+        "Assistant Teacher (Attached Primary)",
+        "Candidates must have a Graduation degree from a university established by law in India or a recognized/deemed university/institution, along with a BTC or D.El.Ed. degree from an NCTE-recognized course. Candidates must also have successfully passed the Teacher Eligibility Test (TET) conducted by the Uttar Pradesh Government or Government of India for Classes 01 to 05."
+      ]
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [
+      "Uttar Pradesh Education Service Selection Commission UPESSC,has releaseda notificationon itsofficial websitefor the recruitment ofAssistant Teacher (Primary Teacher PRT) Posts.This recruitment is for12405positions.UPESSC Application Formhas started on16 September 2026& the candidates can apply until the28 October 2026 Extended. Minimum age is21 Years& The Maximum Age Is 40 Yearsas on01 July 2026.Candidates must check the complete details forUPESSC PRT Assistant Teacher Recruitment 2026.Link are given below.(Advt. No. 05/2026)"
+    ],
+    "how_to_apply": [
+      "Visit the official website link provided below.",
+      "Read the official notification brochure carefully before filling the online form.",
+      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
+      "Pay the required application examination fee via online payment mode.",
+      "Review all submitted information and print the final confirmation page for future reference."
+    ],
+    "important_links": {
+      "official_website": [
+        {
+          "label": "official website of UPESSC",
+          "url": "https://upessc.up.gov.in/"
+        },
+        {
+          "label": "UPESSC Official Website",
+          "url": "https://upessc.up.gov.in/"
+        }
+      ],
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "url": "https://apply.upessc.org/"
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Check Date Extend Notice",
+          "url": "https://www.upessc.up.gov.in/Notice/40d4-f371-4c8d-139c-599c.pdf"
+        },
+        {
+          "label": "Check Syllabus & Exam Pattern",
+          "url": "https://www.upessc.up.gov.in/syllabus/837218cf-1d9a-4252-a08c-404719d1b9d9.pdf"
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "url": "https://www.upessc.up.gov.in/Notice/a429-726e-4862-f3dc-8a6f.pdf",
+          "is_pdf": true
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Uttar Pradesh Education Service Selection Commission UPESSC",
+        "text": "Click Here",
+        "url": "https://upessc.up.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "28 October 2026.",
+        "text": "Click Here",
+        "url": "https://upessc.up.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://apply.upessc.org/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://www.upessc.up.gov.in/Notice/40d4-f371-4c8d-139c-599c.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://www.upessc.up.gov.in/Notice/a429-726e-4862-f3dc-8a6f.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://www.upessc.up.gov.in/syllabus/837218cf-1d9a-4252-a08c-404719d1b9d9.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://upessc.up.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open",
+    "vacancy_details": [
+      {
+        "post_name": "UPESSC PRT Assistant Teacher Recruitment 2026",
+        "total": "12,405 Posts",
+        "eligibility": "Uttar Pradesh Education Service Selection Commission UPESSC,has releaseda notificationon itsofficial websitefor the recruitment ofAssistant Teacher (Primary Teacher PRT) Posts.This recruitment is for12405positions.UPESSC Application Formhas started on16 September 2026& the candidates can apply until the28 October 2026 Extended. Minimum age is21 Years& The Maximum Age Is 40 Yearsas on01 July 2026.Candidates must check the complete details forUPESSC PRT Assistant Teacher Recruitment 2026.Link are given below.(Advt. No. 05/2026)"
+      }
+    ],
+    "is_expired": false,
+    "deadline": "2026-10-28",
+    "deadline_display": "28 October 2026 Extended",
+    "org": "UPESSC",
+    "vac": "12,405 Posts",
+    "qualification": "Uttar Pradesh Education Service Selection Commission UPESSC,has releaseda notificationon itsofficial websitefor the recruitment ofAssistant Teacher (Primary Teacher PRT) Posts.This recruitment is for12405positions.UPESSC Application Formhas started on16 September 2026& the candidates can apply until the28 October 2026 Extended. Minimum age is21 Years& The Maximum Age Is 40 Yearsas on01 July 2026.Candidates must check the complete details forUPESSC PRT Assistant Teacher Recruitment 2026.Link are given below.(Advt. No. 05/2026)"
+  },
+  {
+    "id": "iocl-wr-apprentice-2026",
+    "slug": "iocl-wr-apprentice-2026",
+    "source_url": "https://sarkariresult.com.cm/iocl-wr-apprentice-2026/",
+    "category_id": "latest_jobs",
+    "title": "IOCL WR Apprentice Recruitment 2026",
+    "short_title": "IOCL WR Apprentice Online Form 2026 - Last Date Today",
+    "organization": "IOCL WR Apprentice",
     "post_date": "",
     "update_date": "",
-    "short_info": "Bihar Public Service Commission (BPSC),has releaseda Notificationfor the recruitment ofTRE 4.0 School Teacherson its official website. This recruitment is for33,320 positions. TheBPSC application processhas started on25 September 2026, and candidates can apply until03 November 2026. Theminimum age limit is 18 – 21 years, and themaximum age limit is 42 years as of 01 August 2026. Candidates must check the complete details for theBPSC School Teacher TRE 4.0 Recruitment 2026provided below.",
-    "total_vacancies": "33,320 Posts",
+    "short_info": "Indian Oil Corporation Ltd (IOCL),has releaseda Notificationon itsofficial websitefor the recruitment ofApprentices (Trade/ Technical/ Graduate) Posts.This recruitment is being conducted for325 vacancies.TheIOCLApplication Form has started on05 October 2026& the candidates can apply until04 November 2026.The minimum age is18 Years &the maximum age is24 yearsas on30 September 2026.Candidates must check the complete details forIOCL WR Apprentice Recruitment 2026which are given below.(Advt No : IOCL/MKTG/WR/APPR/2026-27)",
+    "total_vacancies": "325 Posts",
     "important_dates": {
-      "Online Apply Start Date": "25 September 2026",
-      "Online Apply Last Date": "03 November 2026 Extended",
-      "Last Date For Fee Payment": "02 November 2026",
+      "Online Apply Start Date": "05 October 2026",
+      "Online Apply Last Date": "04 November 2026",
+      "Last Date For Fee Payment": "04 November 2026",
       "Exam Date": "Notify Later",
       "Admit Card": "Before Exam",
       "Result Date": "Will Be Updated Here Soon"
     },
     "application_fee": {
-      "All Category Candidates": "₹ 100/"
+      "No Application Fee For All Candidates": "₹ 00/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
     },
     "age_limit": {
-      "Minimum Age": "21 Years (Class 9 to 10 & 11 to 12)",
-      "Maximum Age": "42 Years (SC/ ST-Male & Female)",
-      "Age Rule": "Bihar BPSC provides age relaxation for the Special School TRE 4.0 position as per their regulations."
+      "Minimum Age": "18 Years",
+      "Maximum Age": "24 Years",
+      "Age Rule": "IOCL provides age relaxation for the WR Apprentice position as per their regulations."
     },
     "vacancies": [],
     "vacancy_details": [
       {
-        "post_name": "BPSC School Teacher TRE 4.0 Online Form 2026 (33,320 Posts) - Date Extend",
-        "total": "33,320 Posts",
-        "eligibility": "Bachelor Degree / Relevant Educational Qualification in Related Stream."
+        "post_name": "Trade Apprentice (Fitter / Electrician / Electronics Mechanic / Instrument Mechanic / Machinist)",
+        "total": "40",
+        "eligibility": "Candidates must have passed Class 10th (High School) with 2 year ITI by NCVT / SCVT in relevant trade."
+      },
+      {
+        "post_name": "Trade Apprentice Data Entry Operator (Fresher & Skill Certificate Holders)",
+        "total": "22",
+        "eligibility": "Candidates must have passed Class 12th (Intermediate) from a recognized Board or Institute. For the Fresher category, candidates require a minimum of 50% aggregate marks (45% for SC/ST/PwBD), while Skilled Certificate Holders must additionally possess an NSQF-recognized ‘Domestic Data Entry Operator’ Skill Certificate for training under one year."
+      },
+      {
+        "post_name": "Technician Apprentice (Mechanical / Electrical / Instrumentation / Civil / Electrical & Electronics / Electronics)",
+        "total": "99",
+        "eligibility": "Candidates must have passed 3 years regular full time Diploma in relevant Engineering discipline with minimum 50% marks in aggregate for General, EWS and OBC-NCL & 45% in case of SC/ST/PwBD candidates for reserved positions from a recognized Institute/ University."
+      },
+      {
+        "post_name": "Graduate Apprentice",
+        "total": "174",
+        "eligibility": "Candidates must have passed Graduate (BA/B. Com/ B.Sc/BBA.) in any discipline with minimum 50% marks in aggregate for General, EWS and OBC-NCL & 45% in case of SC/ST/PwBD candidates for reserved positions from a recognized Institute/University."
       }
     ],
     "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Bachelor Degree / Relevant Educational Qualification in Related Stream."
-    ],
+    "eligibility_summary": [],
     "how_to_apply": [],
+    "selection_procedure": "Merit List Document Verification",
     "important_links": {
       "apply_online": [
         {
           "label": "Apply Online Link",
           "text": "Click Here",
-          "url": "https://bpsconline.bihar.gov.in/candidate/login",
+          "url": "https://nats.education.gov.in/student_login.php",
           "is_pdf": false,
           "is_official_portal": true
         },
         {
-          "label": "Check Online Apply Start Date Notice",
-          "text": "Download PDF",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-152026-TRE-4.0-Advertisement_BPSC-20260922-vn0ekm.pdf",
-          "is_pdf": true,
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://www.apprenticeshipindia.gov.in/candidate-login",
+          "is_pdf": false,
           "is_official_portal": true
         }
       ],
       "download_notification": [
         {
-          "label": "Check Vacancy Increased Notice",
+          "label": "Check Official Notification",
           "text": "Download PDF",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-cum-Corrigendum-152026-School-Teacher-Class-9-10-11-12-remaining-vacancies_BPSC-20260929-qxkdgl.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check District Wise Roster Vacancy Notice (Class 9 To 10)",
-          "text": "Download PDF",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Class-9-to-10-Districtwise-Roster-Vacancies-7-subjects-9-Special-Teacher_BPSC-20260929-lja86g.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check District Wise Roster Vacancy Notice (Class 11 To 12)",
-          "text": "Download PDF",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Class-11-to-12-Districtwise-Roster-Vacancies-8-subjects_BPSC-20260929-0j3qpt.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Postponed Notice",
-          "text": "Download PDF",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-142026-TRE-4.0-Online-Application-Postponed_BPSC-20260831-yldqfj.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download Official Notification",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/08/BPSC_TRE_4_NOTIFICATION_2026.pdf",
+          "url": "https://iocl.com/admin/img/Apprenticeships/Files/9a19f255f8db433b8e3b10a3bced73e1.pdf",
           "is_pdf": true,
           "is_official_portal": false
         }
@@ -100,36 +397,21 @@
       "download_syllabus": [],
       "official_website": [
         {
-          "label": "official website of Bihar BPSC",
+          "label": "official website of IOCL",
           "text": "Click Here",
-          "url": "http://www.bpsc.bih.nic.in/",
+          "url": "https://iocl.com/apprenticeships",
           "is_pdf": false,
-          "is_official_portal": true
+          "is_official_portal": false
         },
         {
-          "label": "Bihar BPSC Official Website",
+          "label": "IOCL Official Website",
           "text": "Click Here",
-          "url": "http://www.bpsc.bih.nic.in/",
+          "url": "https://iocl.com/apprenticeships",
           "is_pdf": false,
-          "is_official_portal": true
+          "is_official_portal": false
         }
       ],
-      "other_links": [
-        {
-          "label": "Check Date Extend Notice",
-          "text": "Click Here",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/43307843-F409-4F0D-9BCA-1AB9590FCCF2.webp",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Syllabus & Exam Pattern",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/08/BPSC-School-Teacher-TRE-4.0-Syllabus-Exam-Pattern-2026.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ]
+      "other_links": []
     },
     "all_links": [
       {
@@ -140,96 +422,349 @@
         "is_official_portal": false
       },
       {
-        "label": "Bihar Public Service Commission (BPSC),",
+        "label": "Indian Oil Corporation Ltd (IOCL),",
         "text": "Click Here",
-        "url": "http://www.bpsc.bih.nic.in/",
+        "url": "https://iocl.com/apprenticeships",
         "is_pdf": false,
-        "is_official_portal": true
+        "is_official_portal": false
       },
       {
-        "label": "official website of Bihar BPSC",
+        "label": "official website of IOCL",
         "text": "Click Here",
-        "url": "http://www.bpsc.bih.nic.in/",
+        "url": "https://iocl.com/apprenticeships",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://nats.education.gov.in/student_login.php",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
         "label": "Apply Online Link",
         "text": "Click Here",
-        "url": "https://bpsconline.bihar.gov.in/candidate/login",
+        "url": "https://www.apprenticeshipindia.gov.in/candidate-login",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "Check Date Extend Notice",
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://iocl.com/admin/img/Apprenticeships/Files/9a19f255f8db433b8e3b10a3bced73e1.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Pre Engagement Medical Format",
+        "text": "Download PDF",
+        "url": "https://iocl.com/admin/img/Apprenticeships/Files/429896a17686431e92d1cdc06d923e1c.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "IOCL Official Website",
         "text": "Click Here",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/43307843-F409-4F0D-9BCA-1AB9590FCCF2.webp",
+        "url": "https://iocl.com/apprenticeships",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
+    "status": "Application Open"
+  },
+  {
+    "id": "delhi-district-court-various-post-2026",
+    "slug": "delhi-district-court-various-post-2026",
+    "source_url": "https://sarkariresult.com.cm/delhi-district-court-various-post-2026/",
+    "category_id": "latest_jobs",
+    "title": "DSSSB Delhi District Court Various Post Recruitment 2026",
+    "short_title": "DSSSB Delhi District Court Various Post Online Form 2026 - Last Date Today",
+    "organization": "DSSSB Delhi District Court Various Post",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Delhi Subordinate Services Selection Board (DSSSB)has releaseda notificationon itsofficial websitefor the recruitment ofSenior Personal Assistant, Personal Assistant, Junior Judicial Assistant, Process Server and Peon/ Orderly/ Dak Peon Posts.This recruitment is for641positions.DSSSB Application Formhas started on06 October 2026& the candidates can apply until04 November 2026. Minimum age required is18 Years & The Maximum Age Is 37 Years as on 01 June 2026.Candidates must check the complete details forDSSSB Delhi District Court Various Post Recruitment 2026.which has given below.(Advt No. : 04/2026)",
+    "total_vacancies": "641 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "06 October 2026",
+      "Online Apply Last Date": "04 November 2026",
+      "Last Date For Fee Payment": "04 November 2026",
+      "Exam Date": "Notify Soon",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, OBC, EWS": "₹ 100/",
+      "SC / ST, PH, Women": "₹ 00/"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "37 Years",
+      "Age Rule": "DSSSB provides age relaxation for the Delhi District Court Various position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Senior Personal Assistant",
+        "total": "27",
+        "eligibility": "Graduate with speed of not less than 110 words per minute in Shorthand and 40 words per minute in typewriting."
+      },
+      {
+        "post_name": "Process Server",
+        "total": "92",
+        "eligibility": "10th pass or equivalent from a recognized board / Higher Secondary with driving license of LMV and 2 years unblemished driving experience."
+      },
+      {
+        "post_name": "Peon / Orderly / Dak Peon",
+        "total": "142",
+        "eligibility": "10th pass or equivalent from a recognized board."
+      },
+      {
+        "post_name": "Junior Judicial Assistant",
+        "total": "174",
+        "eligibility": "Graduate with typing speed of not less than 40 words per minute on Computer"
+      },
+      {
+        "post_name": "Personal Assistant",
+        "total": "206",
+        "eligibility": "Graduate with Shorthand speed of 100 words per minute and typing speed of 40 words per minute and having knowledge of computer."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Written Exam (For All Posts) Descriptive Test (For SPA, PA, JJA) Typing / Steno / Driving Test (Post Wise) Personal Interview Medical Exam Document Verification",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://dsssbonline.nic.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_adv_1.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of DSSSB",
+          "text": "Click Here",
+          "url": "https://dsssb.delhi.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "DSSSB Official Website",
+          "text": "Click Here",
+          "url": "https://dsssb.delhi.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
         "is_pdf": false,
         "is_official_portal": false
       },
       {
-        "label": "Check Vacancy Increased Notice",
-        "text": "Download PDF",
-        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-cum-Corrigendum-152026-School-Teacher-Class-9-10-11-12-remaining-vacancies_BPSC-20260929-qxkdgl.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check District Wise Roster Vacancy Notice (Class 9 To 10)",
-        "text": "Download PDF",
-        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Class-9-to-10-Districtwise-Roster-Vacancies-7-subjects-9-Special-Teacher_BPSC-20260929-lja86g.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check District Wise Roster Vacancy Notice (Class 11 To 12)",
-        "text": "Download PDF",
-        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Class-11-to-12-Districtwise-Roster-Vacancies-8-subjects_BPSC-20260929-0j3qpt.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Online Apply Start Date Notice",
-        "text": "Download PDF",
-        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-152026-TRE-4.0-Advertisement_BPSC-20260922-vn0ekm.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Postponed Notice",
-        "text": "Download PDF",
-        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-142026-TRE-4.0-Online-Application-Postponed_BPSC-20260831-yldqfj.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Official Notification",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/08/BPSC_TRE_4_NOTIFICATION_2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Syllabus & Exam Pattern",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/08/BPSC-School-Teacher-TRE-4.0-Syllabus-Exam-Pattern-2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Bihar BPSC Official Website",
+        "label": "Delhi Subordinate Services Selection Board (DSSSB)",
         "text": "Click Here",
-        "url": "http://www.bpsc.bih.nic.in/",
+        "url": "https://dsssb.delhi.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "official website of DSSSB",
+        "text": "Click Here",
+        "url": "https://dsssb.delhi.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://dsssbonline.nic.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_adv_1.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "DSSSB Official Website",
+        "text": "Click Here",
+        "url": "https://dsssb.delhi.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       }
     ],
-    "status": "Application Open",
-    "deadline": "2026-11-03",
-    "deadline_display": "03 November 2026 Extended",
-    "org": "Bihar Public Service Commission (BPSC)",
-    "vac": "33,320 Posts",
-    "qualification": "Bachelor Degree / Relevant Educational Qualification in Related Stream."
+    "status": "Application Open"
+  },
+  {
+    "id": "upsssc-sports-directorate-2026",
+    "slug": "upsssc-sports-directorate-2026",
+    "source_url": "https://sarkariresult.com.cm/upsssc-sports-directorate-2026/",
+    "category_id": "latest_jobs",
+    "title": "UPSSSC Sports Directorate Recruitment 2026",
+    "short_title": "UPSSSC Sports Directorate Online Form 2026 - Last Date Today",
+    "organization": "Staff Selection Commission (SSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)has releaseda notificationonits official websitefor the recruitment ofSports Directorate posts.This recruitment is for108 posts.TheUPSSSCapplication form has started on14 October 2026,and candidates can apply until04 November 2026.Theminimum age required is 18 – 21 years,while themaximumage limit is40 yearsas on01 July 2026.Candidates are advised to check the complete details for theUPSSSC Sports DirectorateRecruitment 2026provided below.(Advt. No. 22 Exam 2026)",
+    "total_vacancies": "108 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "14 October 2026",
+      "Online Apply Last Date": "04 November 2026",
+      "Last Date For Fee Payment": "04 November 2026",
+      "Correction Last Date": "11 November 2026",
+      "Exam Date": "Notify Later",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, OBC, EWS": "₹ 25/",
+      "SC / ST": "₹ 25/",
+      "PH Candidates": "₹ 25/"
+    },
+    "age_limit": {
+      "Minimum Age": "18 – 21 Years",
+      "Maximum Age": "40 Years.",
+      "Age Rule": "Age Relaxation Extra as per UPSSSC Examination 2026"
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Groundman",
+        "total": "03",
+        "eligibility": "Candidates must have passed High School from the UP Board or equivalent, with practical experience in preparing sports grounds/courts and basic knowledge of plants, seeds and grafting. Preference will be given to candidates with 2 years’ Groundsman experience, 2 years’ Territorial Army service, or NCC ‘B’ Certificate."
+      },
+      {
+        "post_name": "Lifesaver (Jeevan Rakshak)",
+        "total": "18",
+        "eligibility": "Candidates must have passed in class 10th with 02 years lifesaver experience."
+      },
+      {
+        "post_name": "Assistant Coach (Various Sports Discipline)",
+        "total": "37",
+        "eligibility": "Candidates must have Graduation Degree with Diploma in 2 Years sports coaching Experience."
+      },
+      {
+        "post_name": "Sub Sports Officer (Up Kreedadhikari)",
+        "total": "50",
+        "eligibility": "Candidates must have a Graduation Degree from a recognized university, a Diploma in coaching in the relevant sport from a recognized institute, and 2 years of coaching experience. Preference will be given to candidates having 1 year of experience in organizing sports competitions, a Diploma/Certificate in Physical Education, 2 years of Territorial Army service, or an NCC ‘B’ Certificate."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Shortlisting (PET 2025 Score) Written Examination Document Verification",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online",
+          "text": "Click Here",
+          "url": "https://upsssc.gov.in/AllNotifications.aspx",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?ZAav3PHO8SbXz1lscJB7EDPU5b9okTh6fPFWXxkqerQ=",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of UPSSSC",
+          "text": "Click Here",
+          "url": "https://upsssc.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "UPSSSC Official Website",
+          "text": "Click Here",
+          "url": "https://upsssc.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "official website of UPSSSC",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/AllNotifications.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?ZAav3PHO8SbXz1lscJB7EDPU5b9okTh6fPFWXxkqerQ=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "UPSSSC Official Website",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open"
   },
   {
     "id": "rrb-ntpc-inter-level-07-2026",
@@ -1023,164 +1558,6 @@
       }
     ],
     "status": "Application Open"
-  },
-  {
-    "id": "upessc-prt-assistant-teacher-2026",
-    "slug": "upessc-prt-assistant-teacher-2026",
-    "source_url": "https://sarkariresult.com.cm/upessc-prt-assistant-teacher-2026/",
-    "category_id": "latest_jobs",
-    "title": "UPESSC PRT Assistant Teacher Recruitment 2026",
-    "short_title": "UPESSC PRT Assistant Teacher Recruitment 2026",
-    "organization": "UPESSC",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
-    "short_info": "Uttar Pradesh Education Service Selection Commission UPESSC,has releaseda notificationon itsofficial websitefor the recruitment ofAssistant Teacher (Primary Teacher PRT) Posts.This recruitment is for12405positions.UPESSC Application Formhas started on16 September 2026& the candidates can apply until the28 October 2026 Extended. Minimum age is21 Years& The Maximum Age Is 40 Yearsas on01 July 2026.Candidates must check the complete details forUPESSC PRT Assistant Teacher Recruitment 2026.Link are given below.(Advt. No. 05/2026)",
-    "total_vacancies": "12,405 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "16 September 2026",
-      "Online Apply Last Date": "28 October 2026 Extended",
-      "Last Date For Fee Payment": "28 October 2026",
-      "Correction Last Date": "31 October 2026",
-      "Exam Date": "03 – 04 December 2026",
-      "Admit Card": "Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General, EWS, OBC": "₹ 1000/",
-      "SC, ST": "₹ 500/",
-      "PH": "₹ 300/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "Minimum Age": "21 Years",
-      "Maximum Age": "62 Years For Assistant Teacher (Attached Primary)",
-      "Age Rule": "UPESSC provides age relaxation for the UP PRT Assistant Teacher position as per their regulations."
-    },
-    "vacancies": [
-      [
-        "Post Name",
-        "Eligibility Criteria"
-      ],
-      [
-        "Assistant Teacher (Primary – Urban)",
-        "Candidates must have a Graduation degree from a university established by law in India or an equivalent qualification recognized by the Government. They must also possess a recognized teacher-training qualification such as BTC, BTC (Urdu), Special BTC, 2-year Diploma in Special Education approved by the Rehabilitation Council of India (RCI), 4-year B.El.Ed., or a 2-year Diploma in Elementary Education (D.El.Ed.) recognized under the NCTE Regulations, 2002. Candidates must also have passed the Teacher Eligibility Test (TET) conducted by the State Government or Government of India. Note: The BTC course is currently conducted under the name D.El.Ed."
-      ],
-      [
-        "Assistant Teacher (Attached Primary)",
-        "Candidates must have a Graduation degree from a university established by law in India or a recognized/deemed university/institution, along with a BTC or D.El.Ed. degree from an NCTE-recognized course. Candidates must also have successfully passed the Teacher Eligibility Test (TET) conducted by the Uttar Pradesh Government or Government of India for Classes 01 to 05."
-      ]
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Uttar Pradesh Education Service Selection Commission UPESSC,has releaseda notificationon itsofficial websitefor the recruitment ofAssistant Teacher (Primary Teacher PRT) Posts.This recruitment is for12405positions.UPESSC Application Formhas started on16 September 2026& the candidates can apply until the28 October 2026 Extended. Minimum age is21 Years& The Maximum Age Is 40 Yearsas on01 July 2026.Candidates must check the complete details forUPESSC PRT Assistant Teacher Recruitment 2026.Link are given below.(Advt. No. 05/2026)"
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
-    "important_links": {
-      "official_website": [
-        {
-          "label": "official website of UPESSC",
-          "url": "https://upessc.up.gov.in/"
-        },
-        {
-          "label": "UPESSC Official Website",
-          "url": "https://upessc.up.gov.in/"
-        }
-      ],
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "url": "https://apply.upessc.org/"
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Check Date Extend Notice",
-          "url": "https://www.upessc.up.gov.in/Notice/40d4-f371-4c8d-139c-599c.pdf"
-        },
-        {
-          "label": "Check Syllabus & Exam Pattern",
-          "url": "https://www.upessc.up.gov.in/syllabus/837218cf-1d9a-4252-a08c-404719d1b9d9.pdf"
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "url": "https://www.upessc.up.gov.in/Notice/a429-726e-4862-f3dc-8a6f.pdf",
-          "is_pdf": true
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Uttar Pradesh Education Service Selection Commission UPESSC",
-        "text": "Click Here",
-        "url": "https://upessc.up.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "28 October 2026.",
-        "text": "Click Here",
-        "url": "https://upessc.up.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://apply.upessc.org/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://www.upessc.up.gov.in/Notice/40d4-f371-4c8d-139c-599c.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://www.upessc.up.gov.in/Notice/a429-726e-4862-f3dc-8a6f.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://www.upessc.up.gov.in/syllabus/837218cf-1d9a-4252-a08c-404719d1b9d9.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://upessc.up.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open",
-    "vacancy_details": [
-      {
-        "post_name": "UPESSC PRT Assistant Teacher Recruitment 2026",
-        "total": "12,405 Posts",
-        "eligibility": "Uttar Pradesh Education Service Selection Commission UPESSC,has releaseda notificationon itsofficial websitefor the recruitment ofAssistant Teacher (Primary Teacher PRT) Posts.This recruitment is for12405positions.UPESSC Application Formhas started on16 September 2026& the candidates can apply until the28 October 2026 Extended. Minimum age is21 Years& The Maximum Age Is 40 Yearsas on01 July 2026.Candidates must check the complete details forUPESSC PRT Assistant Teacher Recruitment 2026.Link are given below.(Advt. No. 05/2026)"
-      }
-    ],
-    "is_expired": false,
-    "deadline": "2026-10-28",
-    "deadline_display": "28 October 2026 Extended",
-    "org": "UPESSC",
-    "vac": "12,405 Posts",
-    "qualification": "Uttar Pradesh Education Service Selection Commission UPESSC,has releaseda notificationon itsofficial websitefor the recruitment ofAssistant Teacher (Primary Teacher PRT) Posts.This recruitment is for12405positions.UPESSC Application Formhas started on16 September 2026& the candidates can apply until the28 October 2026 Extended. Minimum age is21 Years& The Maximum Age Is 40 Yearsas on01 July 2026.Candidates must check the complete details forUPESSC PRT Assistant Teacher Recruitment 2026.Link are given below.(Advt. No. 05/2026)"
   },
   {
     "id": "upessc-up-tgt-2026",
@@ -4649,158 +5026,6 @@
     "status": "Application Open"
   },
   {
-    "id": "rajasthan-safai-karmchari-2026",
-    "slug": "rajasthan-safai-karmchari-2026",
-    "source_url": "https://sarkariresult.com.cm/rajasthan-safai-karmchari-2026/",
-    "category_id": "latest_jobs",
-    "title": "Rajasthan Safai Karmchari Recruitment 2026",
-    "short_title": "Rajasthan Safai Karmchari Recruitment 2026",
-    "organization": "Local Self Government Department (LSG), Rajasthan",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
-    "short_info": "Local Self Government Department, Rajasthan,has releaseda notificationon itsofficial websitefor the recruitment ofSafai KarmchariPosts.This Recruitment is for24,752 Positions.This Application Form has started on15 August 2026& the candidates can apply until28 October 2026.Minimum agerequired is 21 Years & The Maximum Age Is 40 Years as on 01 January 2027.Candidates must check the complete details forRajasthan Safai Karmchari Recruitment2026.which has given below.(Advt. No. 01/2026)",
-    "total_vacancies": "24,752 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "15 August 2026",
-      "Online Apply Last Date": "28 October 2026 Extended",
-      "Last Date For Fee Payment": "28 October 2026",
-      "Exam Date": "Notify Soon",
-      "Admit Card": "Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General, Other State": "₹ 600/",
-      "OBC, BC, SC, ST": "₹ 400/",
-      "Correction Charge": "₹ 100/"
-    },
-    "age_limit": {
-      "Minimum Age": "21 Years.",
-      "Maximum Age": "40 Years.",
-      "Age Rule": "Age Relaxation as per Rajasthan Safai Karmchari Recruitment Rules."
-    },
-    "vacancies": [
-      [
-        "Post Name",
-        "No. Of Post"
-      ],
-      [
-        "Safai Karmchari Non TSP Area",
-        "24,277 Posts"
-      ],
-      [
-        "Safai Karmchari TSP Area",
-        "475 Posts"
-      ]
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Class 8th / 10th Pass with 1-Year Practical Cleaning / Sanitation Experience in Rajasthan."
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
-    "important_links": {
-      "official_website": [
-        {
-          "label": "official website of Rajasthan Safai Karmchari",
-          "url": "https://lsg.rajasthan.gov.in/lsg/#/home/dptHome"
-        },
-        {
-          "label": "Rajasthan Safai Karmchari Official Website",
-          "url": "https://lsg.rajasthan.gov.in/lsg/#/home/dptHome"
-        }
-      ],
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "url": "https://sso.rajasthan.gov.in/signin?encq=6JkTF7D/fPuyiLpqlTuv+tsssIL22cKEce/qYZMZKsM="
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Check Date Extend Notice",
-          "url": "https://jankalyanfile.rajasthan.gov.in/WebMyWayFiles/OrderEntry/LSG/2026/Recruitment_Related/O_121026_21f279cb-8cb1-4083-bf57-13327064f4ea.pdf"
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "url": "https://jankalyanfile.rajasthan.gov.in/WebMyWayFiles/OrderEntry/LSG/2026/Recruitment_Related/O_270726_b3f2c06b-6021-49a2-9661-14cdb0f93dd0.pdf",
-          "is_pdf": true
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Local Self Government Department, Rajasthan,",
-        "text": "Click Here",
-        "url": "https://lsg.rajasthan.gov.in/lsg/#/home/dptHome",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "28 October 2026.",
-        "text": "Click Here",
-        "url": "https://lsg.rajasthan.gov.in/lsg/#/home/dptHome",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://sso.rajasthan.gov.in/signin?encq=6JkTF7D/fPuyiLpqlTuv+tsssIL22cKEce/qYZMZKsM=",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://jankalyanfile.rajasthan.gov.in/WebMyWayFiles/OrderEntry/LSG/2026/Recruitment_Related/O_121026_21f279cb-8cb1-4083-bf57-13327064f4ea.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://jankalyanfile.rajasthan.gov.in/WebMyWayFiles/OrderEntry/LSG/2026/Recruitment_Related/O_270726_b3f2c06b-6021-49a2-9661-14cdb0f93dd0.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://lsg.rajasthan.gov.in/lsg/#/home/dptHome",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "@YouTube",
-        "text": "Click Here",
-        "url": "https://www.youtube.com/@SarkariExam07",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open",
-    "vacancy_details": [
-      {
-        "post_name": "Rajasthan Safai Karmchari Recruitment 2026",
-        "total": "24,752 Posts",
-        "eligibility": "Class 8th / 10th Pass with 1-Year Practical Cleaning / Sanitation Experience in Rajasthan."
-      }
-    ],
-    "is_expired": false,
-    "deadline": "2026-10-28",
-    "deadline_display": "28 October 2026 Extended",
-    "org": "Local Self Government Department (LSG), Rajasthan",
-    "vac": "24,752 Posts",
-    "qualification": "Class 8th / 10th Pass with 1-Year Practical Cleaning / Sanitation Experience in Rajasthan."
-  },
-  {
     "id": "bihar-bpsc-auditor-2026",
     "slug": "bihar-bpsc-auditor-2026",
     "source_url": "https://sarkariresult.com.cm/bihar-bpsc-auditor-2026/",
@@ -5129,314 +5354,6 @@
     "status": "Application Open",
     "deadline": "2026-02-26",
     "deadline_display": "26 February 2026"
-  },
-  {
-    "id": "isro-ursc-various-post-2026",
-    "slug": "isro-ursc-various-post-2026",
-    "source_url": "https://sarkariresult.com.cm/isro-ursc-various-post-2026/",
-    "category_id": "latest_jobs",
-    "title": "ISRO URSC Various Post Recruitment 2026",
-    "short_title": "ISRO URSC Various Post Online Form 2026",
-    "organization": "Indian Space Research Organisation (ISRO)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Indian Space Research Organization ISROhas releaseda notificationon itsofficial websitefor the Recruitment ofExamination of Technician-B, Heavy Vehicle Driver-A, Light Vehicle Driver-A, Staff Card Driver-A Posts.This recruitment is for61positions.TheISRO application formhas started on24 October 2026, and candidates can apply until13 November 2026. Candidates must check the complete details forISRO URSC Various Post Recruitment 2026Provided below.(Advt. No. URSC/04/2026)",
-    "total_vacancies": "61 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "24 October 2026",
-      "Online Apply Last Date": "13 November 2026",
-      "Last Date For Fee Payment": "13 November 2026",
-      "Exam Date": "Notify Later",
-      "Admit Card": "Before Exam",
-      "Result": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "All Category Candidate": "Rs. 500/",
-      "General, OBC, EWS": "Rs. 400/",
-      "SC, ST, PH, Women": "Full Refund"
-    },
-    "age_limit": {
-      "Minimum Age": "18 Years",
-      "Maximum Age": "35 Years",
-      "Age Rule": "ISRO provides age relaxation for the URSC Various Post position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Technician (Electronics Mechanic)",
-        "total": "24",
-        "eligibility": "Candidates must have Passed Class 10th with ITI / NTC / NAC in Relevant Trade."
-      },
-      {
-        "post_name": "Technician (Electrician)",
-        "total": "04",
-        "eligibility": "Candidates must have Passed Class 10th with ITI / NTC / NAC in Relevant Trade."
-      },
-      {
-        "post_name": "Technician (Refrigeration & Air Conditioning)",
-        "total": "05",
-        "eligibility": "Candidates must have Passed Class 10th with ITI / NTC / NAC in Relevant Trade."
-      },
-      {
-        "post_name": "Technician (Machinist)",
-        "total": "02",
-        "eligibility": "Candidates must have Passed Class 10th with ITI / NTC / NAC in Relevant Trade."
-      },
-      {
-        "post_name": "Staff Car Driver-A",
-        "total": "02",
-        "eligibility": "Candidates must have Passed Class 10th and Valid LMV Licensee with 03 Years Experience."
-      },
-      {
-        "post_name": "Heavy Vehicle Driver-A",
-        "total": "10",
-        "eligibility": "Candidates must have Passed Class 10th with ITI / NTC / NAC in Relevant Trade."
-      },
-      {
-        "post_name": "Technician (Fitter)",
-        "total": "08",
-        "eligibility": "Candidates must have Passed Class 10th with ITI / NTC / NAC in Relevant Trade."
-      },
-      {
-        "post_name": "Technician (Turner)",
-        "total": "01",
-        "eligibility": "Candidates must have Passed Class 10th with ITI / NTC / NAC in Relevant Trade."
-      },
-      {
-        "post_name": "Technician (Motor Vehicle Mechanic)",
-        "total": "01",
-        "eligibility": "Candidates must have Passed Class 10th with ITI / NTC / NAC in Relevant Trade."
-      },
-      {
-        "post_name": "Technician (Electroplater)",
-        "total": "01",
-        "eligibility": "Candidates must have Passed Class 10th with ITI / NTC / NAC in Relevant Trade."
-      },
-      {
-        "post_name": "Light Vehicle Driver ‘A’",
-        "total": "03",
-        "eligibility": "Candidates must have Passed Class 10th & Valid LVD License with 03 Years Experience."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/102567/istcBOtjGQvBFFaOvU/Index.html",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/Oct/URSClAdvt2410_24102026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of ISRO",
-          "text": "Click Here",
-          "url": "https://apps.shar.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "ISRO Official Website",
-          "text": "Click Here",
-          "url": "https://apps.shar.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Indian Space Research Organization ISRO",
-        "text": "Click Here",
-        "url": "https://apps.shar.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of ISRO",
-        "text": "Click Here",
-        "url": "https://apps.shar.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/102567/istcBOtjGQvBFFaOvU/Index.html",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/Oct/URSClAdvt2410_24102026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "ISRO Official Website",
-        "text": "Click Here",
-        "url": "https://apps.shar.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open",
-    "deadline": "2026-11-13",
-    "deadline_display": "13 November 2026"
-  },
-  {
-    "id": "supreme-court-sci-court-master-2026",
-    "slug": "supreme-court-sci-court-master-2026",
-    "source_url": "https://sarkariresult.com.cm/supreme-court-sci-court-master-2026/",
-    "category_id": "latest_jobs",
-    "title": "Supreme Court SCI Court Master Recruitment 2026",
-    "short_title": "Supreme Court SCI Court Master Recruitment 2026",
-    "organization": "Supreme Court",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
-    "short_info": "Supreme Court of India SCI,has released anotificationon itsofficial websitefor the Recruitment ofCourt Master (Shorthand)Posts.This recruitment is for20positions.SCI Application Formhas started on25 October 2026& the candidates can apply until15 November 2026. Minimum age is30 Years& The Maximum Age required Is 45 Yearsas on01 October 2026.Candidates must check the complete details forSupreme Court SCI Court Master Recruitment 2026.Link are given below.",
-    "total_vacancies": "20 Posts",
-    "important_dates": {
-      "Apply Online Start Date": "25 October 2026",
-      "Apply Online Last Date": "15 November 2026",
-      "Last Date For Fee Payment": "15 November 2026",
-      "Exam Date": "Notify Later",
-      "Admit Card": "Before Exam",
-      "Result Declared Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General/Unreserved": "₹ 1500/",
-      "SC, ST, OBC – NCL, PwBD Candidates": "₹ 750/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "Minimum Age": "30 Years.",
-      "Maximum Age": "45 Years",
-      "Age Rule": "Supreme Court Of India provides age relaxation for the SCI Court Master position as per their regulations."
-    },
-    "vacancies": [
-      [
-        "Post Name",
-        "Eligibility Criteria"
-      ],
-      [
-        "Supreme Court SCI Court Master",
-        "Candidates who have Bachelor Degree in Law from any recognized University in India will be eligible for this recruitment. English Shorthand Speed 120 WPM Computer Operation Knowledge with Typing Speed 40 WPM Minimum 5 years’ regular service in the cadre of Private Secretary/Senior PA/PA/ Senior Stenographer in Government/Public Sector Undertakings/Statutory bodies."
-      ]
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Supreme Court of India SCI,has released anotificationon itsofficial websitefor the Recruitment ofCourt Master (Shorthand)Posts.This recruitment is for20positions.SCI Application Formhas started on25 October 2026& the candidates can apply until15 November 2026. Minimum age is30 Years& The Maximum Age required Is 45 Yearsas on01 October 2026.Candidates must check the complete details forSupreme Court SCI Court Master Recruitment 2026.Link are given below."
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/103070/3vdM5J33Gl951V40kH/Index.html"
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101664.pdf",
-          "is_pdf": true
-        }
-      ],
-      "official_website": [
-        {
-          "label": "Supreme Court Of India Official Website",
-          "url": "https://www.sci.gov.in/recruitments/"
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Supreme Court of India SCI",
-        "text": "Click Here",
-        "url": "https://www.sci.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "15 November 2026",
-        "text": "Click Here",
-        "url": "https://www.sci.gov.in/recruitments/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/103070/3vdM5J33Gl951V40kH/Index.html",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101664.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://www.sci.gov.in/recruitments/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "@YouTube",
-        "text": "Click Here",
-        "url": "https://www.youtube.com/@SarkariExam07",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open",
-    "vacancy_details": [
-      {
-        "post_name": "Supreme Court SCI Court Master",
-        "total": "20 Posts",
-        "eligibility": "Candidates who have Bachelor Degree in Law from any recognized University in India will be eligible for this recruitment. English Shorthand Speed 120 WPM Computer Operation Knowledge with Typing Speed 40 WPM Minimum 5 years’ regular service in the cadre of Private Secretary/Senior PA/PA/ Senior Stenographer in Government/Public Sector Undertakings/Statutory bodies."
-      }
-    ],
-    "is_expired": false,
-    "deadline": "2026-11-15",
-    "deadline_display": "15 November 2026"
   },
   {
     "id": "upsssc-junior-assistant-2026",
@@ -26537,6 +26454,238 @@
     "qualification": "Candidates seeking recruitment in UP Police; Class 10th / 12th / Graduate as per post rules."
   },
   {
+    "id": "bpsc-school-teacher-tre-4-0-2026",
+    "slug": "bpsc-school-teacher-tre-4-0-2026",
+    "source_url": "https://sarkariresult.com.cm/bpsc-school-teacher-tre-4-0-2026/",
+    "category_id": "latest_jobs",
+    "title": "BPSC School Teacher TRE 4.0 Recruitment 2026",
+    "short_title": "BPSC School Teacher TRE 4.0 Online Form 2026 (33,320 Posts) - Date Extend",
+    "organization": "Bihar Public Service Commission (BPSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Bihar Public Service Commission (BPSC),has releaseda Notificationfor the recruitment ofTRE 4.0 School Teacherson its official website. This recruitment is for33,320 positions. TheBPSC application processhas started on25 September 2026, and candidates can apply until03 November 2026. Theminimum age limit is 18 – 21 years, and themaximum age limit is 42 years as of 01 August 2026. Candidates must check the complete details for theBPSC School Teacher TRE 4.0 Recruitment 2026provided below.",
+    "total_vacancies": "33,320 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "25 September 2026",
+      "Online Apply Last Date": "03 November 2026 Extended",
+      "Last Date For Fee Payment": "02 November 2026",
+      "Exam Date": "Notify Later",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "All Category Candidates": "₹ 100/"
+    },
+    "age_limit": {
+      "Minimum Age": "21 Years (Class 9 to 10 & 11 to 12)",
+      "Maximum Age": "42 Years (SC/ ST-Male & Female)",
+      "Age Rule": "Bihar BPSC provides age relaxation for the Special School TRE 4.0 position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "BPSC School Teacher TRE 4.0 Online Form 2026 (33,320 Posts) - Date Extend",
+        "total": "33,320 Posts",
+        "eligibility": "Bachelor Degree / Relevant Educational Qualification in Related Stream."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [
+      "Bachelor Degree / Relevant Educational Qualification in Related Stream."
+    ],
+    "how_to_apply": [],
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://bpsconline.bihar.gov.in/candidate/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Online Apply Start Date Notice",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-152026-TRE-4.0-Advertisement_BPSC-20260922-vn0ekm.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Vacancy Increased Notice",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-cum-Corrigendum-152026-School-Teacher-Class-9-10-11-12-remaining-vacancies_BPSC-20260929-qxkdgl.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check District Wise Roster Vacancy Notice (Class 9 To 10)",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Class-9-to-10-Districtwise-Roster-Vacancies-7-subjects-9-Special-Teacher_BPSC-20260929-lja86g.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check District Wise Roster Vacancy Notice (Class 11 To 12)",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Class-11-to-12-Districtwise-Roster-Vacancies-8-subjects_BPSC-20260929-0j3qpt.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Postponed Notice",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-142026-TRE-4.0-Online-Application-Postponed_BPSC-20260831-yldqfj.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Official Notification",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/08/BPSC_TRE_4_NOTIFICATION_2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of Bihar BPSC",
+          "text": "Click Here",
+          "url": "http://www.bpsc.bih.nic.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Bihar BPSC Official Website",
+          "text": "Click Here",
+          "url": "http://www.bpsc.bih.nic.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Check Date Extend Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/43307843-F409-4F0D-9BCA-1AB9590FCCF2.webp",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Syllabus & Exam Pattern",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/08/BPSC-School-Teacher-TRE-4.0-Syllabus-Exam-Pattern-2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Bihar Public Service Commission (BPSC),",
+        "text": "Click Here",
+        "url": "http://www.bpsc.bih.nic.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "official website of Bihar BPSC",
+        "text": "Click Here",
+        "url": "http://www.bpsc.bih.nic.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://bpsconline.bihar.gov.in/candidate/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Date Extend Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/43307843-F409-4F0D-9BCA-1AB9590FCCF2.webp",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Vacancy Increased Notice",
+        "text": "Download PDF",
+        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-cum-Corrigendum-152026-School-Teacher-Class-9-10-11-12-remaining-vacancies_BPSC-20260929-qxkdgl.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check District Wise Roster Vacancy Notice (Class 9 To 10)",
+        "text": "Download PDF",
+        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Class-9-to-10-Districtwise-Roster-Vacancies-7-subjects-9-Special-Teacher_BPSC-20260929-lja86g.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check District Wise Roster Vacancy Notice (Class 11 To 12)",
+        "text": "Download PDF",
+        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Class-11-to-12-Districtwise-Roster-Vacancies-8-subjects_BPSC-20260929-0j3qpt.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Online Apply Start Date Notice",
+        "text": "Download PDF",
+        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-152026-TRE-4.0-Advertisement_BPSC-20260922-vn0ekm.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Postponed Notice",
+        "text": "Download PDF",
+        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-142026-TRE-4.0-Online-Application-Postponed_BPSC-20260831-yldqfj.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Official Notification",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/08/BPSC_TRE_4_NOTIFICATION_2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Syllabus & Exam Pattern",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/08/BPSC-School-Teacher-TRE-4.0-Syllabus-Exam-Pattern-2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Bihar BPSC Official Website",
+        "text": "Click Here",
+        "url": "http://www.bpsc.bih.nic.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open",
+    "deadline": "2026-11-03",
+    "deadline_display": "03 November 2026 Extended",
+    "org": "Bihar Public Service Commission (BPSC)",
+    "vac": "33,320 Posts",
+    "qualification": "Bachelor Degree / Relevant Educational Qualification in Related Stream."
+  },
+  {
     "id": "bihar-stet-2026",
     "slug": "bihar-stet-2026",
     "source_url": "https://sarkariresult.com.cm/bihar-stet-2026/",
@@ -27733,6 +27882,314 @@
     "is_expired": true,
     "deadline": "2026-06-10",
     "deadline_display": "10/06/2026"
+  },
+  {
+    "id": "isro-ursc-various-post-2026",
+    "slug": "isro-ursc-various-post-2026",
+    "source_url": "https://sarkariresult.com.cm/isro-ursc-various-post-2026/",
+    "category_id": "latest_jobs",
+    "title": "ISRO URSC Various Post Recruitment 2026",
+    "short_title": "ISRO URSC Various Post Online Form 2026",
+    "organization": "Indian Space Research Organisation (ISRO)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Indian Space Research Organization ISROhas releaseda notificationon itsofficial websitefor the Recruitment ofExamination of Technician-B, Heavy Vehicle Driver-A, Light Vehicle Driver-A, Staff Card Driver-A Posts.This recruitment is for61positions.TheISRO application formhas started on24 October 2026, and candidates can apply until13 November 2026. Candidates must check the complete details forISRO URSC Various Post Recruitment 2026Provided below.(Advt. No. URSC/04/2026)",
+    "total_vacancies": "61 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "24 October 2026",
+      "Online Apply Last Date": "13 November 2026",
+      "Last Date For Fee Payment": "13 November 2026",
+      "Exam Date": "Notify Later",
+      "Admit Card": "Before Exam",
+      "Result": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "All Category Candidate": "Rs. 500/",
+      "General, OBC, EWS": "Rs. 400/",
+      "SC, ST, PH, Women": "Full Refund"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "35 Years",
+      "Age Rule": "ISRO provides age relaxation for the URSC Various Post position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Technician (Electronics Mechanic)",
+        "total": "24",
+        "eligibility": "Candidates must have Passed Class 10th with ITI / NTC / NAC in Relevant Trade."
+      },
+      {
+        "post_name": "Technician (Electrician)",
+        "total": "04",
+        "eligibility": "Candidates must have Passed Class 10th with ITI / NTC / NAC in Relevant Trade."
+      },
+      {
+        "post_name": "Technician (Refrigeration & Air Conditioning)",
+        "total": "05",
+        "eligibility": "Candidates must have Passed Class 10th with ITI / NTC / NAC in Relevant Trade."
+      },
+      {
+        "post_name": "Technician (Machinist)",
+        "total": "02",
+        "eligibility": "Candidates must have Passed Class 10th with ITI / NTC / NAC in Relevant Trade."
+      },
+      {
+        "post_name": "Staff Car Driver-A",
+        "total": "02",
+        "eligibility": "Candidates must have Passed Class 10th and Valid LMV Licensee with 03 Years Experience."
+      },
+      {
+        "post_name": "Heavy Vehicle Driver-A",
+        "total": "10",
+        "eligibility": "Candidates must have Passed Class 10th with ITI / NTC / NAC in Relevant Trade."
+      },
+      {
+        "post_name": "Technician (Fitter)",
+        "total": "08",
+        "eligibility": "Candidates must have Passed Class 10th with ITI / NTC / NAC in Relevant Trade."
+      },
+      {
+        "post_name": "Technician (Turner)",
+        "total": "01",
+        "eligibility": "Candidates must have Passed Class 10th with ITI / NTC / NAC in Relevant Trade."
+      },
+      {
+        "post_name": "Technician (Motor Vehicle Mechanic)",
+        "total": "01",
+        "eligibility": "Candidates must have Passed Class 10th with ITI / NTC / NAC in Relevant Trade."
+      },
+      {
+        "post_name": "Technician (Electroplater)",
+        "total": "01",
+        "eligibility": "Candidates must have Passed Class 10th with ITI / NTC / NAC in Relevant Trade."
+      },
+      {
+        "post_name": "Light Vehicle Driver ‘A’",
+        "total": "03",
+        "eligibility": "Candidates must have Passed Class 10th & Valid LVD License with 03 Years Experience."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/102567/istcBOtjGQvBFFaOvU/Index.html",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/Oct/URSClAdvt2410_24102026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of ISRO",
+          "text": "Click Here",
+          "url": "https://apps.shar.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "ISRO Official Website",
+          "text": "Click Here",
+          "url": "https://apps.shar.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Indian Space Research Organization ISRO",
+        "text": "Click Here",
+        "url": "https://apps.shar.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "official website of ISRO",
+        "text": "Click Here",
+        "url": "https://apps.shar.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/102567/istcBOtjGQvBFFaOvU/Index.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/Oct/URSClAdvt2410_24102026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "ISRO Official Website",
+        "text": "Click Here",
+        "url": "https://apps.shar.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open",
+    "deadline": "2026-11-13",
+    "deadline_display": "13 November 2026"
+  },
+  {
+    "id": "supreme-court-sci-court-master-2026",
+    "slug": "supreme-court-sci-court-master-2026",
+    "source_url": "https://sarkariresult.com.cm/supreme-court-sci-court-master-2026/",
+    "category_id": "latest_jobs",
+    "title": "Supreme Court SCI Court Master Recruitment 2026",
+    "short_title": "Supreme Court SCI Court Master Recruitment 2026",
+    "organization": "Supreme Court",
+    "post_date": "25 October 2026",
+    "update_date": "25 October 2026",
+    "short_info": "Supreme Court of India SCI,has released anotificationon itsofficial websitefor the Recruitment ofCourt Master (Shorthand)Posts.This recruitment is for20positions.SCI Application Formhas started on25 October 2026& the candidates can apply until15 November 2026. Minimum age is30 Years& The Maximum Age required Is 45 Yearsas on01 October 2026.Candidates must check the complete details forSupreme Court SCI Court Master Recruitment 2026.Link are given below.",
+    "total_vacancies": "20 Posts",
+    "important_dates": {
+      "Apply Online Start Date": "25 October 2026",
+      "Apply Online Last Date": "15 November 2026",
+      "Last Date For Fee Payment": "15 November 2026",
+      "Exam Date": "Notify Later",
+      "Admit Card": "Before Exam",
+      "Result Declared Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General/Unreserved": "₹ 1500/",
+      "SC, ST, OBC – NCL, PwBD Candidates": "₹ 750/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "30 Years.",
+      "Maximum Age": "45 Years",
+      "Age Rule": "Supreme Court Of India provides age relaxation for the SCI Court Master position as per their regulations."
+    },
+    "vacancies": [
+      [
+        "Post Name",
+        "Eligibility Criteria"
+      ],
+      [
+        "Supreme Court SCI Court Master",
+        "Candidates who have Bachelor Degree in Law from any recognized University in India will be eligible for this recruitment. English Shorthand Speed 120 WPM Computer Operation Knowledge with Typing Speed 40 WPM Minimum 5 years’ regular service in the cadre of Private Secretary/Senior PA/PA/ Senior Stenographer in Government/Public Sector Undertakings/Statutory bodies."
+      ]
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [
+      "Supreme Court of India SCI,has released anotificationon itsofficial websitefor the Recruitment ofCourt Master (Shorthand)Posts.This recruitment is for20positions.SCI Application Formhas started on25 October 2026& the candidates can apply until15 November 2026. Minimum age is30 Years& The Maximum Age required Is 45 Yearsas on01 October 2026.Candidates must check the complete details forSupreme Court SCI Court Master Recruitment 2026.Link are given below."
+    ],
+    "how_to_apply": [
+      "Visit the official website link provided below.",
+      "Read the official notification brochure carefully before filling the online form.",
+      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
+      "Pay the required application examination fee via online payment mode.",
+      "Review all submitted information and print the final confirmation page for future reference."
+    ],
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/103070/3vdM5J33Gl951V40kH/Index.html"
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101664.pdf",
+          "is_pdf": true
+        }
+      ],
+      "official_website": [
+        {
+          "label": "Supreme Court Of India Official Website",
+          "url": "https://www.sci.gov.in/recruitments/"
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Supreme Court of India SCI",
+        "text": "Click Here",
+        "url": "https://www.sci.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "15 November 2026",
+        "text": "Click Here",
+        "url": "https://www.sci.gov.in/recruitments/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/103070/3vdM5J33Gl951V40kH/Index.html",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101664.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://www.sci.gov.in/recruitments/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "@YouTube",
+        "text": "Click Here",
+        "url": "https://www.youtube.com/@SarkariExam07",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open",
+    "vacancy_details": [
+      {
+        "post_name": "Supreme Court SCI Court Master",
+        "total": "20 Posts",
+        "eligibility": "Candidates who have Bachelor Degree in Law from any recognized University in India will be eligible for this recruitment. English Shorthand Speed 120 WPM Computer Operation Knowledge with Typing Speed 40 WPM Minimum 5 years’ regular service in the cadre of Private Secretary/Senior PA/PA/ Senior Stenographer in Government/Public Sector Undertakings/Statutory bodies."
+      }
+    ],
+    "is_expired": false,
+    "deadline": "2026-11-15",
+    "deadline_display": "15 November 2026"
   },
   {
     "id": "upessc-principal-2026",

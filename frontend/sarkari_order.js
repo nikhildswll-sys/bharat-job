@@ -1,12 +1,15 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "bpsc-school-teacher-tre-4-0-2026",
+    "rajasthan-safai-karmchari-2026",
+    "upessc-prt-assistant-teacher-2026",
+    "iocl-wr-apprentice-2026",
+    "delhi-district-court-various-post-2026",
+    "upsssc-sports-directorate-2026",
     "rrb-ntpc-inter-level-07-2026",
     "upsssc-junior-engineer-je-mechanical-2026",
     "rrb-ntpc-graduate-level-06-2026",
     "afcat-01-2027-nov26",
     "bihar-bceceb-sr-resident-tutor-phase-3-2026",
-    "upessc-prt-assistant-teacher-2026",
     "upessc-up-tgt-2026",
     "pgcil-engineer-trainee-online-form-2026",
     "semi-conductor-scl-various-post-2026",
@@ -21,10 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-up-principal-inter-level-2026",
     "upessc-up-headmaster-2026",
     "up-anganwadi-bharti-2026",
-    "rajasthan-safai-karmchari-2026",
-    "bihar-bpsc-auditor-2026",
-    "isro-ursc-various-post-2026",
-    "supreme-court-sci-court-master-2026"
+    "bihar-bpsc-auditor-2026"
   ],
   "admit_cards": [
     "upsssc-junior-assistant-2026",
@@ -98,10 +98,10 @@ window.SARKARI_SLUG_ORDER = {
     "indian-airforce-agniveer-vayu-intake-02-2027"
   ],
   "syllabus": [
+    "upessc-prt-assistant-teacher-2026",
     "bpsc-school-teacher-tre-4-0-2026",
     "rrb-ntpc-inter-level-07-2026",
     "rrb-ntpc-graduate-level-06-2026",
-    "upessc-prt-assistant-teacher-2026",
     "rrb-je-2026",
     "isro-icrb-scientist-engineer-2026",
     "bihar-stet-2026",
