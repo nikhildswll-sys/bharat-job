@@ -89,7 +89,7 @@ window.ROZGAR_STATE_JOBS = [
         "title": "UIDAI Vacancy 2026 - 1 Director",
         "post_name": "Director",
         "vacancies": "1 Posts",
-        "qualification": "-",
+        "qualification": "Other",
         "last_date": "22-12-2026",
         "notification_url": "https://career.uidai.gov.in/en/opportunities",
         "apply_url": "https://career.uidai.gov.in",
@@ -1456,6 +1456,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-rajarshi-shahu-arts-and-commerce-co-04-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "04/11/2026",
+        "title": "Rajarshi Shahu Arts and Commerce College, Rukadi Vacancy 2026 - 1 Principal",
+        "post_name": "Principal",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D",
+        "last_date": "19-11-2026",
+        "notification_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Nov/04-Nov/Rukadi.pdf",
+        "apply_url": "https://www.unishivaji.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-tmc-vacancy-2026-1-senior-resident-04-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1691,23 +1708,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://mpkv.ac.in/Uploads/AKMU/20261103_155924_df77e610d447273e5f28debef2459c02.pdf",
         "apply_url": "https://mpkv.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-shivaji-university-vacancy-2026-2-d-31-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "31/10/2026",
-        "title": "Shivaji University Vacancy 2026 - 2 Daily Wage Junior Clerk, Daily Wage Peon",
-        "post_name": "Daily Wage Junior Clerk, Daily Wage Peon",
-        "vacancies": "2 Posts",
-        "qualification": "7th, Graduate",
-        "last_date": "04-11-2026",
-        "notification_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Oct/31-oct/11-MAHINE.pdf",
-        "apply_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Oct/31-oct/11-MAHINE.pdf",
         "status": "Application Open"
     },
     {
