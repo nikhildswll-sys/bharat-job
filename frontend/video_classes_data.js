@@ -27,9 +27,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-3",
-            "title": "Current Affairs 2026 | Current Affairs for SSC CHSL 2026 | SSC CHSL Current Affairs by Krati Mam",
-            "channel": "SSC Testbook",
-            "videoId": "o1Ri3FKJYlA",
+            "title": "Current Affairs Today | 5 November 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
+            "channel": "Testbook",
+            "videoId": "ogm8TJdz5RU",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
@@ -65,10 +65,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-o1Ri3FKJYlA",
-                    "title": "Current Affairs 2026 | Current Affairs for SSC CHSL 2026 | SSC CHSL Current Affairs by Krati Mam",
-                    "channel": "SSC Testbook",
-                    "videoId": "o1Ri3FKJYlA",
+                    "id": "ca-ogm8TJdz5RU",
+                    "title": "Current Affairs Today | 5 November 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
+                    "channel": "Testbook",
+                    "videoId": "ogm8TJdz5RU",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
