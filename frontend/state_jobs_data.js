@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-icgeb-vacancy-2026-1-research-assoc-04-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "04/11/2026",
+        "title": "ICGEB Vacancy 2026 - 1 Research Associate – I",
+        "post_name": "Research Associate – I",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D",
+        "last_date": "12-11-2026",
+        "notification_url": "https://www.icgeb.org/wp-content/uploads/2026/11/Advertisement-RA-I.pdf",
+        "apply_url": "https://www.icgeb.org/wp-content/uploads/2026/11/Advertisement-RA-I.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-aiims-delhi-vacancy-2026-5-project--04-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "16-11-2026",
         "notification_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1793696600136_0n6qmfy.pdf",
         "apply_url": "http://ird.iitd.ac.in/rec",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ptc-india-vacancy-2026-1-executive--04-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "04/11/2026",
-        "title": "PTC India Vacancy 2026 - 1 Executive Vice President",
-        "post_name": "Executive Vice President",
-        "vacancies": "1 Posts",
-        "qualification": "Other",
-        "last_date": "11-11-2026",
-        "notification_url": "https://www.mpez.co.in/media/career/EVP_in_PTC_INDIA_1.pdf#toolbar=1&navpanes=0&scrollbar=0&view=FitH",
-        "apply_url": "https://www.mpez.co.in/media/career/EVP_in_PTC_INDIA_1.pdf#toolbar=1&navpanes=0&scrollbar=0&view=FitH",
         "status": "Application Open"
     },
     {
