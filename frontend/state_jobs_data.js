@@ -1466,7 +1466,7 @@ window.ROZGAR_STATE_JOBS = [
         "title": "SBI Vacancy 2026 - 60 Manager (Security), Deputy Manager (Security)",
         "post_name": "Manager (Security), Deputy Manager (Security)",
         "vacancies": "60 Posts",
-        "qualification": "Graduate",
+        "qualification": "-",
         "last_date": "25-11-2026",
         "notification_url": "https://sbi.bank.in/documents/77530/57941334/03112026_1_ADV_Security+Officer.pdf/69e017fe-5e1c-6312-c285-8855f9882102?t=1793713497818",
         "apply_url": "https://sbi.bank.in/documents/77530/57941334/03112026_1_ADV_Security+Officer.pdf/69e017fe-5e1c-6312-c285-8855f9882102?t=1793713497818",
