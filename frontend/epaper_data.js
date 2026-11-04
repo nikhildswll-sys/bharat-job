@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7454626448557592202",
+      "id": "art-top-3609257128043971144",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026: Notification Released for 1,500 Apprentice Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4564340730338372515",
+      "id": "art-top-4638949957340678852",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -272,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7958605295803237833",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced",
-      "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Careers360",
-        "Reported: 4 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8237894257772527919",
+      "id": "art-top-1162368791814080985",
       "category": "Jobs & Recruitment Desk",
       "title": "SBI SO Wealth Management Recruitment 2026, Check Selection Process, Interview Date, and More",
       "tag": "CONFIRMED",
@@ -298,20 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5567155427320455442",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JSHPS Recruitment 2026 - 637 Vacancies in Program Manager, Accountant, and other posts announced",
-      "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "JSHPS Recruitment 2026 - 637 Vacancies in Program Manager, Accountant, and other posts announced. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Careers360",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7245140922493990053",
+      "id": "art-top-6877563273404095894",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB Sweeper & Chowkidar Recruitment 2026: Apply Online from 13 October",
       "tag": "CONFIRMED",
@@ -324,20 +298,46 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7648974739158364144",
+      "id": "art-top-984201974816193668",
       "category": "Jobs & Recruitment Desk",
-      "title": "Bank of Baroda Deputy Manager Recruitment 2026 Out for 791 Posts, Apply Online from 4 November",
+      "title": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bank of Baroda Deputy Manager Recruitment 2026 Out for 791 Posts, Apply Online from 4 November. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Careers360",
+      "body": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 9 hours ago",
+        "Source: Careers360",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-582417648350327822",
+      "id": "art-top-2370899434529714246",
+      "category": "Jobs & Recruitment Desk",
+      "title": "JSHPS Recruitment 2026 - 637 Vacancies in Program Manager, Accountant, and other posts announced",
+      "tag": "CONFIRMED",
+      "sources": "Careers360",
+      "body": "JSHPS Recruitment 2026 - 637 Vacancies in Program Manager, Accountant, and other posts announced. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Careers360",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4608149296655665878",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Bank of Baroda Recruitment 2026 Notification OUT: Apply Online for 837 Deputy Manager Posts; Check Eligibility & Apply Link Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Bank of Baroda Recruitment 2026 Notification OUT: Apply Online for 837 Deputy Manager Posts; Check Eligibility & Apply Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: 7 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-7435657770017804258",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card to be released today at iimcat.ac.in: Check exam schedule and steps to download hall",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5727274744320162784",
+      "id": "art-edt-947648750881598980",
       "category": "Admit Cards & Exam Desk",
       "title": "Why CAT 2026 Admit Card Release Date Has Been Postponed To November 6? Check how to download hall ticket",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3901251970898150013",
+      "id": "art-edt-3351594088465981008",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore postpones hall ticket release to November 6",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CAT 2026 admit card: IIM Indore postpones hall ticket release to November 6. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: India Today",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-2537127604784023025",
+      "id": "art-edt-2828918587706073714",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: Hall ticket download begins November 6, check steps and exam details here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1796691475626761479",
+      "id": "art-edt-987859411577166671",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3038388435170548611",
+      "id": "art-edt-3120195117096937910",
       "category": "Admit Cards & Exam Desk",
       "title": "Kerala KTET 2026 admit card out at ktet.kerala.gov.in; exam on November 14, 15",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6410207651846970378",
+      "id": "art-eco-8843763343414579653",
       "category": "Economy & Industry Hiring",
       "title": "Five years or nothing? India's gratuity rules need to catch up with evolving job market",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2902055013474167569",
+      "id": "art-eco-1079927402789572656",
       "category": "Economy & Industry Hiring",
       "title": "Even as unemployment falls, lack of ‘decent work’ in India",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3895774506741966999",
+      "id": "art-eco-1976845265785217985",
       "category": "Economy & Industry Hiring",
       "title": "‘India needs tourism, India needs jobs’: Puneet Chhatwal",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "‘India needs tourism, India needs jobs’: Puneet Chhatwal. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Week",
-        "Timeline: 8 hours ago"
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-3435636441871492453",
+      "id": "art-eco-5891864176552134195",
       "category": "Economy & Industry Hiring",
       "title": "Fairfax's $5.5 billion deal for India's IDBI Bank faces employee, political opposition",
       "tag": "REPORTED",
@@ -457,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8535185519237865713",
-      "category": "Economy & Industry Hiring",
-      "title": "Google expands voluntary buyouts to 5 more countries after hiring spree: Is India included?",
-      "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "Google expands voluntary buyouts to 5 more countries after hiring spree: Is India included?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Livemint",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7457789726098100137",
+      "id": "art-eco-6114654643921595359",
       "category": "Economy & Industry Hiring",
       "title": "India’s female workforce doubles, but quality of employment remains a concern",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1442103469606932166",
+      "id": "art-eco-6046345169495107903",
+      "category": "Economy & Industry Hiring",
+      "title": "Google expands voluntary buyouts to 5 more countries after hiring spree: Is India included?",
+      "tag": "REPORTED",
+      "sources": "Livemint",
+      "body": "Google expands voluntary buyouts to 5 more countries after hiring spree: Is India included?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Livemint",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4913667579334599876",
       "category": "Governance & Schemes Desk",
       "title": "Mega recruitment for 1,237 posts in Subordinate Services Selection Board: Opportunity to earn ₹49,600 salar...",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Mega recruitment for 1,237 posts in Subordinate Services Selection Board: Opportunity to earn ₹49,600 salar.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Bhaskar English",
-        "Update: 8 hours ago"
+        "Update: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-521244972997338851",
+      "id": "art-gov-1877206345183908264",
       "category": "Governance & Schemes Desk",
       "title": "UPSSSC Junior Engineer Recruitment 2026 at Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3793893785610092555",
+      "id": "art-gov-1138390277386186469",
       "category": "Governance & Schemes Desk",
       "title": "Himachal to Recruit 2,423 Teachers for CBSE-Affiliated Government Schools; Applications from November 10",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-327649749951026295",
+      "id": "art-gov-1672627696125265798",
       "category": "Governance & Schemes Desk",
       "title": "Health and care sector latest developments",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4855291769528699419",
+      "id": "art-gov-2009301477697004553",
       "category": "Governance & Schemes Desk",
       "title": "CUJ Project Associate I Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -537,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CUJ Project Associate I Recruitment 2026 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 3 hours ago"
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-1816204360784516764",
+      "id": "art-gov-8486952953600468936",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
