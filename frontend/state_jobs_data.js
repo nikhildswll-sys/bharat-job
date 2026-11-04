@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-gsvm-medical-college-04-11-2604-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "04/11/2604/11/2026",
+        "title": "GSVM Medical College",
+        "post_name": "GSVM Medical College Vacancy 2026 - 133 Professor, Associate Professor, Assistant Professor PostsGSVM Medical College Vacancy 2026",
+        "vacancies": "Professor, Associate Professor, Assistant Professor – 133 Posts",
+        "qualification": "133 Posts",
+        "last_date": "Post Graduate",
+        "notification_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/11/Notice-no-2671.pdf",
+        "apply_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/11/Notice-no-2671.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-district-programme-officer-budaun-04-11-2604-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Other",
         "notification_url": "https://cdn.s3waas.gov.in/s3e96ed478dab8595a7dbda4cbcbee168f/uploads/2026/10/17926496851815.pdf",
         "apply_url": "https://www.asmcbrh.edu.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-esic-medical-college-hospital-varan-21-10-2621-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "21/10/2621/10/2026",
-        "title": "ESIC Medical College & Hospital Varanasi",
-        "post_name": "ESIC Medical College & Hospital Varanasi Vacancy 2026 - 79 Teaching Faculty, Senior Resident and More PostsESIC Medical College & Hospital Varanasi Vacancy 2026",
-        "vacancies": "Teaching Faculty, Senior Resident and More – 79 Posts",
-        "qualification": "79 Posts",
-        "last_date": "DM, DNB, MS/MD",
-        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Recruitment_of_Teaching_Faculty_on_contract_basis_at_ESIC_Medical_College_amp_Hospital_Pandeypur_Varanasi_1792570807.pdf",
-        "apply_url": "https://esic.gov.in",
         "status": "Application Open"
     },
     {
