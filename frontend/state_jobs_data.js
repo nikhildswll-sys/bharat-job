@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-iit-kanpur-vacancy-2026-1-senior-pr-03-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "03/11/2026",
+        "title": "IIT Kanpur Vacancy 2026 - 1 Senior Project Scientist",
+        "post_name": "Senior Project Scientist",
+        "vacancies": "1 Posts",
+        "qualification": "M.E/M.Tech, M.Phil/Ph.D, M.Sc",
+        "last_date": "11-11-2026",
+        "notification_url": "https://www.iitk.ac.in/dord/project/see-sps-03-11-26.html",
+        "apply_url": "https://www.iitk.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-district-magistrate-office-shravast-03-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -399,23 +416,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "05-12-2026",
         "notification_url": "https://nduat.org/pdf/Adv.no.15%2026.pdf",
         "apply_url": "https://nduat.org/pdf/Adv.no.15%2026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-iit-kanpur-vacancy-2026-1-senior-pr-03-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "03/11/2026",
-        "title": "IIT Kanpur Vacancy 2026 - 1 Senior Project Scientist",
-        "post_name": "Senior Project Scientist",
-        "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D, M.E/M.Tech, M.Sc",
-        "last_date": "11-11-2026",
-        "notification_url": "https://www.iitk.ac.in/dord/project/see-sps-03-11-26.html",
-        "apply_url": "https://www.iitk.ac.in",
         "status": "Application Open"
     },
     {
