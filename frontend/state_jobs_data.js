@@ -1456,6 +1456,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-diat-vacancy-2026-1-part-time-gener-04-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "04/11/2026",
+        "title": "DIAT Vacancy 2026 - 1 Part-time General Duty Assistant (female)",
+        "post_name": "Part-time General Duty Assistant (female)",
+        "vacancies": "1 Posts",
+        "qualification": "Diploma",
+        "last_date": "12-11-2026",
+        "notification_url": "https://diat.ac.in/wp-content/uploads/2026/11/Advt.No_.DIAT_02_GDA.pdf",
+        "apply_url": "https://diat.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-mssc-vacancy-2026-10-office-assista-03-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1691,23 +1708,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "19-11-2026",
         "notification_url": "https://www.pdkv.ac.in/Recruitment/adacgadchiroli_corrgn_1277_031126.pdf",
         "apply_url": "https://coasonapur.pdkv.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-zilla-parishad-chandrapur-vacancy-2-03-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "03/11/2026",
-        "title": "Zilla Parishad Chandrapur Vacancy 2026 - 1 Yoga Trainer",
-        "post_name": "Yoga Trainer",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate, Diploma",
-        "last_date": "17-11-2026",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s307a9d3fed4c5ea6b17e80258dee231fa/uploads/2026/11/20261103429188822.pdf",
-        "apply_url": "https://zpchandrapur.maharashtra.gov.in/",
         "status": "Application Open"
     },
     {
