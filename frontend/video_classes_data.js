@@ -27,9 +27,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-3",
-            "title": "Current Affairs Today | 5 November 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
+            "title": "Current Affairs Today | Daily Current Affairs by Krati Ma'am",
             "channel": "Testbook",
-            "videoId": "ogm8TJdz5RU",
+            "videoId": "xJY72569gwQ",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
@@ -65,10 +65,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-ogm8TJdz5RU",
-                    "title": "Current Affairs Today | 5 November 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
+                    "id": "ca-xJY72569gwQ",
+                    "title": "Current Affairs Today | 26 October 2026 | Daily Current Affairs by Krati Ma'am",
                     "channel": "Testbook",
-                    "videoId": "ogm8TJdz5RU",
+                    "videoId": "xJY72569gwQ",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -79,10 +79,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-6trPC7Cobe0",
-                    "title": "SSC CHSL 2026 | Mock Test : 04 | GS Mock Test | Crazy Gk Trick | By Dushyant Sir",
+                    "id": "ca-IVsvl6K6Bps",
+                    "title": "Daily Current Affairs | Current Affairs Today | Crazy Gk Trick",
                     "channel": "Crazy GkTrick",
-                    "videoId": "6trPC7Cobe0",
+                    "videoId": "IVsvl6K6Bps",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -99,20 +99,6 @@ window.ROZGAR_VIDEO_CLASSES = {
             "name": "Speed Maths & Quantitative Aptitude",
             "description": "Vedic maths calculation speed, simplification short tricks, and chapterwise concept marathons.",
             "videos": [
-                {
-                    "id": "math-VYOM71ByWn4",
-                    "title": "Simplification : All Types in 1 Video 🔥 by Aditya Ranjan Sir Maths | Series Questions",
-                    "channel": "Maths WIZARD Aditya Ranjan",
-                    "videoId": "VYOM71ByWn4",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
-                    "tags": [
-                        "Maths",
-                        "Calculation Speed",
-                        "Short Tricks"
-                    ]
-                },
                 {
                     "id": "math-DWhCnFKXZII",
                     "title": "🔥Gagan Pratap Sir Maths Formula Pocket Book PDF | Hindi Medium | All Maths Formulas | FREE PDF#free",
@@ -149,20 +135,6 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "High-scoring syllogisms, blood relations, seating arrangements, and speed tricks.",
             "videos": [
                 {
-                    "id": "reas-ej5qQtIa6FA",
-                    "title": "SSC GD 2027 Maths Day 7 | Percentage (प्रतिशत) Class 07 | Deepak Sir | Maths By Deepak Sir",
-                    "channel": "RWA SSC GD 2027",
-                    "videoId": "ej5qQtIa6FA",
-                    "duration": "40:00",
-                    "views": "Top Class",
-                    "exam": "RRB NTPC, Group D, SSC CGL, Police",
-                    "tags": [
-                        "Reasoning",
-                        "Puzzles",
-                        "Logical Tricks"
-                    ]
-                },
-                {
                     "id": "reas-CFBcafSfmaY",
                     "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC Reasoning Marathon Class 2026 | NTPC Reasoning by Vinay Sir",
                     "channel": "Railway Testbook",
@@ -198,20 +170,6 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Indian Constitution, historical events, geography maps, and static general awareness.",
             "videos": [
                 {
-                    "id": "gk-yzLh11PW8j8",
-                    "title": "संविधान के सभी संशोधन एक ही Class में ! | Polity by Khan Sir | KGS Railway Exams",
-                    "channel": "KGS Railway Exams",
-                    "videoId": "yzLh11PW8j8",
-                    "duration": "48:00",
-                    "views": "Top Class",
-                    "exam": "UPSC, SSC, State PSC, Police, Railways",
-                    "tags": [
-                        "Indian Polity",
-                        "Samvidhan",
-                        "Static GK"
-                    ]
-                },
-                {
                     "id": "gk-1oZ0bydb290",
                     "title": "Asian Para Games 2026 With Memory Hints & Static GK | Daily Current Affairs Burning Issues",
                     "channel": "Parcham Classes",
@@ -246,20 +204,6 @@ window.ROZGAR_VIDEO_CLASSES = {
             "name": "English Grammar, Vocab & Comprehension",
             "description": "Essential 120 grammar rules, cloze tests, error detection, and daily root words vocabulary.",
             "videos": [
-                {
-                    "id": "eng-OBGS4We9Ybw",
-                    "title": "120 RULES OF GRAMMAR | पूरी GRAMMAR अब ​मुट्ठी में | सारे RULES एक ही VIDEO में | Nimisha Bansal",
-                    "channel": "NIMISHA BANSAL",
-                    "videoId": "OBGS4We9Ybw",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
-                },
                 {
                     "id": "eng-u_4aib3k-UI",
                     "title": "Eduquity decoded Book by neetu singh Mam Best book of english",
@@ -309,36 +253,6 @@ window.ROZGAR_VIDEO_CLASSES = {
                         "Samas",
                         "Ras Chhand"
                     ]
-                },
-                {
-                    "id": "hin-z-Sh9Rf4wHg",
-                    "title": "UPSSSC PET Hindi 2026 | PET Hindi गागर में सागर Marathon | Hindi + Gadyansh Marathon By Sachin Sir",
-                    "channel": "UPSSSC EXAMS RWA",
-                    "videoId": "z-Sh9Rf4wHg",
-                    "duration": "50:00",
-                    "views": "Top Class",
-                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
-                    "tags": [
-                        "Hindi Vyakaran",
-                        "Sandhi",
-                        "Samas",
-                        "Ras Chhand"
-                    ]
-                },
-                {
-                    "id": "hin-B7um0N07CzM",
-                    "title": "Super TET Hindi Classes | UP Primary Hindi Grammar | UP Super TET Hindi Most Expected Questions",
-                    "channel": "Teaching by Rojgar with Ankit",
-                    "videoId": "B7um0N07CzM",
-                    "duration": "50:00",
-                    "views": "Top Class",
-                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
-                    "tags": [
-                        "Hindi Vyakaran",
-                        "Sandhi",
-                        "Samas",
-                        "Ras Chhand"
-                    ]
                 }
             ]
         },
@@ -346,99 +260,13 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "computer",
             "name": "Computer Awareness & Practical",
             "description": "Tier-2 qualifying computer marathons, MS Office shortcuts, hardware, and networking basics.",
-            "videos": [
-                {
-                    "id": "comp-GKVLzuRNcds",
-                    "title": "Computer Awareness Marathon | IBPS RRB PO/Clerk 2024 Computer Marathon | RRB Computer Marathon | GBO",
-                    "channel": "Arora Educator",
-                    "videoId": "GKVLzuRNcds",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
-                    "tags": [
-                        "MS Office",
-                        "Networking",
-                        "Computer Theory"
-                    ]
-                },
-                {
-                    "id": "comp-edFzb1IMelA",
-                    "title": "RRB NTPC GRAD & UG | PYQ SERIES | GEOGRAPHY | LEC : 1 | PARMAR SIR",
-                    "channel": "PARMAR RAILWAY",
-                    "videoId": "edFzb1IMelA",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
-                    "tags": [
-                        "MS Office",
-                        "Networking",
-                        "Computer Theory"
-                    ]
-                },
-                {
-                    "id": "comp-lkC02qm0_lo",
-                    "title": "RRB NTPC | GK PYQ SERIES | अब GEOGRAPHY की बारी",
-                    "channel": "PARMAR RAILWAY",
-                    "videoId": "lkC02qm0_lo",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
-                    "tags": [
-                        "MS Office",
-                        "Networking",
-                        "Computer Theory"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "physical",
             "name": "Physical Efficiency (PET) & Medical Guide",
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
-            "videos": [
-                {
-                    "id": "phys-IAVLukLClW0",
-                    "title": "ARMY 1600 Meter Trial Running 4:30 Second में Complete कैसे करे ?",
-                    "channel": "Berhampur Physical Academy",
-                    "videoId": "IAVLukLClW0",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                },
-                {
-                    "id": "phys-6YeKi_O6Ung",
-                    "title": "1st to 5th batch Udupi District CAR/DAR Physical ಆಗಿದ್ದು ಹೇಗೆ? | Ground Report | Must Watch!",
-                    "channel": "CREATIVE-COP",
-                    "videoId": "6YeKi_O6Ung",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                },
-                {
-                    "id": "phys-x13K0hrCiUc",
-                    "title": "Hp Police bharti Nahan | boys high jump police bharti Nahan",
-                    "channel": "Himachal Se Munda",
-                    "videoId": "x13K0hrCiUc",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "form_guides",

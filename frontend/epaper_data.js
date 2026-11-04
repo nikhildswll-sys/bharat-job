@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6776619463534065859",
+      "id": "art-top-2763476954693183626",
       "category": "Jobs & Recruitment Desk",
       "title": "SBI SO Wealth Management Recruitment 2026, Check Selection Process, Interview Date, and More",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3955819699867746830",
+      "id": "art-top-6850920376119719815",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2865787400663772549",
+      "id": "art-top-8918985609418776343",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB Sweeper & Chowkidar Recruitment 2026: Apply Online from 13 October",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4805857913743799645",
+      "id": "art-top-2096816732692472415",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS CAPFIMS DEO Recruitment 2026 Notification Out, Apply Online for 23 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9032358203646913290",
+      "id": "art-top-7298237681680456196",
       "category": "Jobs & Recruitment Desk",
       "title": "JSHPS Recruitment 2026 - 637 Vacancies in Program Manager, Accountant, and other posts announced",
       "tag": "CONFIRMED",
@@ -311,33 +311,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3470026392824157548",
+      "id": "art-top-6834248949385612677",
       "category": "Jobs & Recruitment Desk",
-      "title": "SECL Recruitment 2027: Notification, Vacancy, Eligibility, Apply Online",
+      "title": "Air India Recruitment 2026 | Airport Job Vacancy 2026 | Airline Job Vacancy 2026 | Airport Job 2026 Truist Championship Leaderboard (uXqHjCBPbl)",
       "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "SECL Recruitment 2027: Notification, Vacancy, Eligibility, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Unisba Media",
+      "body": "Air India Recruitment 2026 | Airport Job Vacancy 2026 | Airline Job Vacancy 2026 | Airport Job 2026 Truist Championship Leaderboard (uXqHjCBPbl). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Careers360",
+        "Source: Unisba Media",
+        "Reported: 6 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3063513541799151940",
+      "category": "Jobs & Recruitment Desk",
+      "title": "TNPSC Group 4 Apply Online 2026 Closing Tomorrow; Check Eligibility & Direct Link Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "TNPSC Group 4 Apply Online 2026 Closing Tomorrow; Check Eligibility & Direct Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2751058330564669678",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Bank of Baroda Recruitment 2026 Notification OUT: Apply Online for 837 Deputy Manager Posts; Check Eligibility & Apply Link Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Bank of Baroda Recruitment 2026 Notification OUT: Apply Online for 837 Deputy Manager Posts; Check Eligibility & Apply Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-9216914713407642688",
+      "id": "art-edt-3390734619321497466",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card to be released today at iimcat.ac.in: Check exam schedule and steps to download hall",
       "tag": "REPORTED",
@@ -349,19 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4390436022245028640",
+      "id": "art-edt-8219715337709119196",
       "category": "Admit Cards & Exam Desk",
-      "title": "Common Admission Test 2026 Admit Card Today: Download Steps, Key Dates",
+      "title": "ICSE, ISC Improvement Exam 2026 Admit Card Soon; Check cisce.org 10th, 12th Supplementary Date Sheet Here",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Common Admission Test 2026 Admit Card Today: Download Steps, Key Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Shiksha.com",
+      "body": "ICSE, ISC Improvement Exam 2026 Admit Card Soon; Check cisce.org 10th, 12th Supplementary Date Sheet Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: NDTV",
-        "Published: 3 hours ago"
+        "Source: Shiksha.com",
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-2937884919555922265",
+      "id": "art-edt-7253608567536059",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7094853065694102912",
+      "id": "art-edt-6596904167734124796",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT Admit Card 2026: IIM Indore to Release Hall Ticket Today at iimcat.ac.in; Check Download Link, Steps and Exam Date",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CAT Admit Card 2026: IIM Indore to Release Hall Ticket Today at iimcat.ac.in; Check Download Link, Steps and Exam Date. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-5222466852853978946",
+      "id": "art-edt-6107315959066157014",
       "category": "Admit Cards & Exam Desk",
       "title": "IIM CAT Admit Card 2026 expected to release today at iimcat.ac.in, here’s how to download | Competitive Exams",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6656672168963286157",
+      "id": "art-edt-8410514435987341836",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card to be OUT TODAY @iimcat.ac.in; Check release time, download link and steps",
       "tag": "REPORTED",
@@ -409,7 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3097285310017273464",
+      "id": "art-eco-1436419222093924213",
+      "category": "Economy & Industry Hiring",
+      "title": "India's Solar Manufacturing Sector Could Create 32 Lakh Jobs By 2047",
+      "tag": "REPORTED",
+      "sources": "Sarkaritel.com",
+      "body": "India's Solar Manufacturing Sector Could Create 32 Lakh Jobs By 2047. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Sarkaritel.com",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4201267674746435294",
       "category": "Economy & Industry Hiring",
       "title": "Fairfax's $5.5 billion deal for India's IDBI Bank faces employee, political opposition",
       "tag": "REPORTED",
@@ -421,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6276876061272545208",
+      "id": "art-eco-3546566124699916182",
       "category": "Economy & Industry Hiring",
       "title": "Micron India workforce in spotlight: Employee with Rs 7–8 lakh package reportedly gets Rs 20 lakh bonus",
       "tag": "REPORTED",
@@ -433,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1877327208681517944",
+      "id": "art-eco-1837475792421269896",
       "category": "Economy & Industry Hiring",
       "title": "India’s female workforce doubles, but quality of employment remains a concern",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6219596912999103527",
+      "id": "art-eco-6070023409040450691",
       "category": "Economy & Industry Hiring",
       "title": "India's Solar Manufacturing Sector Could Generate 32 Lakh Jobs, Attract $89 Billion by 2047: ISMA",
       "tag": "REPORTED",
@@ -453,35 +465,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's Solar Manufacturing Sector Could Generate 32 Lakh Jobs, Attract $89 Billion by 2047: ISMA. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ET Government",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-1534371654012943400",
+      "id": "art-eco-8113151258290923722",
       "category": "Economy & Industry Hiring",
-      "title": "Even as unemployment falls, lack of ‘decent work’ in India",
+      "title": "India’s Solar Manufacturing Sector Targets 32.3 Lakh Jobs And USD 89 Billion Investment By 2047 ISMA Report",
       "tag": "REPORTED",
-      "sources": "The Hindu",
-      "body": "Even as unemployment falls, lack of ‘decent work’ in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "SolarQuarter",
+      "body": "India’s Solar Manufacturing Sector Targets 32.3 Lakh Jobs And USD 89 Billion Investment By 2047 ISMA Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Hindu",
-        "Timeline: 2 days ago"
+        "Source: SolarQuarter",
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-170585308301840004",
-      "category": "Economy & Industry Hiring",
-      "title": "Is AI about to destroy India’s great technology jobs machine?",
-      "tag": "REPORTED",
-      "sources": "Telegraph India",
-      "body": "Is AI about to destroy India’s great technology jobs machine?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Telegraph India",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4151311392113692596",
+      "id": "art-gov-6119776564366339475",
       "category": "Governance & Schemes Desk",
       "title": "Mega recruitment for 1,237 posts in Subordinate Services Selection Board: Opportunity to earn ₹49,600 salar...",
       "tag": "CONFIRMED",
@@ -493,7 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8663896959198123842",
+      "id": "art-gov-6389583358426159859",
+      "category": "Governance & Schemes Desk",
+      "title": "DHFWS Purba Medinipur Recruits Cluster Programme Manager Under DISHA",
+      "tag": "CONFIRMED",
+      "sources": "Elets eGov",
+      "body": "DHFWS Purba Medinipur Recruits Cluster Programme Manager Under DISHA. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Elets eGov",
+        "Update: 11 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-8246567789888761739",
       "category": "Governance & Schemes Desk",
       "title": "NCTE forms two expert panels to amend teacher recruitment rules; ITEP graduates may qualify for CTET, STET",
       "tag": "CONFIRMED",
@@ -505,31 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-94345410971989967",
-      "category": "Governance & Schemes Desk",
-      "title": "UPSSSC Junior Engineer Recruitment 2026 at Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
-      "tag": "CONFIRMED",
-      "sources": "Elets eGov",
-      "body": "UPSSSC Junior Engineer Recruitment 2026 at Uttar Pradesh Subordinate Services Selection Commission (UPSSSC). Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Elets eGov",
-        "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3136945447161759725",
-      "category": "Governance & Schemes Desk",
-      "title": "Himachal Pradesh Approves 3,100 Teacher Vacancies in CBSE-Affiliated Government Schools",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Himachal Pradesh Approves 3,100 Teacher Vacancies in CBSE-Affiliated Government Schools. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7330072686821868331",
+      "id": "art-gov-1272067825202541553",
       "category": "Governance & Schemes Desk",
       "title": "Himachal to Recruit 2,423 Teachers for CBSE-Affiliated Government Schools; Applications from November 10",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2603955448497737642",
+      "id": "art-gov-6894535258784437120",
       "category": "Governance & Schemes Desk",
       "title": "A commission under scrutiny: Kerala PSC needs a revamp, say experts",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: The New Indian Express",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3946438934091927879",
+      "category": "Governance & Schemes Desk",
+      "title": "Himachal Pradesh Approves 3,100 Teacher Vacancies in CBSE-Affiliated Government Schools",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Himachal Pradesh Approves 3,100 Teacher Vacancies in CBSE-Affiliated Government Schools. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 5 hours ago"
       ]
     }
   ]
