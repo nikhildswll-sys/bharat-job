@@ -1456,6 +1456,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-rrc-central-railway-vacancy-2026-28-04-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "04/11/2026",
+        "title": "RRC Central Railway Vacancy 2026 - 2861 Act Apprentice",
+        "post_name": "Act Apprentice",
+        "vacancies": "2861 Posts",
+        "qualification": "ITI",
+        "last_date": "02-12-2026",
+        "notification_url": "https://rrccr.com/rrwc/Files/7131ab94-6fc8-45c1-a2ed-f9191914dcbd.pdf",
+        "apply_url": "https://rrccr.com/rrwc/Files/7131ab94-6fc8-45c1-a2ed-f9191914dcbd.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-bob-vacancy-2026-837-group-head-hea-04-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1691,23 +1708,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "17-11-2026",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s307a9d3fed4c5ea6b17e80258dee231fa/uploads/2026/11/20261103429188822.pdf",
         "apply_url": "https://zpchandrapur.maharashtra.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-pdcc-bank-vacancy-2026-7-driver-03-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "03/11/2026",
-        "title": "PDCC Bank Vacancy 2026 - 7 Driver",
-        "post_name": "Driver",
-        "vacancies": "7 Posts",
-        "qualification": "7th",
-        "last_date": "17-11-2026",
-        "notification_url": "https://form-filling-bucket-1.s3.eu-north-1.amazonaws.com/chakra_pdcc/important-notices/2026_11_03_09_15_44.pdf",
-        "apply_url": "https://form-filling-bucket-1.s3.eu-north-1.amazonaws.com/chakra_pdcc/important-notices/2026_11_03_09_15_44.pdf",
         "status": "Application Open"
     },
     {
