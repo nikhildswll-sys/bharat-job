@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-alp-2026"
   ],
   "results": [
+    "bsf-hc-ro-rm-2025",
     "ssc-constable-gd-2025",
     "indian-bank-so-2026",
     "upsssc-pet-2026",
@@ -77,12 +78,11 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-technician-2026",
     "sbi-po-2026",
     "up-police-constable-2026",
-    "upsc-nda-2-2026",
-    "dsssb-primary-teacher-prt-recruitment-2025-last-date"
+    "upsc-nda-2-2026"
   ],
   "answer_keys": [
-    "ssc-constable-gd-2025",
     "bsf-hc-ro-rm-2025",
+    "ssc-constable-gd-2025",
     "upsssc-pet-2026",
     "isro-assistant-2026",
     "rrb-section-controller-03-2026",
