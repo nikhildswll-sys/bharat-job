@@ -1,6 +1,6 @@
 {
-  "updated_at": "04 November 2026, 10:51 PM",
-  "total_count": 173,
+  "updated_at": "04 November 2026, 10:55 PM",
+  "total_count": 174,
   "categories": {
     "top_news": [
       {
@@ -16,14 +16,6 @@
         "source": "Sakshi Education",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGNNNDQ3Y1loNjF2Yldmd1V5TTl5ODFkOFF5SllpdHFDdURmZmpIYzVvV2JrcTQ3dzFPeVg5Nk5iMVh6QmRXbVl3S3p5Q2p6OFpDTXhFUTljVkROdVNiWkVFcFFhQzVsWHpOOUtucmc2MTdfTzU0UHAwVkdDTEZ2OVJub1MwZHhzdDFNZk9Hb2cwYktKd2twcENjaEtWUHlfSFdtVGpRRlZDc3hvYTRFWmdheWg1bnlZVDB5U01mQ1M3UjFXX1E?oc=5",
         "time_ago": "12 hours ago",
-        "category": "top_news",
-        "image": "assets/logo-ibps.png"
-      },
-      {
-        "title": "SBI SO Wealth Management Recruitment 2026, Check Selection Process, Interview Date, and More",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONFZRNUQyeDFvS0RiSDczUjRUTTQ4SDBNaTljTEJSUVRhNTdDUkFlakFYUjFDQTVhTFktejNpQkxzRU9lX1N3WE5KRHRCMXoyUzRYcGluSzFfOUdUMXBpQ2xfYjh5V0JnalA2VUdPUkd6Q005WjRCcWd1blhqcVRnY2dhQQ?oc=5",
-        "time_ago": "16 hours ago",
         "category": "top_news",
         "image": "assets/logo-ibps.png"
       },
@@ -44,18 +36,18 @@
         "image": "assets/logo-upsc.png"
       },
       {
-        "title": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced",
-        "source": "Careers360",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02ejNqTjBMMVlpemxqcV9lYlBjUk5VSkViZ0JXQ0pFWXhLVEtoeHBNck9YbjFCWFJDNkEwMlA3ZW9NVm56dmdZaDdsWTVRVGhkYnJ0ZHFWcVQ3dXA0eDdzMXkwaWp2LWlDWWwtVVBpamhRSEp0Q2IyYg?oc=5",
-        "time_ago": "12 hours ago",
-        "category": "top_news",
-        "image": "assets/logo-defence.svg"
-      },
-      {
         "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0VllQZDJPREhiVXBoMjltNWQ5RklzUWRfNkhlSVpuMkpRNVdzeHZkd3pnZjhQdXctN1FZQ3RiMWpYdGNBS2NhNF9TOUpUX2JQQ1UxaVZXblB6bm05WC1TdXZDTXlzLUo1eFJ3Qw?oc=5",
         "time_ago": "15 hours ago",
+        "category": "top_news",
+        "image": "assets/logo-defence.svg"
+      },
+      {
+        "title": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced",
+        "source": "Careers360",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02ejNqTjBMMVlpemxqcV9lYlBjUk5VSkViZ0JXQ0pFWXhLVEtoeHBNck9YbjFCWFJDNkEwMlA3ZW9NVm56dmdZaDdsWTVRVGhkYnJ0ZHFWcVQ3dXA0eDdzMXkwaWp2LWlDWWwtVVBpamhRSEp0Q2IyYg?oc=5",
+        "time_ago": "12 hours ago",
         "category": "top_news",
         "image": "assets/logo-defence.svg"
       },
@@ -79,6 +71,14 @@
         "title": "SSC GD Score Card 2026 Out at ssc.gov.in, Download CBT Marks and Final Answer Key PDF",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1teVVHLV9jQmhDZTdjdnJPdFlLSWQ5eW9VdGJoWC1uYzgwYU0yNVdFbWRTdDFMR0hHakxtZktDLVZvZlJFQ0JCVVpmWnB3RnVERHNKZUtvbUJSSU82YzIzWk5iY05jdnYy?oc=5",
+        "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/logo-ssc.png"
+      },
+      {
+        "title": "SSC announces sub-inspector Delhi Police CBE 2, departmental typing test, CGEPT dates 2026",
+        "source": "Careers360",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVnR1eUlmVWQyTnBwSmNLUTJGYUU5UkZFTmE0b01nYlh4WThZOHRqaW9JNWVjSkRaOFdUTG5TbVBVUHNhMkxEVi12NlN1enI2SW5EZzQ3X3JlcE9WSmVzUndmVUsyU3RGdGZKMFZoVnlJYy11eVZGVXl1dmc2ckczV1ZwMXdSaUMtQXloYmx1N29WRjJpY1QxLTRWT0EwaVNWUzI2ZEZVQV9mRFJiRXZVRkZtWjdPZElhcGFoaUIzMkQ5bUVET2VYRUFVRzdKRWxoRWfSAdcBQVVfeXFMTWRQQXBpUXdEU2syeU5lemtUejIza0RwcUEwb0JROE5UWFRxTkg4bTMycFQwVWlGNkx4YVhyR093SnpGd3AzVDJxMGxwNHRrRTk0NzR4S05YS3YzaDFqWjRobFctNDZubW5VR1QzZTY5UXZSUnpjMlNiV2hiZTFQcElLV2JhWkhKcURsQWJLV2RYbG9WVk4xcVFqVGxtczd0MkJGODc2djU0NTlwcGtyNGVsRVBERlcyRVJYbDRzX1AyWE1vSW1nZGNvM1ZjNzJnVXBtVmJIelE?oc=5",
         "time_ago": "Yesterday",
         "category": "top_news",
         "image": "assets/logo-ssc.png"
@@ -111,7 +111,7 @@
         "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026 Notification Out For 05 Posts, Apply Online",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMklDd2JJLXppRHBiSENWMnZFNzBTR2JqTzNqZXhPQ0ROUnFCOGlveWU1UTJyMUhzRVJONjZMQmdjclMtOHNCdGpTcGZtRkpYaDc1N1JVMGFfRy1TLWxNdHBQT1lGcVYtU1ZxbWp3MndGbklvdk5wNmI2MUhsM2c1eHVNSlRXZWxqQmtVOTdKSUVRRlU?oc=5",
-        "time_ago": "16 hours ago",
+        "time_ago": "17 hours ago",
         "category": "top_news",
         "image": "assets/logo-upsc.png"
       },
@@ -513,7 +513,7 @@
         "title": "Sainik School Korukonda Class 6 & 9 Admission 2027-28: Apply Online, Fees & Selection Process",
         "source": "Careers360",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81N0NGX0dqM1BkR3MzVUZaajR5ZFFiNnQxeExyTFlFc09qTjZzNEhpN1RyR19peE9PdWdFS3RBXzZxYjJzOExEUXc2cXVfOFpiNU8xRFdpVHhtX3BNVHZUVzNmc1licldFc1A2Qnpzdw?oc=5",
-        "time_ago": "15 hours ago",
+        "time_ago": "16 hours ago",
         "category": "editorial",
         "image": "assets/logo-upsc.png"
       },
@@ -625,7 +625,7 @@
         "title": "KTET Admit Card​ 2026 OUT: Direct Link to Download Kerala TET Hall Ticket PDF at ktet.kerala.gov.in",
         "source": "Jagran Josh",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVE5DNmFibVB1YnhqTmV3LUZjeUVkUTMyUjBrT0ppdTBsWC1pSWlaSEY5WFlyRmIxekJmSXk1dWFBMW9PVEJBa2pUYVZJai1ad21FWTVzSjZuc2ZFOXdnT3JtSEU2bTNKbE44M0tSVHIwdzZNaThXNWQ3UUpmenRtMWJKMXFtaU5MUzZsU0IwdVJMSm5sRVhFdVlyTk1wVkxNeVhzTzE4dDgxU25LOGdndEozdkJCbmxBTG9sStIBwwFBVV95cUxQbXdaTEtRa3RhMExLVDBvT1JJamIzQWZnZHRZWTdfbU5rRmNuZEE2S0MzMVg3RGloa2VkT3VWS0dUSm9hcTU2YkFIT0tNVF8xVHU2M0ZacDc0UXRvYkgxQk90ZUNUMzlaNjMxajJJUkM3M3cxLUFyc0xtUGxWMk5pc2tyc1hPMjlXNEt2Y3lGWTdnaXR2MkVRODUzSHUtMFBFYkJtbjBESFNPUEFqclFLOEp1WmZmSm50MWpKOThQV0JQXzA?oc=5",
-        "time_ago": "11 hours ago",
+        "time_ago": "12 hours ago",
         "category": "editorial",
         "image": "assets/logo-teaching.svg"
       },
@@ -728,18 +728,10 @@
         "image": "assets/logo-upsc.png"
       },
       {
-        "title": "Canva layoffs: From free MacBooks to LinkedIn Premium, here is all laid-off employees are getting",
-        "source": "India Today",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOejJqY1hPVnV3V1l2eUtEelZEbUMxdFNWTG9Sbm5HcFQ5VHlaenZqckRMN1pfdGgzN0lQUWhXNHNZYnh3aEJGMEZhWGM4aHNaY2daU3RUeHFPUDFOcDQzaTBOalQ5NW1sYnU4MWo0S2otUk93eFJTSG5vX1ZxRksydy1acFdWeERtNmZlbGVpaHBTMnZhNFFCelhMazBoU2ZsM0ZLbVpHQVpBN0FtZnJaUGI1TUhCM0JGem44dkllVWRjQlpSV0NzWUNOLWJ6RXQxSGEtN01keDEyUkNibzJkeGxJd3c4LVhnX0ZScdIB8gFBVV95cUxPYVhHR3FtV0dFWUFKdTB5WHdzRVA0NkZjQk4yc1NpenZ1V2hGRFlWRXhWZ3VyNFVzLVU0eVNhNWZ4V01yM1RfeEFPQUVNVHYzc3haTk5zWHBTdnNOaEJ6SWRueUgxdk9ZTE1aTEVMelRENE5USEppbGY0X0t5LXhrTFFJSFlzMEtJaVZPdEdabHh0N0syWl8wU0dEbTBsVGk4LXBZdHFucHEya3lEeDcxVGt4XzNuYlRydGVwMXYyYlYzYVU4U3NpWUstdFZDWHhtWThIWHl4bnJBQVZUM0tNSUoweHdKUzNrcVlSOFozT1NMQQ?oc=5",
-        "time_ago": "18 hours ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
         "title": "‘India needs tourism, India needs jobs’: Puneet Chhatwal",
         "source": "The Week",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMW43V2p0ZFEtMkxLRmZzQVN0SnJDWTVFSXVJWE9SQWJmR3M3Y21fejV5aWljRWlYYjlmMkIwcWZkMHZQeW13WnZCZHVEd1pyNk9oWnRJUGd6LTJlVnZ0aFprbGRySzk4ekVmZklxQWJVaDhScDRwOFV4Q0l2ZzljRWE0ZXhod1h6NjBrZENOYUVISi1PZ0hUcEliRHd4R194YU1mMjFjb9IBrAFBVV95cUxPdk5jRTYwa3lqbzhyWHcyRE90SC1zdnM2NHVJOXp4NWZtVVZHR1hBVkZuNVpxZUpSM3QwM2FieUllT3hyeVlnNFdEbUkzUmhMXzNJdVRwbW92bE1wR3dmOHVPN0pFc1A4bkpOeVFRR0NCRWI2emJTa245VEYwd0ZjM0dIUlcxME1IdVZUZHo2ZmhKWThwQTBiWHM5ZmRoNVlzOWF0c3hELThrMXgt?oc=5",
-        "time_ago": "16 hours ago",
+        "time_ago": "17 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -800,6 +792,14 @@
         "image": "assets/logo-ibps.png"
       },
       {
+        "title": "Google asks employees to leave voluntarily, offers severance packages in 5 countries",
+        "source": "India Today",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNM1JRcHlJdGRzSlh6eEJlb24xTEl1c1dYNThoYlFyRDNyS3ZHS0xKRmhERWxyNGR6RVJwenJVNnU4b0Vsek53YWJUVWRUUGZqaVZ6cUpzUkJRTmVxN2FLbkIyS1BZVU1lTFZGSmROLWRYRHhTdlA0Zk92MDhvTTQ2VFc1T1c0ai1lUEZXNjVUTjhydkhyTG01Tk1hQjA5WV9zbHVSN1MwTGNQczZRS1NTbkdzUWpUeW1wSU1zekNnaTIta1BxUUdYbE55eTh4M1puMG03c1NxWHU3MWNZTWfSAeMBQVVfeXFMUENqUERfX1djWnJWYmhlQW5UNWE0M201Q2FTbjUxdFhOelhQMnhXcnowVUFjb19jaHFKNUVrMHlhcm54Um5DSVc0N1REMHhPUGF4M0gwcjdfNzBJZ1ZPczRscmdxaWhoRzgwTm5jVnlYQmNkRVlsLVJFV3ByS3F6UFMwOEVjLXVoalAyc2t5Xy02NXpXc2MyVVNYM21aaE1OWk92Tlp4eEtWQTI5RlhLZDYxYTZiZXN2Z0FvNllCRkx6Znc1T0FabGIyTlRyMWNXellZNFdBZl9wLWxZY0NsSTFTYjg?oc=5",
+        "time_ago": "12 hours ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
         "title": "India's Growth: Many Jobs, Little Employment - Jean Dreze",
         "source": "Rediff MoneyWiz",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMDI3R0VoN08xNndCRVpPT0IzYXc2czlzclFuZlVWLVZWclJvdUQ5cllLa3hTOXpyUi1IZmRuUXBpc25TdDNuUXlOd2RQaWg3Qld2bFhhZ1NMcGY2aHp6a05zeG9yOFphcmpfZFFId2c3bGZhcGVXb0Q4ODZ0LWZJcGFESHZ2YlAzYUFFLW5LdUFQWHlic2xURENZTTJGUXByTXNmMXk1eXPSAa4BQVVfeXFMT3hZMTNQR1VBT0h5aFhNRC1fNHI4N3JhdGNCd1ZYOWx4NHFISVpBcFhQcnljRDR4cmltam52R1F3QU9oYkhETURWTDVUWG1NbEk4S3ozOGNqVnUxVXlubTYxTXB2Z0MzM2doaDdjdVozSzNVdmZYSFB1dG9QM2NwLTZhX2hlLUw5RGEyak1GZ2lGYlB1N2pTMXYyN2NsZWV4U2hsSGNpNWs3NXR5Vmhn?oc=5",
@@ -808,10 +808,10 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Google asks employees to leave voluntarily, offers severance packages in 5 countries",
+        "title": "From Amazon to Meta: Why Big Tech layoffs keep coming in waves",
         "source": "India Today",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNM1JRcHlJdGRzSlh6eEJlb24xTEl1c1dYNThoYlFyRDNyS3ZHS0xKRmhERWxyNGR6RVJwenJVNnU4b0Vsek53YWJUVWRUUGZqaVZ6cUpzUkJRTmVxN2FLbkIyS1BZVU1lTFZGSmROLWRYRHhTdlA0Zk92MDhvTTQ2VFc1T1c0ai1lUEZXNjVUTjhydkhyTG01Tk1hQjA5WV9zbHVSN1MwTGNQczZRS1NTbkdzUWpUeW1wSU1zekNnaTIta1BxUUdYbE55eTh4M1puMG03c1NxWHU3MWNZTWfSAeMBQVVfeXFMUENqUERfX1djWnJWYmhlQW5UNWE0M201Q2FTbjUxdFhOelhQMnhXcnowVUFjb19jaHFKNUVrMHlhcm54Um5DSVc0N1REMHhPUGF4M0gwcjdfNzBJZ1ZPczRscmdxaWhoRzgwTm5jVnlYQmNkRVlsLVJFV3ByS3F6UFMwOEVjLXVoalAyc2t5Xy02NXpXc2MyVVNYM21aaE1OWk92Tlp4eEtWQTI5RlhLZDYxYTZiZXN2Z0FvNllCRkx6Znc1T0FabGIyTlRyMWNXellZNFdBZl9wLWxZY0NsSTFTYjg?oc=5",
-        "time_ago": "12 hours ago",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONlZOVTFHVWdOeGUtUmNJQm5ZV3lkRXVRUlFJd2lJMk1TV2VCSTF5M0xoQW1CUkYzMUJ6bXhoMmFkc2RKejRXanlJYUJVbVlsWFpOZ3g2M29hNWtTN0JDTlladDNMYThIVmx3anhVV254S2UzOGI3TmwzWV90RjUwenYtLVpTY0VrT3JkanJBcGJpa1V0bVozWXY5VkVacWtrTzFjREVQTEtfaG84Nld3M0dON0lfbGJ1QVJQcE1ZNWFUcEplVGNYbk1KONIB0AFBVV95cUxQTnplQmNZbTFyOGZQMVJENUpUNHMxaVpuUGg4OWE5QmFyNG1lY3VrMlBQdk1INWt1WG9UekFiaUgyeWN2UVN1VVp5MFgwUDhmbnRJaG5nMzhBT09wM3dOcWxNYVNTUHdNejUtbzhQMHgwWHRmWGx4V19fRVhFWEVHRmJ0bnE1ZFBqeEZpbjdIaE5vSmozZ2V3MU1ESlJJUDgzZWxSX1h5SUhKYTBTN2syekFFRTZBY2pPVVFLZ2dxQzFjWmlmaWxYV3IyZlBGSXRI?oc=5",
+        "time_ago": "2 days ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -832,10 +832,10 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "From Amazon to Meta: Why Big Tech layoffs keep coming in waves",
+        "title": "Delhi company's Diwali iPhone surprise has employees flashing million-dollar smiles",
         "source": "India Today",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONlZOVTFHVWdOeGUtUmNJQm5ZV3lkRXVRUlFJd2lJMk1TV2VCSTF5M0xoQW1CUkYzMUJ6bXhoMmFkc2RKejRXanlJYUJVbVlsWFpOZ3g2M29hNWtTN0JDTlladDNMYThIVmx3anhVV254S2UzOGI3TmwzWV90RjUwenYtLVpTY0VrT3JkanJBcGJpa1V0bVozWXY5VkVacWtrTzFjREVQTEtfaG84Nld3M0dON0lfbGJ1QVJQcE1ZNWFUcEplVGNYbk1KONIB0AFBVV95cUxQTnplQmNZbTFyOGZQMVJENUpUNHMxaVpuUGg4OWE5QmFyNG1lY3VrMlBQdk1INWt1WG9UekFiaUgyeWN2UVN1VVp5MFgwUDhmbnRJaG5nMzhBT09wM3dOcWxNYVNTUHdNejUtbzhQMHgwWHRmWGx4V19fRVhFWEVHRmJ0bnE1ZFBqeEZpbjdIaE5vSmozZ2V3MU1ESlJJUDgzZWxSX1h5SUhKYTBTN2syekFFRTZBY2pPVVFLZ2dxQzFjWmlmaWxYV3IyZlBGSXRI?oc=5",
-        "time_ago": "2 days ago",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORUZtb0FGQmM1LWFKRHQwMS1xSGdRWnJUZHI1cjNnLWJ4WDF6VnQ1cDRTMjRnazI0YkxNdDJkbldkYjJDeHVocWNENklzOElqT0VjeFlqMTk1MWFYaG9Vd2xzQTZBWElmNnJhQ1B0czdCdUZ3X0VhWTJIWm80WWNTd2sxMUlTeU5GMlVZMHZwbEl2UUVkbUViS0FNVHZHVXZtNVc1cG1tRDIxWWFQQmNxRjh0NFBqaFRKMG5IbVhVZkNXWnkzaHRIWUlicGxqLU1WckdFMWNvWkV4OG91TENfVUVYVW5rQdIB6wFBVV95cUxNUnVyUFd1TDVKbGk2STF2aEdXc2lXTzU1a2w1bEtBdm84ZW1BSzRPd1pHbnllVE9vRUlwd3FTMENCeVRiZFRINWxfQkEtZFMyWldRaWhxZk5aSG1odFdhTGR3NUlNdV9CV183ZGVXR0NuNERhU2FsN3k1Q25NZXFCMEJJME10M0NTOTBXZ1I1amVkRzIzaHJPc0lISWFJWHIyYUhIWFQzVGYwVGxBay1KVmp4N0prNmVSMHRMVzQxakd0UHNKZ2VjODlCYUVPeDhYOXp5V0l5MFh0TTVZTFRtZkgtdVFUNGxFZXl3?oc=5",
+        "time_ago": "13 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -844,14 +844,6 @@
         "source": "ET Education",
         "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMXJNV0JWeHlxUWI1a1Y5ZlBzZnpCRUdzNmFXYmdZemxweHZodzM3ZzZBQm9LWFV2T1pBMG1STk15MDgxV2s2WVFEQmNpYm9zc3dHYTgxczkwS0ZEN1d2NFVicnFpUVYweFRQYk4ya1Y3cTBJSnZlNG53Y05hVkdWb2piUjRlcl9vUFVSXzlMZVF2UUMzakhOTTJEZkpVLWpqc0hPSlBqZVlNMEhmbzhHeHF0b2hkZHIxaWxTNWViQ1Y4TEZ1Z2NiT2JXSW5rSDJCajJVMW1LYW9yYTlL0gHiAUFVX3lxTFBVTUtkSTRKaS1ZSWd3QUNYckVpaUFIMFJQcTZHcVpjXy03S0lWMGxLU2dwb2d4MWU1RW5BUkI4eFZxLXdwNHV6aC10MHg4eW5feUJJSnRhZ3cwWENwcS1QcDFfWnZ1cklwNGl0MkxmaEt4em96MXg3R01FYVNfRHRjMnVjZS1LWXlqeWpuQkhuX1RLSzg2bnkyS0FkNGVoNkZkbktqekMzel9VNTN1Qzd4cVZpenJQQ3lFVmkxbGJJbUdKbnhYSnZFa1ZSWmpHbWgyeEJiTWwwSTdfV1h4OENlZlE?oc=5",
         "time_ago": "Yesterday",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
-        "title": "Delhi company's Diwali iPhone surprise has employees flashing million-dollar smiles",
-        "source": "India Today",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORUZtb0FGQmM1LWFKRHQwMS1xSGdRWnJUZHI1cjNnLWJ4WDF6VnQ1cDRTMjRnazI0YkxNdDJkbldkYjJDeHVocWNENklzOElqT0VjeFlqMTk1MWFYaG9Vd2xzQTZBWElmNnJhQ1B0czdCdUZ3X0VhWTJIWm80WWNTd2sxMUlTeU5GMlVZMHZwbEl2UUVkbUViS0FNVHZHVXZtNVc1cG1tRDIxWWFQQmNxRjh0NFBqaFRKMG5IbVhVZkNXWnkzaHRIWUlicGxqLU1WckdFMWNvWkV4OG91TENfVUVYVW5rQdIB6wFBVV95cUxNUnVyUFd1TDVKbGk2STF2aEdXc2lXTzU1a2w1bEtBdm84ZW1BSzRPd1pHbnllVE9vRUlwd3FTMENCeVRiZFRINWxfQkEtZFMyWldRaWhxZk5aSG1odFdhTGR3NUlNdV9CV183ZGVXR0NuNERhU2FsN3k1Q25NZXFCMEJJME10M0NTOTBXZ1I1amVkRzIzaHJPc0lISWFJWHIyYUhIWFQzVGYwVGxBay1KVmp4N0prNmVSMHRMVzQxakd0UHNKZ2VjODlCYUVPeDhYOXp5V0l5MFh0TTVZTFRtZkgtdVFUNGxFZXl3?oc=5",
-        "time_ago": "13 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -912,6 +904,14 @@
         "image": "assets/news-1.jpg"
       },
       {
+        "title": "CM Adhikari announces 7,190 fresh appointments to boost 125-day rural job scheme in Bengal",
+        "source": "The Hawk",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcU5Zb3FIOVVGR191X25tWkhTZk5RU2IyQWw0MGRhd1hlUVZSSTMwdlVyTl94aEQtVHlWT3kwWU4zVzVQbV9kSlhjd3BwS3Rxdk9FbzlXZXI3aU5waThHLW4zWk9mdWpHZTdjTldpckRYUGtDbGlWNVFOWE9Cd240dU5HNGtHRzFWeXhJYmwtQUNKandYMzNveHQzRnBiMm5vampzOFpzWkxTSFdKaGh1ZkVVNm9MUEwyRWV0ODZkaEI?oc=5",
+        "time_ago": "13 hours ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
         "title": "Gujarat govt announces 3 pc DA hike for 9.69 lakh employees, pensioners ahead of Diwali",
         "source": "The Hawk",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZU9FR1B4YnloWW5zOGNCLVZfQlBkMTFMUjZTdzBTRElWZHVIWWhrWUJ0SktEUzFrZ0F3ZzI3UnNwdXNmQVpINlBCQUNFaFFFNlFrd2pBM3I4dkJLcDdXbXh2TW52T1JiZjc2T3Z2QzR1NTVqTGVaSnBUcjh0UkowalRQYl9nQjg4em5wUENGY0FvLUgtWXM5M0FmbFdKRHVsdklPVXN2ZmVKaXRwOXNPa21BX1Q3RDdtX2N3?oc=5",
@@ -946,8 +946,8 @@
       {
         "title": "7 in 10 Indian professionals plan job switch in 2027, half seek over 30% salary hike: Survey",
         "source": "Business Today",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUG9QeWphWE5XeTEwVnFYeU5HNC10U0JLZ3VQX3Z3cjM5NHlBQ2tQN29BN2pzM09oN1U4bkpmTXA2YU8tZTRYMEJBZmd6NGxBa0FlbEs0NWJJczZRRkdJVFdhT0VDWWFlZ3Q0c21kUll2amFTTFRyRWdnNldQRlVTaG5ZNUtEX0NjNnpOMWZaVUJLeHh2U2VDanVwc1hNOHdXWTZZV2ItSFhCSkRoVlBZaGJ0aE9jaXRnWjhpWFJTeVpFZk13YTlxYWg4TGJBczlPUnVHT2hRWWVYaF9HZ3NxadIB5gFBVV95cUxQR253dE0wUm5LQzdVSzJyWllhcjhPM25pZnJUSWtqUC1VTnFLdXo3aTZSX3lWS0gxRTJxWlBBSmVKQlRFT1J4SzN1d2NoZGk4ZlhDamNzd0dYTnJ6MmZDbl9vOERGRkxpTnFRM2RFLWlCWE1ScHRyaTYyTEVYVnhITVh2WkpYV0tIWFRnVFd3MXhtYlVUa0tOOHdScWs1MjV4Z3AzOGhxendwQXhGZURXUDFFeW5QU05GVG50TGNRUzE3YTlLRDFkR1QzaWNaU3FEX0p4SENyNkt2cEJwVTVyM29YX20yQQ?oc=5",
-        "time_ago": "12 hours ago",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQR253dE0wUm5LQzdVSzJyWllhcjhPM25pZnJUSWtqUC1VTnFLdXo3aTZSX3lWS0gxRTJxWlBBSmVKQlRFT1J4SzN1d2NoZGk4ZlhDamNzd0dYTnJ6MmZDbl9vOERGRkxpTnFRM2RFLWlCWE1ScHRyaTYyTEVYVnhITVh2WkpYV0tIWFRnVFd3MXhtYlVUa0tOOHdScWs1MjV4Z3AzOGhxendwQXhGZURXUDFFeW5QU05GVG50TGNRUzE3YTlLRDFkR1QzaWNaU3FEX0p4SENyNkt2cEJwVTVyM29YX20yQdIB5gFBVV95cUxQR253dE0wUm5LQzdVSzJyWllhcjhPM25pZnJUSWtqUC1VTnFLdXo3aTZSX3lWS0gxRTJxWlBBSmVKQlRFT1J4SzN1d2NoZGk4ZlhDamNzd0dYTnJ6MmZDbl9vOERGRkxpTnFRM2RFLWlCWE1ScHRyaTYyTEVYVnhITVh2WkpYV0tIWFRnVFd3MXhtYlVUa0tOOHdScWs1MjV4Z3AzOGhxendwQXhGZURXUDFFeW5QU05GVG50TGNRUzE3YTlLRDFkR1QzaWNaU3FEX0p4SENyNkt2cEJwVTVyM29YX20yQQ?oc=5",
+        "time_ago": "13 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -990,6 +990,14 @@
         "time_ago": "2 days ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "SBI SO Wealth Management Recruitment 2026, Check Selection Process, Interview Date, and More",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONFZRNUQyeDFvS0RiSDczUjRUTTQ4SDBNaTljTEJSUVRhNTdDUkFlakFYUjFDQTVhTFktejNpQkxzRU9lX1N3WE5KRHRCMXoyUzRYcGluSzFfOUdUMXBpQ2xfYjh5V0JnalA2VUdPUkd6Q005WjRCcWd1blhqcVRnY2dhQQ?oc=5",
+        "time_ago": "16 hours ago",
+        "category": "economy",
+        "image": "assets/logo-ibps.png"
       },
       {
         "title": "68% of Indian professionals to look for new jobs; 51% expect 31%+ hike",
@@ -1043,7 +1051,7 @@
         "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MZHBTY1c4Z1J0LWxuVkZoOWh5dTZUVkp0RDBPRnM2NVAyUlY0TVZJejJEa0oxX1RCSUlDU08tdWJRalVyRnU4bTBhYjFHWk0tQlVGSmNmUGkzR09yOUN1ZFFXUXBoZHRzV0Z0dl9qdmtPaDQ?oc=5",
-        "time_ago": "15 hours ago",
+        "time_ago": "1 hour ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -1197,7 +1205,7 @@
         "title": "GSSSB CCE Notification 2026 OUT for 1237 Group A & B Posts; Check Eligibility and Other Details Here",
         "source": "Jagran Josh",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV29janJFVEtxWk5CaWloaUZZMWtrWUlnbkljcG1TMTRPcWs5TUpWZmVfNTJEajNhTVZoY3pTTU04d1VsQ2o0RWZ0RGpqQnozWVlFVzhXczZLaHJFa2t6NE1INnN0aDhZaWRibkMxOU5ZRHV1OVVUc3NBck16VGZObGwzSDFxSGpjYTdQUnNieGZ6bFZqRVZoZE5RN0VEaHRLXzUxZ2pzcGhvVDZrZHB5cGg5dFhqc242TE10cVFpM2dUVmdWTEw2VU9oMkk3NVRNMHFZQlpqTmxlT04zWnfSAd4BQVVfeXFMT1dvY2pyRVRLcVpOQmlpaGlGWTFra1lJZ25JY3BtUzE0T3FrOU1KVmZlXzUyRGozYU1WaGN6U01NOHdVbENqNEVmdERqakJ6M1lZRVc4V3M2S2hyRWtrejRNSDZzdGg4WWlkYm5DMTlOWUR1dTlVVHNzQXJNelRmTmxsM0gxcUhqY2E3UFJzYnhmemxWakVWaGROUTdFRGh0S181MWdqc3Bob1Q2a2RweXBoOXRYanNuNkxNdHFRaTNnVFZnVkxMNlVPaDJJNzVUTTBxWUJaak5sZU9OM1p3?oc=5",
-        "time_ago": "12 hours ago",
+        "time_ago": "13 hours ago",
         "category": "government",
         "image": "assets/logo-defence.svg"
       },
@@ -1261,7 +1269,7 @@
         "title": "State launches digital salary advance scheme for govt employees",
         "source": "The Times of India",
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUnB5MW51NXR5ZjRuVHZ2bXVrZTExa0ZpR1I2S3B1ZmdIRzZDUEUyNXdTZXFsM2dLOTk0ZFFyQnQ5Vm1FazBORUFabWZka3NKZjVnV3hVa3J3QXhsZUFRbjlKOUtqQktodU80YjdGNzVqdFJKeERUbnpvQmMyXzgwb0l1OUtTUnY3Z0tyUFMzQ1BmdlluRVFDSjVYMUtlVkFSY2hKU3BEc2FHbUFaRDktOG5WZHhyRVhSSmdXNTQ5OWptVGgxbzY1dWtWMVh5SHdCQ0hQOdIB2gFBVV95cUxPaXpMdmd2M0tWandyWWViOXhNbGM1VGtGSlVPaXR5T0d3bmJBLU5Pc29WZ056QXpSU0dxWDRkdWlBMVlJXzFhUVdUenRmaFJqMEZJVnMxRk9SbjdhV3BQbHdQdllPTUp1dGIyaG5FOVdZTmdhdG5sZ0xfQjRGZnVyN0FwUjFUb2oyRzRQNUs4QVY3RGg1SFh0cDFxUS1MdkxYWEVuSjF2aERnQVctSHBhRVJXMXhhMWctcWVEWUZnbEtOZ2lmQkxWekNVc2tkQzMwd2JQNWRFSDRkZw?oc=5",
-        "time_ago": "6 hours ago",
+        "time_ago": "7 hours ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -1413,14 +1421,6 @@
       "image": "assets/logo-ibps.png"
     },
     {
-      "title": "SBI SO Wealth Management Recruitment 2026, Check Selection Process, Interview Date, and More",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONFZRNUQyeDFvS0RiSDczUjRUTTQ4SDBNaTljTEJSUVRhNTdDUkFlakFYUjFDQTVhTFktejNpQkxzRU9lX1N3WE5KRHRCMXoyUzRYcGluSzFfOUdUMXBpQ2xfYjh5V0JnalA2VUdPUkd6Q005WjRCcWd1blhqcVRnY2dhQQ?oc=5",
-      "time_ago": "16 hours ago",
-      "category": "top_news",
-      "image": "assets/logo-ibps.png"
-    },
-    {
       "title": "Bihar Librarian SLET Dummy Admit Card 2026 Out, पुस्तकालय अध्यक्ष पात्रता ​​एडमिट कार्ड डाउनलोड करें",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOG1rYmx0UG50d3hOY0NjVzFxTUNibVpvOFFCdHphUDE4eXQ3QVNSbkdnMXpKUU1uVEZ1TVN0eXBfNmc4OXpYeXNycGhEazNVTU5CRV9DRnU1LVRZMWtPSFd5bzg4NmYzSkgtckgtZS0zcHV2MXhrc3NLb2VvWjQ5ZU5PWW9qdw?oc=5",
@@ -1437,18 +1437,18 @@
       "image": "assets/logo-upsc.png"
     },
     {
-      "title": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced",
-      "source": "Careers360",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02ejNqTjBMMVlpemxqcV9lYlBjUk5VSkViZ0JXQ0pFWXhLVEtoeHBNck9YbjFCWFJDNkEwMlA3ZW9NVm56dmdZaDdsWTVRVGhkYnJ0ZHFWcVQ3dXA0eDdzMXkwaWp2LWlDWWwtVVBpamhRSEp0Q2IyYg?oc=5",
-      "time_ago": "12 hours ago",
-      "category": "top_news",
-      "image": "assets/logo-defence.svg"
-    },
-    {
       "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0VllQZDJPREhiVXBoMjltNWQ5RklzUWRfNkhlSVpuMkpRNVdzeHZkd3pnZjhQdXctN1FZQ3RiMWpYdGNBS2NhNF9TOUpUX2JQQ1UxaVZXblB6bm05WC1TdXZDTXlzLUo1eFJ3Qw?oc=5",
       "time_ago": "15 hours ago",
+      "category": "top_news",
+      "image": "assets/logo-defence.svg"
+    },
+    {
+      "title": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced",
+      "source": "Careers360",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02ejNqTjBMMVlpemxqcV9lYlBjUk5VSkViZ0JXQ0pFWXhLVEtoeHBNck9YbjFCWFJDNkEwMlA3ZW9NVm56dmdZaDdsWTVRVGhkYnJ0ZHFWcVQ3dXA0eDdzMXkwaWp2LWlDWWwtVVBpamhRSEp0Q2IyYg?oc=5",
+      "time_ago": "12 hours ago",
       "category": "top_news",
       "image": "assets/logo-defence.svg"
     },
@@ -1472,6 +1472,14 @@
       "title": "SSC GD Score Card 2026 Out at ssc.gov.in, Download CBT Marks and Final Answer Key PDF",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1teVVHLV9jQmhDZTdjdnJPdFlLSWQ5eW9VdGJoWC1uYzgwYU0yNVdFbWRTdDFMR0hHakxtZktDLVZvZlJFQ0JCVVpmWnB3RnVERHNKZUtvbUJSSU82YzIzWk5iY05jdnYy?oc=5",
+      "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/logo-ssc.png"
+    },
+    {
+      "title": "SSC announces sub-inspector Delhi Police CBE 2, departmental typing test, CGEPT dates 2026",
+      "source": "Careers360",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVnR1eUlmVWQyTnBwSmNLUTJGYUU5UkZFTmE0b01nYlh4WThZOHRqaW9JNWVjSkRaOFdUTG5TbVBVUHNhMkxEVi12NlN1enI2SW5EZzQ3X3JlcE9WSmVzUndmVUsyU3RGdGZKMFZoVnlJYy11eVZGVXl1dmc2ckczV1ZwMXdSaUMtQXloYmx1N29WRjJpY1QxLTRWT0EwaVNWUzI2ZEZVQV9mRFJiRXZVRkZtWjdPZElhcGFoaUIzMkQ5bUVET2VYRUFVRzdKRWxoRWfSAdcBQVVfeXFMTWRQQXBpUXdEU2syeU5lemtUejIza0RwcUEwb0JROE5UWFRxTkg4bTMycFQwVWlGNkx4YVhyR093SnpGd3AzVDJxMGxwNHRrRTk0NzR4S05YS3YzaDFqWjRobFctNDZubW5VR1QzZTY5UXZSUnpjMlNiV2hiZTFQcElLV2JhWkhKcURsQWJLV2RYbG9WVk4xcVFqVGxtczd0MkJGODc2djU0NTlwcGtyNGVsRVBERlcyRVJYbDRzX1AyWE1vSW1nZGNvM1ZjNzJnVXBtVmJIelE?oc=5",
       "time_ago": "Yesterday",
       "category": "top_news",
       "image": "assets/logo-ssc.png"
@@ -1504,7 +1512,7 @@
       "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026 Notification Out For 05 Posts, Apply Online",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMklDd2JJLXppRHBiSENWMnZFNzBTR2JqTzNqZXhPQ0ROUnFCOGlveWU1UTJyMUhzRVJONjZMQmdjclMtOHNCdGpTcGZtRkpYaDc1N1JVMGFfRy1TLWxNdHBQT1lGcVYtU1ZxbWp3MndGbklvdk5wNmI2MUhsM2c1eHVNSlRXZWxqQmtVOTdKSUVRRlU?oc=5",
-      "time_ago": "16 hours ago",
+      "time_ago": "17 hours ago",
       "category": "top_news",
       "image": "assets/logo-upsc.png"
     },
@@ -1904,7 +1912,7 @@
       "title": "Sainik School Korukonda Class 6 & 9 Admission 2027-28: Apply Online, Fees & Selection Process",
       "source": "Careers360",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81N0NGX0dqM1BkR3MzVUZaajR5ZFFiNnQxeExyTFlFc09qTjZzNEhpN1RyR19peE9PdWdFS3RBXzZxYjJzOExEUXc2cXVfOFpiNU8xRFdpVHhtX3BNVHZUVzNmc1licldFc1A2Qnpzdw?oc=5",
-      "time_ago": "15 hours ago",
+      "time_ago": "16 hours ago",
       "category": "editorial",
       "image": "assets/logo-upsc.png"
     },
@@ -2016,7 +2024,7 @@
       "title": "KTET Admit Card​ 2026 OUT: Direct Link to Download Kerala TET Hall Ticket PDF at ktet.kerala.gov.in",
       "source": "Jagran Josh",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVE5DNmFibVB1YnhqTmV3LUZjeUVkUTMyUjBrT0ppdTBsWC1pSWlaSEY5WFlyRmIxekJmSXk1dWFBMW9PVEJBa2pUYVZJai1ad21FWTVzSjZuc2ZFOXdnT3JtSEU2bTNKbE44M0tSVHIwdzZNaThXNWQ3UUpmenRtMWJKMXFtaU5MUzZsU0IwdVJMSm5sRVhFdVlyTk1wVkxNeVhzTzE4dDgxU25LOGdndEozdkJCbmxBTG9sStIBwwFBVV95cUxQbXdaTEtRa3RhMExLVDBvT1JJamIzQWZnZHRZWTdfbU5rRmNuZEE2S0MzMVg3RGloa2VkT3VWS0dUSm9hcTU2YkFIT0tNVF8xVHU2M0ZacDc0UXRvYkgxQk90ZUNUMzlaNjMxajJJUkM3M3cxLUFyc0xtUGxWMk5pc2tyc1hPMjlXNEt2Y3lGWTdnaXR2MkVRODUzSHUtMFBFYkJtbjBESFNPUEFqclFLOEp1WmZmSm50MWpKOThQV0JQXzA?oc=5",
-      "time_ago": "11 hours ago",
+      "time_ago": "12 hours ago",
       "category": "editorial",
       "image": "assets/logo-teaching.svg"
     },
@@ -2117,18 +2125,10 @@
       "image": "assets/logo-upsc.png"
     },
     {
-      "title": "Canva layoffs: From free MacBooks to LinkedIn Premium, here is all laid-off employees are getting",
-      "source": "India Today",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOejJqY1hPVnV3V1l2eUtEelZEbUMxdFNWTG9Sbm5HcFQ5VHlaenZqckRMN1pfdGgzN0lQUWhXNHNZYnh3aEJGMEZhWGM4aHNaY2daU3RUeHFPUDFOcDQzaTBOalQ5NW1sYnU4MWo0S2otUk93eFJTSG5vX1ZxRksydy1acFdWeERtNmZlbGVpaHBTMnZhNFFCelhMazBoU2ZsM0ZLbVpHQVpBN0FtZnJaUGI1TUhCM0JGem44dkllVWRjQlpSV0NzWUNOLWJ6RXQxSGEtN01keDEyUkNibzJkeGxJd3c4LVhnX0ZScdIB8gFBVV95cUxPYVhHR3FtV0dFWUFKdTB5WHdzRVA0NkZjQk4yc1NpenZ1V2hGRFlWRXhWZ3VyNFVzLVU0eVNhNWZ4V01yM1RfeEFPQUVNVHYzc3haTk5zWHBTdnNOaEJ6SWRueUgxdk9ZTE1aTEVMelRENE5USEppbGY0X0t5LXhrTFFJSFlzMEtJaVZPdEdabHh0N0syWl8wU0dEbTBsVGk4LXBZdHFucHEya3lEeDcxVGt4XzNuYlRydGVwMXYyYlYzYVU4U3NpWUstdFZDWHhtWThIWHl4bnJBQVZUM0tNSUoweHdKUzNrcVlSOFozT1NMQQ?oc=5",
-      "time_ago": "18 hours ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
       "title": "‘India needs tourism, India needs jobs’: Puneet Chhatwal",
       "source": "The Week",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMW43V2p0ZFEtMkxLRmZzQVN0SnJDWTVFSXVJWE9SQWJmR3M3Y21fejV5aWljRWlYYjlmMkIwcWZkMHZQeW13WnZCZHVEd1pyNk9oWnRJUGd6LTJlVnZ0aFprbGRySzk4ekVmZklxQWJVaDhScDRwOFV4Q0l2ZzljRWE0ZXhod1h6NjBrZENOYUVISi1PZ0hUcEliRHd4R194YU1mMjFjb9IBrAFBVV95cUxPdk5jRTYwa3lqbzhyWHcyRE90SC1zdnM2NHVJOXp4NWZtVVZHR1hBVkZuNVpxZUpSM3QwM2FieUllT3hyeVlnNFdEbUkzUmhMXzNJdVRwbW92bE1wR3dmOHVPN0pFc1A4bkpOeVFRR0NCRWI2emJTa245VEYwd0ZjM0dIUlcxME1IdVZUZHo2ZmhKWThwQTBiWHM5ZmRoNVlzOWF0c3hELThrMXgt?oc=5",
-      "time_ago": "16 hours ago",
+      "time_ago": "17 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2189,6 +2189,14 @@
       "image": "assets/logo-ibps.png"
     },
     {
+      "title": "Google asks employees to leave voluntarily, offers severance packages in 5 countries",
+      "source": "India Today",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNM1JRcHlJdGRzSlh6eEJlb24xTEl1c1dYNThoYlFyRDNyS3ZHS0xKRmhERWxyNGR6RVJwenJVNnU4b0Vsek53YWJUVWRUUGZqaVZ6cUpzUkJRTmVxN2FLbkIyS1BZVU1lTFZGSmROLWRYRHhTdlA0Zk92MDhvTTQ2VFc1T1c0ai1lUEZXNjVUTjhydkhyTG01Tk1hQjA5WV9zbHVSN1MwTGNQczZRS1NTbkdzUWpUeW1wSU1zekNnaTIta1BxUUdYbE55eTh4M1puMG03c1NxWHU3MWNZTWfSAeMBQVVfeXFMUENqUERfX1djWnJWYmhlQW5UNWE0M201Q2FTbjUxdFhOelhQMnhXcnowVUFjb19jaHFKNUVrMHlhcm54Um5DSVc0N1REMHhPUGF4M0gwcjdfNzBJZ1ZPczRscmdxaWhoRzgwTm5jVnlYQmNkRVlsLVJFV3ByS3F6UFMwOEVjLXVoalAyc2t5Xy02NXpXc2MyVVNYM21aaE1OWk92Tlp4eEtWQTI5RlhLZDYxYTZiZXN2Z0FvNllCRkx6Znc1T0FabGIyTlRyMWNXellZNFdBZl9wLWxZY0NsSTFTYjg?oc=5",
+      "time_ago": "12 hours ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
       "title": "India's Growth: Many Jobs, Little Employment - Jean Dreze",
       "source": "Rediff MoneyWiz",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMDI3R0VoN08xNndCRVpPT0IzYXc2czlzclFuZlVWLVZWclJvdUQ5cllLa3hTOXpyUi1IZmRuUXBpc25TdDNuUXlOd2RQaWg3Qld2bFhhZ1NMcGY2aHp6a05zeG9yOFphcmpfZFFId2c3bGZhcGVXb0Q4ODZ0LWZJcGFESHZ2YlAzYUFFLW5LdUFQWHlic2xURENZTTJGUXByTXNmMXk1eXPSAa4BQVVfeXFMT3hZMTNQR1VBT0h5aFhNRC1fNHI4N3JhdGNCd1ZYOWx4NHFISVpBcFhQcnljRDR4cmltam52R1F3QU9oYkhETURWTDVUWG1NbEk4S3ozOGNqVnUxVXlubTYxTXB2Z0MzM2doaDdjdVozSzNVdmZYSFB1dG9QM2NwLTZhX2hlLUw5RGEyak1GZ2lGYlB1N2pTMXYyN2NsZWV4U2hsSGNpNWs3NXR5Vmhn?oc=5",
@@ -2197,10 +2205,10 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Google asks employees to leave voluntarily, offers severance packages in 5 countries",
+      "title": "From Amazon to Meta: Why Big Tech layoffs keep coming in waves",
       "source": "India Today",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNM1JRcHlJdGRzSlh6eEJlb24xTEl1c1dYNThoYlFyRDNyS3ZHS0xKRmhERWxyNGR6RVJwenJVNnU4b0Vsek53YWJUVWRUUGZqaVZ6cUpzUkJRTmVxN2FLbkIyS1BZVU1lTFZGSmROLWRYRHhTdlA0Zk92MDhvTTQ2VFc1T1c0ai1lUEZXNjVUTjhydkhyTG01Tk1hQjA5WV9zbHVSN1MwTGNQczZRS1NTbkdzUWpUeW1wSU1zekNnaTIta1BxUUdYbE55eTh4M1puMG03c1NxWHU3MWNZTWfSAeMBQVVfeXFMUENqUERfX1djWnJWYmhlQW5UNWE0M201Q2FTbjUxdFhOelhQMnhXcnowVUFjb19jaHFKNUVrMHlhcm54Um5DSVc0N1REMHhPUGF4M0gwcjdfNzBJZ1ZPczRscmdxaWhoRzgwTm5jVnlYQmNkRVlsLVJFV3ByS3F6UFMwOEVjLXVoalAyc2t5Xy02NXpXc2MyVVNYM21aaE1OWk92Tlp4eEtWQTI5RlhLZDYxYTZiZXN2Z0FvNllCRkx6Znc1T0FabGIyTlRyMWNXellZNFdBZl9wLWxZY0NsSTFTYjg?oc=5",
-      "time_ago": "12 hours ago",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONlZOVTFHVWdOeGUtUmNJQm5ZV3lkRXVRUlFJd2lJMk1TV2VCSTF5M0xoQW1CUkYzMUJ6bXhoMmFkc2RKejRXanlJYUJVbVlsWFpOZ3g2M29hNWtTN0JDTlladDNMYThIVmx3anhVV254S2UzOGI3TmwzWV90RjUwenYtLVpTY0VrT3JkanJBcGJpa1V0bVozWXY5VkVacWtrTzFjREVQTEtfaG84Nld3M0dON0lfbGJ1QVJQcE1ZNWFUcEplVGNYbk1KONIB0AFBVV95cUxQTnplQmNZbTFyOGZQMVJENUpUNHMxaVpuUGg4OWE5QmFyNG1lY3VrMlBQdk1INWt1WG9UekFiaUgyeWN2UVN1VVp5MFgwUDhmbnRJaG5nMzhBT09wM3dOcWxNYVNTUHdNejUtbzhQMHgwWHRmWGx4V19fRVhFWEVHRmJ0bnE1ZFBqeEZpbjdIaE5vSmozZ2V3MU1ESlJJUDgzZWxSX1h5SUhKYTBTN2syekFFRTZBY2pPVVFLZ2dxQzFjWmlmaWxYV3IyZlBGSXRI?oc=5",
+      "time_ago": "2 days ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2221,10 +2229,10 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "From Amazon to Meta: Why Big Tech layoffs keep coming in waves",
+      "title": "Delhi company's Diwali iPhone surprise has employees flashing million-dollar smiles",
       "source": "India Today",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONlZOVTFHVWdOeGUtUmNJQm5ZV3lkRXVRUlFJd2lJMk1TV2VCSTF5M0xoQW1CUkYzMUJ6bXhoMmFkc2RKejRXanlJYUJVbVlsWFpOZ3g2M29hNWtTN0JDTlladDNMYThIVmx3anhVV254S2UzOGI3TmwzWV90RjUwenYtLVpTY0VrT3JkanJBcGJpa1V0bVozWXY5VkVacWtrTzFjREVQTEtfaG84Nld3M0dON0lfbGJ1QVJQcE1ZNWFUcEplVGNYbk1KONIB0AFBVV95cUxQTnplQmNZbTFyOGZQMVJENUpUNHMxaVpuUGg4OWE5QmFyNG1lY3VrMlBQdk1INWt1WG9UekFiaUgyeWN2UVN1VVp5MFgwUDhmbnRJaG5nMzhBT09wM3dOcWxNYVNTUHdNejUtbzhQMHgwWHRmWGx4V19fRVhFWEVHRmJ0bnE1ZFBqeEZpbjdIaE5vSmozZ2V3MU1ESlJJUDgzZWxSX1h5SUhKYTBTN2syekFFRTZBY2pPVVFLZ2dxQzFjWmlmaWxYV3IyZlBGSXRI?oc=5",
-      "time_ago": "2 days ago",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORUZtb0FGQmM1LWFKRHQwMS1xSGdRWnJUZHI1cjNnLWJ4WDF6VnQ1cDRTMjRnazI0YkxNdDJkbldkYjJDeHVocWNENklzOElqT0VjeFlqMTk1MWFYaG9Vd2xzQTZBWElmNnJhQ1B0czdCdUZ3X0VhWTJIWm80WWNTd2sxMUlTeU5GMlVZMHZwbEl2UUVkbUViS0FNVHZHVXZtNVc1cG1tRDIxWWFQQmNxRjh0NFBqaFRKMG5IbVhVZkNXWnkzaHRIWUlicGxqLU1WckdFMWNvWkV4OG91TENfVUVYVW5rQdIB6wFBVV95cUxNUnVyUFd1TDVKbGk2STF2aEdXc2lXTzU1a2w1bEtBdm84ZW1BSzRPd1pHbnllVE9vRUlwd3FTMENCeVRiZFRINWxfQkEtZFMyWldRaWhxZk5aSG1odFdhTGR3NUlNdV9CV183ZGVXR0NuNERhU2FsN3k1Q25NZXFCMEJJME10M0NTOTBXZ1I1amVkRzIzaHJPc0lISWFJWHIyYUhIWFQzVGYwVGxBay1KVmp4N0prNmVSMHRMVzQxakd0UHNKZ2VjODlCYUVPeDhYOXp5V0l5MFh0TTVZTFRtZkgtdVFUNGxFZXl3?oc=5",
+      "time_ago": "13 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2233,14 +2241,6 @@
       "source": "ET Education",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMXJNV0JWeHlxUWI1a1Y5ZlBzZnpCRUdzNmFXYmdZemxweHZodzM3ZzZBQm9LWFV2T1pBMG1STk15MDgxV2s2WVFEQmNpYm9zc3dHYTgxczkwS0ZEN1d2NFVicnFpUVYweFRQYk4ya1Y3cTBJSnZlNG53Y05hVkdWb2piUjRlcl9vUFVSXzlMZVF2UUMzakhOTTJEZkpVLWpqc0hPSlBqZVlNMEhmbzhHeHF0b2hkZHIxaWxTNWViQ1Y4TEZ1Z2NiT2JXSW5rSDJCajJVMW1LYW9yYTlL0gHiAUFVX3lxTFBVTUtkSTRKaS1ZSWd3QUNYckVpaUFIMFJQcTZHcVpjXy03S0lWMGxLU2dwb2d4MWU1RW5BUkI4eFZxLXdwNHV6aC10MHg4eW5feUJJSnRhZ3cwWENwcS1QcDFfWnZ1cklwNGl0MkxmaEt4em96MXg3R01FYVNfRHRjMnVjZS1LWXlqeWpuQkhuX1RLSzg2bnkyS0FkNGVoNkZkbktqekMzel9VNTN1Qzd4cVZpenJQQ3lFVmkxbGJJbUdKbnhYSnZFa1ZSWmpHbWgyeEJiTWwwSTdfV1h4OENlZlE?oc=5",
       "time_ago": "Yesterday",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
-      "title": "Delhi company's Diwali iPhone surprise has employees flashing million-dollar smiles",
-      "source": "India Today",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORUZtb0FGQmM1LWFKRHQwMS1xSGdRWnJUZHI1cjNnLWJ4WDF6VnQ1cDRTMjRnazI0YkxNdDJkbldkYjJDeHVocWNENklzOElqT0VjeFlqMTk1MWFYaG9Vd2xzQTZBWElmNnJhQ1B0czdCdUZ3X0VhWTJIWm80WWNTd2sxMUlTeU5GMlVZMHZwbEl2UUVkbUViS0FNVHZHVXZtNVc1cG1tRDIxWWFQQmNxRjh0NFBqaFRKMG5IbVhVZkNXWnkzaHRIWUlicGxqLU1WckdFMWNvWkV4OG91TENfVUVYVW5rQdIB6wFBVV95cUxNUnVyUFd1TDVKbGk2STF2aEdXc2lXTzU1a2w1bEtBdm84ZW1BSzRPd1pHbnllVE9vRUlwd3FTMENCeVRiZFRINWxfQkEtZFMyWldRaWhxZk5aSG1odFdhTGR3NUlNdV9CV183ZGVXR0NuNERhU2FsN3k1Q25NZXFCMEJJME10M0NTOTBXZ1I1amVkRzIzaHJPc0lISWFJWHIyYUhIWFQzVGYwVGxBay1KVmp4N0prNmVSMHRMVzQxakd0UHNKZ2VjODlCYUVPeDhYOXp5V0l5MFh0TTVZTFRtZkgtdVFUNGxFZXl3?oc=5",
-      "time_ago": "13 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2301,6 +2301,14 @@
       "image": "assets/news-1.jpg"
     },
     {
+      "title": "CM Adhikari announces 7,190 fresh appointments to boost 125-day rural job scheme in Bengal",
+      "source": "The Hawk",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcU5Zb3FIOVVGR191X25tWkhTZk5RU2IyQWw0MGRhd1hlUVZSSTMwdlVyTl94aEQtVHlWT3kwWU4zVzVQbV9kSlhjd3BwS3Rxdk9FbzlXZXI3aU5waThHLW4zWk9mdWpHZTdjTldpckRYUGtDbGlWNVFOWE9Cd240dU5HNGtHRzFWeXhJYmwtQUNKandYMzNveHQzRnBiMm5vampzOFpzWkxTSFdKaGh1ZkVVNm9MUEwyRWV0ODZkaEI?oc=5",
+      "time_ago": "13 hours ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
       "title": "Gujarat govt announces 3 pc DA hike for 9.69 lakh employees, pensioners ahead of Diwali",
       "source": "The Hawk",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZU9FR1B4YnloWW5zOGNCLVZfQlBkMTFMUjZTdzBTRElWZHVIWWhrWUJ0SktEUzFrZ0F3ZzI3UnNwdXNmQVpINlBCQUNFaFFFNlFrd2pBM3I4dkJLcDdXbXh2TW52T1JiZjc2T3Z2QzR1NTVqTGVaSnBUcjh0UkowalRQYl9nQjg4em5wUENGY0FvLUgtWXM5M0FmbFdKRHVsdklPVXN2ZmVKaXRwOXNPa21BX1Q3RDdtX2N3?oc=5",
@@ -2335,8 +2343,8 @@
     {
       "title": "7 in 10 Indian professionals plan job switch in 2027, half seek over 30% salary hike: Survey",
       "source": "Business Today",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUG9QeWphWE5XeTEwVnFYeU5HNC10U0JLZ3VQX3Z3cjM5NHlBQ2tQN29BN2pzM09oN1U4bkpmTXA2YU8tZTRYMEJBZmd6NGxBa0FlbEs0NWJJczZRRkdJVFdhT0VDWWFlZ3Q0c21kUll2amFTTFRyRWdnNldQRlVTaG5ZNUtEX0NjNnpOMWZaVUJLeHh2U2VDanVwc1hNOHdXWTZZV2ItSFhCSkRoVlBZaGJ0aE9jaXRnWjhpWFJTeVpFZk13YTlxYWg4TGJBczlPUnVHT2hRWWVYaF9HZ3NxadIB5gFBVV95cUxQR253dE0wUm5LQzdVSzJyWllhcjhPM25pZnJUSWtqUC1VTnFLdXo3aTZSX3lWS0gxRTJxWlBBSmVKQlRFT1J4SzN1d2NoZGk4ZlhDamNzd0dYTnJ6MmZDbl9vOERGRkxpTnFRM2RFLWlCWE1ScHRyaTYyTEVYVnhITVh2WkpYV0tIWFRnVFd3MXhtYlVUa0tOOHdScWs1MjV4Z3AzOGhxendwQXhGZURXUDFFeW5QU05GVG50TGNRUzE3YTlLRDFkR1QzaWNaU3FEX0p4SENyNkt2cEJwVTVyM29YX20yQQ?oc=5",
-      "time_ago": "12 hours ago",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQR253dE0wUm5LQzdVSzJyWllhcjhPM25pZnJUSWtqUC1VTnFLdXo3aTZSX3lWS0gxRTJxWlBBSmVKQlRFT1J4SzN1d2NoZGk4ZlhDamNzd0dYTnJ6MmZDbl9vOERGRkxpTnFRM2RFLWlCWE1ScHRyaTYyTEVYVnhITVh2WkpYV0tIWFRnVFd3MXhtYlVUa0tOOHdScWs1MjV4Z3AzOGhxendwQXhGZURXUDFFeW5QU05GVG50TGNRUzE3YTlLRDFkR1QzaWNaU3FEX0p4SENyNkt2cEJwVTVyM29YX20yQdIB5gFBVV95cUxQR253dE0wUm5LQzdVSzJyWllhcjhPM25pZnJUSWtqUC1VTnFLdXo3aTZSX3lWS0gxRTJxWlBBSmVKQlRFT1J4SzN1d2NoZGk4ZlhDamNzd0dYTnJ6MmZDbl9vOERGRkxpTnFRM2RFLWlCWE1ScHRyaTYyTEVYVnhITVh2WkpYV0tIWFRnVFd3MXhtYlVUa0tOOHdScWs1MjV4Z3AzOGhxendwQXhGZURXUDFFeW5QU05GVG50TGNRUzE3YTlLRDFkR1QzaWNaU3FEX0p4SENyNkt2cEJwVTVyM29YX20yQQ?oc=5",
+      "time_ago": "13 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2379,6 +2387,14 @@
       "time_ago": "2 days ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "SBI SO Wealth Management Recruitment 2026, Check Selection Process, Interview Date, and More",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONFZRNUQyeDFvS0RiSDczUjRUTTQ4SDBNaTljTEJSUVRhNTdDUkFlakFYUjFDQTVhTFktejNpQkxzRU9lX1N3WE5KRHRCMXoyUzRYcGluSzFfOUdUMXBpQ2xfYjh5V0JnalA2VUdPUkd6Q005WjRCcWd1blhqcVRnY2dhQQ?oc=5",
+      "time_ago": "16 hours ago",
+      "category": "economy",
+      "image": "assets/logo-ibps.png"
     },
     {
       "title": "68% of Indian professionals to look for new jobs; 51% expect 31%+ hike",
@@ -2432,7 +2448,7 @@
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MZHBTY1c4Z1J0LWxuVkZoOWh5dTZUVkp0RDBPRnM2NVAyUlY0TVZJejJEa0oxX1RCSUlDU08tdWJRalVyRnU4bTBhYjFHWk0tQlVGSmNmUGkzR09yOUN1ZFFXUXBoZHRzV0Z0dl9qdmtPaDQ?oc=5",
-      "time_ago": "15 hours ago",
+      "time_ago": "1 hour ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2584,7 +2600,7 @@
       "title": "GSSSB CCE Notification 2026 OUT for 1237 Group A & B Posts; Check Eligibility and Other Details Here",
       "source": "Jagran Josh",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV29janJFVEtxWk5CaWloaUZZMWtrWUlnbkljcG1TMTRPcWs5TUpWZmVfNTJEajNhTVZoY3pTTU04d1VsQ2o0RWZ0RGpqQnozWVlFVzhXczZLaHJFa2t6NE1INnN0aDhZaWRibkMxOU5ZRHV1OVVUc3NBck16VGZObGwzSDFxSGpjYTdQUnNieGZ6bFZqRVZoZE5RN0VEaHRLXzUxZ2pzcGhvVDZrZHB5cGg5dFhqc242TE10cVFpM2dUVmdWTEw2VU9oMkk3NVRNMHFZQlpqTmxlT04zWnfSAd4BQVVfeXFMT1dvY2pyRVRLcVpOQmlpaGlGWTFra1lJZ25JY3BtUzE0T3FrOU1KVmZlXzUyRGozYU1WaGN6U01NOHdVbENqNEVmdERqakJ6M1lZRVc4V3M2S2hyRWtrejRNSDZzdGg4WWlkYm5DMTlOWUR1dTlVVHNzQXJNelRmTmxsM0gxcUhqY2E3UFJzYnhmemxWakVWaGROUTdFRGh0S181MWdqc3Bob1Q2a2RweXBoOXRYanNuNkxNdHFRaTNnVFZnVkxMNlVPaDJJNzVUTTBxWUJaak5sZU9OM1p3?oc=5",
-      "time_ago": "12 hours ago",
+      "time_ago": "13 hours ago",
       "category": "government",
       "image": "assets/logo-defence.svg"
     },
@@ -2648,7 +2664,7 @@
       "title": "State launches digital salary advance scheme for govt employees",
       "source": "The Times of India",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUnB5MW51NXR5ZjRuVHZ2bXVrZTExa0ZpR1I2S3B1ZmdIRzZDUEUyNXdTZXFsM2dLOTk0ZFFyQnQ5Vm1FazBORUFabWZka3NKZjVnV3hVa3J3QXhsZUFRbjlKOUtqQktodU80YjdGNzVqdFJKeERUbnpvQmMyXzgwb0l1OUtTUnY3Z0tyUFMzQ1BmdlluRVFDSjVYMUtlVkFSY2hKU3BEc2FHbUFaRDktOG5WZHhyRVhSSmdXNTQ5OWptVGgxbzY1dWtWMVh5SHdCQ0hQOdIB2gFBVV95cUxPaXpMdmd2M0tWandyWWViOXhNbGM1VGtGSlVPaXR5T0d3bmJBLU5Pc29WZ056QXpSU0dxWDRkdWlBMVlJXzFhUVdUenRmaFJqMEZJVnMxRk9SbjdhV3BQbHdQdllPTUp1dGIyaG5FOVdZTmdhdG5sZ0xfQjRGZnVyN0FwUjFUb2oyRzRQNUs4QVY3RGg1SFh0cDFxUS1MdkxYWEVuSjF2aERnQVctSHBhRVJXMXhhMWctcWVEWUZnbEtOZ2lmQkxWekNVc2tkQzMwd2JQNWRFSDRkZw?oc=5",
-      "time_ago": "6 hours ago",
+      "time_ago": "7 hours ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
