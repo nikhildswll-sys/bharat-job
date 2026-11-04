@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "04 Nov 2026 | 05:51 AM IST",
+    "timestamp": "04 Nov 2026 | 06:01 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -53,63 +53,63 @@ window.ROZGAR_MARKET = {
             "code": "USD",
             "symbol": "$",
             "rate": 94.73,
-            "change": "-0.16",
-            "percent": "-0.17%",
-            "is_up": false
+            "change": "+0.00",
+            "percent": "+0.00%",
+            "is_up": true
         },
         {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 106.04,
-            "change": "-0.18",
-            "percent": "-0.17%",
-            "is_up": false
+            "rate": 106.33,
+            "change": "+0.29",
+            "percent": "+0.27%",
+            "is_up": true
         },
         {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 127.06,
-            "change": "-0.16",
-            "percent": "-0.13%",
-            "is_up": false
+            "rate": 127.32,
+            "change": "+0.27",
+            "percent": "+0.21%",
+            "is_up": true
         },
         {
             "name": "UAE Dirham (AED)",
             "code": "AED",
             "symbol": "د.إ",
             "rate": 25.75,
-            "change": "-0.04",
-            "percent": "-0.17%",
-            "is_up": false
+            "change": "+0.00",
+            "percent": "+0.00%",
+            "is_up": true
         },
         {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 67.61,
-            "change": "-0.19",
-            "percent": "-0.28%",
-            "is_up": false
+            "rate": 67.68,
+            "change": "+0.07",
+            "percent": "+0.10%",
+            "is_up": true
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 65.99,
-            "change": "-0.40",
-            "percent": "-0.60%",
-            "is_up": false
+            "rate": 66.03,
+            "change": "+0.04",
+            "percent": "+0.07%",
+            "is_up": true
         },
         {
             "name": "Singapore Dollar (SGD)",
             "code": "SGD",
             "symbol": "S$",
-            "rate": 73.94,
-            "change": "-0.25",
-            "percent": "-0.33%",
-            "is_up": false
+            "rate": 74.01,
+            "change": "+0.08",
+            "percent": "+0.10%",
+            "is_up": true
         },
         {
             "name": "Saudi Riyal (SAR)",
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹137,910",
-            "raw_price": 137910.0,
-            "percent": "+0.12%",
+            "price": "₹137,720",
+            "raw_price": 137720.0,
+            "percent": "+0.15%",
             "is_up": true
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹126,330",
-            "raw_price": 126330.0,
-            "percent": "+0.12%",
+            "price": "₹126,150",
+            "raw_price": 126150.0,
+            "percent": "+0.15%",
             "is_up": true
         },
         {
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "+0.21%",
+            "percent": "+0.13%",
             "is_up": true
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$104.18 (₹9,869)",
-            "raw_price": 104.18,
-            "percent": "+0.56%",
+            "price": "$104.16 (₹9,867)",
+            "raw_price": 104.16,
+            "percent": "+0.54%",
             "is_up": true
         }
     ],
