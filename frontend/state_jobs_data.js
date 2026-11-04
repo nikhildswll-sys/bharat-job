@@ -669,8 +669,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Panel Lawyer – 55 Posts",
         "qualification": "55 Posts",
         "last_date": "Other",
-        "notification_url": "https://bpsc.bih.nic.in",
-        "apply_url": "https://bpsc.bih.nic.in",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec05fd4c2dc64ccb8496e6f1f94c85f3/uploads/2026/10/2026101640-1.pdf",
+        "apply_url": "https://gaya.dcourts.gov.in",
         "status": "Application Open"
     },
     {
