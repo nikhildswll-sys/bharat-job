@@ -90,143 +90,143 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
-      "recruitment": "Supreme Court of India SCI Junior Court Attendant JCA Recruitment 2026 Exam for 130 Post",
-      "posts": "Check Notice",
-      "key_date": "25/11/2026",
-      "site": "Supreme Court of India SCI Jun",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "Railway RRB Station Master CEN 08/2026 Recruitment 2026 Apply Online for 1250 Post",
-      "posts": "1250 Post",
-      "key_date": "25/11/2026",
-      "site": "Indian Railways (RRB/RRC)",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "Uttar Pradesh UPESSC UP Trained Graduate Teacher (TGT Teacher) Recruitment 2026 : Apply Online Form 2026 for 17735 Post",
-      "posts": "17735 Post",
-      "key_date": "23/11/2026",
-      "site": "Uttar Pradesh Education Servic",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "UPPSC Samiksha Adhikari / Sahayak Samiksha Adhikari RO / ARO Recruitment 2026 Online Form for 501 Post",
-      "posts": "Check Notification",
-      "key_date": "26/11/2026",
+      "recruitment": "UPPSC Various Posts Recruitment 2026",
+      "posts": "25 Posts",
+      "key_date": "04 December 2026",
       "site": "Uttar Pradesh Public Service C",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Uttar Pradesh UPESSC UP Primary Teacher Recruitment 2026 : Apply Online for 12405 Post",
-      "posts": "12405 Post",
-      "key_date": "28/10/2026",
-      "site": "Staff Selection Commission (SS",
+      "recruitment": "Rajasthan Safai Karmchari Recruitment 2026",
+      "posts": "24,752 Posts",
+      "key_date": "28 October 2026 Extended",
+      "site": "Local Self Government Departme",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Delhi DSSSB Delhi District Courts Various Post Advt. No. 04/2026 Recruitment 2026 Apply Online for 641 Post",
-      "posts": "Check Notification",
-      "key_date": "04/11/2026",
-      "site": "Delhi DSSSB Delhi District Cou",
+      "recruitment": "UPESSC PRT Assistant Teacher Recruitment 2026",
+      "posts": "12,405 Posts",
+      "key_date": "28 October 2026 Extended",
+      "site": "UPESSC",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Railway RRB Non Technical Popular Categories NTPC Graduate Level CEN 06/2026 Recruitment 2026 for 3548 Post",
-      "posts": "3548 Post",
-      "key_date": "06/11/2026",
-      "site": "Indian Railways (RRB/RRC)",
+      "recruitment": "DSSSB Delhi District Court Various Post Recruitment 2026",
+      "posts": "641 Posts",
+      "key_date": "04 November 2026",
+      "site": "DSSSB Delhi District Court Var",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Railway RRB Non Technical Popular Categories NTPC 10+2 Under Graduate Level CEN 07/2026 Recruitment 2026 for 1688 Post",
-      "posts": "1688 Post",
-      "key_date": "13/11/2026",
-      "site": "Indian Railways (RRB/RRC)",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "UPSSSC Combined Junior Engineer (Mechanical) Main Examination 2026 Apply Online for 1156 Post",
-      "posts": "1156 Post",
-      "key_date": "25/11/2026",
-      "site": "Staff Selection Commission (SS",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "NTA CSIR UGC NET December 2026 : Apply Online Form",
-      "posts": "Check Notice",
-      "key_date": "05/11/2026",
-      "site": "NTA CSIR UGC NET December 2026",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "BCECEB Bihar Senior Resident & Tutor Recruitment 2026 Apply Online for 575 Post",
-      "posts": "Check Notification",
-      "key_date": "23/11/2026",
-      "site": "BCECEB Bihar Senior Resident &",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "Armed Force Medical Service As a Short Service Commissioned (SSC) Medical Officer Recruitment 2026 Apply Online for 120 Post",
-      "posts": "Check Notification",
-      "key_date": "18/11/2026",
-      "site": "Staff Selection Commission (SS",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "Rail India Technical and Economic Service Assistant Manager Recruitment 2026 for 27 Post Apply Online",
-      "posts": "Check Notification",
-      "key_date": "20/11/2026",
-      "site": "Rail India Technical and Econo",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "AEES Teaching Various Post Recruitment 2026 Apply Online",
-      "posts": "Check Notification",
-      "key_date": "22/11/2026",
-      "site": "AEES Teaching Various Post",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "ONGC Various Trade Apprentice Recruitment 2026 Apply Online for 3047 Post",
-      "posts": "Check Notification",
-      "key_date": "20/11/2026",
-      "site": "ONGC Various Trade Apprentice",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "Railway RRB Ministerial and Isolated Post CEN 09/2026 Recruitment 2026",
-      "posts": "Check Notification",
-      "key_date": "04/12/2026",
+      "recruitment": "RRB NTPC 10+2 UG Recruitment 2026",
+      "posts": "1688 Posts",
+      "key_date": "13 November 2026",
       "site": "Railway Recruitment Board (RRB",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Dr. RMLIMS Lucknow Non Teaching Various Group B & C Post Recruitment 2026 Apply Online",
-      "posts": "Check Notification",
-      "key_date": "20/11/2026",
-      "site": "Dr. RMLIMS Lucknow Non Teachin",
+      "recruitment": "Railway RRC CR Apprentice Recruitment 2026",
+      "posts": "51 Post",
+      "key_date": "09 April 2026",
+      "site": "Railway Recruitment Board (RRB",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UPSSSC Stenographer Recruitment 2023 Result, Skill Test Result, Document Upload 2026",
-      "posts": "Check Notification",
-      "key_date": "06/11/2023",
+      "recruitment": "Indian Bank Apprentice Admit Card 2025",
+      "posts": "1500 Posts",
+      "key_date": "07 August 2025",
+      "site": "Indian Bank Apprentice Admit C",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "Bihar Vidhan Sabha Office Attendant Recruitment 2026",
+      "posts": "05 Posts",
+      "key_date": "06 December 2026",
+      "site": "Bihar Vidhan Sabha Office Atte",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "Bihar Vidhan Sabha Junior Secretariat Assistant JSA Recruitment 2026",
+      "posts": "15 Posts",
+      "key_date": "06 December 2026",
+      "site": "Bihar Vidhan Sabha Junior Secr",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "IOCL WR Apprentice Recruitment 2026",
+      "posts": "325 Posts",
+      "key_date": "04 November 2026",
+      "site": "IOCL WR Apprentice",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UPSSSC Sports Directorate Recruitment 2026",
+      "posts": "108 Posts",
+      "key_date": "04 November 2026",
       "site": "Staff Selection Commission (SS",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UPSSSC Stenographer Recruitment 2024 Result, Skill Test Result, Document Upload 2026",
-      "posts": "Check Notification",
-      "key_date": "25/01/2025",
+      "recruitment": "UPSSSC Junior Engineer JE (Mechanical) Recruitment 2026",
+      "posts": "1156 Posts",
+      "key_date": "25 November 2026",
       "site": "Staff Selection Commission (SS",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "ISRO URSC Technician and Driver Recruitment 2026 Apply Online for 61 Post",
-      "posts": "Check Notification",
-      "key_date": "13/11/2026",
-      "site": "Indian Space Research Organisa",
+      "recruitment": "RRB NTPC Graduate Level Recruitment 2026",
+      "posts": "3548 Posts",
+      "key_date": "06 November 2026",
+      "site": "RRB",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "AFCAT 01/2027 Recruitment 2026",
+      "posts": "379 Posts",
+      "key_date": "11 December 2026",
+      "site": "AFCAT 01/2027",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "Bihar BCECEB Sr. Resident/ Tutor Phase-III Recruitment 2026",
+      "posts": "575 Posts",
+      "key_date": "23 November 2026",
+      "site": "Bihar BCECEB Sr. Resident/ Tut",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UPESSC UP TGT Recruitment 2026",
+      "posts": "17,735 Posts",
+      "key_date": "23 November 2026",
+      "site": "Staff Selection Commission (SS",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "PGCIL Engineer Trainee Recruitment 2026",
+      "posts": "319 Posts",
+      "key_date": "18 November 2026",
+      "site": "PGCIL Engineer Trainee",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "Semi Conductor SCL Various Post Recruitment 2026",
+      "posts": "83 Posts",
+      "key_date": "30 November 2026",
+      "site": "Semi Conductor SCL Various Pos",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "Supreme Court SCI Court Assistant Recruitment 2026",
+      "posts": "15 Posts",
+      "key_date": "24 November 2026",
+      "site": "Supreme Court of India (SCI)",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "Railway RRB Station Master Recruitment 2026",
+      "posts": "1265 Posts",
+      "key_date": "25 November 2026",
+      "site": "Railway Recruitment Board (RRB",
       "tag": "CONFIRMED"
     }
   ],
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-883875394490963745",
+      "id": "art-top-1422389738681196834",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026: Notification Released for 1,500 Apprentice Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8275764517476724392",
+      "id": "art-top-8067730776543247870",
       "category": "Jobs & Recruitment Desk",
       "title": "SBI SO Wealth Management Recruitment 2026, Check Selection Process, Interview Date, and More",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-474882913867324816",
+      "id": "art-top-1103389153420730622",
       "category": "Jobs & Recruitment Desk",
       "title": "Bihar Librarian SLET Dummy Admit Card 2026 Out, पुस्तकालय अध्यक्ष पात्रता ​​एडमिट कार्ड डाउनलोड करें",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3147117337066107203",
+      "id": "art-top-5848669364771157186",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2528863577491758406",
+      "id": "art-top-3948433191530168139",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-602610695956610796",
+      "id": "art-top-3081851876704380181",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7367833323930385391",
+      "id": "art-top-6365437833613469031",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB Sweeper & Chowkidar Recruitment 2026: Apply Online from 13 October",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3948757192803317990",
+      "id": "art-edt-1525735303838508660",
       "category": "Admit Cards & Exam Desk",
       "title": "KTET admit card 2026 released for November 14, 15 exams: Check direct link to download hall tickets here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2589395510241546385",
+      "id": "art-edt-4506487317286768804",
       "category": "Admit Cards & Exam Desk",
       "title": "Why CAT 2026 Admit Card Release Date Has Been Postponed To November 6? Check how to download hall ticket",
       "tag": "REPORTED",
@@ -361,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4876563153949383376",
+      "id": "art-edt-2759635025936425068",
+      "category": "Admit Cards & Exam Desk",
+      "title": "ICSE, ISC Improvement Exam 2026 Admit Card Soon; Check cisce.org 10th, 12th Supplementary Date Sheet Here",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "ICSE, ISC Improvement Exam 2026 Admit Card Soon; Check cisce.org 10th, 12th Supplementary Date Sheet Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8440082181982130623",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore postpones hall ticket release to November 6",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4008228320853281095",
+      "id": "art-edt-4509340112036638981",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4",
       "tag": "REPORTED",
@@ -381,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 14 hours ago"
+        "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-edt-1319512758906691247",
+      "id": "art-edt-646775582408512501",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: Hall ticket download begins November 6, check steps and exam details here",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3718422887408141696",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CAT 2026 admit card release postponed, check details here",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "CAT 2026 admit card release postponed, check details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6679091645979092563",
+      "id": "art-eco-6980788382983637452",
       "category": "Economy & Industry Hiring",
       "title": "Five years or nothing? India's gratuity rules need to catch up with evolving job market",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8610671736710524864",
+      "id": "art-eco-1719053052185756872",
       "category": "Economy & Industry Hiring",
       "title": "Canva layoffs: From free MacBooks to LinkedIn Premium, here is all laid-off employees are getting",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7725581451374674728",
+      "id": "art-eco-9121519523641791815",
       "category": "Economy & Industry Hiring",
       "title": "India’s female workforce doubles, but quality of employment remains a concern",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6464628100780315223",
+      "id": "art-eco-4934411047803276550",
       "category": "Economy & Industry Hiring",
       "title": "Is AI about to destroy India’s great technology jobs machine?",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1475745504325107381",
+      "id": "art-eco-2065531295613821736",
       "category": "Economy & Industry Hiring",
       "title": "‘India needs tourism, India needs jobs’: Puneet Chhatwal",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7980518567134018528",
+      "id": "art-eco-5575606107126352193",
       "category": "Economy & Industry Hiring",
       "title": "Google expands voluntary buyouts to 5 more countries after hiring spree: Is India included?",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1880530909955571006",
+      "id": "art-gov-4879182693470681377",
       "category": "Governance & Schemes Desk",
       "title": "Big Update For Teachers Eyeing Govt Jobs: NCTE Plans To Change Eligibility Tests Criteria",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1275574896711908015",
+      "id": "art-gov-7726196428479781903",
       "category": "Governance & Schemes Desk",
       "title": "Mega recruitment for 1,237 posts in Subordinate Services Selection Board: Opportunity to earn ₹49,600 salar...",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6680003278625440016",
+      "id": "art-gov-7979734623820841666",
       "category": "Governance & Schemes Desk",
       "title": "UPSSSC Junior Engineer Recruitment 2026 at Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3288450241274168834",
+      "id": "art-gov-781663210435056638",
       "category": "Governance & Schemes Desk",
       "title": "Himachal to Recruit 2,423 Teachers for CBSE-Affiliated Government Schools; Applications from November 10",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2497797008568007473",
+      "id": "art-gov-4398366996152848553",
       "category": "Governance & Schemes Desk",
       "title": "Health and care sector latest developments",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2194232206485363649",
+      "id": "art-gov-1694782507467938270",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Jal Board Member Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
