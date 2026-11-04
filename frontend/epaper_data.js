@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts",
+    "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "Adda247 • 04 November 2026",
-    "content": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,12 +246,12 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2241579554214474409",
+      "id": "art-top-3830332124073673950",
       "category": "Jobs & Recruitment Desk",
-      "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
+      "title": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
         "Reported: 3 hours ago",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7866179389766345399",
+      "id": "art-top-4128532475117852588",
       "category": "Jobs & Recruitment Desk",
       "title": "SBI SO Wealth Management Recruitment 2026, Check Selection Process, Interview Date, and More",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1910665262960096383",
+      "id": "art-top-6602896111177193422",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB Sweeper & Chowkidar Recruitment 2026: Apply Online from 13 October",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DSSSB Sweeper & Chowkidar Recruitment 2026: Apply Online from 13 October. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 15 hours ago",
+        "Reported: 16 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7706140512612570954",
+      "id": "art-top-8126281629990792431",
       "category": "Jobs & Recruitment Desk",
       "title": "JSHPS Recruitment 2026 - 637 Vacancies in Program Manager, Accountant, and other posts announced",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9209511412275017326",
+      "id": "art-top-6115493138691358749",
       "category": "Jobs & Recruitment Desk",
       "title": "BCECEB Senior Resident Recruitment 2026: Notification, Vacancy, Apply Online",
       "tag": "CONFIRMED",
@@ -311,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2574067364819377780",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS CAPFIMS DEO Recruitment 2026 Notification Out, Apply Online for 23 Posts",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "AIIMS CAPFIMS DEO Recruitment 2026 Notification Out, Apply Online for 23 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4766245276999042830",
+      "id": "art-top-2394609493228142187",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Apply Online Started - 1265 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1191946297938947094",
+      "id": "art-top-4393572716325682504",
+      "category": "Jobs & Recruitment Desk",
+      "title": "HPRCA Radiographer Recruitment 2026 Notification Out For 43 Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "HPRCA Radiographer Recruitment 2026 Notification Out For 43 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 17 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-2989768430658599836",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card LIVE: Common Admission Test Hall Ticket Download Link Here",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CAT 2026 Admit Card LIVE: Common Admission Test Hall Ticket Download Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 57 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-3180288059506707192",
+      "id": "art-edt-8394837515761935788",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card to be released today at iimcat.ac.in: Check exam schedule and steps to download hall",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7769615691132113484",
+      "id": "art-edt-7346463759453719047",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card Live Updates: IIM Indore to release hall tickets today",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CAT 2026 Admit Card Live Updates: IIM Indore to release hall tickets today. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 7 minutes ago"
+        "Published: 17 minutes ago"
       ]
     },
     {
-      "id": "art-edt-1233306351568280678",
+      "id": "art-edt-1793770332650231899",
       "category": "Admit Cards & Exam Desk",
       "title": "IIM CAT Admit Card 2026 expected to release today at iimcat.ac.in, here’s how to download | Competitive Exams",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIM CAT Admit Card 2026 expected to release today at iimcat.ac.in, here’s how to download | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Hindustan Times",
-        "Published: 42 minutes ago"
+        "Published: 52 minutes ago"
       ]
     },
     {
-      "id": "art-edt-6938309188540474758",
+      "id": "art-edt-7292184502482297869",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT Admit Card 2026: IIM Indore to Release Hall Ticket Today at iimcat.ac.in; Check Download Link, Steps and Exam Date",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4806088824667762301",
+      "id": "art-edt-6471652052255778216",
       "category": "Admit Cards & Exam Desk",
-      "title": "CAT 2026 Admit Card to be OUT TODAY @iimcat.ac.in; Check release time, download link and steps",
+      "title": "CAT 2026 Official Website Down; Admit Card Anytime Soon @iimcat.ac.in",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "CAT 2026 Admit Card to be OUT TODAY @iimcat.ac.in; Check release time, download link and steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Shiksha.com",
+      "body": "CAT 2026 Official Website Down; Admit Card Anytime Soon @iimcat.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Education Times",
-        "Published: 1 hour ago"
+        "Source: Shiksha.com",
+        "Published: 11 minutes ago"
       ]
     },
     {
-      "id": "art-eco-5789791155119390656",
+      "id": "art-eco-6501909703383402764",
       "category": "Economy & Industry Hiring",
       "title": "India's Solar Manufacturing Sector Could Create 32 Lakh Jobs By 2047",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3350989447445416258",
+      "id": "art-eco-7577876313080375308",
       "category": "Economy & Industry Hiring",
       "title": "India’s female workforce doubles, but quality of employment remains a concern",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8679864089686940094",
+      "id": "art-eco-4256185278621478932",
       "category": "Economy & Industry Hiring",
       "title": "Fairfax's $5.5 billion deal for India's IDBI Bank faces employee, political opposition",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4617105949383723491",
+      "id": "art-eco-6980960168138095367",
       "category": "Economy & Industry Hiring",
       "title": "Dick’s Sporting Goods scores B’luru GCC, eyes 400 tech jobs",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5741959210881968380",
+      "id": "art-eco-2658449148046932050",
       "category": "Economy & Industry Hiring",
       "title": "Even as unemployment falls, lack of ‘decent work’ in India",
       "tag": "REPORTED",
@@ -469,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7100178556829759946",
+      "id": "art-eco-8984458075044115835",
       "category": "Economy & Industry Hiring",
-      "title": "India’s Solar Manufacturing Sector Targets 32.3 Lakh Jobs And USD 89 Billion Investment By 2047 ISMA Report",
+      "title": "Is AI about to destroy India’s great technology jobs machine?",
       "tag": "REPORTED",
-      "sources": "SolarQuarter",
-      "body": "India’s Solar Manufacturing Sector Targets 32.3 Lakh Jobs And USD 89 Billion Investment By 2047 ISMA Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Telegraph India",
+      "body": "Is AI about to destroy India’s great technology jobs machine?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: SolarQuarter",
-        "Timeline: 1 hour ago"
+        "Source: Telegraph India",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-3108694162100938723",
+      "id": "art-gov-5554780020073030852",
       "category": "Governance & Schemes Desk",
       "title": "Himachal Pradesh Approves 3,100 Teacher Vacancies in CBSE-Affiliated Government Schools",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6700505983390472532",
+      "id": "art-gov-2904000433863403028",
       "category": "Governance & Schemes Desk",
       "title": "UPSSSC Junior Engineer Recruitment 2026 at Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5832799405185093596",
+      "id": "art-gov-1529197771979916735",
       "category": "Governance & Schemes Desk",
       "title": "Himachal to Recruit 2,423 Teachers for CBSE-Affiliated Government Schools; Applications from November 10",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8258034337560957122",
+      "id": "art-gov-3431026187444498081",
       "category": "Governance & Schemes Desk",
       "title": "A commission under scrutiny: Kerala PSC needs a revamp, say experts",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8973590342092420191",
+      "id": "art-gov-2974398475991143372",
       "category": "Governance & Schemes Desk",
       "title": "Health and care sector latest developments",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1084068623821948350",
+      "id": "art-gov-4015192069577357335",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",

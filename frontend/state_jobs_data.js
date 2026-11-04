@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-iit-delhi-vacancy-2026-1-research-a-03-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "03/11/2026",
+        "title": "IIT Delhi Vacancy 2026 - 1 Research Associate",
+        "post_name": "Research Associate",
+        "vacancies": "1 Posts",
+        "qualification": "M.E/M.Tech, M.Phil/Ph.D",
+        "last_date": "16-11-2026",
+        "notification_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1793696600136_0n6qmfy.pdf",
+        "apply_url": "http://ird.iitd.ac.in/rec",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ptc-india-vacancy-2026-1-executive--04-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -144,23 +161,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12-11-2026",
         "notification_url": "https://www.jamiahamdard.ac.in/uploads/files/FR-14_2026_(3).pdf",
         "apply_url": "https://jamiahamdard.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-iit-delhi-vacancy-2026-1-research-a-03-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "03/11/2026",
-        "title": "IIT Delhi Vacancy 2026 - 1 Research Associate",
-        "post_name": "Research Associate",
-        "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D, M.E/M.Tech",
-        "last_date": "16-11-2026",
-        "notification_url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1793696600136_0n6qmfy.pdf",
-        "apply_url": "http://ird.iitd.ac.in/rec",
         "status": "Application Open"
     },
     {
@@ -1456,6 +1456,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-mssc-vacancy-2026-10-office-assista-03-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "03/11/2026",
+        "title": "MSSC Vacancy 2026 - 10 Office Assistant",
+        "post_name": "Office Assistant",
+        "vacancies": "10 Posts",
+        "qualification": "Graduate, B.A, M.A, MBA/PGDM",
+        "last_date": "09-11-2026",
+        "notification_url": "https://maharashtra.gov.in/Site/Upload/PDF/Advertisement-Ministerial-Assistant-03-11-2026.pdf",
+        "apply_url": "https://maharashtra.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-sbi-vacancy-2026-60-manager-securit-03-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1504,23 +1521,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "02-12-2026",
         "notification_url": "https://rrccr.com/rrwc/Files/7131ab94-6fc8-45c1-a2ed-f9191914dcbd.pdf",
         "apply_url": "https://rrccr.com/rrwc/Files/7131ab94-6fc8-45c1-a2ed-f9191914dcbd.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-mssc-vacancy-2026-10-office-assista-03-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "03/11/2026",
-        "title": "MSSC Vacancy 2026 - 10 Office Assistant",
-        "post_name": "Office Assistant",
-        "vacancies": "10 Posts",
-        "qualification": "Graduate, MBA/PGDM",
-        "last_date": "09-11-2026",
-        "notification_url": "https://maharashtra.gov.in/Site/Upload/PDF/Advertisement-Ministerial-Assistant-03-11-2026.pdf",
-        "apply_url": "https://maharashtra.gov.in",
         "status": "Application Open"
     },
     {
@@ -1762,6 +1762,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-conservator-of-forest-plantation-re-04-11-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "04/11/2026",
+        "title": "Conservator of Forest Plantation Research & Evaluation, Jharkhand Vacancy 2026 - 6 Research Associate, Senior...",
+        "post_name": "Research Associate, Senior Project Associate, Project Associate, Lab Technician",
+        "vacancies": "6 Posts",
+        "qualification": "B.Sc, M.Sc, M.Phil/Ph.D",
+        "last_date": "21-11-2026",
+        "notification_url": "https://forest.jharkhand.gov.in/admin/deptorders/departmental-orders_278.pdf",
+        "apply_url": "https://forest.jharkhand.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-dmft-chatra-vacancy-2026-15-medical-03-11-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -2000,20 +2017,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-iit-ism-dhanbad-vacancy-2026-1-juni-30-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "30/10/2026",
-        "title": "IIT (ISM) Dhanbad Vacancy 2026 - 1 Junior Research Fellow",
-        "post_name": "Junior Research Fellow",
+        "id": "uttarakhand-dlsa-rudraprayag-vacancy-2026-1-off-04-11-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "04/11/2026",
+        "title": "DLSA Rudraprayag Vacancy 2026 - 1 Office Peon",
+        "post_name": "Office Peon",
         "vacancies": "1 Posts",
-        "qualification": "B.Tech/B.E, M.E/M.Tech, M.Phil/Ph.D, M.Sc",
-        "last_date": "15-11-2026",
-        "notification_url": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/964/Project%20JRF_2026-10-30_21-25-58.pdf",
-        "apply_url": "https://people.iitism.ac.in/~research/Projectopening.php",
+        "qualification": "12TH",
+        "last_date": "13-11-2026",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec03c4b43ae017af4001c5193d310bf0/uploads/2026/11/2026110385.pdf",
+        "apply_url": "https://rudraprayag.dcourts.gov.in/",
         "status": "Application Open"
     },
     {
@@ -2252,23 +2269,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "14-11-2026",
         "notification_url": "https://gbpihed.gov.in/PDF/Recruitment/Rec_Doc1793361810Advt_No_NIHE_HQ_21_26_27.pdf",
         "apply_url": "https://gbpihed.gov.in/vacancy.php",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-president-s-secretariat-vacancy-202-30-10-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "30/10/2026",
-        "title": "President's Secretariat Vacancy 2026 - 1 Park Superintendent",
-        "post_name": "Park Superintendent",
-        "vacancies": "1 Posts",
-        "qualification": "Any Bachelors Degree",
-        "last_date": "09-11-2026",
-        "notification_url": "https://rashtrapatibhavan.gov.in/files/2026-10/park_superintendent.pdf",
-        "apply_url": "http://rashtrapatibhavan.gov.in/vacancy-circulars",
         "status": "Application Open"
     }
 ];
