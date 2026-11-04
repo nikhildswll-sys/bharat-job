@@ -1456,6 +1456,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-tmc-vacancy-2026-1-senior-resident-04-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "04/11/2026",
+        "title": "TMC Vacancy 2026 - 1 Senior Resident",
+        "post_name": "Senior Resident",
+        "vacancies": "1 Posts",
+        "qualification": "M.Phil/Ph.D, MS/MD, DNB",
+        "last_date": "26-11-2026",
+        "notification_url": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=9a4CPdjJxWTNYClLuV96Mg==",
+        "apply_url": "https://tmc.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-diat-vacancy-2026-1-part-time-gener-04-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1691,23 +1708,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "04-11-2026",
         "notification_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Oct/31-oct/11-MAHINE.pdf",
         "apply_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Oct/31-oct/11-MAHINE.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-mbpa-vacancy-2026-1-sr-deputy-chief-03-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "03/11/2026",
-        "title": "MbPA Vacancy 2026 - 1 Sr. Deputy Chief Accounts Officer",
-        "post_name": "Sr. Deputy Chief Accounts Officer",
-        "vacancies": "1 Posts",
-        "qualification": "Member of ICAI",
-        "last_date": "03-12-2026",
-        "notification_url": "https://onlinevacancy.shipmin.nic.in/home/dwnld_advt/663",
-        "apply_url": "http://onlinevacancy.shipmin.nic.in",
         "status": "Application Open"
     },
     {
