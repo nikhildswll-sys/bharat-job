@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 3
+        "count": 2
     },
     "haryana": {
         "name": "Haryana",
@@ -756,23 +756,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "DM, DNB, Master of Dental Surgery, MS/MD",
         "notification_url": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/Download/Advertisement_details31102026.pdf",
         "apply_url": "https://www.aiimsbhopal.edu.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-iocl-05-10-2605-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "05/10/2605/10/2026",
-        "title": "IOCL",
-        "post_name": "IOCL Vacancy 2026 - 335 Apprentice PostsIOCL Apprentice Vacancy 2026",
-        "vacancies": "Apprentice – 335 Posts",
-        "qualification": "335 Posts",
-        "last_date": "Any Graduate, Diploma, ITI, 12TH",
-        "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/9a19f255f8db433b8e3b10a3bced73e1.pdf",
-        "apply_url": "https://www.apprenticeshipindia.gov.in/",
         "status": "Application Open"
     },
     {
