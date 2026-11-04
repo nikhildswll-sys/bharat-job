@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4008886744490060482",
+      "id": "art-top-1076105972251004924",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026: Notification Released for 1,500 Apprentice Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8999877298792825611",
+      "id": "art-top-8245190223508417936",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2194055723134656938",
+      "id": "art-top-343379721347648039",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1068481172030409693",
+      "id": "art-top-4562520549063836252",
       "category": "Jobs & Recruitment Desk",
       "title": "SBI SO Wealth Management Recruitment 2026, Check Selection Process, Interview Date, and More",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2235667041571949851",
+      "id": "art-top-7189031355297097958",
       "category": "Jobs & Recruitment Desk",
       "title": "JSHPS Recruitment 2026 - 637 Vacancies in Program Manager, Accountant, and other posts announced",
       "tag": "CONFIRMED",
@@ -311,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-203009041967971157",
+      "id": "art-top-7256272920297341164",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RBI Office Attendant Scorecard 2026 Out @rbi.org.in, Download Merit List PDF with Roll Number",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "RBI Office Attendant Scorecard 2026 Out @rbi.org.in, Download Merit List PDF with Roll Number. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4946084936075128923",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB Sweeper & Chowkidar Recruitment 2026: Apply Online from 13 October",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5343914091623736540",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Bank of Baroda Deputy Manager Recruitment 2026 Out for 791 Posts, Apply Online from 4 November",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bank of Baroda Deputy Manager Recruitment 2026 Out for 791 Posts, Apply Online from 4 November. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 9 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-8676557649269369966",
+      "id": "art-edt-3002494090399305887",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card to be released today at iimcat.ac.in: Check exam schedule and steps to download hall",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1404794077353351876",
+      "id": "art-edt-4418343899186077452",
       "category": "Admit Cards & Exam Desk",
       "title": "Why CAT 2026 Admit Card Release Date Has Been Postponed To November 6? Check how to download hall ticket",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2589733389936407269",
+      "id": "art-edt-3532485054619052332",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore postpones hall ticket release to November 6",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2419152051576390782",
+      "id": "art-edt-6911370683076404171",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: Hall ticket download begins November 6, check steps and exam details here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8715436083215950351",
+      "id": "art-edt-5243122261483183826",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 7 hours ago"
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-470213526338610061",
+      "id": "art-edt-7032580480162370661",
       "category": "Admit Cards & Exam Desk",
       "title": "Kerala KTET 2026 admit card out at ktet.kerala.gov.in; exam on November 14, 15",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6712711673899228212",
+      "id": "art-eco-1310915059083893990",
       "category": "Economy & Industry Hiring",
       "title": "Five years or nothing? India's gratuity rules need to catch up with evolving job market",
       "tag": "REPORTED",
@@ -421,31 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7683304759657073865",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Solar Manufacturing Sector Could Create 32 Lakh Jobs By 2047",
-      "tag": "REPORTED",
-      "sources": "Sarkaritel.com",
-      "body": "India's Solar Manufacturing Sector Could Create 32 Lakh Jobs By 2047. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Sarkaritel.com",
-        "Timeline: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7636426362061838556",
-      "category": "Economy & Industry Hiring",
-      "title": "Canva layoffs: Over 1,200 employees impacted, CEO calls it hardest moment in company history",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Canva layoffs: Over 1,200 employees impacted, CEO calls it hardest moment in company history. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5879159102680704377",
+      "id": "art-eco-8296037637432299953",
       "category": "Economy & Industry Hiring",
       "title": "‘India needs tourism, India needs jobs’: Puneet Chhatwal",
       "tag": "REPORTED",
@@ -457,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1384852556009700922",
+      "id": "art-eco-3914535741107602963",
       "category": "Economy & Industry Hiring",
       "title": "Fairfax's $5.5 billion deal for India's IDBI Bank faces employee, political opposition",
       "tag": "REPORTED",
@@ -469,19 +445,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8157639936527119095",
+      "id": "art-eco-7876062348532334599",
       "category": "Economy & Industry Hiring",
-      "title": "Air India’s Cost Reset Puts Employees In Focus",
+      "title": "Google expands voluntary buyouts to 5 more countries after hiring spree: Is India included?",
       "tag": "REPORTED",
-      "sources": "BW People",
-      "body": "Air India’s Cost Reset Puts Employees In Focus. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Livemint",
+      "body": "Google expands voluntary buyouts to 5 more countries after hiring spree: Is India included?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: BW People",
-        "Timeline: 3 hours ago"
+        "Source: Livemint",
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-5486257469777189006",
+      "id": "art-eco-8489410445848671458",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s female workforce doubles, but quality of employment remains a concern",
+      "tag": "REPORTED",
+      "sources": "HR Katha",
+      "body": "India’s female workforce doubles, but quality of employment remains a concern. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: HR Katha",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-2758620383725693225",
+      "category": "Economy & Industry Hiring",
+      "title": "Assam to sack government employees for polygamy, bar them from future jobs: CM Sarma",
+      "tag": "REPORTED",
+      "sources": "Hindustan Times",
+      "body": "Assam to sack government employees for polygamy, bar them from future jobs: CM Sarma. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Hindustan Times",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4508546751611665699",
       "category": "Governance & Schemes Desk",
       "title": "Mega recruitment for 1,237 posts in Subordinate Services Selection Board: Opportunity to earn ₹49,600 salar...",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8429365002872399024",
+      "id": "art-gov-1130837071473422526",
       "category": "Governance & Schemes Desk",
       "title": "UPSSSC Junior Engineer Recruitment 2026 at Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8104070318338631831",
+      "id": "art-gov-8024970286736221056",
       "category": "Governance & Schemes Desk",
       "title": "Himachal to Recruit 2,423 Teachers for CBSE-Affiliated Government Schools; Applications from November 10",
       "tag": "CONFIRMED",
@@ -517,38 +517,38 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9206731362063279307",
+      "id": "art-gov-5892595900163186973",
       "category": "Governance & Schemes Desk",
-      "title": "A commission under scrutiny: Kerala PSC needs a revamp, say experts",
+      "title": "Health and care sector latest developments",
       "tag": "CONFIRMED",
-      "sources": "The New Indian Express",
-      "body": "A commission under scrutiny: Kerala PSC needs a revamp, say experts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The NHS Alliance",
+      "body": "Health and care sector latest developments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The New Indian Express",
+        "Source: The NHS Alliance",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-6747479534786242244",
+      "id": "art-gov-5164513225023258545",
       "category": "Governance & Schemes Desk",
-      "title": "NCTE forms two expert panels to amend teacher recruitment rules; ITEP graduates may qualify for CTET, STET",
+      "title": "Delhi Jal Board Member Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "NCTE forms two expert panels to amend teacher recruitment rules; ITEP graduates may qualify for CTET, STET. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Delhi Jal Board Member Recruitment 2026 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Careers360",
-        "Update: 10 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-6284764513349654605",
+      "id": "art-gov-5786506019685106691",
       "category": "Governance & Schemes Desk",
-      "title": "100 AI, chip, biotech firms to recruit young talent at Seoul Job Fair",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
-      "sources": "The Korea Times",
-      "body": "100 AI, chip, biotech firms to recruit young talent at Seoul Job Fair. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Korea Times",
+        "Source: Adda247",
         "Update: Yesterday"
       ]
     }
