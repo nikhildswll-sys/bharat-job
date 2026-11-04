@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2992262376879760328",
+      "id": "art-top-8186492237890669971",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-847628466782293946",
+      "id": "art-top-5052931099776347332",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB Sweeper & Chowkidar Recruitment 2026: Apply Online from 13 October",
       "tag": "CONFIRMED",
@@ -272,33 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7306785573762626563",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS CAPFIMS DEO Recruitment 2026 Notification Out, Apply Online for 23 Posts",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "AIIMS CAPFIMS DEO Recruitment 2026 Notification Out, Apply Online for 23 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8626152078498751831",
-      "category": "Jobs & Recruitment Desk",
-      "title": "BCECEB Senior Resident Recruitment 2026: Notification, Vacancy, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "BCECEB Senior Resident Recruitment 2026: Notification, Vacancy, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Careers360",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8161527257987684012",
+      "id": "art-top-6442812305857562466",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA FDA SDA 2026 Recruitment - 5431 First and Second Division posts announced",
       "tag": "CONFIRMED",
@@ -311,20 +285,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8264882108951659430",
+      "id": "art-top-1719708041703885012",
       "category": "Jobs & Recruitment Desk",
-      "title": "HPRCA Radiographer Recruitment 2026 Notification Out For 43 Posts, Apply Online",
+      "title": "AIIMS CAPFIMS DEO Recruitment 2026 Notification Out, Apply Online for 23 Posts",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "HPRCA Radiographer Recruitment 2026 Notification Out For 43 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "AIIMS CAPFIMS DEO Recruitment 2026 Notification Out, Apply Online for 23 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 11 hours ago",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3753434922970385040",
+      "id": "art-top-7390277387066789439",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CG Police Fighter Constable Recruitment 2026 Notification out for 375 Posts",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "CG Police Fighter Constable Recruitment 2026 Notification out for 375 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 19 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4761303355260293135",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Apply Online Started - 1265 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1574743867670014595",
+      "id": "art-top-1965341110196013204",
+      "category": "Jobs & Recruitment Desk",
+      "title": "UPESSC PRT Recruitment 2026: Last Date Tomorrow; Apply Online for 12,405 Assistant Teacher Posts - Get Direct Link Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UPESSC PRT Recruitment 2026: Last Date Tomorrow; Apply Online for 12,405 Assistant Teacher Posts - Get Direct Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: 17 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-8764894376039825469",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card On November 4: Check Download Link, Exam Timings",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1172551826882019150",
+      "id": "art-edt-7727606283480788542",
       "category": "Admit Cards & Exam Desk",
       "title": "CG SAGES Admit Card 2026 Out, Download Link, Exam Date and Latest Updates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4636235905039504586",
+      "id": "art-edt-5174012031749532240",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card releasing tomorrow; where to download",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3214274292534146231",
+      "id": "art-edt-6040200654316609483",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT admit card 2026: IIM Indore to release hall tickets tomorrow, check hall ticket download steps",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3233446270309667940",
+      "id": "art-edt-5354039669088679058",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT Admit Card 2026: Check How to Download Hall Ticket",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8302504159305752476",
+      "id": "art-edt-6758880277672073756",
       "category": "Admit Cards & Exam Desk",
       "title": "How to Download CAT Admit Card? Download Link Out on Nov 4, 2026",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8149900823327500484",
+      "id": "art-eco-5934872286266904517",
       "category": "Economy & Industry Hiring",
       "title": "India’s female workforce doubles, but quality of employment remains a concern",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India’s female workforce doubles, but quality of employment remains a concern. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: HR Katha",
-        "Timeline: 14 hours ago"
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-5185842283643477810",
+      "id": "art-eco-5683383502974799390",
       "category": "Economy & Industry Hiring",
       "title": "Fairfax's $5.5 billion deal for India's IDBI Bank faces employee, political opposition",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4843168205550561789",
+      "id": "art-eco-1742704259952939416",
       "category": "Economy & Industry Hiring",
       "title": "Is AI about to destroy India’s great technology jobs machine?",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-45630455258786494",
+      "id": "art-eco-296530059889816259",
       "category": "Economy & Industry Hiring",
       "title": "Dick’s Sporting Goods scores B’luru GCC, eyes 400 tech jobs",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4283332531648617541",
+      "id": "art-eco-2918539397544840095",
       "category": "Economy & Industry Hiring",
       "title": "Even as unemployment falls, lack of ‘decent work’ in India",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4741121313163087683",
+      "id": "art-eco-1981242410748438953",
       "category": "Economy & Industry Hiring",
       "title": "Hospitality major offers 400 jobs through Mandi employment office",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8054809129673330122",
+      "id": "art-gov-1485054855258013571",
       "category": "Governance & Schemes Desk",
       "title": "Himachal to Recruit 2,423 Teachers for CBSE-Affiliated Government Schools; Applications from November 10",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-228070096676345258",
+      "id": "art-gov-7456969469134661813",
       "category": "Governance & Schemes Desk",
       "title": "UPSSSC Junior Engineer Recruitment 2026 at Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-685662861005228154",
+      "id": "art-gov-5369743386218040746",
       "category": "Governance & Schemes Desk",
       "title": "A commission under scrutiny: Kerala PSC needs a revamp, say experts",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "A commission under scrutiny: Kerala PSC needs a revamp, say experts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The New Indian Express",
-        "Update: 16 hours ago"
+        "Update: 17 hours ago"
       ]
     },
     {
-      "id": "art-gov-5910172024388206632",
+      "id": "art-gov-8711259829017326057",
       "category": "Governance & Schemes Desk",
       "title": "Himachal Pradesh Approves 3,100 Teacher Vacancies in CBSE-Affiliated Government Schools",
       "tag": "CONFIRMED",
@@ -529,19 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3212309140572430916",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4625956245250931297",
+      "id": "art-gov-828114821003571179",
       "category": "Governance & Schemes Desk",
       "title": "IOL Chairman & Managing Director Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8986983489617248560",
+      "category": "Governance & Schemes Desk",
+      "title": "Himachal Opens Recruitment for 2,423 Teachers in CBSE Government Schools",
+      "tag": "CONFIRMED",
+      "sources": "HIMACHAL HEADLINES",
+      "body": "Himachal Opens Recruitment for 2,423 Teachers in CBSE Government Schools. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: HIMACHAL HEADLINES",
+        "Update: 17 hours ago"
       ]
     }
   ]
