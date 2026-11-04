@@ -65,10 +65,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-xJY72569gwQ",
-                    "title": "Current Affairs Today | 26 October 2026 | Daily Current Affairs by Krati Ma'am",
+                    "id": "ca-pt6MevCr5TE",
+                    "title": "Current Affairs Today | 6 November 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
                     "channel": "Testbook",
-                    "videoId": "xJY72569gwQ",
+                    "videoId": "pt6MevCr5TE",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -98,28 +98,28 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "maths",
             "name": "Speed Maths & Quantitative Aptitude",
             "description": "Vedic maths calculation speed, simplification short tricks, and chapterwise concept marathons.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "math-VYOM71ByWn4",
+                    "title": "Simplification : All Types in 1 Video 🔥 by Aditya Ranjan Sir Maths | Series Questions",
+                    "channel": "Maths WIZARD Aditya Ranjan",
+                    "videoId": "VYOM71ByWn4",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Maths",
+                        "Calculation Speed",
+                        "Short Tricks"
+                    ]
+                }
+            ]
         },
         {
             "id": "reasoning",
             "name": "Reasoning Ability & Logic Puzzles",
             "description": "High-scoring syllogisms, blood relations, seating arrangements, and speed tricks.",
-            "videos": [
-                {
-                    "id": "reas-ej5qQtIa6FA",
-                    "title": "SSC GD 2027 Maths Day 7 | Percentage (प्रतिशत) Class 07 | Deepak Sir | Maths By Deepak Sir",
-                    "channel": "RWA SSC GD 2027",
-                    "videoId": "ej5qQtIa6FA",
-                    "duration": "40:00",
-                    "views": "Top Class",
-                    "exam": "RRB NTPC, Group D, SSC CGL, Police",
-                    "tags": [
-                        "Reasoning",
-                        "Puzzles",
-                        "Logical Tricks"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "gk",
