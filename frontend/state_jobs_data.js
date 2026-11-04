@@ -1201,6 +1201,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-niftem-vacancy-2026-1-senior-accoun-04-11-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "04/11/2026",
+        "title": "NIFTEM Vacancy 2026 - 1 Senior Accountant",
+        "post_name": "Senior Accountant",
+        "vacancies": "1 Posts",
+        "qualification": "MBA/PGDM, Post Graduate, B.Com, M.Com",
+        "last_date": "12-11-2026",
+        "notification_url": "https://niftem.ac.in/storage/careers/openings/CK7ii3MBMjY7xqaPtwrZIrz9ZLhQYKKUkRVHiRhB.pdf",
+        "apply_url": "https://www.niftem.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-c-r-college-of-education-vacancy-20-03-11-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1436,23 +1453,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "22-11-2026",
         "notification_url": "https://www.nbrc.ac.in/newweb/wp-content/uploads/2026/10/Dr-Dhananjay-Research-Associate-I-Advt.pdf",
         "apply_url": "https://www.nbrc.ac.in/newweb/careers/current-openings/",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-npcc-vacancy-2026-12-general-manage-30-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "30/10/2026",
-        "title": "NPCC Vacancy 2026 - 12 General Manager, Manager, and Dy. Manager",
-        "post_name": "General Manager, Manager, and Dy. Manager",
-        "vacancies": "12 Posts",
-        "qualification": "B.Tech/B.E, LLB, Diploma, CA, CS, ICWA, M.A, MBA/PGDM, MCA, PG Diploma",
-        "last_date": "22-11-2026",
-        "notification_url": "http://npcc.gov.in/writereaddata/others/Advertisement%20Final301026.pdf",
-        "apply_url": "https://www.npcc.gov.in",
         "status": "Application Open"
     },
     {
