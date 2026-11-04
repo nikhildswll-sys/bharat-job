@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-dtu-vacancy-2026-1-project-staff-03-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "03/11/2026",
+        "title": "DTU Vacancy 2026 - 1 Project Staff",
+        "post_name": "Project Staff",
+        "vacancies": "1 Posts",
+        "qualification": "M.E/M.Tech, M.Sc",
+        "last_date": "23-11-2026",
+        "notification_url": "https://dtu.ac.in/Web/upload/jobs/2026/nov/file1102.pdf",
+        "apply_url": "https://dtu.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-jamia-hamdard-vacancy-2026-7-guest--04-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -215,23 +232,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-dtu-vacancy-2026-1-project-staff-03-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "03/11/2026",
-        "title": "DTU Vacancy 2026 - 1 Project Staff",
-        "post_name": "Project Staff",
-        "vacancies": "1 Posts",
-        "qualification": "M.E/M.Tech, M.Sc",
-        "last_date": "23-11-2026",
-        "notification_url": "https://dtu.ac.in/Web/upload/jobs/2026/nov/file1102.pdf",
-        "apply_url": "https://dtu.ac.in",
-        "status": "Application Open"
-    },
-    {
         "id": "delhi-supreme-court-of-india-vacancy-2026-16-10-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-district-magistrate-office-shravast-03-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "03/11/2026",
+        "title": "District Magistrate Office, Shravasti Vacancy 2026 - 1 District Government Advocate (Revenue)",
+        "post_name": "District Government Advocate (Revenue)",
+        "vacancies": "1 Posts",
+        "qualification": "LLB",
+        "last_date": "23-11-2026",
+        "notification_url": "https://cdn.s3waas.gov.in/s338af86134b65d0f10fe33d30dd76442e/uploads/2026/11/17937043936065.pdf",
+        "apply_url": "https://shravasti.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-anduat-vacancy-2026-9-professor-04-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -416,23 +433,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "20-11-2026",
         "notification_url": "https://bel-india.in/wp-content/uploads/2026/11/Corrigendum-MIT.pdf",
         "apply_url": "https://bel-india.in/wp-content/uploads/2026/11/Corrigendum-MIT.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-district-magistrate-office-shravast-03-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "03/11/2026",
-        "title": "District Magistrate Office, Shravasti Vacancy 2026 - 1 District Government Advocate (Revenue)",
-        "post_name": "District Government Advocate (Revenue)",
-        "vacancies": "1 Posts",
-        "qualification": "-",
-        "last_date": "23-11-2026",
-        "notification_url": "https://cdn.s3waas.gov.in/s338af86134b65d0f10fe33d30dd76442e/uploads/2026/11/17937043936065.pdf",
-        "apply_url": "https://shravasti.nic.in",
         "status": "Application Open"
     },
     {
@@ -1201,6 +1201,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-aiims-jhajjar-vacancy-2026-1-projec-03-11-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "03/11/2026",
+        "title": "AIIMS Jhajjar Vacancy 2026 - 1 Project Technical Staff III",
+        "post_name": "Project Technical Staff III",
+        "vacancies": "1 Posts",
+        "qualification": "Graduate, Post Graduate",
+        "last_date": "18-11-2026",
+        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/NCI-3-11-26.pdf",
+        "apply_url": "https://www.aiims.edu",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-niftem-vacancy-2026-1-research-asso-04-11-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1266,23 +1283,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "02-12-2026",
         "notification_url": "https://rites.com/Upload/Career/DGM-_HR_final_adv_(1)_pdf-2026-Nov-03-16-6-50.pdf",
         "apply_url": "https://rites.com/Upload/Career/DGM-_HR_final_adv_(1)_pdf-2026-Nov-03-16-6-50.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-aiims-jhajjar-vacancy-2026-1-projec-03-11-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "03/11/2026",
-        "title": "AIIMS Jhajjar Vacancy 2026 - 1 Project Technical Staff III",
-        "post_name": "Project Technical Staff III",
-        "vacancies": "1 Posts",
-        "qualification": "Graduate",
-        "last_date": "18-11-2026",
-        "notification_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/NCI-3-11-26.pdf",
-        "apply_url": "https://www.aiims.edu",
         "status": "Application Open"
     },
     {
@@ -1453,6 +1453,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10-11-2026",
         "notification_url": "https://jcboseust.ac.in/assets/files/Advertisement_for_Senior_Research_Fellow_for_research_proj_NHYG1Nc._of_CSA_Funded_by_HSHEC.pdf",
         "apply_url": "https://jcboseust.ac.in/assets/files/Advertisement_for_Senior_Research_Fellow_for_research_proj_NHYG1Nc._of_CSA_Funded_by_HSHEC.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-bob-vacancy-2026-837-group-head-hea-04-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "04/11/2026",
+        "title": "BOB Vacancy 2026 - 837 Group Head, Head Investment, Territory Head, Investment Product Manager, Senior Relatio...",
+        "post_name": "Group Head, Head Investment, Territory Head, Investment Product Manager, Senior Relationship Manager",
+        "vacancies": "837 Posts",
+        "qualification": "Graduate, Post Graduate, MBA/PGDM, Diploma",
+        "last_date": "24-11-2026",
+        "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-Contractual-04-11-2026-03-18.pdf",
+        "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-Contractual-04-11-2026-03-18.pdf",
         "status": "Application Open"
     },
     {
@@ -1691,23 +1708,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "17-11-2026",
         "notification_url": "https://form-filling-bucket-1.s3.eu-north-1.amazonaws.com/chakra_pdcc/important-notices/2026_11_03_09_15_44.pdf",
         "apply_url": "https://form-filling-bucket-1.s3.eu-north-1.amazonaws.com/chakra_pdcc/important-notices/2026_11_03_09_15_44.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-gmc-hingoli-vacancy-2026-1-visiting-03-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "03/11/2026",
-        "title": "GMC Hingoli Vacancy 2026 - 1 Visiting Faculty",
-        "post_name": "Visiting Faculty",
-        "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D",
-        "last_date": "17-11-2026",
-        "notification_url": "https://cdn.s3waas.gov.in/s306409663226af2f3114485aa4e0a23b4/uploads/2026/11/17935975684737.pdf",
-        "apply_url": "https://cdn.s3waas.gov.in/s306409663226af2f3114485aa4e0a23b4/uploads/2026/11/17935975684737.pdf",
         "status": "Application Open"
     },
     {
