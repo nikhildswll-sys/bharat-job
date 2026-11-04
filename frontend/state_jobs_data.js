@@ -956,7 +956,7 @@ window.ROZGAR_STATE_JOBS = [
         "title": "ECHS Vacancy 2026 - 2 Ayurveda Doctor, Ayurveda Pharmacist",
         "post_name": "Ayurveda Doctor, Ayurveda Pharmacist",
         "vacancies": "2 Posts",
-        "qualification": "Diploma, BAMS",
+        "qualification": "B.Pharma, BAMS, D.Pharm, Diploma",
         "last_date": "14-11-2026",
         "notification_url": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20stn%20hq%20bhopal.pdf",
         "apply_url": "https://www.echs.gov.in",
@@ -1456,6 +1456,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-vnmkv-vacancy-2026-2-senior-researc-04-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "04/11/2026",
+        "title": "VNMKV Vacancy 2026 - 2 Senior Research Fellow, Young Professional-1",
+        "post_name": "Senior Research Fellow, Young Professional-1",
+        "vacancies": "2 Posts",
+        "qualification": "Any Bachelors Degree, Post Graduate, Diploma",
+        "last_date": "13-11-2026",
+        "notification_url": "https://www.vnmkv.ac.in/uploads/advertise/6ae9c7a0b569a_1793705888.pdf",
+        "apply_url": "https://www.vnmkv.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-litu-vacancy-2026-1-registrar-04-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1691,23 +1708,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "03-12-2026",
         "notification_url": "https://onlinevacancy.shipmin.nic.in/home/dwnld_advt/663",
         "apply_url": "http://onlinevacancy.shipmin.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-krcl-vacancy-2026-1-chief-project-m-03-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "03/11/2026",
-        "title": "KRCL Vacancy 2026 - 1 Chief Project Manager",
-        "post_name": "Chief Project Manager",
-        "vacancies": "1 Posts",
-        "qualification": "Retired Staff",
-        "last_date": "18-11-2026",
-        "notification_url": "https://konkanrailway.com/sites/default/files/2026-11/Notification-for-the-post-of-Chief-Project-Manager-on-RE-08.pdf",
-        "apply_url": "https://konkanrailway.com/sites/default/files/2026-11/Notification-for-the-post-of-Chief-Project-Manager-on-RE-08.pdf",
         "status": "Application Open"
     },
     {
