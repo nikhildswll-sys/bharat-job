@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 8
+        "count": 7
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 3
+        "count": 2
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -249,23 +249,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-dsssb-02-11-2602-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "02/11/2602/11/2026",
-        "title": "DSSSB",
-        "post_name": "DSSSB Vacancy 2026 - 641 Peon, Personal Assistant and More PostsDSSSB Vacancy 2026",
-        "vacancies": "Peon, Personal Assistant and More – 641 Posts",
-        "qualification": "641 Posts",
-        "last_date": "Any Graduate, 10TH",
-        "notification_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_adv_1.pdf",
-        "apply_url": "https://dsssbonline.nic.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "delhi-rrb-02-11-2602-11-2026-2",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -331,6 +314,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate, 12TH, 10TH",
         "notification_url": "https://www.incometaxdelhi.gov.in/",
         "apply_url": "https://www.incometaxdelhi.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-afms-31-10-2631-10-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "31/10/2631/10/2026",
+        "title": "AFMS",
+        "post_name": "AFMS Vacancy 2026 - 120 Medical Officer (Short Service Commission) PostsAFMS Medical Officer (Short Service Commission) Vacancy 2026",
+        "vacancies": "Medical Officer (Short Service Commission) – 120 Posts",
+        "qualification": "120 Posts",
+        "last_date": "MBBS, MS/MD",
+        "notification_url": "https://join.afms.gov.in/",
+        "apply_url": "https://join.afms.gov.in/",
         "status": "Application Open"
     },
     {
@@ -878,23 +878,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-sssc-punjab-and-haryana-high-court-22-10-2622-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "22/10/2622/10/2026",
-        "title": "SSSC Punjab and Haryana High Court",
-        "post_name": "SSSC Punjab and Haryana High Court Vacancy 2026 - 1270 Clerk PostsSSSC Punjab and Haryana High Court Clerk Vacancy 2026",
-        "vacancies": "Clerk – 1270 Posts",
-        "qualification": "1270 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://cdn3.digialm.com/EForms/configuredHtml/32046/100408/8QbduJv6oSbKw2p7dK/Index.html",
-        "apply_url": "https://www.sssc.gov.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "haryana-haryana-police-22-10-2622-10-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1198,23 +1181,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, Graduate, B.A, B.Com, B.Sc, Diploma, ITI",
         "notification_url": "https://bbmb.gov.in/writereaddata/Portal/JobOpening/130_1_Apprenticeship_training_Canal_Power_House.pdf",
         "apply_url": "https://apprenticeshipindia.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-sssc-punjab-and-haryana-high-court-22-10-2622-10-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "22/10/2622/10/2026",
-        "title": "SSSC Punjab and Haryana High Court",
-        "post_name": "SSSC Punjab and Haryana High Court Vacancy 2026 - 1270 Clerk PostsSSSC Punjab and Haryana High Court Clerk Vacancy 2026",
-        "vacancies": "Clerk – 1270 Posts",
-        "qualification": "1270 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://cdn3.digialm.com/EForms/configuredHtml/32046/100408/8QbduJv6oSbKw2p7dK/Index.html",
-        "apply_url": "https://www.sssc.gov.in/",
         "status": "Application Open"
     },
     {
