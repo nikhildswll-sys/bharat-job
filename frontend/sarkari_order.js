@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-alp-2026"
   ],
   "results": [
+    "rbi-bank-office-attendant-2026",
     "bsf-hc-ro-rm-2025",
     "ssc-constable-gd-2025",
     "indian-bank-so-2026",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "rbi-officer-grade-b-2026",
     "rrb-technician-2026",
     "sbi-po-2026",
-    "up-police-constable-2026",
-    "upsc-nda-2-2026"
+    "up-police-constable-2026"
   ],
   "answer_keys": [
     "bsf-hc-ro-rm-2025",

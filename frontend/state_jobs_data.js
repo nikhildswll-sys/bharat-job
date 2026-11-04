@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 7
+        "count": 8
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -773,6 +773,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate, Diploma, ITI, 12TH",
         "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/9a19f255f8db433b8e3b10a3bced73e1.pdf",
         "apply_url": "https://www.apprenticeshipindia.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-rites-04-11-2604-11-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "04/11/2604/11/2026",
+        "title": "RITES",
+        "post_name": "RITES Vacancy 2026 - 281 Graduate, Diploma and Trade Apprentice PostsRITES Vacancy 2026",
+        "vacancies": "Graduate, Diploma and Trade Apprentice – 281 Posts",
+        "qualification": "281 Posts",
+        "last_date": "ITI, Diploma, B.Tech/B.E, Graduate, B.Sc, B.Com, B.A, B.B.A, BCA, B.Arch",
+        "notification_url": "https://rites.com/Upload/Career/Advertisment_for_Engagement_of_Apprentices_for_FY_2026_27_(2)_pdf-2026-Nov-04-16-7-17.pdf",
+        "apply_url": "https://nats.education.gov.in/student_type.php",
         "status": "Application Open"
     },
     {
