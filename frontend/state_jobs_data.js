@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-jamia-hamdard-vacancy-2026-7-guest--04-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "04/11/2026",
+        "title": "Jamia Hamdard Vacancy 2026 - 7 Guest/ Visiting Faculty",
+        "post_name": "Guest/ Visiting Faculty",
+        "vacancies": "7 Posts",
+        "qualification": "Post Graduate, B.Sc, M.Phil/Ph.D, M.Sc",
+        "last_date": "12-11-2026",
+        "notification_url": "https://www.jamiahamdard.ac.in/uploads/files/FR-14_2026_(3).pdf",
+        "apply_url": "https://jamiahamdard.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-dic-vacancy-2026-1-junior-l1-l2-app-03-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -283,23 +300,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-jamia-hamdard-vacancy-2026-7-guest--04-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "04/11/2026",
-        "title": "Jamia Hamdard Vacancy 2026 - 7 Guest Faculty, Visiting Faculty and More",
-        "post_name": "Guest Faculty, Visiting Faculty and More",
-        "vacancies": "7 Posts",
-        "qualification": "M.Phil/Ph.D, Post Graduate, B.Sc, M.Sc",
-        "last_date": "12-11-2026",
-        "notification_url": "https://www.jamiahamdard.ac.in/uploads/files/FR-14_2026_(3).pdf",
-        "apply_url": "https://jamiahamdard.ac.in",
-        "status": "Application Open"
-    },
-    {
         "id": "delhi-icar-iari-vacancy-2026-1-senior-res-03-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -331,6 +331,40 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "18-11-2026",
         "notification_url": "https://www.iift.ac.in/uploads/manage-files/2026/11/advertisement-for-consultant-cost-accountant-november-2026.pdf",
         "apply_url": "https://docs.iift.ac.in/recruit/solo.asp?jcode=Consultant_Nov2026",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-anduat-vacancy-2026-15-assistant-pr-04-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "04/11/2026",
+        "title": "ANDUAT Vacancy 2026 - 15 Assistant Professor",
+        "post_name": "Assistant Professor",
+        "vacancies": "15 Posts",
+        "qualification": "Post Graduate, B.Sc, B.Tech/B.E, M.E/M.Tech, M.Phil/Ph.D, M.Sc, MFSc",
+        "last_date": "05-12-2026",
+        "notification_url": "https://nduat.org/pdf/Adv.no.15%2026.pdf",
+        "apply_url": "https://nduat.org/pdf/Adv.no.15%2026.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-kgmu-vacancy-2026-4-manager-cum-dat-04-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "04/11/2026",
+        "title": "KGMU Vacancy 2026 - 4 Manager cum Data Analyst, Project Manager, Research Co-ordinator",
+        "post_name": "Manager cum Data Analyst, Project Manager, Research Co-ordinator",
+        "vacancies": "4 Posts",
+        "qualification": "Post Graduate, GNM, ANM",
+        "last_date": "20-11-2026",
+        "notification_url": "https://www.kgmu.org/upload_file/user_download/901e9eac15bdd84a25100ad45a85dac4.pdf",
+        "apply_url": "https://www.kgmu.org/upload_file/user_download/901e9eac15bdd84a25100ad45a85dac4.pdf",
         "status": "Application Open"
     },
     {
@@ -433,23 +467,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "05-12-2026",
         "notification_url": "https://nduat.org/pdf/Adv.no.14%2026.pdf",
         "apply_url": "https://nduat.org/pdf/Adv.no.14%2026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-anduat-vacancy-2026-15-assistant-pr-04-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "04/11/2026",
-        "title": "ANDUAT Vacancy 2026 - 15 Assistant Professor",
-        "post_name": "Assistant Professor",
-        "vacancies": "15 Posts",
-        "qualification": "B.Tech/B.E, M.Phil/Ph.D, M.E/M.Tech, Post Graduate, B.Sc, M.Sc",
-        "last_date": "05-12-2026",
-        "notification_url": "https://nduat.org/pdf/Adv.no.15%2026.pdf",
-        "apply_url": "https://nduat.org/pdf/Adv.no.15%2026.pdf",
         "status": "Application Open"
     },
     {
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "04-11-2026",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3kv051afd8254013a7c563846bfcfff26/uploads/2026/10/2026110335.pdf",
         "apply_url": "https://afschandinagar.kvs.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-nsb-vacancy-2026-1-director-03-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "03/11/2026",
-        "title": "NSB Vacancy 2026 - 1 Director",
-        "post_name": "Director",
-        "vacancies": "1 Posts",
-        "qualification": "M.Phil/Ph.D",
-        "last_date": "20-11-2026",
-        "notification_url": "https://ntpc.co.in/sites/default/files/inline-files/NSB%20Advt.for%20the%20post%20of%20Director%20(1)%20(1).pdf",
-        "apply_url": "https://www.nsb.ac.in",
         "status": "Application Open"
     },
     {
