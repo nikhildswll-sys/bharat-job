@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-sgmh-04-11-2604-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "04/11/2604/11/2026",
+        "title": "SGMH",
+        "post_name": "SGMH Vacancy 2026 - 38 Senior Residents Doctors PostsSGMH Senior Residents Doctors Vacancy 2026",
+        "vacancies": "Senior Residents Doctors – 38 Posts",
+        "qualification": "38 Posts",
+        "last_date": "MBBS, DNB, Diploma",
+        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wsgm_16.pdf",
+        "apply_url": "https://www.health.delhigovt.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-supreme-court-of-india-03-11-2603-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate, 12TH, 10TH",
         "notification_url": "https://www.incometaxdelhi.gov.in/",
         "apply_url": "https://www.incometaxdelhi.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-afms-31-10-2631-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "31/10/2631/10/2026",
-        "title": "AFMS",
-        "post_name": "AFMS Vacancy 2026 - 120 Medical Officer (Short Service Commission) PostsAFMS Medical Officer (Short Service Commission) Vacancy 2026",
-        "vacancies": "Medical Officer (Short Service Commission) – 120 Posts",
-        "qualification": "120 Posts",
-        "last_date": "MBBS, MS/MD",
-        "notification_url": "https://join.afms.gov.in/",
-        "apply_url": "https://join.afms.gov.in/",
         "status": "Application Open"
     },
     {
