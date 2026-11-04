@@ -36,9 +36,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-4",
-            "title": "Suprabhat | सुप्रभात | 29 October, 2026",
-            "channel": "Sansad TV",
-            "videoId": "eZP0lPzRJiM",
+            "title": "Sansad TV Vishesh: Cabinet Decisions & Parliamentary Analysis",
+            "channel": "Sansad TV Official",
+            "videoId": "ubcG98Lx0oY",
             "duration": "25:40",
             "badge": "CABINET & BILLS",
             "description": "Special analytical coverage on government welfare schemes, economic reforms, and parliamentary updates."
@@ -98,36 +98,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "maths",
             "name": "Speed Maths & Quantitative Aptitude",
             "description": "Vedic maths calculation speed, simplification short tricks, and chapterwise concept marathons.",
-            "videos": [
-                {
-                    "id": "math-DWhCnFKXZII",
-                    "title": "🔥Gagan Pratap Sir Maths Formula Pocket Book PDF | Hindi Medium | All Maths Formulas | FREE PDF#free",
-                    "channel": "𝗙𝗿𝗲𝗲 𝗣𝗱𝗳 𝗛𝗮𝗹𝗹️",
-                    "videoId": "DWhCnFKXZII",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
-                    "tags": [
-                        "Maths",
-                        "Calculation Speed",
-                        "Short Tricks"
-                    ]
-                },
-                {
-                    "id": "math-2yChznLXqJ0",
-                    "title": "Maths Formula Pocket Book PDF | English Medium | Gagan Pratap Sir | All Maths Formulas &#freepdfhall",
-                    "channel": "𝗙𝗿𝗲𝗲 𝗣𝗱𝗳 𝗛𝗮𝗹𝗹️",
-                    "videoId": "2yChznLXqJ0",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
-                    "tags": [
-                        "Maths",
-                        "Calculation Speed",
-                        "Short Tricks"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "reasoning",
