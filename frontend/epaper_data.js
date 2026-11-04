@@ -90,6 +90,34 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
+      "recruitment": "Rajasthan Safai Karmchari Recruitment 2026",
+      "posts": "24,752 Posts",
+      "key_date": "28 October 2026 Extended",
+      "site": "Local Self Government Departme",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UPESSC PRT Assistant Teacher Recruitment 2026",
+      "posts": "12,405 Posts",
+      "key_date": "28 October 2026 Extended",
+      "site": "UPESSC",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "DSSSB Delhi District Court Various Post Recruitment 2026",
+      "posts": "641 Posts",
+      "key_date": "04 November 2026",
+      "site": "DSSSB Delhi District Court Var",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "RRB NTPC 10+2 UG Recruitment 2026",
+      "posts": "1688 Posts",
+      "key_date": "13 November 2026",
+      "site": "Railway Recruitment Board (RRB",
+      "tag": "CONFIRMED"
+    },
+    {
       "recruitment": "Railway RRC CR Apprentice Recruitment 2026",
       "posts": "51 Post",
       "key_date": "09 April 2026",
@@ -118,20 +146,6 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Rajasthan Safai Karmchari Recruitment 2026",
-      "posts": "24,752 Posts",
-      "key_date": "28 October 2026 Extended",
-      "site": "Local Self Government Departme",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "UPESSC PRT Assistant Teacher Recruitment 2026",
-      "posts": "12,405 Posts",
-      "key_date": "28 October 2026 Extended",
-      "site": "UPESSC",
-      "tag": "CONFIRMED"
-    },
-    {
       "recruitment": "IOCL WR Apprentice Recruitment 2026",
       "posts": "325 Posts",
       "key_date": "04 November 2026",
@@ -139,24 +153,10 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "DSSSB Delhi District Court Various Post Recruitment 2026",
-      "posts": "641 Posts",
-      "key_date": "04 November 2026",
-      "site": "DSSSB Delhi District Court Var",
-      "tag": "CONFIRMED"
-    },
-    {
       "recruitment": "UPSSSC Sports Directorate Recruitment 2026",
       "posts": "108 Posts",
       "key_date": "04 November 2026",
       "site": "Staff Selection Commission (SS",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "RRB NTPC 10+2 UG Recruitment 2026",
-      "posts": "1688 Posts",
-      "key_date": "13 November 2026",
-      "site": "Railway Recruitment Board (RRB",
       "tag": "CONFIRMED"
     },
     {
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2406367361218369046",
+      "id": "art-top-494532962402475802",
       "category": "Jobs & Recruitment Desk",
       "title": "SBI SO Wealth Management Recruitment 2026, Check Selection Process, Interview Date, and More",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8878131314911677733",
+      "id": "art-top-6052581177822030512",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2618887663245089774",
+      "id": "art-top-3792388286818402",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB Sweeper & Chowkidar Recruitment 2026: Apply Online from 13 October",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5809467755345165674",
+      "id": "art-top-8988950434663624819",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS CAPFIMS DEO Recruitment 2026 Notification Out, Apply Online for 23 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7730980619069991028",
+      "id": "art-top-3150268015170564741",
       "category": "Jobs & Recruitment Desk",
       "title": "JSHPS Recruitment 2026 - 637 Vacancies in Program Manager, Accountant, and other posts announced",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2016574356776921460",
+      "id": "art-top-6400377258610650740",
       "category": "Jobs & Recruitment Desk",
       "title": "Air India Recruitment 2026 | Airport Job Vacancy 2026 | Airline Job Vacancy 2026 | Airport Job 2026 Truist Championship Leaderboard (uXqHjCBPbl)",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6415111109098665816",
+      "id": "art-top-6403828155720418161",
       "category": "Jobs & Recruitment Desk",
-      "title": "TNPSC Group 4 Apply Online 2026 Closing Tomorrow; Check Eligibility & Direct Link Here",
+      "title": "Bank of Baroda Recruitment 2026 Notification OUT: Apply Online for 837 Deputy Manager Posts; Check Eligibility & Apply Link Here",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "TNPSC Group 4 Apply Online 2026 Closing Tomorrow; Check Eligibility & Direct Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Bank of Baroda Recruitment 2026 Notification OUT: Apply Online for 837 Deputy Manager Posts; Check Eligibility & Apply Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Jagran Josh",
-        "Reported: 3 hours ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-3432953550476139813",
+      "id": "art-edt-8841869144634748794",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card to be released today at iimcat.ac.in: Check exam schedule and steps to download hall",
       "tag": "REPORTED",
@@ -349,31 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2828475675211371918",
-      "category": "Admit Cards & Exam Desk",
-      "title": "ICSE, ISC Improvement Exam 2026 Admit Card Soon; Check cisce.org 10th, 12th Supplementary Date Sheet Here",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "ICSE, ISC Improvement Exam 2026 Admit Card Soon; Check cisce.org 10th, 12th Supplementary Date Sheet Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5623300631223354698",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Business Standard",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4537133282970254566",
+      "id": "art-edt-5349612961866907271",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: Hall ticket download begins November 6, check steps and exam details here",
       "tag": "REPORTED",
@@ -385,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3761105174560077600",
+      "id": "art-edt-4826256602888193562",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7519814627452225870",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore postpones hall ticket release to November 6",
       "tag": "REPORTED",
@@ -393,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CAT 2026 admit card: IIM Indore postpones hall ticket release to November 6. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: India Today",
-        "Published: 25 minutes ago"
+        "Published: 35 minutes ago"
       ]
     },
     {
-      "id": "art-edt-5064509098197788230",
+      "id": "art-edt-239217864664109976",
       "category": "Admit Cards & Exam Desk",
       "title": "IIM CAT Admit Card 2026 expected to release today at iimcat.ac.in, here’s how to download | Competitive Exams",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3158787197528777076",
+      "id": "art-edt-4734305920593385495",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CAT 2026 Admit Card Date Postponed; IIM Indore to Release Hall Ticket on Nov 6",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "CAT 2026 Admit Card Date Postponed; IIM Indore to Release Hall Ticket on Nov 6. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-667671692476098022",
       "category": "Economy & Industry Hiring",
       "title": "India's Solar Manufacturing Sector Could Create 32 Lakh Jobs By 2047",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's Solar Manufacturing Sector Could Create 32 Lakh Jobs By 2047. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Sarkaritel.com",
-        "Timeline: 7 hours ago"
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-5999818528302611918",
+      "id": "art-eco-7287890498295310482",
       "category": "Economy & Industry Hiring",
       "title": "Canva layoffs: From free MacBooks to LinkedIn Premium, here is all laid-off employees are getting",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2072283207327031793",
+      "id": "art-eco-1564693759758100770",
       "category": "Economy & Industry Hiring",
       "title": "Fairfax's $5.5 billion deal for India's IDBI Bank faces employee, political opposition",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2188968294726525405",
+      "id": "art-eco-1657845875686305148",
       "category": "Economy & Industry Hiring",
       "title": "Micron India workforce in spotlight: Employee with Rs 7–8 lakh package reportedly gets Rs 20 lakh bonus",
       "tag": "REPORTED",
@@ -457,19 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7270758726802578974",
+      "id": "art-eco-8225525926422105243",
       "category": "Economy & Industry Hiring",
-      "title": "India’s female workforce doubles, but quality of employment remains a concern",
+      "title": "Assam to sack government employees for polygamy, bar them from future jobs: CM Sarma | India News",
       "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "India’s female workforce doubles, but quality of employment remains a concern. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Hindustan Times",
+      "body": "Assam to sack government employees for polygamy, bar them from future jobs: CM Sarma | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: HR Katha",
-        "Timeline: 23 hours ago"
+        "Source: Hindustan Times",
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-622829567319233301",
+      "id": "art-eco-5970853529239699232",
       "category": "Economy & Industry Hiring",
       "title": "India's Solar Manufacturing Sector Could Generate 32 Lakh Jobs, Attract $89 Billion by 2047: ISMA",
       "tag": "REPORTED",
@@ -477,11 +477,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's Solar Manufacturing Sector Could Generate 32 Lakh Jobs, Attract $89 Billion by 2047: ISMA. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ET Government",
-        "Timeline: 5 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-3751295933161309985",
+      "id": "art-gov-1890541374453355121",
+      "category": "Governance & Schemes Desk",
+      "title": "Himachal Pradesh Approves 3,100 Teacher Vacancies in CBSE-Affiliated Government Schools",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Himachal Pradesh Approves 3,100 Teacher Vacancies in CBSE-Affiliated Government Schools. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 4 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-7204832253955756391",
       "category": "Governance & Schemes Desk",
       "title": "Mega recruitment for 1,237 posts in Subordinate Services Selection Board: Opportunity to earn ₹49,600 salar...",
       "tag": "CONFIRMED",
@@ -493,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6936849594000913008",
+      "id": "art-gov-4777972057425484209",
       "category": "Governance & Schemes Desk",
       "title": "UPSSSC Junior Engineer Recruitment 2026 at Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8848645734886403856",
+      "id": "art-gov-7573448161920739392",
       "category": "Governance & Schemes Desk",
       "title": "Himachal to Recruit 2,423 Teachers for CBSE-Affiliated Government Schools; Applications from November 10",
       "tag": "CONFIRMED",
@@ -517,19 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5669787811441361485",
-      "category": "Governance & Schemes Desk",
-      "title": "Himachal Pradesh Approves 3,100 Teacher Vacancies in CBSE-Affiliated Government Schools",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Himachal Pradesh Approves 3,100 Teacher Vacancies in CBSE-Affiliated Government Schools. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3918347208540506193",
+      "id": "art-gov-6978424710845926330",
       "category": "Governance & Schemes Desk",
       "title": "Health and care sector latest developments",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7306103477548377300",
+      "id": "art-gov-8495703719514739590",
       "category": "Governance & Schemes Desk",
       "title": "IOL Chairman & Managing Director Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
