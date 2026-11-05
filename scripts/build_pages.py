@@ -1,14 +1,15 @@
 import subprocess
 import re
 
-# 1. Read clean original index.html from git commit 3d6a74c6a
-res = subprocess.run(['git', '-C', r'd:\bharat-job', 'show', '3d6a74c6a:frontend/index.html'], capture_output=True, text=True, encoding='utf-8')
+# 1. Read clean original index.html from git commit a9867ca93 (the complete live version with all cards)
+res = subprocess.run(['git', '-C', r'd:\bharat-job', 'show', 'a9867ca93:frontend/index.html'], capture_output=True, text=True, encoding='utf-8')
 if res.returncode != 0:
     raise RuntimeError(f"Git show failed: {res.stderr}")
 
 orig_index = res.stdout
+print(f"Loaded a9867ca93 index.html, length: {len(orig_index)}")
 
-# Instagram switcher for index.html (Govt is active)
+# Switcher markup for index.html (Govt active)
 switcher_govt_active = """
         <!-- ======================================================== -->
         <!-- INSTAGRAM-STYLE APP FEED SWITCHER (SARKARI VS PRIVATE)   -->
@@ -34,7 +35,7 @@ switcher_govt_active = """
         </div>
 """
 
-# Instagram switcher for private-jobs.html (Private is active)
+# Switcher markup for private-jobs.html (Private active)
 switcher_private_active = """
         <!-- ======================================================== -->
         <!-- INSTAGRAM-STYLE APP FEED SWITCHER (SARKARI VS PRIVATE)   -->
@@ -60,15 +61,29 @@ switcher_private_active = """
         </div>
 """
 
-# Build index.html
-card_marker = '<!-- 3. "LATEST GOVERNMENT JOBS" CARD (MATCHING SCREENSHOT) -->'
-new_index = orig_index.replace(card_marker, switcher_govt_active + "\n                " + card_marker, 1)
+card3_marker = '<!-- 3. "LATEST GOVERNMENT JOBS" CARD (MATCHING SCREENSHOT) -->'
+card4_marker = '<!-- 4. TWO SIDE-BY-SIDE CARDS: ADMIT CARDS & RESULTS -->'
+
+if card3_marker not in orig_index:
+    raise ValueError("card3_marker not found in a9867ca93!")
+
+if card4_marker not in orig_index:
+    raise ValueError("card4_marker not found in a9867ca93!")
+
+# ==========================================
+# 1. GENERATE FRONTEND/INDEX.HTML
+# ==========================================
+# In index.html, we simply INSERT the switcher right before card 3. NOTHING IS REMOVED!
+new_index = orig_index.replace(card3_marker, switcher_govt_active + "\n" + card3_marker, 1)
 
 with open(r'd:\bharat-job\frontend\index.html', 'w', encoding='utf-8') as f:
     f.write(new_index)
-print("1. Successfully updated frontend/index.html")
+print("1. frontend/index.html updated successfully with ALL cards intact.")
 
-# Verified Private Jobs list (Same format as Government Jobs card)
+
+# ==========================================
+# 2. GENERATE FRONTEND/PRIVATE-JOBS.HTML
+# ==========================================
 private_jobs_card_html = """
                 <!-- 3. "LATEST PRIVATE & MNC JOBS" CARD (SAME DESIGN AS GOVT JOBS) -->
                 <div class="bg-white border border-neutral-200/90 rounded-2xl p-4 sm:p-6 shadow-sm">
@@ -354,7 +369,6 @@ private_jobs_card_html = """
                 </div>
 """
 
-# Now build private-jobs.html starting from orig_index
 private_page = orig_index
 
 # 1. Update Title and Canonical
@@ -377,14 +391,15 @@ private_page = private_page.replace(
     'placeholder="Search MNCs (e.g. Amazon, TCS, Infosys, Wipro, Remote WFH, HDFC Bank)..."'
 )
 
-# 3. Replace Government Jobs card with Private Jobs card + private active switcher
-# We replace from card_marker up to the start of "<!-- 5. BOTTOM ROW: TRENDING NOW & CLOSING SOON -->"
-pattern = r'<!-- 3\. "LATEST GOVERNMENT JOBS" CARD \(MATCHING SCREENSHOT\) -->.*?<!-- 5\. BOTTOM ROW: TRENDING NOW & CLOSING SOON -->'
-replacement = switcher_private_active + "\n" + private_jobs_card_html + "\n                <!-- 5. BOTTOM ROW: TRENDING NOW & CLOSING SOON -->"
+# 3. In private_page, replace ONLY Card 3 (Latest Government Jobs) with Card 3 (Latest Private Jobs) + switcher
+# In orig_index, Card 3 starts at card3_marker and ends right before card4_marker!
+idx_c3 = private_page.find(card3_marker)
+idx_c4 = private_page.find(card4_marker)
 
-private_page = re.sub(pattern, replacement, private_page, flags=re.DOTALL)
-
-with open(r'd:\bharat-job\frontend\private-jobs.html', 'w', encoding='utf-8') as f:
-    f.write(private_page)
-
-print("2. Successfully generated frontend/private-jobs.html (same layout as Govt jobs)!")
+if idx_c3 != -1 and idx_c4 != -1:
+    private_page = private_page[:idx_c3] + switcher_private_active + "\n" + private_jobs_card_html + "\n" + private_page[idx_c4:]
+    with open(r'd:\bharat-job\frontend\private-jobs.html', 'w', encoding='utf-8') as f:
+        f.write(private_page)
+    print("2. frontend/private-jobs.html updated successfully with ONLY Card 3 swapped, all other cards preserved!")
+else:
+    raise ValueError(f"Could not locate card markers in private page: c3={idx_c3}, c4={idx_c4}")
