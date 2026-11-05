@@ -12,11 +12,29 @@ window.ROZGAR_ANSWER_KEYS = {
       "is_live": true
     },
     {
+      "title": "SSC CGL Tier-I Answer Key 2026 – Out",
+      "category": "SSC",
+      "url": "https://sarkariresult.com.cm/ssc-cgl-2026/",
+      "slug": "ssc-cgl-tier-i-answer-key-2026-out",
+      "status": "Active & Live",
+      "date": "October 2026",
+      "is_live": true
+    },
+    {
       "title": "BSF HC RO / RM Answer Key 2026",
       "category": "General",
       "url": "https://sarkariresult.com.cm/bsf-hc-ro-rm-2025/",
       "slug": "bsf-hc-ro-rm-answer-key-2026",
       "status": "Active & Live",
+      "date": "October 2026",
+      "is_live": true
+    },
+    {
+      "title": "SSC Constable GD 2025 Final Answer Key 2026 – Out",
+      "category": "SSC",
+      "url": "https://sarkariresult.com.cm/ssc-constable-gd-2025/",
+      "slug": "ssc-constable-gd-2025-final-answer-key-2026-out",
+      "status": "Final Answer Key",
       "date": "October 2026",
       "is_live": true
     },
@@ -341,24 +359,6 @@ window.ROZGAR_ANSWER_KEYS = {
       "url": "https://sarkariresult.com.cm/bihar-bpsc-stenographer-2026/",
       "slug": "bihar-bpsc-stenographer-final-answer-key-2026-out",
       "status": "Final Answer Key",
-      "date": "October 2026",
-      "is_live": true
-    },
-    {
-      "title": "UPSSSC Junior Engineer Revised Answer Key 2026 – Out",
-      "category": "SSC",
-      "url": "https://sarkariresult.com.cm/upsssc-junior-engineer-civil-2026/",
-      "slug": "upsssc-junior-engineer-revised-answer-key-2026-out",
-      "status": "Active & Live",
-      "date": "October 2026",
-      "is_live": true
-    },
-    {
-      "title": "NCL Various Post Answer Key 2026 – Out",
-      "category": "General",
-      "url": "https://sarkariresult.com.cm/ncl-various-post-2026/",
-      "slug": "ncl-various-post-answer-key-2026-out",
-      "status": "Active & Live",
       "date": "October 2026",
       "is_live": true
     }
