@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 70" width="120" height="70">
-  <rect width="120" height="70" rx="14" fill="#2B0E44"/>
-  <text x="60" y="32" font-family="'Plus Jakarta Sans', Arial, Helvetica, sans-serif" font-weight="800" font-size="10" fill="#FC8019" text-anchor="middle" letter-spacing="1.5">SWIGGY</text>
-  <text x="60" y="52" font-family="'Plus Jakarta Sans', Arial, Helvetica, sans-serif" font-weight="900" font-style="italic" font-size="18" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.3">instamart</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <rect width="100" height="100" rx="20" fill="#2B0E44"/>
+  <text x="50" y="38" font-family="'Plus Jakarta Sans', Arial, Helvetica, sans-serif" font-weight="800" font-size="12" fill="#FC8019" text-anchor="middle" letter-spacing="2">SWIGGY</text>
+  <text x="50" y="66" font-family="'Plus Jakarta Sans', Arial, Helvetica, sans-serif" font-weight="900" font-style="italic" font-size="20" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.5">instamart</text>
 </svg>
