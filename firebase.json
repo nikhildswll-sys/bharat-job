@@ -20,7 +20,7 @@
         ]
       },
       {
-        "source": "**/@(sarkari_order|home_data|data|news_data|answer_keys_data|syllabus_data|app)*.js",
+        "source": "**/@(sarkari_order|home_data|data|news_data|answer_keys_data|syllabus_data|video_classes_data|app)*.js",
         "headers": [
           {
             "key": "Cache-Control",
@@ -29,7 +29,7 @@
         ]
       },
       {
-        "source": "**/@(video_classes_data|market_data|ads-engine|ads_config|affiliate_books|ai-chat|theme|schemes_data|epaper_data)*.js",
+        "source": "**/@(market_data|ads-engine|ads_config|affiliate_books|ai-chat|theme|schemes_data|epaper_data)*.js",
         "headers": [
           {
             "key": "Cache-Control",

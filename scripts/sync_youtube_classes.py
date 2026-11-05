@@ -417,5 +417,18 @@ window.ROZGAR_FORM_GUIDES = window.ROZGAR_VIDEO_CLASSES.form_guides;
 
     print(f"[SUCCESS] Real Fresh Video Classes database generated cleanly at: {OUTPUT_FILE}")
 
+    # Automatically bump cache-busting timestamp in all frontend consumers
+    v_ts = now_ist.strftime("%Y%m%d_%H%M%S")
+    for html_name in ['prep.html', 'news.html', 'index.html']:
+        hp = os.path.join(FRONTEND_DIR, html_name)
+        if os.path.exists(hp):
+            with open(hp, 'r', encoding='utf-8') as f:
+                hc = f.read()
+            new_hc = re.sub(r'video_classes_data\.js(?:\?v=[^"'\s>]+)?', f'video_classes_data.js?v={v_ts}', hc)
+            if new_hc != hc:
+                with open(hp, 'w', encoding='utf-8') as f:
+                    f.write(new_hc)
+                print(f"[OK] Updated video_classes_data.js cache version in {html_name}")
+
 if __name__ == '__main__':
     main()
