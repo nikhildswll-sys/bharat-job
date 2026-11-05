@@ -415,6 +415,178 @@
                 </div>
             </div>
 
+            
+        <!-- ======================================================= -->
+        <!-- 2. DAILY 7:00 AM MORNING AI SARKARI NEWS DIGEST SECTION -->
+        <!-- ======================================================= -->
+        <section id="morningDigestSection" class="mb-8 rounded-3xl border-2 border-emerald-500/40 bg-gradient-to-br from-emerald-50/40 via-white to-slate-50 dark:from-slate-900 dark:via-slate-900 dark:to-slate-950 p-5 sm:p-7 shadow-sm">
+            <!-- Digest Header -->
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-emerald-100 dark:border-slate-800 pb-4 mb-5">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-600 to-teal-700 text-white flex items-center justify-center font-bold shadow-xs shrink-0 text-2xl">
+                        🌅
+                    </div>
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2 mb-0.5">
+                            <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-800">
+                                DAILY 7:00 AM AI DIGEST &bull; दैनिक बुलेटिन
+                            </span>
+                            <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">05 नवंबर 2026</span>
+                        </div>
+                        <h2 class="text-base sm:text-xl font-black text-slate-900 dark:text-white tracking-tight leading-snug">
+                            दैनिक सरकारी रोजगार बुलेटिन (05 नवंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट
+                        </h2>
+                    </div>
+                </div>
+
+                <!-- Action Buttons: Share & Copy -->
+                <div class="flex items-center gap-2">
+                    <button onclick="copyDigestShareText()" id="copyDigestBtn" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-900 dark:bg-slate-800 hover:bg-slate-800 dark:hover:bg-slate-700 text-white text-xs font-bold transition-all shadow-xs cursor-pointer">
+                        <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                        <span id="copyDigestLabel">WhatsApp / Telegram कॉपी</span>
+                    </button>
+                    <a href="https://api.whatsapp.com/send?text=%F0%9F%8C%85%20%2A%E0%A4%B0%E0%A5%8B%E0%A4%9C%E0%A4%97%E0%A4%BE%E0%A4%B0%20%E0%A4%B5%E0%A4%A8%20%E0%A4%A6%E0%A5%88%E0%A4%A8%E0%A4%BF%E0%A4%95%20%E0%A4%AC%E0%A5%81%E0%A4%B2%E0%A5%87%E0%A4%9F%E0%A4%BF%E0%A4%A8%20%7C%2005%20%E0%A4%A8%E0%A4%B5%E0%A4%82%E0%A4%AC%E0%A4%B0%202026%20%28%E0%A4%97%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B5%E0%A4%BE%E0%A4%B0%29%2A%0A%F0%9F%87%AE%F0%9F%87%B3%20%2A%E0%A4%86%E0%A4%9C%20%E0%A4%95%E0%A5%80%205%20%E0%A4%B8%E0%A4%AC%E0%A4%B8%E0%A5%87%20%E0%A4%AC%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%A8%E0%A5%8C%E0%A4%95%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%82%20%E0%A4%B5%20%E0%A4%B0%E0%A4%BF%E0%A4%9C%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B8%2A%0A%0A1%EF%B8%8F%E2%83%A3%20%2ARailway%20RRB%20Isolated%20Categories%20Recruitment%202026%20%28191%20Posts%20%E0%A4%AA%E0%A4%A6%29%20%E0%A4%95%E0%A5%87%20%E0%A4%B2%E0%A4%BF%E0%A4%8F%20%E0%A4%86%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%B8%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%2A%0A%20%20%20%F0%9F%91%89%20%E0%A4%B2%E0%A4%BF%E0%A4%82%E0%A4%95%3A%20https%3A//rozgarone.online/posts/rrb-isolated-categories-2026%0A%0A2%EF%B8%8F%E2%83%A3%20%2ARRB%20NTPC%2010%2B2%20UG%20Recruitment%202026%20%E0%A4%95%E0%A5%87%20%E0%A4%B2%E0%A4%BF%E0%A4%8F%20%E0%A4%91%E0%A4%A8%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B6%E0%A4%A8%20%E0%A4%B6%E0%A5%81%E0%A4%B0%E0%A5%82%2A%0A%20%20%20%F0%9F%91%89%20%E0%A4%B2%E0%A4%BF%E0%A4%82%E0%A4%95%3A%20https%3A//rozgarone.online/posts/rrb-ntpc-inter-level-07-2026%0A%0A3%EF%B8%8F%E2%83%A3%20%2ARailway%20RRC%20CR%20Apprentice%20Recruitment%202026%20%E0%A4%AD%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A5%80%20%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE%20%E0%A4%9C%E0%A4%BE%E0%A4%B0%E0%A5%80%2A%0A%20%20%20%F0%9F%91%89%20%E0%A4%B2%E0%A4%BF%E0%A4%82%E0%A4%95%3A%20https%3A//rozgarone.online/posts/rrc-cr-apprentice-2026%0A%0A4%EF%B8%8F%E2%83%A3%20%2ASSC%20JHT%20FRTA%20Result%20/%20Cutoff%202026%20%E0%A4%86%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%B2%20%E0%A4%AA%E0%A4%B0%20%E0%A4%98%E0%A5%8B%E0%A4%B7%E0%A4%BF%E0%A4%A4%2A%0A%20%20%20%F0%9F%91%89%20%E0%A4%B2%E0%A4%BF%E0%A4%82%E0%A4%95%3A%20https%3A//rozgarone.online/posts/ssc-chte-2025%0A%0A5%EF%B8%8F%E2%83%A3%20%2AIndian%20Bank%20Apprentice%20Admit%20Card%202025%20%E0%A4%AA%E0%A4%B0%E0%A5%80%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%20%E0%A4%95%E0%A5%87%20%E0%A4%B2%E0%A4%BF%E0%A4%8F%20%E0%A4%B9%E0%A5%89%E0%A4%B2%20%E0%A4%9F%E0%A4%BF%E0%A4%95%E0%A4%9F%20%E0%A4%9C%E0%A4%BE%E0%A4%B0%E0%A5%80%2A%0A%20%20%20%F0%9F%91%89%20%E0%A4%B2%E0%A4%BF%E0%A4%82%E0%A4%95%3A%20https%3A//rozgarone.online/posts/indian-bank-apprentice-2026%0A%0A%E2%9A%A1%20%2A%E0%A4%B8%E0%A4%AD%E0%A5%80%20%E0%A4%91%E0%A4%AB%E0%A4%BF%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%B2%20%E0%A4%AA%E0%A5%80%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AB%20%E0%A4%B5%20%E0%A4%91%E0%A4%A8%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%86%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A4%B2%E0%A4%BF%E0%A4%82%E0%A4%95%3A%2A%0A%F0%9F%8C%90%20https%3A//rozgarone.online%0A%0A%F0%9F%93%A2%20%2A%E0%A4%85%E0%A4%AA%E0%A4%A8%E0%A5%87%20%E0%A4%B8%E0%A4%AD%E0%A5%80%20%E0%A4%A6%E0%A5%8B%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%82%20%E0%A4%94%E0%A4%B0%20%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%81%E0%A4%AA%E0%A5%8D%E0%A4%B8%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%A4%E0%A5%81%E0%A4%B0%E0%A4%82%E0%A4%A4%20%E0%A4%B6%E0%A5%87%E0%A4%AF%E0%A4%B0%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82%21%2A" target="_blank" rel="noopener noreferrer" class="p-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white transition-all shadow-xs" title="WhatsApp पर शेयर करें">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.694.073-2.124-.519-1.829-.757-3.003-2.617-3.095-2.738-.09-.121-.741-.986-.741-1.88 0-.893.468-1.332.635-1.514.167-.182.366-.227.489-.227.123 0 .245.001.352.006.113.005.263-.043.411.314.153.37.525 1.28.571 1.374.046.094.077.204.015.328-.063.125-.094.204-.188.313-.094.11-.198.245-.282.33-.094.094-.192.196-.083.383.11.188.487.804 1.045 1.301.719.64 1.326.838 1.514.932.188.094.298.078.408-.047.11-.125.469-.548.594-.736.125-.188.25-.156.422-.094.172.062 1.092.516 1.28.61.188.094.313.141.36.219.047.078.047.453-.097.858z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 5 Big Bullet Items Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                
+        <div class="bg-white dark:bg-slate-800/80 p-4 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-2xs hover:border-emerald-300 dark:hover:border-emerald-500 transition-all flex flex-col justify-between">
+            <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                    <span class="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded border bg-blue-50 text-blue-700 border-blue-200 dark:bg-blue-950 dark:text-blue-300">
+                        LATEST RECRUITMENT
+                    </span>
+                    <span class="text-[11px] font-bold text-slate-400">#1</span>
+                </div>
+                <h3 class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white leading-snug mb-1.5">
+                    Railway RRB Isolated Categories Recruitment 2026 (191 Posts पद) के लिए आवेदन प्रक्रिया सक्रिय
+                </h3>
+                <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
+                    विभाग द्वारा आधिकारिक विज्ञापन जारी। इच्छुक उम्मीदवार पात्रता व अंतिम तिथि की जांच कर RozgarOne पर सीधे ऑनलाइन आवेदन कर सकते हैं।
+                </p>
+            </div>
+            <div class="pt-2 border-t border-slate-100 dark:border-slate-700/60">
+                <a href="https://rozgarone.online/posts/rrb-isolated-categories-2026" class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors">
+                    <span>विवरण व ऑनलाइन लिंक</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                </a>
+            </div>
+        </div>
+    
+        <div class="bg-white dark:bg-slate-800/80 p-4 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-2xs hover:border-emerald-300 dark:hover:border-emerald-500 transition-all flex flex-col justify-between">
+            <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                    <span class="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded border bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950 dark:text-emerald-300">
+                        TOP VACANCY
+                    </span>
+                    <span class="text-[11px] font-bold text-slate-400">#2</span>
+                </div>
+                <h3 class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white leading-snug mb-1.5">
+                    RRB NTPC 10+2 UG Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू
+                </h3>
+                <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
+                    कुल 1688 Posts रिक्तियों के लिए शैक्षिक योग्यता और आयु सीमा की पूर्ण जानकारी पोर्टल पर उपलब्ध है।
+                </p>
+            </div>
+            <div class="pt-2 border-t border-slate-100 dark:border-slate-700/60">
+                <a href="https://rozgarone.online/posts/rrb-ntpc-inter-level-07-2026" class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors">
+                    <span>विवरण व ऑनलाइन लिंक</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                </a>
+            </div>
+        </div>
+    
+        <div class="bg-white dark:bg-slate-800/80 p-4 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-2xs hover:border-emerald-300 dark:hover:border-emerald-500 transition-all flex flex-col justify-between">
+            <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                    <span class="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded border bg-indigo-50 text-indigo-700 border-indigo-200 dark:bg-indigo-950 dark:text-indigo-300">
+                        STATE & TECHNICAL
+                    </span>
+                    <span class="text-[11px] font-bold text-slate-400">#3</span>
+                </div>
+                <h3 class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white leading-snug mb-1.5">
+                    Railway RRC CR Apprentice Recruitment 2026 भर्ती सूचना जारी
+                </h3>
+                <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
+                    पात्र युवा अंतिम तिथि से पूर्व आवेदन फॉर्म भरें ताकि सर्वर कंजेशन से बचा जा सके।
+                </p>
+            </div>
+            <div class="pt-2 border-t border-slate-100 dark:border-slate-700/60">
+                <a href="https://rozgarone.online/posts/rrc-cr-apprentice-2026" class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors">
+                    <span>विवरण व ऑनलाइन लिंक</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                </a>
+            </div>
+        </div>
+    
+        <div class="bg-white dark:bg-slate-800/80 p-4 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-2xs hover:border-emerald-300 dark:hover:border-emerald-500 transition-all flex flex-col justify-between">
+            <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                    <span class="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded border bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950 dark:text-rose-300">
+                        RESULT OUT
+                    </span>
+                    <span class="text-[11px] font-bold text-slate-400">#4</span>
+                </div>
+                <h3 class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white leading-snug mb-1.5">
+                    SSC JHT FRTA Result / Cutoff 2026 आधिकारिक पोर्टल पर घोषित
+                </h3>
+                <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
+                    परीक्षार्थी अपना रोल नंबर व स्कोर कार्ड सीधे आधिकारिक सर्वर लिंक से चेक कर सकते हैं।
+                </p>
+            </div>
+            <div class="pt-2 border-t border-slate-100 dark:border-slate-700/60">
+                <a href="https://rozgarone.online/posts/ssc-chte-2025" class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors">
+                    <span>विवरण व ऑनलाइन लिंक</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                </a>
+            </div>
+        </div>
+    
+        <div class="bg-white dark:bg-slate-800/80 p-4 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-2xs hover:border-emerald-300 dark:hover:border-emerald-500 transition-all flex flex-col justify-between">
+            <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                    <span class="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded border bg-purple-50 text-purple-700 border-purple-200 dark:bg-purple-950 dark:text-purple-300">
+                        ADMIT CARD
+                    </span>
+                    <span class="text-[11px] font-bold text-slate-400">#5</span>
+                </div>
+                <h3 class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white leading-snug mb-1.5">
+                    Indian Bank Apprentice Admit Card 2025 परीक्षा के लिए हॉल टिकट जारी
+                </h3>
+                <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
+                    उम्मीदवार अपने परीक्षा शहर व शिफ्ट टाइमिंग का विवरण तुरंत डाउनलोड करें।
+                </p>
+            </div>
+            <div class="pt-2 border-t border-slate-100 dark:border-slate-700/60">
+                <a href="https://rozgarone.online/posts/indian-bank-apprentice-2026" class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors">
+                    <span>विवरण व ऑनलाइन लिंक</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                </a>
+            </div>
+        </div>
+    
+            </div>
+        </section>
+
+        <script>
+        function copyDigestShareText() {
+            const shareText = `🌅 *रोजगार वन दैनिक बुलेटिन | 05 नवंबर 2026 (गुरुवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *Railway RRB Isolated Categories Recruitment 2026 (191 Posts पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/posts/rrb-isolated-categories-2026\n\n2️⃣ *RRB NTPC 10+2 UG Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/posts/rrb-ntpc-inter-level-07-2026\n\n3️⃣ *Railway RRC CR Apprentice Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/posts/rrc-cr-apprentice-2026\n\n4️⃣ *SSC JHT FRTA Result / Cutoff 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/ssc-chte-2025\n\n5️⃣ *Indian Bank Apprentice Admit Card 2025 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/indian-bank-apprentice-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*`;
+            navigator.clipboard.writeText(shareText).then(() => {
+                const lbl = document.getElementById('copyDigestLabel');
+                const orig = lbl.innerText;
+                lbl.innerText = 'कॉपी हो गया! (Copied)';
+                setTimeout(() => { lbl.innerText = orig; }, 2500);
+            }).catch(err => {
+                console.warn('Copy failed:', err);
+            });
+        }
+        </script>
+
+
             <!-- ============================================== -->
             <!-- OFFICIAL DAILY NEWS VIDEO HUB (4 BULLETINS)     -->
             <!-- ============================================== -->

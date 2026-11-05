@@ -242,6 +242,13 @@ def run_update():
         with open(index_html_path, "w", encoding="utf-8") as f:
             f.write(idx_html)
 
+    # 4. Auto-Update Daily Morning 7:00 AM AI Sarkari News Digest
+    try:
+        from scripts.inject_digest_into_news import run_digest_injection
+        run_digest_injection()
+    except Exception as e:
+        print(f"[!] Error running daily digest injection: {e}")
+
     print(f"[SUCCESS] RozgarOne Daily Newspaper successfully updated for {date_full} with {len(jobs_table)} verified jobs and {len(articles)} articles!")
 
 
