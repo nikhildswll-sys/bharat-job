@@ -35,3 +35,13 @@ for f in files:
 
 if all_good:
     print("SUCCESS: All 33 private-posts verified 100% complete and div tags perfectly balanced!")
+
+# Also check private-jobs.html
+with open(r"D:\bharat-job\frontend\private-jobs.html", "r", encoding="utf-8") as f:
+    feed = f.read()
+
+open_divs = feed.count("<div")
+close_divs = feed.count("</div>")
+cards = feed.count("job-card")
+print(f"private-jobs.html Div Balance -> open={open_divs}, close={close_divs}, diff={open_divs - close_divs}")
+print(f"Total job cards rendered in private-jobs.html feed: {cards}")
