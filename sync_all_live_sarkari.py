@@ -464,6 +464,20 @@ def sync_live_portal():
         p = master_map.get(s)
         if not p: continue
         try:
+            # Generate 1200x675 HD Card for Google Discover & Social
+            card_frontend = os.path.join(FRONTEND_DIR, "assets", "cards", f"{s}.jpg")
+            card_public = os.path.join(BASE_DIR, "public", "assets", "cards", f"{s}.jpg")
+            if not os.path.exists(card_frontend):
+                try:
+                    import telegram_poster, shutil
+                    os.makedirs(os.path.dirname(card_frontend), exist_ok=True)
+                    os.makedirs(os.path.dirname(card_public), exist_ok=True)
+                    telegram_poster.generate_post_banner_card(p, card_frontend)
+                    if os.path.exists(card_frontend):
+                        shutil.copy(card_frontend, card_public)
+                except Exception:
+                    pass
+
             html_p = generate_all.render_post_page(p)
             post_file = os.path.join(POSTS_DIR, f"{s}.html")
             with open(post_file, 'w', encoding='utf-8') as f:

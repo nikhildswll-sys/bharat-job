@@ -1344,6 +1344,11 @@ def render_post_page(job):
         """
 
     post_canonical = f"https://rozgarone.online/posts/{slug}"
+    card_file = os.path.join(FRONTEND_DIR, "assets", "cards", f"{slug}.jpg")
+    if os.path.exists(card_file):
+        post_og_image = f"https://rozgarone.online/assets/cards/{slug}.jpg"
+    else:
+        post_og_image = "https://rozgarone.online/assets/og-image.jpg"
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -1362,7 +1367,7 @@ def render_post_page(job):
     <meta property="og:title" content="{title} &mdash; RozgarOne">
     <meta property="og:description" content="{title}: Full notification, vacancies, dates, eligibility criteria, and direct official PDF links.">
     <meta property="og:url" content="{post_canonical}">
-    <meta property="og:image" content="https://rozgarone.online/assets/og-image.jpg">
+    <meta property="og:image" content="{post_og_image}">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:site_name" content="RozgarOne">
@@ -1372,7 +1377,7 @@ def render_post_page(job):
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{title}">
     <meta name="twitter:description" content="{title}: Full notification, vacancies, dates, eligibility criteria, and direct official PDF links.">
-    <meta name="twitter:image" content="https://rozgarone.online/assets/og-image.jpg">
+    <meta name="twitter:image" content="{post_og_image}">
 
     <!-- Schema.org JobPosting & Breadcrumbs -->
     <script type="application/ld+json">
@@ -1384,6 +1389,7 @@ def render_post_page(job):
           "@id": "{post_canonical}#job",
           "title": "{title.replace('"', '')}",
           "description": "{title.replace('"', '')} - Official Recruitment Notification. Check eligibility, vacancies, and apply online.",
+          "image": "{post_og_image}",
           "datePosted": "2026-10-22",
           "validThrough": "2026-12-31",
           "employmentType": "FULL_TIME",
