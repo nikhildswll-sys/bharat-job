@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-alp-2026"
   ],
   "results": [
+    "pfrda-assistant-manager-2026",
     "rssb-female-supervisor-2026",
     "ssc-cgl-2026",
     "rbi-bank-office-attendant-2026",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "cci-various-post-2026",
     "ssc-gd-constable-2026",
     "haryana-hpsc-hcs-2026",
-    "rbi-officer-grade-b-2026",
-    "rrb-technician-2026"
+    "rbi-officer-grade-b-2026"
   ],
   "answer_keys": [
     "ssc-cgl-2026",
