@@ -6,69 +6,87 @@ os.makedirs(docs_dir, exist_ok=True)
 
 chrome = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
 
-# Import all 10 reliance jobs from generate_all_reliance_jobs
 from generate_all_reliance_jobs import all_reliance_jobs
 
 pdf_template = """<!DOCTYPE html>
 <html>
 <head>
 <meta charset="utf-8">
-<title>{title} — Official Recruitment Handout</title>
+<title>{title} — RozgarOne Verified Handout</title>
 <style>
     @page {{
         size: A4 portrait;
-        margin: 15mm 15mm 15mm 15mm;
+        margin: 12mm 15mm 12mm 15mm;
     }}
     body {{
         font-family: Arial, Helvetica, sans-serif;
         color: #1e293b;
         margin: 0;
         padding: 0;
-        font-size: 11pt;
-        line-height: 1.5;
+        font-size: 10.5pt;
+        line-height: 1.45;
+    }}
+    .branding-bar {{
+        background: #022c22;
+        color: #ffffff;
+        padding: 8px 14px;
+        border-radius: 6px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+    }}
+    .brand-name {{
+        font-size: 13pt;
+        font-weight: 900;
+        letter-spacing: -0.3px;
+    }}
+    .brand-accent {{
+        color: #10b981;
     }}
     .header-table {{
         width: 100%;
         border-bottom: 2px solid #059669;
-        padding-bottom: 12px;
-        margin-bottom: 16px;
+        padding-bottom: 8px;
+        margin-bottom: 12px;
     }}
     .badge {{
         background: #ecfdf5;
         color: #065f46;
         padding: 3px 8px;
         border-radius: 4px;
-        font-size: 9pt;
+        font-size: 8.5pt;
         font-weight: bold;
         border: 1px solid #a7f3d0;
         display: inline-block;
     }}
     .title {{
-        font-size: 16pt;
+        font-size: 14pt;
         font-weight: bold;
         color: #0f172a;
-        margin: 8px 0 4px 0;
+        margin: 6px 0 3px 0;
+        line-height: 1.3;
     }}
     .company {{
-        font-size: 11pt;
+        font-size: 10.5pt;
         font-weight: bold;
         color: #059669;
     }}
     .grid-table {{
         width: 100%;
         border-collapse: collapse;
-        margin: 14px 0;
+        margin: 10px 0;
     }}
     .grid-table th, .grid-table td {{
         border: 1px solid #cbd5e1;
-        padding: 8px 10px;
-        font-size: 10pt;
+        padding: 6px 10px;
+        font-size: 9.5pt;
     }}
     .grid-table th {{
         background: #f8fafc;
         color: #475569;
         text-align: left;
-        width: 28%;
+        width: 27%;
     }}
     .grid-table td {{
         background: #ffffff;
@@ -76,37 +94,38 @@ pdf_template = """<!DOCTYPE html>
         color: #0f172a;
     }}
     .section-title {{
-        font-size: 12pt;
+        font-size: 11pt;
         font-weight: bold;
         color: #0f172a;
         border-left: 4px solid #059669;
-        padding-left: 8px;
-        margin: 18px 0 8px 0;
+        padding-left: 7px;
+        margin: 14px 0 6px 0;
         text-transform: uppercase;
         letter-spacing: 0.5px;
     }}
     ul, ol {{
-        margin: 6px 0 12px 18px;
+        margin: 4px 0 10px 16px;
         padding: 0;
     }}
     li {{
-        margin-bottom: 5px;
-        font-size: 10pt;
-    }}
-    .notice-box {{
-        background: #fffbeb;
-        border: 1px solid #fde68a;
-        border-radius: 6px;
-        padding: 10px 14px;
+        margin-bottom: 4px;
         font-size: 9.5pt;
-        color: #92400e;
-        margin: 14px 0;
+    }}
+    .disclaimer-box {{
+        background: #fef2f2;
+        border: 1.5px dashed #ef4444;
+        border-radius: 6px;
+        padding: 10px 12px;
+        font-size: 9pt;
+        color: #991b1b;
+        margin: 14px 0 8px 0;
+        line-height: 1.45;
     }}
     .footer-bar {{
-        margin-top: 24px;
+        margin-top: 14px;
         border-top: 1px solid #e2e8f0;
-        padding-top: 10px;
-        font-size: 8.5pt;
+        padding-top: 8px;
+        font-size: 8pt;
         color: #64748b;
         text-align: center;
     }}
@@ -114,24 +133,32 @@ pdf_template = """<!DOCTYPE html>
 </head>
 <body>
 
-    <table class="header-table">
+    <!-- RozgarOne Brand Header Banner -->
+    <table style="width: 100%; background: #022c22; color: #ffffff; padding: 6px 12px; border-radius: 6px; margin-bottom: 12px;">
         <tr>
-            <td>
-                <span class="badge">OFFICIAL VERIFIED RECRUITMENT HANDOUT 2026</span>
-                <div class="title">{title}</div>
-                <div class="company">{company} &bull; Corporate Career Notification</div>
+            <td style="font-weight: 900; font-size: 13pt;">
+                Rozgar<span style="color: #10b981;">One</span> <span style="font-size: 9pt; font-weight: normal; color: #a7f3d0; margin-left: 8px;">| India's Verified Employment Portal</span>
             </td>
-            <td style="text-align: right; vertical-align: top; width: 140px;">
-                <div style="font-size: 9pt; color: #64748b;">Ref No: RO-REL-2026</div>
-                <div style="font-size: 9pt; font-weight: bold; color: #059669;">Application Fee: ₹0</div>
-                <div style="font-size: 9pt; color: #64748b;">RozgarOne Verified</div>
+            <td style="text-align: right; font-size: 8.5pt; color: #d1fae5; font-weight: bold;">
+                Official Website: www.rozgarone.online
             </td>
         </tr>
     </table>
 
-    <div class="notice-box">
-        <strong>Anti-Fraud Advisory:</strong> {company} NEVER charges any application fee, registration charge, or security deposit. All applications must be submitted directly through official company portals.
-    </div>
+    <table class="header-table">
+        <tr>
+            <td>
+                <span class="badge">ROZGARONE VERIFIED CAREER BRIEF &bull; 2026 DRIVE</span>
+                <div class="title">{title}</div>
+                <div class="company">{company} &bull; Corporate Career Posting</div>
+            </td>
+            <td style="text-align: right; vertical-align: top; width: 150px;">
+                <div style="font-size: 8.5pt; color: #64748b;">Doc ID: RO-REL-2026</div>
+                <div style="font-size: 9.5pt; font-weight: bold; color: #059669;">Fee: ₹0 (Free)</div>
+                <div style="font-size: 8.5pt; color: #64748b;">Handout Version: 1.0</div>
+            </td>
+        </tr>
+    </table>
 
     <div class="section-title">Key Recruitment Summary</div>
     <table class="grid-table">
@@ -161,10 +188,10 @@ pdf_template = """<!DOCTYPE html>
         </tr>
         <tr>
             <th>Application Fee</th>
-            <td>{application_fee}</td>
+            <td>{application_fee} (Zero Charges)</td>
         </tr>
         <tr>
-            <th>Application Window</th>
+            <th>Application Timeline</th>
             <td>{start_date} &bull; Last Date: {last_date}</td>
         </tr>
     </table>
@@ -184,24 +211,30 @@ pdf_template = """<!DOCTYPE html>
         {apply_bullets}
     </ol>
 
-    <div class="section-title">Official Online Application Links</div>
+    <div class="section-title">Official Verification &amp; Application Links</div>
     <table class="grid-table">
         <tr>
-            <th>Official Career Portal</th>
+            <th>Company Career Portal</th>
             <td>{official_apply_url}</td>
         </tr>
         <tr>
-            <th>Corporate Website</th>
+            <th>Company Official Site</th>
             <td>{official_website}</td>
         </tr>
         <tr>
-            <th>RozgarOne Verification</th>
+            <th>RozgarOne Portal Page</th>
             <td>https://rozgarone.online/private-jobs</td>
         </tr>
     </table>
 
+    <!-- IMPORTANT DISCLAIMER BOX (USER REQUESTED) -->
+    <div class="disclaimer-box">
+        <strong style="text-transform: uppercase; display: block; margin-bottom: 3px;">⚠️ महत्वपूर्ण सूचना एवं आधिकारिक अस्वीकरण (Important Disclaimer):</strong>
+        यह सूचना पत्र (Information Handout) अभ्यर्थियों की सुविधा, स्पष्टता एवं मार्गदर्शन हेतु RozgarOne टीम द्वारा कंपनी के आधिकारिक करियर पोर्टल (careers.jio.com / ril.com) पर जारी नवीनतम भर्ती अधिसूचना के आधार पर तैयार किया गया है। <strong>यह कंपनी द्वारा जारी मूल सरकारी गजट या कानूनी अनुबंध नहीं है।</strong> किसी भी पद पर ऑनलाइन आवेदन करने या निर्णय लेने से पहले उम्मीदवार कंपनी की आधिकारिक वेबसाइट पर जाकर पूर्ण नियम, शर्तें, व योग्यता विवरण अवश्य पढ़ें। RozgarOne किसी भी भर्ती के लिए किसी भी अभ्यर्थी से कोई शुल्क नहीं लेता है।
+    </div>
+
     <div class="footer-bar">
-        &copy; 2026 RozgarOne Employment Portal &bull; Verified Corporate Recruitment Handout &bull; Free For Aspirants
+        RozgarOne Employment Portal &bull; www.rozgarone.online &bull; Bharat Ka Apna Job Portal &bull; Free Candidate Service
     </div>
 
 </body>
@@ -245,9 +278,9 @@ for job in all_reliance_jobs:
         
     cmd = [chrome, "--headless=new", "--disable-gpu", f"--print-to-pdf={pdf_path}", temp_html_path]
     subprocess.run(cmd, check=True)
-    print(f"Generated PDF: {pdf_filename} ({os.path.getsize(pdf_path)} bytes)")
+    print(f"Updated Branded PDF: {pdf_filename} ({os.path.getsize(pdf_path)} bytes)")
 
 if os.path.exists(temp_html_path):
     os.remove(temp_html_path)
 
-print("All 10 official Reliance PDF notification files generated in frontend/assets/docs/!")
+print("All 10 PDFs updated with RozgarOne Branding and Mandatory Disclaimer!")
