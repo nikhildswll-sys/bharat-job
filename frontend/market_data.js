@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "05 Nov 2026 | 04:21 PM IST",
+    "timestamp": "05 Nov 2026 | 04:32 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -54,7 +54,7 @@ window.ROZGAR_MARKET = {
             "symbol": "$",
             "rate": 94.47,
             "change": "-0.16",
-            "percent": "-0.16%",
+            "percent": "-0.17%",
             "is_up": false
         },
         {
@@ -124,7 +124,7 @@ window.ROZGAR_MARKET = {
             "name": "Kuwaiti Dinar (KWD)",
             "code": "KWD",
             "symbol": "KD",
-            "rate": 307.04,
+            "rate": 307.03,
             "change": "-1.05",
             "percent": "-0.34%",
             "is_up": false
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹144,230",
-            "raw_price": 144230.0,
-            "percent": "+1.57%",
+            "price": "₹144,330",
+            "raw_price": 144330.0,
+            "percent": "+1.58%",
             "is_up": true
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹132,110",
-            "raw_price": 132110.0,
-            "percent": "+1.57%",
+            "price": "₹132,210",
+            "raw_price": 132210.0,
+            "percent": "+1.58%",
             "is_up": true
         },
         {
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "+1.19%",
+            "percent": "+1.01%",
             "is_up": true
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$96.13 (₹9,082)",
-            "raw_price": 96.13,
-            "percent": "+1.60%",
+            "price": "$96.11 (₹9,080)",
+            "raw_price": 96.11,
+            "percent": "+1.57%",
             "is_up": true
         }
     ],
