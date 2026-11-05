@@ -38,6 +38,8 @@ jobs:
       - name: Sync Live Sarkari Columns (Admit Cards, Results, Latest Jobs)
         run: |
           python sync_all_live_sarkari.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
       - name: Run Incremental Scraper & Live News Update
         run: |

@@ -1,6 +1,7 @@
 import sys; sys.path.insert(0, r'D:\bharat-job')
 from scripts.date_utils import extract_deadline
 from scraper.parser import derive_smart_eligibility, is_invalid_vacancy, resolve_org_and_meta
+from scripts.job_profile_engine import render_job_profile_html
 from urllib.parse import urlparse
 """
 Complete UI Redesign & Data Fixer
@@ -1343,6 +1344,7 @@ def render_post_page(job):
         </tr>
         """
 
+    job_profile_html = render_job_profile_html(job)
     post_canonical = f"https://rozgarone.online/posts/{slug}"
     card_file = os.path.join(FRONTEND_DIR, "assets", "cards", f"{slug}.jpg")
     if os.path.exists(card_file):
@@ -1571,6 +1573,8 @@ def render_post_page(job):
             </div>
             {vac_table_html}
         </section>
+
+        {job_profile_html}
 
         <!-- Selection Process & How to Apply Instructions -->
         <section class="mb-8 grid grid-cols-1 md:grid-cols-2 gap-5">
