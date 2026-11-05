@@ -104,7 +104,22 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "reasoning",
             "name": "Reasoning Ability & Logic Puzzles",
             "description": "High-scoring syllogisms, blood relations, seating arrangements, and speed tricks.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "reas-NvGLXeR5u_o",
+                    "title": "Number System Class 01🔥 | CET, Group D, Haryana Police, HTET, SSC CGL, CPO, CHSL 2026 | Deepak Sir",
+                    "channel": "Study Mantra Education",
+                    "videoId": "NvGLXeR5u_o",
+                    "duration": "40:00",
+                    "views": "Top Class",
+                    "exam": "RRB NTPC, Group D, SSC CGL, Police",
+                    "tags": [
+                        "Reasoning",
+                        "Puzzles",
+                        "Logical Tricks"
+                    ]
+                }
+            ]
         },
         {
             "id": "gk",
