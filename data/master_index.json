@@ -11923,6 +11923,384 @@
     "deadline_display": "26 July 2026 Extended"
   },
   {
+    "id": "ssc-chte-2025",
+    "slug": "ssc-chte-2025",
+    "source_url": "https://sarkariresult.com.cm/ssc-chte-2025/",
+    "category_id": "results",
+    "title": "SSC JHT FRTA Result / Cutoff 2026",
+    "short_title": "SSC JHT 2025 FRTA Result / Cutoff - Out",
+    "organization": "Staff Selection Commission (SSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Staff Selection Commission (SSC),has released theFRTA Result / Cutoffon itsofficial websitefor the Recruitment ofJunior Hindi Translator, Hindi Translator, Senior Translator & Hindi Pradhyapak CHT Examination 2025.The exam was conducted on14 December 2025, and the last date to submit the application form was26 June 2025. Candidates can check theirFRTA Result / Cutoffusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. The direct link is provided below.",
+    "total_vacancies": "457 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "05 June 2025",
+      "Online Apply Last Date": "26 June 2025",
+      "Last Date For Fee Payment": "27 June 2025",
+      "Correction Date": "01-02 July 2025",
+      "Exam Date": "12 August 2025",
+      "Exam City Details": "05 August 2025",
+      "Answer Key": "04 September 2025",
+      "Result Date": "04 November 2025",
+      "CHTE Paper-II Exam Date": "14 December 2025",
+      "Paper-II Exam City Details": "04 December 2025",
+      "Paper-II Admit Card": "12 December 2025",
+      "Paper-II Result": "04 June 2026",
+      "Post Preference Form": "08 – 11 September 2026",
+      "FRTA Result / Cutoff": "05 November 2026 Available Now"
+    },
+    "application_fee": {
+      "General/ OBC/ EWS": "₹ 100/",
+      "SC/ ST/ Female": "₹ 0/",
+      "PH Candidates": "₹ 0/"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "30 Years",
+      "Age Rule": "SSC provides age relaxation for the SSC JHT, JT, CHT position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Junior Hindi Translator (JHT) & Senior Hindi Translator (SHT)",
+        "total": "457",
+        "eligibility": "Candidates must have a Master’s degree in Hindi or English with the other as a compulsory subject, or a Master’s in any subject with English medium and Hindi as a compulsory subject at the graduation level. Additionally, they should have a recognized translation diploma or 2 years of translation experience."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "CBT Skill Test",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/candidate-portal/one-time-registration/home-page",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Final Vacancy Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final_Vacancies_08092026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Post Preference Form Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important_Notice_Option_Form_CHTE_2025_08092026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Paper-II Exam City Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CHT%20Exam%202025%20P2%20City%20Live%20Notice%2004122025%20(1).pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Paper-II Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_19112025.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Answer Key Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_04092025.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam City Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_05082025.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important_notice_29072025.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Official Notification",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cht_2025.pdf.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Paper-II Admit Card",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Download FRTA Result",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROLL_05112026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Paper-II Result",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROLL_04062026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Paper-I Marks",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Result",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "SSC Official Website",
+          "text": "Click Here",
+          "url": "https://ssc.nic.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Download Final Answer Key",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Answer Key",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Staff Selection Commission (SSC),",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download FRTA Result",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROLL_05112026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check FRTA Cutoff",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/writeup_05112026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Online Fill Post Preference Link",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Final Vacancy Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final_Vacancies_08092026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Preference Form Sample",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Sample_Option_Form_CHTE_2025_08092026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Post Preference Form Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important_Notice_Option_Form_CHTE_2025_08092026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Paper-II Result",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROLL_04062026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Cutoff",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_04062026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Paper-I Marks",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Final Answer Key",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Paper-II Admit Card",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Paper-II Exam City Details",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Paper-II Exam City Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CHT%20Exam%202025%20P2%20City%20Live%20Notice%2004122025%20(1).pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Paper-II Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_19112025.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Result",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Answer Key",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Answer Key Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_04092025.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam City Details",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam City Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_05082025.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important_notice_29072025.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/candidate-portal/one-time-registration/home-page",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Official Notification",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cht_2025.pdf.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "SSC Official Website",
+        "text": "Click Here",
+        "url": "https://ssc.nic.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Result Declared"
+  },
+  {
     "id": "bpsc-dso-2026",
     "slug": "bpsc-dso-2026",
     "source_url": "https://sarkariresult.com.cm/bpsc-dso-2026/",
@@ -18965,216 +19343,6 @@
     "is_expired": true,
     "deadline": "2025-12-31",
     "deadline_display": "31 December 2025"
-  },
-  {
-    "id": "haryana-hpsc-hcs-2026",
-    "slug": "haryana-hpsc-hcs-2026",
-    "source_url": "https://sarkariresult.com.cm/haryana-hpsc-hcs-2026/",
-    "category_id": "results",
-    "title": "HPSC HCS Final Result 2026",
-    "short_title": "HPSC HCS Final Result 2026",
-    "organization": "HPSC",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
-    "short_info": "Haryana Public Service Commission (HPSC),has released theFinal Resulton itsofficial websitefor the recruitment ofCivil Services HCS posts. TheInterviewwas conducted on03 – 08 October 2026. TheHPSC application processstarted on06 February 2026, and candidates were able to submit their applications until26 February 2026. Candidates can download theirFinal Resultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. Thedirect linkis provided below.(Advt No. : 22/2026)",
-    "total_vacancies": "102 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "06 February 2026",
-      "Online Apply Last Date": "26 February 2026",
-      "Last Date For Fee Payment": "26 February 2026",
-      "Pre Exam Date": "26 April 2026",
-      "Pre Admit Card": "20 April 2026",
-      "Pre Answer Key": "28 April 2026",
-      "Result Date": "03 May 2026",
-      "Revised Result": "01 June 2026",
-      "Mains Exam Date": "27 – 29 June 2026",
-      "Mains Admit Card": "22 June 2026",
-      "Mains Answer Key": "After Exam",
-      "Result Declare Date": "17 September 2026",
-      "Interview Date": "03 – 08 October 2026",
-      "Final Result": "17 October 2026 Available Now"
-    },
-    "application_fee": {
-      "DESM (Haryana – UR Category)": "₹1000/",
-      "DESM (Haryana – Reserved Categories)": "₹250/",
-      "PH": "₹ 00/",
-      "All Other Candidates": "₹1000/"
-    },
-    "age_limit": {
-      "Minimum Age": "18 Years",
-      "Maximum Age": "42 Years (Others)",
-      "Age Rule": "HPSC provides age relaxation for the Civil Services HCS position as per their regulations."
-    },
-    "vacancies": [
-      [
-        "Post Name",
-        "No. Of Post"
-      ],
-      [
-        "HPSC Civil Services",
-        "102"
-      ]
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Haryana Public Service Commission (HPSC),has released theFinal Resulton itsofficial websitefor the recruitment ofCivil Services HCS posts. TheInterviewwas conducted on03 – 08 October 2026. TheHPSC application processstarted on06 February 2026, and candidates were able to submit their applications until26 February 2026. Candidates can download theirFinal Resultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. Thedirect linkis provided below.(Advt No. : 22/2026)"
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
-    "important_links": {
-      "download_result": [
-        {
-          "label": "Download Final Result",
-          "url": "https://hpsc.gov.in/Portals/0/HCS_ALLOCATION_17_10_26.pdf"
-        },
-        {
-          "label": "Download Mains Result",
-          "url": "https://hpsc.gov.in/Portals/0/Mains_Result_HCS_17_09_2026.pdf"
-        },
-        {
-          "label": "Download Revised Pre Result",
-          "url": "https://hpsc.gov.in/Portals/0/Result_IV_HCS_Pre_01_06_2026_1.pdf"
-        },
-        {
-          "label": "Download Category Wise Pre Result",
-          "url": "https://hpsc.gov.in/Portals/0/Result_III_HCS_Pre_20_05_2026.pdf"
-        },
-        {
-          "label": "Download Pre Roll No. Wise Result",
-          "url": "https://hpsc.gov.in/Portals/0/Result_Pre_HCS_04_05_2026.pdf"
-        },
-        {
-          "label": "Download Pre Result",
-          "url": "https://hpsc.gov.in/Portals/0/Pre_Marks_HCS_02_05_2026.pdf"
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Check Interview Date Notice",
-          "url": "https://hpsc.gov.in/Portals/0/Ann_Sch_Int_HCS_2025_18_09_2026.pdf"
-        },
-        {
-          "label": "Download Pre Answer Key",
-          "url": "https://regn.hpsc.gov.in/hcs26/site/login"
-        },
-        {
-          "label": "Check Pre Answer Key Notice",
-          "url": "https://hpsc.gov.in/Portals/0/Ann_Obj_HCS_2025_28_04_2026.pdf"
-        },
-        {
-          "label": "Check Syllabus & Exam Pattern",
-          "url": "https://hpsc.gov.in/Portals/0/Syllabus_HCS_2025_28_01_2026.pdf"
-        },
-        {
-          "label": "Check Syllabus & Exam Pattern",
-          "url": "https://hpsc.gov.in/Portals/0/Scheme_Pattern_HCS_2025_28_01_2026.pdf"
-        }
-      ],
-      "download_admit_card": [
-        {
-          "label": "Download Mains Admit Card",
-          "url": "https://regn.hpsc.gov.in/hcs26/site/login"
-        },
-        {
-          "label": "Check Mains Admit Card Notice",
-          "url": "https://hpsc.gov.in/Portals/0/Ann_Admitcard_HCS_Mains_12_06_2026.pdf"
-        },
-        {
-          "label": "Download Pre Admit Card",
-          "url": "https://regn.hpsc.gov.in/hcs26/site/login"
-        },
-        {
-          "label": "Check Pre Admit Card Notice",
-          "url": "https://hpsc.gov.in/Portals/0/Ann_Admitcard_HCS_Ex_2025_15_04_2026.pdf"
-        }
-      ],
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "url": "https://regn.hpsc.gov.in/hcs26/"
-        }
-      ],
-      "official_website": [
-        {
-          "label": "HPSC Official Website",
-          "url": "https://hpsc.gov.in/en-us/"
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Haryana Public Service Commission (HPSC)",
-        "text": "Click Here",
-        "url": "https://hpsc.gov.in/en-us/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://hpsc.gov.in/Portals/0/HCS_ALLOCATION_17_10_26.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://hpsc.gov.in/Portals/0/Rollwise_Int_Marks_HCS_08_10_2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://hpsc.gov.in/Portals/0/Ann_Sch_Int_Rollwise_HCS_21_09_2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://hpsc.gov.in/Portals/0/Ann_Sch_Int_HCS_2025_18_09_2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://hpsc.gov.in/Portals/0/Mains_Result_HCS_17_09_2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://regn.hpsc.gov.in/hcs26/site/login",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://hpsc.gov.in/Portals/0/Ann_Admitcard_HCS_Mains_12_06_2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Result Declared",
-    "vacancy_details": [
-      {
-        "post_name": "HPSC Civil Services",
-        "total": "102",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-      }
-    ],
-    "is_expired": true,
-    "deadline": "2026-02-26",
-    "deadline_display": "26 February 2026"
   },
   {
     "id": "mp-police-constable-driver-2026",
@@ -28228,6 +28396,216 @@
     "is_expired": true,
     "deadline": "2026-06-10",
     "deadline_display": "10/06/2026"
+  },
+  {
+    "id": "haryana-hpsc-hcs-2026",
+    "slug": "haryana-hpsc-hcs-2026",
+    "source_url": "https://sarkariresult.com.cm/haryana-hpsc-hcs-2026/",
+    "category_id": "results",
+    "title": "HPSC HCS Final Result 2026",
+    "short_title": "HPSC HCS Final Result 2026",
+    "organization": "HPSC",
+    "post_date": "25 October 2026",
+    "update_date": "25 October 2026",
+    "short_info": "Haryana Public Service Commission (HPSC),has released theFinal Resulton itsofficial websitefor the recruitment ofCivil Services HCS posts. TheInterviewwas conducted on03 – 08 October 2026. TheHPSC application processstarted on06 February 2026, and candidates were able to submit their applications until26 February 2026. Candidates can download theirFinal Resultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. Thedirect linkis provided below.(Advt No. : 22/2026)",
+    "total_vacancies": "102 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "06 February 2026",
+      "Online Apply Last Date": "26 February 2026",
+      "Last Date For Fee Payment": "26 February 2026",
+      "Pre Exam Date": "26 April 2026",
+      "Pre Admit Card": "20 April 2026",
+      "Pre Answer Key": "28 April 2026",
+      "Result Date": "03 May 2026",
+      "Revised Result": "01 June 2026",
+      "Mains Exam Date": "27 – 29 June 2026",
+      "Mains Admit Card": "22 June 2026",
+      "Mains Answer Key": "After Exam",
+      "Result Declare Date": "17 September 2026",
+      "Interview Date": "03 – 08 October 2026",
+      "Final Result": "17 October 2026 Available Now"
+    },
+    "application_fee": {
+      "DESM (Haryana – UR Category)": "₹1000/",
+      "DESM (Haryana – Reserved Categories)": "₹250/",
+      "PH": "₹ 00/",
+      "All Other Candidates": "₹1000/"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "42 Years (Others)",
+      "Age Rule": "HPSC provides age relaxation for the Civil Services HCS position as per their regulations."
+    },
+    "vacancies": [
+      [
+        "Post Name",
+        "No. Of Post"
+      ],
+      [
+        "HPSC Civil Services",
+        "102"
+      ]
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [
+      "Haryana Public Service Commission (HPSC),has released theFinal Resulton itsofficial websitefor the recruitment ofCivil Services HCS posts. TheInterviewwas conducted on03 – 08 October 2026. TheHPSC application processstarted on06 February 2026, and candidates were able to submit their applications until26 February 2026. Candidates can download theirFinal Resultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. Thedirect linkis provided below.(Advt No. : 22/2026)"
+    ],
+    "how_to_apply": [
+      "Visit the official website link provided below.",
+      "Read the official notification brochure carefully before filling the online form.",
+      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
+      "Pay the required application examination fee via online payment mode.",
+      "Review all submitted information and print the final confirmation page for future reference."
+    ],
+    "important_links": {
+      "download_result": [
+        {
+          "label": "Download Final Result",
+          "url": "https://hpsc.gov.in/Portals/0/HCS_ALLOCATION_17_10_26.pdf"
+        },
+        {
+          "label": "Download Mains Result",
+          "url": "https://hpsc.gov.in/Portals/0/Mains_Result_HCS_17_09_2026.pdf"
+        },
+        {
+          "label": "Download Revised Pre Result",
+          "url": "https://hpsc.gov.in/Portals/0/Result_IV_HCS_Pre_01_06_2026_1.pdf"
+        },
+        {
+          "label": "Download Category Wise Pre Result",
+          "url": "https://hpsc.gov.in/Portals/0/Result_III_HCS_Pre_20_05_2026.pdf"
+        },
+        {
+          "label": "Download Pre Roll No. Wise Result",
+          "url": "https://hpsc.gov.in/Portals/0/Result_Pre_HCS_04_05_2026.pdf"
+        },
+        {
+          "label": "Download Pre Result",
+          "url": "https://hpsc.gov.in/Portals/0/Pre_Marks_HCS_02_05_2026.pdf"
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Check Interview Date Notice",
+          "url": "https://hpsc.gov.in/Portals/0/Ann_Sch_Int_HCS_2025_18_09_2026.pdf"
+        },
+        {
+          "label": "Download Pre Answer Key",
+          "url": "https://regn.hpsc.gov.in/hcs26/site/login"
+        },
+        {
+          "label": "Check Pre Answer Key Notice",
+          "url": "https://hpsc.gov.in/Portals/0/Ann_Obj_HCS_2025_28_04_2026.pdf"
+        },
+        {
+          "label": "Check Syllabus & Exam Pattern",
+          "url": "https://hpsc.gov.in/Portals/0/Syllabus_HCS_2025_28_01_2026.pdf"
+        },
+        {
+          "label": "Check Syllabus & Exam Pattern",
+          "url": "https://hpsc.gov.in/Portals/0/Scheme_Pattern_HCS_2025_28_01_2026.pdf"
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Mains Admit Card",
+          "url": "https://regn.hpsc.gov.in/hcs26/site/login"
+        },
+        {
+          "label": "Check Mains Admit Card Notice",
+          "url": "https://hpsc.gov.in/Portals/0/Ann_Admitcard_HCS_Mains_12_06_2026.pdf"
+        },
+        {
+          "label": "Download Pre Admit Card",
+          "url": "https://regn.hpsc.gov.in/hcs26/site/login"
+        },
+        {
+          "label": "Check Pre Admit Card Notice",
+          "url": "https://hpsc.gov.in/Portals/0/Ann_Admitcard_HCS_Ex_2025_15_04_2026.pdf"
+        }
+      ],
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "url": "https://regn.hpsc.gov.in/hcs26/"
+        }
+      ],
+      "official_website": [
+        {
+          "label": "HPSC Official Website",
+          "url": "https://hpsc.gov.in/en-us/"
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Haryana Public Service Commission (HPSC)",
+        "text": "Click Here",
+        "url": "https://hpsc.gov.in/en-us/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://hpsc.gov.in/Portals/0/HCS_ALLOCATION_17_10_26.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://hpsc.gov.in/Portals/0/Rollwise_Int_Marks_HCS_08_10_2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://hpsc.gov.in/Portals/0/Ann_Sch_Int_Rollwise_HCS_21_09_2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://hpsc.gov.in/Portals/0/Ann_Sch_Int_HCS_2025_18_09_2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://hpsc.gov.in/Portals/0/Mains_Result_HCS_17_09_2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://regn.hpsc.gov.in/hcs26/site/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://hpsc.gov.in/Portals/0/Ann_Admitcard_HCS_Mains_12_06_2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Result Declared",
+    "vacancy_details": [
+      {
+        "post_name": "HPSC Civil Services",
+        "total": "102",
+        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
+      }
+    ],
+    "is_expired": true,
+    "deadline": "2026-02-26",
+    "deadline_display": "26 February 2026"
   },
   {
     "id": "bihar-bpsc-auditor-2026",

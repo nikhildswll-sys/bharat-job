@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "ibps-so-xvi-2026"
   ],
   "results": [
+    "ssc-chte-2025",
     "bpsc-dso-2026",
     "pfrda-assistant-manager-2026",
     "rssb-female-supervisor-2026",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-section-controller-03-2026",
     "up-home-guard-2026",
     "cci-various-post-2026",
-    "ssc-gd-constable-2026",
-    "haryana-hpsc-hcs-2026"
+    "ssc-gd-constable-2026"
   ],
   "answer_keys": [
     "ssc-cgl-2026",
