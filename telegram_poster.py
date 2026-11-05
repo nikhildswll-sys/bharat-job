@@ -425,7 +425,7 @@ def send_telegram_job(job):
     days_left = job.get("days_left", 0)
     last_date = clean_html(job.get("last_date", "Today"))
 
-    post_url = f"{BASE_URL}/posts/{job_id}.html"
+    post_url = f"{BASE_URL}/posts/{job_id}"
 
     # Status & category-specific header badge & lines
     status_lower = status.lower()
