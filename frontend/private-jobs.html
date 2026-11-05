@@ -82,30 +82,29 @@
     </nav>
 
     <!-- Main Container -->
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 py-6 flex-1 w-full space-y-8">
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 py-5 flex-1 w-full space-y-6">
 
-        <!-- Corporate Hero Banner -->
-        <div class="rounded-3xl p-6 sm:p-8 text-white shadow-lg relative overflow-hidden" style="background: linear-gradient(135deg, #022c22 0%, #064e3b 45%, #0f172a 100%);">
-            <div class="relative z-10 max-w-3xl">
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-bold mb-3">
-                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                    <span>Verified Corporate Recruitment Desk &bull; November 2026 Intake</span>
+        <!-- Top Compact Bar: Search & Verified Desk Badge -->
+        <div class="bg-white border border-neutral-200 rounded-2xl p-4 sm:p-5 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div>
+                <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-bold mb-1">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span>Verified Corporate Recruitment Desk &bull; Active November 2026 Intake</span>
                 </div>
-                <h1 class="text-2xl sm:text-4xl font-black tracking-tight leading-tight">
-                    Verified Private, MNC &amp; <br class="hidden sm:inline"/>Work-From-Home Careers
+                <h1 class="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
+                    Verified Private, MNC &amp; Work-From-Home Careers
                 </h1>
-                <p class="text-xs sm:text-sm text-emerald-100/90 mt-2 font-medium max-w-2xl leading-relaxed">
-                    Direct openings at Top Fortune 500 MNCs, Private Banks &amp; Technology leaders. Zero registration fees, zero middlemen &mdash; only official company career portals with verified active deadlines.
+                <p class="text-xs text-slate-500 mt-0.5 font-medium">
+                    Direct Fortune 500 MNCs, IT leaders &amp; Private Banks. 100% Free Official Applications &bull; Zero Fees.
                 </p>
-
-                <!-- Search Input Bar -->
-                <div class="mt-5 max-w-xl">
-                    <div class="bg-white rounded-2xl p-1.5 shadow-lg flex items-center gap-2">
-                        <div class="pl-3 text-slate-400">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
-                        </div>
-                        <input type="text" id="privateJobSearchInput" oninput="filterPrivateJobs()" placeholder="Search by company (TCS, Amazon, HDFC) or role (WFH, Developer, Operations)..." class="w-full text-xs sm:text-sm text-slate-900 placeholder-slate-400 focus:outline-none bg-transparent">
+            </div>
+            <!-- Quick Search Input Bar -->
+            <div class="w-full md:w-96 shrink-0">
+                <div class="bg-slate-50 border border-slate-200 rounded-xl p-1.5 flex items-center gap-2 focus-within:ring-2 focus-within:ring-emerald-500 focus-within:bg-white transition-all">
+                    <div class="pl-2.5 text-slate-400">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
                     </div>
+                    <input type="text" id="privateJobSearchInput" oninput="filterPrivateJobs()" placeholder="Search TCS, Amazon, WFH, Bank..." class="w-full text-xs text-slate-900 placeholder-slate-400 focus:outline-none bg-transparent">
                 </div>
             </div>
         </div>
@@ -113,7 +112,7 @@
         <!-- ======================================================== -->
         <!-- 1. TOP SECTION: 10 LATEST PRIVATE JOBS (NOVEMBER 2026)    -->
         <!-- ======================================================== -->
-        <section id="latest-10" class="bg-white border border-neutral-200 rounded-3xl p-5 sm:p-7 shadow-xs">
+        <section id="latest-10" class="bg-white border border-neutral-200 rounded-3xl p-5 sm:p-7 shadow-xs scroll-mt-20">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-4 border-b border-neutral-100">
                 <div class="flex items-center gap-2.5">
                     <span class="w-2.5 h-6 rounded bg-blue-600 inline-block"></span>
@@ -514,10 +513,10 @@
         <!-- ======================================================== -->
         <!-- 2. MIDDLE SECTION: TRENDING (LEFT) & CLOSING SOON (RIGHT) -->
         <!-- ======================================================== -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
 
-            <!-- LEFT: TRENDING DRIVES (lg:col-span-7) -->
-            <section id="trending-section" class="lg:col-span-7 bg-white border border-neutral-200 rounded-3xl p-5 sm:p-6 shadow-xs">
+            <!-- LEFT: TRENDING DRIVES (Equal 6 Cols) -->
+            <section id="trending-section" class="bg-white border border-neutral-200 rounded-3xl p-5 sm:p-6 shadow-xs scroll-mt-20">
                 <div class="flex items-center justify-between pb-4 mb-4 border-b border-neutral-100">
                     <div class="flex items-center gap-2">
                         <span class="w-2.5 h-5 rounded bg-amber-500 inline-block"></span>
@@ -526,35 +525,44 @@
                     <span class="text-xs font-bold text-amber-700 bg-amber-50 px-2.5 py-0.5 rounded-lg border border-amber-200">High Volume</span>
                 </div>
                 <div class="divide-y divide-neutral-100">
-                                        <!-- Job Card: TCS BPS (Business Process Services) Customer Operations 2026 Recruitment -->
-                    <div class="job-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="entry wfh it">
-                        <div class="flex items-start gap-3.5">
-                            <img src="assets/logo-tcs.svg" alt="Tata Consultancy Services (TCS)" class="w-12 h-12 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
-                            <div class="min-w-0">
-                                <div class="flex items-center gap-1.5 flex-wrap mb-1">
-                                    <span class="bg-blue-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide">⚡ Trending</span>
-                                    <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Tata Consultancy Services (TCS)</span>
-                                    <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.40 - 3.80 Lakhs Per Annum (CTC)</span>
-                                </div>
-                                <h3 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug line-clamp-2">
-                                    <a href="private-posts/tcs-bps-voice-back-office-operations-2026.html" class="hover:underline">
-                                        TCS BPS (Business Process Services) Customer Operations 2026 Recruitment
-                                    </a>
-                                </h3>
-                                <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
-                                    Tata Consultancy Services (TCS) &bull; 4,500+ Posts &bull; TCS BPS Operations Associate
-                                </p>
-                                <div class="flex items-center gap-3 text-[10px] text-slate-400 mt-1 font-medium flex-wrap">
-                                    <span>&#128205; PAN India (Mumbai, Pune, Bengaluru, Chennai, Hyderabad, Kolkata, Delhi NCR)</span>
-                                    <span>&#127891; Any Graduate (B.Com, BBA, B.Sc, BA, BMS, BAF, BBI - 2025/2026 Batch)</span>
-                                    <span>&#128197; Last Date: <strong class="text-slate-700">30 November 2026</strong></span>
-                                    <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                                        <!-- Column Job Card: TCS BPS (Business Process Services) Customer Operations 2026 Recruitment -->
+                    <div class="job-card p-4 sm:p-5 flex flex-col justify-between gap-3 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="entry wfh it">
+                        <!-- Top Details Section -->
+                        <div>
+                            <div class="flex items-start gap-3">
+                                <img src="assets/logo-tcs.svg" alt="Tata Consultancy Services (TCS)" class="w-11 h-11 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex items-center gap-1.5 flex-wrap mb-1">
+                                        <span class="bg-blue-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide">⚡ Trending</span>
+                                        <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Tata Consultancy Services (TCS)</span>
+                                        <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.40 - 3.80 Lakhs Per Annum (CTC)</span>
+                                    </div>
+                                    <h4 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug">
+                                        <a href="private-posts/tcs-bps-voice-back-office-operations-2026.html" class="hover:underline">
+                                            TCS BPS (Business Process Services) Customer Operations 2026 Recruitment
+                                        </a>
+                                    </h4>
+                                    <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
+                                        Tata Consultancy Services (TCS) &bull; 4,500+ Posts Posts &bull; TCS BPS Operations Associate
+                                    </p>
                                 </div>
                             </div>
+
+                            <!-- Metadata row -->
+                            <div class="flex items-center gap-2 text-[10px] text-slate-500 mt-2.5 font-medium flex-wrap pl-0 sm:pl-14">
+                                <span>&#128205; PAN India (Mumbai, Pune, Bengaluru, Chennai, Hyderabad, Kolkata, Delhi NCR)</span>
+                                <span>&bull;</span>
+                                <span>&#127891; Any Graduate (B.Com, BBA, B.Sc, BA, BMS, BAF, BBI - 2025/2026 Batch)</span>
+                                <span>&bull;</span>
+                                <span>&#128197; Last Date: <strong class="text-slate-800 font-bold">30 November 2026</strong></span>
+                                <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                            </div>
                         </div>
-                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100">
-                            <span class="text-xs sm:text-sm font-black text-emerald-600">Rs 19,500 - 27,000 / Month</span>
-                            <div class="flex items-center gap-1.5">
+
+                        <!-- Bottom Action Row (Zero clipping, full breathing room) -->
+                        <div class="flex items-center justify-between gap-2 pt-2.5 mt-1 border-t border-slate-100 pl-0 sm:pl-14">
+                            <span class="text-xs sm:text-sm font-black text-emerald-600 truncate">Rs 19,500 - 27,000 / Month</span>
+                            <div class="flex items-center gap-1.5 shrink-0">
                                 <a href="assets/docs/tcs-bps-voice-back-office-operations-2026.pdf" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold transition-colors" title="View Official PDF Handout">
                                     &#128065; PDF
                                 </a>
@@ -564,35 +572,44 @@
                             </div>
                         </div>
                     </div>
-                    <!-- Job Card: Infosys BPM Customer Service & Voice Specialist 2026 Recruitment -->
-                    <div class="job-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="wfh entry it">
-                        <div class="flex items-start gap-3.5">
-                            <img src="assets/logo-infosys.svg" alt="Infosys BPM Limited" class="w-12 h-12 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
-                            <div class="min-w-0">
-                                <div class="flex items-center gap-1.5 flex-wrap mb-1">
-                                    <span class="bg-blue-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide">⚡ Trending</span>
-                                    <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Infosys BPM Limited</span>
-                                    <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.60 - 4.00 Lakhs Per Annum (CTC)</span>
-                                </div>
-                                <h3 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug line-clamp-2">
-                                    <a href="private-posts/infosys-bpm-customer-service-voice-specialist-2026.html" class="hover:underline">
-                                        Infosys BPM Customer Service & Voice Specialist 2026 Recruitment
-                                    </a>
-                                </h3>
-                                <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
-                                    Infosys BPM Limited &bull; 3,800+ Posts &bull; Infosys BPM Voice Associate
-                                </p>
-                                <div class="flex items-center gap-3 text-[10px] text-slate-400 mt-1 font-medium flex-wrap">
-                                    <span>&#128205; Bengaluru, Pune, Hyderabad, Chennai, Gurugram, Jaipur</span>
-                                    <span>&#127891; 10+2 / Diploma / Any Bachelor's Degree (BA, B.Com, B.Sc, BBA, BCA, B.Tech)</span>
-                                    <span>&#128197; Last Date: <strong class="text-slate-700">30 November 2026</strong></span>
-                                    <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                    <!-- Column Job Card: Infosys BPM Customer Service & Voice Specialist 2026 Recruitment -->
+                    <div class="job-card p-4 sm:p-5 flex flex-col justify-between gap-3 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="wfh entry it">
+                        <!-- Top Details Section -->
+                        <div>
+                            <div class="flex items-start gap-3">
+                                <img src="assets/logo-infosys.svg" alt="Infosys BPM Limited" class="w-11 h-11 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex items-center gap-1.5 flex-wrap mb-1">
+                                        <span class="bg-blue-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide">⚡ Trending</span>
+                                        <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Infosys BPM Limited</span>
+                                        <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.60 - 4.00 Lakhs Per Annum (CTC)</span>
+                                    </div>
+                                    <h4 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug">
+                                        <a href="private-posts/infosys-bpm-customer-service-voice-specialist-2026.html" class="hover:underline">
+                                            Infosys BPM Customer Service & Voice Specialist 2026 Recruitment
+                                        </a>
+                                    </h4>
+                                    <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
+                                        Infosys BPM Limited &bull; 3,800+ Posts Posts &bull; Infosys BPM Voice Associate
+                                    </p>
                                 </div>
                             </div>
+
+                            <!-- Metadata row -->
+                            <div class="flex items-center gap-2 text-[10px] text-slate-500 mt-2.5 font-medium flex-wrap pl-0 sm:pl-14">
+                                <span>&#128205; Bengaluru, Pune, Hyderabad, Chennai, Gurugram, Jaipur</span>
+                                <span>&bull;</span>
+                                <span>&#127891; 10+2 / Diploma / Any Bachelor's Degree (BA, B.Com, B.Sc, BBA, BCA, B.Tech)</span>
+                                <span>&bull;</span>
+                                <span>&#128197; Last Date: <strong class="text-slate-800 font-bold">30 November 2026</strong></span>
+                                <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                            </div>
                         </div>
-                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100">
-                            <span class="text-xs sm:text-sm font-black text-emerald-600">Rs 21,000 - 30,000 / Month</span>
-                            <div class="flex items-center gap-1.5">
+
+                        <!-- Bottom Action Row (Zero clipping, full breathing room) -->
+                        <div class="flex items-center justify-between gap-2 pt-2.5 mt-1 border-t border-slate-100 pl-0 sm:pl-14">
+                            <span class="text-xs sm:text-sm font-black text-emerald-600 truncate">Rs 21,000 - 30,000 / Month</span>
+                            <div class="flex items-center gap-1.5 shrink-0">
                                 <a href="assets/docs/infosys-bpm-customer-service-voice-specialist-2026.pdf" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold transition-colors" title="View Official PDF Handout">
                                     &#128065; PDF
                                 </a>
@@ -602,35 +619,44 @@
                             </div>
                         </div>
                     </div>
-                    <!-- Job Card: Wipro WILP (Work Integrated Learning Program) with Sponsored M.Tech 2026 -->
-                    <div class="job-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="it entry">
-                        <div class="flex items-start gap-3.5">
-                            <img src="assets/logo-wipro.svg" alt="Wipro Limited" class="w-12 h-12 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
-                            <div class="min-w-0">
-                                <div class="flex items-center gap-1.5 flex-wrap mb-1">
-                                    <span class="bg-blue-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide">⚡ Trending</span>
-                                    <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Wipro Limited</span>
-                                    <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.00 - 3.20 Lakhs + 100% Sponsored M.Tech from BITS Pilani</span>
-                                </div>
-                                <h3 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug line-clamp-2">
-                                    <a href="private-posts/wipro-wilp-work-integrated-learning-program-2026.html" class="hover:underline">
-                                        Wipro WILP (Work Integrated Learning Program) with Sponsored M.Tech 2026
-                                    </a>
-                                </h3>
-                                <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
-                                    Wipro Limited &bull; 4,200+ Posts &bull; Wipro WILP Scholar Trainee
-                                </p>
-                                <div class="flex items-center gap-3 text-[10px] text-slate-400 mt-1 font-medium flex-wrap">
-                                    <span>&#128205; PAN India (Bengaluru, Chennai, Pune, Hyderabad, Kolkata, Delhi NCR)</span>
-                                    <span>&#127891; BCA OR B.Sc (Computer Science, IT, Mathematics, Statistics, Electronics, Physics)</span>
-                                    <span>&#128197; Last Date: <strong class="text-slate-700">30 November 2026</strong></span>
-                                    <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                    <!-- Column Job Card: Wipro WILP (Work Integrated Learning Program) with Sponsored M.Tech 2026 -->
+                    <div class="job-card p-4 sm:p-5 flex flex-col justify-between gap-3 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="it entry">
+                        <!-- Top Details Section -->
+                        <div>
+                            <div class="flex items-start gap-3">
+                                <img src="assets/logo-wipro.svg" alt="Wipro Limited" class="w-11 h-11 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex items-center gap-1.5 flex-wrap mb-1">
+                                        <span class="bg-blue-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide">⚡ Trending</span>
+                                        <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Wipro Limited</span>
+                                        <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.00 - 3.20 Lakhs + 100% Sponsored M.Tech from BITS Pilani</span>
+                                    </div>
+                                    <h4 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug">
+                                        <a href="private-posts/wipro-wilp-work-integrated-learning-program-2026.html" class="hover:underline">
+                                            Wipro WILP (Work Integrated Learning Program) with Sponsored M.Tech 2026
+                                        </a>
+                                    </h4>
+                                    <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
+                                        Wipro Limited &bull; 4,200+ Posts Posts &bull; Wipro WILP Scholar Trainee
+                                    </p>
                                 </div>
                             </div>
+
+                            <!-- Metadata row -->
+                            <div class="flex items-center gap-2 text-[10px] text-slate-500 mt-2.5 font-medium flex-wrap pl-0 sm:pl-14">
+                                <span>&#128205; PAN India (Bengaluru, Chennai, Pune, Hyderabad, Kolkata, Delhi NCR)</span>
+                                <span>&bull;</span>
+                                <span>&#127891; BCA OR B.Sc (Computer Science, IT, Mathematics, Statistics, Electronics, Physics)</span>
+                                <span>&bull;</span>
+                                <span>&#128197; Last Date: <strong class="text-slate-800 font-bold">30 November 2026</strong></span>
+                                <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                            </div>
                         </div>
-                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100">
-                            <span class="text-xs sm:text-sm font-black text-emerald-600">Rs 15,700 - 23,000 / Month</span>
-                            <div class="flex items-center gap-1.5">
+
+                        <!-- Bottom Action Row (Zero clipping, full breathing room) -->
+                        <div class="flex items-center justify-between gap-2 pt-2.5 mt-1 border-t border-slate-100 pl-0 sm:pl-14">
+                            <span class="text-xs sm:text-sm font-black text-emerald-600 truncate">Rs 15,700 - 23,000 / Month</span>
+                            <div class="flex items-center gap-1.5 shrink-0">
                                 <a href="assets/docs/wipro-wilp-work-integrated-learning-program-2026.pdf" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold transition-colors" title="View Official PDF Handout">
                                     &#128065; PDF
                                 </a>
@@ -640,35 +666,44 @@
                             </div>
                         </div>
                     </div>
-                    <!-- Job Card: Tech Mahindra Customer Support Associate (Work From Home & Hybrid) 2026 -->
-                    <div class="job-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="wfh entry it">
-                        <div class="flex items-start gap-3.5">
-                            <img src="assets/logo-techm.svg" alt="Tech Mahindra Limited" class="w-12 h-12 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
-                            <div class="min-w-0">
-                                <div class="flex items-center gap-1.5 flex-wrap mb-1">
-                                    <span class="bg-blue-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide">⚡ Trending</span>
-                                    <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Tech Mahindra Limited</span>
-                                    <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.40 - 3.60 Lakhs Per Annum (CTC)</span>
-                                </div>
-                                <h3 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug line-clamp-2">
-                                    <a href="private-posts/tech-mahindra-customer-support-associate-remote-wfh-2026.html" class="hover:underline">
-                                        Tech Mahindra Customer Support Associate (Work From Home & Hybrid) 2026
-                                    </a>
-                                </h3>
-                                <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
-                                    Tech Mahindra Limited &bull; 4,000+ Posts &bull; Tech Mahindra Customer Care Associate
-                                </p>
-                                <div class="flex items-center gap-3 text-[10px] text-slate-400 mt-1 font-medium flex-wrap">
-                                    <span>&#128205; PAN India (Noida, Pune, Mumbai, Hyderabad, Chennai, Bengaluru, Kolkata, Chandigarh)</span>
-                                    <span>&#127891; 10+2 (12th Pass) OR Any Graduate (Freshers & Experienced Eligible)</span>
-                                    <span>&#128197; Last Date: <strong class="text-slate-700">30 November 2026</strong></span>
-                                    <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                    <!-- Column Job Card: Tech Mahindra Customer Support Associate (Work From Home & Hybrid) 2026 -->
+                    <div class="job-card p-4 sm:p-5 flex flex-col justify-between gap-3 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="wfh entry it">
+                        <!-- Top Details Section -->
+                        <div>
+                            <div class="flex items-start gap-3">
+                                <img src="assets/logo-techm.svg" alt="Tech Mahindra Limited" class="w-11 h-11 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex items-center gap-1.5 flex-wrap mb-1">
+                                        <span class="bg-blue-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide">⚡ Trending</span>
+                                        <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Tech Mahindra Limited</span>
+                                        <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.40 - 3.60 Lakhs Per Annum (CTC)</span>
+                                    </div>
+                                    <h4 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug">
+                                        <a href="private-posts/tech-mahindra-customer-support-associate-remote-wfh-2026.html" class="hover:underline">
+                                            Tech Mahindra Customer Support Associate (Work From Home & Hybrid) 2026
+                                        </a>
+                                    </h4>
+                                    <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
+                                        Tech Mahindra Limited &bull; 4,000+ Posts Posts &bull; Tech Mahindra Customer Care Associate
+                                    </p>
                                 </div>
                             </div>
+
+                            <!-- Metadata row -->
+                            <div class="flex items-center gap-2 text-[10px] text-slate-500 mt-2.5 font-medium flex-wrap pl-0 sm:pl-14">
+                                <span>&#128205; PAN India (Noida, Pune, Mumbai, Hyderabad, Chennai, Bengaluru, Kolkata, Chandigarh)</span>
+                                <span>&bull;</span>
+                                <span>&#127891; 10+2 (12th Pass) OR Any Graduate (Freshers & Experienced Eligible)</span>
+                                <span>&bull;</span>
+                                <span>&#128197; Last Date: <strong class="text-slate-800 font-bold">30 November 2026</strong></span>
+                                <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                            </div>
                         </div>
-                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100">
-                            <span class="text-xs sm:text-sm font-black text-emerald-600">Rs 19,000 - 26,500 / Month</span>
-                            <div class="flex items-center gap-1.5">
+
+                        <!-- Bottom Action Row (Zero clipping, full breathing room) -->
+                        <div class="flex items-center justify-between gap-2 pt-2.5 mt-1 border-t border-slate-100 pl-0 sm:pl-14">
+                            <span class="text-xs sm:text-sm font-black text-emerald-600 truncate">Rs 19,000 - 26,500 / Month</span>
+                            <div class="flex items-center gap-1.5 shrink-0">
                                 <a href="assets/docs/tech-mahindra-customer-support-associate-remote-wfh-2026.pdf" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold transition-colors" title="View Official PDF Handout">
                                     &#128065; PDF
                                 </a>
@@ -678,35 +713,44 @@
                             </div>
                         </div>
                     </div>
-                    <!-- Job Card: Flipkart Supply Chain & Sortation Center Operations Lead 2026 -->
-                    <div class="job-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="entry">
-                        <div class="flex items-start gap-3.5">
-                            <img src="assets/logo-flipkart.svg" alt="Flipkart India Pvt Ltd (Ekart Logistics)" class="w-12 h-12 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
-                            <div class="min-w-0">
-                                <div class="flex items-center gap-1.5 flex-wrap mb-1">
-                                    <span class="bg-blue-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide">⚡ Trending</span>
-                                    <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Flipkart India Pvt Ltd (Ekart Logistics)</span>
-                                    <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.50 - 3.80 Lakhs Per Annum (CTC)</span>
-                                </div>
-                                <h3 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug line-clamp-2">
-                                    <a href="private-posts/flipkart-supply-chain-sort-center-lead-associate-2026.html" class="hover:underline">
-                                        Flipkart Supply Chain & Sortation Center Operations Lead 2026
-                                    </a>
-                                </h3>
-                                <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
-                                    Flipkart India Pvt Ltd (Ekart Logistics) &bull; 3,500+ Posts &bull; Flipkart Supply Chain Operations Associate
-                                </p>
-                                <div class="flex items-center gap-3 text-[10px] text-slate-400 mt-1 font-medium flex-wrap">
-                                    <span>&#128205; State Hubs (Bhiwandi, Bilaspur, Haringhata, Farukhnagar, Malur, Hyderabad, Chennai)</span>
-                                    <span>&#127891; 10th Pass / 12th Pass / ITI / Any Diploma / Any Graduate</span>
-                                    <span>&#128197; Last Date: <strong class="text-slate-700">30 November 2026</strong></span>
-                                    <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                    <!-- Column Job Card: Flipkart Supply Chain & Sortation Center Operations Lead 2026 -->
+                    <div class="job-card p-4 sm:p-5 flex flex-col justify-between gap-3 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="entry">
+                        <!-- Top Details Section -->
+                        <div>
+                            <div class="flex items-start gap-3">
+                                <img src="assets/logo-flipkart.svg" alt="Flipkart India Pvt Ltd (Ekart Logistics)" class="w-11 h-11 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex items-center gap-1.5 flex-wrap mb-1">
+                                        <span class="bg-blue-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide">⚡ Trending</span>
+                                        <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Flipkart India Pvt Ltd (Ekart Logistics)</span>
+                                        <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.50 - 3.80 Lakhs Per Annum (CTC)</span>
+                                    </div>
+                                    <h4 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug">
+                                        <a href="private-posts/flipkart-supply-chain-sort-center-lead-associate-2026.html" class="hover:underline">
+                                            Flipkart Supply Chain & Sortation Center Operations Lead 2026
+                                        </a>
+                                    </h4>
+                                    <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
+                                        Flipkart India Pvt Ltd (Ekart Logistics) &bull; 3,500+ Posts Posts &bull; Flipkart Supply Chain Operations Associate
+                                    </p>
                                 </div>
                             </div>
+
+                            <!-- Metadata row -->
+                            <div class="flex items-center gap-2 text-[10px] text-slate-500 mt-2.5 font-medium flex-wrap pl-0 sm:pl-14">
+                                <span>&#128205; State Hubs (Bhiwandi, Bilaspur, Haringhata, Farukhnagar, Malur, Hyderabad, Chennai)</span>
+                                <span>&bull;</span>
+                                <span>&#127891; 10th Pass / 12th Pass / ITI / Any Diploma / Any Graduate</span>
+                                <span>&bull;</span>
+                                <span>&#128197; Last Date: <strong class="text-slate-800 font-bold">30 November 2026</strong></span>
+                                <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                            </div>
                         </div>
-                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100">
-                            <span class="text-xs sm:text-sm font-black text-emerald-600">Rs 20,000 - 29,000 / Month</span>
-                            <div class="flex items-center gap-1.5">
+
+                        <!-- Bottom Action Row (Zero clipping, full breathing room) -->
+                        <div class="flex items-center justify-between gap-2 pt-2.5 mt-1 border-t border-slate-100 pl-0 sm:pl-14">
+                            <span class="text-xs sm:text-sm font-black text-emerald-600 truncate">Rs 20,000 - 29,000 / Month</span>
+                            <div class="flex items-center gap-1.5 shrink-0">
                                 <a href="assets/docs/flipkart-supply-chain-sort-center-lead-associate-2026.pdf" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold transition-colors" title="View Official PDF Handout">
                                     &#128065; PDF
                                 </a>
@@ -716,35 +760,44 @@
                             </div>
                         </div>
                     </div>
-                    <!-- Job Card: Paytm Merchant Onboarding & Soundbox Field Sales Executive 2026 -->
-                    <div class="job-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="entry">
-                        <div class="flex items-start gap-3.5">
-                            <img src="assets/logo-paytm.svg" alt="One97 Communications Ltd (Paytm)" class="w-12 h-12 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
-                            <div class="min-w-0">
-                                <div class="flex items-center gap-1.5 flex-wrap mb-1">
-                                    <span class="bg-blue-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide">⚡ Trending</span>
-                                    <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">One97 Communications Ltd (Paytm)</span>
-                                    <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.20 - 3.60 Lakhs Per Annum (CTC)</span>
-                                </div>
-                                <h3 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug line-clamp-2">
-                                    <a href="private-posts/paytm-field-sales-merchant-onboarding-executive-2026.html" class="hover:underline">
-                                        Paytm Merchant Onboarding & Soundbox Field Sales Executive 2026
-                                    </a>
-                                </h3>
-                                <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
-                                    One97 Communications Ltd (Paytm) &bull; 4,500+ Posts &bull; Paytm Field Sales Executive
-                                </p>
-                                <div class="flex items-center gap-3 text-[10px] text-slate-400 mt-1 font-medium flex-wrap">
-                                    <span>&#128205; PAN India (All Major Towns, Cities, Tehsils & Commercial Markets)</span>
-                                    <span>&#127891; 10th Pass / 12th Pass / Any Graduate (Two-wheeler preferred)</span>
-                                    <span>&#128197; Last Date: <strong class="text-slate-700">30 November 2026</strong></span>
-                                    <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                    <!-- Column Job Card: Paytm Merchant Onboarding & Soundbox Field Sales Executive 2026 -->
+                    <div class="job-card p-4 sm:p-5 flex flex-col justify-between gap-3 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="entry">
+                        <!-- Top Details Section -->
+                        <div>
+                            <div class="flex items-start gap-3">
+                                <img src="assets/logo-paytm.svg" alt="One97 Communications Ltd (Paytm)" class="w-11 h-11 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex items-center gap-1.5 flex-wrap mb-1">
+                                        <span class="bg-blue-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide">⚡ Trending</span>
+                                        <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">One97 Communications Ltd (Paytm)</span>
+                                        <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.20 - 3.60 Lakhs Per Annum (CTC)</span>
+                                    </div>
+                                    <h4 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug">
+                                        <a href="private-posts/paytm-field-sales-merchant-onboarding-executive-2026.html" class="hover:underline">
+                                            Paytm Merchant Onboarding & Soundbox Field Sales Executive 2026
+                                        </a>
+                                    </h4>
+                                    <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
+                                        One97 Communications Ltd (Paytm) &bull; 4,500+ Posts Posts &bull; Paytm Field Sales Executive
+                                    </p>
                                 </div>
                             </div>
+
+                            <!-- Metadata row -->
+                            <div class="flex items-center gap-2 text-[10px] text-slate-500 mt-2.5 font-medium flex-wrap pl-0 sm:pl-14">
+                                <span>&#128205; PAN India (All Major Towns, Cities, Tehsils & Commercial Markets)</span>
+                                <span>&bull;</span>
+                                <span>&#127891; 10th Pass / 12th Pass / Any Graduate (Two-wheeler preferred)</span>
+                                <span>&bull;</span>
+                                <span>&#128197; Last Date: <strong class="text-slate-800 font-bold">30 November 2026</strong></span>
+                                <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                            </div>
                         </div>
-                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100">
-                            <span class="text-xs sm:text-sm font-black text-emerald-600">Rs 18,000 - 26,000 / Month</span>
-                            <div class="flex items-center gap-1.5">
+
+                        <!-- Bottom Action Row (Zero clipping, full breathing room) -->
+                        <div class="flex items-center justify-between gap-2 pt-2.5 mt-1 border-t border-slate-100 pl-0 sm:pl-14">
+                            <span class="text-xs sm:text-sm font-black text-emerald-600 truncate">Rs 18,000 - 26,000 / Month</span>
+                            <div class="flex items-center gap-1.5 shrink-0">
                                 <a href="assets/docs/paytm-field-sales-merchant-onboarding-executive-2026.pdf" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold transition-colors" title="View Official PDF Handout">
                                     &#128065; PDF
                                 </a>
@@ -754,35 +807,44 @@
                             </div>
                         </div>
                     </div>
-                    <!-- Job Card: ICICI Bank Phone Banking Officer (Voice & Digital Support) 2026 -->
-                    <div class="job-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="banking entry">
-                        <div class="flex items-start gap-3.5">
-                            <img src="assets/logo-icici.svg" alt="ICICI Bank Limited" class="w-12 h-12 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
-                            <div class="min-w-0">
-                                <div class="flex items-center gap-1.5 flex-wrap mb-1">
-                                    <span class="bg-blue-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide">⚡ Trending</span>
-                                    <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">ICICI Bank Limited</span>
-                                    <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.60 - 4.20 Lakhs Per Annum (CTC)</span>
-                                </div>
-                                <h3 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug line-clamp-2">
-                                    <a href="private-posts/icici-bank-phone-banking-officer-customer-experience-2026.html" class="hover:underline">
-                                        ICICI Bank Phone Banking Officer (Voice & Digital Support) 2026
-                                    </a>
-                                </h3>
-                                <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
-                                    ICICI Bank Limited &bull; 3,600+ Posts &bull; ICICI Bank Phone Banking Officer
-                                </p>
-                                <div class="flex items-center gap-3 text-[10px] text-slate-400 mt-1 font-medium flex-wrap">
-                                    <span>&#128205; Hyderabad, Mumbai (Thane/Kandivali), Chennai, Guwahati, Indore</span>
-                                    <span>&#127891; Any Graduate (B.Com, BA, B.Sc, BBA, BCA, B.Tech) & Freshers Welcome</span>
-                                    <span>&#128197; Last Date: <strong class="text-slate-700">30 November 2026</strong></span>
-                                    <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                    <!-- Column Job Card: ICICI Bank Phone Banking Officer (Voice & Digital Support) 2026 -->
+                    <div class="job-card p-4 sm:p-5 flex flex-col justify-between gap-3 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="banking entry">
+                        <!-- Top Details Section -->
+                        <div>
+                            <div class="flex items-start gap-3">
+                                <img src="assets/logo-icici.svg" alt="ICICI Bank Limited" class="w-11 h-11 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex items-center gap-1.5 flex-wrap mb-1">
+                                        <span class="bg-blue-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide">⚡ Trending</span>
+                                        <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">ICICI Bank Limited</span>
+                                        <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.60 - 4.20 Lakhs Per Annum (CTC)</span>
+                                    </div>
+                                    <h4 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug">
+                                        <a href="private-posts/icici-bank-phone-banking-officer-customer-experience-2026.html" class="hover:underline">
+                                            ICICI Bank Phone Banking Officer (Voice & Digital Support) 2026
+                                        </a>
+                                    </h4>
+                                    <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
+                                        ICICI Bank Limited &bull; 3,600+ Posts Posts &bull; ICICI Bank Phone Banking Officer
+                                    </p>
                                 </div>
                             </div>
+
+                            <!-- Metadata row -->
+                            <div class="flex items-center gap-2 text-[10px] text-slate-500 mt-2.5 font-medium flex-wrap pl-0 sm:pl-14">
+                                <span>&#128205; Hyderabad, Mumbai (Thane/Kandivali), Chennai, Guwahati, Indore</span>
+                                <span>&bull;</span>
+                                <span>&#127891; Any Graduate (B.Com, BA, B.Sc, BBA, BCA, B.Tech) & Freshers Welcome</span>
+                                <span>&bull;</span>
+                                <span>&#128197; Last Date: <strong class="text-slate-800 font-bold">30 November 2026</strong></span>
+                                <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                            </div>
                         </div>
-                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100">
-                            <span class="text-xs sm:text-sm font-black text-emerald-600">Rs 21,000 - 31,000 / Month</span>
-                            <div class="flex items-center gap-1.5">
+
+                        <!-- Bottom Action Row (Zero clipping, full breathing room) -->
+                        <div class="flex items-center justify-between gap-2 pt-2.5 mt-1 border-t border-slate-100 pl-0 sm:pl-14">
+                            <span class="text-xs sm:text-sm font-black text-emerald-600 truncate">Rs 21,000 - 31,000 / Month</span>
+                            <div class="flex items-center gap-1.5 shrink-0">
                                 <a href="assets/docs/icici-bank-phone-banking-officer-customer-experience-2026.pdf" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold transition-colors" title="View Official PDF Handout">
                                     &#128065; PDF
                                 </a>
@@ -792,35 +854,44 @@
                             </div>
                         </div>
                     </div>
-                    <!-- Job Card: Reliance Jio Customer Support Associate (Remote / Work From Home) 2026 -->
-                    <div class="job-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="entry">
-                        <div class="flex items-start gap-3.5">
-                            <img src="assets/logo-jio.svg" alt="Reliance Jio Infocomm Ltd" class="w-12 h-12 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
-                            <div class="min-w-0">
-                                <div class="flex items-center gap-1.5 flex-wrap mb-1">
-                                    <span class="bg-blue-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide">⚡ Trending</span>
-                                    <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Reliance Jio Infocomm Ltd</span>
-                                    <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">₹2.40 LPA &ndash; ₹3.80 LPA</span>
-                                </div>
-                                <h3 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug line-clamp-2">
-                                    <a href="private-posts/reliance-jio-customer-associate-2026.html" class="hover:underline">
-                                        Reliance Jio Customer Support Associate (Remote / Work From Home) 2026
-                                    </a>
-                                </h3>
-                                <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
-                                    Reliance Jio Infocomm Ltd &bull; 1,850+ Openings &bull; Reliance Jio Customer Support Associate
-                                </p>
-                                <div class="flex items-center gap-3 text-[10px] text-slate-400 mt-1 font-medium flex-wrap">
-                                    <span>&#128205; PAN India (Remote / Home-Based)</span>
-                                    <span>&#127891; 12th Pass / Any Graduate (Freshers Eligible)</span>
-                                    <span>&#128197; Last Date: <strong class="text-slate-700">30 November 2026</strong></span>
-                                    <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                    <!-- Column Job Card: Reliance Jio Customer Support Associate (Remote / Work From Home) 2026 -->
+                    <div class="job-card p-4 sm:p-5 flex flex-col justify-between gap-3 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="entry">
+                        <!-- Top Details Section -->
+                        <div>
+                            <div class="flex items-start gap-3">
+                                <img src="assets/logo-jio.svg" alt="Reliance Jio Infocomm Ltd" class="w-11 h-11 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex items-center gap-1.5 flex-wrap mb-1">
+                                        <span class="bg-blue-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide">⚡ Trending</span>
+                                        <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Reliance Jio Infocomm Ltd</span>
+                                        <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">₹2.40 LPA &ndash; ₹3.80 LPA</span>
+                                    </div>
+                                    <h4 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug">
+                                        <a href="private-posts/reliance-jio-customer-associate-2026.html" class="hover:underline">
+                                            Reliance Jio Customer Support Associate (Remote / Work From Home) 2026
+                                        </a>
+                                    </h4>
+                                    <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
+                                        Reliance Jio Infocomm Ltd &bull; 1,850+ Openings Posts &bull; Reliance Jio Customer Support Associate
+                                    </p>
                                 </div>
                             </div>
+
+                            <!-- Metadata row -->
+                            <div class="flex items-center gap-2 text-[10px] text-slate-500 mt-2.5 font-medium flex-wrap pl-0 sm:pl-14">
+                                <span>&#128205; PAN India (Remote / Home-Based)</span>
+                                <span>&bull;</span>
+                                <span>&#127891; 12th Pass / Any Graduate (Freshers Eligible)</span>
+                                <span>&bull;</span>
+                                <span>&#128197; Last Date: <strong class="text-slate-800 font-bold">30 November 2026</strong></span>
+                                <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                            </div>
                         </div>
-                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100">
-                            <span class="text-xs sm:text-sm font-black text-emerald-600">₹18,500 &ndash; ₹26,000 / Month</span>
-                            <div class="flex items-center gap-1.5">
+
+                        <!-- Bottom Action Row (Zero clipping, full breathing room) -->
+                        <div class="flex items-center justify-between gap-2 pt-2.5 mt-1 border-t border-slate-100 pl-0 sm:pl-14">
+                            <span class="text-xs sm:text-sm font-black text-emerald-600 truncate">₹18,500 &ndash; ₹26,000 / Month</span>
+                            <div class="flex items-center gap-1.5 shrink-0">
                                 <a href="assets/docs/reliance-jio-customer-associate-2026.pdf" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold transition-colors" title="View Official PDF Handout">
                                     &#128065; PDF
                                 </a>
@@ -833,48 +904,57 @@
                 </div>
             </section>
 
-            <!-- RIGHT: CLOSING SOON IN NOVEMBER 2026 (lg:col-span-5) -->
-            <section id="closing-soon-section" class="lg:col-span-5 bg-white border border-rose-200 rounded-3xl p-5 sm:p-6 shadow-xs">
-                <div class="flex items-center justify-between pb-4 mb-4 border-b border-rose-100">
+            <!-- RIGHT: CLOSING SOON (Equal 6 Cols) -->
+            <section id="closing-soon-section" class="bg-white border border-neutral-200 rounded-3xl p-5 sm:p-6 shadow-xs scroll-mt-20">
+                <div class="flex items-center justify-between pb-4 mb-4 border-b border-neutral-100">
                     <div class="flex items-center gap-2">
-                        <span class="w-2.5 h-5 rounded bg-rose-600 inline-block"></span>
+                        <span class="w-2.5 h-5 rounded bg-rose-500 inline-block"></span>
                         <div>
                             <h2 class="text-sm sm:text-base font-black text-rose-900 uppercase tracking-wide">⏳ Closing Soon (November 2026)</h2>
-                            <p class="text-[10px] text-rose-500 font-semibold">Deadlines approaching this month &bull; Apply before link closes</p>
+                            <p class="text-[11px] text-rose-600/80 font-medium">Deadlines approaching this month &bull; Apply before link closes</p>
                         </div>
                     </div>
-                    <span class="text-[11px] font-black text-rose-700 bg-rose-50 px-2.5 py-0.5 rounded-lg border border-rose-200 animate-pulse">Urgent</span>
+                    <span class="text-xs font-bold text-rose-700 bg-rose-50 px-2.5 py-0.5 rounded-lg border border-rose-200">Urgent</span>
                 </div>
-                <div class="divide-y divide-rose-50">
-                                        <!-- Job Card: Reliance Jio Home Connect Associate / Fiber Broadband Field Technician 2026 -->
-                    <div class="job-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="entry">
-                        <div class="flex items-start gap-3.5">
-                            <img src="assets/logo-jio.svg" alt="Reliance Jio Infocomm Ltd" class="w-12 h-12 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
-                            <div class="min-w-0">
-                                <div class="flex items-center gap-1.5 flex-wrap mb-1">
-                                    <span class="bg-rose-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide animate-pulse">&#9200; Closing in 9 Days</span>
-                                    <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Reliance Jio Infocomm Ltd</span>
-                                    <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">₹2.10 LPA &ndash; ₹3.20 LPA</span>
-                                </div>
-                                <h3 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug line-clamp-2">
-                                    <a href="private-posts/reliance-jio-fibre-technician-2026.html" class="hover:underline">
-                                        Reliance Jio Home Connect Associate / Fiber Broadband Field Technician 2026
-                                    </a>
-                                </h3>
-                                <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
-                                    Reliance Jio Infocomm Ltd &bull; 1,500+ Openings &bull; Reliance Jio Fiber Field Technician
-                                </p>
-                                <div class="flex items-center gap-3 text-[10px] text-slate-400 mt-1 font-medium flex-wrap">
-                                    <span>&#128205; Local City Wards & Town Centers</span>
-                                    <span>&#127891; 10th / 12th / ITI (Electrician / Wireman) or Diploma</span>
-                                    <span>&#128197; Last Date: <strong class="text-slate-700">15 November 2026</strong></span>
-                                    <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                <div class="divide-y divide-neutral-100">
+                                        <!-- Column Job Card: Reliance Jio Home Connect Associate / Fiber Broadband Field Technician 2026 -->
+                    <div class="job-card p-4 sm:p-5 flex flex-col justify-between gap-3 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="entry">
+                        <!-- Top Details Section -->
+                        <div>
+                            <div class="flex items-start gap-3">
+                                <img src="assets/logo-jio.svg" alt="Reliance Jio Infocomm Ltd" class="w-11 h-11 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex items-center gap-1.5 flex-wrap mb-1">
+                                        <span class="bg-rose-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide animate-pulse">&#9200; Closing in 9 Days</span>
+                                        <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Reliance Jio Infocomm Ltd</span>
+                                        <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">₹2.10 LPA &ndash; ₹3.20 LPA</span>
+                                    </div>
+                                    <h4 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug">
+                                        <a href="private-posts/reliance-jio-fibre-technician-2026.html" class="hover:underline">
+                                            Reliance Jio Home Connect Associate / Fiber Broadband Field Technician 2026
+                                        </a>
+                                    </h4>
+                                    <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
+                                        Reliance Jio Infocomm Ltd &bull; 1,500+ Openings Posts &bull; Reliance Jio Fiber Field Technician
+                                    </p>
                                 </div>
                             </div>
+
+                            <!-- Metadata row -->
+                            <div class="flex items-center gap-2 text-[10px] text-slate-500 mt-2.5 font-medium flex-wrap pl-0 sm:pl-14">
+                                <span>&#128205; Local City Wards & Town Centers</span>
+                                <span>&bull;</span>
+                                <span>&#127891; 10th / 12th / ITI (Electrician / Wireman) or Diploma</span>
+                                <span>&bull;</span>
+                                <span>&#128197; Last Date: <strong class="text-slate-800 font-bold">15 November 2026</strong></span>
+                                <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                            </div>
                         </div>
-                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100">
-                            <span class="text-xs sm:text-sm font-black text-emerald-600">₹16,000 &ndash; ₹23,000 / Month</span>
-                            <div class="flex items-center gap-1.5">
+
+                        <!-- Bottom Action Row (Zero clipping, full breathing room) -->
+                        <div class="flex items-center justify-between gap-2 pt-2.5 mt-1 border-t border-slate-100 pl-0 sm:pl-14">
+                            <span class="text-xs sm:text-sm font-black text-emerald-600 truncate">₹16,000 &ndash; ₹23,000 / Month</span>
+                            <div class="flex items-center gap-1.5 shrink-0">
                                 <a href="assets/docs/reliance-jio-fibre-technician-2026.pdf" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold transition-colors" title="View Official PDF Handout">
                                     &#128065; PDF
                                 </a>
@@ -884,35 +964,44 @@
                             </div>
                         </div>
                     </div>
-                    <!-- Job Card: Zomato Customer Support Associate (Chat & Voice - Remote / Hybrid) 2026 Recruitment -->
-                    <div class="job-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="wfh entry">
-                        <div class="flex items-start gap-3.5">
-                            <img src="assets/logo-zomato.svg" alt="Zomato Limited" class="w-12 h-12 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
-                            <div class="min-w-0">
-                                <div class="flex items-center gap-1.5 flex-wrap mb-1">
-                                    <span class="bg-rose-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide animate-pulse">&#9200; Closing in 12 Days</span>
-                                    <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Zomato Limited</span>
-                                    <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.50 - 3.80 Lakhs Per Annum (CTC)</span>
-                                </div>
-                                <h3 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug line-clamp-2">
-                                    <a href="private-posts/zomato-customer-support-associate-chat-voice-2026.html" class="hover:underline">
-                                        Zomato Customer Support Associate (Chat & Voice - Remote / Hybrid) 2026 Recruitment
-                                    </a>
-                                </h3>
-                                <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
-                                    Zomato Limited &bull; 1,400+ Posts &bull; Zomato Customer & Order Support Associate
-                                </p>
-                                <div class="flex items-center gap-3 text-[10px] text-slate-400 mt-1 font-medium flex-wrap">
-                                    <span>&#128205; PAN India (Gurugram, Delhi NCR, Bengaluru, Hyderabad, Virtual WFH)</span>
-                                    <span>&#127891; 10+2 (12th Pass) OR Any Bachelor's Degree (BA, B.Com, B.Sc, BBA, BCA)</span>
-                                    <span>&#128197; Last Date: <strong class="text-slate-700">18 November 2026</strong></span>
-                                    <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                    <!-- Column Job Card: Zomato Customer Support Associate (Chat & Voice - Remote / Hybrid) 2026 Recruitment -->
+                    <div class="job-card p-4 sm:p-5 flex flex-col justify-between gap-3 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="wfh entry">
+                        <!-- Top Details Section -->
+                        <div>
+                            <div class="flex items-start gap-3">
+                                <img src="assets/logo-zomato.svg" alt="Zomato Limited" class="w-11 h-11 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex items-center gap-1.5 flex-wrap mb-1">
+                                        <span class="bg-rose-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide animate-pulse">&#9200; Closing in 12 Days</span>
+                                        <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Zomato Limited</span>
+                                        <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.50 - 3.80 Lakhs Per Annum (CTC)</span>
+                                    </div>
+                                    <h4 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug">
+                                        <a href="private-posts/zomato-customer-support-associate-chat-voice-2026.html" class="hover:underline">
+                                            Zomato Customer Support Associate (Chat & Voice - Remote / Hybrid) 2026 Recruitment
+                                        </a>
+                                    </h4>
+                                    <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
+                                        Zomato Limited &bull; 1,400+ Posts Posts &bull; Zomato Customer & Order Support Associate
+                                    </p>
                                 </div>
                             </div>
+
+                            <!-- Metadata row -->
+                            <div class="flex items-center gap-2 text-[10px] text-slate-500 mt-2.5 font-medium flex-wrap pl-0 sm:pl-14">
+                                <span>&#128205; PAN India (Gurugram, Delhi NCR, Bengaluru, Hyderabad, Virtual WFH)</span>
+                                <span>&bull;</span>
+                                <span>&#127891; 10+2 (12th Pass) OR Any Bachelor's Degree (BA, B.Com, B.Sc, BBA, BCA)</span>
+                                <span>&bull;</span>
+                                <span>&#128197; Last Date: <strong class="text-slate-800 font-bold">18 November 2026</strong></span>
+                                <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                            </div>
                         </div>
-                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100">
-                            <span class="text-xs sm:text-sm font-black text-emerald-600">Rs 20,000 - Rs 30,000 / month</span>
-                            <div class="flex items-center gap-1.5">
+
+                        <!-- Bottom Action Row (Zero clipping, full breathing room) -->
+                        <div class="flex items-center justify-between gap-2 pt-2.5 mt-1 border-t border-slate-100 pl-0 sm:pl-14">
+                            <span class="text-xs sm:text-sm font-black text-emerald-600 truncate">Rs 20,000 - Rs 30,000 / month</span>
+                            <div class="flex items-center gap-1.5 shrink-0">
                                 <a href="assets/docs/zomato-customer-support-associate-chat-voice-2026.pdf" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold transition-colors" title="View Official PDF Handout">
                                     &#128065; PDF
                                 </a>
@@ -922,35 +1011,44 @@
                             </div>
                         </div>
                     </div>
-                    <!-- Job Card: Blinkit Dark Store Warehouse Order Picker & Packer 2026 Recruitment (10-Minute Delivery Hub) -->
-                    <div class="job-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="entry">
-                        <div class="flex items-start gap-3.5">
-                            <img src="assets/logo-blinkit.svg" alt="Blink Commerce Private Limited (Blinkit)" class="w-12 h-12 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
-                            <div class="min-w-0">
-                                <div class="flex items-center gap-1.5 flex-wrap mb-1">
-                                    <span class="bg-rose-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide animate-pulse">&#9200; Closing in 14 Days</span>
-                                    <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Blink Commerce Private Limited (Blinkit)</span>
-                                    <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.20 - 3.40 Lakhs Per Annum (CTC)</span>
-                                </div>
-                                <h3 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug line-clamp-2">
-                                    <a href="private-posts/blinkit-dark-store-warehouse-picker-packer-2026.html" class="hover:underline">
-                                        Blinkit Dark Store Warehouse Order Picker & Packer 2026 Recruitment (10-Minute Delivery Hub)
-                                    </a>
-                                </h3>
-                                <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
-                                    Blink Commerce Private Limited (Blinkit) &bull; 2,800+ Posts &bull; Blinkit Dark Store Order Picker & Packer
-                                </p>
-                                <div class="flex items-center gap-3 text-[10px] text-slate-400 mt-1 font-medium flex-wrap">
-                                    <span>&#128205; Delhi NCR, Bengaluru, Mumbai, Hyderabad, Kolkata, Chennai, Pune, Ahmedabad, Chandigarh, Lucknow</span>
-                                    <span>&#127891; 10th Pass / 12th Pass / ITI (Any Stream)</span>
-                                    <span>&#128197; Last Date: <strong class="text-slate-700">20 November 2026</strong></span>
-                                    <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                    <!-- Column Job Card: Blinkit Dark Store Warehouse Order Picker & Packer 2026 Recruitment (10-Minute Delivery Hub) -->
+                    <div class="job-card p-4 sm:p-5 flex flex-col justify-between gap-3 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="entry">
+                        <!-- Top Details Section -->
+                        <div>
+                            <div class="flex items-start gap-3">
+                                <img src="assets/logo-blinkit.svg" alt="Blink Commerce Private Limited (Blinkit)" class="w-11 h-11 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex items-center gap-1.5 flex-wrap mb-1">
+                                        <span class="bg-rose-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide animate-pulse">&#9200; Closing in 14 Days</span>
+                                        <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Blink Commerce Private Limited (Blinkit)</span>
+                                        <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.20 - 3.40 Lakhs Per Annum (CTC)</span>
+                                    </div>
+                                    <h4 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug">
+                                        <a href="private-posts/blinkit-dark-store-warehouse-picker-packer-2026.html" class="hover:underline">
+                                            Blinkit Dark Store Warehouse Order Picker & Packer 2026 Recruitment (10-Minute Delivery Hub)
+                                        </a>
+                                    </h4>
+                                    <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
+                                        Blink Commerce Private Limited (Blinkit) &bull; 2,800+ Posts Posts &bull; Blinkit Dark Store Order Picker & Packer
+                                    </p>
                                 </div>
                             </div>
+
+                            <!-- Metadata row -->
+                            <div class="flex items-center gap-2 text-[10px] text-slate-500 mt-2.5 font-medium flex-wrap pl-0 sm:pl-14">
+                                <span>&#128205; Delhi NCR, Bengaluru, Mumbai, Hyderabad, Kolkata, Chennai, Pune, Ahmedabad, Chandigarh, Lucknow</span>
+                                <span>&bull;</span>
+                                <span>&#127891; 10th Pass / 12th Pass / ITI (Any Stream)</span>
+                                <span>&bull;</span>
+                                <span>&#128197; Last Date: <strong class="text-slate-800 font-bold">20 November 2026</strong></span>
+                                <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                            </div>
                         </div>
-                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100">
-                            <span class="text-xs sm:text-sm font-black text-emerald-600">Rs 18,000 - Rs 26,000 / month</span>
-                            <div class="flex items-center gap-1.5">
+
+                        <!-- Bottom Action Row (Zero clipping, full breathing room) -->
+                        <div class="flex items-center justify-between gap-2 pt-2.5 mt-1 border-t border-slate-100 pl-0 sm:pl-14">
+                            <span class="text-xs sm:text-sm font-black text-emerald-600 truncate">Rs 18,000 - Rs 26,000 / month</span>
+                            <div class="flex items-center gap-1.5 shrink-0">
                                 <a href="assets/docs/blinkit-dark-store-warehouse-picker-packer-2026.pdf" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold transition-colors" title="View Official PDF Handout">
                                     &#128065; PDF
                                 </a>
@@ -960,35 +1058,44 @@
                             </div>
                         </div>
                     </div>
-                    <!-- Job Card: Rapido Captain Onboarding & Field KYC Executive 2026 Recruitment -->
-                    <div class="job-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="entry">
-                        <div class="flex items-start gap-3.5">
-                            <img src="assets/logo-rapido.svg" alt="Roppen Transportation Services Pvt Ltd (Rapido)" class="w-12 h-12 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
-                            <div class="min-w-0">
-                                <div class="flex items-center gap-1.5 flex-wrap mb-1">
-                                    <span class="bg-rose-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide animate-pulse">&#9200; Closing in 16 Days</span>
-                                    <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Roppen Transportation Services Pvt Ltd (Rapido)</span>
-                                    <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.20 - 3.50 Lakhs Per Annum (CTC)</span>
-                                </div>
-                                <h3 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug line-clamp-2">
-                                    <a href="private-posts/rapido-captain-onboarding-field-executive-2026.html" class="hover:underline">
-                                        Rapido Captain Onboarding & Field KYC Executive 2026 Recruitment
-                                    </a>
-                                </h3>
-                                <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
-                                    Roppen Transportation Services Pvt Ltd (Rapido) &bull; 1,500+ Posts &bull; Rapido Captain Onboarding Executive
-                                </p>
-                                <div class="flex items-center gap-3 text-[10px] text-slate-400 mt-1 font-medium flex-wrap">
-                                    <span>&#128205; PAN India (Delhi NCR, Bengaluru, Hyderabad, Chennai, Kolkata, Pune, Jaipur, Patna, Indore, 100+ Cities)</span>
-                                    <span>&#127891; 10th Pass / 12th Pass / Any Stream</span>
-                                    <span>&#128197; Last Date: <strong class="text-slate-700">22 November 2026</strong></span>
-                                    <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                    <!-- Column Job Card: Rapido Captain Onboarding & Field KYC Executive 2026 Recruitment -->
+                    <div class="job-card p-4 sm:p-5 flex flex-col justify-between gap-3 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="entry">
+                        <!-- Top Details Section -->
+                        <div>
+                            <div class="flex items-start gap-3">
+                                <img src="assets/logo-rapido.svg" alt="Roppen Transportation Services Pvt Ltd (Rapido)" class="w-11 h-11 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex items-center gap-1.5 flex-wrap mb-1">
+                                        <span class="bg-rose-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide animate-pulse">&#9200; Closing in 16 Days</span>
+                                        <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Roppen Transportation Services Pvt Ltd (Rapido)</span>
+                                        <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.20 - 3.50 Lakhs Per Annum (CTC)</span>
+                                    </div>
+                                    <h4 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug">
+                                        <a href="private-posts/rapido-captain-onboarding-field-executive-2026.html" class="hover:underline">
+                                            Rapido Captain Onboarding & Field KYC Executive 2026 Recruitment
+                                        </a>
+                                    </h4>
+                                    <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
+                                        Roppen Transportation Services Pvt Ltd (Rapido) &bull; 1,500+ Posts Posts &bull; Rapido Captain Onboarding Executive
+                                    </p>
                                 </div>
                             </div>
+
+                            <!-- Metadata row -->
+                            <div class="flex items-center gap-2 text-[10px] text-slate-500 mt-2.5 font-medium flex-wrap pl-0 sm:pl-14">
+                                <span>&#128205; PAN India (Delhi NCR, Bengaluru, Hyderabad, Chennai, Kolkata, Pune, Jaipur, Patna, Indore, 100+ Cities)</span>
+                                <span>&bull;</span>
+                                <span>&#127891; 10th Pass / 12th Pass / Any Stream</span>
+                                <span>&bull;</span>
+                                <span>&#128197; Last Date: <strong class="text-slate-800 font-bold">22 November 2026</strong></span>
+                                <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                            </div>
                         </div>
-                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100">
-                            <span class="text-xs sm:text-sm font-black text-emerald-600">Rs 18,000 - Rs 28,000 / month</span>
-                            <div class="flex items-center gap-1.5">
+
+                        <!-- Bottom Action Row (Zero clipping, full breathing room) -->
+                        <div class="flex items-center justify-between gap-2 pt-2.5 mt-1 border-t border-slate-100 pl-0 sm:pl-14">
+                            <span class="text-xs sm:text-sm font-black text-emerald-600 truncate">Rs 18,000 - Rs 28,000 / month</span>
+                            <div class="flex items-center gap-1.5 shrink-0">
                                 <a href="assets/docs/rapido-captain-onboarding-field-executive-2026.pdf" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold transition-colors" title="View Official PDF Handout">
                                     &#128065; PDF
                                 </a>
@@ -998,35 +1105,44 @@
                             </div>
                         </div>
                     </div>
-                    <!-- Job Card: Swiggy Instamart Dark Store Order Picker & Packer 2026 Recruitment (Quick Commerce Hub) -->
-                    <div class="job-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="entry">
-                        <div class="flex items-start gap-3.5">
-                            <img src="assets/logo-instamart.svg" alt="Bundl Technologies Pvt Ltd (Swiggy Instamart)" class="w-12 h-12 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
-                            <div class="min-w-0">
-                                <div class="flex items-center gap-1.5 flex-wrap mb-1">
-                                    <span class="bg-rose-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide animate-pulse">&#9200; Closing in 19 Days</span>
-                                    <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Bundl Technologies Pvt Ltd (Swiggy Instamart)</span>
-                                    <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.20 - 3.40 Lakhs Per Annum (CTC)</span>
-                                </div>
-                                <h3 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug line-clamp-2">
-                                    <a href="private-posts/swiggy-instamart-dark-store-picker-packer-2026.html" class="hover:underline">
-                                        Swiggy Instamart Dark Store Order Picker & Packer 2026 Recruitment (Quick Commerce Hub)
-                                    </a>
-                                </h3>
-                                <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
-                                    Bundl Technologies Pvt Ltd (Swiggy Instamart) &bull; 3,100+ Posts &bull; Swiggy Instamart Dark Store Picker & Packer
-                                </p>
-                                <div class="flex items-center gap-3 text-[10px] text-slate-400 mt-1 font-medium flex-wrap">
-                                    <span>&#128205; Delhi NCR, Bengaluru, Mumbai, Hyderabad, Kolkata, Chennai, Pune, Ahmedabad, Jaipur, Kochi</span>
-                                    <span>&#127891; 10th Pass / 12th Pass / ITI Pass (Any Stream)</span>
-                                    <span>&#128197; Last Date: <strong class="text-slate-700">25 November 2026</strong></span>
-                                    <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                    <!-- Column Job Card: Swiggy Instamart Dark Store Order Picker & Packer 2026 Recruitment (Quick Commerce Hub) -->
+                    <div class="job-card p-4 sm:p-5 flex flex-col justify-between gap-3 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="entry">
+                        <!-- Top Details Section -->
+                        <div>
+                            <div class="flex items-start gap-3">
+                                <img src="assets/logo-instamart.svg" alt="Bundl Technologies Pvt Ltd (Swiggy Instamart)" class="w-11 h-11 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex items-center gap-1.5 flex-wrap mb-1">
+                                        <span class="bg-rose-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide animate-pulse">&#9200; Closing in 19 Days</span>
+                                        <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Bundl Technologies Pvt Ltd (Swiggy Instamart)</span>
+                                        <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.20 - 3.40 Lakhs Per Annum (CTC)</span>
+                                    </div>
+                                    <h4 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug">
+                                        <a href="private-posts/swiggy-instamart-dark-store-picker-packer-2026.html" class="hover:underline">
+                                            Swiggy Instamart Dark Store Order Picker & Packer 2026 Recruitment (Quick Commerce Hub)
+                                        </a>
+                                    </h4>
+                                    <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
+                                        Bundl Technologies Pvt Ltd (Swiggy Instamart) &bull; 3,100+ Posts Posts &bull; Swiggy Instamart Dark Store Picker & Packer
+                                    </p>
                                 </div>
                             </div>
+
+                            <!-- Metadata row -->
+                            <div class="flex items-center gap-2 text-[10px] text-slate-500 mt-2.5 font-medium flex-wrap pl-0 sm:pl-14">
+                                <span>&#128205; Delhi NCR, Bengaluru, Mumbai, Hyderabad, Kolkata, Chennai, Pune, Ahmedabad, Jaipur, Kochi</span>
+                                <span>&bull;</span>
+                                <span>&#127891; 10th Pass / 12th Pass / ITI Pass (Any Stream)</span>
+                                <span>&bull;</span>
+                                <span>&#128197; Last Date: <strong class="text-slate-800 font-bold">25 November 2026</strong></span>
+                                <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                            </div>
                         </div>
-                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100">
-                            <span class="text-xs sm:text-sm font-black text-emerald-600">Rs 18,000 - Rs 26,000 / month</span>
-                            <div class="flex items-center gap-1.5">
+
+                        <!-- Bottom Action Row (Zero clipping, full breathing room) -->
+                        <div class="flex items-center justify-between gap-2 pt-2.5 mt-1 border-t border-slate-100 pl-0 sm:pl-14">
+                            <span class="text-xs sm:text-sm font-black text-emerald-600 truncate">Rs 18,000 - Rs 26,000 / month</span>
+                            <div class="flex items-center gap-1.5 shrink-0">
                                 <a href="assets/docs/swiggy-instamart-dark-store-picker-packer-2026.pdf" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold transition-colors" title="View Official PDF Handout">
                                     &#128065; PDF
                                 </a>
@@ -1036,35 +1152,44 @@
                             </div>
                         </div>
                     </div>
-                    <!-- Job Card: Axis Bank Branch Operations Executive (Customer Service Officer) 2026 -->
-                    <div class="job-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="banking entry">
-                        <div class="flex items-start gap-3.5">
-                            <img src="assets/logo-axis.svg" alt="Axis Bank Limited" class="w-12 h-12 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
-                            <div class="min-w-0">
-                                <div class="flex items-center gap-1.5 flex-wrap mb-1">
-                                    <span class="bg-rose-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide animate-pulse">&#9200; Closing in 22 Days</span>
-                                    <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Axis Bank Limited</span>
-                                    <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.75 - 4.40 Lakhs Per Annum (CTC)</span>
-                                </div>
-                                <h3 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug line-clamp-2">
-                                    <a href="private-posts/axis-bank-branch-operations-executive-customer-service-2026.html" class="hover:underline">
-                                        Axis Bank Branch Operations Executive (Customer Service Officer) 2026
-                                    </a>
-                                </h3>
-                                <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
-                                    Axis Bank Limited &bull; 4,200+ Posts &bull; Axis Bank Customer Service Officer
-                                </p>
-                                <div class="flex items-center gap-3 text-[10px] text-slate-400 mt-1 font-medium flex-wrap">
-                                    <span>&#128205; PAN India (State Capitals, District Headquarter Branches, Tier-1 & 2 Cities)</span>
-                                    <span>&#127891; Any Bachelor's Degree (Graduation in Any Stream)</span>
-                                    <span>&#128197; Last Date: <strong class="text-slate-700">28 November 2026</strong></span>
-                                    <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                    <!-- Column Job Card: Axis Bank Branch Operations Executive (Customer Service Officer) 2026 -->
+                    <div class="job-card p-4 sm:p-5 flex flex-col justify-between gap-3 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="banking entry">
+                        <!-- Top Details Section -->
+                        <div>
+                            <div class="flex items-start gap-3">
+                                <img src="assets/logo-axis.svg" alt="Axis Bank Limited" class="w-11 h-11 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex items-center gap-1.5 flex-wrap mb-1">
+                                        <span class="bg-rose-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide animate-pulse">&#9200; Closing in 22 Days</span>
+                                        <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Axis Bank Limited</span>
+                                        <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.75 - 4.40 Lakhs Per Annum (CTC)</span>
+                                    </div>
+                                    <h4 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug">
+                                        <a href="private-posts/axis-bank-branch-operations-executive-customer-service-2026.html" class="hover:underline">
+                                            Axis Bank Branch Operations Executive (Customer Service Officer) 2026
+                                        </a>
+                                    </h4>
+                                    <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
+                                        Axis Bank Limited &bull; 4,200+ Posts Posts &bull; Axis Bank Customer Service Officer
+                                    </p>
                                 </div>
                             </div>
+
+                            <!-- Metadata row -->
+                            <div class="flex items-center gap-2 text-[10px] text-slate-500 mt-2.5 font-medium flex-wrap pl-0 sm:pl-14">
+                                <span>&#128205; PAN India (State Capitals, District Headquarter Branches, Tier-1 & 2 Cities)</span>
+                                <span>&bull;</span>
+                                <span>&#127891; Any Bachelor's Degree (Graduation in Any Stream)</span>
+                                <span>&bull;</span>
+                                <span>&#128197; Last Date: <strong class="text-slate-800 font-bold">28 November 2026</strong></span>
+                                <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                            </div>
                         </div>
-                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100">
-                            <span class="text-xs sm:text-sm font-black text-emerald-600">Rs 21,500 - 32,500 / Month</span>
-                            <div class="flex items-center gap-1.5">
+
+                        <!-- Bottom Action Row (Zero clipping, full breathing room) -->
+                        <div class="flex items-center justify-between gap-2 pt-2.5 mt-1 border-t border-slate-100 pl-0 sm:pl-14">
+                            <span class="text-xs sm:text-sm font-black text-emerald-600 truncate">Rs 21,500 - 32,500 / Month</span>
+                            <div class="flex items-center gap-1.5 shrink-0">
                                 <a href="assets/docs/axis-bank-branch-operations-executive-customer-service-2026.pdf" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold transition-colors" title="View Official PDF Handout">
                                     &#128065; PDF
                                 </a>
@@ -1074,35 +1199,44 @@
                             </div>
                         </div>
                     </div>
-                    <!-- Job Card: Kotak Mahindra Bank Acquisition Manager (811 Digital Accounts) 2026 -->
-                    <div class="job-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="banking entry">
-                        <div class="flex items-start gap-3.5">
-                            <img src="assets/logo-kotak.svg" alt="Kotak Mahindra Bank Limited" class="w-12 h-12 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
-                            <div class="min-w-0">
-                                <div class="flex items-center gap-1.5 flex-wrap mb-1">
-                                    <span class="bg-rose-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide animate-pulse">&#9200; Closing Soon</span>
-                                    <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Kotak Mahindra Bank Limited</span>
-                                    <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.60 - 4.10 Lakhs Per Annum (CTC)</span>
-                                </div>
-                                <h3 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug line-clamp-2">
-                                    <a href="private-posts/kotak-mahindra-bank-acquisition-manager-digital-accounts-2026.html" class="hover:underline">
-                                        Kotak Mahindra Bank Acquisition Manager (811 Digital Accounts) 2026
-                                    </a>
-                                </h3>
-                                <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
-                                    Kotak Mahindra Bank Limited &bull; 3,000+ Posts &bull; Kotak Bank Acquisition Manager
-                                </p>
-                                <div class="flex items-center gap-3 text-[10px] text-slate-400 mt-1 font-medium flex-wrap">
-                                    <span>&#128205; PAN India (Metro & Non-Metro Cities across India)</span>
-                                    <span>&#127891; Any Graduate (B.Com, BBA, BA, B.Sc, BCA, B.Tech)</span>
-                                    <span>&#128197; Last Date: <strong class="text-slate-700">30 November 2026</strong></span>
-                                    <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                    <!-- Column Job Card: Kotak Mahindra Bank Acquisition Manager (811 Digital Accounts) 2026 -->
+                    <div class="job-card p-4 sm:p-5 flex flex-col justify-between gap-3 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="banking entry">
+                        <!-- Top Details Section -->
+                        <div>
+                            <div class="flex items-start gap-3">
+                                <img src="assets/logo-kotak.svg" alt="Kotak Mahindra Bank Limited" class="w-11 h-11 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex items-center gap-1.5 flex-wrap mb-1">
+                                        <span class="bg-rose-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide animate-pulse">&#9200; Closing Soon</span>
+                                        <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Kotak Mahindra Bank Limited</span>
+                                        <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.60 - 4.10 Lakhs Per Annum (CTC)</span>
+                                    </div>
+                                    <h4 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug">
+                                        <a href="private-posts/kotak-mahindra-bank-acquisition-manager-digital-accounts-2026.html" class="hover:underline">
+                                            Kotak Mahindra Bank Acquisition Manager (811 Digital Accounts) 2026
+                                        </a>
+                                    </h4>
+                                    <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
+                                        Kotak Mahindra Bank Limited &bull; 3,000+ Posts Posts &bull; Kotak Bank Acquisition Manager
+                                    </p>
                                 </div>
                             </div>
+
+                            <!-- Metadata row -->
+                            <div class="flex items-center gap-2 text-[10px] text-slate-500 mt-2.5 font-medium flex-wrap pl-0 sm:pl-14">
+                                <span>&#128205; PAN India (Metro & Non-Metro Cities across India)</span>
+                                <span>&bull;</span>
+                                <span>&#127891; Any Graduate (B.Com, BBA, BA, B.Sc, BCA, B.Tech)</span>
+                                <span>&bull;</span>
+                                <span>&#128197; Last Date: <strong class="text-slate-800 font-bold">30 November 2026</strong></span>
+                                <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                            </div>
                         </div>
-                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100">
-                            <span class="text-xs sm:text-sm font-black text-emerald-600">Rs 20,500 - 30,000 / Month</span>
-                            <div class="flex items-center gap-1.5">
+
+                        <!-- Bottom Action Row (Zero clipping, full breathing room) -->
+                        <div class="flex items-center justify-between gap-2 pt-2.5 mt-1 border-t border-slate-100 pl-0 sm:pl-14">
+                            <span class="text-xs sm:text-sm font-black text-emerald-600 truncate">Rs 20,500 - 30,000 / Month</span>
+                            <div class="flex items-center gap-1.5 shrink-0">
                                 <a href="assets/docs/kotak-mahindra-bank-acquisition-manager-digital-accounts-2026.pdf" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold transition-colors" title="View Official PDF Handout">
                                     &#128065; PDF
                                 </a>
@@ -1112,35 +1246,44 @@
                             </div>
                         </div>
                     </div>
-                    <!-- Job Card: Delhivery Hub Operations Team Lead & Dispatch Supervisor 2026 -->
-                    <div class="job-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="entry">
-                        <div class="flex items-start gap-3.5">
-                            <img src="assets/logo-delhivery.svg" alt="Delhivery Limited" class="w-12 h-12 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
-                            <div class="min-w-0">
-                                <div class="flex items-center gap-1.5 flex-wrap mb-1">
-                                    <span class="bg-rose-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide animate-pulse">&#9200; Closing Soon</span>
-                                    <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Delhivery Limited</span>
-                                    <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.50 - 3.90 Lakhs Per Annum (CTC)</span>
-                                </div>
-                                <h3 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug line-clamp-2">
-                                    <a href="private-posts/delhivery-hub-operations-team-lead-supervisor-2026.html" class="hover:underline">
-                                        Delhivery Hub Operations Team Lead & Dispatch Supervisor 2026
-                                    </a>
-                                </h3>
-                                <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
-                                    Delhivery Limited &bull; 2,600+ Posts &bull; Delhivery Hub Operations Team Lead
-                                </p>
-                                <div class="flex items-center gap-3 text-[10px] text-slate-400 mt-1 font-medium flex-wrap">
-                                    <span>&#128205; All Major Hubs (Tauru, Bhiwandi, Bengaluru, Kolkata, Nagpur, Ahmedabad, Surat)</span>
-                                    <span>&#127891; 12th Pass / Any Diploma / Any Bachelor's Degree</span>
-                                    <span>&#128197; Last Date: <strong class="text-slate-700">30 November 2026</strong></span>
-                                    <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                    <!-- Column Job Card: Delhivery Hub Operations Team Lead & Dispatch Supervisor 2026 -->
+                    <div class="job-card p-4 sm:p-5 flex flex-col justify-between gap-3 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="entry">
+                        <!-- Top Details Section -->
+                        <div>
+                            <div class="flex items-start gap-3">
+                                <img src="assets/logo-delhivery.svg" alt="Delhivery Limited" class="w-11 h-11 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex items-center gap-1.5 flex-wrap mb-1">
+                                        <span class="bg-rose-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide animate-pulse">&#9200; Closing Soon</span>
+                                        <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">Delhivery Limited</span>
+                                        <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">Rs 2.50 - 3.90 Lakhs Per Annum (CTC)</span>
+                                    </div>
+                                    <h4 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug">
+                                        <a href="private-posts/delhivery-hub-operations-team-lead-supervisor-2026.html" class="hover:underline">
+                                            Delhivery Hub Operations Team Lead & Dispatch Supervisor 2026
+                                        </a>
+                                    </h4>
+                                    <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
+                                        Delhivery Limited &bull; 2,600+ Posts Posts &bull; Delhivery Hub Operations Team Lead
+                                    </p>
                                 </div>
                             </div>
+
+                            <!-- Metadata row -->
+                            <div class="flex items-center gap-2 text-[10px] text-slate-500 mt-2.5 font-medium flex-wrap pl-0 sm:pl-14">
+                                <span>&#128205; All Major Hubs (Tauru, Bhiwandi, Bengaluru, Kolkata, Nagpur, Ahmedabad, Surat)</span>
+                                <span>&bull;</span>
+                                <span>&#127891; 12th Pass / Any Diploma / Any Bachelor's Degree</span>
+                                <span>&bull;</span>
+                                <span>&#128197; Last Date: <strong class="text-slate-800 font-bold">30 November 2026</strong></span>
+                                <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
+                            </div>
                         </div>
-                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100">
-                            <span class="text-xs sm:text-sm font-black text-emerald-600">Rs 20,000 - 29,500 / Month</span>
-                            <div class="flex items-center gap-1.5">
+
+                        <!-- Bottom Action Row (Zero clipping, full breathing room) -->
+                        <div class="flex items-center justify-between gap-2 pt-2.5 mt-1 border-t border-slate-100 pl-0 sm:pl-14">
+                            <span class="text-xs sm:text-sm font-black text-emerald-600 truncate">Rs 20,000 - 29,500 / Month</span>
+                            <div class="flex items-center gap-1.5 shrink-0">
                                 <a href="assets/docs/delhivery-hub-operations-team-lead-supervisor-2026.pdf" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold transition-colors" title="View Official PDF Handout">
                                     &#128065; PDF
                                 </a>
@@ -1152,35 +1295,43 @@
                     </div>
                 </div>
             </section>
+
         </div>
 
         <!-- ======================================================== -->
-        <!-- 3. BOTTOM SECTION: ALL 57 VERIFIED PRIVATE JOBS (DIRECTORY) -->
+        <!-- 3. BOTTOM SECTION: ALL 57 VERIFIED MNC & PRIVATE JOBS     -->
         <!-- ======================================================== -->
-        <section id="all-jobs-section" class="bg-white border border-neutral-200 rounded-3xl p-5 sm:p-7 shadow-xs">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 mb-5 border-b border-neutral-100">
-                <div class="flex items-center gap-2.5">
-                    <span class="w-2.5 h-6 rounded bg-emerald-600 inline-block"></span>
-                    <div>
+        <section id="all-jobs-section" class="bg-white border border-neutral-200 rounded-3xl p-5 sm:p-7 shadow-xs scroll-mt-20">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 mb-5 border-b border-neutral-100">
+                <div>
+                    <div class="flex items-center gap-2">
+                        <span class="w-2.5 h-6 rounded bg-emerald-600 inline-block"></span>
                         <h2 class="text-base sm:text-xl font-black text-neutral-900 tracking-tight">📁 All Verified Private &amp; MNC Jobs (Full Directory)</h2>
-                        <p class="text-xs text-neutral-500 font-medium">Browse complete list of 57 verified openings across IT, Banking, Logistics &amp; Remote</p>
                     </div>
+                    <p class="text-xs text-neutral-500 mt-0.5 font-medium">Comprehensive directory of verified corporate openings &mdash; filter by domain</p>
                 </div>
-                <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold border border-emerald-200 shrink-0 self-start sm:self-auto">
-                    57 Total Drives
-                </span>
+
+                <!-- Interactive Filter Pills -->
+                <div class="flex items-center gap-1.5 flex-wrap">
+                    <button onclick="filterCategory('all')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-900 text-white text-xs font-bold transition-all shadow-xs">
+                        All (57)
+                    </button>
+                    <button onclick="filterCategory('wfh')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 hover:bg-neutral-200 text-neutral-700 text-xs font-bold transition-all">
+                        Work From Home
+                    </button>
+                    <button onclick="filterCategory('it')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 hover:bg-neutral-200 text-neutral-700 text-xs font-bold transition-all">
+                        IT &amp; Software
+                    </button>
+                    <button onclick="filterCategory('banking')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 hover:bg-neutral-200 text-neutral-700 text-xs font-bold transition-all">
+                        Private Banking
+                    </button>
+                    <button onclick="filterCategory('entry')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 hover:bg-neutral-200 text-neutral-700 text-xs font-bold transition-all">
+                        12th / Freshers
+                    </button>
+                </div>
             </div>
 
-            <!-- Filter Buttons Bar -->
-            <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3 mb-4 text-xs font-bold">
-                <button onclick="filterCategory('all')" class="cat-pill px-3.5 py-1.5 rounded-xl bg-neutral-900 text-white transition-all">All Drives (57)</button>
-                <button onclick="filterCategory('wfh')" class="cat-pill px-3.5 py-1.5 rounded-xl bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">🏠 Work From Home</button>
-                <button onclick="filterCategory('it')" class="cat-pill px-3.5 py-1.5 rounded-xl bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">💻 IT &amp; Tech Freshers</button>
-                <button onclick="filterCategory('banking')" class="cat-pill px-3.5 py-1.5 rounded-xl bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">🏦 Private Banking</button>
-                <button onclick="filterCategory('entry')" class="cat-pill px-3.5 py-1.5 rounded-xl bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">🎓 12th Pass &amp; Entry Level</button>
-            </div>
-
-            <!-- All Jobs List -->
+            <!-- Full List Container -->
             <div id="privateJobsList" class="divide-y divide-neutral-100">
                                     <!-- Job Card: Reliance Jio Customer Support Associate (Remote / Work From Home) 2026 -->
                     <div class="job-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="entry">
@@ -3354,34 +3505,22 @@
     </main>
 
     <!-- Footer -->
-    <footer class="border-t border-neutral-200 bg-white py-12 text-xs text-neutral-500 mt-12">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6">
-            <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-neutral-100">
-                <div class="flex items-center gap-2">
-                    <img src="assets/favicon-48x48.png" alt="RozgarOne" class="w-6 h-6 rounded-lg shadow-xs" onerror="this.src='assets/logo-default.svg'">
-                    <span class="text-sm font-black text-neutral-900">Rozgar<span class="text-blue-600">One</span></span>
-                </div>
-                <div class="flex flex-wrap items-center justify-center gap-6 text-xs font-semibold text-neutral-600">
-                    <a href="index.html" class="hover:text-neutral-900">Govt Jobs</a>
-                    <a href="private-jobs.html" class="hover:text-neutral-900">Private Jobs</a>
-                    <a href="news.html" class="hover:text-neutral-900">Newspaper</a>
-                    <a href="trending.html" class="hover:text-neutral-900">Trending</a>
-                    <a href="tools.html" class="hover:text-neutral-900">Tools</a>
-                    <a href="privacy.html" class="hover:text-neutral-900">Privacy Policy</a>
-                    <a href="terms.html" class="hover:text-neutral-900">Terms of Service</a>
-                </div>
+    <footer class="bg-white border-t border-neutral-200 mt-12 py-8 text-neutral-500 text-xs text-center">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-2">
+                <img src="assets/favicon-48x48.png" alt="RozgarOne" class="w-6 h-6 rounded-lg">
+                <span class="font-black text-slate-900">RozgarOne Private Desk</span>
+                <span>&bull; November 2026 Edition</span>
             </div>
-            <div class="pt-8 text-center text-neutral-400 space-y-2">
-                <p>&copy; 2026 RozgarOne. All rights reserved. India's Fastest Government &amp; Verified Private Job Portal.</p>
-                <p class="text-[11px]">RozgarOne is not affiliated with any private firm or government agency. All brand logos and trademarks are property of their respective owners.</p>
-            </div>
+            <p>100% Free Information Portal &bull; Official Company Links Only &bull; Zero Consultancy</p>
         </div>
     </footer>
 
+    <!-- Interactive Search and Filter JS -->
     <script>
         function filterPrivateJobs() {
             const query = document.getElementById('privateJobSearchInput').value.toLowerCase().trim();
-            const cards = document.querySelectorAll('#all-jobs-section .job-card');
+            const cards = document.querySelectorAll('.job-card');
             cards.forEach(card => {
                 const text = card.innerText.toLowerCase();
                 card.style.display = text.includes(query) ? 'flex' : 'none';
@@ -3394,8 +3533,10 @@
                 p.classList.remove('bg-neutral-900', 'text-white');
                 p.classList.add('bg-neutral-100', 'text-neutral-700');
             });
-            event.target.classList.add('bg-neutral-900', 'text-white');
-            event.target.classList.remove('bg-neutral-100', 'text-neutral-700');
+            if (event && event.target) {
+                event.target.classList.add('bg-neutral-900', 'text-white');
+                event.target.classList.remove('bg-neutral-100', 'text-neutral-700');
+            }
 
             const cards = document.querySelectorAll('#all-jobs-section .job-card');
             cards.forEach(card => {
