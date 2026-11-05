@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-rrb-05-11-2605-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "05/11/2605/11/2026",
+        "title": "RRB",
+        "post_name": "RRB Vacancy 2026 - 191 Various Posts of Isolated Categories PostsRRB Various Posts of Isolated Categories Vacancy 2026",
+        "vacancies": "Various Posts of Isolated Categories – 191 Posts",
+        "qualification": "191 Posts",
+        "last_date": "Any Graduate",
+        "notification_url": "https://www.rrbapply.gov.in/assets/forms/CEN_09_2026_IsolatedCategory.pdf",
+        "apply_url": "https://www.rrbapply.gov.in/#/auth/home",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-sgmh-04-11-2604-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -246,23 +263,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, M.Sc",
         "notification_url": "https://cabsec.gov.in/",
         "apply_url": "https://cabsec.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-rrb-02-11-2602-11-2026-2",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "02/11/2602/11/2026",
-        "title": "RRB",
-        "post_name": "RRB Vacancy 2026 - 195 Various Posts of Isolated Categories PostsRRB Various Posts of Isolated Categories Vacancy 2026",
-        "vacancies": "Various Posts of Isolated Categories – 195 Posts",
-        "qualification": "195 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://rrb.indianrailways.gov.in",
-        "apply_url": "https://rrb.indianrailways.gov.in",
         "status": "Application Open"
     },
     {

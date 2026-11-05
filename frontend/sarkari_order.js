@@ -1,16 +1,11 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "uppsc-various-posts-2026",
-    "rajasthan-safai-karmchari-2026",
-    "upessc-prt-assistant-teacher-2026",
-    "delhi-district-court-various-post-2026",
     "rrb-ntpc-inter-level-07-2026",
     "rrc-cr-apprentice-2026",
     "indian-bank-apprentice-2026",
     "bihar-vidhan-sabha-office-attendant-2026",
     "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026",
-    "iocl-wr-apprentice-2026",
-    "upsssc-sports-directorate-2026",
     "upsssc-junior-engineer-je-mechanical-2026",
     "rrb-ntpc-graduate-level-06-2026",
     "afcat-01-2027-nov26",
@@ -24,7 +19,12 @@ window.SARKARI_SLUG_ORDER = {
     "aees-teaching-various-post-2026",
     "armed-forces-afms-ssc-medical-officer-2026",
     "nta-jee-mains-session-i-2027",
-    "uppsc-ro-aro-oct26"
+    "uppsc-ro-aro-oct26",
+    "upsssc-inter-12th-level-2026",
+    "upessc-up-principal-inter-level-2026",
+    "upessc-up-headmaster-2026",
+    "up-anganwadi-bharti-2026",
+    "bihar-bpsc-auditor-2026"
   ],
   "admit_cards": [
     "upsssc-junior-assistant-2026",
