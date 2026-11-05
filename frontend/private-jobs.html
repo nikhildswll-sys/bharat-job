@@ -22,7 +22,41 @@
     <meta content="https://rozgarone.online/assets/og-image.jpg" property="og:image"/>
 
     <link href="https://rozgarone.online/manifest.json" rel="manifest"/>
-    <script defer="" src="assets/theme.js"></script>
+    <script defer="" src="assets/theme.js">
+        function openPdfModal(pdfUrl, title) {
+            const modal = document.getElementById('pdfViewerModal');
+            const iframe = document.getElementById('pdfModalIframe');
+            const titleEl = document.getElementById('pdfModalTitle');
+            const newTabBtn = document.getElementById('pdfModalNewTabBtn');
+            const downloadBtn = document.getElementById('pdfModalDownloadBtn');
+
+            if (titleEl) titleEl.innerText = title || 'Official Job Handout';
+            if (iframe) iframe.src = pdfUrl + '#toolbar=0';
+            if (newTabBtn) newTabBtn.href = pdfUrl;
+            if (downloadBtn) {
+                downloadBtn.href = pdfUrl;
+                downloadBtn.setAttribute('download', pdfUrl.split('/').pop());
+            }
+
+            if (modal) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closePdfModal() {
+            const modal = document.getElementById('pdfViewerModal');
+            const iframe = document.getElementById('pdfModalIframe');
+            if (iframe) iframe.src = '';
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+            document.body.style.overflow = '';
+        }
+
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="assets/tailwind.min.css">
@@ -250,9 +284,9 @@
                             <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100 dark:border-slate-800">
                                 <span class="text-xs sm:text-sm font-black text-emerald-600 dark:text-emerald-400">Rs 22K - 32K/mo</span>
                                 <div class="flex items-center gap-1.5">
-                                    <a href="assets/docs/amazon-customer-service-associate-wfh-2026.pdf" download class="px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-bold transition-colors" title="Download RozgarOne Verified PDF">
-                                        PDF &darr;
-                                    </a>
+                                    <button onclick="openPdfModal('assets/docs/amazon-customer-service-associate-wfh-2026.pdf', 'Amazon Customer Service Associate Wfh')" class="px-2.5 py-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900 text-emerald-800 dark:text-emerald-200 text-xs font-bold transition-colors inline-flex items-center gap-1 shadow-2xs" title="View PDF Online without downloading">
+                                        <span>&#128065; View PDF</span>
+                                    </button>
                                     <a href="private-posts/amazon-customer-service-associate-wfh-2026.html" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors shadow-2xs">
                                         View Details &rarr;
                                     </a>
@@ -290,9 +324,9 @@
                             <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100 dark:border-slate-800">
                                 <span class="text-xs sm:text-sm font-black text-emerald-600 dark:text-emerald-400">Rs 17.5K - 24K/mo</span>
                                 <div class="flex items-center gap-1.5">
-                                    <a href="assets/docs/amazon-fulfillment-center-operations-associate-2026.pdf" download class="px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-bold transition-colors" title="Download RozgarOne Verified PDF">
-                                        PDF &darr;
-                                    </a>
+                                    <button onclick="openPdfModal('assets/docs/amazon-fulfillment-center-operations-associate-2026.pdf', 'Amazon Fulfillment Center Operations Associate')" class="px-2.5 py-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900 text-emerald-800 dark:text-emerald-200 text-xs font-bold transition-colors inline-flex items-center gap-1 shadow-2xs" title="View PDF Online without downloading">
+                                        <span>&#128065; View PDF</span>
+                                    </button>
                                     <a href="private-posts/amazon-fulfillment-center-operations-associate-2026.html" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors shadow-2xs">
                                         View Details &rarr;
                                     </a>
@@ -330,9 +364,9 @@
                             <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100 dark:border-slate-800">
                                 <span class="text-xs sm:text-sm font-black text-emerald-600 dark:text-emerald-400">Rs 16.5K - 23K/mo</span>
                                 <div class="flex items-center gap-1.5">
-                                    <a href="assets/docs/amazon-logistics-delivery-station-associate-2026.pdf" download class="px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-bold transition-colors" title="Download RozgarOne Verified PDF">
-                                        PDF &darr;
-                                    </a>
+                                    <button onclick="openPdfModal('assets/docs/amazon-logistics-delivery-station-associate-2026.pdf', 'Amazon Logistics Delivery Station Associate')" class="px-2.5 py-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900 text-emerald-800 dark:text-emerald-200 text-xs font-bold transition-colors inline-flex items-center gap-1 shadow-2xs" title="View PDF Online without downloading">
+                                        <span>&#128065; View PDF</span>
+                                    </button>
                                     <a href="private-posts/amazon-logistics-delivery-station-associate-2026.html" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors shadow-2xs">
                                         View Details &rarr;
                                     </a>
@@ -370,9 +404,9 @@
                             <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100 dark:border-slate-800">
                                 <span class="text-xs sm:text-sm font-black text-emerald-600 dark:text-emerald-400">Rs 26K - 38K/mo</span>
                                 <div class="flex items-center gap-1.5">
-                                    <a href="assets/docs/amazon-seller-support-operations-associate-2026.pdf" download class="px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-bold transition-colors" title="Download RozgarOne Verified PDF">
-                                        PDF &darr;
-                                    </a>
+                                    <button onclick="openPdfModal('assets/docs/amazon-seller-support-operations-associate-2026.pdf', 'Amazon Seller Support Operations Associate')" class="px-2.5 py-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900 text-emerald-800 dark:text-emerald-200 text-xs font-bold transition-colors inline-flex items-center gap-1 shadow-2xs" title="View PDF Online without downloading">
+                                        <span>&#128065; View PDF</span>
+                                    </button>
                                     <a href="private-posts/amazon-seller-support-operations-associate-2026.html" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors shadow-2xs">
                                         View Details &rarr;
                                     </a>
@@ -410,9 +444,9 @@
                             <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100 dark:border-slate-800">
                                 <span class="text-xs sm:text-sm font-black text-emerald-600 dark:text-emerald-400">Rs 48K - 72K/mo</span>
                                 <div class="flex items-center gap-1.5">
-                                    <a href="assets/docs/amazon-aws-cloud-support-associate-2026.pdf" download class="px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-bold transition-colors" title="Download RozgarOne Verified PDF">
-                                        PDF &darr;
-                                    </a>
+                                    <button onclick="openPdfModal('assets/docs/amazon-aws-cloud-support-associate-2026.pdf', 'Amazon Aws Cloud Support Associate')" class="px-2.5 py-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900 text-emerald-800 dark:text-emerald-200 text-xs font-bold transition-colors inline-flex items-center gap-1 shadow-2xs" title="View PDF Online without downloading">
+                                        <span>&#128065; View PDF</span>
+                                    </button>
                                     <a href="private-posts/amazon-aws-cloud-support-associate-2026.html" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors shadow-2xs">
                                         View Details &rarr;
                                     </a>
@@ -450,9 +484,9 @@
                             <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100 dark:border-slate-800">
                                 <span class="text-xs sm:text-sm font-black text-emerald-600 dark:text-emerald-400">Rs 95K - 1.35L/mo</span>
                                 <div class="flex items-center gap-1.5">
-                                    <a href="assets/docs/amazon-software-development-engineer-sde1-2026.pdf" download class="px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-bold transition-colors" title="Download RozgarOne Verified PDF">
-                                        PDF &darr;
-                                    </a>
+                                    <button onclick="openPdfModal('assets/docs/amazon-software-development-engineer-sde1-2026.pdf', 'Amazon Software Development Engineer Sde1')" class="px-2.5 py-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900 text-emerald-800 dark:text-emerald-200 text-xs font-bold transition-colors inline-flex items-center gap-1 shadow-2xs" title="View PDF Online without downloading">
+                                        <span>&#128065; View PDF</span>
+                                    </button>
                                     <a href="private-posts/amazon-software-development-engineer-sde1-2026.html" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors shadow-2xs">
                                         View Details &rarr;
                                     </a>
@@ -490,9 +524,9 @@
                             <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100 dark:border-slate-800">
                                 <span class="text-xs sm:text-sm font-black text-emerald-600 dark:text-emerald-400">Rs 23K - 34K/mo</span>
                                 <div class="flex items-center gap-1.5">
-                                    <a href="assets/docs/amazon-alexa-data-associate-ml-operations-2026.pdf" download class="px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-bold transition-colors" title="Download RozgarOne Verified PDF">
-                                        PDF &darr;
-                                    </a>
+                                    <button onclick="openPdfModal('assets/docs/amazon-alexa-data-associate-ml-operations-2026.pdf', 'Amazon Alexa Data Associate Ml Operations')" class="px-2.5 py-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900 text-emerald-800 dark:text-emerald-200 text-xs font-bold transition-colors inline-flex items-center gap-1 shadow-2xs" title="View PDF Online without downloading">
+                                        <span>&#128065; View PDF</span>
+                                    </button>
                                     <a href="private-posts/amazon-alexa-data-associate-ml-operations-2026.html" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors shadow-2xs">
                                         View Details &rarr;
                                     </a>
@@ -530,9 +564,9 @@
                             <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100 dark:border-slate-800">
                                 <span class="text-xs sm:text-sm font-black text-emerald-600 dark:text-emerald-400">Rs 25K - 36K/mo</span>
                                 <div class="flex items-center gap-1.5">
-                                    <a href="assets/docs/amazon-device-quality-testing-associate-2026.pdf" download class="px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-bold transition-colors" title="Download RozgarOne Verified PDF">
-                                        PDF &darr;
-                                    </a>
+                                    <button onclick="openPdfModal('assets/docs/amazon-device-quality-testing-associate-2026.pdf', 'Amazon Device Quality Testing Associate')" class="px-2.5 py-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900 text-emerald-800 dark:text-emerald-200 text-xs font-bold transition-colors inline-flex items-center gap-1 shadow-2xs" title="View PDF Online without downloading">
+                                        <span>&#128065; View PDF</span>
+                                    </button>
                                     <a href="private-posts/amazon-device-quality-testing-associate-2026.html" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors shadow-2xs">
                                         View Details &rarr;
                                     </a>
@@ -568,7 +602,11 @@
                                 </div>
                             </div>
                             <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 pt-2 sm:pt-0 border-t sm:border-0 border-slate-100 dark:border-slate-800">
-                                <a href="private-posts/reliance-jio-customer-associate-2026.html" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs flex items-center gap-1">
+                                <div class="flex items-center gap-1.5">
+                                    <button onclick="openPdfModal('assets/docs/reliance-jio-customer-associate-2026.pdf', 'Reliance Jio Customer Support Associate')" class="px-2.5 py-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900 text-emerald-800 dark:text-emerald-200 text-xs font-bold transition-colors inline-flex items-center gap-1 shadow-2xs" title="View PDF Online without downloading">
+                                        <span>&#128065; View PDF</span>
+                                    </button>
+                                    <a href="private-posts/reliance-jio-customer-associate-2026.html" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs flex items-center gap-1">
                                     <span>Full Details &amp; PDF</span>
                                     <span>&rarr;</span>
                                 </a>
@@ -604,7 +642,11 @@
                                 </div>
                             </div>
                             <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 pt-2 sm:pt-0 border-t sm:border-0 border-slate-100 dark:border-slate-800">
-                                <a href="private-posts/reliance-jio-platforms-software-developer-2026.html" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs flex items-center gap-1">
+                                <div class="flex items-center gap-1.5">
+                                    <button onclick="openPdfModal('assets/docs/reliance-jio-platforms-software-developer-2026.pdf', 'Reliance Jio Software Developer')" class="px-2.5 py-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900 text-emerald-800 dark:text-emerald-200 text-xs font-bold transition-colors inline-flex items-center gap-1 shadow-2xs" title="View PDF Online without downloading">
+                                        <span>&#128065; View PDF</span>
+                                    </button>
+                                    <a href="private-posts/reliance-jio-platforms-software-developer-2026.html" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs flex items-center gap-1">
                                     <span>Full Details &amp; PDF</span>
                                     <span>&rarr;</span>
                                 </a>
@@ -640,7 +682,11 @@
                                 </div>
                             </div>
                             <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 pt-2 sm:pt-0 border-t sm:border-0 border-slate-100 dark:border-slate-800">
-                                <a href="private-posts/reliance-jio-graduate-trainee-2026.html" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs flex items-center gap-1">
+                                <div class="flex items-center gap-1.5">
+                                    <button onclick="openPdfModal('assets/docs/reliance-jio-graduate-trainee-2026.pdf', 'Reliance Jio Graduate Engineer Trainee')" class="px-2.5 py-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900 text-emerald-800 dark:text-emerald-200 text-xs font-bold transition-colors inline-flex items-center gap-1 shadow-2xs" title="View PDF Online without downloading">
+                                        <span>&#128065; View PDF</span>
+                                    </button>
+                                    <a href="private-posts/reliance-jio-graduate-trainee-2026.html" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs flex items-center gap-1">
                                     <span>Full Details &amp; PDF</span>
                                     <span>&rarr;</span>
                                 </a>
@@ -676,7 +722,11 @@
                                 </div>
                             </div>
                             <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 pt-2 sm:pt-0 border-t sm:border-0 border-slate-100 dark:border-slate-800">
-                                <a href="private-posts/reliance-retail-store-executive-2026.html" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs flex items-center gap-1">
+                                <div class="flex items-center gap-1.5">
+                                    <button onclick="openPdfModal('assets/docs/reliance-retail-store-executive-2026.pdf', 'Reliance Retail Store Executive')" class="px-2.5 py-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900 text-emerald-800 dark:text-emerald-200 text-xs font-bold transition-colors inline-flex items-center gap-1 shadow-2xs" title="View PDF Online without downloading">
+                                        <span>&#128065; View PDF</span>
+                                    </button>
+                                    <a href="private-posts/reliance-retail-store-executive-2026.html" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs flex items-center gap-1">
                                     <span>Full Details &amp; PDF</span>
                                     <span>&rarr;</span>
                                 </a>
@@ -712,7 +762,11 @@
                                 </div>
                             </div>
                             <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 pt-2 sm:pt-0 border-t sm:border-0 border-slate-100 dark:border-slate-800">
-                                <a href="private-posts/reliance-retail-cashier-billing-specialist-2026.html" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs flex items-center gap-1">
+                                <div class="flex items-center gap-1.5">
+                                    <button onclick="openPdfModal('assets/docs/reliance-retail-cashier-billing-specialist-2026.pdf', 'Reliance Retail Cashier & Billing')" class="px-2.5 py-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900 text-emerald-800 dark:text-emerald-200 text-xs font-bold transition-colors inline-flex items-center gap-1 shadow-2xs" title="View PDF Online without downloading">
+                                        <span>&#128065; View PDF</span>
+                                    </button>
+                                    <a href="private-posts/reliance-retail-cashier-billing-specialist-2026.html" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs flex items-center gap-1">
                                     <span>Full Details &amp; PDF</span>
                                     <span>&rarr;</span>
                                 </a>
@@ -748,7 +802,11 @@
                                 </div>
                             </div>
                             <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 pt-2 sm:pt-0 border-t sm:border-0 border-slate-100 dark:border-slate-800">
-                                <a href="private-posts/jiomart-warehouse-logistics-associate-2026.html" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs flex items-center gap-1">
+                                <div class="flex items-center gap-1.5">
+                                    <button onclick="openPdfModal('assets/docs/jiomart-warehouse-logistics-associate-2026.pdf', 'JioMart Warehouse Associate')" class="px-2.5 py-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900 text-emerald-800 dark:text-emerald-200 text-xs font-bold transition-colors inline-flex items-center gap-1 shadow-2xs" title="View PDF Online without downloading">
+                                        <span>&#128065; View PDF</span>
+                                    </button>
+                                    <a href="private-posts/jiomart-warehouse-logistics-associate-2026.html" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs flex items-center gap-1">
                                     <span>Full Details &amp; PDF</span>
                                     <span>&rarr;</span>
                                 </a>
@@ -784,7 +842,11 @@
                                 </div>
                             </div>
                             <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 pt-2 sm:pt-0 border-t sm:border-0 border-slate-100 dark:border-slate-800">
-                                <a href="private-posts/reliance-jio-territory-sales-executive-2026.html" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs flex items-center gap-1">
+                                <div class="flex items-center gap-1.5">
+                                    <button onclick="openPdfModal('assets/docs/reliance-jio-territory-sales-executive-2026.pdf', 'Reliance Jio Territory Sales Lead')" class="px-2.5 py-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900 text-emerald-800 dark:text-emerald-200 text-xs font-bold transition-colors inline-flex items-center gap-1 shadow-2xs" title="View PDF Online without downloading">
+                                        <span>&#128065; View PDF</span>
+                                    </button>
+                                    <a href="private-posts/reliance-jio-territory-sales-executive-2026.html" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs flex items-center gap-1">
                                     <span>Full Details &amp; PDF</span>
                                     <span>&rarr;</span>
                                 </a>
@@ -820,7 +882,11 @@
                                 </div>
                             </div>
                             <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 pt-2 sm:pt-0 border-t sm:border-0 border-slate-100 dark:border-slate-800">
-                                <a href="private-posts/jio-financial-services-accounts-trainee-2026.html" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs flex items-center gap-1">
+                                <div class="flex items-center gap-1.5">
+                                    <button onclick="openPdfModal('assets/docs/jio-financial-services-accounts-trainee-2026.pdf', 'Jio Financial Services Trainee')" class="px-2.5 py-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900 text-emerald-800 dark:text-emerald-200 text-xs font-bold transition-colors inline-flex items-center gap-1 shadow-2xs" title="View PDF Online without downloading">
+                                        <span>&#128065; View PDF</span>
+                                    </button>
+                                    <a href="private-posts/jio-financial-services-accounts-trainee-2026.html" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs flex items-center gap-1">
                                     <span>Full Details &amp; PDF</span>
                                     <span>&rarr;</span>
                                 </a>
@@ -856,7 +922,11 @@
                                 </div>
                             </div>
                             <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 pt-2 sm:pt-0 border-t sm:border-0 border-slate-100 dark:border-slate-800">
-                                <a href="private-posts/reliance-jio-fibre-technician-2026.html" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs flex items-center gap-1">
+                                <div class="flex items-center gap-1.5">
+                                    <button onclick="openPdfModal('assets/docs/reliance-jio-fibre-technician-2026.pdf', 'Reliance Jio Fiber Field Technician')" class="px-2.5 py-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900 text-emerald-800 dark:text-emerald-200 text-xs font-bold transition-colors inline-flex items-center gap-1 shadow-2xs" title="View PDF Online without downloading">
+                                        <span>&#128065; View PDF</span>
+                                    </button>
+                                    <a href="private-posts/reliance-jio-fibre-technician-2026.html" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs flex items-center gap-1">
                                     <span>Full Details &amp; PDF</span>
                                     <span>&rarr;</span>
                                 </a>
@@ -892,7 +962,11 @@
                                 </div>
                             </div>
                             <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 pt-2 sm:pt-0 border-t sm:border-0 border-slate-100 dark:border-slate-800">
-                                <a href="private-posts/reliance-jio-enterprise-b2b-sales-associate-2026.html" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs flex items-center gap-1">
+                                <div class="flex items-center gap-1.5">
+                                    <button onclick="openPdfModal('assets/docs/reliance-jio-enterprise-b2b-sales-associate-2026.pdf', 'Reliance Jio Enterprise B2B Sales')" class="px-2.5 py-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900 text-emerald-800 dark:text-emerald-200 text-xs font-bold transition-colors inline-flex items-center gap-1 shadow-2xs" title="View PDF Online without downloading">
+                                        <span>&#128065; View PDF</span>
+                                    </button>
+                                    <a href="private-posts/reliance-jio-enterprise-b2b-sales-associate-2026.html" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs flex items-center gap-1">
                                     <span>Full Details &amp; PDF</span>
                                     <span>&rarr;</span>
                                 </a>
@@ -1355,6 +1429,75 @@
                 }
             });
         }
+    
+        function openPdfModal(pdfUrl, title) {
+            const modal = document.getElementById('pdfViewerModal');
+            const iframe = document.getElementById('pdfModalIframe');
+            const titleEl = document.getElementById('pdfModalTitle');
+            const newTabBtn = document.getElementById('pdfModalNewTabBtn');
+            const downloadBtn = document.getElementById('pdfModalDownloadBtn');
+
+            if (titleEl) titleEl.innerText = title || 'Official Job Handout';
+            if (iframe) iframe.src = pdfUrl + '#toolbar=0';
+            if (newTabBtn) newTabBtn.href = pdfUrl;
+            if (downloadBtn) {
+                downloadBtn.href = pdfUrl;
+                downloadBtn.setAttribute('download', pdfUrl.split('/').pop());
+            }
+
+            if (modal) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closePdfModal() {
+            const modal = document.getElementById('pdfViewerModal');
+            const iframe = document.getElementById('pdfModalIframe');
+            if (iframe) iframe.src = '';
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+            document.body.style.overflow = '';
+        }
+
     </script>
+
+    <!-- Interactive In-Page PDF Viewer Modal (Read without Downloading) -->
+    <div id="pdfViewerModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-sm p-2 sm:p-4 transition-all">
+        <div class="bg-white dark:bg-slate-900 rounded-2xl sm:rounded-3xl shadow-2xl border border-slate-200 dark:border-slate-800 w-full max-w-4xl max-h-[94vh] flex flex-col overflow-hidden animate-in fade-in zoom-in duration-200">
+            <!-- Modal Header -->
+            <div class="px-4 sm:px-6 py-3.5 bg-slate-50 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2.5 min-w-0">
+                    <span class="w-8 h-8 rounded-xl bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 flex items-center justify-center font-bold text-sm shrink-0">&#128196;</span>
+                    <div class="min-w-0">
+                        <span class="text-[10px] font-bold text-emerald-600 block uppercase tracking-wider">RozgarOne Verified PDF Viewer</span>
+                        <h3 id="pdfModalTitle" class="text-xs sm:text-sm font-black text-slate-900 dark:text-white truncate">Official Job Handout</h3>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2 shrink-0">
+                    <a id="pdfModalNewTabBtn" href="#" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300 hover:bg-blue-100 font-bold text-xs inline-flex items-center gap-1 transition-colors border border-blue-200 dark:border-blue-800" title="Open PDF in Full Browser Tab without downloading">
+                        <span>Full Screen</span>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                    </a>
+                    <a id="pdfModalDownloadBtn" href="#" download class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 hover:bg-slate-200 font-bold text-xs inline-flex items-center gap-1 transition-colors border border-slate-300 dark:border-slate-700" title="Download PDF copy">
+                        <span>Download</span>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                    </a>
+                    <button onclick="closePdfModal()" class="w-8 h-8 rounded-lg bg-slate-200/80 dark:bg-slate-700 hover:bg-slate-300 text-slate-700 dark:text-slate-200 font-bold flex items-center justify-center transition-colors text-base" title="Close Modal">
+                        &times;
+                    </button>
+                </div>
+            </div>
+
+            <!-- Modal Body (Iframe) -->
+            <div class="p-2 sm:p-3 flex-1 bg-slate-100 dark:bg-slate-950 min-h-[450px] sm:min-h-[600px] flex">
+                <iframe id="pdfModalIframe" src="" class="w-full flex-1 rounded-xl border border-slate-200 dark:border-slate-800 bg-white" title="PDF Reader"></iframe>
+            </div>
+        </div>
+    </div>
+
 </body>
 </html>
