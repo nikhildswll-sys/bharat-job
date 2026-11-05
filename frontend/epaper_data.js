@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5544830275686291738",
+      "id": "art-top-1122404037659559807",
       "category": "Jobs & Recruitment Desk",
       "title": "JRHMS Community Health Officer Recruitment 2026 Notification Out for 1038 Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JRHMS Community Health Officer Recruitment 2026 Notification Out for 1038 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 8 hours ago",
+        "Reported: 9 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8609602144829181799",
+      "id": "art-top-9136333483412686059",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026: Notification Released for 1,500 Apprentice Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4731675803436861897",
+      "id": "art-top-3494728523466718881",
       "category": "Jobs & Recruitment Desk",
       "title": "RSSB Basic Computer Instructor Result 2026 Out at rssb.rajasthan.gov.in, Download Cut Off & Merit List PDF",
       "tag": "CONFIRMED",
@@ -280,38 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RSSB Basic Computer Instructor Result 2026 Out at rssb.rajasthan.gov.in, Download Cut Off & Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 56 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1939578855550296623",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Bihar Librarian SLET Dummy Admit Card 2026 Out, पुस्तकालय अध्यक्ष पात्रता ​​एडमिट कार्ड डाउनलोड करें",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar Librarian SLET Dummy Admit Card 2026 Out, पुस्तकालय अध्यक्ष पात्रता ​​एडमिट कार्ड डाउनलोड करें. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-538072786526704744",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced",
-      "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Careers360",
-        "Reported: 23 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2857642209050944995",
+      "id": "art-top-8311001899526416160",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
       "tag": "CONFIRMED",
@@ -324,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7562946906295182093",
+      "id": "art-top-3859337647651355620",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced",
+      "tag": "CONFIRMED",
+      "sources": "Careers360",
+      "body": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Careers360",
+        "Reported: 23 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8778381956405406399",
       "category": "Jobs & Recruitment Desk",
       "title": "SSC GD Score Card 2026 Out at ssc.gov.in, Download CBT Marks and Final Answer Key PDF",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6239575807350730487",
+      "id": "art-top-3953710875954339991",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Indian Bank Apprentice Recruitment 2026: Apply Online Begins for 1500 Posts, Check Eligibility & More Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Indian Bank Apprentice Recruitment 2026: Apply Online Begins for 1500 Posts, Check Eligibility & More Details Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-7484862765001374458",
       "category": "Admit Cards & Exam Desk",
       "title": "WBCHSE HS Semester III Admit Card 2027 Released; Check How to Download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3595451477689049242",
+      "id": "art-edt-6309213024217180616",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card to be released today at iimcat.ac.in: Check exam schedule and steps to download hall",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-228084237419041972",
+      "id": "art-edt-7075210090056492070",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7980909783640176447",
+      "id": "art-edt-7027457330234646594",
       "category": "Admit Cards & Exam Desk",
       "title": "Why CAT 2026 Admit Card Release Date Has Been Postponed To November 6? Check how to download hall ticket",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3744280785038757467",
+      "id": "art-edt-4797298969568219714",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore postpones hall ticket release to November 6",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5229892480160051572",
+      "id": "art-edt-1352092733536731784",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: Hall ticket download begins November 6, check steps and exam details here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3468604325873834518",
+      "id": "art-eco-1110420102775436536",
       "category": "Economy & Industry Hiring",
       "title": "India’s youth jobs crisis goes beyond exams and skills",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3011736592105377853",
+      "id": "art-eco-1310796318600116184",
       "category": "Economy & Industry Hiring",
       "title": "7 in 10 Indians eye job switch in 2027, half want 31%+ hikes: Survey",
       "tag": "REPORTED",
@@ -433,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1988887437341484213",
+      "id": "art-eco-2777373485644986626",
+      "category": "Economy & Industry Hiring",
+      "title": "Assam to train youth for global employment through Skill India centre",
+      "tag": "REPORTED",
+      "sources": "EdexLive",
+      "body": "Assam to train youth for global employment through Skill India centre. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: EdexLive",
+        "Timeline: 11 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-3563752011003990651",
       "category": "Economy & Industry Hiring",
       "title": "Karnataka Man Catches Employee With Daughter At Home, Beats Him To Death With Bat",
       "tag": "REPORTED",
@@ -441,11 +453,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Karnataka Man Catches Employee With Daughter At Home, Beats Him To Death With Bat. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV",
-        "Timeline: 5 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-8559636578579473361",
+      "id": "art-eco-4393265337532264745",
+      "category": "Economy & Industry Hiring",
+      "title": "Agniveer scheme: Extension brings relief but kin seek job security",
+      "tag": "REPORTED",
+      "sources": "Hindustan Times",
+      "body": "Agniveer scheme: Extension brings relief but kin seek job security. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Hindustan Times",
+        "Timeline: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3052694620918884963",
       "category": "Economy & Industry Hiring",
       "title": "India’s female workforce doubles, but quality of employment remains a concern",
       "tag": "REPORTED",
@@ -457,31 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2509610985131410569",
-      "category": "Economy & Industry Hiring",
-      "title": "Agniveer scheme: Extension brings relief but kin seek job security",
-      "tag": "REPORTED",
-      "sources": "Hindustan Times",
-      "body": "Agniveer scheme: Extension brings relief but kin seek job security. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Hindustan Times",
-        "Timeline: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3455957866559042559",
-      "category": "Economy & Industry Hiring",
-      "title": "GLOBAL EAT AT WORK (GEAW) STUDY FINDINGS",
-      "tag": "REPORTED",
-      "sources": "India Education Diary",
-      "body": "GLOBAL EAT AT WORK (GEAW) STUDY FINDINGS. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Education Diary",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-4400293167563003283",
+      "id": "art-gov-9001015442494542756",
       "category": "Governance & Schemes Desk",
       "title": "AP Govt Clarifies Migration Certificate Rule: Telangana Candidates Can Apply Without It for AP Jobs",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3140860497421469282",
+      "id": "art-gov-5528674175438066316",
       "category": "Governance & Schemes Desk",
       "title": "Big Update For Teachers Eyeing Govt Jobs: NCTE Plans To Change Eligibility Tests Criteria",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1379567485187803559",
+      "id": "art-gov-1009208197066110578",
       "category": "Governance & Schemes Desk",
       "title": "Mega recruitment for 1,237 posts in Subordinate Services Selection Board: Opportunity to earn ₹49,600 salar...",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6167504458298897420",
+      "id": "art-gov-1394687700546516394",
       "category": "Governance & Schemes Desk",
       "title": "UPSSSC Junior Engineer Recruitment 2026 at Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5193245383221761765",
+      "id": "art-gov-8011218522151468731",
       "category": "Governance & Schemes Desk",
       "title": "Health and care sector latest developments",
       "tag": "CONFIRMED",
@@ -537,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Health and care sector latest developments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The NHS Alliance",
-        "Update: 13 hours ago"
+        "Update: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-5824407226841888616",
+      "id": "art-gov-261338847078228562",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC revises assistant teacher 2026 eligibility, relaxes graduation marks rule for pre-2011 B.Ed candidates",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC revises assistant teacher 2026 eligibility, relaxes graduation marks rule for pre-2011 B.Ed candidates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Careers360",
-        "Update: 4 hours ago"
+        "Update: 5 hours ago"
       ]
     }
   ]

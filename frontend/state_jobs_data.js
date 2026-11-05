@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 6
+        "count": 7
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -586,6 +586,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Post Graduate",
         "notification_url": "https://cdn.s3waas.gov.in/s3e96ed478dab8595a7dbda4cbcbee168f/uploads/2026/10/17926502502762.pdf",
         "apply_url": "https://www.asmcbrh.edu.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-dlsa-lakhisarai-05-11-2605-11-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "05/11/2605/11/2026",
+        "title": "DLSA Lakhisarai",
+        "post_name": "DLSA Lakhisarai Vacancy 2026 - 100 Para Legal Volunteer PostsDLSA Lakhisarai Para Legal Volunteer Vacancy 2026",
+        "vacancies": "Para Legal Volunteer – 100 Posts",
+        "qualification": "100 Posts",
+        "last_date": "10TH",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec05d8c9d05ec6e86d5bbad7a2f88a17/uploads/2026/11/2026110599.pdf",
+        "apply_url": "https://lakhisarai.dcourts.gov.in/",
         "status": "Application Open"
     },
     {
