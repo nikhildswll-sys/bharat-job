@@ -66,7 +66,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Jharkhand",
         "color": "teal",
         "portal": "https://jssc.nic.in",
-        "count": 6
+        "count": 7
     },
     "uttarakhand": {
         "name": "Uttarakhand",
@@ -1181,6 +1181,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, Graduate, B.A, B.Com, B.Sc, Diploma, ITI",
         "notification_url": "https://bbmb.gov.in/writereaddata/Portal/JobOpening/130_1_Apprenticeship_training_Canal_Power_House.pdf",
         "apply_url": "https://apprenticeshipindia.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "jharkhand-dhs-ramgarh-05-11-2605-11-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "05/11/2605/11/2026",
+        "title": "DHS Ramgarh",
+        "post_name": "DHS Ramgarh Vacancy 2026 - 32 Staff Nurse, Pharmacist and More PostsDHS Ramgarh Vacancy 2026",
+        "vacancies": "Staff Nurse, Pharmacist and More – 32 Posts",
+        "qualification": "32 Posts",
+        "last_date": "12TH, ANM, Graduate, Post Graduate, B.Sc, BCA, Diploma, GNM, M.Phil/Ph.D, PG Diploma",
+        "notification_url": "https://cdn.s3waas.gov.in/s3e165421110ba03099a1c0393373c5b43/uploads/2026/11/17938706374462.pdf",
+        "apply_url": "https://www.ramgarh.nic.in",
         "status": "Application Open"
     },
     {
