@@ -12,6 +12,30 @@ import urllib.error
 
 # Grounded Knowledge Base for Indian Government Job Roles
 JOB_PROFILES_DB = {
+    "rrb_isolated": {
+        "title_en": "Railway Isolated & Ministerial Categories (Steno, Law Assistant, Translator, Welfare Inspector)",
+        "title_hi": "रेलवे आइसोलेटेड एवं मिनिस्टीरियल पद (स्टेनोग्राफर, चीफ लॉ असिस्टेंट, जूनियर अनुवादक, कल्याण निरीक्षक)",
+        "overview_en": "Specialized administrative, legal, linguistic, and welfare officer roles across Indian Railways Zonal Headquarters and Divisional offices.",
+        "overview_hi": "भारतीय रेलवे के जोनल मुख्यालयों व मंडलों में विशेष प्रशासनिक, विधिक (कानूनी), राजभाषा अनुवाद एवं कर्मचारी कल्याण से संबंधित विशिष्ट पद।",
+        "duties_en": [
+            "Junior Stenographer (Hindi/English): Takes official shorthand dictations from General Managers/DRMs, types confidential inquiry reports, and manages executive correspondence.",
+            "Chief Law Assistant (CLA): Handles railway court litigation, prepares counter-affidavits in Central Administrative Tribunal (CAT) & High Courts, and scrutinizes legal contracts.",
+            "Junior Translator (Hindi): Translates railway codes, rule manuals, gazette notifications, and official circulars from English to Hindi under the Official Language (Rajbhasha) Act.",
+            "Staff & Welfare Inspector (SWI): Inspects railway colonies, staff canteens, handles retirement settlements, compassionate appointments, and employee grievance redressals."
+        ],
+        "duties_hi": [
+            "जूनियर स्टेनोग्राफर (हिंदी/अंग्रेजी): जीएम (GM) व डीआरएम (DRM) के गोपनीय भाषण/डिक्टेशन शॉर्टहैंड में नोट करना, गोपनीय जांच रिपोर्ट टाइप करना और वरिष्ठ अधिकारियों का कार्यालय संभालना।",
+            "चीफ लॉ असिस्टेंट (कानूनी सलाहकार): विभिन्न अदालतों व कैट (CAT) में रेलवे के मुकदमों की पैरवी करना, शपथ पत्र तैयार करना और कानूनी अनुबंधों की जांच करना।",
+            "जूनियर अनुवादक (राजभाषा): रेलवे नियमावली, टेंडर, परिपत्रों व आदेशों का अंग्रेजी से हिंदी में अनुवाद करना और राजभाषा नियमों का शत-प्रतिशत पालन कराना।",
+            "स्टाफ एवं वेलफेयर इंस्पेक्टर: रेलवे कॉलोनियों व कैंटीनों का निरीक्षण, कर्मचारियों के पेंशन/भविष्य निधि निपटारे, अनुकंपा नियुक्ति और कर्मचारी शिकायतों का समाधान करना।"
+        ],
+        "workplace_en": "Divisional Railway Manager (DRM) Offices, Zonal Headquarters, and Railway Legal Cell.",
+        "workplace_hi": "मंडल रेल प्रबंधक (DRM) कार्यालय, जोनल मुख्यालय (महाप्रबंधक कार्यालय) एवं रेलवे लीगल सेल।",
+        "shifts_en": "Fixed 5-day / 6-day general office hours (typically 9:30 AM to 5:30 PM, no night shift duty).",
+        "shifts_hi": "नियमित सरकारी कार्यालय समय (सुबह 9:30 से शाम 5:30 बजे, कोई नाइट शिफ्ट या फील्ड रनिंग ड्यूटी नहीं)।",
+        "promotion_en": "Steno -> Private Secretary (PS) -> Principal Private Secretary (PPS - Gazetted). CLA -> Assistant Law Officer (ALO - Group B Gazetted).",
+        "promotion_hi": "स्टेनोग्राफर -> निजी सचिव (PS) -> प्रधान निजी सचिव (PPS - राजपत्रित)। लॉ असिस्टेंट -> सहायक विधि अधिकारी (ALO - ग्रुप B राजपत्रित)।"
+    },
     "rrb_ntpc_grad": {
         "title_en": "RRB NTPC Graduate Level (Station Master, Goods Guard, Sr. Clerk)",
         "title_hi": "आरआरबी एनटीपीसी ग्रेजुएट लेवल (स्टेशन मास्टर, गुड्स गार्ड, सीनियर क्लर्क)",
@@ -264,6 +288,9 @@ def match_grounded_profile(job):
     org = (job.get('organization') or job.get('org') or '').lower()
     slug = (job.get('slug') or '').lower()
     full = f"{title} {cat} {org} {slug}"
+
+    if 'isolated' in full or 'ministerial' in full or 'steno' in full or 'translator' in full:
+        return JOB_PROFILES_DB['rrb_isolated']
 
     if 'apprentice' in full:
         return JOB_PROFILES_DB['railway_apprentice']
