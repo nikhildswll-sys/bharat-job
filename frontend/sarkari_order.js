@@ -1,5 +1,6 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "rrb-isolated-categories-2026",
     "rrb-ntpc-inter-level-07-2026",
     "rrc-cr-apprentice-2026",
     "upsssc-junior-engineer-je-mechanical-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "ongc-apprentice-2026",
     "aees-teaching-various-post-2026",
     "armed-forces-afms-ssc-medical-officer-2026",
-    "nta-jee-mains-session-i-2027",
-    "bihar-bpsc-auditor-2026"
+    "nta-jee-mains-session-i-2027"
   ],
   "admit_cards": [
     "upsssc-junior-assistant-2026",

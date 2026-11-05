@@ -8,12 +8,13 @@
   "organization": "Railway Recruitment Board (RRB)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Railway Recruitment Board RRB,has released ashort noticeon itsofficial websitefor the Recruitment ofRailway Isolated Categories VariousPosts.This recruitment is for195positions Tentative.RRB Application Formwill start on05 November 2026& the candidates can apply until04 December 2026. Candidates must check the complete details forRailway RRB Isolated Categories Recruitment 2026.Link are given below.(Advt. No. CEN 09/2026)",
-  "total_vacancies": "195 Posts Tentative",
+  "short_info": "Railway Recruitment Board RRB,has released aNotificationon itsofficial websitefor the Recruitment ofRailway Isolated Categories VariousPosts.This recruitment is for191positions Tentative.RRB Application Formhas started on05 November 2026& the candidates can apply until04 December 2026. Candidates must check the complete details forRailway RRB Isolated Categories Recruitment 2026.Link are given below.(Advt. No. CEN 09/2026)",
+  "total_vacancies": "191 Posts",
   "important_dates": {
     "Apply Online Start Date": "05 November 2026",
     "Apply Online Last Date": "04 December 2026",
-    "Last Date For Fee Payment": "04 December 2026",
+    "Last Date For Fee Payment": "06 December 2026",
+    "Correction Date": "07 – 16 December 2026",
     "Exam Date": "Notify Later",
     "Admit Card": "Before Exam",
     "Result Declared Date": "Will Be Updated Here Soon"
@@ -25,15 +26,15 @@
     "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
   },
   "age_limit": {
-    "Minimum Age": "Available Soon",
-    "Maximum Age": "Available Soon",
+    "Minimum Age": "18 Years",
+    "Maximum Age": "30 – 40 Years",
     "Age Rule": "Railway RRB provides age relaxation for the Isolated Categories position as per their regulations."
   },
   "vacancies": [],
   "vacancy_details": [
     {
       "post_name": "Railway RRB Isolated Categories Recruitment 2026",
-      "total": "195 Posts Tentative",
+      "total": "191 Posts",
       "eligibility": "Educational Qualification / Eligibility Criteria as prescribed by the Official Conducting Authority."
     }
   ],
@@ -42,8 +43,24 @@
   "how_to_apply": [],
   "selection_procedure": "Computer Based Test (CBT) Document Verification Medical Examination",
   "important_links": {
-    "apply_online": [],
-    "download_notification": [],
+    "apply_online": [
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://www.rrbapply.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "download_notification": [
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.rrbapply.gov.in/assets/forms/CEN_09_2026_IsolatedCategory.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      }
+    ],
     "download_admit_card": [],
     "download_answer_key": [],
     "download_result": [],
@@ -97,11 +114,25 @@
       "is_official_portal": true
     },
     {
+      "label": "Apply Online Link",
+      "text": "Click Here",
+      "url": "https://www.rrbapply.gov.in/",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
       "label": "Check Short Notice",
       "text": "Click Here",
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Railway-RRB-Isolated-Categories-Recruitment-2026-Short-Notice.webp",
       "is_pdf": false,
       "is_official_portal": false
+    },
+    {
+      "label": "Check Official Notification",
+      "text": "Download PDF",
+      "url": "https://www.rrbapply.gov.in/assets/forms/CEN_09_2026_IsolatedCategory.pdf",
+      "is_pdf": true,
+      "is_official_portal": true
     },
     {
       "label": "RRB Official Website",
