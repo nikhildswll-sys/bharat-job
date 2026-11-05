@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1050714592482976442",
+      "id": "art-top-4937127826440088040",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2361075143922278669",
+      "id": "art-top-1667122903544812941",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026: Notification Released for 1,500 Apprentice Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9030128568787731007",
+      "id": "art-top-8822928537339012236",
       "category": "Jobs & Recruitment Desk",
       "title": "RSSB Basic Computer Instructor Result 2026 Out at rssb.rajasthan.gov.in, Download Cut Off & Merit List PDF",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5529465610755011823",
+      "id": "art-top-895797236954994872",
       "category": "Jobs & Recruitment Desk",
       "title": "JRHMS Community Health Officer Recruitment 2026 Notification Out for 1038 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2168857384436900877",
+      "id": "art-top-1204002276646607072",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7788655139902943556",
+      "id": "art-top-2678667529514961330",
       "category": "Jobs & Recruitment Desk",
       "title": "Manipur Police Recruitment 2026 Notification Out For 2698 SI, Constable & More Posts, Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5155498098342125682",
+      "id": "art-top-7566252001048154949",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Isolated Categories Cut Off 2026 Out, Check Previous Year Cut Off Marks",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6171710222068588034",
+      "id": "art-edt-2238262865690354542",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card to be released today at iimcat.ac.in: Check exam schedule and steps to download hall",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4868600146261585891",
+      "id": "art-edt-1541015839762331539",
       "category": "Admit Cards & Exam Desk",
       "title": "West Bengal HS Semester III Admit Card 2027 Releasing on Aug 27; Check Details Here",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "West Bengal HS Semester III Admit Card 2027 Releasing on Aug 27; Check Details Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 17 hours ago"
+        "Published: 18 hours ago"
       ]
     },
     {
-      "id": "art-edt-1106662719281092812",
+      "id": "art-edt-2870110542779752891",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2999533882913844886",
+      "id": "art-edt-1130810471242874119",
       "category": "Admit Cards & Exam Desk",
       "title": "Why CAT 2026 Admit Card Release Date Has Been Postponed To November 6? Check how to download hall ticket",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8134167500855438211",
+      "id": "art-edt-9133423337832487832",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore postpones hall ticket release to November 6",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6022463591811245362",
+      "id": "art-edt-7592082737858909012",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: Hall ticket download begins November 6, check steps and exam details here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5794930754401659855",
+      "id": "art-eco-4533240096738935992",
       "category": "Economy & Industry Hiring",
       "title": "Automation has boosted employment, hiring of low-skilled workers in India, says ABB chief",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2350929434127429002",
+      "id": "art-eco-150091802128307854",
       "category": "Economy & Industry Hiring",
       "title": "7 in 10 Indians eye job switch in 2027, half want 31%+ hikes: Survey",
       "tag": "REPORTED",
@@ -433,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1539335725488577209",
-      "category": "Economy & Industry Hiring",
-      "title": "Bengal Bets Big On Industry: Jobs, Green Push, And Investment Incentives In New Policy",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Bengal Bets Big On Industry: Jobs, Green Push, And Investment Incentives In New Policy. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7232012742139964038",
+      "id": "art-eco-2586806322536232076",
       "category": "Economy & Industry Hiring",
       "title": "India’s youth jobs crisis goes beyond exams and skills",
       "tag": "REPORTED",
@@ -453,23 +441,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India’s youth jobs crisis goes beyond exams and skills. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: East Asia Forum",
-        "Timeline: 23 hours ago"
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-8298105591137689131",
+      "id": "art-eco-4568743633098846699",
       "category": "Economy & Industry Hiring",
-      "title": "Karnataka: At IKEA store launch, Shivakumar seeks more jobs for Kannadigas",
+      "title": "West Bengal's new investment policy wins industry praise for jobs, innovation and ease of doing business",
       "tag": "REPORTED",
       "sources": "The Economic Times",
-      "body": "Karnataka: At IKEA store launch, Shivakumar seeks more jobs for Kannadigas. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "West Bengal's new investment policy wins industry praise for jobs, innovation and ease of doing business. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 9 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-4899147169107496711",
+      "id": "art-eco-5722176896296519645",
       "category": "Economy & Industry Hiring",
       "title": "INDIA'S JOB MARKET SHIFT! Women Turn to Self-Employment | SC's BIG Liberty Ruling | News18",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1109849992683564576",
+      "id": "art-eco-619675624305834621",
+      "category": "Economy & Industry Hiring",
+      "title": "Bengal Bets Big On Industry: Jobs, Green Push, And Investment Incentives In New Policy",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Bengal Bets Big On Industry: Jobs, Green Push, And Investment Incentives In New Policy. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7656968753570631699",
       "category": "Governance & Schemes Desk",
       "title": "7,268 Vacancies Announced: Odisha Police Constable Recruitment 2026",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5807744964070442310",
+      "id": "art-gov-8554229912972765083",
       "category": "Governance & Schemes Desk",
       "title": "Big Update For Teachers Eyeing Govt Jobs: NCTE Plans To Change Eligibility Tests Criteria",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1636732140692469951",
+      "id": "art-gov-5991094190102850665",
       "category": "Governance & Schemes Desk",
       "title": "Mega recruitment for 1,237 posts in Subordinate Services Selection Board: Opportunity to earn ₹49,600 salar...",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5872532875168232068",
+      "id": "art-gov-2031811315837080484",
       "category": "Governance & Schemes Desk",
       "title": "AP Govt Clarifies Migration Certificate Rule: Telangana Candidates Can Apply Without It for AP Jobs",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9125324082047086122",
+      "id": "art-gov-8984464616941764069",
       "category": "Governance & Schemes Desk",
       "title": "DHFWS Purba Medinipur Recruits Cluster Programme Manager Under DISHA",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9132221006651594277",
+      "id": "art-gov-4814050512811253132",
       "category": "Governance & Schemes Desk",
       "title": "Health and care sector latest developments",
       "tag": "CONFIRMED",
