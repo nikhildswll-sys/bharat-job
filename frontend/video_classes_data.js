@@ -247,10 +247,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Essential 120 grammar rules, cloze tests, error detection, and daily root words vocabulary.",
             "videos": [
                 {
-                    "id": "eng-OBGS4We9Ybw",
-                    "title": "120 RULES OF GRAMMAR | पूरी GRAMMAR अब ​मुट्ठी में | सारे RULES एक ही VIDEO में | Nimisha Bansal",
+                    "id": "eng-6WS7BtiUUbw",
+                    "title": "120 RULES OF GRAMMAR | NIMISHA MAM | RULES OF GRAMMAR | ENGLISH GRAMMAR | 22nd JUNE 2021 | PART  14",
                     "channel": "NIMISHA BANSAL",
-                    "videoId": "OBGS4We9Ybw",
+                    "videoId": "6WS7BtiUUbw",
                     "duration": "45:00",
                     "views": "Top Class",
                     "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
