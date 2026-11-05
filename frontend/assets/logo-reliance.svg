@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" width="120" height="100">
+  <rect width="120" height="100" rx="16" fill="#ffffff"/>
+  <!-- Reliance Blue Arch Banner -->
+  <path d="M10 20 Q60 5 110 20 L110 80 Q60 95 10 80 Z" fill="#0A2885"/>
+  <!-- Inner Red Ribbon / Flame Curve -->
+  <path d="M25 35 Q60 22 95 35 L90 55 Q60 42 30 55 Z" fill="#E11D48"/>
+  <!-- RELIANCE Text -->
+  <text x="60" y="72" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="900" font-size="12" fill="#ffffff" text-anchor="middle" letter-spacing="1.5">RELIANCE</text>
+</svg>
