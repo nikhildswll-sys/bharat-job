@@ -878,6 +878,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-sdo-shirpur-05-11-2605-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "05/11/2605/11/2026",
+        "title": "SDO Shirpur",
+        "post_name": "SDO Shirpur Vacancy 2026 - 34 Mahasul Sevak (Kotwal) PostsSDO Shirpur Mahasul Sevak (Kotwal) Vacancy 2026",
+        "vacancies": "Mahasul Sevak (Kotwal) – 34 Posts",
+        "qualification": "34 Posts",
+        "last_date": "4th",
+        "notification_url": "https://cdn.s3waas.gov.in/s3a86c450b76fb8c371afead6410d55534/uploads/2026/11/17938564632678.pdf",
+        "apply_url": "https://cdn.s3waas.gov.in/s3a86c450b76fb8c371afead6410d55534/uploads/2026/11/17938564632678.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-sameer-05-11-2605-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1113,23 +1130,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Other",
         "notification_url": "https://merc.gov.in/wp-content/uploads/2026/10/Detailed-Advertisement-Chairperson-CGRF.pdf",
         "apply_url": "https://merc.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-aai-24-10-2624-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "24/10/2624/10/2026",
-        "title": "AAI",
-        "post_name": "AAI Vacancy 2026 - 39 Consultant PostsAAI Consultant Vacancy 2026",
-        "vacancies": "Consultant – 39 Posts",
-        "qualification": "39 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://www.aai.aero/sites/default/files/examdashboard_advertisement/Advt%20No%2014-2026-CHQ-SSCOs%20for%20engagement%20of%20Short%20Service%20Commission%20Officers%20in%20AAI.pdf",
-        "apply_url": "https://www.aai.aero/sites/default/files/examdashboard_advertisement/Advt%20No%2014-2026-CHQ-SSCOs%20for%20engagement%20of%20Short%20Service%20Commission%20Officers%20in%20AAI.pdf",
         "status": "Application Open"
     },
     {
