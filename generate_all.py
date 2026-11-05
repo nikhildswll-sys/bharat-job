@@ -1343,7 +1343,7 @@ def render_post_page(job):
         </tr>
         """
 
-    post_canonical = f"https://rozgarone.online/posts/{slug}.html"
+    post_canonical = f"https://rozgarone.online/posts/{slug}"
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
