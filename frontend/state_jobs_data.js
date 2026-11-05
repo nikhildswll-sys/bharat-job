@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 7
+        "count": 6
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -875,23 +875,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Sc, B.Tech/B.E, CA, MBA/PGDM",
         "notification_url": "https://www.recpdcl.in/assets/data/vacancy/Detailed_Advertisement_English_HR_2026_03_Dated_27102026.pdf",
         "apply_url": "https://www.recindia.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-haryana-police-22-10-2622-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "22/10/2622/10/2026",
-        "title": "Haryana Police",
-        "post_name": "Haryana Police Vacancy 2026 - 170 Special Police Officer PostsHaryana Police Special Police Officer Vacancy 2026",
-        "vacancies": "Special Police Officer – 170 Posts",
-        "qualification": "170 Posts",
-        "last_date": "12TH",
-        "notification_url": "https://haryanapolice.gov.in/pdf/Engagement%20of%20170%20SPOs%20in%20Haryana%20Police%20Telecommunication%20Wing.pdf",
-        "apply_url": "https://haryanapolice.gov.in/Public_Notice",
         "status": "Application Open"
     },
     {
