@@ -35,7 +35,11 @@ JOB_PROFILES_DB = {
         "shifts_en": "Standard 5-day / 6-day general office hours (typically 9:30 AM to 5:30 PM, strictly NO track or train-running shifts).",
         "shifts_hi": "नियमित सरकारी कार्यालय समय (सुबह 9:30 से शाम 5:30 बजे तक; कोई नाइट शिफ्ट या फील्ड ट्रेन रनिंग ड्यूटी नहीं)।",
         "promotion_en": "Steno -> Private Secretary (PS) -> Principal Private Secretary (PPS - Gazetted). CLA -> Assistant Law Officer (ALO - Group B Gazetted).",
-        "promotion_hi": "स्टेनोग्राफर -> निजी सचिव (PS) -> प्रधान निजी सचिव (PPS - राजपत्रित अधिकारी)। लॉ असिस्टेंट -> सहायक विधि अधिकारी (ALO - ग्रुप B राजपत्रित)।"
+        "promotion_hi": "स्टेनोग्राफर -> निजी सचिव (PS) -> प्रधान निजी सचिव (PPS - राजपत्रित अधिकारी)। लॉ असिस्टेंट -> सहायक विधि अधिकारी (ALO - ग्रुप B राजपत्रित)।",
+        "pay_level": "7th CPC Pay Level-4 to Level-7 (Post-Wise)",
+        "basic_pay": "Steno: ₹25,500 (L-4) | Translator/Welfare: ₹35,400 (L-6) | Law Asst: ₹44,900 (L-7)",
+        "in_hand_salary": "₹42,000 to ₹76,000 / month (Basic + DA + HRA + TA)",
+        "in_hand_salary_hi": "पद अनुसार ₹42,000 से ₹76,000 प्रति माह (मूल वेतन + 53% डीए + मकान किराया)"
     },
 
     # 2. RRB NTPC Graduate Level
@@ -61,7 +65,11 @@ JOB_PROFILES_DB = {
         "shifts_en": "Station Masters & Guards work in 8-hour rotational shifts (including night shifts); Clerks work general daytime office hours.",
         "shifts_hi": "स्टेशन मास्टर व गार्ड की ड्यूटी 8 घंटे की रोटेशनल शिफ्ट (दिन/रात) में होती है; क्लर्क सामान्य डे-शिफ्ट (सुबह 9:30 से 5:30) में कार्य करते हैं।",
         "promotion_en": "Station Master -> Station Superintendent -> Assistant Operations Manager (AOM - Group B Gazetted). Goods Guard -> Passenger Guard -> Mail Guard -> Controller.",
-        "promotion_hi": "स्टेशन मास्टर -> स्टेशन अधीक्षक -> सहायक परिचालन प्रबंधक (AOM - राजपत्रित)। गुड्स गार्ड -> पैसेंजर गार्ड -> मेल गार्ड -> चीफ कंट्रोलर।"
+        "promotion_hi": "स्टेशन मास्टर -> स्टेशन अधीक्षक -> सहायक परिचालन प्रबंधक (AOM - राजपत्रित)। गुड्स गार्ड -> पैसेंजर गार्ड -> मेल गार्ड -> चीफ कंट्रोलर।",
+        "pay_level": "7th CPC Pay Level-5 & Level-6",
+        "basic_pay": "Station Master: ₹35,400 (L-6) | Goods Guard & Sr. Clerk: ₹29,200 (L-5)",
+        "in_hand_salary": "₹48,000 to ₹65,000 / month (including running/night allowances)",
+        "in_hand_salary_hi": "लगभग ₹48,000 से ₹65,000 प्रति माह (रनिंग व नाइट शिफ्ट भत्तों सहित)"
     },
 
     # 3. RRB NTPC Under Graduate (10+2)
@@ -87,7 +95,11 @@ JOB_PROFILES_DB = {
         "shifts_en": "Ticket clerks work rotational shifts (Morning / Evening / Night); Office clerks have regular 10:00 AM to 5:00 PM hours.",
         "shifts_hi": "टिकट क्लर्कों की ड्यूटी 8 घंटे की रोस्टर शिफ्ट में होती है; कार्यालय क्लर्क सामान्य डे-शिफ्ट (सुबह 10:00 से 5:00) में कार्य करते हैं।",
         "promotion_en": "Junior Clerk -> Senior Clerk -> Head Clerk -> Chief Office Superintendent (Level-7).",
-        "promotion_hi": "जूनियर क्लर्क -> सीनियर क्लर्क -> हेड क्लर्क -> चीफ ऑफिस सुपरिंटेंडेंट (लेवल-7 पे स्केल)।"
+        "promotion_hi": "जूनियर क्लर्क -> सीनियर क्लर्क -> हेड क्लर्क -> चीफ ऑफिस सुपरिंटेंडेंट (लेवल-7 पे स्केल)।",
+        "pay_level": "7th CPC Pay Level-2 & Level-3",
+        "basic_pay": "Commercial Clerk: ₹21,700 (L-3) | Jr. Clerk & Typist: ₹19,900 (L-2)",
+        "in_hand_salary": "₹30,000 to ₹36,000 / month (Basic + DA + HRA)",
+        "in_hand_salary_hi": "लगभग ₹30,000 से ₹36,000 प्रति माह (मूल वेतन + डीए + एचआरए)"
     },
 
     # 4. Railway Apprentice (RRC)
@@ -113,7 +125,11 @@ JOB_PROFILES_DB = {
         "shifts_en": "Standard daytime workshop shift (typically 8:00 AM to 4:30 PM, Monday to Saturday).",
         "shifts_hi": "वर्कशॉप का सामान्य समय (सुबह 8:00 बजे से शाम 4:30 बजे तक, रविवार अवकाश)।",
         "promotion_en": "Completing Railway Apprenticeship grants a mandatory 20% quota reservation and relaxation in RRB Group D (Level-1 Trackman, Pointsman, Helper) permanent recruitment.",
-        "promotion_hi": "प्रशिक्षण पूरा करने वाले युवाओं को भविष्य की रेलवे ग्रुप-D (लेवल-1) सीधी भर्ती में 20% का आरक्षण और शारीरिक दक्षता परीक्षा (PET) में छूट मिलती है।"
+        "promotion_hi": "प्रशिक्षण पूरा करने वाले युवाओं को भविष्य की रेलवे ग्रुप-D (लेवल-1) सीधी भर्ती में 20% का आरक्षण और शारीरिक दक्षता परीक्षा (PET) में छूट मिलती है।",
+        "pay_level": "Apprenticeship Monthly Stipend (Training Period)",
+        "basic_pay": "Government Stipend under Apprentices Act 1961",
+        "in_hand_salary": "₹7,000 to ₹8,050 / month (Fixed Monthly Stipend)",
+        "in_hand_salary_hi": "₹7,000 से ₹8,050 प्रति माह सरकारी स्टाइपेंड (1 वर्ष की ट्रेनिंग, नो पे-स्केल)"
     },
 
     # 5. Railway ALP & Technician
@@ -139,7 +155,11 @@ JOB_PROFILES_DB = {
         "shifts_en": "ALPs work in rotational running shifts (including night driving); Technicians work fixed maintenance shed shifts.",
         "shifts_hi": "लोको पायलटों की ड्यूटी रोस्टर के अनुसार रनिंग शिफ्ट में होती है; तकनीशियन मेंटेनेंस शेड में शिफ्ट अनुसार कार्य करते हैं।",
         "promotion_en": "Assistant Loco Pilot -> Senior ALP -> Loco Pilot (Shunting) -> Loco Pilot (Goods) -> Loco Pilot (Mail/Express) -> Chief Loco Inspector.",
-        "promotion_hi": "असिस्टेंट लोको पायलट -> सीनियर ALP -> लोको पायलट (गुड्स) -> लोको पायलट (पैसेंजर/मेल एक्सप्रेस) -> चीफ लोको इंस्पेक्टर।"
+        "promotion_hi": "असिस्टेंट लोको पायलट -> सीनियर ALP -> लोको पायलट (गुड्स) -> लोको पायलट (पैसेंजर/मेल एक्सप्रेस) -> चीफ लोको इंस्पेक्टर।",
+        "pay_level": "7th CPC Pay Level-2 (Grade Pay ₹1900)",
+        "basic_pay": "₹19,900 to ₹63,200 (Initial Basic ₹19,900)",
+        "in_hand_salary": "ALP: ₹38,000 - ₹48,000 / month (Running Allowance extra) | Tech: ₹30,000 - ₹34,000",
+        "in_hand_salary_hi": "ALP: ₹38,000 से ₹48,000 (किलोमीटर रनिंग अलाउंस सहित) | तकनीशियन: ~₹32,000"
     },
 
     # 6. Junior Engineer (UPSSSC JE / SSC JE / RRB JE)
@@ -165,7 +185,11 @@ JOB_PROFILES_DB = {
         "shifts_en": "Standard government office hours (10:00 AM to 5:00 PM), with frequent daytime field site visits.",
         "shifts_hi": "सामान्य सरकारी कार्यालय समय (सुबह 10:00 से शाम 5:00 बजे), साथ ही आवश्यकतानुसार निर्माण स्थल का दौरा।",
         "promotion_en": "Junior Engineer (JE - Level-6) -> Assistant Engineer (AE - Group A/B Gazetted) -> Executive Engineer (EE) -> Superintending Engineer (SE).",
-        "promotion_hi": "कनिष्ठ अभियंता (JE - ग्रेड पे 4200/लेवल-6) -> सहायक अभियंता (AE - राजपत्रित अधिकारी) -> अधिशासी अभियंता (EE) -> अधीक्षण अभियंता (SE)।"
+        "promotion_hi": "कनिष्ठ अभियंता (JE - ग्रेड पे 4200/लेवल-6) -> सहायक अभियंता (AE - राजपत्रित अधिकारी) -> अधिशासी अभियंता (EE) -> अधीक्षण अभियंता (SE)।",
+        "pay_level": "7th CPC Pay Level-6 (Grade Pay ₹4200)",
+        "basic_pay": "₹35,400 to ₹1,12,400 (Initial Basic ₹35,400)",
+        "in_hand_salary": "₹52,000 to ₹58,000 / month (Basic + DA + HRA)",
+        "in_hand_salary_hi": "लगभग ₹52,000 से ₹58,000 प्रति माह (मूल वेतन + 53% डीए + एचआरए)"
     },
 
     # 7. Police Sub-Inspector (UP Police SI / Delhi Police SI / State SI)
@@ -191,7 +215,11 @@ JOB_PROFILES_DB = {
         "shifts_en": "Operational 24x7 readiness; day/night duty cycles as per district policing requirements.",
         "shifts_hi": "24 घंटे की तत्परता; थानों में दिन-रात के रोस्टर के अनुसार ड्यूटी एवं आपात स्थिति में तत्काल तैनाती।",
         "promotion_en": "Sub-Inspector (SI) -> Police Inspector (Thana Incharge) -> Deputy Superintendent of Police (DSP / Circle Officer CO) -> Additional SP.",
-        "promotion_hi": "उप-निरीक्षक (SI) -> पुलिस निरीक्षक (कोतवाल/थाना प्रभारी) -> पुलिस उपाधीक्षक (DSP / क्षेत्राधिकारी CO) -> अपर पुलिस अधीक्षक (Addl. SP)।"
+        "promotion_hi": "उप-निरीक्षक (SI) -> पुलिस निरीक्षक (कोतवाल/थाना प्रभारी) -> पुलिस उपाधीक्षक (DSP / क्षेत्राधिकारी CO) -> अपर पुलिस अधीक्षक (Addl. SP)।",
+        "pay_level": "7th CPC Pay Level-6 (Grade Pay ₹4200)",
+        "basic_pay": "₹35,400 to ₹1,12,400 (Initial Basic ₹35,400)",
+        "in_hand_salary": "₹53,000 to ₹60,000 / month (including uniform, ration & risk allowance)",
+        "in_hand_salary_hi": "लगभग ₹53,000 से ₹60,000 प्रति माह (वर्दी, राशन भत्ता व डीए सहित)"
     },
 
     # 8. Police Constable (State Police / PAC)
@@ -217,7 +245,11 @@ JOB_PROFILES_DB = {
         "shifts_en": "8 to 12 hour shift duty including night shifts; 24x7 readiness during emergency alerts and festivals.",
         "shifts_hi": "8 से 12 घंटे की शिफ्ट ड्यूटी (दिन/रात); विशेष अवसरों, त्योहारों व आपातकालीन स्थिति में लगातार तैनाती।",
         "promotion_en": "Constable -> Head Constable -> Assistant Sub-Inspector (ASI) -> Sub-Inspector (SI - Thana Incharge) -> Inspector.",
-        "promotion_hi": "कांस्टेबल -> हेड कांस्टेबल -> सहायक उप-निरीक्षक (ASI) -> उप-निरीक्षक (SI / दारोगा) -> निरीक्षक (इंस्पेक्टर)।"
+        "promotion_hi": "कांस्टेबल -> हेड कांस्टेबल -> सहायक उप-निरीक्षक (ASI) -> उप-निरीक्षक (SI / दारोगा) -> निरीक्षक (इंस्पेक्टर)।",
+        "pay_level": "7th CPC Pay Level-3 (Grade Pay ₹2000)",
+        "basic_pay": "₹21,700 to ₹69,100 (Initial Basic ₹21,700)",
+        "in_hand_salary": "₹32,000 to ₹36,000 / month (Basic + DA + HRA + Allowances)",
+        "in_hand_salary_hi": "लगभग ₹32,000 से ₹36,000 प्रति माह (मूल वेतन + 53% डीए + पौष्टिक आहार भत्ता)"
     },
 
     # 9. SSC GD Constable (CAPF: BSF, CISF, CRPF, ITBP, SSB, SSF, Assam Rifles)
@@ -243,7 +275,11 @@ JOB_PROFILES_DB = {
         "shifts_en": "Military operational shifts; guard duties, border observation posts, and rotational combat deployments.",
         "shifts_hi": "सशस्त्र बल के नियमों के अनुसार शिफ्ट व गश्त ड्यूटी; आवश्यकतानुसार अग्रिम मोर्चों पर तैनाती।",
         "promotion_en": "Constable (GD) -> Head Constable (GD) -> Assistant Sub-Inspector (ASI) -> Sub-Inspector (SI) -> Inspector.",
-        "promotion_hi": "कांस्टेबल (GD) -> हेड कांस्टेबल -> सहायक उप-निरीक्षक (ASI) -> उप-निरीक्षक (SI) -> इंस्पेक्टर (कंपनी कमांडर)।"
+        "promotion_hi": "कांस्टेबल (GD) -> हेड कांस्टेबल -> सहायक उप-निरीक्षक (ASI) -> उप-निरीक्षक (SI) -> इंस्पेक्टर (कंपनी कमांडर)।",
+        "pay_level": "7th CPC Pay Level-3 (Grade Pay ₹2000)",
+        "basic_pay": "₹21,700 to ₹69,100 (Initial Basic ₹21,700)",
+        "in_hand_salary": "₹34,000 to ₹45,000 / month (Border / Hardship Allowance as per location)",
+        "in_hand_salary_hi": "₹34,000 से ₹45,000 प्रति माह (सीमावर्ती रिस्क अलाउंस पोस्टिंग अनुसार)"
     },
 
     # 10. SSC CGL (Officers & Inspectors)
@@ -269,7 +305,11 @@ JOB_PROFILES_DB = {
         "shifts_en": "Fixed 5-day week office hours (9:00 AM to 5:30 PM, Mon-Fri). Inspectors have occasional search/field inspections.",
         "shifts_hi": "सप्ताह में 5 दिन का निश्चित कार्यालय समय (सुबह 9:00 से शाम 5:30); फील्ड इंस्पेक्टरों को कभी-कभार छापेमारी या जांच पर जाना होता है।",
         "promotion_en": "Inspector / ASO -> Superintendent / Section Officer -> Assistant Commissioner (IRS / Group-A Senior Officer Cadre).",
-        "promotion_hi": "इंस्पेक्टर / ASO -> अधीक्षक / अनुभाग अधिकारी (SO) -> सहायक आयुक्त (IRS / ग्रुप-A वरिष्ठ अधिकारी संवर्ग)।"
+        "promotion_hi": "इंस्पेक्टर / ASO -> अधीक्षक / अनुभाग अधिकारी (SO) -> सहायक आयुक्त (IRS / ग्रुप-A वरिष्ठ अधिकारी संवर्ग)।",
+        "pay_level": "7th CPC Level-4 to Level-8 (Post-Wise)",
+        "basic_pay": "Inspector/ASO: ₹44,900 (L-7) | Auditor: ₹29,200 (L-5) | Tax Asst: ₹25,500 (L-4)",
+        "in_hand_salary": "₹42,000 to ₹82,000 / month (as per post & city X/Y/Z category)",
+        "in_hand_salary_hi": "पद अनुसार ₹42,000 से ₹82,000 प्रति माह (दिल्ली/मुंबई जैसे X-सिटीज में अधिकतम)"
     },
 
     # 11. Teaching (Primary / TGT / PGT / BPSC TRE)
@@ -295,7 +335,11 @@ JOB_PROFILES_DB = {
         "shifts_en": "Standard school timing (typically 8:00 AM to 2:00 PM in summer; 9:00 AM to 3:00 PM in winter).",
         "shifts_hi": "नियमित विद्यालय समय (ग्रीष्मकाल: सुबह 8:00 से दोपहर 2:00; शीतकाल: सुबह 9:00 से दोपहर 3:00 बजे तक)।",
         "promotion_en": "Assistant Teacher -> Headmaster -> Block Education Officer (BEO) / Lecturer (PGT) -> Vice-Principal -> Principal.",
-        "promotion_hi": "सहायक अध्यापक -> प्रधानाध्यापक -> खंड शिक्षा अधिकारी (BEO) / प्रवक्ता (PGT) -> उप-प्रधानाचार्य -> प्रधानाचार्य।"
+        "promotion_hi": "सहायक अध्यापक -> प्रधानाध्यापक -> खंड शिक्षा अधिकारी (BEO) / प्रवक्ता (PGT) -> उप-प्रधानाचार्य -> प्रधानाचार्य।",
+        "pay_level": "7th CPC Level-6 (Primary: GP ₹4200) / Level-7 (TGT) / Level-8 (PGT)",
+        "basic_pay": "PRT: ₹35,400 | TGT: ₹44,900 | PGT: ₹47,600",
+        "in_hand_salary": "PRT: ₹51,000 - ₹56,000 | TGT: ₹62,000 - ₹68,000 / month",
+        "in_hand_salary_hi": "प्राथमिक शिक्षक: ~₹52,000 | टीजीटी: ~₹65,000 | प्रवक्ता: ~₹70,000 प्रति माह"
     },
 
     # 12. Court Staff (High Court & District Courts)
@@ -321,7 +365,11 @@ JOB_PROFILES_DB = {
         "shifts_en": "Fixed court working hours (typically 10:00 AM to 5:00 PM, Monday to Saturday with designated court holidays).",
         "shifts_hi": "नियमित अदालती समय (सुबह 10:00 से शाम 5:00 बजे; रविवार व तयशुदा अदालती अवकाश)।",
         "promotion_en": "Junior Assistant / Steno -> Senior Assistant -> Bench Reader -> Section Officer -> Registrar / Court Administrator.",
-        "promotion_hi": "कनिष्ठ सहायक / स्टेनो -> वरिष्ठ सहायक -> मुख्य रीडर -> अनुभाग अधिकारी (SO) -> कोर्ट रजिस्ट्रार / प्रशासनिक अधिकारी।"
+        "promotion_hi": "कनिष्ठ सहायक / स्टेनो -> वरिष्ठ सहायक -> मुख्य रीडर -> अनुभाग अधिकारी (SO) -> कोर्ट रजिस्ट्रार / प्रशासनिक अधिकारी।",
+        "pay_level": "7th CPC Pay Level-4 to Level-6",
+        "basic_pay": "Jr. Assistant: ₹25,500 (L-4) | Steno / Bench Reader: ₹35,400 (L-6)",
+        "in_hand_salary": "₹38,000 to ₹55,000 / month (Basic + DA + HRA)",
+        "in_hand_salary_hi": "लगभग ₹38,000 से ₹55,000 प्रति माह"
     },
 
     # 13. Medical & Health (Staff Nurse, ANM, GNM, Pharmacist)
@@ -347,7 +395,11 @@ JOB_PROFILES_DB = {
         "shifts_en": "Rotational 8-hour hospital shift duties (Morning / Evening / Night); 24x7 emergency coverage.",
         "shifts_hi": "8 घंटे की रोटेशनल अस्पताल शिफ्ट (सुबह / शाम / रात); 24 घंटे आपातकालीन चिकित्सा ड्यूटी।",
         "promotion_en": "Staff Nurse -> Nursing Sister -> Assistant Nursing Superintendent (ANS) -> Chief Nursing Officer (CNO).",
-        "promotion_hi": "स्टाफ नर्स -> नर्सिंग सिस्टर -> सहायक नर्सिंग अधीक्षक (ANS) -> मुख्य नर्सिंग अधिकारी (CNO)।"
+        "promotion_hi": "स्टाफ नर्स -> नर्सिंग सिस्टर -> सहायक नर्सिंग अधीक्षक (ANS) -> मुख्य नर्सिंग अधिकारी (CNO)।",
+        "pay_level": "Staff Nurse: Level-7 (GP ₹4600) | Pharmacist: Level-5 (GP ₹2800)",
+        "basic_pay": "Staff Nurse: ₹44,900 | Pharmacist: ₹29,200",
+        "in_hand_salary": "Staff Nurse: ₹68,000 - ₹75,000 | Pharmacist: ₹44,000 - ₹48,000 / month",
+        "in_hand_salary_hi": "स्टाफ नर्स: ₹68,000 - ₹75,000 | फार्मासिस्ट: ~₹46,000 प्रति माह"
     },
 
     # 14. Lekhpal / Patwari / Revenue
@@ -373,7 +425,11 @@ JOB_PROFILES_DB = {
         "shifts_en": "Daytime field & tehsil duties (10:00 AM to 5:00 PM), with priority presence during Tehsil Diwas and emergency flood relief.",
         "shifts_hi": "सुबह 10:00 से शाम 5:00 बजे तक (तहसील एवं फील्ड ड्यूटी); तहसील दिवस व आपदा के समय विशेष उपस्थिति।",
         "promotion_en": "Lekhpal -> Revenue Inspector (Kanoongo) -> Naib Tehsildar (Gazetted) -> Tehsildar -> Sub-Divisional Magistrate (SDM).",
-        "promotion_hi": "लेखपाल -> राजस्व निरीक्षक (कानूनगो) -> नायब तहसीलदार (राजपत्रित) -> तहसीलदार -> उप-जिलाधिकारी (SDM)।"
+        "promotion_hi": "लेखपाल -> राजस्व निरीक्षक (कानूनगो) -> नायब तहसीलदार (राजपत्रित) -> तहसीलदार -> उप-जिलाधिकारी (SDM)।",
+        "pay_level": "7th CPC Pay Level-3 (Grade Pay ₹2000)",
+        "basic_pay": "₹21,700 to ₹69,100 (Initial Basic ₹21,700)",
+        "in_hand_salary": "₹32,000 to ₹36,000 / month (including fixed travel allowance)",
+        "in_hand_salary_hi": "लगभग ₹32,000 से ₹36,000 प्रति माह (मूल वेतन + डीए + स्थिर यात्रा भत्ता)"
     },
 
     # 15. Forest Guard & Wildlife (Van Daroga / Forest Ranger)
@@ -399,7 +455,11 @@ JOB_PROFILES_DB = {
         "shifts_en": "Field patrolling shifts (day and night bush patrols); 24x7 readiness during wildlife conflict emergencies.",
         "shifts_hi": "जंगल में दिन-रात की गश्त ड्यूटी; वन्यजीवों के आबादी में आने पर आपातकालीन रेस्क्यू ऑपरेशन।",
         "promotion_en": "Forest Guard -> Forester (Van Daroga) -> Deputy Ranger -> Forest Range Officer (FRO - Gazetted).",
-        "promotion_hi": "वन रक्षक -> वन दरोगा (फॉरेस्टर) -> डिप्टी रेंजर -> वन क्षेत्राधिकारी (रेंजर - राजपत्रित अधिकारी)।"
+        "promotion_hi": "वन रक्षक -> वन दरोगा (फॉरेस्टर) -> डिप्टी रेंजर -> वन क्षेत्राधिकारी (रेंजर - राजपत्रित अधिकारी)।",
+        "pay_level": "Forest Guard: Level-2 (GP ₹1900) | Van Daroga: Level-5 (GP ₹2800)",
+        "basic_pay": "Forest Guard: ₹19,900 | Van Daroga: ₹29,200",
+        "in_hand_salary": "Forest Guard: ₹30,000 - ₹34,000 | Van Daroga: ₹44,000 - ₹48,000 / month",
+        "in_hand_salary_hi": "वन रक्षक: ₹30,000 - ₹34,000 | वन दरोगा: ~₹45,000 प्रति माह"
     },
 
     # 16. Banking PO & Clerk
@@ -425,7 +485,11 @@ JOB_PROFILES_DB = {
         "shifts_en": "Standard banking hours (typically 9:45 AM to 5:45 PM, Monday to Saturday with 2nd and 4th Saturday holidays).",
         "shifts_hi": "नियमित बैंकिंग समय (सुबह 9:45 से शाम 5:45 बजे; महीने के दूसरे और चौथे शनिवार का सार्वजनिक अवकाश)।",
         "promotion_en": "Clerk -> Officer (Scale-I) -> Branch Manager (Scale-II) -> Chief Manager (Scale-III) -> Assistant General Manager (AGM).",
-        "promotion_hi": "क्लर्क -> प्रोबेशनरी ऑफिसर (स्केल-1) -> शाखा प्रबंधक (स्केल-2) -> चीफ मैनेजर (स्केल-3) -> सहायक महाप्रबंधक (AGM)।"
+        "promotion_hi": "क्लर्क -> प्रोबेशनरी ऑफिसर (स्केल-1) -> शाखा प्रबंधक (स्केल-2) -> चीफ मैनेजर (स्केल-3) -> सहायक महाप्रबंधक (AGM)।",
+        "pay_level": "12th Bipartite Settlement (Banking Industry Wage Revision)",
+        "basic_pay": "PO (Scale-I): Basic ₹48,480 | Clerk: Basic ₹24,050",
+        "in_hand_salary": "PO: ₹65,000 - ₹74,000 / month | Clerk: ₹35,000 - ₹40,000 / month",
+        "in_hand_salary_hi": "प्रोबेशनरी ऑफिसर (PO): ₹65,000 - ₹74,000 | क्लर्क: ~₹38,000 प्रति माह"
     },
 
     # 17. Defense Officer (AFCAT / NDA / CDS / Army / Navy)
@@ -451,7 +515,11 @@ JOB_PROFILES_DB = {
         "shifts_en": "Military service with 24x7 operational readiness as per defense doctrine.",
         "shifts_hi": "सैन्य सेवा के नियमों के अनुसार 24 घंटे राष्ट्र सेवा में तत्परता।",
         "promotion_en": "Lieutenant / Flying Officer / Sub Lieutenant -> Captain / Flight Lieutenant -> Major -> Colonel -> Brigadier -> General.",
-        "promotion_hi": "लेफ्टिनेंट / फ्लाइंग ऑफिसर -> कैप्टन -> मेजर / स्क्वाड्रन लीडर -> कर्नल / विंग कमांडर -> ब्रिगेडियर -> जनरल।"
+        "promotion_hi": "लेफ्टिनेंट / फ्लाइंग ऑफिसर -> कैप्टन -> मेजर / स्क्वाड्रन लीडर -> कर्नल / विंग कमांडर -> ब्रिगेडियर -> जनरल।",
+        "pay_level": "7th CPC Pay Level-10 (Defense Officer Cadre)",
+        "basic_pay": "₹56,100 + ₹15,500 Military Service Pay (MSP)",
+        "in_hand_salary": "₹85,000 to ₹1,15,000 / month (Flying / Branch allowances extra)",
+        "in_hand_salary_hi": "लगभग ₹85,000 से ₹1,15,000 प्रति माह (मूल वेतन + एमएसपी + डीए + फ्लाइंग भत्ता)"
     },
 
     # 18. Government Driver
@@ -477,7 +545,11 @@ JOB_PROFILES_DB = {
         "shifts_en": "Standard driver shifts or operational roster matching officer duties and long-distance transport routes.",
         "shifts_hi": "निर्धारित रोस्टर शिफ्ट ड्यूटी; अधिकारियों के दौरे अथवा बस रूट के अनुसार कार्य समय।",
         "promotion_en": "Driver (Grade-II) -> Driver (Grade-I) -> Special Grade Driver -> Motor Transport Supervisor.",
-        "promotion_hi": "चालक (ग्रेड-2) -> चालक (ग्रेड-1) -> विशेष श्रेणी चालक -> मोटर ट्रांसपोर्ट सुपरवाइजर।"
+        "promotion_hi": "चालक (ग्रेड-2) -> चालक (ग्रेड-1) -> विशेष श्रेणी चालक -> मोटर ट्रांसपोर्ट सुपरवाइजर।",
+        "pay_level": "7th CPC Pay Level-2 (Grade Pay ₹1900)",
+        "basic_pay": "₹19,900 to ₹63,200 (Initial Basic ₹19,900)",
+        "in_hand_salary": "₹29,000 to ₹33,000 / month (Basic + DA + HRA)",
+        "in_hand_salary_hi": "लगभग ₹29,000 से ₹33,000 प्रति माह"
     },
 
     # 19. Multi-Tasking Staff (SSC MTS / Peon / Attendant)
@@ -503,7 +575,11 @@ JOB_PROFILES_DB = {
         "shifts_en": "Fixed daytime office hours (typically 9:15 AM to 5:45 PM, Monday to Friday / Saturday).",
         "shifts_hi": "नियमित डे-शिफ्ट कार्यालय समय (सुबह 9:15 से शाम 5:45 बजे तक)।",
         "promotion_en": "MTS -> Junior Clerk / Lower Division Clerk (LDC) via Limited Departmental Competitive Examination (LDCE) -> Senior Clerk.",
-        "promotion_hi": "एमटीएस -> विभागीय पदोन्नति परीक्षा (LDCE) देकर कनिष्ठ लिपिक (LDC/क्लर्क) -> वरिष्ठ लिपिक।"
+        "promotion_hi": "एमटीएस -> विभागीय पदोन्नति परीक्षा (LDCE) देकर कनिष्ठ लिपिक (LDC/क्लर्क) -> वरिष्ठ लिपिक।",
+        "pay_level": "7th CPC Pay Level-1 (Grade Pay ₹1800)",
+        "basic_pay": "₹18,000 to ₹56,900 (Initial Basic ₹18,000)",
+        "in_hand_salary": "₹26,000 to ₹30,000 / month (Basic + 53% DA + HRA)",
+        "in_hand_salary_hi": "लगभग ₹26,000 से ₹30,000 प्रति माह (मूल वेतन + 53% डीए + एचआरए)"
     }
 }
 
@@ -632,7 +708,11 @@ def generate_strictly_customized_profile(job):
         "shifts_en": "Standard daytime government working hours (typically 10:00 AM to 5:00 PM).",
         "shifts_hi": "नियमित सरकारी कार्यालय समय (सुबह 10:00 से शाम 5:00 बजे तक)।",
         "promotion_en": "Regular promotion to higher cadre grades based on departmental service rules and seniority appraisals.",
-        "promotion_hi": "विभागीय सेवा नियमावली व वार्षिक कार्य मूल्यांकन (APAR) के आधार पर उच्च पदों पर नियमित पदोन्नति के अवसर।"
+        "promotion_hi": "विभागीय सेवा नियमावली व वार्षिक कार्य मूल्यांकन (APAR) के आधार पर उच्च पदों पर नियमित पदोन्नति के अवसर।",
+        "pay_level": "7th CPC Pay Matrix Scale",
+        "basic_pay": "As per official notification service rules",
+        "in_hand_salary": "Standard 7th CPC Level + 53% DA + HRA",
+        "in_hand_salary_hi": "विभागीय नियमानुसार (मूल वेतन + 53% डीए + मकान किराया भत्ता)"
     }
 
 
@@ -698,6 +778,36 @@ def render_job_profile_html(job):
             </h3>
             <p class="text-xs sm:text-sm text-slate-900 leading-relaxed font-semibold mb-2">{profile.get('overview_hi')}</p>
             <p class="text-xs text-slate-600 leading-relaxed italic">{profile.get('overview_en')}</p>
+        </div>
+
+                <!-- Official Pay Scale & Estimated In-Hand Salary Card -->
+        <div class="mb-5 bg-gradient-to-r from-emerald-50/70 via-teal-50/30 to-white p-4.5 rounded-xl border border-emerald-200">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                <h3 class="text-xs font-extrabold uppercase tracking-wider text-emerald-950 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+                    <span>Pay Scale &amp; Monthly In-Hand Salary &bull; वेतनमान व इन-हैंड सैलरी</span>
+                </h3>
+                <span class="text-[11px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-emerald-100 text-emerald-800 border border-emerald-300">
+                    {profile.get('pay_level', '7th CPC Scale')}
+                </span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-xs">
+                <div class="p-3 bg-white/80 rounded-lg border border-emerald-100">
+                    <div class="text-[11px] font-bold text-slate-500 uppercase tracking-wider flex items-center gap-1.5">
+                        <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                        मूल वेतन (Basic Pay Scale)
+                    </div>
+                    <div class="text-sm font-black text-slate-900 mt-1">{profile.get('basic_pay', 'Standard Scale')}</div>
+                </div>
+                <div class="p-3 bg-white/80 rounded-lg border border-emerald-100">
+                    <div class="text-[11px] font-bold text-emerald-800 uppercase tracking-wider flex items-center gap-1.5">
+                        <svg class="w-3.5 h-3.5 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        अनुमानित इन-हैंड सैलरी (In-Hand Salary)
+                    </div>
+                    <div class="text-sm font-black text-emerald-700 mt-1">{profile.get('in_hand_salary_hi', '')}</div>
+                    <div class="text-[11px] text-slate-500 italic mt-0.5">{profile.get('in_hand_salary', '')}</div>
+                </div>
+            </div>
         </div>
 
         <!-- Daily Duties & Responsibilities (Bilingual Side-by-Side) -->
