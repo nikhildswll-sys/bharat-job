@@ -88,7 +88,7 @@ class TestRozgarOneAudit(unittest.TestCase):
         self.assertTrue(os.path.exists(robots_path))
         robots_txt = open(robots_path, encoding='utf-8').read()
         self.assertIn('Disallow: /admin.html', robots_txt)
-        self.assertIn('Sitemap: https://rozgarone.web.app/sitemap.xml', robots_txt)
+        self.assertIn('Sitemap: https://rozgarone.online/sitemap.xml', robots_txt)
 
 if __name__ == '__main__':
     unittest.main()

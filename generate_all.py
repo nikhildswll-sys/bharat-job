@@ -1746,3 +1746,11 @@ if __name__ == '__main__':
         p_done += 1
 
     print(f"[OK] Regenerated {p_done} post pages with clean tables & prominent PDF buttons.")
+
+    # Automatically regenerate dynamic XML sitemaps and index
+    try:
+        import generate_sitemap
+        generate_sitemap.generate_sitemap()
+        print("[OK] Dynamic XML sitemaps and robots.txt refreshed automatically.")
+    except Exception as e:
+        print(f"[-] Error generating sitemap: {e}")

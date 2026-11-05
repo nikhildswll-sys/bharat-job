@@ -488,6 +488,14 @@ def sync_live_portal():
     except Exception as e:
         print(f"[-] Error re-generating closing/trending files: {e}")
 
+    # Automatically regenerate dynamic XML sitemaps and index
+    try:
+        import generate_sitemap
+        generate_sitemap.generate_sitemap()
+        print("[OK] Dynamic XML sitemaps and robots.txt refreshed automatically.")
+    except Exception as e:
+        print(f"[-] Error generating sitemap: {e}")
+
     print("\n[SUCCESS] Live sync cycle completed successfully!")
 
 def update_index_static_columns(cols, master_map):
