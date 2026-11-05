@@ -2,8 +2,8 @@ import os
 import sys
 import urllib.parse
 
-# 1. Ensure all SVG logos are 1:1 square (viewBox="0 0 100 100")
-assets_dir = r"D:\bharat-job\frontend\assets"
+BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+assets_dir = os.path.join(BASE_DIR, "frontend", "assets")
 os.makedirs(assets_dir, exist_ok=True)
 
 square_logos = {
@@ -61,11 +61,10 @@ square_logos = {
 </svg>"""
 }
 
-for name, svg_code in square_logos.items():
-    with open(os.path.join(assets_dir, name), "w", encoding="utf-8") as f:
-        f.write(svg_code)
-
-print("Saved all square corporate SVG logos!")
+def ensure_square_logos():
+    for name, svg_code in square_logos.items():
+        with open(os.path.join(assets_dir, name), "w", encoding="utf-8") as f:
+            f.write(svg_code)
 
 # 2. Master Government-Identical Template Generator
 def render_gov_identical_page(job):
@@ -782,33 +781,41 @@ def render_gov_identical_page(job):
 </body>
 </html>"""
 
-# 3. Load all jobs: Reliance (10) + Amazon (8) + Gig (15)
-sys.path.append(r"D:\bharat-job\scripts")
-from generate_all_reliance_jobs import all_reliance_jobs
-from generate_all_amazon_jobs import all_amazon_jobs
-from generate_all_gig_jobs import gig_jobs
+if __name__ == '__main__':
+    ensure_square_logos()
+    print("Saved all square corporate SVG logos!")
+    
+    scripts_dir = os.path.join(BASE_DIR, "scripts")
+    if scripts_dir not in sys.path:
+        sys.path.append(scripts_dir)
+        
+    from generate_all_reliance_jobs import all_reliance_jobs
+    from generate_all_amazon_jobs import all_amazon_jobs
+    from generate_all_gig_jobs import gig_jobs
 
-all_jobs = all_reliance_jobs + all_amazon_jobs + gig_jobs
-print(f"Total jobs to rebuild with Gov Identical UI: {len(all_jobs)}")
+    all_jobs = all_reliance_jobs + all_amazon_jobs + gig_jobs
+    print(f"Total jobs to rebuild with Gov Identical UI: {len(all_jobs)}")
 
-private_posts_dir = r"D:\bharat-job\frontend\private-posts"
-posts_dir = r"D:\bharat-job\frontend\posts"
+    private_posts_dir = os.path.join(BASE_DIR, "frontend", "private-posts")
+    posts_dir = os.path.join(BASE_DIR, "frontend", "posts")
+    os.makedirs(private_posts_dir, exist_ok=True)
+    os.makedirs(posts_dir, exist_ok=True)
 
-count = 0
-for job in all_jobs:
-    slug = job["slug"]
-    html_page = render_gov_identical_page(job)
+    count = 0
+    for job in all_jobs:
+        slug = job["slug"]
+        html_page = render_gov_identical_page(job)
 
-    # Write to frontend/private-posts/
-    path1 = os.path.join(private_posts_dir, slug)
-    with open(path1, "w", encoding="utf-8") as f:
-        f.write(html_page)
+        # Write to frontend/private-posts/
+        path1 = os.path.join(private_posts_dir, slug)
+        with open(path1, "w", encoding="utf-8") as f:
+            f.write(html_page)
 
-    # Write mirror to frontend/posts/
-    path2 = os.path.join(posts_dir, slug)
-    with open(path2, "w", encoding="utf-8") as f:
-        f.write(html_page)
+        # Write mirror to frontend/posts/
+        path2 = os.path.join(posts_dir, slug)
+        with open(path2, "w", encoding="utf-8") as f:
+            f.write(html_page)
 
-    count += 1
+        count += 1
 
-print(f"Successfully rebuilt all {count} post pages in private-posts/ and posts/ with Government-Identical UI!")
+    print(f"Successfully rebuilt all {count} post pages in private-posts/ and posts/ with Government-Identical UI!")
