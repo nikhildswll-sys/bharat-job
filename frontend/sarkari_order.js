@@ -1,5 +1,10 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "uppsc-ro-aro-oct26",
+    "upsssc-inter-12th-level-2026",
+    "up-anganwadi-bharti-2026",
+    "upessc-up-principal-inter-level-2026",
+    "upessc-up-headmaster-2026",
     "uppsc-various-posts-2026",
     "rrb-ntpc-inter-level-07-2026",
     "rrc-cr-apprentice-2026",
@@ -19,11 +24,6 @@ window.SARKARI_SLUG_ORDER = {
     "aees-teaching-various-post-2026",
     "armed-forces-afms-ssc-medical-officer-2026",
     "nta-jee-mains-session-i-2027",
-    "uppsc-ro-aro-oct26",
-    "upsssc-inter-12th-level-2026",
-    "upessc-up-principal-inter-level-2026",
-    "upessc-up-headmaster-2026",
-    "up-anganwadi-bharti-2026",
     "bihar-bpsc-auditor-2026"
   ],
   "admit_cards": [
