@@ -1,11 +1,31 @@
 /*
-  Cache-Control: public, max-age=0, must-revalidate
+  Cache-Control: no-cache, no-store, must-revalidate, max-age=0
+  CDN-Cache-Control: no-cache, no-store, must-revalidate, max-age=0
+  Cloudflare-CDN-Cache-Control: no-cache, no-store, must-revalidate, max-age=0
+  Pragma: no-cache
+  Expires: 0
 
 /*.html
-  Cache-Control: public, max-age=0, must-revalidate
+  Cache-Control: no-cache, no-store, must-revalidate, max-age=0
+  CDN-Cache-Control: no-cache, no-store, must-revalidate, max-age=0
+  Cloudflare-CDN-Cache-Control: no-cache, no-store, must-revalidate, max-age=0
+
+/posts/*
+  Cache-Control: no-cache, no-store, must-revalidate, max-age=0
+  CDN-Cache-Control: no-cache, no-store, must-revalidate, max-age=0
+  Cloudflare-CDN-Cache-Control: no-cache, no-store, must-revalidate, max-age=0
 
 /*.js
-  Cache-Control: no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, no-store, must-revalidate, max-age=0
+  CDN-Cache-Control: no-cache, no-store, must-revalidate, max-age=0
+  Cloudflare-CDN-Cache-Control: no-cache, no-store, must-revalidate, max-age=0
 
 /*.json
-  Cache-Control: no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, no-store, must-revalidate, max-age=0
+  CDN-Cache-Control: no-cache, no-store, must-revalidate, max-age=0
+  Cloudflare-CDN-Cache-Control: no-cache, no-store, must-revalidate, max-age=0
+
+/service-worker.js
+  Cache-Control: no-cache, no-store, must-revalidate, max-age=0
+  CDN-Cache-Control: no-cache, no-store, must-revalidate, max-age=0
+  Cloudflare-CDN-Cache-Control: no-cache, no-store, must-revalidate, max-age=0

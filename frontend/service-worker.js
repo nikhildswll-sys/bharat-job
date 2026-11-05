@@ -3,7 +3,7 @@
  * Bulletproof offline handling, instant live data updates, zero caching of stale job data
  */
 
-const CACHE_NAME = 'rozgarone-pwa-v23-20261105_134624-fresh';
+const CACHE_NAME = 'rozgarone-pwa-v24-20261105_173000-force-purge-all';
 
 const PRECACHE_ASSETS = [
   '/favicon.ico',
