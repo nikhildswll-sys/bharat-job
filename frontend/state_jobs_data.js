@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 7
+        "count": 8
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -586,6 +586,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Post Graduate",
         "notification_url": "https://cdn.s3waas.gov.in/s3e96ed478dab8595a7dbda4cbcbee168f/uploads/2026/10/17926502502762.pdf",
         "apply_url": "https://www.asmcbrh.edu.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-esic-mch-bihta-05-11-2605-11-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "05/11/2605/11/2026",
+        "title": "ESIC MCH Bihta",
+        "post_name": "ESIC MCH Bihta Vacancy 2026 - 59 Professor, Associate Professor and More PostsESIC MCH Bihta Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 59 Posts",
+        "qualification": "59 Posts",
+        "last_date": "MBBS",
+        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Recruitment_of_Teaching_Faculty_on_contract_basis_at_ESIC_Medical_College_amp_Hospital_Bihta_Patna_1793877628.pdf",
+        "apply_url": "https://www.mcpatna.esic.gov.in",
         "status": "Application Open"
     },
     {
