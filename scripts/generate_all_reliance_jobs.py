@@ -23,6 +23,7 @@ def create_corporate_post_page(job):
     official_apply_url = job["official_apply_url"]
     official_website = job["official_website"]
     logo_file = job.get("logo_file", "logo-jio.svg")
+    pdf_file = job["slug"].replace(".html", ".pdf")
 
     kaam_html = "".join([f'<li class="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed"><span class="text-emerald-600 font-bold text-base">&bull;</span><span>{k}</span></li>' for k in kya_kaam_hoga])
     
@@ -353,7 +354,7 @@ def create_corporate_post_page(job):
                             </td>
                             <td class="py-3 px-4 text-rose-600 font-semibold">Official PDF / Docs</td>
                             <td class="py-3 px-4 text-right">
-                                <a href="{official_apply_url}" target="_blank" rel="noopener noreferrer" class="px-3 py-1 bg-rose-50 dark:bg-rose-950 text-rose-700 dark:text-rose-300 hover:bg-rose-100 font-bold rounded-xl inline-flex items-center gap-1 transition-colors border border-rose-200 dark:border-rose-800">
+                                <a href="../assets/docs/{pdf_file}" target="_blank" download class="px-3 py-1 bg-rose-50 dark:bg-rose-950 text-rose-700 dark:text-rose-300 hover:bg-rose-100 font-bold rounded-xl inline-flex items-center gap-1 transition-colors border border-rose-200 dark:border-rose-800 shadow-xs">
                                     <span>Download PDF</span>
                                     <span>&darr;</span>
                                 </a>
