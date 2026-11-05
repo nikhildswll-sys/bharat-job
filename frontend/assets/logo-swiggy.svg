@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 70" width="120" height="70">
+  <rect width="120" height="70" rx="14" fill="#FC8019"/>
+  <!-- Swiggy Icon -->
+  <g transform="translate(18, 16) scale(0.9)">
+    <path d="M12 2 C6 2 2 6.5 2 12 C2 18 12 26 12 26 C12 26 22 18 22 12 C22 6.5 18 2 12 2 Z" fill="#FFFFFF"/>
+    <path d="M12 7 C9.5 7 8 8.5 8 10 C8 12 11 12 12 13 C13.5 14 14 15 14 16.5 C14 18 12.5 19 10.5 19" fill="none" stroke="#FC8019" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <text x="74" y="44" font-family="'Plus Jakarta Sans', Arial, Helvetica, sans-serif" font-weight="900" font-size="20" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.4">SWIGGY</text>
+</svg>
