@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7572071448126008035",
+      "id": "art-top-7873896748196207161",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026: Notification Released for 1,500 Apprentice Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3740373838658004421",
+      "id": "art-top-8594198791409431019",
       "category": "Jobs & Recruitment Desk",
       "title": "Bihar Librarian SLET Dummy Admit Card 2026 Out, पुस्तकालय अध्यक्ष पात्रता ​​एडमिट कार्ड डाउनलोड करें",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar Librarian SLET Dummy Admit Card 2026 Out, पुस्तकालय अध्यक्ष पात्रता ​​एडमिट कार्ड डाउनलोड करें. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 28 minutes ago",
+        "Reported: 38 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7427594523929748387",
+      "id": "art-top-3566826034976436665",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4929810577027151031",
+      "id": "art-top-4277861640750885245",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB Sweeper & Chowkidar Recruitment 2026: Apply Online from 13 October",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6021655422945693487",
+      "id": "art-top-6903863967726440892",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9155104621825415152",
+      "id": "art-top-5353254398852684433",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3908490101314385576",
+      "id": "art-top-5296276457973477950",
       "category": "Jobs & Recruitment Desk",
       "title": "SSC GD Score Card 2026 Out at ssc.gov.in, Download CBT Marks and Final Answer Key PDF",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4475636480369234990",
+      "id": "art-edt-6103076184633527693",
       "category": "Admit Cards & Exam Desk",
       "title": "WBCHSE HS Semester III Admit Card 2027 Released; Check How to Download",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBCHSE HS Semester III Admit Card 2027 Released; Check How to Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-9074852537929524882",
+      "id": "art-edt-2594421204832645353",
       "category": "Admit Cards & Exam Desk",
       "title": "KTET admit card 2026 released for November 14, 15 exams: Check direct link to download hall tickets here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7969825841630150376",
+      "id": "art-edt-700296552742788036",
       "category": "Admit Cards & Exam Desk",
       "title": "Why CAT 2026 Admit Card Release Date Has Been Postponed To November 6? Check how to download hall ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5977953371944962733",
+      "id": "art-edt-2230419051312671940",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore postpones hall ticket release to November 6",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2261504132445619961",
+      "id": "art-edt-4598020923096799035",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: Hall ticket download begins November 6, check steps and exam details here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-310148705616835867",
+      "id": "art-edt-5495789291908992088",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 21 hours ago"
+        "Published: 22 hours ago"
       ]
     },
     {
-      "id": "art-eco-7863514200709362593",
+      "id": "art-eco-2978906974029778524",
       "category": "Economy & Industry Hiring",
       "title": "India’s youth jobs crisis goes beyond exams and skills",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3245059569806384508",
+      "id": "art-eco-9130655766386105849",
       "category": "Economy & Industry Hiring",
       "title": "Agniveer scheme: Extension brings relief but kin seek job security",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6003059280646125478",
+      "id": "art-eco-3250773237351195904",
       "category": "Economy & Industry Hiring",
       "title": "Google asks employees to leave voluntarily, offers severance packages in 5 countries",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Google asks employees to leave voluntarily, offers severance packages in 5 countries. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-7627915221600474362",
+      "id": "art-eco-5393030742542587838",
       "category": "Economy & Industry Hiring",
       "title": "India’s female workforce doubles, but quality of employment remains a concern",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8025731667550798930",
+      "id": "art-eco-4943047936219170463",
       "category": "Economy & Industry Hiring",
       "title": "Karnataka Man Catches Employee With Daughter At Home, Beats Him To Death With Bat",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Karnataka Man Catches Employee With Daughter At Home, Beats Him To Death With Bat. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV",
-        "Timeline: 20 minutes ago"
+        "Timeline: 30 minutes ago"
       ]
     },
     {
-      "id": "art-eco-2344231007061036204",
+      "id": "art-eco-6630933795924086481",
       "category": "Economy & Industry Hiring",
       "title": "The challenge is more productive, non-farm employment",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-200483244961000541",
+      "id": "art-gov-7077730911585330617",
       "category": "Governance & Schemes Desk",
       "title": "Big Update For Teachers Eyeing Govt Jobs: NCTE Plans To Change Eligibility Tests Criteria",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4940127577305793662",
+      "id": "art-gov-4502789749860284428",
       "category": "Governance & Schemes Desk",
       "title": "Mega recruitment for 1,237 posts in Subordinate Services Selection Board: Opportunity to earn ₹49,600 salar...",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2095497870900256985",
+      "id": "art-gov-7760576512339624907",
       "category": "Governance & Schemes Desk",
       "title": "UPSSSC Junior Engineer Recruitment 2026 at Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1062171341711221281",
+      "id": "art-gov-728872405234683577",
       "category": "Governance & Schemes Desk",
       "title": "Health and care sector latest developments",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-437407235498902030",
+      "id": "art-gov-9093625491363452256",
       "category": "Governance & Schemes Desk",
       "title": "HPRCA PGT Teacher Recruitment 2026 Notification Out for 2423 Posts, Check Eligibility Here",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2982158912134679107",
+      "id": "art-gov-8337117016813023783",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
