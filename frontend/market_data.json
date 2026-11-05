@@ -1,5 +1,5 @@
 {
-  "timestamp": "06 Nov 2026 | 03:32 AM IST",
+  "timestamp": "06 Nov 2026 | 03:41 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -65,9 +65,9 @@
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 127.04,
+      "rate": 127.05,
       "change": "-0.35",
-      "percent": "-0.28%",
+      "percent": "-0.27%",
       "is_up": false
     },
     {
@@ -92,18 +92,18 @@
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 65.48,
-      "change": "-0.86",
-      "percent": "-1.29%",
+      "rate": 65.52,
+      "change": "-0.82",
+      "percent": "-1.24%",
       "is_up": false
     },
     {
       "name": "Singapore Dollar (SGD)",
       "code": "SGD",
       "symbol": "S$",
-      "rate": 73.95,
-      "change": "-0.05",
-      "percent": "-0.07%",
+      "rate": 73.97,
+      "change": "-0.03",
+      "percent": "-0.04%",
       "is_up": false
     },
     {
@@ -147,15 +147,15 @@
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "-0.97%",
+      "percent": "-0.86%",
       "is_up": false
     },
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
-      "price": "$99.10 (₹9,361)",
-      "raw_price": 99.1,
-      "percent": "+4.73%",
+      "price": "$99.25 (₹9,376)",
+      "raw_price": 99.25,
+      "percent": "+4.89%",
       "is_up": true
     }
   ],
