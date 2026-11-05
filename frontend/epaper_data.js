@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4004175436280956374",
+      "id": "art-top-7337775031117333527",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2906497420658360601",
+      "id": "art-top-4259872258606008255",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026: Notification Released for 1,500 Apprentice Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4224132901068789087",
+      "id": "art-top-8888107525381835537",
       "category": "Jobs & Recruitment Desk",
       "title": "JRHMS Community Health Officer Recruitment 2026 Notification Out for 1038 Posts",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JRHMS Community Health Officer Recruitment 2026 Notification Out for 1038 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 15 hours ago",
+        "Reported: 16 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1913307590077970188",
+      "id": "art-top-6338853187436290590",
       "category": "Jobs & Recruitment Desk",
       "title": "RSSB Basic Computer Instructor Result 2026 Out at rssb.rajasthan.gov.in, Download Cut Off & Merit List PDF",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RSSB Basic Computer Instructor Result 2026 Out at rssb.rajasthan.gov.in, Download Cut Off & Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1783241862429582783",
+      "id": "art-top-5329969718169851886",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5102456803586096626",
+      "id": "art-top-8032265469471352397",
       "category": "Jobs & Recruitment Desk",
       "title": "Manipur Police Recruitment 2026 Notification Out For 2698 SI, Constable & More Posts, Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2450372065483545510",
+      "id": "art-top-3908889276445510353",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7891028002454829902",
+      "id": "art-edt-919637226775068597",
       "category": "Admit Cards & Exam Desk",
       "title": "West Bengal HS Semester III Admit Card 2027 Releasing on Aug 27; Check Details Here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1796390325158066797",
+      "id": "art-edt-1104833396045888364",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card to be released today at iimcat.ac.in: Check exam schedule and steps to download hall",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6190830969521680853",
+      "id": "art-edt-1886792572040829",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5783140412556547601",
+      "id": "art-edt-6917401083428791289",
       "category": "Admit Cards & Exam Desk",
       "title": "Why CAT 2026 Admit Card Release Date Has Been Postponed To November 6? Check how to download hall ticket",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-508662743126003072",
+      "id": "art-edt-2062802719817175105",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore postpones hall ticket release to November 6",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7959317733133079265",
+      "id": "art-edt-2510100096677579089",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: Hall ticket download begins November 6, check steps and exam details here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3201365397264182749",
+      "id": "art-eco-7463991995918101094",
       "category": "Economy & Industry Hiring",
       "title": "Automation has boosted employment, hiring of low-skilled workers in India, says ABB chief",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Automation has boosted employment, hiring of low-skilled workers in India, says ABB chief. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Hindu",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-7733931932459845775",
+      "id": "art-eco-8705657251541358518",
       "category": "Economy & Industry Hiring",
       "title": "7 in 10 Indians eye job switch in 2027, half want 31%+ hikes: Survey",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5044383728634295787",
+      "id": "art-eco-8346645089645166294",
       "category": "Economy & Industry Hiring",
       "title": "India’s youth jobs crisis goes beyond exams and skills",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6314608657790753288",
+      "id": "art-eco-2617312044766589849",
       "category": "Economy & Industry Hiring",
       "title": "Karnataka: At IKEA store launch, Shivakumar seeks more jobs for Kannadigas",
       "tag": "REPORTED",
@@ -457,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6668106113443772312",
+      "id": "art-eco-598268182365479797",
+      "category": "Economy & Industry Hiring",
+      "title": "INDIA'S JOB MARKET SHIFT! Women Turn to Self-Employment | SC's BIG Liberty Ruling | News18",
+      "tag": "REPORTED",
+      "sources": "News18",
+      "body": "INDIA'S JOB MARKET SHIFT! Women Turn to Self-Employment | SC's BIG Liberty Ruling | News18. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: News18",
+        "Timeline: 22 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-7402041278470115453",
       "category": "Economy & Industry Hiring",
       "title": "Assam to train youth for global employment through Skill India centre",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2399308930786910392",
-      "category": "Economy & Industry Hiring",
-      "title": "Uttarakhand Hikes Dearness Allowance For State Employees From 60 To 63%",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Uttarakhand Hikes Dearness Allowance For State Employees From 60 To 63%. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-226362792267921752",
+      "id": "art-gov-3316623535404088558",
       "category": "Governance & Schemes Desk",
       "title": "7,268 Vacancies Announced: Odisha Police Constable Recruitment 2026",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8489160409748758690",
+      "id": "art-gov-7065633744522802872",
       "category": "Governance & Schemes Desk",
       "title": "Big Update For Teachers Eyeing Govt Jobs: NCTE Plans To Change Eligibility Tests Criteria",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-349058450474231177",
+      "id": "art-gov-2731718742464133140",
       "category": "Governance & Schemes Desk",
       "title": "AP Govt Clarifies Migration Certificate Rule: Telangana Candidates Can Apply Without It for AP Jobs",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6789413583070396391",
+      "id": "art-gov-1947620903745797823",
       "category": "Governance & Schemes Desk",
       "title": "Mega recruitment for 1,237 posts in Subordinate Services Selection Board: Opportunity to earn ₹49,600 salar...",
       "tag": "CONFIRMED",
@@ -529,27 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7738779862427948230",
+      "id": "art-gov-1492513303549361958",
       "category": "Governance & Schemes Desk",
-      "title": "DHFWS Purba Medinipur Recruits Cluster Programme Manager Under DISHA",
+      "title": "HPRCA PGT Teacher Recruitment 2026 Notification Out for 2423 Posts, Check Eligibility Here",
       "tag": "CONFIRMED",
-      "sources": "Elets eGov",
-      "body": "DHFWS Purba Medinipur Recruits Cluster Programme Manager Under DISHA. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "HPRCA PGT Teacher Recruitment 2026 Notification Out for 2423 Posts, Check Eligibility Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Elets eGov",
-        "Update: Yesterday"
+        "Source: Adda247",
+        "Update: 17 hours ago"
       ]
     },
     {
-      "id": "art-gov-7365220127365804495",
+      "id": "art-gov-5022128682685435287",
       "category": "Governance & Schemes Desk",
-      "title": "UPESSC revises assistant teacher 2026 eligibility, relaxes graduation marks rule for pre-2011 B.Ed candidates",
+      "title": "Health and care sector latest developments",
       "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "UPESSC revises assistant teacher 2026 eligibility, relaxes graduation marks rule for pre-2011 B.Ed candidates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The NHS Alliance",
+      "body": "Health and care sector latest developments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Careers360",
-        "Update: 11 hours ago"
+        "Source: The NHS Alliance",
+        "Update: 21 hours ago"
       ]
     }
   ]
