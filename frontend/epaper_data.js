@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6906535549396727950",
+      "id": "art-top-6853773626608872449",
       "category": "Jobs & Recruitment Desk",
       "title": "JRHMS Community Health Officer Recruitment 2026 Notification Out for 1038 Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7991230965165659204",
+      "id": "art-top-4889969703702504610",
       "category": "Jobs & Recruitment Desk",
       "title": "RSSB Basic Computer Instructor Result 2026 Out at rssb.rajasthan.gov.in, Download Cut Off & Merit List PDF",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-551434824324728922",
+      "id": "art-top-8888457992802549307",
       "category": "Jobs & Recruitment Desk",
       "title": "Bihar Librarian SLET Dummy Admit Card 2026 Out, पुस्तकालय अध्यक्ष पात्रता ​​एडमिट कार्ड डाउनलोड करें",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7980089840013004777",
+      "id": "art-top-937037944246464860",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8315477942220058482",
+      "id": "art-top-5103387271023398663",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026: Notification Released for 1,500 Apprentice Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7458646920419249843",
+      "id": "art-top-1678133941203096378",
       "category": "Jobs & Recruitment Desk",
       "title": "SSC GD Score Card 2026 Out at ssc.gov.in, Download CBT Marks and Final Answer Key PDF",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5710491859576157489",
+      "id": "art-top-7923369061290300193",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Uttarakhand Non Teaching Recruitment 2026 - Apply Online for 21 Technician, Junior Assistant and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1275009064424697685",
+      "id": "art-edt-1082625191943577324",
       "category": "Admit Cards & Exam Desk",
       "title": "WBCHSE HS Semester III Admit Card 2027 Released; Check How to Download",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBCHSE HS Semester III Admit Card 2027 Released; Check How to Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 8 hours ago"
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-9161197291567983050",
+      "id": "art-edt-1994352486140824573",
       "category": "Admit Cards & Exam Desk",
       "title": "KTET admit card 2026 released for November 14, 15 exams: Check direct link to download hall tickets here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7955402788642651335",
+      "id": "art-edt-4672426039274429663",
       "category": "Admit Cards & Exam Desk",
       "title": "Why CAT 2026 Admit Card Release Date Has Been Postponed To November 6? Check how to download hall ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1504665005251530889",
+      "id": "art-edt-2150942562107431726",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2410417722295825003",
+      "id": "art-edt-553497194445719960",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore postpones hall ticket release to November 6",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3053486292744993394",
+      "id": "art-edt-3793397341316901171",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: Hall ticket download begins November 6, check steps and exam details here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2832970983622957796",
+      "id": "art-eco-7390542383249005142",
       "category": "Economy & Industry Hiring",
       "title": "India’s youth jobs crisis goes beyond exams and skills",
       "tag": "REPORTED",
@@ -421,31 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2848935880342805529",
-      "category": "Economy & Industry Hiring",
-      "title": "Karnataka Man Catches Employee With Daughter At Home, Beats Him To Death With Bat",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Karnataka Man Catches Employee With Daughter At Home, Beats Him To Death With Bat. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4759874851152501064",
-      "category": "Economy & Industry Hiring",
-      "title": "Agniveer scheme: Extension brings relief but kin seek job security",
-      "tag": "REPORTED",
-      "sources": "Hindustan Times",
-      "body": "Agniveer scheme: Extension brings relief but kin seek job security. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Hindustan Times",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3748541434185402493",
+      "id": "art-eco-8566156214830763326",
       "category": "Economy & Industry Hiring",
       "title": "India’s female workforce doubles, but quality of employment remains a concern",
       "tag": "REPORTED",
@@ -457,7 +433,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3695617762998935176",
+      "id": "art-eco-8708227236153843664",
+      "category": "Economy & Industry Hiring",
+      "title": "Karnataka Man Catches Employee With Daughter At Home, Beats Him To Death With Bat",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Karnataka Man Catches Employee With Daughter At Home, Beats Him To Death With Bat. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-112385843180104420",
+      "category": "Economy & Industry Hiring",
+      "title": "Agniveer scheme: Extension brings relief but kin seek job security",
+      "tag": "REPORTED",
+      "sources": "Hindustan Times",
+      "body": "Agniveer scheme: Extension brings relief but kin seek job security. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Hindustan Times",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6515355606092919774",
+      "category": "Economy & Industry Hiring",
+      "title": "GLOBAL EAT AT WORK (GEAW) STUDY FINDINGS",
+      "tag": "REPORTED",
+      "sources": "India Education Diary",
+      "body": "GLOBAL EAT AT WORK (GEAW) STUDY FINDINGS. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Education Diary",
+        "Timeline: 9 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-2700977477305999383",
       "category": "Economy & Industry Hiring",
       "title": "The challenge is more productive, non-farm employment",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4045323843672500844",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Growth: Many Jobs, Little Employment - Jean Dreze",
-      "tag": "REPORTED",
-      "sources": "Rediff MoneyWiz",
-      "body": "India's Growth: Many Jobs, Little Employment - Jean Dreze. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Rediff MoneyWiz",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-gov-5349638015258320196",
+      "id": "art-gov-562987925601415678",
       "category": "Governance & Schemes Desk",
       "title": "AP Govt Clarifies Migration Certificate Rule: Telangana Candidates Can Apply Without It for AP Jobs",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4218583665361412433",
+      "id": "art-gov-3805556107305681496",
       "category": "Governance & Schemes Desk",
       "title": "Big Update For Teachers Eyeing Govt Jobs: NCTE Plans To Change Eligibility Tests Criteria",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3144845647022971191",
+      "id": "art-gov-4959477389449773266",
       "category": "Governance & Schemes Desk",
       "title": "Mega recruitment for 1,237 posts in Subordinate Services Selection Board: Opportunity to earn ₹49,600 salar...",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7858617400717628941",
+      "id": "art-gov-7083378828250395004",
       "category": "Governance & Schemes Desk",
       "title": "DHFWS Purba Medinipur Recruits Cluster Programme Manager Under DISHA",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5994063384176127656",
+      "id": "art-gov-7831918399460257944",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC revises assistant teacher 2026 eligibility, relaxes graduation marks rule for pre-2011 B.Ed candidates",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9197551534238611018",
+      "id": "art-gov-1180263074938875486",
       "category": "Governance & Schemes Desk",
       "title": "Health and care sector latest developments",
       "tag": "CONFIRMED",
