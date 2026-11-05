@@ -55,10 +55,6 @@ jobs:
         run: |
           python update_market_data.py
 
-      - name: Sync Fresh Daily Video Classes & Prep Zone
-        run: |
-          python scripts/sync_youtube_classes.py || true
-
       - name: Auto-Update Daily Interactive Newspaper & News Feed
         run: |
           python scripts/auto_update_newspaper.py || true
