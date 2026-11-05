@@ -761,23 +761,24 @@ def create_corporate_post_page(job):
 </body>
 </html>"""
 
-# Generate files
-private_posts_dir = r"D:\bharat-job\frontend\private-posts"
-posts_dir = r"D:\bharat-job\frontend\posts"
-os.makedirs(private_posts_dir, exist_ok=True)
-os.makedirs(posts_dir, exist_ok=True)
+if __name__ == '__main__':
+    from rebuild_all_private_post_pages import render_gov_identical_page
+    private_posts_dir = r"D:\bharat-job\frontend\private-posts"
+    posts_dir = r"D:\bharat-job\frontend\posts"
+    os.makedirs(private_posts_dir, exist_ok=True)
+    os.makedirs(posts_dir, exist_ok=True)
 
-for job in all_amazon_jobs:
-    html_content = create_corporate_post_page(job)
-    
-    # Save in frontend/private-posts
-    path1 = os.path.join(private_posts_dir, job["slug"])
-    with open(path1, "w", encoding="utf-8") as f:
-        f.write(html_content)
+    for job in all_amazon_jobs:
+        html_content = render_gov_identical_page(job)
+        
+        # Save in frontend/private-posts
+        path1 = os.path.join(private_posts_dir, job["slug"])
+        with open(path1, "w", encoding="utf-8") as f:
+            f.write(html_content)
 
-    # Save mirror in frontend/posts
-    path2 = os.path.join(posts_dir, job["slug"])
-    with open(path2, "w", encoding="utf-8") as f:
-        f.write(html_content)
+        # Save mirror in frontend/posts
+        path2 = os.path.join(posts_dir, job["slug"])
+        with open(path2, "w", encoding="utf-8") as f:
+            f.write(html_content)
 
-print(f"Generated {len(all_amazon_jobs)} Amazon India post pages in private-posts/ and posts/!")
+    print(f"Generated {len(all_amazon_jobs)} Amazon India post pages with Government-Identical UI!")

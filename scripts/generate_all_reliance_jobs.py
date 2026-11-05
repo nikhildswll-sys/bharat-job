@@ -832,19 +832,20 @@ all_reliance_jobs = [
     }
 ]
 
-# Write all 10 post pages to BOTH frontend/private-posts/ AND frontend/posts/
-dirs = [
-    r"D:\bharat-job\frontend\private-posts",
-    r"D:\bharat-job\frontend\posts"
-]
+if __name__ == '__main__':
+    from rebuild_all_private_post_pages import render_gov_identical_page
+    dirs = [
+        r"D:\bharat-job\frontend\private-posts",
+        r"D:\bharat-job\frontend\posts"
+    ]
 
-for d in dirs:
-    os.makedirs(d, exist_ok=True)
-    for job in all_reliance_jobs:
-        filepath = os.path.join(d, job["slug"])
-        html = create_corporate_post_page(job)
-        with open(filepath, "w", encoding="utf-8") as f:
-            f.write(html)
-        print(f"Generated: {d} -> {job['slug']}")
+    for d in dirs:
+        os.makedirs(d, exist_ok=True)
+        for job in all_reliance_jobs:
+            filepath = os.path.join(d, job["slug"])
+            html = render_gov_identical_page(job)
+            with open(filepath, "w", encoding="utf-8") as f:
+                f.write(html)
+            print(f"Generated: {d} -> {job['slug']}")
 
-print("All 10 Reliance post pages successfully generated with real SVG logos and PDF download rows!")
+    print("All 10 Reliance post pages successfully generated with Government-Identical UI!")
