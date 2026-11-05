@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7037887222123789345",
+      "id": "art-top-831077703510773117",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7470506284253014093",
+      "id": "art-top-4437797281662384158",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026: Notification Released for 1,500 Apprentice Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-654198850899311349",
+      "id": "art-top-3940997130651858529",
       "category": "Jobs & Recruitment Desk",
       "title": "RSSB Basic Computer Instructor Result 2026 Out at rssb.rajasthan.gov.in, Download Cut Off & Merit List PDF",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2989186528826123851",
+      "id": "art-top-229573855541785676",
       "category": "Jobs & Recruitment Desk",
       "title": "JRHMS Community Health Officer Recruitment 2026 Notification Out for 1038 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1506933914713613501",
+      "id": "art-top-4643918509514102669",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced",
       "tag": "CONFIRMED",
@@ -311,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7302660637152013513",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Manipur Police Recruitment 2026 Notification Out For 2698 SI, Constable & More Posts, Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Manipur Police Recruitment 2026 Notification Out For 2698 SI, Constable & More Posts, Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2680220347022410103",
+      "id": "art-top-3380289356131988256",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Isolated Categories Cut Off 2026 Out, Check Previous Year Cut Off Marks",
       "tag": "CONFIRMED",
@@ -337,7 +324,44 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3938741012124432171",
+      "id": "art-top-2519869044485706699",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Manipur Police Recruitment 2026 Notification Out For 2698 SI, Constable & More Posts, Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Manipur Police Recruitment 2026 Notification Out For 2698 SI, Constable & More Posts, Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-5703915744836791383",
+      "category": "Admit Cards & Exam Desk",
+      "title": "West Bengal HS Semester III Admit Card 2027 Releasing on Aug 27; Check Details Here",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "West Bengal HS Semester III Admit Card 2027 Releasing on Aug 27; Check Details Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3282501031830612725",
+      "category": "Admit Cards & Exam Desk",
+      "title": "KPSC KAS Admit Card 2026 OUT: Direct Link to Download Prelims Hall Ticket PDF at kpsc.karnataka.gov.in",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "KPSC KAS Admit Card 2026 OUT: Direct Link to Download Prelims Hall Ticket PDF at kpsc.karnataka.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3280326371790841856",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card to be released today at iimcat.ac.in: Check exam schedule and steps to download hall",
       "tag": "REPORTED",
@@ -349,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2556333022954977473",
-      "category": "Admit Cards & Exam Desk",
-      "title": "KMAT 2026 Session 2 Admit Card & Remote Proctoring Guidelines Expected Soon",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "KMAT 2026 Session 2 Admit Card & Remote Proctoring Guidelines Expected Soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-895156577885786030",
+      "id": "art-edt-6990353959253726604",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4084893175097985017",
+      "id": "art-edt-279763156127816179",
       "category": "Admit Cards & Exam Desk",
       "title": "Why CAT 2026 Admit Card Release Date Has Been Postponed To November 6? Check how to download hall ticket",
       "tag": "REPORTED",
@@ -385,31 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1071726090031494038",
+      "id": "art-edt-1854749178741202876",
       "category": "Admit Cards & Exam Desk",
-      "title": "CAT 2026 admit card: IIM Indore postpones hall ticket release to November 6",
+      "title": "CAT 2026 admit card release postponed, check details here",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "CAT 2026 admit card: IIM Indore postpones hall ticket release to November 6. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "CAT 2026 admit card release postponed, check details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: India Today",
+        "Source: Education Times",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-8912440959303598668",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CAT 2026 admit card: Hall ticket download begins November 6, check steps and exam details here",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "CAT 2026 admit card: Hall ticket download begins November 6, check steps and exam details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-5240632725553051650",
+      "id": "art-eco-597485122879454461",
       "category": "Economy & Industry Hiring",
       "title": "Automation has boosted employment, hiring of low-skilled workers in India, says ABB chief",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2391988326686799745",
+      "id": "art-eco-7434683008198890855",
       "category": "Economy & Industry Hiring",
       "title": "7 in 10 Indians eye job switch in 2027, half want 31%+ hikes: Survey",
       "tag": "REPORTED",
@@ -433,19 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2944997733655593443",
+      "id": "art-eco-8657410774714613304",
       "category": "Economy & Industry Hiring",
-      "title": "Karnataka: At IKEA store launch, Shivakumar seeks more jobs for Kannadigas",
+      "title": "West Bengal's new investment policy wins industry praise for jobs, innovation and ease of doing business",
       "tag": "REPORTED",
       "sources": "The Economic Times",
-      "body": "Karnataka: At IKEA store launch, Shivakumar seeks more jobs for Kannadigas. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "West Bengal's new investment policy wins industry praise for jobs, innovation and ease of doing business. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 10 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-3112618415203502890",
+      "id": "art-eco-6411133468292687428",
       "category": "Economy & Industry Hiring",
       "title": "India’s youth jobs crisis goes beyond exams and skills",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6749639926629824117",
+      "id": "art-eco-1580138003884198517",
       "category": "Economy & Industry Hiring",
       "title": "INDIA'S JOB MARKET SHIFT! Women Turn to Self-Employment | SC's BIG Liberty Ruling | News18",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-929752502642728573",
+      "id": "art-eco-8677083825841345526",
       "category": "Economy & Industry Hiring",
       "title": "Bengal Bets Big On Industry: Jobs, Green Push, And Investment Incentives In New Policy",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bengal Bets Big On Industry: Jobs, Green Push, And Investment Incentives In New Policy. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV",
-        "Timeline: 5 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-605206111596065796",
+      "id": "art-gov-7699663865359264926",
       "category": "Governance & Schemes Desk",
       "title": "7,268 Vacancies Announced: Odisha Police Constable Recruitment 2026",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7850146135811211478",
+      "id": "art-gov-7409484643298422422",
       "category": "Governance & Schemes Desk",
       "title": "Big Update For Teachers Eyeing Govt Jobs: NCTE Plans To Change Eligibility Tests Criteria",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4373746180843045439",
+      "id": "art-gov-4869578795996317120",
       "category": "Governance & Schemes Desk",
       "title": "Mega recruitment for 1,237 posts in Subordinate Services Selection Board: Opportunity to earn ₹49,600 salar...",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2099895308954784502",
+      "id": "art-gov-628721113488898778",
       "category": "Governance & Schemes Desk",
       "title": "AP Govt Clarifies Migration Certificate Rule: Telangana Candidates Can Apply Without It for AP Jobs",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3296391179603548279",
+      "id": "art-gov-2810390393095704059",
       "category": "Governance & Schemes Desk",
       "title": "DHFWS Purba Medinipur Recruits Cluster Programme Manager Under DISHA",
       "tag": "CONFIRMED",
@@ -541,14 +541,14 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5659989884249595108",
+      "id": "art-gov-5708613103602566439",
       "category": "Governance & Schemes Desk",
-      "title": "HPRCA PGT Teacher Recruitment 2026 Notification Out for 2423 Posts, Check Eligibility Here",
+      "title": "Health and care sector latest developments",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "HPRCA PGT Teacher Recruitment 2026 Notification Out for 2423 Posts, Check Eligibility Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The NHS Alliance",
+      "body": "Health and care sector latest developments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
+        "Source: The NHS Alliance",
         "Update: Yesterday"
       ]
     }
