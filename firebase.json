@@ -56,7 +56,7 @@
         ]
       },
       {
-        "source": "sitemap*.xml",
+        "source": "@(sitemap*|feed|rss).xml",
         "headers": [
           {
             "key": "Content-Type",

@@ -228,6 +228,13 @@ def generate_sitemap():
     print(f"     - robots.txt")
     print("==================================================")
 
+    # Generate fresh RSS feeds for Google Publisher Center and Discover
+    try:
+        import generate_rss
+        generate_rss.generate_rss()
+    except Exception as e:
+        print(f"[-] Error generating RSS: {e}")
+
     return {
         'total_pages': len(pages_entries),
         'total_posts': len(valid_posts),
