@@ -1,5 +1,5 @@
 {
-  "timestamp": "05 Nov 2026 | 05:11 PM IST",
+  "timestamp": "05 Nov 2026 | 05:21 PM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -58,16 +58,16 @@
       "symbol": "€",
       "rate": 106.0,
       "change": "-0.21",
-      "percent": "-0.19%",
+      "percent": "-0.20%",
       "is_up": false
     },
     {
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 127.05,
+      "rate": 127.06,
       "change": "-0.34",
-      "percent": "-0.27%",
+      "percent": "-0.26%",
       "is_up": false
     },
     {
@@ -92,9 +92,9 @@
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 66.27,
+      "rate": 66.26,
       "change": "-0.08",
-      "percent": "-0.11%",
+      "percent": "-0.12%",
       "is_up": false
     },
     {
@@ -129,17 +129,17 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹144,440",
-      "raw_price": 144440.0,
-      "percent": "+1.74%",
+      "price": "₹144,460",
+      "raw_price": 144460.0,
+      "percent": "+1.76%",
       "is_up": true
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹132,310",
-      "raw_price": 132310.0,
-      "percent": "+1.74%",
+      "price": "₹132,330",
+      "raw_price": 132330.0,
+      "percent": "+1.76%",
       "is_up": true
     },
     {
@@ -153,9 +153,9 @@
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
-      "price": "$96.28 (₹9,096)",
-      "raw_price": 96.28,
-      "percent": "+1.75%",
+      "price": "$96.43 (₹9,110)",
+      "raw_price": 96.43,
+      "percent": "+1.91%",
       "is_up": true
     }
   ],
