@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 8
+        "count": 7
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -688,23 +688,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate",
         "notification_url": "https://www.aai.aero/sites/default/files/examdashboard_advertisement/Advt%20No%2014-2026-CHQ-SSCOs%20for%20engagement%20of%20Short%20Service%20Commission%20Officers%20in%20AAI.pdf",
         "apply_url": "https://www.aai.aero/sites/default/files/examdashboard_advertisement/Advt%20No%2014-2026-CHQ-SSCOs%20for%20engagement%20of%20Short%20Service%20Commission%20Officers%20in%20AAI.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-dlsa-gaya-22-10-2622-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "22/10/2622/10/2026",
-        "title": "DLSA Gaya",
-        "post_name": "DLSA Gaya Vacancy 2026 - 55 Panel Lawyer PostsDLSA Gaya Panel Lawyer Vacancy 2026",
-        "vacancies": "Panel Lawyer – 55 Posts",
-        "qualification": "55 Posts",
-        "last_date": "Other",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec05fd4c2dc64ccb8496e6f1f94c85f3/uploads/2026/10/2026101640-1.pdf",
-        "apply_url": "https://gaya.dcourts.gov.in",
         "status": "Application Open"
     },
     {
