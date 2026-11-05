@@ -1,5 +1,5 @@
 {
-  "timestamp": "05 Nov 2026 | 08:21 AM IST",
+  "timestamp": "05 Nov 2026 | 08:26 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -56,9 +56,9 @@
       "name": "Euro (EUR)",
       "code": "EUR",
       "symbol": "€",
-      "rate": 106.42,
-      "change": "+0.21",
-      "percent": "+0.20%",
+      "rate": 106.43,
+      "change": "+0.22",
+      "percent": "+0.21%",
       "is_up": true
     },
     {
@@ -83,9 +83,9 @@
       "name": "Canadian Dollar (CAD)",
       "code": "CAD",
       "symbol": "C$",
-      "rate": 67.75,
-      "change": "+0.05",
-      "percent": "+0.07%",
+      "rate": 67.74,
+      "change": "+0.04",
+      "percent": "+0.06%",
       "is_up": true
     },
     {
@@ -94,7 +94,7 @@
       "symbol": "A$",
       "rate": 66.36,
       "change": "+0.02",
-      "percent": "+0.03%",
+      "percent": "+0.02%",
       "is_up": true
     },
     {
@@ -129,17 +129,17 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹144,560",
-      "raw_price": 144560.0,
-      "percent": "+1.64%",
+      "price": "₹144,460",
+      "raw_price": 144460.0,
+      "percent": "+1.76%",
       "is_up": true
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹132,420",
-      "raw_price": 132420.0,
-      "percent": "+1.64%",
+      "price": "₹132,330",
+      "raw_price": 132330.0,
+      "percent": "+1.76%",
       "is_up": true
     },
     {
@@ -147,15 +147,15 @@
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "+1.95%",
+      "percent": "+2.05%",
       "is_up": true
     },
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
-      "price": "$94.22 (₹8,907)",
-      "raw_price": 94.22,
-      "percent": "-0.42%",
+      "price": "$94.13 (₹8,898)",
+      "raw_price": 94.13,
+      "percent": "-0.52%",
       "is_up": false
     }
   ],
