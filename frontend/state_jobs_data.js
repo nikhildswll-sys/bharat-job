@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-bsf-05-11-2605-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "05/11/2605/11/2026",
+        "title": "BSF",
+        "post_name": "BSF Vacancy 2026 - 34 Sub-Inspector PostsBSF Sub-Inspector Vacancy 2026",
+        "vacancies": "Sub-Inspector – 34 Posts",
+        "qualification": "34 Posts",
+        "last_date": "12TH, Diploma",
+        "notification_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1790339814.pdf",
+        "apply_url": "https://www.bsf.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-sgmh-05-11-2605-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate, 12TH, 10TH",
         "notification_url": "https://www.incometaxdelhi.gov.in/",
         "apply_url": "https://www.incometaxdelhi.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-afms-31-10-2631-10-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "31/10/2631/10/2026",
-        "title": "AFMS",
-        "post_name": "AFMS Vacancy 2026 - 120 Medical Officer (Short Service Commission) PostsAFMS Medical Officer (Short Service Commission) Vacancy 2026",
-        "vacancies": "Medical Officer (Short Service Commission) – 120 Posts",
-        "qualification": "120 Posts",
-        "last_date": "MBBS, MS/MD",
-        "notification_url": "https://join.afms.gov.in/",
-        "apply_url": "https://join.afms.gov.in/",
         "status": "Application Open"
     },
     {
