@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "06 Nov 2026 | 03:41 AM IST",
+    "timestamp": "06 Nov 2026 | 03:51 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -70,7 +70,7 @@ window.ROZGAR_MARKET = {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 127.05,
+            "rate": 127.04,
             "change": "-0.35",
             "percent": "-0.27%",
             "is_up": false
@@ -88,9 +88,9 @@ window.ROZGAR_MARKET = {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 67.39,
-            "change": "-0.31",
-            "percent": "-0.46%",
+            "rate": 67.4,
+            "change": "-0.30",
+            "percent": "-0.44%",
             "is_up": false
         },
         {
@@ -106,9 +106,9 @@ window.ROZGAR_MARKET = {
             "name": "Singapore Dollar (SGD)",
             "code": "SGD",
             "symbol": "S$",
-            "rate": 73.97,
-            "change": "-0.03",
-            "percent": "-0.04%",
+            "rate": 73.92,
+            "change": "-0.08",
+            "percent": "-0.11%",
             "is_up": false
         },
         {
