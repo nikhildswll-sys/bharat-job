@@ -1,6 +1,5 @@
 import os
 
-# Post template generator function
 def create_corporate_post_page(job):
     slug = job["slug"]
     title = job["title"]
@@ -18,13 +17,13 @@ def create_corporate_post_page(job):
     application_fee = job["application_fee"]
     start_date = job["start_date"]
     last_date = job["last_date"]
-    kya_kaam_hoga = job["kya_kaam_hoga"] # List of bullet points
-    selection_process = job["selection_process"] # List of steps
-    how_to_apply = job["how_to_apply"] # List of steps
+    kya_kaam_hoga = job["kya_kaam_hoga"]
+    selection_process = job["selection_process"]
+    how_to_apply = job["how_to_apply"]
     official_apply_url = job["official_apply_url"]
     official_website = job["official_website"]
     logo_text = job["logo_text"]
-    bg_color = job.get("bg_color", "bg-cyan-50 border-cyan-200 text-cyan-700")
+    bg_color = job.get("bg_color", "background: #ecfeff; border: 1px solid #a5f3fc; color: #0e7490;")
 
     kaam_html = "".join([f'<li class="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed"><span class="text-emerald-600 font-bold text-base">&bull;</span><span>{k}</span></li>' for k in kya_kaam_hoga])
     
@@ -41,7 +40,7 @@ def create_corporate_post_page(job):
     <meta name="description" content="{title}: Full notification, vacancies, age limit, application fee (₹0), salary breakdown, daily job responsibilities (Kya Kaam Hoga), and direct official career apply links.">
     
     <!-- SEO Master Canonical & Social Tags -->
-    <link rel="canonical" href="https://rozgarone.online/posts/{slug}">
+    <link rel="canonical" href="https://rozgarone.online/private-posts/{slug}">
     <meta name="keywords" content="{title}, reliance careers 2026, jio jobs, private jobs, work from home, fresher hiring, rozgarone">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     
@@ -49,7 +48,7 @@ def create_corporate_post_page(job):
     <meta property="og:type" content="article">
     <meta property="og:title" content="{title} — RozgarOne">
     <meta property="og:description" content="{title}: Complete recruitment details, ₹0 fee, official apply portal.">
-    <meta property="og:url" content="https://rozgarone.online/posts/{slug}">
+    <meta property="og:url" content="https://rozgarone.online/private-posts/{slug}">
     <meta property="og:site_name" content="RozgarOne">
     
     <!-- Theme & Icons -->
@@ -122,7 +121,7 @@ def create_corporate_post_page(job):
         <div class="p-5 sm:p-7 rounded-2xl sm:rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div class="flex items-start gap-4">
-                    <div class="w-14 h-14 rounded-2xl {bg_color} border flex items-center justify-center font-black text-base shrink-0 shadow-xs">
+                    <div class="w-14 h-14 rounded-2xl flex items-center justify-center font-black text-base shrink-0 shadow-xs" style="{bg_color}">
                         {logo_text}
                     </div>
                     <div>
@@ -407,7 +406,6 @@ def create_corporate_post_page(job):
 """
     return html
 
-# 4 Real, Verified Reliance Openings
 reliance_jobs = [
     {
         "slug": "reliance-jio-customer-associate-2026.html",
@@ -422,12 +420,12 @@ reliance_jobs = [
         "qualification": "12th Pass / Any Graduate (Freshers Eligible)",
         "min_age": "18",
         "max_age": "30",
-        "age_rules": "Candidates born between 01 Jan 1996 and 01 Jan 2008 are eligible. Relaxation as per Jio HR policy.",
+        "age_rules": "Candidates born between 01 Jan 1996 and 01 Jan 2008 are eligible.",
         "application_fee": "₹0 (100% Free Apply)",
         "start_date": "Active Now (Ongoing 2026 Drive)",
         "last_date": "Rolling Hiring (Immediate Joiners Preferred)",
         "logo_text": "JIO",
-        "bg_color": "bg-cyan-50 border-cyan-200 text-cyan-700",
+        "bg_color": "background: #ecfeff; border: 1px solid #a5f3fc; color: #0891b2;",
         "kya_kaam_hoga": [
             "Customer Inbound Support: Receiving customer queries via inbound calls, live chat, and MyJio App ticketing system.",
             "5G & Fiber Broadband Troubleshooting: Helping users resolve Wi-Fi connection errors, router resets, APN settings, and speed issues.",
@@ -470,7 +468,7 @@ reliance_jobs = [
         "start_date": "Active Now",
         "last_date": "Batch-wise Selection (Open Now)",
         "logo_text": "JIO",
-        "bg_color": "bg-blue-50 border-blue-200 text-blue-700",
+        "bg_color": "background: #eff6ff; border: 1px solid #bfdbfe; color: #1d4ed8;",
         "kya_kaam_hoga": [
             "5G / 4G Network Monitoring: Operating in the State Network Operations Center (NOC) to monitor cell tower signals, fiber uptime, and traffic loads.",
             "AirFiber & Broadband Deployment: Supporting RF planning, fiber backbone mapping, and local point-of-presence (PoP) link health.",
@@ -513,7 +511,7 @@ reliance_jobs = [
         "start_date": "Active Now",
         "last_date": "Continuous Walk-in & Online Hiring",
         "logo_text": "R-RET",
-        "bg_color": "bg-amber-50 border-amber-200 text-amber-700",
+        "bg_color": "background: #fffbeb; border: 1px solid #fde68a; color: #b45309;",
         "kya_kaam_hoga": [
             "Store Front Assistance: Welcoming shoppers, understanding customer requirements, and guiding them to product sections (Electronics, Groceries, Apparel).",
             "Product Demonstration: Explaining features of smartphones, home appliances, laptops, and consumer offers in Reliance Digital & Smart Bazaar.",
@@ -555,7 +553,7 @@ reliance_jobs = [
         "start_date": "Active Now",
         "last_date": "Immediate Requirement",
         "logo_text": "JIO",
-        "bg_color": "bg-cyan-50 border-cyan-200 text-cyan-700",
+        "bg_color": "background: #ecfeff; border: 1px solid #a5f3fc; color: #0891b2;",
         "kya_kaam_hoga": [
             "Home Broadband Installation: Visiting customer residential & office premises for JioFiber and Jio AirFiber device setup.",
             "Optical Fiber Splicing: Laying drop cables from street distribution distribution boxes (JC boxes) into homes and performing clean fusion splicing.",
@@ -580,15 +578,19 @@ reliance_jobs = [
     }
 ]
 
-# Generate post pages in frontend/posts/
-posts_dir = r"D:\bharat-job\frontend\posts"
-os.makedirs(posts_dir, exist_ok=True)
+# Write to BOTH frontend/private-posts/ AND frontend/posts/ for zero 404 guarantee
+dirs = [
+    r"D:\bharat-job\frontend\private-posts",
+    r"D:\bharat-job\frontend\posts"
+]
 
-for job in reliance_jobs:
-    filepath = os.path.join(posts_dir, job["slug"])
-    html_content = create_corporate_post_page(job)
-    with open(filepath, "w", encoding="utf-8") as f:
-        f.write(html_content)
-    print(f"Generated detail post page: {filepath}")
+for d in dirs:
+    os.makedirs(d, exist_ok=True)
+    for job in reliance_jobs:
+        filepath = os.path.join(d, job["slug"])
+        html_content = create_corporate_post_page(job)
+        with open(filepath, "w", encoding="utf-8") as f:
+            f.write(html_content)
+        print(f"Generated post in {d}: {job['slug']}")
 
-print("All 4 Reliance corporate detail pages created successfully!")
+print("All post files generated successfully in both directories!")
