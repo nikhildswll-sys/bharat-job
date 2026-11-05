@@ -7,6 +7,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-ntpc-graduate-level-06-2026",
     "afcat-01-2027-nov26",
     "upessc-up-tgt-2026",
+    "nicl-apprentice-2026",
     "uppsc-ro-aro-oct26",
     "upsssc-inter-12th-level-2026",
     "up-anganwadi-bharti-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-station-master-2026",
     "ongc-apprentice-2026",
     "aees-teaching-various-post-2026",
-    "armed-forces-afms-ssc-medical-officer-2026",
-    "nta-jee-mains-session-i-2027"
+    "armed-forces-afms-ssc-medical-officer-2026"
   ],
   "admit_cards": [
     "railway-rrb-alp-2026",
