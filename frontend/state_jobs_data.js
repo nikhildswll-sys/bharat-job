@@ -533,7 +533,7 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Assistant Teacher (Graduate Pay Scale) – 17735 Posts",
         "qualification": "17735 Posts",
         "last_date": "Any Graduate, B.Ed, Diploma, 12TH, BPEd, Intermediate",
-        "notification_url": "https://www.upessc.up.gov.in/Notice/5520-7034-4820-d1bb-554c.pdf",
+        "notification_url": "https://upessc.up.gov.in/Notice/1a99-45fb-4883-4b80-2663.pdf",
         "apply_url": "https://upessc.up.gov.in/",
         "status": "Application Open"
     },
@@ -759,18 +759,18 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-rites-04-11-2604-11-2026",
+        "id": "haryana-rites-05-11-2605-11-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
         "state_badge": "Haryana",
         "state_color": "indigo",
         "official_portal": "https://hssc.gov.in",
-        "post_date": "04/11/2604/11/2026",
+        "post_date": "05/11/2605/11/2026",
         "title": "RITES",
         "post_name": "RITES Vacancy 2026 - 281 Graduate, Diploma and Trade Apprentice PostsRITES Vacancy 2026",
         "vacancies": "Graduate, Diploma and Trade Apprentice – 281 Posts",
         "qualification": "281 Posts",
-        "last_date": "ITI, Diploma, B.Tech/B.E, Graduate, B.Sc, B.Com, B.A, B.B.A, BCA, B.Arch",
+        "last_date": "B.A, B.Arch, BCA, B.B.A, B.Com, B.Sc, B.Tech/B.E, Diploma, ITI",
         "notification_url": "https://rites.com/Upload/Career/Advertisment_for_Engagement_of_Apprentices_for_FY_2026_27_(2)_pdf-2026-Nov-04-16-7-17.pdf",
         "apply_url": "https://nats.education.gov.in/student_type.php",
         "status": "Application Open"
@@ -889,7 +889,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "SAMEER Vacancy 2026 - 140 Project Fellow, Project Engineer and More PostsSAMEER Vacancy 2026",
         "vacancies": "Project Fellow, Project Engineer and More – 140 Posts",
         "qualification": "140 Posts",
-        "last_date": "B.A, B.Com, B.Sc, B.Tech/B.E, Diploma, ITI, M.E/M.Tech, M.Phil/Ph.D, M.Sc, MBA/PGDM",
+        "last_date": "B.A, B.Com, B.Sc, B.Tech/B.E, Diploma, ITI, M.Sc, M.E/M.Tech, MBA/PGDM, M.Phil/Ph.D",
         "notification_url": "https://sameer.gov.in/storage/recruitment/vsZVIgfdR5l8s3RrQzWl22Y8C7AWv4XoYt38OqN4.pdf",
         "apply_url": "https://recruitment.sameer.gov.in/",
         "status": "Application Open"
