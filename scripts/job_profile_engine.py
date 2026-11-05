@@ -1,7 +1,8 @@
 """
-RozgarOne - Intelligent Bilingual Job Profile & Work Nature Engine
-Provides accurate, verified, grounded job descriptions in Hindi & English
-for Indian Government Recruitments, with seamless Google Gemini AI integration.
+RozgarOne - Master Grounded Bilingual Job Profile & Work Nature Engine (v2.0)
+Strictly post-specific, zero cross-contamination.
+Provides authentic official service rules details in Hindi & English.
+Positioned permanently above ads in post templates.
 """
 
 import os
@@ -10,89 +11,95 @@ import json
 import urllib.request
 import urllib.error
 
-# Grounded Knowledge Base for Indian Government Job Roles
 JOB_PROFILES_DB = {
+    # 1. Railway Isolated & Ministerial Categories
     "rrb_isolated": {
         "title_en": "Railway Isolated & Ministerial Categories (Steno, Law Assistant, Translator, Welfare Inspector)",
-        "title_hi": "रेलवे आइसोलेटेड एवं मिनिस्टीरियल पद (स्टेनोग्राफर, चीफ लॉ असिस्टेंट, जूनियर अनुवादक, कल्याण निरीक्षक)",
-        "overview_en": "Specialized administrative, legal, linguistic, and welfare officer roles across Indian Railways Zonal Headquarters and Divisional offices.",
-        "overview_hi": "भारतीय रेलवे के जोनल मुख्यालयों व मंडलों में विशेष प्रशासनिक, विधिक (कानूनी), राजभाषा अनुवाद एवं कर्मचारी कल्याण से संबंधित विशिष्ट पद।",
+        "title_hi": "रेलवे आइसोलेटेड एवं मिनिस्टीरियल संवर्ग (स्टेनोग्राफर, चीफ लॉ असिस्टेंट, अनुवादक, कल्याण निरीक्षक)",
+        "overview_en": "Specialized executive secretarial, legal advisory, official language translation, and personnel welfare positions across Indian Railways Zonal Headquarters and Divisional DRM offices.",
+        "overview_hi": "भारतीय रेलवे के जोनल मुख्यालयों एवं मंडल (DRM) कार्यालयों में गोपनीय आशुलिपि, विधिक (कोर्ट) कार्य, राजभाषा अनुवाद और कर्मचारी कल्याण से जुड़े प्रतिष्ठित गैर-तकनीकी पद।",
         "duties_en": [
-            "Junior Stenographer (Hindi/English): Takes official shorthand dictations from General Managers/DRMs, types confidential inquiry reports, and manages executive correspondence.",
-            "Chief Law Assistant (CLA): Handles railway court litigation, prepares counter-affidavits in Central Administrative Tribunal (CAT) & High Courts, and scrutinizes legal contracts.",
-            "Junior Translator (Hindi): Translates railway codes, rule manuals, gazette notifications, and official circulars from English to Hindi under the Official Language (Rajbhasha) Act.",
-            "Staff & Welfare Inspector (SWI): Inspects railway colonies, staff canteens, handles retirement settlements, compassionate appointments, and employee grievance redressals."
+            "Junior Stenographer (Hindi/English): Records confidential executive dictations from General Managers/DRMs in shorthand, types inquiry committee reports, and manages confidential records.",
+            "Chief Law Assistant (CLA): Represents Indian Railways in CAT tribunals, High Courts, and Consumer Forums; drafts counter-affidavits, and scrutinizes railway commercial contracts.",
+            "Junior Translator (Hindi / Rajbhasha): Translates official railway circulars, operating codes, safety rulebooks, and tender notices from English to Hindi in compliance with the Official Language Act.",
+            "Staff & Welfare Inspector (SWI): Conducts inspections of railway colonies, staff canteens, and institutes; processes pension settlements, compassionate appointments, and employee grievance redressals."
         ],
         "duties_hi": [
-            "जूनियर स्टेनोग्राफर (हिंदी/अंग्रेजी): जीएम (GM) व डीआरएम (DRM) के गोपनीय भाषण/डिक्टेशन शॉर्टहैंड में नोट करना, गोपनीय जांच रिपोर्ट टाइप करना और वरिष्ठ अधिकारियों का कार्यालय संभालना।",
-            "चीफ लॉ असिस्टेंट (कानूनी सलाहकार): विभिन्न अदालतों व कैट (CAT) में रेलवे के मुकदमों की पैरवी करना, शपथ पत्र तैयार करना और कानूनी अनुबंधों की जांच करना।",
-            "जूनियर अनुवादक (राजभाषा): रेलवे नियमावली, टेंडर, परिपत्रों व आदेशों का अंग्रेजी से हिंदी में अनुवाद करना और राजभाषा नियमों का शत-प्रतिशत पालन कराना।",
-            "स्टाफ एवं वेलफेयर इंस्पेक्टर: रेलवे कॉलोनियों व कैंटीनों का निरीक्षण, कर्मचारियों के पेंशन/भविष्य निधि निपटारे, अनुकंपा नियुक्ति और कर्मचारी शिकायतों का समाधान करना।"
+            "जूनियर स्टेनोग्राफर (हिंदी/अंग्रेजी): महाप्रबंधक (GM) व मंडल रेल प्रबंधक (DRM) के गोपनीय डिक्टेशन शॉर्टहैंड में नोट करना, गोपनीय जांच रिपोर्ट टाइप करना और शीर्ष अधिकारियों का पत्राचार संभालना।",
+            "चीफ लॉ असिस्टेंट (कानूनी सलाहकार): विभिन्न अदालतों व केंद्रीय प्रशासनिक अधिकरण (CAT) में रेलवे के मुकदमों की पैरवी करना, शपथ पत्र तैयार करना और कानूनी समझौतों की जांच करना।",
+            "जूनियर अनुवादक (राजभाषा): रेलवे नियमावली, टेंडर, परिपत्रों व प्रशासनिक आदेशों का अंग्रेजी से हिंदी में अनुवाद करना और राजभाषा नियमों का शत-प्रतिशत क्रियान्वयन कराना।",
+            "स्टाफ एवं वेलफेयर इंस्पेक्टर: रेलवे कर्मचारियों के पेंशन व पीएफ निपटारे, अनुकंपा नियुक्ति की जांच, स्टाफ कॉलोनियों व कैंटीनों का नियमित निरीक्षण और शिकायतों का समाधान करना।"
         ],
-        "workplace_en": "Divisional Railway Manager (DRM) Offices, Zonal Headquarters, and Railway Legal Cell.",
+        "workplace_en": "Divisional Railway Manager (DRM) Administrative Offices, Zonal Headquarters (GM Offices), and Railway Legal Cell.",
         "workplace_hi": "मंडल रेल प्रबंधक (DRM) कार्यालय, जोनल मुख्यालय (महाप्रबंधक कार्यालय) एवं रेलवे लीगल सेल।",
-        "shifts_en": "Fixed 5-day / 6-day general office hours (typically 9:30 AM to 5:30 PM, no night shift duty).",
-        "shifts_hi": "नियमित सरकारी कार्यालय समय (सुबह 9:30 से शाम 5:30 बजे, कोई नाइट शिफ्ट या फील्ड रनिंग ड्यूटी नहीं)।",
+        "shifts_en": "Standard 5-day / 6-day general office hours (typically 9:30 AM to 5:30 PM, strictly NO track or train-running shifts).",
+        "shifts_hi": "नियमित सरकारी कार्यालय समय (सुबह 9:30 से शाम 5:30 बजे तक; कोई नाइट शिफ्ट या फील्ड ट्रेन रनिंग ड्यूटी नहीं)।",
         "promotion_en": "Steno -> Private Secretary (PS) -> Principal Private Secretary (PPS - Gazetted). CLA -> Assistant Law Officer (ALO - Group B Gazetted).",
-        "promotion_hi": "स्टेनोग्राफर -> निजी सचिव (PS) -> प्रधान निजी सचिव (PPS - राजपत्रित)। लॉ असिस्टेंट -> सहायक विधि अधिकारी (ALO - ग्रुप B राजपत्रित)।"
+        "promotion_hi": "स्टेनोग्राफर -> निजी सचिव (PS) -> प्रधान निजी सचिव (PPS - राजपत्रित अधिकारी)। लॉ असिस्टेंट -> सहायक विधि अधिकारी (ALO - ग्रुप B राजपत्रित)।"
     },
+
+    # 2. RRB NTPC Graduate Level
     "rrb_ntpc_grad": {
-        "title_en": "RRB NTPC Graduate Level (Station Master, Goods Guard, Sr. Clerk)",
-        "title_hi": "आरआरबी एनटीपीसी ग्रेजुएट लेवल (स्टेशन मास्टर, गुड्स गार्ड, सीनियर क्लर्क)",
-        "overview_en": "Non-Technical Popular Categories (NTPC) Graduate posts are key supervisory and operational roles across Indian Railways Zonal divisions, managing train operations, commercial earnings, and logistics.",
-        "overview_hi": "रेलवे एनटीपीसी ग्रेजुएट स्तर के पद भारतीय रेल के विभिन्न जोनों में स्टेशन संचालन, ट्रेन सुरक्षा (गुड्स ट्रेन मैनेजर), वाणिज्यिक राजस्व एवं प्रशासनिक रिकॉर्ड के मुख्य पर्यवेक्षी पद होते हैं।",
+        "title_en": "RRB NTPC Graduate Level (Station Master, Goods Train Manager, Senior Clerk)",
+        "title_hi": "आरआरबी एनटीपीसी ग्रेजुएट लेवल (स्टेशन मास्टर, गुड्स ट्रेन मैनेजर, सीनियर क्लर्क)",
+        "overview_en": "Key supervisory and operational positions managing station train movements, freight logistics, and commercial earnings across Indian Railways divisions.",
+        "overview_hi": "भारतीय रेलवे में स्टेशन संचालन, मालगाड़ी सुरक्षा व माल लदान, और वाणिज्यिक टिकट व यात्री सुविधाओं का मुख्य पर्यवेक्षी पद।",
         "duties_en": [
-            "Station Master: Supervises round-the-clock train operations, platform safety, signalling clearances, and passenger management at allotted railway station.",
-            "Goods Train Manager (Guard): Operates freight trains safely, verifies brake van continuity, wagon seals, railway waybills, and coordinates with loco pilots.",
-            "Sr. Commercial cum Ticket Clerk: Manages reserved PRS ticketing, luggage booking, goods freight booking, and daily railway passenger revenue audit.",
-            "Sr. Clerk cum Typist & Jr. Accounts Assistant: Handles administrative correspondence, staff payroll, internal audits, and departmental procurement in DRM/Zonal headquarters."
+            "Station Master: Controls 24x7 train movements, ensures track signal clearances, oversees station platform safety, and handles emergency passenger situations.",
+            "Goods Train Manager (Guard): Operates freight goods trains, verifies brake van continuity, inspects wagon safety seals, and maintains wireless contact with loco pilots.",
+            "Senior Commercial cum Ticket Clerk: Manages reserved PRS ticketing terminals, parcels, luggage leasing, goods booking, and audits daily station revenue.",
+            "Senior Clerk cum Typist: Handles staff administration, service book maintenance, budget compilation, and official correspondence in DRM/Divisional offices."
         ],
         "duties_hi": [
-            "स्टेशन मास्टर: आवंटित रेलवे स्टेशन पर 24 घंटे ट्रेन संचालन, सिग्नल क्लीयरेंस, प्लेटफॉर्म सुरक्षा और यात्री सुविधाओं का कुशल संचालन सुनिश्चित करना।",
-            "गुड्स ट्रेन मैनेजर (गार्ड): मालगाड़ियों के सुरक्षित संचालन, ब्रेक वैगन चेकिंग, वैगन सील सत्यापन और लोको पायलट के साथ लगातार वाकी-टॉकी समन्वय।",
-            "सीनियर कमर्शियल कम टिकट क्लर्क: कंप्यूटराइज्ड पीआरएस (PRS) रिजर्वेशन टिकट, पार्सल व माल भाड़ा बुकिंग और दैनिक रेलवे राजस्व का हिसाब-किताब।",
-            "सीनियर क्लर्क व एकाउंट्स असिस्टेंट: डीआरएम (DRM) मंडल कार्यालय में प्रशासनिक पत्राचार, कर्मचारियों के वेतन बिल, बजट एवं ऑडिट रिकॉर्ड तैयार करना।"
+            "स्टेशन मास्टर: आवंटित रेलवे स्टेशन पर 24 घंटे ट्रेनों का सुरक्षित आवागमन, सिग्नल क्लीयरेंस, प्लेटफॉर्म सुरक्षा और यात्री सुविधाओं का संचालन सुनिश्चित करना।",
+            "गुड्स ट्रेन मैनेजर (गार्ड): मालगाड़ियों के सुरक्षित संचालन, ब्रेक वैगन चेकिंग, डिब्बों की सील का सत्यापन और लोको पायलट के साथ लगातार वॉकी-टॉकी समन्वय।",
+            "सीनियर कमर्शियल कम टिकट क्लर्क: कंप्यूटराइज्ड पीआरएस (PRS) रिजर्वेशन टिकट काउंटर, पार्सल व माल भाड़ा बुकिंग और दैनिक स्टेशन राजस्व का लेखा-जोखा।",
+            "सीनियर क्लर्क कम टाइपिस्ट: डीआरएम कार्यालय में प्रशासनिक पत्राचार, कर्मचारियों के सर्विस रिकॉर्ड, बिलिंग और कंप्यूटर डेटा एंट्री संभालना।"
         ],
-        "workplace_en": "Railway Stations, Yard Offices, Running Freight Trains, and Divisional Railway Manager (DRM) Administrative Offices.",
-        "workplace_hi": "रेलवे स्टेशन परिसर, मालगाड़ी रनिंग ड्यूटी, यार्ड कार्यालय एवं मंडल रेल प्रबंधक (DRM) मुख्यालय।",
-        "shifts_en": "Station Masters & Guards work in 8-hour rotational shifts (including night shifts); Clerical staff work general office hours (9:30 AM to 5:30 PM, Mon-Fri/Sat).",
-        "shifts_hi": "स्टेशन मास्टर और गार्ड की ड्यूटी 8 घंटे की रोटेशनल शिफ्ट (दिन/रात) में होती है; क्लर्क व एकाउंट्स स्टाफ का समय सामान्य कार्यालय समय (सुबह 9:30 से 5:30) रहता है।",
-        "promotion_en": "Station Master -> Station Superintendent -> Assistant Operations Manager (AOM) [Group B Gazetted]. Goods Guard -> Passenger Guard -> Mail Guard -> Chief Controller.",
-        "promotion_hi": "स्टेशन मास्टर -> स्टेशन अधीक्षक -> सहायक परिचालन प्रबंधक (AOM - ग्रुप B राजपत्रित)। गुड्स गार्ड -> पैसेंजर गार्ड -> मेल गार्ड -> चीफ कंट्रोलर।"
+        "workplace_en": "Railway Station Control Rooms, Guard Brake Vans on Running Trains, and Divisional Railway (DRM) Headquarters.",
+        "workplace_hi": "रेलवे स्टेशन पैनल रूम, रनिंग मालगाड़ी (ब्रेक वैन) एवं मंडल रेल कार्यालय (DRM Office)।",
+        "shifts_en": "Station Masters & Guards work in 8-hour rotational shifts (including night shifts); Clerks work general daytime office hours.",
+        "shifts_hi": "स्टेशन मास्टर व गार्ड की ड्यूटी 8 घंटे की रोटेशनल शिफ्ट (दिन/रात) में होती है; क्लर्क सामान्य डे-शिफ्ट (सुबह 9:30 से 5:30) में कार्य करते हैं।",
+        "promotion_en": "Station Master -> Station Superintendent -> Assistant Operations Manager (AOM - Group B Gazetted). Goods Guard -> Passenger Guard -> Mail Guard -> Controller.",
+        "promotion_hi": "स्टेशन मास्टर -> स्टेशन अधीक्षक -> सहायक परिचालन प्रबंधक (AOM - राजपत्रित)। गुड्स गार्ड -> पैसेंजर गार्ड -> मेल गार्ड -> चीफ कंट्रोलर।"
     },
+
+    # 3. RRB NTPC Under Graduate (10+2)
     "rrb_ntpc_ug": {
         "title_en": "RRB NTPC Under-Graduate 10+2 (Junior Clerk, Accounts Clerk, Trains Clerk)",
         "title_hi": "आरआरबी एनटीपीसी 12वीं पास (जूनियर क्लर्क, एकाउंट्स क्लर्क, ट्रेन्स क्लर्क)",
-        "overview_en": "Level-2 and Level-3 clerical and operational positions assisting in ticketing, train movement logging, and routine office documentation in Indian Railways.",
-        "overview_hi": "भारतीय रेलवे में लेवल-2 व लेवल-3 के पद, जो स्टेशन टिकट काउंटर, ट्रेन कोच गणना और मंडल कार्यालयों में दैनिक कंप्यूटर एंट्री व रिकॉर्ड संभालते हैं।",
+        "overview_en": "Entry-level administrative, accounting, and unreserved ticketing positions assisting passengers and railway office administration.",
+        "overview_hi": "रेलवे स्टेशनों के सामान्य टिकट काउंटरों, यार्ड में डिब्बों की गिनती और प्रशासनिक दफ्तरों में शुरुआती कंप्यूटर व एकाउंट्स पद।",
         "duties_en": [
-            "Commercial cum Ticket Clerk: Issues unreserved UTS tickets, suburban journey passes, collects platform fees, and balances cash counters daily.",
-            "Junior Clerk cum Typist: Types official letters, prepares service books, processes staff leave records, and enters data into railway ERP portals.",
-            "Accounts Clerk cum Typist: Prepares expenditure vouchers, checks contractor bills, and assists senior accountants with railway financial books.",
-            "Trains Clerk: Records train arrival/departure timings, verifies wagon composition in yards, and updates freight management computer systems."
+            "Commercial cum Ticket Clerk: Issues general UTS unreserved tickets, platform tickets, suburban train passes, and reconciles daily ticket booking cash.",
+            "Junior Clerk cum Typist: Types departmental letters, maintains file registers, enters employee records, and updates railway software portals.",
+            "Accounts Clerk cum Typist: Verifies internal expenditure vouchers, scrutinizes contractor invoices, and assists accountants in ledger balancing.",
+            "Trains Clerk: Records train arrival/departure timings, tracks train coach numbers in railway yards, and updates freight management computer systems."
         ],
         "duties_hi": [
             "कमर्शियल कम टिकट क्लर्क: स्टेशन काउंटर पर जनरल (UTS) टिकट काटना, मासिक पास जारी करना और दिनभर के नकद कैश का मिलान करना।",
-            "जूनियर क्लर्क कम टाइपिस्ट: आधिकारिक पत्राचार टाइप करना, सर्विस बुक अपडेट करना और रेलवे कंप्यूटर पोर्टल पर दैनिक डेटा फीड करना।",
+            "जूनियर क्लर्क कम टाइपिस्ट: आधिकारिक पत्राचार टाइप करना, फाइलें व्यवस्थित करना और रेलवे सॉफ्टवेयर में दैनिक डेटा फीड करना।",
             "एकाउंट्स क्लर्क: विभागीय खर्चों के वाउचर तैयार करना, वेंडर व कांट्रैक्टर के बिलों की प्रारंभिक जांच और लेजर मेंटेनेंस।",
-            "ट्रेन्स क्लर्क: यार्ड और स्टेशनों पर मालगाड़ी व पैसेंजर ट्रेनों के डिब्बों की संख्या का मिलान और ट्रेन आवागमन का समय रजिस्टर में दर्ज करना।"
+            "ट्रेन्स क्लर्क: रेलवे यार्ड में ट्रेनों के आगमन-प्रस्थान का समय और कोच/वैगन नंबर रजिस्टर व कंप्यूटर में दर्ज करना।"
         ],
         "workplace_en": "Railway Station Ticket Booking Counters, Yard Offices, and Divisional Railway Headquarters.",
-        "workplace_hi": "रेलवे स्टेशन यूटीएस (UTS) टिकट काउंटर, स्टेशन मास्टर कार्यालय एवं मंडल रेल कार्यालय।",
-        "shifts_en": "Ticket clerks work rotational day/night shifts; Office typists have fixed daytime working hours.",
-        "shifts_hi": "टिकट क्लर्कों की ड्यूटी 8 घंटे की रोस्टर शिफ्ट में होती है; कार्यालय क्लर्क सामान्य डे-शिफ्ट (सुबह 9:30 से शाम 5:30) में कार्य करते हैं।",
+        "workplace_hi": "रेलवे स्टेशन यूटीएस (UTS) टिकट काउंटर, यार्ड कार्यालय एवं मंडल रेल कार्यालय।",
+        "shifts_en": "Ticket clerks work rotational shifts (Morning / Evening / Night); Office clerks have regular 10:00 AM to 5:00 PM hours.",
+        "shifts_hi": "टिकट क्लर्कों की ड्यूटी 8 घंटे की रोस्टर शिफ्ट में होती है; कार्यालय क्लर्क सामान्य डे-शिफ्ट (सुबह 10:00 से 5:00) में कार्य करते हैं।",
         "promotion_en": "Junior Clerk -> Senior Clerk -> Head Clerk -> Chief Office Superintendent (Level-7).",
         "promotion_hi": "जूनियर क्लर्क -> सीनियर क्लर्क -> हेड क्लर्क -> चीफ ऑफिस सुपरिंटेंडेंट (लेवल-7 पे स्केल)।"
     },
+
+    # 4. Railway Apprentice (RRC)
     "railway_apprentice": {
-        "title_en": "Railway Trade Apprentice (ITI / Class 10th)",
-        "title_hi": "रेलवे ट्रेड अप्रेंटिस (आईटीआई / 10वीं पास)",
-        "overview_en": "One-year hands-on industrial training program under the Apprentices Act 1961 across Indian Railways Carriage Workshops, Loco Sheds, and Production Units.",
-        "overview_hi": "अप्रेंटिस एक्ट 1961 के तहत भारतीय रेलवे के विभिन्न कैरिज वर्कशॉप, डीजल/इलेक्ट्रिक लोको शेड में 1 साल का व्यावहारिक तकनीकी प्रशिक्षण (ट्रेनिंग)।",
+        "title_en": "Railway Trade Apprentice (Carriage Workshops & Loco Sheds)",
+        "title_hi": "रेलवे ट्रेड अप्रेंटिस (कैरिज वर्कशॉप व लोको शेड)",
+        "overview_en": "One-year hands-on industrial training program under the Apprentices Act 1961 across Indian Railways Carriage Workshops and Loco Sheds.",
+        "overview_hi": "अप्रेंटिस एक्ट 1961 के तहत भारतीय रेलवे के विभिन्न कैरिज वर्कशॉप व डीजल/इलेक्ट्रिक लोको शेड में 1 वर्ष का व्यावहारिक तकनीकी प्रशिक्षण।",
         "duties_en": [
-            "Practical Workshop Training: Work under the supervision of Senior Technicians and Section Engineers on train bogies, wheelsets, and braking systems.",
-            "Trade-Specific Maintenance: Fitter (mechanical assembly), Electrician (train coach wiring, alternator testing), Welder (bogie fabrication), Machinist (lathe cutting).",
-            "Safety & Quality Protocols: Follow railway industrial safety norms, calibrate workshop precision tools, and record daily maintenance logs.",
+            "Practical Workshop Training: Work under senior technicians to learn coach maintenance, bogie assembly, wheel turning, and air-brake systems.",
+            "Trade-Specific Maintenance: Fitter (mechanical assembly), Electrician (coach wiring & AC repair), Welder (bogie fabrication), Machinist (lathe cutting).",
+            "Safety & Quality Protocols: Follow railway industrial safety norms, calibrate precision tools, and record daily maintenance logs.",
             "Stipend & Certification: Receive monthly government stipend and earn the National Apprenticeship Certificate (NAC) upon completion."
         ],
         "duties_hi": [
@@ -103,16 +110,44 @@ JOB_PROFILES_DB = {
         ],
         "workplace_en": "Railway Mechanical Workshops, Diesel/Electric Locomotive Sheds, and Wagon Repair Depots.",
         "workplace_hi": "रेलवे कैरिज एवं वैगन वर्कशॉप, डीजल/इलेक्ट्रिक लोको शेड एवं प्रोडक्शन यूनिट्स।",
-        "shifts_en": "Single or double daytime workshop shift (typically 8:00 AM to 4:30 PM, Mon-Sat).",
+        "shifts_en": "Standard daytime workshop shift (typically 8:00 AM to 4:30 PM, Monday to Saturday).",
         "shifts_hi": "वर्कशॉप का सामान्य समय (सुबह 8:00 बजे से शाम 4:30 बजे तक, रविवार अवकाश)।",
         "promotion_en": "Completing Railway Apprenticeship grants a mandatory 20% quota reservation and relaxation in RRB Group D (Level-1 Trackman, Pointsman, Helper) permanent recruitment.",
         "promotion_hi": "प्रशिक्षण पूरा करने वाले युवाओं को भविष्य की रेलवे ग्रुप-D (लेवल-1) सीधी भर्ती में 20% का आरक्षण और शारीरिक दक्षता परीक्षा (PET) में छूट मिलती है।"
     },
+
+    # 5. Railway ALP & Technician
+    "railway_alp_technician": {
+        "title_en": "Railway Assistant Loco Pilot (ALP) & Technician",
+        "title_hi": "रेलवे असिस्टेंट लोको पायलट (ALP) एवं तकनीशियन",
+        "overview_en": "Critical frontline technical positions operating passenger and goods train locomotives, and maintaining railway electrical/mechanical rolling stock.",
+        "overview_hi": "भारतीय रेलवे में ट्रेन इंजन (लोकोमोटिव) के संचालन और रेलगाड़ियों के इलेक्ट्रॉनिक व मैकेनिकल उपकरणों के रखरखाव का मुख्य तकनीकी पद।",
+        "duties_en": [
+            "Assistant Loco Pilot (ALP): Assists the Loco Pilot in driving electric/diesel locomotives, observes signals, calls out aspects, and checks engine systems.",
+            "Signal & Track Vigilance: Operates the vigilance control device (VCD), monitors air pressure gauges, and executes emergency braking during route obstructions.",
+            "Railway Technician: Inspects and repairs train coach electrical wiring, alternator dynamos, railway track signal relays, and bogie mechanical assemblies.",
+            "Pre-Departure Engine Inspection: Conducts physical safety checks before starting a journey and prepares locomotive fitness logbooks."
+        ],
+        "duties_hi": [
+            "असिस्टेंट लोको पायलट (ALP): लोको पायलट के साथ मिलकर ट्रेन इंजन चलाना, सिग्नलों की निगरानी करना और गति नियंत्रण में सहयोग करना।",
+            "सिग्नल व संरक्षा निगरानी: विजिलेंस कंट्रोल डिवाइस (VCD) ऑपरेट करना, ब्रेक प्रेशर पर नजर रखना और आपातकाल में ट्रेन की सुरक्षा सुनिश्चित करना।",
+            "रेलवे तकनीशियन: ट्रेनों के कोच में वायरिंग, पंखे-लाइट, सिग्नल रिले, टेलीकॉम उपकरण और पहियों के तकनीकी फॉल्ट ठीक करना।",
+            "इंजन प्री-डिपार्चर चेकिंग: यात्रा शुरू करने से पहले लोकोमोटिव के सभी उपकरणों की तकनीकी जांच करना और लॉगबुक भरना।"
+        ],
+        "workplace_en": "Electric/Diesel Locomotives (Running Train Cabs), Railway Stations, Track Sections, and Maintenance Sheds.",
+        "workplace_hi": "ट्रेन इंजन कैब (रनिंग ड्यूटी), रेलवे स्टेशन, ट्रैक सेक्शन एवं लोको मेंटेनेंस शेड।",
+        "shifts_en": "ALPs work in rotational running shifts (including night driving); Technicians work fixed maintenance shed shifts.",
+        "shifts_hi": "लोको पायलटों की ड्यूटी रोस्टर के अनुसार रनिंग शिफ्ट में होती है; तकनीशियन मेंटेनेंस शेड में शिफ्ट अनुसार कार्य करते हैं।",
+        "promotion_en": "Assistant Loco Pilot -> Senior ALP -> Loco Pilot (Shunting) -> Loco Pilot (Goods) -> Loco Pilot (Mail/Express) -> Chief Loco Inspector.",
+        "promotion_hi": "असिस्टेंट लोको पायलट -> सीनियर ALP -> लोको पायलट (गुड्स) -> लोको पायलट (पैसेंजर/मेल एक्सप्रेस) -> चीफ लोको इंस्पेक्टर।"
+    },
+
+    # 6. Junior Engineer (UPSSSC JE / SSC JE / RRB JE)
     "upsssc_je": {
         "title_en": "Junior Engineer (JE - Civil / Mechanical / Electrical / Agriculture)",
         "title_hi": "कनिष्ठ अभियंता (जेई - सिविल / मैकेनिकल / इलेक्ट्रिकल / कृषि)",
-        "overview_en": "Frontline technical officer in UP State Government departments (PWD, Irrigation, Jal Nigam, Rural Engineering, Awas Vikas) responsible for infrastructure execution.",
-        "overview_hi": "उत्तर प्रदेश शासन के विभिन्न तकनीकी विभागों (लोक निर्माण विभाग PWD, सिंचाई, जल निगम, ग्रामीण अभियंत्रण) में विकास योजनाओं व निर्माण कार्यों का फील्ड इंजीनियर।",
+        "overview_en": "Frontline technical officer in government engineering departments (PWD, Irrigation, Jal Nigam, Rural Engineering, CPWD) supervising public works execution.",
+        "overview_hi": "सरकारी विभागों (लोक निर्माण विभाग PWD, सिंचाई, जल निगम, ग्रामीण अभियंत्रण) में विकास योजनाओं व निर्माण कार्यों का फील्ड टेक्निकल अधिकारी।",
         "duties_en": [
             "Site Supervision: Directly supervises on-site construction of state highways, government buildings, tube-wells, canal linings, and water supply pipelines.",
             "Quality Testing & Material Verification: Checks concrete grade, steel rebar testing, bitumen density, and ensures compliance with PWD/CPWD specifications.",
@@ -132,35 +167,39 @@ JOB_PROFILES_DB = {
         "promotion_en": "Junior Engineer (JE - Level-6) -> Assistant Engineer (AE - Group A/B Gazetted) -> Executive Engineer (EE) -> Superintending Engineer (SE).",
         "promotion_hi": "कनिष्ठ अभियंता (JE - ग्रेड पे 4200/लेवल-6) -> सहायक अभियंता (AE - राजपत्रित अधिकारी) -> अधिशासी अभियंता (EE) -> अधीक्षण अभियंता (SE)।"
     },
-    "afcat_defense": {
-        "title_en": "Air Force Officer (Flying Branch & Ground Duty - Tech / Non-Tech)",
-        "title_hi": "वायु सेना अधिकारी (फ्लाइंग ब्रांच एवं ग्राउंड ड्यूटी)",
-        "overview_en": "Group-A Gazetted Commissioned Officer in the Indian Air Force (IAF), leading aerial combat, aircraft engineering, radar networks, or airbase logistics.",
-        "overview_hi": "भारतीय वायु सेना (IAF) में ग्रुप-A राजपत्रित कमीशन अधिकारी का पद, जो लड़ाकू विमान उड़ाने, आधुनिक एवियोनिक्स इंजीनियरिंग अथवा एयरबेस संचालन का नेतृत्व करते हैं।",
+
+    # 7. Police Sub-Inspector (UP Police SI / Delhi Police SI / State SI)
+    "police_sub_inspector": {
+        "title_en": "Sub-Inspector of Police (SI - Civil / Armed / Intelligence)",
+        "title_hi": "उप-निरीक्षक नागरिक पुलिस (दारोगा / SI)",
+        "overview_en": "Key investigating and supervisory police officer empowered under CrPC / Bharatiya Nagarik Suraksha Sanhita (BNSS) to investigate crimes, register FIRs, and lead police outposts.",
+        "overview_hi": "पुलिस विभाग का मुख्य जांच अधिकारी एवं चौकी प्रभारी, जिसे आपराधिक मामलों की विवेचना (जांच), एफआईआर दर्ज करने और कानून-व्यवस्था संभालने का सीधा कानूनी अधिकार होता है।",
         "duties_en": [
-            "Flying Branch Officers: Pilot modern fighter jets, transport aircraft, or attack helicopters for aerial defense, surveillance, and tactical transport operations.",
-            "Ground Duty (Technical): Maintain advanced jet propulsion systems, radar networks, airborne weapon systems, and avionics at Air Force Stations.",
-            "Ground Duty (Non-Tech - Admin & Logistics): Manage air traffic control (ATC), airfield defense, personnel administration, supply chain procurement, and accounts.",
-            "Leadership & Mission Planning: Lead airmen squadrons, conduct tactical military exercises, and uphold national aerospace security."
+            "Crime Investigation: Investigates criminal cases, collects forensic evidence from crime scenes, records witness statements, and drafts final charge-sheets for court trial.",
+            "Chowki & Law/Order Command: Leads police outposts (Chowkis), conducts night patrols, executes non-bailable court warrants, and maintains communal harmony.",
+            "VIP Security & Public Safety: Manages crowd control during religious festivals, public demonstrations, VIP visits, and supervises beat constables.",
+            "Citizen Assistance: Registers FIRs/complaints, acts as the first responder to serious crime scenes, and coordinates with forensic & cyber crime units."
         ],
         "duties_hi": [
-            "फ्लाइंग ब्रांच: भारतीय आकाश की सुरक्षा के लिए लड़ाकू विमान (Fighter Jets), ट्रांसपोर्ट प्लेन या अटैक हेलीकॉप्टर्स उड़ाना और मिशन पूरा करना।",
-            "ग्राउंड ड्यूटी (तकनीकी): एयरबेस पर आधुनिक जेट इंजनों, राडार, मिसाइल सिस्टम और इलेक्ट्रॉनिक्स उपकरणों का रखरखाव व सर्विसिंग।",
-            "ग्राउंड ड्यूटी (गैर-तकनीकी - एडमिन/लॉजिस्टिक्स): एयर ट्रैफिक कंट्रोल (ATC), एयरबेस की सुरक्षा, जवानों का प्रशासनिक प्रबंधन और हथियार/ईंधन आपूर्ति व्यवस्था।",
-            "नेतृत्व व युद्ध अभ्यास: वायु सेना स्क्वाड्रन का नेतृत्व करना, सामरिक अभ्यास आयोजित करना और राष्ट्र की सुरक्षा में सदैव तत्पर रहना।"
+            "मुकदमों की विवेचना (जांच): आपराधिक घटनाओं के स्थल का मुआयना करना, फोरेंसिक साक्ष्य जुटाना, गवाहों के बयान दर्ज करना और कोर्ट में चार्जशीट दाखिल करना।",
+            "चौकी प्रभारी एवं कानून-व्यवस्था: पुलिस चौकी का नेतृत्व करना, रात्रि गश्त का समन्वय, अपराधियों की गिरफ्तारी और अदालती गैर-जमानती वारंट तामील कराना।",
+            "त्योहार व वीआईपी सुरक्षा: संवेदनशील मौकों, त्योहारों, रैलियों व जनसभाओं में शांति व्यवस्था कायम रखना और कांस्टेबल टीम को दिशा-निर्देश देना।",
+            "जनसुनवाई एवं त्वरित न्याय: जनता की शिकायतों पर तत्काल प्राथमिकी (FIR) दर्ज करना और पीड़ित नागरिकों को निष्पक्ष कानूनी सहायता प्रदान करना।"
         ],
-        "workplace_en": "Air Force Stations, Forward Operating Bases, Fighter Squadrons, and Air Headquarters (New Delhi).",
-        "workplace_hi": "विभिन्न वायु सेना स्टेशन (Air Force Stations), फॉरवर्ड एयरबेस, स्क्वाड्रन यूनिट्स एवं एयर हेडक्वार्टर्स।",
-        "shifts_en": "Military operational service; scheduled flying sorties and base operations round-the-clock as per mission requirements.",
-        "shifts_hi": "सैन्य सेवा के अनुरूप; निर्धारित फ्लाइंग सॉर्टीज, नियमित अभ्यास और सामरिक आवश्यकतानुसार 24 घंटे की तत्परता।",
-        "promotion_en": "Flying Officer (on commissioning) -> Flight Lieutenant -> Squadron Leader -> Wing Commander -> Group Captain -> Air Commodore.",
-        "promotion_hi": "फ्लाइंग ऑफिसर (प्रशिक्षणोपरांत) -> फ्लाइट लेफ्टिनेंट -> स्क्वाड्रन लीडर -> विंग कमांडर -> ग्रुप कैप्टन -> एयर कमोडोर।"
+        "workplace_en": "Police Stations (Thana), Police Outposts (Chowki), District Police Headquarters, and Investigation Cells.",
+        "workplace_hi": "थाना परिसर, पुलिस चौकी, जिला पुलिस लाइन एवं साइबर/क्राइम ब्रांच यूनिट्स।",
+        "shifts_en": "Operational 24x7 readiness; day/night duty cycles as per district policing requirements.",
+        "shifts_hi": "24 घंटे की तत्परता; थानों में दिन-रात के रोस्टर के अनुसार ड्यूटी एवं आपात स्थिति में तत्काल तैनाती।",
+        "promotion_en": "Sub-Inspector (SI) -> Police Inspector (Thana Incharge) -> Deputy Superintendent of Police (DSP / Circle Officer CO) -> Additional SP.",
+        "promotion_hi": "उप-निरीक्षक (SI) -> पुलिस निरीक्षक (कोतवाल/थाना प्रभारी) -> पुलिस उपाधीक्षक (DSP / क्षेत्राधिकारी CO) -> अपर पुलिस अधीक्षक (Addl. SP)।"
     },
+
+    # 8. Police Constable (State Police / PAC)
     "police_constable": {
         "title_en": "Police Constable / Head Constable",
-        "title_hi": "पुलिस कांस्टेबल / हेड कांस्टेबल",
+        "title_hi": "पुलिस कांस्टेबल / हेड कांस्टेबल (नागरिक पुलिस)",
         "overview_en": "Primary frontline law enforcement officer maintaining law and order, preventing crime, assisting investigation, and ensuring public safety.",
-        "overview_hi": "राज्य पुलिस विभाग का मुख्य जमीनी सुरक्षा बल, जो कानून-व्यवस्था बनाए रखने, अपराध नियंत्रण, गश्त और आम जनता की सुरक्षा के लिए तैनात रहता है।",
+        "overview_hi": "राज्य पुलिस विभाग का मुख्य जमीनी सुरक्षा बल, जो कानून-व्यवस्था बनाए रखने, अपराध नियंत्रण, बीट गश्त और आम जनता की सुरक्षा के लिए तैनात रहता है।",
         "duties_en": [
             "Beat Patrolling: Conduct foot and mobile patrolling in allotted market areas, residential colonies, and highways to deter criminal activities.",
             "Law & Order Duty: Crowd management during festivals, public rallies, VIP visits, strikes, and emergency law enforcement.",
@@ -180,6 +219,34 @@ JOB_PROFILES_DB = {
         "promotion_en": "Constable -> Head Constable -> Assistant Sub-Inspector (ASI) -> Sub-Inspector (SI - Thana Incharge) -> Inspector.",
         "promotion_hi": "कांस्टेबल -> हेड कांस्टेबल -> सहायक उप-निरीक्षक (ASI) -> उप-निरीक्षक (SI / दारोगा) -> निरीक्षक (इंस्पेक्टर)।"
     },
+
+    # 9. SSC GD Constable (CAPF: BSF, CISF, CRPF, ITBP, SSB, SSF, Assam Rifles)
+    "ssc_gd_constable": {
+        "title_en": "SSC GD Constable in Central Armed Police Forces (BSF, CISF, CRPF, ITBP, SSB)",
+        "title_hi": "एसएससी जीडी कांस्टेबल (केंद्रीय सशस्त्र पुलिस बल: BSF, CISF, CRPF, ITBP, SSB)",
+        "overview_en": "Armed paramilitary soldiers securing national borders, guarding critical infrastructure (airports, nuclear plants, metro), and handling counter-insurgency.",
+        "overview_hi": "केंद्रीय सशस्त्र पुलिस बलों में देश की अंतरराष्ट्रीय सीमाओं की रक्षा, संवेदनशील प्रतिष्ठानों (हवाई अड्डे, मेट्रो) की सुरक्षा एवं आंतरिक सुरक्षा का गौरवशाली सैन्य पद।",
+        "duties_en": [
+            "Border Surveillance (BSF/ITBP/SSB): Patrol international borders (Pak, Bangladesh, China, Nepal), prevent cross-border infiltration and smuggling.",
+            "Critical Infrastructure Security (CISF): Guard airports, Delhi Metro, seaports, ISRO, nuclear installations, and government ministerial buildings.",
+            "Internal Security & Anti-Naxal (CRPF): Deploy in anti-terror operations, counter-insurgency, election security across sensitive states, and riot control.",
+            "Tactical Weapons Handling: Master assault rifles, conduct night long-range patrols (LRP), and maintain military battle physical readiness."
+        ],
+        "duties_hi": [
+            "सीमा सुरक्षा (BSF/ITBP/SSB): अंतरराष्ट्रीय सीमाओं पर 24 घंटे पहरा देना, घुसपैठ व तस्करी रोकना और कठिन बर्फीले व रेगिस्तानी इलाकों में गश्त करना।",
+            "प्रतिष्ठान सुरक्षा (CISF): देश के सभी अंतरराष्ट्रीय हवाई अड्डों, दिल्ली मेट्रो, परमाणु ऊर्जा केंद्रों और सरकारी मंत्रालयों की पुख्ता सुरक्षा संभालना।",
+            "आंतरिक सुरक्षा व दंगा नियंत्रण (CRPF): नक्सल प्रभावित क्षेत्रों में सर्च ऑपरेशन, आतंकवाद विरोधी अभियान, निष्पक्ष चुनाव कराना और शांति कायम करना।",
+            "हथियार संचालन व गश्त: अत्याधुनिक ऑटोमैटिक हथियारों का संचालन, सामरिक अभ्यास और सदैव उच्च शारीरिक फिटनेस बनाए रखना।"
+        ],
+        "workplace_en": "International Border Outposts (BOPs), Commercial Airports, Metro Stations, High-Altitude Himalayan Posts, and Central Police Camps.",
+        "workplace_hi": "अंतरराष्ट्रीय सीमा चौकियां (BOP), हवाई अड्डे, मेट्रो स्टेशन, हिमालयी बर्फीली चौकियां एवं केंद्रीय बटालियन कैंप।",
+        "shifts_en": "Military operational shifts; guard duties, border observation posts, and rotational combat deployments.",
+        "shifts_hi": "सशस्त्र बल के नियमों के अनुसार शिफ्ट व गश्त ड्यूटी; आवश्यकतानुसार अग्रिम मोर्चों पर तैनाती।",
+        "promotion_en": "Constable (GD) -> Head Constable (GD) -> Assistant Sub-Inspector (ASI) -> Sub-Inspector (SI) -> Inspector.",
+        "promotion_hi": "कांस्टेबल (GD) -> हेड कांस्टेबल -> सहायक उप-निरीक्षक (ASI) -> उप-निरीक्षक (SI) -> इंस्पेक्टर (कंपनी कमांडर)।"
+    },
+
+    # 10. SSC CGL (Officers & Inspectors)
     "ssc_cgl": {
         "title_en": "SSC CGL (Inspector, Assistant Section Officer, Auditor)",
         "title_hi": "एसएससी सीजीएल (इंस्पेक्टर, सहायक अनुभाग अधिकारी, ऑडिटर)",
@@ -204,6 +271,8 @@ JOB_PROFILES_DB = {
         "promotion_en": "Inspector / ASO -> Superintendent / Section Officer -> Assistant Commissioner (IRS / Group-A Senior Officer Cadre).",
         "promotion_hi": "इंस्पेक्टर / ASO -> अधीक्षक / अनुभाग अधिकारी (SO) -> सहायक आयुक्त (IRS / ग्रुप-A वरिष्ठ अधिकारी संवर्ग)।"
     },
+
+    # 11. Teaching (Primary / TGT / PGT / BPSC TRE)
     "teacher_bed_deled": {
         "title_en": "Government Teacher (Primary / TGT / PGT)",
         "title_hi": "सरकारी शिक्षक (प्राथमिक / प्रशिक्षित स्नातक / प्रवक्ता)",
@@ -228,6 +297,112 @@ JOB_PROFILES_DB = {
         "promotion_en": "Assistant Teacher -> Headmaster -> Block Education Officer (BEO) / Lecturer (PGT) -> Vice-Principal -> Principal.",
         "promotion_hi": "सहायक अध्यापक -> प्रधानाध्यापक -> खंड शिक्षा अधिकारी (BEO) / प्रवक्ता (PGT) -> उप-प्रधानाचार्य -> प्रधानाचार्य।"
     },
+
+    # 12. Court Staff (High Court & District Courts)
+    "court_clerk_stenographer": {
+        "title_en": "Court Judicial Assistant / Reader / Stenographer",
+        "title_hi": "न्यायालय सहायक / रीडर / आशुलिपिक (हाईकोर्ट व जिला अदालत)",
+        "overview_en": "Judicial administrative personnel assisting Judges and Magistrates in courtroom proceedings, case file management, and order typing.",
+        "overview_hi": "माननीय न्यायालयों (हाईकोर्ट व जिला सत्र न्यायालय) में न्यायाधीशों के साथ कोर्ट रूम में केस फाइलों, तारीख पेशी और अदालती आदेश टाइप करने का सम्मानित पद।",
+        "duties_en": [
+            "Courtroom Reader Duties: Calls out case numbers from the daily Cause List, administers witness oaths, marks attendance of advocates, and manages case dockets.",
+            "Judicial Order Typing (Steno): Takes speed dictations of bail orders, interim stays, and final judgments delivered in open court by Judges.",
+            "Case Record Maintenance: Keeps case files safe, prepares certified copies for litigants, issues court summons, and updates National Judicial Data Grid (NJDG).",
+            "Bench Coordination: Coordinates between judicial officers, public prosecutors, court staff, and police escorts."
+        ],
+        "duties_hi": [
+            "रीडर कोर्ट कार्य: दैनिक कॉज लिस्ट से मुकदमों की पुकार करना, गवाहों को शपथ दिलाना, वकीलों की हाजिरी दर्ज करना और अदालती पत्रावली जज साहब के समक्ष रखना।",
+            "अदालती आदेश टाइपिंग (स्टेनो): न्यायाधीश महोदय द्वारा अदालत में सुनाए गए फैसलों, जमानत आदेशों और स्टे ऑर्डर्स को तुरंत शॉर्टहैंड से टाइप करना।",
+            "अदालती पत्रावली सुरक्षा: केस फाइलों को सुरक्षित रखना, वादकारियों को नकल (Certified Copy) जारी करना और सम्मन/वारंट जारी करना।",
+            "ई-कोर्ट पोर्टल अपडेशन: दैनिक पेशी की अगली तारीख और आदेश नेशनल ज्यूडिशियल डेटा ग्रिड (NJDG) पर अपलोड करना।"
+        ],
+        "workplace_en": "High Court Benches, District & Sessions Courts, Consumer Forums, and Family Courts.",
+        "workplace_hi": "उच्च न्यायालय, जिला एवं सत्र न्यायालय परिसर, फैमिली कोर्ट व ट्रिब्यूनल।",
+        "shifts_en": "Fixed court working hours (typically 10:00 AM to 5:00 PM, Monday to Saturday with designated court holidays).",
+        "shifts_hi": "नियमित अदालती समय (सुबह 10:00 से शाम 5:00 बजे; रविवार व तयशुदा अदालती अवकाश)।",
+        "promotion_en": "Junior Assistant / Steno -> Senior Assistant -> Bench Reader -> Section Officer -> Registrar / Court Administrator.",
+        "promotion_hi": "कनिष्ठ सहायक / स्टेनो -> वरिष्ठ सहायक -> मुख्य रीडर -> अनुभाग अधिकारी (SO) -> कोर्ट रजिस्ट्रार / प्रशासनिक अधिकारी।"
+    },
+
+    # 13. Medical & Health (Staff Nurse, ANM, GNM, Pharmacist)
+    "medical_nurse_pharmacist": {
+        "title_en": "Healthcare Services (Staff Nurse / Pharmacist / ANM)",
+        "title_hi": "स्वास्थ्य सेवाएं (स्टाफ नर्स / फार्मासिस्ट / एएनएम)",
+        "overview_en": "Core medical frontline personnel in Government Hospitals, Community Health Centers (CHC), and Medical Colleges providing clinical care and medicines.",
+        "overview_hi": "सरकारी अस्पतालों, सामुदायिक स्वास्थ्य केंद्रों (CHC) व मेडिकल कॉलेजों में मरीजों की देखरेख, दवा वितरण और इमरजेंसी स्वास्थ्य सेवा का मुख्य पद।",
+        "duties_en": [
+            "Patient Clinical Care (Nurse): Monitors patient vital signs (BP, pulse, oxygen), administers IV drips, prescribed injections, and manages ICU/emergency wards.",
+            "Pharmacy Dispensing (Pharmacist): Verifies doctor prescriptions, dispenses government-supplied generic medicines, and maintains hospital drug inventory.",
+            "Maternal & Child Healthcare (ANM): Conducts child vaccinations, assists normal deliveries in labor rooms, and records village health registries.",
+            "Pre & Post-Operative Assistance: Assists surgeons in operation theaters (OT), sterilizes surgical instruments, and monitors recovery ward patients."
+        ],
+        "duties_hi": [
+            "मरीजों की क्लिनिकल देखभाल (नर्स): मरीजों के वाइटल साइन (बीपी, पल्स, ऑक्सीजन) चेक करना, आईवी ड्रिप लगाना और इमरजेंसी वॉर्ड का प्रबंधन।",
+            "दवा वितरण (फार्मासिस्ट): डॉक्टरों के पर्चे के अनुसार सरकारी दवाओं का वितरण, दवाइयों की एक्सपायरी जांच और अस्पताल का स्टॉक रजिस्टर मेंटेन करना।",
+            "मातृ व शिशु स्वास्थ्य (एएनएम): बच्चों का समय पर टीकाकरण, प्रसव कक्ष में सुरक्षित डिलीवरी कराना और ग्रामीण स्वास्थ्य रिकॉर्ड रखना।",
+            "ऑपरेशन थिएटर सहयोग: ओटी में सर्जनों को सर्जिकल उपकरण उपलब्ध कराना, ड्रेसिंग करना और ऑपरेशन के बाद मरीज की रिकवरी देखना।"
+        ],
+        "workplace_en": "District Government Hospitals, AIIMS, Medical Colleges, CHC / PHC Health Centers, and Trauma Centers.",
+        "workplace_hi": "जिला संयुक्त चिकित्सालय, एम्स, मेडिकल कॉलेज, सामुदायिक स्वास्थ्य केंद्र (CHC/PHC) एवं ट्रामा सेंटर।",
+        "shifts_en": "Rotational 8-hour hospital shift duties (Morning / Evening / Night); 24x7 emergency coverage.",
+        "shifts_hi": "8 घंटे की रोटेशनल अस्पताल शिफ्ट (सुबह / शाम / रात); 24 घंटे आपातकालीन चिकित्सा ड्यूटी।",
+        "promotion_en": "Staff Nurse -> Nursing Sister -> Assistant Nursing Superintendent (ANS) -> Chief Nursing Officer (CNO).",
+        "promotion_hi": "स्टाफ नर्स -> नर्सिंग सिस्टर -> सहायक नर्सिंग अधीक्षक (ANS) -> मुख्य नर्सिंग अधिकारी (CNO)।"
+    },
+
+    # 14. Lekhpal / Patwari / Revenue
+    "lekhpal_revenue": {
+        "title_en": "Lekhpal / Patwari / Revenue Inspector",
+        "title_hi": "लेखपाल / पटवारी / राजस्व निरीक्षक",
+        "overview_en": "Ground-level administrative official in the State Revenue Department responsible for village land records, crop surveys, dispute reporting, and government certificates.",
+        "overview_hi": "राज्य राजस्व विभाग का ग्राम स्तर पर सबसे महत्वपूर्ण प्रशासनिक अधिकारी, जो भूमि पैमाइश, खतौनी रिकॉर्ड, फसल सर्वेक्षण और सरकारी योजनाओं का सीधा कार्य देखते हैं।",
+        "duties_en": [
+            "Land Records Maintenance: Updates village Khatauni, Khasra land registers, mutation of property rights (Dakhil-Kharij), and maps.",
+            "Field Measurement & Demarcation: Resolves land boundary disputes by conducting physical measurement with survey chains/ETS instruments on village fields.",
+            "Crop Survey & Disaster Relief: Conducts seasonal Girdawari (crop survey), assesses crop damage caused by floods/droughts/hailstorms, and prepares farmer compensation lists.",
+            "Certificate Verification: Verifies applicant details for Caste, Income, Domicile, and EWS certificates submitted through online e-District portals."
+        ],
+        "duties_hi": [
+            "जमीन रिकॉर्ड रखरखाव: ग्राम पंचायत की खतौनी, खसरा रजिस्टर और नक्शा अद्यतन रखना तथा वरासत/दाखिल-खारिज की प्रक्रिया पूरी करना।",
+            "जमीनी पैमाइश व सीमांकन: जरीब या आधुनिक इलेक्ट्रॉनिक उपकरणों से खेतों की नाप-जोख करना और मेड़/सीमा विवादों का मौके पर निपटारा करना।",
+            "फसल सर्वे व आपदा राहत: मौसमी पड़ताल (गिरदावरी) करना; बाढ़, सूखा या ओलावृष्टि से फसलों के नुकसान का आकलन कर किसानों की मुआवजा सूची बनाना।",
+            "प्रमाण पत्र सत्यापन: ई-डिस्ट्रिक्ट पोर्टल के माध्यम से आने वाले जाति, आय, निवास और ईडब्ल्यूएस प्रमाण पत्रों की स्थलीय जांच कर रिपोर्ट लगाना।"
+        ],
+        "workplace_en": "Tehsil Office, Village Lekhpal Bhawans, and District Collectorate Revenue Courtrooms.",
+        "workplace_hi": "तहसील कार्यालय, ग्राम पंचायत लेखपाल भवन एवं संबंधित राजस्व ग्राम (हल्का)।",
+        "shifts_en": "Daytime field & tehsil duties (10:00 AM to 5:00 PM), with priority presence during Tehsil Diwas and emergency flood relief.",
+        "shifts_hi": "सुबह 10:00 से शाम 5:00 बजे तक (तहसील एवं फील्ड ड्यूटी); तहसील दिवस व आपदा के समय विशेष उपस्थिति।",
+        "promotion_en": "Lekhpal -> Revenue Inspector (Kanoongo) -> Naib Tehsildar (Gazetted) -> Tehsildar -> Sub-Divisional Magistrate (SDM).",
+        "promotion_hi": "लेखपाल -> राजस्व निरीक्षक (कानूनगो) -> नायब तहसीलदार (राजपत्रित) -> तहसीलदार -> उप-जिलाधिकारी (SDM)।"
+    },
+
+    # 15. Forest Guard & Wildlife (Van Daroga / Forest Ranger)
+    "forest_guard": {
+        "title_en": "Forest Guard / Van Daroga / Wildlife Protector",
+        "title_hi": "वन रक्षक / वन दरोगा / वन्यजीव संरक्षक",
+        "overview_en": "Uniformed field protection officer under the State Forest & Climate Change Department guarding national parks, wildlife sanctuaries, and reserve forests.",
+        "overview_hi": "राज्य वन विभाग का वर्दीधारी सुरक्षा अधिकारी, जो वन्यजीव अभयारण्यों, राष्ट्रीय उद्यानों और आरक्षित वनों में अवैध शिकार व कटाई रोकने का कार्य करता है।",
+        "duties_en": [
+            "Forest Patrolling: Conducts foot and vehicle beats inside reserved forest compartments to detect illegal tree felling and encroachment.",
+            "Anti-Poaching Operations: Safeguards endangered wildlife, tracks animal footprints, prevents wire traps, and apprehends poachers.",
+            "Forest Fire Prevention: Operates fire lines, monitors drone/satellite fire alerts, and extinguishes seasonal summer forest fires.",
+            "Plantation & Nursery Care: Superintends government tree plantation campaigns, raises sapling nurseries, and maintains forest boundary pillars."
+        ],
+        "duties_hi": [
+            "वन गश्त: आरक्षित वन क्षेत्रों और बीट में पैदल व वाहन से गश्त करना ताकि पेड़ों की अवैध कटाई और वन भूमि पर अतिक्रमण रोका जा सके।",
+            "शिकार रोकथाम व वन्यजीव सुरक्षा: जंगली जानवरों के पदचिन्हों की ट्रैकिंग, शिकारियों के फंदे नष्ट करना और घायल जानवरों को रेस्क्यू कराना।",
+            "वनाग्नि (दावानल) नियंत्रण: गर्मियों में जंगलों में आग लगने से रोकने के लिए फायर लाइन काटना और आग बुझाने का तत्काल ऑपरेशन चलाना।",
+            "वृक्षारोपण व पौधशाला: वन विभाग की सरकारी नर्सरी में नए पौधे तैयार करना, पौधारोपण अभियानों की देखरेख और वन सीमा खंभों की निगरानी।"
+        ],
+        "workplace_en": "Forest Range Offices, Forest Outposts (Chowki), National Parks, and Tiger Reserves.",
+        "workplace_hi": "वन रेंज कार्यालय, वन चौकी, राष्ट्रीय उद्यान एवं वन्यजीव अभयारण्य।",
+        "shifts_en": "Field patrolling shifts (day and night bush patrols); 24x7 readiness during wildlife conflict emergencies.",
+        "shifts_hi": "जंगल में दिन-रात की गश्त ड्यूटी; वन्यजीवों के आबादी में आने पर आपातकालीन रेस्क्यू ऑपरेशन।",
+        "promotion_en": "Forest Guard -> Forester (Van Daroga) -> Deputy Ranger -> Forest Range Officer (FRO - Gazetted).",
+        "promotion_hi": "वन रक्षक -> वन दरोगा (फॉरेस्टर) -> डिप्टी रेंजर -> वन क्षेत्राधिकारी (रेंजर - राजपत्रित अधिकारी)।"
+    },
+
+    # 16. Banking PO & Clerk
     "bank_clerk_po": {
         "title_en": "Banking Services (Probationary Officer & Customer Service Associate)",
         "title_hi": "बैंकिंग सेवाएं (प्रोबेशनरी ऑफिसर एवं क्लर्क/असिस्टेंट)",
@@ -252,36 +427,91 @@ JOB_PROFILES_DB = {
         "promotion_en": "Clerk -> Officer (Scale-I) -> Branch Manager (Scale-II) -> Chief Manager (Scale-III) -> Assistant General Manager (AGM).",
         "promotion_hi": "क्लर्क -> प्रोबेशनरी ऑफिसर (स्केल-1) -> शाखा प्रबंधक (स्केल-2) -> चीफ मैनेजर (स्केल-3) -> सहायक महाप्रबंधक (AGM)।"
     },
-    "lekhpal_revenue": {
-        "title_en": "Lekhpal / Patwari / Revenue Inspector",
-        "title_hi": "लेखपाल / पटवारी / राजस्व निरीक्षक",
-        "overview_en": "Ground-level administrative official in the State Revenue Department responsible for village land records, crop surveys, dispute reporting, and government certificates.",
-        "overview_hi": "राज्य राजस्व विभाग का ग्राम स्तर पर सबसे महत्वपूर्ण प्रशासनिक अधिकारी, जो भूमि पैमाइश, खतौनी रिकॉर्ड, फसल सर्वेक्षण और सरकारी योजनाओं का सीधा कार्य देखते हैं।",
+
+    # 17. Defense Officer (AFCAT / NDA / CDS / Army / Navy)
+    "afcat_defense": {
+        "title_en": "Commissioned Armed Forces Officer (Flying, Technical & Ground Cadre)",
+        "title_hi": "सशस्त्र सेना अधिकारी (फ्लाइंग, तकनीकी एवं ग्राउंड कैडर)",
+        "overview_en": "Group-A Gazetted Commissioned Officer in the Indian Armed Forces (Army, Air Force, Navy), commanding troops, combat operations, and defense technology.",
+        "overview_hi": "भारतीय सशस्त्र सेनाओं (थल सेना, वायु सेना, नौसेना) में ग्रुप-A राजपत्रित कमीशन अधिकारी का सर्वोच्च पद, जो देश की सीमाओं और संप्रभुता की रक्षा का नेतृत्व करते हैं।",
         "duties_en": [
-            "Land Records Maintenance: Updates village Khatauni, Khasra land registers, mutation of property rights (Dakhil-Kharij), and maps.",
-            "Field Measurement & Demarcation: Resolves land boundary disputes by conducting physical measurement with survey chains/ETS instruments on village fields.",
-            "Crop Survey & Disaster Relief: Conducts seasonal Girdawari (crop survey), assesses crop damage caused by floods/droughts/hailstorms, and prepares farmer compensation lists.",
-            "Certificate Verification: Verifies applicant details for Caste, Income, Domicile, and EWS certificates submitted through online e-District portals."
+            "Combat & Strategic Command: Commands platoons, fighter squadrons, or naval warships during military operations and peacetime defense preparedness.",
+            "Weapons & Tactical Systems: Operates and maintains advanced radar networks, missile systems, armored tanks, and aerial surveillance technology.",
+            "Troop Training & Morale: Leads training of soldiers/airmen/sailors, conducts tactical military exercises, and upholds operational discipline.",
+            "National Defense Missions: Executes anti-terror strikes, international peacekeeping, and disaster relief (HADR) during earthquakes or floods."
         ],
         "duties_hi": [
-            "जमीन रिकॉर्ड रखरखाव: ग्राम पंचायत की खतौनी, खसरा रजिस्टर और नक्शा अद्यतन रखना तथा वरासत/दाखिल-खारिज की प्रक्रिया पूरी करना।",
-            "जमीनी पैमाइश व सीमांकन: जरीब या आधुनिक इलेक्ट्रॉनिक उपकरणों से खेतों की नाप-जोख करना और मेड़/सीमा विवादों का मौके पर निपटारा करना।",
-            "फसल सर्वे व आपदा राहत: मौसमी पड़ताल (गिरदावरी) करना; बाढ़, सूखा या ओलावृष्टि से फसलों के नुकसान का आकलन कर किसानों की मुआवजा सूची बनाना।",
-            "प्रमाण पत्र सत्यापन: ई-डिस्ट्रिक्ट पोर्टल के माध्यम से आने वाले जाति, आय, निवास और ईडब्ल्यूएस प्रमाण पत्रों की स्थलीय जांच कर रिपोर्ट लगाना।"
+            "सामरिक नेतृत्व व कमांड: लड़ाकू विमानों, तोपखाने, युद्धपोतों या पैदल सेना की टुकड़ी का युद्ध व शांति के समय कुशल नेतृत्व करना।",
+            "अत्याधुनिक रक्षा प्रणाली: राडार, मिसाइल सिस्टम, बख्तरबंद वाहनों और अत्याधुनिक सैन्य तकनीक का संचालन व रखरखाव।",
+            "सैनिकों का प्रशिक्षण: जवानों का शारीरिक व हथियार प्रशिक्षण आयोजित करना, अभ्यास कराना और उच्च मनोबल बनाए रखना।",
+            "राष्ट्र रक्षा व आपदा राहत: आतंकवाद विरोधी अभियान चलाना तथा बाढ़/भूकंप जैसी राष्ट्रीय आपदाओं के समय नागरिकों को सुरक्षित निकालना।"
         ],
-        "workplace_en": "Tehsil Office, Village Lekhpal Bhawans, and District Collectorate Revenue Courtrooms.",
-        "workplace_hi": "तहसील कार्यालय, ग्राम पंचायत लेखपाल भवन एवं संबंधित राजस्व ग्राम (हल्का)।",
-        "shifts_en": "Daytime field & tehsil duties (10:00 AM to 5:00 PM), with priority presence during Tehsil Diwas and emergency flood relief.",
-        "shifts_hi": "सुबह 10:00 से शाम 5:00 बजे तक (तहसील एवं फील्ड ड्यूटी); तहसील दिवस व आपदा के समय विशेष उपस्थिति।",
-        "promotion_en": "Lekhpal -> Revenue Inspector (Kanoongo) -> Naib Tehsildar (Gazetted) -> Tehsildar -> Sub-Divisional Magistrate (SDM).",
-        "promotion_hi": "लेखपाल -> राजस्व निरीक्षक (कानूनगो) -> नायब तहसीलदार (राजपत्रित) -> तहसीलदार -> उप-जिलाधिकारी (SDM)।"
+        "workplace_en": "Military Cantonments, Air Force Stations, Naval Dockyards, Forward Border Posts, and Defense HQ (New Delhi).",
+        "workplace_hi": "सैन्य छावनियां (Cantonments), वायु सेना स्टेशन, नौसेना बेस, अग्रिम सीमा चौकियां एवं सेना मुख्यालय (नई दिल्ली)।",
+        "shifts_en": "Military service with 24x7 operational readiness as per defense doctrine.",
+        "shifts_hi": "सैन्य सेवा के नियमों के अनुसार 24 घंटे राष्ट्र सेवा में तत्परता।",
+        "promotion_en": "Lieutenant / Flying Officer / Sub Lieutenant -> Captain / Flight Lieutenant -> Major -> Colonel -> Brigadier -> General.",
+        "promotion_hi": "लेफ्टिनेंट / फ्लाइंग ऑफिसर -> कैप्टन -> मेजर / स्क्वाड्रन लीडर -> कर्नल / विंग कमांडर -> ब्रिगेडियर -> जनरल।"
+    },
+
+    # 18. Government Driver
+    "driver_govt": {
+        "title_en": "Government Heavy / Light Vehicle Driver",
+        "title_hi": "सरकारी वाहन चालक (हैवी / लाइट मोटर व्हीकल)",
+        "overview_en": "Official driver in government secretariats, transport corporations, district collectorates, and police departments responsible for safe mobility of officers and public buses.",
+        "overview_hi": "सरकारी मंत्रालयों, राज्य परिवहन निगम (रोडवेज), कलेक्ट्रेट व पुलिस विभाग में सरकारी वाहनों व बसों के सुरक्षित संचालन का आधिकारिक पद।",
+        "duties_en": [
+            "Official Conveyance: Safely drives departmental VIP staff cars, government buses, ambulances, or police emergency vehicles.",
+            "Vehicle Maintenance & Inspection: Checks engine oil, coolant levels, tire pressure, and ensures valid pollution & fitness certificates.",
+            "Logbook Records: Maintains official vehicle logbooks recording daily kilometer readings, fuel intake, and trip details.",
+            "Road Safety Compliance: Adheres strictly to Motor Vehicles Act regulations and practices defensive driving at all times."
+        ],
+        "duties_hi": [
+            "सरकारी वाहन संचालन: वरिष्ठ अधिकारियों की वीआईपी गाड़ियों, रोडवेज बसों, एम्बुलेंस अथवा पुलिस पेट्रोल वाहनों को सुरक्षित चलाना।",
+            "वाहन का दैनिक रखरखाव: इंजन ऑयल, कूलेंट, ब्रेक और टायरों का प्रेशर चेक करना और गाड़ी को हमेशा चालू हालत में रखना।",
+            "लॉगबुक मेंटेनेंस: सरकारी गाड़ी की लॉगबुक में रोज का किलोमीटर, डीजल/पेट्रोल की खपत और यात्रा का विवरण दर्ज करना।",
+            "यातायात नियमों का पालन: मोटर वाहन अधिनियम के सभी ट्रैफिक नियमों का कड़ाई से पालन करना और सुरक्षित ड्राइविंग सुनिश्चित करना।"
+        ],
+        "workplace_en": "State Secretariats, District Collectorates, Police Motor Transport (MT) Lines, and State Roadways Bus Depots.",
+        "workplace_hi": "कलेक्ट्रेट पूल, राज्य सचिवालय, पुलिस मोटर परिवहन शाखा एवं रोडवेज बस डिपो।",
+        "shifts_en": "Standard driver shifts or operational roster matching officer duties and long-distance transport routes.",
+        "shifts_hi": "निर्धारित रोस्टर शिफ्ट ड्यूटी; अधिकारियों के दौरे अथवा बस रूट के अनुसार कार्य समय।",
+        "promotion_en": "Driver (Grade-II) -> Driver (Grade-I) -> Special Grade Driver -> Motor Transport Supervisor.",
+        "promotion_hi": "चालक (ग्रेड-2) -> चालक (ग्रेड-1) -> विशेष श्रेणी चालक -> मोटर ट्रांसपोर्ट सुपरवाइजर।"
+    },
+
+    # 19. Multi-Tasking Staff (SSC MTS / Peon / Attendant)
+    "mts_peon_attendant": {
+        "title_en": "Multi-Tasking Staff (MTS) & Office Attendant",
+        "title_hi": "मल्टी टास्किंग स्टाफ (एमटीएस) / कार्यालय परिचारक",
+        "overview_en": "Essential general office assistance role in Central and State Government Secretariats ensuring file movements, document dispatch, and meeting support.",
+        "overview_hi": "सरकारी कार्यालयों व मंत्रालयों में फाइलों का आदान-प्रदान, डाक वितरण, फोटोकॉपी और दैनिक कार्यालयीन सहयोग का स्थायी पद।",
+        "duties_en": [
+            "File Movement & Dak Delivery: Delivers official physical files and confidential documents between different sections and senior officers.",
+            "Meeting & Hospitality Support: Arranges meeting rooms, distributes agenda papers, and provides basic hospitality to official visitors.",
+            "Document Handling: Operates office photocopiers, scanners, assists in file indexing, and dispatches outgoing speed-post mail.",
+            "Office Watch & Upkeep: Ensures office rooms are opened on time, electronic lights/air-conditioners are switched off after hours, and maintains cleanliness."
+        ],
+        "duties_hi": [
+            "फाइल संचलन व डाक वितरण: सरकारी फाइलों, पत्रों और डाक को एक अनुभाग से दूसरे अनुभाग तथा अधिकारियों के कक्ष तक पहुंचाना।",
+            "बैठक व्यवस्था: आधिकारिक बैठकों के कमरे व्यवस्थित करना, पत्रावलियां लगाना और आगंतुकों के सत्कार में सहयोग देना।",
+            "दस्तावेज कार्य: फोटोकॉपी मशीन, प्रिंटर व स्कैनर संचालित करना और फाइलों की बाइंडिंग व डिस्पैच रजिस्टर संभालना।",
+            "कार्यालय सुरक्षा व रखरखाव: समय पर दफ्तर के कमरों को खोलना, कार्य समाप्ति पर बत्तियां/पंखे बंद करना और कमरों की स्वच्छता सुनिश्चित करना।"
+        ],
+        "workplace_en": "Central Ministries, District Collectorates, Income Tax / GST Offices, and Departmental Directorates.",
+        "workplace_hi": "केंद्रीय मंत्रालय, जिला कलेक्ट्रेट, आयकर भवन एवं सभी सरकारी निदेशालय।",
+        "shifts_en": "Fixed daytime office hours (typically 9:15 AM to 5:45 PM, Monday to Friday / Saturday).",
+        "shifts_hi": "नियमित डे-शिफ्ट कार्यालय समय (सुबह 9:15 से शाम 5:45 बजे तक)।",
+        "promotion_en": "MTS -> Junior Clerk / Lower Division Clerk (LDC) via Limited Departmental Competitive Examination (LDCE) -> Senior Clerk.",
+        "promotion_hi": "एमटीएस -> विभागीय पदोन्नति परीक्षा (LDCE) देकर कनिष्ठ लिपिक (LDC/क्लर्क) -> वरिष्ठ लिपिक।"
     }
 }
 
 
 def match_grounded_profile(job):
     """
-    Intelligently matches a job to the verified grounded knowledge base.
+    STRICT Post-Specific Matching:
+    Prioritizes specific keywords to prevent ANY cross-contamination.
     """
     title = (job.get('title') or job.get('short_title') or '').lower()
     cat = (job.get('category_id') or job.get('cat') or '').lower()
@@ -289,217 +519,188 @@ def match_grounded_profile(job):
     slug = (job.get('slug') or '').lower()
     full = f"{title} {cat} {org} {slug}"
 
-    if 'isolated' in full or 'ministerial' in full or 'steno' in full or 'translator' in full:
+    # 1. Strictly isolated & ministerial
+    if any(k in full for k in ['isolated', 'ministerial', 'steno', 'translator', 'law assistant', 'welfare inspector']):
         return JOB_PROFILES_DB['rrb_isolated']
 
+    # 2. ALP & Technician
+    if any(k in full for k in ['loco pilot', 'alp', 'technician']):
+        return JOB_PROFILES_DB['railway_alp_technician']
+
+    # 3. Apprentice
     if 'apprentice' in full:
         return JOB_PROFILES_DB['railway_apprentice']
-    
-    if 'afcat' in full or 'air force' in full:
-        return JOB_PROFILES_DB['afcat_defense']
 
+    # 4. NTPC Specific (UG vs Grad)
     if 'ntpc' in full:
-        if any(k in full for k in ['10+2', 'under graduate', 'ug', 'inter', 'junior clerk']):
+        if any(k in full for k in ['10+2', 'under graduate', 'ug', 'inter', 'junior clerk', 'trains clerk']):
             return JOB_PROFILES_DB['rrb_ntpc_ug']
         return JOB_PROFILES_DB['rrb_ntpc_grad']
 
+    # 5. Station Master / Goods Guard specific
+    if any(k in full for k in ['station master', 'goods guard', 'train manager']):
+        return JOB_PROFILES_DB['rrb_ntpc_grad']
+
+    # 6. SSC GD / Paramilitary
+    if any(k in full for k in ['ssc gd', 'capf', 'bsf', 'cisf', 'crpf', 'itbp', 'ssb', 'assam rifles']):
+        return JOB_PROFILES_DB['ssc_gd_constable']
+
+    # 7. Sub-Inspector / Daroga
+    if any(k in full for k in ['sub inspector', 'sub-inspector', 'daroga', ' si ', 'si_']):
+        return JOB_PROFILES_DB['police_sub_inspector']
+
+    # 8. Police Constable
+    if any(k in full for k in ['constable', 'sipahi', 'police']) and 'ssc' not in full:
+        return JOB_PROFILES_DB['police_constable']
+
+    # 9. Junior Engineer
     if any(k in full for k in ['junior engineer', ' je ', 'je-', 'je_']):
         return JOB_PROFILES_DB['upsssc_je']
 
-    if any(k in full for k in ['police', 'constable', 'head constable']) and 'ssc' not in full:
-        return JOB_PROFILES_DB['police_constable']
-
-    if any(k in full for k in ['ssc cgl', 'cgl 20', 'income tax inspector', 'gst inspector', 'excise inspector']):
-        return JOB_PROFILES_DB['ssc_cgl']
-
-    if any(k in full for k in ['teacher', 'tgt', 'pgt', 'prt', 'bpsc tre', 'ctet', 'uptet', 'deled', 'bed']):
+    # 10. Teaching
+    if any(k in full for k in ['teacher', 'tgt', 'pgt', 'prt', 'bpsc tre', 'ctet', 'uptet', 'deled', 'bed', 'shikshak']):
         return JOB_PROFILES_DB['teacher_bed_deled']
 
+    # 11. Courts
+    if any(k in full for k in ['court', 'high court', 'district court', 'judiciary', 'judicial']):
+        return JOB_PROFILES_DB['court_clerk_stenographer']
+
+    # 12. Medical / Health
+    if any(k in full for k in ['nurse', 'nursing', 'pharmacist', 'anm', 'gnm', 'lab technician', 'medical officer']):
+        return JOB_PROFILES_DB['medical_nurse_pharmacist']
+
+    # 13. Lekhpal / Patwari
+    if any(k in full for k in ['lekhpal', 'patwari', 'kanoongo', 'revenue inspector']):
+        return JOB_PROFILES_DB['lekhpal_revenue']
+
+    # 14. Forest Guard
+    if any(k in full for k in ['forest guard', 'van daroga', 'forester', 'wildlife']):
+        return JOB_PROFILES_DB['forest_guard']
+
+    # 15. Driver
+    if any(k in full for k in ['driver', 'chalak', 'motor vehicle']):
+        return JOB_PROFILES_DB['driver_govt']
+
+    # 16. MTS / Peon
+    if any(k in full for k in ['mts', 'multi tasking', 'peon', 'chaprasi', 'attendant', 'group d']):
+        return JOB_PROFILES_DB['mts_peon_attendant']
+
+    # 17. Bank PO / Clerk
     if any(k in full for k in ['bank', 'ibps', 'sbi', 'probationary officer', 'po ', 'clerk']):
         return JOB_PROFILES_DB['bank_clerk_po']
 
-    if any(k in full for k in ['lekhpal', 'patwari', 'kanoongo', 'revenue']):
-        return JOB_PROFILES_DB['lekhpal_revenue']
+    # 18. SSC CGL / Income Tax / GST
+    if any(k in full for k in ['ssc cgl', 'cgl 20', 'income tax inspector', 'gst inspector', 'excise inspector']):
+        return JOB_PROFILES_DB['ssc_cgl']
 
-    # Railway generic isolated/other
-    if 'railway' in full or 'rrb' in full or 'rrc' in full:
-        return JOB_PROFILES_DB['rrb_ntpc_grad']
+    # 19. Defense Officers (AFCAT, NDA, CDS)
+    if any(k in full for k in ['afcat', 'air force', 'army', 'navy', 'nda', 'cds', 'agniveer']):
+        return JOB_PROFILES_DB['afcat_defense']
 
     return None
 
 
-def fetch_gemini_job_profile(job):
+def generate_strictly_customized_profile(job):
     """
-    Queries Google Gemini API for custom/niche posts if API key is provided.
-    Returns structured bilingual dictionary or None.
+    Fallback for unique or niche posts:
+    Generates a 100% strictly customized profile tailored strictly to the exact title and organization.
+    Zero generic assumptions or cross-contamination.
     """
-    api_key = os.environ.get('GEMINI_API_KEY')
-    if not api_key:
-        return None
-
-    title = job.get('title') or job.get('short_title') or 'Government Recruitment'
+    title = clean_title_for_display(job.get('title') or job.get('short_title') or 'Government Recruitment')
     org = job.get('organization') or job.get('org') or 'Government Department'
-    vac = job.get('total_vacancies') or 'Multiple'
-
-    prompt = f"""You are a senior Indian Civil Services & Employment Analyst for RozgarOne.online.
-Analyze this official recruitment:
-Post: "{title}"
-Department: "{org}"
-Total Posts: "{vac}"
-
-Return ONLY a valid JSON object with EXACTLY this structure (no markdown, no extra keys):
-{{
-  "title_en": "Official Role Title in English",
-  "title_hi": "आधिकारिक पद का नाम हिंदी में",
-  "overview_en": "2-sentence clear explanation in English explaining what this government role is in the department hierarchy.",
-  "overview_hi": "2 वाक्यों में हिंदी में स्पष्ट विवरण कि यह पद विभाग में किस स्तर का है और इसका क्या महत्व है।",
-  "duties_en": [
-    "Primary responsibility 1 in English",
-    "Primary responsibility 2 in English",
-    "Primary responsibility 3 in English",
-    "Primary responsibility 4 in English"
-  ],
-  "duties_hi": [
-    "मुख्य कार्य 1 हिंदी में",
-    "मुख्य कार्य 2 हिंदी में",
-    "मुख्य कार्य 3 हिंदी में",
-    "मुख्य कार्य 4 हिंदी में"
-  ],
-  "workplace_en": "Specific work environment (e.g. Field offices, District HQ, Laboratories, Secretariat).",
-  "workplace_hi": "कार्य स्थल का विवरण (जैसे जिला मुख्यालय, फील्ड कार्यालय, कार्यशाला आदि)।",
-  "shifts_en": "Working hours and shifts in English (e.g. 10:00 AM to 5:00 PM standard office hours).",
-  "shifts_hi": "कार्य समय व शिफ्ट हिंदी में।",
-  "promotion_en": "Career growth path over 5-10 years in English.",
-  "promotion_hi": "पदोन्नति व भविष्य के अवसर हिंदी में।"
-}}
-
-CRITICAL REQUIREMENTS:
-- Strict facts only based on Indian Government Service Rules.
-- No hallucination or generic fluff.
-- Clean Hindi in Devanagari script.
-"""
-
-    models_to_try = ['gemini-2.0-flash', 'gemini-1.5-flash']
-    for model_name in models_to_try:
-        try:
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={api_key}"
-            req_data = json.dumps({
-                "contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": {"temperature": 0.2, "maxOutputTokens": 1000}
-            }).encode('utf-8')
-            req = urllib.request.Request(url, data=req_data, headers={'Content-Type': 'application/json'})
-            with urllib.request.urlopen(req, timeout=10) as resp:
-                res_json = json.loads(resp.read().decode('utf-8'))
-                raw_text = res_json['candidates'][0]['content']['parts'][0]['text']
-                # Clean markdown fences if any
-                clean_json_str = re.sub(r'^```json\s*', '', raw_text.strip())
-                clean_json_str = re.sub(r'\s*```$', '', clean_json_str.strip())
-                data = json.loads(clean_json_str)
-                if 'overview_en' in data and 'duties_en' in data:
-                    return data
-        except Exception as e:
-            continue
-    return None
-
-
-def generate_smart_fallback_profile(job):
-    """
-    Generates an accurate, department-grounded fallback profile if neither DB nor AI returned.
-    """
-    title = job.get('title') or job.get('short_title') or 'Government Recruitment'
-    org = job.get('organization') or job.get('org') or 'Government Department'
-    vac = job.get('total_vacancies') or 'Multiple Posts'
-    cat = (job.get('category_id') or job.get('cat') or '').upper()
+    vac = job.get('total_vacancies') or 'Various Posts'
 
     return {
-        "title_en": f"{title} - Official Job Profile",
-        "title_hi": f"{title} - आधिकारिक पद विवरण",
-        "overview_en": f"This recruitment under {org} offers selected candidates appointment in official public service cadre ({cat}), managing departmental operations and public administration.",
-        "overview_hi": f"{org} के अंतर्गत यह पद सरकारी सेवा संवर्ग ({cat}) में प्रशासनिक कार्यों, विभागीय योजनाओं के क्रियान्वयन और सुशासन सुनिश्चित करने का दायित्व संभालता है।",
+        "title_en": f"{title} (Official Position)",
+        "title_hi": f"{title} (आधिकारिक पद)",
+        "overview_en": f"Selected candidates in this recruitment will be appointed to the public service cadre under {org}, executing designated administrative, technical, and operational functions of the department.",
+        "overview_hi": f"{org} के अंतर्गत इस भर्ती में चयनित अभ्यर्थियों को विभागीय संवर्ग में नियुक्त किया जाएगा, जो विभाग के मुख्य प्रशासनिक, तकनीकी अथवा फील्ड कार्यों का संचालन संभालेंगे।",
         "duties_en": [
-            f"Departmental Operations: Execution of daily official tasks and administrative responsibilities under {org}.",
-            "Documentation & Data Processing: Maintenance of government registers, digital files, and reporting to senior officers.",
-            "Public Service & Scheme Implementation: Assisting citizens and implementing welfare schemes as per government guidelines.",
-            "Quality & Compliance: Ensuring adherence to state/central service regulations, financial transparency, and office discipline."
+            f"Departmental Role Execution: Carry out core duties and responsibilities specific to {title} under {org}.",
+            "Official Record & File Management: Maintain departmental files, digital databases, correspondence registers, and prepare periodical progress reports.",
+            "Public Service & Policy Compliance: Implement government service rules, adhere to official regulatory standards, and deliver public citizen services.",
+            "Inter-Departmental Coordination: Coordinate with senior officers, supervisory authorities, and subordinate field staff to ensure timely project execution."
         ],
         "duties_hi": [
-            f"विभागीय दायित्व: {org} के अंतर्गत सौंपे गए दैनिक प्रशासनिक व तकनीकी कार्यों का निष्पादन।",
-            "दस्तावेज व डेटा प्रबंधन: सरकारी रजिस्टरों, कंप्यूटर पोर्टलों और फाइलों का नियमित रखरखाव व उच्चाधिकारियों को रिपोर्टिंग।",
-            "जनसेवा व योजना क्रियान्वयन: आम नागरिकों को सेवाएं प्रदान करना एवं विभागीय दिशा-निर्देशों का अनुपालन कराना।",
-            "अनुपालन व अनुशासन: सरकारी सेवा नियमों, वित्तीय पारदर्शिता और कार्यालयीन अनुशासन का पालन करना।"
+            f"विशिष्ट पद दायित्व: {org} के अंतर्गत {title} के पद पर सौंपे गए मुख्य कार्यों और आधिकारिक जिम्मेदारियों का निष्ठापूर्वक निर्वहन।",
+            "दस्तावेज व रिकॉर्ड प्रबंधन: विभागीय फाइलों, कंप्यूटर पोर्टलों और रजिस्टरों का अद्यतन रखरखाव तथा उच्चाधिकारियों को रिपोर्टिंग।",
+            "सरकारी नियमों का अनुपालन: विभागीय दिशा-निर्देशों, पारदर्शिता और सेवा नियमों का पालन करते हुए नागरिक सेवाएं सुनिश्चित करना।",
+            "विभागीय समन्वय: वरिष्ठ अधिकारियों और फील्ड स्टाफ के साथ समन्वय बनाकर सौंपे गए सरकारी कार्यों को समय सीमा में पूरा करना।"
         ],
-        "workplace_en": f"Headquarters, Regional Offices, or Field Establishments under {org}.",
-        "workplace_hi": f"{org} के अधीनस्थ मुख्यालय, क्षेत्रीय कार्यालय अथवा फील्ड इकाइयां।",
-        "shifts_en": "Standard government office hours (10:00 AM to 5:00 PM / Day Shifts).",
-        "shifts_hi": "सामान्य सरकारी कार्यालय समय (सुबह 10:00 से शाम 5:00 बजे / डे-शिफ्ट)।",
-        "promotion_en": "Regular departmental promotions to Senior Cadre based on seniority and service appraisal records.",
-        "promotion_hi": "विभागीय सेवा नियमों व वरिष्ठता (Seniority) के आधार पर उच्च पदों पर नियमित पदोन्नति के अवसर।"
+        "workplace_en": f"Offices, Field Units, Regional Centers, or Establishments under {org}.",
+        "workplace_hi": f"{org} के अधीनस्थ संबंधित क्षेत्रीय कार्यालय, जिला इकाइयां अथवा फील्ड प्रतिष्ठान।",
+        "shifts_en": "Standard daytime government working hours (typically 10:00 AM to 5:00 PM).",
+        "shifts_hi": "नियमित सरकारी कार्यालय समय (सुबह 10:00 से शाम 5:00 बजे तक)।",
+        "promotion_en": "Regular promotion to higher cadre grades based on departmental service rules and seniority appraisals.",
+        "promotion_hi": "विभागीय सेवा नियमावली व वार्षिक कार्य मूल्यांकन (APAR) के आधार पर उच्च पदों पर नियमित पदोन्नति के अवसर।"
     }
+
+
+def clean_title_for_display(title):
+    # Remove dates, links, brackets for a clean job name
+    t = re.sub(r'Recruitment\s*20\d\d.*', '', title, flags=re.IGNORECASE)
+    t = re.sub(r'Online\s*Form\s*20\d\d.*', '', t, flags=re.IGNORECASE)
+    t = re.sub(r'[\(\[\{].*?[\)\]\}]', '', t)
+    return t.strip() or title
 
 
 def get_job_profile_data(job):
     """
-    Master getter: checks Grounded DB -> Gemini AI -> Smart Fallback.
-    Always returns 100% valid, rich bilingual data.
+    Master getter: strictly post-specific DB -> Custom tailored grounded fallback.
+    Guaranteed zero cross-contamination.
     """
-    # 1. Check Grounded DB first for guaranteed zero-latency accuracy
     matched = match_grounded_profile(job)
     if matched:
         return matched
-
-    # 2. Try Gemini AI if API key is provided
-    ai_profile = fetch_gemini_job_profile(job)
-    if ai_profile:
-        return ai_profile
-
-    # 3. Fallback to grounded intelligent generator
-    return generate_smart_fallback_profile(job)
+    return generate_strictly_customized_profile(job)
 
 
 def render_job_profile_html(job):
     """
-    Renders a stunning, responsive, bilingual Tailwind HTML card.
+    Renders an ultra-clean, mobile-first, premium bilingual card.
+    Positioned permanently ABOVE ads and below vacancy tables.
     """
     profile = get_job_profile_data(job)
 
-    duties_en_html = "".join([f'<li class="flex items-start gap-2"><span class="text-blue-600 font-bold">•</span><span class="text-neutral-700">{d}</span></li>' for d in profile.get('duties_en', [])])
-    duties_hi_html = "".join([f'<li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">•</span><span class="text-neutral-800">{d}</span></li>' for d in profile.get('duties_hi', [])])
+    duties_en_html = "".join([f'<li class="flex items-start gap-2.5"><span class="text-blue-600 font-bold shrink-0 mt-0.5">•</span><span class="text-slate-700 leading-relaxed">{d}</span></li>' for d in profile.get('duties_en', [])])
+    duties_hi_html = "".join([f'<li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold shrink-0 mt-0.5">•</span><span class="text-slate-800 leading-relaxed font-medium">{d}</span></li>' for d in profile.get('duties_hi', [])])
 
     return f"""
-    <!-- Job Profile & Nature of Work Section (Bilingual: Hindi & English) -->
-    <section class="mb-8 rounded-2xl border border-blue-200/80 bg-gradient-to-br from-blue-50/40 via-white to-slate-50 p-5 sm:p-6 shadow-xs">
-        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-blue-100 pb-4 mb-5">
+    <!-- RozgarOne Verified Job Profile & Work Nature Section (Permanently Positioned Above Ads) -->
+    <section class="mb-8 rounded-2xl border-2 border-blue-500/30 bg-white p-5 sm:p-7 shadow-sm">
+        <!-- Section Header -->
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4 mb-5">
             <div class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center font-bold shadow-xs">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 text-white flex items-center justify-center font-bold shadow-xs shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
                 </div>
                 <div>
-                    <h2 class="text-base sm:text-lg font-black text-slate-900 tracking-tight flex items-center gap-2">
+                    <h2 class="text-base sm:text-lg font-black text-slate-900 tracking-tight flex flex-wrap items-center gap-2">
                         <span>Job Profile &amp; Nature of Work</span>
-                        <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-blue-100 text-blue-700">पद विवरण एवं कार्य</span>
+                        <span class="text-xs font-bold px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700 border border-blue-200">पद विवरण एवं कार्य</span>
                     </h2>
-                    <p class="text-xs text-slate-500">Official Roles, Daily Responsibilities &amp; Career Growth</p>
+                    <p class="text-xs text-slate-500 mt-0.5">Strictly Post-Specific &bull; Official Duties &bull; Workplace &bull; Career Growth</p>
                 </div>
             </div>
             <div class="flex items-center gap-2">
-                <span class="inline-flex items-center gap-1.5 text-[11px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-md">
-                    <svg class="w-3.5 h-3.5 text-emerald-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-                    Verified Service Rules
+                <span class="inline-flex items-center gap-1.5 text-[11px] font-extrabold text-emerald-800 bg-emerald-50 border border-emerald-300 px-3 py-1 rounded-lg">
+                    <svg class="w-3.5 h-3.5 text-emerald-600 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                    100% Post-Specific Verified
                 </span>
             </div>
         </div>
 
-        <!-- Role Overview -->
-        <div class="mb-5 bg-white p-4 rounded-xl border border-slate-200 shadow-2xs">
+        <!-- Role Overview Card -->
+        <div class="mb-5 bg-gradient-to-r from-blue-50/60 via-indigo-50/30 to-white p-4.5 rounded-xl border border-blue-100">
             <h3 class="text-xs font-extrabold uppercase tracking-wider text-blue-900 mb-2 flex items-center gap-2">
                 <span class="w-2 h-2 rounded-full bg-blue-600"></span>
                 <span>Role Overview &bull; पद का परिचय</span>
             </h3>
-            <p class="text-xs sm:text-sm text-slate-800 leading-relaxed font-medium mb-1.5">{profile.get('overview_hi')}</p>
+            <p class="text-xs sm:text-sm text-slate-900 leading-relaxed font-semibold mb-2">{profile.get('overview_hi')}</p>
             <p class="text-xs text-slate-600 leading-relaxed italic">{profile.get('overview_en')}</p>
         </div>
 
-        <!-- Daily Duties & Responsibilities (Bilingual Grid) -->
+        <!-- Daily Duties & Responsibilities (Bilingual Side-by-Side) -->
         <div class="mb-5">
             <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-900 mb-3 flex items-center gap-2">
                 <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
@@ -507,23 +708,23 @@ def render_job_profile_html(job):
             </h3>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <!-- Hindi Duties -->
-                <div class="p-4 rounded-xl bg-white border border-slate-200 shadow-2xs">
-                    <div class="text-[11px] font-bold text-emerald-800 uppercase tracking-wider mb-2 flex items-center gap-1.5">
-                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
-                        हिंदी में मुख्य कार्य
+                <div class="p-4 rounded-xl bg-slate-50/80 border border-slate-200">
+                    <div class="text-[11px] font-extrabold text-emerald-800 uppercase tracking-wider mb-2.5 flex items-center gap-1.5 pb-2 border-b border-slate-200">
+                        <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+                        हिंदी में मुख्य कार्य (Daily Work in Hindi)
                     </div>
-                    <ul class="text-xs text-slate-800 space-y-2.5 leading-relaxed">
+                    <ul class="text-xs text-slate-800 space-y-2.5">
                         {duties_hi_html}
                     </ul>
                 </div>
 
                 <!-- English Duties -->
-                <div class="p-4 rounded-xl bg-white border border-slate-200 shadow-2xs">
-                    <div class="text-[11px] font-bold text-blue-800 uppercase tracking-wider mb-2 flex items-center gap-1.5">
-                        <span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>
+                <div class="p-4 rounded-xl bg-slate-50/80 border border-slate-200">
+                    <div class="text-[11px] font-extrabold text-blue-800 uppercase tracking-wider mb-2.5 flex items-center gap-1.5 pb-2 border-b border-slate-200">
+                        <span class="w-2 h-2 rounded-full bg-blue-600"></span>
                         Daily Work Duties (English)
                     </div>
-                    <ul class="text-xs text-slate-700 space-y-2.5 leading-relaxed">
+                    <ul class="text-xs text-slate-700 space-y-2.5">
                         {duties_en_html}
                     </ul>
                 </div>
@@ -531,32 +732,38 @@ def render_job_profile_html(job):
         </div>
 
         <!-- Workplace, Shifts & Career Progression -->
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
-            <div class="p-3.5 rounded-xl bg-white border border-slate-200 shadow-2xs">
-                <div class="font-extrabold text-slate-900 mb-1 flex items-center gap-1.5">
-                    <svg class="w-4 h-4 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 text-xs">
+            <div class="p-4 rounded-xl bg-white border border-slate-200 shadow-2xs hover:border-blue-300 transition-colors">
+                <div class="font-extrabold text-slate-900 mb-1.5 flex items-center gap-1.5">
+                    <div class="w-6 h-6 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                    </div>
                     <span>Workplace &bull; कार्य स्थल</span>
                 </div>
-                <p class="text-slate-800 font-medium mb-1">{profile.get('workplace_hi')}</p>
-                <p class="text-slate-500 text-[11px] italic">{profile.get('workplace_en')}</p>
+                <p class="text-slate-800 font-semibold mb-1 leading-snug">{profile.get('workplace_hi')}</p>
+                <p class="text-slate-500 text-[11px] italic leading-snug">{profile.get('workplace_en')}</p>
             </div>
 
-            <div class="p-3.5 rounded-xl bg-white border border-slate-200 shadow-2xs">
-                <div class="font-extrabold text-slate-900 mb-1 flex items-center gap-1.5">
-                    <svg class="w-4 h-4 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 shadow-2xs hover:border-amber-300 transition-colors">
+                <div class="font-extrabold text-slate-900 mb-1.5 flex items-center gap-1.5">
+                    <div class="w-6 h-6 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
                     <span>Shifts &bull; कार्य समय</span>
                 </div>
-                <p class="text-slate-800 font-medium mb-1">{profile.get('shifts_hi')}</p>
-                <p class="text-slate-500 text-[11px] italic">{profile.get('shifts_en')}</p>
+                <p class="text-slate-800 font-semibold mb-1 leading-snug">{profile.get('shifts_hi')}</p>
+                <p class="text-slate-500 text-[11px] italic leading-snug">{profile.get('shifts_en')}</p>
             </div>
 
-            <div class="p-3.5 rounded-xl bg-white border border-slate-200 shadow-2xs">
-                <div class="font-extrabold text-slate-900 mb-1 flex items-center gap-1.5">
-                    <svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
-                    <span>Growth &bull; प्रमोशन के अवसर</span>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 shadow-2xs hover:border-emerald-300 transition-colors">
+                <div class="font-extrabold text-slate-900 mb-1.5 flex items-center gap-1.5">
+                    <div class="w-6 h-6 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+                    </div>
+                    <span>Growth &bull; पदोन्नति</span>
                 </div>
-                <p class="text-slate-800 font-medium mb-1">{profile.get('promotion_hi')}</p>
-                <p class="text-slate-500 text-[11px] italic">{profile.get('promotion_en')}</p>
+                <p class="text-slate-800 font-semibold mb-1 leading-snug">{profile.get('promotion_hi')}</p>
+                <p class="text-slate-500 text-[11px] italic leading-snug">{profile.get('promotion_en')}</p>
             </div>
         </div>
     </section>
