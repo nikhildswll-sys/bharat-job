@@ -451,7 +451,7 @@ all_reliance_jobs = [
         "max_age": "30",
         "age_rules": "Candidates born between 01 Jan 1996 and 01 Jan 2008 are eligible.",
         "application_fee": "₹0 (100% Free Apply)",
-        "start_date": "Active Now",
+        "start_date": "01 November 2026",
         "last_date": "Rolling Hiring (Immediate Joiners Preferred)",
         "logo_file": "logo-jio.svg",
         "kya_kaam_hoga": [
@@ -492,7 +492,7 @@ all_reliance_jobs = [
         "max_age": "28",
         "age_rules": "Open to 2024, 2025, and 2026 passing out batch candidates.",
         "application_fee": "₹0 (100% Free Apply)",
-        "start_date": "Active Now",
+        "start_date": "01 November 2026",
         "last_date": "Batch-wise Selection (Open Now)",
         "logo_file": "logo-jio.svg",
         "kya_kaam_hoga": [
@@ -532,7 +532,7 @@ all_reliance_jobs = [
         "max_age": "32",
         "age_rules": "Minimum age 18 years complete. Freshers welcome.",
         "application_fee": "₹0 (100% Free Apply)",
-        "start_date": "Active Now",
+        "start_date": "01 November 2026",
         "last_date": "Continuous Walk-in & Online Hiring",
         "logo_file": "logo-reliance.svg",
         "kya_kaam_hoga": [
@@ -572,7 +572,7 @@ all_reliance_jobs = [
         "max_age": "32",
         "age_rules": "Minimum age 18 years complete. Valid two-wheeler driving license preferred.",
         "application_fee": "₹0 (100% Free Apply)",
-        "start_date": "Active Now",
+        "start_date": "01 November 2026",
         "last_date": "Immediate Requirement",
         "logo_file": "logo-jio.svg",
         "kya_kaam_hoga": [
@@ -612,7 +612,7 @@ all_reliance_jobs = [
         "max_age": "28",
         "age_rules": "Open to fresh graduates and 0-2 years experienced programmers.",
         "application_fee": "₹0 (100% Free Apply)",
-        "start_date": "Active Now",
+        "start_date": "01 November 2026",
         "last_date": "Batch-wise Technical Interviews",
         "logo_file": "logo-jio.svg",
         "kya_kaam_hoga": [
@@ -651,7 +651,7 @@ all_reliance_jobs = [
         "max_age": "32",
         "age_rules": "Minimum age 18 years complete as of application date.",
         "application_fee": "₹0 (100% Free Apply)",
-        "start_date": "Active Now",
+        "start_date": "01 November 2026",
         "last_date": "Immediate Store Walk-ins & Online Hiring",
         "logo_file": "logo-reliance.svg",
         "kya_kaam_hoga": [
@@ -690,7 +690,7 @@ all_reliance_jobs = [
         "max_age": "35",
         "age_rules": "Minimum age 18 years complete. Physically active candidates preferred.",
         "application_fee": "₹0 (100% Free Apply)",
-        "start_date": "Active Now",
+        "start_date": "01 November 2026",
         "last_date": "Continuous Requirement Across All Hubs",
         "logo_file": "logo-reliance.svg",
         "kya_kaam_hoga": [
@@ -729,7 +729,7 @@ all_reliance_jobs = [
         "max_age": "32",
         "age_rules": "Must possess a valid two-wheeler driving license and Android smartphone.",
         "application_fee": "₹0 (100% Free Apply)",
-        "start_date": "Active Now",
+        "start_date": "01 November 2026",
         "last_date": "Rolling Monthly Drive",
         "logo_file": "logo-jio.svg",
         "kya_kaam_hoga": [
@@ -768,7 +768,7 @@ all_reliance_jobs = [
         "max_age": "30",
         "age_rules": "Relaxation applicable for candidates with prior NBFC or banking experience.",
         "application_fee": "₹0 (100% Free Apply)",
-        "start_date": "Active Now",
+        "start_date": "01 November 2026",
         "last_date": "Batch-wise Selection",
         "logo_file": "logo-jio.svg",
         "kya_kaam_hoga": [
@@ -807,7 +807,7 @@ all_reliance_jobs = [
         "max_age": "32",
         "age_rules": "Excellent English and corporate communication skills required.",
         "application_fee": "₹0 (100% Free Apply)",
-        "start_date": "Active Now",
+        "start_date": "01 November 2026",
         "last_date": "Open for 2026 Hiring Calendar",
         "logo_file": "logo-jio.svg",
         "kya_kaam_hoga": [

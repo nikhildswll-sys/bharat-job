@@ -19,8 +19,8 @@ gig_jobs = [
         "max_age": 32,
         "age_rules": "Minimum age 18 years on the date of application. Good communication in English and Hindi.",
         "application_fee": "Rs 0 (NIL) - Free for All Candidates. Zomato never charges any fees for recruitment.",
-        "start_date": "10 January 2026",
-        "last_date": "30 September 2026 (Rolling Hiring / Multiple Batches)",
+        "start_date": "01 November 2026",
+        "last_date": "31 December 2026 (Rolling Hiring / Ongoing Batches)",
         "kya_kaam_hoga": [
             "Assisting customers and delivery partners in real-time through Live Chat, In-App Support, and Inbound Voice calls regarding live food orders.",
             "Handling order tracking, restaurant preparation delays, delivery address updates, and wrong/missing item refund requests.",
@@ -63,8 +63,8 @@ gig_jobs = [
         "max_age": 32,
         "age_rules": "Minimum age 20 years. 2-wheeler vehicle with valid driving license preferred for field visits.",
         "application_fee": "Rs 0 (NIL) - Free for All Candidates.",
-        "start_date": "15 January 2026",
-        "last_date": "31 October 2026",
+        "start_date": "01 November 2026",
+        "last_date": "30 November 2026 (Active November Batch)",
         "kya_kaam_hoga": [
             "Meeting local restaurants, cafes, cloud kitchens, and sweet shops to pitch and onboard them onto the Zomato food delivery platform.",
             "Collecting FSSAI food licenses, GST certificates, bank account documents, and executing digital merchant agreements.",
@@ -105,7 +105,7 @@ gig_jobs = [
         "max_age": 34,
         "age_rules": "Minimum age 19 years. Basic smartphone and computer literacy required.",
         "application_fee": "Rs 0 (NIL) - Free for All Candidates.",
-        "start_date": "10 January 2026",
+        "start_date": "01 November 2026",
         "last_date": "30 November 2026",
         "kya_kaam_hoga": [
             "Managing day-to-day delivery partner fleet operations, attendance, and shift allocation across designated city delivery zones.",
@@ -149,7 +149,7 @@ gig_jobs = [
         "max_age": 32,
         "age_rules": "Minimum age 18 years on the date of application. Valid Aadhaar card and PAN card mandatory.",
         "application_fee": "Rs 0 (NIL) - Absolutely Free. Blinkit does not charge any registration fees.",
-        "start_date": "05 January 2026",
+        "start_date": "01 November 2026",
         "last_date": "31 December 2026 (Continuous Ongoing Hiring Drives)",
         "kya_kaam_hoga": [
             "Receiving instant grocery and household orders via handheld mobile scanner device at the neighborhood Blinkit Dark Store.",
@@ -192,7 +192,7 @@ gig_jobs = [
         "max_age": 32,
         "age_rules": "Minimum age 18 years. Maximum age 32 years.",
         "application_fee": "Rs 0 (NIL) - Free for All Candidates.",
-        "start_date": "10 January 2026",
+        "start_date": "01 November 2026",
         "last_date": "30 November 2026",
         "kya_kaam_hoga": [
             "Receiving inbound grocery, dairy, and FMCG trucks arriving from Mother Hubs at the neighborhood dark store.",
@@ -233,8 +233,8 @@ gig_jobs = [
         "max_age": 35,
         "age_rules": "Minimum age 21 years. Ready to work in rotational day/night shifts.",
         "application_fee": "Rs 0 (NIL) - Free for All Candidates.",
-        "start_date": "08 January 2026",
-        "last_date": "31 October 2026",
+        "start_date": "01 November 2026",
+        "last_date": "30 November 2026 (Active November Batch)",
         "kya_kaam_hoga": [
             "Leading a shift of 25-40 store pickers, packers, loaders, and inventory associates during designated operational hours.",
             "Ensuring 100% of store orders are picked, packed, and handed over within the strict 2.5-minute fulfillment threshold.",
@@ -276,7 +276,7 @@ gig_jobs = [
         "max_age": 34,
         "age_rules": "Minimum age 18 years. Android smartphone literacy required.",
         "application_fee": "Rs 0 (NIL) - Free for All Candidates.",
-        "start_date": "12 January 2026",
+        "start_date": "01 November 2026",
         "last_date": "30 November 2026",
         "kya_kaam_hoga": [
             "Interacting with bike, auto, and cab drivers to explain Rapido Captain earnings, flexible hours, and daily payout benefits.",
@@ -318,8 +318,8 @@ gig_jobs = [
         "max_age": 32,
         "age_rules": "Minimum age 18 years. Fluency in English + Hindi / South Indian regional languages.",
         "application_fee": "Rs 0 (NIL) - Free for All Candidates.",
-        "start_date": "10 January 2026",
-        "last_date": "31 October 2026",
+        "start_date": "01 November 2026",
+        "last_date": "30 November 2026 (Active November Batch)",
         "kya_kaam_hoga": [
             "Answering live rider and captain queries regarding active ride bookings, fare calculations, route deviations, and digital payment failures.",
             "Handling ride safety emergencies (SOS alerts, lost & found items, passenger grievances) with high urgency and empathy.",
@@ -360,7 +360,7 @@ gig_jobs = [
         "max_age": 34,
         "age_rules": "Minimum age 21 years. Analytical and problem-solving skills required.",
         "application_fee": "Rs 0 (NIL) - Free for All Candidates.",
-        "start_date": "15 January 2026",
+        "start_date": "01 November 2026",
         "last_date": "30 November 2026",
         "kya_kaam_hoga": [
             "Monitoring city-wide live ride demand-supply metrics, captain availability, cancellation rates, and peak-hour pricing surcharges.",
@@ -402,8 +402,8 @@ gig_jobs = [
         "max_age": 33,
         "age_rules": "Minimum age 18 years on date of application. Good communication in English and Hindi.",
         "application_fee": "Rs 0 (NIL) - Free for All Candidates. Swiggy never charges placement or application fees.",
-        "start_date": "01 January 2026",
-        "last_date": "30 June 2026 (Rolling Hiring / Multiple Monthly Batches)",
+        "start_date": "01 November 2026",
+        "last_date": "30 November 2026 (Active November Batch)",
         "kya_kaam_hoga": [
             "Resolving live customer, restaurant, and delivery partner queries regarding live food deliveries via In-App Chat, Email, and Voice calls.",
             "Investigating delivery delays, incorrect items delivered, order cancellation requests, and initiating instant wallet/bank refunds.",
@@ -445,8 +445,8 @@ gig_jobs = [
         "max_age": 32,
         "age_rules": "Minimum age 20 years. 2-wheeler with valid driving license preferred.",
         "application_fee": "Rs 0 (NIL) - Free for All Candidates.",
-        "start_date": "10 January 2026",
-        "last_date": "31 October 2026",
+        "start_date": "01 November 2026",
+        "last_date": "30 November 2026 (Active November Batch)",
         "kya_kaam_hoga": [
             "Identifying, contacting, and visiting popular local restaurants, food trucks, and bakery joints to pitch Swiggy partnership.",
             "Negotiating commercial commission terms, advertising packages, and signing legal digital partner agreements.",
@@ -486,7 +486,7 @@ gig_jobs = [
         "max_age": 34,
         "age_rules": "Minimum age 18 years. Maximum age 34 years.",
         "application_fee": "Rs 0 (NIL) - Free for All Candidates.",
-        "start_date": "05 January 2026",
+        "start_date": "01 November 2026",
         "last_date": "30 November 2026",
         "kya_kaam_hoga": [
             "Supervising on-ground delivery rider fleet across assigned micro-zones, monitoring active rider count, and shift logins.",
@@ -528,7 +528,7 @@ gig_jobs = [
         "max_age": 32,
         "age_rules": "Minimum age 18 years on the date of application. Valid government ID proof (Aadhaar Card) mandatory.",
         "application_fee": "Rs 0 (NIL) - Absolutely Free. Zero registration fees.",
-        "start_date": "01 January 2026",
+        "start_date": "01 November 2026",
         "last_date": "31 December 2026 (Continuous Year-Round Hiring Drives)",
         "kya_kaam_hoga": [
             "Receiving instant grocery and household orders via handheld smart scanners at the local Swiggy Instamart Pod/Dark Store.",
@@ -570,7 +570,7 @@ gig_jobs = [
         "max_age": 32,
         "age_rules": "Minimum age 18 years. Maximum age 32 years.",
         "application_fee": "Rs 0 (NIL) - Free for All Candidates.",
-        "start_date": "08 January 2026",
+        "start_date": "01 November 2026",
         "last_date": "30 November 2026",
         "kya_kaam_hoga": [
             "Unloading inbound grocery shipments arriving from Central Distribution Warehouses at the local Instamart store.",
@@ -611,8 +611,8 @@ gig_jobs = [
         "max_age": 35,
         "age_rules": "Minimum age 21 years. Ready to manage rotational day and night shifts.",
         "application_fee": "Rs 0 (NIL) - Free for All Candidates.",
-        "start_date": "10 January 2026",
-        "last_date": "31 October 2026",
+        "start_date": "01 November 2026",
+        "last_date": "30 November 2026 (Active November Batch)",
         "kya_kaam_hoga": [
             "Managing operational excellence of a Swiggy Instamart dark store during an 8-hour shift overseeing 30-50 on-floor staff.",
             "Ensuring 100% of incoming grocery orders are picked and packaged within the targeted 2-minute store threshold.",
