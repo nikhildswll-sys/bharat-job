@@ -878,6 +878,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-sameer-05-11-2605-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "05/11/2605/11/2026",
+        "title": "SAMEER",
+        "post_name": "SAMEER Vacancy 2026 - 140 Project Fellow, Project Engineer and More PostsSAMEER Vacancy 2026",
+        "vacancies": "Project Fellow, Project Engineer and More – 140 Posts",
+        "qualification": "140 Posts",
+        "last_date": "B.A, B.Com, B.Sc, B.Tech/B.E, Diploma, ITI, M.E/M.Tech, M.Phil/Ph.D, M.Sc, MBA/PGDM",
+        "notification_url": "https://sameer.gov.in/storage/recruitment/vsZVIgfdR5l8s3RrQzWl22Y8C7AWv4XoYt38OqN4.pdf",
+        "apply_url": "https://recruitment.sameer.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-sbi-04-11-2604-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1113,23 +1130,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate",
         "notification_url": "https://www.aai.aero/sites/default/files/examdashboard_advertisement/Advt%20No%2014-2026-CHQ-SSCOs%20for%20engagement%20of%20Short%20Service%20Commission%20Officers%20in%20AAI.pdf",
         "apply_url": "https://www.aai.aero/sites/default/files/examdashboard_advertisement/Advt%20No%2014-2026-CHQ-SSCOs%20for%20engagement%20of%20Short%20Service%20Commission%20Officers%20in%20AAI.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-ongc-23-10-2623-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "23/10/2623/10/2026",
-        "title": "ONGC",
-        "post_name": "ONGC Vacancy 2026 - 50 Industrial Trainee PostsONGC Industrial Trainee Vacancy 2026",
-        "vacancies": "Industrial Trainee – 50 Posts",
-        "qualification": "50 Posts",
-        "last_date": "CA",
-        "notification_url": "https://mpsc.gov.in",
-        "apply_url": "https://mpsc.gov.in",
         "status": "Application Open"
     },
     {
