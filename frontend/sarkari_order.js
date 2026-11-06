@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "supreme-court-assistant-2026"
   ],
   "admit_cards": [
+    "ukpsc-upper-pcs-2026",
     "delhi-high-court-spa-pa-2026",
     "allahabad-hc-private-secretary-gr-i-2026",
     "indian-coast-guard-cgept-01-2027-02-2027",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-fire-dv-pet-pst-exam-date",
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
     "upsc-geo-scientist-2027",
-    "delhi-dcb-ae-and-je-2026",
-    "ibps-so-xvi-2026"
+    "delhi-dcb-ae-and-je-2026"
   ],
   "results": [
     "bpsc-71th-2026",

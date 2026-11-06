@@ -5035,6 +5035,137 @@
     "status": "Application Open"
   },
   {
+    "id": "ukpsc-upper-pcs-2026",
+    "slug": "ukpsc-upper-pcs-2026",
+    "source_url": "https://sarkariresult.com.cm/ukpsc-upper-pcs-2026/",
+    "category_id": "admit_cards",
+    "title": "UKPSC Upper PCS Pre Exam Date 2026",
+    "short_title": "UKPSC Upper PCS Pre Exam Date 2026",
+    "organization": "UKPSC Upper PCS Pre Exam Date 2026",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Uttarakhand Public Service Commission (UKPSC),has released thePre Exam Dateon itsofficial websitefor the recruitment ofCombined State Civil/ Upper Subordinate Service PCS Posts.Theexamwill be conducted on29 November 2026,and the last date to submit the application form was29 September 2026.Candidates can also check theirPre Exam Dateusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No. : A-1/E-1/2026-27)",
+    "total_vacancies": "67 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "09 September 2026",
+      "Online Apply Last Date": "29 September 2026",
+      "Last Date For Fee Payment": "29 September 2026",
+      "Correction Date": "07 – 16 October 2026",
+      "Exam Date": "29 November 2026",
+      "Admit Card": "13 November 2026 Available Soon",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General / OBC / EWS": "₹ 166.36/",
+      "SC / ST": "₹ 76.36/",
+      "PH Candidates": "₹ 16.36/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "21 Years",
+      "Maximum Age": "42 Years",
+      "Age Rule": "UKPSC provides age relaxation for the Upper PCS as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "UKPSC Upper PCS",
+        "total": "67 Post",
+        "eligibility": "Candidates must have a Bachelor & Master degree in the relevant field. For More Details Check Official Notification."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Pre Exam Mains Exam Personal Interview",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://pscuk.net.in/notification?postid=eyJpdiI6ImxxVjU4ZjJzRXZ4Ty84SUoiLCJ2YWx1ZSI6Im5PY0NteTg9IiwibWFjIjoiIiwidGFnIjoicU0yNXhZTkthbzR4TVhmZkI1QmEzQT09In0=",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/13086765.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://pscuk.net.in/public/advertisements/1788950135_6aa1367703eefPCS%20Advertisement%202026%20real.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "UKPSC Official Website",
+          "text": "Click Here",
+          "url": "https://psc.uk.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Uttarakhand Public Service Commission (UKPSC),",
+        "text": "Click Here",
+        "url": "https://psc.uk.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/13086765.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://pscuk.net.in/notification?postid=eyJpdiI6ImxxVjU4ZjJzRXZ4Ty84SUoiLCJ2YWx1ZSI6Im5PY0NteTg9IiwibWFjIjoiIiwidGFnIjoicU0yNXhZTkthbzR4TVhmZkI1QmEzQT09In0=",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://pscuk.net.in/public/advertisements/1788950135_6aa1367703eefPCS%20Advertisement%202026%20real.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "UKPSC Official Website",
+        "text": "Click Here",
+        "url": "https://psc.uk.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Admit Card Out"
+  },
+  {
     "id": "delhi-high-court-spa-pa-2026",
     "slug": "delhi-high-court-spa-pa-2026",
     "source_url": "https://sarkariresult.com.cm/delhi-high-court-spa-pa-2026/",
@@ -11648,238 +11779,6 @@
     "is_expired": true,
     "deadline": "2026-08-14",
     "deadline_display": "14 August 2026"
-  },
-  {
-    "id": "ibps-so-xvi-2026",
-    "slug": "ibps-so-xvi-2026",
-    "source_url": "https://sarkariresult.com.cm/ibps-so-xvi-2026/",
-    "category_id": "admit_cards",
-    "title": "IBPS SO XVI Mains Admit Card 2026",
-    "short_title": "IBPS SO XVI Mains Admit Card 2026",
-    "organization": "IBPS",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
-    "short_info": "Institute of Banking Personnel Selection (IBPS), has released theMains Admit Cardon itsofficial websitefor the recruitment of(CRP SO/SPL-XVI) Posts.TheMains Examwill be conducted on01 November 2026,and thelast dateto submit the application form was26 July 2026.Candidates can also check theirMainsAdmit Cardusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
-    "total_vacancies": "1405 Posts",
-    "important_dates": {
-      "Application Start Date": "01 July 2026",
-      "Registration Last Date": "26 July 2026 Extended",
-      "Pay Exam Fee Last Date": "26 July 2026",
-      "Correction Date": "29 – 30 July 2026",
-      "Pre Exam Date": "August 2026",
-      "Pre Exam Admit Card": "20 August 2026",
-      "Result": "15 October 2026",
-      "Mains Exam Date": "01 November 2026",
-      "Mains Admit Card": "22 October 2026 Available Now",
-      "Mains Result": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General, OBC, EWS": "Rs 850/",
-      "SC, ST, PH": "Rs 175/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "Minimum Age": "20 Years",
-      "Maximum Age": "30 Years",
-      "Age Rule": "IBPS provides age relaxation for the SO XVI Recruitment position as per their regulations."
-    },
-    "vacancies": [
-      [
-        "Post Name",
-        "Total Post",
-        "Eligibility"
-      ],
-      [
-        "IT Officer (Scale-I)",
-        "301",
-        "Candidates must have a 4-year Engineering/Technology degree in Computer Science, Computer Applications, Information Technology, Electronics, Electronics & Telecommunications, Electronics & Communication, or Electronics & Instrumentation. Alternatively, candidates with a Postgraduate degree in the relevant disciplines or those who have passed the DOEACC ‘B’ Level examination are also eligible."
-      ],
-      [
-        "Agricultural Field Officer (Scale I)",
-        "370",
-        "Candidates must have a 4-year Bachelor’s degree in Agriculture, Horticulture, Animal Husbandry, Veterinary Science, Dairy Science, Fishery Science, Pisciculture, Agricultural Marketing & Cooperation, Cooperation & Banking, Agro-Forestry, Forestry, Agricultural Biotechnology, B.Tech. Biotechnology, Food Science, Agriculture Business Management, Food Technology, Dairy Technology, Agricultural Engineering, Sericulture, or Fisheries Engineering from a recognized university or institution."
-      ],
-      [
-        "Rajbhasha Adhikari (Scale I)",
-        "89",
-        "Candidates must have a Postgraduate degree in Hindi with English as a subject at the graduation level, or a Postgraduate degree in Sanskrit with both Hindi and English as subjects at the graduation level from a recognized university."
-      ],
-      [
-        "Law Officer (Scale I)",
-        "105",
-        "Candidates must have a Bachelor’s degree in Law (LL.B.) from a recognized university and be enrolled as an Advocate with the Bar Council."
-      ],
-      [
-        "HR/Personnel Officer (Scale I)",
-        "60",
-        "Candidates must have a Graduation degree along with a full-time 2-year Postgraduate Degree or Postgraduate Diploma in Personnel Management, Industrial Relations, Human Resources (HR), Human Resource Development (HRD), Social Work, or Labour Law from a recognized university or institution."
-      ],
-      [
-        "Marketing Officer (Scale I)",
-        "00",
-        "Candidates must have a Graduation degree along with a full-time 2-year MMS (Marketing), MBA (Marketing), or PGDBA/PGDBM/PGPM/PGDM with specialization in Marketing from a recognized university or institution."
-      ]
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Institute of Banking Personnel Selection (IBPS), has released theMains Admit Cardon itsofficial websitefor the recruitment of(CRP SO/SPL-XVI) Posts.TheMains Examwill be conducted on01 November 2026,and thelast dateto submit the application form was26 July 2026.Candidates can also check theirMainsAdmit Cardusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below."
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
-    "important_links": {
-      "download_admit_card": [
-        {
-          "label": "Download Mains Admit Card",
-          "url": "https://ibpsreg.ibps.in/crpspxvimy26/oecla_oct26/login.php?appid=dfac30f9e85bd1986fb4190e0ef49a00"
-        },
-        {
-          "label": "Download Pre Admit Card",
-          "url": "https://ibpsreg.ibps.in/crpspxvimy26/oecla_aug26/login.php?appid=b4efe9284e9d84a16019c7ca6ca9547b"
-        }
-      ],
-      "download_result": [
-        {
-          "label": "Download Pre Result",
-          "url": "https://ibpsreg.ibps.in/crpspxvimy26/presta_oct26/login.php?appid=f8a5692529ba20a12e158903a42a917c"
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Check Revised Vacancy Notice",
-          "url": "https://www.ibps.in/wp-content/uploads/SPL_Annexure-I_Updated_As-on-25.08.2026.pdf"
-        },
-        {
-          "label": "Online Correction Link",
-          "url": "https://ibpsreg.ibps.in/crpspxvimy26/"
-        },
-        {
-          "label": "Check Date Extend Notice",
-          "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-for-extension_CRP-XVI.pdf"
-        },
-        {
-          "label": "Check Vacancy Increased Notice",
-          "url": "https://www.ibps.in/wp-content/uploads/Annexure-I_Updated_As-on-20.07.2026.pdf"
-        }
-      ],
-      "apply_online": [
-        {
-          "label": "Apply Online",
-          "url": "https://ibpsreg.ibps.in/crpspxvimy26/"
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check IBPS Notification",
-          "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
-          "is_pdf": true
-        }
-      ],
-      "official_website": [
-        {
-          "label": "IBPS SO 15th Official Website",
-          "url": "https://www.ibps.in/"
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Institute of Banking Personnel Selection (IBPS)",
-        "text": "Click Here",
-        "url": "https://www.ibps.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/crpspxvimy26/oecla_oct26/login.php?appid=dfac30f9e85bd1986fb4190e0ef49a00",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/crpspxvimy26/lscda_oct26/login.php?appid=e7af49a3266e94e74537ed705fb4c8b9",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/crpspxvimy26/presta_oct26/login.php?appid=f8a5692529ba20a12e158903a42a917c",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://www.ibps.in/wp-content/uploads/SPL_Annexure-I_Updated_As-on-25.08.2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/crpspxvimy26/oecla_aug26/login.php?appid=b4efe9284e9d84a16019c7ca6ca9547b",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/crpspxvimy26/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/crpspxvimy26/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Admit Card Out",
-    "vacancy_details": [
-      {
-        "post_name": "IT Officer (Scale-I)",
-        "total": "301",
-        "eligibility": "Candidates must have a 4-year Engineering/Technology degree in Computer Science, Computer Applications, Information Technology, Electronics, Electronics & Telecommunications, Electronics & Communication, or Electronics & Instrumentation. Alternatively, candidates with a Postgraduate degree in the relevant disciplines or those who have passed the DOEACC ‘B’ Level examination are also eligible."
-      },
-      {
-        "post_name": "Agricultural Field Officer (Scale I)",
-        "total": "370",
-        "eligibility": "Candidates must have a 4-year Bachelor’s degree in Agriculture, Horticulture, Animal Husbandry, Veterinary Science, Dairy Science, Fishery Science, Pisciculture, Agricultural Marketing & Cooperation, Cooperation & Banking, Agro-Forestry, Forestry, Agricultural Biotechnology, B.Tech. Biotechnology, Food Science, Agriculture Business Management, Food Technology, Dairy Technology, Agricultural Engineering, Sericulture, or Fisheries Engineering from a recognized university or institution."
-      },
-      {
-        "post_name": "Rajbhasha Adhikari (Scale I)",
-        "total": "89",
-        "eligibility": "Candidates must have a Postgraduate degree in Hindi with English as a subject at the graduation level, or a Postgraduate degree in Sanskrit with both Hindi and English as subjects at the graduation level from a recognized university."
-      },
-      {
-        "post_name": "Law Officer (Scale I)",
-        "total": "105",
-        "eligibility": "Candidates must have a Bachelor’s degree in Law (LL.B.) from a recognized university and be enrolled as an Advocate with the Bar Council."
-      },
-      {
-        "post_name": "HR/Personnel Officer (Scale I)",
-        "total": "60",
-        "eligibility": "Candidates must have a Graduation degree along with a full-time 2-year Postgraduate Degree or Postgraduate Diploma in Personnel Management, Industrial Relations, Human Resources (HR), Human Resource Development (HRD), Social Work, or Labour Law from a recognized university or institution."
-      },
-      {
-        "post_name": "Marketing Officer (Scale I)",
-        "total": "00",
-        "eligibility": "Candidates must have a Graduation degree along with a full-time 2-year MMS (Marketing), MBA (Marketing), or PGDBA/PGDBM/PGPM/PGDM with specialization in Marketing from a recognized university or institution."
-      }
-    ],
-    "is_expired": true,
-    "deadline": "2026-07-26",
-    "deadline_display": "26 July 2026 Extended"
   },
   {
     "id": "bpsc-71th-2026",
@@ -28567,6 +28466,238 @@
     "is_expired": true,
     "deadline": "2026-06-10",
     "deadline_display": "10/06/2026"
+  },
+  {
+    "id": "ibps-so-xvi-2026",
+    "slug": "ibps-so-xvi-2026",
+    "source_url": "https://sarkariresult.com.cm/ibps-so-xvi-2026/",
+    "category_id": "admit_cards",
+    "title": "IBPS SO XVI Mains Admit Card 2026",
+    "short_title": "IBPS SO XVI Mains Admit Card 2026",
+    "organization": "IBPS",
+    "post_date": "25 October 2026",
+    "update_date": "25 October 2026",
+    "short_info": "Institute of Banking Personnel Selection (IBPS), has released theMains Admit Cardon itsofficial websitefor the recruitment of(CRP SO/SPL-XVI) Posts.TheMains Examwill be conducted on01 November 2026,and thelast dateto submit the application form was26 July 2026.Candidates can also check theirMainsAdmit Cardusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
+    "total_vacancies": "1405 Posts",
+    "important_dates": {
+      "Application Start Date": "01 July 2026",
+      "Registration Last Date": "26 July 2026 Extended",
+      "Pay Exam Fee Last Date": "26 July 2026",
+      "Correction Date": "29 – 30 July 2026",
+      "Pre Exam Date": "August 2026",
+      "Pre Exam Admit Card": "20 August 2026",
+      "Result": "15 October 2026",
+      "Mains Exam Date": "01 November 2026",
+      "Mains Admit Card": "22 October 2026 Available Now",
+      "Mains Result": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, OBC, EWS": "Rs 850/",
+      "SC, ST, PH": "Rs 175/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "20 Years",
+      "Maximum Age": "30 Years",
+      "Age Rule": "IBPS provides age relaxation for the SO XVI Recruitment position as per their regulations."
+    },
+    "vacancies": [
+      [
+        "Post Name",
+        "Total Post",
+        "Eligibility"
+      ],
+      [
+        "IT Officer (Scale-I)",
+        "301",
+        "Candidates must have a 4-year Engineering/Technology degree in Computer Science, Computer Applications, Information Technology, Electronics, Electronics & Telecommunications, Electronics & Communication, or Electronics & Instrumentation. Alternatively, candidates with a Postgraduate degree in the relevant disciplines or those who have passed the DOEACC ‘B’ Level examination are also eligible."
+      ],
+      [
+        "Agricultural Field Officer (Scale I)",
+        "370",
+        "Candidates must have a 4-year Bachelor’s degree in Agriculture, Horticulture, Animal Husbandry, Veterinary Science, Dairy Science, Fishery Science, Pisciculture, Agricultural Marketing & Cooperation, Cooperation & Banking, Agro-Forestry, Forestry, Agricultural Biotechnology, B.Tech. Biotechnology, Food Science, Agriculture Business Management, Food Technology, Dairy Technology, Agricultural Engineering, Sericulture, or Fisheries Engineering from a recognized university or institution."
+      ],
+      [
+        "Rajbhasha Adhikari (Scale I)",
+        "89",
+        "Candidates must have a Postgraduate degree in Hindi with English as a subject at the graduation level, or a Postgraduate degree in Sanskrit with both Hindi and English as subjects at the graduation level from a recognized university."
+      ],
+      [
+        "Law Officer (Scale I)",
+        "105",
+        "Candidates must have a Bachelor’s degree in Law (LL.B.) from a recognized university and be enrolled as an Advocate with the Bar Council."
+      ],
+      [
+        "HR/Personnel Officer (Scale I)",
+        "60",
+        "Candidates must have a Graduation degree along with a full-time 2-year Postgraduate Degree or Postgraduate Diploma in Personnel Management, Industrial Relations, Human Resources (HR), Human Resource Development (HRD), Social Work, or Labour Law from a recognized university or institution."
+      ],
+      [
+        "Marketing Officer (Scale I)",
+        "00",
+        "Candidates must have a Graduation degree along with a full-time 2-year MMS (Marketing), MBA (Marketing), or PGDBA/PGDBM/PGPM/PGDM with specialization in Marketing from a recognized university or institution."
+      ]
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [
+      "Institute of Banking Personnel Selection (IBPS), has released theMains Admit Cardon itsofficial websitefor the recruitment of(CRP SO/SPL-XVI) Posts.TheMains Examwill be conducted on01 November 2026,and thelast dateto submit the application form was26 July 2026.Candidates can also check theirMainsAdmit Cardusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below."
+    ],
+    "how_to_apply": [
+      "Visit the official website link provided below.",
+      "Read the official notification brochure carefully before filling the online form.",
+      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
+      "Pay the required application examination fee via online payment mode.",
+      "Review all submitted information and print the final confirmation page for future reference."
+    ],
+    "important_links": {
+      "download_admit_card": [
+        {
+          "label": "Download Mains Admit Card",
+          "url": "https://ibpsreg.ibps.in/crpspxvimy26/oecla_oct26/login.php?appid=dfac30f9e85bd1986fb4190e0ef49a00"
+        },
+        {
+          "label": "Download Pre Admit Card",
+          "url": "https://ibpsreg.ibps.in/crpspxvimy26/oecla_aug26/login.php?appid=b4efe9284e9d84a16019c7ca6ca9547b"
+        }
+      ],
+      "download_result": [
+        {
+          "label": "Download Pre Result",
+          "url": "https://ibpsreg.ibps.in/crpspxvimy26/presta_oct26/login.php?appid=f8a5692529ba20a12e158903a42a917c"
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Check Revised Vacancy Notice",
+          "url": "https://www.ibps.in/wp-content/uploads/SPL_Annexure-I_Updated_As-on-25.08.2026.pdf"
+        },
+        {
+          "label": "Online Correction Link",
+          "url": "https://ibpsreg.ibps.in/crpspxvimy26/"
+        },
+        {
+          "label": "Check Date Extend Notice",
+          "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-for-extension_CRP-XVI.pdf"
+        },
+        {
+          "label": "Check Vacancy Increased Notice",
+          "url": "https://www.ibps.in/wp-content/uploads/Annexure-I_Updated_As-on-20.07.2026.pdf"
+        }
+      ],
+      "apply_online": [
+        {
+          "label": "Apply Online",
+          "url": "https://ibpsreg.ibps.in/crpspxvimy26/"
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check IBPS Notification",
+          "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
+          "is_pdf": true
+        }
+      ],
+      "official_website": [
+        {
+          "label": "IBPS SO 15th Official Website",
+          "url": "https://www.ibps.in/"
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Institute of Banking Personnel Selection (IBPS)",
+        "text": "Click Here",
+        "url": "https://www.ibps.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/crpspxvimy26/oecla_oct26/login.php?appid=dfac30f9e85bd1986fb4190e0ef49a00",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/crpspxvimy26/lscda_oct26/login.php?appid=e7af49a3266e94e74537ed705fb4c8b9",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/crpspxvimy26/presta_oct26/login.php?appid=f8a5692529ba20a12e158903a42a917c",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://www.ibps.in/wp-content/uploads/SPL_Annexure-I_Updated_As-on-25.08.2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/crpspxvimy26/oecla_aug26/login.php?appid=b4efe9284e9d84a16019c7ca6ca9547b",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/crpspxvimy26/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/crpspxvimy26/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Admit Card Out",
+    "vacancy_details": [
+      {
+        "post_name": "IT Officer (Scale-I)",
+        "total": "301",
+        "eligibility": "Candidates must have a 4-year Engineering/Technology degree in Computer Science, Computer Applications, Information Technology, Electronics, Electronics & Telecommunications, Electronics & Communication, or Electronics & Instrumentation. Alternatively, candidates with a Postgraduate degree in the relevant disciplines or those who have passed the DOEACC ‘B’ Level examination are also eligible."
+      },
+      {
+        "post_name": "Agricultural Field Officer (Scale I)",
+        "total": "370",
+        "eligibility": "Candidates must have a 4-year Bachelor’s degree in Agriculture, Horticulture, Animal Husbandry, Veterinary Science, Dairy Science, Fishery Science, Pisciculture, Agricultural Marketing & Cooperation, Cooperation & Banking, Agro-Forestry, Forestry, Agricultural Biotechnology, B.Tech. Biotechnology, Food Science, Agriculture Business Management, Food Technology, Dairy Technology, Agricultural Engineering, Sericulture, or Fisheries Engineering from a recognized university or institution."
+      },
+      {
+        "post_name": "Rajbhasha Adhikari (Scale I)",
+        "total": "89",
+        "eligibility": "Candidates must have a Postgraduate degree in Hindi with English as a subject at the graduation level, or a Postgraduate degree in Sanskrit with both Hindi and English as subjects at the graduation level from a recognized university."
+      },
+      {
+        "post_name": "Law Officer (Scale I)",
+        "total": "105",
+        "eligibility": "Candidates must have a Bachelor’s degree in Law (LL.B.) from a recognized university and be enrolled as an Advocate with the Bar Council."
+      },
+      {
+        "post_name": "HR/Personnel Officer (Scale I)",
+        "total": "60",
+        "eligibility": "Candidates must have a Graduation degree along with a full-time 2-year Postgraduate Degree or Postgraduate Diploma in Personnel Management, Industrial Relations, Human Resources (HR), Human Resource Development (HRD), Social Work, or Labour Law from a recognized university or institution."
+      },
+      {
+        "post_name": "Marketing Officer (Scale I)",
+        "total": "00",
+        "eligibility": "Candidates must have a Graduation degree along with a full-time 2-year MMS (Marketing), MBA (Marketing), or PGDBA/PGDBM/PGPM/PGDM with specialization in Marketing from a recognized university or institution."
+      }
+    ],
+    "is_expired": true,
+    "deadline": "2026-07-26",
+    "deadline_display": "26 July 2026 Extended"
   },
   {
     "id": "up-mathura-ecce-educator-2026",
