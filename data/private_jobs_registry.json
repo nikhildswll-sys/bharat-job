@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-06T07:58:02.841836+00:00",
+  "updated_at": "2026-11-06T14:40:16.279658+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -1785,6 +1785,36 @@
       "category_tags": "tech it entry",
       "official_apply_url": "https://www.zomato.com/careers",
       "added_at": "2026-11-06 07:58:00"
+    },
+    "indusind-bank-logistics-hub-supervisor-2026.html": {
+      "slug": "indusind-bank-logistics-hub-supervisor-2026.html",
+      "title": "IndusInd Bank Logistics Hub & Field Operations Supervisor 2026 Recruitment",
+      "company": "IndusInd Bank Limited",
+      "short_title": "IndusInd Bank Logistics Hub & Field Operations Supervisor",
+      "vacancies": "500+ Posts",
+      "salary_range": "Rs 2.80 - 4.00 Lakhs Per Annum",
+      "in_hand": "Rs 22,000 - 30,000 / Month + Fuel Reimbursement",
+      "job_type": "Full Time - Hub Operations",
+      "location": "PAN India (Mumbai / Pune, Maharashtra)",
+      "qualification": "Any Graduate or Diploma in Supply Chain / Logistics / Management",
+      "category_tags": "ops logistics entry",
+      "official_apply_url": "https://www.indusind.com/in/en/personal/careers.html",
+      "added_at": "2026-11-06 14:40:12"
+    },
+    "mahindra-customer-support-associate-2026.html": {
+      "slug": "mahindra-customer-support-associate-2026.html",
+      "title": "Mahindra Group Customer Support Associate (Chat & Voice - Remote/Hybrid) 2026 Recruitment",
+      "company": "Mahindra & Mahindra Limited",
+      "short_title": "Mahindra Group Customer Support Associate (Chat & Voice - Remote/Hybrid)",
+      "vacancies": "2,000+ Posts",
+      "salary_range": "Rs 2.40 - 3.80 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 19,000 - 28,000 / Month + Shift Allowances + Laptop Provided",
+      "job_type": "Full Time - Remote / Work From Home Available",
+      "location": "PAN India (Mumbai, Maharashtra)",
+      "qualification": "10+2 (12th Pass) OR Any Bachelor's Degree",
+      "category_tags": "wfh entry bpo",
+      "official_apply_url": "https://www.mahindra.com/careers",
+      "added_at": "2026-11-06 14:40:12"
     }
   }
 }
