@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="20" fill="#024d38"/>
+  <text x="50" y="52" fill="#f59e0b" font-size="16" font-weight="900" font-family="Arial, sans-serif" text-anchor="middle">Apollo</text>
+  <text x="50" y="72" fill="#ffffff" font-size="10" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle">Pharmacy</text>
+</svg>

@@ -950,3 +950,9 @@ verified_jobs_catalog = [
 ]
 
 print(f"Total verified corporate jobs in catalog: {len(verified_jobs_catalog)}")
+
+try:
+    from expanded_corporate_catalog import expanded_jobs_catalog
+    verified_jobs_catalog.extend(expanded_jobs_catalog)
+except Exception as e:
+    pass

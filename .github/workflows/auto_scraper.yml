@@ -57,6 +57,10 @@ jobs:
         run: |
           python update_market_data.py
 
+      - name: Hourly AI Private Job Sync Engine
+        run: |
+          python scripts/ai_private_job_sync.py 20 || true
+
       - name: Auto-Update Daily Interactive Newspaper & News Feed
         run: |
           python scripts/auto_update_newspaper.py || true

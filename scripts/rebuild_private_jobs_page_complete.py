@@ -1,5 +1,6 @@
 import os
 import sys
+import json
 import re
 
 BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -7,20 +8,18 @@ scripts_dir = os.path.join(BASE_DIR, "scripts")
 if scripts_dir not in sys.path:
     sys.path.append(scripts_dir)
 
-# 1. Regenerate all 57 post pages with current November 2026 dates
 from rebuild_all_private_post_pages import render_gov_identical_page
 from generate_all_reliance_jobs import all_reliance_jobs
 from generate_all_amazon_jobs import all_amazon_jobs
 from generate_all_gig_jobs import gig_jobs
 from verified_corporate_catalog import verified_jobs_catalog
 
-all_jobs_map = {}
-for j in (all_reliance_jobs + all_amazon_jobs + gig_jobs + verified_jobs_catalog):
-    all_jobs_map[j["slug"]] = j
+def load_all_jobs_map():
+    all_jobs_map = {}
+    for j in (all_reliance_jobs + all_amazon_jobs + gig_jobs + verified_jobs_catalog):
+        all_jobs_map[j["slug"]] = j
+    return all_jobs_map
 
-print(f"Total unique corporate jobs in map: {len(all_jobs_map)}")
-
-# Update dates in each job
 closing_soon_slugs = {
     "reliance-jio-fibre-technician-2026.html": ("15 November 2026", "Closing in 9 Days"),
     "zomato-customer-support-associate-chat-voice-2026.html": ("18 November 2026", "Closing in 12 Days"),
@@ -32,56 +31,6 @@ closing_soon_slugs = {
     "delhivery-hub-operations-team-lead-supervisor-2026.html": ("30 November 2026", "Closing Soon"),
 }
 
-for slug, job in all_jobs_map.items():
-    job["start_date"] = "01 November 2026"
-    if slug in closing_soon_slugs:
-        c_date, c_badge = closing_soon_slugs[slug]
-        job["last_date"] = f"{c_date} ({c_badge})"
-    else:
-        job["last_date"] = "30 November 2026 (Active November Window)"
-
-# Overwrite all 57 post pages in private-posts/ and posts/ with November 2026 dates
-private_posts_dir = os.path.join(BASE_DIR, "frontend", "private-posts")
-posts_dir = os.path.join(BASE_DIR, "frontend", "posts")
-os.makedirs(private_posts_dir, exist_ok=True)
-os.makedirs(posts_dir, exist_ok=True)
-
-for slug, job in all_jobs_map.items():
-    html_page = render_gov_identical_page(job)
-    with open(os.path.join(private_posts_dir, slug), "w", encoding="utf-8") as f:
-        f.write(html_page)
-    with open(os.path.join(posts_dir, slug), "w", encoding="utf-8") as f:
-        f.write(html_page)
-
-print(f"Overwrote all {len(all_jobs_map)} detail pages with official November 2026 dates!")
-
-# 2. Select 10 Latest Jobs
-latest_10_slugs = [
-    "tcs-nqt-ninja-digital-fresher-software-engineer-2026.html",
-    "infosys-systems-engineer-fresher-recruitment-2026.html",
-    "wipro-elite-national-talent-hunt-software-engineer-2026.html",
-    "hcltech-graduate-engineer-trainee-get-software-2026.html",
-    "cognizant-genc-developer-software-engineer-2026.html",
-    "amazon-customer-service-associate-wfh-2026.html",
-    "flipkart-customer-support-specialist-chat-voice-2026.html",
-    "hdfc-bank-virtual-relationship-manager-vrm-remote-2026.html",
-    "airtel-customer-care-broadband-support-remote-2026.html",
-    "phonepe-customer-support-operations-associate-2026.html"
-]
-
-# 3. Select 8 Trending Jobs
-trending_slugs = [
-    "tcs-bps-voice-back-office-operations-2026.html",
-    "infosys-bpm-customer-service-voice-specialist-2026.html",
-    "wipro-wilp-work-integrated-learning-program-2026.html",
-    "tech-mahindra-customer-support-associate-remote-wfh-2026.html",
-    "flipkart-supply-chain-sort-center-lead-associate-2026.html",
-    "paytm-field-sales-merchant-onboarding-executive-2026.html",
-    "icici-bank-phone-banking-officer-customer-experience-2026.html",
-    "reliance-jio-customer-associate-2026.html"
-]
-
-# Full-width row card for Top 10 Latest & All 57 Directory
 def render_row_card(job, highlight_badge=None):
     slug = job["slug"]
     logo = job.get("logo_file", "logo-default.svg")
@@ -141,8 +90,6 @@ def render_row_card(job, highlight_badge=None):
                         </div>
                     </div>"""
 
-# Dedicated column card for 2-column Trending & Closing Soon sections
-# Features: Full-width title, zero horizontal squishing, bottom salary+button action bar
 def render_column_card(job, highlight_badge=None, is_closing=False):
     slug = job["slug"]
     logo = job.get("logo_file", "logo-default.svg")
@@ -213,21 +160,106 @@ def render_column_card(job, highlight_badge=None, is_closing=False):
                         </div>
                     </div>"""
 
-# Render 10 Latest cards (Top Zone)
-latest_10_html = "\n".join([render_row_card(all_jobs_map[s], highlight_badge="🔥 New Release") for s in latest_10_slugs if s in all_jobs_map])
+def rebuild_all_private_pages():
+    all_jobs_map = load_all_jobs_map()
+    print(f"Total unique corporate jobs in map: {len(all_jobs_map)}")
 
-# Render Trending cards (Middle Left Column)
-trending_html = "\n".join([render_column_card(all_jobs_map[s], highlight_badge="⚡ Trending") for s in trending_slugs if s in all_jobs_map])
+    # Load registry to check which jobs are registered and their added timestamps
+    registry_file = os.path.join(BASE_DIR, "data", "private_jobs_registry.json")
+    registered_slugs = set()
+    registry_jobs_list = []
+    if os.path.exists(registry_file):
+        try:
+            with open(registry_file, "r", encoding="utf-8") as f:
+                reg_data = json.load(f)
+                reg_jobs = reg_data.get("jobs", {})
+                registered_slugs = set(reg_jobs.keys())
+                for s, info in reg_jobs.items():
+                    registry_jobs_list.append((info.get("added_at", ""), s))
+        except Exception:
+            pass
 
-# Render Closing Soon cards (Middle Right Column)
-closing_soon_html = "\n".join([render_column_card(all_jobs_map[s], is_closing=True) for s in closing_soon_slugs.keys() if s in all_jobs_map])
+    # Sort registered jobs by added_at descending so newly added jobs come first
+    registry_jobs_list.sort(key=lambda x: x[0], reverse=True)
+    recently_added_slugs = [s for _, s in registry_jobs_list if s in all_jobs_map]
 
-# Render All 57 cards (Bottom Zone)
-all_cards_html = "\n".join([render_row_card(job) for job in all_jobs_map.values()])
+    # Set dates for each job
+    for slug, job in all_jobs_map.items():
+        job["start_date"] = "01 November 2026"
+        if slug in closing_soon_slugs:
+            c_date, c_badge = closing_soon_slugs[slug]
+            job["last_date"] = f"{c_date} ({c_badge})"
+        else:
+            job["last_date"] = "30 November 2026 (Active November Window)"
 
-feed_file_path = os.path.join(BASE_DIR, "frontend", "private-jobs.html")
+    # Overwrite all post pages in private-posts/ and posts/
+    private_posts_dir = os.path.join(BASE_DIR, "frontend", "private-posts")
+    posts_dir = os.path.join(BASE_DIR, "frontend", "posts")
+    os.makedirs(private_posts_dir, exist_ok=True)
+    os.makedirs(posts_dir, exist_ok=True)
 
-new_feed_html = f"""<!DOCTYPE html>
+    # Only generate pages for registered jobs
+    active_jobs = {s: all_jobs_map[s] for s in registered_slugs if s in all_jobs_map}
+    if not active_jobs:
+        active_jobs = all_jobs_map  # Fallback
+
+    for slug, job in active_jobs.items():
+        html_page = render_gov_identical_page(job)
+        with open(os.path.join(private_posts_dir, slug), "w", encoding="utf-8") as f:
+            f.write(html_page)
+        with open(os.path.join(posts_dir, slug), "w", encoding="utf-8") as f:
+            f.write(html_page)
+
+    print(f"Overwrote detail pages for {len(active_jobs)} active registered jobs with official November 2026 dates!")
+
+    # 2. Select 10 Latest Jobs (Prioritize newest added drives)
+    latest_10_slugs = []
+    for s in recently_added_slugs:
+        if s not in latest_10_slugs and s in active_jobs:
+            latest_10_slugs.append(s)
+        if len(latest_10_slugs) >= 10:
+            break
+
+    # If less than 10, fill from default top picks
+    default_top_picks = [
+        "accenture-associate-software-engineer-ase-2026.html",
+        "capgemini-fresher-software-engineer-excellence-2026.html",
+        "ltimindtree-graduate-engineer-trainee-get-2026.html",
+        "zepto-dark-store-warehouse-picker-packer-2026.html",
+        "dmart-store-operations-customer-assistant-2026.html",
+        "zudio-retail-store-fashion-associate-2026.html",
+        "tcs-nqt-ninja-digital-fresher-software-engineer-2026.html",
+        "infosys-systems-engineer-fresher-recruitment-2026.html",
+        "wipro-elite-national-talent-hunt-software-engineer-2026.html",
+        "amazon-customer-service-associate-wfh-2026.html"
+    ]
+    for s in default_top_picks:
+        if s not in latest_10_slugs and s in active_jobs:
+            latest_10_slugs.append(s)
+        if len(latest_10_slugs) >= 10:
+            break
+
+    # 3. Trending Jobs
+    trending_slugs = [
+        "tcs-bps-voice-back-office-operations-2026.html",
+        "infosys-bpm-customer-service-voice-specialist-2026.html",
+        "wipro-wilp-work-integrated-learning-program-2026.html",
+        "tech-mahindra-customer-support-associate-remote-wfh-2026.html",
+        "flipkart-supply-chain-sort-center-lead-associate-2026.html",
+        "paytm-field-sales-merchant-onboarding-executive-2026.html",
+        "icici-bank-phone-banking-officer-customer-experience-2026.html",
+        "bajaj-finserv-customer-relationship-executive-2026.html"
+    ]
+
+    # Render cards
+    latest_10_html = "\n".join([render_row_card(active_jobs[s], highlight_badge="🔥 New Release") for s in latest_10_slugs if s in active_jobs])
+    trending_html = "\n".join([render_column_card(active_jobs[s], highlight_badge="⚡ Trending") for s in trending_slugs if s in active_jobs])
+    closing_soon_html = "\n".join([render_column_card(active_jobs[s], is_closing=True) for s in closing_soon_slugs.keys() if s in active_jobs])
+    all_cards_html = "\n".join([render_row_card(job) for job in active_jobs.values()])
+
+    feed_file_path = os.path.join(BASE_DIR, "frontend", "private-jobs.html")
+
+    new_feed_html = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8"/>
@@ -235,8 +267,8 @@ new_feed_html = f"""<!DOCTYPE html>
     <title>Private &amp; MNC Jobs 2026 &mdash; Verified IT, Banking, WFH &amp; Fresher Hiring | RozgarOne</title>
     
     <!-- SEO Primary Meta Tags -->
-    <meta content="Explore verified Private &amp; MNC Jobs for November 2026 (TCS, Amazon, Infosys, Wipro, HDFC Bank, Flipkart, PhonePe), Work From Home (WFH) and Fresher Openings. 100% Free Direct Apply." name="description"/>
-    <meta content="private jobs, mnc hiring 2026, work from home jobs, wfh remote, tcs careers, amazon jobs india, infosys bpm, wipro freshers, hdfc bank recruitment, private bank jobs, rozgarone private" name="keywords"/>
+    <meta content="Explore verified Private &amp; MNC Jobs for November 2026 (Accenture, TCS, Amazon, Capgemini, Infosys, Wipro, HDFC Bank, Zepto, Flipkart), Work From Home (WFH) and Fresher Openings. 100% Free Direct Apply." name="description"/>
+    <meta content="private jobs, mnc hiring 2026, work from home jobs, wfh remote, accenture careers, tcs careers, amazon jobs india, infosys bpm, wipro freshers, rozgarone private" name="keywords"/>
     <meta content="RozgarOne" name="author"/>
     <link rel="canonical" href="https://rozgarone.online/private-jobs">
     <meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
@@ -293,7 +325,7 @@ new_feed_html = f"""<!DOCTYPE html>
                     <a href="#latest-10" class="text-blue-600 font-bold px-3 py-1.5 rounded-lg bg-blue-50 transition-colors">🔥 10 Latest Jobs</a>
                     <a href="#trending-section" class="hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">⚡ Trending</a>
                     <a href="#closing-soon-section" class="hover:text-rose-600 px-3 py-1.5 rounded-lg hover:bg-rose-50 transition-colors font-bold text-rose-600">⏳ Closing Soon</a>
-                    <a href="#all-jobs-section" class="hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">All 57 Drives</a>
+                    <a href="#all-jobs-section" class="hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">All {len(active_jobs)} Drives</a>
                 </div>
 
                 <!-- Right Action Buttons -->
@@ -333,7 +365,7 @@ new_feed_html = f"""<!DOCTYPE html>
                     <div class="pl-2.5 text-slate-400">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
                     </div>
-                    <input type="text" id="privateJobSearchInput" oninput="filterPrivateJobs()" placeholder="Search TCS, Amazon, WFH, Bank..." class="w-full text-xs text-slate-900 placeholder-slate-400 focus:outline-none bg-transparent">
+                    <input type="text" id="privateJobSearchInput" oninput="filterPrivateJobs()" placeholder="Search Accenture, TCS, Zepto, WFH..." class="w-full text-xs text-slate-900 placeholder-slate-400 focus:outline-none bg-transparent">
                 </div>
             </div>
         </div>
@@ -399,7 +431,7 @@ new_feed_html = f"""<!DOCTYPE html>
         </div>
 
         <!-- ======================================================== -->
-        <!-- 3. BOTTOM SECTION: ALL 57 VERIFIED MNC & PRIVATE JOBS     -->
+        <!-- 3. BOTTOM SECTION: ALL VERIFIED MNC & PRIVATE JOBS        -->
         <!-- ======================================================== -->
         <section id="all-jobs-section" class="bg-white border border-neutral-200 rounded-3xl p-5 sm:p-7 shadow-xs scroll-mt-20">
             <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 mb-5 border-b border-neutral-100">
@@ -414,7 +446,7 @@ new_feed_html = f"""<!DOCTYPE html>
                 <!-- Interactive Filter Pills -->
                 <div class="flex items-center gap-1.5 flex-wrap">
                     <button onclick="filterCategory('all')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-900 text-white text-xs font-bold transition-all shadow-xs">
-                        All ({len(all_jobs_map)})
+                        All ({len(active_jobs)})
                     </button>
                     <button onclick="filterCategory('wfh')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 hover:bg-neutral-200 text-neutral-700 text-xs font-bold transition-all">
                         Work From Home
@@ -488,7 +520,11 @@ new_feed_html = f"""<!DOCTYPE html>
 </html>
 """
 
-with open(feed_file_path, "w", encoding="utf-8") as f:
-    f.write(new_feed_html)
+    with open(feed_file_path, "w", encoding="utf-8") as f:
+        f.write(new_feed_html)
 
-print("Successfully rebuilt frontend/private-jobs.html with pixel-perfect responsive layout and current November 2026 dates!")
+    print(f"Successfully rebuilt frontend/private-jobs.html with {len(active_jobs)} active drives and official November 2026 dates!")
+    return len(active_jobs)
+
+if __name__ == "__main__":
+    rebuild_all_private_pages()

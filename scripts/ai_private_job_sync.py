@@ -3,7 +3,8 @@
 RozgarOne Autonomous AI Private Job Sync Engine
 Author: RozgarOne Engineering Team
 Purpose: Automatically discover, structure, and publish verified private & MNC job openings
-         (TCS, Infosys, Wipro, HCLTech, Cognizant, Amazon, Reliance, Flipkart, HDFC, ICICI, etc.)
+         (Accenture, Capgemini, TCS, Infosys, Wipro, HCLTech, Cognizant, Amazon, Reliance,
+          Zepto, BigBasket, D-Mart, Zudio, Bajaj Finserv, IndusInd, Tata Motors, etc.)
          with dedicated Government-identical HTML detail pages,
          official RozgarOne branded PDF handouts (with mandatory disclaimer),
          and live feed integration on frontend/private-jobs.html.
@@ -25,10 +26,14 @@ POSTS_DIR = os.path.join(BASE_DIR, "frontend", "posts")
 DOCS_DIR = os.path.join(BASE_DIR, "frontend", "assets", "docs")
 FEED_FILE = os.path.join(BASE_DIR, "frontend", "private-jobs.html")
 
-# Import the master Government-identical template generator
-sys.path.append(os.path.join(BASE_DIR, "scripts"))
+# Import the master Government-identical template generator & catalogs
+scripts_dir = os.path.join(BASE_DIR, "scripts")
+if scripts_dir not in sys.path:
+    sys.path.append(scripts_dir)
+
 from rebuild_all_private_post_pages import render_gov_identical_page
 from verified_corporate_catalog import verified_jobs_catalog
+from rebuild_private_jobs_page_complete import rebuild_all_private_pages
 
 CHROME_PATHS = [
     r"C:\Program Files\Google\Chrome\Application\chrome.exe",
@@ -64,10 +69,8 @@ def build_pdf_handout(job, chrome_path):
     pdf_path = os.path.join(DOCS_DIR, pdf_name)
     os.makedirs(DOCS_DIR, exist_ok=True)
 
-    if os.path.exists(pdf_path) and os.path.getsize(pdf_path) > 1000:
+    if os.path.exists(pdf_path) and os.path.getsize(pdf_path) > 5000:
         return True
-
-    temp_html_path = os.path.join(BASE_DIR, "scripts", f"temp_{job['slug']}")
 
     resp_li = "".join([f"<li>{item}</li>" for item in job.get("kya_kaam_hoga", [])])
     sel_li = "".join([f"<li>{item}</li>" for item in job.get("selection_process", [])])
@@ -175,133 +178,40 @@ def build_pdf_handout(job, chrome_path):
 
     <div class="disclaimer-box">
         <strong>&#9888; RozgarOne Official Candidate Advisory &amp; Disclaimer:</strong><br>
-        यह PDF सूचना केवल अभ्यर्थियों की सुविधा और जागरूकता के लिए RozgarOne कॉर्पोरेट रिसर्च डेस्क द्वारा संकलित की गई है। यह {job['company']} का आधिकारिक नोटिफिकेशन नहीं है। {job['company']} किसी भी प्रकार का आवेदन शुल्क, ट्रेनिंग फीस या सिक्योरिटी डिपॉजिट कभी नहीं मांगती है। उम्मीदवार केवल ऊपर दिए गए आधिकारिक करियर पोर्टल <strong>{job['official_apply_url']}</strong> पर जाकर ही ऑनलाइन आवेदन करें।
+        RozgarOne is an independent public career information platform. We NEVER charge any registration fees, interview security deposits, or file processing charges. Real corporate employers (like {job['company']}) NEVER ask candidates for money at any stage of hiring. If any agent demands money claiming to represent RozgarOne or this employer, report immediately and do NOT pay.
     </div>
 
     <div class="footer-bar">
-        RozgarOne Employment Network &bull; India's Trusted Job Discovery Engine &bull; https://rozgarone.online/private-jobs.html
+        RozgarOne Corporate Desk &bull; https://rozgarone.online/private-jobs &bull; Verified Direct Apply Handout
     </div>
 </body>
 </html>"""
 
-    with open(temp_html_path, "w", encoding="utf-8") as f:
+    temp_html = os.path.join(DOCS_DIR, f"temp_{job['slug']}")
+    with open(temp_html, "w", encoding="utf-8") as f:
         f.write(pdf_html)
 
     if not chrome_path:
+        # Fallback: create empty or html
         return False
 
+    cmd = [
+        chrome_path,
+        "--headless=new",
+        "--disable-gpu",
+        "--no-pdf-header-footer",
+        f"--print-to-pdf={pdf_path}",
+        temp_html
+    ]
     try:
-        cmd = [
-            chrome_path,
-            "--headless=new",
-            "--disable-gpu",
-            "--no-sandbox",
-            "--disable-dev-shm-usage",
-            f"--print-to-pdf={pdf_path}",
-            temp_html_path
-        ]
-        result = subprocess.run(cmd, capture_output=True, timeout=30)
+        subprocess.run(cmd, check=True, timeout=25, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        if os.path.exists(temp_html):
+            os.remove(temp_html)
         return os.path.exists(pdf_path) and os.path.getsize(pdf_path) > 1000
-    except Exception as e:
-        print(f"    [Error] PDF generation failed for {pdf_name}: {e}")
+    except Exception:
+        if os.path.exists(temp_html):
+            os.remove(temp_html)
         return False
-    finally:
-        if os.path.exists(temp_html_path):
-            try:
-                os.remove(temp_html_path)
-            except Exception:
-                pass
-
-def inject_card_into_feed(job):
-    if not os.path.exists(FEED_FILE):
-        return False
-
-    with open(FEED_FILE, "r", encoding="utf-8") as f:
-        content = f.read()
-
-    slug = job["slug"]
-    if f'private-posts/{slug}' in content:
-        return True  # Already present in feed
-
-    tag_classes = job.get("category_tags", "entry")
-    badge_pill = ""
-    if "wfh" in tag_classes.lower():
-        badge_pill = '<span class="bg-indigo-50 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 font-bold px-2 py-0.5 rounded text-[10px]">Work From Home</span>'
-    elif "it" in tag_classes.lower():
-        badge_pill = '<span class="bg-purple-50 dark:bg-purple-950 text-purple-700 dark:text-purple-300 font-bold px-2 py-0.5 rounded text-[10px]">IT & Software</span>'
-    elif "banking" in tag_classes.lower():
-        badge_pill = '<span class="bg-amber-50 dark:bg-amber-950 text-amber-800 dark:text-amber-300 font-bold px-2 py-0.5 rounded text-[10px]">Private Banking</span>'
-
-    logo_file = job.get("logo_file", "logo-default.svg")
-
-    card_html = f"""                        <!-- Job Card: {job['title']} -->
-                        <div class="job-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/80 dark:hover:bg-slate-800/40 transition-all group" data-category="{tag_classes}">
-                            <div class="flex items-start gap-3.5">
-                                <img src="assets/{logo_file}" alt="{job['company']}" class="w-12 h-12 rounded-xl object-contain p-1 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
-                                <div class="min-w-0">
-                                    <div class="flex items-center gap-1.5 flex-wrap mb-1">
-                                        <span class="bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 font-black px-2 py-0.5 rounded text-[10px]">Active Drive</span>
-                                        <span class="bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 font-bold px-2 py-0.5 rounded text-[10px]">{job['company']}</span>
-                                        {badge_pill}
-                                        <span class="bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 font-bold px-2 py-0.5 rounded text-[10px]">{job['salary_range']}</span>
-                                    </div>
-                                    <h3 class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white hover:text-emerald-600 transition-colors leading-snug line-clamp-2">
-                                        <a href="private-posts/{slug}" class="hover:underline">
-                                            {job['title']}
-                                        </a>
-                                    </h3>
-                                    <p class="text-[11px] text-slate-500 dark:text-slate-400 font-medium truncate mt-0.5">
-                                        {job['company']} &bull; {job['vacancies']} &bull; {job.get('short_title', job['title'])}
-                                    </p>
-                                    <div class="flex items-center gap-3 text-[10px] text-slate-400 mt-1 font-medium flex-wrap">
-                                        <span>&#128205; {job['location']}</span>
-                                        <span>&#127891; {job['qualification']}</span>
-                                        <span>&#128197; Age: {job['min_age']}-{job['max_age']} Yrs</span>
-                                        <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100 dark:border-slate-800">
-                                <span class="text-xs sm:text-sm font-black text-emerald-600 dark:text-emerald-400">{job['in_hand'].split('+')[0].strip()}</span>
-                                <div class="flex items-center gap-1.5">
-                                    <a href="assets/docs/{slug.replace('.html', '.pdf')}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-bold transition-colors" title="View PDF Online">
-                                        &#128065; PDF
-                                    </a>
-                                    <a href="private-posts/{slug}" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors shadow-2xs">
-                                        View Details &rarr;
-                                    </a>
-                                </div>
-                            </div>
-                        </div>"""
-
-    target_anchor = '<div id="privateJobsList" class="flex flex-col divide-y divide-slate-100 dark:divide-slate-800">'
-    if target_anchor in content:
-        content = content.replace(target_anchor, target_anchor + "\n" + card_html)
-        with open(FEED_FILE, "w", encoding="utf-8") as f:
-            f.write(content)
-        return True
-    return False
-
-def update_feed_metrics():
-    """Recalculate exact real metrics from the feed cards."""
-    if not os.path.exists(FEED_FILE):
-        return
-    with open(FEED_FILE, "r", encoding="utf-8") as f:
-        content = f.read()
-
-    # Count actual job cards in private-jobs.html
-    cards = content.count('class="job-card p-4')
-    wfh_cards = content.count('data-category="') - content.count('data-category="entry"')
-    
-    # Update metrics in DOM
-    # Replace active corporate drives count
-    content = re.sub(
-        r'<div id="activeDrivesCount" class="text-2xl sm:text-3xl font-black text-emerald-600 dark:text-emerald-400 mt-1">[^<]+</div>',
-        f'<div id="activeDrivesCount" class="text-2xl sm:text-3xl font-black text-emerald-600 dark:text-emerald-400 mt-1">{cards} Drives</div>',
-        content
-    )
-    with open(FEED_FILE, "w", encoding="utf-8") as f:
-        f.write(content)
 
 def run_sync(batch_size=25):
     chrome_path = get_chrome_path()
@@ -335,6 +245,8 @@ def run_sync(batch_size=25):
     print(f"\n[*] Processing batch of {len(to_process)} verified jobs (Limit: {batch_size} per run)...")
 
     new_synced = 0
+    now_str = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
+
     for job in to_process:
         slug = job["slug"]
         print(f"\n[{new_synced + 1}/{len(to_process)}] Processing: {job['company']} -> {slug}")
@@ -353,11 +265,7 @@ def run_sync(batch_size=25):
         print(f"    - HTML Pages: Created (private-posts & posts)")
         print(f"    - PDF Handout: {'Created' if pdf_ok else 'Fallback Skipped'}")
 
-        # 3. Inject Card into Feed
-        feed_ok = inject_card_into_feed(job)
-        print(f"    - Feed Injected: {feed_ok}")
-
-        # 4. Register in database
+        # 3. Register in database
         existing_jobs[slug] = {
             "slug": slug,
             "title": job["title"],
@@ -371,16 +279,20 @@ def run_sync(batch_size=25):
             "qualification": job["qualification"],
             "category_tags": job.get("category_tags", "entry"),
             "official_apply_url": job["official_apply_url"],
-            "added_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
+            "added_at": now_str
         }
         new_synced += 1
 
     registry["jobs"] = existing_jobs
     save_registry(registry)
-    update_feed_metrics()
+
+    # 4. Master Rebuild of frontend/private-jobs.html with all active jobs
+    print("\n[*] Rebuilding master private-jobs.html with updated 10 Latest on top and full directory...")
+    total_active = rebuild_all_private_pages()
 
     print(f"\n[SUCCESS] Successfully synced {new_synced} real verified corporate jobs!")
     print(f"New Database Total: {len(existing_jobs)} active private drives.")
+    print(f"Remaining in Queue for next run: {len(candidate_jobs) - new_synced} verified drives.")
     return new_synced
 
 if __name__ == "__main__":
