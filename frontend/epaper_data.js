@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5578631803187324666",
+      "id": "art-top-3055973226319092048",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4338842312577546304",
+      "id": "art-top-5200363096678352689",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4622369030387222533",
+      "id": "art-top-5491808223094072469",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Isolated Categories Cut Off 2026 Out, Check Previous Year Cut Off Marks",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5910943262887205921",
+      "id": "art-top-6729039100366979226",
       "category": "Jobs & Recruitment Desk",
       "title": "RSSB Basic Computer Instructor Result 2026 Out at rssb.rajasthan.gov.in, Download Cut Off & Merit List PDF",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3766062554037689142",
+      "id": "art-top-1998953591406410391",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC Stenographer Recruitment 2026: Apply Online Last Date Tomorrow for 266 Vacancies, Check Direct Link Here",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1729697828650442280",
+      "id": "art-top-5715436095466676669",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Uttarakhand Non Teaching Recruitment 2026 - Apply Online for 21 Technician, Junior Assistant and More Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1839598619665763107",
+      "id": "art-top-1741992681006981332",
       "category": "Jobs & Recruitment Desk",
       "title": "Assam Chief Minister’s Fellow Recruitment 2026, Apply Online for 256 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2656440722661322147",
+      "id": "art-edt-5469161816208953851",
       "category": "Admit Cards & Exam Desk",
       "title": "IGNOU TEE December 2026 admit card released at Samarth Portal; check hall ticket download link and exam i",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1114463779352141169",
+      "id": "art-edt-3416452736395294980",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card Out: Know How To Download, Check Exam Details",
       "tag": "REPORTED",
@@ -361,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8466895482515400575",
+      "id": "art-edt-5713834331058834979",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CAT 2026 Admit Card Download Link Activated @iimcat.ac.in",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "CAT 2026 Admit Card Download Link Activated @iimcat.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 9 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-8173589500960158105",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card released by IIM Indore, exam on Nov 29",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5851219633569846692",
+      "id": "art-edt-2729131850308292978",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT Admit Card 2026 Released! Direct Link to download hall ticket, exam date, timings",
       "tag": "REPORTED",
@@ -385,19 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4272590084368112267",
-      "category": "Admit Cards & Exam Desk",
-      "title": "WBCHSE HS Semester III Admit Card 2027 Released; Check How to Download",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "WBCHSE HS Semester III Admit Card 2027 Released; Check How to Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3323435137463889598",
+      "id": "art-edt-9040539923138426784",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT Admit Card 2026 released at iimcat.ac.in; check download steps and direct link here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7970259068344381161",
+      "id": "art-eco-2222648163268462185",
       "category": "Economy & Industry Hiring",
       "title": "Automation has boosted employment, hiring of low-skilled workers in India, says ABB chief",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3171659318214254228",
+      "id": "art-eco-6633017436076071253",
       "category": "Economy & Industry Hiring",
       "title": "ServiceNow layoffs hit UK, US and India as company restructures workforce - People Matters",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3754449820172015043",
+      "id": "art-eco-4564274212516227974",
       "category": "Economy & Industry Hiring",
       "title": "OBC creamy layer row: SC protects past jobs, promotions but leaves pending cases open",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1092451568147659020",
+      "id": "art-eco-3776572819086535283",
       "category": "Economy & Industry Hiring",
       "title": "India's Organised Manufacturing Employment Rises 30% To 21 Million In Four Years",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7551457969635898803",
+      "id": "art-eco-8436794506183850415",
       "category": "Economy & Industry Hiring",
       "title": "ServiceNow cuts jobs in US, UK, India in AI restructuring",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ServiceNow cuts jobs in US, UK, India in AI restructuring. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Tech in Asia",
-        "Timeline: 17 hours ago"
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-eco-6902680638376312342",
+      "id": "art-eco-3713090813219658029",
       "category": "Economy & Industry Hiring",
       "title": "7 in 10 Indians eye job switch in 2027, half want 31%+ hikes: Survey",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8649966394618865077",
+      "id": "art-gov-2995434694627585388",
       "category": "Governance & Schemes Desk",
       "title": "NEWS RECEIVED FROM PB BJP PRINT MEDIA AT CHANDIGARH",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NEWS RECEIVED FROM PB BJP PRINT MEDIA AT CHANDIGARH. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: :: India News Calling ::",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-8624722004057275173",
+      "id": "art-gov-6747082857916127712",
       "category": "Governance & Schemes Desk",
       "title": "AP Govt Clarifies Migration Certificate Rule: Telangana Candidates Can Apply Without It for AP Jobs",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6347033960317523058",
+      "id": "art-gov-2863212582353213132",
       "category": "Governance & Schemes Desk",
       "title": "7,268 Vacancies Announced: Odisha Police Constable Recruitment 2026",
       "tag": "CONFIRMED",
@@ -517,7 +517,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1520002782165905766",
+      "id": "art-gov-8567577318116643960",
+      "category": "Governance & Schemes Desk",
+      "title": "Shameless self-clean chit on PCS (Mains) exams, claims Punjab BJP",
+      "tag": "CONFIRMED",
+      "sources": "tennews.in",
+      "body": "Shameless self-clean chit on PCS (Mains) exams, claims Punjab BJP. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: tennews.in",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4962880034927172655",
       "category": "Governance & Schemes Desk",
       "title": "TNPSC Group 4 Recruitment 2026: Application deadline extends to November 8 after 5-year age limit increase",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3308804512398567535",
+      "id": "art-gov-467131052031724623",
       "category": "Governance & Schemes Desk",
       "title": "How to Apply for HPRCA PGT Teacher Recruitment 2026",
       "tag": "CONFIRMED",
@@ -537,18 +549,6 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "How to Apply for HPRCA PGT Teacher Recruitment 2026. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: PW",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4120548043042256108",
-      "category": "Governance & Schemes Desk",
-      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
         "Update: Yesterday"
       ]
     }
