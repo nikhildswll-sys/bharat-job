@@ -21,7 +21,7 @@
     "slug": "tcs",
     "name": "Tata Consultancy Services (TCS)",
     "logo": "logo-tcs.svg",
-    "count": 3
+    "count": 2
   },
   {
     "slug": "infosys",
@@ -135,7 +135,7 @@
     "slug": "mahindra",
     "name": "Mahindra Group",
     "logo": "logo-mahindra.svg",
-    "count": 2
+    "count": 1
   },
   {
     "slug": "zudio",

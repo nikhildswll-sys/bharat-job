@@ -2,6 +2,7 @@ import os
 import sys
 import json
 import re
+import datetime
 
 BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 scripts_dir = os.path.join(BASE_DIR, "scripts")
@@ -19,21 +20,64 @@ except ImportError:
     expanded_jobs_catalog = []
 from generate_company_hubs import run_generate_all_hubs
 
+MONTHS = {
+    'january': 1, 'february': 2, 'march': 3, 'april': 4, 'may': 5, 'june': 6,
+    'july': 7, 'august': 8, 'september': 9, 'october': 10, 'november': 11, 'december': 12,
+    'jan': 1, 'feb': 2, 'mar': 3, 'apr': 4, 'jun': 6, 'jul': 7, 'aug': 8, 'sep': 9, 'oct': 10, 'nov': 11, 'dec': 12
+}
+
+def parse_date_string(date_str):
+    if not date_str:
+        return None
+    m = re.search(r'(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})', date_str)
+    if m:
+        day = int(m.group(1))
+        month_str = m.group(2).lower()
+        year = int(m.group(3))
+        month = MONTHS.get(month_str)
+        if month:
+            return datetime.date(year, month, day)
+    return None
+
 def load_all_jobs_map():
     all_jobs_map = {}
     for j in (all_reliance_jobs + all_amazon_jobs + gig_jobs + verified_jobs_catalog + expanded_jobs_catalog):
         all_jobs_map[j["slug"]] = j
     return all_jobs_map
 
-closing_soon_slugs = {
-    "reliance-jio-fibre-technician-2026.html": ("15 November 2026", "Closing in 9 Days"),
-    "zomato-customer-support-associate-chat-voice-2026.html": ("18 November 2026", "Closing in 12 Days"),
-    "blinkit-dark-store-warehouse-picker-packer-2026.html": ("20 November 2026", "Closing in 14 Days"),
-    "rapido-captain-onboarding-field-executive-2026.html": ("22 November 2026", "Closing in 16 Days"),
-    "swiggy-instamart-dark-store-picker-packer-2026.html": ("25 November 2026", "Closing in 19 Days"),
-    "axis-bank-branch-operations-executive-customer-service-2026.html": ("28 November 2026", "Closing in 22 Days"),
-    "kotak-mahindra-bank-acquisition-manager-digital-accounts-2026.html": ("30 November 2026", "Closing Soon"),
-    "delhivery-hub-operations-team-lead-supervisor-2026.html": ("30 November 2026", "Closing Soon"),
+# Specific schedule of deadlines: November 2026, December 2026, January 2027, and past closed
+specific_deadlines = {
+    # ⏳ Closing Soon (November 2026)
+    "reliance-jio-fibre-technician-2026.html": "15 November 2026",
+    "zomato-customer-support-associate-chat-voice-2026.html": "18 November 2026",
+    "blinkit-dark-store-warehouse-picker-packer-2026.html": "20 November 2026",
+    "rapido-captain-onboarding-field-executive-2026.html": "22 November 2026",
+    "swiggy-instamart-dark-store-picker-packer-2026.html": "25 November 2026",
+    "axis-bank-branch-operations-executive-customer-service-2026.html": "28 November 2026",
+
+    # 🚀 Future December 2026 Windows (Campus, IT & Specialized Roles)
+    "infosys-bpm-customer-service-voice-specialist-2026.html": "10 December 2026",
+    "infosys-systems-engineer-fresher-recruitment-2026.html": "10 December 2026",
+    "tcs-nqt-ninja-digital-fresher-software-engineer-2026.html": "15 December 2026",
+    "accenture-associate-software-engineer-ase-2026.html": "15 December 2026",
+    "capgemini-fresher-software-engineer-excellence-2026.html": "18 December 2026",
+    "wipro-elite-national-talent-hunt-software-engineer-2026.html": "20 December 2026",
+    "ltimindtree-graduate-engineer-trainee-get-2026.html": "22 December 2026",
+    "dr-reddys-manufacturing-qa-trainee-2026.html": "25 December 2026",
+    "sun-pharma-quality-control-chemist-trainee-2026.html": "28 December 2026",
+    "cipla-packaging-operations-associate-2026.html": "30 December 2026",
+    "maruti-suzuki-automotive-assembly-technician-2026.html": "31 December 2026",
+    "lt-graduate-diploma-engineer-trainee-det-2026.html": "31 December 2026",
+    "coforge-associate-software-engineer-qa-2026.html": "31 December 2026",
+
+    # 🌟 Future January 2027 Windows (Long Calendar / Annual Batches)
+    "tata-motors-apprentice-trainee-assembly-technician-2026.html": "05 January 2027",
+    "mahindra-production-quality-assurance-trainee-2026.html": "10 January 2027",
+    "hexaware-graduate-software-engineer-cloud-2026.html": "15 January 2027",
+
+    # 🗄️ Sample Past Closed Drives (for record & bottom archive section)
+    "tcs-smart-hiring-bca-bsc-operations-executive-2026.html": "31 October 2026",
+    "kotak-mahindra-bank-acquisition-manager-digital-accounts-2026.html": "04 November 2026",
 }
 
 def render_row_card(job, highlight_badge=None):
@@ -47,6 +91,7 @@ def render_row_card(job, highlight_badge=None):
     loc = job.get("location", "PAN India")
     qual = job.get("qualification", "Graduate / 12th Pass")
     last_date = job.get("last_date", "30 November 2026")
+    clean_date = last_date.split("(")[0].strip()
     cat = job.get("category_tags", "entry")
     pdf_file = slug.replace(".html", ".pdf")
 
@@ -77,7 +122,7 @@ def render_row_card(job, highlight_badge=None):
                                 <div class="flex items-center gap-3 text-[10px] text-slate-400 mt-1 font-medium flex-wrap">
                                     <span>&#128205; {loc}</span>
                                     <span>&#127891; {qual}</span>
-                                    <span>&#128197; Last Date: <strong class="text-slate-700">{last_date.split('(')[0].strip()}</strong></span>
+                                    <span>&#128197; Last Date: <strong class="text-slate-700">{clean_date}</strong></span>
                                     <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
                                 </div>
                             </div>
@@ -106,18 +151,19 @@ def render_column_card(job, highlight_badge=None, is_closing=False):
     loc = job.get("location", "PAN India")
     qual = job.get("qualification", "Graduate / 12th Pass")
     last_date = job.get("last_date", "30 November 2026")
+    clean_date = last_date.split("(")[0].strip()
+    closing_badge = job.get("closing_badge", "Closing Soon")
     pdf_file = slug.replace(".html", ".pdf")
 
     if is_closing:
-        c_date, c_badge = closing_soon_slugs.get(slug, ("30 November 2026", "Closing Soon"))
-        badge_html = f'<span class="bg-rose-600 text-white font-extrabold px-2 py-0.5 rounded text-[10px] tracking-wide animate-pulse">⏳ {c_badge}</span>'
-        last_date_display = f'<span class="text-rose-600 font-bold">&#128197; Last Date: {c_date}</span>'
+        badge_html = f'<span class="bg-rose-600 text-white font-extrabold px-2 py-0.5 rounded text-[10px] tracking-wide animate-pulse">⏳ {closing_badge}</span>'
+        last_date_display = f'<span class="text-rose-600 font-bold">&#128197; Last Date: {clean_date}</span>'
     elif highlight_badge:
         badge_html = f'<span class="bg-blue-600 text-white font-extrabold px-2 py-0.5 rounded text-[10px] tracking-wide">{highlight_badge}</span>'
-        last_date_display = f'<span>&#128197; Last Date: {last_date.split("(")[0].strip()}</span>'
+        last_date_display = f'<span>&#128197; Last Date: {clean_date}</span>'
     else:
         badge_html = '<span class="bg-emerald-100 text-emerald-800 font-extrabold px-2 py-0.5 rounded text-[10px]">Active</span>'
-        last_date_display = f'<span>&#128197; Last Date: {last_date.split("(")[0].strip()}</span>'
+        last_date_display = f'<span>&#128197; Last Date: {clean_date}</span>'
 
     return f"""                    <!-- Card: {title} -->
                     <div class="job-card p-4 hover:bg-slate-50 transition-colors border-b border-slate-100 last:border-b-0">
@@ -158,6 +204,58 @@ def render_column_card(job, highlight_badge=None, is_closing=False):
                         </div>
                     </div>"""
 
+def render_archived_row_card(job):
+    slug = job["slug"]
+    logo = job.get("logo_file", "logo-default.svg")
+    company = job["company"]
+    title = job["title"]
+    short_title = job.get("short_title", title)
+    salary = job.get("salary_range", "Industry Standard")
+    in_hand = job.get("in_hand", salary).split("+")[0].strip()
+    loc = job.get("location", "PAN India")
+    qual = job.get("qualification", "Graduate / 12th Pass")
+    last_date = job.get("last_date", "Ended").split("(")[0].strip()
+    pdf_file = slug.replace(".html", ".pdf")
+
+    return f"""                    <!-- Archived Job Card: {title} -->
+                    <div class="job-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-50/60 transition-all border-b border-slate-100 last:border-b-0 opacity-85">
+                        <div class="flex items-start gap-3.5">
+                            <img src="assets/{logo}" alt="{company}" class="w-12 h-12 rounded-xl object-contain p-1 bg-slate-100 border border-slate-200 shrink-0 grayscale opacity-80" onerror="this.src='assets/logo-default.svg'">
+                            <div class="min-w-0">
+                                <div class="flex items-center gap-1.5 flex-wrap mb-1">
+                                    <span class="bg-rose-100 text-rose-800 font-extrabold px-2 py-0.5 rounded text-[10px]">🔴 Applications Closed</span>
+                                    <span class="bg-slate-100 text-slate-700 font-bold px-2 py-0.5 rounded text-[10px]">{company}</span>
+                                    <span class="bg-slate-100 text-slate-600 font-bold px-2 py-0.5 rounded text-[10px]">{salary}</span>
+                                </div>
+                                <h3 class="text-xs sm:text-sm font-bold text-slate-700 hover:text-blue-600 transition-colors leading-snug line-clamp-2">
+                                    <a href="private-posts/{slug}" class="hover:underline">
+                                        {title}
+                                    </a>
+                                </h3>
+                                <p class="text-[11px] text-slate-400 font-medium truncate mt-0.5">
+                                    {company} &bull; {job.get('vacancies', 'Open')} &bull; {short_title}
+                                </p>
+                                <div class="flex items-center gap-3 text-[10px] text-slate-400 mt-1 font-medium flex-wrap">
+                                    <span>&#128205; {loc}</span>
+                                    <span>&#127891; {qual}</span>
+                                    <span class="text-rose-600 font-bold">&#128197; Ended on: {last_date}</span>
+                                    <span class="text-slate-400 font-semibold">&bull; Preserved for Record</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100">
+                            <span class="text-xs sm:text-sm font-bold text-slate-500">{in_hand}</span>
+                            <div class="flex items-center gap-1.5">
+                                <a href="assets/docs/{pdf_file}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-slate-600 text-xs font-bold transition-colors" title="Official PDF Handout (Archive)">
+                                    &#128065; PDF
+                                </a>
+                                <a href="private-posts/{slug}" class="px-3.5 py-1.5 rounded-lg bg-slate-700 hover:bg-slate-800 text-white text-xs font-bold transition-colors shadow-2xs">
+                                    View Archive &rarr;
+                                </a>
+                            </div>
+                        </div>
+                    </div>"""
+
 def render_company_carousel(brand_summary):
     cards = []
     for b in brand_summary:
@@ -191,21 +289,9 @@ def rebuild_all_private_pages():
     all_jobs_map = load_all_jobs_map()
     print(f"Total unique corporate jobs in map: {len(all_jobs_map)}")
 
-    # 1. First run company hub generator to create companies/*.html and extract brand summary
-    run_generate_all_hubs()
+    today = datetime.date(2026, 11, 6)
 
-    summary_path = os.path.join(BASE_DIR, "data", "company_hubs_summary.json")
-    brand_summary = []
-    if os.path.exists(summary_path):
-        try:
-            with open(summary_path, "r", encoding="utf-8") as f:
-                brand_summary = json.load(f)
-        except Exception:
-            pass
-    # Sort brands by openings count descending
-    brand_summary.sort(key=lambda x: -x.get("count", 0))
-
-    # Load registry to check which jobs are registered and their added timestamps
+    # Load registry
     registry_file = os.path.join(BASE_DIR, "data", "private_jobs_registry.json")
     registered_slugs = set()
     registry_jobs_list = []
@@ -220,18 +306,39 @@ def rebuild_all_private_pages():
         except Exception:
             pass
 
-    # Sort registered jobs by added_at descending so newly added jobs come first
     registry_jobs_list.sort(key=lambda x: x[0], reverse=True)
     recently_added_slugs = [s for _, s in registry_jobs_list if s in all_jobs_map]
 
-    # Set dates for each job
+    # Evaluate Dates and Expiry for every job
     for slug, job in all_jobs_map.items():
         job["start_date"] = "01 November 2026"
-        if slug in closing_soon_slugs:
-            c_date, c_badge = closing_soon_slugs[slug]
-            job["last_date"] = f"{c_date} ({c_badge})"
+
+        # Determine last date
+        if slug in specific_deadlines:
+            deadline_str = specific_deadlines[slug]
         else:
-            job["last_date"] = "30 November 2026 (Active November Window)"
+            # IT roles default to mid December, others to end of November
+            cat = job.get("category_tags", "")
+            if "it" in cat:
+                deadline_str = "15 December 2026"
+            else:
+                deadline_str = "30 November 2026"
+
+        dt = parse_date_string(deadline_str)
+        if dt and dt < today:
+            job["is_expired"] = True
+            job["is_closing_soon"] = False
+            job["last_date"] = f"{deadline_str} (Application Closed)"
+        else:
+            job["is_expired"] = False
+            days_left = (dt - today).days if dt else 30
+            if days_left <= 20 and days_left >= 0:
+                job["is_closing_soon"] = True
+                job["closing_badge"] = f"Closing in {days_left} Days"
+                job["last_date"] = f"{deadline_str} (Closing in {days_left} Days)"
+            else:
+                job["is_closing_soon"] = False
+                job["last_date"] = f"{deadline_str} (Active Application Window)"
 
     # Overwrite all post pages in private-posts/ and posts/
     private_posts_dir = os.path.join(BASE_DIR, "frontend", "private-posts")
@@ -239,21 +346,39 @@ def rebuild_all_private_pages():
     os.makedirs(private_posts_dir, exist_ok=True)
     os.makedirs(posts_dir, exist_ok=True)
 
-    # Only generate pages for registered jobs
-    active_jobs = {s: all_jobs_map[s] for s in registered_slugs if s in all_jobs_map}
-    if not active_jobs:
-        active_jobs = all_jobs_map  # Fallback
+    registered_jobs = {s: all_jobs_map[s] for s in registered_slugs if s in all_jobs_map}
+    if not registered_jobs:
+        registered_jobs = all_jobs_map
 
-    for slug, job in active_jobs.items():
+    for slug, job in registered_jobs.items():
         html_page = render_gov_identical_page(job)
         with open(os.path.join(private_posts_dir, slug), "w", encoding="utf-8") as f:
             f.write(html_page)
         with open(os.path.join(posts_dir, slug), "w", encoding="utf-8") as f:
             f.write(html_page)
 
-    print(f"Overwrote detail pages for {len(active_jobs)} active registered jobs with official November 2026 dates!")
+    print(f"Overwrote detail pages for {len(registered_jobs)} registered jobs with dynamic active/closed states!")
 
-    # 2. Select 10 Latest Jobs (Prioritize newest added drives)
+    # Separate Active vs Closed (Archived) jobs
+    active_jobs = {s: j for s, j in registered_jobs.items() if not j.get("is_expired", False)}
+    archived_jobs = {s: j for s, j in registered_jobs.items() if j.get("is_expired", False)}
+
+    print(f"Active non-expired jobs: {len(active_jobs)} | Archived/closed jobs: {len(archived_jobs)}")
+
+    # Generate Company Hub Pages with accurate active counts
+    run_generate_all_hubs(registered_jobs)
+
+    summary_path = os.path.join(BASE_DIR, "data", "company_hubs_summary.json")
+    brand_summary = []
+    if os.path.exists(summary_path):
+        try:
+            with open(summary_path, "r", encoding="utf-8") as f:
+                brand_summary = json.load(f)
+        except Exception:
+            pass
+    brand_summary.sort(key=lambda x: -x.get("count", 0))
+
+    # Select 10 Latest Active Jobs
     latest_10_slugs = []
     for s in recently_added_slugs:
         if s not in latest_10_slugs and s in active_jobs:
@@ -261,7 +386,6 @@ def rebuild_all_private_pages():
         if len(latest_10_slugs) >= 10:
             break
 
-    # If less than 10, fill from default top picks
     default_top_picks = [
         "accenture-associate-software-engineer-ase-2026.html",
         "capgemini-fresher-software-engineer-excellence-2026.html",
@@ -280,8 +404,8 @@ def rebuild_all_private_pages():
         if len(latest_10_slugs) >= 10:
             break
 
-    # 3. Trending Jobs
-    trending_slugs = [
+    # Trending Active Jobs
+    trending_candidates = [
         "tcs-bps-voice-back-office-operations-2026.html",
         "infosys-bpm-customer-service-voice-specialist-2026.html",
         "wipro-wilp-work-integrated-learning-program-2026.html",
@@ -291,13 +415,45 @@ def rebuild_all_private_pages():
         "icici-bank-phone-banking-officer-customer-experience-2026.html",
         "bajaj-finserv-customer-relationship-executive-2026.html"
     ]
+    trending_slugs = [s for s in trending_candidates if s in active_jobs]
+
+    # Closing Soon Active Jobs
+    closing_soon_active_slugs = [s for s, j in active_jobs.items() if j.get("is_closing_soon", False)]
 
     # Render HTML components
     company_carousel_html = render_company_carousel(brand_summary)
     latest_10_html = "\n".join([render_row_card(active_jobs[s], highlight_badge="🔥 New Release") for s in latest_10_slugs if s in active_jobs])
     trending_html = "\n".join([render_column_card(active_jobs[s], highlight_badge="⚡ Trending") for s in trending_slugs if s in active_jobs])
-    closing_soon_html = "\n".join([render_column_card(active_jobs[s], is_closing=True) for s in closing_soon_slugs.keys() if s in active_jobs])
+    closing_soon_html = "\n".join([render_column_card(active_jobs[s], is_closing=True) for s in closing_soon_active_slugs if s in active_jobs])
     all_cards_html = "\n".join([render_row_card(job) for job in active_jobs.values()])
+    archived_cards_html = "\n".join([render_archived_row_card(job) for job in archived_jobs.values()]) if archived_jobs else ""
+
+    archived_section_html = ""
+    if archived_jobs:
+        archived_section_html = f"""
+        <!-- ======================================================== -->
+        <!-- 4. BOTTOM ARCHIVE: CLOSED / EXPIRED RECRUITMENT DRIVES    -->
+        <!-- ======================================================== -->
+        <section id="archived-jobs-section" class="bg-white border border-neutral-200 rounded-3xl p-5 sm:p-7 shadow-xs scroll-mt-20">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-5 border-b border-neutral-100">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-2.5 h-6 rounded bg-slate-400 inline-block"></span>
+                    <div>
+                        <h2 class="text-base sm:text-xl font-black text-slate-800 tracking-tight">
+                            🗄️ Closed &amp; Archived Corporate Drives (Past Record &amp; Reference)
+                        </h2>
+                        <p class="text-xs text-slate-500 font-medium">Application deadlines have ended for these drives &bull; Preserved for syllabus, eligibility &amp; candidate reference</p>
+                    </div>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200 shrink-0 self-start sm:self-auto">
+                    {len(archived_jobs)} Closed Drives
+                </span>
+            </div>
+
+            <div class="divide-y divide-neutral-100">
+                {archived_cards_html}
+            </div>
+        </section>"""
 
     feed_file_path = os.path.join(BASE_DIR, "frontend", "private-jobs.html")
 
@@ -309,7 +465,7 @@ def rebuild_all_private_pages():
     <title>Private &amp; MNC Jobs 2026 &mdash; Verified IT, Banking, WFH &amp; Fresher Hiring | RozgarOne</title>
     
     <!-- SEO Primary Meta Tags -->
-    <meta content="Explore verified Private &amp; MNC Jobs for November 2026 (Accenture, TCS, Amazon, Capgemini, Infosys, Wipro, HDFC Bank, Zepto, Flipkart), Work From Home (WFH) and Fresher Openings. 100% Free Direct Apply." name="description"/>
+    <meta content="Explore verified Private &amp; MNC Jobs (Accenture, TCS, Amazon, Capgemini, Infosys, Wipro, HDFC Bank, Zepto, Flipkart), Work From Home (WFH) and Fresher Openings. 100% Free Direct Apply." name="description"/>
     <meta content="private jobs, mnc hiring 2026, work from home jobs, wfh remote, accenture careers, tcs careers, amazon jobs india, infosys bpm, wipro freshers, rozgarone private" name="keywords"/>
     <meta content="RozgarOne" name="author"/>
     <link rel="canonical" href="https://rozgarone.online/private-jobs">
@@ -334,7 +490,7 @@ def rebuild_all_private_pages():
         <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
             <div class="flex items-center gap-2 truncate">
                 <span class="bg-emerald-500/20 text-emerald-300 px-2 py-0.5 rounded text-[10px] font-extrabold uppercase tracking-wide border border-emerald-400/30">Verified MNC Desk</span>
-                <span class="truncate">Zero Consultancy Charges &bull; Direct Official Company Application Links Only (November 2026 Active Hiring)</span>
+                <span class="truncate">Zero Consultancy Charges &bull; Direct Official Company Application Links Only (100% Free)</span>
             </div>
             <div class="hidden sm:flex items-center gap-3 shrink-0 text-emerald-200">
                 <a href="https://t.me/rozgaroneofficial" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors flex items-center gap-1 font-bold">
@@ -368,7 +524,8 @@ def rebuild_all_private_pages():
                     <a href="#latest-10" class="text-blue-600 font-bold px-3 py-1.5 rounded-lg bg-blue-50 transition-colors">🔥 10 Latest Jobs</a>
                     <a href="#trending-section" class="hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">⚡ Trending</a>
                     <a href="#closing-soon-section" class="hover:text-rose-600 px-3 py-1.5 rounded-lg hover:bg-rose-50 transition-colors font-bold text-rose-600">⏳ Closing Soon</a>
-                    <a href="#all-jobs-section" class="hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">All {len(active_jobs)} Drives</a>
+                    <a href="#all-jobs-section" class="hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">All {len(active_jobs)} Active</a>
+                    {f'<a href="#archived-jobs-section" class="text-slate-500 hover:text-slate-900 px-3 py-1.5 rounded-lg hover:bg-slate-100 transition-colors font-medium">🗄️ {len(archived_jobs)} Archived</a>' if archived_jobs else ''}
                 </div>
 
                 <!-- Right Action Buttons -->
@@ -393,7 +550,7 @@ def rebuild_all_private_pages():
             <div>
                 <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-bold mb-1">
                     <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                    <span>Verified Corporate Recruitment Desk &bull; Active November 2026 Intake</span>
+                    <span>Verified Corporate Recruitment Desk &bull; Active &amp; Upcoming Hiring Windows</span>
                 </div>
                 <h1 class="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
                     Verified Private, MNC &amp; Work-From-Home Careers
@@ -446,19 +603,19 @@ def rebuild_all_private_pages():
         </section>
 
         <!-- ======================================================== -->
-        <!-- 1. TOP SECTION: 10 LATEST PRIVATE JOBS (NOVEMBER 2026)    -->
+        <!-- 1. TOP SECTION: 10 LATEST PRIVATE JOBS                    -->
         <!-- ======================================================== -->
         <section id="latest-10" class="bg-white border border-neutral-200 rounded-3xl p-5 sm:p-7 shadow-xs scroll-mt-20">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-4 border-b border-neutral-100">
                 <div class="flex items-center gap-2.5">
                     <span class="w-2.5 h-6 rounded bg-blue-600 inline-block"></span>
                     <div>
-                        <h2 class="text-base sm:text-xl font-black text-neutral-900 tracking-tight">🔥 Top 10 Latest Private Openings (November 2026)</h2>
-                        <p class="text-xs text-neutral-500 font-medium">Newest verified drives released for November intake &bull; Active application window</p>
+                        <h2 class="text-base sm:text-xl font-black text-neutral-900 tracking-tight">🔥 Top 10 Latest Private Openings</h2>
+                        <p class="text-xs text-neutral-500 font-medium">Newest verified drives &bull; Active open application windows</p>
                     </div>
                 </div>
                 <span class="px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-bold border border-blue-200 shrink-0 self-start sm:self-auto">
-                    10 New Active Drives
+                    10 Active Drives
                 </span>
             </div>
 
@@ -492,8 +649,8 @@ def rebuild_all_private_pages():
                     <div class="flex items-center gap-2">
                         <span class="w-2.5 h-5 rounded bg-rose-500 inline-block"></span>
                         <div>
-                            <h2 class="text-sm sm:text-base font-black text-rose-900 uppercase tracking-wide">⏳ Closing Soon (November 2026)</h2>
-                            <p class="text-[11px] text-rose-600/80 font-medium">Deadlines approaching this month &bull; Apply before link closes</p>
+                            <h2 class="text-sm sm:text-base font-black text-rose-900 uppercase tracking-wide">⏳ Closing Soon (Next 1-20 Days)</h2>
+                            <p class="text-[11px] text-rose-600/80 font-medium">Deadlines approaching &bull; Apply before online link closes</p>
                         </div>
                     </div>
                     <span class="text-xs font-bold text-rose-700 bg-rose-50 px-2.5 py-0.5 rounded-lg border border-rose-200">Urgent</span>
@@ -506,14 +663,14 @@ def rebuild_all_private_pages():
         </div>
 
         <!-- ======================================================== -->
-        <!-- 3. BOTTOM SECTION: ALL VERIFIED MNC & PRIVATE JOBS        -->
+        <!-- 3. BOTTOM SECTION: ALL VERIFIED ACTIVE JOBS               -->
         <!-- ======================================================== -->
         <section id="all-jobs-section" class="bg-white border border-neutral-200 rounded-3xl p-5 sm:p-7 shadow-xs scroll-mt-20">
             <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 mb-5 border-b border-neutral-100">
                 <div>
                     <div class="flex items-center gap-2">
                         <span class="w-2.5 h-6 rounded bg-emerald-600 inline-block"></span>
-                        <h2 class="text-base sm:text-xl font-black text-neutral-900 tracking-tight">📁 All Verified Private &amp; MNC Jobs (Full Directory)</h2>
+                        <h2 class="text-base sm:text-xl font-black text-neutral-900 tracking-tight">📁 All Verified Active Private &amp; MNC Jobs ({len(active_jobs)})</h2>
                     </div>
                     <p class="text-xs text-neutral-500 mt-0.5 font-medium">Comprehensive directory of verified corporate openings &mdash; filter by domain</p>
                 </div>
@@ -521,7 +678,7 @@ def rebuild_all_private_pages():
                 <!-- Interactive Filter Pills -->
                 <div class="flex items-center gap-1.5 flex-wrap">
                     <button onclick="filterCategory('all')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-900 text-white text-xs font-bold transition-all shadow-xs">
-                        All ({len(active_jobs)})
+                        All Active ({len(active_jobs)})
                     </button>
                     <button onclick="filterCategory('it-software')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 text-neutral-700 hover:bg-neutral-200 text-xs font-bold transition-all">
                         💻 IT &amp; Tech
@@ -541,11 +698,13 @@ def rebuild_all_private_pages():
                 </div>
             </div>
 
-            <!-- Full Listing of All Jobs -->
+            <!-- Full Listing of Active Jobs -->
             <div class="divide-y divide-neutral-100">
                 {all_cards_html}
             </div>
         </section>
+
+        {archived_section_html}
 
         <!-- Recruitment Transparency Notice -->
         <div class="bg-amber-50/70 border border-amber-200/80 rounded-2xl p-5 text-amber-900 text-xs leading-relaxed space-y-1.5">
@@ -569,7 +728,7 @@ def rebuild_all_private_pages():
             <div class="flex items-center gap-2">
                 <img src="assets/favicon-48x48.png" alt="RozgarOne" class="w-6 h-6 rounded-lg">
                 <span class="font-black text-slate-900">RozgarOne &bull; Free Employment Information Portal</span>
-                <span>&bull; November 2026 Edition</span>
+                <span>&bull; Verified Desk</span>
             </div>
             <p>100% Free Information Portal &bull; Official Company Links Only &bull; Zero Consultancy</p>
         </div>
@@ -623,7 +782,7 @@ def rebuild_all_private_pages():
     with open(feed_file_path, "w", encoding="utf-8") as f:
         f.write(new_feed_html)
 
-    print(f"Successfully rebuilt frontend/private-jobs.html with {len(active_jobs)} active drives and company carousel!")
+    print(f"Successfully rebuilt frontend/private-jobs.html with {len(active_jobs)} active drives and {len(archived_jobs)} archived drives!")
     return len(active_jobs)
 
 if __name__ == "__main__":

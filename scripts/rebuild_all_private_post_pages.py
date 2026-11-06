@@ -91,6 +91,65 @@ def render_gov_identical_page(job):
     logo_file = job.get("logo_file", "logo-amazon.svg")
     pdf_file = job["slug"].replace(".html", ".pdf")
 
+    is_expired = job.get("is_expired", False)
+    clean_last_date = last_date.split("(")[0].strip()
+
+    if is_expired:
+        expiry_banner_html = f"""        <!-- Expiry Status Banner -->
+        <div class="p-4 bg-rose-50 border border-rose-200 rounded-2xl text-xs sm:text-sm text-rose-900 leading-relaxed mb-5 flex items-start gap-3 shadow-xs">
+            <span class="text-xl shrink-0">🔴</span>
+            <div>
+                <strong class="font-bold">Application Window Closed ({clean_last_date}):</strong> 
+                The official application deadline for this recruitment drive has passed. Online applications are no longer accepted. This notification, syllabus pattern, and eligibility details are archived for candidate reference & record.
+            </div>
+        </div>"""
+        status_badge_html = '<span class="text-[11px] font-bold px-2.5 py-0.5 rounded-lg bg-rose-50 text-rose-700 border-rose-200 border">Applications Closed (Archive)</span>'
+        apply_button_html = f"""                <!-- Closed Portal Button -->
+                <a href="{official_website}" target="_blank" rel="noopener noreferrer" 
+                   class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-slate-700 hover:bg-slate-800 shadow-sm transition-all">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+                    Applications Closed &bull; Visit Official Careers
+                </a>"""
+        status_quick_spec = '<span class="text-rose-700 text-xs font-bold text-right bg-rose-50 px-2 py-0.5 rounded border border-rose-200">Window Closed (Archive Record)</span>'
+        table_apply_row = f"""                        <tr class="hover:bg-neutral-50/60 transition-colors">
+                            <td class="py-3 px-4 text-xs font-bold text-neutral-900">Application Status</td>
+                            <td class="py-3 px-4 text-xs"><span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-50 text-rose-700 font-bold border border-rose-200">Window Closed</span></td>
+                            <td class="py-3 px-4 text-xs text-right">
+                                <a href="{official_website}" target="_blank" rel="noopener noreferrer" 
+                                   class="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg bg-slate-600 text-white hover:bg-slate-700 transition-colors shadow-xs">
+                                    <span>Closed &bull; Official Site</span>
+                                </a>
+                            </td>
+                        </tr>"""
+    else:
+        expiry_banner_html = f"""        <!-- Expiry Status & Candidate Advisory Banners -->
+        <div class="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-xs sm:text-sm text-emerald-900 leading-relaxed mb-5 flex items-start gap-3 shadow-xs">
+            <span class="text-xl shrink-0">✅</span>
+            <div>
+                <strong class="font-bold">Application Window Active:</strong> 
+                Online applications are currently being accepted. Candidates are advised to submit forms well before the closing date ({clean_last_date}).
+            </div>
+        </div>"""
+        status_badge_html = '<span class="text-[11px] font-bold px-2.5 py-0.5 rounded-lg bg-emerald-50 text-emerald-700 border-emerald-200 border">Application Open</span>'
+        apply_button_html = f"""                <!-- Emerald Apply Online Portal -->
+                <a href="{official_apply_url}" target="_blank" rel="noopener noreferrer" 
+                   class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm transition-all hover:scale-[1.02]">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                    Apply Online Portal
+                </a>"""
+        status_quick_spec = '<span class="text-emerald-700 text-xs font-bold text-right bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">Active Now</span>'
+        table_apply_row = f"""                        <tr class="hover:bg-neutral-50/60 transition-colors">
+                            <td class="py-3 px-4 text-xs font-bold text-neutral-900">Apply Online Portal</td>
+                            <td class="py-3 px-4 text-xs"><span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 font-bold border border-emerald-200">Official Portal</span></td>
+                            <td class="py-3 px-4 text-xs text-right">
+                                <a href="{official_apply_url}" target="_blank" rel="noopener noreferrer" 
+                                   class="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg bg-emerald-600 text-white hover:bg-emerald-700 transition-colors shadow-xs">
+                                    <span>Apply Online</span>
+                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                                </a>
+                            </td>
+                        </tr>"""
+
     # If logo file is missing or invalid, fallback safely
     if not os.path.exists(os.path.join(assets_dir, logo_file)):
         if "reliance" in slug or "jio" in slug:
@@ -286,14 +345,7 @@ def render_gov_identical_page(job):
             <span class="text-neutral-600 truncate max-w-md">{title}</span>
         </nav>
 
-        <!-- Expiry Status & Candidate Advisory Banners -->
-        <div class="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-xs sm:text-sm text-emerald-900 leading-relaxed mb-5 flex items-start gap-3 shadow-xs">
-            <span class="text-xl shrink-0">✅</span>
-            <div>
-                <strong class="font-bold">Application Window Active:</strong> 
-                Online applications are currently being accepted. Candidates are advised to submit forms well before the closing date.
-            </div>
-        </div>
+{expiry_banner_html}
 
         <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-2xl text-xs text-slate-600 leading-relaxed mb-6 flex items-start gap-2.5">
             <span class="text-sm shrink-0">🛡️</span>
@@ -311,7 +363,7 @@ def render_gov_identical_page(job):
                     <div>
                         <div class="flex flex-wrap items-center gap-2 mb-2">
                             <span class="text-[11px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-lg bg-neutral-900 text-white">LATEST_PRIVATE_JOBS</span>
-                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-lg bg-emerald-50 text-emerald-700 border-emerald-200 border">Application Open</span>
+                            {status_badge_html}
                             <span class="text-xs text-neutral-400 font-medium ml-2">Verified MNC</span>
                         </div>
                         <h1 class="text-xl sm:text-2xl font-black text-neutral-900 tracking-tight leading-snug">
@@ -344,12 +396,7 @@ def render_gov_identical_page(job):
                     👁 View PDF (No Download)
                 </a>
                 
-                <!-- Emerald Apply Online Portal -->
-                <a href="{official_apply_url}" target="_blank" rel="noopener noreferrer" 
-                   class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm transition-all hover:scale-[1.02]">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                    Apply Online Portal
-                </a>
+{apply_button_html}
                 
                 <!-- White Official Website -->
                 <a href="{official_website}" target="_blank" rel="noopener noreferrer" 
@@ -451,7 +498,7 @@ def render_gov_identical_page(job):
                     </div>
                     <div class="flex items-center justify-between py-2">
                         <span class="text-neutral-500 text-xs font-medium">Application Status</span>
-                        <span class="text-emerald-700 text-xs font-bold text-right bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">Active Now</span>
+                        {status_quick_spec}
                     </div>
                 </div>
             </div>
@@ -614,17 +661,7 @@ def render_gov_identical_page(job):
             <div class="overflow-x-auto border border-neutral-200 rounded-2xl bg-white shadow-xs mb-6">
                 <table class="w-full text-left border-collapse">
                     <tbody class="divide-y divide-neutral-100">
-                        <tr class="hover:bg-neutral-50/60 transition-colors">
-                            <td class="py-3 px-4 text-xs font-bold text-neutral-900">Apply Online Portal</td>
-                            <td class="py-3 px-4 text-xs"><span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 font-bold border border-emerald-200">Official Portal</span></td>
-                            <td class="py-3 px-4 text-xs text-right">
-                                <a href="{official_apply_url}" target="_blank" rel="noopener noreferrer" 
-                                   class="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg bg-emerald-600 text-white hover:bg-emerald-700 transition-colors shadow-xs">
-                                    <span>Apply Online</span>
-                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                                </a>
-                            </td>
-                        </tr>
+{table_apply_row}
 
                         <tr class="hover:bg-neutral-50/60 transition-colors">
                             <td class="py-3 px-4 text-xs font-bold text-neutral-900">Download Official Notification PDF</td>

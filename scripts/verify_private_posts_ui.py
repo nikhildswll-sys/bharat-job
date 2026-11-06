@@ -13,7 +13,7 @@ for f in files:
     required = [
         "Download Notification PDF",
         "View PDF (No Download)",
-        "Apply Online Portal",
+        ("Apply Online Portal", "Applications Closed"),
         "Important Direct Official Links",
         "Vacancy Breakdown &amp; Educational Qualification",
         "Important Dates",
@@ -22,9 +22,14 @@ for f in files:
         "Key Job Responsibilities"
     ]
     for r in required:
-        if r not in content:
-            print(f"Missing '{r}' in {os.path.basename(f)}")
-            all_good = False
+        if isinstance(r, tuple):
+            if not any(opt in content for opt in r):
+                print(f"Missing '{r}' in {os.path.basename(f)}")
+                all_good = False
+        else:
+            if r not in content:
+                print(f"Missing '{r}' in {os.path.basename(f)}")
+                all_good = False
 
     # Check unclosed tags (divs)
     open_divs = content.count("<div")
@@ -34,7 +39,7 @@ for f in files:
         all_good = False
 
 if all_good:
-    print("SUCCESS: All 33 private-posts verified 100% complete and div tags perfectly balanced!")
+    print("SUCCESS: All private-posts verified 100% complete and div tags perfectly balanced!")
 
 # Also check private-jobs.html
 with open(r"D:\bharat-job\frontend\private-jobs.html", "r", encoding="utf-8") as f:
