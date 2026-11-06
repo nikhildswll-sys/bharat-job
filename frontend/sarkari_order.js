@@ -1,5 +1,6 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "ukpsc-lower-pcs-2026",
     "dsssb-mts-je-2026",
     "rrb-ntpc-graduate-level-06-2026",
     "upsssc-regional-youth-welfare-officer-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026",
     "bihar-bceceb-sr-resident-tutor-phase-3-2026",
     "pgcil-engineer-trainee-online-form-2026",
-    "semi-conductor-scl-various-post-2026",
-    "supreme-court-assistant-2026"
+    "semi-conductor-scl-various-post-2026"
   ],
   "admit_cards": [
     "ukpsc-upper-pcs-2026",
