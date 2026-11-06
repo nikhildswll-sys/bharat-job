@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-geo-scientist-2027"
   ],
   "results": [
+    "upsssc-bcg-technician-2024",
     "bpsc-71th-2026",
     "rajasthan-set-2026",
     "haryana-htet-2025",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-stenographer-2026",
     "rssb-driver-2026",
     "rpsc-2nd-grade-teacher-2025",
-    "uppsc-lt-grade-assistant-teacher-2026",
-    "bpsc-aso-mains-2026"
+    "uppsc-lt-grade-assistant-teacher-2026"
   ],
   "answer_keys": [
     "rajasthan-set-2026",
