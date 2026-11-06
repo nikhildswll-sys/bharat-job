@@ -73,7 +73,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Uttarakhand",
         "color": "purple",
         "portal": "https://sssc.uk.gov.in",
-        "count": 1
+        "count": 2
     }
 };
 
@@ -1283,6 +1283,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "DNB, PG Diploma, MS/MD",
         "notification_url": "https://jrhms.jharkhand.gov.in/uploads/reports/cb18acc6-cff0-40f7-89ef-0b9475689e94.pdf",
         "apply_url": "https://recruitment.jharkhand.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "uttarakhand-ukpsc-06-11-2606-11-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "06/11/2606/11/2026",
+        "title": "UKPSC",
+        "post_name": "UKPSC Vacancy 2026 - 54 Nayab Tehsildar, Excise Inspector and More PostsUKPSC Vacancy 2026",
+        "vacancies": "Nayab Tehsildar, Excise Inspector and More – 54 Posts",
+        "qualification": "54 Posts",
+        "last_date": "Any Bachelors Degree",
+        "notification_url": "https://psc.uk.gov.in/",
+        "apply_url": "https://psc.uk.gov.in/",
         "status": "Application Open"
     },
     {
