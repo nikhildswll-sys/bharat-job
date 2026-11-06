@@ -1,5 +1,5 @@
 {
-  "timestamp": "06 Nov 2026 | 08:32 PM IST",
+  "timestamp": "06 Nov 2026 | 08:41 PM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -56,18 +56,18 @@
       "name": "Euro (EUR)",
       "code": "EUR",
       "symbol": "€",
-      "rate": 104.72,
-      "change": "-1.29",
-      "percent": "-1.22%",
+      "rate": 104.75,
+      "change": "-1.26",
+      "percent": "-1.19%",
       "is_up": false
     },
     {
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 125.46,
-      "change": "-1.58",
-      "percent": "-1.25%",
+      "rate": 125.5,
+      "change": "-1.54",
+      "percent": "-1.21%",
       "is_up": false
     },
     {
@@ -92,9 +92,9 @@
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 64.72,
-      "change": "-0.80",
-      "percent": "-1.22%",
+      "rate": 64.71,
+      "change": "-0.81",
+      "percent": "-1.24%",
       "is_up": false
     },
     {
@@ -129,17 +129,17 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹140,630",
-      "raw_price": 140630.0,
-      "percent": "-1.47%",
+      "price": "₹140,740",
+      "raw_price": 140740.0,
+      "percent": "-1.34%",
       "is_up": false
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹128,820",
-      "raw_price": 128820.0,
-      "percent": "-1.47%",
+      "price": "₹128,920",
+      "raw_price": 128920.0,
+      "percent": "-1.34%",
       "is_up": false
     },
     {
@@ -147,15 +147,15 @@
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "-0.77%",
+      "percent": "-0.85%",
       "is_up": false
     },
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
-      "price": "$97.95 (₹9,197)",
-      "raw_price": 97.95,
-      "percent": "-0.35%",
+      "price": "$97.70 (₹9,174)",
+      "raw_price": 97.7,
+      "percent": "-0.60%",
       "is_up": false
     }
   ],
