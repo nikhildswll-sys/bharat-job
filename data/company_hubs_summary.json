@@ -1,0 +1,338 @@
+[
+  {
+    "slug": "reliance-jio",
+    "name": "Reliance & Jio",
+    "logo": "logo-jio.svg",
+    "count": 10
+  },
+  {
+    "slug": "amazon",
+    "name": "Amazon India",
+    "logo": "logo-amazon.svg",
+    "count": 8
+  },
+  {
+    "slug": "swiggy",
+    "name": "Swiggy & Instamart",
+    "logo": "logo-swiggy.svg",
+    "count": 6
+  },
+  {
+    "slug": "tcs",
+    "name": "Tata Consultancy Services (TCS)",
+    "logo": "logo-tcs.svg",
+    "count": 3
+  },
+  {
+    "slug": "infosys",
+    "name": "Infosys",
+    "logo": "logo-infosys.svg",
+    "count": 3
+  },
+  {
+    "slug": "wipro",
+    "name": "Wipro",
+    "logo": "logo-wipro.svg",
+    "count": 2
+  },
+  {
+    "slug": "accenture",
+    "name": "Accenture",
+    "logo": "logo-accenture.svg",
+    "count": 2
+  },
+  {
+    "slug": "capgemini",
+    "name": "Capgemini",
+    "logo": "logo-capgemini.svg",
+    "count": 2
+  },
+  {
+    "slug": "zepto",
+    "name": "Zepto",
+    "logo": "logo-zepto.svg",
+    "count": 3
+  },
+  {
+    "slug": "zomato",
+    "name": "Zomato",
+    "logo": "logo-zomato.svg",
+    "count": 3
+  },
+  {
+    "slug": "blinkit",
+    "name": "Blinkit",
+    "logo": "logo-blinkit.svg",
+    "count": 3
+  },
+  {
+    "slug": "rapido",
+    "name": "Rapido",
+    "logo": "logo-rapido.svg",
+    "count": 3
+  },
+  {
+    "slug": "ltimindtree",
+    "name": "LTIMindtree",
+    "logo": "logo-ltimindtree.svg",
+    "count": 2
+  },
+  {
+    "slug": "dmart",
+    "name": "D-Mart",
+    "logo": "logo-dmart.svg",
+    "count": 2
+  },
+  {
+    "slug": "bigbasket",
+    "name": "BigBasket (Tata)",
+    "logo": "logo-bigbasket.svg",
+    "count": 2
+  },
+  {
+    "slug": "bajaj-finserv",
+    "name": "Bajaj Finserv",
+    "logo": "logo-bajaj.svg",
+    "count": 2
+  },
+  {
+    "slug": "hdfc-bank",
+    "name": "HDFC Bank",
+    "logo": "logo-hdfc.svg",
+    "count": 2
+  },
+  {
+    "slug": "flipkart",
+    "name": "Flipkart & Ekart",
+    "logo": "logo-flipkart.svg",
+    "count": 2
+  },
+  {
+    "slug": "cognizant",
+    "name": "Cognizant",
+    "logo": "logo-cognizant.svg",
+    "count": 2
+  },
+  {
+    "slug": "hcltech",
+    "name": "HCLTech",
+    "logo": "logo-hcl.svg",
+    "count": 2
+  },
+  {
+    "slug": "tech-mahindra",
+    "name": "Tech Mahindra",
+    "logo": "logo-techm.svg",
+    "count": 1
+  },
+  {
+    "slug": "tata-motors",
+    "name": "Tata Motors",
+    "logo": "logo-tatamotors.svg",
+    "count": 1
+  },
+  {
+    "slug": "mahindra",
+    "name": "Mahindra Group",
+    "logo": "logo-mahindra.svg",
+    "count": 2
+  },
+  {
+    "slug": "zudio",
+    "name": "Zudio (Tata Trent)",
+    "logo": "logo-zudio.svg",
+    "count": 1
+  },
+  {
+    "slug": "icici-bank",
+    "name": "ICICI Bank",
+    "logo": "logo-icici.svg",
+    "count": 1
+  },
+  {
+    "slug": "axis-bank",
+    "name": "Axis Bank",
+    "logo": "logo-axis.svg",
+    "count": 1
+  },
+  {
+    "slug": "indusind-bank",
+    "name": "IndusInd Bank",
+    "logo": "logo-indusind.svg",
+    "count": 1
+  },
+  {
+    "slug": "idfc-first-bank",
+    "name": "IDFC FIRST Bank",
+    "logo": "logo-idfc.svg",
+    "count": 1
+  },
+  {
+    "slug": "bandhan-bank",
+    "name": "Bandhan Bank",
+    "logo": "logo-bandhan.svg",
+    "count": 1
+  },
+  {
+    "slug": "delhivery",
+    "name": "Delhivery",
+    "logo": "logo-delhivery.svg",
+    "count": 1
+  },
+  {
+    "slug": "blue-dart",
+    "name": "Blue Dart",
+    "logo": "logo-bluedart.svg",
+    "count": 1
+  },
+  {
+    "slug": "airtel",
+    "name": "Bharti Airtel",
+    "logo": "logo-airtel.svg",
+    "count": 1
+  },
+  {
+    "slug": "paytm",
+    "name": "Paytm",
+    "logo": "logo-paytm.svg",
+    "count": 1
+  },
+  {
+    "slug": "phonepe",
+    "name": "PhonePe",
+    "logo": "logo-phonepe.svg",
+    "count": 1
+  },
+  {
+    "slug": "genpact",
+    "name": "Genpact",
+    "logo": "logo-genpact.svg",
+    "count": 1
+  },
+  {
+    "slug": "concentrix",
+    "name": "Concentrix",
+    "logo": "logo-concentrix.svg",
+    "count": 1
+  },
+  {
+    "slug": "teleperformance",
+    "name": "Teleperformance",
+    "logo": "logo-teleperformance.svg",
+    "count": 1
+  },
+  {
+    "slug": "meesho",
+    "name": "Meesho",
+    "logo": "logo-meesho.svg",
+    "count": 2
+  },
+  {
+    "slug": "act-fibernet",
+    "name": "ACT Fibernet",
+    "logo": "logo-act.svg",
+    "count": 1
+  },
+  {
+    "slug": "apollo-pharmacy",
+    "name": "Apollo Pharmacy",
+    "logo": "logo-apollo.svg",
+    "count": 1
+  },
+  {
+    "slug": "shadowfax",
+    "name": "Shadowfax",
+    "logo": "logo-shadowfax.svg",
+    "count": 1
+  },
+  {
+    "slug": "porter",
+    "name": "Porter",
+    "logo": "logo-porter.svg",
+    "count": 1
+  },
+  {
+    "slug": "xpressbees",
+    "name": "Xpressbees",
+    "logo": "logo-xpressbees.svg",
+    "count": 1
+  },
+  {
+    "slug": "yes-bank",
+    "name": "Yes Bank",
+    "logo": "logo-yesbank.svg",
+    "count": 1
+  },
+  {
+    "slug": "muthoot-finance",
+    "name": "Muthoot Finance",
+    "logo": "logo-muthoot.svg",
+    "count": 1
+  },
+  {
+    "slug": "tata-capital",
+    "name": "Tata Capital",
+    "logo": "logo-tatacapital.svg",
+    "count": 1
+  },
+  {
+    "slug": "lt",
+    "name": "Larsen & Toubro (L&T)",
+    "logo": "logo-lt.svg",
+    "count": 1
+  },
+  {
+    "slug": "maruti-suzuki",
+    "name": "Maruti Suzuki",
+    "logo": "logo-maruti.svg",
+    "count": 1
+  },
+  {
+    "slug": "sun-pharma",
+    "name": "Sun Pharma",
+    "logo": "logo-sunpharma.svg",
+    "count": 1
+  },
+  {
+    "slug": "cipla",
+    "name": "Cipla",
+    "logo": "logo-cipla.svg",
+    "count": 1
+  },
+  {
+    "slug": "dr-reddys",
+    "name": "Dr. Reddy's Laboratories",
+    "logo": "logo-drreddys.svg",
+    "count": 1
+  },
+  {
+    "slug": "sutherland",
+    "name": "Sutherland",
+    "logo": "logo-sutherland.svg",
+    "count": 1
+  },
+  {
+    "slug": "exl",
+    "name": "EXL Service",
+    "logo": "logo-exl.svg",
+    "count": 1
+  },
+  {
+    "slug": "wns",
+    "name": "WNS Global",
+    "logo": "logo-wns.svg",
+    "count": 1
+  },
+  {
+    "slug": "hexaware",
+    "name": "Hexaware",
+    "logo": "logo-hexaware.svg",
+    "count": 1
+  },
+  {
+    "slug": "coforge",
+    "name": "Coforge",
+    "logo": "logo-coforge.svg",
+    "count": 1
+  }
+]

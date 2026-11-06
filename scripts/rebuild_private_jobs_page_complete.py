@@ -13,10 +13,15 @@ from generate_all_reliance_jobs import all_reliance_jobs
 from generate_all_amazon_jobs import all_amazon_jobs
 from generate_all_gig_jobs import gig_jobs
 from verified_corporate_catalog import verified_jobs_catalog
+try:
+    from expanded_corporate_catalog import expanded_jobs_catalog
+except ImportError:
+    expanded_jobs_catalog = []
+from generate_company_hubs import run_generate_all_hubs
 
 def load_all_jobs_map():
     all_jobs_map = {}
-    for j in (all_reliance_jobs + all_amazon_jobs + gig_jobs + verified_jobs_catalog):
+    for j in (all_reliance_jobs + all_amazon_jobs + gig_jobs + verified_jobs_catalog + expanded_jobs_catalog):
         all_jobs_map[j["slug"]] = j
     return all_jobs_map
 
@@ -101,52 +106,45 @@ def render_column_card(job, highlight_badge=None, is_closing=False):
     loc = job.get("location", "PAN India")
     qual = job.get("qualification", "Graduate / 12th Pass")
     last_date = job.get("last_date", "30 November 2026")
-    cat = job.get("category_tags", "entry")
     pdf_file = slug.replace(".html", ".pdf")
 
-    if highlight_badge:
-        badge_html = f'<span class="bg-blue-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide">{highlight_badge}</span>'
-    elif is_closing:
-        badge_text = last_date.split("(")[-1].replace(")", "") if "(" in last_date else "Closing Soon"
-        badge_html = f'<span class="bg-rose-600 text-white font-black px-2 py-0.5 rounded text-[10px] tracking-wide animate-pulse">&#9200; {badge_text}</span>'
+    if is_closing:
+        c_date, c_badge = closing_soon_slugs.get(slug, ("30 November 2026", "Closing Soon"))
+        badge_html = f'<span class="bg-rose-600 text-white font-extrabold px-2 py-0.5 rounded text-[10px] tracking-wide animate-pulse">⏳ {c_badge}</span>'
+        last_date_display = f'<span class="text-rose-600 font-bold">&#128197; Last Date: {c_date}</span>'
+    elif highlight_badge:
+        badge_html = f'<span class="bg-blue-600 text-white font-extrabold px-2 py-0.5 rounded text-[10px] tracking-wide">{highlight_badge}</span>'
+        last_date_display = f'<span>&#128197; Last Date: {last_date.split("(")[0].strip()}</span>'
     else:
-        badge_html = '<span class="bg-emerald-100 text-emerald-800 font-black px-2 py-0.5 rounded text-[10px]">Active Now</span>'
+        badge_html = '<span class="bg-emerald-100 text-emerald-800 font-extrabold px-2 py-0.5 rounded text-[10px]">Active</span>'
+        last_date_display = f'<span>&#128197; Last Date: {last_date.split("(")[0].strip()}</span>'
 
-    return f"""                    <!-- Column Job Card: {title} -->
-                    <div class="job-card p-4 sm:p-5 flex flex-col justify-between gap-3 hover:bg-slate-50/80 transition-all border-b border-slate-100 last:border-b-0" data-category="{cat}">
-                        <!-- Top Details Section -->
-                        <div>
-                            <div class="flex items-start gap-3">
-                                <img src="assets/{logo}" alt="{company}" class="w-11 h-11 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-xs" onerror="this.src='assets/logo-default.svg'">
-                                <div class="min-w-0 flex-1">
-                                    <div class="flex items-center gap-1.5 flex-wrap mb-1">
-                                        {badge_html}
-                                        <span class="bg-slate-100 text-slate-800 font-bold px-2 py-0.5 rounded text-[10px]">{company}</span>
-                                        <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded text-[10px]">{salary}</span>
-                                    </div>
-                                    <h4 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug">
-                                        <a href="private-posts/{slug}" class="hover:underline">
-                                            {title}
-                                        </a>
-                                    </h4>
-                                    <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
-                                        {company} &bull; {job.get('vacancies', 'Open')} Posts &bull; {short_title}
-                                    </p>
+    return f"""                    <!-- Card: {title} -->
+                    <div class="job-card p-4 hover:bg-slate-50 transition-colors border-b border-slate-100 last:border-b-0">
+                        <div class="flex items-start gap-3">
+                            <img src="assets/{logo}" alt="{company}" class="w-10 h-10 rounded-xl object-contain p-1 bg-white border border-slate-200 shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
+                            <div class="min-w-0 flex-1">
+                                <div class="flex items-center gap-1.5 flex-wrap mb-1">
+                                    {badge_html}
+                                    <span class="text-[10px] font-bold text-slate-700 bg-slate-100 px-2 py-0.5 rounded truncate max-w-[140px]">{company}</span>
+                                    <span class="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">{salary}</span>
+                                </div>
+                                <h3 class="text-xs sm:text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors leading-snug line-clamp-2">
+                                    <a href="private-posts/{slug}">
+                                        {title}
+                                    </a>
+                                </h3>
+                                <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">
+                                    {company} &bull; {job.get('vacancies', 'Open')} &bull; {short_title}
+                                </p>
+                                <div class="flex items-center gap-2 text-[10px] text-slate-400 mt-1 font-medium flex-wrap">
+                                    <span>&#128205; {loc}</span>
+                                    <span>&#127891; {qual}</span>
+                                    {last_date_display}
+                                    <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
                                 </div>
                             </div>
-
-                            <!-- Metadata row -->
-                            <div class="flex items-center gap-2 text-[10px] text-slate-500 mt-2.5 font-medium flex-wrap pl-0 sm:pl-14">
-                                <span>&#128205; {loc}</span>
-                                <span>&bull;</span>
-                                <span>&#127891; {qual}</span>
-                                <span>&bull;</span>
-                                <span>&#128197; Last Date: <strong class="text-slate-800 font-bold">{last_date.split('(')[0].strip()}</strong></span>
-                                <span class="text-emerald-600 font-bold">&#10003; Fee: Rs 0 Free</span>
-                            </div>
                         </div>
-
-                        <!-- Bottom Action Row (Zero clipping, full breathing room) -->
                         <div class="flex items-center justify-between gap-2 pt-2.5 mt-1 border-t border-slate-100 pl-0 sm:pl-14">
                             <span class="text-xs sm:text-sm font-black text-emerald-600 truncate">{in_hand}</span>
                             <div class="flex items-center gap-1.5 shrink-0">
@@ -160,9 +158,52 @@ def render_column_card(job, highlight_badge=None, is_closing=False):
                         </div>
                     </div>"""
 
+def render_company_carousel(brand_summary):
+    cards = []
+    for b in brand_summary:
+        slug = b["slug"]
+        name = b["name"]
+        logo = b["logo"]
+        count = b["count"]
+
+        cards.append(f"""            <!-- Company: {name} -->
+            <a href="companies/{slug}.html" class="group flex items-center gap-3 p-3 bg-white hover:bg-blue-50/50 border border-slate-200 hover:border-blue-400 rounded-2xl transition-all shrink-0 min-w-[210px] sm:min-w-[230px] shadow-2xs hover:shadow-md">
+                <div class="w-12 h-12 rounded-xl bg-white border border-slate-200 p-1.5 shrink-0 flex items-center justify-center group-hover:scale-105 transition-transform shadow-2xs">
+                    <img src="assets/{logo}" alt="{name}" class="w-full h-full object-contain" onerror="this.src='assets/logo-default.svg'">
+                </div>
+                <div class="min-w-0 flex-1">
+                    <h3 class="text-xs sm:text-sm font-black text-slate-900 group-hover:text-blue-600 transition-colors truncate">
+                        {name}
+                    </h3>
+                    <div class="flex items-center gap-1.5 mt-1">
+                        <span class="bg-emerald-50 text-emerald-700 font-extrabold px-2 py-0.5 rounded text-[10px] border border-emerald-200">
+                            {count} Openings
+                        </span>
+                        <span class="text-[10px] text-blue-600 font-bold opacity-0 group-hover:opacity-100 transition-opacity">
+                            View &rarr;
+                        </span>
+                    </div>
+                </div>
+            </a>""")
+    return "\n".join(cards)
+
 def rebuild_all_private_pages():
     all_jobs_map = load_all_jobs_map()
     print(f"Total unique corporate jobs in map: {len(all_jobs_map)}")
+
+    # 1. First run company hub generator to create companies/*.html and extract brand summary
+    run_generate_all_hubs()
+
+    summary_path = os.path.join(BASE_DIR, "data", "company_hubs_summary.json")
+    brand_summary = []
+    if os.path.exists(summary_path):
+        try:
+            with open(summary_path, "r", encoding="utf-8") as f:
+                brand_summary = json.load(f)
+        except Exception:
+            pass
+    # Sort brands by openings count descending
+    brand_summary.sort(key=lambda x: -x.get("count", 0))
 
     # Load registry to check which jobs are registered and their added timestamps
     registry_file = os.path.join(BASE_DIR, "data", "private_jobs_registry.json")
@@ -251,7 +292,8 @@ def rebuild_all_private_pages():
         "bajaj-finserv-customer-relationship-executive-2026.html"
     ]
 
-    # Render cards
+    # Render HTML components
+    company_carousel_html = render_company_carousel(brand_summary)
     latest_10_html = "\n".join([render_row_card(active_jobs[s], highlight_badge="🔥 New Release") for s in latest_10_slugs if s in active_jobs])
     trending_html = "\n".join([render_column_card(active_jobs[s], highlight_badge="⚡ Trending") for s in trending_slugs if s in active_jobs])
     closing_soon_html = "\n".join([render_column_card(active_jobs[s], is_closing=True) for s in closing_soon_slugs.keys() if s in active_jobs])
@@ -322,6 +364,7 @@ def rebuild_all_private_pages():
                 <!-- Desktop Navigation Links -->
                 <div class="hidden md:flex items-center gap-1 text-xs font-semibold text-neutral-600">
                     <a href="index.html" class="hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">Govt Jobs</a>
+                    <a href="#company-rail" class="hover:text-purple-600 px-3 py-1.5 rounded-lg hover:bg-purple-50 transition-colors font-bold text-purple-700">🏢 Browse Companies</a>
                     <a href="#latest-10" class="text-blue-600 font-bold px-3 py-1.5 rounded-lg bg-blue-50 transition-colors">🔥 10 Latest Jobs</a>
                     <a href="#trending-section" class="hover:text-neutral-900 px-3 py-1.5 rounded-lg hover:bg-neutral-100 transition-colors">⚡ Trending</a>
                     <a href="#closing-soon-section" class="hover:text-rose-600 px-3 py-1.5 rounded-lg hover:bg-rose-50 transition-colors font-bold text-rose-600">⏳ Closing Soon</a>
@@ -369,6 +412,38 @@ def rebuild_all_private_pages():
                 </div>
             </div>
         </div>
+
+        <!-- ======================================================== -->
+        <!-- 0. BROWSE BY TOP EMPLOYERS & MNCS (HORIZONTAL RAIL)      -->
+        <!-- ======================================================== -->
+        <section id="company-rail" class="bg-white border border-neutral-200 rounded-3xl p-5 sm:p-6 shadow-xs scroll-mt-20">
+            <div class="flex items-center justify-between pb-3 mb-3 border-b border-neutral-100">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-2.5 h-6 rounded bg-purple-600 inline-block"></span>
+                    <div>
+                        <h2 class="text-base sm:text-lg font-black text-slate-900 tracking-tight flex items-center gap-2">
+                            <span>🏢 Browse by Top Employers &amp; MNCs</span>
+                            <span class="hidden sm:inline-block bg-purple-100 text-purple-800 text-[10px] font-extrabold px-2 py-0.5 rounded-full uppercase tracking-wider">Click Logo for Hub</span>
+                        </h2>
+                        <p class="text-xs text-slate-500 font-medium">Click any company to open its dedicated page with all active drives</p>
+                    </div>
+                </div>
+                <!-- Scroll buttons -->
+                <div class="flex items-center gap-1.5 shrink-0">
+                    <button onclick="scrollCompanyRail(-1)" aria-label="Previous Companies" class="w-8 h-8 rounded-xl border border-slate-200 bg-white hover:bg-slate-100 flex items-center justify-center text-slate-700 transition-colors shadow-2xs font-bold text-xs" title="Scroll Left">
+                        &larr;
+                    </button>
+                    <button onclick="scrollCompanyRail(1)" aria-label="Next Companies" class="w-8 h-8 rounded-xl border border-slate-200 bg-white hover:bg-slate-100 flex items-center justify-center text-slate-700 transition-colors shadow-2xs font-bold text-xs" title="Scroll Right">
+                        &rarr;
+                    </button>
+                </div>
+            </div>
+
+            <!-- Horizontal Scrollable Container -->
+            <div id="companyRailContainer" class="flex items-center gap-3.5 overflow-x-auto no-scrollbar py-2 scroll-smooth -mx-1 px-1">
+                {company_carousel_html}
+            </div>
+        </section>
 
         <!-- ======================================================== -->
         <!-- 1. TOP SECTION: 10 LATEST PRIVATE JOBS (NOVEMBER 2026)    -->
@@ -448,43 +523,68 @@ def rebuild_all_private_pages():
                     <button onclick="filterCategory('all')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-900 text-white text-xs font-bold transition-all shadow-xs">
                         All ({len(active_jobs)})
                     </button>
-                    <button onclick="filterCategory('wfh')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 hover:bg-neutral-200 text-neutral-700 text-xs font-bold transition-all">
-                        Work From Home
+                    <button onclick="filterCategory('it-software')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 text-neutral-700 hover:bg-neutral-200 text-xs font-bold transition-all">
+                        💻 IT &amp; Tech
                     </button>
-                    <button onclick="filterCategory('it')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 hover:bg-neutral-200 text-neutral-700 text-xs font-bold transition-all">
-                        IT &amp; Software
+                    <button onclick="filterCategory('banking')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 text-neutral-700 hover:bg-neutral-200 text-xs font-bold transition-all">
+                        🏦 Banking &amp; Finance
                     </button>
-                    <button onclick="filterCategory('banking')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 hover:bg-neutral-200 text-neutral-700 text-xs font-bold transition-all">
-                        Private Banking
+                    <button onclick="filterCategory('fresher')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 text-neutral-700 hover:bg-neutral-200 text-xs font-bold transition-all">
+                        🎓 Freshers
                     </button>
-                    <button onclick="filterCategory('entry')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 hover:bg-neutral-200 text-neutral-700 text-xs font-bold transition-all">
-                        12th / Freshers
+                    <button onclick="filterCategory('wfh')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 text-neutral-700 hover:bg-neutral-200 text-xs font-bold transition-all">
+                        🏠 Work From Home
+                    </button>
+                    <button onclick="filterCategory('ecommerce')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 text-neutral-700 hover:bg-neutral-200 text-xs font-bold transition-all">
+                        📦 Delivery &amp; Store
                     </button>
                 </div>
             </div>
 
-            <!-- Full List Container -->
-            <div id="privateJobsList" class="divide-y divide-neutral-100">
+            <!-- Full Listing of All Jobs -->
+            <div class="divide-y divide-neutral-100">
                 {all_cards_html}
             </div>
         </section>
 
+        <!-- Recruitment Transparency Notice -->
+        <div class="bg-amber-50/70 border border-amber-200/80 rounded-2xl p-5 text-amber-900 text-xs leading-relaxed space-y-1.5">
+            <div class="flex items-center gap-2 font-bold text-amber-950 text-sm">
+                <span>🛡️</span>
+                <span>Important Candidate Advisory &bull; 100% Free Information Portal</span>
+            </div>
+            <p>
+                <strong>RozgarOne</strong> publishes verified recruitment drives directly from official corporate career websites (TCS, Amazon, Reliance, Infosys, Wipro, Accenture, Zepto, HDFC Bank, Flipkart, etc.).
+            </p>
+            <p class="text-amber-800">
+                Never pay money to anyone for job interviews, offer letters, or registration fees. Genuine MNCs and companies conduct recruitment completely free of cost.
+            </p>
+        </div>
+
     </main>
 
     <!-- Footer -->
-    <footer class="bg-white border-t border-neutral-200 mt-12 py-8 text-neutral-500 text-xs text-center">
-        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+    <footer class="bg-white border-t border-neutral-200 mt-12 py-8 text-xs text-slate-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-4">
             <div class="flex items-center gap-2">
                 <img src="assets/favicon-48x48.png" alt="RozgarOne" class="w-6 h-6 rounded-lg">
-                <span class="font-black text-slate-900">RozgarOne Private Desk</span>
+                <span class="font-black text-slate-900">RozgarOne &bull; Free Employment Information Portal</span>
                 <span>&bull; November 2026 Edition</span>
             </div>
             <p>100% Free Information Portal &bull; Official Company Links Only &bull; Zero Consultancy</p>
         </div>
     </footer>
 
-    <!-- Interactive Search and Filter JS -->
+    <!-- Interactive Search, Scroll & Filter JS -->
     <script>
+        function scrollCompanyRail(direction) {{
+            const rail = document.getElementById('companyRailContainer');
+            if (rail) {{
+                const offset = direction * 320;
+                rail.scrollBy({{ left: offset, behavior: 'smooth' }});
+            }}
+        }}
+
         function filterPrivateJobs() {{
             const query = document.getElementById('privateJobSearchInput').value.toLowerCase().trim();
             const cards = document.querySelectorAll('.job-card');
@@ -523,7 +623,7 @@ def rebuild_all_private_pages():
     with open(feed_file_path, "w", encoding="utf-8") as f:
         f.write(new_feed_html)
 
-    print(f"Successfully rebuilt frontend/private-jobs.html with {len(active_jobs)} active drives and official November 2026 dates!")
+    print(f"Successfully rebuilt frontend/private-jobs.html with {len(active_jobs)} active drives and company carousel!")
     return len(active_jobs)
 
 if __name__ == "__main__":
