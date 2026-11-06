@@ -54,6 +54,8 @@ window.SARKARI_SLUG_ORDER = {
     "ibps-so-xvi-2026"
   ],
   "results": [
+    "haryana-htet-2025",
+    "upsc-civil-services-ias-ifs-2026",
     "upsc-nda-na-i-2026",
     "ssc-chte-2025",
     "bpsc-dso-2026",
@@ -76,9 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-lt-grade-assistant-teacher-2026",
     "bpsc-aso-mains-2026",
     "upsc-cds-2-2026",
-    "rrb-section-controller-03-2026",
-    "up-home-guard-2026",
-    "cci-various-post-2026"
+    "rrb-section-controller-03-2026"
   ],
   "answer_keys": [
     "ssc-cgl-2026",

@@ -2,7 +2,7 @@ window.ROZGAR_DAILY_DIGEST = {
   "date_hi": "06 नवंबर 2026",
   "date_en": "06 November 2026",
   "day_hi": "शुक्रवार",
-  "updated_at": "2026-11-06 11:11:28 IST",
+  "updated_at": "2026-11-06 11:21:28 IST",
   "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (06 नवंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
   "headline_en": "Daily Sarkari Employment Digest (06 November 2026): Top 5 Vacancy & Result Alerts",
   "bullets": [
@@ -30,9 +30,9 @@ window.ROZGAR_DAILY_DIGEST = {
     {
       "badge": "RESULT OUT",
       "badge_color": "rose",
-      "title_hi": "UPSC NDA / NA-I Final Result 2026 आधिकारिक पोर्टल पर घोषित",
+      "title_hi": "Haryana HTET Revised Result 2026 आधिकारिक पोर्टल पर घोषित",
       "desc_hi": "परीक्षार्थी अपना रोल नंबर व स्कोर कार्ड सीधे आधिकारिक सर्वर लिंक से चेक कर सकते हैं।",
-      "url": "https://rozgarone.online/posts/upsc-nda-na-i-2026"
+      "url": "https://rozgarone.online/posts/haryana-htet-2025"
     },
     {
       "badge": "ADMIT CARD",
@@ -42,5 +42,5 @@ window.ROZGAR_DAILY_DIGEST = {
       "url": "https://rozgarone.online/posts/indian-bank-apprentice-2026"
     }
   ],
-  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 06 नवंबर 2026 (शुक्रवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *RRB NTPC Graduate Level Recruitment 2026 (3548 Posts पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/posts/rrb-ntpc-graduate-level-06-2026\n\n2️⃣ *UPSSSC Regional Youth Welfare Officer Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/posts/upsssc-regional-youth-welfare-officer-2026\n\n3️⃣ *UP Anganwadi Bharti Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/posts/up-anganwadi-bharti-2026\n\n4️⃣ *UPSC NDA / NA-I Final Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/upsc-nda-na-i-2026\n\n5️⃣ *Indian Bank Apprentice Admit Card 2025 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/indian-bank-apprentice-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
+  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 06 नवंबर 2026 (शुक्रवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *RRB NTPC Graduate Level Recruitment 2026 (3548 Posts पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/posts/rrb-ntpc-graduate-level-06-2026\n\n2️⃣ *UPSSSC Regional Youth Welfare Officer Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/posts/upsssc-regional-youth-welfare-officer-2026\n\n3️⃣ *UP Anganwadi Bharti Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/posts/up-anganwadi-bharti-2026\n\n4️⃣ *Haryana HTET Revised Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/haryana-htet-2025\n\n5️⃣ *Indian Bank Apprentice Admit Card 2025 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/indian-bank-apprentice-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
 };
