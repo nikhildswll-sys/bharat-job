@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ongc-06-11-2606-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "06/11/2606/11/2026",
+        "title": "ONGC",
+        "post_name": "ONGC Vacancy 2026 - 3047 Apprentice PostsONGC Apprentice Vacancy 2026",
+        "vacancies": "Apprentice – 3047 Posts",
+        "qualification": "3047 Posts",
+        "last_date": "Diploma, ITI, 12TH, 10TH",
+        "notification_url": "https://ongcindia.com/documents/77751/2660534/Advertisement-engagement-Apprentices2026-27.pdf/e926a825-c08b-6403-60f1-ea0232bcaab8",
+        "apply_url": "https://apprenticeshipindia.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-bsf-05-11-2605-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -297,23 +314,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH",
         "notification_url": "https://www.joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/NOTIFICATION_OF_TES-57.pdf",
         "apply_url": "https://joinindianarmy.nic.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ongc-02-11-2602-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "02/11/2602/11/2026",
-        "title": "ONGC",
-        "post_name": "ONGC Vacancy 2026 - 3047 Apprentice PostsONGC Apprentice Vacancy 2026",
-        "vacancies": "Apprentice – 3047 Posts",
-        "qualification": "3047 Posts",
-        "last_date": "Diploma, ITI, 12TH, 10TH",
-        "notification_url": "https://apprenticeshipindia.gov.in/",
-        "apply_url": "https://apprenticeshipindia.gov.in/",
         "status": "Application Open"
     },
     {
