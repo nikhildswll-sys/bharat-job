@@ -1,16 +1,8 @@
 {
-  "updated_at": "06 November 2026, 08:11 PM",
-  "total_count": 187,
+  "updated_at": "06 November 2026, 08:21 PM",
+  "total_count": 188,
   "categories": {
     "top_news": [
-      {
-        "title": "Kolkata Police Recruitment 2026 Notification Out For 5893 Posts, Check Online Apply Date",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzWU9oWlBUeVJOWEdRazE2Wi1CQTg0MGREZ1hENHhEaVlQcnBHcnpCYTRmM0p1eUNFVF9VMDNCcmlvM0k0cXhMOHJxSzBfek9lcENZR3Q4NWFpVU94SHA1TThhQXBBczVLSUFfcEJpamZsSkRGWUxHQkdB?oc=5",
-        "time_ago": "Yesterday",
-        "category": "top_news",
-        "image": "assets/logo-police.png"
-      },
       {
         "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
         "source": "Adda247",
@@ -18,6 +10,14 @@
         "time_ago": "4 hours ago",
         "category": "top_news",
         "image": "assets/logo-defence.svg"
+      },
+      {
+        "title": "Kolkata Police Recruitment 2026 Notification Out For 5893 Posts, Check Online Apply Date",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzWU9oWlBUeVJOWEdRazE2Wi1CQTg0MGREZ1hENHhEaVlQcnBHcnpCYTRmM0p1eUNFVF9VMDNCcmlvM0k0cXhMOHJxSzBfek9lcENZR3Q4NWFpVU94SHA1TThhQXBBczVLSUFfcEJpamZsSkRGWUxHQkdB?oc=5",
+        "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/logo-police.png"
       },
       {
         "title": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts",
@@ -52,20 +52,20 @@
         "image": "assets/logo-ssc.png"
       },
       {
-        "title": "Assam Chief Minister’s Fellow Recruitment 2026, Apply Online for 256 Posts",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSjBPVVR5UzU1d29JUFBJLU9hY3NhdVc2VHpOVlRlUTVLRGNRay04NjFTZ3FOUEx0VEZCdGpIR3FsVUJCNUVqSnVxdjVoSWRNc1d4VC14ODRtNlVzZGhOMV9EUDE5Tno2TDlUYmdIRm5lajR3djAwaXFaTzUxUGFubllzVWtrU2hkQVhmLTc4dU9SVWNPQlAwb25nelY?oc=5",
-        "time_ago": "Yesterday",
-        "category": "top_news",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
         "title": "NIT Uttarakhand Non Teaching Recruitment 2026 - Apply Online for 21 Technician, Junior Assistant and More Posts",
         "source": "FreeJobAlert.Com",
         "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeTBEQjh1TW1lWnUwd2c3WF8zUC1MdEU0dnBNYW5Rbkp0VVZObHI3eTRJTmozaUNwWlY2dmdkU0lRQVhucGRyMS1TZ3FMNWxwMUpsNlhCSHNvdVY0aHFtYWVCR1Boc3ZVU0Rtb2UtSVVGMlpaSU1uSzdrOE1XX2tzbm9TdjRySWs5NjFuU1IyV3BYUk9TbFdta1FLM2tMVTUtU1I2VlIwQ2pSdmFWOFJXSmVhNHI3YjVXQllMVzd3dDZ3N2FOOUtMeFJJLWRjTG5HMzlsSFJ5ZjZObmpiZjg2RU9YLVk4cU8xRVE?oc=5",
         "time_ago": "Yesterday",
         "category": "top_news",
         "image": "assets/logo-teaching.svg"
+      },
+      {
+        "title": "Assam Chief Minister’s Fellow Recruitment 2026, Apply Online for 256 Posts",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSjBPVVR5UzU1d29JUFBJLU9hY3NhdVc2VHpOVlRlUTVLRGNRay04NjFTZ3FOUEx0VEZCdGpIR3FsVUJCNUVqSnVxdjVoSWRNc1d4VC14ODRtNlVzZGhOMV9EUDE5Tno2TDlUYmdIRm5lajR3djAwaXFaTzUxUGFubllzVWtrU2hkQVhmLTc4dU9SVWNPQlAwb25nelY?oc=5",
+        "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
       },
       {
         "title": "OPSC ASO Recruitment 2026 Notification OUT for 340 Posts; Check Eligibility and Other Details Here",
@@ -79,7 +79,7 @@
         "title": "Odisha Police Constable Apply Online 2026 Link Active at ousssc.odisha.gov.in for 7268 Constable Posts",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDRfU0VSb21WdkJoVkJVOXByRXRYZlpBaDNCUEh2QWlsRXNzTzdPZXRtVGR2bnYweGYtMldZNGZSSERrczJ5UEFhdEVBdnNiT19ITVd4R29rdHV6ZHYzUnYxd0dUOE5pUlNrZGN6bnRJc0oxcjZKQUVhYXczVm83ZUhZZjdJQQ?oc=5",
-        "time_ago": "2 hours ago",
+        "time_ago": "3 hours ago",
         "category": "top_news",
         "image": "assets/logo-ssc.png"
       },
@@ -116,10 +116,10 @@
         "image": "assets/logo-ibps.png"
       },
       {
-        "title": "RRB NTPC Apply Online 2026, Last Date Today For Graduate Posts",
+        "title": "RRB NTPC Apply Online 2026: Last Date Extended, Apply Till 8 November",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTkF1ZjVUamZhYW94Wmp1R3Z1LUtJeEs0WUQycUJhd1lib0RVSHN6NzVGMC1OYlE2WmlDdEhFcDM3TWtWOGc5VkQ1dEs5NG93Vl9YTVlBVEVyMWV6REtpY3F2Y1JFRFczUGRCT2ZSMkdDZHZDcWZ2SzZmOHY5S3NmWm1vRU9NV1dHbXBBMnNLU3lGMlotbEUw?oc=5",
-        "time_ago": "6 hours ago",
+        "time_ago": "9 minutes ago",
         "category": "top_news",
         "image": "assets/logo-railway.png"
       },
@@ -223,7 +223,7 @@
         "title": "MSDU Result 2026 OUT: महाराजा सुहेलदेव यूनिवर्सिटी रिजल्ट जारी, ये रहा डायरेक्ट लिंक",
         "source": "Jagran Josh",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc0tFT21ZTGJXeVpDMldoNHdhZlJ0QllkUzZUQ01iX2dGZnU0NHZfVHVNTUNkQnYtV2VuVnhaUDFpa052ZFVRbGxkb0lfcTk0VmxjVFZZOUNDUkRtN0pDaWhRb2w0R2xnQzRtbWx5bU5wRDJUUEhUdm9GSUxQdmFIX0hSelpIVmtaNUVfWU0zWGw2S2wxanEtN0pUTW5mbE5zNm9oU1drSi0ySGhYQTBncXp2Uk0wNi10Q2hXbXhwcGFWUlkxUnhpNl9YTmg4eVloZi04U3h2QdIB3gFBVV95cUxNYjlma0hUMHF3NEdiTFd5eVdPa2t1NXZNOGZuZjR4SDBxa2ZkcFlFalVqU1Nad0FiYmwwVl8zR3hseDBmMmt0cWUtTVNnVUdXR0ptX2ZsNEtjZ3ZVZC15LS1jaS1WS1pud0hIdWFDcDFvMkxDUm9qQm5IWkRYZGNqVzRvWTRxZDNLOTkzYmtCb2NaV3VPaFJkejJHQmpmTXU2XzhkdWxfd0FMQWxjcTdYLURYNFVwRFd2a0lkUGx5RUE2bzRGb0pScl9RUkVoV1M1TFpmUW95cG1JUFdGZGc?oc=5",
-        "time_ago": "15 hours ago",
+        "time_ago": "16 hours ago",
         "category": "top_news",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -239,7 +239,7 @@
         "title": "UKPSC Lower PCS Recruitment 2026 Notification Out For 54 Nayab Tehsildar & More Posts, Apply Online",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1NUNG9FckNlVzBmQlI5aW5KMWtseXRlOFRjdl95WU1ZWTUzcm14WWlaWXBJNU4zYUNXY0VPRzNGY1VvaldpTFllamlLT2lHejdHdmtYMTJkWHdEQURTTlpBVFVZRDRGYTd0WXFwdHd6eWNRUFRLUVRuYTh1OXBmOA?oc=5",
-        "time_ago": "7 hours ago",
+        "time_ago": "8 hours ago",
         "category": "top_news",
         "image": "assets/logo-brand.svg"
       },
@@ -284,12 +284,12 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
-        "title": "TGPSC Deputy Educational Officer Hall Ticket 2026 Out, Download Headmaster Grade 1 Admit Card PDF",
+        "title": "JK Bank Recruitment 2026, Apply Online for 1,356 PO and Banking Associate Vacancies",
         "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS2ZZMWRZaWdNNTFDQUoxb3RRVkVHbmNYVy1TbUgzR0xmbU8zMGVhbnRkcjdZQTZhU1pCRlQ5c2tJcDVwWVQ0VTlwVnVSQVAxMUNSTjUtSWxGN2FCOGhQMEZrSll4S1pvdHp5YUZCZjRXaTVscHFyVnh0NWVWRVhBSGtnUXZiNzR5OGVDSG9FWi1tQzZZ?oc=5",
-        "time_ago": "3 hours ago",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85WWZaNEUwY3JBWE9kcF9PY3RyT2hQelVGU2lhNlFsRU0yUkNmXzNaLUJzUUlyZmpVVlhtYVhQWWtLenBPZjM3TDhWWmZnQjlVUHpraWV6QmtKMFVaWmRVTnpCbkw0aXh4T2NRaA?oc=5",
+        "time_ago": "2 hours ago",
         "category": "top_news",
-        "image": "assets/parliament-hero-opt.jpg"
+        "image": "assets/logo-ibps.png"
       },
       {
         "title": "BPSC 71st Mains Result 2026 Out, Check Mains Merit List & Qualified Candidates",
@@ -342,10 +342,26 @@
     ],
     "editorial": [
       {
+        "title": "TGPSC Deputy Educational Officer Hall Ticket 2026 Out, Download Headmaster Grade 1 Admit Card PDF",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS2ZZMWRZaWdNNTFDQUoxb3RRVkVHbmNYVy1TbUgzR0xmbU8zMGVhbnRkcjdZQTZhU1pCRlQ5c2tJcDVwWVQ0VTlwVnVSQVAxMUNSTjUtSWxGN2FCOGhQMEZrSll4S1pvdHp5YUZCZjRXaTVscHFyVnh0NWVWRVhBSGtnUXZiNzR5OGVDSG9FWi1tQzZZ?oc=5",
+        "time_ago": "3 hours ago",
+        "category": "editorial",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
         "title": "IGNOU TEE December 2026 admit card released at Samarth Portal; check hall ticket download link and exam i",
         "source": "The Times of India",
         "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQTGpEQzRyQmd3OHlKWjRicjB1YW9INU5EZlEtelg1VU8zdWNFM3lnRi0xekV1U2ZXNTJONkFmNWV5Z3ZwSEtXU2NINE5zdWg2UmZGWHBxUG9faE5VMFdpR0hCOVRGNnZ2ajBVc3J3RDJHczdzWjBicTd6SFVJV0psYkZlSFlNOUJwWWxWVjE2V2x3V0FtWDVJYzhoVmJ4aFIybzBNS3ZLekg3Y2l5UGJkR2RSV1liTjlQOGJKRFlVT1dGcFVGa2lOcWNDbjNvUnpieDFZNUljNXVvSm5tTnlmMzNZZlpoQmlwVFJzazhZM3ZwQjZTdW1lN09rOHBJZkhadVRlajFyRVJVWU5YQ3Z3d2VLMFFCZ0JJczZQd042Sl85bXPSAagCQVVfeXFMT0hEWFgzYU5HQlJZc1BycWo1dWdmZFl3am1saFpGVEpaa09YNzNkd04xMGFLQ2Y4MVVraXFRNXZFUXExdktZOXV3U3FVQWFQNVVMLVFScHJPYy1GeDFoZGdhRkNjV3lWOEdFV0Zjd1BqeGk5RWhzaVhNMldFN09nRk1RWHFrZjBVNWV3M1QydTVDeWNqb3M0d2hNY05EWklvY1lYOXlZM2FsbC1fX0duNXlScXR3ZnFVbW5RN0w5aUxFM0ZaZ25sNU5fUzVWRTd3VkhWbzJPSXVZT1dvTFZQZU04azVoWVBVV2xLODZZU19LaGFNVzNuanQtY0RTZ2R0R3J6TmdYanZnTTBfa2diUDBrZkZnY0hUZnJmNHdRUk9wSlZrcjhkaFM?oc=5",
         "time_ago": "10 hours ago",
+        "category": "editorial",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "CAT Admit Card 2026 Out: Direct Download Link, Exam Timings, Details",
+        "source": "Jagran Josh",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1FfYUYxcUF5MnAzT0dyWFMtRnlDQ2ZGdzdoWnViVmNianJnb2c3UmpJa0pvVHh4Ty1SS0l5OUVyb3V5UGZkZDBKNTBkSVVaNFdRTFBVT2puYnJtY09Wd3lWU3F4MUVsalV4cWR0M3hwMi1lLTBMM3pOZ0YySVQ1eGNJbEkxc3p3b3lCV3hIVkF5ajd2WTg3Z3pySnpmM1Z4OXcyWjFia9IBrgFBVV95cUxQNjRDcVlvMThrVXRIWGxSUHlINnRkcXFzZmNTejd2SUZ4YXI0VklpX3FHZkVJZnhHUklTaC0zR2FZVVBVNFhXZWtsR0syY253d0lVSUZxbG9YeEkyQlNwUG40UHBwVEIydThZUjNxZ1FxQnRGMk9lYnpYU2pWd05rNlIxZHhya2NYOTlzTFZleFhtUk9LOHI3X2daNFRCN0NkRmFOejI3TzFxekgwYlE?oc=5",
+        "time_ago": "13 hours ago",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -366,18 +382,18 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
-        "title": "CAT Admit Card 2026 Released! Direct Link to download hall ticket, exam date, timings",
-        "source": "Education Times",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdzBocEJNaFFEaHNXWmw4QU5kV0x5b0hNa1F0VjluX29ldHpBSXZ2YS1hVWlUOTR1UkJZbzRmSktUY05Wa2h4eTNURWZPVXBEelpZZDdZbjE5RkVGbWhmNHY5eWNTQ3JiQ2EtYm5ibFdQR0hZMkhOamE4Mjl1bXB2SVcyQ05sVWhqTTJrcFBOclRXWXR1LW5Qa2R4NEtJMFUySXU0NkljOVVSU1hvSEduNzZ5Z0x0dlJWcDdNdVVPYnNVN2N4Z21JT3hsRmJVcFVxejZnWUhRNTNldTh1?oc=5",
-        "time_ago": "12 hours ago",
-        "category": "editorial",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
         "title": "WBCHSE HS Semester III Admit Card 2027 Released; Check How to Download",
         "source": "Shiksha.com",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc29PM05hSHB2eWl0dnZRdEdyQ2liU0RJaTVjdTY4aWhZa0sweDIxLUlWS01QVFQ5RVphbVlmLUFQQ0g3blIxcTN5Q01pc1pISnJwcndlN0trQXRPbDI5UzUybDlwdGlGcWQ5cTgyaGtLU09tbHJlNTB5c1hIWDVXNDluX1JiQmVrX2h1ejJrcWVadHVQN1E5dnM1WUNpcHVzcnc3bm9VRklBb2Z3MnlEUHcyTnlyWUNYRHNv?oc=5",
         "time_ago": "13 hours ago",
+        "category": "editorial",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "CAT Admit Card 2026 Released! Direct Link to download hall ticket, exam date, timings",
+        "source": "Education Times",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdzBocEJNaFFEaHNXWmw4QU5kV0x5b0hNa1F0VjluX29ldHpBSXZ2YS1hVWlUOTR1UkJZbzRmSktUY05Wa2h4eTNURWZPVXBEelpZZDdZbjE5RkVGbWhmNHY5eWNTQ3JiQ2EtYm5ibFdQR0hZMkhOamE4Mjl1bXB2SVcyQ05sVWhqTTJrcFBOclRXWXR1LW5Qa2R4NEtJMFUySXU0NkljOVVSU1hvSEduNzZ5Z0x0dlJWcDdNdVVPYnNVN2N4Z21JT3hsRmJVcFVxejZnWUhRNTNldTh1?oc=5",
+        "time_ago": "12 hours ago",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -390,18 +406,10 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
-        "title": "CAT 2026 Admit Card Released At iimcat.ac.in; Check Direct Link, Steps To Download Hall Ticket",
-        "source": "News18",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV3BKYWxZVi1SekFqZE1LNFVTMDNTaFlhWEhoaTV4a3lqSWxZUklGejZTUVZZNHhzRDdqUGEtR3hjVmJWODB4R3U4Y1RLMkFtZGkwR0M3a250ZE5taWhBT3ZNSzJCcjdEWWFncGtvc2h4c3N1bnZhTmFXYlFYeXRrWkV5ck5vbURsalNhZzJkd1lLN0J6MnVQOEhYcnREQ3pxTzhJa3hOUGczRU5pVWNCNjk2ZTVwQ3RSN3RmNjZESFo2NG84alpxNjZ4MEVXWm1UMEVsRWczYmlOcDE3NmFj0gHkAUFVX3lxTFB5SVUxaERZa2REbzNfNVV3dWxxQUZlclBzNTUwUTBZNlFnVjVGUWR2ak5ZVUlHOURrYUVkbGFmZVBTTjlRRDI5WDg3alFmbmpMaTBBckZScUwwek1kOTQ4eHlQNGJsUTR0Nkh0aGhyQzQ3dVhJQzNyNWpvSU5zLTFXa2RqNTBEVFlQYjNOQk9HcENnRGJFQ0Z5dFRYYlY3OUIzTVNLNVFOd1FPYnRjb3Z1QzREY040RTVyZVdjMFFxMVdRYkxuVGthUlVxQW5yczEyWm0xTkVOcmRVVTRJYW94R3pHdg?oc=5",
-        "time_ago": "11 hours ago",
-        "category": "editorial",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
-        "title": "IGNOU December TEE 2026 admit card out at ignou.samarth.edu.in; exams from November 25",
-        "source": "Careers360",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQXF6UVNGdEhpYlVPSmw2ZUx0MWZ6RWhYaUJuZnE0ZlpSUGx0Q0hKeHhZa1pRQk5sdmlvcFpEclFKSkFweTcyMVM5UV8wcHJvLWtJVFhrWlppNHpqNzg3ckx0MERveUdFZGwxaFpqSHlXNzFFM1QxOC1pc2puTl9YMHd6LVNGeF9CWllxM0lPMzQxOFpPenNUZnh3T1IxNjdjekFHU2hERUVhZTg2RXpfMlQ4Q2NMbWxlZ2hhUVF0RklRQXNiZnlUN056Mm1GX2dCQkplVEdXQmlpOGxOeG0wZkVYckthczdmR2fSAeoBQVVfeXFMT0FxelFTRnRIaWJVT0psNmVMdDFmekVoWGlCbmZxNGZaUlBsdENISnh4WWtaUUJObHZpb3BaRHJRSkpBcHk3MjFTOVFfMHByby1rSVRYa1paaTR6ajc4N3JMdDBEb3lHRWRsMWhaakh5VzcxRTNUMTgtaXNqbk5fWDB3ei1TRnhfQlpZcTNJTzM0MThaT3pzVGZ4d09SMTY3Y3pBR1NoREVFYWU4NkV6XzJUOENjTG1sZWdoYVFRdEZJUUFzYmZ5VDdOejJtRl9nQkJKZVRHV0JpaThsTnhtMGZFWHJLYXM3Zkdn?oc=5",
-        "time_ago": "10 hours ago",
+        "title": "CG SAGES Admit Card 2026 Out, Download Link, Exam Date and Latest Updates",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSjliM2VBSGl1V0FvMjk2d3dSSTZIMXg4X05SbDgwTE5UWGxkN1UyWGo3QnRneVRzTENyNkJUS2NGcEJ6LWg1bXdZM0ltVFRFMTB2a0tlV0UySlJKVl91aFBMMS1vTmFKYzhPc25MejdlZF9Mc1E4b3dhWkFtNG05QU92dDY?oc=5",
+        "time_ago": "12 hours ago",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -417,30 +425,14 @@
         "title": "IGNOU December TEE 2026 admit card released, exams to begin soon",
         "source": "Education Times",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMnhhQmFqcnZtQXdJajV5Z0l0LWE4VTVTNDkzZGRHT1NzS0ZvT0ZmZGx4QVhEV0VKX0NzWDU4eTdPb3Q5allQRk5fbGJubTNhQWZucUg3ZDljMVRmb09WSkFCdmVhRHJILVM4NHEtRmNweGNXdnU3eHlnV1ZkYjF4LVZrTlpwWmRNTkxlcm5BdDFxR2VSV0Q4MXMtRkw5XzRGX2x3eUFyUFNYTm5zVjhqMjhlZjRzY3Z5c0dMRXV5UE9mSzQ?oc=5",
-        "time_ago": "9 hours ago",
+        "time_ago": "10 hours ago",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
-        "title": "CG SAGES Admit Card 2026 Out, Download Link, Exam Date and Latest Updates",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSjliM2VBSGl1V0FvMjk2d3dSSTZIMXg4X05SbDgwTE5UWGxkN1UyWGo3QnRneVRzTENyNkJUS2NGcEJ6LWg1bXdZM0ltVFRFMTB2a0tlV0UySlJKVl91aFBMMS1vTmFKYzhPc25MejdlZF9Mc1E4b3dhWkFtNG05QU92dDY?oc=5",
-        "time_ago": "12 hours ago",
-        "category": "editorial",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
-        "title": "CAT Admit Card 2026 releasing today @iimcat.ac.in, check download link, steps and exam date",
-        "source": "Moneycontrol.com",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVkptZjYzWDYwU3BfRlpHVHFDcXFPQUFmTl9jeld1VTZOS19ZWW1ZZ3FJcGFQWENVeUl0anVBWVNwc2JJRFE5OGJJcHYzTXM0YThlQU9QZXV3MS1MNFByNFI0N0JueklPTEhUTVZDVk9ON0x1Z3NxTk5XY1hvdy1KOFNWTGphcjZPTmdZeHY5alRfM0FPc0J6d3FLOF9YWEJQb3JrcVFxbTdMOVlESkZWaEJ2UmM2Ykw1QW55Y1J5NmJuTjVXR0hHWHpPLWRwZkNyb1h0dzdnQ3RSa05hSFdBNkpaTQ?oc=5",
-        "time_ago": "17 hours ago",
-        "category": "editorial",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
-        "title": "CAT 2026 admit card released at iimcat.ac.in: Direct link to download hall ticket here",
-        "source": "The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRVE0c2hBV1l4NXphQUNIQkJDdmhvS2g5YkU0TkRqajlRQXZPOFNPeHYwdld4cmQ5TFBZTURqWjFJZEg0UGozWnF0cDk0clphcmxaWl9hSlFuR2ZmMVo3VDBpLUJYaWc2cTQ0QXpUR2Zfdm1XbGpuSjZ4OUxQTFdHSldlNm5sRFFEVnltZ1BlaEtWLXZXejdNZXRuYXUyNnpOLXkyZUg1MmxmVXUzUGxiVGRUODlIRE5XU1h4eU9aS0tubFJmQ2lvcEt3UVlVUE82VDlZWGNaYkJiNllNNDVpTVdNX2t0UFdpaFJycDZ6SW1YUU5SakJac0Nn0gH_AUFVX3lxTE1QTlk3UEtXMTdmWDI4VzNycTdCaFA1UEcwZmpFSzhYakp5SE9Dd21EOEpMQnhJZUFlRHpxU3RUaGtHOXF0MldWZ0Z1d1RDeTdxQTJWd2JIbEtESm0zNGRRanVQd2xqU3RubExLcnlwVmhaWm90d2wtS0FVUkpfVjNRMi1lTGhOX1A3YXJJRldMWHZjeHIxUVgyUEoxeUk4bFRET0M3aXgxVVo5MkQ3NFA3a2pLZ2FYYmNlRU9fTGgtajVwc0l0ZnJwcE9rSndFNGVhM2ExZmVldmN5UlVDWDdxeE1rLVpySWF1U3FwN2p5NzQ1QVBYTXU2dWNuTFZRNA?oc=5",
+        "title": "CAT Admit Card 2026 Direct Link: Download Hall Ticket PDF, Login Instructions and Exam Details",
+        "source": "Jagran Josh",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQnFjRk5yOXpfUHg4d081d1hQZW9jTVBqSk5WenE0aUprdUwxTW1FR1hodDBjRHN1cXpUOW90UTBWM3UyRl9EbG5aalczdHFCU19NVUlDQV96NTRvTkRac1VKZHpVY2I3T1pvb0xMUlVqeE5QeGRIUGFiVWJmaTdFdXdHd0JWelBSRkpXREtnMW9iTGpnZy1BeWlQbnQzQ1NNVGt2SnhBSVZrdksyZHYxY3B6NjJfRVkyQmtHS0VObXNZQmVYNUdiUXRiU2otU1lOTmZhWVpIZFHSAd8BQVVfeXFMUFY5cWVMSDJVVmRNemc2X09fbkdzbHdQQ1dra0ZFdWN2ZXREZnRTV0t4cjBVSk8tdm5KV2s4eHBsRTRPb3Y3SWVTNXBrS3NsZDNqVmVYblhrRVFOSEp4SDdLNlZINlVnUzB2RFAtdm56Sng3b1lPWDFwdjNuV1VNRWZtSEhiWnJiamN5YlpoS1Z1T28ydFp2TjVJbHNUWnJmdnFXZmFpc0UwUmdCUnZGOGl3U0d2TlB5SHRZZVBxOEQ0b3Y1OER3SmVVUmktSG9wVEJuNjVBQ0VxVHJLVll6OA?oc=5",
         "time_ago": "13 hours ago",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
@@ -454,6 +446,22 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
+        "title": "CAT 2026 admit card released at iimcat.ac.in: Direct link to download hall ticket here",
+        "source": "The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRVE0c2hBV1l4NXphQUNIQkJDdmhvS2g5YkU0TkRqajlRQXZPOFNPeHYwdld4cmQ5TFBZTURqWjFJZEg0UGozWnF0cDk0clphcmxaWl9hSlFuR2ZmMVo3VDBpLUJYaWc2cTQ0QXpUR2Zfdm1XbGpuSjZ4OUxQTFdHSldlNm5sRFFEVnltZ1BlaEtWLXZXejdNZXRuYXUyNnpOLXkyZUg1MmxmVXUzUGxiVGRUODlIRE5XU1h4eU9aS0tubFJmQ2lvcEt3UVlVUE82VDlZWGNaYkJiNllNNDVpTVdNX2t0UFdpaFJycDZ6SW1YUU5SakJac0Nn0gH_AUFVX3lxTE1QTlk3UEtXMTdmWDI4VzNycTdCaFA1UEcwZmpFSzhYakp5SE9Dd21EOEpMQnhJZUFlRHpxU3RUaGtHOXF0MldWZ0Z1d1RDeTdxQTJWd2JIbEtESm0zNGRRanVQd2xqU3RubExLcnlwVmhaWm90d2wtS0FVUkpfVjNRMi1lTGhOX1A3YXJJRldMWHZjeHIxUVgyUEoxeUk4bFRET0M3aXgxVVo5MkQ3NFA3a2pLZ2FYYmNlRU9fTGgtajVwc0l0ZnJwcE9rSndFNGVhM2ExZmVldmN5UlVDWDdxeE1rLVpySWF1U3FwN2p5NzQ1QVBYTXU2dWNuTFZRNA?oc=5",
+        "time_ago": "13 hours ago",
+        "category": "editorial",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "CAT 2026 Admit Card Released At iimcat.ac.in; Check Direct Link, Steps To Download Hall Ticket",
+        "source": "News18",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV3BKYWxZVi1SekFqZE1LNFVTMDNTaFlhWEhoaTV4a3lqSWxZUklGejZTUVZZNHhzRDdqUGEtR3hjVmJWODB4R3U4Y1RLMkFtZGkwR0M3a250ZE5taWhBT3ZNSzJCcjdEWWFncGtvc2h4c3N1bnZhTmFXYlFYeXRrWkV5ck5vbURsalNhZzJkd1lLN0J6MnVQOEhYcnREQ3pxTzhJa3hOUGczRU5pVWNCNjk2ZTVwQ3RSN3RmNjZESFo2NG84alpxNjZ4MEVXWm1UMEVsRWczYmlOcDE3NmFj0gHkAUFVX3lxTFB5SVUxaERZa2REbzNfNVV3dWxxQUZlclBzNTUwUTBZNlFnVjVGUWR2ak5ZVUlHOURrYUVkbGFmZVBTTjlRRDI5WDg3alFmbmpMaTBBckZScUwwek1kOTQ4eHlQNGJsUTR0Nkh0aGhyQzQ3dVhJQzNyNWpvSU5zLTFXa2RqNTBEVFlQYjNOQk9HcENnRGJFQ0Z5dFRYYlY3OUIzTVNLNVFOd1FPYnRjb3Z1QzREY040RTVyZVdjMFFxMVdRYkxuVGthUlVxQW5yczEyWm0xTkVOcmRVVTRJYW94R3pHdg?oc=5",
+        "time_ago": "11 hours ago",
+        "category": "editorial",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
         "title": "CAT Admit Card 2026 OUT Shortly: Check download link, release time, steps to download",
         "source": "Education Times",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc3p6aE1VN1dZYjlWb0psMUtsYzByZWw5YjNhUFN6TmNqTlZIbXlRSlpmbjRsaGxPRUJNdTN6Z09FWkNVdzZMZlVUOVV4b3FpNEdRMWdyNkpuYTVYVzQ1dTlCcXh6X0x1aE9YRWlWSWdVNlN0aVVNUEtDMWpxTDJ3RnRleDJGZjhjdFRKZjA2eXBHdTlKRllNRXB3MVlhU0l0Y1lPcEpsbWdXTUFaTnlMZU9ZdzNJN21NaFpwWDB2NjZlQ1JKcV9OX2xrOVF0bjg5R25oMFJ4LXplRy0wNkE?oc=5",
@@ -462,10 +470,42 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
+        "title": "OSSSC Radiographer Admit Card 2026 Out at osssc.gov.in: Download Hall Ticket PDF Link Here",
+        "source": "Jagran Josh",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORVUwYTFuQVozMGo1UzlLd0tla01sbW44Uk9mY1BIekVkdzlfanRjNUhGbnZ1VS1GRWM5djMycm40aEdtYVhEOGtIS3F4VnRyMmpIRVVOa2txVVRqQXI1ZEQwekgwNHEwNXBDX0c0cTZ5TW95bzFxbll1ZUlBb3hZWnJ3cEsxUU5FczVZTzUwYWo5T0pKS1NoanVSakpGbWNrd00tRS1NM1VEa00xdkh0SkxNV1FjM0tXQmpZN3YxcktRb2s1b1NndEpKSENrcjh3aEk0adIB2wFBVV95cUxPVHlJWVhEbFpXYjN2SzY4a3BjQmt4VUc1YlJhd1E2R0NYQmsxZEY1STNKWXBvVEhpVENYMkx2bFR1cG4yWGlTN0tzeVNXZ2s3U2VqbVBEdHFUMlFfazBieVNJcW1vV3g0ZE1iQlpGa3h5SHpWcDNfTmJxUV9NLU82UWw1aXFQY0ROVlAwNmZlNHFwQ3hNZFVmUzI2eTctMXFSVGJSOTBSZHRKYlNaUVdFZy1ZRnRSZVZyMXltd2pSSTBuajFpa19mS2VSbVNwVGJ5SkJPcWNoTGhzejg?oc=5",
+        "time_ago": "12 hours ago",
+        "category": "editorial",
+        "image": "assets/logo-ssc.png"
+      },
+      {
         "title": "CAT 2026 Admit Card: IIM Indore To Release Hall Tickets Today; Check Download Steps, Exam Schedule",
         "source": "The Hans India",
         "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcld4U196UmtBQ3NoZTVPS2Q2Y01TNG0taXBOWnRUSllVTFUwM20yRWwtQ1h5Ulh0QzU2cnVUWlNCZUN4Y1E1NkhHMHl3clBkZWYwTkJxUnFhZDUyaWdMRW5fcUdST0J3RWdmaXdhZDNMdmtZOEQwaEx0X0lWLVp3c0M1djdpU0ZfY29XZFhteGI2QmFIR2hxZ25FVE5fUnB5MGxuSEtleWFPcHNFeTI0VUhCZ2RvT3pSS3dmTWxCekhlWUxNSnFjUHlrV2YyNHhuT1JYQ3N1cDh1dzNMQVJrQmRkODhBRWhyZG1n?oc=5",
         "time_ago": "12 hours ago",
+        "category": "editorial",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "CAT Admit Card 2026 releasing today @iimcat.ac.in, check download link, steps and exam date",
+        "source": "Moneycontrol.com",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVkptZjYzWDYwU3BfRlpHVHFDcXFPQUFmTl9jeld1VTZOS19ZWW1ZZ3FJcGFQWENVeUl0anVBWVNwc2JJRFE5OGJJcHYzTXM0YThlQU9QZXV3MS1MNFByNFI0N0JueklPTEhUTVZDVk9ON0x1Z3NxTk5XY1hvdy1KOFNWTGphcjZPTmdZeHY5alRfM0FPc0J6d3FLOF9YWEJQb3JrcVFxbTdMOVlESkZWaEJ2UmM2Ykw1QW55Y1J5NmJuTjVXR0hHWHpPLWRwZkNyb1h0dzdnQ3RSa05hSFdBNkpaTQ?oc=5",
+        "time_ago": "17 hours ago",
+        "category": "editorial",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "IGNOU December TEE 2026 admit card out at ignou.samarth.edu.in; exams from November 25",
+        "source": "Careers360",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQXF6UVNGdEhpYlVPSmw2ZUx0MWZ6RWhYaUJuZnE0ZlpSUGx0Q0hKeHhZa1pRQk5sdmlvcFpEclFKSkFweTcyMVM5UV8wcHJvLWtJVFhrWlppNHpqNzg3ckx0MERveUdFZGwxaFpqSHlXNzFFM1QxOC1pc2puTl9YMHd6LVNGeF9CWllxM0lPMzQxOFpPenNUZnh3T1IxNjdjekFHU2hERUVhZTg2RXpfMlQ4Q2NMbWxlZ2hhUVF0RklRQXNiZnlUN056Mm1GX2dCQkplVEdXQmlpOGxOeG0wZkVYckthczdmR2fSAeoBQVVfeXFMT0FxelFTRnRIaWJVT0psNmVMdDFmekVoWGlCbmZxNGZaUlBsdENISnh4WWtaUUJObHZpb3BaRHJRSkpBcHk3MjFTOVFfMHByby1rSVRYa1paaTR6ajc4N3JMdDBEb3lHRWRsMWhaakh5VzcxRTNUMTgtaXNqbk5fWDB3ei1TRnhfQlpZcTNJTzM0MThaT3pzVGZ4d09SMTY3Y3pBR1NoREVFYWU4NkV6XzJUOENjTG1sZWdoYVFRdEZJUUFzYmZ5VDdOejJtRl9nQkJKZVRHV0JpaThsTnhtMGZFWHJLYXM3Zkdn?oc=5",
+        "time_ago": "10 hours ago",
+        "category": "editorial",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "ICG CGEPT City Intimation Slip 2026 OUT at joinindiancoastguard.cdac.in: Check Exam City Details and Admit Card PDF Link Here",
+        "source": "Jagran Josh",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaThCLVo1T1Fja3dLUGZsN1ZPc3J3dWxWN1Bqemc1QzRUaWhzZHc3X2lDbUJuX2w0enI3ajdleHJCUGdBc0FHUzhNX0dDbUNybmhkYXNqZ19VXzZJNkhUTUc3RnpHT2NvTjRveHQ0NmFLek9HOVpCSk5RSUNsWEZPOVp3RjRGdGRNVWNmTkZGNFpWeU42XzhubEVmZ3dCTzk5T1lJZlZpeGxjQW9sUmVMUk5hTV95UWc5eHNkb1cyTVlBbW5SRjdYZnhBdV8xMXBJR0tlVWNtaWs3R3JkZXpocEMtQWJNdmE5MFQ0dm5oRGhoeUpFS1VPR2FKWdIBggJBVV95cUxQOTIxc0dxLTdXckhrNGVnMUxmdUdsVHBsM0Z2TnJFbjA1NjZhUnRJVmVNeHBxZzV6ck9nMThuWExqdGY2YVQ0c1Z1dGN5UFpLa04zSVBSV0hjdzltMTR5cUtqcDBQbnpodHUtZVVVRVlTYzctcWZFOHB3cWExZFJPaUJxU1E4VnJ6SVRuRmIxTjZUZUpnQWRHWkZoUHZZSFZicnVONTNpM2s4VVNweFB2Y1U5cTVZaFZGVE5yc2lIaVpxRnl2Wi1ybGQyTzdvb25BQ24tandDT2I1YnJkTksxY3VOZ0p5V1NvQjdma1EtemFrTXNnaGd0NUo1aEw4UDlVMGc?oc=5",
+        "time_ago": "11 hours ago",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -494,28 +534,12 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
-        "title": "CAT Admit Card 2026 Out: Direct Download Link, Exam Timings, Details",
+        "title": "KPSC KAS Admit Card 2026 OUT: Direct Link to Download Prelims Hall Ticket PDF at kpsc.karnataka.gov.in",
         "source": "Jagran Josh",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1FfYUYxcUF5MnAzT0dyWFMtRnlDQ2ZGdzdoWnViVmNianJnb2c3UmpJa0pvVHh4Ty1SS0l5OUVyb3V5UGZkZDBKNTBkSVVaNFdRTFBVT2puYnJtY09Wd3lWU3F4MUVsalV4cWR0M3hwMi1lLTBMM3pOZ0YySVQ1eGNJbEkxc3p3b3lCV3hIVkF5ajd2WTg3Z3pySnpmM1Z4OXcyWjFia9IBrgFBVV95cUxQNjRDcVlvMThrVXRIWGxSUHlINnRkcXFzZmNTejd2SUZ4YXI0VklpX3FHZkVJZnhHUklTaC0zR2FZVVBVNFhXZWtsR0syY253d0lVSUZxbG9YeEkyQlNwUG40UHBwVEIydThZUjNxZ1FxQnRGMk9lYnpYU2pWd05rNlIxZHhya2NYOTlzTFZleFhtUk9LOHI3X2daNFRCN0NkRmFOejI3TzFxekgwYlE?oc=5",
-        "time_ago": "13 hours ago",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUHZITTRudDZ1eWtPbnh1eGw1V2hZUmwydFFZZ2xzRjBXdHBna3lsOWVkWG1TY25xdmNrRm1QSkE5T3dWbndFcEYzSXktQXI2Sk9TUXR4YjNqcTUtdzFkRmJRdFYtZTFQZUhWSVRROWlmSE5NM29pdWlmdzZfQnNrVVNCWjd5cXZmQTlTT3U1UXY5S0RkVGdWMUgyaHdfX3J3NU9iY2dRblpJM2d6SjhwTFJUMnhTU3Q3QlZiMEg5YzRsSFJCQjBRd2MwY2rSAcwBQVVfeXFMUFB2SE00bnQ2dXlrT254dXhsNVdoWVJsMnRRWWdsc0YwV3RwZ2t5bDllZFhtU2NucXZja0ZtUEpBOU93Vm53RXBGM0l5LUFyNkpPU1F0eGIzanE1LXcxZEZiUXRWLWUxUGVIVklUUTlpZkhOTTNvaXVpZnc2X0Jza1VTQlo3eXF2ZkE5U091NVF2OUtEZFRnVjFIMmh3X19ydzVPYmNnUW5aSTNneko4cExSVDJ4U1N0N0JWYjBIOWM0bEhSQkIwUXdjMGNq?oc=5",
+        "time_ago": "Yesterday",
         "category": "editorial",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
-        "title": "CAT Admit Card 2026 Direct Link: Download Hall Ticket PDF, Login Instructions and Exam Details",
-        "source": "Jagran Josh",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQnFjRk5yOXpfUHg4d081d1hQZW9jTVBqSk5WenE0aUprdUwxTW1FR1hodDBjRHN1cXpUOW90UTBWM3UyRl9EbG5aalczdHFCU19NVUlDQV96NTRvTkRac1VKZHpVY2I3T1pvb0xMUlVqeE5QeGRIUGFiVWJmaTdFdXdHd0JWelBSRkpXREtnMW9iTGpnZy1BeWlQbnQzQ1NNVGt2SnhBSVZrdksyZHYxY3B6NjJfRVkyQmtHS0VObXNZQmVYNUdiUXRiU2otU1lOTmZhWVpIZFHSAd8BQVVfeXFMUFY5cWVMSDJVVmRNemc2X09fbkdzbHdQQ1dra0ZFdWN2ZXREZnRTV0t4cjBVSk8tdm5KV2s4eHBsRTRPb3Y3SWVTNXBrS3NsZDNqVmVYblhrRVFOSEp4SDdLNlZINlVnUzB2RFAtdm56Sng3b1lPWDFwdjNuV1VNRWZtSEhiWnJiamN5YlpoS1Z1T28ydFp2TjVJbHNUWnJmdnFXZmFpc0UwUmdCUnZGOGl3U0d2TlB5SHRZZVBxOEQ0b3Y1OER3SmVVUmktSG9wVEJuNjVBQ0VxVHJLVll6OA?oc=5",
-        "time_ago": "13 hours ago",
-        "category": "editorial",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
-        "title": "CAT 2026 Admit Card to be released today: Check download link, exam date, and other details",
-        "source": "News9live",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX2djQlQ0cVBtclQxSnZFQ255SGllcllvUkk4XzZFY3RyYVBTc3pXYnBNXzFPS0JjblpCSmUweEZBNm82WG1ZSzN2UWVQYXVDRV9GZWZFYWZodnMzaTVRcXAxNTFpN1Rjbzk5UXF6TjAzaTRzYWU4M0p5VmtHd0QzajV2ZF9WQzd6S2ZEaUlWR3AxYXBkRUF2UWNrcTZvTmpndnNEMTlaQ3J1ZGg1ZHNjOUVKTUY1ajJ6aGpBQ0tIQTY1anhLa2I2UzZJZU9BVVgtcTlVSkFR0gHbAUFVX3lxTE1uc1N1NFdsNURPVTFUSDhzRWRjYUJiNkExOF9VYTJjSE5SUWljQ0VEX1NtRnFWMlN5bC02QzZTRTU4aEMwYkIwV1hCNm9uaU1PSFRXZURxUGdmWWJQejZBcXJMSklrNUpMaE1VX2IyRVRFSllPUUVfaENmMWtMcktJbnhpVU5EWklzOGQ2OWZ2Q3JmOGZnX1FvM0JSQkluQ3M3anJnUUU0amY4NlVmSnRNbGlOQ3JMVGxUdXB0aGs1NUhUVmtVWHBJeWVYc3hiVzRwNXQzd2diaUtlOA?oc=5",
-        "time_ago": "12 hours ago",
-        "category": "editorial",
-        "image": "assets/parliament-hero-opt.jpg"
+        "image": "assets/logo-upsc.png"
       },
       {
         "title": "CAT 2026 Admit Card Releasing Today; Exam on Nov 29",
@@ -526,18 +550,10 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
-        "title": "OSSSC Radiographer Admit Card 2026 Out at osssc.gov.in: Download Hall Ticket PDF Link Here",
-        "source": "Jagran Josh",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORVUwYTFuQVozMGo1UzlLd0tla01sbW44Uk9mY1BIekVkdzlfanRjNUhGbnZ1VS1GRWM5djMycm40aEdtYVhEOGtIS3F4VnRyMmpIRVVOa2txVVRqQXI1ZEQwekgwNHEwNXBDX0c0cTZ5TW95bzFxbll1ZUlBb3hZWnJ3cEsxUU5FczVZTzUwYWo5T0pKS1NoanVSakpGbWNrd00tRS1NM1VEa00xdkh0SkxNV1FjM0tXQmpZN3YxcktRb2s1b1NndEpKSENrcjh3aEk0adIB2wFBVV95cUxPVHlJWVhEbFpXYjN2SzY4a3BjQmt4VUc1YlJhd1E2R0NYQmsxZEY1STNKWXBvVEhpVENYMkx2bFR1cG4yWGlTN0tzeVNXZ2s3U2VqbVBEdHFUMlFfazBieVNJcW1vV3g0ZE1iQlpGa3h5SHpWcDNfTmJxUV9NLU82UWw1aXFQY0ROVlAwNmZlNHFwQ3hNZFVmUzI2eTctMXFSVGJSOTBSZHRKYlNaUVdFZy1ZRnRSZVZyMXltd2pSSTBuajFpa19mS2VSbVNwVGJ5SkJPcWNoTGhzejg?oc=5",
-        "time_ago": "12 hours ago",
-        "category": "editorial",
-        "image": "assets/logo-ssc.png"
-      },
-      {
-        "title": "ICG CGEPT City Intimation Slip 2026 OUT at joinindiancoastguard.cdac.in: Check Exam City Details and Admit Card PDF Link Here",
-        "source": "Jagran Josh",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaThCLVo1T1Fja3dLUGZsN1ZPc3J3dWxWN1Bqemc1QzRUaWhzZHc3X2lDbUJuX2w0enI3ajdleHJCUGdBc0FHUzhNX0dDbUNybmhkYXNqZ19VXzZJNkhUTUc3RnpHT2NvTjRveHQ0NmFLek9HOVpCSk5RSUNsWEZPOVp3RjRGdGRNVWNmTkZGNFpWeU42XzhubEVmZ3dCTzk5T1lJZlZpeGxjQW9sUmVMUk5hTV95UWc5eHNkb1cyTVlBbW5SRjdYZnhBdV8xMXBJR0tlVWNtaWs3R3JkZXpocEMtQWJNdmE5MFQ0dm5oRGhoeUpFS1VPR2FKWdIBggJBVV95cUxQOTIxc0dxLTdXckhrNGVnMUxmdUdsVHBsM0Z2TnJFbjA1NjZhUnRJVmVNeHBxZzV6ck9nMThuWExqdGY2YVQ0c1Z1dGN5UFpLa04zSVBSV0hjdzltMTR5cUtqcDBQbnpodHUtZVVVRVlTYzctcWZFOHB3cWExZFJPaUJxU1E4VnJ6SVRuRmIxTjZUZUpnQWRHWkZoUHZZSFZicnVONTNpM2s4VVNweFB2Y1U5cTVZaFZGVE5yc2lIaVpxRnl2Wi1ybGQyTzdvb25BQ24tandDT2I1YnJkTksxY3VOZ0p5V1NvQjdma1EtemFrTXNnaGd0NUo1aEw4UDlVMGc?oc=5",
-        "time_ago": "11 hours ago",
+        "title": "CAT 2026 Admit Card to be released today: Check download link, exam date, and other details",
+        "source": "News9live",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX2djQlQ0cVBtclQxSnZFQ255SGllcllvUkk4XzZFY3RyYVBTc3pXYnBNXzFPS0JjblpCSmUweEZBNm82WG1ZSzN2UWVQYXVDRV9GZWZFYWZodnMzaTVRcXAxNTFpN1Rjbzk5UXF6TjAzaTRzYWU4M0p5VmtHd0QzajV2ZF9WQzd6S2ZEaUlWR3AxYXBkRUF2UWNrcTZvTmpndnNEMTlaQ3J1ZGg1ZHNjOUVKTUY1ajJ6aGpBQ0tIQTY1anhLa2I2UzZJZU9BVVgtcTlVSkFR0gHbAUFVX3lxTE1uc1N1NFdsNURPVTFUSDhzRWRjYUJiNkExOF9VYTJjSE5SUWljQ0VEX1NtRnFWMlN5bC02QzZTRTU4aEMwYkIwV1hCNm9uaU1PSFRXZURxUGdmWWJQejZBcXJMSklrNUpMaE1VX2IyRVRFSllPUUVfaENmMWtMcktJbnhpVU5EWklzOGQ2OWZ2Q3JmOGZnX1FvM0JSQkluQ3M3anJnUUU0amY4NlVmSnRNbGlOQ3JMVGxUdXB0aGs1NUhUVmtVWHBJeWVYc3hiVzRwNXQzd2diaUtlOA?oc=5",
+        "time_ago": "13 hours ago",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -556,14 +572,6 @@
         "time_ago": "Yesterday",
         "category": "editorial",
         "image": "assets/logo-teaching.svg"
-      },
-      {
-        "title": "KPSC KAS Admit Card 2026 OUT: Direct Link to Download Prelims Hall Ticket PDF at kpsc.karnataka.gov.in",
-        "source": "Jagran Josh",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUHZITTRudDZ1eWtPbnh1eGw1V2hZUmwydFFZZ2xzRjBXdHBna3lsOWVkWG1TY25xdmNrRm1QSkE5T3dWbndFcEYzSXktQXI2Sk9TUXR4YjNqcTUtdzFkRmJRdFYtZTFQZUhWSVRROWlmSE5NM29pdWlmdzZfQnNrVVNCWjd5cXZmQTlTT3U1UXY5S0RkVGdWMUgyaHdfX3J3NU9iY2dRblpJM2d6SjhwTFJUMnhTU3Q3QlZiMEg5YzRsSFJCQjBRd2MwY2rSAcwBQVVfeXFMUFB2SE00bnQ2dXlrT254dXhsNVdoWVJsMnRRWWdsc0YwV3RwZ2t5bDllZFhtU2NucXZja0ZtUEpBOU93Vm53RXBGM0l5LUFyNkpPU1F0eGIzanE1LXcxZEZiUXRWLWUxUGVIVklUUTlpZkhOTTNvaXVpZnc2X0Jza1VTQlo3eXF2ZkE5U091NVF2OUtEZFRnVjFIMmh3X19ydzVPYmNnUW5aSTNneko4cExSVDJ4U1N0N0JWYjBIOWM0bEhSQkIwUXdjMGNq?oc=5",
-        "time_ago": "Yesterday",
-        "category": "editorial",
-        "image": "assets/logo-upsc.png"
       },
       {
         "title": "CAT 2026 Admit Card Opens November 6: Face Matching, Jammers",
@@ -723,7 +731,7 @@
         "title": "ServiceNow cuts jobs in US, UK, India in AI restructuring",
         "source": "Tech in Asia",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUlFKMlJTOXRwaXE0a3JXNVNVNzVVdXVoLXNGN25DdjBDemFrWTBPTElENXBoZU1ObjBGMmtTNS1QLXZuZG52cG5TTWZqdjhRX25ESE1oaXdFdC14S1RQcUlzV01OZm1GQ0JPYWpKaE83d2Y3VUp3eDJvVW5rcmZvb2hWbGdVYlVORTBoZUVCM0w?oc=5",
-        "time_ago": "15 hours ago",
+        "time_ago": "16 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -747,7 +755,7 @@
         "title": "Nora Fatehi tells Delhi Court she's in India on T-Series employment visa amid Sukesh Chandrashekhar case",
         "source": "Mid-Day",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOThyLWZfQzJJMF9leUxwMERuMXlRWmpiSjdxOTdtdS1IQVlKVnJpR3RqbnJLTFltMGNVcDctRGxTaHhDN3kxUmRicWdfdnJoRHF3eGpRMlMzMF9ncTlYOUNiUmlTUENtZXpiN1M3RWNYOGZ0VWVRLXo1ZWVMQlgxem5NdnVIbk9UaDI1OUFLRmlUcS1sYTBkRTBRUVp0cFltMTllbWN3ay1ZbmZXc2N0X1VXUUo5UllzdWc2X1ZoS0lQNUxQLTdYd3ROS3RBenN5TTZZQjQ0aw?oc=5",
-        "time_ago": "5 hours ago",
+        "time_ago": "6 hours ago",
         "category": "economy",
         "image": "assets/logo-court.svg"
       },
@@ -763,7 +771,7 @@
         "title": "Nora Fatehi Tells Court She's In India On T-Series Employment Visa In Sukesh Chandrashekhar Case",
         "source": "News18",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaGVCZTB2ZEw2Vkt1R3FuNFlpUmd5a3RlNWhGZDFqMVBKZUVKSG9Tb05IYzF2U0x5ZVl0NG1RU1EySWQ4WU9uTG5QS0RaNEE3Z2pGWjZjVGoxYjFzOWF1T0RfMXB2ZDlmWUt4QmlMLWsxT25sOVZySk1YLS1EdmYxQmtjWFFfVTUzdzA0ZHE2eVdVSGp5SWRRZElxQVN4Vm9lUkFIWTVsRGVlU3lxclFmQmlaYllKbEVoUENIeGJJYlFrX3VkY2dDVFo2MXJySkVKUURleElEQm41NG5lNFJVbngxY9IB6AFBVV95cUxOOWZMaGVEdk0tTDBnRUhramJDeHFhc0FuN0JzQ1RzRGh5UEptdE4xc1hpUXhEcVFRNENqaVFUUVlaY0NDRzRiVVNYVjR3eUJyNnRwc1RUUGtHOV9WOW82Rk1XZERxZ1RYU2tVZzVRQmhEVmZqZm5JUHI0WnBRMlpSd1FLMlg5bzdpbmhOeUZ0aTRhU3pJbUo4c2NMNjd0VmNOSVRBYTcxQnlvaUxhMDJnMTloYkNhNnNSb2ZaNzVLdVl2RWdGTnBHLWVMZGdzYkE0cDRQSnlMVkZMS1J0QVhpRl9wWnlFZ1lN?oc=5",
-        "time_ago": "9 hours ago",
+        "time_ago": "10 hours ago",
         "category": "economy",
         "image": "assets/logo-court.svg"
       },
@@ -808,18 +816,18 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Uttarakhand Hikes Dearness Allowance For State Employees From 60 To 63%",
-        "source": "NDTV",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd3pQeVotc2FzeTJpN05aekk0ZjlzUEtfa0cyRzlzejE1cHdlNnNxdHo2TlRoRllWaUd6SXNYVDJ2YWZYdUZkTnlMUnFVclJMWWVWTXJ2Q3lFM1RoaTkzVEU5TjMySUtmTWRrMUY1dXRsZzdJVVZIYm9sN1lsZUNYN2ZwSUVramtGR2F3NjF0UGdaU2VhNHhpN0RpdXFXdElackt1bHczeEI2ZFFYNmN0QzVJZDFUTlZkSng2WdIBxAFBVV95cUxNX184Sy0wNTNyV3ZfV1pNeFpoQXFCNDhiN2lubFZ3cGhOdGV2anhpYXc2c3RUQzVnbzg3N1A4MXJCRjFiZnJQaC11b1hyR01VdzZEekxUQzBXVlE0dWVvaTh4UDhDTVhvQnlEVmQ0MGNIbG42SHI2djZfdFBiZWFndGJjUXd6LXRobklpaHZIbWVOMkdOZkF1LXdCNkZZU05BeGhuM3l0TEdOeG9RWEdQM3JjdWhhOFVsVXVVd2Q2OENlVl9h?oc=5",
-        "time_ago": "Yesterday",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
         "title": "Noida office staffer's impromptu dance makes Diwali extra special for employees",
         "source": "India Today",
         "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTHlnTFhpalJwYUlzUWZZVlJ3T1ZLODhUXzY1Sjgtdl9QandneFFaOW5fTE8zampJRV80OEY0cHBjUU9STEh1THU4NHFlUHFkTEk2WjJkR0UzVHhkWjEzWXE2YlQtVngteThrNjdBQTh5UHZ3YmxwQWh4QUFGbmQzTG1OcUxxbFVfaHVmdXRJVFYyOGhlemM2RTFLWG84ZHJ4V3F0RWY3NEVOSi1sLWtzaUF0bjE2cUVWZURRbFcxMXg4Vkl0WlFLaFBxbm5kOEhTSGRZcmlMN1J1Z9IB3wFBVV95cUxOeXBTaEpWRDdfQXJYaFQ5RE0waktRWFFXMHVnNkRZei1ockY0OUF0NmozcUlnN3kzdXFsN3FZWnA2NlZQa3F6R0g2Rl9jZTdhQ0NNUl82M1hTVF91RFRKMDZKUEhiZVpueHZuRHBEeVdjcm1nc05JeWtiMmdabFpHX0NSOUJTelpEZloxVk9nNmpoY1VCYzU5RGZ4akFWUVJzc05OTzhOd0dIZEs5S2ttcXY5aWx1VmNlVWMxUnNjNENPbTlMQnNXUXA0N0Z2dEt4ME5oRDRldEdOWjJ5di1j?oc=5",
         "time_ago": "12 hours ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "Uttarakhand Hikes Dearness Allowance For State Employees From 60 To 63%",
+        "source": "NDTV",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd3pQeVotc2FzeTJpN05aekk0ZjlzUEtfa0cyRzlzejE1cHdlNnNxdHo2TlRoRllWaUd6SXNYVDJ2YWZYdUZkTnlMUnFVclJMWWVWTXJ2Q3lFM1RoaTkzVEU5TjMySUtmTWRrMUY1dXRsZzdJVVZIYm9sN1lsZUNYN2ZwSUVramtGR2F3NjF0UGdaU2VhNHhpN0RpdXFXdElackt1bHczeEI2ZFFYNmN0QzVJZDFUTlZkSng2WdIBxAFBVV95cUxNX184Sy0wNTNyV3ZfV1pNeFpoQXFCNDhiN2lubFZ3cGhOdGV2anhpYXc2c3RUQzVnbzg3N1A4MXJCRjFiZnJQaC11b1hyR01VdzZEekxUQzBXVlE0dWVvaTh4UDhDTVhvQnlEVmQ0MGNIbG42SHI2djZfdFBiZWFndGJjUXd6LXRobklpaHZIbWVOMkdOZkF1LXdCNkZZU05BeGhuM3l0TEdOeG9RWEdQM3JjdWhhOFVsVXVVd2Q2OENlVl9h?oc=5",
+        "time_ago": "Yesterday",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -856,20 +864,20 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "India services PMI rises to 55.8 in October as hiring slows",
-        "source": "BusinessLine",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMkU1NjkwTFJrQnREMGVjaG8wWUhpR1U4WGxGN18xaVloVEV6OEl4MVJZLWxlYVcyakFwSThpWE9rSkgyUGhZT2dDbkJ5RWRtVng2MHFnRHRfSC16T1cwZHFEc00wVldCYWhzbVl1WUw1OEV5T1B5ZnJuVDBzR2pRNDczWXhQRzdCZnRUbFoybVBORzRzSnc5dHprQTBXR0ZJenI0Y19EUGxjOUVfblVJREtyNHQyLTdTbndVY3hubGZaR1RfLUZJaEstUXR5Q3hiTmlIVFVLaUNTc21OMldSUEVSa9IB4wFBVV95cUxOMkU1NjkwTFJrQnREMGVjaG8wWUhpR1U4WGxGN18xaVloVEV6OEl4MVJZLWxlYVcyakFwSThpWE9rSkgyUGhZT2dDbkJ5RWRtVng2MHFnRHRfSC16T1cwZHFEc00wVldCYWhzbVl1WUw1OEV5T1B5ZnJuVDBzR2pRNDczWXhQRzdCZnRUbFoybVBORzRzSnc5dHprQTBXR0ZJenI0Y19EUGxjOUVfblVJREtyNHQyLTdTbndVY3hubGZaR1RfLUZJaEstUXR5Q3hiTmlIVFVLaUNTc21OMldSUEVSaw?oc=5",
-        "time_ago": "2 days ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
         "title": "Agniveer scheme: Extension brings relief but kin seek job security",
         "source": "Hindustan Times",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbjBnREczWXZIcloyRGpWbFNqaXpuWkVMMkN5S0ZXOFJ3QWQzNWtCY3dlb0hjaUlDbDJDd1BFS1lxQVMtR1ZTMGFleC1ibVVWN0xsS2IzLUZLaGVRdjU4LVV0MDJOMENkcnJaVDlTYWlaN045d1UtaWlXZGw3WEZacDdueVF2UE1BMEY2OVdpRmxwaHp3Z2h3LVdHaTlzMm50azVTYTZyRVlZNm5uclhGY193bzNqNGI1anQ5RlpScnM5WURZUl9N?oc=5",
         "time_ago": "Yesterday",
         "category": "economy",
         "image": "assets/logo-defence.svg"
+      },
+      {
+        "title": "India's Samvardhana Motherson posts quarterly profit jump on strong wiring harness demand",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaG1vV0xEd0lOYTRZRm9nWXRJVVJJblVQRnEwQ1poclMxME1QWFFjLUh3QUppWHZDZlJ1Z0Y2VUZwdVAxd3NkQkdvWGVzajFYdW16RGlEc2UzSDhBSFRuT2FaazVWUHFxaGl6T0FpRC1PSzlCNXpGLXlSb2RoX0k4NnQ1NkhEaF9CNXQ3cTg2QnFDNDJOQlJ2bGRrWHFrSmljZjhKa2lGejNCM2lQZjh0VzZnRWN4ZHV4QzhObzBEaXVGUWtn?oc=5",
+        "time_ago": "Yesterday",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
       },
       {
         "title": "Top News Today: India Chip Push, Graduate Jobs, Tether Transfer, Vensum Funding, Anthropic AI Gains",
@@ -883,6 +891,14 @@
         "title": "VCK MLA S S Balaji demands reinstatement of suspended TASMAC employees | India News",
         "source": "Hindustan Times",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOU01zQk9jTndNM1hIRVFSVWdpdngyVEpmdTdhNmpaRnFaWERFZDZlT0RqbmxIRWRIdUEtUmxVUFloYk5xcWcwSWt3LWNBczNSbkpnSW5WcjRTeGlnRFo2RXBUbkRzOWdUeWhiaXRvTXNyRTlGcHh2VWZ0bUFaZm4zSWZ6YmtYYWlxU0Y0ZG8yZGprQUJ4c3d3UzltN2tMQmgzZUJ3Nk4xdDRha3dkMG9hM0pnbWtWQi1vUm9hbGE1eUFFX0xnYmszYUpDOHlqZ9IB0wFBVV95cUxPNlVRZ3Bpd3o3bldhaDRUV2tGN3ZmcElMQTFyaFNVUHF0SUdBSlJST0NpZVo4aU5wR0lWay1rZGRCakNwV0N2eW1memwtb2Z1RGNKbGhxQkFtV3Z6S3dWNWJsMFNndXFoZ1ZPTzNlYlBjVzBlT210dGlhakdYakRrMUh6TmlfRG1WY2VYejdKS21mVWlkVnNkcXNfWWJmRnpmcEZZNTVMZ25FQnEtT2NvTVRUb3MyR1NFZnBsWWZRak93VG9FZWpFdVQzYW1OVWR2WVFr?oc=5",
+        "time_ago": "2 days ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "Google expands voluntary buyouts to 5 more countries after hiring spree: Is India included?",
+        "source": "Livemint",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeDdWa2ZZMXhCR1NWQ3UzUTFzVUJ1M2FpSGU5MndBNzhxNE12amFlT1dJLThpeW1KQWpFVG9pZ1RzZGlQcV9OSjJLVmItLXBoZU9BNEFwUTBQYXV0VFdxWllQUm05WDZZTHlUeXpwdW5GdFM0UnZXTVFGMk5JYWlIcXNmOHdmSHdfSGJ5M1FRRjlNX2hBVVd1Yi1DaXVkV3d5aW9pMGhkcjA4NVlyMnUteFphZE9TcGVkUjRLbE5kZFh4T2c5SXByUTh6YUZJUEowWUVaM3ZNWm5rVDhnNDNsc0dSd9IB6AFBVV95cUxOMW5FLUE3MENxeGFLYUxMLVFkQVlCbXJGc2s0clFlQzZ4dWU1Q19ZcGU1UGQ4VmRqOVhmellZQmxqYTN3UDZER2NRSm9WaWhxYldVVU9zODRsLTFVenVEcWJwVGdxSUtESXJIamYyUkY3djRUM1FiZW5EQlUwNUxpVnMwU1JrS25CZTVaejU3RzFhaFRvamxwOVkyUXppZ2t0ZXlueHJ3cmJRcWswekg4c1VYV29yQVFBN1BVSG9BTlAzZ0tSZFNlUHBsNy0zVDdTdDUwRWktT3dYSTR1dkx2NVRCbVR2QWRt?oc=5",
         "time_ago": "2 days ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
@@ -992,6 +1008,14 @@
         "image": "assets/news-1.jpg"
       },
       {
+        "title": "Britain to make salary disclosure in job ads mandatory",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNai1SVnJsN2pqZlo5S1l1YTNGWkhCYTllcVlpenJyLTNPeVJ0M3gzYWFIWlJady14WXZ1R3VBRW43aTZjVTRvVXNBTkxUbmNaVU1YSTRVaEVfb0tKQ19xc0pPVGdHdndyejJkb2NPV1dtYUFCMkxNdUlIdzNvM0N2cnN4RjhZSjVTdjlTM1A3MXhWencxZnQtTEN1TFRNaUVNRHlheWR5VnZXN28?oc=5",
+        "time_ago": "21 hours ago",
+        "category": "economy",
+        "image": "assets/logo-upsc.png"
+      },
+      {
         "title": "Trump effect: US-based Indian techies are returning, but to what? Harsh reality of steep salary cuts",
         "source": "The Times of India",
         "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPa0M4YW9TbWs3WEc1bllmQ3hWeWFiUlF1U3RhaVNKbmhKdVJPTy0xckFFUjZISzVwWDNWOXQ2c3BUWW1DemVKRTl0Rlhyb3lEZGtJY3RIN1RpaFBfTWpjdENzU0NaYjB5U1RhVEo4Q0dzbThGd0txbmlqT2F5SG1jdVBmS0V3VlhzYWpOVU9ESUlrVjJMRGV4cjFWRm5tU1lyRTYtVW5PdzRrcDg5UDZ0UXJ0MFF6Wk8tYmE3SERkLVVYNmRKczdQNmw0Z3JSTEhqOWdSajgzWlNwQU9XZkZiV2FOMld1b3EzSXhyM3FnTG4xbHVvN0pwYUxFNGtDV21CLXFJaFFGRkpGdklvNEdpeA?oc=5",
@@ -1008,14 +1032,6 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Himachal techie quits Rs 32,000 job in India, moves to Dubai, now earns Rs 1.28 lakh a month as HR manager",
-        "source": "Moneycontrol.com",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVzJaNVdjeVNHTkxHWU80aGRtME96R3piU2ZRUEp1Q2FFZ1pzbFNCT3R4ekltV3E5MVJPbmhwdFV3Vkk0LXJEVXJGckdIN0ZMQWxvOXpuQ0ZXWmVZMVNqaWJ0dy04X3FnUVFTd2E1bFZtVE5pTUF2R20yYWRJcnN4RWQ4ZDBlTnRHelk5aE9xd3FSbmlZblhhZ0ZGVUktWkVrcDE2LVRaWVl1WUdmb3BHZG5DYmpXeEJSaGdpbTBwNmRBRjlxNG5Xczcwa3MwY2lXRmJWUUJhLVBNTm1aak0tT3F1X3dnWGxNYzlCYmgwOGJadVVWSmfSAfYBQVVfeXFMTlcyWjVXY3lTR05MR1lPNGhkbTBPekd6YlNmUVBKdUNhRWdac2xTQk90eHpJbVdxOTFST25ocHRVd1ZJNC1yRFVyRnJHSDdGTEFsbzl6bkNGV1plWTFTamlidHctOF9xZ1FRU3dhNWxWbVROaU1BdkdtMmFkSXJzeEVkOGQwZU50R3pZOWhPcXdxUm5pWW5YYWdGRlVJLVpFa3AxNi1UWllZdVlHZm9wR2RuQ2JqV3hCUmhnaW0wcDZkQUY5cTRuV3M3MGtzMGNpV0ZiVlFCYS1QTU5tWmpNLU9xdV93Z1hsTWM5QmJoMDhiWnVVVkpn?oc=5",
-        "time_ago": "Yesterday",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
         "title": "‘Our hardest year yet’: Canva lays off 1,271 employees, but its six-month salary, free MacBooks and healt",
         "source": "The Times of India",
         "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQR3dGTUtmRXZIQ0x0TE1MZmVDYWFJTFlvMm9jNEYzbnJ4aDVKMmU5R0NiZnVDMEs4VUEwZW1UZ3RoNUN1aFVPRVdDM1l1NVh2dEFSWms1a0lkaFMzNl9RZ1hzTjhjcUNoQXNlZk9COVVWbkhpZjd0dnFtTThpcVp0el9oVVJ1SFA3RllnWnV3Rms2NjFMdHZsb2ItLXc4SmF2X0xoejdWSFZyTUFGd29FWXhBWFVzLVN1dGJzdDAtd1RpaWlXUFFvMUpiaHdqQ3Y2dklHTmwwRURFT2l5RDduV0E3a25rR2RyaS1rN3RQM2t3bGUyaVJJZ3B4c1J6ZTJqVEt1SjIweVhmYWxhNm85YUdfSnRiTlpGTm54MG16ZHJ4bTM4NkgyVUdwV1p3OUMzRUIwLdIBugJBVV95cUxNWVJ3RWUtN2REUXFScWNLTUdzb2s3MUxqZmhLbnpLVlVYOUh4cTZHbWlzanVOMDZfUk5pLXFObV9qRGY5ZUdod29LQ1VIak9BZ0pzTXRrbUtxdm1WYllIaGozTWFGVkdaU3N4cXlVWmEwMjZCd3BidDI3emlSRGpHVi03QVpZZ1J5bDR0RjJJbGZMUVVUaTdpT1ZsZ3I3djdlVjhyT3JMTVhHMDlIN2hEMzVETnR3ZVd2N1NWSDBoS2ctV3A3VEpiS2RXUEpaWUVreDc3RjZqNEdXckduenJ5OHZ0aWUxMzNodGMwM3ZKbzYwLUtDUUdQNHo5RXhRdm40Yk5ha1lkN3VVeW9Xdk52Q2hqSzlaMW45Uk9HN2hObU9aSDhST3J5cmp3U1VHWkx5QlFjWkFxRzgxdw?oc=5",
@@ -1024,12 +1040,12 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Britain to make salary disclosure in job ads mandatory",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNai1SVnJsN2pqZlo5S1l1YTNGWkhCYTllcVlpenJyLTNPeVJ0M3gzYWFIWlJady14WXZ1R3VBRW43aTZjVTRvVXNBTkxUbmNaVU1YSTRVaEVfb0tKQ19xc0pPVGdHdndyejJkb2NPV1dtYUFCMkxNdUlIdzNvM0N2cnN4RjhZSjVTdjlTM1A3MXhWencxZnQtTEN1TFRNaUVNRHlheWR5VnZXN28?oc=5",
-        "time_ago": "21 hours ago",
+        "title": "Himachal techie quits Rs 32,000 job in India, moves to Dubai, now earns Rs 1.28 lakh a month as HR manager",
+        "source": "Moneycontrol.com",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVzJaNVdjeVNHTkxHWU80aGRtME96R3piU2ZRUEp1Q2FFZ1pzbFNCT3R4ekltV3E5MVJPbmhwdFV3Vkk0LXJEVXJGckdIN0ZMQWxvOXpuQ0ZXWmVZMVNqaWJ0dy04X3FnUVFTd2E1bFZtVE5pTUF2R20yYWRJcnN4RWQ4ZDBlTnRHelk5aE9xd3FSbmlZblhhZ0ZGVUktWkVrcDE2LVRaWVl1WUdmb3BHZG5DYmpXeEJSaGdpbTBwNmRBRjlxNG5Xczcwa3MwY2lXRmJWUUJhLVBNTm1aak0tT3F1X3dnWGxNYzlCYmgwOGJadVVWSmfSAfYBQVVfeXFMTlcyWjVXY3lTR05MR1lPNGhkbTBPekd6YlNmUVBKdUNhRWdac2xTQk90eHpJbVdxOTFST25ocHRVd1ZJNC1yRFVyRnJHSDdGTEFsbzl6bkNGV1plWTFTamlidHctOF9xZ1FRU3dhNWxWbVROaU1BdkdtMmFkSXJzeEVkOGQwZU50R3pZOWhPcXdxUm5pWW5YYWdGRlVJLVpFa3AxNi1UWllZdVlHZm9wR2RuQ2JqV3hCUmhnaW0wcDZkQUY5cTRuV3M3MGtzMGNpV0ZiVlFCYS1QTU5tWmpNLU9xdV93Z1hsTWM5QmJoMDhiWnVVVkpn?oc=5",
+        "time_ago": "Yesterday",
         "category": "economy",
-        "image": "assets/logo-upsc.png"
+        "image": "assets/news-1.jpg"
       },
       {
         "title": "'How much money is enough?': 22-year-old Kolkata graduate questions salary race as he seeks a job that pa",
@@ -1044,6 +1060,14 @@
         "source": "India Today",
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOam1RY1NDa0pET0p5UXAzbTBGdWVvbDcwNmFHMFFpLVNyVk5YQk9LRXRibWdqQkE1N0IzdkN4aHVYNUVqaWhJVnpEczI2RGVYS3oxazRHUnJpcERHcVRLbHRCOVFJR3dzSlp3YmZEc1VOZ09Id0xoTHVTMTlBOE53djZUdFRBNHdGRVdqQkNBdmNhd0Z3eXY5WGRiVmZ4aEZWUWEzMHF1UmE4QXJTcm5RZUppZXJoeld2bTBYNXJVZkR2WS1qWHRxYVZpcklwNF9ORkHSAdcBQVVfeXFMTWdqV0VEU2tDYjBpMmUtVzlLN1dUYmtyRVIxdEtMQU5LSUNlbU9UR3lMY1huUmM1YldNcW14WFRwNDhsOS1FSTgzVWJXUUM3aHFKUkZ6WVdYYUZ2ZXV2RHExb0RSOEdDdEc5Y014NHlKQURnemJyd3NzQVJzaEtLamE1eWotd2UycWxqRkt2c2t5MWFycUtSZVgweGx1ci14bFdmNUs5SlhXTld0X3BkVUhYUXdPNW91bGVaOWk1TllDWEJtLU9uS2JSZDhHTGNZUGhscWRzcDg?oc=5",
         "time_ago": "2 days ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "6 months’ salary, free MacBooks, and career support: Why Canva’s layoffs stand out",
+        "source": "The Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbjhjeG5zSFpQUHY1Q211Wkx4cks2NVZ1ZjlncExDcnc4andnc2k1TFZvZER2TXBMV21VcDZNS3J3YTBmR1NrV3lxdmNuek1ZaHRsUlFEUllTd2UxUG5URDYyTk1hX1h3Sjk3NnZVdXRMWWdvX3pSamNWc2FvZ1k2dUR0Tk1tU0QxSHc5Z2xGVC1IVkZmN1ZnMW1TT1VPUjRYd0p2VEhFU181RFpZSXp0UXJnRk9Kb0dQdjlhNEQ2VXJXVHJQZWdJNVVEWUpVZS01TWhISdIB2wFBVV95cUxNNVp3MExNR3JwdGh3RC02TVpBdV84cVlvMzd1UWYzTGc4NDNYZkJDbmlRNHMzZjA1Y3U1LTFGOS1ReVgxMTVMSG9iYkZzVGVTNmkzcUhLNjJxM1FqSHNKUEgwYVZrZ2NjUWNPXzh0cmlNbW80VnVzcmRrRUZPRzQtMHZOMWIwS0dYRjhFcFNIWUtVamg2R1psVU9qcXU2dW9DZXJjRlQ3TERYOTI3a0NUcktQeTBxLVN1MVVKRmx5eFlLd3RtUkFDRnFKYTVjVmQwRnVRbzJkbE52WWs?oc=5",
+        "time_ago": "Yesterday",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -1157,7 +1181,7 @@
         "title": "DSSSB MTS Recruitment 2026 Notification Out for 1075 Vacancies, Apply Start on 12 Nov",
         "source": "Career Power",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tQmtqd3VHMEF1dDFVQzd6bjZBb2tLdksxbGxNSUdaZHlsWDQ0RU94X0hUUnFMYlEzcTZOQ3hYNWtBdzdpRVFZckxxZEptXzZSaTFHNnVrNnNvV0ZqNTAyZDlkQU9EQXJhTXc?oc=5",
-        "time_ago": "7 hours ago",
+        "time_ago": "8 hours ago",
         "category": "government",
         "image": "assets/logo-ssc.png"
       },
@@ -1182,14 +1206,6 @@
         "source": "FreeJobAlert.Com",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNclpVMF9HR3BfcWxkZ1ZNVXRiMGZ0U3J2ekRWSGVoWU5ZR3dOek5qVnBMX3o2d3pRemtPVTlCNEhlM0o2RDgwek0xcFZyOUdFOEFpeWFHSDgtNVByNEtXNE43bHMtOWVXMm9OSUZlSi1PelF6ald3SlhsV2ZfWTgwTHdyd3h5YmdBZWtCOWpIdHAwRDN3R0tB?oc=5",
         "time_ago": "Yesterday",
-        "category": "government",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
-        "title": "FACT Officer Recruitment 2026 – Apply Online",
-        "source": "FreeJobAlert.Com",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY0FQNUxUMFVHN1lJU0QyUGtKQVRzVjNqV2xTdTlRT28ycGZOeXUwWkJma2ZlU09ZSFNZMFVrM2lreWJkYUJJVlNvVmhlWTg2ODhXNEZUOHhZQWFFVmdsQWNsX0d0LWVod0tGbWg1RUJPRllRR1ZSRWZoTVY0RjNqaDM1ZHNtSGp3eG9FZlpjR1BIZw?oc=5",
-        "time_ago": "15 hours ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -1285,7 +1301,7 @@
         "title": "Modi Government Extends Agnipath Scheme Amid Youth Discontent",
         "source": "India News Network",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd19ySDdNTkhTTVZvZUd5aWhraHlPb0RFRFZYbnBCRTJjdEZFQWMyWURzanAtdzNYdmhhUUR6N3dHQzlYbzRzdXg2UE8zWm1vdmtrOEM0b3RsRFhMZ1F3TjJyTmxQb0FQZ0NVZGtUZlUweV8yZ0p0NG4zc2RMOGktZlliSkI1eGU0ZTFGUzFrNUlncmdWVE4xZE5kaWNWOGllajk1RlJ5dVQzZw?oc=5",
-        "time_ago": "12 hours ago",
+        "time_ago": "13 hours ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -1445,7 +1461,7 @@
         "title": "Odisha CM launches third Phase of ‘Godabarish Mishra Adarsh Prathamik Vidyalaya Scheme’ in Kendujhar",
         "source": "Kalinga TV",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVW02UUxnUXNENVQ0blVVS2hIckxDWE51M3ptVDE4TlpxRGhMTnR0RGMtOFhIX3pWbWFfTjBkUmtuUWJFeXlpdU1CRWpnblF0bE1LanBRM0FTTVB4b2RkdnJxZzBoZmliSkoyUEpvazAzZE96NXVLbWxzQXJOSXUxWnJZeFZYbUtyNGxrS1RYZHZLOXBFRlJWQWVwMWNEXzhVTUNLZkk4TWNDTmlPWDlqUGFzdEdLOFF6bmpHajF5ODliM0tlM05Z?oc=5",
-        "time_ago": "6 hours ago",
+        "time_ago": "7 hours ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -1453,7 +1469,7 @@
         "title": "Why the Gap Between Policy Announcements and Daily Delivery Is Becoming Dangerous",
         "source": "Dainik Jagran MP CG",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOVlhaU56Q001RUpEdVB2cUdYREtzMVRJR0M5bDlGSjJqcDhSTVhfVkctNVZvUDBFWFRqR2J1Uk1JYU52dGNPSUsydDlJWXlVaXZpUVFrVl9ycTZjTkJXRmFEUTVNemlnU254TGs3YVEzTVI3M2dhNkFUdC1aN0ttTFVDUlMzZ0VvckNIZnkwR3JMMVF5bFBiUWhrRlhYTXVFLUxrZ2JsVmhJNm5jS2ZlY09Bb2Z6WERu?oc=5",
-        "time_ago": "13 hours ago",
+        "time_ago": "14 hours ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -1470,14 +1486,6 @@
         "source": "Newswav",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYXdhaTczMDY0Q0l6Ny1PbnVwMXNkdi1MbkNCRi1VVW9LUkJkUVlncS1YQnNELTJsRnBWMFFCbjRzZXFYUnpZYTRyQjk2V0U2RnhMNGFiTmFOZ19ycENhTEUzVHNlNVlqbEVHbkI0SWJ5WmJMeTJWVUg4YzhoX3FXNkRNWm5Db0djd1NqclpVM3FGOWR1T3R3YVdZNENwYW16Q24tY3lUSXYycGFfQ2paREt2cVAtdw?oc=5",
         "time_ago": "1 hour ago",
-        "category": "government",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
-        "title": "Milburn review to call for young Neets to be located and monitored",
-        "source": "Newswav",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTjVDaDdMNl9ZZjhrRWVqb2lnOFJkc3I0WWZmSV9nTU5uTlFnbEJQeTUyckc0aWl5a1NzR25wNTdJVmkxVEFza1UyNWlseUpwemhBRktMU192SEV4bDlYYi05UDJ5dVpwSFlqNU1raGNDR055emZMSXVnOUdYb3Z6ZWJTRTlFZ3o0Mk1NUWZxVTVvejQ3bFM5NFI2UnFzNzdXNU1xNWVMQmpSUHc?oc=5",
-        "time_ago": "Yesterday",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -1509,20 +1517,20 @@
   },
   "all": [
     {
-      "title": "Kolkata Police Recruitment 2026 Notification Out For 5893 Posts, Check Online Apply Date",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzWU9oWlBUeVJOWEdRazE2Wi1CQTg0MGREZ1hENHhEaVlQcnBHcnpCYTRmM0p1eUNFVF9VMDNCcmlvM0k0cXhMOHJxSzBfek9lcENZR3Q4NWFpVU94SHA1TThhQXBBczVLSUFfcEJpamZsSkRGWUxHQkdB?oc=5",
-      "time_ago": "Yesterday",
-      "category": "top_news",
-      "image": "assets/logo-police.png"
-    },
-    {
       "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0VllQZDJPREhiVXBoMjltNWQ5RklzUWRfNkhlSVpuMkpRNVdzeHZkd3pnZjhQdXctN1FZQ3RiMWpYdGNBS2NhNF9TOUpUX2JQQ1UxaVZXblB6bm05WC1TdXZDTXlzLUo1eFJ3Qw?oc=5",
       "time_ago": "4 hours ago",
       "category": "top_news",
       "image": "assets/logo-defence.svg"
+    },
+    {
+      "title": "Kolkata Police Recruitment 2026 Notification Out For 5893 Posts, Check Online Apply Date",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzWU9oWlBUeVJOWEdRazE2Wi1CQTg0MGREZ1hENHhEaVlQcnBHcnpCYTRmM0p1eUNFVF9VMDNCcmlvM0k0cXhMOHJxSzBfek9lcENZR3Q4NWFpVU94SHA1TThhQXBBczVLSUFfcEJpamZsSkRGWUxHQkdB?oc=5",
+      "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/logo-police.png"
     },
     {
       "title": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts",
@@ -1557,20 +1565,20 @@
       "image": "assets/logo-ssc.png"
     },
     {
-      "title": "Assam Chief Minister’s Fellow Recruitment 2026, Apply Online for 256 Posts",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSjBPVVR5UzU1d29JUFBJLU9hY3NhdVc2VHpOVlRlUTVLRGNRay04NjFTZ3FOUEx0VEZCdGpIR3FsVUJCNUVqSnVxdjVoSWRNc1d4VC14ODRtNlVzZGhOMV9EUDE5Tno2TDlUYmdIRm5lajR3djAwaXFaTzUxUGFubllzVWtrU2hkQVhmLTc4dU9SVWNPQlAwb25nelY?oc=5",
-      "time_ago": "Yesterday",
-      "category": "top_news",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
       "title": "NIT Uttarakhand Non Teaching Recruitment 2026 - Apply Online for 21 Technician, Junior Assistant and More Posts",
       "source": "FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeTBEQjh1TW1lWnUwd2c3WF8zUC1MdEU0dnBNYW5Rbkp0VVZObHI3eTRJTmozaUNwWlY2dmdkU0lRQVhucGRyMS1TZ3FMNWxwMUpsNlhCSHNvdVY0aHFtYWVCR1Boc3ZVU0Rtb2UtSVVGMlpaSU1uSzdrOE1XX2tzbm9TdjRySWs5NjFuU1IyV3BYUk9TbFdta1FLM2tMVTUtU1I2VlIwQ2pSdmFWOFJXSmVhNHI3YjVXQllMVzd3dDZ3N2FOOUtMeFJJLWRjTG5HMzlsSFJ5ZjZObmpiZjg2RU9YLVk4cU8xRVE?oc=5",
       "time_ago": "Yesterday",
       "category": "top_news",
       "image": "assets/logo-teaching.svg"
+    },
+    {
+      "title": "Assam Chief Minister’s Fellow Recruitment 2026, Apply Online for 256 Posts",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSjBPVVR5UzU1d29JUFBJLU9hY3NhdVc2VHpOVlRlUTVLRGNRay04NjFTZ3FOUEx0VEZCdGpIR3FsVUJCNUVqSnVxdjVoSWRNc1d4VC14ODRtNlVzZGhOMV9EUDE5Tno2TDlUYmdIRm5lajR3djAwaXFaTzUxUGFubllzVWtrU2hkQVhmLTc4dU9SVWNPQlAwb25nelY?oc=5",
+      "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
     },
     {
       "title": "OPSC ASO Recruitment 2026 Notification OUT for 340 Posts; Check Eligibility and Other Details Here",
@@ -1584,7 +1592,7 @@
       "title": "Odisha Police Constable Apply Online 2026 Link Active at ousssc.odisha.gov.in for 7268 Constable Posts",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDRfU0VSb21WdkJoVkJVOXByRXRYZlpBaDNCUEh2QWlsRXNzTzdPZXRtVGR2bnYweGYtMldZNGZSSERrczJ5UEFhdEVBdnNiT19ITVd4R29rdHV6ZHYzUnYxd0dUOE5pUlNrZGN6bnRJc0oxcjZKQUVhYXczVm83ZUhZZjdJQQ?oc=5",
-      "time_ago": "2 hours ago",
+      "time_ago": "3 hours ago",
       "category": "top_news",
       "image": "assets/logo-ssc.png"
     },
@@ -1621,10 +1629,10 @@
       "image": "assets/logo-ibps.png"
     },
     {
-      "title": "RRB NTPC Apply Online 2026, Last Date Today For Graduate Posts",
+      "title": "RRB NTPC Apply Online 2026: Last Date Extended, Apply Till 8 November",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTkF1ZjVUamZhYW94Wmp1R3Z1LUtJeEs0WUQycUJhd1lib0RVSHN6NzVGMC1OYlE2WmlDdEhFcDM3TWtWOGc5VkQ1dEs5NG93Vl9YTVlBVEVyMWV6REtpY3F2Y1JFRFczUGRCT2ZSMkdDZHZDcWZ2SzZmOHY5S3NmWm1vRU9NV1dHbXBBMnNLU3lGMlotbEUw?oc=5",
-      "time_ago": "6 hours ago",
+      "time_ago": "9 minutes ago",
       "category": "top_news",
       "image": "assets/logo-railway.png"
     },
@@ -1728,7 +1736,7 @@
       "title": "MSDU Result 2026 OUT: महाराजा सुहेलदेव यूनिवर्सिटी रिजल्ट जारी, ये रहा डायरेक्ट लिंक",
       "source": "Jagran Josh",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc0tFT21ZTGJXeVpDMldoNHdhZlJ0QllkUzZUQ01iX2dGZnU0NHZfVHVNTUNkQnYtV2VuVnhaUDFpa052ZFVRbGxkb0lfcTk0VmxjVFZZOUNDUkRtN0pDaWhRb2w0R2xnQzRtbWx5bU5wRDJUUEhUdm9GSUxQdmFIX0hSelpIVmtaNUVfWU0zWGw2S2wxanEtN0pUTW5mbE5zNm9oU1drSi0ySGhYQTBncXp2Uk0wNi10Q2hXbXhwcGFWUlkxUnhpNl9YTmg4eVloZi04U3h2QdIB3gFBVV95cUxNYjlma0hUMHF3NEdiTFd5eVdPa2t1NXZNOGZuZjR4SDBxa2ZkcFlFalVqU1Nad0FiYmwwVl8zR3hseDBmMmt0cWUtTVNnVUdXR0ptX2ZsNEtjZ3ZVZC15LS1jaS1WS1pud0hIdWFDcDFvMkxDUm9qQm5IWkRYZGNqVzRvWTRxZDNLOTkzYmtCb2NaV3VPaFJkejJHQmpmTXU2XzhkdWxfd0FMQWxjcTdYLURYNFVwRFd2a0lkUGx5RUE2bzRGb0pScl9RUkVoV1M1TFpmUW95cG1JUFdGZGc?oc=5",
-      "time_ago": "15 hours ago",
+      "time_ago": "16 hours ago",
       "category": "top_news",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -1744,7 +1752,7 @@
       "title": "UKPSC Lower PCS Recruitment 2026 Notification Out For 54 Nayab Tehsildar & More Posts, Apply Online",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1NUNG9FckNlVzBmQlI5aW5KMWtseXRlOFRjdl95WU1ZWTUzcm14WWlaWXBJNU4zYUNXY0VPRzNGY1VvaldpTFllamlLT2lHejdHdmtYMTJkWHdEQURTTlpBVFVZRDRGYTd0WXFwdHd6eWNRUFRLUVRuYTh1OXBmOA?oc=5",
-      "time_ago": "7 hours ago",
+      "time_ago": "8 hours ago",
       "category": "top_news",
       "image": "assets/logo-brand.svg"
     },
@@ -1789,12 +1797,12 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
-      "title": "TGPSC Deputy Educational Officer Hall Ticket 2026 Out, Download Headmaster Grade 1 Admit Card PDF",
+      "title": "JK Bank Recruitment 2026, Apply Online for 1,356 PO and Banking Associate Vacancies",
       "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS2ZZMWRZaWdNNTFDQUoxb3RRVkVHbmNYVy1TbUgzR0xmbU8zMGVhbnRkcjdZQTZhU1pCRlQ5c2tJcDVwWVQ0VTlwVnVSQVAxMUNSTjUtSWxGN2FCOGhQMEZrSll4S1pvdHp5YUZCZjRXaTVscHFyVnh0NWVWRVhBSGtnUXZiNzR5OGVDSG9FWi1tQzZZ?oc=5",
-      "time_ago": "3 hours ago",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85WWZaNEUwY3JBWE9kcF9PY3RyT2hQelVGU2lhNlFsRU0yUkNmXzNaLUJzUUlyZmpVVlhtYVhQWWtLenBPZjM3TDhWWmZnQjlVUHpraWV6QmtKMFVaWmRVTnpCbkw0aXh4T2NRaA?oc=5",
+      "time_ago": "2 hours ago",
       "category": "top_news",
-      "image": "assets/parliament-hero-opt.jpg"
+      "image": "assets/logo-ibps.png"
     },
     {
       "title": "BPSC 71st Mains Result 2026 Out, Check Mains Merit List & Qualified Candidates",
@@ -1845,10 +1853,26 @@
       "image": "assets/logo-railway.png"
     },
     {
+      "title": "TGPSC Deputy Educational Officer Hall Ticket 2026 Out, Download Headmaster Grade 1 Admit Card PDF",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS2ZZMWRZaWdNNTFDQUoxb3RRVkVHbmNYVy1TbUgzR0xmbU8zMGVhbnRkcjdZQTZhU1pCRlQ5c2tJcDVwWVQ0VTlwVnVSQVAxMUNSTjUtSWxGN2FCOGhQMEZrSll4S1pvdHp5YUZCZjRXaTVscHFyVnh0NWVWRVhBSGtnUXZiNzR5OGVDSG9FWi1tQzZZ?oc=5",
+      "time_ago": "3 hours ago",
+      "category": "editorial",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
       "title": "IGNOU TEE December 2026 admit card released at Samarth Portal; check hall ticket download link and exam i",
       "source": "The Times of India",
       "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQTGpEQzRyQmd3OHlKWjRicjB1YW9INU5EZlEtelg1VU8zdWNFM3lnRi0xekV1U2ZXNTJONkFmNWV5Z3ZwSEtXU2NINE5zdWg2UmZGWHBxUG9faE5VMFdpR0hCOVRGNnZ2ajBVc3J3RDJHczdzWjBicTd6SFVJV0psYkZlSFlNOUJwWWxWVjE2V2x3V0FtWDVJYzhoVmJ4aFIybzBNS3ZLekg3Y2l5UGJkR2RSV1liTjlQOGJKRFlVT1dGcFVGa2lOcWNDbjNvUnpieDFZNUljNXVvSm5tTnlmMzNZZlpoQmlwVFJzazhZM3ZwQjZTdW1lN09rOHBJZkhadVRlajFyRVJVWU5YQ3Z3d2VLMFFCZ0JJczZQd042Sl85bXPSAagCQVVfeXFMT0hEWFgzYU5HQlJZc1BycWo1dWdmZFl3am1saFpGVEpaa09YNzNkd04xMGFLQ2Y4MVVraXFRNXZFUXExdktZOXV3U3FVQWFQNVVMLVFScHJPYy1GeDFoZGdhRkNjV3lWOEdFV0Zjd1BqeGk5RWhzaVhNMldFN09nRk1RWHFrZjBVNWV3M1QydTVDeWNqb3M0d2hNY05EWklvY1lYOXlZM2FsbC1fX0duNXlScXR3ZnFVbW5RN0w5aUxFM0ZaZ25sNU5fUzVWRTd3VkhWbzJPSXVZT1dvTFZQZU04azVoWVBVV2xLODZZU19LaGFNVzNuanQtY0RTZ2R0R3J6TmdYanZnTTBfa2diUDBrZkZnY0hUZnJmNHdRUk9wSlZrcjhkaFM?oc=5",
       "time_ago": "10 hours ago",
+      "category": "editorial",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "CAT Admit Card 2026 Out: Direct Download Link, Exam Timings, Details",
+      "source": "Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1FfYUYxcUF5MnAzT0dyWFMtRnlDQ2ZGdzdoWnViVmNianJnb2c3UmpJa0pvVHh4Ty1SS0l5OUVyb3V5UGZkZDBKNTBkSVVaNFdRTFBVT2puYnJtY09Wd3lWU3F4MUVsalV4cWR0M3hwMi1lLTBMM3pOZ0YySVQ1eGNJbEkxc3p3b3lCV3hIVkF5ajd2WTg3Z3pySnpmM1Z4OXcyWjFia9IBrgFBVV95cUxQNjRDcVlvMThrVXRIWGxSUHlINnRkcXFzZmNTejd2SUZ4YXI0VklpX3FHZkVJZnhHUklTaC0zR2FZVVBVNFhXZWtsR0syY253d0lVSUZxbG9YeEkyQlNwUG40UHBwVEIydThZUjNxZ1FxQnRGMk9lYnpYU2pWd05rNlIxZHhya2NYOTlzTFZleFhtUk9LOHI3X2daNFRCN0NkRmFOejI3TzFxekgwYlE?oc=5",
+      "time_ago": "13 hours ago",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -1869,18 +1893,18 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
-      "title": "CAT Admit Card 2026 Released! Direct Link to download hall ticket, exam date, timings",
-      "source": "Education Times",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdzBocEJNaFFEaHNXWmw4QU5kV0x5b0hNa1F0VjluX29ldHpBSXZ2YS1hVWlUOTR1UkJZbzRmSktUY05Wa2h4eTNURWZPVXBEelpZZDdZbjE5RkVGbWhmNHY5eWNTQ3JiQ2EtYm5ibFdQR0hZMkhOamE4Mjl1bXB2SVcyQ05sVWhqTTJrcFBOclRXWXR1LW5Qa2R4NEtJMFUySXU0NkljOVVSU1hvSEduNzZ5Z0x0dlJWcDdNdVVPYnNVN2N4Z21JT3hsRmJVcFVxejZnWUhRNTNldTh1?oc=5",
-      "time_ago": "12 hours ago",
-      "category": "editorial",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
       "title": "WBCHSE HS Semester III Admit Card 2027 Released; Check How to Download",
       "source": "Shiksha.com",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc29PM05hSHB2eWl0dnZRdEdyQ2liU0RJaTVjdTY4aWhZa0sweDIxLUlWS01QVFQ5RVphbVlmLUFQQ0g3blIxcTN5Q01pc1pISnJwcndlN0trQXRPbDI5UzUybDlwdGlGcWQ5cTgyaGtLU09tbHJlNTB5c1hIWDVXNDluX1JiQmVrX2h1ejJrcWVadHVQN1E5dnM1WUNpcHVzcnc3bm9VRklBb2Z3MnlEUHcyTnlyWUNYRHNv?oc=5",
       "time_ago": "13 hours ago",
+      "category": "editorial",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "CAT Admit Card 2026 Released! Direct Link to download hall ticket, exam date, timings",
+      "source": "Education Times",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdzBocEJNaFFEaHNXWmw4QU5kV0x5b0hNa1F0VjluX29ldHpBSXZ2YS1hVWlUOTR1UkJZbzRmSktUY05Wa2h4eTNURWZPVXBEelpZZDdZbjE5RkVGbWhmNHY5eWNTQ3JiQ2EtYm5ibFdQR0hZMkhOamE4Mjl1bXB2SVcyQ05sVWhqTTJrcFBOclRXWXR1LW5Qa2R4NEtJMFUySXU0NkljOVVSU1hvSEduNzZ5Z0x0dlJWcDdNdVVPYnNVN2N4Z21JT3hsRmJVcFVxejZnWUhRNTNldTh1?oc=5",
+      "time_ago": "12 hours ago",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -1893,18 +1917,10 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
-      "title": "CAT 2026 Admit Card Released At iimcat.ac.in; Check Direct Link, Steps To Download Hall Ticket",
-      "source": "News18",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV3BKYWxZVi1SekFqZE1LNFVTMDNTaFlhWEhoaTV4a3lqSWxZUklGejZTUVZZNHhzRDdqUGEtR3hjVmJWODB4R3U4Y1RLMkFtZGkwR0M3a250ZE5taWhBT3ZNSzJCcjdEWWFncGtvc2h4c3N1bnZhTmFXYlFYeXRrWkV5ck5vbURsalNhZzJkd1lLN0J6MnVQOEhYcnREQ3pxTzhJa3hOUGczRU5pVWNCNjk2ZTVwQ3RSN3RmNjZESFo2NG84alpxNjZ4MEVXWm1UMEVsRWczYmlOcDE3NmFj0gHkAUFVX3lxTFB5SVUxaERZa2REbzNfNVV3dWxxQUZlclBzNTUwUTBZNlFnVjVGUWR2ak5ZVUlHOURrYUVkbGFmZVBTTjlRRDI5WDg3alFmbmpMaTBBckZScUwwek1kOTQ4eHlQNGJsUTR0Nkh0aGhyQzQ3dVhJQzNyNWpvSU5zLTFXa2RqNTBEVFlQYjNOQk9HcENnRGJFQ0Z5dFRYYlY3OUIzTVNLNVFOd1FPYnRjb3Z1QzREY040RTVyZVdjMFFxMVdRYkxuVGthUlVxQW5yczEyWm0xTkVOcmRVVTRJYW94R3pHdg?oc=5",
-      "time_ago": "11 hours ago",
-      "category": "editorial",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
-      "title": "IGNOU December TEE 2026 admit card out at ignou.samarth.edu.in; exams from November 25",
-      "source": "Careers360",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQXF6UVNGdEhpYlVPSmw2ZUx0MWZ6RWhYaUJuZnE0ZlpSUGx0Q0hKeHhZa1pRQk5sdmlvcFpEclFKSkFweTcyMVM5UV8wcHJvLWtJVFhrWlppNHpqNzg3ckx0MERveUdFZGwxaFpqSHlXNzFFM1QxOC1pc2puTl9YMHd6LVNGeF9CWllxM0lPMzQxOFpPenNUZnh3T1IxNjdjekFHU2hERUVhZTg2RXpfMlQ4Q2NMbWxlZ2hhUVF0RklRQXNiZnlUN056Mm1GX2dCQkplVEdXQmlpOGxOeG0wZkVYckthczdmR2fSAeoBQVVfeXFMT0FxelFTRnRIaWJVT0psNmVMdDFmekVoWGlCbmZxNGZaUlBsdENISnh4WWtaUUJObHZpb3BaRHJRSkpBcHk3MjFTOVFfMHByby1rSVRYa1paaTR6ajc4N3JMdDBEb3lHRWRsMWhaakh5VzcxRTNUMTgtaXNqbk5fWDB3ei1TRnhfQlpZcTNJTzM0MThaT3pzVGZ4d09SMTY3Y3pBR1NoREVFYWU4NkV6XzJUOENjTG1sZWdoYVFRdEZJUUFzYmZ5VDdOejJtRl9nQkJKZVRHV0JpaThsTnhtMGZFWHJLYXM3Zkdn?oc=5",
-      "time_ago": "10 hours ago",
+      "title": "CG SAGES Admit Card 2026 Out, Download Link, Exam Date and Latest Updates",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSjliM2VBSGl1V0FvMjk2d3dSSTZIMXg4X05SbDgwTE5UWGxkN1UyWGo3QnRneVRzTENyNkJUS2NGcEJ6LWg1bXdZM0ltVFRFMTB2a0tlV0UySlJKVl91aFBMMS1vTmFKYzhPc25MejdlZF9Mc1E4b3dhWkFtNG05QU92dDY?oc=5",
+      "time_ago": "12 hours ago",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -1920,30 +1936,14 @@
       "title": "IGNOU December TEE 2026 admit card released, exams to begin soon",
       "source": "Education Times",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMnhhQmFqcnZtQXdJajV5Z0l0LWE4VTVTNDkzZGRHT1NzS0ZvT0ZmZGx4QVhEV0VKX0NzWDU4eTdPb3Q5allQRk5fbGJubTNhQWZucUg3ZDljMVRmb09WSkFCdmVhRHJILVM4NHEtRmNweGNXdnU3eHlnV1ZkYjF4LVZrTlpwWmRNTkxlcm5BdDFxR2VSV0Q4MXMtRkw5XzRGX2x3eUFyUFNYTm5zVjhqMjhlZjRzY3Z5c0dMRXV5UE9mSzQ?oc=5",
-      "time_ago": "9 hours ago",
+      "time_ago": "10 hours ago",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
-      "title": "CG SAGES Admit Card 2026 Out, Download Link, Exam Date and Latest Updates",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSjliM2VBSGl1V0FvMjk2d3dSSTZIMXg4X05SbDgwTE5UWGxkN1UyWGo3QnRneVRzTENyNkJUS2NGcEJ6LWg1bXdZM0ltVFRFMTB2a0tlV0UySlJKVl91aFBMMS1vTmFKYzhPc25MejdlZF9Mc1E4b3dhWkFtNG05QU92dDY?oc=5",
-      "time_ago": "12 hours ago",
-      "category": "editorial",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
-      "title": "CAT Admit Card 2026 releasing today @iimcat.ac.in, check download link, steps and exam date",
-      "source": "Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVkptZjYzWDYwU3BfRlpHVHFDcXFPQUFmTl9jeld1VTZOS19ZWW1ZZ3FJcGFQWENVeUl0anVBWVNwc2JJRFE5OGJJcHYzTXM0YThlQU9QZXV3MS1MNFByNFI0N0JueklPTEhUTVZDVk9ON0x1Z3NxTk5XY1hvdy1KOFNWTGphcjZPTmdZeHY5alRfM0FPc0J6d3FLOF9YWEJQb3JrcVFxbTdMOVlESkZWaEJ2UmM2Ykw1QW55Y1J5NmJuTjVXR0hHWHpPLWRwZkNyb1h0dzdnQ3RSa05hSFdBNkpaTQ?oc=5",
-      "time_ago": "17 hours ago",
-      "category": "editorial",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
-      "title": "CAT 2026 admit card released at iimcat.ac.in: Direct link to download hall ticket here",
-      "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRVE0c2hBV1l4NXphQUNIQkJDdmhvS2g5YkU0TkRqajlRQXZPOFNPeHYwdld4cmQ5TFBZTURqWjFJZEg0UGozWnF0cDk0clphcmxaWl9hSlFuR2ZmMVo3VDBpLUJYaWc2cTQ0QXpUR2Zfdm1XbGpuSjZ4OUxQTFdHSldlNm5sRFFEVnltZ1BlaEtWLXZXejdNZXRuYXUyNnpOLXkyZUg1MmxmVXUzUGxiVGRUODlIRE5XU1h4eU9aS0tubFJmQ2lvcEt3UVlVUE82VDlZWGNaYkJiNllNNDVpTVdNX2t0UFdpaFJycDZ6SW1YUU5SakJac0Nn0gH_AUFVX3lxTE1QTlk3UEtXMTdmWDI4VzNycTdCaFA1UEcwZmpFSzhYakp5SE9Dd21EOEpMQnhJZUFlRHpxU3RUaGtHOXF0MldWZ0Z1d1RDeTdxQTJWd2JIbEtESm0zNGRRanVQd2xqU3RubExLcnlwVmhaWm90d2wtS0FVUkpfVjNRMi1lTGhOX1A3YXJJRldMWHZjeHIxUVgyUEoxeUk4bFRET0M3aXgxVVo5MkQ3NFA3a2pLZ2FYYmNlRU9fTGgtajVwc0l0ZnJwcE9rSndFNGVhM2ExZmVldmN5UlVDWDdxeE1rLVpySWF1U3FwN2p5NzQ1QVBYTXU2dWNuTFZRNA?oc=5",
+      "title": "CAT Admit Card 2026 Direct Link: Download Hall Ticket PDF, Login Instructions and Exam Details",
+      "source": "Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQnFjRk5yOXpfUHg4d081d1hQZW9jTVBqSk5WenE0aUprdUwxTW1FR1hodDBjRHN1cXpUOW90UTBWM3UyRl9EbG5aalczdHFCU19NVUlDQV96NTRvTkRac1VKZHpVY2I3T1pvb0xMUlVqeE5QeGRIUGFiVWJmaTdFdXdHd0JWelBSRkpXREtnMW9iTGpnZy1BeWlQbnQzQ1NNVGt2SnhBSVZrdksyZHYxY3B6NjJfRVkyQmtHS0VObXNZQmVYNUdiUXRiU2otU1lOTmZhWVpIZFHSAd8BQVVfeXFMUFY5cWVMSDJVVmRNemc2X09fbkdzbHdQQ1dra0ZFdWN2ZXREZnRTV0t4cjBVSk8tdm5KV2s4eHBsRTRPb3Y3SWVTNXBrS3NsZDNqVmVYblhrRVFOSEp4SDdLNlZINlVnUzB2RFAtdm56Sng3b1lPWDFwdjNuV1VNRWZtSEhiWnJiamN5YlpoS1Z1T28ydFp2TjVJbHNUWnJmdnFXZmFpc0UwUmdCUnZGOGl3U0d2TlB5SHRZZVBxOEQ0b3Y1OER3SmVVUmktSG9wVEJuNjVBQ0VxVHJLVll6OA?oc=5",
       "time_ago": "13 hours ago",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
@@ -1957,6 +1957,22 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
+      "title": "CAT 2026 admit card released at iimcat.ac.in: Direct link to download hall ticket here",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRVE0c2hBV1l4NXphQUNIQkJDdmhvS2g5YkU0TkRqajlRQXZPOFNPeHYwdld4cmQ5TFBZTURqWjFJZEg0UGozWnF0cDk0clphcmxaWl9hSlFuR2ZmMVo3VDBpLUJYaWc2cTQ0QXpUR2Zfdm1XbGpuSjZ4OUxQTFdHSldlNm5sRFFEVnltZ1BlaEtWLXZXejdNZXRuYXUyNnpOLXkyZUg1MmxmVXUzUGxiVGRUODlIRE5XU1h4eU9aS0tubFJmQ2lvcEt3UVlVUE82VDlZWGNaYkJiNllNNDVpTVdNX2t0UFdpaFJycDZ6SW1YUU5SakJac0Nn0gH_AUFVX3lxTE1QTlk3UEtXMTdmWDI4VzNycTdCaFA1UEcwZmpFSzhYakp5SE9Dd21EOEpMQnhJZUFlRHpxU3RUaGtHOXF0MldWZ0Z1d1RDeTdxQTJWd2JIbEtESm0zNGRRanVQd2xqU3RubExLcnlwVmhaWm90d2wtS0FVUkpfVjNRMi1lTGhOX1A3YXJJRldMWHZjeHIxUVgyUEoxeUk4bFRET0M3aXgxVVo5MkQ3NFA3a2pLZ2FYYmNlRU9fTGgtajVwc0l0ZnJwcE9rSndFNGVhM2ExZmVldmN5UlVDWDdxeE1rLVpySWF1U3FwN2p5NzQ1QVBYTXU2dWNuTFZRNA?oc=5",
+      "time_ago": "13 hours ago",
+      "category": "editorial",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "CAT 2026 Admit Card Released At iimcat.ac.in; Check Direct Link, Steps To Download Hall Ticket",
+      "source": "News18",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV3BKYWxZVi1SekFqZE1LNFVTMDNTaFlhWEhoaTV4a3lqSWxZUklGejZTUVZZNHhzRDdqUGEtR3hjVmJWODB4R3U4Y1RLMkFtZGkwR0M3a250ZE5taWhBT3ZNSzJCcjdEWWFncGtvc2h4c3N1bnZhTmFXYlFYeXRrWkV5ck5vbURsalNhZzJkd1lLN0J6MnVQOEhYcnREQ3pxTzhJa3hOUGczRU5pVWNCNjk2ZTVwQ3RSN3RmNjZESFo2NG84alpxNjZ4MEVXWm1UMEVsRWczYmlOcDE3NmFj0gHkAUFVX3lxTFB5SVUxaERZa2REbzNfNVV3dWxxQUZlclBzNTUwUTBZNlFnVjVGUWR2ak5ZVUlHOURrYUVkbGFmZVBTTjlRRDI5WDg3alFmbmpMaTBBckZScUwwek1kOTQ4eHlQNGJsUTR0Nkh0aGhyQzQ3dVhJQzNyNWpvSU5zLTFXa2RqNTBEVFlQYjNOQk9HcENnRGJFQ0Z5dFRYYlY3OUIzTVNLNVFOd1FPYnRjb3Z1QzREY040RTVyZVdjMFFxMVdRYkxuVGthUlVxQW5yczEyWm0xTkVOcmRVVTRJYW94R3pHdg?oc=5",
+      "time_ago": "11 hours ago",
+      "category": "editorial",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
       "title": "CAT Admit Card 2026 OUT Shortly: Check download link, release time, steps to download",
       "source": "Education Times",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc3p6aE1VN1dZYjlWb0psMUtsYzByZWw5YjNhUFN6TmNqTlZIbXlRSlpmbjRsaGxPRUJNdTN6Z09FWkNVdzZMZlVUOVV4b3FpNEdRMWdyNkpuYTVYVzQ1dTlCcXh6X0x1aE9YRWlWSWdVNlN0aVVNUEtDMWpxTDJ3RnRleDJGZjhjdFRKZjA2eXBHdTlKRllNRXB3MVlhU0l0Y1lPcEpsbWdXTUFaTnlMZU9ZdzNJN21NaFpwWDB2NjZlQ1JKcV9OX2xrOVF0bjg5R25oMFJ4LXplRy0wNkE?oc=5",
@@ -1965,10 +1981,42 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
+      "title": "OSSSC Radiographer Admit Card 2026 Out at osssc.gov.in: Download Hall Ticket PDF Link Here",
+      "source": "Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORVUwYTFuQVozMGo1UzlLd0tla01sbW44Uk9mY1BIekVkdzlfanRjNUhGbnZ1VS1GRWM5djMycm40aEdtYVhEOGtIS3F4VnRyMmpIRVVOa2txVVRqQXI1ZEQwekgwNHEwNXBDX0c0cTZ5TW95bzFxbll1ZUlBb3hZWnJ3cEsxUU5FczVZTzUwYWo5T0pKS1NoanVSakpGbWNrd00tRS1NM1VEa00xdkh0SkxNV1FjM0tXQmpZN3YxcktRb2s1b1NndEpKSENrcjh3aEk0adIB2wFBVV95cUxPVHlJWVhEbFpXYjN2SzY4a3BjQmt4VUc1YlJhd1E2R0NYQmsxZEY1STNKWXBvVEhpVENYMkx2bFR1cG4yWGlTN0tzeVNXZ2s3U2VqbVBEdHFUMlFfazBieVNJcW1vV3g0ZE1iQlpGa3h5SHpWcDNfTmJxUV9NLU82UWw1aXFQY0ROVlAwNmZlNHFwQ3hNZFVmUzI2eTctMXFSVGJSOTBSZHRKYlNaUVdFZy1ZRnRSZVZyMXltd2pSSTBuajFpa19mS2VSbVNwVGJ5SkJPcWNoTGhzejg?oc=5",
+      "time_ago": "12 hours ago",
+      "category": "editorial",
+      "image": "assets/logo-ssc.png"
+    },
+    {
       "title": "CAT 2026 Admit Card: IIM Indore To Release Hall Tickets Today; Check Download Steps, Exam Schedule",
       "source": "The Hans India",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcld4U196UmtBQ3NoZTVPS2Q2Y01TNG0taXBOWnRUSllVTFUwM20yRWwtQ1h5Ulh0QzU2cnVUWlNCZUN4Y1E1NkhHMHl3clBkZWYwTkJxUnFhZDUyaWdMRW5fcUdST0J3RWdmaXdhZDNMdmtZOEQwaEx0X0lWLVp3c0M1djdpU0ZfY29XZFhteGI2QmFIR2hxZ25FVE5fUnB5MGxuSEtleWFPcHNFeTI0VUhCZ2RvT3pSS3dmTWxCekhlWUxNSnFjUHlrV2YyNHhuT1JYQ3N1cDh1dzNMQVJrQmRkODhBRWhyZG1n?oc=5",
       "time_ago": "12 hours ago",
+      "category": "editorial",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "CAT Admit Card 2026 releasing today @iimcat.ac.in, check download link, steps and exam date",
+      "source": "Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVkptZjYzWDYwU3BfRlpHVHFDcXFPQUFmTl9jeld1VTZOS19ZWW1ZZ3FJcGFQWENVeUl0anVBWVNwc2JJRFE5OGJJcHYzTXM0YThlQU9QZXV3MS1MNFByNFI0N0JueklPTEhUTVZDVk9ON0x1Z3NxTk5XY1hvdy1KOFNWTGphcjZPTmdZeHY5alRfM0FPc0J6d3FLOF9YWEJQb3JrcVFxbTdMOVlESkZWaEJ2UmM2Ykw1QW55Y1J5NmJuTjVXR0hHWHpPLWRwZkNyb1h0dzdnQ3RSa05hSFdBNkpaTQ?oc=5",
+      "time_ago": "17 hours ago",
+      "category": "editorial",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "IGNOU December TEE 2026 admit card out at ignou.samarth.edu.in; exams from November 25",
+      "source": "Careers360",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQXF6UVNGdEhpYlVPSmw2ZUx0MWZ6RWhYaUJuZnE0ZlpSUGx0Q0hKeHhZa1pRQk5sdmlvcFpEclFKSkFweTcyMVM5UV8wcHJvLWtJVFhrWlppNHpqNzg3ckx0MERveUdFZGwxaFpqSHlXNzFFM1QxOC1pc2puTl9YMHd6LVNGeF9CWllxM0lPMzQxOFpPenNUZnh3T1IxNjdjekFHU2hERUVhZTg2RXpfMlQ4Q2NMbWxlZ2hhUVF0RklRQXNiZnlUN056Mm1GX2dCQkplVEdXQmlpOGxOeG0wZkVYckthczdmR2fSAeoBQVVfeXFMT0FxelFTRnRIaWJVT0psNmVMdDFmekVoWGlCbmZxNGZaUlBsdENISnh4WWtaUUJObHZpb3BaRHJRSkpBcHk3MjFTOVFfMHByby1rSVRYa1paaTR6ajc4N3JMdDBEb3lHRWRsMWhaakh5VzcxRTNUMTgtaXNqbk5fWDB3ei1TRnhfQlpZcTNJTzM0MThaT3pzVGZ4d09SMTY3Y3pBR1NoREVFYWU4NkV6XzJUOENjTG1sZWdoYVFRdEZJUUFzYmZ5VDdOejJtRl9nQkJKZVRHV0JpaThsTnhtMGZFWHJLYXM3Zkdn?oc=5",
+      "time_ago": "10 hours ago",
+      "category": "editorial",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "ICG CGEPT City Intimation Slip 2026 OUT at joinindiancoastguard.cdac.in: Check Exam City Details and Admit Card PDF Link Here",
+      "source": "Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaThCLVo1T1Fja3dLUGZsN1ZPc3J3dWxWN1Bqemc1QzRUaWhzZHc3X2lDbUJuX2w0enI3ajdleHJCUGdBc0FHUzhNX0dDbUNybmhkYXNqZ19VXzZJNkhUTUc3RnpHT2NvTjRveHQ0NmFLek9HOVpCSk5RSUNsWEZPOVp3RjRGdGRNVWNmTkZGNFpWeU42XzhubEVmZ3dCTzk5T1lJZlZpeGxjQW9sUmVMUk5hTV95UWc5eHNkb1cyTVlBbW5SRjdYZnhBdV8xMXBJR0tlVWNtaWs3R3JkZXpocEMtQWJNdmE5MFQ0dm5oRGhoeUpFS1VPR2FKWdIBggJBVV95cUxQOTIxc0dxLTdXckhrNGVnMUxmdUdsVHBsM0Z2TnJFbjA1NjZhUnRJVmVNeHBxZzV6ck9nMThuWExqdGY2YVQ0c1Z1dGN5UFpLa04zSVBSV0hjdzltMTR5cUtqcDBQbnpodHUtZVVVRVlTYzctcWZFOHB3cWExZFJPaUJxU1E4VnJ6SVRuRmIxTjZUZUpnQWRHWkZoUHZZSFZicnVONTNpM2s4VVNweFB2Y1U5cTVZaFZGVE5yc2lIaVpxRnl2Wi1ybGQyTzdvb25BQ24tandDT2I1YnJkTksxY3VOZ0p5V1NvQjdma1EtemFrTXNnaGd0NUo1aEw4UDlVMGc?oc=5",
+      "time_ago": "11 hours ago",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -1997,28 +2045,12 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
-      "title": "CAT Admit Card 2026 Out: Direct Download Link, Exam Timings, Details",
+      "title": "KPSC KAS Admit Card 2026 OUT: Direct Link to Download Prelims Hall Ticket PDF at kpsc.karnataka.gov.in",
       "source": "Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1FfYUYxcUF5MnAzT0dyWFMtRnlDQ2ZGdzdoWnViVmNianJnb2c3UmpJa0pvVHh4Ty1SS0l5OUVyb3V5UGZkZDBKNTBkSVVaNFdRTFBVT2puYnJtY09Wd3lWU3F4MUVsalV4cWR0M3hwMi1lLTBMM3pOZ0YySVQ1eGNJbEkxc3p3b3lCV3hIVkF5ajd2WTg3Z3pySnpmM1Z4OXcyWjFia9IBrgFBVV95cUxQNjRDcVlvMThrVXRIWGxSUHlINnRkcXFzZmNTejd2SUZ4YXI0VklpX3FHZkVJZnhHUklTaC0zR2FZVVBVNFhXZWtsR0syY253d0lVSUZxbG9YeEkyQlNwUG40UHBwVEIydThZUjNxZ1FxQnRGMk9lYnpYU2pWd05rNlIxZHhya2NYOTlzTFZleFhtUk9LOHI3X2daNFRCN0NkRmFOejI3TzFxekgwYlE?oc=5",
-      "time_ago": "13 hours ago",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUHZITTRudDZ1eWtPbnh1eGw1V2hZUmwydFFZZ2xzRjBXdHBna3lsOWVkWG1TY25xdmNrRm1QSkE5T3dWbndFcEYzSXktQXI2Sk9TUXR4YjNqcTUtdzFkRmJRdFYtZTFQZUhWSVRROWlmSE5NM29pdWlmdzZfQnNrVVNCWjd5cXZmQTlTT3U1UXY5S0RkVGdWMUgyaHdfX3J3NU9iY2dRblpJM2d6SjhwTFJUMnhTU3Q3QlZiMEg5YzRsSFJCQjBRd2MwY2rSAcwBQVVfeXFMUFB2SE00bnQ2dXlrT254dXhsNVdoWVJsMnRRWWdsc0YwV3RwZ2t5bDllZFhtU2NucXZja0ZtUEpBOU93Vm53RXBGM0l5LUFyNkpPU1F0eGIzanE1LXcxZEZiUXRWLWUxUGVIVklUUTlpZkhOTTNvaXVpZnc2X0Jza1VTQlo3eXF2ZkE5U091NVF2OUtEZFRnVjFIMmh3X19ydzVPYmNnUW5aSTNneko4cExSVDJ4U1N0N0JWYjBIOWM0bEhSQkIwUXdjMGNq?oc=5",
+      "time_ago": "Yesterday",
       "category": "editorial",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
-      "title": "CAT Admit Card 2026 Direct Link: Download Hall Ticket PDF, Login Instructions and Exam Details",
-      "source": "Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQnFjRk5yOXpfUHg4d081d1hQZW9jTVBqSk5WenE0aUprdUwxTW1FR1hodDBjRHN1cXpUOW90UTBWM3UyRl9EbG5aalczdHFCU19NVUlDQV96NTRvTkRac1VKZHpVY2I3T1pvb0xMUlVqeE5QeGRIUGFiVWJmaTdFdXdHd0JWelBSRkpXREtnMW9iTGpnZy1BeWlQbnQzQ1NNVGt2SnhBSVZrdksyZHYxY3B6NjJfRVkyQmtHS0VObXNZQmVYNUdiUXRiU2otU1lOTmZhWVpIZFHSAd8BQVVfeXFMUFY5cWVMSDJVVmRNemc2X09fbkdzbHdQQ1dra0ZFdWN2ZXREZnRTV0t4cjBVSk8tdm5KV2s4eHBsRTRPb3Y3SWVTNXBrS3NsZDNqVmVYblhrRVFOSEp4SDdLNlZINlVnUzB2RFAtdm56Sng3b1lPWDFwdjNuV1VNRWZtSEhiWnJiamN5YlpoS1Z1T28ydFp2TjVJbHNUWnJmdnFXZmFpc0UwUmdCUnZGOGl3U0d2TlB5SHRZZVBxOEQ0b3Y1OER3SmVVUmktSG9wVEJuNjVBQ0VxVHJLVll6OA?oc=5",
-      "time_ago": "13 hours ago",
-      "category": "editorial",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
-      "title": "CAT 2026 Admit Card to be released today: Check download link, exam date, and other details",
-      "source": "News9live",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX2djQlQ0cVBtclQxSnZFQ255SGllcllvUkk4XzZFY3RyYVBTc3pXYnBNXzFPS0JjblpCSmUweEZBNm82WG1ZSzN2UWVQYXVDRV9GZWZFYWZodnMzaTVRcXAxNTFpN1Rjbzk5UXF6TjAzaTRzYWU4M0p5VmtHd0QzajV2ZF9WQzd6S2ZEaUlWR3AxYXBkRUF2UWNrcTZvTmpndnNEMTlaQ3J1ZGg1ZHNjOUVKTUY1ajJ6aGpBQ0tIQTY1anhLa2I2UzZJZU9BVVgtcTlVSkFR0gHbAUFVX3lxTE1uc1N1NFdsNURPVTFUSDhzRWRjYUJiNkExOF9VYTJjSE5SUWljQ0VEX1NtRnFWMlN5bC02QzZTRTU4aEMwYkIwV1hCNm9uaU1PSFRXZURxUGdmWWJQejZBcXJMSklrNUpMaE1VX2IyRVRFSllPUUVfaENmMWtMcktJbnhpVU5EWklzOGQ2OWZ2Q3JmOGZnX1FvM0JSQkluQ3M3anJnUUU0amY4NlVmSnRNbGlOQ3JMVGxUdXB0aGs1NUhUVmtVWHBJeWVYc3hiVzRwNXQzd2diaUtlOA?oc=5",
-      "time_ago": "12 hours ago",
-      "category": "editorial",
-      "image": "assets/parliament-hero-opt.jpg"
+      "image": "assets/logo-upsc.png"
     },
     {
       "title": "CAT 2026 Admit Card Releasing Today; Exam on Nov 29",
@@ -2029,18 +2061,10 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
-      "title": "OSSSC Radiographer Admit Card 2026 Out at osssc.gov.in: Download Hall Ticket PDF Link Here",
-      "source": "Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORVUwYTFuQVozMGo1UzlLd0tla01sbW44Uk9mY1BIekVkdzlfanRjNUhGbnZ1VS1GRWM5djMycm40aEdtYVhEOGtIS3F4VnRyMmpIRVVOa2txVVRqQXI1ZEQwekgwNHEwNXBDX0c0cTZ5TW95bzFxbll1ZUlBb3hZWnJ3cEsxUU5FczVZTzUwYWo5T0pKS1NoanVSakpGbWNrd00tRS1NM1VEa00xdkh0SkxNV1FjM0tXQmpZN3YxcktRb2s1b1NndEpKSENrcjh3aEk0adIB2wFBVV95cUxPVHlJWVhEbFpXYjN2SzY4a3BjQmt4VUc1YlJhd1E2R0NYQmsxZEY1STNKWXBvVEhpVENYMkx2bFR1cG4yWGlTN0tzeVNXZ2s3U2VqbVBEdHFUMlFfazBieVNJcW1vV3g0ZE1iQlpGa3h5SHpWcDNfTmJxUV9NLU82UWw1aXFQY0ROVlAwNmZlNHFwQ3hNZFVmUzI2eTctMXFSVGJSOTBSZHRKYlNaUVdFZy1ZRnRSZVZyMXltd2pSSTBuajFpa19mS2VSbVNwVGJ5SkJPcWNoTGhzejg?oc=5",
-      "time_ago": "12 hours ago",
-      "category": "editorial",
-      "image": "assets/logo-ssc.png"
-    },
-    {
-      "title": "ICG CGEPT City Intimation Slip 2026 OUT at joinindiancoastguard.cdac.in: Check Exam City Details and Admit Card PDF Link Here",
-      "source": "Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaThCLVo1T1Fja3dLUGZsN1ZPc3J3dWxWN1Bqemc1QzRUaWhzZHc3X2lDbUJuX2w0enI3ajdleHJCUGdBc0FHUzhNX0dDbUNybmhkYXNqZ19VXzZJNkhUTUc3RnpHT2NvTjRveHQ0NmFLek9HOVpCSk5RSUNsWEZPOVp3RjRGdGRNVWNmTkZGNFpWeU42XzhubEVmZ3dCTzk5T1lJZlZpeGxjQW9sUmVMUk5hTV95UWc5eHNkb1cyTVlBbW5SRjdYZnhBdV8xMXBJR0tlVWNtaWs3R3JkZXpocEMtQWJNdmE5MFQ0dm5oRGhoeUpFS1VPR2FKWdIBggJBVV95cUxQOTIxc0dxLTdXckhrNGVnMUxmdUdsVHBsM0Z2TnJFbjA1NjZhUnRJVmVNeHBxZzV6ck9nMThuWExqdGY2YVQ0c1Z1dGN5UFpLa04zSVBSV0hjdzltMTR5cUtqcDBQbnpodHUtZVVVRVlTYzctcWZFOHB3cWExZFJPaUJxU1E4VnJ6SVRuRmIxTjZUZUpnQWRHWkZoUHZZSFZicnVONTNpM2s4VVNweFB2Y1U5cTVZaFZGVE5yc2lIaVpxRnl2Wi1ybGQyTzdvb25BQ24tandDT2I1YnJkTksxY3VOZ0p5V1NvQjdma1EtemFrTXNnaGd0NUo1aEw4UDlVMGc?oc=5",
-      "time_ago": "11 hours ago",
+      "title": "CAT 2026 Admit Card to be released today: Check download link, exam date, and other details",
+      "source": "News9live",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX2djQlQ0cVBtclQxSnZFQ255SGllcllvUkk4XzZFY3RyYVBTc3pXYnBNXzFPS0JjblpCSmUweEZBNm82WG1ZSzN2UWVQYXVDRV9GZWZFYWZodnMzaTVRcXAxNTFpN1Rjbzk5UXF6TjAzaTRzYWU4M0p5VmtHd0QzajV2ZF9WQzd6S2ZEaUlWR3AxYXBkRUF2UWNrcTZvTmpndnNEMTlaQ3J1ZGg1ZHNjOUVKTUY1ajJ6aGpBQ0tIQTY1anhLa2I2UzZJZU9BVVgtcTlVSkFR0gHbAUFVX3lxTE1uc1N1NFdsNURPVTFUSDhzRWRjYUJiNkExOF9VYTJjSE5SUWljQ0VEX1NtRnFWMlN5bC02QzZTRTU4aEMwYkIwV1hCNm9uaU1PSFRXZURxUGdmWWJQejZBcXJMSklrNUpMaE1VX2IyRVRFSllPUUVfaENmMWtMcktJbnhpVU5EWklzOGQ2OWZ2Q3JmOGZnX1FvM0JSQkluQ3M3anJnUUU0amY4NlVmSnRNbGlOQ3JMVGxUdXB0aGs1NUhUVmtVWHBJeWVYc3hiVzRwNXQzd2diaUtlOA?oc=5",
+      "time_ago": "13 hours ago",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -2059,14 +2083,6 @@
       "time_ago": "Yesterday",
       "category": "editorial",
       "image": "assets/logo-teaching.svg"
-    },
-    {
-      "title": "KPSC KAS Admit Card 2026 OUT: Direct Link to Download Prelims Hall Ticket PDF at kpsc.karnataka.gov.in",
-      "source": "Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUHZITTRudDZ1eWtPbnh1eGw1V2hZUmwydFFZZ2xzRjBXdHBna3lsOWVkWG1TY25xdmNrRm1QSkE5T3dWbndFcEYzSXktQXI2Sk9TUXR4YjNqcTUtdzFkRmJRdFYtZTFQZUhWSVRROWlmSE5NM29pdWlmdzZfQnNrVVNCWjd5cXZmQTlTT3U1UXY5S0RkVGdWMUgyaHdfX3J3NU9iY2dRblpJM2d6SjhwTFJUMnhTU3Q3QlZiMEg5YzRsSFJCQjBRd2MwY2rSAcwBQVVfeXFMUFB2SE00bnQ2dXlrT254dXhsNVdoWVJsMnRRWWdsc0YwV3RwZ2t5bDllZFhtU2NucXZja0ZtUEpBOU93Vm53RXBGM0l5LUFyNkpPU1F0eGIzanE1LXcxZEZiUXRWLWUxUGVIVklUUTlpZkhOTTNvaXVpZnc2X0Jza1VTQlo3eXF2ZkE5U091NVF2OUtEZFRnVjFIMmh3X19ydzVPYmNnUW5aSTNneko4cExSVDJ4U1N0N0JWYjBIOWM0bEhSQkIwUXdjMGNq?oc=5",
-      "time_ago": "Yesterday",
-      "category": "editorial",
-      "image": "assets/logo-upsc.png"
     },
     {
       "title": "CAT 2026 Admit Card Opens November 6: Face Matching, Jammers",
@@ -2224,7 +2240,7 @@
       "title": "ServiceNow cuts jobs in US, UK, India in AI restructuring",
       "source": "Tech in Asia",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUlFKMlJTOXRwaXE0a3JXNVNVNzVVdXVoLXNGN25DdjBDemFrWTBPTElENXBoZU1ObjBGMmtTNS1QLXZuZG52cG5TTWZqdjhRX25ESE1oaXdFdC14S1RQcUlzV01OZm1GQ0JPYWpKaE83d2Y3VUp3eDJvVW5rcmZvb2hWbGdVYlVORTBoZUVCM0w?oc=5",
-      "time_ago": "15 hours ago",
+      "time_ago": "16 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2248,7 +2264,7 @@
       "title": "Nora Fatehi tells Delhi Court she's in India on T-Series employment visa amid Sukesh Chandrashekhar case",
       "source": "Mid-Day",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOThyLWZfQzJJMF9leUxwMERuMXlRWmpiSjdxOTdtdS1IQVlKVnJpR3RqbnJLTFltMGNVcDctRGxTaHhDN3kxUmRicWdfdnJoRHF3eGpRMlMzMF9ncTlYOUNiUmlTUENtZXpiN1M3RWNYOGZ0VWVRLXo1ZWVMQlgxem5NdnVIbk9UaDI1OUFLRmlUcS1sYTBkRTBRUVp0cFltMTllbWN3ay1ZbmZXc2N0X1VXUUo5UllzdWc2X1ZoS0lQNUxQLTdYd3ROS3RBenN5TTZZQjQ0aw?oc=5",
-      "time_ago": "5 hours ago",
+      "time_ago": "6 hours ago",
       "category": "economy",
       "image": "assets/logo-court.svg"
     },
@@ -2264,7 +2280,7 @@
       "title": "Nora Fatehi Tells Court She's In India On T-Series Employment Visa In Sukesh Chandrashekhar Case",
       "source": "News18",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaGVCZTB2ZEw2Vkt1R3FuNFlpUmd5a3RlNWhGZDFqMVBKZUVKSG9Tb05IYzF2U0x5ZVl0NG1RU1EySWQ4WU9uTG5QS0RaNEE3Z2pGWjZjVGoxYjFzOWF1T0RfMXB2ZDlmWUt4QmlMLWsxT25sOVZySk1YLS1EdmYxQmtjWFFfVTUzdzA0ZHE2eVdVSGp5SWRRZElxQVN4Vm9lUkFIWTVsRGVlU3lxclFmQmlaYllKbEVoUENIeGJJYlFrX3VkY2dDVFo2MXJySkVKUURleElEQm41NG5lNFJVbngxY9IB6AFBVV95cUxOOWZMaGVEdk0tTDBnRUhramJDeHFhc0FuN0JzQ1RzRGh5UEptdE4xc1hpUXhEcVFRNENqaVFUUVlaY0NDRzRiVVNYVjR3eUJyNnRwc1RUUGtHOV9WOW82Rk1XZERxZ1RYU2tVZzVRQmhEVmZqZm5JUHI0WnBRMlpSd1FLMlg5bzdpbmhOeUZ0aTRhU3pJbUo4c2NMNjd0VmNOSVRBYTcxQnlvaUxhMDJnMTloYkNhNnNSb2ZaNzVLdVl2RWdGTnBHLWVMZGdzYkE0cDRQSnlMVkZMS1J0QVhpRl9wWnlFZ1lN?oc=5",
-      "time_ago": "9 hours ago",
+      "time_ago": "10 hours ago",
       "category": "economy",
       "image": "assets/logo-court.svg"
     },
@@ -2309,18 +2325,18 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Uttarakhand Hikes Dearness Allowance For State Employees From 60 To 63%",
-      "source": "NDTV",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd3pQeVotc2FzeTJpN05aekk0ZjlzUEtfa0cyRzlzejE1cHdlNnNxdHo2TlRoRllWaUd6SXNYVDJ2YWZYdUZkTnlMUnFVclJMWWVWTXJ2Q3lFM1RoaTkzVEU5TjMySUtmTWRrMUY1dXRsZzdJVVZIYm9sN1lsZUNYN2ZwSUVramtGR2F3NjF0UGdaU2VhNHhpN0RpdXFXdElackt1bHczeEI2ZFFYNmN0QzVJZDFUTlZkSng2WdIBxAFBVV95cUxNX184Sy0wNTNyV3ZfV1pNeFpoQXFCNDhiN2lubFZ3cGhOdGV2anhpYXc2c3RUQzVnbzg3N1A4MXJCRjFiZnJQaC11b1hyR01VdzZEekxUQzBXVlE0dWVvaTh4UDhDTVhvQnlEVmQ0MGNIbG42SHI2djZfdFBiZWFndGJjUXd6LXRobklpaHZIbWVOMkdOZkF1LXdCNkZZU05BeGhuM3l0TEdOeG9RWEdQM3JjdWhhOFVsVXVVd2Q2OENlVl9h?oc=5",
-      "time_ago": "Yesterday",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
       "title": "Noida office staffer's impromptu dance makes Diwali extra special for employees",
       "source": "India Today",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTHlnTFhpalJwYUlzUWZZVlJ3T1ZLODhUXzY1Sjgtdl9QandneFFaOW5fTE8zampJRV80OEY0cHBjUU9STEh1THU4NHFlUHFkTEk2WjJkR0UzVHhkWjEzWXE2YlQtVngteThrNjdBQTh5UHZ3YmxwQWh4QUFGbmQzTG1OcUxxbFVfaHVmdXRJVFYyOGhlemM2RTFLWG84ZHJ4V3F0RWY3NEVOSi1sLWtzaUF0bjE2cUVWZURRbFcxMXg4Vkl0WlFLaFBxbm5kOEhTSGRZcmlMN1J1Z9IB3wFBVV95cUxOeXBTaEpWRDdfQXJYaFQ5RE0waktRWFFXMHVnNkRZei1ockY0OUF0NmozcUlnN3kzdXFsN3FZWnA2NlZQa3F6R0g2Rl9jZTdhQ0NNUl82M1hTVF91RFRKMDZKUEhiZVpueHZuRHBEeVdjcm1nc05JeWtiMmdabFpHX0NSOUJTelpEZloxVk9nNmpoY1VCYzU5RGZ4akFWUVJzc05OTzhOd0dIZEs5S2ttcXY5aWx1VmNlVWMxUnNjNENPbTlMQnNXUXA0N0Z2dEt4ME5oRDRldEdOWjJ5di1j?oc=5",
       "time_ago": "12 hours ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "Uttarakhand Hikes Dearness Allowance For State Employees From 60 To 63%",
+      "source": "NDTV",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd3pQeVotc2FzeTJpN05aekk0ZjlzUEtfa0cyRzlzejE1cHdlNnNxdHo2TlRoRllWaUd6SXNYVDJ2YWZYdUZkTnlMUnFVclJMWWVWTXJ2Q3lFM1RoaTkzVEU5TjMySUtmTWRrMUY1dXRsZzdJVVZIYm9sN1lsZUNYN2ZwSUVramtGR2F3NjF0UGdaU2VhNHhpN0RpdXFXdElackt1bHczeEI2ZFFYNmN0QzVJZDFUTlZkSng2WdIBxAFBVV95cUxNX184Sy0wNTNyV3ZfV1pNeFpoQXFCNDhiN2lubFZ3cGhOdGV2anhpYXc2c3RUQzVnbzg3N1A4MXJCRjFiZnJQaC11b1hyR01VdzZEekxUQzBXVlE0dWVvaTh4UDhDTVhvQnlEVmQ0MGNIbG42SHI2djZfdFBiZWFndGJjUXd6LXRobklpaHZIbWVOMkdOZkF1LXdCNkZZU05BeGhuM3l0TEdOeG9RWEdQM3JjdWhhOFVsVXVVd2Q2OENlVl9h?oc=5",
+      "time_ago": "Yesterday",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2357,20 +2373,20 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "India services PMI rises to 55.8 in October as hiring slows",
-      "source": "BusinessLine",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMkU1NjkwTFJrQnREMGVjaG8wWUhpR1U4WGxGN18xaVloVEV6OEl4MVJZLWxlYVcyakFwSThpWE9rSkgyUGhZT2dDbkJ5RWRtVng2MHFnRHRfSC16T1cwZHFEc00wVldCYWhzbVl1WUw1OEV5T1B5ZnJuVDBzR2pRNDczWXhQRzdCZnRUbFoybVBORzRzSnc5dHprQTBXR0ZJenI0Y19EUGxjOUVfblVJREtyNHQyLTdTbndVY3hubGZaR1RfLUZJaEstUXR5Q3hiTmlIVFVLaUNTc21OMldSUEVSa9IB4wFBVV95cUxOMkU1NjkwTFJrQnREMGVjaG8wWUhpR1U4WGxGN18xaVloVEV6OEl4MVJZLWxlYVcyakFwSThpWE9rSkgyUGhZT2dDbkJ5RWRtVng2MHFnRHRfSC16T1cwZHFEc00wVldCYWhzbVl1WUw1OEV5T1B5ZnJuVDBzR2pRNDczWXhQRzdCZnRUbFoybVBORzRzSnc5dHprQTBXR0ZJenI0Y19EUGxjOUVfblVJREtyNHQyLTdTbndVY3hubGZaR1RfLUZJaEstUXR5Q3hiTmlIVFVLaUNTc21OMldSUEVSaw?oc=5",
-      "time_ago": "2 days ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
       "title": "Agniveer scheme: Extension brings relief but kin seek job security",
       "source": "Hindustan Times",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbjBnREczWXZIcloyRGpWbFNqaXpuWkVMMkN5S0ZXOFJ3QWQzNWtCY3dlb0hjaUlDbDJDd1BFS1lxQVMtR1ZTMGFleC1ibVVWN0xsS2IzLUZLaGVRdjU4LVV0MDJOMENkcnJaVDlTYWlaN045d1UtaWlXZGw3WEZacDdueVF2UE1BMEY2OVdpRmxwaHp3Z2h3LVdHaTlzMm50azVTYTZyRVlZNm5uclhGY193bzNqNGI1anQ5RlpScnM5WURZUl9N?oc=5",
       "time_ago": "Yesterday",
       "category": "economy",
       "image": "assets/logo-defence.svg"
+    },
+    {
+      "title": "India's Samvardhana Motherson posts quarterly profit jump on strong wiring harness demand",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaG1vV0xEd0lOYTRZRm9nWXRJVVJJblVQRnEwQ1poclMxME1QWFFjLUh3QUppWHZDZlJ1Z0Y2VUZwdVAxd3NkQkdvWGVzajFYdW16RGlEc2UzSDhBSFRuT2FaazVWUHFxaGl6T0FpRC1PSzlCNXpGLXlSb2RoX0k4NnQ1NkhEaF9CNXQ3cTg2QnFDNDJOQlJ2bGRrWHFrSmljZjhKa2lGejNCM2lQZjh0VzZnRWN4ZHV4QzhObzBEaXVGUWtn?oc=5",
+      "time_ago": "Yesterday",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
     },
     {
       "title": "Top News Today: India Chip Push, Graduate Jobs, Tether Transfer, Vensum Funding, Anthropic AI Gains",
@@ -2384,6 +2400,14 @@
       "title": "VCK MLA S S Balaji demands reinstatement of suspended TASMAC employees | India News",
       "source": "Hindustan Times",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOU01zQk9jTndNM1hIRVFSVWdpdngyVEpmdTdhNmpaRnFaWERFZDZlT0RqbmxIRWRIdUEtUmxVUFloYk5xcWcwSWt3LWNBczNSbkpnSW5WcjRTeGlnRFo2RXBUbkRzOWdUeWhiaXRvTXNyRTlGcHh2VWZ0bUFaZm4zSWZ6YmtYYWlxU0Y0ZG8yZGprQUJ4c3d3UzltN2tMQmgzZUJ3Nk4xdDRha3dkMG9hM0pnbWtWQi1vUm9hbGE1eUFFX0xnYmszYUpDOHlqZ9IB0wFBVV95cUxPNlVRZ3Bpd3o3bldhaDRUV2tGN3ZmcElMQTFyaFNVUHF0SUdBSlJST0NpZVo4aU5wR0lWay1rZGRCakNwV0N2eW1memwtb2Z1RGNKbGhxQkFtV3Z6S3dWNWJsMFNndXFoZ1ZPTzNlYlBjVzBlT210dGlhakdYakRrMUh6TmlfRG1WY2VYejdKS21mVWlkVnNkcXNfWWJmRnpmcEZZNTVMZ25FQnEtT2NvTVRUb3MyR1NFZnBsWWZRak93VG9FZWpFdVQzYW1OVWR2WVFr?oc=5",
+      "time_ago": "2 days ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "Google expands voluntary buyouts to 5 more countries after hiring spree: Is India included?",
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeDdWa2ZZMXhCR1NWQ3UzUTFzVUJ1M2FpSGU5MndBNzhxNE12amFlT1dJLThpeW1KQWpFVG9pZ1RzZGlQcV9OSjJLVmItLXBoZU9BNEFwUTBQYXV0VFdxWllQUm05WDZZTHlUeXpwdW5GdFM0UnZXTVFGMk5JYWlIcXNmOHdmSHdfSGJ5M1FRRjlNX2hBVVd1Yi1DaXVkV3d5aW9pMGhkcjA4NVlyMnUteFphZE9TcGVkUjRLbE5kZFh4T2c5SXByUTh6YUZJUEowWUVaM3ZNWm5rVDhnNDNsc0dSd9IB6AFBVV95cUxOMW5FLUE3MENxeGFLYUxMLVFkQVlCbXJGc2s0clFlQzZ4dWU1Q19ZcGU1UGQ4VmRqOVhmellZQmxqYTN3UDZER2NRSm9WaWhxYldVVU9zODRsLTFVenVEcWJwVGdxSUtESXJIamYyUkY3djRUM1FiZW5EQlUwNUxpVnMwU1JrS25CZTVaejU3RzFhaFRvamxwOVkyUXppZ2t0ZXlueHJ3cmJRcWswekg4c1VYV29yQVFBN1BVSG9BTlAzZ0tSZFNlUHBsNy0zVDdTdDUwRWktT3dYSTR1dkx2NVRCbVR2QWRt?oc=5",
       "time_ago": "2 days ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
@@ -2493,6 +2517,14 @@
       "image": "assets/news-1.jpg"
     },
     {
+      "title": "Britain to make salary disclosure in job ads mandatory",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNai1SVnJsN2pqZlo5S1l1YTNGWkhCYTllcVlpenJyLTNPeVJ0M3gzYWFIWlJady14WXZ1R3VBRW43aTZjVTRvVXNBTkxUbmNaVU1YSTRVaEVfb0tKQ19xc0pPVGdHdndyejJkb2NPV1dtYUFCMkxNdUlIdzNvM0N2cnN4RjhZSjVTdjlTM1A3MXhWencxZnQtTEN1TFRNaUVNRHlheWR5VnZXN28?oc=5",
+      "time_ago": "21 hours ago",
+      "category": "economy",
+      "image": "assets/logo-upsc.png"
+    },
+    {
       "title": "Trump effect: US-based Indian techies are returning, but to what? Harsh reality of steep salary cuts",
       "source": "The Times of India",
       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPa0M4YW9TbWs3WEc1bllmQ3hWeWFiUlF1U3RhaVNKbmhKdVJPTy0xckFFUjZISzVwWDNWOXQ2c3BUWW1DemVKRTl0Rlhyb3lEZGtJY3RIN1RpaFBfTWpjdENzU0NaYjB5U1RhVEo4Q0dzbThGd0txbmlqT2F5SG1jdVBmS0V3VlhzYWpOVU9ESUlrVjJMRGV4cjFWRm5tU1lyRTYtVW5PdzRrcDg5UDZ0UXJ0MFF6Wk8tYmE3SERkLVVYNmRKczdQNmw0Z3JSTEhqOWdSajgzWlNwQU9XZkZiV2FOMld1b3EzSXhyM3FnTG4xbHVvN0pwYUxFNGtDV21CLXFJaFFGRkpGdklvNEdpeA?oc=5",
@@ -2509,14 +2541,6 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Himachal techie quits Rs 32,000 job in India, moves to Dubai, now earns Rs 1.28 lakh a month as HR manager",
-      "source": "Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVzJaNVdjeVNHTkxHWU80aGRtME96R3piU2ZRUEp1Q2FFZ1pzbFNCT3R4ekltV3E5MVJPbmhwdFV3Vkk0LXJEVXJGckdIN0ZMQWxvOXpuQ0ZXWmVZMVNqaWJ0dy04X3FnUVFTd2E1bFZtVE5pTUF2R20yYWRJcnN4RWQ4ZDBlTnRHelk5aE9xd3FSbmlZblhhZ0ZGVUktWkVrcDE2LVRaWVl1WUdmb3BHZG5DYmpXeEJSaGdpbTBwNmRBRjlxNG5Xczcwa3MwY2lXRmJWUUJhLVBNTm1aak0tT3F1X3dnWGxNYzlCYmgwOGJadVVWSmfSAfYBQVVfeXFMTlcyWjVXY3lTR05MR1lPNGhkbTBPekd6YlNmUVBKdUNhRWdac2xTQk90eHpJbVdxOTFST25ocHRVd1ZJNC1yRFVyRnJHSDdGTEFsbzl6bkNGV1plWTFTamlidHctOF9xZ1FRU3dhNWxWbVROaU1BdkdtMmFkSXJzeEVkOGQwZU50R3pZOWhPcXdxUm5pWW5YYWdGRlVJLVpFa3AxNi1UWllZdVlHZm9wR2RuQ2JqV3hCUmhnaW0wcDZkQUY5cTRuV3M3MGtzMGNpV0ZiVlFCYS1QTU5tWmpNLU9xdV93Z1hsTWM5QmJoMDhiWnVVVkpn?oc=5",
-      "time_ago": "Yesterday",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
       "title": "‘Our hardest year yet’: Canva lays off 1,271 employees, but its six-month salary, free MacBooks and healt",
       "source": "The Times of India",
       "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQR3dGTUtmRXZIQ0x0TE1MZmVDYWFJTFlvMm9jNEYzbnJ4aDVKMmU5R0NiZnVDMEs4VUEwZW1UZ3RoNUN1aFVPRVdDM1l1NVh2dEFSWms1a0lkaFMzNl9RZ1hzTjhjcUNoQXNlZk9COVVWbkhpZjd0dnFtTThpcVp0el9oVVJ1SFA3RllnWnV3Rms2NjFMdHZsb2ItLXc4SmF2X0xoejdWSFZyTUFGd29FWXhBWFVzLVN1dGJzdDAtd1RpaWlXUFFvMUpiaHdqQ3Y2dklHTmwwRURFT2l5RDduV0E3a25rR2RyaS1rN3RQM2t3bGUyaVJJZ3B4c1J6ZTJqVEt1SjIweVhmYWxhNm85YUdfSnRiTlpGTm54MG16ZHJ4bTM4NkgyVUdwV1p3OUMzRUIwLdIBugJBVV95cUxNWVJ3RWUtN2REUXFScWNLTUdzb2s3MUxqZmhLbnpLVlVYOUh4cTZHbWlzanVOMDZfUk5pLXFObV9qRGY5ZUdod29LQ1VIak9BZ0pzTXRrbUtxdm1WYllIaGozTWFGVkdaU3N4cXlVWmEwMjZCd3BidDI3emlSRGpHVi03QVpZZ1J5bDR0RjJJbGZMUVVUaTdpT1ZsZ3I3djdlVjhyT3JMTVhHMDlIN2hEMzVETnR3ZVd2N1NWSDBoS2ctV3A3VEpiS2RXUEpaWUVreDc3RjZqNEdXckduenJ5OHZ0aWUxMzNodGMwM3ZKbzYwLUtDUUdQNHo5RXhRdm40Yk5ha1lkN3VVeW9Xdk52Q2hqSzlaMW45Uk9HN2hObU9aSDhST3J5cmp3U1VHWkx5QlFjWkFxRzgxdw?oc=5",
@@ -2525,12 +2549,12 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Britain to make salary disclosure in job ads mandatory",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNai1SVnJsN2pqZlo5S1l1YTNGWkhCYTllcVlpenJyLTNPeVJ0M3gzYWFIWlJady14WXZ1R3VBRW43aTZjVTRvVXNBTkxUbmNaVU1YSTRVaEVfb0tKQ19xc0pPVGdHdndyejJkb2NPV1dtYUFCMkxNdUlIdzNvM0N2cnN4RjhZSjVTdjlTM1A3MXhWencxZnQtTEN1TFRNaUVNRHlheWR5VnZXN28?oc=5",
-      "time_ago": "21 hours ago",
+      "title": "Himachal techie quits Rs 32,000 job in India, moves to Dubai, now earns Rs 1.28 lakh a month as HR manager",
+      "source": "Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVzJaNVdjeVNHTkxHWU80aGRtME96R3piU2ZRUEp1Q2FFZ1pzbFNCT3R4ekltV3E5MVJPbmhwdFV3Vkk0LXJEVXJGckdIN0ZMQWxvOXpuQ0ZXWmVZMVNqaWJ0dy04X3FnUVFTd2E1bFZtVE5pTUF2R20yYWRJcnN4RWQ4ZDBlTnRHelk5aE9xd3FSbmlZblhhZ0ZGVUktWkVrcDE2LVRaWVl1WUdmb3BHZG5DYmpXeEJSaGdpbTBwNmRBRjlxNG5Xczcwa3MwY2lXRmJWUUJhLVBNTm1aak0tT3F1X3dnWGxNYzlCYmgwOGJadVVWSmfSAfYBQVVfeXFMTlcyWjVXY3lTR05MR1lPNGhkbTBPekd6YlNmUVBKdUNhRWdac2xTQk90eHpJbVdxOTFST25ocHRVd1ZJNC1yRFVyRnJHSDdGTEFsbzl6bkNGV1plWTFTamlidHctOF9xZ1FRU3dhNWxWbVROaU1BdkdtMmFkSXJzeEVkOGQwZU50R3pZOWhPcXdxUm5pWW5YYWdGRlVJLVpFa3AxNi1UWllZdVlHZm9wR2RuQ2JqV3hCUmhnaW0wcDZkQUY5cTRuV3M3MGtzMGNpV0ZiVlFCYS1QTU5tWmpNLU9xdV93Z1hsTWM5QmJoMDhiWnVVVkpn?oc=5",
+      "time_ago": "Yesterday",
       "category": "economy",
-      "image": "assets/logo-upsc.png"
+      "image": "assets/news-1.jpg"
     },
     {
       "title": "'How much money is enough?': 22-year-old Kolkata graduate questions salary race as he seeks a job that pa",
@@ -2545,6 +2569,14 @@
       "source": "India Today",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOam1RY1NDa0pET0p5UXAzbTBGdWVvbDcwNmFHMFFpLVNyVk5YQk9LRXRibWdqQkE1N0IzdkN4aHVYNUVqaWhJVnpEczI2RGVYS3oxazRHUnJpcERHcVRLbHRCOVFJR3dzSlp3YmZEc1VOZ09Id0xoTHVTMTlBOE53djZUdFRBNHdGRVdqQkNBdmNhd0Z3eXY5WGRiVmZ4aEZWUWEzMHF1UmE4QXJTcm5RZUppZXJoeld2bTBYNXJVZkR2WS1qWHRxYVZpcklwNF9ORkHSAdcBQVVfeXFMTWdqV0VEU2tDYjBpMmUtVzlLN1dUYmtyRVIxdEtMQU5LSUNlbU9UR3lMY1huUmM1YldNcW14WFRwNDhsOS1FSTgzVWJXUUM3aHFKUkZ6WVdYYUZ2ZXV2RHExb0RSOEdDdEc5Y014NHlKQURnemJyd3NzQVJzaEtLamE1eWotd2UycWxqRkt2c2t5MWFycUtSZVgweGx1ci14bFdmNUs5SlhXTld0X3BkVUhYUXdPNW91bGVaOWk1TllDWEJtLU9uS2JSZDhHTGNZUGhscWRzcDg?oc=5",
       "time_ago": "2 days ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "6 months’ salary, free MacBooks, and career support: Why Canva’s layoffs stand out",
+      "source": "The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbjhjeG5zSFpQUHY1Q211Wkx4cks2NVZ1ZjlncExDcnc4andnc2k1TFZvZER2TXBMV21VcDZNS3J3YTBmR1NrV3lxdmNuek1ZaHRsUlFEUllTd2UxUG5URDYyTk1hX1h3Sjk3NnZVdXRMWWdvX3pSamNWc2FvZ1k2dUR0Tk1tU0QxSHc5Z2xGVC1IVkZmN1ZnMW1TT1VPUjRYd0p2VEhFU181RFpZSXp0UXJnRk9Kb0dQdjlhNEQ2VXJXVHJQZWdJNVVEWUpVZS01TWhISdIB2wFBVV95cUxNNVp3MExNR3JwdGh3RC02TVpBdV84cVlvMzd1UWYzTGc4NDNYZkJDbmlRNHMzZjA1Y3U1LTFGOS1ReVgxMTVMSG9iYkZzVGVTNmkzcUhLNjJxM1FqSHNKUEgwYVZrZ2NjUWNPXzh0cmlNbW80VnVzcmRrRUZPRzQtMHZOMWIwS0dYRjhFcFNIWUtVamg2R1psVU9qcXU2dW9DZXJjRlQ3TERYOTI3a0NUcktQeTBxLVN1MVVKRmx5eFlLd3RtUkFDRnFKYTVjVmQwRnVRbzJkbE52WWs?oc=5",
+      "time_ago": "Yesterday",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2656,7 +2688,7 @@
       "title": "DSSSB MTS Recruitment 2026 Notification Out for 1075 Vacancies, Apply Start on 12 Nov",
       "source": "Career Power",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tQmtqd3VHMEF1dDFVQzd6bjZBb2tLdksxbGxNSUdaZHlsWDQ0RU94X0hUUnFMYlEzcTZOQ3hYNWtBdzdpRVFZckxxZEptXzZSaTFHNnVrNnNvV0ZqNTAyZDlkQU9EQXJhTXc?oc=5",
-      "time_ago": "7 hours ago",
+      "time_ago": "8 hours ago",
       "category": "government",
       "image": "assets/logo-ssc.png"
     },
@@ -2681,14 +2713,6 @@
       "source": "FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNclpVMF9HR3BfcWxkZ1ZNVXRiMGZ0U3J2ekRWSGVoWU5ZR3dOek5qVnBMX3o2d3pRemtPVTlCNEhlM0o2RDgwek0xcFZyOUdFOEFpeWFHSDgtNVByNEtXNE43bHMtOWVXMm9OSUZlSi1PelF6ald3SlhsV2ZfWTgwTHdyd3h5YmdBZWtCOWpIdHAwRDN3R0tB?oc=5",
       "time_ago": "Yesterday",
-      "category": "government",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
-      "title": "FACT Officer Recruitment 2026 – Apply Online",
-      "source": "FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY0FQNUxUMFVHN1lJU0QyUGtKQVRzVjNqV2xTdTlRT28ycGZOeXUwWkJma2ZlU09ZSFNZMFVrM2lreWJkYUJJVlNvVmhlWTg2ODhXNEZUOHhZQWFFVmdsQWNsX0d0LWVod0tGbWg1RUJPRllRR1ZSRWZoTVY0RjNqaDM1ZHNtSGp3eG9FZlpjR1BIZw?oc=5",
-      "time_ago": "15 hours ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -2784,7 +2808,7 @@
       "title": "Modi Government Extends Agnipath Scheme Amid Youth Discontent",
       "source": "India News Network",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd19ySDdNTkhTTVZvZUd5aWhraHlPb0RFRFZYbnBCRTJjdEZFQWMyWURzanAtdzNYdmhhUUR6N3dHQzlYbzRzdXg2UE8zWm1vdmtrOEM0b3RsRFhMZ1F3TjJyTmxQb0FQZ0NVZGtUZlUweV8yZ0p0NG4zc2RMOGktZlliSkI1eGU0ZTFGUzFrNUlncmdWVE4xZE5kaWNWOGllajk1RlJ5dVQzZw?oc=5",
-      "time_ago": "12 hours ago",
+      "time_ago": "13 hours ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -2944,7 +2968,7 @@
       "title": "Odisha CM launches third Phase of ‘Godabarish Mishra Adarsh Prathamik Vidyalaya Scheme’ in Kendujhar",
       "source": "Kalinga TV",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVW02UUxnUXNENVQ0blVVS2hIckxDWE51M3ptVDE4TlpxRGhMTnR0RGMtOFhIX3pWbWFfTjBkUmtuUWJFeXlpdU1CRWpnblF0bE1LanBRM0FTTVB4b2RkdnJxZzBoZmliSkoyUEpvazAzZE96NXVLbWxzQXJOSXUxWnJZeFZYbUtyNGxrS1RYZHZLOXBFRlJWQWVwMWNEXzhVTUNLZkk4TWNDTmlPWDlqUGFzdEdLOFF6bmpHajF5ODliM0tlM05Z?oc=5",
-      "time_ago": "6 hours ago",
+      "time_ago": "7 hours ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -2952,7 +2976,7 @@
       "title": "Why the Gap Between Policy Announcements and Daily Delivery Is Becoming Dangerous",
       "source": "Dainik Jagran MP CG",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOVlhaU56Q001RUpEdVB2cUdYREtzMVRJR0M5bDlGSjJqcDhSTVhfVkctNVZvUDBFWFRqR2J1Uk1JYU52dGNPSUsydDlJWXlVaXZpUVFrVl9ycTZjTkJXRmFEUTVNemlnU254TGs3YVEzTVI3M2dhNkFUdC1aN0ttTFVDUlMzZ0VvckNIZnkwR3JMMVF5bFBiUWhrRlhYTXVFLUxrZ2JsVmhJNm5jS2ZlY09Bb2Z6WERu?oc=5",
-      "time_ago": "13 hours ago",
+      "time_ago": "14 hours ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -2969,14 +2993,6 @@
       "source": "Newswav",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYXdhaTczMDY0Q0l6Ny1PbnVwMXNkdi1MbkNCRi1VVW9LUkJkUVlncS1YQnNELTJsRnBWMFFCbjRzZXFYUnpZYTRyQjk2V0U2RnhMNGFiTmFOZ19ycENhTEUzVHNlNVlqbEVHbkI0SWJ5WmJMeTJWVUg4YzhoX3FXNkRNWm5Db0djd1NqclpVM3FGOWR1T3R3YVdZNENwYW16Q24tY3lUSXYycGFfQ2paREt2cVAtdw?oc=5",
       "time_ago": "1 hour ago",
-      "category": "government",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
-      "title": "Milburn review to call for young Neets to be located and monitored",
-      "source": "Newswav",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTjVDaDdMNl9ZZjhrRWVqb2lnOFJkc3I0WWZmSV9nTU5uTlFnbEJQeTUyckc0aWl5a1NzR25wNTdJVmkxVEFza1UyNWlseUpwemhBRktMU192SEV4bDlYYi05UDJ5dVpwSFlqNU1raGNDR055emZMSXVnOUdYb3Z6ZWJTRTlFZ3o0Mk1NUWZxVTVvejQ3bFM5NFI2UnFzNzdXNU1xNWVMQmpSUHc?oc=5",
-      "time_ago": "Yesterday",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
