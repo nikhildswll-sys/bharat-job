@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "sbi-clerk-backlog-2026"
   ],
   "results": [
+    "rajasthan-set-2026",
     "haryana-htet-2025",
     "upsc-civil-services-ias-ifs-2026",
     "upsc-nda-na-i-2026",
@@ -77,10 +78,10 @@ window.SARKARI_SLUG_ORDER = {
     "rpsc-2nd-grade-teacher-2025",
     "uppsc-lt-grade-assistant-teacher-2026",
     "bpsc-aso-mains-2026",
-    "upsc-cds-2-2026",
-    "rrb-section-controller-03-2026"
+    "upsc-cds-2-2026"
   ],
   "answer_keys": [
+    "rajasthan-set-2026",
     "up-special-tet-2026",
     "ssc-cgl-2026",
     "bsf-hc-ro-rm-2025",
@@ -91,7 +92,6 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-technician-2026",
     "bpsc-apo-2026",
     "mpesb-group-2-sub-group-4-patwari-2026",
-    "rajasthan-set-2026",
     "utet-2026",
     "nbems-various-post-2026",
     "upsssc-fsl-2026",
