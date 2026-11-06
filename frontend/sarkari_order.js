@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "ongc-apprentice-2026"
   ],
   "admit_cards": [
+    "delhi-high-court-spa-pa-2026",
     "allahabad-hc-private-secretary-gr-i-2026",
     "indian-coast-guard-cgept-01-2027-02-2027",
     "railway-rrb-alp-2026",
@@ -38,7 +39,6 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-board-class-10th-12th-2027",
     "bseb-slet-2026",
     "ssc-je-2026",
-    "delhi-high-court-spa-pa-2026",
     "ssb-hc-ministerial-2026",
     "upsc-epfo-result-2025",
     "jhtet-online-form-2026",
