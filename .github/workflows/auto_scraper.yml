@@ -59,7 +59,7 @@ jobs:
 
       - name: Continuous Autonomous AI Private Job Sync Engine
         run: |
-          python scripts/ai_private_job_sync.py 2 || true
+          python scripts/ai_private_job_sync.py 2
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 

@@ -75,14 +75,59 @@ Strict Rules:
             "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json"}
         }).encode("utf-8")
         req = urllib.request.Request(url, data=payload, headers=headers, method="POST")
-        with urllib.request.urlopen(req, timeout=10) as resp:
+        with urllib.request.urlopen(req, timeout=12) as resp:
             data = json.loads(resp.read().decode("utf-8"))
             text = data["candidates"][0]["content"]["parts"][0]["text"]
             job_obj = json.loads(text)
-            if job_obj.get("slug") and (not registered_slugs or job_obj["slug"] not in registered_slugs):
+            if not isinstance(job_obj, dict):
+                return None
+            slug = job_obj.get("slug", "")
+            if not slug or not slug.endswith(".html"):
+                slug = f"{sampled_brand}-corporate-drive-2026.html"
+            job_obj["slug"] = slug
+            job_obj["title"] = job_obj.get("title") or f"{b_info['name']} Recruitment 2026"
+            job_obj["short_title"] = job_obj.get("short_title") or job_obj["title"]
+            job_obj["company"] = job_obj.get("company") or b_info.get("legal_name", b_info["name"])
+            job_obj["vacancies"] = job_obj.get("vacancies") or "1,200+ Openings"
+            job_obj["salary_range"] = job_obj.get("salary_range") or "Rs 3.00 - 4.80 Lakhs Per Annum (CTC)"
+            job_obj["in_hand"] = job_obj.get("in_hand") or "Rs 22,000 - 35,000 / Month"
+            job_obj["job_type"] = job_obj.get("job_type") or "Full-Time Corporate"
+            job_obj["location"] = job_obj.get("location") or f"PAN India ({b_info.get('hq', 'India')})"
+            job_obj["qualification"] = job_obj.get("qualification") or "12th Pass / Graduate (Any Stream)"
+            job_obj["min_age"] = job_obj.get("min_age") or 18
+            job_obj["max_age"] = job_obj.get("max_age") or 30
+            job_obj["age_rules"] = job_obj.get("age_rules") or "Candidate must be minimum 18 years and maximum 30 years as of November 2026."
+            job_obj["application_fee"] = "Rs 0 (NIL) - 100% Free Application."
+            job_obj["start_date"] = job_obj.get("start_date") or datetime.datetime.now(datetime.timezone.utc).strftime("%d %B %Y")
+            job_obj["last_date"] = job_obj.get("last_date") or "31 December 2026"
+            job_obj["official_apply_url"] = job_obj.get("official_apply_url") or b_info["website"]
+            job_obj["official_website"] = job_obj.get("official_website") or b_info["website"]
+            job_obj["logo_file"] = job_obj.get("logo_file") or b_info.get("logo", "logo-default.svg")
+            job_obj["category_tags"] = job_obj.get("category_tags") or "tech entry"
+            if not job_obj.get("kya_kaam_hoga") or not isinstance(job_obj["kya_kaam_hoga"], list):
+                job_obj["kya_kaam_hoga"] = [
+                    f"Perform daily corporate responsibilities for {b_info['name']}.",
+                    "Ensure quality workflows and adherence to company protocols.",
+                    "Coordinate with team leads and mentors for weekly milestones.",
+                    "Maintain high standards of client and team communication."
+                ]
+            if not job_obj.get("selection_process") or not isinstance(job_obj["selection_process"], list):
+                job_obj["selection_process"] = [
+                    "Online Application Form on Official Career Portal",
+                    "Resume Screening & Eligibility Shortlisting",
+                    "Virtual Assessment / Telephonic Interview",
+                    "Final HR Verification & Offer Letter"
+                ]
+            if not job_obj.get("how_to_apply") or not isinstance(job_obj["how_to_apply"], list):
+                job_obj["how_to_apply"] = [
+                    f"Visit the official career portal: {b_info['website']}",
+                    "Find the job opening and register your profile.",
+                    "Fill your accurate educational and contact details.",
+                    "Submit online application without any fee (Rs 0 Free)."
+                ]
+            if not registered_slugs or job_obj["slug"] not in registered_slugs:
                 return job_obj
     except Exception as e:
-        # Fall back gracefully to algorithmic generation
         pass
     return None
 

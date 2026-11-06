@@ -66,22 +66,39 @@ def save_registry(registry):
         json.dump(registry, f, indent=2, ensure_ascii=False)
 
 def build_pdf_handout(job, chrome_path):
-    pdf_name = job["slug"].replace(".html", ".pdf")
-    pdf_path = os.path.join(DOCS_DIR, pdf_name)
-    os.makedirs(DOCS_DIR, exist_ok=True)
+    try:
+        slug = job.get("slug", "")
+        if not slug.endswith(".html"):
+            slug += ".html"
+        pdf_name = slug.replace(".html", ".pdf")
+        pdf_path = os.path.join(DOCS_DIR, pdf_name)
+        os.makedirs(DOCS_DIR, exist_ok=True)
 
-    if os.path.exists(pdf_path) and os.path.getsize(pdf_path) > 5000:
-        return True
+        if os.path.exists(pdf_path) and os.path.getsize(pdf_path) > 5000:
+            return True
 
-    resp_li = "".join([f"<li>{item}</li>" for item in job.get("kya_kaam_hoga", [])])
-    sel_li = "".join([f"<li>{item}</li>" for item in job.get("selection_process", [])])
-    app_li = "".join([f"<li>{item}</li>" for item in job.get("how_to_apply", [])])
+        title = job.get("title", "Corporate Recruitment Drive")
+        short_title = job.get("short_title", title)
+        company = job.get("company", "Verified Corporate Employer")
+        vacancies = job.get("vacancies", "Open Vacancies")
+        job_type = job.get("job_type", "Full-Time Corporate")
+        location = job.get("location", "PAN India")
+        salary_range = job.get("salary_range", "Industry Standard")
+        in_hand = job.get("in_hand", "Competitive Salary")
+        qualification = job.get("qualification", "10th Pass / 12th Pass / Any Graduate")
+        min_age = job.get("min_age", 18)
+        max_age = job.get("max_age", 30)
+        official_apply_url = job.get("official_apply_url", "https://rozgarone.online/private-jobs")
 
-    pdf_html = f"""<!DOCTYPE html>
+        resp_li = "".join([f"<li>{item}</li>" for item in job.get("kya_kaam_hoga", [])]) or "<li>Carry out assigned operational duties per company SOPs.</li>"
+        sel_li = "".join([f"<li>{item}</li>" for item in job.get("selection_process", [])]) or "<li>Online Application &bull; Document Verification &bull; Final Offer</li>"
+        app_li = "".join([f"<li>{item}</li>" for item in job.get("how_to_apply", [])]) or "<li>Visit official career portal and apply online for free.</li>"
+
+        pdf_html = f"""<!DOCTYPE html>
 <html>
 <head>
 <meta charset="utf-8">
-<title>{job['title']} &mdash; RozgarOne Verified Handout</title>
+<title>{title} &mdash; RozgarOne Verified Handout</title>
 <style>
     @page {{ size: A4 portrait; margin: 12mm 15mm 12mm 15mm; }}
     body {{ font-family: Arial, Helvetica, sans-serif; color: #1e293b; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.45; }}
@@ -116,8 +133,8 @@ def build_pdf_handout(job, chrome_path):
             <td>
                 <span class="badge">&#10003; 100% Free Official Hiring</span>
                 <span class="badge" style="background:#eff6ff;color:#1e40af;border-color:#bfdbfe;">Verified MNC</span>
-                <div class="title">{job['title']}</div>
-                <div class="company">{job['company']} &bull; Official Recruitment Notification 2026</div>
+                <div class="title">{title}</div>
+                <div class="company">{company} &bull; Official Recruitment Notification 2026</div>
             </td>
         </tr>
     </table>
@@ -125,29 +142,29 @@ def build_pdf_handout(job, chrome_path):
     <table class="grid-table">
         <tr>
             <th>Post / Role Name</th>
-            <td><strong>{job.get('short_title', job['title'])}</strong></td>
+            <td><strong>{short_title}</strong></td>
             <th>Total Openings</th>
-            <td><strong style="color: #065f46;">{job['vacancies']}</strong></td>
+            <td><strong style="color: #065f46;">{vacancies}</strong></td>
         </tr>
         <tr>
             <th>Job Type / Mode</th>
-            <td>{job['job_type']}</td>
+            <td>{job_type}</td>
             <th>Work Location</th>
-            <td>{job['location']}</td>
+            <td>{location}</td>
         </tr>
         <tr>
             <th>Salary / CTC Package</th>
-            <td><strong>{job['salary_range']}</strong></td>
+            <td><strong>{salary_range}</strong></td>
             <th>Monthly Take-Home</th>
-            <td>{job['in_hand']}</td>
+            <td>{in_hand}</td>
         </tr>
         <tr>
             <th>Educational Criteria</th>
-            <td colspan="3">{job['qualification']}</td>
+            <td colspan="3">{qualification}</td>
         </tr>
         <tr>
             <th>Age Limits</th>
-            <td>{job['min_age']} to {job['max_age']} Years</td>
+            <td>{min_age} to {max_age} Years</td>
             <th>Application Fee</th>
             <td><strong style="color: #059669;">Rs 0 (100% Free Apply)</strong></td>
         </tr>
@@ -170,8 +187,8 @@ def build_pdf_handout(job, chrome_path):
         <tr>
             <td style="font-size: 9.5pt; color: #065f46;">
                 <strong>Direct Official Apply Portal:</strong><br>
-                <a href="{job['official_apply_url']}" style="color: #047857; word-break: break-all; font-weight: bold;">
-                    {job['official_apply_url']}
+                <a href="{official_apply_url}" style="color: #047857; word-break: break-all; font-weight: bold;">
+                    {official_apply_url}
                 </a>
             </td>
         </tr>
@@ -179,7 +196,7 @@ def build_pdf_handout(job, chrome_path):
 
     <div class="disclaimer-box">
         <strong>&#9888; RozgarOne Official Candidate Advisory &amp; Disclaimer:</strong><br>
-        RozgarOne is an independent public career information platform. We NEVER charge any registration fees, interview security deposits, or file processing charges. Real corporate employers (like {job['company']}) NEVER ask candidates for money at any stage of hiring. If any agent demands money claiming to represent RozgarOne or this employer, report immediately and do NOT pay.
+        RozgarOne is an independent public career information platform. We NEVER charge any registration fees, interview security deposits, or file processing charges. Real corporate employers (like {company}) NEVER ask candidates for money at any stage of hiring. If any agent demands money claiming to represent RozgarOne or this employer, report immediately and do NOT pay.
     </div>
 
     <div class="footer-bar">
@@ -188,30 +205,34 @@ def build_pdf_handout(job, chrome_path):
 </body>
 </html>"""
 
-    temp_html = os.path.join(DOCS_DIR, f"temp_{job['slug']}")
-    with open(temp_html, "w", encoding="utf-8") as f:
-        f.write(pdf_html)
+        temp_html = os.path.join(DOCS_DIR, f"temp_{slug}")
+        with open(temp_html, "w", encoding="utf-8") as f:
+            f.write(pdf_html)
 
-    if not chrome_path:
-        # Fallback: create empty or html
-        return False
+        if not chrome_path:
+            return False
 
-    cmd = [
-        chrome_path,
-        "--headless=new",
-        "--disable-gpu",
-        "--no-pdf-header-footer",
-        f"--print-to-pdf={pdf_path}",
-        temp_html
-    ]
-    try:
-        subprocess.run(cmd, check=True, timeout=25, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        if os.path.exists(temp_html):
-            os.remove(temp_html)
-        return os.path.exists(pdf_path) and os.path.getsize(pdf_path) > 1000
-    except Exception:
-        if os.path.exists(temp_html):
-            os.remove(temp_html)
+        cmd = [
+            chrome_path,
+            "--headless=new",
+            "--no-sandbox",
+            "--disable-dev-shm-usage",
+            "--disable-gpu",
+            "--no-pdf-header-footer",
+            f"--print-to-pdf={pdf_path}",
+            temp_html
+        ]
+        try:
+            subprocess.run(cmd, check=True, timeout=20, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            if os.path.exists(temp_html):
+                os.remove(temp_html)
+            return os.path.exists(pdf_path) and os.path.getsize(pdf_path) > 1000
+        except Exception:
+            if os.path.exists(temp_html):
+                os.remove(temp_html)
+            return False
+    except Exception as e:
+        print(f"[-] build_pdf_handout fallback: {e}")
         return False
 
 def run_sync(batch_size=25):
@@ -282,17 +303,17 @@ def run_sync(batch_size=25):
         # 3. Register in database
         existing_jobs[slug] = {
             "slug": slug,
-            "title": job["title"],
-            "company": job["company"],
-            "short_title": job.get("short_title", job["title"]),
-            "vacancies": job["vacancies"],
-            "salary_range": job["salary_range"],
-            "in_hand": job["in_hand"],
-            "job_type": job["job_type"],
-            "location": job["location"],
-            "qualification": job["qualification"],
+            "title": job.get("title", slug),
+            "company": job.get("company", "Verified Employer"),
+            "short_title": job.get("short_title", job.get("title", slug)),
+            "vacancies": job.get("vacancies", "Open Vacancies"),
+            "salary_range": job.get("salary_range", "Industry Standard"),
+            "in_hand": job.get("in_hand", "Competitive Salary"),
+            "job_type": job.get("job_type", "Full-Time Corporate"),
+            "location": job.get("location", "PAN India"),
+            "qualification": job.get("qualification", "12th Pass / Any Graduate"),
             "category_tags": job.get("category_tags", "entry"),
-            "official_apply_url": job["official_apply_url"],
+            "official_apply_url": job.get("official_apply_url", "https://rozgarone.online/private-jobs"),
             "added_at": now_str
         }
         new_synced += 1

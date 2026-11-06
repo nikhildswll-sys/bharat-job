@@ -45,7 +45,7 @@
     "slug": "capgemini",
     "name": "Capgemini",
     "logo": "logo-capgemini.svg",
-    "count": 2
+    "count": 3
   },
   {
     "slug": "zepto",
@@ -57,7 +57,7 @@
     "slug": "zomato",
     "name": "Zomato",
     "logo": "logo-zomato.svg",
-    "count": 3
+    "count": 4
   },
   {
     "slug": "blinkit",
@@ -183,7 +183,7 @@
     "slug": "blue-dart",
     "name": "Blue Dart",
     "logo": "logo-bluedart.svg",
-    "count": 1
+    "count": 2
   },
   {
     "slug": "airtel",
@@ -219,7 +219,7 @@
     "slug": "teleperformance",
     "name": "Teleperformance",
     "logo": "logo-teleperformance.svg",
-    "count": 1
+    "count": 2
   },
   {
     "slug": "meesho",
@@ -231,7 +231,7 @@
     "slug": "act-fibernet",
     "name": "ACT Fibernet",
     "logo": "logo-act.svg",
-    "count": 1
+    "count": 2
   },
   {
     "slug": "apollo-pharmacy",
@@ -255,7 +255,7 @@
     "slug": "xpressbees",
     "name": "Xpressbees",
     "logo": "logo-xpressbees.svg",
-    "count": 1
+    "count": 2
   },
   {
     "slug": "yes-bank",
@@ -285,7 +285,7 @@
     "slug": "maruti-suzuki",
     "name": "Maruti Suzuki",
     "logo": "logo-maruti.svg",
-    "count": 1
+    "count": 2
   },
   {
     "slug": "sun-pharma",
@@ -315,7 +315,7 @@
     "slug": "exl",
     "name": "EXL Service",
     "logo": "logo-exl.svg",
-    "count": 1
+    "count": 2
   },
   {
     "slug": "wns",
