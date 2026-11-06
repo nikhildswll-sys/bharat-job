@@ -878,6 +878,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-iocl-06-11-2606-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "06/11/2606/11/2026",
+        "title": "IOCL",
+        "post_name": "IOCL Vacancy 2026 - 500 Technician Apprentice, Trade Apprentice and More PostsIOCL Vacancy 2026",
+        "vacancies": "Technician Apprentice, Trade Apprentice and More – 500 Posts",
+        "qualification": "500 Posts",
+        "last_date": "12TH, Diploma, Graduate, ITI",
+        "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/c1ee9de273284203b8546936356b9787.pdf",
+        "apply_url": "https://www.apprenticeshipindia.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-ongc-06-11-2606-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1113,23 +1130,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0429ddbdb402491a6aa97964a8139a/uploads/2026/10/2026102996.pdf",
         "apply_url": "https://wardha.dcourts.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-merc-24-10-2624-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "24/10/2624/10/2026",
-        "title": "MERC",
-        "post_name": "MERC Vacancy 2026 - 33 Chairperson PostsMERC Chairperson Vacancy 2026",
-        "vacancies": "Chairperson – 33 Posts",
-        "qualification": "33 Posts",
-        "last_date": "Other",
-        "notification_url": "https://merc.gov.in/wp-content/uploads/2026/10/Detailed-Advertisement-Chairperson-CGRF.pdf",
-        "apply_url": "https://merc.gov.in/",
         "status": "Application Open"
     },
     {
