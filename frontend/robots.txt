@@ -1,5 +1,9 @@
 User-agent: *
 Allow: /
+Allow: /private-jobs
+Allow: /private-posts/
+Allow: /companies/
+Allow: /company/
 Disallow: /admin.html
 Disallow: /admin
 Disallow: /ad_promo.html
@@ -10,3 +14,4 @@ Disallow: /404.html
 Disallow: /404
 
 Sitemap: https://rozgarone.online/sitemap.xml
+Sitemap: https://rozgarone.online/sitemap-private-jobs.xml

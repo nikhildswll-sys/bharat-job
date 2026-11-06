@@ -13,6 +13,7 @@ CHUNK_SIZE = 2000
 
 STATIC_PAGES = [
     ('/', 1.0, 'daily'),
+    ('/private-jobs', 1.0, 'daily'),
     ('/latest-jobs', 0.9, 'daily'),
     ('/admit-card', 0.9, 'daily'),
     ('/results', 0.9, 'daily'),
@@ -185,6 +186,18 @@ def generate_sitemap():
         latest_mod = chunk[0]['lastmod'] if chunk else today
         sub_sitemaps.append((f"{BASE_URL}/{filename}", latest_mod))
 
+    # 4.5. Generate Dedicated Private Jobs Sitemap & RSS
+    try:
+        import sys
+        scripts_path = os.path.join(BASE_DIR, "scripts")
+        if scripts_path not in sys.path:
+            sys.path.append(scripts_path)
+        from generate_private_jobs_xml import generate_all_private_xml
+        generate_all_private_xml()
+        sub_sitemaps.append((f"{BASE_URL}/sitemap-private-jobs.xml", today))
+    except Exception as e:
+        print(f"[-] Error generating private jobs sitemap: {e}")
+
     # 5. Generate Master Sitemap Index (sitemap.xml)
     sitemap_index_xml = build_sitemapindex_xml(sub_sitemaps)
     write_both("sitemap.xml", sitemap_index_xml)
@@ -193,6 +206,10 @@ def generate_sitemap():
     robots_text = (
         "User-agent: *\n"
         "Allow: /\n"
+        "Allow: /private-jobs\n"
+        "Allow: /private-posts/\n"
+        "Allow: /companies/\n"
+        "Allow: /company/\n"
         "Disallow: /admin.html\n"
         "Disallow: /admin\n"
         "Disallow: /ad_promo.html\n"
@@ -202,6 +219,7 @@ def generate_sitemap():
         "Disallow: /404.html\n"
         "Disallow: /404\n\n"
         f"Sitemap: {BASE_URL}/sitemap.xml\n"
+        f"Sitemap: {BASE_URL}/sitemap-private-jobs.xml\n"
     )
     write_both("robots.txt", robots_text)
 

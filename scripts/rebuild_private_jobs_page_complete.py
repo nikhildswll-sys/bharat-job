@@ -484,6 +484,111 @@ def rebuild_all_private_pages():
     <meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
     <meta content="#059669" name="theme-color"/>
 
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website"/>
+    <meta property="og:url" content="https://rozgarone.online/private-jobs"/>
+    <meta property="og:title" content="Private &amp; MNC Jobs 2026 &mdash; Verified IT, Banking, WFH &amp; Fresher Hiring | RozgarOne"/>
+    <meta property="og:description" content="Explore verified Private &amp; MNC Jobs (Accenture, TCS, Amazon, Infosys, Wipro, HDFC Bank, Blinkit, Zepto), Remote WFH and Fresher Openings. 100% Free Direct Official Apply."/>
+    <meta property="og:image" content="https://rozgarone.online/assets/cards/private-jobs-og.jpg"/>
+    <meta property="og:image:width" content="1200"/>
+    <meta property="og:image:height" content="630"/>
+    <meta property="og:site_name" content="RozgarOne"/>
+    <meta property="og:locale" content="en_IN"/>
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:site" content="@RozgarOne"/>
+    <meta name="twitter:title" content="Private &amp; MNC Jobs 2026 &mdash; Verified Corporate Careers | RozgarOne"/>
+    <meta name="twitter:description" content="100% Verified Private, IT, Banking &amp; WFH Careers with Zero Application Fees. Direct Official Corporate Links."/>
+    <meta name="twitter:image" content="https://rozgarone.online/assets/cards/private-jobs-og.jpg"/>
+
+    <!-- Alternate Feeds & Sitemaps -->
+    <link rel="alternate" type="application/rss+xml" title="RozgarOne Private Jobs RSS Feed" href="https://rozgarone.online/private-jobs-feed.xml"/>
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://rozgarone.online/sitemap-private-jobs.xml"/>
+
+    <!-- Schema.org Rich Structured Data -->
+    <script type="application/ld+json">
+    {{
+      "@context": "https://schema.org",
+      "@graph": [
+        {{
+          "@type": "CollectionPage",
+          "@id": "https://rozgarone.online/private-jobs#webpage",
+          "url": "https://rozgarone.online/private-jobs",
+          "name": "Private & MNC Jobs 2026 - Verified Corporate Careers & Fresher Hiring",
+          "description": "Daily verified recruitment notices for Private, MNC, IT, Banking, Work-From-Home and Logistics careers across India with zero application fees.",
+          "isPartOf": {{
+            "@type": "WebSite",
+            "@id": "https://rozgarone.online/#website",
+            "name": "RozgarOne",
+            "url": "https://rozgarone.online"
+          }},
+          "about": {{
+            "@type": "Thing",
+            "name": "Corporate Jobs & Recruitment in India"
+          }},
+          "inLanguage": "en-IN"
+        }},
+        {{
+          "@type": "BreadcrumbList",
+          "@id": "https://rozgarone.online/private-jobs#breadcrumb",
+          "itemListElement": [
+            {{
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://rozgarone.online/"
+            }},
+            {{
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Private Jobs Desk",
+              "item": "https://rozgarone.online/private-jobs"
+            }}
+          ]
+        }},
+        {{
+          "@type": "FAQPage",
+          "@id": "https://rozgarone.online/private-jobs#faq",
+          "mainEntity": [
+            {{
+              "@type": "Question",
+              "name": "Are private job applications on RozgarOne 100% free?",
+              "acceptedAnswer": {{
+                "@type": "Answer",
+                "text": "Yes. RozgarOne publishes exclusively verified corporate recruitment drives directly from official employer portals with ₹0 application fees. We never charge any consultancy, registration, or placement charges."
+              }}
+            }},
+            {{
+              "@type": "Question",
+              "name": "How do I apply for TCS, Infosys, Amazon, and other MNC drives?",
+              "acceptedAnswer": {{
+                "@type": "Answer",
+                "text": "Click on 'View Details' on any recruitment drive, read the eligibility, salary, and selection details, then click 'Apply Online Portal' to register directly on the official company careers website."
+              }}
+            }},
+            {{
+              "@type": "Question",
+              "name": "What qualifications are eligible for these private openings?",
+              "acceptedAnswer": {{
+                "@type": "Answer",
+                "text": "Openings are available for all qualification levels: 10th Pass, 12th Pass, ITI/Diploma holders, Graduates (BA, B.Com, B.Sc, BBA) and Engineering/Technical graduates (B.E./B.Tech, BCA, MCA)."
+              }}
+            }},
+            {{
+              "@type": "Question",
+              "name": "Are Work From Home (WFH) and Remote jobs available?",
+              "acceptedAnswer": {{
+                "@type": "Answer",
+                "text": "Yes, we regularly verify and publish genuine Work From Home (WFH) and hybrid roles for customer support, tele-sales, digital operations, and IT support."
+              }}
+            }}
+          ]
+        }}
+      ]
+    }}
+    </script>
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

@@ -763,6 +763,75 @@ def build_company_hub_page(brand_slug, brand_info, brand_jobs):
     <meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
     <meta content="#059669" name="theme-color"/>
 
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website"/>
+    <meta property="og:url" content="https://rozgarone.online/companies/{brand_slug}"/>
+    <meta property="og:title" content="{b_name} Recruitment 2026 &mdash; Active Jobs &amp; Official Apply | RozgarOne"/>
+    <meta property="og:description" content="Explore verified {b_name} jobs for 2026. Official eligibility criteria, vacancies, salary, and 100% free direct career apply link."/>
+    <meta property="og:image" content="https://rozgarone.online/assets/{b_logo}"/>
+    <meta property="og:site_name" content="RozgarOne"/>
+    <meta property="og:locale" content="en_IN"/>
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:site" content="@RozgarOne"/>
+    <meta name="twitter:title" content="{b_name} Recruitment 2026 | RozgarOne"/>
+    <meta name="twitter:description" content="Explore verified {b_name} jobs with zero recruitment fees. Direct official career portal links."/>
+    <meta name="twitter:image" content="https://rozgarone.online/assets/{b_logo}"/>
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {{
+      "@context": "https://schema.org",
+      "@graph": [
+        {{
+          "@type": "Organization",
+          "@id": "https://rozgarone.online/companies/{brand_slug}#organization",
+          "name": "{b_name}",
+          "url": "{b_website}",
+          "logo": "https://rozgarone.online/assets/{b_logo}"
+        }},
+        {{
+          "@type": "CollectionPage",
+          "@id": "https://rozgarone.online/companies/{brand_slug}#webpage",
+          "url": "https://rozgarone.online/companies/{brand_slug}",
+          "name": "{b_name} Recruitment 2026 - Active Hiring Drives",
+          "description": "Directory of verified active corporate jobs and recruitment notifications at {b_name}.",
+          "isPartOf": {{
+            "@type": "WebSite",
+            "@id": "https://rozgarone.online/#website",
+            "name": "RozgarOne",
+            "url": "https://rozgarone.online"
+          }}
+        }},
+        {{
+          "@type": "BreadcrumbList",
+          "@id": "https://rozgarone.online/companies/{brand_slug}#breadcrumb",
+          "itemListElement": [
+            {{
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://rozgarone.online/"
+            }},
+            {{
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Private Jobs",
+              "item": "https://rozgarone.online/private-jobs"
+            }},
+            {{
+              "@type": "ListItem",
+              "position": 3,
+              "name": "{b_name}",
+              "item": "https://rozgarone.online/companies/{brand_slug}"
+            }}
+          ]
+        }}
+      ]
+    }}
+    </script>
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

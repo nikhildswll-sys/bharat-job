@@ -318,6 +318,14 @@ def run_sync(batch_size=25):
     print("\n[*] Rebuilding master private-jobs.html with updated 10 Latest on top and full directory...")
     total_active = rebuild_all_private_pages()
 
+    # 5. Refresh Dedicated Private Jobs XML Sitemap and RSS Feeds
+    print("\n[*] Updating Private Jobs XML Sitemap & RSS Feeds...")
+    try:
+        from generate_private_jobs_xml import generate_all_private_xml
+        generate_all_private_xml()
+    except Exception as e:
+        print(f"[-] Error updating private XML: {e}")
+
     print(f"\n[SUCCESS] Successfully synced {new_synced} real verified corporate jobs!")
     print(f"New Database Total: {len(existing_jobs)} active private drives.")
     print(f"Remaining in Queue for next run: {len(candidate_jobs) - new_synced} verified drives.")
