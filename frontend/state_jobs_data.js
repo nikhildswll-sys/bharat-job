@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-dsssb-06-11-2606-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "06/11/2606/11/2026",
+        "title": "DSSSB",
+        "post_name": "DSSSB Vacancy 2026 - 1260 Junior Engineer and Multi-Tasking Staff PostsDSSSB Vacancy 2026",
+        "vacancies": "Junior Engineer and Multi-Tasking Staff – 1260 Posts",
+        "qualification": "1260 Posts",
+        "last_date": "B.Tech/B.E, Diploma, ITI, 10TH",
+        "notification_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_06_2026_j_e_electrical_mts_1.pdf",
+        "apply_url": "https://dsssbonline.nic.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ongc-06-11-2606-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH",
         "notification_url": "https://www.joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/NOTIFICATION_OF_TES-57.pdf",
         "apply_url": "https://joinindianarmy.nic.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-income-tax-delhi-02-11-2602-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "02/11/2602/11/2026",
-        "title": "Income Tax Delhi",
-        "post_name": "Income Tax Delhi Vacancy 2026 - 119 MTS, Stenographer and More PostsIncome Tax Delhi Vacancy 2026",
-        "vacancies": "MTS, Stenographer and More – 119 Posts",
-        "qualification": "119 Posts",
-        "last_date": "Any Graduate, 12TH, 10TH",
-        "notification_url": "https://www.incometaxdelhi.gov.in/",
-        "apply_url": "https://www.incometaxdelhi.gov.in/",
         "status": "Application Open"
     },
     {
