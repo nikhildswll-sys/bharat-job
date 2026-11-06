@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "semi-conductor-scl-various-post-2026"
   ],
   "admit_cards": [
+    "cbse-board-class-10th-12th-2027",
     "ukpsc-upper-pcs-2026",
     "delhi-high-court-spa-pa-2026",
     "allahabad-hc-private-secretary-gr-i-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
     "cisf-constable-fire-dv-pet-pst-exam-date",
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
-    "upsc-geo-scientist-2027",
-    "delhi-dcb-ae-and-je-2026"
+    "upsc-geo-scientist-2027"
   ],
   "results": [
     "bpsc-71th-2026",
