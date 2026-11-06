@@ -31,7 +31,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Rajasthan",
         "color": "orange",
         "portal": "https://rsmssb.rajasthan.gov.in",
-        "count": 2
+        "count": 1
     },
     "mp": {
         "name": "Madhya Pradesh",
@@ -722,23 +722,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0407211688a0869d995947a8fb11b2/uploads/2026/10/2026101655.pdf",
         "apply_url": "https://sheohar.dcourts.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "rajasthan-rrc-north-western-railway-02-11-2602-11-2026",
-        "state_id": "rajasthan",
-        "state_name": "Rajasthan",
-        "state_badge": "Rajasthan",
-        "state_color": "orange",
-        "official_portal": "https://rsmssb.rajasthan.gov.in",
-        "post_date": "02/11/2602/11/2026",
-        "title": "RRC North Western Railway",
-        "post_name": "RRC North Western Railway Vacancy 2026 - 2008 Act Apprentice PostsRRC North Western Railway Act Apprentice Vacancy 2026",
-        "vacancies": "Act Apprentice – 2008 Posts",
-        "qualification": "2008 Posts",
-        "last_date": "ITI",
-        "notification_url": "https://rrcjaipur.in/storeWebFiles/1005_12061494.PDF",
-        "apply_url": "https://rrcjaipur.in/storeWebFiles/1005_12061494.PDF",
         "status": "Application Open"
     },
     {
