@@ -1,8 +1,8 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "rrb-ntpc-graduate-level-06-2026",
     "ukpsc-lower-pcs-2026",
     "dsssb-mts-je-2026",
-    "rrb-ntpc-graduate-level-06-2026",
     "upsssc-regional-youth-welfare-officer-2026",
     "up-anganwadi-bharti-2026",
     "rrb-isolated-categories-2026",
@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-geo-scientist-2027"
   ],
   "results": [
+    "upsssc-pet-2026",
     "upsssc-bcg-technician-2024",
     "bpsc-71th-2026",
     "rajasthan-set-2026",
@@ -69,7 +70,6 @@ window.SARKARI_SLUG_ORDER = {
     "bsf-hc-ro-rm-2025",
     "ssc-constable-gd-2025",
     "indian-bank-so-2026",
-    "upsssc-pet-2026",
     "upsc-cds-i-2026",
     "upsc-geo-scientist-2026",
     "up-co-operative-bank-various-post-2026",
@@ -81,12 +81,12 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-lt-grade-assistant-teacher-2026"
   ],
   "answer_keys": [
+    "upsssc-pet-2026",
     "rajasthan-set-2026",
     "up-special-tet-2026",
     "ssc-cgl-2026",
     "bsf-hc-ro-rm-2025",
     "ssc-constable-gd-2025",
-    "upsssc-pet-2026",
     "isro-assistant-2026",
     "rrb-section-controller-03-2026",
     "rrb-technician-2026",

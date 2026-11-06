@@ -3,8 +3,8 @@
   "slug": "upsssc-pet-2026",
   "source_url": "https://sarkariresult.com.cm/upsssc-pet-2026/",
   "category_id": "results",
-  "title": "UPSSSC PET Answer Key 2026",
-  "short_title": "UPSSSC PET Answer Key 2026 - Out",
+  "title": "UPSSSC PET Answer Key Objection 2026",
+  "short_title": "UPSSSC PET Answer Key Objection 2026",
   "organization": "Staff Selection Commission (SSC)",
   "post_date": "",
   "update_date": "",
@@ -36,7 +36,7 @@
   "vacancies": [],
   "vacancy_details": [
     {
-      "post_name": "UPSSSC PET Answer Key 2026",
+      "post_name": "UPSSSC PET Answer Key Objection 2026",
       "total": "N/A",
       "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
     }
@@ -56,6 +56,13 @@
       }
     ],
     "download_notification": [
+      {
+        "label": "Check Objection Notice",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?OuX6Xmtab/U5Id2In3FOnEaxS3/8B1MM4ZxJgQdL8UY=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
       {
         "label": "Check Answer Key Notice",
         "text": "Download PDF",
@@ -192,6 +199,20 @@
       "text": "Click Here",
       "url": "https://upsssc.gov.in/",
       "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Online Objection Link",
+      "text": "Click Here",
+      "url": "https://examqp.com/upssscPET26ShiftII01v08f/first_QP.aspx",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Check Objection Notice",
+      "text": "Download PDF",
+      "url": "https://upsssc.gov.in/ViewPdf.aspx?OuX6Xmtab/U5Id2In3FOnEaxS3/8B1MM4ZxJgQdL8UY=",
+      "is_pdf": true,
       "is_official_portal": true
     },
     {
