@@ -266,23 +266,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-rrb-02-11-2602-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "02/11/2602/11/2026",
-        "title": "RRB",
-        "post_name": "RRB Vacancy 2026 - Non-Technical Popular Categories PostsRRB Non-Technical Popular Categories Vacancy 2026",
-        "vacancies": "Non-Technical Popular Categories – 3,548 Posts",
-        "qualification": "Not Mentioned",
-        "last_date": "Any Graduate",
-        "notification_url": "https://www.rrbapply.gov.in/assets/forms/CEN_06_2026_NTPC_G.pdf",
-        "apply_url": "https://www.rrbapply.gov.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "delhi-crpf-02-11-2602-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -331,6 +314,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH",
         "notification_url": "https://www.joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/NOTIFICATION_OF_TES-57.pdf",
         "apply_url": "https://joinindianarmy.nic.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-income-tax-delhi-02-11-2602-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "02/11/2602/11/2026",
+        "title": "Income Tax Delhi",
+        "post_name": "Income Tax Delhi Vacancy 2026 - 119 MTS, Stenographer and More PostsIncome Tax Delhi Vacancy 2026",
+        "vacancies": "MTS, Stenographer and More – 119 Posts",
+        "qualification": "119 Posts",
+        "last_date": "Any Graduate, 12TH, 10TH",
+        "notification_url": "https://www.incometaxdelhi.gov.in/",
+        "apply_url": "https://www.incometaxdelhi.gov.in/",
         "status": "Application Open"
     },
     {
