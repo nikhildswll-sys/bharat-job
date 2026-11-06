@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8851204615733609429",
+      "id": "art-top-4554614500704147033",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7185607290205876061",
+      "id": "art-top-8610886548493565676",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026: Notification Released for 1,500 Apprentice Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7609433176229797535",
+      "id": "art-top-3021982591159225632",
       "category": "Jobs & Recruitment Desk",
       "title": "RSSB Basic Computer Instructor Result 2026 Out at rssb.rajasthan.gov.in, Download Cut Off & Merit List PDF",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3420132493665869853",
+      "id": "art-top-5772970484591096542",
       "category": "Jobs & Recruitment Desk",
       "title": "JRHMS Community Health Officer Recruitment 2026 Notification Out for 1038 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5481396550615039855",
+      "id": "art-top-2644300897579463144",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5404103958039435309",
+      "id": "art-top-3614777856271683367",
       "category": "Jobs & Recruitment Desk",
       "title": "Manipur Police Recruitment 2026 Notification Out For 2698 SI, Constable & More Posts, Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6435484711241753237",
+      "id": "art-top-4021213057180001687",
       "category": "Jobs & Recruitment Desk",
       "title": "RRC Central Railway Apprentice Recruitment 2026 Out: Apply Online for 2,861 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6490661897249001721",
+      "id": "art-edt-2213644265605542681",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT Admit Card 2026 releasing today @iimcat.ac.in, check download link, steps and exam date",
       "tag": "REPORTED",
@@ -349,7 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3933830092357078445",
+      "id": "art-edt-4825942075936742016",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CBSE 12th Compartment Admit Card 2026 Releases Soon; Exam on Jul 15",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "CBSE 12th Compartment Admit Card 2026 Releases Soon; Exam on Jul 15. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-747115827737238277",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card Live Updates: Hall tickets to release today at iimcat.ac.in",
       "tag": "REPORTED",
@@ -357,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CAT 2026 Admit Card Live Updates: Hall tickets to release today at iimcat.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 11 minutes ago"
+        "Published: 21 minutes ago"
       ]
     },
     {
-      "id": "art-edt-679161784467157270",
+      "id": "art-edt-149205676450249028",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7389060646572710926",
+      "id": "art-edt-1892712643356931937",
       "category": "Admit Cards & Exam Desk",
       "title": "PGIMER Nursing Officer recruitment 2026: Admit card released at pgimer.edu.in, CBT scheduled for November",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4567030020560143840",
+      "id": "art-edt-9094298810910581098",
       "category": "Admit Cards & Exam Desk",
       "title": "Why CAT 2026 Admit Card Release Date Has Been Postponed To November 6? Check how to download hall ticket",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9054283374954946752",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CAT 2026 admit card: IIM Indore postpones hall ticket release to November 6",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "CAT 2026 admit card: IIM Indore postpones hall ticket release to November 6. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: India Today",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-414694205743213716",
+      "id": "art-eco-9156490083848970487",
       "category": "Economy & Industry Hiring",
       "title": "Automation has boosted employment, hiring of low-skilled workers in India, says ABB chief",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1492949181386971702",
+      "id": "art-eco-6105631788731280789",
       "category": "Economy & Industry Hiring",
       "title": "Over half of India’s employed young graduates doing low-skill jobs, says EAC-PM paper",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Over half of India’s employed young graduates doing low-skill jobs, says EAC-PM paper. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ThePrint",
-        "Timeline: 16 hours ago"
+        "Timeline: 17 hours ago"
       ]
     },
     {
-      "id": "art-eco-760144380746273584",
+      "id": "art-eco-8833919155748419593",
       "category": "Economy & Industry Hiring",
       "title": "7 in 10 Indians eye job switch in 2027, half want 31%+ hikes: Survey",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1829814846708905233",
+      "id": "art-eco-6011659600219912923",
       "category": "Economy & Industry Hiring",
       "title": "Bengal Bets Big On Industry: Jobs, Green Push, And Investment Incentives In New Policy",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6210358940754253757",
+      "id": "art-eco-3141794097986540557",
       "category": "Economy & Industry Hiring",
       "title": "91% of Microsoft India employees get 5% or less salary hikes: Will more workers accept its voluntary buyout?",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "91% of Microsoft India employees get 5% or less salary hikes: Will more workers accept its voluntary buyout?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Today",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-112008081335684157",
+      "id": "art-eco-5607764328585572551",
       "category": "Economy & Industry Hiring",
       "title": "India’s female workforce doubles, but quality of employment remains a concern",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3248991546101194605",
+      "id": "art-gov-8989688693016973624",
       "category": "Governance & Schemes Desk",
       "title": "7,268 Vacancies Announced: Odisha Police Constable Recruitment 2026",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5675421838815925421",
+      "id": "art-gov-2095859088785430977",
       "category": "Governance & Schemes Desk",
       "title": "Big Update For Teachers Eyeing Govt Jobs: NCTE Plans To Change Eligibility Tests Criteria",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7737703083999044956",
+      "id": "art-gov-2127904548941809519",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8111144822669530659",
+      "id": "art-gov-6143478334407425308",
       "category": "Governance & Schemes Desk",
       "title": "AP Govt Clarifies Migration Certificate Rule: Telangana Candidates Can Apply Without It for AP Jobs",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AP Govt Clarifies Migration Certificate Rule: Telangana Candidates Can Apply Without It for AP Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
-        "Update: 23 hours ago"
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-931457940497367722",
+      "id": "art-gov-8561043601415691657",
       "category": "Governance & Schemes Desk",
       "title": "HPRCA PGT Teacher Recruitment 2026 Notification Out for 2423 Posts, Check Eligibility Here",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2676030287300901958",
+      "id": "art-gov-2771753481100521060",
       "category": "Governance & Schemes Desk",
       "title": "UPSC IAS 2026 - Mains Exam Admit card Out, Exam Date",
       "tag": "CONFIRMED",
