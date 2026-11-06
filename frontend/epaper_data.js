@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2888529704441123577",
+      "id": "art-top-8619699726995199686",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8857598186186524749",
+      "id": "art-top-34528403777538878",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026: Notification Released for 1,500 Apprentice Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-808368557771931794",
+      "id": "art-top-4047761018374187127",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB CCE 2.0 Recruitment 2026 - 1237 Class 3 Group A and Group B posts announced",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1762443104475612905",
+      "id": "art-top-4305626392069647782",
       "category": "Jobs & Recruitment Desk",
       "title": "RSSB Basic Computer Instructor Result 2026 Out at rssb.rajasthan.gov.in, Download Cut Off & Merit List PDF",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RSSB Basic Computer Instructor Result 2026 Out at rssb.rajasthan.gov.in, Download Cut Off & Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 58 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5647046714857791861",
+      "id": "art-top-8894300414088571565",
       "category": "Jobs & Recruitment Desk",
       "title": "RRC Central Railway Apprentice Recruitment 2026 Out: Apply Online for 2,861 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1594451849255430900",
+      "id": "art-top-8346076329838438457",
       "category": "Jobs & Recruitment Desk",
       "title": "JRHMS Community Health Officer Recruitment 2026 Notification Out for 1038 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-750172531985012749",
+      "id": "art-top-8326035907718585639",
       "category": "Jobs & Recruitment Desk",
       "title": "Manipur Police Recruitment 2026 Notification Out For 2698 SI, Constable & More Posts, Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3487051077584663407",
+      "id": "art-edt-7655058759118463062",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT Admit Card 2026 releasing today @iimcat.ac.in, check download link, steps and exam date",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3307860533996330522",
+      "id": "art-edt-7951383091713361708",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE 12th Compartment Admit Card 2026 Releases Soon; Exam on Jul 15",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5384381534054772281",
+      "id": "art-edt-1824749327274566263",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore to release hall ticket today, November 4",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6294514882537412721",
+      "id": "art-edt-6352121538794031948",
       "category": "Admit Cards & Exam Desk",
       "title": "PGIMER Nursing Officer recruitment 2026: Admit card released at pgimer.edu.in, CBT scheduled for November",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3206215798794822959",
+      "id": "art-edt-2782990054349131464",
       "category": "Admit Cards & Exam Desk",
       "title": "Why CAT 2026 Admit Card Release Date Has Been Postponed To November 6? Check how to download hall ticket",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3896936647671756994",
+      "id": "art-edt-6626306298968233950",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card: IIM Indore postpones hall ticket release to November 6",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-177123354635480321",
+      "id": "art-eco-7087284048604096726",
       "category": "Economy & Industry Hiring",
       "title": "Automation has boosted employment, hiring of low-skilled workers in India, says ABB chief",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1860549031000245578",
+      "id": "art-eco-3297370642905690975",
       "category": "Economy & Industry Hiring",
       "title": "Over half of India’s employed young graduates doing low-skill jobs, says EAC-PM paper",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3282533139408865923",
+      "id": "art-eco-8010179321929246456",
       "category": "Economy & Industry Hiring",
       "title": "7 in 10 Indians eye job switch in 2027, half want 31%+ hikes: Survey",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3195606643550763221",
+      "id": "art-eco-6097445895667578052",
       "category": "Economy & Industry Hiring",
       "title": "Bengal Bets Big On Industry: Jobs, Green Push, And Investment Incentives In New Policy",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2695016393168236019",
+      "id": "art-eco-8065825799834191015",
       "category": "Economy & Industry Hiring",
       "title": "91% of Microsoft India employees get 5% or less salary hikes: Will more workers accept its voluntary buyout?",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8864635285408522405",
+      "id": "art-eco-5113199525964664347",
       "category": "Economy & Industry Hiring",
       "title": "India’s female workforce doubles, but quality of employment remains a concern",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8949870425960360056",
+      "id": "art-gov-9145105454578495587",
       "category": "Governance & Schemes Desk",
       "title": "7,268 Vacancies Announced: Odisha Police Constable Recruitment 2026",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7927248408076887570",
+      "id": "art-gov-2313398199884095815",
       "category": "Governance & Schemes Desk",
       "title": "Big Update For Teachers Eyeing Govt Jobs: NCTE Plans To Change Eligibility Tests Criteria",
       "tag": "CONFIRMED",
@@ -505,31 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2943559607408876385",
-      "category": "Governance & Schemes Desk",
-      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3381102168305008191",
-      "category": "Governance & Schemes Desk",
-      "title": "Mega recruitment for 1,237 posts in Subordinate Services Selection Board: Opportunity to earn ₹49,600 salar...",
-      "tag": "CONFIRMED",
-      "sources": "Bhaskar English",
-      "body": "Mega recruitment for 1,237 posts in Subordinate Services Selection Board: Opportunity to earn ₹49,600 salar.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Bhaskar English",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-820969905049964663",
+      "id": "art-gov-2763894909032814965",
       "category": "Governance & Schemes Desk",
       "title": "AP Govt Clarifies Migration Certificate Rule: Telangana Candidates Can Apply Without It for AP Jobs",
       "tag": "CONFIRMED",
@@ -541,7 +517,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2073822288978710391",
+      "id": "art-gov-7779132506728600067",
+      "category": "Governance & Schemes Desk",
+      "title": "JKSSB Class IV MTS Online Form 2026, Here is How to Apply",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "JKSSB Class IV MTS Online Form 2026, Here is How to Apply. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1150256859076721126",
+      "category": "Governance & Schemes Desk",
+      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8650591453495543787",
       "category": "Governance & Schemes Desk",
       "title": "UPSC IAS 2026 - Mains Exam Admit card Out, Exam Date",
       "tag": "CONFIRMED",

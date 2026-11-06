@@ -32,7 +32,6 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-alp-2026",
     "indian-coast-guard-cgept-01-2027-02-2027",
     "ssc-cpo-si-paper-i-2025",
-    "up-special-tet-2026",
     "rrb-ntpc-inter-level-2025",
     "concor-mt-assistant-officer-2026",
     "bihar-board-class-10th-12th-2027",
@@ -51,7 +50,8 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
     "upsc-geo-scientist-2027",
     "delhi-dcb-ae-and-je-2026",
-    "ibps-so-xvi-2026"
+    "ibps-so-xvi-2026",
+    "sbi-clerk-backlog-2026"
   ],
   "results": [
     "haryana-htet-2025",
@@ -81,6 +81,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-section-controller-03-2026"
   ],
   "answer_keys": [
+    "up-special-tet-2026",
     "ssc-cgl-2026",
     "bsf-hc-ro-rm-2025",
     "ssc-constable-gd-2025",
@@ -94,8 +95,7 @@ window.SARKARI_SLUG_ORDER = {
     "utet-2026",
     "nbems-various-post-2026",
     "upsssc-fsl-2026",
-    "upsssc-forest-guard-wildlife-guard-2026",
-    "airforce-group-y-medical-assistant-airmen-intake-02-2027"
+    "upsssc-forest-guard-wildlife-guard-2026"
   ],
   "syllabus": [
     "rrb-ntpc-graduate-level-06-2026",

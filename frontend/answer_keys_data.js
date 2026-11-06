@@ -12,6 +12,15 @@ window.ROZGAR_ANSWER_KEYS = {
       "is_live": true
     },
     {
+      "title": "UP Special TET Answer Key 2026",
+      "category": "Teaching",
+      "url": "https://sarkariresult.com.cm/up-special-tet-2026/",
+      "slug": "up-special-tet-answer-key-2026",
+      "status": "Active & Live",
+      "date": "October 2026",
+      "is_live": true
+    },
+    {
       "title": "SSC CGL Tier-I Answer Key 2026 – Out",
       "category": "SSC",
       "url": "https://sarkariresult.com.cm/ssc-cgl-2026/",
@@ -350,15 +359,6 @@ window.ROZGAR_ANSWER_KEYS = {
       "url": "https://sarkariresult.com.cm/upsssc-assistant-statistical-officer-aso-2026/",
       "slug": "upsssc-assistant-statistical-officer-answer-key-2026",
       "status": "Active & Live",
-      "date": "October 2026",
-      "is_live": true
-    },
-    {
-      "title": "Bihar BPSC Stenographer Final Answer Key 2026 – Out",
-      "category": "General",
-      "url": "https://sarkariresult.com.cm/bihar-bpsc-stenographer-2026/",
-      "slug": "bihar-bpsc-stenographer-final-answer-key-2026-out",
-      "status": "Final Answer Key",
       "date": "October 2026",
       "is_live": true
     }
