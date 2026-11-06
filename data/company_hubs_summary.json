@@ -9,7 +9,7 @@
     "slug": "amazon",
     "name": "Amazon India",
     "logo": "logo-amazon.svg",
-    "count": 8
+    "count": 9
   },
   {
     "slug": "swiggy",
@@ -75,7 +75,7 @@
     "slug": "ltimindtree",
     "name": "LTIMindtree",
     "logo": "logo-ltimindtree.svg",
-    "count": 2
+    "count": 3
   },
   {
     "slug": "dmart",

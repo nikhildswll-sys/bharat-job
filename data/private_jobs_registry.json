@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-06T20:36:00.489476+00:00",
+  "updated_at": "2026-11-06T20:39:19.106393+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -1845,6 +1845,36 @@
       "category_tags": "wfh entry bpo",
       "official_apply_url": "https://www.bluedart.com/careers",
       "added_at": "2026-11-06 20:35:49"
+    },
+    "amazon-customer-support-associate-2026.html": {
+      "slug": "amazon-customer-support-associate-2026.html",
+      "title": "Amazon India Customer Support Associate (Chat & Voice - Remote/Hybrid) 2026 Recruitment",
+      "company": "Amazon Development Centre India & Amazon Transportation",
+      "short_title": "Amazon India Customer Support Associate (Chat & Voice - Remote/Hybrid)",
+      "vacancies": "2,000+ Posts",
+      "salary_range": "Rs 2.40 - 3.80 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 19,000 - 28,000 / Month + Shift Allowances + Laptop Provided",
+      "job_type": "Full Time - Remote / Work From Home Available",
+      "location": "PAN India (Bengaluru, Karnataka / Hyderabad, Telangana)",
+      "qualification": "10+2 (12th Pass) OR Any Bachelor's Degree",
+      "category_tags": "wfh entry bpo",
+      "official_apply_url": "https://amazon.jobs/en/locations/india",
+      "added_at": "2026-11-06 20:39:14"
+    },
+    "ltimindtree-customer-support-associate-2026.html": {
+      "slug": "ltimindtree-customer-support-associate-2026.html",
+      "title": "LTIMindtree Customer Support Associate (Chat & Voice - Remote/Hybrid) 2026 Recruitment",
+      "company": "LTIMindtree Limited",
+      "short_title": "LTIMindtree Customer Support Associate (Chat & Voice - Remote/Hybrid)",
+      "vacancies": "2,000+ Posts",
+      "salary_range": "Rs 2.40 - 3.80 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 19,000 - 28,000 / Month + Shift Allowances + Laptop Provided",
+      "job_type": "Full Time - Remote / Work From Home Available",
+      "location": "PAN India (Mumbai / Bengaluru, India)",
+      "qualification": "10+2 (12th Pass) OR Any Bachelor's Degree",
+      "category_tags": "wfh entry bpo",
+      "official_apply_url": "https://www.ltimindtree.com/careers",
+      "added_at": "2026-11-06 20:39:14"
     }
   }
 }
