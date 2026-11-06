@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-06T14:40:16.279658+00:00",
+  "updated_at": "2026-11-06T20:36:00.489476+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -1815,6 +1815,36 @@
       "category_tags": "wfh entry bpo",
       "official_apply_url": "https://www.mahindra.com/careers",
       "added_at": "2026-11-06 14:40:12"
+    },
+    "dr-reddys-customer-support-associate-2026.html": {
+      "slug": "dr-reddys-customer-support-associate-2026.html",
+      "title": "Dr. Reddy's Laboratories Customer Support Associate (Chat & Voice - Remote/Hybrid) 2026 Recruitment",
+      "company": "Dr. Reddy's Laboratories Limited",
+      "short_title": "Dr. Reddy's Laboratories Customer Support Associate (Chat & Voice - Remote/Hybrid)",
+      "vacancies": "2,000+ Posts",
+      "salary_range": "Rs 2.40 - 3.80 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 19,000 - 28,000 / Month + Shift Allowances + Laptop Provided",
+      "job_type": "Full Time - Remote / Work From Home Available",
+      "location": "PAN India (Hyderabad, Telangana)",
+      "qualification": "10+2 (12th Pass) OR Any Bachelor's Degree",
+      "category_tags": "wfh entry bpo",
+      "official_apply_url": "https://careers.drreddys.com",
+      "added_at": "2026-11-06 20:35:49"
+    },
+    "blue-dart-customer-support-associate-2026.html": {
+      "slug": "blue-dart-customer-support-associate-2026.html",
+      "title": "Blue Dart Customer Support Associate (Chat & Voice - Remote/Hybrid) 2026 Recruitment",
+      "company": "Blue Dart Express Limited (DHL Group)",
+      "short_title": "Blue Dart Customer Support Associate (Chat & Voice - Remote/Hybrid)",
+      "vacancies": "2,000+ Posts",
+      "salary_range": "Rs 2.40 - 3.80 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 19,000 - 28,000 / Month + Shift Allowances + Laptop Provided",
+      "job_type": "Full Time - Remote / Work From Home Available",
+      "location": "PAN India (Mumbai, Maharashtra)",
+      "qualification": "10+2 (12th Pass) OR Any Bachelor's Degree",
+      "category_tags": "wfh entry bpo",
+      "official_apply_url": "https://www.bluedart.com/careers",
+      "added_at": "2026-11-06 20:35:49"
     }
   }
 }
