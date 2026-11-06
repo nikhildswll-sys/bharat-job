@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "ongc-apprentice-2026"
   ],
   "admit_cards": [
+    "allahabad-hc-private-secretary-gr-i-2026",
     "indian-coast-guard-cgept-01-2027-02-2027",
     "railway-rrb-alp-2026",
     "upsssc-junior-assistant-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
     "upsc-geo-scientist-2027",
     "delhi-dcb-ae-and-je-2026",
-    "ibps-so-xvi-2026",
-    "sbi-clerk-backlog-2026"
+    "ibps-so-xvi-2026"
   ],
   "results": [
     "bpsc-71th-2026",
