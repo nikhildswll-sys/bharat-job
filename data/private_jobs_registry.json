@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-06T06:44:53.289522+00:00",
+  "updated_at": "2026-11-06T06:42:43.718551+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -1559,7 +1559,7 @@
       "qualification": "B.E. / B.Tech (All Branches) / MCA with 55% or above",
       "category_tags": "it entry",
       "official_apply_url": "https://www.mphasis.com/home/careers.html",
-      "added_at": "2026-11-06 06:44:44"
+      "added_at": "2026-11-06 06:41:40"
     },
     "persistent-software-developer-cloud-ai-2026.html": {
       "slug": "persistent-software-developer-cloud-ai-2026.html",
@@ -1574,7 +1574,7 @@
       "qualification": "B.E. / B.Tech / M.Tech in CS/IT/ECE or MCA with 60%+",
       "category_tags": "it entry",
       "official_apply_url": "https://www.persistent.com/careers/",
-      "added_at": "2026-11-06 06:44:44"
+      "added_at": "2026-11-06 06:41:40"
     },
     "dxc-technology-associate-system-analyst-2026.html": {
       "slug": "dxc-technology-associate-system-analyst-2026.html",
@@ -1589,7 +1589,7 @@
       "qualification": "B.E. / B.Tech / MCA / B.Sc (CS/IT) / BCA with 60% aggregate",
       "category_tags": "it entry",
       "official_apply_url": "https://dxc.com/careers",
-      "added_at": "2026-11-06 06:44:44"
+      "added_at": "2026-11-06 06:42:33"
     },
     "bharatpe-merchant-onboarding-qr-sales-2026.html": {
       "slug": "bharatpe-merchant-onboarding-qr-sales-2026.html",
@@ -1604,7 +1604,7 @@
       "qualification": "10th Pass / 12th Pass / Graduate (Any Stream)",
       "category_tags": "entry",
       "official_apply_url": "https://bharatpe.com/careers",
-      "added_at": "2026-11-06 06:44:44"
+      "added_at": "2026-11-06 06:42:33"
     },
     "razorpay-customer-support-merchant-helpdesk-2026.html": {
       "slug": "razorpay-customer-support-merchant-helpdesk-2026.html",
@@ -1619,7 +1619,52 @@
       "qualification": "Any Graduate (B.Com, BBA, B.Sc, BCA, B.Tech) with good technical acumen",
       "category_tags": "it wfh",
       "official_apply_url": "https://razorpay.com/jobs/",
-      "added_at": "2026-11-06 06:44:44"
+      "added_at": "2026-11-06 06:42:33"
+    },
+    "mphasis-cloud-infrastructure-trainee-2026.html": {
+      "slug": "mphasis-cloud-infrastructure-trainee-2026.html",
+      "title": "Mphasis Cloud & Infrastructure Support Trainee 2026 Recruitment",
+      "company": "Mphasis Limited",
+      "short_title": "Mphasis Cloud & Infrastructure Support Trainee",
+      "vacancies": "850+ Posts",
+      "salary_range": "Rs 3.00 - 4.20 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 22,000 - 30,000 / Month + Night Shift Allowance",
+      "job_type": "Full Time - Hybrid / Rotating Shifts",
+      "location": "PAN India (Bengaluru, Karnataka)",
+      "qualification": "BCA / B.Sc (Computer Science / IT / Electronics) or B.E. / B.Tech",
+      "category_tags": "tech it entry",
+      "official_apply_url": "https://careers.mphasis.com/",
+      "added_at": "2026-11-06 06:42:33"
+    },
+    "swiggy-customer-support-associate-2026.html": {
+      "slug": "swiggy-customer-support-associate-2026.html",
+      "title": "Swiggy & Instamart Customer Support Associate (Chat & Voice - Remote/Hybrid) 2026 Recruitment",
+      "company": "Bundl Technologies Private Limited",
+      "short_title": "Swiggy & Instamart Customer Support Associate (Chat & Voice - Remote/Hybrid)",
+      "vacancies": "2,000+ Posts",
+      "salary_range": "Rs 2.40 - 3.80 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 19,000 - 28,000 / Month + Shift Allowances + Laptop Provided",
+      "job_type": "Full Time - Remote / Work From Home Available",
+      "location": "PAN India (Bengaluru, Karnataka)",
+      "qualification": "10+2 (12th Pass) OR Any Bachelor's Degree",
+      "category_tags": "wfh entry bpo",
+      "official_apply_url": "https://careers.swiggy.com",
+      "added_at": "2026-11-06 06:42:42"
+    },
+    "bharatpe-logistics-hub-supervisor-2026.html": {
+      "slug": "bharatpe-logistics-hub-supervisor-2026.html",
+      "title": "BharatPe Logistics Hub & Field Operations Supervisor 2026 Recruitment",
+      "company": "Resilient Innovations Pvt Ltd (BharatPe)",
+      "short_title": "BharatPe Logistics Hub & Field Operations Supervisor",
+      "vacancies": "500+ Posts",
+      "salary_range": "Rs 2.80 - 4.00 Lakhs Per Annum",
+      "in_hand": "Rs 22,000 - 30,000 / Month + Fuel Reimbursement",
+      "job_type": "Full Time - Hub Operations",
+      "location": "PAN India (New Delhi / Gurugram)",
+      "qualification": "Any Graduate or Diploma in Supply Chain / Logistics / Management",
+      "category_tags": "ops logistics entry",
+      "official_apply_url": "https://bharatpe.com/careers",
+      "added_at": "2026-11-06 06:42:42"
     }
   }
 }

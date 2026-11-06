@@ -2,8 +2,8 @@ name: Auto Scraper & Portal Refresh
 
 on:
   schedule:
-    # Auto-run every 25 minutes to match latest Sarkari Result posts around the clock
-    - cron: '*/25 * * * *'
+    # Auto-run every 10-15 minutes to match latest Sarkari Result posts & Private jobs around the clock
+    - cron: '*/10 * * * *'
   workflow_dispatch:
   repository_dispatch:
     types: [auto_ping, live_sync]
@@ -57,9 +57,11 @@ jobs:
         run: |
           python update_market_data.py
 
-      - name: Hourly AI Private Job Sync Engine
+      - name: Continuous Autonomous AI Private Job Sync Engine
         run: |
-          python scripts/ai_private_job_sync.py 20 || true
+          python scripts/ai_private_job_sync.py 2 || true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
       - name: Auto-Update Daily Interactive Newspaper & News Feed
         run: |

@@ -43,6 +43,18 @@ def load_all_jobs_map():
     all_jobs_map = {}
     for j in (all_reliance_jobs + all_amazon_jobs + gig_jobs + verified_jobs_catalog + expanded_jobs_catalog):
         all_jobs_map[j["slug"]] = j
+    corp_file = os.path.join(BASE_DIR, "data", "all_corporate_jobs.json")
+    if os.path.exists(corp_file):
+        try:
+            with open(corp_file, "r", encoding="utf-8") as f:
+                extra = json.load(f)
+                if isinstance(extra, dict):
+                    all_jobs_map.update(extra)
+                elif isinstance(extra, list):
+                    for item in extra:
+                        all_jobs_map[item["slug"]] = item
+        except Exception:
+            pass
     return all_jobs_map
 
 # Specific schedule of deadlines: November 2026, December 2026, January 2027, and past closed

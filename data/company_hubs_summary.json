@@ -15,7 +15,7 @@
     "slug": "swiggy",
     "name": "Swiggy & Instamart",
     "logo": "logo-swiggy.svg",
-    "count": 6
+    "count": 7
   },
   {
     "slug": "tcs",
@@ -333,6 +333,36 @@
     "slug": "coforge",
     "name": "Coforge",
     "logo": "logo-coforge.svg",
+    "count": 1
+  },
+  {
+    "slug": "mphasis",
+    "name": "Mphasis",
+    "logo": "logo-mphasis.svg",
+    "count": 2
+  },
+  {
+    "slug": "persistent",
+    "name": "Persistent Systems",
+    "logo": "logo-persistent.svg",
+    "count": 1
+  },
+  {
+    "slug": "dxc",
+    "name": "DXC Technology",
+    "logo": "logo-dxc.svg",
+    "count": 1
+  },
+  {
+    "slug": "bharatpe",
+    "name": "BharatPe",
+    "logo": "logo-bharatpe.svg",
+    "count": 2
+  },
+  {
+    "slug": "razorpay",
+    "name": "Razorpay",
+    "logo": "logo-razorpay.svg",
     "count": 1
   }
 ]
