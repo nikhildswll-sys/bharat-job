@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-rrc-nr-07-11-2607-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "07/11/2607/11/2026",
+        "title": "RRC NR",
+        "post_name": "RRC NR Vacancy 2026 - 4651 Act Apprentice PostsRRC NR Act Apprentice Vacancy 2026",
+        "vacancies": "Act Apprentice – 4651 Posts",
+        "qualification": "4651 Posts",
+        "last_date": "10TH, ITI, 12TH",
+        "notification_url": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf",
+        "apply_url": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-dsssb-06-11-2606-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -317,23 +334,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-income-tax-delhi-02-11-2602-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "02/11/2602/11/2026",
-        "title": "Income Tax Delhi",
-        "post_name": "Income Tax Delhi Vacancy 2026 - 119 MTS, Stenographer and More PostsIncome Tax Delhi Vacancy 2026",
-        "vacancies": "MTS, Stenographer and More – 119 Posts",
-        "qualification": "119 Posts",
-        "last_date": "Any Graduate, 12TH, 10TH",
-        "notification_url": "https://www.incometaxdelhi.gov.in/",
-        "apply_url": "https://www.incometaxdelhi.gov.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "up-dpo-hardoi-06-11-2606-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -399,23 +399,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Intermediate",
         "notification_url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1793693933_c0a05fe7.pdf",
         "apply_url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1793693933_c0a05fe7.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-gsvm-medical-college-04-11-2604-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "04/11/2604/11/2026",
-        "title": "GSVM Medical College",
-        "post_name": "GSVM Medical College Vacancy 2026 - 133 Professor, Associate Professor, Assistant Professor PostsGSVM Medical College Vacancy 2026",
-        "vacancies": "Professor, Associate Professor, Assistant Professor – 133 Posts",
-        "qualification": "133 Posts",
-        "last_date": "Post Graduate",
-        "notification_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/11/Notice-no-2671.pdf",
-        "apply_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/11/Notice-no-2671.pdf",
         "status": "Application Open"
     },
     {
@@ -586,6 +569,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Masters Degree, M.Phil/Ph.D",
         "notification_url": "https://rgnau.ac.in/sites/default/files/inline-files/Advertisemnt-Faculty%20(including%20backlog)-Oct%202026-Final%20-22.10.2026.pdf",
         "apply_url": "https://www.rgnau.ac.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-asmc-bahraich-22-10-2622-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "22/10/2622/10/2026",
+        "title": "ASMC Bahraich",
+        "post_name": "ASMC Bahraich Vacancy 2026 - 56 Professor, Associate Professor, and Assistant Professor PostsASMC Bahraich Vacancy 2026",
+        "vacancies": "Professor, Associate Professor, and Assistant Professor – 56 Posts",
+        "qualification": "56 Posts",
+        "last_date": "Any Post Graduate",
+        "notification_url": "https://cdn.s3waas.gov.in/s3e96ed478dab8595a7dbda4cbcbee168f/uploads/2026/10/17926502502762.pdf",
+        "apply_url": "https://www.asmcbrh.edu.in/",
         "status": "Application Open"
     },
     {
@@ -1116,20 +1116,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-dlsa-wardha-30-10-2630-10-2026",
+        "id": "maharashtra-merc-24-10-2624-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
         "state_badge": "Maharashtra",
         "state_color": "blue",
         "official_portal": "https://mpsc.gov.in",
-        "post_date": "30/10/2630/10/2026",
-        "title": "DLSA Wardha",
-        "post_name": "DLSA Wardha Vacancy 2026 - 100 Legal Volunteer PostsDLSA Wardha Legal Volunteer Vacancy 2026",
-        "vacancies": "Legal Volunteer – 100 Posts",
-        "qualification": "100 Posts",
-        "last_date": "10TH",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0429ddbdb402491a6aa97964a8139a/uploads/2026/10/2026102996.pdf",
-        "apply_url": "https://wardha.dcourts.gov.in",
+        "post_date": "24/10/2624/10/2026",
+        "title": "MERC",
+        "post_name": "MERC Vacancy 2026 - 33 Chairperson PostsMERC Chairperson Vacancy 2026",
+        "vacancies": "Chairperson – 33 Posts",
+        "qualification": "33 Posts",
+        "last_date": "Other",
+        "notification_url": "https://merc.gov.in/wp-content/uploads/2026/10/Detailed-Advertisement-Chairperson-CGRF.pdf",
+        "apply_url": "https://merc.gov.in/",
         "status": "Application Open"
     },
     {
