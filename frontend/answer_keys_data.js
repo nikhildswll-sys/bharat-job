@@ -12,6 +12,15 @@ window.ROZGAR_ANSWER_KEYS = {
       "is_live": true
     },
     {
+      "title": "Rajasthan State Eligibility Test SET Final Answer Key Result 2026 – Out",
+      "category": "General",
+      "url": "https://sarkariresult.com.cm/rajasthan-set-2026/",
+      "slug": "rajasthan-state-eligibility-test-set-final-answer-key-result-2026-out",
+      "status": "Final Answer Key",
+      "date": "October 2026",
+      "is_live": true
+    },
+    {
       "title": "UP Special TET Answer Key 2026",
       "category": "Teaching",
       "url": "https://sarkariresult.com.cm/up-special-tet-2026/",
@@ -97,15 +106,6 @@ window.ROZGAR_ANSWER_KEYS = {
       "category": "General",
       "url": "https://sarkariresult.com.cm/mpesb-group-2-sub-group-4-patwari-2026/",
       "slug": "mpesb-group-2-sub-group-4-patwari-answer-key-2026",
-      "status": "Active & Live",
-      "date": "October 2026",
-      "is_live": true
-    },
-    {
-      "title": "Rajasthan State Eligibility Test SET Answer Key 2026",
-      "category": "General",
-      "url": "https://sarkariresult.com.cm/rajasthan-set-2026/",
-      "slug": "rajasthan-state-eligibility-test-set-answer-key-2026",
       "status": "Active & Live",
       "date": "October 2026",
       "is_live": true
