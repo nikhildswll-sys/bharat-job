@@ -27,10 +27,10 @@ window.SARKARI_SLUG_ORDER = {
     "ongc-apprentice-2026"
   ],
   "admit_cards": [
+    "indian-coast-guard-cgept-01-2027-02-2027",
     "railway-rrb-alp-2026",
     "upsssc-junior-assistant-2026",
     "rrb-alp-2026",
-    "indian-coast-guard-cgept-01-2027-02-2027",
     "ssc-cpo-si-paper-i-2025",
     "rrb-ntpc-inter-level-2025",
     "concor-mt-assistant-officer-2026",
