@@ -1,17 +1,18 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "rrb-ntpc-graduate-level-06-2026",
+    "upsssc-regional-youth-welfare-officer-2026",
+    "up-anganwadi-bharti-2026",
     "isro-sdsc-shar-apprentice-2026",
     "rrb-isolated-categories-2026",
     "rrb-ntpc-inter-level-07-2026",
     "rrc-cr-apprentice-2026",
     "upsssc-junior-engineer-je-mechanical-2026",
-    "rrb-ntpc-graduate-level-06-2026",
     "afcat-01-2027-nov26",
     "upessc-up-tgt-2026",
     "nicl-apprentice-2026",
     "uppsc-ro-aro-oct26",
     "upsssc-inter-12th-level-2026",
-    "up-anganwadi-bharti-2026",
     "upessc-up-principal-inter-level-2026",
     "upessc-up-headmaster-2026",
     "uppsc-various-posts-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "semi-conductor-scl-various-post-2026",
     "supreme-court-assistant-2026",
     "railway-rrb-station-master-2026",
-    "ongc-apprentice-2026",
-    "aees-teaching-various-post-2026"
+    "ongc-apprentice-2026"
   ],
   "admit_cards": [
     "railway-rrb-alp-2026",
@@ -98,8 +98,8 @@ window.SARKARI_SLUG_ORDER = {
     "airforce-group-y-medical-assistant-airmen-intake-02-2027"
   ],
   "syllabus": [
-    "rrb-ntpc-inter-level-07-2026",
     "rrb-ntpc-graduate-level-06-2026",
+    "rrb-ntpc-inter-level-07-2026",
     "upessc-prt-assistant-teacher-2026",
     "bpsc-school-teacher-tre-4-0-2026",
     "rrb-je-2026",
