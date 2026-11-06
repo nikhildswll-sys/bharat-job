@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-06T04:20:24.032535+00:00",
+  "updated_at": "2026-11-06T06:44:53.289522+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -1545,6 +1545,81 @@
       "category_tags": "it entry",
       "official_apply_url": "https://www.coforge.com/careers",
       "added_at": "2026-11-06 04:19:52"
+    },
+    "mphasis-associate-software-engineer-infra-2026.html": {
+      "slug": "mphasis-associate-software-engineer-infra-2026.html",
+      "title": "Mphasis Associate Software Engineer (Applications & Infrastructure) 2026",
+      "company": "Mphasis Limited",
+      "short_title": "Associate Software Engineer",
+      "vacancies": "2,800+ Posts",
+      "salary_range": "Rs 3.50 - 5.00 Lakhs Per Annum",
+      "in_hand": "Rs 25,000 - 36,000 / Month",
+      "job_type": "Full-Time Corporate",
+      "location": "Bengaluru, Pune, Chennai, Mumbai, Hyderabad",
+      "qualification": "B.E. / B.Tech (All Branches) / MCA with 55% or above",
+      "category_tags": "it entry",
+      "official_apply_url": "https://www.mphasis.com/home/careers.html",
+      "added_at": "2026-11-06 06:44:44"
+    },
+    "persistent-software-developer-cloud-ai-2026.html": {
+      "slug": "persistent-software-developer-cloud-ai-2026.html",
+      "title": "Persistent Systems Software Developer Fresher (Cloud & AI) 2026",
+      "company": "Persistent Systems Limited",
+      "short_title": "Software Developer Trainee",
+      "vacancies": "2,000+ Posts",
+      "salary_range": "Rs 4.50 - 7.00 Lakhs Per Annum",
+      "in_hand": "Rs 32,000 - 48,000 / Month",
+      "job_type": "Full-Time Corporate",
+      "location": "Pune, Bengaluru, Hyderabad, Nagpur, Goa",
+      "qualification": "B.E. / B.Tech / M.Tech in CS/IT/ECE or MCA with 60%+",
+      "category_tags": "it entry",
+      "official_apply_url": "https://www.persistent.com/careers/",
+      "added_at": "2026-11-06 06:44:44"
+    },
+    "dxc-technology-associate-system-analyst-2026.html": {
+      "slug": "dxc-technology-associate-system-analyst-2026.html",
+      "title": "DXC Technology Associate Professional System Analyst 2026 Recruitment",
+      "company": "DXC Technology India Pvt Ltd",
+      "short_title": "Associate System Analyst",
+      "vacancies": "3,400+ Posts",
+      "salary_range": "Rs 3.60 - 5.00 Lakhs Per Annum",
+      "in_hand": "Rs 26,000 - 36,000 / Month",
+      "job_type": "Full-Time Corporate / Hybrid",
+      "location": "Bengaluru, Chennai, Hyderabad, Noida, Mumbai",
+      "qualification": "B.E. / B.Tech / MCA / B.Sc (CS/IT) / BCA with 60% aggregate",
+      "category_tags": "it entry",
+      "official_apply_url": "https://dxc.com/careers",
+      "added_at": "2026-11-06 06:44:44"
+    },
+    "bharatpe-merchant-onboarding-qr-sales-2026.html": {
+      "slug": "bharatpe-merchant-onboarding-qr-sales-2026.html",
+      "title": "BharatPe Merchant Onboarding & QR Field Sales Executive 2026",
+      "company": "Resilient Innovations Pvt Ltd (BharatPe)",
+      "short_title": "Field Sales Executive",
+      "vacancies": "3,500+ Posts",
+      "salary_range": "Rs 2.40 - 3.80 Lakhs Per Annum",
+      "in_hand": "Rs 19,000 - 28,000 / Month + High Per-Merchant Incentives",
+      "job_type": "Full-Time Field Sales",
+      "location": "PAN India (All Major Commercial Markets, Tier-1, 2 & 3 Cities)",
+      "qualification": "10th Pass / 12th Pass / Graduate (Any Stream)",
+      "category_tags": "entry",
+      "official_apply_url": "https://bharatpe.com/careers",
+      "added_at": "2026-11-06 06:44:44"
+    },
+    "razorpay-customer-support-merchant-helpdesk-2026.html": {
+      "slug": "razorpay-customer-support-merchant-helpdesk-2026.html",
+      "title": "Razorpay Customer Support Specialist (Payments & Merchant Helpdesk) 2026",
+      "company": "Razorpay Software Pvt Ltd",
+      "short_title": "Merchant Helpdesk Specialist",
+      "vacancies": "1,200+ Posts",
+      "salary_range": "Rs 3.50 - 5.50 Lakhs Per Annum",
+      "in_hand": "Rs 26,000 - 40,000 / Month",
+      "job_type": "Full-Time Corporate / Hybrid",
+      "location": "Bengaluru, Mumbai, Delhi NCR",
+      "qualification": "Any Graduate (B.Com, BBA, B.Sc, BCA, B.Tech) with good technical acumen",
+      "category_tags": "it wfh",
+      "official_apply_url": "https://razorpay.com/jobs/",
+      "added_at": "2026-11-06 06:44:44"
     }
   }
 }
