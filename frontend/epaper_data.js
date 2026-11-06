@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2362977065319673745",
+      "id": "art-top-8082733343073442261",
       "category": "Jobs & Recruitment Desk",
       "title": "Kolkata Police Recruitment 2026 Notification Out For 5893 Posts, Check Online Apply Date",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-786633066063904756",
+      "id": "art-top-6823295496018903061",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3826248779275821385",
+      "id": "art-top-5695818031482596459",
       "category": "Jobs & Recruitment Desk",
       "title": "RSSB Basic Computer Instructor Result 2026 Out at rssb.rajasthan.gov.in, Download Cut Off & Merit List PDF",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6492924556629984538",
+      "id": "art-top-3787664568356644833",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA Female Supervisor Recruitment 2026 Notification OUT For 141 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6605562641194595507",
+      "id": "art-top-5805758052412539519",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC Stenographer Recruitment 2026: Apply Online Last Date Tomorrow for 266 Vacancies, Check Direct Link Here",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6272597877202116187",
+      "id": "art-top-629253128308208102",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB NTPC Apply Online 2026, Last Date Today For Graduate Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6100691099747049759",
+      "id": "art-top-1679823908596562605",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Uttarakhand Non Teaching Recruitment 2026 - Apply Online for 21 Technician, Junior Assistant and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6376189590148978110",
+      "id": "art-edt-679085413918784452",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card Out: Know How To Download, Check Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7862596953977256766",
+      "id": "art-edt-2165547907981039435",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card released by IIM Indore, exam on Nov 29",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CAT 2026 admit card released by IIM Indore, exam on Nov 29. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: India Today",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-8586318227301274797",
+      "id": "art-edt-2587388945494097102",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT Admit Card 2026 Released! Direct Link to download hall ticket, exam date, timings",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4698805654979673879",
+      "id": "art-edt-3194512327664872368",
       "category": "Admit Cards & Exam Desk",
       "title": "IGNOU TEE December 2026 Admit Card OUT at Samarth Portal; Download Hall Ticket @ignou.samarth.edu.in",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IGNOU TEE December 2026 Admit Card OUT at Samarth Portal; Download Hall Ticket @ignou.samarth.edu.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-8403164987085647380",
+      "id": "art-edt-3254124451328813920",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT Admit Card 2026 released at iimcat.ac.in; check download steps and direct link here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2986285935022379681",
+      "id": "art-edt-3798549596800764599",
       "category": "Admit Cards & Exam Desk",
       "title": "CG SAGES Admit Card 2026 Out, Download Link, Exam Date and Latest Updates",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3834433652816629478",
+      "id": "art-eco-5275738393144579517",
       "category": "Economy & Industry Hiring",
       "title": "Automation has boosted employment, hiring of low-skilled workers in India, says ABB chief",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1227036413422293996",
+      "id": "art-eco-9176972921214157719",
       "category": "Economy & Industry Hiring",
       "title": "India's Organised Manufacturing Employment Rises 30% To 21 Million In Four Years",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4063289135547938683",
+      "id": "art-eco-3992985239147644471",
       "category": "Economy & Industry Hiring",
       "title": "ServiceNow cuts jobs in US, UK, India in AI restructuring",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5330698047468590357",
+      "id": "art-eco-7687277632089858624",
       "category": "Economy & Industry Hiring",
       "title": "MSME Ministry, Samsung India join hands to boost skill development, create jobs for youth",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1742859868711008614",
+      "id": "art-eco-1762351097646830017",
       "category": "Economy & Industry Hiring",
       "title": "Nora Fatehi tells Delhi Court she's in India on T-Series employment visa amid Sukesh Chandrashekhar case",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4606391838399614537",
+      "id": "art-eco-5854691327350899351",
       "category": "Economy & Industry Hiring",
       "title": "7 in 10 Indians eye job switch in 2027, half want 31%+ hikes: Survey",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5485796547473546276",
+      "id": "art-gov-6462596409996137936",
       "category": "Governance & Schemes Desk",
       "title": "AP Govt Clarifies Migration Certificate Rule: Telangana Candidates Can Apply Without It for AP Jobs",
       "tag": "CONFIRMED",
@@ -493,19 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2742395842179447643",
+      "id": "art-gov-8604192022839458004",
       "category": "Governance & Schemes Desk",
-      "title": "UPESSC revises assistant teacher 2026 eligibility, relaxes graduation marks rule for pre-2011 B.Ed candidates",
+      "title": "UPSC IAS 2026 - Mains Exam Admit card Out, Exam Date",
       "tag": "CONFIRMED",
       "sources": "Careers360",
-      "body": "UPESSC revises assistant teacher 2026 eligibility, relaxes graduation marks rule for pre-2011 B.Ed candidates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "UPSC IAS 2026 - Mains Exam Admit card Out, Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Careers360",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-4384556871245221959",
+      "id": "art-gov-7178881487987251443",
       "category": "Governance & Schemes Desk",
       "title": "7,268 Vacancies Announced: Odisha Police Constable Recruitment 2026",
       "tag": "CONFIRMED",
@@ -517,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4779489779949706379",
-      "category": "Governance & Schemes Desk",
-      "title": "How to Apply for HPRCA PGT Teacher Recruitment 2026",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "How to Apply for HPRCA PGT Teacher Recruitment 2026. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8832771223611013267",
+      "id": "art-gov-5607650925553559209",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -541,15 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8939438630770090861",
+      "id": "art-gov-8087314717873279129",
       "category": "Governance & Schemes Desk",
-      "title": "UPSC IAS 2026 - Mains Exam Admit card Out, Exam Date",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "UPSC IAS 2026 - Mains Exam Admit card Out, Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Careers360",
+        "Source: Adda247",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5598109055836133925",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 11 hours ago"
       ]
     }
   ]
