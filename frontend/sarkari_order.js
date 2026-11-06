@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "sbi-clerk-backlog-2026"
   ],
   "results": [
+    "bpsc-71th-2026",
     "rajasthan-set-2026",
     "haryana-htet-2025",
     "upsc-civil-services-ias-ifs-2026",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-driver-2026",
     "rpsc-2nd-grade-teacher-2025",
     "uppsc-lt-grade-assistant-teacher-2026",
-    "bpsc-aso-mains-2026",
-    "upsc-cds-2-2026"
+    "bpsc-aso-mains-2026"
   ],
   "answer_keys": [
     "rajasthan-set-2026",
