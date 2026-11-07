@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7384965270398419115",
+      "id": "art-top-4433643336750516867",
       "category": "Jobs & Recruitment Desk",
       "title": "Kolkata Police Recruitment 2026 Notification Out For 5893 Posts, Check Online Apply Date",
       "tag": "CONFIRMED",
@@ -259,20 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7069770062876486484",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 10 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-110337361522803334",
+      "id": "art-top-8323119798529937225",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +272,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6446872765635170604",
+      "id": "art-top-280271973776884729",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 10 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4339493824813000920",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Bihar Librarian SLET Dummy Admit Card 2026 Out, पुस्तकालय अध्यक्ष पात्रता ​​एडमिट कार्ड डाउनलोड करें",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar Librarian SLET Dummy Admit Card 2026 Out, पुस्तकालय अध्यक्ष पात्रता ​​एडमिट कार्ड डाउनलोड करें. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5307400428743327318",
       "category": "Jobs & Recruitment Desk",
       "title": "CG Group 2 Recruitment 2026 Notification OUT: Apply Online for 1710 Posts; Check Eligibility and Other Details",
       "tag": "CONFIRMED",
@@ -298,20 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4419415745326680194",
+      "id": "art-top-7981918895887316616",
       "category": "Jobs & Recruitment Desk",
-      "title": "Assam Chief Minister’s Fellow Recruitment 2026, Apply Online for 256 Posts",
+      "title": "Supreme Court JCA Recruitment 2026: Apply Online Begins for Junior Court Attendant Posts, Check Direct Link Here",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Assam Chief Minister’s Fellow Recruitment 2026, Apply Online for 256 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Jagran Josh",
+      "body": "Supreme Court JCA Recruitment 2026: Apply Online Begins for Junior Court Attendant Posts, Check Direct Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
+        "Source: Jagran Josh",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1930188656082516513",
+      "id": "art-top-9147306814728374983",
       "category": "Jobs & Recruitment Desk",
       "title": "Odisha Police Constable Apply Online 2026 Link Active at ousssc.odisha.gov.in for 7268 Constable Posts",
       "tag": "CONFIRMED",
@@ -319,25 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Odisha Police Constable Apply Online 2026 Link Active at ousssc.odisha.gov.in for 7268 Constable Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 1 minute ago",
+        "Reported: 11 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6367778703282483377",
-      "category": "Jobs & Recruitment Desk",
-      "title": "WBPSC Stenographer Recruitment 2026: Apply Online Last Date Tomorrow for 266 Vacancies, Check Direct Link Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "WBPSC Stenographer Recruitment 2026: Apply Online Last Date Tomorrow for 266 Vacancies, Check Direct Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 21 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-149651846362238882",
+      "id": "art-edt-3949937676441865369",
       "category": "Admit Cards & Exam Desk",
       "title": "IGNOU TEE December 2026 admit card released at Samarth Portal; check hall ticket download link and exam i",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3572103715071068043",
+      "id": "art-edt-1937813533957198799",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card Out: Know How To Download, Check Exam Details",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CAT 2026 Admit Card Out: Know How To Download, Check Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 17 hours ago"
+        "Published: 18 hours ago"
       ]
     },
     {
-      "id": "art-edt-4930035229695282913",
+      "id": "art-edt-1145261011526565579",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card Download Link Activated @iimcat.ac.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6505191348569422583",
+      "id": "art-edt-199430029229467829",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 admit card released by IIM Indore, exam on Nov 29",
       "tag": "REPORTED",
@@ -385,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3180082238240038178",
+      "id": "art-edt-8758452906174135895",
+      "category": "Admit Cards & Exam Desk",
+      "title": "TGPSC Deputy Educational Officer Hall Ticket 2026 Out, Download Headmaster Grade 1 Admit Card PDF",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "TGPSC Deputy Educational Officer Hall Ticket 2026 Out, Download Headmaster Grade 1 Admit Card PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2837225791388517737",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT Admit Card 2026 Released! Direct Link to download hall ticket, exam date, timings",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4813009542838486987",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CAT Admit Card 2026 released at iimcat.ac.in; check download steps and direct link here",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "CAT Admit Card 2026 released at iimcat.ac.in; check download steps and direct link here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8282905540648433418",
+      "id": "art-eco-3216537465016444865",
       "category": "Economy & Industry Hiring",
       "title": "Automation has boosted employment, hiring of low-skilled workers in India, says ABB chief",
       "tag": "REPORTED",
@@ -421,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1542451327713065886",
+      "id": "art-eco-2712846581420981599",
+      "category": "Economy & Industry Hiring",
+      "title": "Govt releases ‘Women and Men in India 2025’ report’, highlights progress in education, jobs and health",
+      "tag": "REPORTED",
+      "sources": "DD News",
+      "body": "Govt releases ‘Women and Men in India 2025’ report’, highlights progress in education, jobs and health. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: DD News",
+        "Timeline: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5646200595781480037",
       "category": "Economy & Industry Hiring",
       "title": "OBC creamy layer row: SC protects past jobs, promotions but leaves pending cases open",
       "tag": "REPORTED",
@@ -429,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OBC creamy layer row: SC protects past jobs, promotions but leaves pending cases open. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 19 hours ago"
+        "Timeline: 20 hours ago"
       ]
     },
     {
-      "id": "art-eco-8353493579142558366",
+      "id": "art-eco-4436595577186649846",
       "category": "Economy & Industry Hiring",
       "title": "7 in 10 Indians eye job switch in 2027, half want 31%+ hikes: Survey",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1686921674416280460",
+      "id": "art-eco-9192482800889134421",
       "category": "Economy & Industry Hiring",
       "title": "ServiceNow layoffs hit UK, US and India as company restructures workforce - People Matters",
       "tag": "REPORTED",
@@ -453,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ServiceNow layoffs hit UK, US and India as company restructures workforce - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
-        "Timeline: 22 hours ago"
+        "Timeline: 23 hours ago"
       ]
     },
     {
-      "id": "art-eco-2106371531116755587",
+      "id": "art-eco-5246553878965584362",
       "category": "Economy & Industry Hiring",
       "title": "India Inc lights up Diwali with longer weekends, flexible work and extra pay for festive shifts",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7759298295160485121",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Organised Manufacturing Employment Rises 30% To 21 Million In Four Years",
-      "tag": "REPORTED",
-      "sources": "KNN India",
-      "body": "India's Organised Manufacturing Employment Rises 30% To 21 Million In Four Years. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: KNN India",
-        "Timeline: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5763491701299376318",
+      "id": "art-gov-2992003411535822505",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 5 hours ago"
+        "Update: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-822980597996278446",
+      "id": "art-gov-7787871662469006528",
       "category": "Governance & Schemes Desk",
       "title": "NEWS RECEIVED FROM PB BJP PRINT MEDIA AT CHANDIGARH",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7107137422005496388",
+      "id": "art-gov-4559984599147307228",
       "category": "Governance & Schemes Desk",
       "title": "7,268 Vacancies Announced: Odisha Police Constable Recruitment 2026",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8844918910945086113",
+      "id": "art-gov-3120965713652901376",
       "category": "Governance & Schemes Desk",
       "title": "Health and care sector latest developments",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Health and care sector latest developments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The NHS Alliance",
-        "Update: 1 hour ago"
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-928173454775681259",
+      "id": "art-gov-898799294682454575",
       "category": "Governance & Schemes Desk",
       "title": "How to Apply for HPRCA PGT Teacher Recruitment 2026",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9140341419699944507",
+      "id": "art-gov-6937114855310366492",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB Class IV MTS Online Form 2026, Here is How to Apply",
       "tag": "CONFIRMED",
