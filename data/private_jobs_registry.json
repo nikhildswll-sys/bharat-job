@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-07T18:05:20.818476+00:00",
+  "updated_at": "2026-11-07T18:08:12.355810+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2055,6 +2055,36 @@
       "category_tags": "wfh entry bpo",
       "official_apply_url": "https://www.tatacapital.com/careers.html",
       "added_at": "2026-11-07 18:05:16"
+    },
+    "yes-bank-personal-banker-customer-service-2026.html": {
+      "slug": "yes-bank-personal-banker-customer-service-2026.html",
+      "title": "Yes Bank Personal Banker & Customer Service Officer 2026 Recruitment",
+      "company": "Yes Bank Limited",
+      "short_title": "Yes Bank Personal Banker & Customer Service Officer",
+      "vacancies": "1,200+ Posts",
+      "salary_range": "Rs 2.80 - 4.20 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 21,000 - 29,000 / Month + Performance Incentives",
+      "job_type": "Full Time - Branch Banking",
+      "location": "PAN India (Mumbai, Maharashtra)",
+      "qualification": "Any Bachelor's Degree (BA, B.Com, B.Sc, BBA, BBM) with minimum 50% marks",
+      "category_tags": "bank entry finance",
+      "official_apply_url": "https://www.yesbank.in/about-us/careers",
+      "added_at": "2026-11-07 18:08:01"
+    },
+    "sutherland-dark-store-warehouse-associate-2026.html": {
+      "slug": "sutherland-dark-store-warehouse-associate-2026.html",
+      "title": "Sutherland Dark Store & Fulfillment Warehouse Associate 2026 Recruitment",
+      "company": "Sutherland Global Services India Private Limited",
+      "short_title": "Sutherland Dark Store & Fulfillment Warehouse Associate",
+      "vacancies": "3,000+ Openings",
+      "salary_range": "Rs 2.10 - 3.20 Lakhs Per Annum",
+      "in_hand": "Rs 16,500 - 24,000 / Month + Attendance Bonus + Overtime Pay",
+      "job_type": "Full Time - 8 Hour Shifts (Rotating)",
+      "location": "PAN India (Chennai / Hyderabad / Kochi / Mumbai)",
+      "qualification": "10th Pass / 12th Pass / ITI or Any Diploma",
+      "category_tags": "entry ops logistics",
+      "official_apply_url": "https://www.sutherlandglobal.com/careers",
+      "added_at": "2026-11-07 18:08:01"
     }
   }
 }
