@@ -1,6 +1,6 @@
 {
-  "updated_at": "07 November 2026, 06:41 PM",
-  "total_count": 167,
+  "updated_at": "07 November 2026, 06:51 PM",
+  "total_count": 162,
   "categories": {
     "top_news": [
       {
@@ -10,14 +10,6 @@
         "time_ago": "7 hours ago",
         "category": "top_news",
         "image": "assets/logo-police.png"
-      },
-      {
-        "title": "Odisha Police Constable Apply Online 2026 Link Active at ousssc.odisha.gov.in for 7268 Constable Posts",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDRfU0VSb21WdkJoVkJVOXByRXRYZlpBaDNCUEh2QWlsRXNzTzdPZXRtVGR2bnYweGYtMldZNGZSSERrczJ5UEFhdEVBdnNiT19ITVd4R29rdHV6ZHYzUnYxd0dUOE5pUlNrZGN6bnRJc0oxcjZKQUVhYXczVm83ZUhZZjdJQQ?oc=5",
-        "time_ago": "1 hour ago",
-        "category": "top_news",
-        "image": "assets/logo-ssc.png"
       },
       {
         "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
@@ -60,20 +52,28 @@
         "image": "assets/logo-railway.png"
       },
       {
-        "title": "CG Group 2 Recruitment 2026 Notification OUT: Apply Online for 1710 Posts; Check Eligibility and Other Details",
-        "source": "Jagran Josh",
-        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWEIzb0QxcUt4cWlYQndFbzZZaG9WczBGR04wVWkzMDVZMGV6cVdDekhObGJMR0hTS2VLN3Y0RW11ZmQ4VGJwT1B0WGVkSDhoREliaDdNRS1sUHZWclJtck9pYWFhM0RsRGp1NmNKOFpWZzkxWWVXRktmS2QtU1JWMUVpeVlwdTY5Tjl6b3l5RVp5WHNLR2FVWElNOHZyM0FkbnltN3ZxelpaNUJ0TUVVam1oeDN2Y25BbWk2S0l1TmpaNHloVE9hXzRkTERQZFJjclJ4ZnRiTzhOZzhpNUlvdDFtUmJRSHJpMWMwOUJObDQxdUVySGRlRVhGQU1tekw4RnfSAYICQVVfeXFMUFhCM29EMXFLeHFpWEJ3RW82WWhvVnMwRkdOMFVpMzA1WTBlenFXQ3pITmxiTEdIU0tlSzd2NEVtdWZkOFRicE9QdFhlZEg4aERJYmg3TUUtbFB2VnJSbXJPaWFhYTNEbERqdTZjSjhaVmc5MVllV0ZLZktkLVNSVjFFaXlZcHU2OU45em95eUVaeVhzS0dhVVhJTTh2cjNBZG55bTd2cXpaWjVCdE1FVWptaHgzdmNuQW1pNktJdU5qWjR5aFRPYV80ZExEUGRSY3JSeGZ0Yk84Tmc4aTVJb3QxbVJiUUhyaTFjMDlCTmw0MXVFckhkZUVYRkFNbXpMOEZ3?oc=5",
-        "time_ago": "15 hours ago",
-        "category": "top_news",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
         "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oUy1xMDJyck80QXdPWl9RaDVYSWRsVV9BbjRXd254bUk5NFlOTHdjN2dCcDgwMmpoNFFZWUg2bjcxVTg3aWFaaFpKd21ld3NEX3lLbnNIUlZwSUV5NERtRmFpYkxpVEZyTjhfVmtybGJ6OG9TYzNQbVlrb2Q?oc=5",
         "time_ago": "11 hours ago",
         "category": "top_news",
         "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "CG Group 2 Recruitment 2026 Notification OUT: Apply Online for 1710 Posts; Check Eligibility and Other Details",
+        "source": "Jagran Josh",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWEIzb0QxcUt4cWlYQndFbzZZaG9WczBGR04wVWkzMDVZMGV6cVdDekhObGJMR0hTS2VLN3Y0RW11ZmQ4VGJwT1B0WGVkSDhoREliaDdNRS1sUHZWclJtck9pYWFhM0RsRGp1NmNKOFpWZzkxWWVXRktmS2QtU1JWMUVpeVlwdTY5Tjl6b3l5RVp5WHNLR2FVWElNOHZyM0FkbnltN3ZxelpaNUJ0TUVVam1oeDN2Y25BbWk2S0l1TmpaNHloVE9hXzRkTERQZFJjclJ4ZnRiTzhOZzhpNUlvdDFtUmJRSHJpMWMwOUJObDQxdUVySGRlRVhGQU1tekw4RnfSAYICQVVfeXFMUFhCM29EMXFLeHFpWEJ3RW82WWhvVnMwRkdOMFVpMzA1WTBlenFXQ3pITmxiTEdIU0tlSzd2NEVtdWZkOFRicE9QdFhlZEg4aERJYmg3TUUtbFB2VnJSbXJPaWFhYTNEbERqdTZjSjhaVmc5MVllV0ZLZktkLVNSVjFFaXlZcHU2OU45em95eUVaeVhzS0dhVVhJTTh2cjNBZG55bTd2cXpaWjVCdE1FVWptaHgzdmNuQW1pNktJdU5qWjR5aFRPYV80ZExEUGRSY3JSeGZ0Yk84Tmc4aTVJb3QxbVJiUUhyaTFjMDlCTmw0MXVFckhkZUVYRkFNbXpMOEZ3?oc=5",
+        "time_ago": "16 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "Odisha Police Constable Apply Online 2026 Link Active at ousssc.odisha.gov.in for 7268 Constable Posts",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDRfU0VSb21WdkJoVkJVOXByRXRYZlpBaDNCUEh2QWlsRXNzTzdPZXRtVGR2bnYweGYtMldZNGZSSERrczJ5UEFhdEVBdnNiT19ITVd4R29rdHV6ZHYzUnYxd0dUOE5pUlNrZGN6bnRJc0oxcjZKQUVhYXczVm83ZUhZZjdJQQ?oc=5",
+        "time_ago": "1 hour ago",
+        "category": "top_news",
+        "image": "assets/logo-ssc.png"
       },
       {
         "title": "Supreme Court JCA Recruitment 2026: Apply Online Begins for Junior Court Attendant Posts, Check Direct Link Here",
@@ -167,7 +167,7 @@
         "title": "UIIC Assistant Salary 2026, Check in-hand Salary, Pay Scale, Perks and Promotion",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOR191M0tVU2E5cERYZnBJamZ6MTJCVWF1WDNzOVlMUkhqcmtGT3NFQkhQX2kzdDJEd0FITW5KNzJjUWRkMzJtMFNuSGdlaHhDc1RESVhhS0xNSHdaczZ3UQ?oc=5",
-        "time_ago": "8 hours ago",
+        "time_ago": "9 hours ago",
         "category": "top_news",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -199,7 +199,7 @@
         "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026 Notification Out For 05 Posts, Apply Online Starts",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMklDd2JJLXppRHBiSENWMnZFNzBTR2JqTzNqZXhPQ0ROUnFCOGlveWU1UTJyMUhzRVJONjZMQmdjclMtOHNCdGpTcGZtRkpYaDc1N1JVMGFfRy1TLWxNdHBQT1lGcVYtU1ZxbWp3MndGbklvdk5wNmI2MUhsM2c1eHVNSlRXZWxqQmtVOTdKSUVRRlU?oc=5",
-        "time_ago": "6 hours ago",
+        "time_ago": "7 hours ago",
         "category": "top_news",
         "image": "assets/logo-upsc.png"
       },
@@ -210,14 +210,6 @@
         "time_ago": "5 hours ago",
         "category": "top_news",
         "image": "assets/logo-ibps.png"
-      },
-      {
-        "title": "Telangana ASO Notification 2026 Out For 102 Posts, Apply Online, Eligibility, Salary",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IRjdXa0tEUmJRU2xNdnd1Wm9ZTm50TVZFTHp5T204cllVOGwxSXNUSmJYc1ZralF0NFFHY1JoN2h5REpHM1RSQjFUcC1HMnRQMWFLQ1l3dUdQWW8wYzJyQ2RoRVY?oc=5",
-        "time_ago": "Yesterday",
-        "category": "top_news",
-        "image": "assets/parliament-hero-opt.jpg"
       }
     ],
     "editorial": [
@@ -281,7 +273,7 @@
         "title": "CAT 2026 Admit Card Released: Direct Link to Download Hall Ticket",
         "source": "Sakshi Education",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbkVub1BvcWJvZGdSR0FDSjZqNzJCWVN3ZzRsc01Bckg1T0xncmVsSWRneUREbkJocTdzS296MjRUY2E3OTJqd0hRVFhlMzhHb2t1NXZKMnJDdG1HdjZvaktuMDlESWlFLVFlZTQ1Y2Q3NThfdTdQQ0ZhNnJTZmtrckE1cjNnT09RWHpSbFZ3cXpXaXk2X3FqbE1rbEhNLVJwcmRxaUZXUFRSVFFaUmNfSnllbU1qYkN1OEEw?oc=5",
-        "time_ago": "11 hours ago",
+        "time_ago": "12 hours ago",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -590,14 +582,6 @@
         "image": "assets/logo-upsc.png"
       },
       {
-        "title": "Candidates Who “Appeared” in Graduation at Prelims: Upload Proof of Passing or Face Cancellation",
-        "source": "PW",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12NjQ2Z2MtV3lhWkx1MHFIbThBT09kVVN4Q0lHd1AwR3RoR3RVSU91ZjFpaElRN2JmNFdPMzBJVk45bFBRUGFNZzVCZVZGU05OS3BoTVZqWnhReXdjQXpmWjNGN2o1ekdjdGVOeFFYbXJZUQ?oc=5",
-        "time_ago": "Yesterday",
-        "category": "editorial",
-        "image": "assets/logo-upsc.png"
-      },
-      {
         "title": "DAF-II vs Attestation Form vs TA Form, A Comparison Explainer",
         "source": "PW",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wdVVzSl9TeDVuZm5yLUtvODhYbmJIeUpBZGtUVnluZDlrUzVmM3pMZm01Qmgwb3NsZHpCVjJPTGo5VnpOeV9jN3doY0MtN1NPZ3pwOVZUZG9RUGhfS2tPampGdDg0cGxNWEtNd1hMMGNOcXhHS2F3?oc=5",
@@ -611,7 +595,7 @@
         "title": "Counted Out: What India's Youth Unemployment Rate Misses",
         "source": "orfonline.org",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYVVWMVNEVmdsQmlqRG12cUNxUFBGbzAxN19VZmxaaUdBR3FZTGdNUHFFcU9pZHdQakNIWldjakg4cXVsZHpHcXZHT29BSExnWWVzLW5YS1lDUjRnWVpxclhIM0J5V0NDdFE1Vkxyb1ZuRXF5bVctQm1oaWtvamF5U1JXU2dkSS1Zb2JSOXo5c1I4ZUsyUVhwbElR?oc=5",
-        "time_ago": "10 hours ago",
+        "time_ago": "11 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -635,7 +619,7 @@
         "title": "Ahead Of Diwali, UP Hikes Dearness Allowance By 5% For Government Employees",
         "source": "NDTV",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3lLaTNKWUF4el9UOXFrcVJJVFVjUU9XdXVMUnp5cFc3WkFfcDhvb29ZWW90UHBLU2Nqei1WbGlrYkU5N0E2NnpDWHh2TEpWQ3NuTzBvVHFQb2YyWDFnck9rZkIwNEZzTXpwN3ZNcFF6SmRnZDZ1WXRlRkZER1p3WFVYN2RMeFp1NVVmT0ZTcl9Za1ptOGNKMFZhUlJDdmRTYkNZTGowaXl4ZldDZnRMS1Z1WWHSAbwBQVVfeXFMTThjeE1zYzdsUHI2SW5ncC0zZ0RkWnA2N20zalplNUYyWlZjLTVtc3dfX2pud3lYX0Y2bjBCbmg4T3F6YnNlVUVPbl9HV2xGOXhLank5WFBWN3lEWkx1RFZHMUZuVHZha01pRHFobVZMNnludFZxZEdLYlQtbXB1d2dwNktKUFpyY1E3alZqQlo3SERWV3V4V2cxbE5QNHRDb1NzbUpma3BXT3IwN1pDWTY3SEdoOGc0X040N2Y?oc=5",
-        "time_ago": "4 hours ago",
+        "time_ago": "5 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -675,7 +659,7 @@
         "title": "DA hike: Diwali bonanza for UP govt employees, 63% raise announced; revised rates effective from July 1",
         "source": "The Economic Times",
         "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPXzJoRGVzMmNmR0V5c0IxOVlxYTg0ZnNSUmVMQm5oRU5BLWtuWlduS1FjUmRoMVdyaHRydWNpdXFISHZCMG1ZUklNeDI4OFBrYUlBSHBNcGQ1czZkNGk3U1RuYzA2eHVveWdzUU1iNnR5cnNCZkdCQ1R3VmVmQ1JKNFNsX3IzUktXRG05Ry13VkQwRHExWF8tTGctRTFCa1dvX29aeWR0M2IxV2JsandJUFhYNWNUeXh0VXV4Zmg4SkpWejNGUnZEY1pMd3pBUlVoMUdWUlZEOHNjQ1F0N2l0VDdrVklQTUJnWGZNVGtKRmZCaUEteUtV0gH8AUFVX3lxTFBrOUhwTGlYTVozY0Y5SWVPeUVOMkpWSnRjTklveVIySjBkOTMxNmlTUldSWGlMZjdOazZsRkVKTk9WZnlwT09RelhDcUdvSmtlR2ktajlPMVlneGRBbU9nOWloVHZnVnhTZzd3blp5TTJlNVg3Y05MQWduaWVMZUFPa2hzVGgzZHNNcDJiWWFSNlFVLWVSMWZIZ01adl9HbS03QWFkd0xBXzBmcmN5clpCZHQyMHZWQXVrZDkzZE4xMklFeHhzMlk0eDV0UjhDaXhRS2lYMkliWVJjYlM2Nkl3Sko1THo3azFUUVA4RTMtYlkzMFZRcFc1ajN6cw?oc=5",
-        "time_ago": "7 hours ago",
+        "time_ago": "8 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -1026,14 +1010,6 @@
         "image": "assets/logo-upsc.png"
       },
       {
-        "title": "Health and care sector latest developments",
-        "source": "The NHS Alliance",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWk4zWmpSM2JfSUxoeXRpRGlGLTc1czM5T3NwWHY0U3RCTDBMYlpqMDlwYk9nWjM5dy1wQlY1TXJQcVBWSnB3UzR2cXVvT1BjbXJLUEszVkpxMHZpd3hqTUJiRUxRY2QzSmVxMVR1S0lGeURKZzFpZW9YbklWaVJlRElfXy1WMkk?oc=5",
-        "time_ago": "14 hours ago",
-        "category": "government",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
         "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Kc0NsQ1BweTl5S093eGJRN2dHYk11NnNqOTZLWHpmQWlzNmt4TzZISEhCT1pQeDJnd3BBME84Y3FkeDloU2xCT3kzcFM3N2prTkVJT1pVZF9hRlEzdXVqNmFNdUxQdXlNS1REMG0xancyeHNtaDZEWkpvcw?oc=5",
@@ -1045,7 +1021,7 @@
         "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa2VpZ3phT1lqSk12dWN4dGtZSVJEQ1JoT1NLSkhPRDVRanBNSVZPNDFWTW42eGZwb2VocUh6WnB2OWtORWRPTUF2Tng5TUdkNXNFOEMzOEIxOHZaWFFKWThkZlpzcTc5SXBPVGNzcW1LYUdYdlFsNnBYSmk5SVhGMmFRaw?oc=5",
-        "time_ago": "8 hours ago",
+        "time_ago": "9 hours ago",
         "category": "government",
         "image": "assets/logo-ssc.png"
       },
@@ -1122,14 +1098,6 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
-        "title": "CGSSB Recruitment 2026 – Apply Online for 1703 Assistant, Stenographer and More Posts",
-        "source": "FreeJobAlert.Com",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc0FNTUlGU0g1a0ZaQ0JTWkY0M0N0VGNyTnkxNWN6SFFGNVUwZUhkQ0FtMWtPajZFQnJHWlZVd0k1bnYwckVObDF0Qk0xWjFwSGRrMkNLazNJbkRfOGtGTVl2T3VQeUtTOGhydDFCaEc4UGpHTXA1S0FiRFN2c1NpUk5EcU01eFlGVVh4QURGMEtxcUJueHRDcFZJZw?oc=5",
-        "time_ago": "Yesterday",
-        "category": "government",
-        "image": "assets/logo-ssc.png"
-      },
-      {
         "title": "IOCL Apprentice Recruitment 2026 – Apply Online for 500 Technician Apprentice, Trade Apprentice and More Posts",
         "source": "FreeJobAlert.Com",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVEdVX1hXVmEwanlUOElrSkluREJ6UDNRemhsWHRxVXdWeXB0cFI2UDFEZC1KU1JveEJEQW5oTVpxREN4STBUbV8wemxLOERwWDRKaGVFdWgtZG1fdjU5MHV0Y25waVpyVjNXb2RySDhzTkZIdWhsTUhOaFFPRmlWb1hacW0?oc=5",
@@ -1141,7 +1109,7 @@
         "title": "Pulwama Admin Launches SSS Campaign at Shar Shali, Pampore",
         "source": "Kashmir Convener",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOME15OWhPSjZxWmpReTlNd1UtQkQ1bHdhTVROSjdaRHJldllkdDA3WnRYNWhVSldkZFFtTDNRbGUyTWpjWGtWNjRGXzAzeVVyaFFGZGgtbE9acVpsYVhjQ09YZV85R1oxMERyV3VoRW45ZkVBTUkzUzB6R3NPcXNNMG5Sb0Q2eGNTT0tBWGQ4OA?oc=5",
-        "time_ago": "38 minutes ago",
+        "time_ago": "48 minutes ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -1234,14 +1202,6 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
-        "title": "Meghalaya Nuggets",
-        "source": "The Shillong Times",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HczVEYXJLb3RLWWVTWnVVd29GUlVqc09nYmdBRi1sTGozcXRRZHZJZENCN3pFVTdRc2YxbC1HX0ZRbGdEQV9mdnhnNUU2NFhJZXU1czRRQWt0aDlHd3V5U3k2TFJHd3EyQnIxSk9qMA?oc=5",
-        "time_ago": "Yesterday",
-        "category": "government",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
         "title": "Odisha CM Majhi launches Rs 1,292 crore projects in Keonjhar district",
         "source": "The New Indian Express",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYWQzRXdqTEg3MUtvU3hLV1prb1ZTX0xjVXdUS1FRZkRwZm9mbGhxb2gtdy1OWVQzVHNDdDVvNlhTdjNSRkdtM0dEaEs0NkZwREZ5a3Y2SlVVal9aM1NLMDUwQUNzRlFYUFdMcW9oeFdrR29pNVlsMVVLcmV0WGZMRE53LTZIaVdoVmFpeW1kaHUwdVNELXEwR0prOHZ5QVdwbWNDNjNQTGFuU2dfVHhBWmw5em5nc215dXN1SGJwQnN3MVY0WkHSAdMBQVVfeXFMTmppOElXVE1ZbjUwZllWaEdyem9ZSmc1eXE4NGVvaG9Bd0hJMFJMc2hPV2VqZnd1QVVYM1RUUUtaZjd3dnpqUGJ0c05JWm9RTFY4aXBoOTJZWXhEbjZ0UHVJV3QxQzl5dmY2NnpfQTdFcU42bEtKckZTR1V5eWtOck9UNC0wT1Yxc1JNMlpwMGpqSTVxNXhxRGFTV0oxQkJMME5lYXVYcjBBNkhia2lIV3ItWU5mdFl5T05PX2FIeWVpc2FycEFUclV6aExuMmN4M3JCQQ?oc=5",
@@ -1282,17 +1242,17 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
-        "title": "Keralam aiming for Rs 28 lakh crore economy by 2032",
-        "source": "The New Indian Express",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEw4R0xzZklMRzBFSHQtRmJqQVBkWGNuVkx6Zms5dHJ4V2g2THJqVVEzMUh1NER4WV9xT0F3SFBndEZUYnpsMEFGdFo1NWtLWWxNVUJnc0tfRDlqX1FudXRJUzAzREVlTlktN1M1QnV3Y2tOU1JXQ2FnemU0dHdIUDZ1R2xJWWpLdGRCd2J0UUhsbG9jbkpDREpoRE5uaE5BTGNBYUlld0V2NTRBRXA40gG8AUFVX3lxTE9HdjJIc3gySHhwZ0tPUGZYUDF4bmtSWXJZRXk5Y0RxN1AzSkhQb1J4MlcxRlAxbHQxeFhQUWpCNTNLMVBrT0piajdqV3lLVmdRakpFZWlnZ2ZmTklaaUhibTR2OXhBbF9fNXJiT1lHMmRacFhRT016eGhOYXFfa0V4Vm9CQWdwaWVSNUR2anNGclJ0UUNVNVNZV3hFZDlnRkNMUTlLZUlVQkJ5WVo5RUhCTlBWelBONWs5dmpQ?oc=5",
+        "title": "Government urges councils to set targets to cut care leaver homelessness",
+        "source": "CYP Now",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcFBPNTRPVWpEVGdPUExubkl0S3lNZjdmOFJlV0xwTHh3MWdUTHFGeFd3MjVMWUduZ1hoTnNTd3FUWEFORVlET01UMlV4Zi1oUjlKLS1kVHVfd1pmbVEwVW1jTkxUWWE0OGFzX3FjY3pGUHgzQXNzSDlHUTZkUVU0QThuREtHLVJTWWYtUlNqajNIb0xQTjhBWUxXdnZobnJJTTgwSE9CalRCc2JhUjBj?oc=5",
         "time_ago": "Yesterday",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
-        "title": "Government urges councils to set targets to cut care leaver homelessness",
-        "source": "CYP Now",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcFBPNTRPVWpEVGdPUExubkl0S3lNZjdmOFJlV0xwTHh3MWdUTHFGeFd3MjVMWUduZ1hoTnNTd3FUWEFORVlET01UMlV4Zi1oUjlKLS1kVHVfd1pmbVEwVW1jTkxUWWE0OGFzX3FjY3pGUHgzQXNzSDlHUTZkUVU0QThuREtHLVJTWWYtUlNqajNIb0xQTjhBWUxXdnZobnJJTTgwSE9CalRCc2JhUjBj?oc=5",
+        "title": "Keralam aiming for Rs 28 lakh crore economy by 2032",
+        "source": "The New Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEw4R0xzZklMRzBFSHQtRmJqQVBkWGNuVkx6Zms5dHJ4V2g2THJqVVEzMUh1NER4WV9xT0F3SFBndEZUYnpsMEFGdFo1NWtLWWxNVUJnc0tfRDlqX1FudXRJUzAzREVlTlktN1M1QnV3Y2tOU1JXQ2FnemU0dHdIUDZ1R2xJWWpLdGRCd2J0UUhsbG9jbkpDREpoRE5uaE5BTGNBYUlld0V2NTRBRXA40gG8AUFVX3lxTE9HdjJIc3gySHhwZ0tPUGZYUDF4bmtSWXJZRXk5Y0RxN1AzSkhQb1J4MlcxRlAxbHQxeFhQUWpCNTNLMVBrT0piajdqV3lLVmdRakpFZWlnZ2ZmTklaaUhibTR2OXhBbF9fNXJiT1lHMmRacFhRT016eGhOYXFfa0V4Vm9CQWdwaWVSNUR2anNGclJ0UUNVNVNZV3hFZDlnRkNMUTlLZUlVQkJ5WVo5RUhCTlBWelBONWs5dmpQ?oc=5",
         "time_ago": "Yesterday",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
@@ -1357,14 +1317,6 @@
       "image": "assets/logo-police.png"
     },
     {
-      "title": "Odisha Police Constable Apply Online 2026 Link Active at ousssc.odisha.gov.in for 7268 Constable Posts",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDRfU0VSb21WdkJoVkJVOXByRXRYZlpBaDNCUEh2QWlsRXNzTzdPZXRtVGR2bnYweGYtMldZNGZSSERrczJ5UEFhdEVBdnNiT19ITVd4R29rdHV6ZHYzUnYxd0dUOE5pUlNrZGN6bnRJc0oxcjZKQUVhYXczVm83ZUhZZjdJQQ?oc=5",
-      "time_ago": "1 hour ago",
-      "category": "top_news",
-      "image": "assets/logo-ssc.png"
-    },
-    {
       "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0VllQZDJPREhiVXBoMjltNWQ5RklzUWRfNkhlSVpuMkpRNVdzeHZkd3pnZjhQdXctN1FZQ3RiMWpYdGNBS2NhNF9TOUpUX2JQQ1UxaVZXblB6bm05WC1TdXZDTXlzLUo1eFJ3Qw?oc=5",
@@ -1405,20 +1357,28 @@
       "image": "assets/logo-railway.png"
     },
     {
-      "title": "CG Group 2 Recruitment 2026 Notification OUT: Apply Online for 1710 Posts; Check Eligibility and Other Details",
-      "source": "Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWEIzb0QxcUt4cWlYQndFbzZZaG9WczBGR04wVWkzMDVZMGV6cVdDekhObGJMR0hTS2VLN3Y0RW11ZmQ4VGJwT1B0WGVkSDhoREliaDdNRS1sUHZWclJtck9pYWFhM0RsRGp1NmNKOFpWZzkxWWVXRktmS2QtU1JWMUVpeVlwdTY5Tjl6b3l5RVp5WHNLR2FVWElNOHZyM0FkbnltN3ZxelpaNUJ0TUVVam1oeDN2Y25BbWk2S0l1TmpaNHloVE9hXzRkTERQZFJjclJ4ZnRiTzhOZzhpNUlvdDFtUmJRSHJpMWMwOUJObDQxdUVySGRlRVhGQU1tekw4RnfSAYICQVVfeXFMUFhCM29EMXFLeHFpWEJ3RW82WWhvVnMwRkdOMFVpMzA1WTBlenFXQ3pITmxiTEdIU0tlSzd2NEVtdWZkOFRicE9QdFhlZEg4aERJYmg3TUUtbFB2VnJSbXJPaWFhYTNEbERqdTZjSjhaVmc5MVllV0ZLZktkLVNSVjFFaXlZcHU2OU45em95eUVaeVhzS0dhVVhJTTh2cjNBZG55bTd2cXpaWjVCdE1FVWptaHgzdmNuQW1pNktJdU5qWjR5aFRPYV80ZExEUGRSY3JSeGZ0Yk84Tmc4aTVJb3QxbVJiUUhyaTFjMDlCTmw0MXVFckhkZUVYRkFNbXpMOEZ3?oc=5",
-      "time_ago": "15 hours ago",
-      "category": "top_news",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
       "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oUy1xMDJyck80QXdPWl9RaDVYSWRsVV9BbjRXd254bUk5NFlOTHdjN2dCcDgwMmpoNFFZWUg2bjcxVTg3aWFaaFpKd21ld3NEX3lLbnNIUlZwSUV5NERtRmFpYkxpVEZyTjhfVmtybGJ6OG9TYzNQbVlrb2Q?oc=5",
       "time_ago": "11 hours ago",
       "category": "top_news",
       "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "CG Group 2 Recruitment 2026 Notification OUT: Apply Online for 1710 Posts; Check Eligibility and Other Details",
+      "source": "Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWEIzb0QxcUt4cWlYQndFbzZZaG9WczBGR04wVWkzMDVZMGV6cVdDekhObGJMR0hTS2VLN3Y0RW11ZmQ4VGJwT1B0WGVkSDhoREliaDdNRS1sUHZWclJtck9pYWFhM0RsRGp1NmNKOFpWZzkxWWVXRktmS2QtU1JWMUVpeVlwdTY5Tjl6b3l5RVp5WHNLR2FVWElNOHZyM0FkbnltN3ZxelpaNUJ0TUVVam1oeDN2Y25BbWk2S0l1TmpaNHloVE9hXzRkTERQZFJjclJ4ZnRiTzhOZzhpNUlvdDFtUmJRSHJpMWMwOUJObDQxdUVySGRlRVhGQU1tekw4RnfSAYICQVVfeXFMUFhCM29EMXFLeHFpWEJ3RW82WWhvVnMwRkdOMFVpMzA1WTBlenFXQ3pITmxiTEdIU0tlSzd2NEVtdWZkOFRicE9QdFhlZEg4aERJYmg3TUUtbFB2VnJSbXJPaWFhYTNEbERqdTZjSjhaVmc5MVllV0ZLZktkLVNSVjFFaXlZcHU2OU45em95eUVaeVhzS0dhVVhJTTh2cjNBZG55bTd2cXpaWjVCdE1FVWptaHgzdmNuQW1pNktJdU5qWjR5aFRPYV80ZExEUGRSY3JSeGZ0Yk84Tmc4aTVJb3QxbVJiUUhyaTFjMDlCTmw0MXVFckhkZUVYRkFNbXpMOEZ3?oc=5",
+      "time_ago": "16 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "Odisha Police Constable Apply Online 2026 Link Active at ousssc.odisha.gov.in for 7268 Constable Posts",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDRfU0VSb21WdkJoVkJVOXByRXRYZlpBaDNCUEh2QWlsRXNzTzdPZXRtVGR2bnYweGYtMldZNGZSSERrczJ5UEFhdEVBdnNiT19ITVd4R29rdHV6ZHYzUnYxd0dUOE5pUlNrZGN6bnRJc0oxcjZKQUVhYXczVm83ZUhZZjdJQQ?oc=5",
+      "time_ago": "1 hour ago",
+      "category": "top_news",
+      "image": "assets/logo-ssc.png"
     },
     {
       "title": "Supreme Court JCA Recruitment 2026: Apply Online Begins for Junior Court Attendant Posts, Check Direct Link Here",
@@ -1512,7 +1472,7 @@
       "title": "UIIC Assistant Salary 2026, Check in-hand Salary, Pay Scale, Perks and Promotion",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOR191M0tVU2E5cERYZnBJamZ6MTJCVWF1WDNzOVlMUkhqcmtGT3NFQkhQX2kzdDJEd0FITW5KNzJjUWRkMzJtMFNuSGdlaHhDc1RESVhhS0xNSHdaczZ3UQ?oc=5",
-      "time_ago": "8 hours ago",
+      "time_ago": "9 hours ago",
       "category": "top_news",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -1544,7 +1504,7 @@
       "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026 Notification Out For 05 Posts, Apply Online Starts",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMklDd2JJLXppRHBiSENWMnZFNzBTR2JqTzNqZXhPQ0ROUnFCOGlveWU1UTJyMUhzRVJONjZMQmdjclMtOHNCdGpTcGZtRkpYaDc1N1JVMGFfRy1TLWxNdHBQT1lGcVYtU1ZxbWp3MndGbklvdk5wNmI2MUhsM2c1eHVNSlRXZWxqQmtVOTdKSUVRRlU?oc=5",
-      "time_ago": "6 hours ago",
+      "time_ago": "7 hours ago",
       "category": "top_news",
       "image": "assets/logo-upsc.png"
     },
@@ -1555,14 +1515,6 @@
       "time_ago": "5 hours ago",
       "category": "top_news",
       "image": "assets/logo-ibps.png"
-    },
-    {
-      "title": "Telangana ASO Notification 2026 Out For 102 Posts, Apply Online, Eligibility, Salary",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IRjdXa0tEUmJRU2xNdnd1Wm9ZTm50TVZFTHp5T204cllVOGwxSXNUSmJYc1ZralF0NFFHY1JoN2h5REpHM1RSQjFUcC1HMnRQMWFLQ1l3dUdQWW8wYzJyQ2RoRVY?oc=5",
-      "time_ago": "Yesterday",
-      "category": "top_news",
-      "image": "assets/parliament-hero-opt.jpg"
     },
     {
       "title": "CAT 2026 Admit Card Released by IIM Indore; Check Download Steps, Exam Date And Hall Ticket Details",
@@ -1624,7 +1576,7 @@
       "title": "CAT 2026 Admit Card Released: Direct Link to Download Hall Ticket",
       "source": "Sakshi Education",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbkVub1BvcWJvZGdSR0FDSjZqNzJCWVN3ZzRsc01Bckg1T0xncmVsSWRneUREbkJocTdzS296MjRUY2E3OTJqd0hRVFhlMzhHb2t1NXZKMnJDdG1HdjZvaktuMDlESWlFLVFlZTQ1Y2Q3NThfdTdQQ0ZhNnJTZmtrckE1cjNnT09RWHpSbFZ3cXpXaXk2X3FqbE1rbEhNLVJwcmRxaUZXUFRSVFFaUmNfSnllbU1qYkN1OEEw?oc=5",
-      "time_ago": "11 hours ago",
+      "time_ago": "12 hours ago",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -1933,14 +1885,6 @@
       "image": "assets/logo-upsc.png"
     },
     {
-      "title": "Candidates Who “Appeared” in Graduation at Prelims: Upload Proof of Passing or Face Cancellation",
-      "source": "PW",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12NjQ2Z2MtV3lhWkx1MHFIbThBT09kVVN4Q0lHd1AwR3RoR3RVSU91ZjFpaElRN2JmNFdPMzBJVk45bFBRUGFNZzVCZVZGU05OS3BoTVZqWnhReXdjQXpmWjNGN2o1ekdjdGVOeFFYbXJZUQ?oc=5",
-      "time_ago": "Yesterday",
-      "category": "editorial",
-      "image": "assets/logo-upsc.png"
-    },
-    {
       "title": "DAF-II vs Attestation Form vs TA Form, A Comparison Explainer",
       "source": "PW",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wdVVzSl9TeDVuZm5yLUtvODhYbmJIeUpBZGtUVnluZDlrUzVmM3pMZm01Qmgwb3NsZHpCVjJPTGo5VnpOeV9jN3doY0MtN1NPZ3pwOVZUZG9RUGhfS2tPampGdDg0cGxNWEtNd1hMMGNOcXhHS2F3?oc=5",
@@ -1952,7 +1896,7 @@
       "title": "Counted Out: What India's Youth Unemployment Rate Misses",
       "source": "orfonline.org",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYVVWMVNEVmdsQmlqRG12cUNxUFBGbzAxN19VZmxaaUdBR3FZTGdNUHFFcU9pZHdQakNIWldjakg4cXVsZHpHcXZHT29BSExnWWVzLW5YS1lDUjRnWVpxclhIM0J5V0NDdFE1Vkxyb1ZuRXF5bVctQm1oaWtvamF5U1JXU2dkSS1Zb2JSOXo5c1I4ZUsyUVhwbElR?oc=5",
-      "time_ago": "10 hours ago",
+      "time_ago": "11 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -1976,7 +1920,7 @@
       "title": "Ahead Of Diwali, UP Hikes Dearness Allowance By 5% For Government Employees",
       "source": "NDTV",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3lLaTNKWUF4el9UOXFrcVJJVFVjUU9XdXVMUnp5cFc3WkFfcDhvb29ZWW90UHBLU2Nqei1WbGlrYkU5N0E2NnpDWHh2TEpWQ3NuTzBvVHFQb2YyWDFnck9rZkIwNEZzTXpwN3ZNcFF6SmRnZDZ1WXRlRkZER1p3WFVYN2RMeFp1NVVmT0ZTcl9Za1ptOGNKMFZhUlJDdmRTYkNZTGowaXl4ZldDZnRMS1Z1WWHSAbwBQVVfeXFMTThjeE1zYzdsUHI2SW5ncC0zZ0RkWnA2N20zalplNUYyWlZjLTVtc3dfX2pud3lYX0Y2bjBCbmg4T3F6YnNlVUVPbl9HV2xGOXhLank5WFBWN3lEWkx1RFZHMUZuVHZha01pRHFobVZMNnludFZxZEdLYlQtbXB1d2dwNktKUFpyY1E3alZqQlo3SERWV3V4V2cxbE5QNHRDb1NzbUpma3BXT3IwN1pDWTY3SEdoOGc0X040N2Y?oc=5",
-      "time_ago": "4 hours ago",
+      "time_ago": "5 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2016,7 +1960,7 @@
       "title": "DA hike: Diwali bonanza for UP govt employees, 63% raise announced; revised rates effective from July 1",
       "source": "The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPXzJoRGVzMmNmR0V5c0IxOVlxYTg0ZnNSUmVMQm5oRU5BLWtuWlduS1FjUmRoMVdyaHRydWNpdXFISHZCMG1ZUklNeDI4OFBrYUlBSHBNcGQ1czZkNGk3U1RuYzA2eHVveWdzUU1iNnR5cnNCZkdCQ1R3VmVmQ1JKNFNsX3IzUktXRG05Ry13VkQwRHExWF8tTGctRTFCa1dvX29aeWR0M2IxV2JsandJUFhYNWNUeXh0VXV4Zmg4SkpWejNGUnZEY1pMd3pBUlVoMUdWUlZEOHNjQ1F0N2l0VDdrVklQTUJnWGZNVGtKRmZCaUEteUtV0gH8AUFVX3lxTFBrOUhwTGlYTVozY0Y5SWVPeUVOMkpWSnRjTklveVIySjBkOTMxNmlTUldSWGlMZjdOazZsRkVKTk9WZnlwT09RelhDcUdvSmtlR2ktajlPMVlneGRBbU9nOWloVHZnVnhTZzd3blp5TTJlNVg3Y05MQWduaWVMZUFPa2hzVGgzZHNNcDJiWWFSNlFVLWVSMWZIZ01adl9HbS03QWFkd0xBXzBmcmN5clpCZHQyMHZWQXVrZDkzZE4xMklFeHhzMlk0eDV0UjhDaXhRS2lYMkliWVJjYlM2Nkl3Sko1THo3azFUUVA4RTMtYlkzMFZRcFc1ajN6cw?oc=5",
-      "time_ago": "7 hours ago",
+      "time_ago": "8 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2365,14 +2309,6 @@
       "image": "assets/logo-upsc.png"
     },
     {
-      "title": "Health and care sector latest developments",
-      "source": "The NHS Alliance",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWk4zWmpSM2JfSUxoeXRpRGlGLTc1czM5T3NwWHY0U3RCTDBMYlpqMDlwYk9nWjM5dy1wQlY1TXJQcVBWSnB3UzR2cXVvT1BjbXJLUEszVkpxMHZpd3hqTUJiRUxRY2QzSmVxMVR1S0lGeURKZzFpZW9YbklWaVJlRElfXy1WMkk?oc=5",
-      "time_ago": "14 hours ago",
-      "category": "government",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Kc0NsQ1BweTl5S093eGJRN2dHYk11NnNqOTZLWHpmQWlzNmt4TzZISEhCT1pQeDJnd3BBME84Y3FkeDloU2xCT3kzcFM3N2prTkVJT1pVZF9hRlEzdXVqNmFNdUxQdXlNS1REMG0xancyeHNtaDZEWkpvcw?oc=5",
@@ -2384,7 +2320,7 @@
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa2VpZ3phT1lqSk12dWN4dGtZSVJEQ1JoT1NLSkhPRDVRanBNSVZPNDFWTW42eGZwb2VocUh6WnB2OWtORWRPTUF2Tng5TUdkNXNFOEMzOEIxOHZaWFFKWThkZlpzcTc5SXBPVGNzcW1LYUdYdlFsNnBYSmk5SVhGMmFRaw?oc=5",
-      "time_ago": "8 hours ago",
+      "time_ago": "9 hours ago",
       "category": "government",
       "image": "assets/logo-ssc.png"
     },
@@ -2461,14 +2397,6 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
-      "title": "CGSSB Recruitment 2026 – Apply Online for 1703 Assistant, Stenographer and More Posts",
-      "source": "FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc0FNTUlGU0g1a0ZaQ0JTWkY0M0N0VGNyTnkxNWN6SFFGNVUwZUhkQ0FtMWtPajZFQnJHWlZVd0k1bnYwckVObDF0Qk0xWjFwSGRrMkNLazNJbkRfOGtGTVl2T3VQeUtTOGhydDFCaEc4UGpHTXA1S0FiRFN2c1NpUk5EcU01eFlGVVh4QURGMEtxcUJueHRDcFZJZw?oc=5",
-      "time_ago": "Yesterday",
-      "category": "government",
-      "image": "assets/logo-ssc.png"
-    },
-    {
       "title": "IOCL Apprentice Recruitment 2026 – Apply Online for 500 Technician Apprentice, Trade Apprentice and More Posts",
       "source": "FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVEdVX1hXVmEwanlUOElrSkluREJ6UDNRemhsWHRxVXdWeXB0cFI2UDFEZC1KU1JveEJEQW5oTVpxREN4STBUbV8wemxLOERwWDRKaGVFdWgtZG1fdjU5MHV0Y25waVpyVjNXb2RySDhzTkZIdWhsTUhOaFFPRmlWb1hacW0?oc=5",
@@ -2480,7 +2408,7 @@
       "title": "Pulwama Admin Launches SSS Campaign at Shar Shali, Pampore",
       "source": "Kashmir Convener",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOME15OWhPSjZxWmpReTlNd1UtQkQ1bHdhTVROSjdaRHJldllkdDA3WnRYNWhVSldkZFFtTDNRbGUyTWpjWGtWNjRGXzAzeVVyaFFGZGgtbE9acVpsYVhjQ09YZV85R1oxMERyV3VoRW45ZkVBTUkzUzB6R3NPcXNNMG5Sb0Q2eGNTT0tBWGQ4OA?oc=5",
-      "time_ago": "38 minutes ago",
+      "time_ago": "48 minutes ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -2573,14 +2501,6 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
-      "title": "Meghalaya Nuggets",
-      "source": "The Shillong Times",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HczVEYXJLb3RLWWVTWnVVd29GUlVqc09nYmdBRi1sTGozcXRRZHZJZENCN3pFVTdRc2YxbC1HX0ZRbGdEQV9mdnhnNUU2NFhJZXU1czRRQWt0aDlHd3V5U3k2TFJHd3EyQnIxSk9qMA?oc=5",
-      "time_ago": "Yesterday",
-      "category": "government",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
       "title": "Odisha CM Majhi launches Rs 1,292 crore projects in Keonjhar district",
       "source": "The New Indian Express",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYWQzRXdqTEg3MUtvU3hLV1prb1ZTX0xjVXdUS1FRZkRwZm9mbGhxb2gtdy1OWVQzVHNDdDVvNlhTdjNSRkdtM0dEaEs0NkZwREZ5a3Y2SlVVal9aM1NLMDUwQUNzRlFYUFdMcW9oeFdrR29pNVlsMVVLcmV0WGZMRE53LTZIaVdoVmFpeW1kaHUwdVNELXEwR0prOHZ5QVdwbWNDNjNQTGFuU2dfVHhBWmw5em5nc215dXN1SGJwQnN3MVY0WkHSAdMBQVVfeXFMTmppOElXVE1ZbjUwZllWaEdyem9ZSmc1eXE4NGVvaG9Bd0hJMFJMc2hPV2VqZnd1QVVYM1RUUUtaZjd3dnpqUGJ0c05JWm9RTFY4aXBoOTJZWXhEbjZ0UHVJV3QxQzl5dmY2NnpfQTdFcU42bEtKckZTR1V5eWtOck9UNC0wT1Yxc1JNMlpwMGpqSTVxNXhxRGFTV0oxQkJMME5lYXVYcjBBNkhia2lIV3ItWU5mdFl5T05PX2FIeWVpc2FycEFUclV6aExuMmN4M3JCQQ?oc=5",
@@ -2621,17 +2541,17 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
-      "title": "Keralam aiming for Rs 28 lakh crore economy by 2032",
-      "source": "The New Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEw4R0xzZklMRzBFSHQtRmJqQVBkWGNuVkx6Zms5dHJ4V2g2THJqVVEzMUh1NER4WV9xT0F3SFBndEZUYnpsMEFGdFo1NWtLWWxNVUJnc0tfRDlqX1FudXRJUzAzREVlTlktN1M1QnV3Y2tOU1JXQ2FnemU0dHdIUDZ1R2xJWWpLdGRCd2J0UUhsbG9jbkpDREpoRE5uaE5BTGNBYUlld0V2NTRBRXA40gG8AUFVX3lxTE9HdjJIc3gySHhwZ0tPUGZYUDF4bmtSWXJZRXk5Y0RxN1AzSkhQb1J4MlcxRlAxbHQxeFhQUWpCNTNLMVBrT0piajdqV3lLVmdRakpFZWlnZ2ZmTklaaUhibTR2OXhBbF9fNXJiT1lHMmRacFhRT016eGhOYXFfa0V4Vm9CQWdwaWVSNUR2anNGclJ0UUNVNVNZV3hFZDlnRkNMUTlLZUlVQkJ5WVo5RUhCTlBWelBONWs5dmpQ?oc=5",
+      "title": "Government urges councils to set targets to cut care leaver homelessness",
+      "source": "CYP Now",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcFBPNTRPVWpEVGdPUExubkl0S3lNZjdmOFJlV0xwTHh3MWdUTHFGeFd3MjVMWUduZ1hoTnNTd3FUWEFORVlET01UMlV4Zi1oUjlKLS1kVHVfd1pmbVEwVW1jTkxUWWE0OGFzX3FjY3pGUHgzQXNzSDlHUTZkUVU0QThuREtHLVJTWWYtUlNqajNIb0xQTjhBWUxXdnZobnJJTTgwSE9CalRCc2JhUjBj?oc=5",
       "time_ago": "Yesterday",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
-      "title": "Government urges councils to set targets to cut care leaver homelessness",
-      "source": "CYP Now",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcFBPNTRPVWpEVGdPUExubkl0S3lNZjdmOFJlV0xwTHh3MWdUTHFGeFd3MjVMWUduZ1hoTnNTd3FUWEFORVlET01UMlV4Zi1oUjlKLS1kVHVfd1pmbVEwVW1jTkxUWWE0OGFzX3FjY3pGUHgzQXNzSDlHUTZkUVU0QThuREtHLVJTWWYtUlNqajNIb0xQTjhBWUxXdnZobnJJTTgwSE9CalRCc2JhUjBj?oc=5",
+      "title": "Keralam aiming for Rs 28 lakh crore economy by 2032",
+      "source": "The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEw4R0xzZklMRzBFSHQtRmJqQVBkWGNuVkx6Zms5dHJ4V2g2THJqVVEzMUh1NER4WV9xT0F3SFBndEZUYnpsMEFGdFo1NWtLWWxNVUJnc0tfRDlqX1FudXRJUzAzREVlTlktN1M1QnV3Y2tOU1JXQ2FnemU0dHdIUDZ1R2xJWWpLdGRCd2J0UUhsbG9jbkpDREpoRE5uaE5BTGNBYUlld0V2NTRBRXA40gG8AUFVX3lxTE9HdjJIc3gySHhwZ0tPUGZYUDF4bmtSWXJZRXk5Y0RxN1AzSkhQb1J4MlcxRlAxbHQxeFhQUWpCNTNLMVBrT0piajdqV3lLVmdRakpFZWlnZ2ZmTklaaUhibTR2OXhBbF9fNXJiT1lHMmRacFhRT016eGhOYXFfa0V4Vm9CQWdwaWVSNUR2anNGclJ0UUNVNVNZV3hFZDlnRkNMUTlLZUlVQkJ5WVo5RUhCTlBWelBONWs5dmpQ?oc=5",
       "time_ago": "Yesterday",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
