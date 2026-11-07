@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-07T00:18:59.787795+00:00",
+  "updated_at": "2026-11-07T00:30:12.504664+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -1905,6 +1905,36 @@
       "category_tags": "wfh entry bpo",
       "official_apply_url": "https://www.exlservice.com/careers",
       "added_at": "2026-11-07 00:18:49"
+    },
+    "dr-reddys-logistics-hub-supervisor-2026.html": {
+      "slug": "dr-reddys-logistics-hub-supervisor-2026.html",
+      "title": "Dr. Reddy's Laboratories Logistics Hub & Field Operations Supervisor 2026 Recruitment",
+      "company": "Dr. Reddy's Laboratories Limited",
+      "short_title": "Dr. Reddy's Laboratories Logistics Hub & Field Operations Supervisor",
+      "vacancies": "500+ Posts",
+      "salary_range": "Rs 2.80 - 4.00 Lakhs Per Annum",
+      "in_hand": "Rs 22,000 - 30,000 / Month + Fuel Reimbursement",
+      "job_type": "Full Time - Hub Operations",
+      "location": "PAN India (Hyderabad, Telangana)",
+      "qualification": "Any Graduate or Diploma in Supply Chain / Logistics / Management",
+      "category_tags": "ops logistics entry",
+      "official_apply_url": "https://careers.drreddys.com",
+      "added_at": "2026-11-07 00:30:05"
+    },
+    "amazon-dark-store-warehouse-associate-2026.html": {
+      "slug": "amazon-dark-store-warehouse-associate-2026.html",
+      "title": "Amazon India Dark Store & Fulfillment Warehouse Associate 2026 Recruitment",
+      "company": "Amazon Development Centre India & Amazon Transportation",
+      "short_title": "Amazon India Dark Store & Fulfillment Warehouse Associate",
+      "vacancies": "3,000+ Openings",
+      "salary_range": "Rs 2.10 - 3.20 Lakhs Per Annum",
+      "in_hand": "Rs 16,500 - 24,000 / Month + Attendance Bonus + Overtime Pay",
+      "job_type": "Full Time - 8 Hour Shifts (Rotating)",
+      "location": "PAN India (Bengaluru, Karnataka / Hyderabad, Telangana)",
+      "qualification": "10th Pass / 12th Pass / ITI or Any Diploma",
+      "category_tags": "entry ops logistics",
+      "official_apply_url": "https://amazon.jobs/en/locations/india",
+      "added_at": "2026-11-07 00:30:05"
     }
   }
 }

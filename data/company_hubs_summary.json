@@ -9,7 +9,7 @@
     "slug": "amazon",
     "name": "Amazon India",
     "logo": "logo-amazon.svg",
-    "count": 9
+    "count": 10
   },
   {
     "slug": "swiggy",
@@ -303,7 +303,7 @@
     "slug": "dr-reddys",
     "name": "Dr. Reddy's Laboratories",
     "logo": "logo-drreddys.svg",
-    "count": 2
+    "count": 3
   },
   {
     "slug": "sutherland",
