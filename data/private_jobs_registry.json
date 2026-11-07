@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-07T13:23:05.419079+00:00",
+  "updated_at": "2026-11-07T18:05:20.818476+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2025,6 +2025,36 @@
       "category_tags": "ops logistics entry",
       "official_apply_url": "https://www.muthootfinance.com/careers",
       "added_at": "2026-11-07 13:22:59"
+    },
+    "wipro-dark-store-warehouse-associate-2026.html": {
+      "slug": "wipro-dark-store-warehouse-associate-2026.html",
+      "title": "Wipro Dark Store & Fulfillment Warehouse Associate 2026 Recruitment",
+      "company": "Wipro Limited",
+      "short_title": "Wipro Dark Store & Fulfillment Warehouse Associate",
+      "vacancies": "3,000+ Openings",
+      "salary_range": "Rs 2.10 - 3.20 Lakhs Per Annum",
+      "in_hand": "Rs 16,500 - 24,000 / Month + Attendance Bonus + Overtime Pay",
+      "job_type": "Full Time - 8 Hour Shifts (Rotating)",
+      "location": "PAN India (Bengaluru, Karnataka)",
+      "qualification": "10th Pass / 12th Pass / ITI or Any Diploma",
+      "category_tags": "entry ops logistics",
+      "official_apply_url": "https://careers.wipro.com",
+      "added_at": "2026-11-07 18:05:16"
+    },
+    "tata-capital-customer-support-associate-2026.html": {
+      "slug": "tata-capital-customer-support-associate-2026.html",
+      "title": "Tata Capital Customer Support Associate (Chat & Voice - Remote/Hybrid) 2026 Recruitment",
+      "company": "Tata Capital Limited",
+      "short_title": "Tata Capital Customer Support Associate (Chat & Voice - Remote/Hybrid)",
+      "vacancies": "2,000+ Posts",
+      "salary_range": "Rs 2.40 - 3.80 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 19,000 - 28,000 / Month + Shift Allowances + Laptop Provided",
+      "job_type": "Full Time - Remote / Work From Home Available",
+      "location": "PAN India (Mumbai, Maharashtra)",
+      "qualification": "10+2 (12th Pass) OR Any Bachelor's Degree",
+      "category_tags": "wfh entry bpo",
+      "official_apply_url": "https://www.tatacapital.com/careers.html",
+      "added_at": "2026-11-07 18:05:16"
     }
   }
 }
