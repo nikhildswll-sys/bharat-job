@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "07 Nov 2026 | 09:32 AM IST",
+    "timestamp": "07 Nov 2026 | 09:41 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -13,29 +13,29 @@ window.ROZGAR_MARKET = {
     "indices": [
         {
             "name": "BSE SENSEX",
-            "price": "81,028.02",
-            "change": "+1,718.01",
+            "price": "81,028.00",
+            "change": "+1,718.00",
             "percent": "+2.17%",
             "is_up": true
         },
         {
             "name": "NIFTY 50",
-            "price": "25,030.35",
-            "change": "+493.75",
+            "price": "25,030.30",
+            "change": "+493.70",
             "percent": "+2.01%",
             "is_up": true
         },
         {
             "name": "BANK NIFTY",
             "price": "59,086.00",
-            "change": "+1,312.35",
+            "change": "+1,312.40",
             "percent": "+2.27%",
             "is_up": true
         },
         {
             "name": "NIFTY IT",
             "price": "32,977.90",
-            "change": "+140.05",
+            "change": "+140.00",
             "percent": "+0.43%",
             "is_up": true
         },
