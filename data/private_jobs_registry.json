@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-07T18:08:12.355810+00:00",
+  "updated_at": "2026-11-07T21:45:17.367326+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2085,6 +2085,36 @@
       "category_tags": "entry ops logistics",
       "official_apply_url": "https://www.sutherlandglobal.com/careers",
       "added_at": "2026-11-07 18:08:01"
+    },
+    "zudio-customer-support-associate-2026.html": {
+      "slug": "zudio-customer-support-associate-2026.html",
+      "title": "Zudio (Tata Trent) Customer Support Associate (Chat & Voice - Remote/Hybrid) 2026 Recruitment",
+      "company": "Trent Limited (A Tata Enterprise)",
+      "short_title": "Zudio (Tata Trent) Customer Support Associate (Chat & Voice - Remote/Hybrid)",
+      "vacancies": "2,000+ Posts",
+      "salary_range": "Rs 2.40 - 3.80 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 19,000 - 28,000 / Month + Shift Allowances + Laptop Provided",
+      "job_type": "Full Time - Remote / Work From Home Available",
+      "location": "PAN India (Mumbai, Maharashtra)",
+      "qualification": "10+2 (12th Pass) OR Any Bachelor's Degree",
+      "category_tags": "wfh entry bpo",
+      "official_apply_url": "https://www.myzudio.com",
+      "added_at": "2026-11-07 21:45:01"
+    },
+    "dxc-dark-store-warehouse-associate-2026.html": {
+      "slug": "dxc-dark-store-warehouse-associate-2026.html",
+      "title": "DXC Technology Dark Store & Fulfillment Warehouse Associate 2026 Recruitment",
+      "company": "DXC Technology India Pvt Ltd",
+      "short_title": "DXC Technology Dark Store & Fulfillment Warehouse Associate",
+      "vacancies": "3,000+ Openings",
+      "salary_range": "Rs 2.10 - 3.20 Lakhs Per Annum",
+      "in_hand": "Rs 16,500 - 24,000 / Month + Attendance Bonus + Overtime Pay",
+      "job_type": "Full Time - 8 Hour Shifts (Rotating)",
+      "location": "PAN India (Bengaluru / Noida / Chennai / Hyderabad)",
+      "qualification": "10th Pass / 12th Pass / ITI or Any Diploma",
+      "category_tags": "entry ops logistics",
+      "official_apply_url": "https://www.dxc.com/in/en/careers",
+      "added_at": "2026-11-07 21:45:01"
     }
   }
 }
