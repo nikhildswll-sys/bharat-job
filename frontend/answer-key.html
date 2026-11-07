@@ -1326,8 +1326,11 @@
             container.innerHTML = toShow.map(j => {
                 const title = j.title || 'Official Answer Key 2026';
                 const date = j.date || 'October 2026';
-                const slug = j.slug || j.id;
-                const postUrl = j.url || `posts/${slug}.html`;
+                const slug = j.slug || j.id || 'answer-key';
+                let postUrl = `posts/${slug}.html`;
+                if (j.url && j.url.startsWith('posts/')) {
+                    postUrl = j.url;
+                }
 
                 return `
                 <div class="bg-white dark:bg-[#131b2e] border border-neutral-200/90 dark:border-slate-800 hover:border-blue-400 rounded-2xl p-5 flex flex-col justify-between transition-all hover:shadow-sm group w-full">

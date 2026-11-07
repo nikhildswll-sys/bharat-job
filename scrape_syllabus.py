@@ -3,7 +3,9 @@ from bs4 import BeautifulSoup
 import re
 import json
 import os
+from datetime import datetime
 
+BASE_DIR = os.path.abspath(os.path.dirname(__file__))
 headers = {
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36'
 }
@@ -29,7 +31,6 @@ def scrape_syllabus():
     syllabus_items = []
     seen = set()
 
-    # Find candidate list items
     for a in soup.find_all('a', href=True):
         href = a['href'].strip()
         title = a.get_text(strip=True)
@@ -66,9 +67,12 @@ def scrape_syllabus():
         elif any(k in title_lower for k in ['tet', 'teacher', 'tgt', 'pgt', 'super tet']):
             cat = "Teaching"
 
-        slug = re.sub(r'[^a-zA-Z0-9]+', '-', title_lower).strip('-')[:80]
+        m = re.search(r'sarkariresult\.com(?:\.cm)?/([^/]+)/?', href)
+        if m and m.group(1) != "syllabus" and len(m.group(1)) > 3:
+            slug = m.group(1)
+        else:
+            slug = re.sub(r'[^a-zA-Z0-9]+', '-', title_lower).strip('-')[:80]
 
-        # Extract stages
         stages = "Tier 1 & Tier 2"
         if "tier i" in title_lower or "prelims" in title_lower:
             stages = "Preliminary Exam"
@@ -78,11 +82,11 @@ def scrape_syllabus():
         syllabus_items.append({
             'title': title,
             'category': cat,
-            'url': href,
+            'url': f"posts/{slug}.html",
             'slug': slug,
             'pattern': stages,
             'subjects': ["General Intelligence & Reasoning", "Quantitative Aptitude", "General Awareness", "English / Hindi Comprehension"],
-            'date': "October 2026"
+            'date': datetime.now().strftime("%B %Y")
         })
 
         if len(syllabus_items) >= 40:
@@ -91,15 +95,14 @@ def scrape_syllabus():
     print(f"[OK] Successfully parsed {len(syllabus_items)} live exam syllabus topics.")
 
     payload = {
-        'updated_at': "21 October 2026, 00:30 IST",
+        'updated_at': datetime.now().strftime("%d %B %Y, %H:%M IST"),
         'total': len(syllabus_items),
         'syllabus': syllabus_items
     }
 
-    with open('frontend/syllabus_data.js', 'w', encoding='utf-8') as f:
+    data_file = os.path.join(BASE_DIR, "frontend", "syllabus_data.js")
+    with open(data_file, 'w', encoding='utf-8') as f:
         f.write("window.ROZGAR_SYLLABUS = " + json.dumps(payload, ensure_ascii=False, indent=2) + ";\n")
 
-    return syllabus_items
-
-if __name__ == '__main__':
+if __name__ == "__main__":
     scrape_syllabus()
