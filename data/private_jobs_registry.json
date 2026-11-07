@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-06T20:39:19.106393+00:00",
+  "updated_at": "2026-11-07T00:18:59.787795+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -1875,6 +1875,36 @@
       "category_tags": "wfh entry bpo",
       "official_apply_url": "https://www.ltimindtree.com/careers",
       "added_at": "2026-11-06 20:39:14"
+    },
+    "act-fibernet-dark-store-warehouse-associate-recruitment-2027.html": {
+      "slug": "act-fibernet-dark-store-warehouse-associate-recruitment-2027.html",
+      "title": "ACT Fibernet Dark Store & Fulfillment Warehouse Associate 2026 Recruitment",
+      "company": "Atria Convergence Technologies Limited",
+      "short_title": "ACT Fibernet Dark Store & Fulfillment Warehouse Associate",
+      "vacancies": "3,000+ Openings",
+      "salary_range": "Rs 2.10 - 3.20 Lakhs Per Annum",
+      "in_hand": "Rs 16,500 - 24,000 / Month + Attendance Bonus + Overtime Pay",
+      "job_type": "Full Time - 8 Hour Shifts (Rotating)",
+      "location": "PAN India (Bengaluru, Karnataka)",
+      "qualification": "10th Pass / 12th Pass / ITI or Any Diploma",
+      "category_tags": "entry ops logistics",
+      "official_apply_url": "https://www.actcorp.in/careers",
+      "added_at": "2026-11-07 00:18:49"
+    },
+    "exl-customer-support-associate-2026.html": {
+      "slug": "exl-customer-support-associate-2026.html",
+      "title": "EXL Service Customer Support Associate (Chat & Voice - Remote/Hybrid) 2026 Recruitment",
+      "company": "EXL Service.com (India) Private Limited",
+      "short_title": "EXL Service Customer Support Associate (Chat & Voice - Remote/Hybrid)",
+      "vacancies": "2,000+ Posts",
+      "salary_range": "Rs 2.40 - 3.80 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 19,000 - 28,000 / Month + Shift Allowances + Laptop Provided",
+      "job_type": "Full Time - Remote / Work From Home Available",
+      "location": "PAN India (Noida / Gurugram / Bengaluru)",
+      "qualification": "10+2 (12th Pass) OR Any Bachelor's Degree",
+      "category_tags": "wfh entry bpo",
+      "official_apply_url": "https://www.exlservice.com/careers",
+      "added_at": "2026-11-07 00:18:49"
     }
   }
 }
