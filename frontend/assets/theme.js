@@ -159,16 +159,6 @@ if (window.location.hostname === 'rozgarone.web.app' || window.location.hostname
     } else {
         updateToggleButtons(startDark);
     }
-    // Festive Diwali Celebration System (3-Day Special for all visitors)
-    try {
-        if (!document.getElementById('diwali-theme-script')) {
-            const diwaliScript = document.createElement('script');
-            diwaliScript.id = 'diwali-theme-script';
-            diwaliScript.src = 'assets/diwali_theme.js';
-            diwaliScript.defer = true;
-            document.head.appendChild(diwaliScript);
-        }
-    } catch (e) {}
 })();
 
 

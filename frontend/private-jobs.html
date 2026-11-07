@@ -124,13 +124,18 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
     <style>
+        html, body {
+            overflow-x: clip !important;
+            overflow-x: hidden !important;
+            max-width: 100% !important;
+            width: 100% !important;
+        }
         body { font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif; }
         .no-scrollbar::-webkit-scrollbar { display: none; }
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     </style>
-    <link rel="stylesheet" href="assets/diwali_theme.css">
 </head>
-<body class="bg-[#f8fafc] text-neutral-900 antialiased min-h-screen flex flex-col selection:bg-blue-600 selection:text-white">
+<body class="bg-[#f8fafc] overflow-x-hidden w-full text-neutral-900 antialiased min-h-screen flex flex-col selection:bg-blue-600 selection:text-white">
 
     <!-- Top Announcement Bar -->
     <!-- Festive Diwali Top Announcement Bar -->
@@ -7576,6 +7581,5 @@
         }
     </script>
     <script defer src="assets/theme.js"></script>
-    <script defer src="assets/diwali_theme.js"></script>
 </body>
 </html>
