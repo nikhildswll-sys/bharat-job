@@ -114,6 +114,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="assets/tailwind.min.css">
+<link rel="stylesheet" href="assets/diwali_theme.css">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
         /* Mobile horizontal overflow protection without breaking desktop position:sticky */
@@ -483,30 +484,50 @@
 </div>
 
         <!-- ======================================================== -->
-        <!-- PREMIUM SEGMENTED APP SWITCHER (SARKARI VS PRIVATE)      -->
+        <!-- PREMIUM SEGMENTED APP SWITCHER (FESTIVE DIWALI SPECIAL)  -->
         <!-- ======================================================== -->
-        <div class="my-4 sm:my-7 flex flex-col items-center justify-center px-1">
-            <div class="grid grid-cols-2 p-1.5 bg-slate-100 dark:bg-slate-800/90 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-inner w-full max-w-md gap-1.5">
-                <!-- Active Govt Jobs Tab -->
-                <a href="index.html" 
-                   class="flex items-center justify-center gap-1.5 sm:gap-2 py-2.5 px-2 sm:px-4 rounded-xl text-xs sm:text-sm font-black transition-all shadow-xs bg-white dark:bg-slate-900 text-blue-700 dark:text-blue-400">
-                    <span class="text-sm sm:text-base shrink-0">🏛️</span>
-                    <span class="whitespace-nowrap font-black">Govt Jobs</span>
-                    <span class="px-2 py-0.5 rounded-full bg-blue-100 dark:bg-blue-950 text-blue-800 dark:text-blue-300 text-[10px] font-black shrink-0 whitespace-nowrap">1,470+</span>
-                </a>
-                <!-- Private & MNC Jobs Tab -->
-                <a href="private-jobs.html" 
-                   class="flex items-center justify-center gap-1.5 sm:gap-2 py-2.5 px-2 sm:px-4 rounded-xl text-xs sm:text-sm font-extrabold transition-all text-slate-700 dark:text-slate-300 hover:text-emerald-700 dark:hover:text-emerald-400 hover:bg-white/90 dark:hover:bg-slate-700/60 group bg-slate-50/70 dark:bg-slate-800/50 border border-slate-200/60 dark:border-slate-700/60 hover:shadow-xs">
-                    <span class="text-sm sm:text-base shrink-0">🏢</span>
-                    <span class="whitespace-nowrap font-bold">Private &amp; MNC</span>
-                    <span class="px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 text-[10px] font-black shrink-0 whitespace-nowrap group-hover:bg-emerald-200 flex items-center gap-1">
-                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
-                        <span>116+</span>
-                    </span>
-                </a>
+        <div class="my-5 sm:my-8 flex flex-col items-center justify-center px-2">
+            <!-- Festive Diwali Badge -->
+            <div class="diwali-switcher-badge">
+                <span class="diwali-flame">🪔</span>
+                <span>शुभ दीपावली Special</span>
+                <span>✨</span>
             </div>
+
+            <!-- Switcher Container with 4-Corner Diyas & Animated Shimmer Border -->
+            <div class="relative w-full max-w-md">
+                <!-- 4 Animated Corner Diyas & Sparkles around the 4 sides -->
+                <span class="diwali-corner-lamp diwali-corner-tl" title="Happy Diwali">🪔</span>
+                <span class="diwali-corner-lamp diwali-corner-tr" title="Happy Diwali">🪔</span>
+                <span class="diwali-corner-lamp diwali-corner-bl">✨</span>
+                <span class="diwali-corner-lamp diwali-corner-br">✨</span>
+
+                <!-- Animated 4-Sided Golden & Ruby Festive Border Wrapper -->
+                <div class="diwali-switcher-wrap">
+                    <div class="grid grid-cols-2 p-1.5 bg-slate-100 dark:bg-slate-800/95 rounded-2xl border border-amber-200/60 dark:border-amber-500/40 shadow-inner w-full gap-1.5">
+                        <!-- Active Govt Jobs Tab -->
+                        <a href="index.html" 
+                           class="flex items-center justify-center gap-1.5 sm:gap-2 py-2.5 px-2 sm:px-4 rounded-xl text-xs sm:text-sm font-black transition-all shadow-xs bg-white dark:bg-slate-900 text-blue-700 dark:text-blue-400">
+                            <span class="text-sm sm:text-base shrink-0">🏛️</span>
+                            <span class="whitespace-nowrap font-black">Govt Jobs</span>
+                            <span class="px-2 py-0.5 rounded-full bg-blue-100 dark:bg-blue-950 text-blue-800 dark:text-blue-300 text-[10px] font-black shrink-0 whitespace-nowrap">1,470+</span>
+                        </a>
+                        <!-- Private & MNC Jobs Tab -->
+                        <a href="private-jobs.html" 
+                           class="flex items-center justify-center gap-1.5 sm:gap-2 py-2.5 px-2 sm:px-4 rounded-xl text-xs sm:text-sm font-extrabold transition-all text-slate-700 dark:text-slate-300 hover:text-emerald-700 dark:hover:text-emerald-400 hover:bg-white/90 dark:hover:bg-slate-700/60 group bg-slate-50/70 dark:bg-slate-800/50 border border-slate-200/60 dark:border-slate-700/60 hover:shadow-xs">
+                            <span class="text-sm sm:text-base shrink-0">🏢</span>
+                            <span class="whitespace-nowrap font-bold">Private &amp; MNC</span>
+                            <span class="px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 text-[10px] font-black shrink-0 whitespace-nowrap group-hover:bg-emerald-200 flex items-center gap-1">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                                <span>116+</span>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
             <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-2 font-medium text-center flex items-center justify-center gap-1 flex-wrap">
-                <span class="text-emerald-600 dark:text-emerald-400 font-bold">✨ Explore Corporate Desk:</span>
+                <span class="text-amber-600 dark:text-amber-400 font-bold">🪔 Explore Corporate Desk:</span>
                 <span>TCS, Infosys, Amazon, WFH &amp; Banking Careers</span>
             </p>
         </div>
