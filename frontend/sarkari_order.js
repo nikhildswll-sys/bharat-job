@@ -1,14 +1,14 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "rrb-ntpc-inter-level-07-2026",
+    "upessc-up-tgt-2026",
     "upessc-prt-assistant-teacher-2026",
     "rrb-ntpc-graduate-level-06-2026",
     "ukpsc-lower-pcs-2026",
     "dsssb-mts-je-2026",
     "up-anganwadi-bharti-2026",
     "rrb-isolated-categories-2026",
-    "rrb-ntpc-inter-level-07-2026",
     "rrc-cr-apprentice-2026",
-    "upessc-up-tgt-2026",
     "uppsc-ro-aro-oct26",
     "upsssc-inter-12th-level-2026",
     "upessc-up-principal-inter-level-2026",
@@ -98,9 +98,9 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-forest-guard-wildlife-guard-2026"
   ],
   "syllabus": [
+    "rrb-ntpc-inter-level-07-2026",
     "upessc-prt-assistant-teacher-2026",
     "rrb-ntpc-graduate-level-06-2026",
-    "rrb-ntpc-inter-level-07-2026",
     "bpsc-school-teacher-tre-4-0-2026",
     "rrb-je-2026",
     "isro-icrb-scientist-engineer-2026",

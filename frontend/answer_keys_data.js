@@ -12,6 +12,15 @@ window.ROZGAR_ANSWER_KEYS = {
       "is_live": true
     },
     {
+      "title": "UPSSSC PET Answer Key Objection 2026",
+      "category": "SSC",
+      "url": "https://sarkariresult.com.cm/upsssc-pet-2026/",
+      "slug": "upsssc-pet-answer-key-objection-2026",
+      "status": "Objection Window Open",
+      "date": "October 2026",
+      "is_live": true
+    },
+    {
       "title": "Rajasthan State Eligibility Test SET Final Answer Key Result 2026 – Out",
       "category": "General",
       "url": "https://sarkariresult.com.cm/rajasthan-set-2026/",
@@ -53,15 +62,6 @@ window.ROZGAR_ANSWER_KEYS = {
       "url": "https://sarkariresult.com.cm/ssc-constable-gd-2025/",
       "slug": "ssc-constable-gd-2025-final-answer-key-2026-out",
       "status": "Final Answer Key",
-      "date": "October 2026",
-      "is_live": true
-    },
-    {
-      "title": "UPSSSC PET Answer Key 2026 – Out",
-      "category": "SSC",
-      "url": "https://sarkariresult.com.cm/upsssc-pet-2026/",
-      "slug": "upsssc-pet-answer-key-2026-out",
-      "status": "Active & Live",
       "date": "October 2026",
       "is_live": true
     },
@@ -291,15 +291,6 @@ window.ROZGAR_ANSWER_KEYS = {
       "is_live": true
     },
     {
-      "title": "UPSSSC BCG Technician Final Answer Key 2026 – Out",
-      "category": "SSC",
-      "url": "https://sarkariresult.com.cm/upsssc-bcg-technician-2024/",
-      "slug": "upsssc-bcg-technician-final-answer-key-2026-out",
-      "status": "Final Answer Key",
-      "date": "October 2026",
-      "is_live": true
-    },
-    {
       "title": "UPSSSC UP Pollution Control Board Various Post Final Answer Key 2026 – Out",
       "category": "SSC",
       "url": "https://sarkariresult.com.cm/upsssc-up-pollution-control-board-2026/",
@@ -359,6 +350,15 @@ window.ROZGAR_ANSWER_KEYS = {
       "url": "https://sarkariresult.com.cm/upsssc-assistant-statistical-officer-aso-2026/",
       "slug": "upsssc-assistant-statistical-officer-answer-key-2026",
       "status": "Active & Live",
+      "date": "October 2026",
+      "is_live": true
+    },
+    {
+      "title": "Bihar BPSC Stenographer Final Answer Key 2026 – Out",
+      "category": "General",
+      "url": "https://sarkariresult.com.cm/bihar-bpsc-stenographer-2026/",
+      "slug": "bihar-bpsc-stenographer-final-answer-key-2026-out",
+      "status": "Final Answer Key",
       "date": "October 2026",
       "is_live": true
     }
