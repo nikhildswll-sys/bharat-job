@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5856473582768933640",
+      "id": "art-top-8328727031130399244",
       "category": "Jobs & Recruitment Desk",
       "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 8 hours ago",
+        "Reported: 9 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6096900799710775172",
+      "id": "art-top-7097962165770108646",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4792479262642552933",
+      "id": "art-top-5717926486458577955",
       "category": "Jobs & Recruitment Desk",
       "title": "JK Bank Recruitment 2026, Apply Online for 1,397 PO and Banking Associate Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5312752202060932893",
+      "id": "art-top-4442747721386230744",
       "category": "Jobs & Recruitment Desk",
       "title": "TGPSC Deputy Educational Officer Hall Ticket 2026 Out, Download Headmaster Grade 1 Admit Card PDF",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TGPSC Deputy Educational Officer Hall Ticket 2026 Out, Download Headmaster Grade 1 Admit Card PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 22 hours ago",
+        "Reported: 23 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1654177122987417170",
+      "id": "art-top-5105016982881708854",
       "category": "Jobs & Recruitment Desk",
       "title": "RSSB Basic Computer Instructor Result 2026 Out at rssb.rajasthan.gov.in, Download Cut Off & Merit List PDF",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-70852483968568509",
+      "id": "art-top-2899454410806017158",
       "category": "Jobs & Recruitment Desk",
       "title": "RRC NR Apprentice Recruitment 2026: Notification Out for 4651 Vacancies, Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-725347193447991729",
+      "id": "art-top-7163692705033026556",
       "category": "Jobs & Recruitment Desk",
       "title": "CG Group 2 Recruitment 2026 Notification OUT: Apply Online for 1710 Posts; Check Eligibility and Other Details",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3655588083640258514",
+      "id": "art-edt-7001244348704673887",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card Released by IIM Indore; Check Download Steps, Exam Date And Hall Ticket Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6208269487835658973",
+      "id": "art-edt-2731879591650017109",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Class 10, 12 Dummy Admit Card 2027 Out: Check Correction Window Details",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MP Board Class 10, 12 Dummy Admit Card 2027 Out: Check Correction Window Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-7344675410360584393",
+      "id": "art-edt-1194920736323038799",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 Out for Class 10, 12 Exams - MPBSE Issues Correction Deadline",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3306653230594890520",
+      "id": "art-edt-2703712466806730955",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 Released: Check these details before deadline",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MP Board Dummy Admit Card 2027 Released: Check these details before deadline. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 7 hours ago"
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-3027151510998851437",
+      "id": "art-edt-6677973105617398499",
       "category": "Admit Cards & Exam Desk",
       "title": "CPCT admit card 2026 released at cpct.mp.gov.in; check exam dates: Check direct link and documents requir",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6026142349863237230",
+      "id": "art-edt-5342901680723260668",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 OUT: Check Download Link, Correction Deadline",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-60852945827365225",
+      "id": "art-eco-7388104700830160071",
       "category": "Economy & Industry Hiring",
       "title": "Counted Out: What India's Youth Unemployment Rate Misses",
       "tag": "REPORTED",
@@ -421,19 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3719911901223988579",
+      "id": "art-eco-6952970613358913990",
       "category": "Economy & Industry Hiring",
-      "title": "This founder gave employees a week off for Diwali, woke up to 250+ job applications",
+      "title": "Over 50% of young graduates in low-skill jobs: Here's why degrees aren't paying off",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "This founder gave employees a week off for Diwali, woke up to 250+ job applications. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Over 50% of young graduates in low-skill jobs: Here's why degrees aren't paying off. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 5 hours ago"
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-4298908457869449931",
+      "id": "art-eco-442119992644557048",
       "category": "Economy & Industry Hiring",
       "title": "Automation has boosted employment, hiring of low-skilled workers in India, says ABB chief",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3446596762711807294",
+      "id": "art-eco-4870951818928857995",
       "category": "Economy & Industry Hiring",
       "title": "Ahead Of Diwali, UP Hikes Dearness Allowance By 5% For Government Employees",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3148830906800810851",
+      "id": "art-eco-6479450053363720421",
       "category": "Economy & Industry Hiring",
       "title": "India’s youth jobs crisis goes beyond exams and skills",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5543636536752575578",
+      "id": "art-eco-7390134411169970279",
       "category": "Economy & Industry Hiring",
       "title": "J-K govt approves 5% annual hike for eligible NHM contractual employees",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "J-K govt approves 5% annual hike for eligible NHM contractual employees. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-5579417554012833213",
+      "id": "art-gov-6693804434657360705",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7249527593616752852",
+      "id": "art-gov-7918344845733537207",
       "category": "Governance & Schemes Desk",
       "title": "NEWS RECEIVED FROM PB BJP PRINT MEDIA AT CHANDIGARH",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6807312522581642411",
+      "id": "art-gov-5309720800753875572",
       "category": "Governance & Schemes Desk",
       "title": "Kerala PSC irregularities: Crime Branch summons chairman M R Baiju for questioning on November 10",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8887473434888860300",
+      "id": "art-gov-7875204854699387275",
       "category": "Governance & Schemes Desk",
       "title": "Shameless self-clean chit on PCS (Mains) exams, claims Punjab BJP",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1977684291260173204",
+      "id": "art-gov-4437526874010501261",
       "category": "Governance & Schemes Desk",
       "title": "How to Apply for HPRCA PGT Teacher Recruitment 2026",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5573926205018737014",
+      "id": "art-gov-5254983263511831613",
       "category": "Governance & Schemes Desk",
       "title": "Health and care sector latest developments",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Health and care sector latest developments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The NHS Alliance",
-        "Update: 11 hours ago"
+        "Update: 12 hours ago"
       ]
     }
   ]
