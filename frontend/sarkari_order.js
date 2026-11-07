@@ -1,5 +1,6 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "railway-rrc-nr-apprentice-2026",
     "rrb-ntpc-inter-level-07-2026",
     "upessc-up-tgt-2026",
     "upessc-prt-assistant-teacher-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-vidhan-sabha-office-attendant-2026",
     "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026",
     "bihar-bceceb-sr-resident-tutor-phase-3-2026",
-    "pgcil-engineer-trainee-online-form-2026",
-    "semi-conductor-scl-various-post-2026"
+    "pgcil-engineer-trainee-online-form-2026"
   ],
   "admit_cards": [
     "cbse-board-class-10th-12th-2027",

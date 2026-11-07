@@ -105,7 +105,7 @@
     "slug": "flipkart",
     "name": "Flipkart & Ekart",
     "logo": "logo-flipkart.svg",
-    "count": 2
+    "count": 3
   },
   {
     "slug": "cognizant",
@@ -147,7 +147,7 @@
     "slug": "icici-bank",
     "name": "ICICI Bank",
     "logo": "logo-icici.svg",
-    "count": 1
+    "count": 2
   },
   {
     "slug": "axis-bank",

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-07T00:30:12.504664+00:00",
+  "updated_at": "2026-11-07T06:13:38.582638+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -1935,6 +1935,36 @@
       "category_tags": "entry ops logistics",
       "official_apply_url": "https://amazon.jobs/en/locations/india",
       "added_at": "2026-11-07 00:30:05"
+    },
+    "flipkart-dark-store-warehouse-associate-2026.html": {
+      "slug": "flipkart-dark-store-warehouse-associate-2026.html",
+      "title": "Flipkart & Ekart Dark Store & Fulfillment Warehouse Associate 2026 Recruitment",
+      "company": "Flipkart Internet Pvt Ltd & Ekart Logistics",
+      "short_title": "Flipkart & Ekart Dark Store & Fulfillment Warehouse Associate",
+      "vacancies": "3,000+ Openings",
+      "salary_range": "Rs 2.10 - 3.20 Lakhs Per Annum",
+      "in_hand": "Rs 16,500 - 24,000 / Month + Attendance Bonus + Overtime Pay",
+      "job_type": "Full Time - 8 Hour Shifts (Rotating)",
+      "location": "PAN India (Bengaluru, Karnataka)",
+      "qualification": "10th Pass / 12th Pass / ITI or Any Diploma",
+      "category_tags": "entry ops logistics",
+      "official_apply_url": "https://www.flipkartcareers.com",
+      "added_at": "2026-11-07 06:13:28"
+    },
+    "icici-bank-logistics-hub-supervisor-2026.html": {
+      "slug": "icici-bank-logistics-hub-supervisor-2026.html",
+      "title": "ICICI Bank Logistics Hub & Field Operations Supervisor 2026 Recruitment",
+      "company": "ICICI Bank Limited",
+      "short_title": "ICICI Bank Logistics Hub & Field Operations Supervisor",
+      "vacancies": "500+ Posts",
+      "salary_range": "Rs 2.80 - 4.00 Lakhs Per Annum",
+      "in_hand": "Rs 22,000 - 30,000 / Month + Fuel Reimbursement",
+      "job_type": "Full Time - Hub Operations",
+      "location": "PAN India (Mumbai, Maharashtra)",
+      "qualification": "Any Graduate or Diploma in Supply Chain / Logistics / Management",
+      "category_tags": "ops logistics entry",
+      "official_apply_url": "https://www.icicicareers.com",
+      "added_at": "2026-11-07 06:13:28"
     }
   }
 }
