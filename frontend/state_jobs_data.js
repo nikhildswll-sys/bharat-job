@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-icds-07-11-2607-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "07/11/2607/11/2026",
+        "title": "ICDS",
+        "post_name": "ICDS Vacancy 2026 - 242 Anganwadi Worker PostsICDS Anganwadi Worker Vacancy 2026",
+        "vacancies": "Anganwadi Worker – 242 Posts",
+        "qualification": "242 Posts",
+        "last_date": "12TH, Intermediate",
+        "notification_url": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/11/17940217549713.pdf",
+        "apply_url": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/11/17940217549713.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-chief-medical-officer-budaun-07-11-2607-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Other",
         "notification_url": "https://financialservices.gov.in/sites/default/files/vacancy/2026-10/VACANCY-CIRCULAR--DRAT-ALLAHABAD.pdf",
         "apply_url": "https://financialservices.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-rgnau-22-10-2622-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "22/10/2622/10/2026",
-        "title": "RGNAU",
-        "post_name": "RGNAU Vacancy 2026 - 32 Professor, Associate Professor, and Assistant Professor PostsRGNAU Vacancy 2026",
-        "vacancies": "Professor, Associate Professor, and Assistant Professor – 32 Posts",
-        "qualification": "32 Posts",
-        "last_date": "Any Masters Degree, M.Phil/Ph.D",
-        "notification_url": "https://rgnau.ac.in/sites/default/files/inline-files/Advertisemnt-Faculty%20(including%20backlog)-Oct%202026-Final%20-22.10.2026.pdf",
-        "apply_url": "https://www.rgnau.ac.in/",
         "status": "Application Open"
     },
     {
