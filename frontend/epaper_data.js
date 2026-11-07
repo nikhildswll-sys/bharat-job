@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2877598435866308214",
+      "id": "art-top-3260391294479040368",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8613526254955513546",
+      "id": "art-top-7411129420694415336",
       "category": "Jobs & Recruitment Desk",
       "title": "JK Bank Recruitment 2026, Apply Online for 1,397 PO and Banking Associate Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-867255956273640055",
+      "id": "art-top-3182215005558238502",
       "category": "Jobs & Recruitment Desk",
       "title": "TGPSC Deputy Educational Officer Hall Ticket 2026 Out, Download Headmaster Grade 1 Admit Card PDF",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5186321257416690089",
+      "id": "art-top-2215024165853581568",
       "category": "Jobs & Recruitment Desk",
       "title": "RSSB Basic Computer Instructor Result 2026 Out at rssb.rajasthan.gov.in, Download Cut Off & Merit List PDF",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3792163661097375882",
+      "id": "art-top-259472159595003566",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Coast Guard City Intimation 2026 Out, Check Your Exam City and Admit Card Date",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3116727624721325924",
+      "id": "art-top-1647584006129094087",
       "category": "Jobs & Recruitment Desk",
       "title": "CG Group 2 Recruitment 2026 Notification OUT: Apply Online for 1710 Posts; Check Eligibility and Other Details",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5651547616561204846",
+      "id": "art-top-836141032203749453",
       "category": "Jobs & Recruitment Desk",
       "title": "Supreme Court JCA Recruitment 2026: Apply Online Begins for Junior Court Attendant Posts, Check Direct Link Here",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7538386857694959101",
+      "id": "art-edt-168516091961806830",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card Released by IIM Indore; Check Download Steps, Exam Date And Hall Ticket Details",
       "tag": "REPORTED",
@@ -349,43 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4342308555038722084",
-      "category": "Admit Cards & Exam Desk",
-      "title": "MP Board Dummy Admit Card 2027 Out for Class 10, 12 Exams - MPBSE Issues Correction Deadline",
-      "tag": "REPORTED",
-      "sources": "Telegraph India",
-      "body": "MP Board Dummy Admit Card 2027 Out for Class 10, 12 Exams - MPBSE Issues Correction Deadline. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Telegraph India",
-        "Published: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4714963789409168629",
-      "category": "Admit Cards & Exam Desk",
-      "title": "MP Board Dummy Admit Card 2027 Released: Check these details before deadline",
-      "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "MP Board Dummy Admit Card 2027 Released: Check these details before deadline. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Indian Express",
-        "Published: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2672730001065746083",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CPCT admit card 2026 released at cpct.mp.gov.in; check exam dates: Check direct link and documents requir",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "CPCT admit card 2026 released at cpct.mp.gov.in; check exam dates: Check direct link and documents requir. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2476651305676862006",
+      "id": "art-edt-8835566197410464475",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 OUT: Check Download Link, Correction Deadline",
       "tag": "REPORTED",
@@ -397,7 +361,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5404450063692988400",
+      "id": "art-edt-5310145437631137847",
+      "category": "Admit Cards & Exam Desk",
+      "title": "MP Board Dummy Admit Card 2027 Out for Class 10, 12 Exams - MPBSE Issues Correction Deadline",
+      "tag": "REPORTED",
+      "sources": "Telegraph India",
+      "body": "MP Board Dummy Admit Card 2027 Out for Class 10, 12 Exams - MPBSE Issues Correction Deadline. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Telegraph India",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8433878925674652058",
+      "category": "Admit Cards & Exam Desk",
+      "title": "MP Board Dummy Admit Card 2027 Released: Check these details before deadline",
+      "tag": "REPORTED",
+      "sources": "The Indian Express",
+      "body": "MP Board Dummy Admit Card 2027 Released: Check these details before deadline. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Indian Express",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4186435069746814149",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CPCT admit card 2026 released at cpct.mp.gov.in; check exam dates: Check direct link and documents requir",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "CPCT admit card 2026 released at cpct.mp.gov.in; check exam dates: Check direct link and documents requir. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5187363994545561760",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card Released: Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2299335308339801242",
+      "id": "art-eco-4209666871095867939",
       "category": "Economy & Industry Hiring",
       "title": "Counted Out: What India's Youth Unemployment Rate Misses",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6949817674211882242",
+      "id": "art-eco-1202514764738312952",
       "category": "Economy & Industry Hiring",
       "title": "Over 50% of young graduates in low-skill jobs: Here's why degrees aren't paying off",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7925357510679564153",
+      "id": "art-eco-1902426679737971522",
       "category": "Economy & Industry Hiring",
       "title": "Automation has boosted employment, hiring of low-skilled workers in India, says ABB chief",
       "tag": "REPORTED",
@@ -445,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4069075334632417957",
+      "id": "art-eco-1267908721063017300",
+      "category": "Economy & Industry Hiring",
+      "title": "Govt releases ‘Women and Men in India 2025’ report’, highlights progress in education, jobs and health",
+      "tag": "REPORTED",
+      "sources": "DD News",
+      "body": "Govt releases ‘Women and Men in India 2025’ report’, highlights progress in education, jobs and health. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: DD News",
+        "Timeline: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6772657686055525352",
       "category": "Economy & Industry Hiring",
       "title": "India’s youth jobs crisis goes beyond exams and skills",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7331703652387717529",
+      "id": "art-eco-2115967548054159874",
       "category": "Economy & Industry Hiring",
       "title": "DA hike: Diwali bonanza for UP govt employees, 63% raise announced; revised rates effective from July 1",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-102622794008029797",
-      "category": "Economy & Industry Hiring",
-      "title": "ServiceNow layoffs hit UK, US and India as company restructures workforce - People Matters",
-      "tag": "REPORTED",
-      "sources": "People Matters - HR News",
-      "body": "ServiceNow layoffs hit UK, US and India as company restructures workforce - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: People Matters - HR News",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-8953628050048179556",
+      "id": "art-gov-6091090352959150214",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 13 hours ago"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-8311242007060914231",
+      "id": "art-gov-1121211622500876933",
       "category": "Governance & Schemes Desk",
       "title": "NEWS RECEIVED FROM PB BJP PRINT MEDIA AT CHANDIGARH",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2252568154251364290",
+      "id": "art-gov-1300240637920108938",
       "category": "Governance & Schemes Desk",
       "title": "Kerala PSC irregularities: Crime Branch summons chairman M R Baiju for questioning on November 10",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Kerala PSC irregularities: Crime Branch summons chairman M R Baiju for questioning on November 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The Times of India",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-8798590022596902006",
+      "id": "art-gov-7752776720679637460",
       "category": "Governance & Schemes Desk",
       "title": "Shameless self-clean chit on PCS (Mains) exams, claims Punjab BJP",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-719345359280302559",
+      "id": "art-gov-5180297731865406753",
       "category": "Governance & Schemes Desk",
       "title": "How to Apply for HPRCA PGT Teacher Recruitment 2026",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7223168362473314541",
+      "id": "art-gov-2499237761105343738",
       "category": "Governance & Schemes Desk",
       "title": "Health and care sector latest developments",
       "tag": "CONFIRMED",
