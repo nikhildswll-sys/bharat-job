@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-jssh-07-11-2607-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "07/11/2607/11/2026",
+        "title": "JSSH",
+        "post_name": "JSSH Vacancy 2026 - 70 Senior Resident PostsJSSH Senior Resident Vacancy 2026",
+        "vacancies": "Senior Resident – 70 Posts",
+        "qualification": "70 Posts",
+        "last_date": "MBBS, Post Graduate, MS/MD, DNB, DM, Diploma",
+        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wjsshs_19.pdf",
+        "apply_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wjsshs_19.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-rrc-nr-07-11-2607-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, M.Sc",
         "notification_url": "https://cabsec.gov.in/",
         "apply_url": "https://cabsec.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-indian-army-02-11-2602-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "02/11/2602/11/2026",
-        "title": "Indian Army",
-        "post_name": "Indian Army Vacancy 2026 - 90 Commissioned Officer PostsIndian Army Commissioned Officer Vacancy 2026",
-        "vacancies": "Commissioned Officer – 90 Posts",
-        "qualification": "90 Posts",
-        "last_date": "12TH",
-        "notification_url": "https://www.joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/NOTIFICATION_OF_TES-57.pdf",
-        "apply_url": "https://joinindianarmy.nic.in/",
         "status": "Application Open"
     },
     {
