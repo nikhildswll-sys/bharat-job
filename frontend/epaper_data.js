@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Odisha Police Constable Apply Online 2026 Link Active at ousssc.odisha.gov.in for 7268 Constable Posts",
+    "title": "WB Police Vacancy 2026 Out For 10000+ Constable & Fire Operator Posts, Eligibility, Notification Soon",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "Adda247 • 08 November 2026",
-    "content": "Odisha Police Constable Apply Online 2026 Link Active at ousssc.odisha.gov.in for 7268 Constable Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "WB Police Vacancy 2026 Out For 10000+ Constable & Fire Operator Posts, Eligibility, Notification Soon. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-803664854061655210",
-      "category": "Jobs & Recruitment Desk",
-      "title": "WB Police Vacancy 2026 Out For 10000+ Constable & Fire Operator Posts, Eligibility, Notification Soon",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "WB Police Vacancy 2026 Out For 10000+ Constable & Fire Operator Posts, Eligibility, Notification Soon. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 9 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5910045544966189636",
+      "id": "art-top-1420502087327983754",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
       "tag": "CONFIRMED",
@@ -272,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1112756400965600370",
+      "id": "art-top-4656932102648541761",
       "category": "Jobs & Recruitment Desk",
       "title": "JK Bank Recruitment 2026, Apply Online for 1,397 PO and Banking Associate Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3103641748248300694",
+      "id": "art-top-1278891386015091717",
       "category": "Jobs & Recruitment Desk",
       "title": "TGPSC Deputy Educational Officer Hall Ticket 2026 Out, Download Headmaster Grade 1 Admit Card PDF",
       "tag": "CONFIRMED",
@@ -298,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6663173342646253930",
+      "id": "art-top-3322598014368375671",
       "category": "Jobs & Recruitment Desk",
       "title": "RSSB Basic Computer Instructor Result 2026 Out at rssb.rajasthan.gov.in, Download Cut Off & Merit List PDF",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3490347506222861770",
+      "id": "art-top-8509393494511112481",
       "category": "Jobs & Recruitment Desk",
       "title": "RRC NR Apprentice Recruitment 2026: Notification Out for 4651 Vacancies, Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
@@ -324,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8867081138035753723",
+      "id": "art-top-7485441438110430372",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 13 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8408405249574624615",
       "category": "Jobs & Recruitment Desk",
       "title": "CG Group 2 Recruitment 2026 Notification OUT: Apply Online for 1710 Posts; Check Eligibility and Other Details",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1535816944249303282",
+      "id": "art-edt-3220882934559788324",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Class 10, 12 Dummy Admit Card 2027 Out: Check Correction Window Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3570579576931850170",
+      "id": "art-edt-3828221824768634815",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card Released by IIM Indore; Check Download Steps, Exam Date And Hall Ticket Details",
       "tag": "REPORTED",
@@ -361,31 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5835282999777602226",
-      "category": "Admit Cards & Exam Desk",
-      "title": "MP Board Dummy Admit Card 2027 Released: Check these details before deadline",
-      "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "MP Board Dummy Admit Card 2027 Released: Check these details before deadline. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Indian Express",
-        "Published: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1586862197670600568",
-      "category": "Admit Cards & Exam Desk",
-      "title": "MP Board Dummy Admit Card 2027 Out for Class 10, 12 Exams - MPBSE Issues Correction Deadline",
-      "tag": "REPORTED",
-      "sources": "Telegraph India",
-      "body": "MP Board Dummy Admit Card 2027 Out for Class 10, 12 Exams - MPBSE Issues Correction Deadline. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Telegraph India",
-        "Published: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1498191267193075912",
+      "id": "art-edt-5655082262139191321",
       "category": "Admit Cards & Exam Desk",
       "title": "CPCT admit card 2026 released at cpct.mp.gov.in; check exam dates: Check direct link and documents requir",
       "tag": "REPORTED",
@@ -397,7 +373,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7755594018060678981",
+      "id": "art-edt-2668459648666533151",
+      "category": "Admit Cards & Exam Desk",
+      "title": "MP Board Dummy Admit Card 2027 Released: Check these details before deadline",
+      "tag": "REPORTED",
+      "sources": "The Indian Express",
+      "body": "MP Board Dummy Admit Card 2027 Released: Check these details before deadline. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Indian Express",
+        "Published: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6919681132960396695",
+      "category": "Admit Cards & Exam Desk",
+      "title": "MP Board Dummy Admit Card 2027 Out for Class 10, 12 Exams - MPBSE Issues Correction Deadline",
+      "tag": "REPORTED",
+      "sources": "Telegraph India",
+      "body": "MP Board Dummy Admit Card 2027 Out for Class 10, 12 Exams - MPBSE Issues Correction Deadline. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Telegraph India",
+        "Published: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8033793861583575568",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 OUT: Check Download Link, Correction Deadline",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4439344524168143713",
+      "id": "art-eco-5235447271267948361",
       "category": "Economy & Industry Hiring",
       "title": "Counted Out: What India's Youth Unemployment Rate Misses",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2495690109286167064",
+      "id": "art-eco-8106798146821310195",
       "category": "Economy & Industry Hiring",
       "title": "Automation has boosted employment, hiring of low-skilled workers in India, says ABB chief",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2494800334012941587",
+      "id": "art-eco-1488437019503050335",
       "category": "Economy & Industry Hiring",
       "title": "This founder gave employees a week off for Diwali, woke up to 250+ job applications",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7093062483819053063",
+      "id": "art-eco-6883347391700071846",
       "category": "Economy & Industry Hiring",
       "title": "Ahead Of Diwali, UP Hikes Dearness Allowance By 5% For Government Employees",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5742449715140996631",
+      "id": "art-eco-6274330988281851035",
       "category": "Economy & Industry Hiring",
       "title": "Diwali gift for UP govt employees: DA raised to 63%, revised allowance to be paid with November salary",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8817506340042404719",
+      "id": "art-eco-6357189328422687388",
       "category": "Economy & Industry Hiring",
       "title": "India’s youth jobs crisis goes beyond exams and skills",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3185992922180819780",
+      "id": "art-gov-4733061171591888039",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9034837195581677755",
-      "category": "Governance & Schemes Desk",
-      "title": "Kerala PSC irregularities: Crime Branch summons chairman M R Baiju for questioning on November 10",
-      "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "Kerala PSC irregularities: Crime Branch summons chairman M R Baiju for questioning on November 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Times of India",
-        "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1658103310715833030",
+      "id": "art-gov-2952202130327855955",
       "category": "Governance & Schemes Desk",
       "title": "NEWS RECEIVED FROM PB BJP PRINT MEDIA AT CHANDIGARH",
       "tag": "CONFIRMED",
@@ -517,7 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6317888790748559336",
+      "id": "art-gov-2031650301095996518",
+      "category": "Governance & Schemes Desk",
+      "title": "Kerala PSC irregularities: Crime Branch summons chairman M R Baiju for questioning on November 10",
+      "tag": "CONFIRMED",
+      "sources": "The Times of India",
+      "body": "Kerala PSC irregularities: Crime Branch summons chairman M R Baiju for questioning on November 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Times of India",
+        "Update: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3337016914950053489",
       "category": "Governance & Schemes Desk",
       "title": "Shameless self-clean chit on PCS (Mains) exams, claims Punjab BJP",
       "tag": "CONFIRMED",
@@ -529,7 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5094068134853615324",
+      "id": "art-gov-1461197488582521479",
+      "category": "Governance & Schemes Desk",
+      "title": "Health and care sector latest developments",
+      "tag": "CONFIRMED",
+      "sources": "The NHS Alliance",
+      "body": "Health and care sector latest developments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The NHS Alliance",
+        "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5726186456402520157",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Adda247",
         "Update: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7182225360205464991",
-      "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 10 hours ago"
       ]
     }
   ]
