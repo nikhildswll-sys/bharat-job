@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-chief-medical-officer-budaun-07-11-2607-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "07/11/2607/11/2026",
+        "title": "Chief Medical Officer, Budaun",
+        "post_name": "Chief Medical Officer, Budaun Vacancy 2026 - 30 Medical Officer, General Physician and More PostsChief Medical Officer, Budaun Vacancy 2026",
+        "vacancies": "Medical Officer, General Physician and More – 30 Posts",
+        "qualification": "30 Posts",
+        "last_date": "MBBS, MS/MD",
+        "notification_url": "https://cdn.s3waas.gov.in/s36c9882bbac1c7093bd25041881277658/uploads/2026/11/17939559114908.pdf",
+        "apply_url": "https://budaun.nic.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-dpo-hardoi-06-11-2606-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Masters Degree, M.Phil/Ph.D",
         "notification_url": "https://rgnau.ac.in/sites/default/files/inline-files/Advertisemnt-Faculty%20(including%20backlog)-Oct%202026-Final%20-22.10.2026.pdf",
         "apply_url": "https://www.rgnau.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-asmc-bahraich-22-10-2622-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "22/10/2622/10/2026",
-        "title": "ASMC Bahraich",
-        "post_name": "ASMC Bahraich Vacancy 2026 - 56 Professor, Associate Professor, and Assistant Professor PostsASMC Bahraich Vacancy 2026",
-        "vacancies": "Professor, Associate Professor, and Assistant Professor – 56 Posts",
-        "qualification": "56 Posts",
-        "last_date": "Any Post Graduate",
-        "notification_url": "https://cdn.s3waas.gov.in/s3e96ed478dab8595a7dbda4cbcbee168f/uploads/2026/10/17926502502762.pdf",
-        "apply_url": "https://www.asmcbrh.edu.in/",
         "status": "Application Open"
     },
     {
