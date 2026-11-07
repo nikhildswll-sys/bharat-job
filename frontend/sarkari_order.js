@@ -1,5 +1,7 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "bihar-vidhan-sabha-office-attendant-2026",
+    "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026",
     "railway-rrc-nr-apprentice-2026",
     "rrb-ntpc-inter-level-07-2026",
     "upessc-up-tgt-2026",
@@ -21,8 +23,6 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-up-headmaster-2026",
     "uppsc-various-posts-2026",
     "indian-bank-apprentice-2026",
-    "bihar-vidhan-sabha-office-attendant-2026",
-    "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026",
     "bihar-bceceb-sr-resident-tutor-phase-3-2026",
     "pgcil-engineer-trainee-online-form-2026"
   ],

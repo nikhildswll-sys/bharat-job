@@ -4,11 +4,11 @@
   "source_url": "https://sarkariresult.com.cm/bihar-vidhan-sabha-office-attendant-2026/",
   "category_id": "latest_jobs",
   "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026",
-  "short_title": "Bihar Vidhan Sabha Office Attendant Online Form 2026",
+  "short_title": "Bihar Vidhan Sabha Office Attendant Online Form 2026 - Start",
   "organization": "Bihar Vidhan Sabha Office Attendant",
   "post_date": "",
   "update_date": "",
-  "short_info": "Bihar Vidhan Sabha, Government of Biharhas released anotificationon itsofficial websitefor the recruitment ofOffice Attendantposts. This recruitment is for05 positions.TheBihar Vidhan Sabhaapplication form will start on07 November 2026,and candidates can apply until06 December 2026.The minimum age is18 Years & the maximum age is 37 – 42 years as on 01 August 2026.Candidates must check the complete details for theBihar VidhanSabha Office Attendant Recruitment 2026provided below.(Advt. No. 01/2026)",
+  "short_info": "Bihar Vidhan Sabha, Government of Biharhas released anotificationon itsofficial websitefor the recruitment ofOffice Attendantposts. This recruitment is for05 positions.TheBihar Vidhan Sabhaapplication form has started on07 November 2026,and candidates can apply until06 December 2026.The minimum age is18 Years & the maximum age is 37 – 42 years as on 01 August 2026.Candidates must check the complete details for theBihar VidhanSabha Office Attendant Recruitment 2026provided below.(Advt. No. 01/2026)",
   "total_vacancies": "05 Posts",
   "important_dates": {
     "Online Apply Start Date": "07 November 2026",
@@ -42,7 +42,15 @@
   "how_to_apply": [],
   "selection_procedure": "Pre Exam Mains Exam Interview (Viva-Voce) Document Verification Medical Examination",
   "important_links": {
-    "apply_online": [],
+    "apply_online": [
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://blasrecruit.in/",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
     "download_notification": [
       {
         "label": "Check Official Notification",
@@ -95,6 +103,13 @@
       "url": "https://vidhansabha.bihar.gov.in/",
       "is_pdf": false,
       "is_official_portal": true
+    },
+    {
+      "label": "Apply Online",
+      "text": "Click Here",
+      "url": "https://blasrecruit.in/",
+      "is_pdf": false,
+      "is_official_portal": false
     },
     {
       "label": "Check Official Notification",
