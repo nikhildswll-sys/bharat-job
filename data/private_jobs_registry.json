@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-07T21:45:17.367326+00:00",
+  "updated_at": "2026-11-07T22:07:17.539024+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2115,6 +2115,36 @@
       "category_tags": "entry ops logistics",
       "official_apply_url": "https://www.dxc.com/in/en/careers",
       "added_at": "2026-11-07 21:45:01"
+    },
+    "cognizant-logistics-hub-supervisor-2026.html": {
+      "slug": "cognizant-logistics-hub-supervisor-2026.html",
+      "title": "Cognizant Logistics Hub & Field Operations Supervisor 2026 Recruitment",
+      "company": "Cognizant Technology Solutions India",
+      "short_title": "Cognizant Logistics Hub & Field Operations Supervisor",
+      "vacancies": "500+ Posts",
+      "salary_range": "Rs 2.80 - 4.00 Lakhs Per Annum",
+      "in_hand": "Rs 22,000 - 30,000 / Month + Fuel Reimbursement",
+      "job_type": "Full Time - Hub Operations",
+      "location": "PAN India (Chennai / Teaneck / Bengaluru)",
+      "qualification": "Any Graduate or Diploma in Supply Chain / Logistics / Management",
+      "category_tags": "ops logistics entry",
+      "official_apply_url": "https://careers.cognizant.com/global/en",
+      "added_at": "2026-11-07 22:07:03"
+    },
+    "axis-bank-logistics-hub-supervisor-2026.html": {
+      "slug": "axis-bank-logistics-hub-supervisor-2026.html",
+      "title": "Axis Bank Logistics Hub & Field Operations Supervisor 2026 Recruitment",
+      "company": "Axis Bank Limited",
+      "short_title": "Axis Bank Logistics Hub & Field Operations Supervisor",
+      "vacancies": "500+ Posts",
+      "salary_range": "Rs 2.80 - 4.00 Lakhs Per Annum",
+      "in_hand": "Rs 22,000 - 30,000 / Month + Fuel Reimbursement",
+      "job_type": "Full Time - Hub Operations",
+      "location": "PAN India (Mumbai, Maharashtra)",
+      "qualification": "Any Graduate or Diploma in Supply Chain / Logistics / Management",
+      "category_tags": "ops logistics entry",
+      "official_apply_url": "https://www.axisbank.com/careers",
+      "added_at": "2026-11-07 22:07:03"
     }
   }
 }
