@@ -45,7 +45,7 @@
     "slug": "capgemini",
     "name": "Capgemini",
     "logo": "logo-capgemini.svg",
-    "count": 3
+    "count": 4
   },
   {
     "slug": "zepto",
@@ -279,7 +279,7 @@
     "slug": "lt",
     "name": "Larsen & Toubro (L&T)",
     "logo": "logo-lt.svg",
-    "count": 1
+    "count": 2
   },
   {
     "slug": "maruti-suzuki",
