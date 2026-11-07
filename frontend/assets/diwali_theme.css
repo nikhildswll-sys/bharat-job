@@ -1,16 +1,185 @@
 /* ========================================================
-   ROZGARONE DIWALI FESTIVE THEME (3-DAY FESTIVE SPECIAL)
+   ROZGARONE GRAND DIWALI FESTIVAL THEME (3-DAY SPECIAL)
+   Rich Indian Festive Decoration: Toran, Fairy Lights, Kandils,
+   Glowing Diyas, Shimmer Borders & Sparkles
    ======================================================== */
 
-/* Golden Shimmering Border Animation for Segmented Switcher */
+/* 1. Global Diwali Background Ambient Glow */
+body.diwali-festive-active {
+    background-color: #faf8f5 !important;
+}
+.dark body.diwali-festive-active {
+    background-color: #0b1120 !important;
+}
+
+/* 2. Top Grand Diwali Announcement Bar */
+.diwali-top-banner {
+    position: relative;
+    z-index: 60;
+    background: linear-gradient(90deg, #780206 0%, #b91c1c 25%, #d97706 50%, #b91c1c 75%, #780206 100%);
+    background-size: 250% auto;
+    animation: diwaliBannerFlow 7s ease infinite;
+    color: #ffffff;
+    font-size: 12.5px;
+    padding: 7px 16px;
+    border-bottom: 1.5px solid #fbbf24;
+    box-shadow: 0 4px 15px rgba(217, 119, 6, 0.35);
+    text-align: center;
+}
+
+@keyframes diwaliBannerFlow {
+    0% { background-position: 0% center; }
+    50% { background-position: 100% center; }
+    100% { background-position: 0% center; }
+}
+
+.diwali-banner-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 0 24px;
+}
+
+.diwali-banner-text {
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.diwali-banner-text .diwali-gold {
+    color: #fef08a;
+    text-shadow: 0 0 8px rgba(254, 240, 138, 0.8);
+}
+
+/* 3. Hanging Marigold & Mango Leaves Toran (Bandanwar) */
+.diwali-toran {
+    position: relative;
+    width: 100%;
+    height: 18px;
+    background: repeating-linear-gradient(
+        90deg,
+        #f59e0b 0px,
+        #ea580c 16px,
+        #15803d 16px,
+        #15803d 28px,
+        #f59e0b 28px,
+        #f59e0b 44px
+    );
+    box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+    overflow: hidden;
+    z-index: 55;
+    border-bottom: 2px solid #b45309;
+}
+
+.diwali-toran::after {
+    content: "🌼 🍃 🪔 🍃 🌼 🍃 🪔 🍃 🌼 🍃 🪔 🍃 🌼 🍃 🪔 🍃 🌼 🍃 🪔 🍃 🌼 🍃 🪔 🍃 🌼 🍃 🪔 🍃 🌼 🍃 🪔 🍃 🌼 🍃 🪔 🍃 🌼 🍃 🪔 🍃 🌼 🍃 🪔 🍃";
+    position: absolute;
+    top: -2px;
+    left: 0;
+    width: 200%;
+    font-size: 12px;
+    white-space: nowrap;
+    letter-spacing: 6px;
+    animation: diwaliToranWave 20s linear infinite;
+}
+
+@keyframes diwaliToranWave {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+/* 4. Hanging Blinking Fairy Lights (झालर) */
+.diwali-fairy-lights {
+    position: relative;
+    width: 100%;
+    height: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    pointer-events: none;
+    z-index: 52;
+    padding: 0 6px;
+    background: transparent;
+}
+
+.diwali-bulb {
+    width: 9px;
+    height: 13px;
+    border-radius: 50% 50% 45% 45%;
+    margin-top: -3px;
+    animation: diwaliBulbBlink 1.2s infinite alternate ease-in-out;
+}
+.diwali-bulb:nth-child(5n+1) { background: #fbbf24; box-shadow: 0 2px 10px #fbbf24; animation-delay: 0s; }
+.diwali-bulb:nth-child(5n+2) { background: #ef4444; box-shadow: 0 2px 10px #ef4444; animation-delay: 0.25s; }
+.diwali-bulb:nth-child(5n+3) { background: #10b981; box-shadow: 0 2px 10px #10b981; animation-delay: 0.5s; }
+.diwali-bulb:nth-child(5n+4) { background: #ec4899; box-shadow: 0 2px 10px #ec4899; animation-delay: 0.75s; }
+.diwali-bulb:nth-child(5n+5) { background: #38bdf8; box-shadow: 0 2px 10px #38bdf8; animation-delay: 1s; }
+
+@keyframes diwaliBulbBlink {
+    0% { opacity: 0.3; transform: scale(0.85); }
+    100% { opacity: 1; transform: scale(1.2); filter: brightness(1.4); }
+}
+
+/* 5. Left & Right Hanging Diwali Lanterns (Akash Kandil) */
+.diwali-hanging-kandil {
+    position: fixed;
+    top: 90px;
+    z-index: 40;
+    pointer-events: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: diwaliKandilSway 4s ease-in-out infinite alternate;
+}
+.diwali-kandil-left {
+    left: 14px;
+    transform-origin: top center;
+}
+.diwali-kandil-right {
+    right: 14px;
+    transform-origin: top center;
+    animation-delay: 2s;
+}
+
+@keyframes diwaliKandilSway {
+    0% { transform: rotate(-5deg); }
+    100% { transform: rotate(5deg); }
+}
+
+.diwali-kandil-string {
+    width: 2px;
+    height: 40px;
+    background: linear-gradient(to bottom, #d97706, #fbbf24);
+}
+.diwali-kandil-body {
+    font-size: 34px;
+    filter: drop-shadow(0 4px 12px rgba(245, 158, 11, 0.75));
+    animation: diwaliFlameFlicker 2s infinite alternate ease-in-out;
+}
+
+@media (max-width: 1200px) {
+    .diwali-hanging-kandil {
+        display: none !important;
+    }
+}
+
+/* 6. Glowing Shimmer Border for Segmented Switcher */
 .diwali-switcher-wrap {
     position: relative;
-    padding: 3px;
+    padding: 3.5px;
     border-radius: 1.15rem;
     background: linear-gradient(90deg, #f59e0b, #ef4444, #ec4899, #fbbf24, #10b981, #f59e0b);
     background-size: 400% 400%;
-    animation: diwaliBorderShimmer 4s ease infinite;
-    box-shadow: 0 0 15px rgba(245, 158, 11, 0.35), 0 0 30px rgba(239, 68, 68, 0.15);
+    animation: diwaliBorderShimmer 3.5s ease infinite;
+    box-shadow: 0 0 18px rgba(245, 158, 11, 0.45), 0 0 35px rgba(239, 68, 68, 0.2);
 }
 
 @keyframes diwaliBorderShimmer {
@@ -19,208 +188,129 @@
     100% { background-position: 0% 50%; }
 }
 
-/* Corner Diyas and Sparkles around Switcher */
+/* 7. Corner Diyas and Sparkles */
 .diwali-corner-lamp {
     position: absolute;
     z-index: 25;
     pointer-events: none;
-    font-size: 18px;
+    font-size: 20px;
     line-height: 1;
-    filter: drop-shadow(0 0 8px rgba(245, 158, 11, 0.85));
+    filter: drop-shadow(0 0 10px rgba(245, 158, 11, 0.95));
     animation: diwaliFlameFlicker 1.8s infinite alternate ease-in-out;
 }
-.diwali-corner-tl { top: -11px; left: -10px; }
-.diwali-corner-tr { top: -11px; right: -10px; animation-delay: 0.4s; }
-.diwali-corner-bl { bottom: -9px; left: -8px; font-size: 15px; animation-delay: 0.8s; }
-.diwali-corner-br { bottom: -9px; right: -8px; font-size: 15px; animation-delay: 1.2s; }
+.diwali-corner-tl { top: -13px; left: -11px; }
+.diwali-corner-tr { top: -13px; right: -11px; animation-delay: 0.4s; }
+.diwali-corner-bl { bottom: -10px; left: -9px; font-size: 16px; animation-delay: 0.8s; }
+.diwali-corner-br { bottom: -10px; right: -9px; font-size: 16px; animation-delay: 1.2s; }
 
-/* Subtle Flame Flicker Animation */
 @keyframes diwaliFlameFlicker {
     0% {
-        transform: scale(0.96) rotate(-2deg);
+        transform: scale(0.95) rotate(-2deg);
         filter: drop-shadow(0 0 6px rgba(245, 158, 11, 0.75));
     }
     50% {
-        transform: scale(1.08) rotate(1deg);
-        filter: drop-shadow(0 0 12px rgba(239, 68, 68, 0.95)) drop-shadow(0 0 4px rgba(251, 191, 36, 1));
+        transform: scale(1.12) rotate(2deg);
+        filter: drop-shadow(0 0 14px rgba(239, 68, 68, 0.95)) drop-shadow(0 0 6px rgba(251, 191, 36, 1));
     }
     100% {
         transform: scale(1.02) rotate(-1deg);
-        filter: drop-shadow(0 0 8px rgba(245, 158, 11, 0.85));
+        filter: drop-shadow(0 0 9px rgba(245, 158, 11, 0.85));
     }
 }
 
-/* Festive Badge above Switcher */
+/* 8. Festive Badge above Switcher */
 .diwali-switcher-badge {
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    padding: 3px 12px;
+    padding: 4px 14px;
     border-radius: 9999px;
-    font-size: 11px;
+    font-size: 11.5px;
     font-weight: 800;
     letter-spacing: 0.02em;
     background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 50%, #fde68a 100%);
-    border: 1px solid #f59e0b;
+    border: 1.5px solid #f59e0b;
     color: #92400e;
-    box-shadow: 0 2px 10px rgba(245, 158, 11, 0.3);
+    box-shadow: 0 4px 14px rgba(245, 158, 11, 0.4);
     animation: diwaliBadgeFloat 2.5s ease-in-out infinite;
-    margin-bottom: 8px;
+    margin-bottom: 9px;
 }
 .dark .diwali-switcher-badge {
     background: linear-gradient(135deg, #451a03 0%, #78350f 50%, #451a03 100%);
     border-color: #f59e0b;
     color: #fef3c7;
-    box-shadow: 0 2px 12px rgba(245, 158, 11, 0.45);
+    box-shadow: 0 4px 16px rgba(245, 158, 11, 0.55);
 }
 
 @keyframes diwaliBadgeFloat {
     0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-3px); box-shadow: 0 4px 14px rgba(245, 158, 11, 0.5); }
+    50% { transform: translateY(-3px); box-shadow: 0 6px 18px rgba(245, 158, 11, 0.6); }
 }
 
-/* ========================================================
-   SITEWIDE FESTIVE DIWALI BANNER & FAIRY LIGHTS
-   ======================================================== */
-
-.diwali-top-banner {
-    position: relative;
-    z-index: 60;
-    background: linear-gradient(90deg, #780206 0%, #991b1b 25%, #d97706 50%, #991b1b 75%, #780206 100%);
-    background-size: 200% auto;
-    animation: diwaliBannerGradient 8s linear infinite;
-    color: #ffffff;
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 12px;
-    line-height: 1.4;
-    padding: 6px 16px;
-    border-bottom: 1px solid rgba(251, 191, 36, 0.4);
-    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
-}
-
-@keyframes diwaliBannerGradient {
-    0% { background-position: 0% center; }
-    100% { background-position: 200% center; }
-}
-
-.diwali-banner-content {
-    max-width: 1300px;
-    margin: 0 auto;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-}
-
-.diwali-banner-text {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin: 0 auto;
-    font-weight: 700;
-    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
-}
-
-.diwali-banner-dismiss {
-    background: rgba(255, 255, 255, 0.2);
-    border: none;
-    color: #ffffff;
-    width: 22px;
-    height: 22px;
-    border-radius: 9999px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 14px;
-    cursor: pointer;
-    transition: background 0.2s;
-    flex-shrink: 0;
-}
-.diwali-banner-dismiss:hover {
-    background: rgba(255, 255, 255, 0.4);
-}
-
-/* Hanging Festive Toran / Fairy Lights under Header */
-.diwali-fairy-lights {
-    position: relative;
-    width: 100%;
-    height: 10px;
-    overflow: hidden;
-    display: flex;
-    justify-content: space-around;
-    align-items: flex-start;
-    pointer-events: none;
-    z-index: 55;
-    background: transparent;
-}
-
-.diwali-bulb {
-    width: 8px;
-    height: 11px;
-    border-radius: 50% 50% 45% 45%;
-    margin-top: -2px;
-    animation: diwaliBulbBlink 1.4s infinite alternate;
-}
-.diwali-bulb:nth-child(4n+1) { background: #fbbf24; box-shadow: 0 2px 6px #fbbf24; animation-delay: 0s; }
-.diwali-bulb:nth-child(4n+2) { background: #ef4444; box-shadow: 0 2px 6px #ef4444; animation-delay: 0.35s; }
-.diwali-bulb:nth-child(4n+3) { background: #10b981; box-shadow: 0 2px 6px #10b981; animation-delay: 0.7s; }
-.diwali-bulb:nth-child(4n+4) { background: #ec4899; box-shadow: 0 2px 6px #ec4899; animation-delay: 1.05s; }
-
-@keyframes diwaliBulbBlink {
-    0% { opacity: 0.35; transform: scale(0.9); }
-    100% { opacity: 1; transform: scale(1.15); filter: brightness(1.3); }
-}
-
-/* Floating Corner Diyas (Bottom-Left & Bottom-Right) */
+/* 9. Floating Bottom Corner Diyas */
 .diwali-floating-diya {
     position: fixed;
     bottom: 24px;
-    z-index: 45;
-    background: rgba(255, 255, 255, 0.95);
-    border: 1.5px solid #f59e0b;
+    z-index: 50;
+    background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+    border: 2px solid #f59e0b;
     border-radius: 9999px;
-    padding: 6px 12px;
+    padding: 7px 14px;
     display: flex;
     align-items: center;
-    gap: 6px;
-    box-shadow: 0 4px 16px rgba(245, 158, 11, 0.35);
+    gap: 8px;
+    box-shadow: 0 6px 20px rgba(245, 158, 11, 0.45);
     cursor: pointer;
-    font-size: 11px;
-    font-weight: 800;
+    font-size: 12px;
+    font-weight: 900;
     color: #92400e;
-    transition: transform 0.2s, box-shadow 0.2s;
+    transition: transform 0.25s, box-shadow 0.25s;
     user-select: none;
+    animation: diwaliDiyaFloat 3s ease-in-out infinite alternate;
 }
 .dark .diwali-floating-diya {
-    background: rgba(30, 41, 59, 0.95);
+    background: linear-gradient(135deg, #381a05 0%, #1e293b 100%);
     border-color: #f59e0b;
     color: #fde68a;
-    box-shadow: 0 4px 16px rgba(245, 158, 11, 0.45);
+    box-shadow: 0 6px 22px rgba(245, 158, 11, 0.55);
 }
 .diwali-floating-diya:hover {
-    transform: scale(1.06) translateY(-2px);
-    box-shadow: 0 6px 22px rgba(245, 158, 11, 0.6);
+    transform: scale(1.1) translateY(-3px);
+    box-shadow: 0 8px 26px rgba(245, 158, 11, 0.7);
 }
 
-.diwali-diya-left {
-    left: 18px;
+@keyframes diwaliDiyaFloat {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-5px); }
 }
-.diwali-diya-right {
-    right: 18px;
-}
+
+.diwali-diya-left { left: 18px; }
+.diwali-diya-right { right: 18px; }
 
 @media (max-width: 640px) {
     .diwali-floating-diya span.diwali-text-label {
         display: none;
     }
     .diwali-floating-diya {
-        padding: 8px;
-        bottom: 75px; /* Above mobile bottom nav */
+        padding: 9px;
+        bottom: 74px; /* Above mobile bottom bar */
     }
-    .diwali-diya-right {
-        right: 12px;
-    }
-    .diwali-diya-left {
-        left: 12px;
-    }
+    .diwali-diya-left { left: 10px; }
+    .diwali-diya-right { right: 10px; }
+}
+
+/* 10. Ambient Twinkling Sparkles in Background */
+.diwali-ambient-sparkle {
+    position: fixed;
+    pointer-events: none;
+    z-index: 10;
+    font-size: 14px;
+    opacity: 0.6;
+    animation: diwaliTwinkle 2.5s infinite alternate;
+}
+
+@keyframes diwaliTwinkle {
+    0% { transform: scale(0.6) rotate(0deg); opacity: 0.2; }
+    50% { opacity: 0.85; filter: drop-shadow(0 0 6px #fbbf24); }
+    100% { transform: scale(1.2) rotate(45deg); opacity: 0.4; }
 }

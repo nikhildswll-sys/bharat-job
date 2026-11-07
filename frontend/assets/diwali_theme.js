@@ -1,111 +1,167 @@
 /**
- * RozgarOne - 3-Day Diwali Celebration Theme System
- * Automatically active for 3 days (Nov 7, 2026 to Nov 10, 2026)
- * Features: Festive Top Banner, Fairy Lights, Bottom Glowing Diyas, Switcher 4-Corner Lamps, and Welcome Sparkles
+ * RozgarOne - Grand Sitewide Diwali Festival Theme (3-Day Special)
+ * Transforms the entire portal into a joyous, illuminated festival celebration:
+ * Toran Bandanwar, Fairy Lights, Akash Kandils, Glowing Diyas, Twinkling Stars & Fireworks.
  */
 
 (function () {
-    // 1. Check 3-Day Expiry Window
-    const DIWALI_EXPIRY_DATE = new Date('2026-11-10T23:59:59+05:30').getTime();
+    // 1. Precise 3-Day Window Logic (72 Hours)
+    const DIWALI_KEY = 'rozgar_diwali_festive_v1';
+    const THREE_DAYS_MS = 3 * 24 * 60 * 60 * 1000;
     const now = Date.now();
 
-    // Check / initialize 3-day local window
-    let firstVisit = parseInt(localStorage.getItem('rozgar_diwali_seen_ts') || '0', 10);
-    if (!firstVisit) {
-        firstVisit = now;
-        localStorage.setItem('rozgar_diwali_seen_ts', now.toString());
+    let launchTime = parseInt(localStorage.getItem(DIWALI_KEY) || '0', 10);
+    if (!launchTime) {
+        launchTime = now;
+        localStorage.setItem(DIWALI_KEY, launchTime.toString());
     }
 
-    const threeDaysMs = 3 * 24 * 60 * 60 * 1000;
-    const isPastThreeDays = (now > (firstVisit + threeDaysMs)) && (now > DIWALI_EXPIRY_DATE);
-
-    if (isPastThreeDays) {
-        // Automatically cleanup and exit after 3 days
+    // Check if 3 days (72 hours) have elapsed
+    if (now - launchTime > THREE_DAYS_MS) {
+        // Automatically cleanup & exit
+        document.body && document.body.classList.remove('diwali-festive-active');
         return;
     }
 
-    // 2. Load CSS if not already loaded
+    // 2. Load CSS immediately
     if (!document.getElementById('diwali-theme-css')) {
         const link = document.createElement('link');
         link.id = 'diwali-theme-css';
         link.rel = 'stylesheet';
-        link.href = 'assets/diwali_theme.css';
+        link.href = '/assets/diwali_theme.css';
         document.head.appendChild(link);
     }
 
-    function initDiwaliTheme() {
-        // A. Inject Sitewide Top Greeting Banner (unless dismissed in this session)
-        if (!sessionStorage.getItem('rozgar_diwali_banner_closed')) {
+    function renderDiwaliPortalDecorations() {
+        if (document.body) {
+            document.body.classList.add('diwali-festive-active');
+        }
+
+        // A. Grand Top Festive Announcement Bar (Sticky or top of page)
+        if (!document.getElementById('diwaliGrandBanner')) {
             const banner = document.createElement('div');
-            banner.id = 'diwaliTopBanner';
+            banner.id = 'diwaliGrandBanner';
             banner.className = 'diwali-top-banner';
             banner.innerHTML = `
                 <div class="diwali-banner-content">
                     <div class="diwali-banner-text">
-                        <span style="font-size: 16px;">🪔</span>
-                        <span><strong>शुभ दीपावली!</strong> RozgarOne परिवार की ओर से आप सभी को दिवाली की हार्दिक शुभकामनाएं ✨ Happy Diwali 2026! 🎇</span>
+                        <span style="font-size: 18px;" class="diwali-flame">🪔</span>
+                        <span><strong class="diwali-gold">शुभ दीपावली 2026!</strong> RozgarOne परिवार की ओर से समस्त देशवासियों व युवाओं को दीपावली की हार्दिक शुभकामनाएं!</span>
+                        <span class="diwali-gold">✨ इस दिवाली सरकारी नौकरी का संकल्प हो साकार! 🎇</span>
+                        <span style="font-size: 18px;" class="diwali-flame">🪔</span>
                     </div>
-                    <button class="diwali-banner-dismiss" id="closeDiwaliBanner" title="Dismiss" aria-label="Close Diwali Banner">✕</button>
                 </div>
             `;
             document.body.insertBefore(banner, document.body.firstChild);
-
-            document.getElementById('closeDiwaliBanner')?.addEventListener('click', function () {
-                banner.style.transition = 'all 0.3s ease';
-                banner.style.opacity = '0';
-                banner.style.maxHeight = '0';
-                setTimeout(() => banner.remove(), 300);
-                sessionStorage.setItem('rozgar_diwali_banner_closed', '1');
-            });
         }
 
-        // B. Inject Hanging Fairy Lights Garland
+        // B. Hanging Marigold & Mango Leaves Toran (Bandanwar)
+        if (!document.getElementById('diwaliToran')) {
+            const toran = document.createElement('div');
+            toran.id = 'diwaliToran';
+            toran.className = 'diwali-toran';
+            const topBanner = document.getElementById('diwaliGrandBanner');
+            if (topBanner && topBanner.nextSibling) {
+                document.body.insertBefore(toran, topBanner.nextSibling);
+            } else {
+                document.body.insertBefore(toran, document.body.firstChild);
+            }
+        }
+
+        // C. Hanging Fairy Lights (झालर) under Header
         if (!document.getElementById('diwaliFairyLights')) {
             const lights = document.createElement('div');
             lights.id = 'diwaliFairyLights';
             lights.className = 'diwali-fairy-lights';
-            let bulbsHtml = '';
-            for (let i = 0; i < 28; i++) {
-                bulbsHtml += '<div class="diwali-bulb"></div>';
+            let bulbs = '';
+            for (let i = 0; i < 40; i++) {
+                bulbs += '<div class="diwali-bulb"></div>';
             }
-            lights.innerHTML = bulbsHtml;
-            const topTarget = document.getElementById('diwaliTopBanner') || document.body.firstChild;
-            if (topTarget && topTarget.parentNode) {
-                topTarget.parentNode.insertBefore(lights, topTarget.nextSibling);
+            lights.innerHTML = bulbs;
+            const header = document.querySelector('header') || document.getElementById('diwaliToran');
+            if (header && header.nextSibling) {
+                header.parentNode.insertBefore(lights, header.nextSibling);
             }
         }
 
-        // C. Inject Floating Corner Diyas (Bottom Left & Right)
-        if (!document.getElementById('diwaliFloatingDiyaLeft')) {
+        // D. Diya next to Logo in Header
+        const logoBrand = document.querySelector('header a[title="RozgarOne"]') || document.querySelector('header a[href="index.html"]');
+        if (logoBrand && !document.getElementById('diwaliLogoDiya')) {
+            const logoDiya = document.createElement('span');
+            logoDiya.id = 'diwaliLogoDiya';
+            logoDiya.className = 'diwali-flame';
+            logoDiya.style.cssText = 'font-size: 20px; line-height: 1; filter: drop-shadow(0 0 6px #f59e0b); margin-left: 2px;';
+            logoDiya.innerHTML = '🪔';
+            logoBrand.appendChild(logoDiya);
+        }
+
+        // E. Hanging Akash Kandils on Left & Right Margins (Desktop)
+        if (!document.getElementById('diwaliKandilLeft')) {
+            const leftKandil = document.createElement('div');
+            leftKandil.id = 'diwaliKandilLeft';
+            leftKandil.className = 'diwali-hanging-kandil diwali-kandil-left';
+            leftKandil.innerHTML = `
+                <div class="diwali-kandil-string"></div>
+                <div class="diwali-kandil-body">🏮</div>
+                <div style="font-size: 16px; margin-top: -6px;" class="diwali-flame">🪔</div>
+            `;
+            document.body.appendChild(leftKandil);
+        }
+
+        if (!document.getElementById('diwaliKandilRight')) {
+            const rightKandil = document.createElement('div');
+            rightKandil.id = 'diwaliKandilRight';
+            rightKandil.className = 'diwali-hanging-kandil diwali-kandil-right';
+            rightKandil.innerHTML = `
+                <div class="diwali-kandil-string"></div>
+                <div class="diwali-kandil-body">🏮</div>
+                <div style="font-size: 16px; margin-top: -6px;" class="diwali-flame">🪔</div>
+            `;
+            document.body.appendChild(rightKandil);
+        }
+
+        // F. Floating Bottom Diyas (Left & Right)
+        if (!document.getElementById('diwaliBottomDiyaLeft')) {
             const leftDiya = document.createElement('div');
-            leftDiya.id = 'diwaliFloatingDiyaLeft';
+            leftDiya.id = 'diwaliBottomDiyaLeft';
             leftDiya.className = 'diwali-floating-diya diwali-diya-left';
-            leftDiya.innerHTML = `<span style="font-size: 18px;" class="diwali-flame">🪔</span><span class="diwali-text-label">शुभ दीपावली</span>`;
-            leftDiya.title = 'Happy Diwali 2026! RozgarOne wishes you success & prosperity.';
-            leftDiya.addEventListener('click', () => triggerDiwaliSparkles(50));
+            leftDiya.innerHTML = `<span style="font-size: 20px;" class="diwali-flame">🪔</span><span class="diwali-text-label">शुभ दीपावली</span>`;
+            leftDiya.title = 'Happy Diwali 2026! Click to burst festive sparklers!';
+            leftDiya.addEventListener('click', () => triggerCelebrationBurst(60));
             document.body.appendChild(leftDiya);
         }
 
-        if (!document.getElementById('diwaliFloatingDiyaRight')) {
+        if (!document.getElementById('diwaliBottomDiyaRight')) {
             const rightDiya = document.createElement('div');
-            rightDiya.id = 'diwaliFloatingDiyaRight';
+            rightDiya.id = 'diwaliBottomDiyaRight';
             rightDiya.className = 'diwali-floating-diya diwali-diya-right';
-            rightDiya.innerHTML = `<span class="diwali-text-label">Happy Diwali</span><span style="font-size: 18px;" class="diwali-flame">🪔</span>`;
-            rightDiya.title = 'Click for festive sparkles!';
-            rightDiya.addEventListener('click', () => triggerDiwaliSparkles(50));
+            rightDiya.innerHTML = `<span class="diwali-text-label">Happy Diwali ✨</span><span style="font-size: 20px;" class="diwali-flame">🪔</span>`;
+            rightDiya.title = 'Happy Diwali 2026! Click to burst festive sparklers!';
+            rightDiya.addEventListener('click', () => triggerCelebrationBurst(60));
             document.body.appendChild(rightDiya);
         }
 
-        // D. Trigger Welcome Celebration Sparklers (runs for 4.5 seconds then smoothly removes)
-        triggerDiwaliSparkles(35);
+        // G. Ambient Twinkling Stars in Background
+        for (let i = 0; i < 12; i++) {
+            const star = document.createElement('span');
+            star.className = 'diwali-ambient-sparkle';
+            star.innerHTML = i % 2 === 0 ? '✨' : '⭐';
+            star.style.top = (15 + Math.random() * 75) + 'vh';
+            star.style.left = (Math.random() * 95) + 'vw';
+            star.style.animationDelay = (Math.random() * 2) + 's';
+            document.body.appendChild(star);
+        }
+
+        // H. Welcome Fireworks Burst on Arrival
+        triggerCelebrationBurst(45);
     }
 
-    // 3. High Performance Canvas Festive Sparkles / Fireworks
-    function triggerDiwaliSparkles(particleCount) {
-        let canvas = document.getElementById('diwaliSparkleCanvas');
+    // High Performance HTML5 Canvas Fireworks & Sparkler Burst
+    function triggerCelebrationBurst(count) {
+        let canvas = document.getElementById('diwaliBurstCanvas');
         if (!canvas) {
             canvas = document.createElement('canvas');
-            canvas.id = 'diwaliSparkleCanvas';
+            canvas.id = 'diwaliBurstCanvas';
             canvas.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:99999;';
             document.body.appendChild(canvas);
         }
@@ -114,50 +170,40 @@
         let width = canvas.width = window.innerWidth;
         let height = canvas.height = window.innerHeight;
 
-        const handleResize = () => {
-            width = canvas.width = window.innerWidth;
-            height = canvas.height = window.innerHeight;
-        };
-        window.addEventListener('resize', handleResize);
-
-        const colors = ['#f59e0b', '#ef4444', '#fbbf24', '#ec4899', '#10b981', '#ffffff', '#ffd700'];
+        const colors = ['#f59e0b', '#ef4444', '#fbbf24', '#ec4899', '#10b981', '#38bdf8', '#ffd700'];
         const particles = [];
 
-        // Create initial bursts from 2 festive origin points (top corners / center)
         const origins = [
-            { x: width * 0.25, y: height * 0.2 },
-            { x: width * 0.5, y: height * 0.15 },
-            { x: width * 0.75, y: height * 0.2 }
+            { x: width * 0.2, y: height * 0.25 },
+            { x: width * 0.5, y: height * 0.18 },
+            { x: width * 0.8, y: height * 0.25 }
         ];
 
         origins.forEach(origin => {
-            for (let i = 0; i < (particleCount || 30); i++) {
+            for (let i = 0; i < count; i++) {
                 const angle = Math.random() * Math.PI * 2;
-                const speed = 1.5 + Math.random() * 5.5;
+                const speed = 2 + Math.random() * 6;
                 particles.push({
                     x: origin.x,
                     y: origin.y,
                     vx: Math.cos(angle) * speed,
-                    vy: Math.sin(angle) * speed - 1.5,
+                    vy: Math.sin(angle) * speed - 1.8,
                     color: colors[Math.floor(Math.random() * colors.length)],
                     radius: 1.5 + Math.random() * 2.5,
                     alpha: 1,
-                    decay: 0.012 + Math.random() * 0.018,
+                    decay: 0.012 + Math.random() * 0.015,
                     gravity: 0.08
                 });
             }
         });
 
-        let animationFrameId;
-        const startTime = Date.now();
-        const duration = 4500; // 4.5 seconds auto-fade
+        let frameId;
+        const start = Date.now();
 
         function render() {
-            const elapsed = Date.now() - startTime;
-            if (elapsed > duration || particles.length === 0) {
-                // Done - clean up completely
-                cancelAnimationFrame(animationFrameId);
-                window.removeEventListener('resize', handleResize);
+            const elapsed = Date.now() - start;
+            if (elapsed > 4500 || particles.length === 0) {
+                cancelAnimationFrame(frameId);
                 canvas.style.transition = 'opacity 0.6s ease';
                 canvas.style.opacity = '0';
                 setTimeout(() => canvas.remove(), 600);
@@ -190,16 +236,15 @@
                 ctx.restore();
             }
 
-            animationFrameId = requestAnimationFrame(render);
+            frameId = requestAnimationFrame(render);
         }
 
         render();
     }
 
-    // Run when DOM is ready
     if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', initDiwaliTheme);
+        document.addEventListener('DOMContentLoaded', renderDiwaliPortalDecorations);
     } else {
-        initDiwaliTheme();
+        renderDiwaliPortalDecorations();
     }
 })();
