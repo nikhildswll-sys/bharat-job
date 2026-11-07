@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-07T06:25:43.910946+00:00",
+  "updated_at": "2026-11-07T13:23:05.419079+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -1995,6 +1995,36 @@
       "category_tags": "ops logistics entry",
       "official_apply_url": "https://www.larsentoubro.com/corporate/careers/",
       "added_at": "2026-11-07 06:25:28"
+    },
+    "zepto-logistics-hub-supervisor-2026.html": {
+      "slug": "zepto-logistics-hub-supervisor-2026.html",
+      "title": "Zepto Logistics Hub & Field Operations Supervisor 2026 Recruitment",
+      "company": "KiranaKart Technologies Private Limited",
+      "short_title": "Zepto Logistics Hub & Field Operations Supervisor",
+      "vacancies": "500+ Posts",
+      "salary_range": "Rs 2.80 - 4.00 Lakhs Per Annum",
+      "in_hand": "Rs 22,000 - 30,000 / Month + Fuel Reimbursement",
+      "job_type": "Full Time - Hub Operations",
+      "location": "PAN India (Mumbai, Maharashtra)",
+      "qualification": "Any Graduate or Diploma in Supply Chain / Logistics / Management",
+      "category_tags": "ops logistics entry",
+      "official_apply_url": "https://www.zeptonow.com/careers",
+      "added_at": "2026-11-07 13:22:59"
+    },
+    "muthoot-finance-logistics-hub-supervisor-2026.html": {
+      "slug": "muthoot-finance-logistics-hub-supervisor-2026.html",
+      "title": "Muthoot Finance Logistics Hub & Field Operations Supervisor 2026 Recruitment",
+      "company": "Muthoot Finance Limited",
+      "short_title": "Muthoot Finance Logistics Hub & Field Operations Supervisor",
+      "vacancies": "500+ Posts",
+      "salary_range": "Rs 2.80 - 4.00 Lakhs Per Annum",
+      "in_hand": "Rs 22,000 - 30,000 / Month + Fuel Reimbursement",
+      "job_type": "Full Time - Hub Operations",
+      "location": "PAN India (Kochi, Kerala)",
+      "qualification": "Any Graduate or Diploma in Supply Chain / Logistics / Management",
+      "category_tags": "ops logistics entry",
+      "official_apply_url": "https://www.muthootfinance.com/careers",
+      "added_at": "2026-11-07 13:22:59"
     }
   }
 }
