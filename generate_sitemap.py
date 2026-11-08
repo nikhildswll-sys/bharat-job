@@ -198,6 +198,18 @@ def generate_sitemap():
     except Exception as e:
         print(f"[-] Error generating private jobs sitemap: {e}")
 
+    # 4.6. Generate Dedicated Career Hub & Blog Sitemap
+    blog_files = glob.glob(os.path.join(FRONTEND_DIR, "blog", "*.html"))
+    blog_entries = [(f"{BASE_URL}/blog", today, "daily", 0.9)]
+    for bf in blog_files:
+        slug = os.path.splitext(os.path.basename(bf))[0]
+        mtime = datetime.fromtimestamp(os.path.getmtime(bf)).strftime('%Y-%m-%d')
+        blog_entries.append((f"{BASE_URL}/blog/{slug}", mtime, "weekly", 0.85))
+
+    blog_xml = build_urlset_xml(blog_entries)
+    write_both("sitemap-blog.xml", blog_xml)
+    sub_sitemaps.append((f"{BASE_URL}/sitemap-blog.xml", today))
+
     # 5. Generate Master Sitemap Index (sitemap.xml)
     sitemap_index_xml = build_sitemapindex_xml(sub_sitemaps)
     write_both("sitemap.xml", sitemap_index_xml)
@@ -219,6 +231,7 @@ def generate_sitemap():
         "Disallow: /404.html\n"
         "Disallow: /404\n\n"
         f"Sitemap: {BASE_URL}/sitemap.xml\n"
+        f"Sitemap: {BASE_URL}/sitemap-blog.xml\n"
         f"Sitemap: {BASE_URL}/sitemap-private-jobs.xml\n"
     )
     write_both("robots.txt", robots_text)
