@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-08T01:37:43.189827+00:00",
+  "updated_at": "2026-11-08T06:55:34.969676+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2205,6 +2205,36 @@
       "category_tags": "ops logistics entry",
       "official_apply_url": "https://www.capgemini.com/in-en/careers",
       "added_at": "2026-11-08 01:37:32"
+    },
+    "hexaware-data-analyst-trainee-2026.html": {
+      "slug": "hexaware-data-analyst-trainee-2026.html",
+      "title": "Hexaware Data Analyst Trainee 2026 Recruitment",
+      "company": "Hexaware Technologies Limited",
+      "short_title": "Hexaware Data Analyst Trainee",
+      "vacancies": "600+ Posts",
+      "salary_range": "Rs 3.50 - 5.00 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 26,000 - 35,000 / Month",
+      "job_type": "Full Time - Corporate Role",
+      "location": "PAN India (Navi Mumbai / Chennai / Pune)",
+      "qualification": "Any Graduate / B.Sc / BCA / B.Tech / B.Com / Statistics / Mathematics",
+      "category_tags": "tech it entry",
+      "official_apply_url": "https://hexaware.com/careers/",
+      "added_at": "2026-11-08 06:55:25"
+    },
+    "tata-motors-customer-support-associate-2026.html": {
+      "slug": "tata-motors-customer-support-associate-2026.html",
+      "title": "Tata Motors Customer Support Associate (Chat & Voice - Remote/Hybrid) 2026 Recruitment",
+      "company": "Tata Motors Limited",
+      "short_title": "Tata Motors Customer Support Associate (Chat & Voice - Remote/Hybrid)",
+      "vacancies": "2,000+ Posts",
+      "salary_range": "Rs 2.40 - 3.80 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 19,000 - 28,000 / Month + Shift Allowances + Laptop Provided",
+      "job_type": "Full Time - Remote / Work From Home Available",
+      "location": "PAN India (Mumbai / Pune, Maharashtra)",
+      "qualification": "10+2 (12th Pass) OR Any Bachelor's Degree",
+      "category_tags": "wfh entry bpo",
+      "official_apply_url": "https://www.tatamotors.com/careers",
+      "added_at": "2026-11-08 06:55:25"
     }
   }
 }
