@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8379063895478190242",
+      "id": "art-top-871472086040875067",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8198787367492360227",
+      "id": "art-top-4809333969669321614",
       "category": "Jobs & Recruitment Desk",
       "title": "RSSB Basic Computer Instructor Result 2026 Out at rssb.rajasthan.gov.in, Download Cut Off & Merit List PDF",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8940063505480085586",
+      "id": "art-top-1862577744653748389",
       "category": "Jobs & Recruitment Desk",
       "title": "WB Police Vacancy 2026 Out For 10000+ Constable & Fire Operator Posts, Eligibility, Notification Soon",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3810590989579726446",
+      "id": "art-top-7557980539526712313",
       "category": "Jobs & Recruitment Desk",
       "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7320717311649182336",
+      "id": "art-top-4945660051295878738",
       "category": "Jobs & Recruitment Desk",
       "title": "CG Group 2 Recruitment 2026 Notification OUT: Apply Online for 1710 Posts; Check Eligibility and Other Details",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-98803428243892489",
+      "id": "art-top-4312970497897841241",
       "category": "Jobs & Recruitment Desk",
       "title": "Odisha Police Constable Apply Online 2026 Link Active at ousssc.odisha.gov.in for 7268 Constable Posts",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Odisha Police Constable Apply Online 2026 Link Active at ousssc.odisha.gov.in for 7268 Constable Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 3 minutes ago",
+        "Reported: 12 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2756738846528629973",
+      "id": "art-top-2517796285128477669",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB MTS Recruitment 2026: Notification Out for 1075 Posts, Check Eligibility & Apply Online Date Here",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6153503701734362078",
+      "id": "art-edt-2720691709651312070",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 released! Check download link, correction deadline",
       "tag": "REPORTED",
@@ -349,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6715756720297679578",
-      "category": "Admit Cards & Exam Desk",
-      "title": "ICSE, ISC Improvement Exam 2026 Admit Card Soon; Check cisce.org 10th, 12th Supplementary Date Sheet Here",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "ICSE, ISC Improvement Exam 2026 Admit Card Soon; Check cisce.org 10th, 12th Supplementary Date Sheet Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-21869740996385926",
+      "id": "art-edt-3709048131955060034",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Class 10, 12 Dummy Admit Card 2027 Out: Check Correction Window Details",
       "tag": "REPORTED",
@@ -373,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1092850089088199045",
+      "id": "art-edt-5246910164166465744",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card Released by IIM Indore; Check Download Steps, Exam Date And Hall Ticket Details",
       "tag": "REPORTED",
@@ -385,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4727099228296436734",
+      "id": "art-edt-250802403282882661",
       "category": "Admit Cards & Exam Desk",
       "title": "CPCT admit card 2026 released at cpct.mp.gov.in; check exam dates: Check direct link and documents requir",
       "tag": "REPORTED",
@@ -397,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1330826426731798530",
+      "id": "art-edt-9166574097737984951",
+      "category": "Admit Cards & Exam Desk",
+      "title": "MP Board Dummy Admit Card 2027 OUT: Check Download Link, Correction Deadline",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "MP Board Dummy Admit Card 2027 OUT: Check Download Link, Correction Deadline. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3757389914836550741",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 Released: Check these details before deadline",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2699442123092305782",
+      "id": "art-eco-210358755827650681",
       "category": "Economy & Industry Hiring",
       "title": "Surat Businessman Gives Rs 1 Lakh Cash Bonus To Every Employee For Diwali, Video Viral",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7864570920571668102",
+      "id": "art-eco-5316209803027972102",
       "category": "Economy & Industry Hiring",
       "title": "NASSCOM chief warns AI could hit India's entry-level tech jobs",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NASSCOM chief warns AI could hit India's entry-level tech jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: TechGig",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-59156043872864141",
+      "id": "art-eco-6340051795395778322",
       "category": "Economy & Industry Hiring",
       "title": "China to release Japanese pharma employee jailed for espionage after 3.5 years",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6409439204855112745",
-      "category": "Economy & Industry Hiring",
-      "title": "Counted Out: What India's Youth Unemployment Rate Misses",
-      "tag": "REPORTED",
-      "sources": "orfonline.org",
-      "body": "Counted Out: What India's Youth Unemployment Rate Misses. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: orfonline.org",
-        "Timeline: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2959210723064671950",
+      "id": "art-eco-5879405403892551946",
       "category": "Economy & Industry Hiring",
       "title": "Automation has boosted employment, hiring of low-skilled workers in India, says ABB chief",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9092560160142515260",
+      "id": "art-eco-1779697073466739308",
+      "category": "Economy & Industry Hiring",
+      "title": "Counted Out: What India's Youth Unemployment Rate Misses",
+      "tag": "REPORTED",
+      "sources": "orfonline.org",
+      "body": "Counted Out: What India's Youth Unemployment Rate Misses. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: orfonline.org",
+        "Timeline: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2143581285451363408",
       "category": "Economy & Industry Hiring",
       "title": "This founder gave employees a week off for Diwali, woke up to 250+ job applications",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5110096904341588161",
+      "id": "art-gov-2238626485322957043",
       "category": "Governance & Schemes Desk",
       "title": "NEWS RECEIVED FROM PB BJP PRINT MEDIA AT CHANDIGARH",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3786183453958451884",
+      "id": "art-gov-8478702149839677946",
       "category": "Governance & Schemes Desk",
       "title": "Kerala PSC irregularities: Crime Branch summons chairman M R Baiju for questioning on November 10",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7415672844150086022",
+      "id": "art-gov-6709979961251334124",
       "category": "Governance & Schemes Desk",
       "title": "Shameless self-clean chit on PCS (Mains) exams, claims Punjab BJP",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2112296058130366343",
+      "id": "art-gov-6679676477741863056",
       "category": "Governance & Schemes Desk",
       "title": "5 Big Updates for Engineers: DPCC, HAL, BPSC, UPSSSC & Punjab AE JE Vacancy",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-508248758991197433",
+      "id": "art-gov-8002983681200558773",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8559579694224878775",
+      "id": "art-gov-2378750743999087734",
       "category": "Governance & Schemes Desk",
       "title": "Health and care sector latest developments",
       "tag": "CONFIRMED",
