@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8235775557483230522",
+      "id": "art-top-5460674969459377433",
       "category": "Jobs & Recruitment Desk",
       "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6042630857515802002",
+      "id": "art-top-7132278184247454180",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA SDA FDA Recruitment 2026 Notification Out For 5431 Posts, Apply Online On 30 Oct",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3582659673233913794",
+      "id": "art-top-1335415345022309737",
       "category": "Jobs & Recruitment Desk",
       "title": "Odisha Police Constable Apply Online 2026 Link Active at ousssc.odisha.gov.in for 7268 Constable Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3660443684304125855",
+      "id": "art-top-899453930088569296",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB NTPC Apply Online 2026: Last Date Extended, Apply Till 8 November",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5547994099782914447",
+      "id": "art-top-6777362168223569383",
       "category": "Jobs & Recruitment Desk",
       "title": "CG Group 2 Recruitment 2026 Notification OUT: Apply Online for 1710 Posts; Check Eligibility and Other Details",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1631334408720424683",
+      "id": "art-top-4350450593422098635",
       "category": "Jobs & Recruitment Desk",
       "title": "RRC NR Apprentice Recruitment 2026: Notification Out for 4651 Vacancies, Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
@@ -324,12 +324,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3895344045428829162",
+      "id": "art-top-3012439801737453899",
       "category": "Jobs & Recruitment Desk",
-      "title": "Supreme Court JCA Recruitment 2026: Apply Online Begins for Junior Court Attendant Posts, Check Direct Link Here",
+      "title": "DSSSB MTS Recruitment 2026: Notification Out for 1075 Posts, Check Eligibility & Apply Online Date Here",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "Supreme Court JCA Recruitment 2026: Apply Online Begins for Junior Court Attendant Posts, Check Direct Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "DSSSB MTS Recruitment 2026: Notification Out for 1075 Posts, Check Eligibility & Apply Online Date Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Jagran Josh",
         "Reported: Yesterday",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-186646910118906835",
+      "id": "art-edt-2325174389289087011",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar STET 2026: Check The Revised Exam Date, Admit Card Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2829216403021974135",
+      "id": "art-edt-5794021777187795830",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar STET 2026: Exam rescheduled to November 22, revised admit cards available from November 12; Check...",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar STET 2026: Exam rescheduled to November 22, revised admit cards available from November 12; Check.... Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 12 minutes ago"
+        "Published: 21 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4138573712951071317",
+      "id": "art-edt-8703298703069185474",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 released! Check download link, correction deadline",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8743267087923917272",
+      "id": "art-edt-5333668634734250008",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card Released by IIM Indore; Check Download Steps, Exam Date And Hall Ticket Details",
       "tag": "REPORTED",
@@ -385,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1875698419768336027",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CPCT admit card 2026 released at cpct.mp.gov.in; check exam dates: Check direct link and documents requir",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "CPCT admit card 2026 released at cpct.mp.gov.in; check exam dates: Check direct link and documents requir. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-1586360880340662083",
+      "id": "art-edt-4568404092820467375",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 Released: Check these details before deadline",
       "tag": "REPORTED",
@@ -409,7 +397,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2302327073335284941",
+      "id": "art-edt-7772596568918941167",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CPCT admit card 2026 released at cpct.mp.gov.in; check exam dates: Check direct link and documents requir",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "CPCT admit card 2026 released at cpct.mp.gov.in; check exam dates: Check direct link and documents requir. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-5752487385356518466",
+      "category": "Economy & Industry Hiring",
+      "title": "US inflation, housing and jobs: 4 key economic updates to watch this week",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "US inflation, housing and jobs: 4 key economic updates to watch this week. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8015190874319661577",
       "category": "Economy & Industry Hiring",
       "title": "Employee with Rs 45 LPA remote job in India asks if Rs 73 lakh offer in Germany is worth accepting",
       "tag": "REPORTED",
@@ -421,67 +433,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3537907131627602670",
+      "id": "art-eco-6626690705241275970",
       "category": "Economy & Industry Hiring",
-      "title": "Canva Lays off 1,271 with Whopping Severance: What are India's Severance Rules? What's Behind Big Job-Cut Waves in 2026?",
+      "title": "‘Is This Normal In India’: HR Tells Job Seeker To Look Elsewhere If They Can't Commit For A Year To Company",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "Canva Lays off 1,271 with Whopping Severance: What are India's Severance Rules? What's Behind Big Job-Cut Waves in 2026?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "News18",
+      "body": "‘Is This Normal In India’: HR Tells Job Seeker To Look Elsewhere If They Can't Commit For A Year To Company. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Timeline: 13 hours ago"
+        "Source: News18",
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-1198431731502644964",
+      "id": "art-eco-1865225867414587085",
       "category": "Economy & Industry Hiring",
-      "title": "7 in 10 Indian professionals eye a job switch in 2027; half want a 31%+ hike to make the move: foundit survey",
-      "tag": "REPORTED",
-      "sources": "ANI News",
-      "body": "7 in 10 Indian professionals eye a job switch in 2027; half want a 31%+ hike to make the move: foundit survey. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ANI News",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-7838444261776444902",
-      "category": "Economy & Industry Hiring",
-      "title": "68.4% respondents in survey plan job change in 2027; half seek 31%-plus pay hike: Survey",
-      "tag": "REPORTED",
-      "sources": "ETHRWorld.com",
-      "body": "68.4% respondents in survey plan job change in 2027; half seek 31%-plus pay hike: Survey. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ETHRWorld.com",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-4046321312877277900",
-      "category": "Economy & Industry Hiring",
-      "title": "UK Government Plans Law To Make Employers Reveal Salaries In Job Advertisements",
+      "title": "Surat Businessman Gives Rs 1 Lakh Cash Bonus To Every Employee For Diwali, Video Viral",
       "tag": "REPORTED",
       "sources": "NDTV",
-      "body": "UK Government Plans Law To Make Employers Reveal Salaries In Job Advertisements. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Surat Businessman Gives Rs 1 Lakh Cash Bonus To Every Employee For Diwali, Video Viral. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV",
-        "Timeline: 2 days ago"
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-eco-2398466404441229487",
+      "id": "art-eco-6965235262189678282",
       "category": "Economy & Industry Hiring",
-      "title": "Japan Working Visa Permit: Requirements, Process & Eligibility",
+      "title": "India services growth picks up in September, PMI touches 55.2",
       "tag": "REPORTED",
-      "sources": "Y-Axis Overseas Careers",
-      "body": "Japan Working Visa Permit: Requirements, Process & Eligibility. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "DD News",
+      "body": "India services growth picks up in September, PMI touches 55.2. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Y-Axis Overseas Careers",
-        "Timeline: 3 hours ago"
+        "Source: DD News",
+        "Timeline: 17 hours ago"
       ]
     },
     {
-      "id": "art-gov-3532498845806685512",
+      "id": "art-eco-5468196347910095310",
+      "category": "Economy & Industry Hiring",
+      "title": "NASSCOM chief warns AI could hit India's entry-level tech jobs",
+      "tag": "REPORTED",
+      "sources": "TechGig",
+      "body": "NASSCOM chief warns AI could hit India's entry-level tech jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: TechGig",
+        "Timeline: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7433422764131380585",
       "category": "Governance & Schemes Desk",
       "title": "Jammu Kashmir Govt's Major Recruitment Drive Renews Spotlight On Reservation",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3920421275127138622",
+      "id": "art-gov-3121315481150556980",
       "category": "Governance & Schemes Desk",
       "title": "Kerala PSC irregularities: Crime Branch summons chairman M R Baiju for questioning on November 10",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8300677033597957833",
+      "id": "art-gov-6942749181919966747",
       "category": "Governance & Schemes Desk",
       "title": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8975816641278629154",
+      "id": "art-gov-8645251327643766361",
       "category": "Governance & Schemes Desk",
       "title": "AP DSC Notification 2026 Out for 2,721 Teacher Posts, District-Wise Vacancy and PDF",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6388180734707829434",
+      "id": "art-gov-4301079126723103883",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8568696727371214376",
+      "id": "art-gov-5788841391312904058",
       "category": "Governance & Schemes Desk",
       "title": "PSSSB Jail Warder Physical Test 2026 Dates Out, Check Matron & Other Posts Test Schedule",
       "tag": "CONFIRMED",
