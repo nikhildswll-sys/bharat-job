@@ -45,7 +45,7 @@
     "slug": "capgemini",
     "name": "Capgemini",
     "logo": "logo-capgemini.svg",
-    "count": 4
+    "count": 5
   },
   {
     "slug": "zepto",
@@ -231,7 +231,7 @@
     "slug": "act-fibernet",
     "name": "ACT Fibernet",
     "logo": "logo-act.svg",
-    "count": 3
+    "count": 4
   },
   {
     "slug": "apollo-pharmacy",

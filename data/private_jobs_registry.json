@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-08T00:56:51.143906+00:00",
+  "updated_at": "2026-11-08T01:37:43.189827+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2175,6 +2175,36 @@
       "category_tags": "tech it entry",
       "official_apply_url": "https://www.shadowfax.in/careers",
       "added_at": "2026-11-08 00:56:46"
+    },
+    "act-fibernet-logistics-hub-supervisor-2026.html": {
+      "slug": "act-fibernet-logistics-hub-supervisor-2026.html",
+      "title": "ACT Fibernet Logistics Hub & Field Operations Supervisor 2026 Recruitment",
+      "company": "Atria Convergence Technologies Limited",
+      "short_title": "ACT Fibernet Logistics Hub & Field Operations Supervisor",
+      "vacancies": "500+ Posts",
+      "salary_range": "Rs 2.80 - 4.00 Lakhs Per Annum",
+      "in_hand": "Rs 22,000 - 30,000 / Month + Fuel Reimbursement",
+      "job_type": "Full Time - Hub Operations",
+      "location": "PAN India (Bengaluru, Karnataka)",
+      "qualification": "Any Graduate or Diploma in Supply Chain / Logistics / Management",
+      "category_tags": "ops logistics entry",
+      "official_apply_url": "https://www.actcorp.in/careers",
+      "added_at": "2026-11-08 01:37:32"
+    },
+    "capgemini-logistics-hub-supervisor-2026.html": {
+      "slug": "capgemini-logistics-hub-supervisor-2026.html",
+      "title": "Capgemini Logistics Hub & Field Operations Supervisor 2026 Recruitment",
+      "company": "Capgemini Technology Services India Limited",
+      "short_title": "Capgemini Logistics Hub & Field Operations Supervisor",
+      "vacancies": "500+ Posts",
+      "salary_range": "Rs 2.80 - 4.00 Lakhs Per Annum",
+      "in_hand": "Rs 22,000 - 30,000 / Month + Fuel Reimbursement",
+      "job_type": "Full Time - Hub Operations",
+      "location": "PAN India (Pune / Bengaluru / Hyderabad / Mumbai)",
+      "qualification": "Any Graduate or Diploma in Supply Chain / Logistics / Management",
+      "category_tags": "ops logistics entry",
+      "official_apply_url": "https://www.capgemini.com/in-en/careers",
+      "added_at": "2026-11-08 01:37:32"
     }
   }
 }
