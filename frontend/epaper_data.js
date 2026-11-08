@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "WB Police Vacancy 2026 Out For 10000+ Constable & Fire Operator Posts, Eligibility, Notification Soon",
+    "title": "JK Bank Recruitment 2026, Apply Online for 1,397 PO and Banking Associate Vacancies",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "Adda247 • 08 November 2026",
-    "content": "WB Police Vacancy 2026 Out For 10000+ Constable & Fire Operator Posts, Eligibility, Notification Soon. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "JK Bank Recruitment 2026, Apply Online for 1,397 PO and Banking Associate Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,12 +246,12 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1194268364610982069",
+      "id": "art-top-3193926814174049187",
       "category": "Jobs & Recruitment Desk",
-      "title": "JK Bank Recruitment 2026, Apply Online for 1,397 PO and Banking Associate Vacancies",
+      "title": "WB Police Vacancy 2026 Out For 10000+ Constable & Fire Operator Posts, Eligibility, Notification Soon",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "JK Bank Recruitment 2026, Apply Online for 1,397 PO and Banking Associate Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "WB Police Vacancy 2026 Out For 10000+ Constable & Fire Operator Posts, Eligibility, Notification Soon. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
         "Reported: Yesterday",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5773935339616707457",
+      "id": "art-top-395292479569250505",
       "category": "Jobs & Recruitment Desk",
       "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8556250785473393493",
+      "id": "art-top-4405720437544215567",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA SDA FDA Recruitment 2026 Notification Out For 5431 Posts, Apply Online On 30 Oct",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8504075867247940953",
+      "id": "art-top-6475379690982075284",
       "category": "Jobs & Recruitment Desk",
       "title": "Odisha Police Constable Apply Online 2026 Link Active at ousssc.odisha.gov.in for 7268 Constable Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8473216863001709880",
+      "id": "art-top-7619645771253535955",
       "category": "Jobs & Recruitment Desk",
       "title": "CG Group 2 Recruitment 2026 Notification OUT: Apply Online for 1710 Posts; Check Eligibility and Other Details",
       "tag": "CONFIRMED",
@@ -311,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7551796536845537602",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC Apply Online 2026: Last Date Extended, Apply Till 8 November",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB NTPC Apply Online 2026: Last Date Extended, Apply Till 8 November. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5162264126144812179",
+      "id": "art-top-8912208953731856893",
       "category": "Jobs & Recruitment Desk",
       "title": "RRC NR Apprentice Recruitment 2026: Notification Out for 4651 Vacancies, Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-777653802155910139",
+      "id": "art-top-7084711781169237529",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Supreme Court JCA Recruitment 2026: Apply Online Begins for Junior Court Attendant Posts, Check Direct Link Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Supreme Court JCA Recruitment 2026: Apply Online Begins for Junior Court Attendant Posts, Check Direct Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-4544074166857010959",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 OUT: Check Download Link, Correction Deadline",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MP Board Dummy Admit Card 2027 OUT: Check Download Link, Correction Deadline. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 54 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-4014817280748522732",
+      "id": "art-edt-8116114639743722810",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar STET 2026: Check The Revised Exam Date, Admit Card Details",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-686979981053606539",
+      "id": "art-edt-553614411417917374",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 released! Check download link, correction deadline",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-340646057788301279",
+      "id": "art-edt-3603478280814113992",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card Released by IIM Indore; Check Download Steps, Exam Date And Hall Ticket Details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6412653803854421535",
+      "id": "art-edt-3604551472132375502",
       "category": "Admit Cards & Exam Desk",
       "title": "CPCT admit card 2026 released at cpct.mp.gov.in; check exam dates: Check direct link and documents requir",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2410260894941320369",
+      "id": "art-edt-8194805849010698883",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 Released: Check these details before deadline",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4955133032542561123",
+      "id": "art-eco-8176971807935315277",
       "category": "Economy & Industry Hiring",
       "title": "Employee with Rs 45 LPA remote job in India asks if Rs 73 lakh offer in Germany is worth accepting",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1816714661995165990",
+      "id": "art-eco-8855336405083921219",
       "category": "Economy & Industry Hiring",
       "title": "US inflation, housing and jobs: 4 key economic updates to watch this week",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9053163223486893360",
+      "id": "art-eco-5779800425406499351",
       "category": "Economy & Industry Hiring",
       "title": "‘Is This Normal In India’: HR Tells Job Seeker To Look Elsewhere If They Can't Commit For A Year To Company",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2961575185834842179",
+      "id": "art-eco-1586622913205449236",
       "category": "Economy & Industry Hiring",
       "title": "Surat Businessman Gives Rs 1 Lakh Cash Bonus To Every Employee For Diwali, Video Viral",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6947339271122300529",
+      "id": "art-eco-32283409209099299",
       "category": "Economy & Industry Hiring",
       "title": "NASSCOM chief warns AI could hit India's entry-level tech jobs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1320758173572804149",
+      "id": "art-eco-7087791194064038542",
       "category": "Economy & Industry Hiring",
       "title": "India services growth picks up in September, PMI touches 55.2",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2551369504917286531",
+      "id": "art-gov-2675178751240689058",
       "category": "Governance & Schemes Desk",
       "title": "Jammu Kashmir Govt's Major Recruitment Drive Renews Spotlight On Reservation",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Jammu Kashmir Govt's Major Recruitment Drive Renews Spotlight On Reservation. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: ETV Bharat",
-        "Update: 9 hours ago"
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-44524802531911388",
+      "id": "art-gov-3391366990232504968",
       "category": "Governance & Schemes Desk",
       "title": "NEWS RECEIVED FROM PB BJP PRINT MEDIA AT CHANDIGARH",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2113406474905802769",
+      "id": "art-gov-4874391817698340914",
       "category": "Governance & Schemes Desk",
       "title": "Kerala PSC irregularities: Crime Branch summons chairman M R Baiju for questioning on November 10",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-502911211176420411",
+      "id": "art-gov-1510393988946568654",
       "category": "Governance & Schemes Desk",
       "title": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4015486563439852402",
+      "id": "art-gov-7179528915038180063",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3888064046823389297",
+      "id": "art-gov-8545297000541154173",
       "category": "Governance & Schemes Desk",
       "title": "PSSSB Jail Warder Physical Test 2026 Dates Out, Check Matron & Other Posts Test Schedule",
       "tag": "CONFIRMED",
