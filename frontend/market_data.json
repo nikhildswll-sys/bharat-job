@@ -1,5 +1,5 @@
 {
-  "timestamp": "08 Nov 2026 | 02:41 PM IST",
+  "timestamp": "08 Nov 2026 | 02:51 PM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -15,23 +15,23 @@
     },
     {
       "name": "NIFTY 50",
-      "price": "25,059.00",
-      "change": "+522.40",
-      "percent": "+2.13%",
+      "price": "25,083.45",
+      "change": "+546.85",
+      "percent": "+2.23%",
       "is_up": true
     },
     {
       "name": "BANK NIFTY",
-      "price": "59,049.20",
-      "change": "+1,275.55",
-      "percent": "+2.21%",
+      "price": "59,055.30",
+      "change": "+1,281.65",
+      "percent": "+2.22%",
       "is_up": true
     },
     {
       "name": "NIFTY IT",
-      "price": "32,933.30",
-      "change": "+95.45",
-      "percent": "+0.29%",
+      "price": "32,935.30",
+      "change": "+97.45",
+      "percent": "+0.30%",
       "is_up": true
     },
     {
