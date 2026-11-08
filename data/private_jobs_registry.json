@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-08T22:33:13.317273+00:00",
+  "updated_at": "2026-11-08T23:16:19.549637+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2385,6 +2385,36 @@
       "category_tags": "tech it entry",
       "official_apply_url": "https://www.tcs.com/careers",
       "added_at": "2026-11-08 22:33:00"
+    },
+    "muthoot-finance-retail-branch-sales-officer-2026.html": {
+      "slug": "muthoot-finance-retail-branch-sales-officer-2026.html",
+      "title": "Muthoot Finance Retail Branch Sales Officer 2026 Recruitment",
+      "company": "Muthoot Finance Limited",
+      "short_title": "Muthoot Finance Retail Branch Sales Officer",
+      "vacancies": "1,500+ Posts",
+      "salary_range": "Rs 2.40 - 3.60 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 18,500 - 26,000 / Month + High Field Incentives",
+      "job_type": "Full Time - Field / Branch",
+      "location": "PAN India (Kochi, Kerala)",
+      "qualification": "10+2 (12th Pass) or Any Bachelor's Degree",
+      "category_tags": "bank sales entry",
+      "official_apply_url": "https://www.muthootfinance.com/careers",
+      "added_at": "2026-11-08 23:16:15"
+    },
+    "rapido-qa-software-tester-2026.html": {
+      "slug": "rapido-qa-software-tester-2026.html",
+      "title": "Rapido Quality Assurance (QA) & Software Tester 2026 Recruitment",
+      "company": "Roppen Transportation Services Private Limited",
+      "short_title": "Rapido Quality Assurance (QA) & Software Tester",
+      "vacancies": "750+ Posts",
+      "salary_range": "Rs 3.20 - 4.50 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 24,000 - 32,000 / Month",
+      "job_type": "Full Time - Permanent",
+      "location": "PAN India (Bengaluru, Karnataka)",
+      "qualification": "B.E. / B.Tech / BCA / B.Sc (CS/IT) or Any Graduate with Software Testing Certification",
+      "category_tags": "tech it entry",
+      "official_apply_url": "https://www.rapido.bike/careers",
+      "added_at": "2026-11-08 23:16:15"
     }
   }
 }
