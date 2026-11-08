@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-08T15:26:09.989837+00:00",
+  "updated_at": "2026-11-08T18:48:52.375356+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2295,6 +2295,36 @@
       "category_tags": "tech it entry",
       "official_apply_url": "https://porter.in/careers",
       "added_at": "2026-11-08 15:26:05"
+    },
+    "bajaj-finserv-dark-store-warehouse-associate-recruitment-2027.html": {
+      "slug": "bajaj-finserv-dark-store-warehouse-associate-recruitment-2027.html",
+      "title": "Bajaj Finserv Dark Store & Fulfillment Warehouse Associate 2026 Recruitment",
+      "company": "Bajaj Finance Limited & Bajaj Finserv",
+      "short_title": "Bajaj Finserv Dark Store & Fulfillment Warehouse Associate",
+      "vacancies": "3,000+ Openings",
+      "salary_range": "Rs 2.10 - 3.20 Lakhs Per Annum",
+      "in_hand": "Rs 16,500 - 24,000 / Month + Attendance Bonus + Overtime Pay",
+      "job_type": "Full Time - 8 Hour Shifts (Rotating)",
+      "location": "PAN India (Pune, Maharashtra)",
+      "qualification": "10th Pass / 12th Pass / ITI or Any Diploma",
+      "category_tags": "entry ops logistics",
+      "official_apply_url": "https://www.bajajfinserv.in/careers",
+      "added_at": "2026-11-08 18:48:40"
+    },
+    "coforge-dark-store-warehouse-associate-2026.html": {
+      "slug": "coforge-dark-store-warehouse-associate-2026.html",
+      "title": "Coforge Dark Store & Fulfillment Warehouse Associate 2026 Recruitment",
+      "company": "Coforge Limited",
+      "short_title": "Coforge Dark Store & Fulfillment Warehouse Associate",
+      "vacancies": "3,000+ Openings",
+      "salary_range": "Rs 2.10 - 3.20 Lakhs Per Annum",
+      "in_hand": "Rs 16,500 - 24,000 / Month + Attendance Bonus + Overtime Pay",
+      "job_type": "Full Time - 8 Hour Shifts (Rotating)",
+      "location": "PAN India (Noida, Uttar Pradesh)",
+      "qualification": "10th Pass / 12th Pass / ITI or Any Diploma",
+      "category_tags": "entry ops logistics",
+      "official_apply_url": "https://www.coforge.com/careers",
+      "added_at": "2026-11-08 18:48:40"
     }
   }
 }
