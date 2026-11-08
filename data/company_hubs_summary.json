@@ -21,7 +21,7 @@
     "slug": "tcs",
     "name": "Tata Consultancy Services (TCS)",
     "logo": "logo-tcs.svg",
-    "count": 2
+    "count": 3
   },
   {
     "slug": "infosys",
@@ -147,7 +147,7 @@
     "slug": "icici-bank",
     "name": "ICICI Bank",
     "logo": "logo-icici.svg",
-    "count": 2
+    "count": 3
   },
   {
     "slug": "axis-bank",
