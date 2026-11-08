@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-08T18:48:52.375356+00:00",
+  "updated_at": "2026-11-08T19:50:24.076741+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2325,6 +2325,36 @@
       "category_tags": "entry ops logistics",
       "official_apply_url": "https://www.coforge.com/careers",
       "added_at": "2026-11-08 18:48:40"
+    },
+    "genpact-customer-support-associate-2026.html": {
+      "slug": "genpact-customer-support-associate-2026.html",
+      "title": "Genpact Customer Support Associate (Chat & Voice - Remote/Hybrid) 2026 Recruitment",
+      "company": "Genpact India Private Limited",
+      "short_title": "Genpact Customer Support Associate (Chat & Voice - Remote/Hybrid)",
+      "vacancies": "2,000+ Posts",
+      "salary_range": "Rs 2.40 - 3.80 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 19,000 - 28,000 / Month + Shift Allowances + Laptop Provided",
+      "job_type": "Full Time - Remote / Work From Home Available",
+      "location": "PAN India (Gurugram / Hyderabad / Noida)",
+      "qualification": "10+2 (12th Pass) OR Any Bachelor's Degree",
+      "category_tags": "wfh entry bpo",
+      "official_apply_url": "https://www.genpact.com/careers",
+      "added_at": "2026-11-08 19:50:19"
+    },
+    "axis-bank-dark-store-warehouse-associate-2026.html": {
+      "slug": "axis-bank-dark-store-warehouse-associate-2026.html",
+      "title": "Axis Bank Dark Store & Fulfillment Warehouse Associate 2026 Recruitment",
+      "company": "Axis Bank Limited",
+      "short_title": "Axis Bank Dark Store & Fulfillment Warehouse Associate",
+      "vacancies": "3,000+ Openings",
+      "salary_range": "Rs 2.10 - 3.20 Lakhs Per Annum",
+      "in_hand": "Rs 16,500 - 24,000 / Month + Attendance Bonus + Overtime Pay",
+      "job_type": "Full Time - 8 Hour Shifts (Rotating)",
+      "location": "PAN India (Mumbai, Maharashtra)",
+      "qualification": "10th Pass / 12th Pass / ITI or Any Diploma",
+      "category_tags": "entry ops logistics",
+      "official_apply_url": "https://www.axisbank.com/careers",
+      "added_at": "2026-11-08 19:50:19"
     }
   }
 }
