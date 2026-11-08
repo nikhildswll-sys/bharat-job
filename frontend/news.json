@@ -1,16 +1,8 @@
 {
-  "updated_at": "08 November 2026, 06:02 PM",
-  "total_count": 129,
+  "updated_at": "08 November 2026, 06:11 PM",
+  "total_count": 128,
   "categories": {
     "top_news": [
-      {
-        "title": "JK Bank Recruitment 2026, Apply Online for 1,397 PO and Banking Associate Vacancies",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85WWZaNEUwY3JBWE9kcF9PY3RyT2hQelVGU2lhNlFsRU0yUkNmXzNaLUJzUUlyZmpVVlhtYVhQWWtLenBPZjM3TDhWWmZnQjlVUHpraWV6QmtKMFVaWmRVTnpCbkw0aXh4T2NRaA?oc=5",
-        "time_ago": "Yesterday",
-        "category": "top_news",
-        "image": "assets/logo-ibps.png"
-      },
       {
         "title": "WB Police Vacancy 2026 Out For 10000+ Constable & Fire Operator Posts, Eligibility, Notification Soon",
         "source": "Adda247",
@@ -18,6 +10,14 @@
         "time_ago": "Yesterday",
         "category": "top_news",
         "image": "assets/logo-police.png"
+      },
+      {
+        "title": "JK Bank Recruitment 2026, Apply Online for 1,397 PO and Banking Associate Vacancies",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85WWZaNEUwY3JBWE9kcF9PY3RyT2hQelVGU2lhNlFsRU0yUkNmXzNaLUJzUUlyZmpVVlhtYVhQWWtLenBPZjM3TDhWWmZnQjlVUHpraWV6QmtKMFVaWmRVTnpCbkw0aXh4T2NRaA?oc=5",
+        "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/logo-ibps.png"
       },
       {
         "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
@@ -52,6 +52,14 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
+        "title": "RRB NTPC Apply Online 2026: Last Date Extended, Apply Till 8 November",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTkF1ZjVUamZhYW94Wmp1R3Z1LUtJeEs0WUQycUJhd1lib0RVSHN6NzVGMC1OYlE2WmlDdEhFcDM3TWtWOGc5VkQ1dEs5NG93Vl9YTVlBVEVyMWV6REtpY3F2Y1JFRFczUGRCT2ZSMkdDZHZDcWZ2SzZmOHY5S3NmWm1vRU9NV1dHbXBBMnNLU3lGMlotbEUw?oc=5",
+        "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/logo-railway.png"
+      },
+      {
         "title": "RRC NR Apprentice Recruitment 2026: Notification Out for 4651 Vacancies, Check Eligibility & Other Details Here",
         "source": "Jagran Josh",
         "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWXVTUDJrWFNnUV9kck9jTGFDWjRWMzJTRURCeWw4Tzl3RmJqZUU5V3VaRHNuWnU4and3S3ppeUp1cG5jalJ1OFI3MXNocDlvcnNhUVg0QUZuUzk1aEZuWm55SEsxNjNNb2RLM2pKVkZ2TlpkRVdlbzJuZFBZOFZGWWlmcldtZ3dhdk5ibXRTT1UwdUlCdS1Ib2tTaUh1d25fMkJ5YnBZck9CcTVkemRnb3NKaWhJQkRsNHhQV2JVcFZKUUd3cU9jX1hBVC1wNEtUSVZLUXRDN2VGcTJjRkwwNTc3dnlIZVpKcnNqRDlSZUpFNlQxbnphU9IB-AFBVV95cUxOWXVTUDJrWFNnUV9kck9jTGFDWjRWMzJTRURCeWw4Tzl3RmJqZUU5V3VaRHNuWnU4and3S3ppeUp1cG5jalJ1OFI3MXNocDlvcnNhUVg0QUZuUzk1aEZuWm55SEsxNjNNb2RLM2pKVkZ2TlpkRVdlbzJuZFBZOFZGWWlmcldtZ3dhdk5ibXRTT1UwdUlCdS1Ib2tTaUh1d25fMkJ5YnBZck9CcTVkemRnb3NKaWhJQkRsNHhQV2JVcFZKUUd3cU9jX1hBVC1wNEtUSVZLUXRDN2VGcTJjRkwwNTc3dnlIZVpKcnNqRDlSZUpFNlQxbnphUw?oc=5",
@@ -74,14 +82,6 @@
         "time_ago": "Yesterday",
         "category": "top_news",
         "image": "assets/logo-ssc.png"
-      },
-      {
-        "title": "RRB NTPC Apply Online 2026: Last Date Extended, Apply Till 8 November",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTkF1ZjVUamZhYW94Wmp1R3Z1LUtJeEs0WUQycUJhd1lib0RVSHN6NzVGMC1OYlE2WmlDdEhFcDM3TWtWOGc5VkQ1dEs5NG93Vl9YTVlBVEVyMWV6REtpY3F2Y1JFRFczUGRCT2ZSMkdDZHZDcWZ2SzZmOHY5S3NmWm1vRU9NV1dHbXBBMnNLU3lGMlotbEUw?oc=5",
-        "time_ago": "Yesterday",
-        "category": "top_news",
-        "image": "assets/logo-railway.png"
       },
       {
         "title": "Bank of India Credit Officer Result 2026 OUT, Download Merit List PDF",
@@ -331,7 +331,7 @@
         "title": "Employee with Rs 45 LPA remote job in India asks if Rs 73 lakh offer in Germany is worth accepting",
         "source": "Moneycontrol.com",
         "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTERhSnI1alVUOHFYTG9zSTVvWHA3SG5ZQzhMM0ozMVJBX2dsNGFpQXo0a1Q5RndNa2tuZ2lLLWwzZWVkR0p4STAxTG1nOHFIU09YWmhyOVdJNDBldl93Y3loX1lMendnMHJtRFVmNzhiMlQ1Y1h6ck5POWNXU3FYZS1HZ3BEUFdaTm9VS29BR2U5NVhPUGVuRENfNVJfcWpzY2hRMDdtb3dKbnlXcFQ3Zk9Nc3EwLTg4cElESENOLTFZSVl3SDZkWHhIVGh2UmVGOWdMcUVoUndpVGdka0hDRV81VUpEY0Z2R2w1OENB0gHuAUFVX3lxTE5MRGFKcjVqVVQ4cVhMb3NJNW9YcDdIbllDOEwzSjMxUkFfZ2w0YWlBejRrVDlGd01ra25naUstbDNlZWRHSnhJMDFMbWc4cUhTT1haaHI5V0k0MGV2X3djeWhfWUx6d2cwcm1EVWY3OGIyVDVjWHpyTk85Y1dTcVhlLUdncERQV1pOb1VLb0FHZTk1WE9QZW5EQ181Ul9xanNjaFEwN21vd0pueVdwVDdmT01zcTAtODhwSURIQ04tMVlJWXdINmRYeEhUaHZSZUY5Z0xxRWhSd2lUZ2RrSENFXzVVSkRjRnZHbDU4Q0E?oc=5",
-        "time_ago": "2 hours ago",
+        "time_ago": "3 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -347,7 +347,7 @@
         "title": "‘Is This Normal In India’: HR Tells Job Seeker To Look Elsewhere If They Can't Commit For A Year To Company",
         "source": "News18",
         "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbzBsTU9Zdl8yeHhXQWZsTzRRc29ud3JYdHV4SUxLc3FFSXlscFRUMTBFRlFDdy05bVVBN2RVUWdMV2dubjBvajd0dXZsdUFiRndkZDFKWnA2R2pSY2JWbjVpYkQwd0plMV9veUpBMTlXTWVjdGhVSU9aWW9HS3dWU1AyV3pyS3BleGx0VVFFRzdRYmZnbEdDalRlTDRBOXpveXowcUZSOTVkcXh3MG5zZXVMdVp6NF9QTEFIY3gxRXBVLUN4S093Nkp5RmJuVmFLOVkyQlVjc251YVhCMFczdEk0eXFZV0p60gHoAUFVX3lxTFBvMGxNT1l2XzJ4eFdBZmxPNFFzb253clh0dXhJTEtzcUVJeWxwVFQxMEVGUUN3LTltVUE3ZFVRZ0xXZ25uMG9qN3R1dmx1QWJGd2RkMUpacDZHalJjYlZuNWliRDB3SmUxX295SkExOVdNZWN0aFVJT1pZb0dLd1ZTUDJXenJLcGV4bHRVUUVHN1FiZmdsR0NqVGVMNEE5em95ejBxRlI5NWRxeHcwbnNldUx1Wno0X1BMQUhjeDFFcFUtQ3hLT3c2SnlGYm5WYUs5WTJCVWNzbnVhWEIwVzN0STR5cVlXSno?oc=5",
-        "time_ago": "7 hours ago",
+        "time_ago": "8 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -488,14 +488,6 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "iMerit’s Radha Basu on how AI is reshaping India’s data annotation jobs",
-        "source": "Invezz",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1pPUUhvUXgxcWQ4OVJZMEVqQUNUYm8xYjRYZVlQSVNadE01SHQzaE0tVDlCaS1VVmN3SFB1aWxrODUxYlRQeW1hT1lGaTNMcFhVZUNydElNMTBYYXJIdkhhZS1WX09ueWFpQ2dvRHRfVVRJVW5TWWFYSTN2VkQ0OVM5WFVZbzJSQzZpUVFGTF8wbDh5clZGLXVBNzdZSzZjeS10ZFhTSHE?oc=5",
-        "time_ago": "Yesterday",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
         "title": "Bombay High Court quashes CBI case against 4 former Jet Airways employees in PF bribery case | India News",
         "source": "Hindustan Times",
         "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSjBETDNaZVRaTHJhbnBZQ3JpWUJXcWlBSDhYbUJNSUJoa0hjekJ3SVZJckp6QzFabW40aTY1d29KVEJ2cUpGMjdWWUFpY19YalduTVMtWmJhOFpJbk1wUVNpN3hCazI4WHh4VV9ZWUw3V0c1VnRScW1mM094c29JSlpYYWdYYTBIVzVIZ2l5SG0xWWxidklXaE9EbXV3VmVTTEhvb2pwYmZEMUVTdGhUb1cxbjE5bzZZMDRLbkhwS19JQmhQS25Wd3lHYUtfWVJYX2V3YktRNzBLMjZmX0o4ZlN4UXRfMzZYaERR0gHwAUFVX3lxTE1DMFBnckE1ZGk4Z2QxeWFLT2p0NHctZC1fS0RKWjItN2F5SWJhTzNVRXlueV9JaXVuQWZhc2ZVOVZGeHNQb1lObEoyUWxjbGp6TkdUZWZ5NXF3OUlWem1iVXVyWElPeHNmMmhjTXV5WEdiTGJvYmlXVHBzX0hNR2hKQ05uZURLMVl2aUNfaDNrTnF4WVFIM2lvaGlZVVNiNEV2OHpYRGVXel82cGJJR2tyZ1BQMnRtTnBKdVFrUEZjdWd2bTBOTVV3dHVqakRMdzJJck1zcmNzR09tWEdlUldZSEktY0drb1dDM0FmRTZGYQ?oc=5",
@@ -552,6 +544,14 @@
         "image": "assets/news-1.jpg"
       },
       {
+        "title": "Surat businessman wins hearts with Diwali gift of over Rs 1 lakh each for 20 employees | Video",
+        "source": "News9live",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYVV4SGVyLS1NNlFnY2hwRHFPQzFhT0RHT1FhcDVNLUhaNkZUcnZ0bWtFUnpZN0JWd0lSdGdWT2JDM0Vad3ZqYlNha0QyTmVTcFcyQjliWFo1eUR6ZXRNdzFldkt5S1U4TllEWnM3U1Y3XzhyazEycGF0WUE2Q0xLeHhtSTgtdU5fVFlBUlpJcGgyMElFRjNjQkpZUnVCa0tyZ0dDVkdSMk12XzBfdDEyTWZmMDlkOUh5UHpaMnJQSUU3cFFjMXB6NlNOOVnSAdIBQVVfeXFMUGI2MDR6NTA0WkxJaHZ6cUJ5Y2s3SnBpWFVpX18xa0NLdDNNMmFZWFU3Z2w1X3BJRVpRRUJFLWR5aTJiWmJsS1NmSjF2bl9LSTlqTTRvUVM4QURINldSMkd1UFR5RU5PVTJzVXc4RTZ0SFptZXpyZWhveWUzVjQxRnBiQUc2WTdmZmNydkxidkl3NVdBeE9pZmd0NGRiT0hYd2pLc1R5LTh5Y2JHbVRuZEZyTnYwdHJzOXZHQzh2QXZoTWJIZnJFVnp6Q3l2UG1pMjJR?oc=5",
+        "time_ago": "6 hours ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
         "title": "Canva Lays off 1,271 with Whopping Severance: What are India's Severance Rules? What's Behind Big Job-Cut Waves in 2026?",
         "source": "Jagran Josh",
         "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQUGdtbUxLR2stQ1Q0WkIxN3Bxb3BmZzFzaUxyajVSNjFhaG9qSk14Y1BNa2p0dEdpZnM2TllPN3drZlpKcFlBYkFKSXI1bTk5dzFNd2RhcnNJN1pVZ3BiNXk2ZmVfZFhyQjJTcEVyaHVnNmlxMkRHNjZ3WDJtVG5jdUUxSVdfbU00Y3Bnenp0OXB3bDk1akl2QW85YzVJY1JzUm04M1hCVFJmVkNOQ0ZLYV9Ib2xVbWdXbTJsQU5qYmJmbmNOdFY1LXE2ZHRPUzU1ZTZBSUd4NmoxbExsYXhnWHFSYVlBajFMM2ttNE5xZlZiTzFiYkp6Xy1CeHFmU1JWd2wyOTNxdkxwTG5DMWtUVGpoMzVZQXBRU1VzOdIBowJBVV95cUxQZHE3QURPcERGLXJlNVBzU2FSbTRwenFmeU4xUS0xeEo5Qk5BV0N5Ui1pZ0tiR3lFQVVJS0ZFckRhU05CTThoalBBVmZxd3duUnNvMkVJS3FtcGdZU0dmSHgyVlJRNWNFZFhBWVFtSFVGdHFNMk5DUzRpQXY0aVVWRTBXUHhuMHNUZERIcENKTy1CU0FpUW9EZDRNV0swWktoQWJxRUJ2c0hxY25WSGFIcEV5WGRkbnZlN1lqTEVGWXp1MXVCVzFydFhCQ2FWcXFxa3RoY3VkUXNMbEhlOUJmdWJKOXpoSVZ3R1FCamYycTNDaVZ0bWQwNVg3NVdJR3QzdEQ2V3JzdnFjUVZPQ3hIeGpHUVVNVTBtNTl6OHg4WTBRVmM?oc=5",
@@ -592,14 +592,6 @@
         "image": "assets/logo-upsc.png"
       },
       {
-        "title": "'How much money is enough?': 22-year-old Kolkata graduate questions salary race as he seeks a job that pa",
-        "source": "The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNdzRwTGlUcnBYTnhYX2hMVmJDZmtCSUVsV2lJbjVPSVlzREtjLV9DYjVOYS1NaGFSV05BSVB4R1lxMkg0S2RQNzBzcloxX1BFQ3N3VkxySldjNXFLaHU4UUJSWVpNd0FOa0l2dGVPYndfbUxFR2NDaE9ZbjJBUUlkMERPd1kzZ1RyaWtBWmMyak53SHBnZkhuRVpCOV9rVzAtTG1TRjVaVWRWc2U1MVRheDNVX1gtX0JfS19CMXJiUUhjRl8xQUhaYkg0YWtKMkpKYlVCVF9nRFMyU1VMRlhwYnZsQTNXMUphSHdhc1JORXFZemtOZE1ZUFVKVXJURlgtSFFTYU0zRXR5T2M3emtlWGlYWm85VjRoZC1iOXJfU2FqeWJ3WU5zT2JWVjlsbU5hdXZvakxBRmJVMGRaazVSdk91NE5HWDBV0gHOAkFVX3lxTE5YaE1Nc1k0dWZpcmg2OHRkQmVBM205TGo4MlhGZzA3b1JPS09lVnVCS251MFlocWZpejQ0MW9mSUZaM1NBMWVlclVCSzhEWDl6cXhEWlY2alFUdXNoSm1mSm8ycHRpVDFLakJLZlpIUGRuR3I3WWlrbnBWSDR4WDhQeWdUMW5jN1lCYUJINFkwODQ4bDBmQzZ0VXFaZ3I1aGJHcjZKN1FkNU1lX2EzaV9BTkM5TUhYOXd0amNLa1FQZ21BVDVVcldvUm5rMXhxV19LQVlCNl92VGEyRk8tNEtvcjk0N1AyNHVwN3NRbnlTNjUwNE14OVlpdHZvMElTRVlhaHd5d3FNU01qVF9vNHI5VmdDaTg3QjNYbE1vMVJNcjJBa05CSHBTVlgzaFk5Z1pSZnJzVWp6YUVYU0N4aE9hOVNrVW1PSXV5Ni0zZFE?oc=5",
-        "time_ago": "2 days ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
         "title": "PM tells firms to publish salaries in job adverts ahead of new law",
         "source": "BBC",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWLVdGR2xMa19QUkk1RE5hOWVhT1QwQW5WMm1DemFNdGFCTjZESzNZNEIwa0dXQXdRdjVXN3pHTzlkLVVoczZJeUthaWYtcjZhOWdxX3ZsTmx0V3M?oc=5",
@@ -624,18 +616,18 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Burnham to force UK employers to include salaries in job adverts",
-        "source": "Yahoo News Singapore",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT1VjRzVBd2JJNU9ETWZsdG40blppUHBwMTFINElNdGlmeUk0SU1TZVFvNGNTLUtqTF84WmFQcmVMQ1JkelRWbk9DLXVfRkNLOEZoYnlJTldvaWdIUGpMQVU5U19NVXgybnM4cFpyNFYyYW5yazRPS0s3S25Oc3YwaDJ3?oc=5",
-        "time_ago": "2 days ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
         "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MZHBTY1c4Z1J0LWxuVkZoOWh5dTZUVkp0RDBPRnM2NVAyUlY0TVZJejJEa0oxX1RCSUlDU08tdWJRalVyRnU4bTBhYjFHWk0tQlVGSmNmUGkzR09yOUN1ZFFXUXBoZHRzV0Z0dl9qdmtPaDQ?oc=5",
         "time_ago": "11 hours ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "‘Our hardest year yet’: Canva lays off 1,271 employees, but its six-month salary, free MacBooks and healt",
+        "source": "The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQR3dGTUtmRXZIQ0x0TE1MZmVDYWFJTFlvMm9jNEYzbnJ4aDVKMmU5R0NiZnVDMEs4VUEwZW1UZ3RoNUN1aFVPRVdDM1l1NVh2dEFSWms1a0lkaFMzNl9RZ1hzTjhjcUNoQXNlZk9COVVWbkhpZjd0dnFtTThpcVp0el9oVVJ1SFA3RllnWnV3Rms2NjFMdHZsb2ItLXc4SmF2X0xoejdWSFZyTUFGd29FWXhBWFVzLVN1dGJzdDAtd1RpaWlXUFFvMUpiaHdqQ3Y2dklHTmwwRURFT2l5RDduV0E3a25rR2RyaS1rN3RQM2t3bGUyaVJJZ3B4c1J6ZTJqVEt1SjIweVhmYWxhNm85YUdfSnRiTlpGTm54MG16ZHJ4bTM4NkgyVUdwV1p3OUMzRUIwLdIBugJBVV95cUxNWVJ3RWUtN2REUXFScWNLTUdzb2s3MUxqZmhLbnpLVlVYOUh4cTZHbWlzanVOMDZfUk5pLXFObV9qRGY5ZUdod29LQ1VIak9BZ0pzTXRrbUtxdm1WYllIaGozTWFGVkdaU3N4cXlVWmEwMjZCd3BidDI3emlSRGpHVi03QVpZZ1J5bDR0RjJJbGZMUVVUaTdpT1ZsZ3I3djdlVjhyT3JMTVhHMDlIN2hEMzVETnR3ZVd2N1NWSDBoS2ctV3A3VEpiS2RXUEpaWUVreDc3RjZqNEdXckduenJ5OHZ0aWUxMzNodGMwM3ZKbzYwLUtDUUdQNHo5RXhRdm40Yk5ha1lkN3VVeW9Xdk52Q2hqSzlaMW45Uk9HN2hObU9aSDhST3J5cmp3U1VHWkx5QlFjWkFxRzgxdw?oc=5",
+        "time_ago": "2 days ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -648,9 +640,9 @@
         "image": "assets/logo-railway.png"
       },
       {
-        "title": "‘Our hardest year yet’: Canva lays off 1,271 employees, but its six-month salary, free MacBooks and healt",
+        "title": "'How much money is enough?': 22-year-old Kolkata graduate questions salary race as he seeks a job that pa",
         "source": "The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQR3dGTUtmRXZIQ0x0TE1MZmVDYWFJTFlvMm9jNEYzbnJ4aDVKMmU5R0NiZnVDMEs4VUEwZW1UZ3RoNUN1aFVPRVdDM1l1NVh2dEFSWms1a0lkaFMzNl9RZ1hzTjhjcUNoQXNlZk9COVVWbkhpZjd0dnFtTThpcVp0el9oVVJ1SFA3RllnWnV3Rms2NjFMdHZsb2ItLXc4SmF2X0xoejdWSFZyTUFGd29FWXhBWFVzLVN1dGJzdDAtd1RpaWlXUFFvMUpiaHdqQ3Y2dklHTmwwRURFT2l5RDduV0E3a25rR2RyaS1rN3RQM2t3bGUyaVJJZ3B4c1J6ZTJqVEt1SjIweVhmYWxhNm85YUdfSnRiTlpGTm54MG16ZHJ4bTM4NkgyVUdwV1p3OUMzRUIwLdIBugJBVV95cUxNWVJ3RWUtN2REUXFScWNLTUdzb2s3MUxqZmhLbnpLVlVYOUh4cTZHbWlzanVOMDZfUk5pLXFObV9qRGY5ZUdod29LQ1VIak9BZ0pzTXRrbUtxdm1WYllIaGozTWFGVkdaU3N4cXlVWmEwMjZCd3BidDI3emlSRGpHVi03QVpZZ1J5bDR0RjJJbGZMUVVUaTdpT1ZsZ3I3djdlVjhyT3JMTVhHMDlIN2hEMzVETnR3ZVd2N1NWSDBoS2ctV3A3VEpiS2RXUEpaWUVreDc3RjZqNEdXckduenJ5OHZ0aWUxMzNodGMwM3ZKbzYwLUtDUUdQNHo5RXhRdm40Yk5ha1lkN3VVeW9Xdk52Q2hqSzlaMW45Uk9HN2hObU9aSDhST3J5cmp3U1VHWkx5QlFjWkFxRzgxdw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNdzRwTGlUcnBYTnhYX2hMVmJDZmtCSUVsV2lJbjVPSVlzREtjLV9DYjVOYS1NaGFSV05BSVB4R1lxMkg0S2RQNzBzcloxX1BFQ3N3VkxySldjNXFLaHU4UUJSWVpNd0FOa0l2dGVPYndfbUxFR2NDaE9ZbjJBUUlkMERPd1kzZ1RyaWtBWmMyak53SHBnZkhuRVpCOV9rVzAtTG1TRjVaVWRWc2U1MVRheDNVX1gtX0JfS19CMXJiUUhjRl8xQUhaYkg0YWtKMkpKYlVCVF9nRFMyU1VMRlhwYnZsQTNXMUphSHdhc1JORXFZemtOZE1ZUFVKVXJURlgtSFFTYU0zRXR5T2M3emtlWGlYWm85VjRoZC1iOXJfU2FqeWJ3WU5zT2JWVjlsbU5hdXZvakxBRmJVMGRaazVSdk91NE5HWDBV0gHOAkFVX3lxTE5YaE1Nc1k0dWZpcmg2OHRkQmVBM205TGo4MlhGZzA3b1JPS09lVnVCS251MFlocWZpejQ0MW9mSUZaM1NBMWVlclVCSzhEWDl6cXhEWlY2alFUdXNoSm1mSm8ycHRpVDFLakJLZlpIUGRuR3I3WWlrbnBWSDR4WDhQeWdUMW5jN1lCYUJINFkwODQ4bDBmQzZ0VXFaZ3I1aGJHcjZKN1FkNU1lX2EzaV9BTkM5TUhYOXd0amNLa1FQZ21BVDVVcldvUm5rMXhxV19LQVlCNl92VGEyRk8tNEtvcjk0N1AyNHVwN3NRbnlTNjUwNE14OVlpdHZvMElTRVlhaHd5d3FNU01qVF9vNHI5VmdDaTg3QjNYbE1vMVJNcjJBa05CSHBTVlgzaFk5Z1pSZnJzVWp6YUVYU0N4aE9hOVNrVW1PSXV5Ni0zZFE?oc=5",
         "time_ago": "2 days ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
@@ -845,7 +837,7 @@
         "title": "Pulwama Admin Launches SSS Campaign at Shar Shali, Pampore",
         "source": "Kashmir Convener",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOME15OWhPSjZxWmpReTlNd1UtQkQ1bHdhTVROSjdaRHJldllkdDA3WnRYNWhVSldkZFFtTDNRbGUyTWpjWGtWNjRGXzAzeVVyaFFGZGgtbE9acVpsYVhjQ09YZV85R1oxMERyV3VoRW45ZkVBTUkzUzB6R3NPcXNNMG5Sb0Q2eGNTT0tBWGQ4OA?oc=5",
-        "time_ago": "23 hours ago",
+        "time_ago": "Yesterday",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -989,7 +981,7 @@
         "title": "Youth Urged to Embrace Entrepreneurship",
         "source": "Nilepost",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xREVPVFdTWlhMLWlzbFB2UFFaT0YtSnlTTkhyVTFxNnFMVWxDNE5wa296NklqalhxYWFMaU85ZTJPLUhWbTBGdk1vNHJQNDBnU1lSU0JYRllrbWxHRUp0dzVoSk5iSmh0M0xTbF9Rc0NZOENzTmcyUjNrUHZPNmPSAYcBQVVfeXFMTTdZb1RvZTBLR1d5UU5rWGY4YjN6WTUyZzBjWHJfNnM5SkdhZWJFb2F6Y1hXY1JMVnhaU2toTldlemJLVlhiVzlvaWZoMTBrcTdiUzBfR1d2UFA0UXlMb3ZSenVicVBRQ3BsMkJyUk5wbXhwSlNfeFlibHdfVkxyeWo3Q0xtUVhv?oc=5",
-        "time_ago": "8 hours ago",
+        "time_ago": "9 hours ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -1021,7 +1013,7 @@
         "title": "NDC Youth Force fires warning at Mahama over jobs, teachers, 24-Hour Economy",
         "source": "GhanaWeb",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONlN1QzBGODQzMDJiTy0zUjVtN2xDTE4zYy1ldkpXQTRsazh6elhsWjhWcklhMzZHY2lFNWh1b2VvX2k3X21lN18tOHp3Uzg2Z29jUzVjMG1CMm5MY1hhUmZjUTlTdmVPX0R4NWRZbTkyNTh5UWZMMVlpb2J5SWZlc2lqYXpKdFdpNlhUcUVWbjJnckxqQ040VDc2a1ZjMHlKbEdwc2F6Snl0WTlPSW4xZ3FUdFZyeHJpbm9pR0o5cXIwdGROS1ZRcExXNE9KUQ?oc=5",
-        "time_ago": "23 minutes ago",
+        "time_ago": "32 minutes ago",
         "category": "government",
         "image": "assets/logo-teaching.svg"
       },
@@ -1037,7 +1029,7 @@
         "title": "‘Remember those who brought you to power’ – NDC Youth Force warns Mahama ahead of 2027 Budget",
         "source": "GhanaWeb",
         "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONWc2UzJObDI2dWpzaEw1NGlXQ0V0Rk80TFFjMzJzWmpzLTRTUExrWHUzZXFuWnFXMDdTMjJIM3FFRmpCVlVhMmpONTFUNkZqdjk2akkwcERKXzJwTF9TVF9wXzNsNlBOTGw0WVp4NGY5MTZKb3J4NW5hUVVjdUJyUkI5Y191NFNHRjQ5VTVOTUtubnZqLWYtZHRXb1RRWkRXSzdOS29XQklDMkZzUmNZQU5QbGE4eldFb2l5MFpEVkxFR0Y2eTJ5ckpXcGY0bEMydG03aEZ0MHhQZ3VaY1lUdjRn?oc=5",
-        "time_ago": "8 minutes ago",
+        "time_ago": "17 minutes ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       }
@@ -1045,20 +1037,20 @@
   },
   "all": [
     {
-      "title": "JK Bank Recruitment 2026, Apply Online for 1,397 PO and Banking Associate Vacancies",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85WWZaNEUwY3JBWE9kcF9PY3RyT2hQelVGU2lhNlFsRU0yUkNmXzNaLUJzUUlyZmpVVlhtYVhQWWtLenBPZjM3TDhWWmZnQjlVUHpraWV6QmtKMFVaWmRVTnpCbkw0aXh4T2NRaA?oc=5",
-      "time_ago": "Yesterday",
-      "category": "top_news",
-      "image": "assets/logo-ibps.png"
-    },
-    {
       "title": "WB Police Vacancy 2026 Out For 10000+ Constable & Fire Operator Posts, Eligibility, Notification Soon",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhMm5JYmVWX0ZMNUpKYkVnbzMxNGVUMm1UWGxXN29ET1F6d0hEdVRoME0wUmw0dzBjaC1BXzBYcHdMY0Z6TDU3ZnVXVGZlM1RzblhWanpWRzBuYndOQUVRUnpXdVlxa1NnZ3BMNlBzbURPazQ?oc=5",
       "time_ago": "Yesterday",
       "category": "top_news",
       "image": "assets/logo-police.png"
+    },
+    {
+      "title": "JK Bank Recruitment 2026, Apply Online for 1,397 PO and Banking Associate Vacancies",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85WWZaNEUwY3JBWE9kcF9PY3RyT2hQelVGU2lhNlFsRU0yUkNmXzNaLUJzUUlyZmpVVlhtYVhQWWtLenBPZjM3TDhWWmZnQjlVUHpraWV6QmtKMFVaWmRVTnpCbkw0aXh4T2NRaA?oc=5",
+      "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/logo-ibps.png"
     },
     {
       "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
@@ -1093,6 +1085,14 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
+      "title": "RRB NTPC Apply Online 2026: Last Date Extended, Apply Till 8 November",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTkF1ZjVUamZhYW94Wmp1R3Z1LUtJeEs0WUQycUJhd1lib0RVSHN6NzVGMC1OYlE2WmlDdEhFcDM3TWtWOGc5VkQ1dEs5NG93Vl9YTVlBVEVyMWV6REtpY3F2Y1JFRFczUGRCT2ZSMkdDZHZDcWZ2SzZmOHY5S3NmWm1vRU9NV1dHbXBBMnNLU3lGMlotbEUw?oc=5",
+      "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/logo-railway.png"
+    },
+    {
       "title": "RRC NR Apprentice Recruitment 2026: Notification Out for 4651 Vacancies, Check Eligibility & Other Details Here",
       "source": "Jagran Josh",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWXVTUDJrWFNnUV9kck9jTGFDWjRWMzJTRURCeWw4Tzl3RmJqZUU5V3VaRHNuWnU4and3S3ppeUp1cG5jalJ1OFI3MXNocDlvcnNhUVg0QUZuUzk1aEZuWm55SEsxNjNNb2RLM2pKVkZ2TlpkRVdlbzJuZFBZOFZGWWlmcldtZ3dhdk5ibXRTT1UwdUlCdS1Ib2tTaUh1d25fMkJ5YnBZck9CcTVkemRnb3NKaWhJQkRsNHhQV2JVcFZKUUd3cU9jX1hBVC1wNEtUSVZLUXRDN2VGcTJjRkwwNTc3dnlIZVpKcnNqRDlSZUpFNlQxbnphU9IB-AFBVV95cUxOWXVTUDJrWFNnUV9kck9jTGFDWjRWMzJTRURCeWw4Tzl3RmJqZUU5V3VaRHNuWnU4and3S3ppeUp1cG5jalJ1OFI3MXNocDlvcnNhUVg0QUZuUzk1aEZuWm55SEsxNjNNb2RLM2pKVkZ2TlpkRVdlbzJuZFBZOFZGWWlmcldtZ3dhdk5ibXRTT1UwdUlCdS1Ib2tTaUh1d25fMkJ5YnBZck9CcTVkemRnb3NKaWhJQkRsNHhQV2JVcFZKUUd3cU9jX1hBVC1wNEtUSVZLUXRDN2VGcTJjRkwwNTc3dnlIZVpKcnNqRDlSZUpFNlQxbnphUw?oc=5",
@@ -1115,14 +1115,6 @@
       "time_ago": "Yesterday",
       "category": "top_news",
       "image": "assets/logo-ssc.png"
-    },
-    {
-      "title": "RRB NTPC Apply Online 2026: Last Date Extended, Apply Till 8 November",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTkF1ZjVUamZhYW94Wmp1R3Z1LUtJeEs0WUQycUJhd1lib0RVSHN6NzVGMC1OYlE2WmlDdEhFcDM3TWtWOGc5VkQ1dEs5NG93Vl9YTVlBVEVyMWV6REtpY3F2Y1JFRFczUGRCT2ZSMkdDZHZDcWZ2SzZmOHY5S3NmWm1vRU9NV1dHbXBBMnNLU3lGMlotbEUw?oc=5",
-      "time_ago": "Yesterday",
-      "category": "top_news",
-      "image": "assets/logo-railway.png"
     },
     {
       "title": "Bank of India Credit Officer Result 2026 OUT, Download Merit List PDF",
@@ -1368,7 +1360,7 @@
       "title": "Employee with Rs 45 LPA remote job in India asks if Rs 73 lakh offer in Germany is worth accepting",
       "source": "Moneycontrol.com",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTERhSnI1alVUOHFYTG9zSTVvWHA3SG5ZQzhMM0ozMVJBX2dsNGFpQXo0a1Q5RndNa2tuZ2lLLWwzZWVkR0p4STAxTG1nOHFIU09YWmhyOVdJNDBldl93Y3loX1lMendnMHJtRFVmNzhiMlQ1Y1h6ck5POWNXU3FYZS1HZ3BEUFdaTm9VS29BR2U5NVhPUGVuRENfNVJfcWpzY2hRMDdtb3dKbnlXcFQ3Zk9Nc3EwLTg4cElESENOLTFZSVl3SDZkWHhIVGh2UmVGOWdMcUVoUndpVGdka0hDRV81VUpEY0Z2R2w1OENB0gHuAUFVX3lxTE5MRGFKcjVqVVQ4cVhMb3NJNW9YcDdIbllDOEwzSjMxUkFfZ2w0YWlBejRrVDlGd01ra25naUstbDNlZWRHSnhJMDFMbWc4cUhTT1haaHI5V0k0MGV2X3djeWhfWUx6d2cwcm1EVWY3OGIyVDVjWHpyTk85Y1dTcVhlLUdncERQV1pOb1VLb0FHZTk1WE9QZW5EQ181Ul9xanNjaFEwN21vd0pueVdwVDdmT01zcTAtODhwSURIQ04tMVlJWXdINmRYeEhUaHZSZUY5Z0xxRWhSd2lUZ2RrSENFXzVVSkRjRnZHbDU4Q0E?oc=5",
-      "time_ago": "2 hours ago",
+      "time_ago": "3 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -1384,7 +1376,7 @@
       "title": "‘Is This Normal In India’: HR Tells Job Seeker To Look Elsewhere If They Can't Commit For A Year To Company",
       "source": "News18",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbzBsTU9Zdl8yeHhXQWZsTzRRc29ud3JYdHV4SUxLc3FFSXlscFRUMTBFRlFDdy05bVVBN2RVUWdMV2dubjBvajd0dXZsdUFiRndkZDFKWnA2R2pSY2JWbjVpYkQwd0plMV9veUpBMTlXTWVjdGhVSU9aWW9HS3dWU1AyV3pyS3BleGx0VVFFRzdRYmZnbEdDalRlTDRBOXpveXowcUZSOTVkcXh3MG5zZXVMdVp6NF9QTEFIY3gxRXBVLUN4S093Nkp5RmJuVmFLOVkyQlVjc251YVhCMFczdEk0eXFZV0p60gHoAUFVX3lxTFBvMGxNT1l2XzJ4eFdBZmxPNFFzb253clh0dXhJTEtzcUVJeWxwVFQxMEVGUUN3LTltVUE3ZFVRZ0xXZ25uMG9qN3R1dmx1QWJGd2RkMUpacDZHalJjYlZuNWliRDB3SmUxX295SkExOVdNZWN0aFVJT1pZb0dLd1ZTUDJXenJLcGV4bHRVUUVHN1FiZmdsR0NqVGVMNEE5em95ejBxRlI5NWRxeHcwbnNldUx1Wno0X1BMQUhjeDFFcFUtQ3hLT3c2SnlGYm5WYUs5WTJCVWNzbnVhWEIwVzN0STR5cVlXSno?oc=5",
-      "time_ago": "7 hours ago",
+      "time_ago": "8 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -1525,14 +1517,6 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "iMerit’s Radha Basu on how AI is reshaping India’s data annotation jobs",
-      "source": "Invezz",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1pPUUhvUXgxcWQ4OVJZMEVqQUNUYm8xYjRYZVlQSVNadE01SHQzaE0tVDlCaS1VVmN3SFB1aWxrODUxYlRQeW1hT1lGaTNMcFhVZUNydElNMTBYYXJIdkhhZS1WX09ueWFpQ2dvRHRfVVRJVW5TWWFYSTN2VkQ0OVM5WFVZbzJSQzZpUVFGTF8wbDh5clZGLXVBNzdZSzZjeS10ZFhTSHE?oc=5",
-      "time_ago": "Yesterday",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
       "title": "Bombay High Court quashes CBI case against 4 former Jet Airways employees in PF bribery case | India News",
       "source": "Hindustan Times",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSjBETDNaZVRaTHJhbnBZQ3JpWUJXcWlBSDhYbUJNSUJoa0hjekJ3SVZJckp6QzFabW40aTY1d29KVEJ2cUpGMjdWWUFpY19YalduTVMtWmJhOFpJbk1wUVNpN3hCazI4WHh4VV9ZWUw3V0c1VnRScW1mM094c29JSlpYYWdYYTBIVzVIZ2l5SG0xWWxidklXaE9EbXV3VmVTTEhvb2pwYmZEMUVTdGhUb1cxbjE5bzZZMDRLbkhwS19JQmhQS25Wd3lHYUtfWVJYX2V3YktRNzBLMjZmX0o4ZlN4UXRfMzZYaERR0gHwAUFVX3lxTE1DMFBnckE1ZGk4Z2QxeWFLT2p0NHctZC1fS0RKWjItN2F5SWJhTzNVRXlueV9JaXVuQWZhc2ZVOVZGeHNQb1lObEoyUWxjbGp6TkdUZWZ5NXF3OUlWem1iVXVyWElPeHNmMmhjTXV5WEdiTGJvYmlXVHBzX0hNR2hKQ05uZURLMVl2aUNfaDNrTnF4WVFIM2lvaGlZVVNiNEV2OHpYRGVXel82cGJJR2tyZ1BQMnRtTnBKdVFrUEZjdWd2bTBOTVV3dHVqakRMdzJJck1zcmNzR09tWEdlUldZSEktY0drb1dDM0FmRTZGYQ?oc=5",
@@ -1589,6 +1573,14 @@
       "image": "assets/news-1.jpg"
     },
     {
+      "title": "Surat businessman wins hearts with Diwali gift of over Rs 1 lakh each for 20 employees | Video",
+      "source": "News9live",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYVV4SGVyLS1NNlFnY2hwRHFPQzFhT0RHT1FhcDVNLUhaNkZUcnZ0bWtFUnpZN0JWd0lSdGdWT2JDM0Vad3ZqYlNha0QyTmVTcFcyQjliWFo1eUR6ZXRNdzFldkt5S1U4TllEWnM3U1Y3XzhyazEycGF0WUE2Q0xLeHhtSTgtdU5fVFlBUlpJcGgyMElFRjNjQkpZUnVCa0tyZ0dDVkdSMk12XzBfdDEyTWZmMDlkOUh5UHpaMnJQSUU3cFFjMXB6NlNOOVnSAdIBQVVfeXFMUGI2MDR6NTA0WkxJaHZ6cUJ5Y2s3SnBpWFVpX18xa0NLdDNNMmFZWFU3Z2w1X3BJRVpRRUJFLWR5aTJiWmJsS1NmSjF2bl9LSTlqTTRvUVM4QURINldSMkd1UFR5RU5PVTJzVXc4RTZ0SFptZXpyZWhveWUzVjQxRnBiQUc2WTdmZmNydkxidkl3NVdBeE9pZmd0NGRiT0hYd2pLc1R5LTh5Y2JHbVRuZEZyTnYwdHJzOXZHQzh2QXZoTWJIZnJFVnp6Q3l2UG1pMjJR?oc=5",
+      "time_ago": "6 hours ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
       "title": "Canva Lays off 1,271 with Whopping Severance: What are India's Severance Rules? What's Behind Big Job-Cut Waves in 2026?",
       "source": "Jagran Josh",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQUGdtbUxLR2stQ1Q0WkIxN3Bxb3BmZzFzaUxyajVSNjFhaG9qSk14Y1BNa2p0dEdpZnM2TllPN3drZlpKcFlBYkFKSXI1bTk5dzFNd2RhcnNJN1pVZ3BiNXk2ZmVfZFhyQjJTcEVyaHVnNmlxMkRHNjZ3WDJtVG5jdUUxSVdfbU00Y3Bnenp0OXB3bDk1akl2QW85YzVJY1JzUm04M1hCVFJmVkNOQ0ZLYV9Ib2xVbWdXbTJsQU5qYmJmbmNOdFY1LXE2ZHRPUzU1ZTZBSUd4NmoxbExsYXhnWHFSYVlBajFMM2ttNE5xZlZiTzFiYkp6Xy1CeHFmU1JWd2wyOTNxdkxwTG5DMWtUVGpoMzVZQXBRU1VzOdIBowJBVV95cUxQZHE3QURPcERGLXJlNVBzU2FSbTRwenFmeU4xUS0xeEo5Qk5BV0N5Ui1pZ0tiR3lFQVVJS0ZFckRhU05CTThoalBBVmZxd3duUnNvMkVJS3FtcGdZU0dmSHgyVlJRNWNFZFhBWVFtSFVGdHFNMk5DUzRpQXY0aVVWRTBXUHhuMHNUZERIcENKTy1CU0FpUW9EZDRNV0swWktoQWJxRUJ2c0hxY25WSGFIcEV5WGRkbnZlN1lqTEVGWXp1MXVCVzFydFhCQ2FWcXFxa3RoY3VkUXNMbEhlOUJmdWJKOXpoSVZ3R1FCamYycTNDaVZ0bWQwNVg3NVdJR3QzdEQ2V3JzdnFjUVZPQ3hIeGpHUVVNVTBtNTl6OHg4WTBRVmM?oc=5",
@@ -1629,14 +1621,6 @@
       "image": "assets/logo-upsc.png"
     },
     {
-      "title": "'How much money is enough?': 22-year-old Kolkata graduate questions salary race as he seeks a job that pa",
-      "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNdzRwTGlUcnBYTnhYX2hMVmJDZmtCSUVsV2lJbjVPSVlzREtjLV9DYjVOYS1NaGFSV05BSVB4R1lxMkg0S2RQNzBzcloxX1BFQ3N3VkxySldjNXFLaHU4UUJSWVpNd0FOa0l2dGVPYndfbUxFR2NDaE9ZbjJBUUlkMERPd1kzZ1RyaWtBWmMyak53SHBnZkhuRVpCOV9rVzAtTG1TRjVaVWRWc2U1MVRheDNVX1gtX0JfS19CMXJiUUhjRl8xQUhaYkg0YWtKMkpKYlVCVF9nRFMyU1VMRlhwYnZsQTNXMUphSHdhc1JORXFZemtOZE1ZUFVKVXJURlgtSFFTYU0zRXR5T2M3emtlWGlYWm85VjRoZC1iOXJfU2FqeWJ3WU5zT2JWVjlsbU5hdXZvakxBRmJVMGRaazVSdk91NE5HWDBV0gHOAkFVX3lxTE5YaE1Nc1k0dWZpcmg2OHRkQmVBM205TGo4MlhGZzA3b1JPS09lVnVCS251MFlocWZpejQ0MW9mSUZaM1NBMWVlclVCSzhEWDl6cXhEWlY2alFUdXNoSm1mSm8ycHRpVDFLakJLZlpIUGRuR3I3WWlrbnBWSDR4WDhQeWdUMW5jN1lCYUJINFkwODQ4bDBmQzZ0VXFaZ3I1aGJHcjZKN1FkNU1lX2EzaV9BTkM5TUhYOXd0amNLa1FQZ21BVDVVcldvUm5rMXhxV19LQVlCNl92VGEyRk8tNEtvcjk0N1AyNHVwN3NRbnlTNjUwNE14OVlpdHZvMElTRVlhaHd5d3FNU01qVF9vNHI5VmdDaTg3QjNYbE1vMVJNcjJBa05CSHBTVlgzaFk5Z1pSZnJzVWp6YUVYU0N4aE9hOVNrVW1PSXV5Ni0zZFE?oc=5",
-      "time_ago": "2 days ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
       "title": "PM tells firms to publish salaries in job adverts ahead of new law",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWLVdGR2xMa19QUkk1RE5hOWVhT1QwQW5WMm1DemFNdGFCTjZESzNZNEIwa0dXQXdRdjVXN3pHTzlkLVVoczZJeUthaWYtcjZhOWdxX3ZsTmx0V3M?oc=5",
@@ -1661,18 +1645,18 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Burnham to force UK employers to include salaries in job adverts",
-      "source": "Yahoo News Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT1VjRzVBd2JJNU9ETWZsdG40blppUHBwMTFINElNdGlmeUk0SU1TZVFvNGNTLUtqTF84WmFQcmVMQ1JkelRWbk9DLXVfRkNLOEZoYnlJTldvaWdIUGpMQVU5U19NVXgybnM4cFpyNFYyYW5yazRPS0s3S25Oc3YwaDJ3?oc=5",
-      "time_ago": "2 days ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MZHBTY1c4Z1J0LWxuVkZoOWh5dTZUVkp0RDBPRnM2NVAyUlY0TVZJejJEa0oxX1RCSUlDU08tdWJRalVyRnU4bTBhYjFHWk0tQlVGSmNmUGkzR09yOUN1ZFFXUXBoZHRzV0Z0dl9qdmtPaDQ?oc=5",
       "time_ago": "11 hours ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "‘Our hardest year yet’: Canva lays off 1,271 employees, but its six-month salary, free MacBooks and healt",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQR3dGTUtmRXZIQ0x0TE1MZmVDYWFJTFlvMm9jNEYzbnJ4aDVKMmU5R0NiZnVDMEs4VUEwZW1UZ3RoNUN1aFVPRVdDM1l1NVh2dEFSWms1a0lkaFMzNl9RZ1hzTjhjcUNoQXNlZk9COVVWbkhpZjd0dnFtTThpcVp0el9oVVJ1SFA3RllnWnV3Rms2NjFMdHZsb2ItLXc4SmF2X0xoejdWSFZyTUFGd29FWXhBWFVzLVN1dGJzdDAtd1RpaWlXUFFvMUpiaHdqQ3Y2dklHTmwwRURFT2l5RDduV0E3a25rR2RyaS1rN3RQM2t3bGUyaVJJZ3B4c1J6ZTJqVEt1SjIweVhmYWxhNm85YUdfSnRiTlpGTm54MG16ZHJ4bTM4NkgyVUdwV1p3OUMzRUIwLdIBugJBVV95cUxNWVJ3RWUtN2REUXFScWNLTUdzb2s3MUxqZmhLbnpLVlVYOUh4cTZHbWlzanVOMDZfUk5pLXFObV9qRGY5ZUdod29LQ1VIak9BZ0pzTXRrbUtxdm1WYllIaGozTWFGVkdaU3N4cXlVWmEwMjZCd3BidDI3emlSRGpHVi03QVpZZ1J5bDR0RjJJbGZMUVVUaTdpT1ZsZ3I3djdlVjhyT3JMTVhHMDlIN2hEMzVETnR3ZVd2N1NWSDBoS2ctV3A3VEpiS2RXUEpaWUVreDc3RjZqNEdXckduenJ5OHZ0aWUxMzNodGMwM3ZKbzYwLUtDUUdQNHo5RXhRdm40Yk5ha1lkN3VVeW9Xdk52Q2hqSzlaMW45Uk9HN2hObU9aSDhST3J5cmp3U1VHWkx5QlFjWkFxRzgxdw?oc=5",
+      "time_ago": "2 days ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -1685,9 +1669,9 @@
       "image": "assets/logo-railway.png"
     },
     {
-      "title": "‘Our hardest year yet’: Canva lays off 1,271 employees, but its six-month salary, free MacBooks and healt",
+      "title": "'How much money is enough?': 22-year-old Kolkata graduate questions salary race as he seeks a job that pa",
       "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQR3dGTUtmRXZIQ0x0TE1MZmVDYWFJTFlvMm9jNEYzbnJ4aDVKMmU5R0NiZnVDMEs4VUEwZW1UZ3RoNUN1aFVPRVdDM1l1NVh2dEFSWms1a0lkaFMzNl9RZ1hzTjhjcUNoQXNlZk9COVVWbkhpZjd0dnFtTThpcVp0el9oVVJ1SFA3RllnWnV3Rms2NjFMdHZsb2ItLXc4SmF2X0xoejdWSFZyTUFGd29FWXhBWFVzLVN1dGJzdDAtd1RpaWlXUFFvMUpiaHdqQ3Y2dklHTmwwRURFT2l5RDduV0E3a25rR2RyaS1rN3RQM2t3bGUyaVJJZ3B4c1J6ZTJqVEt1SjIweVhmYWxhNm85YUdfSnRiTlpGTm54MG16ZHJ4bTM4NkgyVUdwV1p3OUMzRUIwLdIBugJBVV95cUxNWVJ3RWUtN2REUXFScWNLTUdzb2s3MUxqZmhLbnpLVlVYOUh4cTZHbWlzanVOMDZfUk5pLXFObV9qRGY5ZUdod29LQ1VIak9BZ0pzTXRrbUtxdm1WYllIaGozTWFGVkdaU3N4cXlVWmEwMjZCd3BidDI3emlSRGpHVi03QVpZZ1J5bDR0RjJJbGZMUVVUaTdpT1ZsZ3I3djdlVjhyT3JMTVhHMDlIN2hEMzVETnR3ZVd2N1NWSDBoS2ctV3A3VEpiS2RXUEpaWUVreDc3RjZqNEdXckduenJ5OHZ0aWUxMzNodGMwM3ZKbzYwLUtDUUdQNHo5RXhRdm40Yk5ha1lkN3VVeW9Xdk52Q2hqSzlaMW45Uk9HN2hObU9aSDhST3J5cmp3U1VHWkx5QlFjWkFxRzgxdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNdzRwTGlUcnBYTnhYX2hMVmJDZmtCSUVsV2lJbjVPSVlzREtjLV9DYjVOYS1NaGFSV05BSVB4R1lxMkg0S2RQNzBzcloxX1BFQ3N3VkxySldjNXFLaHU4UUJSWVpNd0FOa0l2dGVPYndfbUxFR2NDaE9ZbjJBUUlkMERPd1kzZ1RyaWtBWmMyak53SHBnZkhuRVpCOV9rVzAtTG1TRjVaVWRWc2U1MVRheDNVX1gtX0JfS19CMXJiUUhjRl8xQUhaYkg0YWtKMkpKYlVCVF9nRFMyU1VMRlhwYnZsQTNXMUphSHdhc1JORXFZemtOZE1ZUFVKVXJURlgtSFFTYU0zRXR5T2M3emtlWGlYWm85VjRoZC1iOXJfU2FqeWJ3WU5zT2JWVjlsbU5hdXZvakxBRmJVMGRaazVSdk91NE5HWDBV0gHOAkFVX3lxTE5YaE1Nc1k0dWZpcmg2OHRkQmVBM205TGo4MlhGZzA3b1JPS09lVnVCS251MFlocWZpejQ0MW9mSUZaM1NBMWVlclVCSzhEWDl6cXhEWlY2alFUdXNoSm1mSm8ycHRpVDFLakJLZlpIUGRuR3I3WWlrbnBWSDR4WDhQeWdUMW5jN1lCYUJINFkwODQ4bDBmQzZ0VXFaZ3I1aGJHcjZKN1FkNU1lX2EzaV9BTkM5TUhYOXd0amNLa1FQZ21BVDVVcldvUm5rMXhxV19LQVlCNl92VGEyRk8tNEtvcjk0N1AyNHVwN3NRbnlTNjUwNE14OVlpdHZvMElTRVlhaHd5d3FNU01qVF9vNHI5VmdDaTg3QjNYbE1vMVJNcjJBa05CSHBTVlgzaFk5Z1pSZnJzVWp6YUVYU0N4aE9hOVNrVW1PSXV5Ni0zZFE?oc=5",
       "time_ago": "2 days ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
@@ -1880,7 +1864,7 @@
       "title": "Pulwama Admin Launches SSS Campaign at Shar Shali, Pampore",
       "source": "Kashmir Convener",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOME15OWhPSjZxWmpReTlNd1UtQkQ1bHdhTVROSjdaRHJldllkdDA3WnRYNWhVSldkZFFtTDNRbGUyTWpjWGtWNjRGXzAzeVVyaFFGZGgtbE9acVpsYVhjQ09YZV85R1oxMERyV3VoRW45ZkVBTUkzUzB6R3NPcXNNMG5Sb0Q2eGNTT0tBWGQ4OA?oc=5",
-      "time_ago": "23 hours ago",
+      "time_ago": "Yesterday",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -2024,7 +2008,7 @@
       "title": "Youth Urged to Embrace Entrepreneurship",
       "source": "Nilepost",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xREVPVFdTWlhMLWlzbFB2UFFaT0YtSnlTTkhyVTFxNnFMVWxDNE5wa296NklqalhxYWFMaU85ZTJPLUhWbTBGdk1vNHJQNDBnU1lSU0JYRllrbWxHRUp0dzVoSk5iSmh0M0xTbF9Rc0NZOENzTmcyUjNrUHZPNmPSAYcBQVVfeXFMTTdZb1RvZTBLR1d5UU5rWGY4YjN6WTUyZzBjWHJfNnM5SkdhZWJFb2F6Y1hXY1JMVnhaU2toTldlemJLVlhiVzlvaWZoMTBrcTdiUzBfR1d2UFA0UXlMb3ZSenVicVBRQ3BsMkJyUk5wbXhwSlNfeFlibHdfVkxyeWo3Q0xtUVhv?oc=5",
-      "time_ago": "8 hours ago",
+      "time_ago": "9 hours ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -2056,7 +2040,7 @@
       "title": "NDC Youth Force fires warning at Mahama over jobs, teachers, 24-Hour Economy",
       "source": "GhanaWeb",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONlN1QzBGODQzMDJiTy0zUjVtN2xDTE4zYy1ldkpXQTRsazh6elhsWjhWcklhMzZHY2lFNWh1b2VvX2k3X21lN18tOHp3Uzg2Z29jUzVjMG1CMm5MY1hhUmZjUTlTdmVPX0R4NWRZbTkyNTh5UWZMMVlpb2J5SWZlc2lqYXpKdFdpNlhUcUVWbjJnckxqQ040VDc2a1ZjMHlKbEdwc2F6Snl0WTlPSW4xZ3FUdFZyeHJpbm9pR0o5cXIwdGROS1ZRcExXNE9KUQ?oc=5",
-      "time_ago": "23 minutes ago",
+      "time_ago": "32 minutes ago",
       "category": "government",
       "image": "assets/logo-teaching.svg"
     },
@@ -2072,7 +2056,7 @@
       "title": "‘Remember those who brought you to power’ – NDC Youth Force warns Mahama ahead of 2027 Budget",
       "source": "GhanaWeb",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONWc2UzJObDI2dWpzaEw1NGlXQ0V0Rk80TFFjMzJzWmpzLTRTUExrWHUzZXFuWnFXMDdTMjJIM3FFRmpCVlVhMmpONTFUNkZqdjk2akkwcERKXzJwTF9TVF9wXzNsNlBOTGw0WVp4NGY5MTZKb3J4NW5hUVVjdUJyUkI5Y191NFNHRjQ5VTVOTUtubnZqLWYtZHRXb1RRWkRXSzdOS29XQklDMkZzUmNZQU5QbGE4eldFb2l5MFpEVkxFR0Y2eTJ5ckpXcGY0bEMydG03aEZ0MHhQZ3VaY1lUdjRn?oc=5",
-      "time_ago": "8 minutes ago",
+      "time_ago": "17 minutes ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     }
