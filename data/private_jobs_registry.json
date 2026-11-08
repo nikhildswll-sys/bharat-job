@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-08T08:16:20.779796+00:00",
+  "updated_at": "2026-11-08T15:26:09.989837+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2265,6 +2265,36 @@
       "category_tags": "wfh entry bpo",
       "official_apply_url": "https://www.indusind.com/in/en/personal/careers.html",
       "added_at": "2026-11-08 08:16:08"
+    },
+    "axis-bank-virtual-relationship-manager-2026.html": {
+      "slug": "axis-bank-virtual-relationship-manager-2026.html",
+      "title": "Axis Bank Virtual Relationship Manager (WFH / Hybrid) 2026 Recruitment",
+      "company": "Axis Bank Limited",
+      "short_title": "Axis Bank Virtual Relationship Manager (WFH / Hybrid)",
+      "vacancies": "900+ Posts",
+      "salary_range": "Rs 3.00 - 4.80 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 23,000 - 34,000 / Month + Monthly Incentives",
+      "job_type": "Full Time - Virtual Desk / Work From Home Available",
+      "location": "PAN India (Mumbai, Maharashtra)",
+      "qualification": "Any Graduate (Freshers & Experienced Candidates Eligible)",
+      "category_tags": "bank wfh sales entry",
+      "official_apply_url": "https://www.axisbank.com/careers",
+      "added_at": "2026-11-08 15:26:05"
+    },
+    "porter-cloud-infrastructure-trainee-2026.html": {
+      "slug": "porter-cloud-infrastructure-trainee-2026.html",
+      "title": "Porter Cloud & Infrastructure Support Trainee 2026 Recruitment",
+      "company": "SmartShift Logistics Solutions Private Limited (Porter)",
+      "short_title": "Porter Cloud & Infrastructure Support Trainee",
+      "vacancies": "850+ Posts",
+      "salary_range": "Rs 3.00 - 4.20 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 22,000 - 30,000 / Month + Night Shift Allowance",
+      "job_type": "Full Time - Hybrid / Rotating Shifts",
+      "location": "PAN India (Bengaluru, Karnataka)",
+      "qualification": "BCA / B.Sc (Computer Science / IT / Electronics) or B.E. / B.Tech",
+      "category_tags": "tech it entry",
+      "official_apply_url": "https://porter.in/careers",
+      "added_at": "2026-11-08 15:26:05"
     }
   }
 }
