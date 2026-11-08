@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-08T06:55:34.969676+00:00",
+  "updated_at": "2026-11-08T08:16:20.779796+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2235,6 +2235,36 @@
       "category_tags": "wfh entry bpo",
       "official_apply_url": "https://www.tatamotors.com/careers",
       "added_at": "2026-11-08 06:55:25"
+    },
+    "zomato-associate-software-engineer-2026.html": {
+      "slug": "zomato-associate-software-engineer-2026.html",
+      "title": "Zomato Associate Software Engineer 2026 Recruitment",
+      "company": "Zomato Limited",
+      "short_title": "Zomato Associate Software Engineer",
+      "vacancies": "1,500+ Posts",
+      "salary_range": "Rs 3.60 - 5.50 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 27,000 - 38,000 / Month",
+      "job_type": "Full Time - Permanent Corporate Role",
+      "location": "PAN India (Gurugram, Haryana)",
+      "qualification": "B.E. / B.Tech / MCA / M.Sc (CS / IT / ECE) - 2024, 2025 or 2026 Batch",
+      "category_tags": "tech it entry",
+      "official_apply_url": "https://www.zomato.com/careers",
+      "added_at": "2026-11-08 08:16:08"
+    },
+    "indusind-bank-customer-support-associate-2026.html": {
+      "slug": "indusind-bank-customer-support-associate-2026.html",
+      "title": "IndusInd Bank Customer Support Associate (Chat & Voice - Remote/Hybrid) 2026 Recruitment",
+      "company": "IndusInd Bank Limited",
+      "short_title": "IndusInd Bank Customer Support Associate (Chat & Voice - Remote/Hybrid)",
+      "vacancies": "2,000+ Posts",
+      "salary_range": "Rs 2.40 - 3.80 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 19,000 - 28,000 / Month + Shift Allowances + Laptop Provided",
+      "job_type": "Full Time - Remote / Work From Home Available",
+      "location": "PAN India (Mumbai / Pune, Maharashtra)",
+      "qualification": "10+2 (12th Pass) OR Any Bachelor's Degree",
+      "category_tags": "wfh entry bpo",
+      "official_apply_url": "https://www.indusind.com/in/en/personal/careers.html",
+      "added_at": "2026-11-08 08:16:08"
     }
   }
 }

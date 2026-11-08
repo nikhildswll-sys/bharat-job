@@ -57,7 +57,7 @@
     "slug": "zomato",
     "name": "Zomato",
     "logo": "logo-zomato.svg",
-    "count": 4
+    "count": 5
   },
   {
     "slug": "blinkit",
@@ -159,7 +159,7 @@
     "slug": "indusind-bank",
     "name": "IndusInd Bank",
     "logo": "logo-indusind.svg",
-    "count": 2
+    "count": 3
   },
   {
     "slug": "idfc-first-bank",
