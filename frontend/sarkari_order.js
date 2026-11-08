@@ -1,8 +1,8 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "rrb-ntpc-graduate-level-06-2026",
     "rrb-ntpc-inter-level-07-2026",
     "upessc-up-tgt-2026",
-    "rrb-ntpc-graduate-level-06-2026",
     "bihar-vidhan-sabha-office-attendant-2026",
     "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026",
     "railway-rrc-nr-apprentice-2026",
@@ -98,8 +98,8 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-forest-guard-wildlife-guard-2026"
   ],
   "syllabus": [
-    "rrb-ntpc-inter-level-07-2026",
     "rrb-ntpc-graduate-level-06-2026",
+    "rrb-ntpc-inter-level-07-2026",
     "upessc-prt-assistant-teacher-2026",
     "bpsc-school-teacher-tre-4-0-2026",
     "rrb-je-2026",
