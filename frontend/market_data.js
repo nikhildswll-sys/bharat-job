@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "08 Nov 2026 | 02:21 PM IST",
+    "timestamp": "08 Nov 2026 | 02:32 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -20,23 +20,23 @@ window.ROZGAR_MARKET = {
         },
         {
             "name": "NIFTY 50",
-            "price": "25,102.75",
-            "change": "+566.15",
-            "percent": "+2.31%",
+            "price": "25,051.95",
+            "change": "+515.35",
+            "percent": "+2.10%",
             "is_up": true
         },
         {
             "name": "BANK NIFTY",
-            "price": "59,190.20",
-            "change": "+1,416.55",
-            "percent": "+2.45%",
+            "price": "59,004.35",
+            "change": "+1,230.70",
+            "percent": "+2.13%",
             "is_up": true
         },
         {
             "name": "NIFTY IT",
-            "price": "33,033.95",
-            "change": "+196.10",
-            "percent": "+0.60%",
+            "price": "32,934.25",
+            "change": "+96.40",
+            "percent": "+0.29%",
             "is_up": true
         },
         {
