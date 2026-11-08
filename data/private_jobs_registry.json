@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-07T22:07:17.539024+00:00",
+  "updated_at": "2026-11-08T00:56:51.143906+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2145,6 +2145,36 @@
       "category_tags": "ops logistics entry",
       "official_apply_url": "https://www.axisbank.com/careers",
       "added_at": "2026-11-07 22:07:03"
+    },
+    "bajaj-finserv-dark-store-warehouse-associate-2026.html": {
+      "slug": "bajaj-finserv-dark-store-warehouse-associate-2026.html",
+      "title": "Bajaj Finserv Dark Store & Fulfillment Warehouse Associate 2026 Recruitment",
+      "company": "Bajaj Finance Limited & Bajaj Finserv",
+      "short_title": "Bajaj Finserv Dark Store & Fulfillment Warehouse Associate",
+      "vacancies": "3,000+ Openings",
+      "salary_range": "Rs 2.10 - 3.20 Lakhs Per Annum",
+      "in_hand": "Rs 16,500 - 24,000 / Month + Attendance Bonus + Overtime Pay",
+      "job_type": "Full Time - 8 Hour Shifts (Rotating)",
+      "location": "PAN India (Pune, Maharashtra)",
+      "qualification": "10th Pass / 12th Pass / ITI or Any Diploma",
+      "category_tags": "entry ops logistics",
+      "official_apply_url": "https://www.bajajfinserv.in/careers",
+      "added_at": "2026-11-08 00:56:46"
+    },
+    "shadowfax-qa-software-tester-2026.html": {
+      "slug": "shadowfax-qa-software-tester-2026.html",
+      "title": "Shadowfax Quality Assurance (QA) & Software Tester 2026 Recruitment",
+      "company": "Shadowfax Technologies Private Limited",
+      "short_title": "Shadowfax Quality Assurance (QA) & Software Tester",
+      "vacancies": "750+ Posts",
+      "salary_range": "Rs 3.20 - 4.50 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 24,000 - 32,000 / Month",
+      "job_type": "Full Time - Permanent",
+      "location": "PAN India (Bengaluru, Karnataka)",
+      "qualification": "B.E. / B.Tech / BCA / B.Sc (CS/IT) or Any Graduate with Software Testing Certification",
+      "category_tags": "tech it entry",
+      "official_apply_url": "https://www.shadowfax.in/careers",
+      "added_at": "2026-11-08 00:56:46"
     }
   }
 }
