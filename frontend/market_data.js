@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "08 Nov 2026 | 03:32 PM IST",
+    "timestamp": "08 Nov 2026 | 03:41 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -13,9 +13,9 @@ window.ROZGAR_MARKET = {
     "indices": [
         {
             "name": "BSE SENSEX",
-            "price": "81,198.04",
-            "change": "+1,888.03",
-            "percent": "+2.38%",
+            "price": "80,991.52",
+            "change": "+1,681.51",
+            "percent": "+2.12%",
             "is_up": true
         },
         {
@@ -168,42 +168,42 @@ window.ROZGAR_MARKET = {
         {
             "name": "State Bank of India",
             "sector": "Banking / PSU",
-            "price": "₹1,018.50",
-            "change": "+12.10",
-            "percent": "+1.20%",
+            "price": "₹1,016.00",
+            "change": "+9.60",
+            "percent": "+0.95%",
             "is_up": true
         },
         {
             "name": "Reliance Industries",
             "sector": "Energy & Telecom",
-            "price": "₹1,320.00",
-            "change": "+6.60",
-            "percent": "+0.50%",
+            "price": "₹1,324.00",
+            "change": "+10.60",
+            "percent": "+0.81%",
             "is_up": true
         },
         {
             "name": "Tata Consultancy Services",
             "sector": "IT Services",
-            "price": "₹2,498.50",
-            "change": "+2.80",
-            "percent": "+0.11%",
+            "price": "₹2,498.80",
+            "change": "+3.10",
+            "percent": "+0.12%",
             "is_up": true
         },
         {
             "name": "HDFC Bank",
             "sector": "Banking / Finance",
-            "price": "₹788.25",
-            "change": "+28.25",
-            "percent": "+3.72%",
+            "price": "₹784.10",
+            "change": "+24.10",
+            "percent": "+3.17%",
             "is_up": true
         },
         {
             "name": "IRCTC (Indian Railway)",
             "sector": "Railway PSU",
-            "price": "₹457.00",
-            "change": "-0.70",
-            "percent": "-0.15%",
-            "is_up": false
+            "price": "₹464.45",
+            "change": "+6.75",
+            "percent": "+1.47%",
+            "is_up": true
         }
     ],
     "fuel_rates": [
