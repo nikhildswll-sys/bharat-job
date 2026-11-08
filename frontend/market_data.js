@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "08 Nov 2026 | 08:21 PM IST",
+    "timestamp": "08 Nov 2026 | 08:32 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -52,9 +52,9 @@ window.ROZGAR_MARKET = {
             "name": "US Dollar (USD)",
             "code": "USD",
             "symbol": "$",
-            "rate": 93.91,
-            "change": "-0.56",
-            "percent": "-0.59%",
+            "rate": 93.89,
+            "change": "-0.57",
+            "percent": "-0.60%",
             "is_up": false
         },
         {
@@ -124,7 +124,7 @@ window.ROZGAR_MARKET = {
             "name": "Kuwaiti Dinar (KWD)",
             "code": "KWD",
             "symbol": "KD",
-            "rate": 305.21,
+            "rate": 305.16,
             "change": "-1.05",
             "percent": "-0.34%",
             "is_up": false
@@ -134,16 +134,16 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹141,390",
-            "raw_price": 141390.0,
+            "price": "₹141,370",
+            "raw_price": 141370.0,
             "percent": "-0.94%",
             "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹129,510",
-            "raw_price": 129510.0,
+            "price": "₹129,490",
+            "raw_price": 129490.0,
             "percent": "-0.94%",
             "is_up": false
         },
@@ -158,7 +158,7 @@ window.ROZGAR_MARKET = {
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$98.32 (₹9,233)",
+            "price": "$98.32 (₹9,232)",
             "raw_price": 98.32,
             "percent": "+0.03%",
             "is_up": true
