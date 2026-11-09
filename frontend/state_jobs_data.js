@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 6
+        "count": 7
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -790,6 +790,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "DM, DNB, Master of Dental Surgery, MS/MD",
         "notification_url": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/Download/Advertisement_details31102026.pdf",
         "apply_url": "https://www.aiimsbhopal.edu.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-ccs-hau-09-11-2609-11-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "09/11/2609/11/2026",
+        "title": "CCS HAU",
+        "post_name": "CCS HAU Vacancy 2026 - 92 Dean, Associate Professor and More PostsCCS HAU Vacancy 2026",
+        "vacancies": "Dean, Associate Professor and More – 92 Posts",
+        "qualification": "92 Posts",
+        "last_date": "Post Graduate, M.Phil/Ph.D",
+        "notification_url": "https://hau.ac.in/public/notification-documents/5832/1794121240.pdf",
+        "apply_url": "https://hau.ac.in%20and%20https://recruitmentccshau.in",
         "status": "Application Open"
     },
     {
