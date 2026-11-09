@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-09T02:49:29.630782+00:00",
+  "updated_at": "2026-11-09T09:06:47.722186+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2475,6 +2475,36 @@
       "category_tags": "entry ops logistics",
       "official_apply_url": "https://www.apollopharmacy.in/careers",
       "added_at": "2026-11-09 02:49:25"
+    },
+    "delhivery-dark-store-warehouse-associate-2026.html": {
+      "slug": "delhivery-dark-store-warehouse-associate-2026.html",
+      "title": "Delhivery Dark Store & Fulfillment Warehouse Associate 2026 Recruitment",
+      "company": "Delhivery Limited",
+      "short_title": "Delhivery Dark Store & Fulfillment Warehouse Associate",
+      "vacancies": "3,000+ Openings",
+      "salary_range": "Rs 2.10 - 3.20 Lakhs Per Annum",
+      "in_hand": "Rs 16,500 - 24,000 / Month + Attendance Bonus + Overtime Pay",
+      "job_type": "Full Time - 8 Hour Shifts (Rotating)",
+      "location": "PAN India (Gurugram, Haryana)",
+      "qualification": "10th Pass / 12th Pass / ITI or Any Diploma",
+      "category_tags": "entry ops logistics",
+      "official_apply_url": "https://www.delhivery.com/careers",
+      "added_at": "2026-11-09 09:06:43"
+    },
+    "phonepe-data-analyst-trainee-2026.html": {
+      "slug": "phonepe-data-analyst-trainee-2026.html",
+      "title": "PhonePe Data Analyst Trainee 2026 Recruitment",
+      "company": "PhonePe Private Limited (Walmart Group)",
+      "short_title": "PhonePe Data Analyst Trainee",
+      "vacancies": "600+ Posts",
+      "salary_range": "Rs 3.50 - 5.00 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 26,000 - 35,000 / Month",
+      "job_type": "Full Time - Corporate Role",
+      "location": "PAN India (Bengaluru, Karnataka)",
+      "qualification": "Any Graduate / B.Sc / BCA / B.Tech / B.Com / Statistics / Mathematics",
+      "category_tags": "tech it entry",
+      "official_apply_url": "https://www.phonepe.com/careers",
+      "added_at": "2026-11-09 09:06:43"
     }
   }
 }
