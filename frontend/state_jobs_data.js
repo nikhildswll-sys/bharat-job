@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 3
+        "count": 4
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -1198,6 +1198,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Other",
         "notification_url": "https://merc.gov.in/wp-content/uploads/2026/10/Detailed-Advertisement-Chairperson-CGRF.pdf",
         "apply_url": "https://merc.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-aiims-bathinda-09-11-2609-11-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "09/11/2609/11/2026",
+        "title": "AIIMS Bathinda",
+        "post_name": "AIIMS Bathinda Vacancy 2026 - 55 Professor, Assistant Professor and More PostsAIIMS Bathinda Vacancy 2026",
+        "vacancies": "Professor, Assistant Professor and More – 55 Posts",
+        "qualification": "55 Posts",
+        "last_date": "Post Graduate",
+        "notification_url": "https://aiimsbathinda.edu.in/images/Reqruitment/20261109052537.pdf",
+        "apply_url": "https://www.aiimsbathinda.edu.in",
         "status": "Application Open"
     },
     {
