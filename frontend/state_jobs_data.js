@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-afms-09-11-2609-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "09/11/2609/11/2026",
+        "title": "AFMS",
+        "post_name": "AFMS Vacancy 2026 - 120 Medical Officer (Short Service Commission) PostsAFMS Medical Officer (Short Service Commission) Vacancy 2026",
+        "vacancies": "Medical Officer (Short Service Commission) – 120 Posts",
+        "qualification": "120 Posts",
+        "last_date": "MBBS, MS/MD",
+        "notification_url": "https://join.afms.gov.in/",
+        "apply_url": "https://join.afms.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-jssh-09-11-2609-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, 10TH",
         "notification_url": "https://rect.crpf.gov.in/Upload/Recruitment/Meritorious_Sportspersons_315092026-672.pdf",
         "apply_url": "https://recruitment.crpf.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-cabinet-secretariat-02-11-2602-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "02/11/2602/11/2026",
-        "title": "Cabinet Secretariat",
-        "post_name": "Cabinet Secretariat Vacancy 2026 - 250 Deputy Field Officer (Technical) PostsCabinet Secretariat Deputy Field Officer (Technical) Vacancy 2026",
-        "vacancies": "Deputy Field Officer (Technical) – 250 Posts",
-        "qualification": "250 Posts",
-        "last_date": "B.Tech/B.E, M.Sc",
-        "notification_url": "https://cabsec.gov.in/",
-        "apply_url": "https://cabsec.gov.in/",
         "status": "Application Open"
     },
     {
