@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-vmmc-safdarjung-hospital-09-11-2609-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "09/11/2609/11/2026",
+        "title": "VMMC & Safdarjung Hospital",
+        "post_name": "VMMC & Safdarjung Hospital Vacancy 2026 - 470 Senior Resident PostsVMMC & Safdarjung Hospital Senior Resident Vacancy 2026",
+        "vacancies": "Senior Resident – 470 Posts",
+        "qualification": "470 Posts",
+        "last_date": "MBBS, Diploma, DNB",
+        "notification_url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2006.11.2026%20-%20Advertisement%20for%20the%20post%20of%20Senior%20Resident%20on%20Regular%20basis.pdf",
+        "apply_url": "https://www.vmmc-sjh.mohfw.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-rrc-nr-09-11-2609-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Sc, B.Tech/B.E, Any Post Graduate, CA, MBA/PGDM, PG Diploma",
         "notification_url": "https://cwceportal.com/Careers/Guidelines/45/IMPORTANT%20NOTICE.pdf",
         "apply_url": "https://www.cewacor.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-crpf-02-11-2602-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "02/11/2602/11/2026",
-        "title": "CRPF",
-        "post_name": "CRPF Vacancy 2026 - 521 Sports Quota PostsCRPF Sports Quota Vacancy 2026",
-        "vacancies": "Sports Quota – 521 Posts",
-        "qualification": "521 Posts",
-        "last_date": "12TH, 10TH",
-        "notification_url": "https://rect.crpf.gov.in/Upload/Recruitment/Meritorious_Sportspersons_315092026-672.pdf",
-        "apply_url": "https://recruitment.crpf.gov.in/",
         "status": "Application Open"
     },
     {
