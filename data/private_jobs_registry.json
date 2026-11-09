@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-08T23:16:19.549637+00:00",
+  "updated_at": "2026-11-09T01:57:32.526031+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2415,6 +2415,36 @@
       "category_tags": "tech it entry",
       "official_apply_url": "https://www.rapido.bike/careers",
       "added_at": "2026-11-08 23:16:15"
+    },
+    "ltimindtree-logistics-hub-supervisor-2026.html": {
+      "slug": "ltimindtree-logistics-hub-supervisor-2026.html",
+      "title": "LTIMindtree Logistics Hub & Field Operations Supervisor 2026 Recruitment",
+      "company": "LTIMindtree Limited",
+      "short_title": "LTIMindtree Logistics Hub & Field Operations Supervisor",
+      "vacancies": "500+ Posts",
+      "salary_range": "Rs 2.80 - 4.00 Lakhs Per Annum",
+      "in_hand": "Rs 22,000 - 30,000 / Month + Fuel Reimbursement",
+      "job_type": "Full Time - Hub Operations",
+      "location": "PAN India (Mumbai / Bengaluru, India)",
+      "qualification": "Any Graduate or Diploma in Supply Chain / Logistics / Management",
+      "category_tags": "ops logistics entry",
+      "official_apply_url": "https://www.ltimindtree.com/careers",
+      "added_at": "2026-11-09 01:57:22"
+    },
+    "capgemini-associate-software-engineer-2026.html": {
+      "slug": "capgemini-associate-software-engineer-2026.html",
+      "title": "Capgemini Associate Software Engineer 2026 Recruitment",
+      "company": "Capgemini Technology Services India Limited",
+      "short_title": "Capgemini Associate Software Engineer",
+      "vacancies": "1,500+ Posts",
+      "salary_range": "Rs 3.60 - 5.50 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 27,000 - 38,000 / Month",
+      "job_type": "Full Time - Permanent Corporate Role",
+      "location": "PAN India (Pune / Bengaluru / Hyderabad / Mumbai)",
+      "qualification": "B.E. / B.Tech / MCA / M.Sc (CS / IT / ECE) - 2024, 2025 or 2026 Batch",
+      "category_tags": "tech it entry",
+      "official_apply_url": "https://www.capgemini.com/in-en/careers",
+      "added_at": "2026-11-09 01:57:22"
     }
   }
 }

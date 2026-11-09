@@ -45,7 +45,7 @@
     "slug": "capgemini",
     "name": "Capgemini",
     "logo": "logo-capgemini.svg",
-    "count": 5
+    "count": 6
   },
   {
     "slug": "zepto",
@@ -75,7 +75,7 @@
     "slug": "ltimindtree",
     "name": "LTIMindtree",
     "logo": "logo-ltimindtree.svg",
-    "count": 3
+    "count": 4
   },
   {
     "slug": "dmart",
