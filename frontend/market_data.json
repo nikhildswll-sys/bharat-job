@@ -1,5 +1,5 @@
 {
-  "timestamp": "09 Nov 2026 | 05:21 AM IST",
+  "timestamp": "09 Nov 2026 | 05:32 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -56,55 +56,55 @@
       "name": "Euro (EUR)",
       "code": "EUR",
       "symbol": "€",
-      "rate": 104.63,
-      "change": "-1.38",
-      "percent": "-1.31%",
-      "is_up": false
+      "rate": 104.71,
+      "change": "+0.04",
+      "percent": "+0.04%",
+      "is_up": true
     },
     {
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 125.36,
-      "change": "-1.68",
-      "percent": "-1.33%",
-      "is_up": false
+      "rate": 125.44,
+      "change": "+0.11",
+      "percent": "+0.09%",
+      "is_up": true
     },
     {
       "name": "UAE Dirham (AED)",
       "code": "AED",
       "symbol": "د.إ",
       "rate": 25.52,
-      "change": "-0.15",
-      "percent": "-0.60%",
-      "is_up": false
+      "change": "+0.00",
+      "percent": "+0.00%",
+      "is_up": true
     },
     {
       "name": "Canadian Dollar (CAD)",
       "code": "CAD",
       "symbol": "C$",
-      "rate": 66.45,
-      "change": "-0.95",
-      "percent": "-1.41%",
-      "is_up": false
+      "rate": 66.5,
+      "change": "+0.06",
+      "percent": "+0.08%",
+      "is_up": true
     },
     {
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 64.45,
-      "change": "-1.07",
-      "percent": "-1.63%",
-      "is_up": false
+      "rate": 64.5,
+      "change": "+0.02",
+      "percent": "+0.02%",
+      "is_up": true
     },
     {
       "name": "Singapore Dollar (SGD)",
       "code": "SGD",
       "symbol": "S$",
-      "rate": 73.2,
-      "change": "-0.72",
-      "percent": "-0.97%",
-      "is_up": false
+      "rate": 73.23,
+      "change": "+0.03",
+      "percent": "+0.04%",
+      "is_up": true
     },
     {
       "name": "Saudi Riyal (SAR)",
@@ -129,17 +129,17 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹141,040",
-      "raw_price": 141040.0,
-      "percent": "-0.06%",
+      "price": "₹140,930",
+      "raw_price": 140930.0,
+      "percent": "-0.18%",
       "is_up": false
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹129,190",
-      "raw_price": 129190.0,
-      "percent": "-0.06%",
+      "price": "₹129,090",
+      "raw_price": 129090.0,
+      "percent": "-0.18%",
       "is_up": false
     },
     {
@@ -147,15 +147,15 @@
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "-0.14%",
+      "percent": "-0.41%",
       "is_up": false
     },
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
-      "price": "$97.59 (₹9,163)",
-      "raw_price": 97.59,
-      "percent": "-0.74%",
+      "price": "$97.62 (₹9,166)",
+      "raw_price": 97.62,
+      "percent": "-0.71%",
       "is_up": false
     }
   ],
