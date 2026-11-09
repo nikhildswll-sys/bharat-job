@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6122001586685340899",
+      "id": "art-top-4049108548467087393",
       "category": "Jobs & Recruitment Desk",
       "title": "WB Police Vacancy 2026 Out For 10000+ Constable & Fire Operator Posts, Eligibility, Notification Soon",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3746759524240888948",
+      "id": "art-top-1345566022673172921",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA SDA FDA Recruitment 2026 Notification Out For 5431 Posts, Apply Online On 30 Oct",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6673454576607281242",
+      "id": "art-top-6112203248572057861",
       "category": "Jobs & Recruitment Desk",
       "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7791568533464163542",
+      "id": "art-top-937970708808048796",
       "category": "Jobs & Recruitment Desk",
       "title": "Odisha Police Constable Apply Online 2026 Link Active at ousssc.odisha.gov.in for 7268 Constable Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3330512440605694140",
+      "id": "art-top-6179662313835879216",
       "category": "Jobs & Recruitment Desk",
       "title": "RRC NR Apprentice Recruitment 2026: Notification Out for 4651 Vacancies, Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7575116873486750061",
+      "id": "art-top-3389711686426948277",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB NTPC Apply Online 2026: Last Date Extended, Apply Till 8 November",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6044368331053745282",
+      "id": "art-top-7178077911318268824",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB MTS Recruitment 2026: Notification Out for 1075 Posts, Check Eligibility & Apply Online Date Here",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8314571565638385010",
+      "id": "art-edt-4183545679764221561",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar STET 2026: Check The Revised Exam Date, Admit Card Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7695539387105928409",
+      "id": "art-edt-1784695656927709536",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar STET 2026: Exam rescheduled to November 22, revised admit cards available from November 12; Check...",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5959819629206942666",
+      "id": "art-edt-7976958933859835296",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 Released: Check these details before deadline",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1922094668828659579",
+      "id": "art-edt-1856862834609932552",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSE, ISC Improvement Exam 2026 Admit Card Soon; Check cisce.org 10th, 12th Supplementary Date Sheet Here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5790300818004108427",
+      "id": "art-edt-3012612093178537143",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 released! Check download link, correction deadline",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4836910878544456390",
+      "id": "art-edt-3926166787755609516",
       "category": "Admit Cards & Exam Desk",
       "title": "CPCT admit card 2026 released at cpct.mp.gov.in; check exam dates: Check direct link and documents requir",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2863215110168978647",
+      "id": "art-eco-8096971710171928422",
       "category": "Economy & Industry Hiring",
       "title": "Employee with Rs 45 LPA remote job in India asks if Rs 73 lakh offer in Germany is worth accepting",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-141055085198365856",
+      "id": "art-eco-6904487141633527430",
       "category": "Economy & Industry Hiring",
       "title": "US inflation, housing and jobs: 4 key economic updates to watch this week",
       "tag": "REPORTED",
@@ -433,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5096273754589588152",
-      "category": "Economy & Industry Hiring",
-      "title": "55 interviews in seven months, zero offers: Laid-off employee calls market brutal",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "55 interviews in seven months, zero offers: Laid-off employee calls market brutal. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-3416835234961467067",
+      "id": "art-eco-2880804667899291322",
       "category": "Economy & Industry Hiring",
       "title": "‘Is This Normal In India’: HR Tells Job Seeker To Look Elsewhere If They Can't Commit For A Year To Company",
       "tag": "REPORTED",
@@ -457,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4639209494276893655",
+      "id": "art-eco-7734553876074013262",
       "category": "Economy & Industry Hiring",
       "title": "Canva Lays off 1,271 with Whopping Severance: What are India's Severance Rules? What's Behind Big Job-Cut Waves in 2026?",
       "tag": "REPORTED",
@@ -469,19 +457,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-628382098711867001",
+      "id": "art-eco-1872630352004007971",
       "category": "Economy & Industry Hiring",
-      "title": "Next on nation’s to-do list: More productive jobs",
+      "title": "This founder gave employees a week off for Diwali, woke up to 250+ job applications",
       "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "Next on nation’s to-do list: More productive jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "This founder gave employees a week off for Diwali, woke up to 250+ job applications. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Indian Express",
-        "Timeline: 4 hours ago"
+        "Source: India Today",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-1828140126438620452",
+      "id": "art-eco-5435839006777926257",
+      "category": "Economy & Industry Hiring",
+      "title": "Surat Businessman Gives Rs 1 Lakh Cash Bonus To Every Employee For Diwali, Video Viral",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Surat Businessman Gives Rs 1 Lakh Cash Bonus To Every Employee For Diwali, Video Viral. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1671801801450325867",
       "category": "Governance & Schemes Desk",
       "title": "Jammu Kashmir Govt's Major Recruitment Drive Renews Spotlight On Reservation",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3336579468572611792",
+      "id": "art-gov-8652773690310557989",
       "category": "Governance & Schemes Desk",
       "title": "Kerala PSC irregularities: Crime Branch summons chairman M R Baiju for questioning on November 10",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2698559132320998573",
+      "id": "art-gov-3638049691786512955",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6428355078710167252",
+      "id": "art-gov-2433951960291202092",
       "category": "Governance & Schemes Desk",
       "title": "5 Big Updates for Engineers: DPCC, HAL, BPSC, UPSSSC & Punjab AE JE Vacancy",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5930952627965950471",
+      "id": "art-gov-6557757985305345349",
       "category": "Governance & Schemes Desk",
       "title": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1544058837418103084",
+      "id": "art-gov-3230914663822486367",
       "category": "Governance & Schemes Desk",
       "title": "AP DSC Notification 2026 Out for 2,721 Teacher Posts, District-Wise Vacancy and PDF",
       "tag": "CONFIRMED",
