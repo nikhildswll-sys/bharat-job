@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-501123477397393167",
+      "id": "art-top-8477707939674172046",
       "category": "Jobs & Recruitment Desk",
       "title": "South Indian Bank Junior Officer Recruitment 2026 Out, Apply Online Starts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7685038916521543879",
+      "id": "art-top-1466903083683314965",
       "category": "Jobs & Recruitment Desk",
       "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5626011384599250564",
+      "id": "art-top-7549224400463837029",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA SDA FDA Recruitment 2026 Notification Out For 5431 Posts, Apply Online On 30 Oct",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8449194704189998862",
+      "id": "art-top-194966711934411040",
       "category": "Jobs & Recruitment Desk",
       "title": "AP High Court Civil Judge Recruitment 2026 - Apply Online for 119 Posts",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AP High Court Civil Judge Recruitment 2026 - Apply Online for 119 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 48 minutes ago",
+        "Reported: 58 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6226967621659748295",
+      "id": "art-top-5751501853939938086",
       "category": "Jobs & Recruitment Desk",
       "title": "Odisha Police Constable Apply Online 2026 Link Active at ousssc.odisha.gov.in for 7268 Constable Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-976680723973893655",
+      "id": "art-top-5712114349379727474",
       "category": "Jobs & Recruitment Desk",
       "title": "RRC NR Apprentice Recruitment 2026: Notification Out for 4651 Vacancies, Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1546807603683104306",
+      "id": "art-top-4587953884497426294",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB MTS Recruitment 2026: Notification Out for 1075 Posts, Check Eligibility & Apply Online Date Here",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1333471077131000001",
+      "id": "art-edt-8114957539706434688",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar STET 2026: Check The Revised Exam Date, Admit Card Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8055921892424954751",
+      "id": "art-edt-3204955134323232388",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar STET 2026: Exam rescheduled to November 22, revised admit cards available from November 12; Check...",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3124827985952300433",
+      "id": "art-edt-4183446848032662434",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 Released: Check these details before deadline",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8842171594858117982",
+      "id": "art-edt-1606069333784994260",
       "category": "Admit Cards & Exam Desk",
       "title": "KMAT 2026 Admit card expected anytime soon at kmatindia.com",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KMAT 2026 Admit card expected anytime soon at kmatindia.com. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 19 hours ago"
+        "Published: 20 hours ago"
       ]
     },
     {
-      "id": "art-edt-8345646815916438002",
+      "id": "art-edt-4935086006901533405",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 released! Check download link, correction deadline",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1297271987557249478",
+      "id": "art-edt-4414543290487886995",
       "category": "Admit Cards & Exam Desk",
       "title": "CPCT admit card 2026 released at cpct.mp.gov.in; check exam dates: Check direct link and documents requir",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9072776275422741941",
+      "id": "art-eco-795013583004903760",
       "category": "Economy & Industry Hiring",
       "title": "Employee with Rs 45 LPA remote job in India asks if Rs 73 lakh offer in Germany is worth accepting",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5744460268726493134",
+      "id": "art-eco-8961228149274465355",
       "category": "Economy & Industry Hiring",
       "title": "As Microsoft offers buyouts to 60,000 employees, staff write open letter; says: Working at Microsoft has",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6315502135369366678",
+      "id": "art-eco-2962194181413237283",
       "category": "Economy & Industry Hiring",
       "title": "55 interviews in seven months, zero offers: Laid-off employee calls market brutal",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1154169921883585011",
+      "id": "art-eco-7297756933353124171",
       "category": "Economy & Industry Hiring",
       "title": "‘Is This Normal In India’: HR Tells Job Seeker To Look Elsewhere If They Can't Commit For A Year To Company",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8063768787634725076",
+      "id": "art-eco-7476274613778071726",
       "category": "Economy & Industry Hiring",
       "title": "Next on nation’s to-do list: More productive jobs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-947257716422761917",
+      "id": "art-eco-5184360456625732262",
       "category": "Economy & Industry Hiring",
       "title": "Canva Lays off 1,271 with Whopping Severance: What are India's Severance Rules? What's Behind Big Job-Cut Waves in 2026?",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2693025967662851016",
+      "id": "art-gov-3727724715429856792",
       "category": "Governance & Schemes Desk",
       "title": "Jammu Kashmir Govt's Major Recruitment Drive Renews Spotlight On Reservation",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Jammu Kashmir Govt's Major Recruitment Drive Renews Spotlight On Reservation. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: ETV Bharat",
-        "Update: 22 hours ago"
+        "Update: 23 hours ago"
       ]
     },
     {
-      "id": "art-gov-4751372364765849912",
+      "id": "art-gov-1545969483444909680",
       "category": "Governance & Schemes Desk",
       "title": "Kerala PSC irregularities: Crime Branch summons chairman M R Baiju for questioning on November 10",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7717823888866048522",
+      "id": "art-gov-7548654275949373097",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3624287388685288589",
+      "id": "art-gov-5501065232830076938",
       "category": "Governance & Schemes Desk",
       "title": "5 Big Updates for Engineers: DPCC, HAL, BPSC, UPSSSC & Punjab AE JE Vacancy",
       "tag": "CONFIRMED",
@@ -529,24 +529,24 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1258771290013309069",
+      "id": "art-gov-4784918392577400465",
       "category": "Governance & Schemes Desk",
-      "title": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online",
+      "title": "AP DSC Notification 2026 Out for 2,721 Teacher Posts, District-Wise Vacancy and PDF",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "AP DSC Notification 2026 Out for 2,721 Teacher Posts, District-Wise Vacancy and PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-6862023957285499627",
+      "id": "art-gov-4853554671869092437",
       "category": "Governance & Schemes Desk",
-      "title": "AP DSC Notification 2026 Out for 2,721 Teacher Posts, District-Wise Vacancy and PDF",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "AP DSC Notification 2026 Out for 2,721 Teacher Posts, District-Wise Vacancy and PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
         "Update: Yesterday"
