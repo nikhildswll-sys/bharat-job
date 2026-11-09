@@ -2393,19 +2393,19 @@
                     <button onclick="filterCategory('all')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-900 text-white text-xs font-bold transition-all shadow-xs">
                         All Active (166)
                     </button>
-                    <button onclick="filterCategory('it-software')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 text-neutral-700 hover:bg-neutral-200 text-xs font-bold transition-all">
+                    <button onclick="filterCategory('it-software', this)" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 text-neutral-700 hover:bg-neutral-200 text-xs font-bold transition-all">
                         💻 IT &amp; Tech
                     </button>
-                    <button onclick="filterCategory('banking')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 text-neutral-700 hover:bg-neutral-200 text-xs font-bold transition-all">
+                    <button onclick="filterCategory('banking', this)" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 text-neutral-700 hover:bg-neutral-200 text-xs font-bold transition-all">
                         🏦 Banking &amp; Finance
                     </button>
-                    <button onclick="filterCategory('fresher')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 text-neutral-700 hover:bg-neutral-200 text-xs font-bold transition-all">
+                    <button onclick="filterCategory('fresher', this)" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 text-neutral-700 hover:bg-neutral-200 text-xs font-bold transition-all">
                         🎓 Freshers
                     </button>
-                    <button onclick="filterCategory('wfh')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 text-neutral-700 hover:bg-neutral-200 text-xs font-bold transition-all">
+                    <button onclick="filterCategory('wfh', this)" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 text-neutral-700 hover:bg-neutral-200 text-xs font-bold transition-all">
                         🏠 Work From Home
                     </button>
-                    <button onclick="filterCategory('ecommerce')" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 text-neutral-700 hover:bg-neutral-200 text-xs font-bold transition-all">
+                    <button onclick="filterCategory('ecommerce', this)" class="cat-pill px-3 py-1.5 rounded-xl bg-neutral-100 text-neutral-700 hover:bg-neutral-200 text-xs font-bold transition-all">
                         📦 Delivery &amp; Store
                     </button>
                 </div>
@@ -8722,6 +8722,26 @@
                         </div>
                     </div>
             </div>
+
+            <!-- Empty State (Hidden by default) -->
+            <div id="privateEmptyState" class="hidden py-12 text-center bg-slate-50/50 rounded-2xl border border-neutral-200 p-8 my-4">
+                <span class="text-3xl mb-2 block">🔍</span>
+                <p class="text-sm font-bold text-neutral-800">No verified corporate jobs match your search or filter</p>
+                <p class="text-xs text-neutral-400 mt-1">Try selecting another domain or search for another company.</p>
+                <button onclick="resetPrivateFilters()" class="mt-4 px-4 py-1.5 rounded-xl bg-emerald-600 text-white text-xs font-bold hover:bg-emerald-700 transition-colors shadow-2xs">
+                    Reset All Filters
+                </button>
+            </div>
+
+            <!-- Pagination Bar for All Jobs (1, 2, 3 pages) -->
+            <div id="privateAllPagination" class="mt-6 pt-5 border-t border-neutral-100 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="text-xs text-neutral-500 font-medium" id="privatePageStatusText">
+                    Showing <span class="font-bold text-neutral-900" id="privatePageRangeText">1-15</span> of <span class="font-bold text-neutral-900" id="privateTotalCountText">150</span> verified jobs
+                </div>
+                <div class="flex items-center gap-1.5 flex-wrap justify-center" id="privatePaginationButtons">
+                    <!-- Dynamic page buttons 1, 2, 3... -->
+                </div>
+            </div>
         </section>
 
         
@@ -8854,6 +8874,11 @@
 
     <!-- Interactive Search, Scroll & Filter JS -->
     <script>
+        const PRIVATE_PAGE_SIZE = 15;
+        let currentPrivatePage = 1;
+        let currentPrivateCategory = 'all';
+        let currentPrivateSearchQuery = '';
+
         function scrollCompanyRail(direction) {
             const rail = document.getElementById('companyRailContainer');
             if (rail) {
@@ -8863,34 +8888,219 @@
         }
 
         function filterPrivateJobs() {
-            const query = document.getElementById('privateJobSearchInput').value.toLowerCase().trim();
-            const cards = document.querySelectorAll('.job-card');
-            cards.forEach(card => {
-                const text = card.innerText.toLowerCase();
-                card.style.display = text.includes(query) ? 'flex' : 'none';
+            const input = document.getElementById('privateJobSearchInput');
+            currentPrivateSearchQuery = input ? input.value.toLowerCase().trim() : '';
+            currentPrivatePage = 1;
+
+            // Also filter cards in other top sections (latest, trending, closing, archived)
+            ['#latest-10', '#trending-section', '#closing-soon-section', '#archived-jobs-section'].forEach(secSelector => {
+                const sec = document.querySelector(secSelector);
+                if (!sec) return;
+                const cards = sec.querySelectorAll('.job-card');
+                cards.forEach(card => {
+                    const text = card.innerText.toLowerCase();
+                    card.style.display = (!currentPrivateSearchQuery || text.includes(currentPrivateSearchQuery)) ? 'flex' : 'none';
+                });
             });
+
+            updatePrivateAllJobsView(false);
         }
 
-        function filterCategory(cat) {
+        function filterCategory(cat, btnElement) {
+            currentPrivateCategory = cat;
+            currentPrivatePage = 1;
+
             const pills = document.querySelectorAll('.cat-pill');
             pills.forEach(p => {
                 p.classList.remove('bg-neutral-900', 'text-white');
                 p.classList.add('bg-neutral-100', 'text-neutral-700');
             });
-            if (event && event.target) {
-                event.target.classList.add('bg-neutral-900', 'text-white');
-                event.target.classList.remove('bg-neutral-100', 'text-neutral-700');
+            const targetBtn = btnElement || (window.event ? window.event.target.closest('.cat-pill') : null);
+            if (targetBtn) {
+                targetBtn.classList.add('bg-neutral-900', 'text-white');
+                targetBtn.classList.remove('bg-neutral-100', 'text-neutral-700');
             }
 
-            const cards = document.querySelectorAll('#all-jobs-section .job-card');
-            cards.forEach(card => {
-                if (cat === 'all') {
-                    card.style.display = 'flex';
+            updatePrivateAllJobsView(false);
+        }
+
+        function resetPrivateFilters() {
+            const input = document.getElementById('privateJobSearchInput');
+            if (input) input.value = '';
+            currentPrivateSearchQuery = '';
+            currentPrivateCategory = 'all';
+            currentPrivatePage = 1;
+
+            const firstPill = document.querySelector('.cat-pill');
+            if (firstPill) {
+                filterCategory('all', firstPill);
+            } else {
+                updatePrivateAllJobsView(false);
+            }
+        }
+
+        function updatePrivateAllJobsView(shouldScroll) {
+            const allCards = document.querySelectorAll('#all-jobs-section .job-card');
+            const matchingCards = [];
+
+            allCards.forEach(card => {
+                const text = card.innerText.toLowerCase();
+                const cardCat = (card.getAttribute('data-category') || '').toLowerCase();
+                const matchesCat = currentPrivateCategory === 'all' || cardCat.includes(currentPrivateCategory);
+                const matchesSearch = !currentPrivateSearchQuery || text.includes(currentPrivateSearchQuery);
+
+                if (matchesCat && matchesSearch) {
+                    matchingCards.push(card);
                 } else {
-                    const cardCat = card.getAttribute('data-category') || '';
-                    card.style.display = cardCat.includes(cat) ? 'flex' : 'none';
+                    card.style.display = 'none';
                 }
             });
+
+            const totalItems = matchingCards.length;
+            const totalPages = Math.ceil(totalItems / PRIVATE_PAGE_SIZE) || 1;
+
+            if (currentPrivatePage > totalPages) currentPrivatePage = totalPages;
+            if (currentPrivatePage < 1) currentPrivatePage = 1;
+
+            const startIdx = (currentPrivatePage - 1) * PRIVATE_PAGE_SIZE;
+            const endIdx = Math.min(startIdx + PRIVATE_PAGE_SIZE, totalItems);
+
+            // Display only current page's slice of matching cards
+            matchingCards.forEach((card, idx) => {
+                if (idx >= startIdx && idx < endIdx) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            // Update UI Counters
+            const rangeText = document.getElementById('privatePageRangeText');
+            const totalText = document.getElementById('privateTotalCountText');
+            const emptyState = document.getElementById('privateEmptyState');
+            const paginationBar = document.getElementById('privateAllPagination');
+
+            if (rangeText) {
+                rangeText.innerText = totalItems > 0 ? `${(startIdx + 1).toLocaleString()}–${endIdx.toLocaleString()}` : '0';
+            }
+            if (totalText) {
+                totalText.innerText = totalItems.toLocaleString();
+            }
+
+            if (emptyState) {
+                if (totalItems === 0) {
+                    emptyState.classList.remove('hidden');
+                } else {
+                    emptyState.classList.add('hidden');
+                }
+            }
+
+            if (paginationBar) {
+                if (totalItems === 0) {
+                    paginationBar.classList.add('hidden');
+                } else {
+                    paginationBar.classList.remove('hidden');
+                }
+            }
+
+            // Render Pagination Buttons
+            renderPrivatePagination(totalPages);
+
+            if (shouldScroll) {
+                const sec = document.getElementById('all-jobs-section');
+                if (sec) {
+                    sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }
+        }
+
+        function renderPrivatePagination(totalPages) {
+            const container = document.getElementById('privatePaginationButtons');
+            if (!container) return;
+
+            if (totalPages <= 1) {
+                container.innerHTML = '';
+                return;
+            }
+
+            let btnsHtml = '';
+
+            // Prev Button
+            btnsHtml += `
+                <button onclick="goToPrivatePage(${currentPrivatePage - 1})" 
+                        class="px-3 py-1.5 rounded-xl border border-neutral-200 text-xs font-bold text-neutral-700 hover:bg-neutral-50 transition-colors ${currentPrivatePage <= 1 ? 'opacity-40 cursor-not-allowed pointer-events-none' : ''}" 
+                        ${currentPrivatePage <= 1 ? 'disabled' : ''}>
+                    &larr; Prev
+                </button>
+            `;
+
+            let startP = Math.max(1, currentPrivatePage - 2);
+            let endP = Math.min(totalPages, currentPrivatePage + 2);
+
+            // Keep 5 visible buttons window when possible
+            if (currentPrivatePage <= 3) {
+                endP = Math.min(totalPages, 5);
+            }
+            if (currentPrivatePage >= totalPages - 2) {
+                startP = Math.max(1, totalPages - 4);
+            }
+
+            if (startP > 1) {
+                btnsHtml += `<button onclick="goToPrivatePage(1)" class="w-8 h-8 rounded-xl border border-neutral-200 text-xs font-bold text-neutral-700 hover:bg-neutral-50 transition-colors">1</button>`;
+                if (startP > 2) {
+                    btnsHtml += `<span class="text-neutral-400 text-xs px-1 select-none">...</span>`;
+                }
+            }
+
+            for (let p = startP; p <= endP; p++) {
+                if (p === currentPrivatePage) {
+                    btnsHtml += `<button class="w-8 h-8 rounded-xl bg-emerald-600 text-white text-xs font-bold shadow-xs select-none">${p}</button>`;
+                } else {
+                    btnsHtml += `<button onclick="goToPrivatePage(${p})" class="w-8 h-8 rounded-xl border border-neutral-200 text-xs font-bold text-neutral-700 hover:bg-neutral-50 transition-colors">${p}</button>`;
+                }
+            }
+
+            if (endP < totalPages) {
+                if (endP < totalPages - 1) {
+                    btnsHtml += `<span class="text-neutral-400 text-xs px-1 select-none">...</span>`;
+                }
+                btnsHtml += `<button onclick="goToPrivatePage(${totalPages})" class="w-8 h-8 rounded-xl border border-neutral-200 text-xs font-bold text-neutral-700 hover:bg-neutral-50 transition-colors">${totalPages}</button>`;
+            }
+
+            // Next Button
+            btnsHtml += `
+                <button onclick="goToPrivatePage(${currentPrivatePage + 1})" 
+                        class="px-3 py-1.5 rounded-xl border border-neutral-200 text-xs font-bold text-neutral-700 hover:bg-neutral-50 transition-colors ${currentPrivatePage >= totalPages ? 'opacity-40 cursor-not-allowed pointer-events-none' : ''}" 
+                        ${currentPrivatePage >= totalPages ? 'disabled' : ''}>
+                    Next &rarr;
+                </button>
+            `;
+
+            container.innerHTML = btnsHtml;
+        }
+
+        window.goToPrivatePage = function(page) {
+            const allCards = document.querySelectorAll('#all-jobs-section .job-card');
+            let matchCount = 0;
+            allCards.forEach(card => {
+                const text = card.innerText.toLowerCase();
+                const cardCat = (card.getAttribute('data-category') || '').toLowerCase();
+                if ((currentPrivateCategory === 'all' || cardCat.includes(currentPrivateCategory)) &&
+                    (!currentPrivateSearchQuery || text.includes(currentPrivateSearchQuery))) {
+                    matchCount++;
+                }
+            });
+            const totalPages = Math.ceil(matchCount / PRIVATE_PAGE_SIZE) || 1;
+            if (page < 1 || page > totalPages) return;
+            currentPrivatePage = page;
+            updatePrivateAllJobsView(true);
+        };
+
+        // Initialize pagination on DOM ready
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', () => updatePrivateAllJobsView(false));
+        } else {
+            updatePrivateAllJobsView(false);
         }
     </script>
 </body>
