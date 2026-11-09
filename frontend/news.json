@@ -1,6 +1,6 @@
 {
-  "updated_at": "09 November 2026, 01:57 AM",
-  "total_count": 118,
+  "updated_at": "09 November 2026, 02:00 AM",
+  "total_count": 119,
   "categories": {
     "top_news": [
       {
@@ -225,7 +225,7 @@
         "title": "CAT 2026 Dress Code Rules: What To Wear And Avoid On Exam Day",
         "source": "NDTV",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSXRueDk4OE1MaE9SZllVcEtVM01acFVFN1lQWmZ3VXF2UXZRbGhSbm5VTjVza0ZEOXdvNzl2MlJvaEphNzBSX0FaSVlzREQyVzJBeFVIWmtYQVVaZGpUUTlJRjFtaTYtSVpjbVZWdU42U2pvZzc0VzI0Rjh1SklRQmhiOFNqVXA5aml1OHBoVzh4NWx6aVh1Z0VvcE1WbktfdmfSAaoBQVVfeXFMTkJodXYwZGJOMWpiQlpWRlhYWTRpUG5YZlpRMV9OeUdIaFF4NHdJZUxqT0ViUGpOTGJFaUhHbTBuWDFvX3pfbFkzZjg2MUVfTG5ZWTB3am8wR09fMjdDMDJ1bm5yZ3IxMklrWlYyYjVkLWVoeE9lYWNSZTRodUYtZ04tbUdKSEQ4OXdBbTNkVklwV3cwcUR1XzRkUXlVenR4TUFHcHNNZ2NEZUE?oc=5",
-        "time_ago": "19 hours ago",
+        "time_ago": "20 hours ago",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -352,6 +352,14 @@
         "image": "assets/logo-ssc.png"
       },
       {
+        "title": "ServiceNow layoffs hit UK, US and India as company restructures workforce - People Matters",
+        "source": "People Matters - HR News",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVR3eWNjSUNwNVdFY3VrdHVaNjcwWmpxNHNoSFBzRDF6M21TeUZZanRLTWowMkZDTEE0ZE9ONWNaLUJUa1JUTGxmQVYwRFdFY2pvcTUtV3pHVUg1eXFzdjF4Mlc5bmU5ZjJQZWJzaGotMEVqX2NhRVRUZFRQR2dmSkhGNGJwTUo2bUF1RjFMalNnYVhKLXFheFlxcElJN1Z1aWpKUXVDY1JkaTF4Qkh6SWZ3WVM0czByQ09NX2NUbFkyRm8?oc=5",
+        "time_ago": "2 days ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
         "title": "As Microsoft offers buyouts to 60,000 employees, staff write open letter; says: Working at Microsoft has",
         "source": "The Times of India",
         "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZktfZDJLLVNqam9lZXlVNHNPMDRmQ19Wam5YNkpGU1VHR21DMHhMOWQ0MGRUX1VLRW1FV1FHRU45QUVTZE9Md0NDY1R0alpOXzEzdE9KOTAxT2RnbXpSdzlZNjVSQVRLbXJfY1B0RG5PNFRDQzE4MzRzN202WlpOcXltT0h2b2syV1ZsYWx1VEJTWENqcHZYSXJZMXRPVkRpdEZtLUVTYWJ2aUx6ZXBoN0dEaExjSnhnejBvUlFCRHpZT21fazlIYVY1UGVFVGQ3alh5NENmRnAyWmdmQmUtMXJwYXBBQzlZa01KV2kyRGtONzg2MU9QZTZZY3pIbmFZYm5kNFZROHpwYTkzQ2NCMmFpMEluYzBDZ3d2enNTNXE0WnNnZzJkTzBBZ9IBsAJBVV95cUxQRkJONV9PNXUtUW1ZR1R4T09yZ1ZmVnJzOV9SVmQ2VXNjSW9EbGRWcUZOQUlLQnM2c2gxbjZXOEZUVXJka1BJY09lNnZTVTFUSEZJNTBXbG5jbm5tSlRHM2ZwT1V3Mnc4WUhEOGNnR1BpeU1SN3F6c0tHLS1BSjBJOXB0ZDZ4NFYwejczNFlYMko3d0x6NlR6cVBfdi1TYTBwWXNRVnk0T1JCdWRGbDNHTDBxTUZpYnM0LVdSNXFVM1BPN0lCa3U2YnVjUlVXMUZ2QVBTTjgxUXJqMEZya2FBT01nNGJ6bTQ4cHlVVmROaTNkVUxveWxPeTNmSGZBWkxfSHFTQ1E2dXZCbDA4eUdrRjFrLThpNjUwOGZnQnpSTm5WN3c3bVdMN2h0OHl1RlNU?oc=5",
@@ -363,14 +371,6 @@
         "title": "ServiceNow cuts jobs in US, UK, India in AI restructuring",
         "source": "Tech in Asia",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUlFKMlJTOXRwaXE0a3JXNVNVNzVVdXVoLXNGN25DdjBDemFrWTBPTElENXBoZU1ObjBGMmtTNS1QLXZuZG52cG5TTWZqdjhRX25ESE1oaXdFdC14S1RQcUlzV01OZm1GQ0JPYWpKaE83d2Y3VUp3eDJvVW5rcmZvb2hWbGdVYlVORTBoZUVCM0w?oc=5",
-        "time_ago": "2 days ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
-        "title": "ServiceNow layoffs hit UK, US and India as company restructures workforce - People Matters",
-        "source": "People Matters - HR News",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVR3eWNjSUNwNVdFY3VrdHVaNjcwWmpxNHNoSFBzRDF6M21TeUZZanRLTWowMkZDTEE0ZE9ONWNaLUJUa1JUTGxmQVYwRFdFY2pvcTUtV3pHVUg1eXFzdjF4Mlc5bmU5ZjJQZWJzaGotMEVqX2NhRVRUZFRQR2dmSkhGNGJwTUo2bUF1RjFMalNnYVhKLXFheFlxcElJN1Z1aWpKUXVDY1JkaTF4Qkh6SWZ3WVM0czByQ09NX2NUbFkyRm8?oc=5",
         "time_ago": "2 days ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
@@ -451,7 +451,7 @@
         "title": "'A bit of feudal history': Economist Shamika Ravi on why Indians remain obsessed with sarkari jobs",
         "source": "Business Today",
         "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOGVyQWpxdURINDJlbnFNMHktQnFTLTlZTHpnUU15aWVkdXRMcDEzWUJpSi05VjhMV2stZWxIalBLeTZjRDNzNG9VQ0taQXp2cEN0Z25MS2VaTGh2TjU5TzlmeUNIQkQwejhuU0RyWWFJT2x6QzU5UFBBQnJXTTcycENESERQZGtEWFpadTgtdzdVTU9ZUzBENl9QTzJUaHpkWjZJQnJjWU5VZlprYno0X0ktRzl0MVh2d3h3WlA4dmN5MWRkUTJsRFB5dXVxdHk2ODNiSVBhVnMtOEVQVHQ4UE9IbGN3bUhtSjhiWkZESVQyUlNITXfSAfsBQVVfeXFMTWVvNGxxWkVSLW9SUDhKMWN4STJ3bTVWa1FnUzJlUFpQaUVweTFXWTNPSk5PMlk2eWVwS1ZPRkNKSlJ3c0prWk5WeUxWSldPUVFtdk1aRnNFbTVudmxQZVlQS19xRzJkMjFteDhZSFFDdlZxSGVSSWpBQ3VtWW4xS3k4TnJNU0g3VzZ2Y0FrVTI3bFVfdnotVEdlN3pjbWRGTUxveFpJeFQwdFY3ZlJsZ1VXNWV4MUprTER1UFVZb2JMWkZlSjJncHV6SHh0Wkt3QS1aSFdOV1B2cEN2Y0VjNkh6WnZKcVhuU2xUdGVyV093Yi01eVAwbVMzRzg?oc=5",
-        "time_ago": "10 hours ago",
+        "time_ago": "11 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -643,7 +643,7 @@
         "title": "10 Best Career Options After BBA Without MBA in 2026: Salary, Scope & Growth",
         "source": "Jagran Josh",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUlBVYVB4dFkzNzJla3luYjlhLXdRbkJtbEtjaE9faXdhZTlFajVmSUotZzh6MlhENHh5WE9rS05wd204b3dwRWwtUThrVlpVSTVqa0YzVmE5WlZEYXRKazBPemRZSVZvSzN0UVUwaUFxQ01idzU2Zmw4RFpnVkpyYlJTZ0tIZnNMXzVIbjNVYVlKdVQybXNONUkxZDFpakw5SWZtalllVEJlN0RuVkY5aDN2Y0dWNV9JckNFYWRn0gHEAUFVX3lxTE5EWUNKazlwSjRvMFlTQVZHR2lXYWxRR0pqeWNlRExoazFiYmZFQjNpNWNSdEdtOG1oeUhXclZqWVJCNm5jMm9nckQzMXR2c2M1S0hsWUxZMEVkNmVWNmZ0aGxOSXNuNFlaRjkwdGUwbUxTYktucUJvOERJcEpIdmtvb1MzRkJCY2ZtcWFremlXOWs5c0NEVnh6OTljRVcyUXNfUy1uUWFHRGhrQ3cwcjEyMzBrc28xTU1LSnN2bkItWFRNbW8?oc=5",
-        "time_ago": "20 hours ago",
+        "time_ago": "21 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -722,14 +722,6 @@
         "image": "assets/logo-defence.svg"
       },
       {
-        "title": "NIOS Recruitment 2026: 2 Vacancies, Apply Online",
-        "source": "FreeJobAlert.Com",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTTk0RkFWcUpWM0oybkdULVhieGZaTU9ydjQ0XzI2b1ZKUFFGOEhPdjJQZmpaYlFtajk0S1k5YUZMeENrUjcwZHZGWUZBM3phaWV0czR6czZWeWs5eVJ4UXBqLS1aYklXYnpZYXJ2c0E4S3NBNjFEZ3ZtbjZBRmxoUlhDTE9MVnE2Vmc?oc=5",
-        "time_ago": "6 hours ago",
-        "category": "government",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
         "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Kc0NsQ1BweTl5S093eGJRN2dHYk11NnNqOTZLWHpmQWlzNmt4TzZISEhCT1pQeDJnd3BBME84Y3FkeDloU2xCT3kzcFM3N2prTkVJT1pVZF9hRlEzdXVqNmFNdUxQdXlNS1REMG0xancyeHNtaDZEWkpvcw?oc=5",
@@ -738,10 +730,18 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
+        "title": "NIOS Recruitment 2026: 2 Vacancies, Apply Online",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTTk0RkFWcUpWM0oybkdULVhieGZaTU9ydjQ0XzI2b1ZKUFFGOEhPdjJQZmpaYlFtajk0S1k5YUZMeENrUjcwZHZGWUZBM3phaWV0czR6czZWeWs5eVJ4UXBqLS1aYklXYnpZYXJ2c0E4S3NBNjFEZ3ZtbjZBRmxoUlhDTE9MVnE2Vmc?oc=5",
+        "time_ago": "6 hours ago",
+        "category": "government",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
         "title": "CHF CAU Project Associate I Recruitment 2026 – Apply Online",
         "source": "FreeJobAlert.Com",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOckktc1FvVTFmeS1zalk0Vk1BQ0RrYkh2aE1nOFVlQmhlM001Y3pCbjBHSlhkeUxkMHZNOGpMSk9YSEVNX2h6Zy1zdXU3QmdQUU0yQkphXzRCcjh5aXhZNGVNTF9CZXNvWTFWeE5pdzBKd0hLd0ZyR1RMbVFzY2hUQTRtQWhUbnptMU1rS0RKY0ZvbEpBcFQtVnYxMkk?oc=5",
-        "time_ago": "21 hours ago",
+        "time_ago": "22 hours ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -845,7 +845,7 @@
         "title": "Youth Protests And The Future Of Democracy – Analysis",
         "source": "Eurasia Review",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNTFJMXMyWXo1bzlpdVY4SEVURDFDb1RVVzlwRGFaRWRPZ2dveTV3SzQ0TTBHbXhEZ24xNUlHY2pXXzVkaktDSFpneDNhdzU0TzItdWZ6UTNxaWIyeVNLYWE1bllTRzVWYzRPVlM1N0RXclpyWC11TTczYVNVa3ZNTkZmMVpZTmxXckJmQTNIMGduZF85eEE?oc=5",
-        "time_ago": "23 hours ago",
+        "time_ago": "Yesterday",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -878,6 +878,14 @@
         "source": "Facebook",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVXhnUFBkMGhRaWxLc2VVOFJpaTd2VHB6UVoyM0lsVWhISWlyUzJjR1dzWjR1cVR6SmNZaWo2OWJYdWtTUEE0anhBdzFUX2wydHlIbGE4UnFRaDZIV0pkR2swY3R5TWhERGpTMVF4d21wX1g4T2lLaWZ6c21wSkZlWkdXQnYxWDBKTWhsTy1aMVZKVFpVX1JEWXFERzVMd2N0aHEwSTd4X0tsOE8tQlh4eGtGRUxJTlBFaC1zYUNFTzUtemlSQlZFZkQzNUs0U3lXUzZfUHZLOEdVenJuZHc?oc=5",
         "time_ago": "7 hours ago",
+        "category": "government",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "SEC and Isabela conduct investor education seminar",
+        "source": "Daily Tribune",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcGVYX2w4Y0JnVllpOTVUYUlCRHRsTVJfa1ZOVTN1SEo3b3dOS2pBUGFYNmZJTGdpRFVfT3J5blJiaW1USkNEcHZXS1d3SmotU2Vwdm4ycVRsUkoxcjJ5Zmd1S1pSd0NtWjdkbFFBcnZfYVFaMXdhUHpiU3pReFpucGd3bDFxc3lzYjFvMw?oc=5",
+        "time_ago": "22 hours ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -917,7 +925,7 @@
         "title": "Sindh governor seeks industry support to create jobs for Balochistan youth",
         "source": "Profit by Pakistan Today",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUFDTEtKR0xPM2tmX2xBbi1QYnJqUlozeGowRlVmQ0JOajZWLTdYTkViNEdQMEZYRWgtV01aNFpVcGlEeHViOGNHN0tDUC1zbjBlSkx3NHVDbDNKcnJLRm1VdkRnVHV0bnpWV3dpTHdFcTRVZU1SX1ZzODNJNEJlUjhjbTB5Q010RFU0eHRUbjA0bHJWOS14UllIa19JakY4VnVGT1ZNQlZTVENsR19WRTFPcXZSbkJBUFcyeElR?oc=5",
-        "time_ago": "12 hours ago",
+        "time_ago": "13 hours ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -1176,7 +1184,7 @@
       "title": "CAT 2026 Dress Code Rules: What To Wear And Avoid On Exam Day",
       "source": "NDTV",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSXRueDk4OE1MaE9SZllVcEtVM01acFVFN1lQWmZ3VXF2UXZRbGhSbm5VTjVza0ZEOXdvNzl2MlJvaEphNzBSX0FaSVlzREQyVzJBeFVIWmtYQVVaZGpUUTlJRjFtaTYtSVpjbVZWdU42U2pvZzc0VzI0Rjh1SklRQmhiOFNqVXA5aml1OHBoVzh4NWx6aVh1Z0VvcE1WbktfdmfSAaoBQVVfeXFMTkJodXYwZGJOMWpiQlpWRlhYWTRpUG5YZlpRMV9OeUdIaFF4NHdJZUxqT0ViUGpOTGJFaUhHbTBuWDFvX3pfbFkzZjg2MUVfTG5ZWTB3am8wR09fMjdDMDJ1bm5yZ3IxMklrWlYyYjVkLWVoeE9lYWNSZTRodUYtZ04tbUdKSEQ4OXdBbTNkVklwV3cwcUR1XzRkUXlVenR4TUFHcHNNZ2NEZUE?oc=5",
-      "time_ago": "19 hours ago",
+      "time_ago": "20 hours ago",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -1301,6 +1309,14 @@
       "image": "assets/logo-ssc.png"
     },
     {
+      "title": "ServiceNow layoffs hit UK, US and India as company restructures workforce - People Matters",
+      "source": "People Matters - HR News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVR3eWNjSUNwNVdFY3VrdHVaNjcwWmpxNHNoSFBzRDF6M21TeUZZanRLTWowMkZDTEE0ZE9ONWNaLUJUa1JUTGxmQVYwRFdFY2pvcTUtV3pHVUg1eXFzdjF4Mlc5bmU5ZjJQZWJzaGotMEVqX2NhRVRUZFRQR2dmSkhGNGJwTUo2bUF1RjFMalNnYVhKLXFheFlxcElJN1Z1aWpKUXVDY1JkaTF4Qkh6SWZ3WVM0czByQ09NX2NUbFkyRm8?oc=5",
+      "time_ago": "2 days ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
       "title": "As Microsoft offers buyouts to 60,000 employees, staff write open letter; says: Working at Microsoft has",
       "source": "The Times of India",
       "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZktfZDJLLVNqam9lZXlVNHNPMDRmQ19Wam5YNkpGU1VHR21DMHhMOWQ0MGRUX1VLRW1FV1FHRU45QUVTZE9Md0NDY1R0alpOXzEzdE9KOTAxT2RnbXpSdzlZNjVSQVRLbXJfY1B0RG5PNFRDQzE4MzRzN202WlpOcXltT0h2b2syV1ZsYWx1VEJTWENqcHZYSXJZMXRPVkRpdEZtLUVTYWJ2aUx6ZXBoN0dEaExjSnhnejBvUlFCRHpZT21fazlIYVY1UGVFVGQ3alh5NENmRnAyWmdmQmUtMXJwYXBBQzlZa01KV2kyRGtONzg2MU9QZTZZY3pIbmFZYm5kNFZROHpwYTkzQ2NCMmFpMEluYzBDZ3d2enNTNXE0WnNnZzJkTzBBZ9IBsAJBVV95cUxQRkJONV9PNXUtUW1ZR1R4T09yZ1ZmVnJzOV9SVmQ2VXNjSW9EbGRWcUZOQUlLQnM2c2gxbjZXOEZUVXJka1BJY09lNnZTVTFUSEZJNTBXbG5jbm5tSlRHM2ZwT1V3Mnc4WUhEOGNnR1BpeU1SN3F6c0tHLS1BSjBJOXB0ZDZ4NFYwejczNFlYMko3d0x6NlR6cVBfdi1TYTBwWXNRVnk0T1JCdWRGbDNHTDBxTUZpYnM0LVdSNXFVM1BPN0lCa3U2YnVjUlVXMUZ2QVBTTjgxUXJqMEZya2FBT01nNGJ6bTQ4cHlVVmROaTNkVUxveWxPeTNmSGZBWkxfSHFTQ1E2dXZCbDA4eUdrRjFrLThpNjUwOGZnQnpSTm5WN3c3bVdMN2h0OHl1RlNU?oc=5",
@@ -1312,14 +1328,6 @@
       "title": "ServiceNow cuts jobs in US, UK, India in AI restructuring",
       "source": "Tech in Asia",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUlFKMlJTOXRwaXE0a3JXNVNVNzVVdXVoLXNGN25DdjBDemFrWTBPTElENXBoZU1ObjBGMmtTNS1QLXZuZG52cG5TTWZqdjhRX25ESE1oaXdFdC14S1RQcUlzV01OZm1GQ0JPYWpKaE83d2Y3VUp3eDJvVW5rcmZvb2hWbGdVYlVORTBoZUVCM0w?oc=5",
-      "time_ago": "2 days ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
-      "title": "ServiceNow layoffs hit UK, US and India as company restructures workforce - People Matters",
-      "source": "People Matters - HR News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVR3eWNjSUNwNVdFY3VrdHVaNjcwWmpxNHNoSFBzRDF6M21TeUZZanRLTWowMkZDTEE0ZE9ONWNaLUJUa1JUTGxmQVYwRFdFY2pvcTUtV3pHVUg1eXFzdjF4Mlc5bmU5ZjJQZWJzaGotMEVqX2NhRVRUZFRQR2dmSkhGNGJwTUo2bUF1RjFMalNnYVhKLXFheFlxcElJN1Z1aWpKUXVDY1JkaTF4Qkh6SWZ3WVM0czByQ09NX2NUbFkyRm8?oc=5",
       "time_ago": "2 days ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
@@ -1400,7 +1408,7 @@
       "title": "'A bit of feudal history': Economist Shamika Ravi on why Indians remain obsessed with sarkari jobs",
       "source": "Business Today",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOGVyQWpxdURINDJlbnFNMHktQnFTLTlZTHpnUU15aWVkdXRMcDEzWUJpSi05VjhMV2stZWxIalBLeTZjRDNzNG9VQ0taQXp2cEN0Z25MS2VaTGh2TjU5TzlmeUNIQkQwejhuU0RyWWFJT2x6QzU5UFBBQnJXTTcycENESERQZGtEWFpadTgtdzdVTU9ZUzBENl9QTzJUaHpkWjZJQnJjWU5VZlprYno0X0ktRzl0MVh2d3h3WlA4dmN5MWRkUTJsRFB5dXVxdHk2ODNiSVBhVnMtOEVQVHQ4UE9IbGN3bUhtSjhiWkZESVQyUlNITXfSAfsBQVVfeXFMTWVvNGxxWkVSLW9SUDhKMWN4STJ3bTVWa1FnUzJlUFpQaUVweTFXWTNPSk5PMlk2eWVwS1ZPRkNKSlJ3c0prWk5WeUxWSldPUVFtdk1aRnNFbTVudmxQZVlQS19xRzJkMjFteDhZSFFDdlZxSGVSSWpBQ3VtWW4xS3k4TnJNU0g3VzZ2Y0FrVTI3bFVfdnotVEdlN3pjbWRGTUxveFpJeFQwdFY3ZlJsZ1VXNWV4MUprTER1UFVZb2JMWkZlSjJncHV6SHh0Wkt3QS1aSFdOV1B2cEN2Y0VjNkh6WnZKcVhuU2xUdGVyV093Yi01eVAwbVMzRzg?oc=5",
-      "time_ago": "10 hours ago",
+      "time_ago": "11 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -1592,7 +1600,7 @@
       "title": "10 Best Career Options After BBA Without MBA in 2026: Salary, Scope & Growth",
       "source": "Jagran Josh",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUlBVYVB4dFkzNzJla3luYjlhLXdRbkJtbEtjaE9faXdhZTlFajVmSUotZzh6MlhENHh5WE9rS05wd204b3dwRWwtUThrVlpVSTVqa0YzVmE5WlZEYXRKazBPemRZSVZvSzN0UVUwaUFxQ01idzU2Zmw4RFpnVkpyYlJTZ0tIZnNMXzVIbjNVYVlKdVQybXNONUkxZDFpakw5SWZtalllVEJlN0RuVkY5aDN2Y0dWNV9JckNFYWRn0gHEAUFVX3lxTE5EWUNKazlwSjRvMFlTQVZHR2lXYWxRR0pqeWNlRExoazFiYmZFQjNpNWNSdEdtOG1oeUhXclZqWVJCNm5jMm9nckQzMXR2c2M1S0hsWUxZMEVkNmVWNmZ0aGxOSXNuNFlaRjkwdGUwbUxTYktucUJvOERJcEpIdmtvb1MzRkJCY2ZtcWFremlXOWs5c0NEVnh6OTljRVcyUXNfUy1uUWFHRGhrQ3cwcjEyMzBrc28xTU1LSnN2bkItWFRNbW8?oc=5",
-      "time_ago": "20 hours ago",
+      "time_ago": "21 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -1669,14 +1677,6 @@
       "image": "assets/logo-defence.svg"
     },
     {
-      "title": "NIOS Recruitment 2026: 2 Vacancies, Apply Online",
-      "source": "FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTTk0RkFWcUpWM0oybkdULVhieGZaTU9ydjQ0XzI2b1ZKUFFGOEhPdjJQZmpaYlFtajk0S1k5YUZMeENrUjcwZHZGWUZBM3phaWV0czR6czZWeWs5eVJ4UXBqLS1aYklXYnpZYXJ2c0E4S3NBNjFEZ3ZtbjZBRmxoUlhDTE9MVnE2Vmc?oc=5",
-      "time_ago": "6 hours ago",
-      "category": "government",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Kc0NsQ1BweTl5S093eGJRN2dHYk11NnNqOTZLWHpmQWlzNmt4TzZISEhCT1pQeDJnd3BBME84Y3FkeDloU2xCT3kzcFM3N2prTkVJT1pVZF9hRlEzdXVqNmFNdUxQdXlNS1REMG0xancyeHNtaDZEWkpvcw?oc=5",
@@ -1685,10 +1685,18 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
+      "title": "NIOS Recruitment 2026: 2 Vacancies, Apply Online",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTTk0RkFWcUpWM0oybkdULVhieGZaTU9ydjQ0XzI2b1ZKUFFGOEhPdjJQZmpaYlFtajk0S1k5YUZMeENrUjcwZHZGWUZBM3phaWV0czR6czZWeWs5eVJ4UXBqLS1aYklXYnpZYXJ2c0E4S3NBNjFEZ3ZtbjZBRmxoUlhDTE9MVnE2Vmc?oc=5",
+      "time_ago": "6 hours ago",
+      "category": "government",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
       "title": "CHF CAU Project Associate I Recruitment 2026 – Apply Online",
       "source": "FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOckktc1FvVTFmeS1zalk0Vk1BQ0RrYkh2aE1nOFVlQmhlM001Y3pCbjBHSlhkeUxkMHZNOGpMSk9YSEVNX2h6Zy1zdXU3QmdQUU0yQkphXzRCcjh5aXhZNGVNTF9CZXNvWTFWeE5pdzBKd0hLd0ZyR1RMbVFzY2hUQTRtQWhUbnptMU1rS0RKY0ZvbEpBcFQtVnYxMkk?oc=5",
-      "time_ago": "21 hours ago",
+      "time_ago": "22 hours ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -1792,7 +1800,7 @@
       "title": "Youth Protests And The Future Of Democracy – Analysis",
       "source": "Eurasia Review",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNTFJMXMyWXo1bzlpdVY4SEVURDFDb1RVVzlwRGFaRWRPZ2dveTV3SzQ0TTBHbXhEZ24xNUlHY2pXXzVkaktDSFpneDNhdzU0TzItdWZ6UTNxaWIyeVNLYWE1bllTRzVWYzRPVlM1N0RXclpyWC11TTczYVNVa3ZNTkZmMVpZTmxXckJmQTNIMGduZF85eEE?oc=5",
-      "time_ago": "23 hours ago",
+      "time_ago": "Yesterday",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -1825,6 +1833,14 @@
       "source": "Facebook",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVXhnUFBkMGhRaWxLc2VVOFJpaTd2VHB6UVoyM0lsVWhISWlyUzJjR1dzWjR1cVR6SmNZaWo2OWJYdWtTUEE0anhBdzFUX2wydHlIbGE4UnFRaDZIV0pkR2swY3R5TWhERGpTMVF4d21wX1g4T2lLaWZ6c21wSkZlWkdXQnYxWDBKTWhsTy1aMVZKVFpVX1JEWXFERzVMd2N0aHEwSTd4X0tsOE8tQlh4eGtGRUxJTlBFaC1zYUNFTzUtemlSQlZFZkQzNUs0U3lXUzZfUHZLOEdVenJuZHc?oc=5",
       "time_ago": "7 hours ago",
+      "category": "government",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "SEC and Isabela conduct investor education seminar",
+      "source": "Daily Tribune",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcGVYX2w4Y0JnVllpOTVUYUlCRHRsTVJfa1ZOVTN1SEo3b3dOS2pBUGFYNmZJTGdpRFVfT3J5blJiaW1USkNEcHZXS1d3SmotU2Vwdm4ycVRsUkoxcjJ5Zmd1S1pSd0NtWjdkbFFBcnZfYVFaMXdhUHpiU3pReFpucGd3bDFxc3lzYjFvMw?oc=5",
+      "time_ago": "22 hours ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -1864,7 +1880,7 @@
       "title": "Sindh governor seeks industry support to create jobs for Balochistan youth",
       "source": "Profit by Pakistan Today",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUFDTEtKR0xPM2tmX2xBbi1QYnJqUlozeGowRlVmQ0JOajZWLTdYTkViNEdQMEZYRWgtV01aNFpVcGlEeHViOGNHN0tDUC1zbjBlSkx3NHVDbDNKcnJLRm1VdkRnVHV0bnpWV3dpTHdFcTRVZU1SX1ZzODNJNEJlUjhjbTB5Q010RFU0eHRUbjA0bHJWOS14UllIa19JakY4VnVGT1ZNQlZTVENsR19WRTFPcXZSbkJBUFcyeElR?oc=5",
-      "time_ago": "12 hours ago",
+      "time_ago": "13 hours ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
