@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8889589618217510531",
+      "id": "art-top-2443309860733632390",
       "category": "Jobs & Recruitment Desk",
       "title": "WB Police Vacancy 2026 Out For 10000+ Constable & Fire Operator Posts, Eligibility, Notification Soon",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6697258844795627728",
+      "id": "art-top-6103265453002770662",
       "category": "Jobs & Recruitment Desk",
       "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 46 minutes ago",
+        "Reported: 56 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2365674575694177902",
+      "id": "art-top-3453868160429960891",
       "category": "Jobs & Recruitment Desk",
       "title": "J&K Bank Recruitment 2026: Apply Online For 1397 PO & Clerk Posts; Check Eligibility & Other Details",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2598659386346167795",
+      "id": "art-top-7325787850706600241",
       "category": "Jobs & Recruitment Desk",
       "title": "AP High Court Civil Judge Recruitment 2026 - Apply Online for 119 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2566617032640093911",
+      "id": "art-top-9117003925043993107",
       "category": "Jobs & Recruitment Desk",
       "title": "RRC NR Apprentice Recruitment 2026: Notification Out for 4651 Vacancies, Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-439570531298242232",
+      "id": "art-top-5099317172325207465",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA Principal Recruitment 2026 Notification Out - Apply Online for 247 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6444229168912073566",
+      "id": "art-top-1999331405191181570",
       "category": "Jobs & Recruitment Desk",
       "title": "UPESSC UP PRT Assistant Teacher Recruitment 2026 Last Date Extended - Apply Online for 12,405 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2229211501120569932",
+      "id": "art-edt-8807203606661280703",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh Assistant Professor City Slip 2026 Out: Check Exam City, Admit Card Details",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Uttar Pradesh Assistant Professor City Slip 2026 Out: Check Exam City, Admit Card Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 47 minutes ago"
+        "Published: 57 minutes ago"
       ]
     },
     {
-      "id": "art-edt-9032847168225640155",
+      "id": "art-edt-3027040400241037221",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 OUT: Check Download Link, Correction Deadline",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MP Board Dummy Admit Card 2027 OUT: Check Download Link, Correction Deadline. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 50 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-1994085448603477677",
+      "id": "art-edt-225179886689331757",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant professor city slip 2026 out: Exam city and admit card PDF details here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7967221151283091208",
+      "id": "art-edt-1395527970400665375",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 Released for Class 10, 12: Check Details, Correction Process and December 31 Deadline",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MP Board Dummy Admit Card 2027 Released for Class 10, 12: Check Details, Correction Process and December 31 Deadline. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Sakshi Education",
-        "Published: 43 minutes ago"
+        "Published: 54 minutes ago"
       ]
     },
     {
-      "id": "art-edt-2098830488452200710",
+      "id": "art-edt-7402156656913334345",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar STET 2026: Exam rescheduled to November 22, revised admit cards available from November 12; Check...",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar STET 2026: Exam rescheduled to November 22, revised admit cards available from November 12; Check.... Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 11 hours ago"
+        "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-edt-2887017640573244429",
+      "id": "art-edt-2740267984311964643",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 Released: Check these details before deadline",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5648778986986665700",
+      "id": "art-eco-3469148689033518227",
       "category": "Economy & Industry Hiring",
       "title": "Sridhar Vembu says AI is threat to steady-paycheck jobs, India must rethink its education model",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Sridhar Vembu says AI is threat to steady-paycheck jobs, India must rethink its education model. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 56 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-7931525505903717182",
+      "id": "art-eco-1434916138914140893",
       "category": "Economy & Industry Hiring",
       "title": "China is the world's factory but still can't give jobs to youth: Sridhar Vembu says India has a problem th",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5867513235880386751",
+      "id": "art-eco-5674507759742871086",
       "category": "Economy & Industry Hiring",
       "title": "India’s PhD graduates face a job paradox—overqualified for some roles, inexperienced for others",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8630921118619368072",
+      "id": "art-eco-1775890182946361434",
       "category": "Economy & Industry Hiring",
       "title": "Employees in India value work breaks, but few make time for them",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Employees in India value work breaks, but few make time for them. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 22 minutes ago"
+        "Timeline: 32 minutes ago"
       ]
     },
     {
-      "id": "art-eco-3042465985408412447",
+      "id": "art-eco-5350957814630819252",
       "category": "Economy & Industry Hiring",
       "title": "Employee with Rs 45 LPA remote job in India asks if Rs 73 lakh offer in Germany is worth accepting",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6995245327907213828",
+      "id": "art-eco-6831062638692331539",
       "category": "Economy & Industry Hiring",
       "title": "As Microsoft offers buyouts to 60,000 employees, staff write open letter; says: Working at Microsoft has",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "As Microsoft offers buyouts to 60,000 employees, staff write open letter; says: Working at Microsoft has. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 20 hours ago"
+        "Timeline: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-2578439063820373342",
+      "id": "art-gov-5383225786743986701",
       "category": "Governance & Schemes Desk",
       "title": "Jammu Kashmir Govt's Major Recruitment Drive Renews Spotlight On Reservation",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5121117899366122759",
+      "id": "art-gov-1886624568809909250",
       "category": "Governance & Schemes Desk",
       "title": "Kerala PSC irregularities: Crime Branch summons chairman M R Baiju for questioning on November 10",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1088026408732673940",
+      "id": "art-gov-640371417837977925",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-142912958119241371",
+      "id": "art-gov-5163239999695361367",
       "category": "Governance & Schemes Desk",
       "title": "5 Big Updates for Engineers: DPCC, HAL, BPSC, UPSSSC & Punjab AE JE Vacancy",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3054826756584115996",
+      "id": "art-gov-2519063174774501297",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3190729084196711552",
+      "id": "art-gov-1502008837287108914",
       "category": "Governance & Schemes Desk",
       "title": "Ladakh Police Recruitment 2026 – Apply Online for 12 Junior Assistant, Computer Assistant and More Posts",
       "tag": "CONFIRMED",
