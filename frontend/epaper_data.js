@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3234918992087507247",
+      "id": "art-top-8922039785346440844",
       "category": "Jobs & Recruitment Desk",
       "title": "SARKARI JOBS: AFMS recruitment 2026 applications open for 120 medical officer posts, check details",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SARKARI JOBS: AFMS recruitment 2026 applications open for 120 medical officer posts, check details. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Education Times",
-        "Reported: 10 hours ago",
+        "Reported: 11 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7834247380639984576",
+      "id": "art-top-6016662010140661592",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2313480011443596874",
+      "id": "art-top-179088913227676503",
       "category": "Jobs & Recruitment Desk",
       "title": "JK Bank Recruitment 2026, Apply Online for 1,397 PO and Banking Associate Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6938690906844681780",
+      "id": "art-top-7953382269859618228",
       "category": "Jobs & Recruitment Desk",
       "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-285683711976641978",
+      "id": "art-top-5311818658866064710",
       "category": "Jobs & Recruitment Desk",
       "title": "IBPS RRB PO Admit Card 2026 out at ibps.in, Check Prelims Call Letter and Hall Ticket",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBPS RRB PO Admit Card 2026 out at ibps.in, Check Prelims Call Letter and Hall Ticket. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 5 hours ago",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4424270930575830954",
+      "id": "art-top-5223337390555664317",
       "category": "Jobs & Recruitment Desk",
       "title": "Armed Forces Medical Services Recruitment 2026: 120 Medical Officer Posts Announced, Apply By November 18",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Armed Forces Medical Services Recruitment 2026: 120 Medical Officer Posts Announced, Apply By November 18. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Jagran Josh",
-        "Reported: 8 hours ago",
+        "Reported: 9 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1281689702363324027",
+      "id": "art-top-6832479171625529861",
       "category": "Jobs & Recruitment Desk",
       "title": "J&K Bank Recruitment 2026: Apply Online For 1397 PO & Clerk Posts; Check Eligibility & Other Details",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "J&K Bank Recruitment 2026: Apply Online For 1397 PO & Clerk Posts; Check Eligibility & Other Details. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Jagran Josh",
-        "Reported: 10 hours ago",
+        "Reported: 11 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-3747060148557792202",
+      "id": "art-edt-5408980878460824699",
       "category": "Admit Cards & Exam Desk",
       "title": "KMAT 2026 Session 2 Admit Card: Check Expected Release date, Steps To Check",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2829034891235661304",
+      "id": "art-edt-1125333693759235682",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor admit card 2026: Check release date and exam details",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7149994083120779102",
+      "id": "art-edt-3779749281169030272",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB PO admit card 2026 out at ibps.in; exam on November 21, 22",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBPS RRB PO admit card 2026 out at ibps.in; exam on November 21, 22. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-8167670398390019387",
+      "id": "art-edt-5230048004849326466",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant professor city slip 2026 out: Exam city and admit card PDF details here",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Assistant professor city slip 2026 out: Exam city and admit card PDF details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: India Today",
-        "Published: 9 hours ago"
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-edt-9201343829873211813",
+      "id": "art-edt-7166791826533437984",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar STET 2026: November 11 examination postponed to November 22, fresh admit cards to be released on No",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar STET 2026: November 11 examination postponed to November 22, fresh admit cards to be released on No. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-1297008787273502500",
+      "id": "art-edt-6012915192101520627",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 Released for Class 10, 12: Check Details, Correction Process and December 31 Deadline",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7713395461908444771",
+      "id": "art-eco-4791711981993510465",
       "category": "Economy & Industry Hiring",
       "title": "Sridhar Vembu says AI is threat to steady-paycheck jobs, India must rethink its education model",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8998140698735861640",
+      "id": "art-eco-2686602001872328147",
       "category": "Economy & Industry Hiring",
       "title": "Workers losing passion for their jobs, Gallup survey shows",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1208655038560508329",
+      "id": "art-eco-8517378846473893475",
       "category": "Economy & Industry Hiring",
       "title": "Zoho founder Sridhar Vembu warns of China’s youth unemployment crisis, urges India to rethink jobs model",
       "tag": "REPORTED",
@@ -445,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-828043048767562339",
+      "id": "art-eco-6604882183338196426",
+      "category": "Economy & Industry Hiring",
+      "title": "China is world's factory, yet graduates can't find jobs: Sridhar Vembu's warning to India",
+      "tag": "REPORTED",
+      "sources": "Business Today",
+      "body": "China is world's factory, yet graduates can't find jobs: Sridhar Vembu's warning to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Today",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1101443954143728424",
       "category": "Economy & Industry Hiring",
       "title": "China is the world's factory but still can't give jobs to youth: Sridhar Vembu says India has a problem th",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8914690023708800048",
+      "id": "art-eco-8654873688804888627",
       "category": "Economy & Industry Hiring",
       "title": "Employees in India value work breaks, but few make time for them",
       "tag": "REPORTED",
@@ -469,87 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4773780880791101604",
-      "category": "Economy & Industry Hiring",
-      "title": "India’s PhD graduates face a job paradox—overqualified for some roles, inexperienced for others",
-      "tag": "REPORTED",
-      "sources": "ThePrint",
-      "body": "India’s PhD graduates face a job paradox—overqualified for some roles, inexperienced for others. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "id": "art-gov-3119201841428997670",
+      "category": "Governance & Schemes Desk",
+      "title": "MPSC Group C Recruitment 2026: Vacancies increased to 16,717, application window reopens on November 13",
+      "tag": "CONFIRMED",
+      "sources": "The Times of India",
+      "body": "MPSC Group C Recruitment 2026: Vacancies increased to 16,717, application window reopens on November 13. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: ThePrint",
-        "Timeline: 13 hours ago"
+        "Source: The Times of India",
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-3281352114780419893",
+      "id": "art-gov-6794230443591674010",
       "category": "Governance & Schemes Desk",
-      "title": "Jammu Kashmir Govt's Major Recruitment Drive Renews Spotlight On Reservation",
+      "title": "10,000 Govt Jobs Coming in Telangana, Government Plans Major Recruitment Drive",
       "tag": "CONFIRMED",
-      "sources": "ETV Bharat",
-      "body": "Jammu Kashmir Govt's Major Recruitment Drive Renews Spotlight On Reservation. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "10,000 Govt Jobs Coming in Telangana, Government Plans Major Recruitment Drive. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: ETV Bharat",
+        "Source: Adda247",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-3245920937200202124",
+      "id": "art-gov-248036202737536051",
       "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "title": "NTA Observer recruitment 2026: Applications invited from serving and retired government officials; check",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Times of India",
+      "body": "NTA Observer recruitment 2026: Applications invited from serving and retired government officials; check. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 13 hours ago"
+        "Source: The Times of India",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-272960228751697244",
+      "id": "art-gov-6241864425592667766",
       "category": "Governance & Schemes Desk",
-      "title": "RRC North Central Railway GDCE Recruitment 2026 Notification Out - Apply Online for 656 JE, ALP, Clerk, Technicians and More Posts",
+      "title": "Civil rights organizations convene to testify in opposition to the Trump administration’s push to eliminate collection of vital workforce demographic data",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "RRC North Central Railway GDCE Recruitment 2026 Notification Out - Apply Online for 656 JE, ALP, Clerk, Technicians and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Legal Defense Fund",
+      "body": "Civil rights organizations convene to testify in opposition to the Trump administration’s push to eliminate collection of vital workforce demographic data. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 4 hours ago"
+        "Source: Legal Defense Fund",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7145743723752679046",
+      "id": "art-gov-7399601257286610269",
       "category": "Governance & Schemes Desk",
-      "title": "NIOS Joint Director Recruitment 2026 – Apply Online",
+      "title": "MPSC Group-C Recruitment 2026: Vacancies Increased to 16,717; Prelims Postponed to January 24",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIOS Joint Director Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Sakshi Education",
+      "body": "MPSC Group-C Recruitment 2026: Vacancies Increased to 16,717; Prelims Postponed to January 24. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 21 hours ago"
+        "Source: Sakshi Education",
+        "Update: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-7229382720067520561",
+      "id": "art-gov-4140041238195977670",
       "category": "Governance & Schemes Desk",
-      "title": "MPSC Civil Judge Exam: 2026 Law Graduates Not Eligible, Bombay High Court Rules; Applications Close Today",
+      "title": "30: Declined",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "MPSC Civil Judge Exam: 2026 Law Graduates Not Eligible, Bombay High Court Rules; Applications Close Today. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Greater Kashmir",
+      "body": "30: Declined. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7029470748707682996",
-      "category": "Governance & Schemes Desk",
-      "title": "MPSC Group C 2026: 16,717 Posts, Prelims on January 24",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "MPSC Group C 2026: 16,717 Posts, Prelims on January 24. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 14 hours ago"
+        "Source: Greater Kashmir",
+        "Update: 15 hours ago"
       ]
     }
   ]
