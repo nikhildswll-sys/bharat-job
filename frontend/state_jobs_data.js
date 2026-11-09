@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 2
+        "count": 3
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -1181,6 +1181,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Other",
         "notification_url": "https://merc.gov.in/wp-content/uploads/2026/10/Detailed-Advertisement-Chairperson-CGRF.pdf",
         "apply_url": "https://merc.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-mbspsu-09-11-2609-11-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "09/11/2609/11/2026",
+        "title": "MBSPSU",
+        "post_name": "MBSPSU Vacancy 2026 - 123 Clerk, Office Superintendent and More PostsMBSPSU Vacancy 2026",
+        "vacancies": "Clerk, Office Superintendent and More – 123 Posts",
+        "qualification": "123 Posts",
+        "last_date": "B.Com, B.Tech/B.E, 12TH, Any Masters Degree, CA, M.Phil/Ph.D, M.Lib",
+        "notification_url": "https://mbspsu.ac.in/api/assets/announcements/ANN-c6aa3323-b003-49eb-8740-bc432afce8d7/ANN-c6aa3323-b003-49eb-8740-bc432afce8d7-1.pdf",
+        "apply_url": "https://www.mbspsu.ac.in/careers",
         "status": "Application Open"
     },
     {
