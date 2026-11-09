@@ -27,13 +27,13 @@ window.SARKARI_SLUG_ORDER = {
     "pgcil-engineer-trainee-online-form-2026"
   ],
   "admit_cards": [
+    "railway-rrb-alp-2026",
     "upessc-ap-sep-2026",
     "cbse-board-class-10th-12th-2027",
     "ukpsc-upper-pcs-2026",
     "delhi-high-court-spa-pa-2026",
     "allahabad-hc-private-secretary-gr-i-2026",
     "indian-coast-guard-cgept-01-2027-02-2027",
-    "railway-rrb-alp-2026",
     "upsssc-junior-assistant-2026",
     "rrb-alp-2026",
     "ssc-cpo-si-paper-i-2025",
