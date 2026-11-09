@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-upessc-09-11-2609-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "09/11/2609/11/2026",
+        "title": "UPESSC",
+        "post_name": "UPESSC Vacancy 2026 - 12405 Primary Assistant Teacher PostsUPESSC Primary Assistant Teacher Vacancy 2026",
+        "vacancies": "Primary Assistant Teacher – 12405 Posts",
+        "qualification": "12405 Posts",
+        "last_date": "B.Ed, D.El.Ed",
+        "notification_url": "https://upessc.up.gov.in/Notice/2f5b-2b53-4364-eeff-c38d.pdf",
+        "apply_url": "https://www.upessc.up.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-icds-ballia-09-11-2609-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate, B.Ed, Diploma, 12TH, BPEd, Intermediate",
         "notification_url": "https://upessc.up.gov.in/Notice/1a99-45fb-4883-4b80-2663.pdf",
         "apply_url": "https://upessc.up.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-drat-22-10-2622-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "22/10/2622/10/2026",
-        "title": "DRAT",
-        "post_name": "DRAT Vacancy 2026 - 37 Stenographer, UDC and More PostsDRAT Vacancy 2026",
-        "vacancies": "Stenographer, UDC and More – 37 Posts",
-        "qualification": "37 Posts",
-        "last_date": "Other",
-        "notification_url": "https://financialservices.gov.in/sites/default/files/vacancy/2026-10/VACANCY-CIRCULAR--DRAT-ALLAHABAD.pdf",
-        "apply_url": "https://financialservices.gov.in",
         "status": "Application Open"
     },
     {
