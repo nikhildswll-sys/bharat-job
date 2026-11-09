@@ -57,7 +57,7 @@
     "slug": "zomato",
     "name": "Zomato",
     "logo": "logo-zomato.svg",
-    "count": 5
+    "count": 6
   },
   {
     "slug": "blinkit",
@@ -87,7 +87,7 @@
     "slug": "bigbasket",
     "name": "BigBasket (Tata)",
     "logo": "logo-bigbasket.svg",
-    "count": 2
+    "count": 3
   },
   {
     "slug": "bajaj-finserv",

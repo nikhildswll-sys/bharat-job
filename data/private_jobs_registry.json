@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-09T09:06:47.722186+00:00",
+  "updated_at": "2026-11-09T10:34:36.300892+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2505,6 +2505,36 @@
       "category_tags": "tech it entry",
       "official_apply_url": "https://www.phonepe.com/careers",
       "added_at": "2026-11-09 09:06:43"
+    },
+    "zomato-logistics-hub-supervisor-2026.html": {
+      "slug": "zomato-logistics-hub-supervisor-2026.html",
+      "title": "Zomato Logistics Hub & Field Operations Supervisor 2026 Recruitment",
+      "company": "Zomato Limited",
+      "short_title": "Zomato Logistics Hub & Field Operations Supervisor",
+      "vacancies": "500+ Posts",
+      "salary_range": "Rs 2.80 - 4.00 Lakhs Per Annum",
+      "in_hand": "Rs 22,000 - 30,000 / Month + Fuel Reimbursement",
+      "job_type": "Full Time - Hub Operations",
+      "location": "PAN India (Gurugram, Haryana)",
+      "qualification": "Any Graduate or Diploma in Supply Chain / Logistics / Management",
+      "category_tags": "ops logistics entry",
+      "official_apply_url": "https://www.zomato.com/careers",
+      "added_at": "2026-11-09 10:34:24"
+    },
+    "bigbasket-logistics-hub-supervisor-2026.html": {
+      "slug": "bigbasket-logistics-hub-supervisor-2026.html",
+      "title": "BigBasket (Tata) Logistics Hub & Field Operations Supervisor 2026 Recruitment",
+      "company": "Supermarket Grocery Supplies Private Limited",
+      "short_title": "BigBasket (Tata) Logistics Hub & Field Operations Supervisor",
+      "vacancies": "500+ Posts",
+      "salary_range": "Rs 2.80 - 4.00 Lakhs Per Annum",
+      "in_hand": "Rs 22,000 - 30,000 / Month + Fuel Reimbursement",
+      "job_type": "Full Time - Hub Operations",
+      "location": "PAN India (Bengaluru, Karnataka)",
+      "qualification": "Any Graduate or Diploma in Supply Chain / Logistics / Management",
+      "category_tags": "ops logistics entry",
+      "official_apply_url": "https://www.bigbasket.com/careers",
+      "added_at": "2026-11-09 10:34:24"
     }
   }
 }
