@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4441672868723949292",
+      "id": "art-top-6589051156267906909",
       "category": "Jobs & Recruitment Desk",
       "title": "WB Police Vacancy 2026 Out For 10000+ Constable & Fire Operator Posts, Eligibility, Notification Soon",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1041353356760835076",
+      "id": "art-top-891695007145732006",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA SDA FDA Recruitment 2026 Notification Out For 5431 Posts, Apply Online On 30 Oct",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3138633359414449823",
+      "id": "art-top-3929008343266240759",
       "category": "Jobs & Recruitment Desk",
       "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7078071062155526128",
+      "id": "art-top-276177869258442106",
       "category": "Jobs & Recruitment Desk",
       "title": "Odisha Police Constable Apply Online 2026 Link Active at ousssc.odisha.gov.in for 7268 Constable Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1610207303824916213",
+      "id": "art-top-4057972760603269942",
       "category": "Jobs & Recruitment Desk",
       "title": "RRC NR Apprentice Recruitment 2026: Notification Out for 4651 Vacancies, Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4964048778026086543",
+      "id": "art-top-2556839986912474529",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB NTPC Apply Online 2026: Last Date Extended, Apply Till 8 November",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6433523212932326786",
+      "id": "art-top-4489053837239225727",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB MTS Recruitment 2026: Notification Out for 1075 Posts, Check Eligibility & Apply Online Date Here",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-287684305128026044",
+      "id": "art-edt-7605884432464523843",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar STET 2026: Check The Revised Exam Date, Admit Card Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3055211168534835551",
+      "id": "art-edt-7073476780547402998",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar STET 2026: Exam rescheduled to November 22, revised admit cards available from November 12; Check...",
       "tag": "REPORTED",
@@ -357,23 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar STET 2026: Exam rescheduled to November 22, revised admit cards available from November 12; Check.... Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 8 hours ago"
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-6834176506977698096",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CAT 2026 Admit Card Released by IIM Indore; Check Download Steps, Exam Date And Hall Ticket Details",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "CAT 2026 Admit Card Released by IIM Indore; Check Download Steps, Exam Date And Hall Ticket Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-7430433794157569758",
+      "id": "art-edt-3407929434051705490",
       "category": "Admit Cards & Exam Desk",
       "title": "KMAT 2026 Admit card expected anytime soon at kmatindia.com",
       "tag": "REPORTED",
@@ -385,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2233108516857123799",
+      "id": "art-edt-8812950506789278361",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 Released: Check these details before deadline",
       "tag": "REPORTED",
@@ -397,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4321066934879201857",
+      "id": "art-edt-7934273759468337385",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 released! Check download link, correction deadline",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8699641082759890802",
+      "id": "art-edt-6062217790141348021",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CPCT admit card 2026 released at cpct.mp.gov.in; check exam dates: Check direct link and documents requir",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "CPCT admit card 2026 released at cpct.mp.gov.in; check exam dates: Check direct link and documents requir. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-1120672494905766607",
       "category": "Economy & Industry Hiring",
       "title": "Employee with Rs 45 LPA remote job in India asks if Rs 73 lakh offer in Germany is worth accepting",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1855105252699320719",
+      "id": "art-eco-8329179929438953017",
       "category": "Economy & Industry Hiring",
       "title": "US inflation, housing and jobs: 4 key economic updates to watch this week",
       "tag": "REPORTED",
@@ -433,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5853488042641564193",
+      "id": "art-eco-1987680526968074307",
+      "category": "Economy & Industry Hiring",
+      "title": "55 interviews in seven months, zero offers: Laid-off employee calls market brutal",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "55 interviews in seven months, zero offers: Laid-off employee calls market brutal. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-5958621780463275479",
       "category": "Economy & Industry Hiring",
       "title": "‘Is This Normal In India’: HR Tells Job Seeker To Look Elsewhere If They Can't Commit For A Year To Company",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5929776520066161171",
+      "id": "art-eco-2763887325956204081",
       "category": "Economy & Industry Hiring",
       "title": "Canva Lays off 1,271 with Whopping Severance: What are India's Severance Rules? What's Behind Big Job-Cut Waves in 2026?",
       "tag": "REPORTED",
@@ -457,31 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8306206090987103041",
+      "id": "art-eco-5042508571444514256",
       "category": "Economy & Industry Hiring",
-      "title": "This founder gave employees a week off for Diwali, woke up to 250+ job applications",
+      "title": "Next on nation’s to-do list: More productive jobs",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "This founder gave employees a week off for Diwali, woke up to 250+ job applications. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Indian Express",
+      "body": "Next on nation’s to-do list: More productive jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: Yesterday"
+        "Source: The Indian Express",
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-1449661708913958813",
-      "category": "Economy & Industry Hiring",
-      "title": "Surat Businessman Gives Rs 1 Lakh Cash Bonus To Every Employee For Diwali, Video Viral",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Surat Businessman Gives Rs 1 Lakh Cash Bonus To Every Employee For Diwali, Video Viral. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4332403169089149557",
+      "id": "art-gov-6120341054023792371",
       "category": "Governance & Schemes Desk",
       "title": "Jammu Kashmir Govt's Major Recruitment Drive Renews Spotlight On Reservation",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5742944764170643122",
+      "id": "art-gov-8462648505976524474",
       "category": "Governance & Schemes Desk",
       "title": "Kerala PSC irregularities: Crime Branch summons chairman M R Baiju for questioning on November 10",
       "tag": "CONFIRMED",
@@ -505,19 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2516088055769188224",
+      "id": "art-gov-9038041650692689580",
       "category": "Governance & Schemes Desk",
-      "title": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: Yesterday"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-461040575106655038",
+      "id": "art-gov-1610305287169525313",
       "category": "Governance & Schemes Desk",
       "title": "5 Big Updates for Engineers: DPCC, HAL, BPSC, UPSSSC & Punjab AE JE Vacancy",
       "tag": "CONFIRMED",
@@ -529,24 +529,24 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5834676942084474666",
+      "id": "art-gov-8257293703402571553",
       "category": "Governance & Schemes Desk",
-      "title": "AP DSC Notification 2026 Out for 2,721 Teacher Posts, District-Wise Vacancy and PDF",
+      "title": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "AP DSC Notification 2026 Out for 2,721 Teacher Posts, District-Wise Vacancy and PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-6630880320861871004",
+      "id": "art-gov-6540898510222661028",
       "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "title": "AP DSC Notification 2026 Out for 2,721 Teacher Posts, District-Wise Vacancy and PDF",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "AP DSC Notification 2026 Out for 2,721 Teacher Posts, District-Wise Vacancy and PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
         "Update: Yesterday"
