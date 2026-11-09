@@ -1,61 +1,83 @@
 [
   {
-    "id": "rrb-ntpc-graduate-level-06-2026",
-    "slug": "rrb-ntpc-graduate-level-06-2026",
-    "source_url": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-06-2026/",
+    "id": "isro-sdsc-shar-various-post-2026",
+    "slug": "isro-sdsc-shar-various-post-2026",
+    "source_url": "https://sarkariresult.com.cm/isro-sdsc-shar-various-post-2026/",
     "category_id": "latest_jobs",
-    "title": "RRB NTPC Graduate Level Recruitment 2026",
-    "short_title": "RRB NTPC Graduate Level Recruitment 2026",
-    "organization": "RRB",
+    "title": "ISRO SDSC SHAR Various Post Recruitment 2026",
+    "short_title": "ISRO SDSC SHAR Various Post Recruitment 2026",
+    "organization": "ISRO",
     "post_date": "25 October 2026",
     "update_date": "25 October 2026",
-    "short_info": "Railway Recruitment Board (RRB),has releaseda Notificationon itsofficial websitefor the recruitment ofNon-Technical Popular Categories (NTPC) Graduate Level Posts.This recruitment is for3548 positions.TheRRBapplication form has started on08 October 2026,and candidates can apply until06 November 2026.The minimum age is18 Years & the maximum age is 33 years as on 01 January 2027.Candidates must check the complete details for theRRB NTPC Graduate Level Recruitment 2026provided below.(Advt No : CEN 06/2026)",
-    "total_vacancies": "3548 Posts",
+    "short_info": "Indian Space Research Organization ISROhas releaseda notificationon itsofficial websitefor the Recruitment ofExamination of Technical Assistant, Scientific Assistant, Library Assistant ‘A’, Nurse ‘B’, Technician ‘B’, Draughtsman ‘B’, Fireman ‘A’, Light Vehicle Driver ‘A’, Heavy Vehicle Driver ‘A’ and Multi-Tasking Staff (MTS) Posts.This recruitment is for97positions.TheISRO application formhas started on19 October 2026, and candidates can apply until09 November 2026. Candidates must check the complete details forISRO SDSC SHAR Various Post Recruitment 2026Provided below.(Advt. No. SDSC SHAR/RMT/03/2026)",
+    "total_vacancies": "97 Posts",
     "important_dates": {
-      "Online Apply Start Date": "08 October 2026",
-      "Online Apply Last Date": "06 November 2026",
-      "Last Date For Fee Payment": "08 November 2026",
-      "Correction Date": "09 – 18 November 2026",
-      "Exam Date": "4th Week Of December",
-      "Exam City Details": "10 Days Before Exam",
-      "Admit Card": "04 Days Before Exam"
+      "Online Apply Start Date": "19 October 2026",
+      "Online Apply Last Date": "09 November 2026",
+      "Last Date For Fee Payment": "09 November 2026",
+      "Exam Date": "Notify Later",
+      "Admit Card": "Before Exam",
+      "Result": "Will Be Updated Here Soon"
     },
     "application_fee": {
-      "General / OBC / EWS": "₹ 500/",
-      "SC / ST / EBC": "₹ 250/",
-      "All Category female": "₹ 250/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+      "All Category Candidate": "Rs.500/",
+      "General, OBC, EWS": "Rs. 400/",
+      "SC, ST, PH, Women": "Full Refund"
     },
     "age_limit": {
       "Minimum Age": "18 Years",
-      "Maximum Age": "33 Years",
-      "Age Rule": "RRB provides age relaxation for the NTPC Graduate Level position as per their regulations."
+      "Maximum Age": "35 Years (Post Code : 07 to 25, 27, 28 & 30)",
+      "Age Rule": "ISRO provides age relaxation for the Various Post position as per their regulations."
     },
     "vacancies": [
       [
         "Post Name",
-        "No. Of Post"
+        "No. of Posts"
       ],
       [
-        "Chief Commercial Cum Ticket Supervisor",
-        "127"
+        "Technical Assistant",
+        "14"
       ],
       [
-        "Goods Train Manager",
-        "2750"
+        "Scientific Assistant",
+        "03"
       ],
       [
-        "Junior Accounts Assistant Cum Typist",
-        "300"
+        "Library Assistant ‘A’",
+        "03"
       ],
       [
-        "Senior Clerk Cum Typist",
-        "371"
+        "Nurse ‘B’",
+        "03"
+      ],
+      [
+        "Technician ‘B’",
+        "43"
+      ],
+      [
+        "Draughtsman ‘B’",
+        "01"
+      ],
+      [
+        "Fireman ‘A’",
+        "02"
+      ],
+      [
+        "Light Vehicle Driver ‘A’",
+        "05"
+      ],
+      [
+        "Heavy Vehicle Driver ‘A’",
+        "07"
+      ],
+      [
+        "Multi-Tasking Staff (MTS)",
+        "16"
       ]
     ],
     "category_wise_vacancies": [],
     "eligibility_summary": [
-      "Railway Recruitment Board (RRB),has releaseda Notificationon itsofficial websitefor the recruitment ofNon-Technical Popular Categories (NTPC) Graduate Level Posts.This recruitment is for3548 positions.TheRRBapplication form has started on08 October 2026,and candidates can apply until06 November 2026.The minimum age is18 Years & the maximum age is 33 years as on 01 January 2027.Candidates must check the complete details for theRRB NTPC Graduate Level Recruitment 2026provided below.(Advt No : CEN 06/2026)"
+      "Indian Space Research Organization ISROhas releaseda notificationon itsofficial websitefor the Recruitment ofExamination of Technical Assistant, Scientific Assistant, Library Assistant ‘A’, Nurse ‘B’, Technician ‘B’, Draughtsman ‘B’, Fireman ‘A’, Light Vehicle Driver ‘A’, Heavy Vehicle Driver ‘A’ and Multi-Tasking Staff (MTS) Posts.This recruitment is for97positions.TheISRO application formhas started on19 October 2026, and candidates can apply until09 November 2026. Candidates must check the complete details forISRO SDSC SHAR Various Post Recruitment 2026Provided below.(Advt. No. SDSC SHAR/RMT/03/2026)"
     ],
     "how_to_apply": [
       "Visit the official website link provided below.",
@@ -67,74 +89,61 @@
     "important_links": {
       "official_website": [
         {
-          "label": "official website of RRB",
-          "url": "https://rrb.indianrailways.gov.in/"
+          "label": "official website of ISRO",
+          "url": "https://apps.shar.gov.in/"
         },
         {
-          "label": "RRB Official Website",
-          "url": "https://www.rrbapply.gov.in/#/auth/landing"
+          "label": "ISRO Official Website",
+          "url": "https://apps.shar.gov.in/"
         }
       ],
       "apply_online": [
         {
           "label": "Apply Online Link",
-          "url": "https://www.rrbapply.gov.in/#/auth/landing"
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Check Exam Date Notice",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1791810302291Indicative_Notice_regarding_tentative_schedule_of_exam_under_CEN_06_2026.pdf/examsDocuments"
+          "url": "https://apps.shar.gov.in/Recruitment/advtPost.jsp"
         }
       ],
       "download_notification": [
         {
           "label": "Check Official Notification",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1791375679144CEN_06_2026_NTPC_G.pdf/examsDocuments",
+          "url": "https://apps.shar.gov.in/Recruitment/css/images/Advt03_2026.pdf",
           "is_pdf": true
         }
       ]
     },
     "all_links": [
       {
-        "label": "06 November",
+        "label": "Indian Space Research Organization ISRO",
         "text": "Click Here",
-        "url": "https://rrb.indianrailways.gov.in/",
+        "url": "https://apps.shar.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "2026",
+        "label": "09 November 2026.",
         "text": "Click Here",
-        "url": "https://rrb.indianrailways.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://www.rrbapply.gov.in/#/auth/landing",
+        "url": "https://apps.shar.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
         "label": "Click Here",
         "text": "Click Here",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1791810302291Indicative_Notice_regarding_tentative_schedule_of_exam_under_CEN_06_2026.pdf/examsDocuments",
+        "url": "https://apps.shar.gov.in/Recruitment/advtPost.jsp",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
         "label": "Click Here",
         "text": "Click Here",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1791375679144CEN_06_2026_NTPC_G.pdf/examsDocuments",
-        "is_pdf": false,
+        "url": "https://apps.shar.gov.in/Recruitment/css/images/Advt03_2026.pdf",
+        "is_pdf": true,
         "is_official_portal": true
       },
       {
         "label": "Click Here",
         "text": "Click Here",
-        "url": "https://www.rrbapply.gov.in/#/auth/landing",
+        "url": "https://apps.shar.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
@@ -149,17 +158,59 @@
     "status": "Application Open",
     "vacancy_details": [
       {
-        "post_name": "RRB NTPC Graduate Level Recruitment 2026",
-        "total": "3548 Posts",
-        "eligibility": "Railway Recruitment Board (RRB),has releaseda Notificationon itsofficial websitefor the recruitment ofNon-Technical Popular Categories (NTPC) Graduate Level Posts.This recruitment is for3548 positions.TheRRBapplication form has started on08 October 2026,and candidates can apply until06 November 2026.The minimum age is18 Years & the maximum age is 33 years as on 01 January 2027.Candidates must check the complete details for theRRB NTPC Graduate Level Recruitment 2026provided below.(Advt No : CEN 06/2026)"
+        "post_name": "Technical Assistant",
+        "total": "14",
+        "eligibility": "Passed Class 10 (High School / Matriculation) from Recognized Board."
+      },
+      {
+        "post_name": "Scientific Assistant",
+        "total": "03",
+        "eligibility": "Passed Class 10 (High School / Matriculation) from Recognized Board."
+      },
+      {
+        "post_name": "Library Assistant ‘A’",
+        "total": "03",
+        "eligibility": "Passed Class 10 (High School / Matriculation) from Recognized Board."
+      },
+      {
+        "post_name": "Nurse ‘B’",
+        "total": "03",
+        "eligibility": "Passed Class 10 (High School / Matriculation) from Recognized Board."
+      },
+      {
+        "post_name": "Technician ‘B’",
+        "total": "43",
+        "eligibility": "Passed Class 10 (High School / Matriculation) from Recognized Board."
+      },
+      {
+        "post_name": "Draughtsman ‘B’",
+        "total": "01",
+        "eligibility": "Passed Class 10 (High School / Matriculation) from Recognized Board."
+      },
+      {
+        "post_name": "Fireman ‘A’",
+        "total": "02",
+        "eligibility": "Passed Class 10 (High School / Matriculation) from Recognized Board."
+      },
+      {
+        "post_name": "Light Vehicle Driver ‘A’",
+        "total": "05",
+        "eligibility": "Passed Class 10 (High School / Matriculation) from Recognized Board."
+      },
+      {
+        "post_name": "Heavy Vehicle Driver ‘A’",
+        "total": "07",
+        "eligibility": "Passed Class 10 (High School / Matriculation) from Recognized Board."
+      },
+      {
+        "post_name": "Multi-Tasking Staff (MTS)",
+        "total": "16",
+        "eligibility": "Passed Class 10 (High School / Matriculation) from Recognized Board."
       }
     ],
     "is_expired": false,
-    "deadline": "2026-11-06",
-    "deadline_display": "06 November 2026",
-    "org": "RRB",
-    "vac": "3548 Posts",
-    "qualification": "Railway Recruitment Board (RRB),has releaseda Notificationon itsofficial websitefor the recruitment ofNon-Technical Popular Categories (NTPC) Graduate Level Posts.This recruitment is for3548 positions.TheRRBapplication form has started on08 October 2026,and candidates can apply until06 November 2026.The minimum age is18 Years & the maximum age is 33 years as on 01 January 2027.Candidates must check the complete details for theRRB NTPC Graduate Level Recruitment 2026provided below.(Advt No : CEN 06/2026)"
+    "deadline": "2026-11-09",
+    "deadline_display": "09 November 2026"
   },
   {
     "id": "rrb-ntpc-inter-level-07-2026",
@@ -22773,6 +22824,155 @@
     "qualification": "Graduation Degree in any stream with 1-Year Diploma in Nursery Teacher Training (NTT) / CT (Nursery) / D.E.C.Ed (Early Childhood Care and Education)."
   },
   {
+    "id": "nta-csir-ugc-net-december-2026",
+    "slug": "nta-csir-ugc-net-december-2026",
+    "source_url": "https://sarkariresult.com.cm/nta-csir-ugc-net-december-2026/",
+    "category_id": "admission",
+    "title": "NTA CSIR UGC NET December Online Form 2026",
+    "short_title": "NTA CSIR UGC NET December Online Form 2026",
+    "organization": "National Testing Agency (NTA)",
+    "post_date": "25 October 2026",
+    "update_date": "25 October 2026",
+    "short_info": "National Testing Agency (NTA UGC NET),has releaseda Notificationon itsofficial websitefor the Examination ofNTAUGC NET December Post.Theexamwill be conducted on19, 22 & 27 December 2026, TheNTAapplication form has started on07 October 2026,and candidates can apply until05 November 2026.Candidates must check the complete details forNTA CSIR UGC NET December Online Form 2026,which are given below.",
+    "total_vacancies": "Junior Research Fellowship & Assistant Professor",
+    "important_dates": {
+      "Apply Online Start Date": "07 October 2026",
+      "Apply Online Last Date": "05 November 2026",
+      "Fee Payment Last Date": "05 November 2026",
+      "Correction Date": "10-12 November2026",
+      "Exam Date": "19, 22 & 27 December 2026",
+      "Exam City Details": "Before Exam",
+      "Admit Card": "Before Exam",
+      "Result": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General": "₹ 1150/",
+      "OBC , EWS, NCL": "₹ 600/",
+      "SC/ ST": "₹ 325/",
+      "Late Fees": "₹ 500/"
+    },
+    "age_limit": {
+      "Maximum Age": "30 Years (JRF)",
+      "Age Rule": "NTA provides age relaxation for the UGC NET position as per their regulations."
+    },
+    "vacancies": [
+      [
+        "Exam Name",
+        "Eligibility Criteria"
+      ],
+      [
+        "NTA CSIR UGC NET December",
+        "Candidates must have passed or appeared in a Master’s Degree examination in the relevant subject with a minimum of 55% marks from a recognized university or institution."
+      ]
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [
+      "M.Sc or equivalent degree / Integrated BS-MS / BE / B.Tech / B.Pharma with minimum 55% marks (50% for SC/ST/PwD)."
+    ],
+    "how_to_apply": [
+      "Visit the official website link provided below.",
+      "Read the official notification brochure carefully before filling the online form.",
+      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
+      "Pay the required application examination fee via online payment mode.",
+      "Review all submitted information and print the final confirmation page for future reference."
+    ],
+    "important_links": {
+      "official_website": [
+        {
+          "label": "official website of NTA",
+          "url": "https://csirnet.nta.nic.in/"
+        },
+        {
+          "label": "NTA Official Website",
+          "url": "https://csirnet.nta.nic.in/"
+        }
+      ],
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFTqGsyg38PlGNCGSuvSzsiU0N2QIZeKq/cbFBgqeJZQh"
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Download Bulletin",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/10/202610071407707951.pdf",
+          "is_pdf": true
+        },
+        {
+          "label": "NTA Official Notification",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/10/20261007908428552.pdf",
+          "is_pdf": true
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "National Testing Agency (NTA UGC NET)",
+        "text": "Click Here",
+        "url": "https://csirnet.nta.nic.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "05 November 2026.",
+        "text": "Click Here",
+        "url": "https://csirnet.nta.nic.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFTqGsyg38PlGNCGSuvSzsiU0N2QIZeKq/cbFBgqeJZQh",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/10/202610071407707951.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/10/20261007908428552.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://csirnet.nta.nic.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "@YouTube",
+        "text": "Click Here",
+        "url": "https://www.youtube.com/@SarkariExam07",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Admission Open",
+    "vacancy_details": [
+      {
+        "post_name": "NTA CSIR UGC NET December Online Form 2026",
+        "total": "Junior Research Fellowship & Assistant Professor",
+        "eligibility": "M.Sc or equivalent degree / Integrated BS-MS / BE / B.Tech / B.Pharma with minimum 55% marks (50% for SC/ST/PwD)."
+      }
+    ],
+    "is_expired": false,
+    "deadline": "2026-11-05",
+    "deadline_display": "05 November 2026",
+    "org": "National Testing Agency (NTA)",
+    "vac": "Junior Research Fellowship & Assistant Professor",
+    "qualification": "M.Sc or equivalent degree / Integrated BS-MS / BE / B.Tech / B.Pharma with minimum 55% marks (50% for SC/ST/PwD)."
+  },
+  {
     "id": "nta-aissee-2027",
     "slug": "nta-aissee-2027",
     "source_url": "https://sarkariresult.com.cm/nta-aissee-2027/",
@@ -22957,162 +23157,6 @@
     "status": "Admission Open"
   },
   {
-    "id": "nta-ugc-net-december-2026-2",
-    "slug": "nta-ugc-net-december-2026-2",
-    "source_url": "https://sarkariresult.com.cm/nta-ugc-net-december-2026-2/",
-    "category_id": "admission",
-    "title": "NTA UGC NET JRF December Admission Form 2026",
-    "short_title": "NTA UGC NET JRF December Admission Form 2026",
-    "organization": "National Testing Agency (NTA)",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
-    "short_info": "National Testing Agency NTA,has releaseda Notificationon itsofficial websitefor the Examination ofNTAUGC NET/JRF December Posts.Theexamwill be conducted on14 – 18 & 21 December 2026, TheNTAapplication form has started on08 October 2026,and candidates can apply until28 October 2026.Candidates must check the complete details forNTA UGC NET/JRF December Online Form 2026,which are given below.",
-    "total_vacancies": "JRF & Assistant Professor Eligibility",
-    "important_dates": {
-      "Apply Online Start Date": "08 October 2026",
-      "Apply Online Last Date": "28 October 2026",
-      "Fee Payment Last Date": "28 October 2026",
-      "Correction Date": "02 – 04 November2026",
-      "Exam Date": "14 – 19 December 2026",
-      "Revised Exam Date": "14 – 18 & 21 December 2026",
-      "Exam City Details": "23 November 2026",
-      "Admit Card": "07 December 2026",
-      "Result": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General": "₹ 1150/",
-      "OBC , EWS, NCL": "₹ 600/",
-      "SC/ ST": "₹ 325/",
-      "Late Fees": "₹ 500/"
-    },
-    "age_limit": {
-      "Maximum Age": "30 Years (JRF)",
-      "Age Rule": "NTA provides age relaxation for the UGC NET/JRF December position as per their regulations."
-    },
-    "vacancies": [
-      [
-        "Exam Name",
-        "Eligibility Criteria"
-      ],
-      [
-        "NTA UGC NET/JRF December",
-        "Candidates must have passed or appeared in a Master’s Degree examination in the relevant subject with a minimum of 55% marks from a recognized university or institution."
-      ]
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Master's Degree (M.A / M.Sc / M.Com / MBA / MCA) with minimum 55% marks (50% for reserved categories)."
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
-    "important_links": {
-      "official_website": [
-        {
-          "label": "official website of NTA",
-          "url": "https://ugcnet.nta.nic.in/"
-        },
-        {
-          "label": "NTA Official Website",
-          "url": "https://ugcnet.nta.nic.in/"
-        }
-      ],
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "url": "https://examinationservices.nic.in/ExamSys27/root/home.aspx?enc=Ei4cajBkK1gZSfgr53ImFV/yIzhTZHBze3wooSg9DjjOvzupXmjixBOc0vZyJQ9v"
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Check Corrigendum Notice",
-          "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf"
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Download Bulletin",
-          "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610081852912625.pdf",
-          "is_pdf": true
-        },
-        {
-          "label": "NTA Official Notification",
-          "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610081928217016.pdf",
-          "is_pdf": true
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "National Testing Agency NTA",
-        "text": "Click Here",
-        "url": "https://ugcnet.nta.nic.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "28 October 2026.",
-        "text": "Click Here",
-        "url": "https://ugcnet.nta.nic.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://examinationservices.nic.in/ExamSys27/root/home.aspx?enc=Ei4cajBkK1gZSfgr53ImFV/yIzhTZHBze3wooSg9DjjOvzupXmjixBOc0vZyJQ9v",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610081852912625.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610081928217016.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://ugcnet.nta.nic.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Admission Open",
-    "vacancy_details": [
-      {
-        "post_name": "NTA UGC NET JRF December Admission Form 2026",
-        "total": "JRF & Assistant Professor Eligibility",
-        "eligibility": "Master's Degree (M.A / M.Sc / M.Com / MBA / MCA) with minimum 55% marks (50% for reserved categories)."
-      }
-    ],
-    "is_expired": false,
-    "deadline": "2026-10-28",
-    "deadline_display": "28 October 2026",
-    "org": "National Testing Agency (NTA)",
-    "vac": "JRF & Assistant Professor Eligibility",
-    "qualification": "Master's Degree (M.A / M.Sc / M.Com / MBA / MCA) with minimum 55% marks (50% for reserved categories)."
-  },
-  {
     "id": "nta-jee-mains-session-i-2027",
     "slug": "nta-jee-mains-session-i-2027",
     "source_url": "https://sarkariresult.com.cm/nta-jee-mains-session-i-2027/",
@@ -23261,155 +23305,6 @@
     "org": "National Testing Agency (NTA)",
     "vac": "National Engineering Entrance Exam",
     "qualification": "Passed / Appearing 10+2 (Intermediate) with Physics, Chemistry & Mathematics (PCM)."
-  },
-  {
-    "id": "nta-csir-ugc-net-december-2026",
-    "slug": "nta-csir-ugc-net-december-2026",
-    "source_url": "https://sarkariresult.com.cm/nta-csir-ugc-net-december-2026/",
-    "category_id": "admission",
-    "title": "NTA CSIR UGC NET December Online Form 2026",
-    "short_title": "NTA CSIR UGC NET December Online Form 2026",
-    "organization": "National Testing Agency (NTA)",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
-    "short_info": "National Testing Agency (NTA UGC NET),has releaseda Notificationon itsofficial websitefor the Examination ofNTAUGC NET December Post.Theexamwill be conducted on19, 22 & 27 December 2026, TheNTAapplication form has started on07 October 2026,and candidates can apply until05 November 2026.Candidates must check the complete details forNTA CSIR UGC NET December Online Form 2026,which are given below.",
-    "total_vacancies": "Junior Research Fellowship & Assistant Professor",
-    "important_dates": {
-      "Apply Online Start Date": "07 October 2026",
-      "Apply Online Last Date": "05 November 2026",
-      "Fee Payment Last Date": "05 November 2026",
-      "Correction Date": "10-12 November2026",
-      "Exam Date": "19, 22 & 27 December 2026",
-      "Exam City Details": "Before Exam",
-      "Admit Card": "Before Exam",
-      "Result": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General": "₹ 1150/",
-      "OBC , EWS, NCL": "₹ 600/",
-      "SC/ ST": "₹ 325/",
-      "Late Fees": "₹ 500/"
-    },
-    "age_limit": {
-      "Maximum Age": "30 Years (JRF)",
-      "Age Rule": "NTA provides age relaxation for the UGC NET position as per their regulations."
-    },
-    "vacancies": [
-      [
-        "Exam Name",
-        "Eligibility Criteria"
-      ],
-      [
-        "NTA CSIR UGC NET December",
-        "Candidates must have passed or appeared in a Master’s Degree examination in the relevant subject with a minimum of 55% marks from a recognized university or institution."
-      ]
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "M.Sc or equivalent degree / Integrated BS-MS / BE / B.Tech / B.Pharma with minimum 55% marks (50% for SC/ST/PwD)."
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
-    "important_links": {
-      "official_website": [
-        {
-          "label": "official website of NTA",
-          "url": "https://csirnet.nta.nic.in/"
-        },
-        {
-          "label": "NTA Official Website",
-          "url": "https://csirnet.nta.nic.in/"
-        }
-      ],
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFTqGsyg38PlGNCGSuvSzsiU0N2QIZeKq/cbFBgqeJZQh"
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Download Bulletin",
-          "url": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/10/202610071407707951.pdf",
-          "is_pdf": true
-        },
-        {
-          "label": "NTA Official Notification",
-          "url": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/10/20261007908428552.pdf",
-          "is_pdf": true
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "National Testing Agency (NTA UGC NET)",
-        "text": "Click Here",
-        "url": "https://csirnet.nta.nic.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "05 November 2026.",
-        "text": "Click Here",
-        "url": "https://csirnet.nta.nic.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFTqGsyg38PlGNCGSuvSzsiU0N2QIZeKq/cbFBgqeJZQh",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/10/202610071407707951.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/10/20261007908428552.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://csirnet.nta.nic.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "@YouTube",
-        "text": "Click Here",
-        "url": "https://www.youtube.com/@SarkariExam07",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Admission Open",
-    "vacancy_details": [
-      {
-        "post_name": "NTA CSIR UGC NET December Online Form 2026",
-        "total": "Junior Research Fellowship & Assistant Professor",
-        "eligibility": "M.Sc or equivalent degree / Integrated BS-MS / BE / B.Tech / B.Pharma with minimum 55% marks (50% for SC/ST/PwD)."
-      }
-    ],
-    "is_expired": false,
-    "deadline": "2026-11-05",
-    "deadline_display": "05 November 2026",
-    "org": "National Testing Agency (NTA)",
-    "vac": "Junior Research Fellowship & Assistant Professor",
-    "qualification": "M.Sc or equivalent degree / Integrated BS-MS / BE / B.Tech / B.Pharma with minimum 55% marks (50% for SC/ST/PwD)."
   },
   {
     "id": "nta-niftee-2027",
@@ -25246,6 +25141,157 @@
     "deadline": "2025-04-07",
     "deadline_display": "07 April 2025",
     "org": "Rajasthan B.Ed. Joint Entrance Examination 2025",
+    "vac": "Admission & Counselling Intake",
+    "qualification": "Passed qualifying examination (10+2 / Bachelor Degree) in relevant academic discipline."
+  },
+  {
+    "id": "mp-rojgar-panjiyan-online-form-2025",
+    "slug": "mp-rojgar-panjiyan-online-form-2025",
+    "source_url": "https://sarkariresult.com.cm/mp-rojgar-panjiyan-online-form-2025/",
+    "category_id": "admissions",
+    "title": "MP Rojgar Panjiyan Online Form 2025",
+    "short_title": "MP Rojgar Panjiyan Online Form 2025",
+    "organization": "MP Rojgar Panjiyan",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Madhya Pradesh Employment Exchange Office,has released a notification onofficial websiteunder theMP Rojgar Department,invites applicants for onlineregistration (Panjiyan)for new employment opportunities andrenewal services.This online registration process connects job seekers with potential employers in both government and private sectors.MP RojgarApplication Form has started from01 January 2017& the candidates can Fill the form till the31 December 2025. Candidates must check the complete details forMP Rojgar Panjiyan Online Form 2025.which has given below.",
+    "total_vacancies": "Admission & Counselling Intake",
+    "important_dates": {
+      "Application Start Date": "01 January 2017",
+      "Last Date": "31 December 2025",
+      "Last Date for Renewal": "31 December 2025",
+      "Job Fair Start": "January / December 2025 Jobs Fair Will Made Time to Time."
+    },
+    "application_fee": {
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "15 Years",
+      "Maximum Age": "N/A"
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "MP Rojgar Panjiyan Online Form 2025",
+        "total": "Admission & Counselling Intake",
+        "eligibility": "Passed qualifying examination (10+2 / Bachelor Degree) in relevant academic discipline."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [
+      "Passed qualifying examination (10+2 / Bachelor Degree) in relevant academic discipline."
+    ],
+    "how_to_apply": [],
+    "selection_procedure": "",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://mprojgar.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Renew Old Registration",
+          "text": "Click Here",
+          "url": "https://mprojgar.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Find Registration Number",
+          "text": "Click Here",
+          "url": "https://mprojgar.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of MP Rojgar Panjiyan",
+          "text": "Click Here",
+          "url": "https://mprojgar.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "MP Rojgar Official Website",
+          "text": "Click Here",
+          "url": "https://mprojgar.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Madhya Pradesh Employment Exchange Office,",
+        "text": "Click Here",
+        "url": "https://mprojgar.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "official website of MP Rojgar Panjiyan",
+        "text": "Click Here",
+        "url": "https://mprojgar.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://mprojgar.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Renew Old Registration",
+        "text": "Click Here",
+        "url": "https://mprojgar.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Find Registration Number",
+        "text": "Click Here",
+        "url": "https://mprojgar.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Forgot Password",
+        "text": "Click Here",
+        "url": "https://mprojgar.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "MP Rojgar Official Website",
+        "text": "Click Here",
+        "url": "https://mprojgar.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Admission Open",
+    "deadline": "2025-12-31",
+    "deadline_display": "31 December 2025",
+    "org": "MP Rojgar Panjiyan",
     "vac": "Admission & Counselling Intake",
     "qualification": "Passed qualifying examination (10+2 / Bachelor Degree) in relevant academic discipline."
   },
@@ -28229,6 +28275,324 @@
       }
     ],
     "status": "Syllabus Available"
+  },
+  {
+    "id": "rrb-ntpc-graduate-level-06-2026",
+    "slug": "rrb-ntpc-graduate-level-06-2026",
+    "source_url": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-06-2026/",
+    "category_id": "latest_jobs",
+    "title": "RRB NTPC Graduate Level Recruitment 2026",
+    "short_title": "RRB NTPC Graduate Level Recruitment 2026",
+    "organization": "RRB",
+    "post_date": "25 October 2026",
+    "update_date": "25 October 2026",
+    "short_info": "Railway Recruitment Board (RRB),has releaseda Notificationon itsofficial websitefor the recruitment ofNon-Technical Popular Categories (NTPC) Graduate Level Posts.This recruitment is for3548 positions.TheRRBapplication form has started on08 October 2026,and candidates can apply until06 November 2026.The minimum age is18 Years & the maximum age is 33 years as on 01 January 2027.Candidates must check the complete details for theRRB NTPC Graduate Level Recruitment 2026provided below.(Advt No : CEN 06/2026)",
+    "total_vacancies": "3548 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "08 October 2026",
+      "Online Apply Last Date": "06 November 2026",
+      "Last Date For Fee Payment": "08 November 2026",
+      "Correction Date": "09 – 18 November 2026",
+      "Exam Date": "4th Week Of December",
+      "Exam City Details": "10 Days Before Exam",
+      "Admit Card": "04 Days Before Exam"
+    },
+    "application_fee": {
+      "General / OBC / EWS": "₹ 500/",
+      "SC / ST / EBC": "₹ 250/",
+      "All Category female": "₹ 250/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "33 Years",
+      "Age Rule": "RRB provides age relaxation for the NTPC Graduate Level position as per their regulations."
+    },
+    "vacancies": [
+      [
+        "Post Name",
+        "No. Of Post"
+      ],
+      [
+        "Chief Commercial Cum Ticket Supervisor",
+        "127"
+      ],
+      [
+        "Goods Train Manager",
+        "2750"
+      ],
+      [
+        "Junior Accounts Assistant Cum Typist",
+        "300"
+      ],
+      [
+        "Senior Clerk Cum Typist",
+        "371"
+      ]
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [
+      "Railway Recruitment Board (RRB),has releaseda Notificationon itsofficial websitefor the recruitment ofNon-Technical Popular Categories (NTPC) Graduate Level Posts.This recruitment is for3548 positions.TheRRBapplication form has started on08 October 2026,and candidates can apply until06 November 2026.The minimum age is18 Years & the maximum age is 33 years as on 01 January 2027.Candidates must check the complete details for theRRB NTPC Graduate Level Recruitment 2026provided below.(Advt No : CEN 06/2026)"
+    ],
+    "how_to_apply": [
+      "Visit the official website link provided below.",
+      "Read the official notification brochure carefully before filling the online form.",
+      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
+      "Pay the required application examination fee via online payment mode.",
+      "Review all submitted information and print the final confirmation page for future reference."
+    ],
+    "important_links": {
+      "official_website": [
+        {
+          "label": "official website of RRB",
+          "url": "https://rrb.indianrailways.gov.in/"
+        },
+        {
+          "label": "RRB Official Website",
+          "url": "https://www.rrbapply.gov.in/#/auth/landing"
+        }
+      ],
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "url": "https://www.rrbapply.gov.in/#/auth/landing"
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Check Exam Date Notice",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1791810302291Indicative_Notice_regarding_tentative_schedule_of_exam_under_CEN_06_2026.pdf/examsDocuments"
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1791375679144CEN_06_2026_NTPC_G.pdf/examsDocuments",
+          "is_pdf": true
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "06 November",
+        "text": "Click Here",
+        "url": "https://rrb.indianrailways.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "2026",
+        "text": "Click Here",
+        "url": "https://rrb.indianrailways.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://www.rrbapply.gov.in/#/auth/landing",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1791810302291Indicative_Notice_regarding_tentative_schedule_of_exam_under_CEN_06_2026.pdf/examsDocuments",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1791375679144CEN_06_2026_NTPC_G.pdf/examsDocuments",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://www.rrbapply.gov.in/#/auth/landing",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "@YouTube",
+        "text": "Click Here",
+        "url": "https://www.youtube.com/@SarkariExam07",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open",
+    "vacancy_details": [
+      {
+        "post_name": "RRB NTPC Graduate Level Recruitment 2026",
+        "total": "3548 Posts",
+        "eligibility": "Railway Recruitment Board (RRB),has releaseda Notificationon itsofficial websitefor the recruitment ofNon-Technical Popular Categories (NTPC) Graduate Level Posts.This recruitment is for3548 positions.TheRRBapplication form has started on08 October 2026,and candidates can apply until06 November 2026.The minimum age is18 Years & the maximum age is 33 years as on 01 January 2027.Candidates must check the complete details for theRRB NTPC Graduate Level Recruitment 2026provided below.(Advt No : CEN 06/2026)"
+      }
+    ],
+    "is_expired": false,
+    "deadline": "2026-11-06",
+    "deadline_display": "06 November 2026",
+    "org": "RRB",
+    "vac": "3548 Posts",
+    "qualification": "Railway Recruitment Board (RRB),has releaseda Notificationon itsofficial websitefor the recruitment ofNon-Technical Popular Categories (NTPC) Graduate Level Posts.This recruitment is for3548 positions.TheRRBapplication form has started on08 October 2026,and candidates can apply until06 November 2026.The minimum age is18 Years & the maximum age is 33 years as on 01 January 2027.Candidates must check the complete details for theRRB NTPC Graduate Level Recruitment 2026provided below.(Advt No : CEN 06/2026)"
+  },
+  {
+    "id": "nta-ugc-net-december-2026-2",
+    "slug": "nta-ugc-net-december-2026-2",
+    "source_url": "https://sarkariresult.com.cm/nta-ugc-net-december-2026-2/",
+    "category_id": "admission",
+    "title": "NTA UGC NET JRF December Admission Form 2026",
+    "short_title": "NTA UGC NET JRF December Admission Form 2026",
+    "organization": "National Testing Agency (NTA)",
+    "post_date": "25 October 2026",
+    "update_date": "25 October 2026",
+    "short_info": "National Testing Agency NTA,has releaseda Notificationon itsofficial websitefor the Examination ofNTAUGC NET/JRF December Posts.Theexamwill be conducted on14 – 18 & 21 December 2026, TheNTAapplication form has started on08 October 2026,and candidates can apply until28 October 2026.Candidates must check the complete details forNTA UGC NET/JRF December Online Form 2026,which are given below.",
+    "total_vacancies": "JRF & Assistant Professor Eligibility",
+    "important_dates": {
+      "Apply Online Start Date": "08 October 2026",
+      "Apply Online Last Date": "28 October 2026",
+      "Fee Payment Last Date": "28 October 2026",
+      "Correction Date": "02 – 04 November2026",
+      "Exam Date": "14 – 19 December 2026",
+      "Revised Exam Date": "14 – 18 & 21 December 2026",
+      "Exam City Details": "23 November 2026",
+      "Admit Card": "07 December 2026",
+      "Result": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General": "₹ 1150/",
+      "OBC , EWS, NCL": "₹ 600/",
+      "SC/ ST": "₹ 325/",
+      "Late Fees": "₹ 500/"
+    },
+    "age_limit": {
+      "Maximum Age": "30 Years (JRF)",
+      "Age Rule": "NTA provides age relaxation for the UGC NET/JRF December position as per their regulations."
+    },
+    "vacancies": [
+      [
+        "Exam Name",
+        "Eligibility Criteria"
+      ],
+      [
+        "NTA UGC NET/JRF December",
+        "Candidates must have passed or appeared in a Master’s Degree examination in the relevant subject with a minimum of 55% marks from a recognized university or institution."
+      ]
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [
+      "Master's Degree (M.A / M.Sc / M.Com / MBA / MCA) with minimum 55% marks (50% for reserved categories)."
+    ],
+    "how_to_apply": [
+      "Visit the official website link provided below.",
+      "Read the official notification brochure carefully before filling the online form.",
+      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
+      "Pay the required application examination fee via online payment mode.",
+      "Review all submitted information and print the final confirmation page for future reference."
+    ],
+    "important_links": {
+      "official_website": [
+        {
+          "label": "official website of NTA",
+          "url": "https://ugcnet.nta.nic.in/"
+        },
+        {
+          "label": "NTA Official Website",
+          "url": "https://ugcnet.nta.nic.in/"
+        }
+      ],
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "url": "https://examinationservices.nic.in/ExamSys27/root/home.aspx?enc=Ei4cajBkK1gZSfgr53ImFV/yIzhTZHBze3wooSg9DjjOvzupXmjixBOc0vZyJQ9v"
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Check Corrigendum Notice",
+          "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf"
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Download Bulletin",
+          "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610081852912625.pdf",
+          "is_pdf": true
+        },
+        {
+          "label": "NTA Official Notification",
+          "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610081928217016.pdf",
+          "is_pdf": true
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "National Testing Agency NTA",
+        "text": "Click Here",
+        "url": "https://ugcnet.nta.nic.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "28 October 2026.",
+        "text": "Click Here",
+        "url": "https://ugcnet.nta.nic.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://examinationservices.nic.in/ExamSys27/root/home.aspx?enc=Ei4cajBkK1gZSfgr53ImFV/yIzhTZHBze3wooSg9DjjOvzupXmjixBOc0vZyJQ9v",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610081852912625.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610081928217016.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://ugcnet.nta.nic.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Admission Open",
+    "vacancy_details": [
+      {
+        "post_name": "NTA UGC NET JRF December Admission Form 2026",
+        "total": "JRF & Assistant Professor Eligibility",
+        "eligibility": "Master's Degree (M.A / M.Sc / M.Com / MBA / MCA) with minimum 55% marks (50% for reserved categories)."
+      }
+    ],
+    "is_expired": false,
+    "deadline": "2026-10-28",
+    "deadline_display": "28 October 2026",
+    "org": "National Testing Agency (NTA)",
+    "vac": "JRF & Assistant Professor Eligibility",
+    "qualification": "Master's Degree (M.A / M.Sc / M.Com / MBA / MCA) with minimum 55% marks (50% for reserved categories)."
   },
   {
     "id": "upsc-geo-scientist-2027",
@@ -34739,157 +35103,6 @@
     "is_expired": true,
     "deadline": "2026-08-20",
     "deadline_display": "20 August 2026"
-  },
-  {
-    "id": "mp-rojgar-panjiyan-online-form-2025",
-    "slug": "mp-rojgar-panjiyan-online-form-2025",
-    "source_url": "https://sarkariresult.com.cm/mp-rojgar-panjiyan-online-form-2025/",
-    "category_id": "admissions",
-    "title": "MP Rojgar Panjiyan Online Form 2025",
-    "short_title": "MP Rojgar Panjiyan Online Form 2025",
-    "organization": "MP Rojgar Panjiyan",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Madhya Pradesh Employment Exchange Office,has released a notification onofficial websiteunder theMP Rojgar Department,invites applicants for onlineregistration (Panjiyan)for new employment opportunities andrenewal services.This online registration process connects job seekers with potential employers in both government and private sectors.MP RojgarApplication Form has started from01 January 2017& the candidates can Fill the form till the31 December 2025. Candidates must check the complete details forMP Rojgar Panjiyan Online Form 2025.which has given below.",
-    "total_vacancies": "Admission & Counselling Intake",
-    "important_dates": {
-      "Application Start Date": "01 January 2017",
-      "Last Date": "31 December 2025",
-      "Last Date for Renewal": "31 December 2025",
-      "Job Fair Start": "January / December 2025 Jobs Fair Will Made Time to Time."
-    },
-    "application_fee": {
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "Minimum Age": "15 Years",
-      "Maximum Age": "N/A"
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "MP Rojgar Panjiyan Online Form 2025",
-        "total": "Admission & Counselling Intake",
-        "eligibility": "Passed qualifying examination (10+2 / Bachelor Degree) in relevant academic discipline."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Passed qualifying examination (10+2 / Bachelor Degree) in relevant academic discipline."
-    ],
-    "how_to_apply": [],
-    "selection_procedure": "",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://mprojgar.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Renew Old Registration",
-          "text": "Click Here",
-          "url": "https://mprojgar.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Find Registration Number",
-          "text": "Click Here",
-          "url": "https://mprojgar.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of MP Rojgar Panjiyan",
-          "text": "Click Here",
-          "url": "https://mprojgar.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "MP Rojgar Official Website",
-          "text": "Click Here",
-          "url": "https://mprojgar.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Madhya Pradesh Employment Exchange Office,",
-        "text": "Click Here",
-        "url": "https://mprojgar.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of MP Rojgar Panjiyan",
-        "text": "Click Here",
-        "url": "https://mprojgar.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://mprojgar.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Renew Old Registration",
-        "text": "Click Here",
-        "url": "https://mprojgar.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Find Registration Number",
-        "text": "Click Here",
-        "url": "https://mprojgar.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Forgot Password",
-        "text": "Click Here",
-        "url": "https://mprojgar.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "MP Rojgar Official Website",
-        "text": "Click Here",
-        "url": "https://mprojgar.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Admission Open",
-    "deadline": "2025-12-31",
-    "deadline_display": "31 December 2025",
-    "org": "MP Rojgar Panjiyan",
-    "vac": "Admission & Counselling Intake",
-    "qualification": "Passed qualifying examination (10+2 / Bachelor Degree) in relevant academic discipline."
   },
   {
     "id": "bhel-artisan-various-trade-post-2026",
@@ -68176,219 +68389,6 @@
     "is_expired": true,
     "deadline": "2022-11-18",
     "deadline_display": "18 November 2022"
-  },
-  {
-    "id": "isro-sdsc-shar-various-post-2026",
-    "slug": "isro-sdsc-shar-various-post-2026",
-    "source_url": "https://sarkariresult.com.cm/isro-sdsc-shar-various-post-2026/",
-    "category_id": "latest_jobs",
-    "title": "ISRO SDSC SHAR Various Post Recruitment 2026",
-    "short_title": "ISRO SDSC SHAR Various Post Recruitment 2026",
-    "organization": "ISRO",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
-    "short_info": "Indian Space Research Organization ISROhas releaseda notificationon itsofficial websitefor the Recruitment ofExamination of Technical Assistant, Scientific Assistant, Library Assistant ‘A’, Nurse ‘B’, Technician ‘B’, Draughtsman ‘B’, Fireman ‘A’, Light Vehicle Driver ‘A’, Heavy Vehicle Driver ‘A’ and Multi-Tasking Staff (MTS) Posts.This recruitment is for97positions.TheISRO application formhas started on19 October 2026, and candidates can apply until09 November 2026. Candidates must check the complete details forISRO SDSC SHAR Various Post Recruitment 2026Provided below.(Advt. No. SDSC SHAR/RMT/03/2026)",
-    "total_vacancies": "97 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "19 October 2026",
-      "Online Apply Last Date": "09 November 2026",
-      "Last Date For Fee Payment": "09 November 2026",
-      "Exam Date": "Notify Later",
-      "Admit Card": "Before Exam",
-      "Result": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "All Category Candidate": "Rs.500/",
-      "General, OBC, EWS": "Rs. 400/",
-      "SC, ST, PH, Women": "Full Refund"
-    },
-    "age_limit": {
-      "Minimum Age": "18 Years",
-      "Maximum Age": "35 Years (Post Code : 07 to 25, 27, 28 & 30)",
-      "Age Rule": "ISRO provides age relaxation for the Various Post position as per their regulations."
-    },
-    "vacancies": [
-      [
-        "Post Name",
-        "No. of Posts"
-      ],
-      [
-        "Technical Assistant",
-        "14"
-      ],
-      [
-        "Scientific Assistant",
-        "03"
-      ],
-      [
-        "Library Assistant ‘A’",
-        "03"
-      ],
-      [
-        "Nurse ‘B’",
-        "03"
-      ],
-      [
-        "Technician ‘B’",
-        "43"
-      ],
-      [
-        "Draughtsman ‘B’",
-        "01"
-      ],
-      [
-        "Fireman ‘A’",
-        "02"
-      ],
-      [
-        "Light Vehicle Driver ‘A’",
-        "05"
-      ],
-      [
-        "Heavy Vehicle Driver ‘A’",
-        "07"
-      ],
-      [
-        "Multi-Tasking Staff (MTS)",
-        "16"
-      ]
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Indian Space Research Organization ISROhas releaseda notificationon itsofficial websitefor the Recruitment ofExamination of Technical Assistant, Scientific Assistant, Library Assistant ‘A’, Nurse ‘B’, Technician ‘B’, Draughtsman ‘B’, Fireman ‘A’, Light Vehicle Driver ‘A’, Heavy Vehicle Driver ‘A’ and Multi-Tasking Staff (MTS) Posts.This recruitment is for97positions.TheISRO application formhas started on19 October 2026, and candidates can apply until09 November 2026. Candidates must check the complete details forISRO SDSC SHAR Various Post Recruitment 2026Provided below.(Advt. No. SDSC SHAR/RMT/03/2026)"
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
-    "important_links": {
-      "official_website": [
-        {
-          "label": "official website of ISRO",
-          "url": "https://apps.shar.gov.in/"
-        },
-        {
-          "label": "ISRO Official Website",
-          "url": "https://apps.shar.gov.in/"
-        }
-      ],
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "url": "https://apps.shar.gov.in/Recruitment/advtPost.jsp"
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "url": "https://apps.shar.gov.in/Recruitment/css/images/Advt03_2026.pdf",
-          "is_pdf": true
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Indian Space Research Organization ISRO",
-        "text": "Click Here",
-        "url": "https://apps.shar.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "09 November 2026.",
-        "text": "Click Here",
-        "url": "https://apps.shar.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://apps.shar.gov.in/Recruitment/advtPost.jsp",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://apps.shar.gov.in/Recruitment/css/images/Advt03_2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://apps.shar.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "@YouTube",
-        "text": "Click Here",
-        "url": "https://www.youtube.com/@SarkariExam07",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open",
-    "vacancy_details": [
-      {
-        "post_name": "Technical Assistant",
-        "total": "14",
-        "eligibility": "Passed Class 10 (High School / Matriculation) from Recognized Board."
-      },
-      {
-        "post_name": "Scientific Assistant",
-        "total": "03",
-        "eligibility": "Passed Class 10 (High School / Matriculation) from Recognized Board."
-      },
-      {
-        "post_name": "Library Assistant ‘A’",
-        "total": "03",
-        "eligibility": "Passed Class 10 (High School / Matriculation) from Recognized Board."
-      },
-      {
-        "post_name": "Nurse ‘B’",
-        "total": "03",
-        "eligibility": "Passed Class 10 (High School / Matriculation) from Recognized Board."
-      },
-      {
-        "post_name": "Technician ‘B’",
-        "total": "43",
-        "eligibility": "Passed Class 10 (High School / Matriculation) from Recognized Board."
-      },
-      {
-        "post_name": "Draughtsman ‘B’",
-        "total": "01",
-        "eligibility": "Passed Class 10 (High School / Matriculation) from Recognized Board."
-      },
-      {
-        "post_name": "Fireman ‘A’",
-        "total": "02",
-        "eligibility": "Passed Class 10 (High School / Matriculation) from Recognized Board."
-      },
-      {
-        "post_name": "Light Vehicle Driver ‘A’",
-        "total": "05",
-        "eligibility": "Passed Class 10 (High School / Matriculation) from Recognized Board."
-      },
-      {
-        "post_name": "Heavy Vehicle Driver ‘A’",
-        "total": "07",
-        "eligibility": "Passed Class 10 (High School / Matriculation) from Recognized Board."
-      },
-      {
-        "post_name": "Multi-Tasking Staff (MTS)",
-        "total": "16",
-        "eligibility": "Passed Class 10 (High School / Matriculation) from Recognized Board."
-      }
-    ],
-    "is_expired": false,
-    "deadline": "2026-11-09",
-    "deadline_display": "09 November 2026"
   },
   {
     "id": "supreme-court-spa-2026",

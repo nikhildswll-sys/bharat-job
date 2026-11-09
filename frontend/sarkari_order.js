@@ -1,6 +1,6 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "rrb-ntpc-graduate-level-06-2026",
+    "isro-sdsc-shar-various-post-2026",
     "rrb-ntpc-inter-level-07-2026",
     "upessc-up-tgt-2026",
     "ukpsc-lower-pcs-2026",
@@ -98,7 +98,6 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-forest-guard-wildlife-guard-2026"
   ],
   "syllabus": [
-    "rrb-ntpc-graduate-level-06-2026",
     "rrb-ntpc-inter-level-07-2026",
     "upessc-prt-assistant-teacher-2026",
     "bpsc-school-teacher-tre-4-0-2026",
@@ -115,10 +114,9 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-epfo-2026"
   ],
   "admission": [
-    "nta-aissee-2027",
-    "nta-ugc-net-december-2026-2",
-    "nta-jee-mains-session-i-2027",
     "nta-csir-ugc-net-december-2026",
+    "nta-aissee-2027",
+    "nta-jee-mains-session-i-2027",
     "nta-niftee-2027",
     "nta-swayam-2026-2",
     "bihar-bseb-deled-spot-admission-2025-27",
@@ -129,6 +127,7 @@ window.SARKARI_SLUG_ORDER = {
     "muit-noida-majmc-bajmc-bachelor-of-animation-online-form-2025",
     "central-sanskrit-university-csu-prak-shastri-online-form-2025",
     "muit-admissions-online-form-2025",
-    "rajasthan-b-ed-2025-online-form"
+    "rajasthan-b-ed-2025-online-form",
+    "mp-rojgar-panjiyan-online-form-2025"
   ]
 };
