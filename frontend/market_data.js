@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "09 Nov 2026 | 06:01 PM IST",
+    "timestamp": "09 Nov 2026 | 06:11 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -28,14 +28,14 @@ window.ROZGAR_MARKET = {
         {
             "name": "BANK NIFTY",
             "price": "59,741.25",
-            "change": "+890.60",
+            "change": "+890.65",
             "percent": "+1.51%",
             "is_up": true
         },
         {
             "name": "NIFTY IT",
             "price": "32,468.90",
-            "change": "-400.75",
+            "change": "-400.70",
             "percent": "-1.22%",
             "is_up": false
         },
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹142,940",
-            "raw_price": 142940.0,
-            "percent": "+1.16%",
+            "price": "₹143,060",
+            "raw_price": 143060.0,
+            "percent": "+1.20%",
             "is_up": true
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹130,930",
-            "raw_price": 130930.0,
-            "percent": "+1.16%",
+            "price": "₹131,040",
+            "raw_price": 131040.0,
+            "percent": "+1.20%",
             "is_up": true
         },
         {
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "+1.58%",
+            "percent": "+1.42%",
             "is_up": true
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$94.83 (₹8,907)",
-            "raw_price": 94.83,
-            "percent": "-3.55%",
+            "price": "$94.93 (₹8,917)",
+            "raw_price": 94.93,
+            "percent": "-3.45%",
             "is_up": false
         }
     ],
