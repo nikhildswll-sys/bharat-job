@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "pgcil-engineer-trainee-online-form-2026"
   ],
   "admit_cards": [
+    "supreme-court-junior-court-assistant-2026",
     "railway-rrb-alp-2026",
     "upessc-ap-sep-2026",
     "cbse-board-class-10th-12th-2027",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "isro-icrb-scientist-engineer-2026",
     "ntpc-assistant-officer-2026",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
-    "cisf-constable-fire-dv-pet-pst-exam-date",
-    "cisf-constable-driver-trade-test-dv-admit-card-2025"
+    "cisf-constable-fire-dv-pet-pst-exam-date"
   ],
   "results": [
     "upsssc-pet-2026",
