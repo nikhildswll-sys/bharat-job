@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-09T10:34:36.300892+00:00",
+  "updated_at": "2026-11-09T19:45:34.248352+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2535,6 +2535,36 @@
       "category_tags": "ops logistics entry",
       "official_apply_url": "https://www.bigbasket.com/careers",
       "added_at": "2026-11-09 10:34:24"
+    },
+    "ltimindtree-customer-support-associate-recruitment-2027.html": {
+      "slug": "ltimindtree-customer-support-associate-recruitment-2027.html",
+      "title": "LTIMindtree Customer Support Associate (Chat & Voice - Remote/Hybrid) 2026 Recruitment",
+      "company": "LTIMindtree Limited",
+      "short_title": "LTIMindtree Customer Support Associate (Chat & Voice - Remote/Hybrid)",
+      "vacancies": "2,000+ Posts",
+      "salary_range": "Rs 2.40 - 3.80 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 19,000 - 28,000 / Month + Shift Allowances + Laptop Provided",
+      "job_type": "Full Time - Remote / Work From Home Available",
+      "location": "PAN India (Mumbai / Bengaluru, India)",
+      "qualification": "10+2 (12th Pass) OR Any Bachelor's Degree",
+      "category_tags": "wfh entry bpo",
+      "official_apply_url": "https://www.ltimindtree.com/careers",
+      "added_at": "2026-11-09 19:45:30"
+    },
+    "zepto-dark-store-warehouse-associate-2026.html": {
+      "slug": "zepto-dark-store-warehouse-associate-2026.html",
+      "title": "Zepto Dark Store & Fulfillment Warehouse Associate 2026 Recruitment",
+      "company": "KiranaKart Technologies Private Limited",
+      "short_title": "Zepto Dark Store & Fulfillment Warehouse Associate",
+      "vacancies": "3,000+ Openings",
+      "salary_range": "Rs 2.10 - 3.20 Lakhs Per Annum",
+      "in_hand": "Rs 16,500 - 24,000 / Month + Attendance Bonus + Overtime Pay",
+      "job_type": "Full Time - 8 Hour Shifts (Rotating)",
+      "location": "PAN India (Mumbai, Maharashtra)",
+      "qualification": "10th Pass / 12th Pass / ITI or Any Diploma",
+      "category_tags": "entry ops logistics",
+      "official_apply_url": "https://www.zeptonow.com/careers",
+      "added_at": "2026-11-09 19:45:30"
     }
   }
 }
