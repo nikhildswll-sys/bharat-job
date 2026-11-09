@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 9
+        "count": 10
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -586,6 +586,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate, B.Ed, Diploma, 12TH, BPEd, Intermediate",
         "notification_url": "https://upessc.up.gov.in/Notice/1a99-45fb-4883-4b80-2663.pdf",
         "apply_url": "https://upessc.up.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-igims-09-11-2609-11-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "09/11/2609/11/2026",
+        "title": "IGIMS",
+        "post_name": "IGIMS Vacancy 2026 - 109 Junior Resident (Non-Academic) PostsIGIMS Junior Resident (Non-Academic) Vacancy 2026",
+        "vacancies": "Junior Resident (Non-Academic) – 109 Posts",
+        "qualification": "109 Posts",
+        "last_date": "MBBS",
+        "notification_url": "https://www.igims.org/resources/uploads/TenderManagement/179421839322.pdf",
+        "apply_url": "https://www.igims.org/resources/uploads/TenderManagement/179421839322.pdf",
         "status": "Application Open"
     },
     {
