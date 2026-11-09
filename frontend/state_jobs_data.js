@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 2
+        "count": 3
     },
     "haryana": {
         "name": "Haryana",
@@ -739,6 +739,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "ITI, 10TH",
         "notification_url": "https://rrcjaipur.in/storeWebFiles/1008_11718187.PDF",
         "apply_url": "https://rrcjaipur.in/storeWebFiles/1008_11718187.PDF",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-esic-mch-indore-09-11-2609-11-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "09/11/2609/11/2026",
+        "title": "ESIC MCH Indore",
+        "post_name": "ESIC MCH Indore Vacancy 2026 - 79 Professor, Associate Professor and More PostsESIC MCH Indore Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 79 Posts",
+        "qualification": "79 Posts",
+        "last_date": "MBBS",
+        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Walk_in_interview_for_Recruitment_of_Teaching_Faculty_and_Senior_Residents_on_contract_basis_at_ESIC_Medical_College_amp_Hospital_Indore_M_P_1793981135.pdf",
+        "apply_url": "https://www.esic.gov.in/recruitments",
         "status": "Application Open"
     },
     {
