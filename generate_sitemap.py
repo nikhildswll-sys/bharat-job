@@ -113,11 +113,14 @@ def generate_sitemap():
 
         pages_entries.append((loc, mtime, freq, prio))
 
-    # 2. Audit and collect Valid Published Job Posts
+    # 2. Audit and collect Valid Published Job Posts (QUALITY FILTER: Active 2025-2027 recruitments only)
     post_files = glob.glob(os.path.join(POSTS_DIR, "*.html"))
     valid_posts = []
     redirect_stubs_count = 0
     noindex_count = 0
+    stale_excluded_count = 0
+
+    short_year_regex = re.compile(r'(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)(2[0-9])\b', re.I)
 
     for pf in post_files:
         fname = os.path.basename(pf)
@@ -138,31 +141,49 @@ def generate_sitemap():
             continue
 
         slug = os.path.splitext(fname)[0]
-        file_dt = datetime.fromtimestamp(os.path.getmtime(pf))
-        mtime_str = file_dt.strftime('%Y-%m-%d')
 
-        if file_dt >= two_weeks_ago:
-            prio = 0.8
-            freq = 'daily'
-        elif file_dt >= two_months_ago:
-            prio = 0.7
-            freq = 'weekly'
-        else:
-            prio = 0.6
-            freq = 'monthly'
+        # Extract title to detect post recruitment year
+        m_title = re.search(r'<title[^>]*>(.*?)</title>', head, re.DOTALL)
+        title_text = m_title.group(1).strip() if m_title else ''
+        main_title = title_text.split('—')[0].split('- RozgarOne')[0].split('|')[0]
+
+        # Extract all 4-digit years and short month-year patterns
+        years_found = [int(y) for y in re.findall(r'\b(201\d|202\d)\b', main_title + ' ' + slug)]
+        for m in short_year_regex.finditer(slug + ' ' + main_title):
+            years_found.append(2000 + int(m.group(1)))
+
+        max_year = max(years_found) if years_found else None
+
+        # QUALITY FILTER: Only index active/current 2025-2027 recruitments.
+        # Older 2015-2024 expired notices stay on website for direct URLs, but are excluded from sitemaps to prevent crawl budget exhaustion.
+        if max_year is None or max_year < 2025:
+            stale_excluded_count += 1
+            continue
 
         loc = f"{BASE_URL}/posts/{slug}"
+        mtime_str = today if max_year >= 2026 else "2025-12-01"
+        prio = 0.8 if max_year >= 2026 else 0.7
+        freq = 'daily' if max_year >= 2026 else 'weekly'
+
         valid_posts.append({
             'loc': loc,
             'slug': slug,
             'lastmod': mtime_str,
             'freq': freq,
             'prio': prio,
-            'dt': file_dt
+            'year': max_year
         })
 
-    # Sort valid posts by file timestamp descending (newest first)
-    valid_posts.sort(key=lambda x: x['dt'], reverse=True)
+    # Sort valid posts by year descending (newest recruitments first)
+    valid_posts.sort(key=lambda x: (x['year'], x['slug']), reverse=True)
+
+    # Clean up any lingering old sitemap-posts-*.xml files before generating fresh chunks
+    for base in [FRONTEND_DIR, PUBLIC_DIR]:
+        for old_sp in glob.glob(os.path.join(base, "sitemap-posts-*.xml")):
+            try:
+                os.remove(old_sp)
+            except Exception:
+                pass
 
     # 3. Partition Posts into Chunks of CHUNK_SIZE
     post_chunks = []
@@ -247,6 +268,7 @@ def generate_sitemap():
     print(f"[*] Total Post Files Scanned: {len(post_files)}")
     print(f"[-] Redirect Stubs Excluded: {redirect_stubs_count}")
     print(f"[-] Noindex Pages Excluded: {noindex_count}")
+    print(f"[-] Expired/Stale Posts Excluded (Pre-2025): {stale_excluded_count}")
     print(f"[OK] Valid Published Posts Included: {len(valid_posts)}")
     print(f"[OK] Total URLs Indexed: {total_urls}")
     print(f"[OK] Sub-Sitemaps Created: {len(sub_sitemaps)} (1 pages + {len(post_chunks)} posts chunks)")
