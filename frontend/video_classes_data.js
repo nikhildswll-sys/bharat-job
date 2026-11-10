@@ -1,11 +1,11 @@
 /**
  * RozgarOne Official Video Classes, News Bulletins & Form Filling Guides Database
  * Auto-synced daily via YouTube Data API v3
- * Last Synced: 05 November 2026
+ * Last Synced: 10 November 2026
  */
 
 window.ROZGAR_VIDEO_CLASSES = {
-    "last_updated": "05 November 2026",
+    "last_updated": "10 November 2026",
     "newspaper_bulletins": [
         {
             "id": "news-1",
@@ -18,27 +18,27 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-2",
-            "title": "PIB Analysis with MCQs | 4 November 2026 Daily Current Affairs Analysis for All Exams | Atul Jain",
+            "title": "10 November 2026 | The Hindu Analysis in Hindi | Daily Current Affairs Analysis | UPSC Atul Jain",
             "channel": "Let's Crack UPSC CSE Hindi",
-            "videoId": "8XJ4mhiwIKE",
+            "videoId": "u4i9I73Y7KM",
             "duration": "55:30",
             "badge": "EDITORIAL ANALYSIS",
             "description": "Deep dive into today's major editorial columns, international relations, economic policies, and governance developments."
         },
         {
             "id": "news-3",
-            "title": "Current Affairs Today | 7 November 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
-            "channel": "Testbook",
-            "videoId": "D3jCjRu4r_4",
+            "title": "Today Current Affairs | 10 November 2026 | Daily Current Affairs in Kannada  Manisha Ma’am",
+            "channel": "VERANDA RACE  KARNATAKA - Banking, SSC & Railways",
+            "videoId": "-FvGiALgYCQ",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
         },
         {
             "id": "news-4",
-            "title": "Suprabhat | सुप्रभात | 29 October, 2026",
+            "title": "Sansad TV Vishesh: Diwali Special | त्योहार, महत्व और परंपराएं | 07 November, 2026",
             "channel": "Sansad TV",
-            "videoId": "eZP0lPzRJiM",
+            "videoId": "TPXKke7TyZ0",
             "duration": "25:40",
             "badge": "CABINET & BILLS",
             "description": "Special analytical coverage on government welfare schemes, economic reforms, and parliamentary updates."
@@ -48,13 +48,13 @@ window.ROZGAR_VIDEO_CLASSES = {
         {
             "id": "current_affairs",
             "name": "Daily Current Affairs & GK",
-            "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 05 November 2026.",
+            "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 10 November 2026.",
             "videos": [
                 {
-                    "id": "ca-ujKk7qSa_gA",
-                    "title": "5 November 2026 Daily Current Affairs | Today Current Affairs | Current Affairs in hindi | Studykar",
+                    "id": "ca-J9iB0cAwJ7k",
+                    "title": "10 November 2026 Daily Current Affairs | Today Current Affairs | Current Affairs in hindi | Studykar",
                     "channel": "Studykar",
-                    "videoId": "ujKk7qSa_gA",
+                    "videoId": "J9iB0cAwJ7k",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -65,10 +65,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-D3jCjRu4r_4",
-                    "title": "Current Affairs Today | 7 November 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
-                    "channel": "Testbook",
-                    "videoId": "D3jCjRu4r_4",
+                    "id": "ca--FvGiALgYCQ",
+                    "title": "Today Current Affairs | 10 November 2026 | Daily Current Affairs in Kannada  Manisha Ma’am",
+                    "channel": "VERANDA RACE  KARNATAKA - Banking, SSC & Railways",
+                    "videoId": "-FvGiALgYCQ",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -79,10 +79,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-wFYVLLAJGOc",
-                    "title": "Rajyapal Niyukti 2026 | Current Affairs 2026",
-                    "channel": "Yuvi Bhaiya Ka Vlog",
-                    "videoId": "wFYVLLAJGOc",
+                    "id": "ca-kcXJQjMtgl8",
+                    "title": "10 November 2026 | Daily Current Affairs | Current Affairs Today | Current News | MythicalMediaHindi",
+                    "channel": "Mythical Media Hindi",
+                    "videoId": "kcXJQjMtgl8",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -114,10 +114,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "math-DWhCnFKXZII",
-                    "title": "🔥Gagan Pratap Sir Maths Formula Pocket Book PDF | Hindi Medium | All Maths Formulas | FREE PDF#free",
-                    "channel": "𝗙𝗿𝗲𝗲 𝗣𝗱𝗳 𝗛𝗮𝗹𝗹️",
-                    "videoId": "DWhCnFKXZII",
+                    "id": "math-iucYlv_pgqQ",
+                    "title": "SSC CGL 2026 Maths PYQ PDF FREE 🔥 करोड़ों का माल फ्री में! | Gagan Pratap Sir",
+                    "channel": "Ganit Gyaan",
+                    "videoId": "iucYlv_pgqQ",
                     "duration": "35:00",
                     "views": "Top Class",
                     "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
@@ -128,10 +128,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "math-2yChznLXqJ0",
-                    "title": "Maths Formula Pocket Book PDF | English Medium | Gagan Pratap Sir | All Maths Formulas &#freepdfhall",
-                    "channel": "𝗙𝗿𝗲𝗲 𝗣𝗱𝗳 𝗛𝗮𝗹𝗹️",
-                    "videoId": "2yChznLXqJ0",
+                    "id": "math-zDJg8tq8IRs",
+                    "title": "SSC CGL 2026 Maths 🔥 TOP Best 180 Questions Advance Maths | आ गया Latest माल | Gagan Pratap Sir",
+                    "channel": "Gagan Pratap Maths",
+                    "videoId": "zDJg8tq8IRs",
                     "duration": "35:00",
                     "views": "Top Class",
                     "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
@@ -149,10 +149,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "High-scoring syllogisms, blood relations, seating arrangements, and speed tricks.",
             "videos": [
                 {
-                    "id": "reas-pWHrgnkHgE0",
-                    "title": "Lucent GK: राष्ट्रपति (President of India) | Lucent Objective GK Class | For SSC, All Exams",
-                    "channel": "Deepak Sir Team",
-                    "videoId": "pWHrgnkHgE0",
+                    "id": "reas-3U7Vvgf1qcA",
+                    "title": "Problems on Ages | आयु संबंधी प्रश्न | Railway, SSC, UP Police, NTPC, GD & All Competitive Exams",
+                    "channel": "The Mind Vision",
+                    "videoId": "3U7Vvgf1qcA",
                     "duration": "40:00",
                     "views": "Top Class",
                     "exam": "RRB NTPC, Group D, SSC CGL, Police",
@@ -212,10 +212,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "gk-1oZ0bydb290",
-                    "title": "Asian Para Games 2026 With Memory Hints & Static GK | Daily Current Affairs Burning Issues",
-                    "channel": "Parcham Classes",
-                    "videoId": "1oZ0bydb290",
+                    "id": "gk-BzkZ6B0Qihk",
+                    "title": "Static Awareness Complete Marathon For SBI/IBPS/RRB Clerk & RRB PO | Most Imp Static GK By Kapil Sir",
+                    "channel": "StudyYR with Kapil Kathpal",
+                    "videoId": "BzkZ6B0Qihk",
                     "duration": "48:00",
                     "views": "Top Class",
                     "exam": "UPSC, SSC, State PSC, Police, Railways",
@@ -226,10 +226,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "gk-4SSK-lubFys",
-                    "title": "Weekly Current Affairs 2026 | October 2026 Week 4 | Parcham Classes Current Affairs",
+                    "id": "gk-ezwa-gvG4MA",
+                    "title": "Monthly Current Affairs October 2026 | One Shot Revision | National Schems, Bills & Projects",
                     "channel": "Parcham Classes",
-                    "videoId": "4SSK-lubFys",
+                    "videoId": "ezwa-gvG4MA",
                     "duration": "48:00",
                     "views": "Top Class",
                     "exam": "UPSC, SSC, State PSC, Police, Railways",
@@ -261,10 +261,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "eng-nx_o5NYu8Ek",
-                    "title": "A True Introduction For Neetu Ma'am😱💝 || #introduction #english #neetumaam #ashortaday #viral",
-                    "channel": "Team Neetu Ma'am",
-                    "videoId": "nx_o5NYu8Ek",
+                    "id": "eng-CCM_Q876IxI",
+                    "title": "SSC CHSL 2026 English | Top 100 Concepts & PYQs |Class-02| Neetu Singh Maam",
+                    "channel": "KD LIVE",
+                    "videoId": "CCM_Q876IxI",
                     "duration": "45:00",
                     "views": "Top Class",
                     "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
@@ -275,10 +275,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "eng-u_4aib3k-UI",
-                    "title": "Eduquity decoded Book by neetu singh Mam Best book of english",
-                    "channel": "SSC Best Teacher",
-                    "videoId": "u_4aib3k-UI",
+                    "id": "eng-mXqcGyY1y7o",
+                    "title": "Prestigious Job Sarkari Naukari Hi😱🔥 || #prestigious #sarkarinaukari #neetumam #ashortaday #viral",
+                    "channel": "Team Neetu Ma'am",
+                    "videoId": "mXqcGyY1y7o",
                     "duration": "45:00",
                     "views": "Top Class",
                     "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
@@ -362,10 +362,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "comp-edFzb1IMelA",
-                    "title": "RRB NTPC GRAD & UG | PYQ SERIES | GEOGRAPHY | LEC : 1 | PARMAR SIR",
-                    "channel": "PARMAR RAILWAY",
-                    "videoId": "edFzb1IMelA",
+                    "id": "comp-2Ugt8QdH3OM",
+                    "title": "MATH RRB NTPC {UG} CBT-1 2026 || 9TH MAY 2ND SHIFT 2026 ||",
+                    "channel": "SSC EaZy",
+                    "videoId": "2Ugt8QdH3OM",
                     "duration": "35:00",
                     "views": "Top Class",
                     "exam": "SSC CGL Tier-2, Delhi Police, RRB",
@@ -376,10 +376,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "comp-lkC02qm0_lo",
-                    "title": "RRB NTPC | GK PYQ SERIES | अब GEOGRAPHY की बारी",
-                    "channel": "PARMAR RAILWAY",
-                    "videoId": "lkC02qm0_lo",
+                    "id": "comp-doS3QTkggL8",
+                    "title": "MATH RRB NTPC {GRADUATE} CBT-1 2026 || 27 MARCH 1ST SHIFT 2026 ||@Testbook @parmarssc",
+                    "channel": "SSC EaZy",
+                    "videoId": "doS3QTkggL8",
                     "duration": "35:00",
                     "views": "Top Class",
                     "exam": "SSC CGL Tier-2, Delhi Police, RRB",
@@ -397,10 +397,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
             "videos": [
                 {
-                    "id": "phys-IAVLukLClW0",
-                    "title": "ARMY 1600 Meter Trial Running 4:30 Second में Complete कैसे करे ?",
-                    "channel": "Berhampur Physical Academy",
-                    "videoId": "IAVLukLClW0",
+                    "id": "phys-DDKnAmpX1YE",
+                    "title": "1600 meter running kI jabaradast technique……watch full video",
+                    "channel": "Commando career Academy",
+                    "videoId": "DDKnAmpX1YE",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
@@ -411,10 +411,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "phys-dLgPqe8ArLk",
-                    "title": "Hp police constable bharti bilaspur | 1500 mtr running day 2",
-                    "channel": "Himachal Se Munda",
-                    "videoId": "dLgPqe8ArLk",
+                    "id": "phys-gmZgu_Z58Hc",
+                    "title": "Punjab Police training l Punjab Police bharti l Punjab Police new update today @Mrchahal96",
+                    "channel": "Mr Chahal 96",
+                    "videoId": "gmZgu_Z58Hc",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
@@ -425,10 +425,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "phys-c5-VLhS_T-g",
-                    "title": "Hp police constable bharti bilaspur | 1500 mtr running day 2",
-                    "channel": "Himachal Se Munda",
-                    "videoId": "c5-VLhS_T-g",
+                    "id": "phys-cJP3vrinQuo",
+                    "title": "WBP Constable New Rules 2026: দৌড় ও ইন্টারভিউতে বিরাট বদল! লং জাম্প বাধ্যতামূলক? | WBP New Vacancy",
+                    "channel": "Jia tv",
+                    "videoId": "cJP3vrinQuo",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",

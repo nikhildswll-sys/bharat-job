@@ -424,7 +424,7 @@ window.ROZGAR_FORM_GUIDES = window.ROZGAR_VIDEO_CLASSES.form_guides;
         if os.path.exists(hp):
             with open(hp, 'r', encoding='utf-8') as f:
                 hc = f.read()
-            new_hc = re.sub(r'video_classes_data\.js(?:\?v=[^"'\s>]+)?', f'video_classes_data.js?v={v_ts}', hc)
+            new_hc = re.sub(r'video_classes_data\.js(?:\?v=[^"\'\s>]+)?', f'video_classes_data.js?v={v_ts}', hc)
             if new_hc != hc:
                 with open(hp, 'w', encoding='utf-8') as f:
                     f.write(new_hc)
