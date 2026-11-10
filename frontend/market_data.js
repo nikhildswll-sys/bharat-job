@@ -4,11 +4,11 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "10 Nov 2026 | 09:11 AM IST",
+    "timestamp": "10 Nov 2026 | 09:21 AM IST",
     "market_status": {
-        "status": "CLOSED",
-        "badge_color": "slate",
-        "message": "Market Closed (Showing Closing Rates • Opens next session at 9:15 AM IST)"
+        "status": "OPEN",
+        "badge_color": "emerald",
+        "message": "Market is currently Open (Trading Active)"
     },
     "indices": [
         {
@@ -21,8 +21,8 @@ window.ROZGAR_MARKET = {
         {
             "name": "NIFTY 50",
             "price": "25,044.65",
-            "change": "+14.35",
-            "percent": "+0.06%",
+            "change": "+58.25",
+            "percent": "+0.23%",
             "is_up": true
         },
         {
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹142,890",
-            "raw_price": 142890.0,
-            "percent": "+0.26%",
+            "price": "₹142,700",
+            "raw_price": 142700.0,
+            "percent": "+0.19%",
             "is_up": true
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹130,890",
-            "raw_price": 130890.0,
-            "percent": "+0.26%",
+            "price": "₹130,710",
+            "raw_price": 130710.0,
+            "percent": "+0.19%",
             "is_up": true
         },
         {
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "+0.80%",
+            "percent": "+0.56%",
             "is_up": true
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$91.73 (₹8,615)",
-            "raw_price": 91.73,
-            "percent": "-0.91%",
+            "price": "$91.55 (₹8,598)",
+            "raw_price": 91.55,
+            "percent": "-1.10%",
             "is_up": false
         }
     ],
