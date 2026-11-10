@@ -45,7 +45,7 @@
     "slug": "capgemini",
     "name": "Capgemini",
     "logo": "logo-capgemini.svg",
-    "count": 6
+    "count": 7
   },
   {
     "slug": "zepto",
@@ -159,7 +159,7 @@
     "slug": "indusind-bank",
     "name": "IndusInd Bank",
     "logo": "logo-indusind.svg",
-    "count": 3
+    "count": 4
   },
   {
     "slug": "idfc-first-bank",

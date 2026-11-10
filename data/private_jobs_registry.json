@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-10T19:04:40.991546+00:00",
+  "updated_at": "2026-11-10T22:47:24.818031+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2745,6 +2745,36 @@
       "category_tags": "tech it entry",
       "official_apply_url": "https://careers.paytm.com",
       "added_at": "2026-11-10 19:04:35"
+    },
+    "indusind-bank-logistics-hub-supervisor-recruitment-2027.html": {
+      "slug": "indusind-bank-logistics-hub-supervisor-recruitment-2027.html",
+      "title": "IndusInd Bank Logistics Hub & Field Operations Supervisor 2026 Recruitment",
+      "company": "IndusInd Bank Limited",
+      "short_title": "IndusInd Bank Logistics Hub & Field Operations Supervisor",
+      "vacancies": "500+ Posts",
+      "salary_range": "Rs 2.80 - 4.00 Lakhs Per Annum",
+      "in_hand": "Rs 22,000 - 30,000 / Month + Fuel Reimbursement",
+      "job_type": "Full Time - Hub Operations",
+      "location": "PAN India (Mumbai / Pune, Maharashtra)",
+      "qualification": "Any Graduate or Diploma in Supply Chain / Logistics / Management",
+      "category_tags": "ops logistics entry",
+      "official_apply_url": "https://www.indusind.com/in/en/personal/careers.html",
+      "added_at": "2026-11-10 22:47:14"
+    },
+    "capgemini-data-analyst-trainee-2026.html": {
+      "slug": "capgemini-data-analyst-trainee-2026.html",
+      "title": "Capgemini Data Analyst Trainee 2026 Recruitment",
+      "company": "Capgemini Technology Services India Limited",
+      "short_title": "Capgemini Data Analyst Trainee",
+      "vacancies": "600+ Posts",
+      "salary_range": "Rs 3.50 - 5.00 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 26,000 - 35,000 / Month",
+      "job_type": "Full Time - Corporate Role",
+      "location": "PAN India (Pune / Bengaluru / Hyderabad / Mumbai)",
+      "qualification": "Any Graduate / B.Sc / BCA / B.Tech / B.Com / Statistics / Mathematics",
+      "category_tags": "tech it entry",
+      "official_apply_url": "https://www.capgemini.com/in-en/careers",
+      "added_at": "2026-11-10 22:47:14"
     }
   }
 }
