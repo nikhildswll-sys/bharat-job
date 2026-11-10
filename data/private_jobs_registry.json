@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-09T19:45:34.248352+00:00",
+  "updated_at": "2026-11-10T02:27:04.928306+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2565,6 +2565,36 @@
       "category_tags": "entry ops logistics",
       "official_apply_url": "https://www.zeptonow.com/careers",
       "added_at": "2026-11-09 19:45:30"
+    },
+    "lt-customer-support-associate-2026.html": {
+      "slug": "lt-customer-support-associate-2026.html",
+      "title": "Larsen & Toubro (L&T) Customer Support Associate (Chat & Voice - Remote/Hybrid) 2026 Recruitment",
+      "company": "Larsen & Toubro Limited",
+      "short_title": "Larsen & Toubro (L&T) Customer Support Associate (Chat & Voice - Remote/Hybrid)",
+      "vacancies": "2,000+ Posts",
+      "salary_range": "Rs 2.40 - 3.80 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 19,000 - 28,000 / Month + Shift Allowances + Laptop Provided",
+      "job_type": "Full Time - Remote / Work From Home Available",
+      "location": "PAN India (Mumbai, Maharashtra)",
+      "qualification": "10+2 (12th Pass) OR Any Bachelor's Degree",
+      "category_tags": "wfh entry bpo",
+      "official_apply_url": "https://www.larsentoubro.com/corporate/careers/",
+      "added_at": "2026-11-10 02:26:53"
+    },
+    "bharatpe-logistics-hub-supervisor-recruitment-2027.html": {
+      "slug": "bharatpe-logistics-hub-supervisor-recruitment-2027.html",
+      "title": "BharatPe Logistics Hub & Field Operations Supervisor 2026 Recruitment",
+      "company": "Resilient Innovations Pvt Ltd (BharatPe)",
+      "short_title": "BharatPe Logistics Hub & Field Operations Supervisor",
+      "vacancies": "500+ Posts",
+      "salary_range": "Rs 2.80 - 4.00 Lakhs Per Annum",
+      "in_hand": "Rs 22,000 - 30,000 / Month + Fuel Reimbursement",
+      "job_type": "Full Time - Hub Operations",
+      "location": "PAN India (New Delhi / Gurugram)",
+      "qualification": "Any Graduate or Diploma in Supply Chain / Logistics / Management",
+      "category_tags": "ops logistics entry",
+      "official_apply_url": "https://bharatpe.com/careers",
+      "added_at": "2026-11-10 02:26:53"
     }
   }
 }
