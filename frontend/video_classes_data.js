@@ -198,10 +198,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Indian Constitution, historical events, geography maps, and static general awareness.",
             "videos": [
                 {
-                    "id": "gk-yzLh11PW8j8",
-                    "title": "संविधान के सभी संशोधन एक ही Class में ! | Polity by Khan Sir | KGS Railway Exams",
-                    "channel": "KGS Railway Exams",
-                    "videoId": "yzLh11PW8j8",
+                    "id": "gk-UU4_dtXFGic",
+                    "title": "संसद by Khan Sir | लोकसभा राज्यसभा राष्ट्रपति एक क्लास में पूरा Details by Khan Sir for All SSC Exam",
+                    "channel": "KGS SSC Exams",
+                    "videoId": "UU4_dtXFGic",
                     "duration": "48:00",
                     "views": "Top Class",
                     "exam": "UPSC, SSC, State PSC, Police, Railways",
@@ -348,20 +348,6 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Tier-2 qualifying computer marathons, MS Office shortcuts, hardware, and networking basics.",
             "videos": [
                 {
-                    "id": "comp-GKVLzuRNcds",
-                    "title": "Computer Awareness Marathon | IBPS RRB PO/Clerk 2024 Computer Marathon | RRB Computer Marathon | GBO",
-                    "channel": "Arora Educator",
-                    "videoId": "GKVLzuRNcds",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
-                    "tags": [
-                        "MS Office",
-                        "Networking",
-                        "Computer Theory"
-                    ]
-                },
-                {
                     "id": "comp-2Ugt8QdH3OM",
                     "title": "MATH RRB NTPC {UG} CBT-1 2026 || 9TH MAY 2ND SHIFT 2026 ||",
                     "channel": "SSC EaZy",
@@ -396,20 +382,6 @@ window.ROZGAR_VIDEO_CLASSES = {
             "name": "Physical Efficiency (PET) & Medical Guide",
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
             "videos": [
-                {
-                    "id": "phys-IAVLukLClW0",
-                    "title": "ARMY 1600 Meter Trial Running 4:30 Second में Complete कैसे करे ?",
-                    "channel": "Berhampur Physical Academy",
-                    "videoId": "IAVLukLClW0",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                },
                 {
                     "id": "phys-gmZgu_Z58Hc",
                     "title": "Punjab Police training l Punjab Police bharti l Punjab Police new update today @Mrchahal96",

@@ -1201,13 +1201,13 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-aiims-bathinda-09-11-2609-11-2026",
+        "id": "punjab-aiims-bathinda-10-11-2610-11-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
         "state_badge": "Punjab",
         "state_color": "yellow",
         "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "09/11/2609/11/2026",
+        "post_date": "10/11/2610/11/2026",
         "title": "AIIMS Bathinda",
         "post_name": "AIIMS Bathinda Vacancy 2026 - 55 Professor, Assistant Professor and More PostsAIIMS Bathinda Vacancy 2026",
         "vacancies": "Professor, Assistant Professor and More – 55 Posts",
