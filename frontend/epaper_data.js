@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4481914106541554513",
+      "id": "art-top-9120771792978242602",
       "category": "Jobs & Recruitment Desk",
       "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5524176651236856134",
+      "id": "art-top-7448952939467525143",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 4 minutes ago",
+        "Reported: 9 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7423386172000104517",
+      "id": "art-top-6770673069343945181",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 14 minutes ago",
+        "Reported: 19 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4353382796351280190",
+      "id": "art-top-7757736031469693281",
       "category": "Jobs & Recruitment Desk",
       "title": "JK Bank Recruitment 2026, Apply Online for 1,397 PO and Banking Associate Vacancies",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6065541438502260932",
+      "id": "art-top-6541396677720860003",
       "category": "Jobs & Recruitment Desk",
       "title": "IBPS RRB PO Admit Card 2026 out at ibps.in, Check Prelims Call Letter and Hall Ticket",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBPS RRB PO Admit Card 2026 out at ibps.in, Check Prelims Call Letter and Hall Ticket. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8128183899544187447",
+      "id": "art-top-433606937894540089",
       "category": "Jobs & Recruitment Desk",
       "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 34 minutes ago",
+        "Reported: 39 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-737311612645366897",
+      "id": "art-top-1353814199592322266",
       "category": "Jobs & Recruitment Desk",
       "title": "Armed Forces Medical Services Recruitment 2026: 120 Medical Officer Posts Announced, Apply By November 18",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-802097457869759554",
+      "id": "art-edt-410415746178106520",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card For 2026 Released; Exam To Be Held On November 17",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8757763922544867153",
+      "id": "art-edt-7130536626268858961",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB Probationary Officer Admit Card 2026 Out: Know How To Access, Important Exam Instructions",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4976630737804417912",
+      "id": "art-edt-4513635138030196847",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card 2026 OUT at nationalinsurance.nic.co.in, check exam date and download steps",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2037971853086123146",
+      "id": "art-edt-3662713846039739152",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card 2026 released at nationalinsurance.nic.co.in, download link here | Competitive Exams",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3631434978707733980",
+      "id": "art-edt-4382506094063991317",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Admit Card 2026 Out @nationalinsurance.nic.co.in: Here's direct link to download prelims Hall Ticket",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5481602778805685918",
+      "id": "art-edt-357226928102577009",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Admit Card 2026 Out at nationalinsurance.nic.co.in, candidates can download administrative officer admit card using registration details",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8778611843623478314",
+      "id": "art-eco-1969170968759508081",
       "category": "Economy & Industry Hiring",
       "title": "Qantas to cut 850 Australian jobs and outsource work to India under AI-driven overhaul",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3518358365468827636",
+      "id": "art-eco-3502555857024211488",
       "category": "Economy & Industry Hiring",
       "title": "Australian airline Qantas to axe 850 jobs at HQ, shift work to India",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Australian airline Qantas to axe 850 jobs at HQ, shift work to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 45 minutes ago"
+        "Timeline: 50 minutes ago"
       ]
     },
     {
-      "id": "art-eco-2773775082658730934",
+      "id": "art-eco-3206598182137010527",
       "category": "Economy & Industry Hiring",
       "title": "Corporate India turns to non-permanent hiring as business uncertainty deepens",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-298670733216259927",
+      "id": "art-eco-5246908403051283566",
       "category": "Economy & Industry Hiring",
       "title": "Qantas Airways To Cut 850 Jobs In Australia, Outsource Some Roles To India",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2884388117021464288",
+      "id": "art-eco-8373261931948532326",
       "category": "Economy & Industry Hiring",
       "title": "Qantas Airways to cut 850 Australian jobs, outsource work to India",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2293666215468469026",
+      "id": "art-eco-3582537648279605495",
       "category": "Economy & Industry Hiring",
       "title": "Qantas Moves 850 Corporate Jobs to Accenture, Mostly in India",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4629718357374726192",
+      "id": "art-gov-7800152681061172793",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7802288451453122466",
+      "id": "art-gov-1047324923289683833",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -505,7 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6718831929388792607",
+      "id": "art-gov-8655041644364990323",
+      "category": "Governance & Schemes Desk",
+      "title": "Central Bank of India Counselor Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Central Bank of India Counselor Recruitment 2026 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8967364888154562465",
       "category": "Governance & Schemes Desk",
       "title": "ESIC Bengaluru Recruitment 2026 – Walkin for 14 Senior Resident, Specialist and More Posts",
       "tag": "CONFIRMED",
@@ -513,23 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ESIC Bengaluru Recruitment 2026 – Walkin for 14 Senior Resident, Specialist and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 4 hours ago"
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-5457828825173792899",
-      "category": "Governance & Schemes Desk",
-      "title": "IIEST Shibpur Senior Assistant Recruitment 2026 – Apply Online for 7 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIEST Shibpur Senior Assistant Recruitment 2026 – Apply Online for 7 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3008797147625008573",
+      "id": "art-gov-2656860009293647350",
       "category": "Governance & Schemes Desk",
       "title": "MPSC Group C 2026: 16,717 Posts, Prelims on January 24",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-798171197984271693",
+      "id": "art-gov-6979884986165246510",
       "category": "Governance & Schemes Desk",
-      "title": "MPSC Civil Judge Exam: 2026 Law Graduates Not Eligible, Bombay High Court Rules; Applications Close Today",
+      "title": "IIEST Shibpur Senior Assistant Recruitment 2026 – Apply Online for 7 Posts",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "MPSC Civil Judge Exam: 2026 Law Graduates Not Eligible, Bombay High Court Rules; Applications Close Today. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIEST Shibpur Senior Assistant Recruitment 2026 – Apply Online for 7 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: Yesterday"
+        "Source: FreeJobAlert.Com",
+        "Update: 15 hours ago"
       ]
     }
   ]
