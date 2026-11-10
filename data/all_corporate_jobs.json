@@ -7409,5 +7409,101 @@
       "Government Photo Identity Proof (Aadhaar Card / PAN Card / Voter ID)",
       "Recent Passport Size Color Photograph"
     ]
+  },
+  "act-fibernet-customer-support-associate-2026.html": {
+    "slug": "act-fibernet-customer-support-associate-2026.html",
+    "title": "ACT Fibernet Customer Support Associate (Chat & Voice - Remote/Hybrid) 2026 Recruitment",
+    "short_title": "ACT Fibernet Customer Support Associate (Chat & Voice - Remote/Hybrid)",
+    "company": "Atria Convergence Technologies Limited",
+    "vacancies": "2,000+ Posts",
+    "salary_range": "Rs 2.40 - 3.80 Lakhs Per Annum (CTC)",
+    "in_hand": "Rs 19,000 - 28,000 / Month + Shift Allowances + Laptop Provided",
+    "job_type": "Full Time - Remote / Work From Home Available",
+    "location": "PAN India (Bengaluru, Karnataka)",
+    "qualification": "10+2 (12th Pass) OR Any Bachelor's Degree",
+    "min_age": 18,
+    "max_age": 30,
+    "age_rules": "Candidate must be minimum 18 years and maximum 30 years as of November 2026. Age relaxation applicable for reserved categories as per corporate guidelines.",
+    "application_fee": "Rs 0 (NIL) - 100% Free Application. No exam fee, training charge, or security deposit required.",
+    "start_date": "10 November 2026",
+    "last_date": "31 January 2027",
+    "kya_kaam_hoga": [
+      "Answering inbound customer inquiries regarding order status, delivery, payments, and refunds.",
+      "Providing prompt, empathetic resolutions via enterprise chat, email ticketing, and inbound voice.",
+      "Logging customer interaction details accurately into CRM software.",
+      "Maintaining first-contact resolution (FCR) and high customer satisfaction scores."
+    ],
+    "selection_process": [
+      "Online English Comprehension & Typing Speed Test (Min 30 WPM)",
+      "Automated Voice Clarity & Listening Test",
+      "Operations Manager & HR Interview Round"
+    ],
+    "how_to_apply": [
+      "Visit the official ACT Fibernet career portal (https://www.actcorp.in/careers).",
+      "Search for 'Customer Support Associate (Chat & Voice - Remote/Hybrid)' under the current open careers section.",
+      "Click on 'Apply Online' and register your candidate profile with mobile & email.",
+      "Enter your personal, educational, and communication credentials accurately.",
+      "Upload your updated Resume / CV (PDF format) and submit application for ₹0 Free.",
+      "Save the Application Acknowledgment / Reference Number for future tracking."
+    ],
+    "official_apply_url": "https://www.actcorp.in/careers",
+    "official_website": "https://www.actcorp.in/careers",
+    "logo_file": "logo-act.svg",
+    "category_tags": "wfh entry bpo",
+    "documents_required": [
+      "Updated Resume / CV (PDF format, under 2 MB)",
+      "Class 10th and 12th Passing Certificates & Marksheets",
+      "Graduation / Diploma Degree or Final Marksheet (if applicable)",
+      "Government Photo Identity Proof (Aadhaar Card / PAN Card / Voter ID)",
+      "Recent Passport Size Color Photograph"
+    ]
+  },
+  "bharatpe-qa-software-tester-2026.html": {
+    "slug": "bharatpe-qa-software-tester-2026.html",
+    "title": "BharatPe Quality Assurance (QA) & Software Tester 2026 Recruitment",
+    "short_title": "BharatPe Quality Assurance (QA) & Software Tester",
+    "company": "Resilient Innovations Pvt Ltd (BharatPe)",
+    "vacancies": "750+ Posts",
+    "salary_range": "Rs 3.20 - 4.50 Lakhs Per Annum (CTC)",
+    "in_hand": "Rs 24,000 - 32,000 / Month",
+    "job_type": "Full Time - Permanent",
+    "location": "PAN India (New Delhi / Gurugram)",
+    "qualification": "B.E. / B.Tech / BCA / B.Sc (CS/IT) or Any Graduate with Software Testing Certification",
+    "min_age": 18,
+    "max_age": 30,
+    "age_rules": "Candidate must be minimum 18 years and maximum 30 years as of November 2026. Age relaxation applicable for reserved categories as per corporate guidelines.",
+    "application_fee": "Rs 0 (NIL) - 100% Free Application. No exam fee, training charge, or security deposit required.",
+    "start_date": "10 November 2026",
+    "last_date": "05 December 2026",
+    "kya_kaam_hoga": [
+      "Creating detailed test scenarios, test cases, and bug reports from functional specifications.",
+      "Executing manual functional, regression, smoke, and API testing via Postman.",
+      "Logging and tracking software defects using JIRA and Azure DevOps.",
+      "Collaborating with software developers to verify bug fixes before production release."
+    ],
+    "selection_process": [
+      "Online Aptitude & Testing Fundamentals Assessment",
+      "Practical Test Case Writing & Bug Hunting Round",
+      "HR Interview & Onboarding"
+    ],
+    "how_to_apply": [
+      "Visit the official BharatPe career portal (https://bharatpe.com/careers).",
+      "Search for 'Quality Assurance (QA) & Software Tester' under the current open careers section.",
+      "Click on 'Apply Online' and register your candidate profile with mobile & email.",
+      "Enter your personal, educational, and communication credentials accurately.",
+      "Upload your updated Resume / CV (PDF format) and submit application for ₹0 Free.",
+      "Save the Application Acknowledgment / Reference Number for future tracking."
+    ],
+    "official_apply_url": "https://bharatpe.com/careers",
+    "official_website": "https://bharatpe.com/careers",
+    "logo_file": "logo-bharatpe.svg",
+    "category_tags": "tech it entry",
+    "documents_required": [
+      "Updated Resume / CV (PDF format, under 2 MB)",
+      "Class 10th and 12th Passing Certificates & Marksheets",
+      "Graduation / Diploma Degree or Final Marksheet (if applicable)",
+      "Government Photo Identity Proof (Aadhaar Card / PAN Card / Voter ID)",
+      "Recent Passport Size Color Photograph"
+    ]
   }
 }
