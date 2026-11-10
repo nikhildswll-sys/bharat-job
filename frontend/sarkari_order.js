@@ -49,9 +49,9 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-epfo-result-2025",
     "jhtet-online-form-2026",
     "nvs-class-6-2026",
-    "rrb-je-2026",
     "isro-icrb-scientist-engineer-2026",
-    "ntpc-assistant-officer-2026"
+    "ntpc-assistant-officer-2026",
+    "cisf-constable-tradesmen-trade-test-dv-admit-card-2025"
   ],
   "results": [
     "upsssc-pet-2026",
@@ -81,6 +81,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-lt-grade-assistant-teacher-2026"
   ],
   "answer_keys": [
+    "rrb-je-2026",
     "upsssc-pet-2026",
     "rajasthan-set-2026",
     "up-special-tet-2026",
@@ -94,14 +95,13 @@ window.SARKARI_SLUG_ORDER = {
     "mpesb-group-2-sub-group-4-patwari-2026",
     "utet-2026",
     "nbems-various-post-2026",
-    "upsssc-fsl-2026",
-    "upsssc-forest-guard-wildlife-guard-2026"
+    "upsssc-fsl-2026"
   ],
   "syllabus": [
+    "rrb-je-2026",
     "rrb-ntpc-inter-level-07-2026",
     "upessc-prt-assistant-teacher-2026",
     "bpsc-school-teacher-tre-4-0-2026",
-    "rrb-je-2026",
     "isro-icrb-scientist-engineer-2026",
     "bihar-stet-2026",
     "aai-junior-executive-manager-2026",
