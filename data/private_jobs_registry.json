@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-10T03:40:20.595042+00:00",
+  "updated_at": "2026-11-10T10:14:00.481230+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2625,6 +2625,36 @@
       "category_tags": "wfh entry bpo",
       "official_apply_url": "https://www.zomato.com/careers",
       "added_at": "2026-11-10 03:40:16"
+    },
+    "sutherland-dark-store-warehouse-associate-recruitment-2027.html": {
+      "slug": "sutherland-dark-store-warehouse-associate-recruitment-2027.html",
+      "title": "Sutherland Dark Store & Fulfillment Warehouse Associate 2026 Recruitment",
+      "company": "Sutherland Global Services India Private Limited",
+      "short_title": "Sutherland Dark Store & Fulfillment Warehouse Associate",
+      "vacancies": "3,000+ Openings",
+      "salary_range": "Rs 2.10 - 3.20 Lakhs Per Annum",
+      "in_hand": "Rs 16,500 - 24,000 / Month + Attendance Bonus + Overtime Pay",
+      "job_type": "Full Time - 8 Hour Shifts (Rotating)",
+      "location": "PAN India (Chennai / Hyderabad / Kochi / Mumbai)",
+      "qualification": "10th Pass / 12th Pass / ITI or Any Diploma",
+      "category_tags": "entry ops logistics",
+      "official_apply_url": "https://www.sutherlandglobal.com/careers",
+      "added_at": "2026-11-10 10:13:48"
+    },
+    "ltimindtree-dark-store-warehouse-associate-2026.html": {
+      "slug": "ltimindtree-dark-store-warehouse-associate-2026.html",
+      "title": "LTIMindtree Dark Store & Fulfillment Warehouse Associate 2026 Recruitment",
+      "company": "LTIMindtree Limited",
+      "short_title": "LTIMindtree Dark Store & Fulfillment Warehouse Associate",
+      "vacancies": "3,000+ Openings",
+      "salary_range": "Rs 2.10 - 3.20 Lakhs Per Annum",
+      "in_hand": "Rs 16,500 - 24,000 / Month + Attendance Bonus + Overtime Pay",
+      "job_type": "Full Time - 8 Hour Shifts (Rotating)",
+      "location": "PAN India (Mumbai / Bengaluru, India)",
+      "qualification": "10th Pass / 12th Pass / ITI or Any Diploma",
+      "category_tags": "entry ops logistics",
+      "official_apply_url": "https://www.ltimindtree.com/careers",
+      "added_at": "2026-11-10 10:13:48"
     }
   }
 }
