@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-jmi-11-11-2611-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "11/11/2611/11/2026",
+        "title": "JMI",
+        "post_name": "JMI Vacancy 2026 - 85 UDC, Urdu Typist and More PostsJMI Vacancy 2026",
+        "vacancies": "UDC, Urdu Typist and More – 85 Posts",
+        "qualification": "85 Posts",
+        "last_date": "10TH, 12TH, ITI, Diploma, Graduate, B.Tech/B.E, Post Graduate, B.Sc, M.Sc, MBA/PGDM, PG Diploma",
+        "notification_url": "https://jmi.ac.in/upload/advertisement/Advt_nt-No-012026-27_2026nov10.pdf",
+        "apply_url": "https://www.jmi.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-dsssb-10-11-2610-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -93,23 +110,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma, ITI, 10TH",
         "notification_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_06_2026_j_e_electrical_mts_1.pdf",
         "apply_url": "https://dsssbonline.nic.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-lnh-09-11-2609-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "09/11/2609/11/2026",
-        "title": "LNH",
-        "post_name": "LNH Vacancy 2026 - 40 Senior Resident PostsLNH Senior Resident Vacancy 2026",
-        "vacancies": "Senior Resident – 40 Posts",
-        "qualification": "40 Posts",
-        "last_date": "M.Phil/Ph.D, Post Graduate, MS/MD, DNB",
-        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wlnh_7.pdf",
-        "apply_url": "https://health.delhi.gov.in/",
         "status": "Application Open"
     },
     {
