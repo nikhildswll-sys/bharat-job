@@ -57,7 +57,7 @@
     "slug": "zomato",
     "name": "Zomato",
     "logo": "logo-zomato.svg",
-    "count": 6
+    "count": 7
   },
   {
     "slug": "blinkit",
@@ -339,7 +339,7 @@
     "slug": "mphasis",
     "name": "Mphasis",
     "logo": "logo-mphasis.svg",
-    "count": 2
+    "count": 3
   },
   {
     "slug": "persistent",

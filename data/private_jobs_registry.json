@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-10T02:27:04.928306+00:00",
+  "updated_at": "2026-11-10T03:40:20.595042+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2595,6 +2595,36 @@
       "category_tags": "ops logistics entry",
       "official_apply_url": "https://bharatpe.com/careers",
       "added_at": "2026-11-10 02:26:53"
+    },
+    "mphasis-qa-software-tester-2026.html": {
+      "slug": "mphasis-qa-software-tester-2026.html",
+      "title": "Mphasis Quality Assurance (QA) & Software Tester 2026 Recruitment",
+      "company": "Mphasis Limited",
+      "short_title": "Mphasis Quality Assurance (QA) & Software Tester",
+      "vacancies": "750+ Posts",
+      "salary_range": "Rs 3.20 - 4.50 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 24,000 - 32,000 / Month",
+      "job_type": "Full Time - Permanent",
+      "location": "PAN India (Bengaluru, Karnataka)",
+      "qualification": "B.E. / B.Tech / BCA / B.Sc (CS/IT) or Any Graduate with Software Testing Certification",
+      "category_tags": "tech it entry",
+      "official_apply_url": "https://careers.mphasis.com/",
+      "added_at": "2026-11-10 03:40:16"
+    },
+    "zomato-customer-support-associate-2026.html": {
+      "slug": "zomato-customer-support-associate-2026.html",
+      "title": "Zomato Customer Support Associate (Chat & Voice - Remote/Hybrid) 2026 Recruitment",
+      "company": "Zomato Limited",
+      "short_title": "Zomato Customer Support Associate (Chat & Voice - Remote/Hybrid)",
+      "vacancies": "2,000+ Posts",
+      "salary_range": "Rs 2.40 - 3.80 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 19,000 - 28,000 / Month + Shift Allowances + Laptop Provided",
+      "job_type": "Full Time - Remote / Work From Home Available",
+      "location": "PAN India (Gurugram, Haryana)",
+      "qualification": "10+2 (12th Pass) OR Any Bachelor's Degree",
+      "category_tags": "wfh entry bpo",
+      "official_apply_url": "https://www.zomato.com/careers",
+      "added_at": "2026-11-10 03:40:16"
     }
   }
 }
