@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2716023683361545866",
+      "id": "art-top-6111036569163740771",
       "category": "Jobs & Recruitment Desk",
       "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8235357938754643575",
+      "id": "art-top-6086418851985890299",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 30 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7428744398057519673",
+      "id": "art-top-7573138336507918250",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5960871135907164848",
+      "id": "art-top-4786328816761891576",
       "category": "Jobs & Recruitment Desk",
       "title": "JK Bank Clerk and PO Recruitment 2026 Out for 1,397 Posts, Check Official PDF and Apply Online Link",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JK Bank Clerk and PO Recruitment 2026 Out for 1,397 Posts, Check Official PDF and Apply Online Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 20 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2835071514002204689",
+      "id": "art-top-5366541464286981325",
       "category": "Jobs & Recruitment Desk",
       "title": "IBPS RRB PO Admit Card 2026 out at ibps.in, Check Prelims Call Letter and Hall Ticket",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8987430111670717876",
+      "id": "art-top-5859417080321232936",
       "category": "Jobs & Recruitment Desk",
       "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-125767934299596528",
+      "id": "art-top-4999623545668633427",
       "category": "Jobs & Recruitment Desk",
       "title": "Armed Forces Medical Services Recruitment 2026: 120 Medical Officer Posts Announced, Apply By November 18",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7157603109129073047",
+      "id": "art-edt-5867319154486277860",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card For 2026 Released; Exam To Be Held On November 17",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3989091160860127935",
+      "id": "art-edt-7500498139952341826",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card 2026 OUT at nationalinsurance.nic.co.in, check exam date and download steps",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2252791698491063706",
+      "id": "art-edt-1905042385898279894",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3004521266048426764",
+      "id": "art-edt-2173416315930892141",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB Probationary Officer Admit Card 2026 Out: Know How To Access, Important Exam Instructions",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7277830264400508001",
+      "id": "art-edt-6135852073907635451",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Tradesman Written Exam Date 2026: CBT on December 2, admit card from November 17",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BSF Tradesman Written Exam Date 2026: CBT on December 2, admit card from November 17. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 19 minutes ago"
+        "Published: 29 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8330226587104089741",
+      "id": "art-edt-7586229617516508742",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Admit Card 2026 Out at nationalinsurance.nic.co.in, candidates can download administrative officer admit card using registration details",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2818783554134966749",
+      "id": "art-eco-7527788627434805931",
       "category": "Economy & Industry Hiring",
       "title": "Qantas to cut 850 Australian jobs and outsource work to India under AI-driven overhaul",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6902724470987437207",
+      "id": "art-eco-9196952537870765067",
       "category": "Economy & Industry Hiring",
       "title": "Australian airline Qantas to axe 850 jobs at HQ, shift work to India",
       "tag": "REPORTED",
@@ -433,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1253991880894843817",
+      "id": "art-eco-832533399981087757",
+      "category": "Economy & Industry Hiring",
+      "title": "India's unemployment rate falls to 5.1% in July-September as rural joblessness declines",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "India's unemployment rate falls to 5.1% in July-September as rural joblessness declines. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 37 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-5911960502268996476",
       "category": "Economy & Industry Hiring",
       "title": "Corporate India turns to non-permanent hiring as business uncertainty deepens",
       "tag": "REPORTED",
@@ -445,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-487685129158472996",
-      "category": "Economy & Industry Hiring",
-      "title": "India's unemployment rate falls to 5.1% in July-September as rural joblessness declines",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "India's unemployment rate falls to 5.1% in July-September as rural joblessness declines. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 27 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-3062762925029620107",
+      "id": "art-eco-2567416848533414247",
       "category": "Economy & Industry Hiring",
       "title": "Qantas Airways To Cut 850 Jobs In Australia, Outsource Some Roles To India",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3160806553653755963",
+      "id": "art-eco-5424995882970856703",
       "category": "Economy & Industry Hiring",
       "title": "Qantas Airways to cut 850 Australian jobs, outsource work to India",
       "tag": "REPORTED",
@@ -481,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4387623513317007531",
-      "category": "Governance & Schemes Desk",
-      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
-      "tag": "CONFIRMED",
-      "sources": "ABC News - Breaking News, Latest News and Videos",
-      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: ABC News - Breaking News, Latest News and Videos",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6254609984328007181",
+      "id": "art-gov-7997809951774221530",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -505,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-161749204832560545",
+      "id": "art-gov-1262566880308331084",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6825815335426759404",
+      "id": "art-gov-5855384139734099701",
       "category": "Governance & Schemes Desk",
       "title": "IGIMS Recruitment 2026 – Apply Offline for 12 Junior Engineer, Administrative Officer and More Posts",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8337406567151546051",
+      "id": "art-gov-6156553363031719436",
       "category": "Governance & Schemes Desk",
       "title": "KASEZ Preventive Officer (Group ‘B’ Non-Gazetted) Recruitment 2027: 10 Posts, Apply Offline",
       "tag": "CONFIRMED",
@@ -537,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KASEZ Preventive Officer (Group ‘B’ Non-Gazetted) Recruitment 2027: 10 Posts, Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 31 minutes ago"
+        "Update: 40 minutes ago"
       ]
     },
     {
-      "id": "art-gov-6995981951217271868",
+      "id": "art-gov-6715266200625883473",
       "category": "Governance & Schemes Desk",
       "title": "HSACS Recruitment 2026: 3 Care Coordinator & Counsellor Posts",
       "tag": "CONFIRMED",
@@ -549,7 +537,19 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HSACS Recruitment 2026: 3 Care Coordinator & Counsellor Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 20 minutes ago"
+        "Update: 30 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-8431321616077229229",
+      "category": "Governance & Schemes Desk",
+      "title": "MPSC Group C 2026: 16,717 Posts, Prelims on January 24",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "MPSC Group C 2026: 16,717 Posts, Prelims on January 24. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: Yesterday"
       ]
     }
   ]
