@@ -110,42 +110,42 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "gk",
             "name": "General Studies, Polity & Static GK",
             "description": "Indian Constitution, historical events, geography maps, and static general awareness.",
-            "videos": [
-                {
-                    "id": "gk-BzkZ6B0Qihk",
-                    "title": "Static Awareness Complete Marathon For SBI/IBPS/RRB Clerk & RRB PO | Most Imp Static GK By Kapil Sir",
-                    "channel": "StudyYR with Kapil Kathpal",
-                    "videoId": "BzkZ6B0Qihk",
-                    "duration": "48:00",
-                    "views": "Top Class",
-                    "exam": "UPSC, SSC, State PSC, Police, Railways",
-                    "tags": [
-                        "Indian Polity",
-                        "Samvidhan",
-                        "Static GK"
-                    ]
-                },
-                {
-                    "id": "gk-ezwa-gvG4MA",
-                    "title": "Monthly Current Affairs October 2026 | One Shot Revision | National Schems, Bills & Projects",
-                    "channel": "Parcham Classes",
-                    "videoId": "ezwa-gvG4MA",
-                    "duration": "48:00",
-                    "views": "Top Class",
-                    "exam": "UPSC, SSC, State PSC, Police, Railways",
-                    "tags": [
-                        "Indian Polity",
-                        "Samvidhan",
-                        "Static GK"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "english",
             "name": "English Grammar, Vocab & Comprehension",
             "description": "Essential 120 grammar rules, cloze tests, error detection, and daily root words vocabulary.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "eng-CCM_Q876IxI",
+                    "title": "SSC CHSL 2026 English | Top 100 Concepts & PYQs |Class-02| Neetu Singh Maam",
+                    "channel": "KD LIVE",
+                    "videoId": "CCM_Q876IxI",
+                    "duration": "45:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
+                    "tags": [
+                        "Grammar Rules",
+                        "Error Detection",
+                        "Vocabulary"
+                    ]
+                },
+                {
+                    "id": "eng-mXqcGyY1y7o",
+                    "title": "Prestigious Job Sarkari Naukari Hi😱🔥 || #prestigious #sarkarinaukari #neetumam #ashortaday #viral",
+                    "channel": "Team Neetu Ma'am",
+                    "videoId": "mXqcGyY1y7o",
+                    "duration": "45:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
+                    "tags": [
+                        "Grammar Rules",
+                        "Error Detection",
+                        "Vocabulary"
+                    ]
+                }
+            ]
         },
         {
             "id": "hindi",
