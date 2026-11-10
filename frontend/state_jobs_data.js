@@ -946,6 +946,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-136-infantry-battalion-territorial--10-11-2610-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "10/11/2610/11/2026",
+        "title": "136 Infantry Battalion (Territorial Army)",
+        "post_name": "136 Infantry Battalion (Territorial Army) Vacancy 2026 - 62 Soldier (General Duty) & Tradesmen Posts136 Infantry Battalion (Territorial Army) Soldier (General Duty) & Tradesmen Vacancy 2026",
+        "vacancies": "Soldier (General Duty) & Tradesmen – 62 Posts",
+        "qualification": "62 Posts",
+        "last_date": "Other",
+        "notification_url": "https://mpsc.gov.in",
+        "apply_url": "https://mpsc.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-iocl-06-11-2606-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1181,23 +1198,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate",
         "notification_url": "https://dgma.gov.in/download/1793268900_6ae31ca4a3491_corrigendum.pdf",
         "apply_url": "https://dgma.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-merc-24-10-2624-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "24/10/2624/10/2026",
-        "title": "MERC",
-        "post_name": "MERC Vacancy 2026 - 33 Chairperson PostsMERC Chairperson Vacancy 2026",
-        "vacancies": "Chairperson – 33 Posts",
-        "qualification": "33 Posts",
-        "last_date": "Other",
-        "notification_url": "https://merc.gov.in/wp-content/uploads/2026/10/Detailed-Advertisement-Chairperson-CGRF.pdf",
-        "apply_url": "https://merc.gov.in/",
         "status": "Application Open"
     },
     {
