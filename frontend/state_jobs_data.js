@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-upsssc-10-11-2610-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "10/11/2610/11/2026",
+        "title": "UPSSSC",
+        "post_name": "UPSSSC Vacancy 2026 - 1784 Store Keeper cum Clerk, Farm Clerk and More PostsUPSSSC Vacancy 2026",
+        "vacancies": "Store Keeper cum Clerk, Farm Clerk and More – 1784 Posts",
+        "qualification": "1784 Posts",
+        "last_date": "12TH",
+        "notification_url": "https://upsssc.gov.in/ViewPdf.aspx?A1uALP5dVk8G3ajXHXgxzRj3GO5Wz2DUNIJtsUuMY2I=",
+        "apply_url": "https://upsssc.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-upessc-09-11-2609-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Ed, B.Tech/B.E, BPEd, Any Post Graduate",
         "notification_url": "https://www.upessc.up.gov.in/Notice/e51a-5123-4329-4e57-72f0.pdf",
         "apply_url": "https://www.upessc.up.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-upessc-24-10-2624-10-2026-2",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "24/10/2624/10/2026",
-        "title": "UPESSC",
-        "post_name": "UPESSC Vacancy 2026 - 17735 Assistant Teacher (Graduate Pay Scale) PostsUPESSC Assistant Teacher (Graduate Pay Scale) Vacancy 2026",
-        "vacancies": "Assistant Teacher (Graduate Pay Scale) – 17735 Posts",
-        "qualification": "17735 Posts",
-        "last_date": "Any Graduate, B.Ed, Diploma, 12TH, BPEd, Intermediate",
-        "notification_url": "https://upessc.up.gov.in/Notice/1a99-45fb-4883-4b80-2663.pdf",
-        "apply_url": "https://upessc.up.gov.in/",
         "status": "Application Open"
     },
     {
