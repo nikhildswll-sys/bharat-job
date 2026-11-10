@@ -212,10 +212,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "gk-BzkZ6B0Qihk",
-                    "title": "Static Awareness Complete Marathon For SBI/IBPS/RRB Clerk & RRB PO | Most Imp Static GK By Kapil Sir",
-                    "channel": "StudyYR with Kapil Kathpal",
-                    "videoId": "BzkZ6B0Qihk",
+                    "id": "gk-um9YtsiujRg",
+                    "title": "October 2026 Monthly Current Affairs| Top 150 MCQs | Parcham Classes October One Shot Monthly CA",
+                    "channel": "Parcham Classes",
+                    "videoId": "um9YtsiujRg",
                     "duration": "48:00",
                     "views": "Top Class",
                     "exam": "UPSC, SSC, State PSC, Police, Railways",
@@ -226,10 +226,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "gk-ezwa-gvG4MA",
-                    "title": "Monthly Current Affairs October 2026 | One Shot Revision | National Schems, Bills & Projects",
-                    "channel": "Parcham Classes",
-                    "videoId": "ezwa-gvG4MA",
+                    "id": "gk-BzkZ6B0Qihk",
+                    "title": "Static Awareness Complete Marathon For SBI/IBPS/RRB Clerk & RRB PO | Most Imp Static GK By Kapil Sir",
+                    "channel": "StudyYR with Kapil Kathpal",
+                    "videoId": "BzkZ6B0Qihk",
                     "duration": "48:00",
                     "views": "Top Class",
                     "exam": "UPSC, SSC, State PSC, Police, Railways",
