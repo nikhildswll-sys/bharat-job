@@ -27,9 +27,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-3",
-            "title": "Current Affairs Today | Daily Current Affairs by Krati Ma'am",
-            "channel": "Testbook",
-            "videoId": "xJY72569gwQ",
+            "title": "Today Current Affairs | 10 November 2026 | Daily Current Affairs in Kannada  Manisha Ma’am",
+            "channel": "VERANDA RACE  KARNATAKA - Banking, SSC & Railways",
+            "videoId": "-FvGiALgYCQ",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
@@ -51,10 +51,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 10 November 2026.",
             "videos": [
                 {
-                    "id": "ca-GstNBAwNko0",
-                    "title": "🔥10 November 2026 | Daily Current Affairs | Top 10 Most Important Questions | Current Affairs Today",
-                    "channel": "KD Current Affairs",
-                    "videoId": "GstNBAwNko0",
+                    "id": "ca-cmDJ6R72T1A",
+                    "title": "Next Dose | 26 October 2026 Current Affairs | Daily Current Affairs | Next Exam",
+                    "channel": "Next Exam",
+                    "videoId": "cmDJ6R72T1A",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
