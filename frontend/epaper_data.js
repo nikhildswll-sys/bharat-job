@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1734083383737265967",
+      "id": "art-top-4803462469890701197",
       "category": "Jobs & Recruitment Desk",
       "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7907544980047873872",
+      "id": "art-top-4168650321700706658",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 37 minutes ago",
+        "Reported: 47 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4890289536580870795",
+      "id": "art-top-5423095635447836715",
       "category": "Jobs & Recruitment Desk",
       "title": "JK Bank Clerk and PO Recruitment 2026 Out for 1,397 Posts, Check Official PDF and Apply Online Link",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JK Bank Clerk and PO Recruitment 2026 Out for 1,397 Posts, Check Official PDF and Apply Online Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 17 minutes ago",
+        "Reported: 27 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4664311812458899583",
+      "id": "art-top-8428725299086556579",
       "category": "Jobs & Recruitment Desk",
       "title": "IBPS RRB PO Admit Card 2026 out at ibps.in, Check Prelims Call Letter and Hall Ticket",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3494781124946335911",
+      "id": "art-top-3813271095789795601",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-256577085273683115",
+      "id": "art-top-7938531867088113368",
       "category": "Jobs & Recruitment Desk",
       "title": "UPSSSC Inter Level Recruitment 2026: Apply Online Begins for 1784 Posts, Check Eligibility and Direct Link",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPSSSC Inter Level Recruitment 2026: Apply Online Begins for 1784 Posts, Check Eligibility and Direct Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Jagran Josh",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1944546020009502173",
+      "id": "art-top-7420009163945211933",
       "category": "Jobs & Recruitment Desk",
       "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7455364980247445981",
+      "id": "art-edt-2200989756659789157",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card For 2026 Released; Exam To Be Held On November 17",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-866336398021936751",
+      "id": "art-edt-2850933038909777984",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Tradesman Written Exam Date 2026: CBT on December 2, admit card from November 17",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5013608995485891797",
+      "id": "art-edt-6355657374222704975",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card 2026 OUT at nationalinsurance.nic.co.in, check exam date and download steps",
       "tag": "REPORTED",
@@ -373,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9003162934867984541",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RRB Probationary Officer Admit Card 2026 Out: Know How To Access, Important Exam Instructions",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "RRB Probationary Officer Admit Card 2026 Out: Know How To Access, Important Exam Instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3465668922439273390",
+      "id": "art-edt-5550499776441499083",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -397,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6164832390510539561",
+      "id": "art-edt-5117467123670884021",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RRB Probationary Officer Admit Card 2026 Out: Know How To Access, Important Exam Instructions",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "RRB Probationary Officer Admit Card 2026 Out: Know How To Access, Important Exam Instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-330562029445143889",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card 2026 released at nationalinsurance.nic.co.in, download link here | Competitive Exams",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3300797826593119470",
+      "id": "art-eco-2826572202717223970",
       "category": "Economy & Industry Hiring",
       "title": "Australian airline Qantas to axe 850 jobs at HQ, shift work to India",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6395120133615313219",
+      "id": "art-eco-155712283850709559",
       "category": "Economy & Industry Hiring",
       "title": "Qantas to cut 850 Australian jobs and outsource work to India under AI-driven overhaul",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9080379458220365801",
+      "id": "art-eco-996041348651186620",
       "category": "Economy & Industry Hiring",
       "title": "Corporate India turns to non-permanent hiring as business uncertainty deepens",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4863229643424782663",
+      "id": "art-eco-949255943387316142",
       "category": "Economy & Industry Hiring",
       "title": "India's unemployment rate falls to 5.1% in July-September as rural joblessness declines: Govt",
       "tag": "REPORTED",
@@ -457,31 +457,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1876102086924928517",
+      "id": "art-eco-2435919240991214918",
       "category": "Economy & Industry Hiring",
-      "title": "Qantas Airways To Cut 850 Jobs In Australia, Outsource Some Roles To India",
+      "title": "Government Has Wide Power To Retire Employees In Public Interest: Supreme Court",
       "tag": "REPORTED",
       "sources": "NDTV",
-      "body": "Qantas Airways To Cut 850 Jobs In Australia, Outsource Some Roles To India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Government Has Wide Power To Retire Employees In Public Interest: Supreme Court. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV",
+        "Timeline: 13 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-2886971468507379806",
+      "category": "Economy & Industry Hiring",
+      "title": "Qantas Airways to cut 850 Australian jobs, outsource work to India",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "Qantas Airways to cut 850 Australian jobs, outsource work to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
         "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-9124959728473133708",
-      "category": "Economy & Industry Hiring",
-      "title": "India records increase in employment during July-Sep quarter",
-      "tag": "REPORTED",
-      "sources": "Investment Guru India",
-      "body": "India records increase in employment during July-Sep quarter. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Investment Guru India",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7679449074624383548",
+      "id": "art-gov-7186115596106066526",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Govt Job Vacancy In November 2026, Check Details",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7744665342113641342",
-      "category": "Governance & Schemes Desk",
-      "title": "J&K Bank Recruitment 2026, 1,397 PO & Clerk Posts",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "J&K Bank Recruitment 2026, 1,397 PO & Clerk Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1506092920003578580",
+      "id": "art-gov-1842903029894769101",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4499759477479187632",
+      "id": "art-gov-3498893450890172285",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1428375698932245764",
+      "id": "art-gov-3425542245953939967",
       "category": "Governance & Schemes Desk",
       "title": "CSRTI Project Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -541,12 +529,24 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-217301425872022698",
+      "id": "art-gov-1372049183769051022",
       "category": "Governance & Schemes Desk",
       "title": "NSEZ Recruitment 2026 – Apply Offline for 6 Assistant, Preventive Officer and More Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
       "body": "NSEZ Recruitment 2026 – Apply Offline for 6 Assistant, Preventive Officer and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6513834745897770543",
+      "category": "Governance & Schemes Desk",
+      "title": "Cantonment Board Ramgarh General Duty Medical Officer Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Cantonment Board Ramgarh General Duty Medical Officer Recruitment 2026 – Walkin. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 2 hours ago"
