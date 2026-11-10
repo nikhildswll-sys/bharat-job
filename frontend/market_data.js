@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "10 Nov 2026 | 11:02 PM IST",
+    "timestamp": "10 Nov 2026 | 11:12 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -70,9 +70,9 @@ window.ROZGAR_MARKET = {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 125.17,
-            "change": "-1.00",
-            "percent": "-0.79%",
+            "rate": 125.16,
+            "change": "-1.01",
+            "percent": "-0.80%",
             "is_up": false
         },
         {
@@ -97,9 +97,9 @@ window.ROZGAR_MARKET = {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 64.37,
-            "change": "-0.70",
-            "percent": "-1.07%",
+            "rate": 64.34,
+            "change": "-0.73",
+            "percent": "-1.12%",
             "is_up": false
         },
         {
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹139,660",
-            "raw_price": 139660.0,
-            "percent": "-2.12%",
+            "price": "₹139,520",
+            "raw_price": 139520.0,
+            "percent": "-2.10%",
             "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹127,930",
-            "raw_price": 127930.0,
-            "percent": "-2.12%",
+            "price": "₹127,800",
+            "raw_price": 127800.0,
+            "percent": "-2.10%",
             "is_up": false
         },
         {
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-2.76%",
+            "percent": "-2.74%",
             "is_up": false
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$91.74 (₹8,616)",
-            "raw_price": 91.74,
-            "percent": "-0.90%",
+            "price": "$92.13 (₹8,653)",
+            "raw_price": 92.13,
+            "percent": "-0.48%",
             "is_up": false
         }
     ],
