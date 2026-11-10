@@ -27,9 +27,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-3",
-            "title": "Current Affairs Today | Daily Current Affairs by Krati Ma'am",
+            "title": "Current Affairs Today | 11 November 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
             "channel": "Testbook",
-            "videoId": "xJY72569gwQ",
+            "videoId": "XFlQFF3_zV8",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
@@ -51,10 +51,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 10 November 2026.",
             "videos": [
                 {
-                    "id": "ca-cmDJ6R72T1A",
-                    "title": "Next Dose | 26 October 2026 Current Affairs | Daily Current Affairs | Next Exam",
-                    "channel": "Next Exam",
-                    "videoId": "cmDJ6R72T1A",
+                    "id": "ca-GstNBAwNko0",
+                    "title": "🔥10 November 2026 | Daily Current Affairs | Top 10 Most Important Questions | Current Affairs Today",
+                    "channel": "KD Current Affairs",
+                    "videoId": "GstNBAwNko0",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -122,7 +122,38 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "hindi",
             "name": "Hindi Vyakaran (General Hindi)",
             "description": "Special Hindi grammar coverage for UP Police, SSC GD, CTET, and State SI examinations.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "hin-z-Sh9Rf4wHg",
+                    "title": "UPSSSC PET Hindi 2026 | PET Hindi गागर में सागर Marathon | Hindi + Gadyansh Marathon By Sachin Sir",
+                    "channel": "UPSSSC EXAMS RWA",
+                    "videoId": "z-Sh9Rf4wHg",
+                    "duration": "50:00",
+                    "views": "Top Class",
+                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
+                    "tags": [
+                        "Hindi Vyakaran",
+                        "Sandhi",
+                        "Samas",
+                        "Ras Chhand"
+                    ]
+                },
+                {
+                    "id": "hin-B7um0N07CzM",
+                    "title": "Super TET Hindi Classes | UP Primary Hindi Grammar | UP Super TET Hindi Most Expected Questions",
+                    "channel": "Teaching by Rojgar with Ankit",
+                    "videoId": "B7um0N07CzM",
+                    "duration": "50:00",
+                    "views": "Top Class",
+                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
+                    "tags": [
+                        "Hindi Vyakaran",
+                        "Sandhi",
+                        "Samas",
+                        "Ras Chhand"
+                    ]
+                }
+            ]
         },
         {
             "id": "computer",
