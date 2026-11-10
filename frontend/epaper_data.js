@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8628581271807333263",
+      "id": "art-top-7921174935538687700",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6519434473531009780",
+      "id": "art-top-3305166983963211763",
       "category": "Jobs & Recruitment Desk",
       "title": "JK Bank Recruitment 2026, Apply Online for 1,397 PO and Banking Associate Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-402072622996375315",
+      "id": "art-top-1741350943444707693",
       "category": "Jobs & Recruitment Desk",
       "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 5 hours ago",
+        "Reported: 1 minute ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3495739265299315906",
+      "id": "art-top-3471027723843625420",
       "category": "Jobs & Recruitment Desk",
       "title": "IBPS RRB PO Admit Card 2026 out at ibps.in, Check Prelims Call Letter and Hall Ticket",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8057748968396296285",
+      "id": "art-top-3392076534293277942",
       "category": "Jobs & Recruitment Desk",
       "title": "Armed Forces Medical Services Recruitment 2026: 120 Medical Officer Posts Announced, Apply By November 18",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6198360026073162676",
+      "id": "art-top-5724191360850984158",
       "category": "Jobs & Recruitment Desk",
       "title": "J&K Bank Recruitment 2026: Apply Online For 1397 PO & Clerk Posts; Check Eligibility & Other Details",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6945853142274213917",
+      "id": "art-top-2138793779356927419",
       "category": "Jobs & Recruitment Desk",
       "title": "MPSC Increases Group-C Vacancies to 16,717, Prelims Rescheduled to a New Date, Check Details Here",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3635750548952468973",
+      "id": "art-edt-2350742879582322976",
       "category": "Admit Cards & Exam Desk",
       "title": "KMAT 2026 Session 2 Admit Card: Check Expected Release date, Steps To Check",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7632460739917628288",
+      "id": "art-edt-7703494736634713518",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor admit card 2026: Check release date and exam details",
       "tag": "REPORTED",
@@ -361,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5140542396238053398",
+      "id": "art-edt-8302389315485506226",
+      "category": "Admit Cards & Exam Desk",
+      "title": "ICSE, ISC Improvement Exam 2026 Admit Card Soon; Check cisce.org 10th, 12th Supplementary Date Sheet Here",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "ICSE, ISC Improvement Exam 2026 Admit Card Soon; Check cisce.org 10th, 12th Supplementary Date Sheet Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5902816009240604680",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB PO admit card 2026 out at ibps.in; exam on November 21, 22",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5030164443913939162",
+      "id": "art-edt-7870389306803407395",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant professor city slip 2026 out: Exam city and admit card PDF details here",
       "tag": "REPORTED",
@@ -385,19 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7294654270881729107",
-      "category": "Admit Cards & Exam Desk",
-      "title": "KMAT 2026 Admit card expected anytime soon at kmatindia.com",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "KMAT 2026 Admit card expected anytime soon at kmatindia.com. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1789947447919363503",
+      "id": "art-edt-4111150684127634748",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Dummy Admit Card 2027 Released for Class 10, 12: Check Details, Correction Process and December 31 Deadline",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3597370720359489031",
+      "id": "art-eco-5090779224688795765",
       "category": "Economy & Industry Hiring",
       "title": "Corporate India turns to non-permanent hiring as business uncertainty deepens",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7461134429451932597",
+      "id": "art-eco-5715166512979201493",
       "category": "Economy & Industry Hiring",
       "title": "Sridhar Vembu says AI is threat to steady-paycheck jobs, India must rethink its education model",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1502379982358363742",
+      "id": "art-eco-4563576717670793086",
       "category": "Economy & Industry Hiring",
       "title": "Workers losing passion for their jobs, Gallup survey shows",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Workers losing passion for their jobs, Gallup survey shows. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: IndiaIPO",
-        "Timeline: 14 hours ago"
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-705734282075874450",
+      "id": "art-eco-6791131177287353717",
       "category": "Economy & Industry Hiring",
       "title": "Zoho founder Sridhar Vembu warns of China’s youth unemployment crisis, urges India to rethink jobs model",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5023890995412901025",
+      "id": "art-eco-1990747630336520362",
       "category": "Economy & Industry Hiring",
       "title": "China is the world's factory but still can't give jobs to youth: Sridhar Vembu says India has a problem th",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1445238809754788108",
+      "id": "art-eco-6485537802623082130",
       "category": "Economy & Industry Hiring",
       "title": "Video: Lucknow Petrol Pump Employee Dragged By Car As Driver Flees Without Paying",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7164190225606810520",
+      "id": "art-gov-543812951409950982",
       "category": "Governance & Schemes Desk",
       "title": "Jammu Kashmir Govt's Major Recruitment Drive Renews Spotlight On Reservation",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7342271201406007729",
+      "id": "art-gov-5472362816306389493",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6990302400017557640",
+      "id": "art-gov-4499743292224041311",
       "category": "Governance & Schemes Desk",
       "title": "Odisha Police Recruitment 2026 – Apply Offline for 126 Special Police Officer Posts",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2454312819687358367",
+      "id": "art-gov-7405585297538864649",
       "category": "Governance & Schemes Desk",
       "title": "IIEST Shibpur Senior Assistant Recruitment 2026 – Apply Online for 7 Posts",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-736412619012849427",
+      "id": "art-gov-2938850140872131395",
       "category": "Governance & Schemes Desk",
       "title": "MPSC Civil Judge Exam: 2026 Law Graduates Not Eligible, Bombay High Court Rules; Applications Close Today",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7046279895273770427",
+      "id": "art-gov-5951370186274961067",
       "category": "Governance & Schemes Desk",
       "title": "MPSC Group C 2026: 16,717 Posts, Prelims on January 24",
       "tag": "CONFIRMED",
