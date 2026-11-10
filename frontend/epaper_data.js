@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4612832682389167040",
+      "id": "art-top-2456993588247084169",
       "category": "Jobs & Recruitment Desk",
       "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4079165150709215068",
+      "id": "art-top-3724484868986992237",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-241781467239380079",
+      "id": "art-top-3734557295064070183",
       "category": "Jobs & Recruitment Desk",
       "title": "JK Bank Recruitment 2026, Apply Online for 1,397 PO and Banking Associate Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5738329011215632466",
+      "id": "art-top-7403879672468306149",
       "category": "Jobs & Recruitment Desk",
       "title": "IBPS RRB PO Admit Card 2026 out at ibps.in, Check Prelims Call Letter and Hall Ticket",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBPS RRB PO Admit Card 2026 out at ibps.in, Check Prelims Call Letter and Hall Ticket. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 50 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2535983043943922747",
+      "id": "art-top-7140860622647682875",
       "category": "Jobs & Recruitment Desk",
       "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7950794304779164853",
+      "id": "art-top-7451818120983467505",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Apply Online 2026 Started Now, Link Active for 1265 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8543033724452027881",
+      "id": "art-top-7050146444022085399",
       "category": "Jobs & Recruitment Desk",
       "title": "Armed Forces Medical Services Recruitment 2026: 120 Medical Officer Posts Announced, Apply By November 18",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2012882613512445979",
+      "id": "art-edt-9156624477605470912",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB Probationary Officer Admit Card 2026 Out: Know How To Access, Important Exam Instructions",
       "tag": "REPORTED",
@@ -345,11 +345,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Probationary Officer Admit Card 2026 Out: Know How To Access, Important Exam Instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-4601716191104151242",
+      "id": "art-edt-6619686994963830634",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NICL AO Prelims Admit Card 2026 OUT at nationalinsurance.nic.co.in, check exam date and download steps",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "NICL AO Prelims Admit Card 2026 OUT at nationalinsurance.nic.co.in, check exam date and download steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 11 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-8259825296968948144",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB PO Admit Card 2026 released at ibps.in; check important details",
       "tag": "REPORTED",
@@ -361,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8367931012244327616",
-      "category": "Admit Cards & Exam Desk",
-      "title": "IBPS RRB PO Admit Card 2026 released at ibps.in, download prelims hall ticket",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "IBPS RRB PO Admit Card 2026 released at ibps.in, download prelims hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2646746420164782840",
+      "id": "art-edt-7621228901995536907",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB Prelims PO Admit Card 2026 released at ibps.in, direct link to download here | Competitive Exams",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1662076675914169229",
+      "id": "art-edt-152602023420337204",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB PO admit card 2026 out at ibps.in; exam on November 21, 22",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4902829242659980178",
+      "id": "art-edt-5607902235917737242",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP Assistant professor city slip 2026 out: Exam city and admit card PDF details here",
+      "title": "IBPS RRB PO Admit Card 2026 released at ibps.in, download prelims hall ticket",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "UP Assistant professor city slip 2026 out: Exam city and admit card PDF details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Times of India",
+      "body": "IBPS RRB PO Admit Card 2026 released at ibps.in, download prelims hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: India Today",
-        "Published: 23 hours ago"
+        "Source: The Times of India",
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-3396352184974383147",
+      "id": "art-eco-3178886580156565793",
       "category": "Economy & Industry Hiring",
       "title": "Qantas to cut 850 Australian jobs and outsource work to India under AI-driven overhaul",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5278577498225117808",
+      "id": "art-eco-3991637809591492935",
       "category": "Economy & Industry Hiring",
       "title": "Corporate India turns to non-permanent hiring as business uncertainty deepens",
       "tag": "REPORTED",
@@ -433,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5653408209964916106",
-      "category": "Economy & Industry Hiring",
-      "title": "Qantas Moves 850 Corporate Jobs to Accenture, Mostly in India",
-      "tag": "REPORTED",
-      "sources": "Around Prague",
-      "body": "Qantas Moves 850 Corporate Jobs to Accenture, Mostly in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Around Prague",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6150708761160976108",
+      "id": "art-eco-702253370328715961",
       "category": "Economy & Industry Hiring",
       "title": "Australia's Qantas to cut 850 jobs, shift corporate roles to India amid AI push",
       "tag": "REPORTED",
@@ -457,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1461554715703437191",
+      "id": "art-eco-1367836899097390184",
       "category": "Economy & Industry Hiring",
       "title": "Zoho founder Vembu warns India on AI-driven jobs crisis",
       "tag": "REPORTED",
@@ -469,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8357699310145794532",
+      "id": "art-eco-6972922661992231308",
       "category": "Economy & Industry Hiring",
       "title": "Qantas Airways to cut 850 Australian jobs, outsource work to India",
       "tag": "REPORTED",
@@ -477,11 +465,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Qantas Airways to cut 850 Australian jobs, outsource work to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 24 minutes ago"
+        "Timeline: 34 minutes ago"
       ]
     },
     {
-      "id": "art-gov-2227787604843323937",
+      "id": "art-eco-5704509950576287406",
+      "category": "Economy & Industry Hiring",
+      "title": "Workers losing passion for their jobs, Gallup survey shows",
+      "tag": "REPORTED",
+      "sources": "IndiaIPO",
+      "body": "Workers losing passion for their jobs, Gallup survey shows. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: IndiaIPO",
+        "Timeline: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2432935045270847014",
       "category": "Governance & Schemes Desk",
       "title": "Jammu Kashmir Govt's Major Recruitment Drive Renews Spotlight On Reservation",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6387481731162209163",
+      "id": "art-gov-1386873075633258256",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2558867761973699786",
+      "id": "art-gov-1911332338776380737",
       "category": "Governance & Schemes Desk",
       "title": "Odisha Police Recruitment 2026 – Apply Offline for 126 Special Police Officer Posts",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Odisha Police Recruitment 2026 – Apply Offline for 126 Special Police Officer Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 11 hours ago"
+        "Update: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-23839206272589339",
+      "id": "art-gov-3810874091679606665",
       "category": "Governance & Schemes Desk",
       "title": "IIEST Shibpur Senior Assistant Recruitment 2026 – Apply Online for 7 Posts",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8737043883401408219",
+      "id": "art-gov-5504905098057514878",
       "category": "Governance & Schemes Desk",
       "title": "MPSC Civil Judge Exam: 2026 Law Graduates Not Eligible, Bombay High Court Rules; Applications Close Today",
       "tag": "CONFIRMED",
@@ -537,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MPSC Civil Judge Exam: 2026 Law Graduates Not Eligible, Bombay High Court Rules; Applications Close Today. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 20 hours ago"
+        "Update: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-3022971103149284557",
+      "id": "art-gov-3362509472465712963",
       "category": "Governance & Schemes Desk",
       "title": "MPSC Group C 2026: 16,717 Posts, Prelims on January 24",
       "tag": "CONFIRMED",

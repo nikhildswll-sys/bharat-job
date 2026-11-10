@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 4
+        "count": 5
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -1202,6 +1202,23 @@ window.ROZGAR_STATE_JOBS = [
     },
     {
         "id": "punjab-aiims-bathinda-10-11-2610-11-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "10/11/2610/11/2026",
+        "title": "AIIMS Bathinda",
+        "post_name": "AIIMS Bathinda Vacancy 2026 - 33 Senior Resident PostsAIIMS Bathinda Senior Resident Vacancy 2026",
+        "vacancies": "Senior Resident – 33 Posts",
+        "qualification": "33 Posts",
+        "last_date": "M.Phil/Ph.D, MS/MD, DNB",
+        "notification_url": "https://aiimsbathinda.edu.in/images/Reqruitment/20261109105128.pdf",
+        "apply_url": "https://aiimsbathinda.edu.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-aiims-bathinda-10-11-2610-11-2026-2",
         "state_id": "punjab",
         "state_name": "Punjab",
         "state_badge": "Punjab",
