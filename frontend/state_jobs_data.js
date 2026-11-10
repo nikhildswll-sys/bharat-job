@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-dsssb-10-11-2610-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "10/11/2610/11/2026",
+        "title": "DSSSB",
+        "post_name": "DSSSB Vacancy 2026 - 1260 Junior Engineer and Multi-Tasking Staff PostsDSSSB Vacancy 2026",
+        "vacancies": "Junior Engineer and Multi-Tasking Staff – 1260 Posts",
+        "qualification": "1260 Posts",
+        "last_date": "B.Tech/B.E, Diploma, ITI, 10TH",
+        "notification_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_06_2026_j_e_electrical_mts_1.pdf",
+        "apply_url": "https://dsssbonline.nic.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-lnh-09-11-2609-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -178,23 +195,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate, Diploma, DM, DNB, MBBS, MS/MD",
         "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wjsshs_19.pdf",
         "apply_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wjsshs_19.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-dsssb-06-11-2606-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "06/11/2606/11/2026",
-        "title": "DSSSB",
-        "post_name": "DSSSB Vacancy 2026 - 1260 Junior Engineer and Multi-Tasking Staff PostsDSSSB Vacancy 2026",
-        "vacancies": "Junior Engineer and Multi-Tasking Staff – 1260 Posts",
-        "qualification": "1260 Posts",
-        "last_date": "B.Tech/B.E, Diploma, ITI, 10TH",
-        "notification_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_06_2026_j_e_electrical_mts_1.pdf",
-        "apply_url": "https://dsssbonline.nic.in/",
         "status": "Application Open"
     },
     {
