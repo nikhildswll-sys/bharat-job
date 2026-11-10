@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-10T17:57:06.148866+00:00",
+  "updated_at": "2026-11-10T19:04:40.991546+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2715,6 +2715,36 @@
       "category_tags": "tech it entry",
       "official_apply_url": "https://www.tcs.com/careers",
       "added_at": "2026-11-10 17:57:01"
+    },
+    "maruti-suzuki-dark-store-warehouse-associate-2026.html": {
+      "slug": "maruti-suzuki-dark-store-warehouse-associate-2026.html",
+      "title": "Maruti Suzuki Dark Store & Fulfillment Warehouse Associate 2026 Recruitment",
+      "company": "Maruti Suzuki India Limited",
+      "short_title": "Maruti Suzuki Dark Store & Fulfillment Warehouse Associate",
+      "vacancies": "3,000+ Openings",
+      "salary_range": "Rs 2.10 - 3.20 Lakhs Per Annum",
+      "in_hand": "Rs 16,500 - 24,000 / Month + Attendance Bonus + Overtime Pay",
+      "job_type": "Full Time - 8 Hour Shifts (Rotating)",
+      "location": "PAN India (New Delhi / Gurugram / Manesar)",
+      "qualification": "10th Pass / 12th Pass / ITI or Any Diploma",
+      "category_tags": "entry ops logistics",
+      "official_apply_url": "https://www.marutisuzuki.com/corporate/careers",
+      "added_at": "2026-11-10 19:04:35"
+    },
+    "paytm-cloud-infrastructure-trainee-2026.html": {
+      "slug": "paytm-cloud-infrastructure-trainee-2026.html",
+      "title": "Paytm Cloud & Infrastructure Support Trainee 2026 Recruitment",
+      "company": "One97 Communications Limited (Paytm)",
+      "short_title": "Paytm Cloud & Infrastructure Support Trainee",
+      "vacancies": "850+ Posts",
+      "salary_range": "Rs 3.00 - 4.20 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 22,000 - 30,000 / Month + Night Shift Allowance",
+      "job_type": "Full Time - Hybrid / Rotating Shifts",
+      "location": "PAN India (Noida, Uttar Pradesh)",
+      "qualification": "BCA / B.Sc (Computer Science / IT / Electronics) or B.E. / B.Tech",
+      "category_tags": "tech it entry",
+      "official_apply_url": "https://careers.paytm.com",
+      "added_at": "2026-11-10 19:04:35"
     }
   }
 }
