@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1436607862558247884",
-      "category": "Jobs & Recruitment Desk",
-      "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
-      "tag": "CONFIRMED",
-      "sources": "YouTube",
-      "body": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: YouTube",
-        "Reported: 21 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2359532265920184807",
+      "id": "art-top-5785278624223516761",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -267,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 54 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-737345191046467548",
+      "id": "art-top-3445138260306037242",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts",
       "tag": "CONFIRMED",
@@ -280,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Station Master Recruitment 2026 Out, Apply Online Starts For 1265 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 40 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-756085503439147808",
+      "id": "art-top-4807919807838408313",
       "category": "Jobs & Recruitment Desk",
       "title": "JK Bank Recruitment 2026, Apply Online for 1,397 PO and Banking Associate Vacancies",
       "tag": "CONFIRMED",
@@ -298,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7098216720580448111",
+      "id": "art-top-7180639518290419141",
       "category": "Jobs & Recruitment Desk",
       "title": "IBPS RRB PO Admit Card 2026 out at ibps.in, Check Prelims Call Letter and Hall Ticket",
       "tag": "CONFIRMED",
@@ -306,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBPS RRB PO Admit Card 2026 out at ibps.in, Check Prelims Call Letter and Hall Ticket. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 30 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2324294242411707455",
+      "id": "art-top-6769107744185910335",
       "category": "Jobs & Recruitment Desk",
       "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4064614193749592862",
+      "id": "art-top-1439955303671435259",
       "category": "Jobs & Recruitment Desk",
       "title": "Armed Forces Medical Services Recruitment 2026: 120 Medical Officer Posts Announced, Apply By November 18",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3384337814671960170",
+      "id": "art-top-2384132082435558299",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AP High Court Civil Judge Recruitment 2026 - Apply Online for 119 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AP High Court Civil Judge Recruitment 2026 - Apply Online for 119 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-3354256322870803003",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card For 2026 Released; Exam To Be Held On November 17",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NICL AO Prelims Admit Card For 2026 Released; Exam To Be Held On November 17. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV Profit",
-        "Published: 40 minutes ago"
+        "Published: 51 minutes ago"
       ]
     },
     {
-      "id": "art-edt-5241752304534975663",
+      "id": "art-edt-5278547304746692642",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB Probationary Officer Admit Card 2026 Out: Know How To Access, Important Exam Instructions",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6583548447726451309",
+      "id": "art-edt-1506612259708788499",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card 2026 OUT at nationalinsurance.nic.co.in, check exam date and download steps",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9133227635962119047",
+      "id": "art-edt-1170627107244431665",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card 2026 released at nationalinsurance.nic.co.in, download link here | Competitive Exams",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4995672466012788093",
+      "id": "art-edt-6809603418938332185",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Admit Card 2026 Out @nationalinsurance.nic.co.in: Here's direct link to download prelims Hall Ticket",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NICL AO Admit Card 2026 Out @nationalinsurance.nic.co.in: Here's direct link to download prelims Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 39 minutes ago"
+        "Published: 50 minutes ago"
       ]
     },
     {
-      "id": "art-edt-7410921597528341921",
+      "id": "art-edt-4442580764477428613",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB PO Admit Card 2026 released at ibps.in; check important details",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBPS RRB PO Admit Card 2026 released at ibps.in; check important details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-451381802054504590",
+      "id": "art-eco-5114793640183070975",
       "category": "Economy & Industry Hiring",
       "title": "Qantas to cut 850 Australian jobs and outsource work to India under AI-driven overhaul",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2520896984679070854",
+      "id": "art-eco-6768397471711256939",
       "category": "Economy & Industry Hiring",
       "title": "Corporate India turns to non-permanent hiring as business uncertainty deepens",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2532217759551976876",
+      "id": "art-eco-5558366252342736744",
       "category": "Economy & Industry Hiring",
       "title": "Qantas Airways To Cut 850 Jobs In Australia, Outsource Some Roles To India",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5062778686653469689",
+      "id": "art-eco-8939847901488221617",
       "category": "Economy & Industry Hiring",
       "title": "Qantas Airways to cut 850 Australian jobs, outsource work to India",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3045726615606874317",
+      "id": "art-eco-8058258802132733001",
       "category": "Economy & Industry Hiring",
       "title": "Qantas Moves 850 Corporate Jobs to Accenture, Mostly in India",
       "tag": "REPORTED",
@@ -465,23 +465,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Qantas Moves 850 Corporate Jobs to Accenture, Mostly in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Around Prague",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-9020725753265814481",
+      "category": "Economy & Industry Hiring",
+      "title": "Australia's Qantas to cut 850 jobs, shift corporate roles to India amid AI push",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Australia's Qantas to cut 850 jobs, shift corporate roles to India amid AI push. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
         "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-7357199285502426293",
-      "category": "Economy & Industry Hiring",
-      "title": "Zoho founder Vembu warns India on AI-driven jobs crisis",
-      "tag": "REPORTED",
-      "sources": "TechGig",
-      "body": "Zoho founder Vembu warns India on AI-driven jobs crisis. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: TechGig",
-        "Timeline: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8163370198451583167",
+      "id": "art-gov-4690137833481572067",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5422666111523830278",
+      "id": "art-gov-8350842652649527088",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -505,7 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4915559461841185401",
+      "id": "art-gov-3984195224494008748",
+      "category": "Governance & Schemes Desk",
+      "title": "Central Bank of India Counselor Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Central Bank of India Counselor Recruitment 2026 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3610945057193753075",
       "category": "Governance & Schemes Desk",
       "title": "DRDO Consultant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9164338561378082142",
+      "id": "art-gov-9159118458467444801",
       "category": "Governance & Schemes Desk",
       "title": "IISER Berhampur Technical Officer Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6026207728817049858",
+      "id": "art-gov-7890370814956719349",
       "category": "Governance & Schemes Desk",
       "title": "MPSC Group C 2026: 16,717 Posts, Prelims on January 24",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: AglaSem News",
         "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-7101512715942288897",
-      "category": "Governance & Schemes Desk",
-      "title": "ESIC Bengaluru Recruitment 2026 – Walkin for 14 Senior Resident, Specialist and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ESIC Bengaluru Recruitment 2026 – Walkin for 14 Senior Resident, Specialist and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 2 hours ago"
       ]
     }
   ]
