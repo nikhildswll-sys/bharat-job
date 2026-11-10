@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6382461339637482243",
+      "id": "art-top-5408593416256348575",
       "category": "Jobs & Recruitment Desk",
       "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8081192918803174601",
+      "id": "art-top-8103924540530317081",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 10 minutes ago",
+        "Reported: 19 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-909584734153872926",
+      "id": "art-top-3069924017233401544",
       "category": "Jobs & Recruitment Desk",
       "title": "JK Bank Clerk and PO Recruitment 2026 Out for 1,397 Posts, Check Official PDF and Apply Online Link",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-962674228491673430",
+      "id": "art-top-1164542519730658896",
       "category": "Jobs & Recruitment Desk",
       "title": "IBPS RRB PO Admit Card 2026 out at ibps.in, Check Prelims Call Letter and Hall Ticket",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6089635326425703522",
+      "id": "art-top-4446114070512491177",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2008292964757743594",
+      "id": "art-top-7343318540919585310",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2584653937604082930",
+      "id": "art-top-1725805194715654205",
       "category": "Jobs & Recruitment Desk",
       "title": "UPSSSC Inter Level Recruitment 2026: Apply Online Begins for 1784 Posts, Check Eligibility and Direct Link",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1235034841131408157",
+      "id": "art-edt-5257789002527313927",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card For 2026 Released; Exam To Be Held On November 17",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NICL AO Prelims Admit Card For 2026 Released; Exam To Be Held On November 17. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV Profit",
-        "Published: 13 hours ago"
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-edt-3953893901266646271",
+      "id": "art-edt-9170530613533441132",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card 2026 OUT at nationalinsurance.nic.co.in, check exam date and download steps",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NICL AO Prelims Admit Card 2026 OUT at nationalinsurance.nic.co.in, check exam date and download steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 15 hours ago"
+        "Published: 16 hours ago"
       ]
     },
     {
-      "id": "art-edt-7428906655679683980",
+      "id": "art-edt-7893540592954538119",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Tradesman Written Exam Date 2026: CBT on December 2, admit card from November 17",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BSF Tradesman Written Exam Date 2026: CBT on December 2, admit card from November 17. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 9 hours ago"
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-edt-1641709829842336722",
+      "id": "art-edt-9122022076625451841",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB Probationary Officer Admit Card 2026 Out: Know How To Access, Important Exam Instructions",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8789506795707453852",
+      "id": "art-edt-3596015834338490247",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card 2026 released at nationalinsurance.nic.co.in, download link here | Competitive Exams",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NICL AO Prelims Admit Card 2026 released at nationalinsurance.nic.co.in, download link here | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Hindustan Times",
-        "Published: 14 hours ago"
+        "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-edt-8165737275736344954",
+      "id": "art-edt-1678887828208667664",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Admit Card 2026 Out at nationalinsurance.nic.co.in, candidates can download administrative officer admit card using registration details",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5718240564507166206",
+      "id": "art-eco-903312659740323761",
       "category": "Economy & Industry Hiring",
       "title": "India's unemployment falls to 5.1% in Q2 as rural participation and employment rise",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8376792105611689474",
+      "id": "art-eco-7293975553247718755",
       "category": "Economy & Industry Hiring",
       "title": "Australian airline Qantas to axe 850 jobs at HQ, shift work to India",
       "tag": "REPORTED",
@@ -433,19 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-214019986191822039",
+      "id": "art-eco-2645486928644760394",
       "category": "Economy & Industry Hiring",
-      "title": "Government Has Wide Power To Retire Employees In Public Interest: Supreme Court",
+      "title": "India's unemployment rate falls to 5.1% in July-September as rural joblessness declines",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Government Has Wide Power To Retire Employees In Public Interest: Supreme Court. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Economic Times",
+      "body": "India's unemployment rate falls to 5.1% in July-September as rural joblessness declines. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV",
-        "Timeline: 5 hours ago"
+        "Source: The Economic Times",
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-5571158112968634948",
+      "id": "art-eco-4541061258652365565",
       "category": "Economy & Industry Hiring",
       "title": "Qantas to cut 850 Australian jobs and outsource work to India under AI-driven overhaul",
       "tag": "REPORTED",
@@ -457,19 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6999092164969243738",
+      "id": "art-eco-5882317931787242540",
       "category": "Economy & Industry Hiring",
-      "title": "India's unemployment rate falls to 5.1% in July-September as rural joblessness declines",
+      "title": "Qantas Airways To Cut 850 Jobs In Australia, Outsource Some Roles To India",
       "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "India's unemployment rate falls to 5.1% in July-September as rural joblessness declines. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "Qantas Airways To Cut 850 Jobs In Australia, Outsource Some Roles To India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 9 hours ago"
+        "Source: NDTV",
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-1564025649395141674",
+      "id": "art-eco-1490676591588824965",
       "category": "Economy & Industry Hiring",
       "title": "Qantas AI Jobs are Coming to India as Outsourcing Deal Affects 850 Roles",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2803760944927791990",
+      "id": "art-gov-661018400871673580",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Govt Job Vacancy In November 2026, Check Details",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2747275396241804472",
+      "id": "art-gov-9063277905127061028",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 8 hours ago"
+        "Update: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-521777617019055778",
+      "id": "art-gov-6677747979892959453",
       "category": "Governance & Schemes Desk",
       "title": "CSRTI Project Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2081874216896478197",
+      "id": "art-gov-3144366730648164199",
       "category": "Governance & Schemes Desk",
       "title": "KASEZ Appraising Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8253907317952572070",
+      "id": "art-gov-4801777528885409059",
       "category": "Governance & Schemes Desk",
       "title": "IGIMS Recruitment 2026 – Apply Offline for 12 Junior Engineer, Administrative Officer and More Posts",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6504299432498599062",
+      "id": "art-gov-4596309845145390128",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
