@@ -1,5 +1,6 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "armed-forces-afms-ssc-medical-officer-2026",
     "supreme-court-spa-2026",
     "rrb-ntpc-inter-level-07-2026",
     "upessc-up-tgt-2026",
@@ -23,10 +24,10 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-up-headmaster-2026",
     "uppsc-various-posts-2026",
     "indian-bank-apprentice-2026",
-    "bihar-bceceb-sr-resident-tutor-phase-3-2026",
-    "pgcil-engineer-trainee-online-form-2026"
+    "bihar-bceceb-sr-resident-tutor-phase-3-2026"
   ],
   "admit_cards": [
+    "nicl-ao-2026",
     "ibps-rrb-15th-2026",
     "supreme-court-junior-court-assistant-2026",
     "railway-rrb-alp-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "nvs-class-6-2026",
     "rrb-je-2026",
     "isro-icrb-scientist-engineer-2026",
-    "ntpc-assistant-officer-2026",
-    "cisf-constable-tradesmen-trade-test-dv-admit-card-2025"
+    "ntpc-assistant-officer-2026"
   ],
   "results": [
     "upsssc-pet-2026",
