@@ -1,12 +1,12 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "isro-sdsc-shar-various-post-2026",
+    "supreme-court-spa-2026",
     "rrb-ntpc-inter-level-07-2026",
     "upessc-up-tgt-2026",
+    "upessc-prt-assistant-teacher-2026",
     "ukpsc-lower-pcs-2026",
     "uppsc-ro-aro-oct26",
     "rrc-cr-apprentice-2026",
-    "upessc-prt-assistant-teacher-2026",
     "bihar-vidhan-sabha-office-attendant-2026",
     "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026",
     "railway-rrc-nr-apprentice-2026",
