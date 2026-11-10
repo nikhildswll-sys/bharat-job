@@ -18,9 +18,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-2",
-            "title": "10 November 2026 | The Hindu Analysis in Hindi | Daily Current Affairs Analysis | UPSC Atul Jain",
-            "channel": "Let's Crack UPSC CSE Hindi",
-            "videoId": "u4i9I73Y7KM",
+            "title": "The Hindu Editorial & Current Affairs Analysis | UPSC Atul Jain",
+            "channel": "UPSC Hindi Atul Jain",
+            "videoId": "njvhbG8tZp0",
             "duration": "55:30",
             "badge": "EDITORIAL ANALYSIS",
             "description": "Deep dive into today's major editorial columns, international relations, economic policies, and governance developments."
@@ -36,9 +36,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-4",
-            "title": "Sansad TV Vishesh: Cabinet Decisions & Parliamentary Analysis",
-            "channel": "Sansad TV Official",
-            "videoId": "ubcG98Lx0oY",
+            "title": "Sansad TV Vishesh: Diwali Special | त्योहार, महत्व और परंपराएं | 07 November, 2026",
+            "channel": "Sansad TV",
+            "videoId": "TPXKke7TyZ0",
             "duration": "25:40",
             "badge": "CABINET & BILLS",
             "description": "Special analytical coverage on government welfare schemes, economic reforms, and parliamentary updates."
@@ -134,7 +134,36 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "physical",
             "name": "Physical Efficiency (PET) & Medical Guide",
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "phys-gmZgu_Z58Hc",
+                    "title": "Punjab Police training l Punjab Police bharti l Punjab Police new update today @Mrchahal96",
+                    "channel": "Mr Chahal 96",
+                    "videoId": "gmZgu_Z58Hc",
+                    "duration": "15:00",
+                    "views": "Top Class",
+                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
+                    "tags": [
+                        "1600m Running",
+                        "Physical Test",
+                        "Medical Prep"
+                    ]
+                },
+                {
+                    "id": "phys-cJP3vrinQuo",
+                    "title": "WBP Constable New Rules 2026: দৌড় ও ইন্টারভিউতে বিরাট বদল! লং জাম্প বাধ্যতামূলক? | WBP New Vacancy",
+                    "channel": "Jia tv",
+                    "videoId": "cJP3vrinQuo",
+                    "duration": "15:00",
+                    "views": "Top Class",
+                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
+                    "tags": [
+                        "1600m Running",
+                        "Physical Test",
+                        "Medical Prep"
+                    ]
+                }
+            ]
         },
         {
             "id": "form_guides",
