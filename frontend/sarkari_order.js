@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "pgcil-engineer-trainee-online-form-2026"
   ],
   "admit_cards": [
+    "ibps-rrb-15th-2026",
     "supreme-court-junior-court-assistant-2026",
     "railway-rrb-alp-2026",
     "upessc-ap-sep-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-je-2026",
     "isro-icrb-scientist-engineer-2026",
     "ntpc-assistant-officer-2026",
-    "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
-    "cisf-constable-fire-dv-pet-pst-exam-date"
+    "cisf-constable-tradesmen-trade-test-dv-admit-card-2025"
   ],
   "results": [
     "upsssc-pet-2026",
@@ -107,7 +107,6 @@ window.SARKARI_SLUG_ORDER = {
     "aai-junior-executive-manager-2026",
     "nielit-ccc-exam-2026",
     "ssc-chsl-sep-2026",
-    "ibps-rrb-15th-2026",
     "2026-mp-police-constable-sep26",
     "2026-bank-of-baroda-lbo-aug26",
     "ctet-september-2026",
