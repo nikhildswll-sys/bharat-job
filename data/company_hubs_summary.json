@@ -21,7 +21,7 @@
     "slug": "tcs",
     "name": "Tata Consultancy Services (TCS)",
     "logo": "logo-tcs.svg",
-    "count": 3
+    "count": 4
   },
   {
     "slug": "infosys",
@@ -57,7 +57,7 @@
     "slug": "zomato",
     "name": "Zomato",
     "logo": "logo-zomato.svg",
-    "count": 7
+    "count": 8
   },
   {
     "slug": "blinkit",
