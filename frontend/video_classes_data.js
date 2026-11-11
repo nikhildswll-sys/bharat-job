@@ -1,11 +1,11 @@
 /**
  * RozgarOne Official Video Classes, News Bulletins & Form Filling Guides Database
  * Auto-synced daily via YouTube Data API v3
- * Last Synced: 11 November 2026
+ * Last Synced: 12 November 2026
  */
 
 window.ROZGAR_VIDEO_CLASSES = {
-    "last_updated": "11 November 2026",
+    "last_updated": "12 November 2026",
     "newspaper_bulletins": [
         {
             "id": "news-1",
@@ -48,7 +48,7 @@ window.ROZGAR_VIDEO_CLASSES = {
         {
             "id": "current_affairs",
             "name": "Daily Current Affairs & GK",
-            "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 11 November 2026.",
+            "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 12 November 2026.",
             "videos": [
                 {
                     "id": "ca-cmDJ6R72T1A",
