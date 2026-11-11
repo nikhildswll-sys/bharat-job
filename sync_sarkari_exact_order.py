@@ -170,6 +170,96 @@ def extract_deadline_from_master(job_id, job_title, master_lookup):
                     pass
     return None, None
 
+def get_job_logo(cat_id="", title="", org=""):
+    full = f"{(cat_id or '')} {(title or '')} {(org or '')}".lower()
+    
+    # 1. Private Brands
+    brand_map = [
+        (['amazon'], 'assets/logo-amazon.svg'),
+        (['reliance', 'jio'], 'assets/logo-reliance.svg'),
+        (['zomato'], 'assets/logo-zomato.svg'),
+        (['swiggy'], 'assets/logo-swiggy.svg'),
+        (['blinkit'], 'assets/logo-blinkit.svg'),
+        (['zepto'], 'assets/logo-zepto.svg'),
+        (['flipkart'], 'assets/logo-flipkart.svg'),
+        (['tcs', 'tata consultancy'], 'assets/logo-tcs.svg'),
+        (['wipro'], 'assets/logo-wipro.svg'),
+        (['infosys'], 'assets/logo-infosys.svg'),
+        (['cognizant'], 'assets/logo-cognizant.svg'),
+        (['accenture'], 'assets/logo-accenture.svg'),
+        (['hcl', 'hindustan copper'], 'assets/logo-hcl.svg'),
+        (['airtel'], 'assets/logo-airtel.svg'),
+        (['paytm'], 'assets/logo-paytm.svg'),
+        (['phonepe'], 'assets/logo-phonepe.svg'),
+        (['delhivery'], 'assets/logo-delhivery.svg'),
+        (['bluedart', 'blue dart'], 'assets/logo-bluedart.svg'),
+        (['xpressbees'], 'assets/logo-xpressbees.svg'),
+        (['shadowfax'], 'assets/logo-shadowfax.svg'),
+        (['bigbasket'], 'assets/logo-bigbasket.svg'),
+        (['zudio'], 'assets/logo-zudio.svg'),
+        (['dmart', 'd-mart'], 'assets/logo-dmart.svg'),
+        (['maruti'], 'assets/logo-maruti.svg'),
+        (['tata motors', 'tatamotors'], 'assets/logo-tatamotors.svg'),
+        (['tatacapital'], 'assets/logo-tatacapital.svg'),
+        (['bajaj'], 'assets/logo-bajaj.svg'),
+        (['rapido'], 'assets/logo-rapido.svg'),
+        (['porter'], 'assets/logo-porter.svg'),
+        (['cipla'], 'assets/logo-cipla.svg'),
+        (['sun pharma', 'sunpharma'], 'assets/logo-sunpharma.svg'),
+        (['dr reddy', 'drreddys'], 'assets/logo-drreddys.svg'),
+        (['apollo'], 'assets/logo-apollo.svg'),
+    ]
+    for keys, logo_file in brand_map:
+        if any(re.search(r'\b' + re.escape(k) + r'\b', full) for k in keys):
+            return logo_file
+
+    # 2. Railways & Metro
+    if any(k in full for k in ['railway', 'rrb', 'rrc', 'ntpc', 'alp', 'loco pilot', 'station master', 'metro', 'dmrc', 'upmrc']):
+        return 'assets/logo-railway.png'
+
+    # 3. Court & Judiciary
+    if any(k in full for k in ['court', 'judiciary', 'judicial', 'sci', 'high court', 'district court', 'session court', 'civil judge', 'judge', 'spa ']):
+        return 'assets/logo-court.svg'
+
+    # 4. Police (with exact word boundaries)
+    if any(k in full for k in ['police', 'constable', 'daroga', 'sub inspector', 'sub-inspector']) or re.search(r'\b(cisf|crpf|bsf|itbp|ssb|home guard|jail warder)\b', full):
+        return 'assets/logo-police.png'
+
+    # 5. Defence & Armed Forces
+    if any(k in full for k in ['defence', 'defense', 'army', 'navy', 'airforce', 'air force', 'agniveer', 'agnipath', 'nda', 'cds', 'afcat', 'coast guard', 'military', 'cantt']):
+        return 'assets/logo-defence.svg'
+
+    # 6. Teaching, Schools & Education
+    if any(k in full for k in ['teaching', 'teacher', 'tgt', 'pgt', 'prt', 'upessc', 'tet', 'ctet', 'uptet', 'stet', 'shikshak', 'professor', 'lecturer', 'b.ed', 'deled', 'kvs', 'nvs', 'faculty', 'school']):
+        return 'assets/logo-teaching.svg'
+
+    # 7. Postal / India Post
+    if any(k in full for k in ['post office', 'india post', 'dak sevak', 'gds', 'postal', 'postman']):
+        return 'assets/logo-post.svg'
+
+    # 8. Staff Selection Commissions (SSC, UPSSSC, DSSSB, BSSC, HSSC, UKSSSC, RSMSSB, RSSB)
+    if re.search(r'\b(ssc|upsssc|dsssb|bssc|hssc|uksssc|rsmssb|rssb|cgl|chsl|mts|stenographer|selection post)\b', full):
+        return 'assets/logo-ssc.png'
+
+    # 9. UPSC & State Public Service Commissions
+    if re.search(r'\b(upsc|uppsc|bpsc|mppsc|rpsc|jpsc|ukpsc|appsc|kpsc|opsc|psc|civil service|civil services|ias|ips|ifs|samiksha adhikari|ro/aro|ro aro)\b', full):
+        return 'assets/logo-upsc.png'
+
+    # 10. Banking & Financial Institutions
+    if any(k in full for k in ['bank', 'banking', 'ibps', 'sbi', 'pnb', 'rbi', 'nabard', 'sebi', 'bob', 'canara', 'uco', 'lic', 'niacl', 'hdfc', 'icici', 'axis', 'idfc', 'indusind', 'yes bank', 'bandhan', 'muthoot']) or re.search(r'\b(po|clerk)\b', full):
+        if 'sbi' in full or 'state bank' in full:
+            return 'assets/logo-sbi.svg'
+        if 'hdfc' in full: return 'assets/logo-hdfc.svg'
+        if 'icici' in full: return 'assets/logo-icici.svg'
+        if 'axis' in full: return 'assets/logo-axis.svg'
+        return 'assets/logo-ibps.png'
+
+    # 11. National Testing & University Admissions
+    if re.search(r'\b(nta|jee|neet|cuet|gate|cat|clat|iit|iim|nift|sainik school|aissee|admission|entrance|university|board)\b', full):
+        return 'assets/logo-test.png'
+
+    return 'assets/logo-default.svg'
+
 def make_latest_job_html(j):
     slug = j.get('id') or j.get('slug')
     title = j.get('title', 'Government Recruitment')
@@ -181,10 +271,11 @@ def make_latest_job_html(j):
         
     post_url = f"posts/{slug}.html" if os.path.exists(os.path.join(POSTS_DIR, f"{slug}.html")) else (j.get('apply_url') or '#')
     safe_title = title.replace('"', '&quot;').replace("'", "")
+    logo = get_job_logo(j.get('cat') or j.get('category_id'), title, org)
     
     return f'''            <div class="py-3 sm:py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-neutral-50/80 p-2.5 sm:p-3 rounded-2xl transition-all group border-b border-neutral-100 last:border-0">
                 <div class="flex items-start gap-3 flex-1 min-w-0">
-                    <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
+                    <img src="{logo}" alt="Logo" loading="lazy" decoding="async" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1 bg-white border border-neutral-200/90 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0 flex-1">
                         <div class="flex items-center gap-1.5 mb-1">
                             <span class="bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded-md text-[10px]">Active</span>
@@ -215,11 +306,11 @@ def make_admit_html(j, raw_title):
     title = j.get('title') if j else raw_title
     post_url = f"posts/{slug}.html" if slug and os.path.exists(os.path.join(POSTS_DIR, f"{slug}.html")) else f"posts/{slug}.html"
     safe_title = title.replace('"', '&quot;').replace("'", "")
+    org = (j.get('org') if j else '') or ''
+    logo = get_job_logo('admit_cards', title, org)
     return f'''            <div class="py-3 flex items-center justify-between hover:bg-neutral-50 px-1 rounded-xl transition-colors group">
                 <a href="{post_url}" class="flex items-center gap-3 min-w-0 flex-1">
-                    <div class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0m-5 8a2 2 0 100-4 2 2 0 000 4zm0 0c1.306 0 2.417.835 2.83 2M9 14a3.001 3.001 0 00-2.83 2M15 11h3m-3 4h2"/></svg>
-                    </div>
+                    <img src="{logo}" alt="Logo" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0">
                         <h4 class="text-xs font-bold text-neutral-900 group-hover:text-emerald-600 truncate">{safe_title}</h4>
                         <span class="text-[10px] text-neutral-400">Admit Card Out</span>
@@ -241,11 +332,11 @@ def make_result_html(j, raw_title):
     title = j.get('title') if j else raw_title
     post_url = f"posts/{slug}.html" if slug and os.path.exists(os.path.join(POSTS_DIR, f"{slug}.html")) else f"posts/{slug}.html"
     safe_title = title.replace('"', '&quot;').replace("'", "")
+    org = (j.get('org') if j else '') or ''
+    logo = get_job_logo('results', title, org)
     return f'''            <div class="py-3 flex items-center justify-between hover:bg-neutral-50 px-1 rounded-xl transition-colors group">
                 <a href="{post_url}" class="flex items-center gap-3 min-w-0 flex-1">
-                    <div class="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center shrink-0">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                    </div>
+                    <img src="{logo}" alt="Logo" loading="lazy" decoding="async" class="w-8 h-8 rounded-lg p-1 bg-white border border-neutral-200 object-contain shrink-0 shadow-2xs" onerror="this.src='assets/logo-default.svg'">
                     <div class="min-w-0">
                         <h4 class="text-xs font-bold text-neutral-900 group-hover:text-purple-600 truncate">{safe_title}</h4>
                         <span class="text-[10px] text-neutral-400">Result Declared</span>
@@ -270,10 +361,11 @@ def make_admission_html(it, j):
     org = j.get('org') if j else 'National Testing Agency / Admissions'
     if not org or org == 'None':
         org = 'Admission Notification'
+    logo = get_job_logo('admission', title, org)
     
     return f'''                    <div class="py-2.5 flex items-center justify-between hover:bg-neutral-50 dark:hover:bg-slate-800/60 px-1 rounded-xl transition-colors group">
                         <a href="{post_url}" class="flex items-center gap-2.5 min-w-0 flex-1">
-                            <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-7 h-7 rounded-lg p-0.5 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
+                            <img src="{logo}" alt="Logo" loading="lazy" decoding="async" class="w-7 h-7 rounded-lg p-0.5 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
                             <div class="min-w-0">
                                 <h4 class="text-xs font-bold text-neutral-900 dark:text-neutral-100 group-hover:text-blue-600 truncate">{safe_title}</h4>
                                 <span class="text-[10px] text-neutral-400 font-medium truncate block max-w-[160px]">{org}</span>
@@ -292,10 +384,11 @@ def make_syllabus_html(it, j):
     org = j.get('org') if j else 'Official Examination Board'
     if not org or org == 'None':
         org = 'Exam Syllabus & Pattern'
+    logo = get_job_logo('syllabus', title, org)
     
     return f'''                    <div class="py-2.5 flex items-center justify-between hover:bg-neutral-50 dark:hover:bg-slate-800/60 px-1 rounded-xl transition-colors group">
                         <a href="{post_url}" class="flex items-center gap-2.5 min-w-0 flex-1">
-                            <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-7 h-7 rounded-lg p-0.5 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
+                            <img src="{logo}" alt="Logo" loading="lazy" decoding="async" class="w-7 h-7 rounded-lg p-0.5 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
                             <div class="min-w-0">
                                 <h4 class="text-xs font-bold text-neutral-900 dark:text-neutral-100 group-hover:text-blue-600 truncate">{safe_title}</h4>
                                 <span class="text-[10px] text-neutral-400 font-medium truncate block max-w-[160px]">{org}</span>
