@@ -51,10 +51,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 11 November 2026.",
             "videos": [
                 {
-                    "id": "ca-f5-OXHYqWQk",
-                    "title": "NOVEMBER 2026 Daily Current Affairs // राजकीय उभयचर // RRB // SSC CGL // Railway  // Up Exam",
-                    "channel": "STUDY BASERA",
-                    "videoId": "f5-OXHYqWQk",
+                    "id": "ca-cmDJ6R72T1A",
+                    "title": "Next Dose | 26 October 2026 Current Affairs | Daily Current Affairs | Next Exam",
+                    "channel": "Next Exam",
+                    "videoId": "cmDJ6R72T1A",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",

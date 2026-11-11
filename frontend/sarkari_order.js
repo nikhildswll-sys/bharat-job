@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "results": [
     "uiicl-ao-2026",
+    "pnb-bank-lbo-2026",
     "upsssc-pet-2026",
     "upsssc-bcg-technician-2024",
     "bpsc-71th-2026",
@@ -76,10 +77,10 @@ window.SARKARI_SLUG_ORDER = {
     "up-co-operative-bank-various-post-2026",
     "bihar-bpsc-aes-2025",
     "upssscstenographer",
-    "rssb-driver-2026",
-    "rpsc-2nd-grade-teacher-2025"
+    "rssb-driver-2026"
   ],
   "answer_keys": [
+    "mp-police-si-subedar",
     "rrb-je",
     "upsssc-pet",
     "rajasthan-set",
@@ -93,8 +94,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-apo",
     "mpesb-group-2-sub-group-4-patwari",
     "utet",
-    "nbems-various-post",
-    "upsssc-fsl"
+    "nbems-various-post"
   ],
   "syllabus": [
     "rrb-je",
