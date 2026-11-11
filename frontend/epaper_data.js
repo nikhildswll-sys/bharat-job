@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2682999521474669364",
+      "id": "art-top-135177148051584506",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5897933752571926574",
+      "id": "art-top-1989954245537882053",
       "category": "Jobs & Recruitment Desk",
       "title": "JK Bank Clerk and PO Recruitment 2026 Out for 1,397 Posts, Check Official PDF and Apply Online Link",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9156413692507919884",
+      "id": "art-top-2169913141229465944",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB ALP Vacancy Increased 2026: Posts Raised from 11,127 to 14,627, Check Revised Vacancy Details",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1965879173114392190",
+      "id": "art-top-758985939357991907",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Apply Online 2026 Started Now, Link Active for 1265 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6069153562475195738",
+      "id": "art-top-2988174102496305209",
       "category": "Jobs & Recruitment Desk",
       "title": "Success Story: नौकरी के साथ रात में पढ़ाई, बिना कोचिंग बनीं SDM",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7391813971580307476",
+      "id": "art-top-5637799749562894599",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB JE Answer Key 2026 (OUT): Download CBT 1 Response Sheet PDF at rrb.digialm.com - Direct Link Here",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8586840571604873440",
+      "id": "art-top-2405211286932639976",
       "category": "Jobs & Recruitment Desk",
       "title": "MP Police SI Answer Key 2026 Out, Download Link Active at esb.mp.gov.in",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6738468460194750749",
+      "id": "art-edt-1665479038523514603",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card For 2026 Released; Exam To Be Held On November 17",
       "tag": "REPORTED",
@@ -349,7 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5303120631874203990",
+      "id": "art-edt-2712223945436256588",
+      "category": "Admit Cards & Exam Desk",
+      "title": "KMAT Admit Card 2026 Released: Direct Link to Download Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "KMAT Admit Card 2026 Released: Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3175914496788731096",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB Probationary Officer Admit Card 2026 Out: Know How To Access, Important Exam Instructions",
       "tag": "REPORTED",
@@ -361,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-191173600908382269",
+      "id": "art-edt-4967991174050958386",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSE, ISC Board Exam 2027 Timetable Released: Check Class 10 & 12 Exam Dates, Admit Card Details",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2085193165224143299",
+      "id": "art-edt-8082634869111009085",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7236454764862365681",
+      "id": "art-edt-6188541175216056430",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Tradesman Written Exam Date 2026: CBT on December 2, admit card from November 17",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2333085087680911506",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NICL AO Prelims Admit Card 2026 OUT at nationalinsurance.nic.co.in, check exam date and download steps",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "NICL AO Prelims Admit Card 2026 OUT at nationalinsurance.nic.co.in, check exam date and download steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-6520234218786235515",
+      "id": "art-eco-5105201540875786292",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm India layoffs: Over 1,000 jobs at risk amid global cuts",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8264235732379808813",
+      "id": "art-eco-8074001199195593425",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm layoffs 1,500 employees in India amid restructuring",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Qualcomm layoffs 1,500 employees in India amid restructuring. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 7 hours ago"
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-4577172801312450958",
+      "id": "art-eco-4662729119827654935",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm starts India layoffs, around 1,000 jobs potentially at risk",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7075836928091630627",
+      "id": "art-eco-8369907917104627105",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm layoffs begin in India: More than 1,000 employees likely impacted",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Qualcomm layoffs begin in India: More than 1,000 employees likely impacted. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Week",
-        "Timeline: 15 hours ago"
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-eco-9188675071464676181",
+      "id": "art-eco-6824020249460191715",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm layoffs begin in India, here is what Indian employees may get as severance",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Qualcomm layoffs begin in India, here is what Indian employees may get as severance. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 17 hours ago"
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-eco-5746614144746325183",
+      "id": "art-eco-8500703282280214187",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm begins global layoffs; up to 1,000 jobs may be cut in India",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7731700696494632571",
+      "id": "art-gov-2901582489718170141",
       "category": "Governance & Schemes Desk",
       "title": "GPSTR Recruitment 2026 Notification Out for 15000 Vacancies, Check Exam Date, Selection Process",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3181957395888409135",
+      "id": "art-gov-4095002866544875448",
       "category": "Governance & Schemes Desk",
       "title": "AP waives migration certificate number requirement for Telangana-origin job aspirants",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AP waives migration certificate number requirement for Telangana-origin job aspirants. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The South First",
-        "Update: 9 hours ago"
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-8941687138447118278",
+      "id": "art-gov-8935863679636996714",
       "category": "Governance & Schemes Desk",
       "title": "Government Teacher Jobs: 254 PGT, TGT and PRT Posts Announced",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2454606487828128709",
+      "id": "art-gov-5275857566020471120",
       "category": "Governance & Schemes Desk",
       "title": "Telangana Medical Jobs 2026: Health Department to Recruit 2,929 Posts; 996 Vacancies Approved",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7232015292783175500",
+      "id": "art-gov-8778523154075019592",
       "category": "Governance & Schemes Desk",
       "title": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9026258188949003532",
+      "id": "art-gov-7221749393329695731",
       "category": "Governance & Schemes Desk",
       "title": "JSSC Para Teacher Selection Process 2026, Everything You Need to Know Before Applying",
       "tag": "CONFIRMED",
