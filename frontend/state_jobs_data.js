@@ -1094,8 +1094,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Act Apprentice – 2861 Posts",
         "qualification": "2861 Posts",
         "last_date": "ITI",
-        "notification_url": "https://rrccr.com/rrwc/Files/7131ab94-6fc8-45c1-a2ed-f9191914dcbd.pdf",
-        "apply_url": "https://rrccr.com/rrwc/Files/7131ab94-6fc8-45c1-a2ed-f9191914dcbd.pdf",
+        "notification_url": "https://rrccr.com/rrwc/Files/f3eac96f-d89e-422b-8e7f-fd17de727582.pdf",
+        "apply_url": "https://rrccr.com/rrwc/Files/f3eac96f-d89e-422b-8e7f-fd17de727582.pdf",
         "status": "Application Open"
     },
     {

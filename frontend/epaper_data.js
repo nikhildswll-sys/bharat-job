@@ -90,143 +90,143 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
-      "recruitment": "Armed Forces AFMS SSC Medical Officer Recruitment 2026",
-      "posts": "120 Posts",
-      "key_date": "18 November 2026",
-      "site": "Staff Selection Commission (SS",
+      "recruitment": "UPSSSC Combined Lower Subordinate Services Main Examination 2026 Apply Online for 1784 Post",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Supreme Court SPA Recruitment 2026",
-      "posts": "65 Posts",
-      "key_date": "10 November 2026",
-      "site": "Supreme Court",
+      "recruitment": "UPPSC Samiksha Adhikari / Sahayak Samiksha Adhikari RO / ARO Recruitment 2026 Online Form for 501 Post",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "RRB NTPC 10+2 UG Recruitment 2026",
-      "posts": "1688 Posts",
-      "key_date": "13 November 2026",
-      "site": "Railway Recruitment Board (RRB",
+      "recruitment": "Delhi District & Session Court DSSSB Sweeper / Safai Karamchari and Chowkidar Advt. No. 05/2026 Recruitment 2026 Apply Online",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UPESSC UP TGT Recruitment 2026",
-      "posts": "17,735 Posts",
-      "key_date": "23 November 2026",
-      "site": "Staff Selection Commission (SS",
+      "recruitment": "Supreme Court of India SCI Senior Personal Assistant SPA Recruitment 2026 Exam for 65 Post",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UPESSC PRT Assistant Teacher Recruitment 2026",
-      "posts": "12,405 Posts",
-      "key_date": "28 October 2026 Extended",
-      "site": "UPESSC",
+      "recruitment": "Western Railway RRC Mumbai Various Trade Apprentices 2026 Apply Online for 5349 Post",
+      "posts": "Check Notice",
+      "key_date": "Application Closed",
+      "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UKPSC Lower PCS Recruitment 2026",
-      "posts": "54 Posts",
-      "key_date": "26 November 2026",
-      "site": "UKPSC Lower PCS",
+      "recruitment": "Uttar Pradesh UPESSC UP Primary Teacher Recruitment 2026 : Apply Online for 12405 Post",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UPPSC RO / ARO Recruitment 2026",
-      "posts": "501 Posts",
-      "key_date": "26 November 2026",
-      "site": "Uttar Pradesh Public Service C",
+      "recruitment": "Hindustan Copper Limited HCL Trade Apprentice Recruitment 2022 Apply Online for 290 Post",
+      "posts": "Check Notice",
+      "key_date": "Application Closed",
+      "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Railway RRC CR Apprentice Recruitment 2026",
-      "posts": "51 Post",
-      "key_date": "09 April 2026",
-      "site": "Railway Recruitment Board (RRB",
+      "recruitment": "Indian Bank Apprentice Admit Card 2025",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "Dr. RMLIMS Lucknow Non Teaching Various Group B & C Post Recruitment 2026 Apply Online",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
       "recruitment": "Bihar Vidhan Sabha Office Attendant Recruitment 2026",
-      "posts": "05 Posts",
-      "key_date": "06 December 2026",
-      "site": "Bihar Vidhan Sabha Office Atte",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Bihar Vidhan Sabha Junior Secretariat Assistant JSA Recruitment 2026",
-      "posts": "15 Posts",
-      "key_date": "06 December 2026",
-      "site": "Bihar Vidhan Sabha Junior Secr",
+      "recruitment": "UP Uttar Pradesh Anganwadi Helper Bharti Recruitment 2026 Apply Online District Wise Vacancy Details Gorakhpur, Hathras, Siddharth Nagar, Hamirpur, Moradabad",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Railway RRC NR Apprentice Recruitment 2026",
-      "posts": "4651 Posts",
-      "key_date": "11 December 2026",
-      "site": "Railway Recruitment Board (RRB",
+      "recruitment": "UP Anganwadi Worker Bharti Recruitment 2026 Apply Online District Wise Vacancy Details Gonda, Gorakhpur, Hathras, Kaushambi, Moradabad and other Various District",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "DSSSB MTS & JE Recruitment 2026",
-      "posts": "1260 Posts",
-      "key_date": "11 December 2026",
-      "site": "DSSSB MTS & JE",
+      "recruitment": "National Insurance Account Apprentice Result, Interview Letter",
+      "posts": "Check Notice",
+      "key_date": "Application Closed",
+      "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UP Anganwadi Bharti Recruitment 2026",
-      "posts": "60000+ Posts",
-      "key_date": "District Wise",
-      "site": "Official Conducting Body",
+      "recruitment": "Railway RRB Ministerial and Isolated Post CEN 09/2026 Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Railway RRB Isolated Categories Recruitment 2026",
-      "posts": "191 Posts",
-      "key_date": "04 December 2026",
-      "site": "Railway Recruitment Board (RRB",
+      "recruitment": "Supreme Court of India SCI Junior Court Attendant JCA Recruitment 2026 Exam for 130 Post",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UPSSSC Inter (12th) Level Recruitment 2026",
-      "posts": "1784 Posts",
-      "key_date": "01 December 2026",
-      "site": "Staff Selection Commission (SS",
+      "recruitment": "Railway RRB Station Master CEN 08/2026 Recruitment 2026 Apply Online for 1250 Post",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UPESSC UP Principal Inter Level Recruitment 2026",
-      "posts": "1475 Posts",
-      "key_date": "22 November 2026",
-      "site": "UPESSC",
+      "recruitment": "Uttar Pradesh UPESSC UP Trained Graduate Teacher (TGT Teacher) Recruitment 2026 : Apply Online Form 2026 for 17735 Post",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UPSSSC Junior Engineer JE (Electrical) Recruitment 2026",
-      "posts": "380 Posts",
-      "key_date": "27 November 2026",
-      "site": "Staff Selection Commission (SS",
+      "recruitment": "Railway RRB Non Technical Popular Categories NTPC 10+2 Under Graduate Level CEN 07/2026 Recruitment 2026 for 1688 Post",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "ISRO SDSC SHAR Apprentice Recruitment 2026",
-      "posts": "400 Posts",
-      "key_date": "26 November 2026",
-      "site": "Indian Space Research Organisa",
+      "recruitment": "PGCIL Engineer Trainee Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UPSSSC Junior Engineer JE (Mechanical) Recruitment 2026",
-      "posts": "1156 Posts",
-      "key_date": "25 November 2026",
-      "site": "Staff Selection Commission (SS",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "AFCAT 01/2027 Recruitment 2026",
-      "posts": "379 Posts",
-      "key_date": "11 December 2026",
-      "site": "AFCAT 01/2027",
+      "recruitment": "UPSSSC Combined Junior Engineer (Mechanical) Main Examination 2026 Apply Online for 1156 Post",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
       "tag": "CONFIRMED"
     }
   ],
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6299824429710210780",
+      "id": "art-top-8941574807418289717",
       "category": "Jobs & Recruitment Desk",
       "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3892149168089991269",
+      "id": "art-top-6746959280175287623",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 8 minutes ago",
+        "Reported: 18 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-9184289933538353411",
+      "id": "art-top-3271726932056817033",
       "category": "Jobs & Recruitment Desk",
       "title": "JK Bank Clerk and PO Recruitment 2026 Out for 1,397 Posts, Check Official PDF and Apply Online Link",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6782902251186220004",
+      "id": "art-top-7924550849290548789",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB ALP Vacancy Increased 2026: Posts Raised from 11,127 to 14,627, Check Revised Vacancy Details",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7536444623486711784",
+      "id": "art-top-8718042270676659205",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7448648821527575010",
+      "id": "art-top-4477933413237167372",
       "category": "Jobs & Recruitment Desk",
       "title": "UPSSSC Inter Level Recruitment 2026: Apply Online Begins for 1784 Posts, Check Eligibility and Direct Link",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2146836487121074032",
+      "id": "art-top-2219649645311596992",
       "category": "Jobs & Recruitment Desk",
       "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2845734553960687550",
+      "id": "art-edt-992639313596253796",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSE, ISC Board Exam 2027 Timetable Released: Check Class 10 & 12 Exam Dates, Admit Card Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1249090631659011138",
+      "id": "art-edt-3284102125331013740",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card For 2026 Released; Exam To Be Held On November 17",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4125796894954195777",
+      "id": "art-edt-8119174626362860936",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Tradesman Written Exam Date 2026: CBT on December 2, admit card from November 17",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7161917940346199301",
+      "id": "art-edt-3390734310148079845",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB Probationary Officer Admit Card 2026 Out: Know How To Access, Important Exam Instructions",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6070257941407974809",
+      "id": "art-edt-8140559677143526693",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card 2026 OUT at nationalinsurance.nic.co.in, check exam date and download steps",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9017940923457822790",
+      "id": "art-edt-4278343732517889319",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor admit card 2026: Check release date and exam details",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1582500654485466358",
+      "id": "art-eco-6383085510188135040",
       "category": "Economy & Industry Hiring",
       "title": "US chipmaker Qualcomm starts India job cuts, over 1,000 employees likely to be impacted",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5716514567859245164",
+      "id": "art-eco-8477041822859063261",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm begins global layoffs; up to 1,000 jobs may be cut in India",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Qualcomm begins global layoffs; up to 1,000 jobs may be cut in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Fortune India",
-        "Timeline: 18 minutes ago"
+        "Timeline: 28 minutes ago"
       ]
     },
     {
-      "id": "art-eco-7823007603187309517",
+      "id": "art-eco-6445747596994341571",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm begins layoffs in India: How many jobs are at risk, what's the severance package, benefits offered to employees",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Qualcomm begins layoffs in India: How many jobs are at risk, what's the severance package, benefits offered to employees. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Livemint",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-5388036969234638785",
+      "id": "art-eco-5610785163759019923",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm Layoffs: How Much Severance Will Ex-Employees Get In India?",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4333308864293427720",
+      "id": "art-eco-145651818970751221",
       "category": "Economy & Industry Hiring",
       "title": "India's unemployment falls to 5.1% in Q2 as rural participation and employment rise",
       "tag": "REPORTED",
@@ -465,23 +465,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's unemployment falls to 5.1% in Q2 as rural participation and employment rise. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: TradingView",
-        "Timeline: 10 hours ago"
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-8747242181390176004",
+      "id": "art-eco-4079453224241546308",
       "category": "Economy & Industry Hiring",
-      "title": "Qualcomm layoffs raise questions over severance support for affected employees in India",
+      "title": "Qualcomm layoffs begin in India: More than 1,000 employees likely impacted",
       "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "Qualcomm layoffs raise questions over severance support for affected employees in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Week",
+      "body": "Qualcomm layoffs begin in India: More than 1,000 employees likely impacted. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: HR Katha",
-        "Timeline: 1 hour ago"
+        "Source: The Week",
+        "Timeline: 8 minutes ago"
       ]
     },
     {
-      "id": "art-gov-5892034001263443043",
+      "id": "art-gov-3346205916948737373",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -493,7 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5242797758988397381",
+      "id": "art-gov-9185616261582154971",
+      "category": "Governance & Schemes Desk",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1638790233238365633",
       "category": "Governance & Schemes Desk",
       "title": "CSRTI Project Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4574704222342839351",
+      "id": "art-gov-9143259536916247197",
       "category": "Governance & Schemes Desk",
       "title": "Railway Apprenticeship Recruitment for 2,008 Positions",
       "tag": "CONFIRMED",
@@ -517,7 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7189033212266802918",
+      "id": "art-gov-7761385384430720445",
+      "category": "Governance & Schemes Desk",
+      "title": "NSEZ Recruitment 2026 – Apply Offline for 6 Assistant, Preventive Officer and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NSEZ Recruitment 2026 – Apply Offline for 6 Assistant, Preventive Officer and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7512930622697577870",
       "category": "Governance & Schemes Desk",
       "title": "Cantonment Board Ramgarh General Duty Medical Officer Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -526,30 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6054562643020348565",
-      "category": "Governance & Schemes Desk",
-      "title": "KASEZ Appraising Officer Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KASEZ Appraising Officer Recruitment 2026 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-360399533079823743",
-      "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
       ]
     }
   ]
