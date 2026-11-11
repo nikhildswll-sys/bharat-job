@@ -27,6 +27,8 @@ window.SARKARI_SLUG_ORDER = {
     "indian-bank-apprentice-2026"
   ],
   "admit_cards": [
+    "iim-cat-2026",
+    "upsc-engineering-services-pre-2027",
     "rrb-alp-cen-01-2026",
     "bsf-constable-tradesman-2025",
     "nicl-ao-2026",
@@ -49,9 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssb-hc-ministerial-2026",
     "upsc-epfo-result-2025",
     "jhtet-online-form-2026",
-    "nvs-class-6",
-    "isro-icrb-scientist-engineer-2026",
-    "ntpc-assistant-officer-2026"
+    "nvs-class-6"
   ],
   "results": [
     "uiicl-ao-2026",
