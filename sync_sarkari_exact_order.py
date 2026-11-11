@@ -255,6 +255,50 @@ def make_result_html(j, raw_title):
                 </div>
             </div>'''
 
+def make_admission_html(it, j):
+    slug = it['slug']
+    title = it['title']
+    safe_title = title.replace('"', '&quot;').replace("'", "")
+    post_url = f"posts/{slug}.html" if os.path.exists(os.path.join(POSTS_DIR, f"{slug}.html")) else it['href']
+    org = j.get('org') if j else 'National Testing Agency / Admissions'
+    if not org or org == 'None':
+        org = 'Admission Notification'
+    
+    return f'''                    <div class="py-2.5 flex items-center justify-between hover:bg-neutral-50 dark:hover:bg-slate-800/60 px-1 rounded-xl transition-colors group">
+                        <a href="{post_url}" class="flex items-center gap-2.5 min-w-0 flex-1">
+                            <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-7 h-7 rounded-lg p-0.5 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
+                            <div class="min-w-0">
+                                <h4 class="text-xs font-bold text-neutral-900 dark:text-neutral-100 group-hover:text-blue-600 truncate">{safe_title}</h4>
+                                <span class="text-[10px] text-neutral-400 font-medium truncate block max-w-[160px]">{org}</span>
+                            </div>
+                        </a>
+                        <div class="flex items-center gap-1 shrink-0 ml-2">
+                            <a href="{post_url}" class="px-2 py-0.5 rounded-lg bg-neutral-100 hover:bg-neutral-200 dark:bg-slate-800 text-neutral-700 dark:text-neutral-300 text-[11px] font-bold transition-colors">Apply</a>
+                        </div>
+                    </div>'''
+
+def make_syllabus_html(it, j):
+    slug = it['slug']
+    title = it['title']
+    safe_title = title.replace('"', '&quot;').replace("'", "")
+    post_url = f"posts/{slug}.html" if os.path.exists(os.path.join(POSTS_DIR, f"{slug}.html")) else it['href']
+    org = j.get('org') if j else 'Official Examination Board'
+    if not org or org == 'None':
+        org = 'Exam Syllabus & Pattern'
+    
+    return f'''                    <div class="py-2.5 flex items-center justify-between hover:bg-neutral-50 dark:hover:bg-slate-800/60 px-1 rounded-xl transition-colors group">
+                        <a href="{post_url}" class="flex items-center gap-2.5 min-w-0 flex-1">
+                            <img src="assets/logo-default.svg?v=7" alt="Emblem" loading="lazy" decoding="async" class="w-7 h-7 rounded-lg p-0.5 bg-white border border-neutral-200 object-contain shrink-0" onerror="this.src='assets/logo-default.svg'">
+                            <div class="min-w-0">
+                                <h4 class="text-xs font-bold text-neutral-900 dark:text-neutral-100 group-hover:text-blue-600 truncate">{safe_title}</h4>
+                                <span class="text-[10px] text-neutral-400 font-medium truncate block max-w-[160px]">{org}</span>
+                            </div>
+                        </a>
+                        <div class="flex items-center gap-1 shrink-0 ml-2">
+                            <a href="{post_url}" class="px-2 py-0.5 rounded-lg bg-neutral-100 hover:bg-neutral-200 dark:bg-slate-800 text-neutral-700 dark:text-neutral-300 text-[11px] font-bold transition-colors">View</a>
+                        </div>
+                    </div>'''
+
 def main():
     cols = scrape_sarkari_cm()
     
@@ -363,7 +407,9 @@ def main():
         'latest_jobs': matched_latest_ids,
         'admit_cards': matched_admit_ids,
         'results': matched_result_ids,
-        'answer_keys': [it['slug'] for it in cols['answer_keys']]
+        'answer_keys': [it['slug'] for it in cols.get('answer_keys', [])],
+        'syllabus': [it['slug'] for it in cols.get('syllabus', [])],
+        'admission': [it['slug'] for it in cols.get('admission', [])]
     }
     order_js_path = os.path.join(FRONTEND_DIR, 'sarkari_order.js')
     with open(order_js_path, 'w', encoding='utf-8') as f:
@@ -373,14 +419,14 @@ def main():
 
     # 3. Write answer_keys_data.js
     formatted_ak = []
-    for it in cols['answer_keys']:
+    for it in cols.get('answer_keys', []):
         slug = it['slug']
         title = it['title']
         formatted_ak.append({
             'id': slug,
             'slug': slug,
             'title': title,
-            'date': 'October 2026',
+            'date': 'Recent Answer Key',
             'url': f"posts/{slug}.html" if os.path.exists(os.path.join(POSTS_DIR, f"{slug}.html")) else it['href'],
             'official_url': it['href'],
             'category': 'Answer Key'
@@ -390,10 +436,36 @@ def main():
         f.write("window.ROZGAR_ANSWER_KEYS = " + json.dumps({'answer_keys': formatted_ak}, ensure_ascii=False) + ";\n")
     print(f"[OK] Updated {ak_data_path}")
 
+    # 3b. Write syllabus_data.js
+    formatted_syl = []
+    for it in cols.get('syllabus', []):
+        s_slug = it['slug']
+        s_title = it['title']
+        formatted_syl.append({
+            'title': s_title,
+            'category': 'Official Exam Syllabus',
+            'url': f"posts/{s_slug}.html" if os.path.exists(os.path.join(POSTS_DIR, f"{s_slug}.html")) else it['href'],
+            'slug': s_slug,
+            'pattern': 'Tier 1 & Tier 2 / Scheme',
+            'subjects': ['General Awareness', 'Reasoning', 'Quantitative Aptitude', 'Technical Subject']
+        })
+    syl_data_path = os.path.join(FRONTEND_DIR, 'syllabus_data.js')
+    with open(syl_data_path, 'w', encoding='utf-8') as f:
+        f.write("window.ROZGAR_SYLLABUS = " + json.dumps({
+            'updated_at': datetime.datetime.now().strftime('%d %B %Y, %H:%M IST'),
+            'total': len(formatted_syl),
+            'syllabus': formatted_syl
+        }, ensure_ascii=False, indent=2) + ";\n")
+    print(f"[OK] Updated {syl_data_path} with {len(formatted_syl)} syllabus items")
+
     # 4. Generate static HTML containers for index.html
     top_jobs_html = "\n".join([make_latest_job_html(j) for j in matched_latest_objects[:8]])
     top_admits_html = "\n".join([make_admit_html(m, raw_t) for m, raw_t in matched_admit_objects[:6]])
     top_results_html = "\n".join([make_result_html(m, raw_t) for m, raw_t in matched_result_objects[:6]])
+
+    # Match admissions & syllabus items
+    top_admissions_html = "\n".join([make_admission_html(it, master_lookup.get(it['slug'])) for it in cols.get('admission', [])[:6]])
+    top_syllabus_html = "\n".join([make_syllabus_html(it, master_lookup.get(it['slug'])) for it in cols.get('syllabus', [])[:6]])
 
     # 5. Update index.html
     index_path = os.path.join(FRONTEND_DIR, 'index.html')
@@ -417,6 +489,18 @@ def main():
     if result_match:
         idx_content = idx_content[:result_match.start(2)] + "\n" + top_results_html + "\n                            " + idx_content[result_match.end(2):]
         print("[OK] Replaced resultsContainer in index.html with live matched results")
+
+    # Replace admissionContainer
+    adm_match = re.search(r'(<div[^>]*id="admissionContainer"[^>]*>)(.*?)(</div>\s*</div>\s*<div class="pt-3 mt-2 border-t)', idx_content, re.DOTALL)
+    if adm_match:
+        idx_content = idx_content[:adm_match.start(2)] + "\n" + top_admissions_html + "\n                    " + idx_content[adm_match.end(2):]
+        print("[OK] Replaced admissionContainer in index.html with live matched 1-to-1 admissions")
+
+    # Replace syllabusContainer
+    syl_match = re.search(r'(<div[^>]*id="syllabusContainer"[^>]*>)(.*?)(</div>\s*</div>\s*<div class="pt-3 mt-2 border-t)', idx_content, re.DOTALL)
+    if syl_match:
+        idx_content = idx_content[:syl_match.start(2)] + "\n" + top_syllabus_html + "\n                    " + idx_content[syl_match.end(2):]
+        print("[OK] Replaced syllabusContainer in index.html with live matched 1-to-1 syllabus items")
 
     # Update cache busting timestamps on all core scripts
     v_tag = f"20261026_LIVE_{datetime.datetime.now().strftime('%H%M%S')}"
