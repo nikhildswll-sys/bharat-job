@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-asrb-11-11-2611-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "11/11/2611/11/2026",
+        "title": "ASRB",
+        "post_name": "ASRB Vacancy 2026 - 1393 Technical Assistant and Senior Technical Assistant PostsASRB Vacancy 2026",
+        "vacancies": "Technical Assistant and Senior Technical Assistant – 1393 Posts",
+        "qualification": "1393 Posts",
+        "last_date": "B.Tech/B.E, Diploma, BVSC, BFSc",
+        "notification_url": "https://asrb.gov.in/UserDocs/__/__6dc859e6-6651-4187-b328-648e46bb5986_Notification%20of%20Centralized%20Examination2026%20for%20the%20posts%20of%20T3%20%20T4%20in%20ICAR.pdf",
+        "apply_url": "https://www.asrb.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-rrc-nr-11-11-2611-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -313,23 +330,6 @@ window.ROZGAR_STATE_JOBS = [
         "qualification": "1215 Posts",
         "last_date": "Any Graduate",
         "notification_url": "https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments",
-        "apply_url": "https://www.rrbapply.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-rrb-03-11-2603-11-2026-2",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "03/11/2603/11/2026",
-        "title": "RRB",
-        "post_name": "RRB Vacancy 2026 - Junior Clerk Cum Typist, Accounts Clerk Cum Typist and More PostsRRB Vacancy 2026",
-        "vacancies": "Junior Clerk Cum Typist, Accounts Clerk Cum Typist and More – 1,688 Posts",
-        "qualification": "Not Mentioned",
-        "last_date": "12TH",
-        "notification_url": "https://www.rrbapply.gov.in/assets/forms/CEN_07_2026_NTPC_UG.pdf",
         "apply_url": "https://www.rrbapply.gov.in/",
         "status": "Application Open"
     },
