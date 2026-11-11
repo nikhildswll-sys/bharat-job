@@ -32,6 +32,18 @@ try:
 except Exception:
     master = []
 
+master_by_domain = {}
+try:
+    from scripts.inject_related_posts import detect_domain, render_related_section
+    for j in master:
+        d_k, _, _, _ = detect_domain(j)
+        if d_k not in master_by_domain:
+            master_by_domain[d_k] = []
+        master_by_domain[d_k].append(j)
+except Exception:
+    detect_domain = None
+    render_related_section = None
+
 def clean_text(s):
     if not s: return ""
     s = re.sub(r'Download Mobile Apps for the Latest\s*Updates?', '', str(s), flags=re.IGNORECASE)
@@ -1345,6 +1357,7 @@ def render_post_page(job):
         """
 
     job_profile_html = render_job_profile_html(job)
+    related_section_html = render_related_section(job, master_by_domain, master, max_items=6) if render_related_section else ""
     post_canonical = f"https://rozgarone.online/posts/{slug}"
     card_file = os.path.join(FRONTEND_DIR, "assets", "cards", f"{slug}.jpg")
     if os.path.exists(card_file):
@@ -1619,6 +1632,8 @@ def render_post_page(job):
                 </table>
             </div>
         </section>
+
+        {related_section_html}
 
         <!-- CANDIDATE UTILITY TOOLS & EXAM PREPARATION SECTION -->
         <section class="mt-8 bg-white border border-neutral-200/90 rounded-3xl p-5 sm:p-7 shadow-sm">
