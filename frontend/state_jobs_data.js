@@ -946,6 +946,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-exim-bank-11-11-2611-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "11/11/2611/11/2026",
+        "title": "Exim Bank",
+        "post_name": "Exim Bank Vacancy 2026 - 120 Management Trainee & Manager PostsExim Bank Management Trainee & Manager Vacancy 2026",
+        "vacancies": "Management Trainee & Manager – 120 Posts",
+        "qualification": "120 Posts",
+        "last_date": "Any Post Graduate, CA, MBA/PGDM",
+        "notification_url": "https://mpsc.gov.in",
+        "apply_url": "https://mpsc.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-136-infantry-battalion-territorial--10-11-2610-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1181,23 +1198,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, B.Tech/B.E, CA, Diploma, MCA",
         "notification_url": "https://mmrcl-private.s3.amazonaws.com/media/private/hr/advertisement/Advt_04-2026_kOHebu8.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6ODU52H5SW2BT6CA%2F20261031%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261031T042140Z&X-Amz-Expires=10800&X-Amz-SignedHeaders=host&X-Amz-Signature=1d7495fc55e3d7168072dc132d0d86ac8677ed68134deeb7ae559c0ad86ca9d4",
         "apply_url": "https://mmrcl-private.s3.amazonaws.com/media/private/hr/advertisement/Advt_04-2026_kOHebu8.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6ODU52H5SW2BT6CA%2F20261031%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261031T042140Z&X-Amz-Expires=10800&X-Amz-SignedHeaders=host&X-Amz-Signature=1d7495fc55e3d7168072dc132d0d86ac8677ed68134deeb7ae559c0ad86ca9d4",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-dgma-30-10-2630-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "30/10/2630/10/2026",
-        "title": "DGMA",
-        "post_name": "DGMA Vacancy 2026 - 30 Management Support Associate PostsDGMA Management Support Associate Vacancy 2026",
-        "vacancies": "Management Support Associate – 30 Posts",
-        "qualification": "30 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://dgma.gov.in/download/1793268900_6ae31ca4a3491_corrigendum.pdf",
-        "apply_url": "https://dgma.gov.in",
         "status": "Application Open"
     },
     {
