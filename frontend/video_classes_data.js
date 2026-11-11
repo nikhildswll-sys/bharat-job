@@ -177,10 +177,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "reas-Co2nFrNz_bw",
-                    "title": "RRB NTPC Reasoning Marathon 2025 | OPERATION कामयाब | Railway NTPC Reasoning Marathon | By Vinay Sir",
-                    "channel": "Adda247 Railway Exams",
-                    "videoId": "Co2nFrNz_bw",
+                    "id": "reas-iZmJQlS6xtM",
+                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC 12th Level Reasoning Marathon 2026 | Reasoning by Vinay Sir",
+                    "channel": "Railway Testbook",
+                    "videoId": "iZmJQlS6xtM",
                     "duration": "40:00",
                     "views": "Top Class",
                     "exam": "RRB NTPC, Group D, SSC CGL, Police",
@@ -197,20 +197,6 @@ window.ROZGAR_VIDEO_CLASSES = {
             "name": "General Studies, Polity & Static GK",
             "description": "Indian Constitution, historical events, geography maps, and static general awareness.",
             "videos": [
-                {
-                    "id": "gk-UU4_dtXFGic",
-                    "title": "संसद by Khan Sir | लोकसभा राज्यसभा राष्ट्रपति एक क्लास में पूरा Details by Khan Sir for All SSC Exam",
-                    "channel": "KGS SSC Exams",
-                    "videoId": "UU4_dtXFGic",
-                    "duration": "48:00",
-                    "views": "Top Class",
-                    "exam": "UPSC, SSC, State PSC, Police, Railways",
-                    "tags": [
-                        "Indian Polity",
-                        "Samvidhan",
-                        "Static GK"
-                    ]
-                },
                 {
                     "id": "gk-um9YtsiujRg",
                     "title": "October 2026 Monthly Current Affairs| Top 150 MCQs | Parcham Classes October One Shot Monthly CA",
@@ -247,20 +233,6 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Essential 120 grammar rules, cloze tests, error detection, and daily root words vocabulary.",
             "videos": [
                 {
-                    "id": "eng-OBGS4We9Ybw",
-                    "title": "120 RULES OF GRAMMAR | पूरी GRAMMAR अब ​मुट्ठी में | सारे RULES एक ही VIDEO में | Nimisha Bansal",
-                    "channel": "NIMISHA BANSAL",
-                    "videoId": "OBGS4We9Ybw",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
-                },
-                {
                     "id": "eng-CCM_Q876IxI",
                     "title": "SSC CHSL 2026 English | Top 100 Concepts & PYQs |Class-02| Neetu Singh Maam",
                     "channel": "KD LIVE",
@@ -295,21 +267,6 @@ window.ROZGAR_VIDEO_CLASSES = {
             "name": "Hindi Vyakaran (General Hindi)",
             "description": "Special Hindi grammar coverage for UP Police, SSC GD, CTET, and State SI examinations.",
             "videos": [
-                {
-                    "id": "hin-OYwCszNlJ00",
-                    "title": "UP CONSTABLE HINDI VYAKARAN MARATHON CLASS | UP POLICE HINDI VYAKARAN | UPP HINDI CLASS - VIVEK SIR",
-                    "channel": "Examपुर",
-                    "videoId": "OYwCszNlJ00",
-                    "duration": "50:00",
-                    "views": "Top Class",
-                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
-                    "tags": [
-                        "Hindi Vyakaran",
-                        "Sandhi",
-                        "Samas",
-                        "Ras Chhand"
-                    ]
-                },
                 {
                     "id": "hin-z-Sh9Rf4wHg",
                     "title": "UPSSSC PET Hindi 2026 | PET Hindi गागर में सागर Marathon | Hindi + Gadyansh Marathon By Sachin Sir",
@@ -396,20 +353,6 @@ window.ROZGAR_VIDEO_CLASSES = {
             "name": "Physical Efficiency (PET) & Medical Guide",
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
             "videos": [
-                {
-                    "id": "phys-IAVLukLClW0",
-                    "title": "ARMY 1600 Meter Trial Running 4:30 Second में Complete कैसे करे ?",
-                    "channel": "Berhampur Physical Academy",
-                    "videoId": "IAVLukLClW0",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                },
                 {
                     "id": "phys-NZOIW7UCFAs",
                     "title": "Punjab Police new bharti l Punjab Police new update today @Mrchahal96",
