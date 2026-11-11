@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-837957505953146734",
+      "id": "art-top-8636752693406952906",
       "category": "Jobs & Recruitment Desk",
       "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1288237825971865063",
+      "id": "art-top-9048700883801417693",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 29 minutes ago",
+        "Reported: 39 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1615141322326680719",
+      "id": "art-top-1669261698217100430",
       "category": "Jobs & Recruitment Desk",
       "title": "JK Bank Clerk and PO Recruitment 2026 Out for 1,397 Posts, Check Official PDF and Apply Online Link",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7959212713123599014",
+      "id": "art-top-1557524517355620152",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB ALP Vacancy Increased 2026: Posts Raised from 11,127 to 14,627, Check Revised Vacancy Details",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2724985518193752617",
+      "id": "art-top-1701645331568047409",
       "category": "Jobs & Recruitment Desk",
       "title": "NICL AO Admit Card 2026 Out, Check Hall Ticket and Call Letter Download Link",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6980467091989179802",
+      "id": "art-top-7350217670590683567",
       "category": "Jobs & Recruitment Desk",
       "title": "MP Police SI Answer Key 2026 Out, Download Link Active at esb.mp.gov.in",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3244395821867319352",
+      "id": "art-top-639578397437315610",
       "category": "Jobs & Recruitment Desk",
       "title": "UPSSSC Inter Level Recruitment 2026: Apply Online Begins for 1784 Posts, Check Eligibility and Direct Link",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPSSSC Inter Level Recruitment 2026: Apply Online Begins for 1784 Posts, Check Eligibility and Direct Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Jagran Josh",
-        "Reported: 18 hours ago",
+        "Reported: 19 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-3486652411452753389",
+      "id": "art-edt-1315740492705304396",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSE, ISC Board Exam 2027 Timetable Released: Check Class 10 & 12 Exam Dates, Admit Card Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3099681503916099693",
+      "id": "art-edt-1828657488852993265",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card For 2026 Released; Exam To Be Held On November 17",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3266242468386431312",
+      "id": "art-edt-3070322228728751575",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB Probationary Officer Admit Card 2026 Out: Know How To Access, Important Exam Instructions",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3591905517201662582",
+      "id": "art-edt-3166796771391958031",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card 2026 OUT at nationalinsurance.nic.co.in, check exam date and download steps",
       "tag": "REPORTED",
@@ -385,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9174205423199795898",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Assistant Professor admit card 2026: Check release date and exam details",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "UP Assistant Professor admit card 2026: Check release date and exam details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Business Standard",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-803790917128469830",
+      "id": "art-edt-8556864919270149536",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Tradesman Written Exam Date 2026: CBT on December 2, admit card from November 17",
       "tag": "REPORTED",
@@ -409,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3661415922783500411",
-      "category": "Economy & Industry Hiring",
-      "title": "Qualcomm layoffs begin in India: More than 1,000 employees likely impacted",
+      "id": "art-edt-8669574769805039965",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Assistant Professor admit card 2026: Check release date and exam details",
       "tag": "REPORTED",
-      "sources": "The Week",
-      "body": "Qualcomm layoffs begin in India: More than 1,000 employees likely impacted. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "UP Assistant Professor admit card 2026: Check release date and exam details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Week",
-        "Timeline: 3 hours ago"
+        "Source: Business Standard",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-3227949982953372708",
+      "id": "art-eco-8874217095947391109",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm layoffs begin in India, here is what Indian employees may get as severance",
       "tag": "REPORTED",
@@ -433,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-692201423488683712",
+      "id": "art-eco-6035018747918500492",
+      "category": "Economy & Industry Hiring",
+      "title": "Qualcomm layoffs begin in India: More than 1,000 employees likely impacted",
+      "tag": "REPORTED",
+      "sources": "The Week",
+      "body": "Qualcomm layoffs begin in India: More than 1,000 employees likely impacted. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Week",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8368513476454902574",
       "category": "Economy & Industry Hiring",
       "title": "US chipmaker Qualcomm starts India job cuts, over 1,000 employees likely to be impacted",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3931813434536040602",
+      "id": "art-eco-1388108151076977261",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm begins global layoffs; up to 1,000 jobs may be cut in India",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2876750506171139900",
+      "id": "art-eco-4503512996222539426",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm starts India layoffs, around 1,000 jobs potentially at risk",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Qualcomm starts India layoffs, around 1,000 jobs potentially at risk. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 55 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-279185021090298524",
+      "id": "art-eco-2605886205915840739",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm's India job cut part of global restructuring: Employment of 1,000 employees at risk",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Qualcomm's India job cut part of global restructuring: Employment of 1,000 employees at risk. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Bhaskar English",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-8902265032856390307",
+      "id": "art-gov-6359932709543434556",
       "category": "Governance & Schemes Desk",
       "title": "Telangana Medical Jobs 2026: Health Department to Recruit 2,929 Posts; 996 Vacancies Approved",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3875973892410002583",
+      "id": "art-gov-5107411679884694004",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -505,19 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1318320950840008104",
-      "category": "Governance & Schemes Desk",
-      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
-      "tag": "CONFIRMED",
-      "sources": "ABC News - Breaking News, Latest News and Videos",
-      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: ABC News - Breaking News, Latest News and Videos",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4959156693295468065",
+      "id": "art-gov-1216259428465987309",
       "category": "Governance & Schemes Desk",
       "title": "ESIC Ludhiana Recruitment 2026 – Apply Online for 112 Assistant Professor, Senior Resident and More Posts",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2031160944846922090",
+      "id": "art-gov-5605626910184247675",
       "category": "Governance & Schemes Desk",
       "title": "Railway Apprenticeship Recruitment for 2,008 Positions",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1345394461971577420",
+      "id": "art-gov-8970879716208418983",
       "category": "Governance & Schemes Desk",
       "title": "KEA SDA FDA Recruitment 2026 (5431 Vacancies), Apply Online Till 25 Nov",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Career Power",
         "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1683526603964729233",
+      "category": "Governance & Schemes Desk",
+      "title": "CSRTI Project Assistant Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CSRTI Project Assistant Recruitment 2026 – Walkin. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 20 hours ago"
       ]
     }
   ]
