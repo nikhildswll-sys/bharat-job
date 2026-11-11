@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "indian-bank-apprentice-2026"
   ],
   "admit_cards": [
+    "cisce-board-class-10th-12th-2027",
     "iim-cat-2026",
     "upsc-engineering-services-pre-2027",
     "rrb-alp-cen-01-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-je-2026",
     "ssb-hc-ministerial-2026",
     "upsc-epfo-result-2025",
-    "jhtet-online-form-2026",
-    "nvs-class-6"
+    "jhtet-online-form-2026"
   ],
   "results": [
     "pnb-bank-lbo-2026",
