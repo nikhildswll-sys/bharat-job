@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-sgmh-11-11-2611-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "11/11/2611/11/2026",
+        "title": "SGMH",
+        "post_name": "SGMH Vacancy 2026 - 38 Senior Residents Doctors PostsSGMH Senior Residents Doctors Vacancy 2026",
+        "vacancies": "Senior Residents Doctors – 38 Posts",
+        "qualification": "38 Posts",
+        "last_date": "Diploma, DNB, MBBS",
+        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wsgm_17.pdf",
+        "apply_url": "https://www.health.delhigovt.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-jmi-11-11-2611-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -229,23 +246,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Diploma",
         "notification_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1790339814.pdf",
         "apply_url": "https://www.bsf.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-sgmh-05-11-2605-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "05/11/2605/11/2026",
-        "title": "SGMH",
-        "post_name": "SGMH Vacancy 2026 - 38 Senior Residents Doctors PostsSGMH Senior Residents Doctors Vacancy 2026",
-        "vacancies": "Senior Residents Doctors – 38 Posts",
-        "qualification": "38 Posts",
-        "last_date": "Diploma, DNB, MBBS",
-        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wsgm_16.pdf",
-        "apply_url": "https://www.health.delhigovt.nic.in",
         "status": "Application Open"
     },
     {
