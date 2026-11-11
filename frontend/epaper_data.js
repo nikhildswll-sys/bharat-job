@@ -246,33 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5328073942981611522",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 28 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5477375890599958954",
-      "category": "Jobs & Recruitment Desk",
-      "title": "UPSSSC Inter Level Recruitment 2026: Apply Online Begins for 1784 Posts, Check Eligibility and Direct Link",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UPSSSC Inter Level Recruitment 2026: Apply Online Begins for 1784 Posts, Check Eligibility and Direct Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 15 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4605792934541502491",
+      "id": "art-top-1416267771744036658",
       "category": "Jobs & Recruitment Desk",
       "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
       "tag": "CONFIRMED",
@@ -285,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2250503289269906194",
+      "id": "art-top-5853723350548857053",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 37 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4428517563706917370",
       "category": "Jobs & Recruitment Desk",
       "title": "JK Bank Clerk and PO Recruitment 2026 Out for 1,397 Posts, Check Official PDF and Apply Online Link",
       "tag": "CONFIRMED",
@@ -293,38 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JK Bank Clerk and PO Recruitment 2026 Out for 1,397 Posts, Check Official PDF and Apply Online Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 8 minutes ago",
+        "Reported: 17 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3749722236157037645",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Chamarajanagar Anganwadi Recruitment 2026: Apply Online for 390 Worker & Helper Posts- Get Direct Link",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Chamarajanagar Anganwadi Recruitment 2026: Apply Online for 390 Worker & Helper Posts- Get Direct Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 14 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2173294371256908241",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Armed Forces Medical Services Recruitment 2026: 120 Medical Officer Posts Announced, Apply By November 18",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Armed Forces Medical Services Recruitment 2026: 120 Medical Officer Posts Announced, Apply By November 18. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-9198350151870475798",
+      "id": "art-top-1489848273265138541",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB ALP Vacancy Increased 2026: Posts Raised from 11,127 to 14,627, Check Revised Vacancy Details",
       "tag": "CONFIRMED",
@@ -337,7 +298,46 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8732149509795295828",
+      "id": "art-top-2585849802960357190",
+      "category": "Jobs & Recruitment Desk",
+      "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5687915604419180093",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "GSSSB CCE Result 2026 Out at gsssb.gujarat.gov.in, Download Group A & B Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7853103573631571706",
+      "category": "Jobs & Recruitment Desk",
+      "title": "UPSSSC Inter Level Recruitment 2026: Apply Online Begins for 1784 Posts, Check Eligibility and Direct Link",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UPSSSC Inter Level Recruitment 2026: Apply Online Begins for 1784 Posts, Check Eligibility and Direct Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: 16 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-7054958137015113889",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSE, ISC Board Exam 2027 Timetable Released: Check Class 10 & 12 Exam Dates, Admit Card Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1868510149120328814",
+      "id": "art-edt-3874114402575579610",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card For 2026 Released; Exam To Be Held On November 17",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2437388050456195046",
+      "id": "art-edt-6613320707840766720",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Tradesman Written Exam Date 2026: CBT on December 2, admit card from November 17",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1775504597070667004",
+      "id": "art-edt-4867461716818462989",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB Probationary Officer Admit Card 2026 Out: Know How To Access, Important Exam Instructions",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4299576099060637101",
+      "id": "art-edt-2920254710420720995",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card 2026 OUT at nationalinsurance.nic.co.in, check exam date and download steps",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5841201912406844993",
+      "id": "art-edt-5027133358548553868",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor admit card 2026: Check release date and exam details",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2677046141105682491",
+      "id": "art-eco-6789403843201461234",
       "category": "Economy & Industry Hiring",
       "title": "US chipmaker Qualcomm starts India job cuts, over 1,000 employees likely to be impacted",
       "tag": "REPORTED",
@@ -421,43 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5374579194544681379",
-      "category": "Economy & Industry Hiring",
-      "title": "Qualcomm begins global layoffs; up to 1,000 jobs may be cut in India",
-      "tag": "REPORTED",
-      "sources": "Fortune India",
-      "body": "Qualcomm begins global layoffs; up to 1,000 jobs may be cut in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Fortune India",
-        "Timeline: 38 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-181454327627608798",
-      "category": "Economy & Industry Hiring",
-      "title": "Qualcomm begins layoffs in India: How many jobs are at risk, what's the severance package, benefits offered to employees",
-      "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "Qualcomm begins layoffs in India: How many jobs are at risk, what's the severance package, benefits offered to employees. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Livemint",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5708930964419156342",
-      "category": "Economy & Industry Hiring",
-      "title": "Qualcomm Layoffs: How Much Severance Will Ex-Employees Get In India?",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Qualcomm Layoffs: How Much Severance Will Ex-Employees Get In India?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-98297299296290641",
+      "id": "art-eco-7670671935486151873",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm layoffs begin in India, here is what Indian employees may get as severance",
       "tag": "REPORTED",
@@ -469,7 +433,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-989026390249007003",
+      "id": "art-eco-4136219912650872925",
+      "category": "Economy & Industry Hiring",
+      "title": "Qualcomm begins global layoffs; up to 1,000 jobs may be cut in India",
+      "tag": "REPORTED",
+      "sources": "Fortune India",
+      "body": "Qualcomm begins global layoffs; up to 1,000 jobs may be cut in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Fortune India",
+        "Timeline: 48 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-2730921831573023129",
+      "category": "Economy & Industry Hiring",
+      "title": "Qualcomm begins layoffs in India: How many jobs are at risk, what's the severance package, benefits offered to employees",
+      "tag": "REPORTED",
+      "sources": "Livemint",
+      "body": "Qualcomm begins layoffs in India: How many jobs are at risk, what's the severance package, benefits offered to employees. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Livemint",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3660862879483115822",
+      "category": "Economy & Industry Hiring",
+      "title": "Qualcomm Layoffs: How Much Severance Will Ex-Employees Get In India?",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Qualcomm Layoffs: How Much Severance Will Ex-Employees Get In India?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-347685269108586733",
       "category": "Economy & Industry Hiring",
       "title": "India's unemployment falls to 5.1% in Q2 as rural participation and employment rise",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1032466214574991495",
+      "id": "art-gov-2235689581177995546",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -493,7 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4752466218459417046",
+      "id": "art-gov-4164266741462295686",
+      "category": "Governance & Schemes Desk",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7097527356473635978",
       "category": "Governance & Schemes Desk",
       "title": "CSRTI Project Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7724606476639317102",
+      "id": "art-gov-5052027014959536956",
       "category": "Governance & Schemes Desk",
       "title": "Railway Apprenticeship Recruitment for 2,008 Positions",
       "tag": "CONFIRMED",
@@ -513,23 +525,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Railway Apprenticeship Recruitment for 2,008 Positions. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Udaipur Kiran",
-        "Update: 3 hours ago"
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-7281615219672788708",
+      "id": "art-gov-3718984747386725564",
       "category": "Governance & Schemes Desk",
-      "title": "Odisha WCD Member, Additional Juvenile Justice Board Recruitment 2026 – Apply Offline",
+      "title": "NSEZ Recruitment 2026 – Apply Offline for 6 Assistant, Preventive Officer and More Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Odisha WCD Member, Additional Juvenile Justice Board Recruitment 2026 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "NSEZ Recruitment 2026 – Apply Offline for 6 Assistant, Preventive Officer and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 18 hours ago"
+        "Update: 17 hours ago"
       ]
     },
     {
-      "id": "art-gov-2991013317500138039",
+      "id": "art-gov-2174488742951516669",
       "category": "Governance & Schemes Desk",
       "title": "KASEZ Appraising Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-739711865435602150",
-      "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
       ]
     }
   ]
