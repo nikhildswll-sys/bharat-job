@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 5
+        "count": 6
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -1198,6 +1198,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, B.Tech/B.E, CA, Diploma, MCA",
         "notification_url": "https://mmrcl-private.s3.amazonaws.com/media/private/hr/advertisement/Advt_04-2026_kOHebu8.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6ODU52H5SW2BT6CA%2F20261031%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261031T042140Z&X-Amz-Expires=10800&X-Amz-SignedHeaders=host&X-Amz-Signature=1d7495fc55e3d7168072dc132d0d86ac8677ed68134deeb7ae559c0ad86ca9d4",
         "apply_url": "https://mmrcl-private.s3.amazonaws.com/media/private/hr/advertisement/Advt_04-2026_kOHebu8.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6ODU52H5SW2BT6CA%2F20261031%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261031T042140Z&X-Amz-Expires=10800&X-Amz-SignedHeaders=host&X-Amz-Signature=1d7495fc55e3d7168072dc132d0d86ac8677ed68134deeb7ae559c0ad86ca9d4",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-esic-ludhiana-11-11-2611-11-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "11/11/2611/11/2026",
+        "title": "ESIC Ludhiana",
+        "post_name": "ESIC Ludhiana Vacancy 2026 - 112 Assistant Professor, Senior Resident and More PostsESIC Ludhiana Vacancy 2026",
+        "vacancies": "Assistant Professor, Senior Resident and More – 112 Posts",
+        "qualification": "112 Posts",
+        "last_date": "DM, DNB, M.Phil/Ph.D, M.Sc, MS/MD, PG Diploma",
+        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/ROLLING_ADVERTISEMENT_FOR_RECRUITMENT_OF_TEACHING_FACULTY_TUTORS_AND_SENIOR_RESIDENTS_ON_CONTRACTUAL_BASIS_1794374719.pdf",
+        "apply_url": "https://www.mcludhiana.esic.gov.in",
         "status": "Application Open"
     },
     {
