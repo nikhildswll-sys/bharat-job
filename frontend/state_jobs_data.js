@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-rrc-nr-11-11-2611-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "11/11/2611/11/2026",
+        "title": "RRC NR",
+        "post_name": "RRC NR Vacancy 2026 - 4651 Act Apprentice PostsRRC NR Act Apprentice Vacancy 2026",
+        "vacancies": "Act Apprentice – 4651 Posts",
+        "qualification": "4651 Posts",
+        "last_date": "ITI, 12TH, 10TH",
+        "notification_url": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf",
+        "apply_url": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-bsf-11-11-2611-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -178,23 +195,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, Diploma, DNB",
         "notification_url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2006.11.2026%20-%20Advertisement%20for%20the%20post%20of%20Senior%20Resident%20on%20Regular%20basis.pdf",
         "apply_url": "https://www.vmmc-sjh.mohfw.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-rrc-nr-09-11-2609-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "09/11/2609/11/2026",
-        "title": "RRC NR",
-        "post_name": "RRC NR Vacancy 2026 - 4651 Act Apprentice PostsRRC NR Act Apprentice Vacancy 2026",
-        "vacancies": "Act Apprentice – 4651 Posts",
-        "qualification": "4651 Posts",
-        "last_date": "ITI, 12TH, 10TH",
-        "notification_url": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf",
-        "apply_url": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf",
         "status": "Application Open"
     },
     {
