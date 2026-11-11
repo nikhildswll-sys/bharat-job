@@ -54,8 +54,9 @@ window.SARKARI_SLUG_ORDER = {
     "nvs-class-6"
   ],
   "results": [
-    "uiicl-ao-2026",
     "pnb-bank-lbo-2026",
+    "uiicl-ao-2026",
+    "drdo-ceptam-11",
     "upsssc-pet-2026",
     "upsssc-bcg-technician-2024",
     "bpsc-71th-2026",
@@ -76,8 +77,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-geo-scientist-2026",
     "up-co-operative-bank-various-post-2026",
     "bihar-bpsc-aes-2025",
-    "upssscstenographer",
-    "rssb-driver-2026"
+    "upssscstenographer"
   ],
   "answer_keys": [
     "mp-police-si-subedar",
