@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
     "upessc-prt-assistant-teacher-2026",
     "upsssc-inter-12th-level-2026",
@@ -20,7 +21,6 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-junior-engineer-je-electrical-2026",
     "isro-sdsc-shar-apprentice-2026",
     "upsssc-junior-engg-adv-24-exam",
-    "afcat-01-2027-nov26",
     "nicl-apprentice-2026",
     "upessc-up-headmaster-2026",
     "uppsc-various-posts-2026",
