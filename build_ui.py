@@ -189,11 +189,14 @@ def render_post_html(job):
     if clean_vacancies:
         rows_str = ""
         for v in clean_vacancies:
+            e_raw = str(v.get('elig', '')).strip()
+            is_empty_e = not e_raw or set(e_raw).issubset({'-', '—', '–', '.', ' ', ',', '_'}) or e_raw.lower() in ['n/a', 'na', 'none', 'null', 'refer notification']
+            e_val = "Refer to Official Notification for Detailed Branch/Category Eligibility Criteria" if is_empty_e else clean_text(e_raw).replace('\n', '<br>')
             rows_str += f"""
             <tr class="border-b border-neutral-100 hover:bg-neutral-50/60 transition-colors">
                 <td class="py-3 px-4 text-xs font-semibold text-neutral-900 align-top">{clean_text(v['post'])}</td>
                 <td class="py-3 px-4 text-xs font-bold text-neutral-800 whitespace-nowrap align-top">{clean_text(v['seats'])}</td>
-                <td class="py-3 px-4 text-xs text-neutral-600 leading-relaxed align-top">{clean_text(v['elig'])}</td>
+                <td class="py-3 px-4 text-xs text-neutral-600 leading-relaxed align-top">{e_val}</td>
             </tr>
             """
         vac_table_html = f"""

@@ -685,6 +685,7 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
             start_idx = 2
 
         is_elig_table = any(w in ' '.join(headers) or w in r0_text for w in ['eligibility', 'qualification', 'criteria'])
+        is_gender_or_cat_table = any(w in ' '.join(headers) for w in ['male', 'female', 'men', 'women'])
 
         for tr in rows[start_idx:]:
             cols = [clean_text(td.get_text()) for td in tr.find_all(['td', 'th'])]
@@ -700,7 +701,14 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
             if len(cols) >= 3:
                 p_name = cols[0]
                 p_total = cols[1] if cols[1] else post["total_vacancies"]
-                p_elig = cols[2] if cols[2] else ""
+                p_elig = ""
+                if not is_gender_or_cat_table:
+                    c2_lower = cols[2].lower()
+                    has_edu = any(w in c2_lower for w in ['degree', 'diploma', 'pass', '10th', '12th', 'b.ed', 'graduate', 'marks', 'qualification', 'candidate', 'university', 'board', 'b.tech', 'be', 'bsc', 'ba', 'master', 'certificate', 'recognized'])
+                    is_elig_col = any(w in ' '.join(headers) for w in ['eligibility', 'qualification', 'criteria'])
+                    is_dash = set(cols[2]).issubset({'-', '—', '–', '.', ' ', ',', '_'})
+                    if (is_elig_col or has_edu or len(cols[2]) > 25) and not is_dash:
+                        p_elig = cols[2]
                 if not is_invalid_vacancy(p_name, p_total, p_elig):
                     vac_table_entries.append({
                         'post_name': p_name,
@@ -710,9 +718,10 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
             # 2 columns: either [Post Name, Total] OR [Post Name, Eligibility]
             elif len(cols) == 2:
                 col1_lower = cols[1].lower()
-                has_edu_words = any(w in col1_lower for w in ['degree', 'diploma', 'pass', '10th', '12th', 'b.ed', 'graduate', 'marks', 'qualification', 'candidate', 'university', 'board'])
+                has_edu_words = any(w in col1_lower for w in ['degree', 'diploma', 'pass', '10th', '12th', 'b.ed', 'graduate', 'marks', 'qualification', 'candidate', 'university', 'board', 'certificate', 'master', 'engineering'])
                 if is_elig_table or has_edu_words:
-                    elig_table_entries[cols[0]] = cols[1]
+                    if not any(bad in cols[0].lower() for bad in ['branch name', 'post name', 'name of post', 'eligibility']):
+                        elig_table_entries[cols[0]] = cols[1]
                 elif not is_invalid_vacancy(cols[0], cols[1]):
                     vac_table_entries.append({
                         'post_name': cols[0],
@@ -762,12 +771,34 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
         if cat_posts:
             vac_table_entries = cat_posts
 
+    # Helper to check if eligibility text is empty, dash, or placeholder
+    def is_empty_eligibility(text: str) -> bool:
+        t = clean_text(str(text or "")).strip()
+        if not t or set(t).issubset({'-', '—', '–', '.', ' ', ',', '_'}):
+            return True
+        if t.lower() in ['n/a', 'na', 'none', 'null', 'refer to notification', 'check notification', 'read official notification', 'refer notification', 'check notice']:
+            return True
+        return False
+
+    # If all entries in vac_table_entries have empty/dash eligibility, but elig_table_entries has rich branch/post criteria:
+    if elig_table_entries and (not vac_table_entries or all(is_empty_eligibility(e.get('eligibility')) for e in vac_table_entries)):
+        clean_entries = []
+        for branch_name, branch_elig in elig_table_entries.items():
+            if not is_invalid_vacancy(branch_name, '', branch_elig):
+                clean_entries.append({
+                    'post_name': branch_name,
+                    'total': post["total_vacancies"] or "As per Notification",
+                    'eligibility': branch_elig
+                })
+        if clean_entries:
+            vac_table_entries = clean_entries
+
     # Merge eligibility into vac_table_entries
     for entry in vac_table_entries:
         p_name = entry['post_name']
         cur_elig = entry.get('eligibility', '').strip()
         
-        if not cur_elig or cur_elig.lower() in ['refer to notification', 'check notification', '']:
+        if is_empty_eligibility(cur_elig):
             if p_name in elig_table_entries:
                 cur_elig = elig_table_entries[p_name]
             else:
@@ -782,14 +813,14 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
                         best_match = ev
                 if best_match and best_score >= 1:
                     cur_elig = best_match
-            if not cur_elig and len(vac_table_entries) == 1 and len(elig_table_entries) == 1:
+            if is_empty_eligibility(cur_elig) and len(vac_table_entries) == 1 and len(elig_table_entries) == 1:
                 cur_elig = list(elig_table_entries.values())[0]
 
-        if not cur_elig or cur_elig.lower() in ['refer to notification', 'check notification', '']:
+        if is_empty_eligibility(cur_elig):
             if standalone_elig:
                 cur_elig = standalone_elig
 
-        if not cur_elig or cur_elig.lower() in ['refer to notification', 'check notification', '']:
+        if is_empty_eligibility(cur_elig):
             h_elig = soup.find(lambda el: el.name in ['h2', 'h3', 'h4', 'h5', 'strong', 'b'] and any(w in el.get_text().lower() for w in ['eligibility criteria', 'educational qualification', 'eligibility details']))
             if h_elig:
                 nxt = h_elig.find_next(['ul', 'p', 'div'])
@@ -798,7 +829,7 @@ def parse_post_details(html_content: str, source_url: str, category_id: str = "g
                     if len(txt) > 15 and len(txt) < 300:
                         cur_elig = txt
 
-        if not cur_elig or cur_elig.lower() in ['refer to notification', 'check notification', 'read official notification']:
+        if is_empty_eligibility(cur_elig):
             cur_elig = derive_smart_eligibility(post["title"], p_name, post["short_info"])
 
         entry['eligibility'] = cur_elig
