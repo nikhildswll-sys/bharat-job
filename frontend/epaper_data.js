@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2348459637809003140",
-      "category": "Jobs & Recruitment Desk",
-      "title": "UPSSSC Inter Level Recruitment 2026: Apply Online Begins for 1784 Posts, Check Eligibility and Direct Link",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UPSSSC Inter Level Recruitment 2026: Apply Online Begins for 1784 Posts, Check Eligibility and Direct Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 23 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2199852597682351496",
+      "id": "art-top-7318470328119453805",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date",
       "tag": "CONFIRMED",
@@ -272,46 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5089674116222704709",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Chamarajanagar Anganwadi Recruitment 2026: Apply Online for 390 Worker & Helper Posts- Get Direct Link",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Chamarajanagar Anganwadi Recruitment 2026: Apply Online for 390 Worker & Helper Posts- Get Direct Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 22 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1985607923763833032",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6328722510530799928",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRC NR Apprentice Recruitment 2026: Apply Online Begins for 4651 Posts; Check Eligibility & Direct Link",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRC NR Apprentice Recruitment 2026: Apply Online Begins for 4651 Posts; Check Eligibility & Direct Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 4 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-660180284924207487",
+      "id": "art-top-7295528393924658938",
       "category": "Jobs & Recruitment Desk",
       "title": "JK Bank Clerk and PO Recruitment 2026 Out for 1,397 Posts, Check Official PDF and Apply Online Link",
       "tag": "CONFIRMED",
@@ -324,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3270916506499497777",
+      "id": "art-top-5731344379343545848",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB ALP Vacancy Increased 2026: Posts Raised from 11,127 to 14,627, Check Revised Vacancy Details",
       "tag": "CONFIRMED",
@@ -337,7 +285,59 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4200313162644685664",
+      "id": "art-top-6058452694272634290",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RRB Station Master Apply Online 2026 Started Now, Link Active for 1265 Posts",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "RRB Station Master Apply Online 2026 Started Now, Link Active for 1265 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7470608953018889608",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Success Story: नौकरी के साथ रात में पढ़ाई, बिना कोचिंग बनीं SDM",
+      "tag": "CONFIRMED",
+      "sources": "YouTube",
+      "body": "Success Story: नौकरी के साथ रात में पढ़ाई, बिना कोचिंग बनीं SDM. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: YouTube",
+        "Reported: 12 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8915527124064541247",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NICL AO Admit Card 2026 Out, Check Hall Ticket and Call Letter Download Link",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "NICL AO Admit Card 2026 Out, Check Hall Ticket and Call Letter Download Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1508106672439542824",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MP Police SI Answer Key 2026 Out, Download Link Active at esb.mp.gov.in",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "MP Police SI Answer Key 2026 Out, Download Link Active at esb.mp.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-8713381989181192238",
       "category": "Admit Cards & Exam Desk",
       "title": "KMAT Admit Card 2026 Released: Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4890974773590143198",
+      "id": "art-edt-3471013540918726572",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSE, ISC Board Exam 2027 Timetable Released: Check Class 10 & 12 Exam Dates, Admit Card Details",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7901244829084797781",
+      "id": "art-edt-8391513806422756557",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card For 2026 Released; Exam To Be Held On November 17",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1396916201462568240",
+      "id": "art-edt-2899025444788822298",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB Probationary Officer Admit Card 2026 Out: Know How To Access, Important Exam Instructions",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8562439241263511682",
+      "id": "art-edt-2377023876902957297",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card 2026 OUT at nationalinsurance.nic.co.in, check exam date and download steps",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5880661784524814998",
+      "id": "art-edt-3500823213729507830",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Tradesman Written Exam Date 2026: CBT on December 2, admit card from November 17",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5211999361162960677",
+      "id": "art-eco-1281269426169553012",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm India layoffs: Over 1,000 jobs at risk amid global cuts",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-454260106611366574",
+      "id": "art-eco-674203950207779356",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm starts India layoffs, around 1,000 jobs potentially at risk",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Qualcomm starts India layoffs, around 1,000 jobs potentially at risk. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 5 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-7375070857469055966",
+      "id": "art-eco-2637385035704096239",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm layoffs begin in India: More than 1,000 employees likely impacted",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5239962374545016030",
+      "id": "art-eco-1365685110024757195",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm layoffs begin in India, here is what Indian employees may get as severance",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3302815137421283544",
+      "id": "art-eco-6466253647199195411",
       "category": "Economy & Industry Hiring",
       "title": "US chipmaker Qualcomm starts India job cuts, over 1,000 employees likely to be impacted",
       "tag": "REPORTED",
@@ -469,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1051746140697243044",
+      "id": "art-eco-3261305432871103657",
       "category": "Economy & Industry Hiring",
-      "title": "Qualcomm begins global layoffs; up to 1,000 jobs may be cut in India",
+      "title": "Qualcomm layoffs 1,500 employees in India amid restructuring",
       "tag": "REPORTED",
-      "sources": "Fortune India",
-      "body": "Qualcomm begins global layoffs; up to 1,000 jobs may be cut in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "Qualcomm layoffs 1,500 employees in India amid restructuring. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Fortune India",
-        "Timeline: 8 hours ago"
+        "Source: The Times of India",
+        "Timeline: 23 minutes ago"
       ]
     },
     {
-      "id": "art-gov-406260817917850071",
+      "id": "art-gov-7526444841943408978",
       "category": "Governance & Schemes Desk",
       "title": "AP waives migration certificate number requirement for Telangana-origin job aspirants",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5669983346089679810",
+      "id": "art-gov-2300505347451577334",
       "category": "Governance & Schemes Desk",
       "title": "Government Teacher Jobs: 254 PGT, TGT and PRT Posts Announced",
       "tag": "CONFIRMED",
@@ -501,23 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Government Teacher Jobs: 254 PGT, TGT and PRT Posts Announced. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
-        "Update: 3 hours ago"
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-9088692508681278206",
-      "category": "Governance & Schemes Desk",
-      "title": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3039520985700666016",
+      "id": "art-gov-613696266786730100",
       "category": "Governance & Schemes Desk",
       "title": "Telangana Medical Jobs 2026: Health Department to Recruit 2,929 Posts; 996 Vacancies Approved",
       "tag": "CONFIRMED",
@@ -529,27 +517,39 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1306106629389394910",
+      "id": "art-gov-6718250895363218585",
       "category": "Governance & Schemes Desk",
-      "title": "DoT Recruitment 2026 – Apply Offline for 15 Stenographer Grade II Group, Junior Engineer Group Posts",
+      "title": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DoT Recruitment 2026 – Apply Offline for 15 Stenographer Grade II Group, Junior Engineer Group Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 3 hours ago"
+        "Source: Adda247",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-9210578218888756440",
+      "id": "art-gov-6475145451717258598",
       "category": "Governance & Schemes Desk",
-      "title": "CCRYN Recruitment 2026: Walk-in for 12 Vacancies",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4968089224461588618",
+      "category": "Governance & Schemes Desk",
+      "title": "ASRB ICAR Recruitment 2026 – Apply Online for 1,393 Technical Assistant and Senior Technical Assistant Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "CCRYN Recruitment 2026: Walk-in for 12 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "ASRB ICAR Recruitment 2026 – Apply Online for 1,393 Technical Assistant and Senior Technical Assistant Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     }
   ]

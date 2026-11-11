@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "indian-bank-apprentice-2026"
   ],
   "admit_cards": [
+    "bsf-constable-tradesman-2025",
     "nicl-ao-2026",
     "ibps-rrb-15th-2026",
     "supreme-court-junior-court-assistant-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "jhtet-online-form-2026",
     "nvs-class-6",
     "isro-icrb-scientist-engineer-2026",
-    "ntpc-assistant-officer-2026",
-    "cisf-constable-tradesmen-trade-test-dv-admit-card-2025"
+    "ntpc-assistant-officer-2026"
   ],
   "results": [
     "uiicl-ao-2026",
