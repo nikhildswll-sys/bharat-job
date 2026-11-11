@@ -163,10 +163,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "reas-iZmJQlS6xtM",
-                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC 12th Level Reasoning Marathon 2026 | Reasoning by Vinay Sir",
+                    "id": "reas-CFBcafSfmaY",
+                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC Reasoning Marathon Class 2026 | NTPC Reasoning by Vinay Sir",
                     "channel": "Railway Testbook",
-                    "videoId": "iZmJQlS6xtM",
+                    "videoId": "CFBcafSfmaY",
                     "duration": "40:00",
                     "views": "Top Class",
                     "exam": "RRB NTPC, Group D, SSC CGL, Police",
@@ -177,10 +177,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "reas-CFBcafSfmaY",
-                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC Reasoning Marathon Class 2026 | NTPC Reasoning by Vinay Sir",
+                    "id": "reas-iZmJQlS6xtM",
+                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC 12th Level Reasoning Marathon 2026 | Reasoning by Vinay Sir",
                     "channel": "Railway Testbook",
-                    "videoId": "CFBcafSfmaY",
+                    "videoId": "iZmJQlS6xtM",
                     "duration": "40:00",
                     "views": "Top Class",
                     "exam": "RRB NTPC, Group D, SSC CGL, Police",
@@ -397,10 +397,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
             "videos": [
                 {
-                    "id": "phys-IAVLukLClW0",
-                    "title": "ARMY 1600 Meter Trial Running 4:30 Second में Complete कैसे करे ?",
-                    "channel": "Berhampur Physical Academy",
-                    "videoId": "IAVLukLClW0",
+                    "id": "phys-MdIfWw6jITc",
+                    "title": "Indian Army 1600 Running Practice 4:40 | Indore Physical Academy | 9770678245 Running Hindi Tips.",
+                    "channel": "Indore Physical Academy",
+                    "videoId": "MdIfWw6jITc",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
