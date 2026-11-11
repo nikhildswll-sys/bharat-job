@@ -1,12 +1,12 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "11 November 2026, 14:51 IST",
+  "updated_at": "11 November 2026, 15:01 IST",
   "total": 13,
   "syllabus": [
     {
-      "title": "UPESSC PRT Assistant Teacher Re-Open Form 2026 (12405 Posts) – Last Date Today",
+      "title": "RRB Junior Engineer JE Answer Key 2026",
       "category": "Official Exam Syllabus",
-      "url": "https://sarkariresult.com.cm/upessc-prt-assistant-teacher-2026/",
-      "slug": "upessc-prt-assistant-teacher",
+      "url": "https://sarkariresult.com.cm/rrb-je-2026/",
+      "slug": "rrb-je",
       "pattern": "Tier 1 & Tier 2 / Scheme",
       "subjects": [
         "General Awareness",
@@ -16,10 +16,10 @@ window.ROZGAR_SYLLABUS = {
       ]
     },
     {
-      "title": "RRB Junior Engineer JE Answer Key 2026",
+      "title": "UPESSC PRT Assistant Teacher Re-Open Form 2026 (12405 Posts) – Last Date Today",
       "category": "Official Exam Syllabus",
-      "url": "https://sarkariresult.com.cm/rrb-je-2026/",
-      "slug": "rrb-je",
+      "url": "https://sarkariresult.com.cm/upessc-prt-assistant-teacher-2026/",
+      "slug": "upessc-prt-assistant-teacher",
       "pattern": "Tier 1 & Tier 2 / Scheme",
       "subjects": [
         "General Awareness",

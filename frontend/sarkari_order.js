@@ -97,8 +97,8 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-fsl"
   ],
   "syllabus": [
-    "upessc-prt-assistant-teacher",
     "rrb-je",
+    "upessc-prt-assistant-teacher",
     "rrb-ntpc-inter-level-07",
     "bpsc-school-teacher-tre-4-0",
     "isro-icrb-scientist-engineer",
@@ -112,7 +112,6 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-epfo"
   ],
   "admission": [
-    "nta-csir-ugc-net-december",
     "nta-aissee",
     "nta-jee-mains-session-i",
     "nta-niftee",
@@ -126,6 +125,7 @@ window.SARKARI_SLUG_ORDER = {
     "central-sanskrit-university-csu-prak-shastri-online-form",
     "muit-admissions-online-form",
     "rajasthan-b-ed-2025-online-form",
-    "mp-rojgar-panjiyan-online-form"
+    "mp-rojgar-panjiyan-online-form",
+    "updeled-2024-online-counseling"
   ]
 };
