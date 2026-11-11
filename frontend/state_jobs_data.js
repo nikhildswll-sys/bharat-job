@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-gsvm-medical-college-11-11-2611-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "11/11/2611/11/2026",
+        "title": "GSVM Medical College",
+        "post_name": "GSVM Medical College Vacancy 2026 - 131 Professor, Associate Professor and More PostsGSVM Medical College Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 131 Posts",
+        "qualification": "131 Posts",
+        "last_date": "Other",
+        "notification_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/11/Notice-no-271.pdf",
+        "apply_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/11/Notice-no-271.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-upsssc-10-11-2610-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate",
         "notification_url": "https://www.aai.aero/sites/default/files/examdashboard_advertisement/Advt%20No%2014-2026-CHQ-SSCOs%20for%20engagement%20of%20Short%20Service%20Commission%20Officers%20in%20AAI.pdf",
         "apply_url": "https://www.aai.aero/sites/default/files/examdashboard_advertisement/Advt%20No%2014-2026-CHQ-SSCOs%20for%20engagement%20of%20Short%20Service%20Commission%20Officers%20in%20AAI.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-upessc-24-10-2624-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "24/10/2624/10/2026",
-        "title": "UPESSC",
-        "post_name": "UPESSC Vacancy 2026 - 2647 Principal, Headmaster PostsUPESSC Vacancy 2026",
-        "vacancies": "Principal, Headmaster – 2647 Posts",
-        "qualification": "2647 Posts",
-        "last_date": "B.Ed, B.Tech/B.E, BPEd, Any Post Graduate",
-        "notification_url": "https://www.upessc.up.gov.in/Notice/e51a-5123-4329-4e57-72f0.pdf",
-        "apply_url": "https://www.upessc.up.gov.in/",
         "status": "Application Open"
     },
     {
