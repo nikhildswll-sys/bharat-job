@@ -49,6 +49,11 @@ jobs:
         run: |
           python sync_sarkari_exact_order.py
 
+      - name: Ensure Job Profile (Kya Kaam Hoga) & Related Notifications on All Posts
+        run: |
+          python scripts/inject_job_profiles.py
+          python scripts/inject_related_posts.py
+
       - name: Scrape Sarkari Yojana & Government Schemes
         run: |
           python scrape_schemes.py

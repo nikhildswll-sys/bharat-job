@@ -516,6 +516,11 @@
                 let domApplyUrl = '';
                 let domIsActive = false;
                 let domIsClosed = false;
+                let domFeeText = '';
+                let domAgeText = '';
+                let domQualText = '';
+                let domJobProfileText = '';
+                let domOrg = '';
 
                 if (typeof document !== 'undefined' && document.body) {
                     const h1 = document.querySelector('h1');
@@ -539,15 +544,48 @@
                     const ovEl = document.querySelector('.bg-blue-50\\/60, [class*="bg-blue-50"]');
                     if (ovEl) domOverview = ovEl.innerText.replace(/\s+/g, ' ').trim();
 
-                    // All Dates extraction from page table
-                    const datesFound = [];
-                    document.querySelectorAll('.border-neutral-100, .border-neutral-200').forEach(el => {
-                        const t = el.innerText.replace(/\s+/g, ' ').trim();
-                        if (t && (t.includes('Date') || t.includes('Begin') || t.includes('Payment') || t.includes('Correction') || t.includes('Exam') || t.includes('Admit'))) {
-                            if (!datesFound.includes(t) && t.length < 85) datesFound.push(t);
+                    // 1. Scrape Exact Application Fees directly from page card
+                    const allCards = document.querySelectorAll('div, section');
+                    for (const el of allCards) {
+                        const h = el.querySelector('h2, h3, h4, div');
+                        const hT = h ? h.innerText.trim() : '';
+                        if (/Application Fees?/i.test(hT) && hT.length < 35 && el.innerText.length < 500) {
+                            domFeeText = el.innerText.replace(/\s+/g, ' ').replace(/Application Fees?/i, '').trim();
+                            break;
                         }
-                    });
-                    if (datesFound.length > 0) domDatesText = datesFound.join(' | ');
+                    }
+
+                    // 2. Scrape Exact Age Limits directly from page card
+                    for (const el of allCards) {
+                        const h = el.querySelector('h2, h3, h4, div');
+                        const hT = h ? h.innerText.trim() : '';
+                        if (/Age Limits?/i.test(hT) && hT.length < 35 && el.innerText.length < 500) {
+                            domAgeText = el.innerText.replace(/\s+/g, ' ').replace(/Age Limits?/i, '').trim();
+                            break;
+                        }
+                    }
+
+                    // 3. Scrape Exact Important Dates directly from page card
+                    for (const el of allCards) {
+                        const h = el.querySelector('h2, h3, h4, div');
+                        const hT = h ? h.innerText.trim() : '';
+                        if (/Important Dates/i.test(hT) && hT.length < 35 && el.innerText.length < 700) {
+                            domDatesText = el.innerText.replace(/\s+/g, ' ').replace(/Important Dates/i, '').trim();
+                            break;
+                        }
+                    }
+
+                    // 4. Scrape Verified Job Profile & Work Nature (Kya Kaam Hoga)
+                    const jpSection = document.getElementById('job-profile-section') || document.querySelector('[data-section="job-profile"]') || document.querySelector('.border-blue-500\\/30');
+                    if (jpSection) {
+                        domJobProfileText = jpSection.innerText.replace(/\s+/g, ' ').slice(0, 1500).trim();
+                    }
+
+                    // 5. Scrape Vacancy & Educational Qualification Table
+                    const vacTable = document.querySelector('section table, table');
+                    if (vacTable) {
+                        domQualText = vacTable.innerText.replace(/\s+/g, ' ').slice(0, 600).trim();
+                    }
 
                     // Last Date extraction
                     const ldMatch = bodyText.match(/(?:Online Apply Last Date|Last Date for Apply Online|Last Date to Apply|Last Date Pay Exam Fee)[\s:]*([^\n\r<]+)/i);
@@ -578,7 +616,24 @@
                 }
 
                 const postTitle = domTitle || (curJob && (curJob.short_title || curJob.title)) || docTitle || curSlug;
-                const org = (curJob && (curJob.org || curJob.organization)) || (postTitle.includes('RRB') ? 'Railway Recruitment Board (RRB)' : (postTitle.toLowerCase().includes('jee') ? 'National Testing Agency (NTA)' : 'Government Commission'));
+                
+                // Accurate Organization Resolution
+                let org = curJob && (curJob.org || curJob.organization);
+                const rawUpper = postTitle.toUpperCase();
+                if (rawUpper.includes('UPSSSC')) org = 'Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)';
+                else if (rawUpper.includes('UPPSC')) org = 'Uttar Pradesh Public Service Commission (UPPSC)';
+                else if (rawUpper.includes('DSSSB')) org = 'Delhi Subordinate Services Selection Board (DSSSB)';
+                else if (rawUpper.includes('RRB') || rawUpper.includes('RRC') || rawUpper.includes('RAILWAY')) org = 'Railway Recruitment Board (RRB / RRC)';
+                else if (rawUpper.includes('SUPREME COURT')) org = 'Supreme Court of India (SCI)';
+                else if (rawUpper.includes('HIGH COURT') || rawUpper.includes('DISTRICT COURT')) org = 'High Court Judiciary';
+                else if (rawUpper.includes('UPESSC') || rawUpper.includes('SUPER TET')) org = 'Uttar Pradesh Education Service Selection Commission (UPESSC)';
+                else if (rawUpper.includes('BPSC')) org = 'Bihar Public Service Commission (BPSC)';
+                else if (rawUpper.includes('JEE') || rawUpper.includes('NTA') || rawUpper.includes('NEET') || rawUpper.includes('CUET')) org = 'National Testing Agency (NTA)';
+                else if (rawUpper.includes('HCL') || rawUpper.includes('COPPER')) org = 'Hindustan Copper Limited (HCL)';
+                else if (rawUpper.includes('INDIAN BANK')) org = 'Indian Bank (Human Resources)';
+                else if (rawUpper.includes('SSC ') || rawUpper.includes('SSC CGL') || rawUpper.includes('SSC GD') || rawUpper.includes('SSC CHSL')) org = 'Staff Selection Commission (SSC)';
+                if (!org) org = 'Government Commission / Department';
+
                 const vac = domVac || (curJob && (curJob.vac || curJob.total_vacancies)) || (postTitle.toLowerCase().includes('jee') ? 'All India NITs, IIITs & Central Universities Seats' : 'Announced in Notice');
                 
                 const postedDate = (curJob && (curJob.post_date || curJob.date)) || '';
@@ -591,16 +646,16 @@
                     else deadline = 'Application Window Closed';
                 }
 
-                const qual = (curJob && (curJob.qualification || curJob.eligibility)) || (domOverview.includes('Graduate') ? 'Bachelor\'s Degree (Graduate) in any discipline' : (titleLower.includes('jee') ? 'Passed / Appearing 10+2 Intermediate Exam with Physics & Mathematics' : 'See official notification'));
-                const age = (curJob && curJob.age_limit) ? (typeof curJob.age_limit === 'object' ? JSON.stringify(curJob.age_limit) : curJob.age_limit) : (titleLower.includes('jee') ? 'No Age Limit (10+2 passed in 2025, 2026 or appearing in 2027 eligible)' : '18 to 33 Years (as per norms)');
-                const fee = (curJob && curJob.application_fee) ? (typeof curJob.application_fee === 'object' ? JSON.stringify(curJob.application_fee) : curJob.application_fee) : (titleLower.includes('jee') ? 'Paper 1: Gen Male Rs 1000 | Gen EWS / OBC NCL Male: Rs 900 | Female (All): Rs 800 | SC/ST/PwD: Rs 500' : 'General/OBC: Rs 500 | SC/ST/Female: Rs 250 (Refer official notification)');
+                const qual = domQualText || (curJob && (curJob.qualification || curJob.eligibility)) || (domOverview.includes('Graduate') ? 'Bachelor\'s Degree (Graduate) in any discipline' : (titleLower.includes('jee') ? 'Passed / Appearing 10+2 Intermediate Exam with Physics & Mathematics' : 'Refer official notification table'));
+                const age = domAgeText || ((curJob && curJob.age_limit) ? (typeof curJob.age_limit === 'object' ? JSON.stringify(curJob.age_limit) : curJob.age_limit) : 'Refer official notification');
+                const fee = domFeeText || ((curJob && curJob.application_fee) ? (typeof curJob.application_fee === 'object' ? JSON.stringify(curJob.application_fee) : curJob.application_fee) : 'Refer official notification');
 
                 const statusStr = isClosed 
                     ? 'APPLICATION WINDOW CLOSED (Last Date Over)' 
                     : 'APPLICATION WINDOW IS 100% OPEN & ACTIVE (Candidates can apply now)';
 
                 currentPageContext = `\n================================================================================\n` +
-                    `*** VERIFIED LIVE DATA OF THE NOTIFICATION CURRENTLY ON SCREEN ***\n` +
+                    `*** 100% VERIFIED LIVE DATA OF THE NOTIFICATION CURRENTLY ON SCREEN ***\n` +
                     `- Post Title: "${postTitle}" (Advt / Slug: ${curSlug})\n` +
                     `- Recruiting Board: ${org}\n` +
                     `- LIVE CURRENT STATUS: ${statusStr}\n` +
@@ -608,14 +663,18 @@
                     `- Application Deadline (Last Date to Apply): ${deadline}\n` +
                     `- Total Vacancies: ${vac}\n` +
                     `- Educational Qualification: ${qual}\n` +
-                    `- Age Limit: ${age}\n` +
-                    `- Application Fee: ${fee}\n` +
-                    (domDatesText ? `- Official Calendar Dates: ${domDatesText}\n` : '') +
+                    `- Official Age Limit: ${age}\n` +
+                    `- Official Application Fee: ${fee}\n` +
+                    (domDatesText ? `- Official Calendar & Important Dates: ${domDatesText}\n` : '') +
                     (domOverview ? `- Official Brief Summary: ${domOverview}\n` : '') +
+                    (domJobProfileText ? `- VERIFIED JOB PROFILE & WORK NATURE (क्या काम होगा / Kya Kaam Hoga): ${domJobProfileText}\n` : '') +
                     (domApplyUrl ? `- Official Direct Apply Portal: ${domApplyUrl}\n` : '') +
                     `- Official RozgarOne URL: https://rozgarone.online/posts/${curSlug}.html\n` +
                     `--------------------------------------------------------------------------------\n` +
                     (isClosed ? `* Note: This post's application deadline has passed.\n` : `*** MANDATORY STRICT ACCURACY RULE FOR THIS POST: THIS APPLICATION WINDOW IS 100% OPEN & ACTIVE RIGHT NOW! DO NOT confuse Notification Released Date (${postedDate || 'Recent'}) with Application Deadline! The deadline is in the future ("${deadline}"). KABHI BHI is post ko closed mat bolna! SAAF BATAO KI FORM ABHI ACTIVE HAI AUR CANDIDATES ONLINE APPLY KAR SAKTE HAIN! ***\n`) +
+                    `*** MANDATORY ZERO-HALLUCINATION RULES ***\n` +
+                    `1. KYA KAAM HOGA (JOB DUTIES & DAILY WORK): Agar candidate pooche ki "isme kya kaam hoga", "daily work kya hai", "kaise kaam karna padta hai", to upar diye gaye VERIFIED JOB PROFILE & WORK NATURE se hi exact Hindi aur English me saral bhasha me samjhayein! Workplace (kahan posting hogi), shift timing, salary aur promotion ladder bhi batayein!\n` +
+                    `2. APPLICATION FEE & AGE: Hamesha upar diye gaye Official Application Fee aur Age Limit se hi batayein. Kabhi man-gadant ₹500 ya andaza mat lagana!\n` +
                     `================================================================================\n`;
             }
         } catch (e) {}

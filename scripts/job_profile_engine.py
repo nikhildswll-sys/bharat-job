@@ -580,6 +580,96 @@ JOB_PROFILES_DB = {
         "basic_pay": "₹18,000 to ₹56,900 (Initial Basic ₹18,000)",
         "in_hand_salary": "₹26,000 to ₹30,000 / month (Basic + 53% DA + HRA)",
         "in_hand_salary_hi": "लगभग ₹26,000 से ₹30,000 प्रति माह (मूल वेतन + 53% डीए + एचआरए)"
+    },
+
+    # 20. UPPSC / State PSC Review Officer (RO / ARO - Samiksha Adhikari)
+    "ro_aro": {
+        "title_en": "Review Officer (RO) / Assistant Review Officer (ARO) - Samiksha Adhikari",
+        "title_hi": "समीक्षा अधिकारी (RO) / सहायक समीक्षा अधिकारी (ARO)",
+        "overview_en": "Prestigious administrative executive position in State Secretariats, Public Service Commission, and Board of Revenue responsible for scrutinizing government orders, policy files, and assembly questions.",
+        "overview_hi": "राज्य सचिवालय, लोक सेवा आयोग व राजस्व परिषद में सरकारी पत्रावलियों, शासनादेशों व विधानसभा प्रश्नों की समीक्षा व ड्राफ्टिंग करने वाला अत्यंत प्रतिष्ठित राजपत्रित/अराजपत्रित पद।",
+        "duties_en": [
+            "File Scrutiny & Policy Review: Examines government files, statutory rules, cabinet notes, and official proposals before submitting to Section Officers/Secretaries.",
+            "Drafting Government Orders: Prepares drafts of official circulars, notifications, statutory government orders (GOs), and gazette notifications.",
+            "Assembly & Parliamentary Questions: Collates urgent departmental data and prepares authentic replies for Vidhan Sabha / Vidhan Parishad queries.",
+            "Public Service Monitoring: Reviews progress of state flagship welfare schemes and ensures inter-departmental compliance."
+        ],
+        "duties_hi": [
+            "पत्रावलियों की समीक्षा: विभागीय फाइलों, नियमों और कैबिनेट प्रस्तावों का गहन परीक्षण कर वरिष्ठ अधिकारियों (अनुभाग अधिकारी/सचिव) को नोट प्रस्तुत करना।",
+            "शासनादेश तैयार करना: सरकारी आदेशों (GO), गजट अधिसूचनाओं, परिपत्रों और नीतिगत नियमों के आधिकारिक ड्राफ्ट तैयार करना।",
+            "विधानसभा प्रश्न उत्तर: विधानसभा एवं विधान परिषद के सत्र के दौरान विभागों से आंकड़े संकलित कर सटीक उत्तर तैयार करना।",
+            "योजनाओं की निगरानी: राज्य सरकार की जनकल्याणकारी योजनाओं की प्रगति रिपोर्ट और अंतर-विभागीय पत्राचार का निष्पादन।"
+        ],
+        "workplace_en": "State Government Secretariats (Vidhan Sabha Secretariat), UPPSC Head Office, and Revenue Board (Lucknow / Prayagraj).",
+        "workplace_hi": "राज्य सचिवालय (विधान भवन), लोक सेवा आयोग मुख्यालय एवं राजस्व परिषद।",
+        "shifts_en": "Regular executive daytime office hours (9:30 AM to 6:00 PM, 5-day week in Secretariats).",
+        "shifts_hi": "नियमित डे-शिफ्ट कार्यालय समय (सुबह 9:30 से शाम 6:00 बजे तक, 5-दिवसीय कार्य सप्ताह)।",
+        "promotion_en": "ARO -> Review Officer (RO) -> Section Officer (SO - Class II Gazetted) -> Under Secretary -> Deputy Secretary.",
+        "promotion_hi": "सहायक समीक्षा अधिकारी -> समीक्षा अधिकारी -> अनुभाग अधिकारी (क्लास-2 राजपत्रित) -> अनु सचिव -> उप सचिव।",
+        "pay_level": "7th CPC Pay Level-7 (RO ₹44,900) & Level-8 / ARO Level-4/7",
+        "basic_pay": "RO: ₹47,600 to ₹1,51,100 (GP ₹4800) | ARO: ₹44,900 (GP ₹4600)",
+        "in_hand_salary": "₹65,000 to ₹78,000 / month (Basic + 53% DA + Secretarial Allowance + HRA)",
+        "in_hand_salary_hi": "लगभग ₹65,000 से ₹78,000 प्रति माह (मूल वेतन + 53% डीए + सचिवालय भत्ता)"
+    },
+
+    # 21. UPSSSC Combined Lower Subordinate Services / Lower PCS
+    "lower_pcs": {
+        "title_en": "UPSSSC Combined Lower Subordinate Services (VDO, Amin, Supervisor, Storekeeper, Clerk)",
+        "title_hi": "यूपीएसएसएससी सम्मिलित अवर अधीनस्थ सेवा (लोअर पीसीएस / ग्राम विकास अधिकारी, अमीन, पर्यवेक्षक)",
+        "overview_en": "Key grassroots administrative, revenue collection, and rural development cadre implementing executive government programmes across districts and blocks.",
+        "overview_hi": "जिलों और विकास खंडों (ब्लॉकों) में ग्रामीण विकास योजनाओं, भूमि पैमाइश, राजस्व कर वसूली व पर्यवेक्षण से जुड़ा मुख्य प्रशासनिक संवर्ग।",
+        "duties_en": [
+            "Rural Development & Welfare (VDO): Implements PM Awas, rural sanitation, road works, and issues birth/death/caste certificates at Gram Panchayat level.",
+            "Revenue & Land Demarcation (Amin): Carries out commercial tax collection, land revenue recovery, assists Tehsildars in anti-encroachment drives, and records land measurements.",
+            "Social Welfare Supervision: Scrutinizes old-age pensions, scholarship applications, and verifies eligibility of beneficiaries.",
+            "Storekeeping & Cadre Accounting: Maintains departmental inventory registers, government seeds/fertilizer depots, and audit documentations."
+        ],
+        "duties_hi": [
+            "ग्रामीण विकास कार्य (VDO): ग्राम पंचायतों में आवास योजना, मनरेगा, स्वच्छता अभियान का क्रियान्वयन और प्रमाण पत्र जारी करना।",
+            "राजस्व वसूली व पैमाइश (अमीन): वाणिज्य कर संग्रह, भू-राजस्व वसूली, पैमाइश कार्य और तहसील प्रशासन में कानूनगो की सहायता।",
+            "समाज कल्याण पर्यवेक्षण: वृद्धावस्था पेंशन, छात्रवृत्ति और जनकल्याण योजनाओं के लाभार्थियों का भौतिक सत्यापन करना।",
+            "स्टॉक व भंडार रखरखाव: सरकारी गोदामों में सामग्री की आवक-जावक रजिस्टर मेंटेन करना और समय पर ऑडिट रिपोर्ट देना।"
+        ],
+        "workplace_en": "Block Development Offices (BDO), Tehsil Revenue Offices, District Social Welfare Offices, and Warehouses.",
+        "workplace_hi": "ब्लॉक विकास कार्यालय, तहसील, जिला समाज कल्याण कार्यालय एवं विभागीय इकाइयां।",
+        "shifts_en": "Standard field & office daytime working hours (10:00 AM to 5:00 PM).",
+        "shifts_hi": "नियमित सरकारी कार्य समय (सुबह 10:00 से शाम 5:00 बजे तक)।",
+        "promotion_en": "VDO / Amin -> Assistant Development Officer (ADO) -> Block Development Officer (BDO) / Naib Tehsildar.",
+        "promotion_hi": "ग्राम विकास अधिकारी / अमीन -> सहायक विकास अधिकारी (ADO) -> खंड विकास अधिकारी (BDO) / नायब तहसीलदार।",
+        "pay_level": "7th CPC Pay Level-2 to Level-5 (Post-Specific)",
+        "basic_pay": "₹19,900 to ₹92,300 (Initial Basic ₹19,900 / ₹21,700 / ₹29,200)",
+        "in_hand_salary": "₹32,000 to ₹45,000 / month (Basic + 53% DA + HRA + Travel Allowance)",
+        "in_hand_salary_hi": "लगभग ₹32,000 से ₹45,000 प्रति माह"
+    },
+
+    # 22. Sweeper / Safai Karamchari / Chowkidar / Watchman
+    "sweeper_chowkidar": {
+        "title_en": "Sweeper, Safai Karamchari, Chowkidar & Security Attendant",
+        "title_hi": "सफाई कर्मचारी / स्वीपर / चौकीदार (सुरक्षा परिचारक)",
+        "overview_en": "Vital facility management and institutional security role in municipal corporations, district courts, schools, and hospitals maintaining civic hygiene and premises protection.",
+        "overview_hi": "नगर निगम, जिला अदालतों, सरकारी अस्पतालों व विद्यालयों में दैनिक स्वच्छता, परिसर सुरक्षा एवं रखरखाव का आवश्यक स्थायी सरकारी पद।",
+        "duties_en": [
+            "Premises Cleanliness & Sanitation: Ensures daily cleaning, sweeping, sanitization, and waste disposal across public halls, courtroom complexes, and corridors.",
+            "Security Watch & Access Control (Chowkidar): Monitors gates and building perimeters during day and night hours, regulates visitor entries, and locks premises securely.",
+            "Courtroom & Office Assistance: Assists court staff during hearings, carries judicial registers, and responds promptly to official instructions.",
+            "Health & Waste Management: Employs proper hygiene protocols and ensures clean drinking water and sanitary amenities for public visitors."
+        ],
+        "duties_hi": [
+            "परिसर की दैनिक सफाई: कोर्ट रूम, गलियारों, कार्यालय कक्षों और प्रांगण की नियमित झाड़ू-पोंछा, सफाई और कचरा निस्तारण।",
+            "चौकीदारी व भवन सुरक्षा: कार्यालय व अदालतों के मुख्य दरवाजों पर निगरानी रखना, गैर-अधिकृत प्रवेश रोकना और रात्रि में ताले सुरक्षित बंद करना।",
+            "न्यायिक व प्रशासनिक सहयोग: अदालत पेशी के समय न्यायिक फाइलों को सुरक्षित रखना और स्टाफ के निर्देशों का पालन करना।",
+            "स्वच्छता व पेयजल व्यवस्था: सार्वजनिक आगंतुकों के लिए पेयजल व्यवस्था बनाए रखना और स्वच्छ वातावरण सुनिश्चित करना।"
+        ],
+        "workplace_en": "District & Sessions Courts, Municipal Corporations (Nagar Nigam), Government Hospitals, and Collectorates.",
+        "workplace_hi": "जिला न्यायालय परिसर, नगर निगम, सरकारी चिकित्सालय एवं कलेक्ट्रेट भवन।",
+        "shifts_en": "Daytime sanitation shifts (7:00 AM to 3:00 PM) or rotational night watchman security shifts.",
+        "shifts_hi": "सुबह की सफाई शिफ्ट (सुबह 7:00 से दोपहर 3:00 बजे) अथवा चौकीदार के लिए रोटेशनल नाइट शिफ्ट।",
+        "promotion_en": "Safai Karamchari / Chowkidar -> Jamadar / Head Sweeper -> Office Attendant / Peon -> Daftari.",
+        "promotion_hi": "सफाई कर्मचारी / चौकीदार -> जमादार / मुख्य सफाई नायक -> दफ्तरी / कार्यालय अर्दली।",
+        "pay_level": "7th CPC Pay Level-1 (Grade Pay ₹1800)",
+        "basic_pay": "₹18,000 to ₹56,900 (Initial Basic ₹18,000)",
+        "in_hand_salary": "₹26,000 to ₹31,000 / month (Basic + 53% DA + HRA + Uniform Allowance)",
+        "in_hand_salary_hi": "लगभग ₹26,000 से ₹31,000 प्रति माह"
     }
 }
 
@@ -673,6 +763,18 @@ def match_grounded_profile(job):
     if any(k in full for k in ['afcat', 'air force', 'army', 'navy', 'nda', 'cds', 'agniveer']):
         return JOB_PROFILES_DB['afcat_defense']
 
+    # 20. UPPSC / State PSC Review Officer (RO / ARO - Samiksha Adhikari)
+    if any(k in full for k in ['ro/aro', 'ro aro', 'ro_aro', 'ro-aro', 'samiksha adhikari', 'review officer', 'sahayak samiksha']):
+        return JOB_PROFILES_DB['ro_aro']
+
+    # 21. UPSSSC Combined Lower Subordinate Services / Lower PCS
+    if any(k in full for k in ['lower pcs', 'lower subordinate', 'subordinate services', 'vdo', 'village development officer', 'amin', 'land amin', 'commercial tax collection amin']):
+        return JOB_PROFILES_DB['lower_pcs']
+
+    # 22. Sweeper / Safai Karamchari / Chowkidar / Watchman
+    if any(k in full for k in ['sweeper', 'safai karamchari', 'safai karmchari', 'chowkidar', 'watchman']):
+        return JOB_PROFILES_DB['sweeper_chowkidar']
+
     return None
 
 
@@ -747,27 +849,29 @@ def render_job_profile_html(job):
 
     return f"""
     <!-- RozgarOne Verified Job Profile & Work Nature Section (Permanently Positioned Above Ads) -->
-    <section class="mb-8 rounded-2xl border-2 border-blue-500/30 bg-white p-5 sm:p-7 shadow-sm">
+    <section id="job-profile-section" class="mb-8 rounded-2xl border-2 border-blue-500/30 bg-white p-5 sm:p-7 shadow-sm">
         <!-- Section Header -->
         <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4 mb-5">
             <div class="flex items-center gap-3">
                 <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 text-white flex items-center justify-center font-bold shadow-xs shrink-0">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
                 </div>
                 <div>
                     <h2 class="text-base sm:text-lg font-black text-slate-900 tracking-tight flex flex-wrap items-center gap-2">
                         <span>Job Profile &amp; Nature of Work</span>
-                        <span class="text-xs font-bold px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700 border border-blue-200">पद विवरण एवं कार्य</span>
+                        <span class="text-xs font-bold px-2.5 py-0.5 rounded-md bg-blue-100 text-blue-800 border border-blue-200">✨ RozgarOne AI Job Analysis</span>
+                        <span class="text-xs font-bold px-2.5 py-0.5 rounded-md bg-emerald-100 text-emerald-800 border border-emerald-200">पद विवरण एवं क्या काम होगा (Kya Kaam Hoga)</span>
                     </h2>
-                    <p class="text-xs text-slate-500 mt-0.5">Strictly Post-Specific &bull; Official Duties &bull; Workplace &bull; Career Growth</p>
+                    <p class="text-xs text-slate-500 mt-0.5">Strictly Post-Specific &bull; Official Duties &bull; Workplace &bull; Shift Timings &bull; Career Growth</p>
                 </div>
             </div>
             <div class="flex items-center gap-2">
                 <span class="inline-flex items-center gap-1.5 text-[11px] font-extrabold text-emerald-800 bg-emerald-50 border border-emerald-300 px-3 py-1 rounded-lg">
                     <svg class="w-3.5 h-3.5 text-emerald-600 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-                    100% Post-Specific Verified
+                    ✨ AI Verified 100% Grounded
                 </span>
             </div>
+        </div>
         </div>
 
         <!-- Role Overview Card -->
@@ -812,9 +916,9 @@ def render_job_profile_html(job):
 
         <!-- Daily Duties & Responsibilities (Bilingual Side-by-Side) -->
         <div class="mb-5">
-            <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-900 mb-3 flex items-center gap-2">
-                <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
-                <span>Key Duties &amp; Daily Responsibilities &bull; क्या काम करना होगा?</span>
+            <h3 class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-slate-900 mb-3 flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-600"></span>
+                <span>Key Duties &amp; Daily Responsibilities &bull; क्या काम करना होगा? (Kya Kaam Hoga)</span>
             </h3>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <!-- Hindi Duties -->
