@@ -98,9 +98,3 @@ jobs:
             git push || true
             echo "has_changes=true" >> $GITHUB_OUTPUT
           fi
-
-      - name: Deploy Live Portal to Firebase Hosting
-        if: steps.git_check.outputs.has_changes == 'true'
-        run: npx --yes firebase-tools deploy --only hosting --project rozgarone-98695 --token "${{ secrets.FIREBASE_TOKEN }}"
-        env:
-          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}

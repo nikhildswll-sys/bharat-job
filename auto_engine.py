@@ -60,15 +60,7 @@ def task_scrape_and_deploy():
     log_and_print("[Videos Sync] Synchronizing daily YouTube video classes & bulletins...")
     run_cmd(f"{sys.executable} scripts/sync_youtube_classes.py")
 
-    # Step 2: Deploy to Firebase Hosting
-    log_and_print("[Deploy] Deploying latest updates to Firebase Hosting (rozgarone-98695)...")
-    dep_code, dep_out, dep_err = run_cmd("npx --yes firebase-tools deploy --only hosting --project rozgarone-98695", timeout=180)
-    if dep_code == 0:
-        log_and_print("[Deploy SUCCESS] Firebase Hosting deployed successfully.")
-    else:
-        log_and_print(f"[Deploy WARNING] Firebase deploy exited {dep_code}: {dep_err[:200]}")
-
-    # Step 3: Git commit & push
+    # Step 2: Git commit & push (Cloudflare Pages auto-deploys upon push to main)
     run_cmd("git add -A")
     commit_code, _, _ = run_cmd('git commit -m "Auto: Update portal vacancies, live Google News, and Telegram history"')
     if commit_code == 0:

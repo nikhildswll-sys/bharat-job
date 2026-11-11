@@ -35,8 +35,3 @@ jobs:
             git commit -m "Auto-sync live market rates"
             git push
           fi
-
-      - name: Deploy to Firebase Hosting
-        run: npx --yes firebase-tools deploy --only hosting --project rozgarone-98695 --token "$FIREBASE_TOKEN"
-        env:
-          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
