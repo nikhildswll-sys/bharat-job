@@ -79,25 +79,31 @@ def fetch_category_links(section_url, max_items=30):
         return []
 
 def sync_live_portal():
-    print("[*] Fetching live homepage strictly from primary source https://sarkariresult.com.cm...")
+    print("[*] Fetching live homepage from official sources...")
     cols = None
-    for attempt in range(3):
+    portal_sources = [
+        'https://www.sarkariresult.com',
+        'https://sarkariresult.com.cm',
+        'https://www.sarkariresults.org.in'
+    ]
+    for src in portal_sources:
         try:
-            res = requests.get('https://sarkariresult.com.cm', headers=HEADERS, timeout=15)
+            print(f"[*] Trying {src}...")
+            res = requests.get(src, headers=HEADERS, timeout=12)
             res.encoding = 'utf-8'
-            soup = BeautifulSoup(res.text, 'html.parser')
-            cols = extract_columns_from_soup(soup)
-            if cols.get('admit_cards') and len(cols['admit_cards']) > 0:
-                break
+            if res.status_code == 200 and len(res.text) > 10000:
+                soup = BeautifulSoup(res.text, 'html.parser')
+                c = extract_columns_from_soup(soup)
+                if c.get('admit_cards') and len(c['admit_cards']) > 0:
+                    cols = c
+                    print(f"[OK] Live extracted from {src}: Admit Cards: {len(cols['admit_cards'])}, Results: {len(cols['results'])}, Latest Jobs: {len(cols['latest_jobs'])}")
+                    break
         except Exception as e:
-            print(f"[-] Attempt {attempt+1} failed reaching https://sarkariresult.com.cm: {e}")
-            time.sleep(2)
+            print(f"[-] Failed reaching {src}: {e}")
 
     if not cols or not cols.get('admit_cards'):
-        print("[-] Primary source https://sarkariresult.com.cm temporary network pause.")
+        print("[-] Primary sources temporary network pause.")
         return
-
-    print(f"[OK] Live extracted from sarkariresult.com.cm: Admit Cards: {len(cols['admit_cards'])}, Results: {len(cols['results'])}, Latest Jobs: {len(cols['latest_jobs'])}, Documents: {len(cols.get('documents', []))}, Admission: {len(cols.get('admission', []))}, 10th/ITI: {len(cols.get('tenth_iti_jobs', []))}, Outsourcing: {len(cols.get('outsourcing_jobs', []))}, Syllabus: {len(cols.get('syllabus', []))}")
 
     # Load master index
     master_posts = []

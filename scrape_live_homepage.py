@@ -219,9 +219,9 @@ def scrape_homepage_live():
 
     portal_sources = [
 
-        'https://sarkariresult.com.cm',
-
         'https://www.sarkariresult.com',
+
+        'https://sarkariresult.com.cm',
 
         'https://www.sarkariresults.org.in'
 

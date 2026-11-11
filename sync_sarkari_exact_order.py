@@ -33,9 +33,24 @@ def get_slug(url, title):
     return part
 
 def scrape_sarkari_cm():
-    print("[*] Fetching live columns from https://sarkariresult.com.cm...")
+    # 1. Primary Source: www.sarkariresult.com
+    print("[*] Fetching live columns directly from https://www.sarkariresult.com...")
     try:
-        res = requests.get('https://sarkariresult.com.cm', headers=HEADERS, timeout=15)
+        from scrape_live_homepage import extract_columns_from_soup
+        res = requests.get('https://www.sarkariresult.com', headers=HEADERS, timeout=12)
+        if res.status_code == 200 and len(res.text) > 10000:
+            soup = BeautifulSoup(res.text, 'html.parser')
+            cols = extract_columns_from_soup(soup)
+            if cols and len(cols.get('latest_jobs', [])) > 0:
+                print(f"[OK] www.sarkariresult.com parsed successfully: Jobs={len(cols['latest_jobs'])}, Admits={len(cols['admit_cards'])}, Results={len(cols['results'])}, AnswerKeys={len(cols.get('answer_keys', []))}")
+                return cols
+    except Exception as e:
+        print(f"[WARN] Error fetching www.sarkariresult.com: {e}")
+
+    # 2. Fallback to sarkariresult.com.cm if ever revived
+    print("[*] Trying fallback source https://sarkariresult.com.cm...")
+    try:
+        res = requests.get('https://sarkariresult.com.cm', headers=HEADERS, timeout=10)
         soup = BeautifulSoup(res.text, 'html.parser')
         lists = soup.find_all('ul', class_='wp-block-latest-posts')
         
@@ -79,12 +94,16 @@ def scrape_sarkari_cm():
     except Exception as e:
         print(f"[WARN] Error fetching sarkariresult.com.cm: {e}")
 
-    # Fallback to www.sarkariresult.com
-    print("[*] Falling back to https://www.sarkariresult.com...")
-    from scrape_live_homepage import extract_columns_from_soup
-    res = requests.get('https://www.sarkariresult.com', headers=HEADERS, timeout=15)
-    soup = BeautifulSoup(res.text, 'html.parser')
-    return extract_columns_from_soup(soup)
+    # 3. Fallback to www.sarkariresults.org.in
+    print("[*] Falling back to https://www.sarkariresults.org.in...")
+    try:
+        from scrape_live_homepage import extract_columns_from_soup
+        res = requests.get('https://www.sarkariresults.org.in', headers=HEADERS, timeout=12)
+        soup = BeautifulSoup(res.text, 'html.parser')
+        return extract_columns_from_soup(soup)
+    except Exception as e:
+        print(f"[ERROR] All sources failed: {e}")
+        return {'results': [], 'admit_cards': [], 'latest_jobs': [], 'answer_keys': []}
 
 def normalize(s):
     return re.sub(r'[^a-z0-9]', '', (s or '').lower())
