@@ -2,9 +2,10 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "dsssb-mts-je-2026",
-    "railway-rrc-nr-apprentice-2026",
-    "upsssc-inter-12th-level-2026",
     "upessc-prt-assistant-teacher-2026",
+    "upsssc-inter-12th-level-2026",
+    "assam-rifles-technical-tradesman-2026",
+    "railway-rrc-nr-apprentice-2026",
     "dsssb-sweeper-chowkidar-2026",
     "armed-forces-afms-ssc-medical-officer-2026",
     "railway-rrb-ntpc-ug-level-07-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "nicl-apprentice-2026",
     "upessc-up-headmaster-2026",
     "uppsc-various-posts-2026",
-    "indian-bank-apprentice-2026",
-    "bihar-bceceb-sr-resident-tutor-phase-3-2026"
+    "indian-bank-apprentice-2026"
   ],
   "admit_cards": [
     "nicl-ao-2026",
@@ -97,8 +97,8 @@ window.SARKARI_SLUG_ORDER = {
     "nbems-various-post"
   ],
   "syllabus": [
-    "rrb-je",
     "upessc-prt-assistant-teacher",
+    "rrb-je",
     "rrb-ntpc-inter-level-07",
     "bpsc-school-teacher-tre-4-0",
     "isro-icrb-scientist-engineer",
