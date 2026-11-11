@@ -90,7 +90,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "BSF Vacancy 2026 - 1167 Sub Inspector (GD) PostsBSF Sub Inspector (GD) Vacancy 2026",
         "vacancies": "Sub Inspector (GD) – 1167 Posts",
         "qualification": "1167 Posts",
-        "last_date": "-",
+        "last_date": "Any Graduate",
         "notification_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1794383748.pdf",
         "apply_url": "https://bsf.mha.gov.in",
         "status": "Application Open"
