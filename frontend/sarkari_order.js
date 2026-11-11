@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025"
   ],
   "results": [
+    "uiicl-ao-2026",
     "upsssc-pet-2026",
     "upsssc-bcg-technician-2024",
     "bpsc-71th-2026",
@@ -76,8 +77,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-bpsc-aes-2025",
     "upssscstenographer",
     "rssb-driver-2026",
-    "rpsc-2nd-grade-teacher-2025",
-    "uppsc-lt-grade-assistant-teacher-2026"
+    "rpsc-2nd-grade-teacher-2025"
   ],
   "answer_keys": [
     "rrb-je",
