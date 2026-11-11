@@ -1,6 +1,9 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "dsssb-mts-je-2026",
+    "railway-rrc-nr-apprentice-2026",
+    "upsssc-inter-12th-level-2026",
     "upessc-prt-assistant-teacher-2026",
     "dsssb-sweeper-chowkidar-2026",
     "armed-forces-afms-ssc-medical-officer-2026",
@@ -8,13 +11,10 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-up-tgt-2026",
     "ukpsc-lower-pcs-2026",
     "uppsc-ro-aro-oct26",
-    "rrc-cr-apprentice-2026",
     "bihar-vidhan-sabha-office-attendant-2026",
     "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026",
-    "dsssb-mts-je-2026",
     "up-anganwadi-bharti-2026",
     "rrb-isolated-categories-2026",
-    "upsssc-inter-12th-level-2026",
     "upessc-up-principal-inter-level-2026",
     "upsssc-junior-engineer-je-electrical-2026",
     "isro-sdsc-shar-apprentice-2026",
