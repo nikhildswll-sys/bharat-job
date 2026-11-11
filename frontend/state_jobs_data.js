@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 10
+        "count": 9
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -722,23 +722,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec012bb0502c80b7432eee4c5847a5fd/uploads/2026/10/2026102942.pdf",
         "apply_url": "https://bhojpur.dcourts.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-aai-24-10-2624-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "24/10/2624/10/2026",
-        "title": "AAI",
-        "post_name": "AAI Vacancy 2026 - 39 Consultant PostsAAI Consultant Vacancy 2026",
-        "vacancies": "Consultant – 39 Posts",
-        "qualification": "39 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://www.aai.aero/sites/default/files/examdashboard_advertisement/Advt%20No%2014-2026-CHQ-SSCOs%20for%20engagement%20of%20Short%20Service%20Commission%20Officers%20in%20AAI.pdf",
-        "apply_url": "https://www.aai.aero/sites/default/files/examdashboard_advertisement/Advt%20No%2014-2026-CHQ-SSCOs%20for%20engagement%20of%20Short%20Service%20Commission%20Officers%20in%20AAI.pdf",
         "status": "Application Open"
     },
     {
