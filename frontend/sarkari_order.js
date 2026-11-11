@@ -2,7 +2,6 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "armed-forces-afms-ssc-medical-officer-2026",
-    "supreme-court-spa-2026",
     "railway-rrb-ntpc-ug-level-07-2026",
     "upessc-up-tgt-2026",
     "upessc-prt-assistant-teacher-2026",
@@ -24,7 +23,8 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-up-headmaster-2026",
     "uppsc-various-posts-2026",
     "indian-bank-apprentice-2026",
-    "bihar-bceceb-sr-resident-tutor-phase-3-2026"
+    "bihar-bceceb-sr-resident-tutor-phase-3-2026",
+    "pgcil-engineer-trainee-online-form-2026"
   ],
   "admit_cards": [
     "nicl-ao-2026",
