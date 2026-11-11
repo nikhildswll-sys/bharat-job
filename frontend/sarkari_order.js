@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "indian-bank-apprentice-2026"
   ],
   "admit_cards": [
+    "rrb-alp-cen-01-2026",
     "bsf-constable-tradesman-2025",
     "nicl-ao-2026",
     "ibps-rrb-15th-2026",
@@ -39,7 +40,6 @@ window.SARKARI_SLUG_ORDER = {
     "allahabad-hc-private-secretary-gr-i-2026",
     "indian-coast-guard-cgept-01-2027-02-2027",
     "upsssc-junior-assistant-2026",
-    "railway-rrb-alp-2026",
     "ssc-cpo-si-paper-i-2025",
     "rrb-ntpc-inter-level-2025",
     "concor-mt-assistant-officer-2026",
