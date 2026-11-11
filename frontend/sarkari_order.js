@@ -1,10 +1,11 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "upessc-prt-assistant-teacher-2026",
+    "dsssb-sweeper-chowkidar-2026",
     "armed-forces-afms-ssc-medical-officer-2026",
     "railway-rrb-ntpc-ug-level-07-2026",
     "upessc-up-tgt-2026",
-    "upessc-prt-assistant-teacher-2026",
     "ukpsc-lower-pcs-2026",
     "uppsc-ro-aro-oct26",
     "rrc-cr-apprentice-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-up-headmaster-2026",
     "uppsc-various-posts-2026",
     "indian-bank-apprentice-2026",
-    "bihar-bceceb-sr-resident-tutor-phase-3-2026",
-    "pgcil-engineer-trainee-online-form-2026"
+    "bihar-bceceb-sr-resident-tutor-phase-3-2026"
   ],
   "admit_cards": [
     "nicl-ao-2026",
@@ -97,9 +97,9 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-fsl"
   ],
   "syllabus": [
+    "upessc-prt-assistant-teacher",
     "rrb-je",
     "rrb-ntpc-inter-level-07",
-    "upessc-prt-assistant-teacher",
     "bpsc-school-teacher-tre-4-0",
     "isro-icrb-scientist-engineer",
     "bihar-stet",
