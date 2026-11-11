@@ -32,57 +32,62 @@
   "vacancy_details": [
     {
       "post_name": "Management Trainee (Commercial & Operations)",
-      "total": "25",
+      "total": "77 Posts",
       "eligibility": "Candidates must have a Graduate with (55% Marks) and 02 Years MBA or Equivalent PG Degree or Diploma with specialization in Marketing/ International Business/ Operations/ Logistics/ Supply Chain Management with (60% Marks)."
     },
     {
+      "post_name": "Management Trainee (Accounts)",
+      "total": "77 Posts",
+      "eligibility": "Candidates must have a Graduate with (55% Marks) and qualified Chartered Accountant."
+    },
+    {
       "post_name": "Management Trainee (Accounts)/Compliance",
-      "total": "09",
+      "total": "77 Posts",
       "eligibility": "Candidates must have a Graduate with (55% Marks) and qualified Company Secretary."
     },
     {
       "post_name": "Management Trainee (Technical)",
-      "total": "04",
+      "total": "77 Posts",
       "eligibility": "Candidates must have a Bachelor’s Degree in Engineering in Mechanical / Electrical/ Electronics with (60% Marks)."
     },
     {
       "post_name": "Management Trainee (MIS)",
-      "total": "03",
+      "total": "77 Posts",
       "eligibility": "Candidates must have a B.E /B.Tech (Computer Engg./ Computer Science)/ MCA/ M.Sc(IT) / M.Sc (Computer Science)/ DOEACC B Level (60% Marks)."
     },
     {
       "post_name": "Management Trainee (Civil)",
-      "total": "02",
+      "total": "77 Posts",
       "eligibility": "Candidates must have a Bachelor’s Degree in Civil Engineering with (60% Marks)."
     },
     {
       "post_name": "Management Trainee (Personnel & Administration)",
-      "total": "02",
+      "total": "77 Posts",
       "eligibility": "Candidates must have a Graduate with (55% Marks) and 02 Years MBA/MSW or Equivalent PG Degree or Diploma with specialization in HRM/ Personnel Management/ Industrial Relations with (60% Marks)."
     },
     {
       "post_name": "Assistant Officer (Commercial & Operations)",
-      "total": "20",
+      "total": "77 Posts",
       "eligibility": "Candidates must have a Graduate with (50% Marks) and 04 Years Experience OR 2 Years (for candidates having Institute of Rail Transport Diploma in multi modal transport or any other special course of minimum one year in shipping/logistics/ Trade along with qualification as mentioned above)."
     },
     {
       "post_name": "Assistant Officer (Accounts)",
-      "total": "02",
+      "total": "77 Posts",
       "eligibility": "Candidates must have a B. Com with (50% Marks) and 04 Years Experience OR 2 Years (for candidates qualified in CA(Inter)/CMA (Inter) along with qualification as mentioned above."
     },
     {
       "post_name": "Assistant Officer (Technical)",
-      "total": "04",
+      "total": "77 Posts",
       "eligibility": "Candidates must have a Diploma/Bachelor’s Degree in Mechanical/ Electrical/ Electronics with (50% Marks) and 3 Years Experience for candidates having diploma OR 1 Year (for candidates having Bachelor’s Degree in Engineering in Mechanical/ Electrical/Civil/Electronics with minimum 50% marks in aggregate from any university or institute duly approved by Govt / recognized by AICTE/ UGC)."
     },
     {
       "post_name": "Assistant Officer (MIS)",
-      "total": "02",
+      "total": "77 Posts",
       "eligibility": "Candidates must have a Graduate with PGDCA or BCA or B.Sc (Hons) in Computer Science or DOEACC ‘A’ Level with (50% Marks) and 3 Years Experience (in IT support, software applications in reputed company), OR 1 Year (for candidates having MCA Degree/B.Tech/ BE (Computer Science/Computer Engg.)/ M.Sc (IT)/ M.Sc (Computer Science)/ DOEACC B level with minimum 50% marks)."
     },
     {
       "post_name": "Assistant Officer (Civil)",
-      "total": "04",
+      "total": "77 Posts",
       "eligibility": "Candidates must have a Bachelor’s Degree / Diploma in Civil Engineering with (50% Marks) and 1 Year Experience for candidates having Bachelor’s Degree in Civil Engineering & 3 Years for candidates having Diploma in Civil Engineering."
     }
   ],

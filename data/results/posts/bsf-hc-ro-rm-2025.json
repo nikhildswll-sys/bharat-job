@@ -37,13 +37,23 @@
   "vacancy_details": [
     {
       "post_name": "Head Constable (RO)",
-      "total": "910",
+      "total": "1121 Posts",
       "eligibility": "Candidates must have passed 10th or equivalent along with a 2-year ITI in Radio & Television, Electronics, Computer Operator & Programming Assistant, Data Preparation, or a related trade. Alternatively, candidates who have passed 12th or equivalent with Physics, Chemistry, and Mathematics are also eligible."
     },
     {
       "post_name": "Head Constable (RM)",
-      "total": "211",
+      "total": "1121 Posts",
       "eligibility": "Candidates must have passed 10th or equivalent with a 2-year ITI in Radio & Television, General Electronics, Computer Operator & Programming Assistant, or a related trade. Alternatively, candidates who have passed 12th or equivalent with Physics, Chemistry, and Mathematics are also eligible."
+    },
+    {
+      "post_name": "Male",
+      "total": "1121 Posts",
+      "eligibility": "Height : 168 Cms (Gen/OBC/EWS/SC), 162.5 Cms (ST) Chest : 80-85 Cms ((Gen/OBC/EWS/SC), 76-81 Cms Cms (ST) Race : 1.6 Km in 6.5 Minutes Long Jump : 3.6 Meter in 3 Chance High Jump : 1.2 Meter in 3 Chance"
+    },
+    {
+      "post_name": "Female",
+      "total": "1121 Posts",
+      "eligibility": "Height : 157 Cms (Gen/OBC/EWS/SC), 154 Cms (ST) Race : 800 Meter in 4 Minutes Long Jump : 9 Feet in 3 Chance High Jump : 3 Feet in 3 Chance"
     }
   ],
   "category_wise_vacancies": [],
