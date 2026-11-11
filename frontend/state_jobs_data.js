@@ -402,23 +402,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-upessc-09-11-2609-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "09/11/2609/11/2026",
-        "title": "UPESSC",
-        "post_name": "UPESSC Vacancy 2026 - 12405 Primary Assistant Teacher PostsUPESSC Primary Assistant Teacher Vacancy 2026",
-        "vacancies": "Primary Assistant Teacher – 12405 Posts",
-        "qualification": "12405 Posts",
-        "last_date": "B.Ed, D.El.Ed",
-        "notification_url": "https://upessc.up.gov.in/Notice/2f5b-2b53-4364-eeff-c38d.pdf",
-        "apply_url": "https://www.upessc.up.gov.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "up-chief-medical-officer-budaun-07-11-2607-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -586,6 +569,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Bachelors Degree, B.Com, Diploma",
         "notification_url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=307&flag=E&FID=947",
         "apply_url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=307&flag=E&FID=947",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-upessc-24-10-2624-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "24/10/2624/10/2026",
+        "title": "UPESSC",
+        "post_name": "UPESSC Vacancy 2026 - 2647 Principal, Headmaster PostsUPESSC Vacancy 2026",
+        "vacancies": "Principal, Headmaster – 2647 Posts",
+        "qualification": "2647 Posts",
+        "last_date": "B.Ed, B.Tech/B.E, BPEd, Any Post Graduate",
+        "notification_url": "https://www.upessc.up.gov.in/Notice/e51a-5123-4329-4e57-72f0.pdf",
+        "apply_url": "https://www.upessc.up.gov.in/",
         "status": "Application Open"
     },
     {
