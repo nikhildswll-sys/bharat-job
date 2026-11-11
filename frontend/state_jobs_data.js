@@ -87,10 +87,10 @@ window.ROZGAR_STATE_JOBS = [
         "official_portal": "https://dsssb.delhi.gov.in",
         "post_date": "11/11/2611/11/2026",
         "title": "JMI",
-        "post_name": "JMI Vacancy 2026 - 85 UDC, Urdu Typist and More PostsJMI Vacancy 2026",
-        "vacancies": "UDC, Urdu Typist and More – 85 Posts",
+        "post_name": "JMI Vacancy 2026 - 85 UDC, Assistant and More PostsJMI Vacancy 2026",
+        "vacancies": "UDC, Assistant and More – 85 Posts",
         "qualification": "85 Posts",
-        "last_date": "10TH, 12TH, ITI, Diploma, Graduate, B.Tech/B.E, Post Graduate, B.Sc, M.Sc, MBA/PGDM, PG Diploma",
+        "last_date": "10TH, 12TH, Graduate, Post Graduate, B.Sc, B.Tech/B.E, Diploma, ITI, MBA/PGDM, M.Sc, PG Diploma",
         "notification_url": "https://jmi.ac.in/upload/advertisement/Advt_nt-No-012026-27_2026nov10.pdf",
         "apply_url": "https://www.jmi.ac.in",
         "status": "Application Open"
