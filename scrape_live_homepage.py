@@ -218,30 +218,30 @@ def scrape_homepage_live():
     }
 
     portal_sources = [
-
-        'https://www.sarkariresult.com',
-
-        'https://sarkariresult.com.cm',
-
-        'https://www.sarkariresults.org.in'
-
+        ('https://sarkariresult.com.cm', 4),
+        ('https://www.sarkariresult.com', 12),
+        ('https://www.sarkariresults.org.in', 10)
     ]
 
     r = None
 
-    for src in portal_sources:
+    for src, t_out in portal_sources:
 
         try:
 
-            res = requests.get(src, headers=headers, timeout=15)
+            res = requests.get(src, headers=headers, timeout=t_out)
 
-            if res.status_code == 200 and len(res.text) > 10000:
+            if res.status_code == 200 and len(res.text) > 5000:
 
                 r = res
 
                 print(f"[OK] Live homepage reached from {src}")
 
                 break
+
+        except Exception as e:
+
+            print(f"[-] {src} unreachable ({type(e).__name__}). Trying next...")
 
         except Exception as e:
 

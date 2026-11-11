@@ -33,8 +33,62 @@ def get_slug(url, title):
     return part
 
 def scrape_sarkari_cm():
-    # 1. Primary Source: www.sarkariresult.com
-    print("[*] Fetching live columns directly from https://www.sarkariresult.com...")
+    # 1. Primary Source: sarkariresult.com.cm (Top Priority - Auto-switches whenever available)
+    print("[*] Checking primary source https://sarkariresult.com.cm...")
+    try:
+        res = requests.get('https://sarkariresult.com.cm', headers=HEADERS, timeout=4)
+        if res.status_code == 200 and len(res.text) > 5000:
+            soup = BeautifulSoup(res.text, 'html.parser')
+            lists = soup.find_all('ul', class_='wp-block-latest-posts')
+            
+            cols = {
+                'results': [],
+                'admit_cards': [],
+                'latest_jobs': [],
+                'answer_keys': [],
+                'syllabus': [],
+                'admission': []
+            }
+            
+            for ul in lists:
+                prev = ul.find_previous(['h1', 'h2', 'h3', 'h4', 'div', 'p'])
+                h_text = prev.get_text(strip=True).lower() if prev else ''
+                
+                target_key = None
+                if 'result' in h_text:
+                    target_key = 'results'
+                elif 'admit' in h_text:
+                    target_key = 'admit_cards'
+                elif 'latest job' in h_text or 'job' in h_text:
+                    target_key = 'latest_jobs'
+                elif 'answer key' in h_text:
+                    target_key = 'answer_keys'
+                elif 'syllabus' in h_text:
+                    target_key = 'syllabus'
+                elif 'admission' in h_text:
+                    target_key = 'admission'
+                    
+                if target_key and not cols[target_key]:
+                    for li in ul.find_all('li'):
+                        a = li.find('a')
+                        if a:
+                            title = clean_text(a.get_text(strip=True))
+                            href = a.get('href', '').strip()
+                            if title and href:
+                                cols[target_key].append({
+                                    'title': title,
+                                    'href': href,
+                                    'slug': get_slug(href, title)
+                                })
+                                
+            if len(cols['latest_jobs']) > 0 and len(cols['admit_cards']) > 0:
+                print(f"[OK] sarkariresult.com.cm parsed successfully (PRIMARY ACTIVE): Jobs={len(cols['latest_jobs'])}, Admits={len(cols['admit_cards'])}, Results={len(cols['results'])}, AnswerKeys={len(cols['answer_keys'])}")
+                return cols
+    except Exception as e:
+        print(f"[*] sarkariresult.com.cm currently offline/unreachable ({type(e).__name__}). Using high-speed fallback...")
+
+    # 2. Seamless Fallback: www.sarkariresult.com
+    print("[*] Fetching live columns from fallback https://www.sarkariresult.com...")
     try:
         from scrape_live_homepage import extract_columns_from_soup
         res = requests.get('https://www.sarkariresult.com', headers=HEADERS, timeout=12)
@@ -42,57 +96,10 @@ def scrape_sarkari_cm():
             soup = BeautifulSoup(res.text, 'html.parser')
             cols = extract_columns_from_soup(soup)
             if cols and len(cols.get('latest_jobs', [])) > 0:
-                print(f"[OK] www.sarkariresult.com parsed successfully: Jobs={len(cols['latest_jobs'])}, Admits={len(cols['admit_cards'])}, Results={len(cols['results'])}, AnswerKeys={len(cols.get('answer_keys', []))}")
+                print(f"[OK] www.sarkariresult.com fallback parsed successfully: Jobs={len(cols['latest_jobs'])}, Admits={len(cols['admit_cards'])}, Results={len(cols['results'])}, AnswerKeys={len(cols.get('answer_keys', []))}")
                 return cols
     except Exception as e:
         print(f"[WARN] Error fetching www.sarkariresult.com: {e}")
-
-    # 2. Fallback to sarkariresult.com.cm if ever revived
-    print("[*] Trying fallback source https://sarkariresult.com.cm...")
-    try:
-        res = requests.get('https://sarkariresult.com.cm', headers=HEADERS, timeout=10)
-        soup = BeautifulSoup(res.text, 'html.parser')
-        lists = soup.find_all('ul', class_='wp-block-latest-posts')
-        
-        cols = {
-            'results': [],
-            'admit_cards': [],
-            'latest_jobs': [],
-            'answer_keys': []
-        }
-        
-        for ul in lists:
-            prev = ul.find_previous(['h1', 'h2', 'h3', 'h4', 'div', 'p'])
-            h_text = prev.get_text(strip=True).lower() if prev else ''
-            
-            target_key = None
-            if 'result' in h_text:
-                target_key = 'results'
-            elif 'admit' in h_text:
-                target_key = 'admit_cards'
-            elif 'latest job' in h_text or 'job' in h_text:
-                target_key = 'latest_jobs'
-            elif 'answer key' in h_text:
-                target_key = 'answer_keys'
-                
-            if target_key and not cols[target_key]:
-                for li in ul.find_all('li'):
-                    a = li.find('a')
-                    if a:
-                        title = clean_text(a.get_text(strip=True))
-                        href = a.get('href', '').strip()
-                        if title and href:
-                            cols[target_key].append({
-                                'title': title,
-                                'href': href,
-                                'slug': get_slug(href, title)
-                            })
-                            
-        if len(cols['latest_jobs']) > 0 and len(cols['admit_cards']) > 0:
-            print(f"[OK] sarkariresult.com.cm parsed successfully: Jobs={len(cols['latest_jobs'])}, Admits={len(cols['admit_cards'])}, Results={len(cols['results'])}, AnswerKeys={len(cols['answer_keys'])}")
-            return cols
-    except Exception as e:
-        print(f"[WARN] Error fetching sarkariresult.com.cm: {e}")
 
     # 3. Fallback to www.sarkariresults.org.in
     print("[*] Falling back to https://www.sarkariresults.org.in...")

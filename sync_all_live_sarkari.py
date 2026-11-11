@@ -82,16 +82,16 @@ def sync_live_portal():
     print("[*] Fetching live homepage from official sources...")
     cols = None
     portal_sources = [
-        'https://www.sarkariresult.com',
-        'https://sarkariresult.com.cm',
-        'https://www.sarkariresults.org.in'
+        ('https://sarkariresult.com.cm', 4),
+        ('https://www.sarkariresult.com', 12),
+        ('https://www.sarkariresults.org.in', 10)
     ]
-    for src in portal_sources:
+    for src, t_out in portal_sources:
         try:
-            print(f"[*] Trying {src}...")
-            res = requests.get(src, headers=HEADERS, timeout=12)
+            print(f"[*] Trying source: {src}...")
+            res = requests.get(src, headers=HEADERS, timeout=t_out)
             res.encoding = 'utf-8'
-            if res.status_code == 200 and len(res.text) > 10000:
+            if res.status_code == 200 and len(res.text) > 5000:
                 soup = BeautifulSoup(res.text, 'html.parser')
                 c = extract_columns_from_soup(soup)
                 if c.get('admit_cards') and len(c['admit_cards']) > 0:
@@ -99,7 +99,7 @@ def sync_live_portal():
                     print(f"[OK] Live extracted from {src}: Admit Cards: {len(cols['admit_cards'])}, Results: {len(cols['results'])}, Latest Jobs: {len(cols['latest_jobs'])}")
                     break
         except Exception as e:
-            print(f"[-] Failed reaching {src}: {e}")
+            print(f"[-] {src} unreachable ({type(e).__name__}). Trying next...")
 
     if not cols or not cols.get('admit_cards'):
         print("[-] Primary sources temporary network pause.")
