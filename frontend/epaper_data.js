@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-284177908308693801",
+      "id": "art-top-215964735648023305",
       "category": "Jobs & Recruitment Desk",
       "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2662527340115267432",
+      "id": "art-top-8726804090411718836",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 29 minutes ago",
+        "Reported: 39 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7849380269006864766",
+      "id": "art-top-8687554665924655294",
       "category": "Jobs & Recruitment Desk",
       "title": "JK Bank Clerk and PO Recruitment 2026 Out for 1,397 Posts, Check Official PDF and Apply Online Link",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7071411591094119513",
+      "id": "art-top-5286058575765059101",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB ALP Vacancy Increased 2026: Posts Raised from 11,127 to 14,627, Check Revised Vacancy Details",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1995128522249106979",
+      "id": "art-top-6799019030854605624",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3969921776752282471",
+      "id": "art-top-170626867660867651",
       "category": "Jobs & Recruitment Desk",
       "title": "UPSSSC Inter Level Recruitment 2026: Apply Online Begins for 1784 Posts, Check Eligibility and Direct Link",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-18485491401352071",
+      "id": "art-top-4478406686756984850",
       "category": "Jobs & Recruitment Desk",
       "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2561581578810886880",
+      "id": "art-edt-1424222759826812549",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSE, ISC Board Exam 2027 Timetable Released: Check Class 10 & 12 Exam Dates, Admit Card Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6006324938868370397",
+      "id": "art-edt-1571047299871070594",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card For 2026 Released; Exam To Be Held On November 17",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8199056998913527203",
+      "id": "art-edt-2312518094055050148",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Tradesman Written Exam Date 2026: CBT on December 2, admit card from November 17",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1798055015787919089",
+      "id": "art-edt-434780133879452206",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB Probationary Officer Admit Card 2026 Out: Know How To Access, Important Exam Instructions",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2260158244523603620",
+      "id": "art-edt-3564974039469028817",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card 2026 OUT at nationalinsurance.nic.co.in, check exam date and download steps",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2663190913318729658",
+      "id": "art-edt-8841094386408251652",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor admit card 2026: Check release date and exam details",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-889878835803615576",
+      "id": "art-eco-2188616688204628094",
       "category": "Economy & Industry Hiring",
       "title": "US chipmaker Qualcomm starts India job cuts, over 1,000 employees likely to be impacted",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4117371228234103625",
-      "category": "Economy & Industry Hiring",
-      "title": "Qualcomm begins India layoffs, around 1,000 jobs potentially at risk: Report",
-      "tag": "REPORTED",
-      "sources": "Upstox",
-      "body": "Qualcomm begins India layoffs, around 1,000 jobs potentially at risk: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Upstox",
-        "Timeline: 51 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-1060397757107423032",
+      "id": "art-eco-5560899923472416065",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm begins layoffs in India: How many jobs are at risk, what's the severance package, benefits offered to employees",
       "tag": "REPORTED",
@@ -441,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Qualcomm begins layoffs in India: How many jobs are at risk, what's the severance package, benefits offered to employees. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Livemint",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-8973375093758676953",
+      "id": "art-eco-5280239930497015677",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm Layoffs: How Much Severance Will Ex-Employees Get In India?",
       "tag": "REPORTED",
@@ -457,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5125969876050961981",
-      "category": "Economy & Industry Hiring",
-      "title": "Qualcomm layoffs begin in India, here is what Indian employees may get as severance",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Qualcomm layoffs begin in India, here is what Indian employees may get as severance. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 58 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-5305120415078356839",
+      "id": "art-eco-5104819180914661182",
       "category": "Economy & Industry Hiring",
       "title": "India's unemployment falls to 5.1% in Q2 as rural participation and employment rise",
       "tag": "REPORTED",
@@ -477,11 +453,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's unemployment falls to 5.1% in Q2 as rural participation and employment rise. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: TradingView",
-        "Timeline: 9 hours ago"
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-6555375085467266537",
+      "id": "art-eco-2989477969312259269",
+      "category": "Economy & Industry Hiring",
+      "title": "Qualcomm layoffs raise questions over severance support for affected employees in India",
+      "tag": "REPORTED",
+      "sources": "HR Katha",
+      "body": "Qualcomm layoffs raise questions over severance support for affected employees in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: HR Katha",
+        "Timeline: 48 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-7947207707695139543",
+      "category": "Economy & Industry Hiring",
+      "title": "Qualcomm Begins Layoffs In India; 1,000 Jobs At Risk As Chipmaker Restructures Global Workforce: Report",
+      "tag": "REPORTED",
+      "sources": "News18",
+      "body": "Qualcomm Begins Layoffs In India; 1,000 Jobs At Risk As Chipmaker Restructures Global Workforce: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: News18",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7317251864251595810",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5927963648665189172",
+      "id": "art-gov-2696515834588105840",
       "category": "Governance & Schemes Desk",
       "title": "CSRTI Project Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2497076835649395511",
+      "id": "art-gov-556661342995214366",
       "category": "Governance & Schemes Desk",
       "title": "Railway Apprenticeship Recruitment for 2,008 Positions",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1719757650446792714",
+      "id": "art-gov-2824717061754699819",
       "category": "Governance & Schemes Desk",
       "title": "KASEZ Appraising Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9211931615824656513",
+      "id": "art-gov-1810434932662496664",
       "category": "Governance & Schemes Desk",
       "title": "Odisha WCD Member, Additional Juvenile Justice Board Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7730791961969531953",
+      "id": "art-gov-5331142876362018137",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
