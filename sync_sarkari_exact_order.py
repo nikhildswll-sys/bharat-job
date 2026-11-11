@@ -401,19 +401,19 @@ def main():
         idx_content = f.read()
 
     # Replace latestJobsContainer
-    latest_match = re.search(r'(<div id="latestJobsContainer"[^>]*>)(.*?)(</div>\s*<noscript>)', idx_content, re.DOTALL)
+    latest_match = re.search(r'(<div[^>]*id="latestJobsContainer"[^>]*>)(.*?)(</div>\s*<noscript>)', idx_content, re.DOTALL)
     if latest_match:
         idx_content = idx_content[:latest_match.start(2)] + "\n" + top_jobs_html + "\n                    " + idx_content[latest_match.end(2):]
         print("[OK] Replaced latestJobsContainer in index.html with live matched 1-to-1 jobs")
 
     # Replace admitCardsContainer
-    admit_match = re.search(r'(<div id="admitCardsContainer"[^>]*>)(.*?)(</div>\s*</div>\s*<div class="pt-3\.5 mt-3 border-t)', idx_content, re.DOTALL)
+    admit_match = re.search(r'(<div[^>]*id="admitCardsContainer"[^>]*>)(.*?)(</div>\s*</div>\s*<div class="pt-3\.5 mt-3 border-t)', idx_content, re.DOTALL)
     if admit_match:
         idx_content = idx_content[:admit_match.start(2)] + "\n" + top_admits_html + "\n                            " + idx_content[admit_match.end(2):]
         print("[OK] Replaced admitCardsContainer in index.html with live matched admit cards")
 
     # Replace resultsContainer
-    result_match = re.search(r'(<div id="resultsContainer"[^>]*>)(.*?)(</div>\s*</div>\s*<div class="pt-3\.5 mt-3 border-t)', idx_content, re.DOTALL)
+    result_match = re.search(r'(<div[^>]*id="resultsContainer"[^>]*>)(.*?)(</div>\s*</div>\s*<div class="pt-3\.5 mt-3 border-t)', idx_content, re.DOTALL)
     if result_match:
         idx_content = idx_content[:result_match.start(2)] + "\n" + top_results_html + "\n                            " + idx_content[result_match.end(2):]
         print("[OK] Replaced resultsContainer in index.html with live matched results")

@@ -45,6 +45,10 @@ jobs:
         run: |
           python scrape_incremental.py
 
+      - name: Sync Exact Live 1-to-1 Sequence from SarkariResult
+        run: |
+          python sync_sarkari_exact_order.py
+
       - name: Scrape Sarkari Yojana & Government Schemes
         run: |
           python scrape_schemes.py
