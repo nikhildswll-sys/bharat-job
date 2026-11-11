@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-10T22:47:24.818031+00:00",
+  "updated_at": "2026-11-11T00:07:45.401790+00:00",
   "companies": [
     "Amazon India",
     "Reliance Group",
@@ -2775,6 +2775,36 @@
       "category_tags": "tech it entry",
       "official_apply_url": "https://www.capgemini.com/in-en/careers",
       "added_at": "2026-11-10 22:47:14"
+    },
+    "kotak-bank-virtual-relationship-manager-2026.html": {
+      "slug": "kotak-bank-virtual-relationship-manager-2026.html",
+      "title": "Kotak Mahindra Bank Virtual Relationship Manager (WFH / Hybrid) 2026 Recruitment",
+      "company": "Kotak Mahindra Bank Limited",
+      "short_title": "Kotak Mahindra Bank Virtual Relationship Manager (WFH / Hybrid)",
+      "vacancies": "900+ Posts",
+      "salary_range": "Rs 3.00 - 4.80 Lakhs Per Annum (CTC)",
+      "in_hand": "Rs 23,000 - 34,000 / Month + Monthly Incentives",
+      "job_type": "Full Time - Virtual Desk / Work From Home Available",
+      "location": "PAN India (Mumbai, Maharashtra)",
+      "qualification": "Any Graduate (Freshers & Experienced Candidates Eligible)",
+      "category_tags": "bank wfh sales entry",
+      "official_apply_url": "https://www.kotak.com/en/careers.html",
+      "added_at": "2026-11-11 00:07:35"
+    },
+    "dr-reddys-logistics-hub-supervisor-recruitment-2027.html": {
+      "slug": "dr-reddys-logistics-hub-supervisor-recruitment-2027.html",
+      "title": "Dr. Reddy's Laboratories Logistics Hub & Field Operations Supervisor 2026 Recruitment",
+      "company": "Dr. Reddy's Laboratories Limited",
+      "short_title": "Dr. Reddy's Laboratories Logistics Hub & Field Operations Supervisor",
+      "vacancies": "500+ Posts",
+      "salary_range": "Rs 2.80 - 4.00 Lakhs Per Annum",
+      "in_hand": "Rs 22,000 - 30,000 / Month + Fuel Reimbursement",
+      "job_type": "Full Time - Hub Operations",
+      "location": "PAN India (Hyderabad, Telangana)",
+      "qualification": "Any Graduate or Diploma in Supply Chain / Logistics / Management",
+      "category_tags": "ops logistics entry",
+      "official_apply_url": "https://careers.drreddys.com",
+      "added_at": "2026-11-11 00:07:35"
     }
   }
 }
