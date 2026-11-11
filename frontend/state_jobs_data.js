@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-bsf-11-11-2611-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "11/11/2611/11/2026",
+        "title": "BSF",
+        "post_name": "BSF Vacancy 2026 - 1167 Sub Inspector (GD) PostsBSF Sub Inspector (GD) Vacancy 2026",
+        "vacancies": "Sub Inspector (GD) – 1167 Posts",
+        "qualification": "1167 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1794383748.pdf",
+        "apply_url": "https://bsf.mha.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-sgmh-11-11-2611-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH",
         "notification_url": "https://www.rrbapply.gov.in/assets/forms/CEN_07_2026_NTPC_UG.pdf",
         "apply_url": "https://www.rrbapply.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-pgcil-03-11-2603-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "03/11/2603/11/2026",
-        "title": "PGCIL",
-        "post_name": "PGCIL Vacancy 2026 - 319 Engineer Trainee PostsPGCIL Engineer Trainee Vacancy 2026",
-        "vacancies": "Engineer Trainee – 319 Posts",
-        "qualification": "319 Posts",
-        "last_date": "B.Sc, B.Tech/B.E",
-        "notification_url": "https://www.powergrid.in/sites/default/files/job_opportunities_document/ET2026throughGATe2026.pdf",
-        "apply_url": "https://www.powergrid.in/sites/default/files/job_opportunities_document/ET2026throughGATe2026.pdf",
         "status": "Application Open"
     },
     {
