@@ -334,6 +334,40 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-up-anganwadi-sant-kabir-nagar-11-11-2611-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "11/11/2611/11/2026",
+        "title": "UP Anganwadi Sant Kabir Nagar",
+        "post_name": "UP Anganwadi Sant Kabir Nagar Vacancy 2026 - 112 Anganwadi Sahayika PostsUP Anganwadi Sant Kabir Nagar Anganwadi Sahayika Vacancy 2026",
+        "vacancies": "Anganwadi Sahayika – 112 Posts",
+        "qualification": "112 Posts",
+        "last_date": "12TH",
+        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1793956980.pdf",
+        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1793956980.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-icds-ballia-11-11-2611-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "11/11/2611/11/2026",
+        "title": "ICDS Ballia",
+        "post_name": "ICDS Ballia Vacancy 2026 - 242 Anganwadi Worker PostsICDS Ballia Anganwadi Worker Vacancy 2026",
+        "vacancies": "Anganwadi Worker – 242 Posts",
+        "qualification": "242 Posts",
+        "last_date": "12TH, Intermediate",
+        "notification_url": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/11/17940217549713.pdf",
+        "apply_url": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/11/17940217549713.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-gsvm-medical-college-11-11-2611-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -382,23 +416,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Ed, D.El.Ed",
         "notification_url": "https://upessc.up.gov.in/Notice/2f5b-2b53-4364-eeff-c38d.pdf",
         "apply_url": "https://www.upessc.up.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-icds-ballia-09-11-2609-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "09/11/2609/11/2026",
-        "title": "ICDS Ballia",
-        "post_name": "ICDS Ballia Vacancy 2026 - 242 Anganwadi Worker PostsICDS Ballia Anganwadi Worker Vacancy 2026",
-        "vacancies": "Anganwadi Worker – 242 Posts",
-        "qualification": "242 Posts",
-        "last_date": "12TH, Intermediate",
-        "notification_url": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/11/17940217549713.pdf",
-        "apply_url": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/11/17940217549713.pdf",
         "status": "Application Open"
     },
     {
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Bachelors Degree, B.Com, Diploma",
         "notification_url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=307&flag=E&FID=947",
         "apply_url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=307&flag=E&FID=947",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-aai-24-10-2624-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "24/10/2624/10/2026",
-        "title": "AAI",
-        "post_name": "AAI Vacancy 2026 - 39 Consultant PostsAAI Consultant Vacancy 2026",
-        "vacancies": "Consultant – 39 Posts",
-        "qualification": "39 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://www.aai.aero/sites/default/files/examdashboard_advertisement/Advt%20No%2014-2026-CHQ-SSCOs%20for%20engagement%20of%20Short%20Service%20Commission%20Officers%20in%20AAI.pdf",
-        "apply_url": "https://www.aai.aero/sites/default/files/examdashboard_advertisement/Advt%20No%2014-2026-CHQ-SSCOs%20for%20engagement%20of%20Short%20Service%20Commission%20Officers%20in%20AAI.pdf",
         "status": "Application Open"
     },
     {
