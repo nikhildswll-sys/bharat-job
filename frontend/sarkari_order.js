@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-various-posts-2026"
   ],
   "admit_cards": [
+    "upsssc-cane-supervisor-2026",
     "upsssc-havildar-instructor-2026",
     "upsssc-platoon-commander-block-organizer-2026",
     "cisce-board-class-10th-12th-2027",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-board-class-10th-12th-2027",
     "bseb-slet-2026",
     "ssc-je-2026",
-    "ssb-hc-ministerial-2026",
-    "upsc-epfo-result-2025"
+    "ssb-hc-ministerial-2026"
   ],
   "results": [
     "rrb-alp-2026",

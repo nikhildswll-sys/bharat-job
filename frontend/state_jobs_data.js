@@ -66,7 +66,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Jharkhand",
         "color": "teal",
         "portal": "https://jssc.nic.in",
-        "count": 7
+        "count": 8
     },
     "uttarakhand": {
         "name": "Uttarakhand",
@@ -1317,6 +1317,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, Graduate, B.A, B.Com, B.Sc, Diploma, ITI",
         "notification_url": "https://bbmb.gov.in/writereaddata/Portal/JobOpening/130_1_Apprenticeship_training_Canal_Power_House.pdf",
         "apply_url": "https://apprenticeshipindia.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "jharkhand-jharkhand-home-guard-12-11-2612-11-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "12/11/2612/11/2026",
+        "title": "Jharkhand Home Guard",
+        "post_name": "Jharkhand Home Guard Vacancy 2026 - 199 Rural Home Guard, Urban Home Guard PostsJharkhand Home Guard Vacancy 2026",
+        "vacancies": "Rural Home Guard, Urban Home Guard – 199 Posts",
+        "qualification": "199 Posts",
+        "last_date": "10TH, 7th",
+        "notification_url": "https://cdn.s3waas.gov.in/s3a760880003e7ddedfef56acb3b09697f/uploads/2026/11/17944722975418.pdf",
+        "apply_url": "http://recruitment.Jharkhand.gov.in",
         "status": "Application Open"
     },
     {
