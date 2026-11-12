@@ -11353,11 +11353,11 @@
     "source_url": "https://sarkariresult.com.cm/rrb-alp-2026/",
     "category_id": "results",
     "title": "RRB ALP CEN 01/2026 Answer Key 2026",
-    "short_title": "RRB ALP CEN 01/2026 Answer Key 2026",
+    "short_title": "RRB ALP CEN 01/2026 Answer Key 2026 - Out",
     "organization": "Railway Recruitment Board (RRB)",
     "post_date": "",
     "update_date": "",
-    "short_info": "Railway Recruitment Board (RRB)will release theAnswer Keyonits official websitefor the recruitment ofAssistant Loco Pilot (ALP) posts.Theexamwas conducted on03 – 05 November 2026, and the last date to submit the application form was15 May 2026. Candidates can also check theirAnswer Keyusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. Thedirect linkis provided below.(CEN – 01/2026)",
+    "short_info": "Railway Recruitment Board (RRB)has released theAnswer Keyonits official websitefor the recruitment ofAssistant Loco Pilot (ALP) posts.Theexamwas conducted on03 – 05 November 2026, and the last date to submit the application form was15 May 2026. Candidates can also check theirAnswer Keyusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. Thedirect linkis provided below.(CEN – 01/2026)",
     "total_vacancies": "14,627 Posts",
     "important_dates": {
       "Official Notification": "13 May 2026",
@@ -11369,7 +11369,7 @@
       "Exam Date": "03 – 05 November 2026",
       "Exam City Details": "24 October 2026",
       "Admit Card": "30 October 2026",
-      "Answer Key": "12 November 2026 Available Soon",
+      "Answer Key": "12 November 2026 Available Now",
       "Result Date": "Will Be Updated Here Soon"
     },
     "application_fee": {
@@ -11495,6 +11495,13 @@
       ],
       "other_links": [
         {
+          "label": "Download Answer Key",
+          "text": "Click Here",
+          "url": "https://digialm.com/EForms/loginAction.do?subAction=ViewLoginPage&formId=102956&orgId=33244",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
           "label": "Check Short Notice",
           "text": "Click Here",
           "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/03/9e6b6ba2-0683-48b5-a706-03c544b98509.jpg",
@@ -11530,6 +11537,13 @@
         "text": "Download PDF",
         "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/CEN-01-2026-Eng-639143539720035538-24.pdf",
         "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Answer Key",
+        "text": "Click Here",
+        "url": "https://digialm.com/EForms/loginAction.do?subAction=ViewLoginPage&formId=102956&orgId=33244",
+        "is_pdf": false,
         "is_official_portal": false
       },
       {
