@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "indian-army-tes-57th-2026",
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
     "upsssc-inter-12th-level-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-up-headmaster-2026",
     "uppsc-various-posts-2026",
     "indian-bank-apprentice-2026",
-    "bihar-bceceb-sr-resident-tutor-phase-3-2026",
-    "pgcil-engineer-trainee-online-form-2026"
+    "bihar-bceceb-sr-resident-tutor-phase-3-2026"
   ],
   "admit_cards": [
     "cisce-board-class-10th-12th-2027",
