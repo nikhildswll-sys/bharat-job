@@ -1,6 +1,6 @@
 {
-  "updated_at": "12 November 2026, 01:41 AM",
-  "total_count": 190,
+  "updated_at": "12 November 2026, 01:51 AM",
+  "total_count": 192,
   "categories": {
     "top_news": [
       {
@@ -52,10 +52,26 @@
         "image": "assets/logo-railway.png"
       },
       {
+        "title": "Big Relief for OPSC Aspirants: Odisha Scraps Attempt Ceiling for Civil Services Exam",
+        "source": "Jagran Josh",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV3kwbENKbEFtUkNnSVVRSTA4bmZkbEJVMFlsXzRiTk9KWWJaSjZURnUyRDRRWGFuUUpUckp3YTk5OF8zQWdHVEFWTzRZTnhRUGNpSk4xVFgyMG05MzVNYlgxMGY0Tld5bDBUbjFCZ2F1NkltYnBuWi1sT3dOa1dkcUcybEZqYlF2eVJSSndYUTBQUFVfZFlDUlFPYjl0VU85cVdIYkhLMXlmVkc5V2IwdDFXMVhjTGRGYkdqdnNnSGNpclBiSXZGQnJBQUI?oc=5",
+        "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/logo-upsc.png"
+      },
+      {
         "title": "MP SI Answer Key 2026 OUT: एमपी पुलिस सूबेदार, SI उत्तर कुंजी जारी, esb.mp.gov.in से डाउनलोड करें रिस्पॉन्स शीट PDF",
         "source": "Jagran Josh",
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaS16akRqOEYzSng5ampzRVFyUVJfRWJteTRZRkc0dkk4SEtlbkpMRzREcUxsMl8yM0s4dEN1NDNBMGJHbV9Na3ROdTB3R250UGltSy15VUhaVXJkREVhcWZuc3FpQ3I2MXRlMEJ1cE1lQm84dExpNWwycDhLMHJrN2p5NEo0OUE3LWlyZFItUlNlbTFtbEcxUXF3M1pkLWFyOG5qTWxmLUFEVlBYMmFOamw5Y2t2TWRIMDBqdWkwejJ1R2tLOHNTNEpaWUs3aWVGSnFvVXlSUkjSAd8BQVVfeXFMT0VYVko5RkF3SmlfTGFxbFVNVW5fSFNaSEkyUDlROC1pN1J6dHVfZUZuQ29BSVJ5OEZxZmRZRm5sRGpNcVRIbkhGeDRzRkpXbW1nLXh4RkIzTE5QMDlVbnFGTzJkemE0LU9sRTFHblUzbE5YdWVkbEZDOVRrZWhmZ2ZMU3BRcThwclZKbHpWZUt4aTE5OHU2Mjd6bV8weWFfam5Cd0U4TTdHNEFwNkxSMjU1OXpDSzBxZHBFOFRLQV9vZGtkTUpfYW9QZWtpX1ByS2thaWZzQ0I3RDVHaTJLMA?oc=5",
         "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oUy1xMDJyck80QXdPWl9RaDVYSWRsVV9BbjRXd254bUk5NFlOTHdjN2dCcDgwMmpoNFFZWUg2bjcxVTg3aWFaaFpKd21ld3NEX3lLbnNIUlZwSUV5NERtRmFpYkxpVEZyTjhfVmtybGJ6OG9TYzNQbVlrb2Q?oc=5",
+        "time_ago": "5 hours ago",
         "category": "top_news",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -66,14 +82,6 @@
         "time_ago": "Yesterday",
         "category": "top_news",
         "image": "assets/logo-ibps.png"
-      },
-      {
-        "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oUy1xMDJyck80QXdPWl9RaDVYSWRsVV9BbjRXd254bUk5NFlOTHdjN2dCcDgwMmpoNFFZWUg2bjcxVTg3aWFaaFpKd21ld3NEX3lLbnNIUlZwSUV5NERtRmFpYkxpVEZyTjhfVmtybGJ6OG9TYzNQbVlrb2Q?oc=5",
-        "time_ago": "5 hours ago",
-        "category": "top_news",
-        "image": "assets/parliament-hero-opt.jpg"
       },
       {
         "title": "UPSSSC Inter Level Recruitment 2026 Notification Out For 1784 Posts, Apply Online Starts",
@@ -92,14 +100,6 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
-        "title": "ICAR Technical Assistant Recruitment 2026 Notification OUT for 1393 Posts; Check Eligibility & Other Details Here",
-        "source": "Jagran Josh",
-        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOWi1tWFpzQkFlT1h4ZHE2QjBwY050RjNDN3hKMTFaQUtNcTUtN3phV00yb2xfY1oxcnZ3QTF1SDFSRk4xdTBHYnVOQmQ0VU16aXp0U1FWdzVHVkJFdnNjelJqd2ZaQTl2aGRCUzFub2g2LVZReFRqTGF2WmtYWDc5WWxzdEhJRDRhWVdzOXhtR3FpQ2RYcnVSSUxkZFI3d092aG03RE1KUDZ1aHlqUXRaNVNDRWhGWDRscTBnYS1KSEJobmJOR2thMzUtRnhsNHEzY0dPTG55UjlSYTNnaDF4WHdfNG1oT3NIeXcyazVTVHZSOTlObHY3U1JNZ1FBaG1CaU1J0gGDAkFVX3lxTE5aLW1YWnNCQWVPWHhkcTZCMHBjTnRGM0M3eEoxMVpBS01xNS03emFXTTJvbF9jWjFydndBMXVIMVJGTjF1MEdidU5CZDRVTXppenRTUVZ3NUdWQkV2c2N6Ump3ZlpBOXZoZEJTMW5vaDYtVlF4VGpMYXZaa1hYNzlZbHN0SElENGFZV3M5eG1HcWlDZFhydVJJTGRkUjd3T3ZobTdETUpQNnVoeWpRdFo1U0NFaEZYNGxxMGdhLUpIQmhuYk5Ha2EzNS1GeGw0cTNjR09MbnlSOVJhM2doMXhYd180bWhPc0h5dzJrNVNUdlI5OU5sdjdTUk1nUUFobUJpTUk?oc=5",
-        "time_ago": "11 hours ago",
-        "category": "top_news",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
         "title": "RRB Station Master Apply Online 2026 Started Now, Link Active for 1265 Posts",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdHhibWVtVllydDdrR3JMSFBnMUVzdGFNaGR2OF9fSFpCT0JEMWJCME56RDZIQmZ1M1A3ak1waTNLVW8xWEpzLWl3WW83LUV0VEl4bWZuRm9fOVZnUEFNQjNaMmVsUXRwb01EMXpkNDcwc3EzcE9DM2RPWExKcXlKNA?oc=5",
@@ -108,12 +108,12 @@
         "image": "assets/logo-railway.png"
       },
       {
-        "title": "UPSSSC Inter Level Recruitment 2026: Apply Online Begins for 1784 Posts, Check Eligibility and Direct Link",
+        "title": "ICAR Technical Assistant Recruitment 2026 Notification OUT for 1393 Posts; Check Eligibility & Other Details Here",
         "source": "Jagran Josh",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTkJsRWQ0REh0Z25nLUQyekpYd1RZS1ZCZENwRjVpcnlNN0JpWVNRTHFwMmNycFBOUERwb0c3Rlg0dkJOWmxDRXFLd2NYUGRuNDJKN3FFQ1VoNk1tOGpkd3VlSWo5dDhhMG1kR0xmQ3l0TUNXV0xTYXlMMXZoa1RweU9VQWlkLVlra2xLX2tmWTJWWUxKSjBFX1hVNGV5YWtQUUljSkMtQ0N6N2dXeHZxUkQweGQtOE92bFNaNFBFRHl4SmVpTk5hbkQzbzhmV0RoR2dreTBBUVE1ZVQ1akpYOVJaa0xseklOanpnOVBvT1VjUzDSAfMBQVVfeXFMTU5CbEVkNERIdGduZy1EMnpKWHdUWUtWQmRDcEY1aXJ5TTdCaVlTUUxxcDJjcnBQTlBEcG9HN0ZYNHZCTlpsQ0VxS3djWFBkbjQySjdxRUNVaDZNbThqZHd1ZUlqOXQ4YTBtZEdMZkN5dE1DV1dMU2F5TDF2aGtUcHlPVUFpZC1Za2tsS19rZlkyVllMSkowRV9YVTRleWFrUFFJY0pDLUNDejdnV3h2cVJEMHhkLThPdmxTWjRQRUR5eEplaU5OYW5EM284ZldEaEdna3kwQVFRNWVUNWpKWDlSWmtMbHpJTmp6ZzlQb09VY1Mw?oc=5",
-        "time_ago": "Yesterday",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOWi1tWFpzQkFlT1h4ZHE2QjBwY050RjNDN3hKMTFaQUtNcTUtN3phV00yb2xfY1oxcnZ3QTF1SDFSRk4xdTBHYnVOQmQ0VU16aXp0U1FWdzVHVkJFdnNjelJqd2ZaQTl2aGRCUzFub2g2LVZReFRqTGF2WmtYWDc5WWxzdEhJRDRhWVdzOXhtR3FpQ2RYcnVSSUxkZFI3d092aG03RE1KUDZ1aHlqUXRaNVNDRWhGWDRscTBnYS1KSEJobmJOR2thMzUtRnhsNHEzY0dPTG55UjlSYTNnaDF4WHdfNG1oT3NIeXcyazVTVHZSOTlObHY3U1JNZ1FBaG1CaU1J0gGDAkFVX3lxTE5aLW1YWnNCQWVPWHhkcTZCMHBjTnRGM0M3eEoxMVpBS01xNS03emFXTTJvbF9jWjFydndBMXVIMVJGTjF1MEdidU5CZDRVTXppenRTUVZ3NUdWQkV2c2N6Ump3ZlpBOXZoZEJTMW5vaDYtVlF4VGpMYXZaa1hYNzlZbHN0SElENGFZV3M5eG1HcWlDZFhydVJJTGRkUjd3T3ZobTdETUpQNnVoeWpRdFo1U0NFaEZYNGxxMGdhLUpIQmhuYk5Ha2EzNS1GeGw0cTNjR09MbnlSOVJhM2doMXhYd180bWhPc0h5dzJrNVNUdlI5OU5sdjdTUk1nUUFobUJpTUk?oc=5",
+        "time_ago": "11 hours ago",
         "category": "top_news",
-        "image": "assets/logo-ssc.png"
+        "image": "assets/parliament-hero-opt.jpg"
       },
       {
         "title": "CAPF SI LDCE Recruitment 2026 Notification Out for 1167 Posts, Check Eligibility Criteria and Apply Online",
@@ -164,6 +164,14 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
+        "title": "UPSSSC Inter Level Recruitment 2026: Apply Online Begins for 1784 Posts, Check Eligibility and Direct Link",
+        "source": "Jagran Josh",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTkJsRWQ0REh0Z25nLUQyekpYd1RZS1ZCZENwRjVpcnlNN0JpWVNRTHFwMmNycFBOUERwb0c3Rlg0dkJOWmxDRXFLd2NYUGRuNDJKN3FFQ1VoNk1tOGpkd3VlSWo5dDhhMG1kR0xmQ3l0TUNXV0xTYXlMMXZoa1RweU9VQWlkLVlra2xLX2tmWTJWWUxKSjBFX1hVNGV5YWtQUUljSkMtQ0N6N2dXeHZxUkQweGQtOE92bFNaNFBFRHl4SmVpTk5hbkQzbzhmV0RoR2dreTBBUVE1ZVQ1akpYOVJaa0xseklOanpnOVBvT1VjUzDSAfMBQVVfeXFMTU5CbEVkNERIdGduZy1EMnpKWHdUWUtWQmRDcEY1aXJ5TTdCaVlTUUxxcDJjcnBQTlBEcG9HN0ZYNHZCTlpsQ0VxS3djWFBkbjQySjdxRUNVaDZNbThqZHd1ZUlqOXQ4YTBtZEdMZkN5dE1DV1dMU2F5TDF2aGtUcHlPVUFpZC1Za2tsS19rZlkyVllMSkowRV9YVTRleWFrUFFJY0pDLUNDejdnV3h2cVJEMHhkLThPdmxTWjRQRUR5eEplaU5OYW5EM284ZldEaEdna3kwQVFRNWVUNWpKWDlSWmtMbHpJTmp6ZzlQb09VY1Mw?oc=5",
+        "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/logo-ssc.png"
+      },
+      {
         "title": "Chamarajanagar Anganwadi Recruitment 2026: Apply Online for 390 Worker & Helper Posts- Get Direct Link",
         "source": "Jagran Josh",
         "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUUVrNk5ReFRFVGNRR2ZIdFFxUGFVTW5GTG1heWhvMWhwUU9mVTVaR2FwSzdGZkhadWlRWXVlVklTRmpkOVg5U1E3M1pJN0xmUU9QOFhOMUJtdmxNNDhTZ3pfOW1CX2hWZlpkSVhGQ3ozYjA3SHhMeU82SDlSa05SajZjZ3RnZlZ3OEFOVmY3dWZaekoxRkxWdUdyWU9tbnZwaWpDV3pSLUIzS09TN2lQOXBzTlJfMnhkVlgxcTFCdkhhNnVGYlIyYWVLWDNPbWdIQ0dVd1VPLVNoUXRfR3ptTjVLcWNMN2_SAecBQVVfeXFMUFFFazZOUXhURVRjUUdmSHRRcVBhVU1uRkxtYXlobzFocFFPZlU1WkdhcEs3RmZIWnVpUVl1ZVZJU0ZqZDlYOVNRNzNaSTdMZlFPUDhYTjFCbXZsTTQ4U2d6XzltQl9oVmZaZElYRkN6M2IwN0h4THlPNkg5UmtOUmo2Y2d0Z2ZWdzhBTlZmN3VmWnpKMUZMVnVHcllPbW52cGlqQ1d6Ui1CM0tPUzdpUDlwc05SXzJ4ZFZYMXExQnZIYTZ1RmJSMmFlS1gzT21nSENHVXdVTy1TaFF0X0d6bU41S3FjTDdv?oc=5",
@@ -212,6 +220,14 @@
         "image": "assets/logo-upsc.png"
       },
       {
+        "title": "JK Bank Clerk Salary 2026, Check In-Hand Salary, Pay Scale, Allowances and Perks",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hMHpEUzBBM2N1TTZqdHRZRkY3Nk5ySnA5enlMZVdkaWJETU12U1pMWEllVGlxSXVQQndHSElDMFFnNXdrRHRoY1RBQWFITGlnMGZSZG43Yy1MSTlKZTZQVTFkVFAzbkE?oc=5",
+        "time_ago": "11 hours ago",
+        "category": "top_news",
+        "image": "assets/logo-ibps.png"
+      },
+      {
         "title": "JK Bank PO Salary 2026, Check Pay Scale, In-Hand Salary, Allowances and Perks",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pQ2VDR2xWN3JXdWFBRFdQYTY4dXZ1Mk5sSHJ1TUJObXREcFlFQUVyb1g1WnM3ekR1M0c2bmd1eDFPNU1ueC1ucV9SZHdWdUhYRTZOeDFwVThyZUN6ZnU3RkRyTQ?oc=5",
@@ -246,14 +262,6 @@
     ],
     "editorial": [
       {
-        "title": "KMAT 2026 Admit card expected anytime soon at kmatindia.com",
-        "source": "Shiksha.com",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ1FVOGs0OVZ6YlJUWmNHeFV6cVVQZEY3ekQ3R3hPZFFISEMtY2prMlp2d2RtaXR0V2Jtcno2YlYyUU9GRVJIS19XV01pVDFyREhVZlMwWENUOVlXSHN5YUNRMERGTEZxZkQ3eVp5N1FjZ0k0VXdvRHA1UlBkTFBCWXJ6SHVsNDlSVVNfY2M2d2IyWms?oc=5",
-        "time_ago": "4 hours ago",
-        "category": "editorial",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
         "title": "NICL AO Prelims Admit Card For 2026 Released; Exam To Be Held On November 17",
         "source": "NDTV Profit",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdkxLam9sV1J0dFM4Sm9ieENsODRYd3B2X2t6T2hHN25nVUJhWG1UQXpvTlA0cmdKQkxrSlRsMHB0Z3I0M1JjRi1Jc3lqdW9pU0M0eE5vdjV3RVJQRHhQckctRXZjc0hsVFJwSEo1bko3X25HWDlGa09hbU1IVDFlYlpxaDFsMk0tYUF6MV9EMTRZaVJNT09fUHc4MXduYk1SWlZ4QXNDVGdNd19OMjZNU3IxaVlSYWJuakthOHNn0gHGAUFVX3lxTE9UNjJTSDltZmhOVXN3Yko1Tm91bFljTk1mQ083OUlkdGRnd2hDOG5JN3lmWW1TWmVCOXNwUm1XYXJ2S2ViY1AxM1AxWEVuMlMyZFlURksyaHNqU1J1RFlnT19DYjFiMWhKUGg3RUtNVWZ4LURUWDdETXM5Q0k2alNHMDVYcnB0R1BLVUd1QVMybFA3X09iSUhoQXJ3TkplLTVRSEJVUzNWbkhKNWhkcnFXWVVwMU5GOXViNFQyNFhpNUdhQ3g4Zw?oc=5",
@@ -262,20 +270,20 @@
         "image": "assets/logo-upsc.png"
       },
       {
+        "title": "KMAT Admit Card 2026 Released: Direct Link to Download Hall Ticket",
+        "source": "Shiksha.com",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTzhDUWhqS2RQUUFtTVNYdjczMUllYko3a2NNS0IzaDNjUFlfckxEOEpQSVdwMFJrNWZQOGpMcGV2dEhMdUd6QWROWDVJeGxtQ3dWdDFrcjhDMy1ZQTdSTTJTX2hiXzFzMW1seHdxNUgwUEpiLU5HbDNEYkJQY1ZzRUplZ2Eyc1lYNGQ4MFc4dmNidE1wQVg0YUphaGM2TVROdVc2VVJMNVBvZTNXZnZqNTdn?oc=5",
+        "time_ago": "19 hours ago",
+        "category": "editorial",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
         "title": "RRB Probationary Officer Admit Card 2026 Out: Know How To Access, Important Exam Instructions",
         "source": "NDTV",
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2d3MmVNWlo4QkY4andIU2lBYlgzMUFOV2lKdHNJdTlJTF9FNUhtMlFKRnNjM0Y4b0F6WkxPb2J3WjZ6eUVLdTMtNE44VlFZdXc5aGFzeUZlbDB4alVaZGtuckZUZS1yX3J4a2d5YXJEY25HRjJPb283QWs4U3NXdkNfMEhIa25XbjRMRzFsQi1QSnBIbmtlY3BpRExnTDdTamk1OV9rY1BRWmhNLTdBTUdBR3dyVXpnS1NYY1BUOGlmQzRZQnJkS2d3ZkVWcWdzeWfSAdoBQVVfeXFMT2tjZUNOR1h5WVQzeU9Ha0dyNWxjS09BSWNzajFpb2JzTkRkZklMZnFUekJGdFRsOU4zanFnTlJxOXo3ejlXZmluV2R3b1JJc3Z0SGxBVXkzX0hVVDZmdmpvRWh2andPUTJLcUZKSGdLbzVkcmZGVE9JRUxZbGQ2Y1BQclJ6VzZIWHRQNEhBdWhzLWgtT3dtM25IVjc4OVFOdloycVRETFc4UV9ZRmFZSllXZTV0akhnSjIwTW9WV0ozQ2FoRmtyMXRLeEZMQjA1aTdzR3dEQTNfdUE?oc=5",
         "time_ago": "Yesterday",
         "category": "editorial",
         "image": "assets/logo-railway.png"
-      },
-      {
-        "title": "Bihar STET Exam Date 2026 Out, Check Revised Exam Date and Schedule",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTTnRiODBwSlpLbTEyNVdSd092dk1EZkpjR1M3Uzl3dkVSS1NtYkxxNXQ1bmdPNV84SUZFcWlsQkNyVmwxRXAwTFlrYjZ4NGdiVFBMeW4teFc4MEU3UzVoOS1tSXVxWWxqSWl6ZzZjSFJOQzRCSm9RaQ?oc=5",
-        "time_ago": "12 hours ago",
-        "category": "editorial",
-        "image": "assets/logo-teaching.svg"
       },
       {
         "title": "BSF Tradesman Written Exam Date 2026: CBT on December 2, admit card from November 17",
@@ -310,6 +318,14 @@
         "image": "assets/logo-upsc.png"
       },
       {
+        "title": "UP Assistant Professor City Intimation Slip 2026 OUT, Download Exam City Slip at upessc.up.gov.in",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONldCYjg1YnBkRHB2YUlHazBBYWF2S3VFdkttVlhfdFBTSXZrTzg1X1lnTHR1MDdmU3lQd0NCVE5QazAtR2REa0tIV3pGa3dudTVkTG1mMUlYZnVTUWVxdUNrREk1UFZHU2VzenYxWGxRSlZUNC1Ib2drQ2owbEdaMXNRa25NeEtFZTRFSldtV044eklpVFhB?oc=5",
+        "time_ago": "Yesterday",
+        "category": "editorial",
+        "image": "assets/logo-ssc.png"
+      },
+      {
         "title": "NICL AO Admit Card 2026 Out at nationalinsurance.nic.co.in, candidates can download administrative officer admit card using registration details",
         "source": "Education Times",
         "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPWjZXLVN0akI5ekliNWtnZGlTbTM0Y2dzZFpfWVhoNFBIRnBLazYwMl9EbnQ5UGJ4R0VBdzU0WC1lRk05Z242dkJUcVlKSkw4bTNvNTNqN2xSOEFOdU0xZU1xYzBZb0o4bUpJUWM4LWprNXZTanVXZF9zeWh4MXdxcEJWU0g4QW1JcGx5NWpqRnNtcDlJa3doTnpyZmFXVlVCRlNLVzdIUUlFY1BNUDBlYnBQbDU1aFh1WlhmOV9Hd1ZHZmNnMDNKWENqUThvdGszREVCQkFCMWxmUFRhSzh1MnBiTkxqZUU2S2Q1aXhpZmlIcFJJYVhYX2sxNE5nRTA5dXRjdFZ4d3ltTGVWdWZMc2hnOEcxMWt5ei1IUTJzc2VIVWJEanA1V1VBZ1dxUQ?oc=5",
@@ -326,41 +342,17 @@
         "image": "assets/logo-railway.png"
       },
       {
-        "title": "KMAT Admit Card 2026 Released: Direct Link to Download Hall Ticket",
-        "source": "Shiksha.com",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTzhDUWhqS2RQUUFtTVNYdjczMUllYko3a2NNS0IzaDNjUFlfckxEOEpQSVdwMFJrNWZQOGpMcGV2dEhMdUd6QWROWDVJeGxtQ3dWdDFrcjhDMy1ZQTdSTTJTX2hiXzFzMW1seHdxNUgwUEpiLU5HbDNEYkJQY1ZzRUplZ2Eyc1lYNGQ4MFc4dmNidE1wQVg0YUphaGM2TVROdVc2VVJMNVBvZTNXZnZqNTdn?oc=5",
-        "time_ago": "18 hours ago",
-        "category": "editorial",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
-        "title": "UP Assistant Professor City Intimation Slip 2026 OUT, Download Exam City Slip at upessc.up.gov.in",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONldCYjg1YnBkRHB2YUlHazBBYWF2S3VFdkttVlhfdFBTSXZrTzg1X1lnTHR1MDdmU3lQd0NCVE5QazAtR2REa0tIV3pGa3dudTVkTG1mMUlYZnVTUWVxdUNrREk1UFZHU2VzenYxWGxRSlZUNC1Ib2drQ2owbEdaMXNRa25NeEtFZTRFSldtV044eklpVFhB?oc=5",
-        "time_ago": "Yesterday",
-        "category": "editorial",
-        "image": "assets/logo-ssc.png"
-      },
-      {
-        "title": "IBPS RRB Prelims PO Admit Card 2026 released at ibps.in, direct link to download here | Competitive Exams",
-        "source": "Hindustan Times",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSWNvallEZy1jQllPaXdqQjFpR09idmZ5QmxHX3NpYTA4YTlJX1N0ZGxnQl9xZ19tR3RIR1JyVlpORzFaOHI3LVdvd2J0R2dzSElwMnp6YlZHVVVRbzJUSTFKS0pxV1RZY19NcW5VaHc4emNobHJKRGJOd1d0V0FuMXFzQkhPTklQQ3lORzloR0s4ZGd0aWdzTE5LV2dTOHA4WTNtSlp2a0Zma1lTWEpnQ0p5M3lQV2NmWVFoVlVTaEcyLXFoSkNiaXdSZlZ6LVlEeWJabDVmNVh6MTRKakczYWlISEpIU19GY2ozZXdnZ3N1S2diTk9z0gH8AUFVX3lxTE9JTmhIbE40YTk0bFR1VDBOX3pCcV9XTUZ6X0JuYm9VTHlfUFZyMUp2NFdGMGhnNHdtMl9UM0dpeXNmU1R6ZXBCX1FBY1hwVWl1TVBoUFdmWk1BR1dLdzVpUEgySnBGaE03eVdvQ0dEeFN1V1dWblJFTkFZTlJYOTNOQVhnek9NUkJVT0EzMHJfRzRXb0Q3dDRGLXdQejYycWJzYk5hZWJKMnlfWlhKVHg1YmpJdk9USEJoM2xaazY4TWNlZlp4OG5zX2dmdzd3Yjkwb1doUWdJVkluRVZjQlQ1ZzFJSXBXWmd2Z21ILU5ycVU5ek5kc2NQc3lhYQ?oc=5",
-        "time_ago": "Yesterday",
-        "category": "editorial",
-        "image": "assets/logo-railway.png"
-      },
-      {
-        "title": "NICL AO Admit Card 2026 Out @nationalinsurance.nic.co.in: Here's direct link to download prelims Hall Ticket",
-        "source": "Moneycontrol.com",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPa1E0eU1qbHJzb2VXUTlITWNhY2tRUF95WEt6SzQzbm5ZMkxjUlJob09RWms1dVVCbldsbFcwWWNHMmdtWmtjMzc4bzBaWXp2WmFTTGZrTEN6ZVlnNUhEZ0N5eEZSVU9QV2RhQmRmQTVOcFJNVjVsSi12YkZnblF3SXVmWk9ldjAtaENfYzRsbGRZeFJEUDE3a2ZEZWpETWR4ZC1KQ25tRFdYUks3UG5VSmZQQXlWVEl4RFBwNDlwbENZd2U2am9QZ3c5TGdSLU10SEMycmVoc1FncEVfSFBEcndIVlVpRWVwclRqdGpyQU1PdWFrcnMwRThIRQ?oc=5",
+        "title": "NICL AO Prelims Admit Card 2026 Out: Direct Link To Check, Steps To Download",
+        "source": "News18",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQS2x1MGtwaDJEU2ZFQW1Lak0xY3RBZHdLeXhmUDJsdUg2N0RJdDZBSmh2SFNzd2xZSF9hQzRQWXkycFlPdVRGTlZwc21sSUowdG55UXpLUWwxS2pjbFM0RlJhQ2dERmVCYmRsakl3VGt1RXltVldTaEJFSi01OW1yV0lUR0tZakUzcC1qbUg2RkNDWVp4bXlqVWIyZURVbUpBaTE1Y1RQZE15SGN3MU1EU1R0NTNWYm1Rc1hoVFNPWVp5QlNKc09hLUVsNHN5UGM5UWZRY2JrdHR5WllnejFyTlpuNDZRN01GcnUyNdIB8gFBVV95cUxPU3gzdzdxVzhlSXpTUnNVb3ctTWI0NVVtbFcxYnMxdl9mdkZmZnY1Q29CYmdPYmsySVJqbjFaNVpXOS1rQjVQTUREV1BVbVFwMTE3WXNvT1g4WjVpVDVQWmdfVUZBQjdIdkVZM3ZWSjhfTlpPTjJOQzAxdzNSX3Jrdi0weFU1WEFPRGxhRWxGdHltZWQ3MTVveDhocUFIQUdMRFJ5UVNZRFlGckJ1aEdFbjMtSXFKa21ueWUzSnVQYmhndE8tRHJjVVRTdG9uV2pQa3dfemFVRjFIWi1yOFJ5VTFYUjRiZi1oRjE3QzUxSUFkZw?oc=5",
         "time_ago": "Yesterday",
         "category": "editorial",
         "image": "assets/logo-upsc.png"
       },
       {
-        "title": "IBPS RRB PO Admit Card 2026 released at ibps.in, download prelims hall ticket",
-        "source": "The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRnVKdTMzaWE1YmZHNWdzWHVuUjV5X2dCSjFpd2FfNmtBdWdVSFNFNXhpaXZJOTVuX1E4bUg5blB3dC1pbzVBZmdGSXBpOVhvWGZWakFpYlRvYWFHOFp4UklBZ1NLWnJxM0ItMmVXdmZXcHhoa0ZnZER0UFJHaThMVU5rLXkyU2RMVzlsQVEyOWtHYjlHSXM3T29Sa09hUEFHazdIdjY0M0hYQ3dnaWJPeXJXaV9Uam9WcW1RRXl1UlczXzRBcVlSMzZvSW5iOGhYc1ZPYTFubE9HNGZIWEN5MnZyMFM2LWxh0gHuAUFVX3lxTE9uU0RCWm11RHF0S0VkdXBQT0JWdmNSbXdHS3UwcTN2bTgycEk1d1cwUjN1T19VQkh5d29hWUY0MkpIR2pXb1EzQ0RKN3NYM1IyRWYyNFpJMEdJYU1wRTl3Z203UGdQX1BWVHdNLVdEbE5WTmlIRHp1YnFJYmZrX2c1MDY5ejNEWUN2emZSZzRJektmN3VTM2J0ZjdhVGxIRVNSaElGTW45WHNuRmFoZzZlYVB6NUlMVFVzRTRqYjREODdmSUl1VzdpMnhqSkpQY3cxc1htemFGSHNZT0xSY1VxblJUTkdPejNFcUtFelE?oc=5",
+        "title": "IBPS RRB Prelims PO Admit Card 2026 released at ibps.in, direct link to download here | Competitive Exams",
+        "source": "Hindustan Times",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSWNvallEZy1jQllPaXdqQjFpR09idmZ5QmxHX3NpYTA4YTlJX1N0ZGxnQl9xZ19tR3RIR1JyVlpORzFaOHI3LVdvd2J0R2dzSElwMnp6YlZHVVVRbzJUSTFKS0pxV1RZY19NcW5VaHc4emNobHJKRGJOd1d0V0FuMXFzQkhPTklQQ3lORzloR0s4ZGd0aWdzTE5LV2dTOHA4WTNtSlp2a0Zma1lTWEpnQ0p5M3lQV2NmWVFoVlVTaEcyLXFoSkNiaXdSZlZ6LVlEeWJabDVmNVh6MTRKakczYWlISEpIU19GY2ozZXdnZ3N1S2diTk9z0gH8AUFVX3lxTE9JTmhIbE40YTk0bFR1VDBOX3pCcV9XTUZ6X0JuYm9VTHlfUFZyMUp2NFdGMGhnNHdtMl9UM0dpeXNmU1R6ZXBCX1FBY1hwVWl1TVBoUFdmWk1BR1dLdzVpUEgySnBGaE03eVdvQ0dEeFN1V1dWblJFTkFZTlJYOTNOQVhnek9NUkJVT0EzMHJfRzRXb0Q3dDRGLXdQejYycWJzYk5hZWJKMnlfWlhKVHg1YmpJdk9USEJoM2xaazY4TWNlZlp4OG5zX2dmdzd3Yjkwb1doUWdJVkluRVZjQlQ1ZzFJSXBXWmd2Z21ILU5ycVU5ek5kc2NQc3lhYQ?oc=5",
         "time_ago": "Yesterday",
         "category": "editorial",
         "image": "assets/logo-railway.png"
@@ -374,17 +366,17 @@
         "image": "assets/logo-teaching.svg"
       },
       {
-        "title": "NICL AO Prelims Admit Card 2026 Out: Direct Link To Check, Steps To Download",
-        "source": "News18",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQS2x1MGtwaDJEU2ZFQW1Lak0xY3RBZHdLeXhmUDJsdUg2N0RJdDZBSmh2SFNzd2xZSF9hQzRQWXkycFlPdVRGTlZwc21sSUowdG55UXpLUWwxS2pjbFM0RlJhQ2dERmVCYmRsakl3VGt1RXltVldTaEJFSi01OW1yV0lUR0tZakUzcC1qbUg2RkNDWVp4bXlqVWIyZURVbUpBaTE1Y1RQZE15SGN3MU1EU1R0NTNWYm1Rc1hoVFNPWVp5QlNKc09hLUVsNHN5UGM5UWZRY2JrdHR5WllnejFyTlpuNDZRN01GcnUyNdIB8gFBVV95cUxPU3gzdzdxVzhlSXpTUnNVb3ctTWI0NVVtbFcxYnMxdl9mdkZmZnY1Q29CYmdPYmsySVJqbjFaNVpXOS1rQjVQTUREV1BVbVFwMTE3WXNvT1g4WjVpVDVQWmdfVUZBQjdIdkVZM3ZWSjhfTlpPTjJOQzAxdzNSX3Jrdi0weFU1WEFPRGxhRWxGdHltZWQ3MTVveDhocUFIQUdMRFJ5UVNZRFlGckJ1aEdFbjMtSXFKa21ueWUzSnVQYmhndE8tRHJjVVRTdG9uV2pQa3dfemFVRjFIWi1yOFJ5VTFYUjRiZi1oRjE3QzUxSUFkZw?oc=5",
-        "time_ago": "Yesterday",
-        "category": "editorial",
-        "image": "assets/logo-upsc.png"
-      },
-      {
         "title": "IBPS RRB PO Admit Card 2026 Released: Direct Download Link Here",
         "source": "Sakshi Education",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWk1meXNLaDF1QUhSZ0hLT3dlZ1MtTE9iVGFpNmtZT2pVRnY5UlpZbFpJa0JtR1BzYjFaSnFGbGJwTGZUV18yeko5Y2pXMm1fUmdoSllwRGoxa2JlNHVtTFFMejRWR1U2Q0FtMUtEMGFHZy1CamJLNWZkb0JIcXh3YzJEOHZIUlc1bXlQemxuelhKeE9BZzQ1eGJVQmllOUtKcmhJOW9wSTJVVjdqQ3BsaHNvQmkyYWpBUGNZNDQybEg4ZTFI?oc=5",
+        "time_ago": "Yesterday",
+        "category": "editorial",
+        "image": "assets/logo-railway.png"
+      },
+      {
+        "title": "IBPS RRB PO Admit Card 2026 released at ibps.in, download prelims hall ticket",
+        "source": "The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRnVKdTMzaWE1YmZHNWdzWHVuUjV5X2dCSjFpd2FfNmtBdWdVSFNFNXhpaXZJOTVuX1E4bUg5blB3dC1pbzVBZmdGSXBpOVhvWGZWakFpYlRvYWFHOFp4UklBZ1NLWnJxM0ItMmVXdmZXcHhoa0ZnZER0UFJHaThMVU5rLXkyU2RMVzlsQVEyOWtHYjlHSXM3T29Sa09hUEFHazdIdjY0M0hYQ3dnaWJPeXJXaV9Uam9WcW1RRXl1UlczXzRBcVlSMzZvSW5iOGhYc1ZPYTFubE9HNGZIWEN5MnZyMFM2LWxh0gHuAUFVX3lxTE9uU0RCWm11RHF0S0VkdXBQT0JWdmNSbXdHS3UwcTN2bTgycEk1d1cwUjN1T19VQkh5d29hWUY0MkpIR2pXb1EzQ0RKN3NYM1IyRWYyNFpJMEdJYU1wRTl3Z203UGdQX1BWVHdNLVdEbE5WTmlIRHp1YnFJYmZrX2c1MDY5ejNEWUN2emZSZzRJektmN3VTM2J0ZjdhVGxIRVNSaElGTW45WHNuRmFoZzZlYVB6NUlMVFVzRTRqYjREODdmSUl1VzdpMnhqSkpQY3cxc1htemFGSHNZT0xSY1VxblJUTkdPejNFcUtFelE?oc=5",
         "time_ago": "Yesterday",
         "category": "editorial",
         "image": "assets/logo-railway.png"
@@ -478,14 +470,6 @@
         "image": "assets/logo-upsc.png"
       },
       {
-        "title": "UPSC Attestation Form 2026: Complete Online Filling Guide & Official Portal Details",
-        "source": "PW",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nd3JVVkZqN3hIN3BKaVZkSmNqRm5ISHp5YS04cTdGU0JocTcwLW5yQW5RUEZJcHZrT3NYWXdIN0Z1RjR1U0lRLTRYenI0OW4tX2ZTUXFMR1phZHU5Q3QzWmMteEFaRy1h?oc=5",
-        "time_ago": "7 hours ago",
-        "category": "editorial",
-        "image": "assets/logo-upsc.png"
-      },
-      {
         "title": "PLFS Quarterly Bulletin 2026: Key Findings, LFPR, WPR and Unemployment Rate",
         "source": "StudyIQ",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jZ2tiQW5yWHpGYk1qaXJVN3hHMzllZVllVGxud19ScDRDNE1Ha2ZtSjZpRlhSaHZzSFZZSndRVFJ1Q3BtZklnaEdxcFNrYWt3SmR4SmFMaDFZVkJpcHpYRl9ZaC1nVlhfeFJTMTVjbw?oc=5",
@@ -502,6 +486,14 @@
         "image": "assets/logo-court.svg"
       },
       {
+        "title": "Access Equality Index 2026: Goa Ranks First, Andhra Pradesh Second and Sikkim Third",
+        "source": "StudyIQ",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aTzJTN2FRYk1aQ1V5S2o1OGJURGwwcnFXcnY4di1fdUpZLVBKVkdnSlc4N0IxSHJtNjZsSjlhVkFVc2d0RHVra2JrbU9YUWlIX19HUU9kblp4VVpuekxrbHhKenhCTTQ0d0xYZw?oc=5",
+        "time_ago": "17 hours ago",
+        "category": "editorial",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
         "title": "National Legal Services Day 2026: History, Objectives, Significance and Free Legal Aid in India",
         "source": "StudyIQ",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DTnR6Uzk3UHV3Umd6bEpud1dwV29QcHo5Qk5Ib2NVR3lmNVhQZWh2Y0pFLWZzQUV4MUhuRWVqYl9sR1NkNUZOYnNObllZZFlkd1p0dm04OW9qX3M4ZXJQc2Q4UHNZempDN1RMWHBRTlhRZmVB?oc=5",
@@ -510,10 +502,18 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
+        "title": "World Science Day 2026: Theme, History, Objectives and the Role of Science Diplomacy in Global Development",
+        "source": "StudyIQ",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4OFhxNU9kaWpRN19Bek94Xzd0U3hLSjRKeVZjYVZzbVMxV05LNC1XQWVOZE1xaVN2N1Vpbkh1WXBpYVYxY0ktOG5GaDB1TDdPWk5NWHZ0eU5PM2NtOWltREQ1Q2g0UXc?oc=5",
+        "time_ago": "Yesterday",
+        "category": "editorial",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
         "title": "Supreme Court on Grandson’s Rights in Ancestral Property: Key Ruling in J. Rajesh v. M. Kumaran (2026)",
         "source": "StudyIQ",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnhqaFJIYXpwTXZCaFdjVnFrXzFUelEzdjNjOEtya3hjTFZSTm54LUV1SXhaMUh1NWU3aDVUU0I5ODBXdWI5RVFPSFdKN1VibFNqdmM0d29QeXk2NjJJQURHSWJNTGZ4SDYxMWowbG5rNkFaZEdoLThBbmZSMHp1NDJlazZIUW12SS1MZDZhdVN3TG8?oc=5",
-        "time_ago": "19 hours ago",
+        "time_ago": "20 hours ago",
         "category": "editorial",
         "image": "assets/logo-court.svg"
       },
@@ -552,6 +552,14 @@
         "image": "assets/news-1.jpg"
       },
       {
+        "title": "Qualcomm begins global layoffs; up to 1,000 jobs may be cut in India",
+        "source": "Fortune India",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd1Q4cktqb1hETnM3NzctOHk4djYycWtEOFhBSUV2MjZ0U18zeElGSUNsc0RaWkQtaUVWVnVGTFVZb0NRUmVnVkwzOWNCWHlxNHc4dGtGZm8zZi1DMGlmdGRpOUhLcDkzRzdnVmhmdF9ra1FpYzgyOURSdnlURUI2eW5hMkF1TnQ5V3hqczdheW1MbHFwbXI5T1M1WnZVX0NtR3ZBbWZ6TW1PcExnTXN3cnpzcXA0TWfSAcQBQVVfeXFMTjMzQ0FpY053OGxPT2VPOU03LWIxRHVCUVFwV3dQNHNDR3B0dzhqMWJRdkVTV01vcUEySHlicXVDRVE0UGxjeU5CQWxWdkFfajhTaXBCbnQtM2E0NkRWTUV6emJha0FkT2VNazZWUzBzRFNxdVRTZmtpd1dHaERCNW1fTFhBNEhJalYzV0dORTZBcG8yZ1huZmJEdGFKcHd1QlVGa0p2d1VtLWJhLU5jdG55NjZGczd5TUVtMWdoeFRvOVZuTQ?oc=5",
+        "time_ago": "18 hours ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
         "title": "Qualcomm layoffs 1,500 employees in India amid restructuring",
         "source": "The Times of India",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZmtjVTFRV3l5OGxLcFJkNnE2Qmk0dl9LYzlxXzd3TER5eGhaWU1KT2VsNWJFQV9qQU1xaWFnaXFTUnVWUGZORlVTTkRVNHRTbGlLWGlsNGg1ZTN1cXAxM1NLbDNCeHFmVXZBQWlPYlNPWTRPbGFpRkJjTXI2cldvWHRqUm5FNWxBOTRVak55UWpOelc2aHh0N0FZVkJrdjFuX1lUMG1MZjZQdHI0cklhOGYzbXVQSzdlOGZuOEt4Wm5HZjBwU2p1eDczdlJqZ1BBLU5GN3JOUk5FQzk5blHSAeMBQVVfeXFMUFdiRVhEdV9TVFJ2TDRBN1JuOXpSU2I4WTFkY0QtYy1wVzhVdGFPaU1UTmM1bzQ3YXRXaWlrV1lSRUl2U2hfb2QwX1VFM0FETmlQQTZ5LUhFUW9qeUNJcWtWRnQ5NDNIQ2VMTnFldmRjZWtmWW5ZLXBsdDIwWW1HdVY0QkQxT2VvMWZHeDVORklxMFYyWWNORGhpc19yRXZobVVfZXJlOE5yYXNuZFZKcFRERzNCOURvMmtxUmRlUXloR09KYjF0QkpFb3BVQzBJTE83ZDFkc1djMHVsbUk4d2FTVmc?oc=5",
@@ -563,14 +571,6 @@
         "title": "Qualcomm layoffs begin in India: More than 1,000 employees likely impacted",
         "source": "The Week",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcVJwRVZ5QVI2UG8tV1ZZWl9VRVZRZHpveF8xbVdaSGR5RzBFc0JkdmFLSWFMYkJSV0FNVGhwMjJyLUNNUy1fdDRWVEhrTnh0TGltaF9KN2pLOS1aZUgwMmRJUW1hUjJDRnNROFhFc2c1dDh6c1hvVXlndzFNeFlwU3JiVjVrU3hXNXRORnh30gGTAUFVX3lxTE5aQXN2VDV5WlZGTVFSaTB6Tm9PS0xNajhEc0pWYUNZUENMYUY2UUxzUEJmenZmTG52Tlo3Rmp5amJLYXVZcUZIeVh4QXN4YWpFT0hSQWJwZ3FQMWNDdmtfZVNvNzBTNmt3OUJTdE9TX01aOVFVeHdJMjhkS0daSl9TTTNfVE50SlhsQjJkRlNnd2o0Zw?oc=5",
-        "time_ago": "18 hours ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
-        "title": "Qualcomm begins global layoffs; up to 1,000 jobs may be cut in India",
-        "source": "Fortune India",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd1Q4cktqb1hETnM3NzctOHk4djYycWtEOFhBSUV2MjZ0U18zeElGSUNsc0RaWkQtaUVWVnVGTFVZb0NRUmVnVkwzOWNCWHlxNHc4dGtGZm8zZi1DMGlmdGRpOUhLcDkzRzdnVmhmdF9ra1FpYzgyOURSdnlURUI2eW5hMkF1TnQ5V3hqczdheW1MbHFwbXI5T1M1WnZVX0NtR3ZBbWZ6TW1PcExnTXN3cnpzcXA0TWfSAcQBQVVfeXFMTjMzQ0FpY053OGxPT2VPOU03LWIxRHVCUVFwV3dQNHNDR3B0dzhqMWJRdkVTV01vcUEySHlicXVDRVE0UGxjeU5CQWxWdkFfajhTaXBCbnQtM2E0NkRWTUV6emJha0FkT2VNazZWUzBzRFNxdVRTZmtpd1dHaERCNW1fTFhBNEhJalYzV0dORTZBcG8yZ1huZmJEdGFKcHd1QlVGa0p2d1VtLWJhLU5jdG55NjZGczd5TUVtMWdoeFRvOVZuTQ?oc=5",
         "time_ago": "18 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
@@ -601,17 +601,9 @@
       },
       {
         "title": "India's unemployment falls to 5.1% in Q2 as rural participation and employment rise",
-        "source": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNb0JqaTluVm9MeTdxekJJeEk1bVViaDhYYk9vaTdYbzJkb1FOVEpuSkkxdDJySUJMY3hGdm9RVENadEl2ZWlUY1d6bzZBQjc4MFN1OTVadjNxVTNqSmJpeWZ4TlBDOGNtMGYwV094TFN6RG00UWxsb0FTSTNZQVV5RW5mQ0xuclVsOXlCT2stTUwzSFdfQ3lia2hTclQ5YS15UkItMmdBT3NYbXJyQVhDdk5TVWE4MXBEakFzY0lCQWxHLUdMa3l4MnJUUnFBTk4yUFF1cDVnNDkzeVhGa2tkM1FEanhSYm9uUkZlZWtSSQ?oc=5",
+        "source": "Livemint",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVzVWa2hybXVzQUg2NkN0NHpKeW1XaU9CM0xXYy1PQzFKMXA3SFhxeFZzc3J3XzJRcEJrZEFqdEk0ZzhwaW5KbUFjTmM4dnEwQjJ4M1BucGpBclkwcmp0dUE0LXZwV0liakdiVm9VSVE5QjlmOWJucW5oUmZ1VmhPTHhrNmppLUpQdUVNSHllQ1NXV3JITXJ5UC1TeFhWTHU5Wmd2dmJHRXlnSjN5YkRzdllzbU5iS2ZvTVM2eWRvaXNhdk45TmpZRTg5TdIB0AFBVV95cUxQbmh5S04wNTFXVjFsV2w1UXBCZUhlYkMyeWx2T1VSaUVkakNpR2VnZ3FoRDZRUlV4MjQ3SnVkX2Q1MXBDYkdDdEN5U0VCU0VyamlSbjduSjFZT1lpRWRER2U5Y0ZwRjBuRE10bjNRbVl4eVVJbEZBU0pvRWY4aHJtbnhiTkpfQnJTNkFUdk9zbzgwc0NIQnVycnhHUF9jRUpTeU0zbU1GVG92NkNwenB2N01UUjI5QUxmZFNHekhQUGFKVU9fMk1rTll4MWdzaWI4?oc=5",
         "time_ago": "Yesterday",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
-        "title": "Qualcomm's \"performance-focused\" layoffs reach India, but employees describe a broader restructuring",
-        "source": "CTech",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sb2tITnVIX0x6a1RSWjhNNjhjSUx0a2VObThKd2xvOWZqdURCZ0diWnZPa2xvMFJmcHlnTV9sLUpzVGV0LVMxVFBybmg0WWVDVi1kc0hZQjBuT01oQVk5czFpdHFYTms?oc=5",
-        "time_ago": "5 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -619,47 +611,7 @@
         "title": "Qantas the latest in list of companies to outsource jobs to India - ABC News & Headlines – Australian Broadcasting Corporation",
         "source": "ABC News & Headlines – Australian Broadcasting Corporation",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbVlyS1F3WVFGenFKM2xvTXQ4a0x2NVlxWEhGQVRveDk1a0d3UDBJRXpmQ000NWJPSE9TZW9rOFB3TVBzV0tFeWZEQkJrbGZFMDNBaXhVa05jdFBZVTNlX1lvUXhKcjJtRS1BQjZtME1ZMl9Nbl9MMktxaHdkV0FTVHY0QkVzajRYV2VMbDlVZDU1MkpkSko2MnY2SUk2NG5pcktqeXJn?oc=5",
-        "time_ago": "29 minutes ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
-        "title": "Qualcomm layoffs raise questions over severance support for affected employees in India",
-        "source": "HR Katha",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYWs4OVRhemRUMlNwczJuNkRVLURiR2FVajFqbEZjNGRteXljT0tsYk5RdlV6Y3FSelpqNjZjQTI2YU5pcFY0WkpuQWJlOUZnWU1hcGp0OXUzMW1iWkN3bTQ3YTNnSGczN3N2VUo5bjlGSzhzSklRQ3lpZ2FjMk1FOG0yaVl2UVl4Nm5MYkE0OWhUZDhpVEtPU01WTDdHSU9TdFBJY3hNbENoUWZybGtsbFdxendacXItcUI5bGxGTVZuUQ?oc=5",
-        "time_ago": "20 hours ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
-        "title": "Qualcomm starts India job cuts as global workforce overhaul continues",
-        "source": "EdexLive",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa3NRMW8yZUhrY21oVkdjSkp4bkI5S3JtMy12cnRPd3hKREZDMkhRNFlTU1p2cWNkQ01hbDdqZzhVWUNMY2RKeWhIaURUcGVjYnY0WU1EbGtWbU96bGtWYUVJdC05YUpXdFRmTWQ0SzIwY3J1clB0RHJEVm1qNzQ2Mk9jVEhoMTdaclg3eks5eVBSQ2tUYThrcUxvUTJuTWlV0gGuAUFVX3lxTE5INEZSYWcycl9sZXB3Rm9WUGlZSzlpMjE2WFZfczN3bEVQUm1FMkx5aWFJZUFXRjB5RGp4MDRkdXBuNHF5RldsbURzclJlUlRvVEkyUm9TOHpJajZJMHpuV3Y5bmlWTjRaSWhBSkNxVFlEa3JIaXo5Qm9qNlRfY19RUEhUZUcxUVNMbGItSWVndXBfUE4wWkk3b3U1MldKalY5bkVEUzJINTlZbDNsZw?oc=5",
-        "time_ago": "10 hours ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
-        "title": "Beyond AI: Making sustainability India’s next engine of growth and employment",
-        "source": "ET Education",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYnlqLU9WU3BRVFVqeU9wSTBhLTlqSTlyazJaNlRsaEFHMFo0a1h4cC1hRWRNMi1ncGFDUzJndV9QTHBMUmpoczhqVWczZ0JpMDNJeG96bkNyNmtreUh5UUxLdXRfZnRPdElLaW41OTVCX0Q4ZzkzS0hocTZaT2xJeHpSVDkyLVVOZWE5LW0xM09TUGVoQnFkU25KaGNteDY2Wm84MTJpUnpLYmZ6cWVYU3h1WUdha3E3b1RYcnRjcW9DOFh5WmxJVzZoNjZuZFhoaFQ0bWE5Y05DMkJGMlpETGNpa9IB4wFBVV95cUxOYnlqLU9WU3BRVFVqeU9wSTBhLTlqSTlyazJaNlRsaEFHMFo0a1h4cC1hRWRNMi1ncGFDUzJndV9QTHBMUmpoczhqVWczZ0JpMDNJeG96bkNyNmtreUh5UUxLdXRfZnRPdElLaW41OTVCX0Q4ZzkzS0hocTZaT2xJeHpSVDkyLVVOZWE5LW0xM09TUGVoQnFkU25KaGNteDY2Wm84MTJpUnpLYmZ6cWVYU3h1WUdha3E3b1RYcnRjcW9DOFh5WmxJVzZoNjZuZFhoaFQ0bWE5Y05DMkJGMlpETGNpaw?oc=5",
-        "time_ago": "17 hours ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
-        "title": "India records increase in employment during July-Sep quarter",
-        "source": "ETHRWorld.com",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ25Na1o2Yzc5bTk3c1Q3eUNTMkxyOHpZcFBneFVvUFl2b0ZLMnpoNjhwbVdEWkl4Rk50NFd2MlNNN2J5SzhFbXV2aXQ0MjNXWXJKTGhEY0luWnJDOWI3a29SY2hlWG51Q2NYXzhzRktNTW0xWDZNNnBVR20tM1FHdGk5QzRwVWtnYXpvN0tRektBRzVaaVY1NC0xaHQyeEt6V21pUnRhbmhoSE5OTHhWY3FMX0l1OUpvaHB4QjNYeC1Yd9IBxwFBVV95cUxNeUR0dnJVQUM0ZzNwdHNYOVczc3dVelFzeG83ek1uU2JjY0d0RFpJUHpWV1pqQW9tYlZpaF9PX3VDTTZnZ3F0RVVnTWVXbmdaRmJVZ0hpR2RVWUM5Sm9pSU9jMnFjRldvMkZoTWI0OEkzSjJWTDQ0M2E1MGdmMGIzMWtWQlVic2NGMVM0NXBpMVNqSG9WMlJ3UEs4ZVZJb2tRaEZDRTdSVVYwSlp4Y3lHSUlLeWktUWZOSG02RnVnWHBmNmw5SG1N?oc=5",
-        "time_ago": "20 hours ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
-        "title": "Australian airline Qantas to axe 850 jobs at HQ, shift work to India",
-        "source": "The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQekt1bmpUaThCU3gxQU1vd1ZhMGFBZ1VuSl9XQnRzMjc0TDBXSVN6c3FBWENhOF9ZTVV3Q3pzWmFMa2xHbUZHTzNJTGV4OExNcEZLX3pzYzBPRU1MTktITzZLSzgtSjFXanBWRGZKYzJkQXRsTHRYV25HaWNEZzhLNjlaWE9sdTZfbGRlTnRJOWs4TlhlUzF1aXJnNXY2TmtRaU5kbnpGdG1aQlI3QUJzNE5oMllaZHh2X01SVktUa2tNcW9YQUZfQTY4WXJHTjI0elB0aG5TcW94RUpIelZBakRKTS1tYklF0gHuAUFVX3lxTE1fVnlZaWllWDQxY1pUd185Y0NORDFnUmNDeHA1TXFEVk4ycEl4dFRaRGt3bm1KZlptdGoyOUxaUUhFZTRKV1l2Q2JTdndtQU5fZUdWRUtaRVVTT0oxTkhiTTdlSWdMbzE0QzNuVzMzcXB5VEVZSVY5cWxNOEhGZnpuOEhxT3U0NVUtYnYxRHUycThtdGk4OFpCd2ZycFVNS05LU3p6SDhic1JzMEszVHhqOGcxUlpLcmdSTTNrck1uNnNoVnpWSzZJcmRpVXpQNDNqSnpUam5SRm9TVmJYWVpzSEZTaTNXbldxeWtKVEE?oc=5",
-        "time_ago": "Yesterday",
+        "time_ago": "39 minutes ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -680,42 +632,66 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "India’s Unemployment Rate Drops To 5.1% As Rural Joblessness Eases",
-        "source": "BW People",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQzRoOGVTaWo3N2ZNU1pYaHlqTVJ4aHI2SVdjd0xXbFcxMjJibm1NUlhLeXkzdmNDaXdtOUVjWm1UOGJ3ZGlrVDBWNTllV0JPcEJTYjJPeGhvVWtkdGxnRUhaOC00cjFNWEN5d255T1ppR0swUEo1d2EwcXVXYWxQMFVnR0dqNXBMcDgwR3RzUGpnWElQa1dYVTFsSUJTcUQtREg0N1dBYw?oc=5",
+        "title": "Qualcomm's \"performance-focused\" layoffs reach India, but employees describe a broader restructuring",
+        "source": "CTech",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sb2tITnVIX0x6a1RSWjhNNjhjSUx0a2VObThKd2xvOWZqdURCZ0diWnZPa2xvMFJmcHlnTV9sLUpzVGV0LVMxVFBybmg0WWVDVi1kc0hZQjBuT01oQVk5czFpdHFYTms?oc=5",
+        "time_ago": "5 hours ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "Beyond AI: Making sustainability India’s next engine of growth and employment",
+        "source": "ET Education",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYnlqLU9WU3BRVFVqeU9wSTBhLTlqSTlyazJaNlRsaEFHMFo0a1h4cC1hRWRNMi1ncGFDUzJndV9QTHBMUmpoczhqVWczZ0JpMDNJeG96bkNyNmtreUh5UUxLdXRfZnRPdElLaW41OTVCX0Q4ZzkzS0hocTZaT2xJeHpSVDkyLVVOZWE5LW0xM09TUGVoQnFkU25KaGNteDY2Wm84MTJpUnpLYmZ6cWVYU3h1WUdha3E3b1RYcnRjcW9DOFh5WmxJVzZoNjZuZFhoaFQ0bWE5Y05DMkJGMlpETGNpa9IB4wFBVV95cUxOYnlqLU9WU3BRVFVqeU9wSTBhLTlqSTlyazJaNlRsaEFHMFo0a1h4cC1hRWRNMi1ncGFDUzJndV9QTHBMUmpoczhqVWczZ0JpMDNJeG96bkNyNmtreUh5UUxLdXRfZnRPdElLaW41OTVCX0Q4ZzkzS0hocTZaT2xJeHpSVDkyLVVOZWE5LW0xM09TUGVoQnFkU25KaGNteDY2Wm84MTJpUnpLYmZ6cWVYU3h1WUdha3E3b1RYcnRjcW9DOFh5WmxJVzZoNjZuZFhoaFQ0bWE5Y05DMkJGMlpETGNpaw?oc=5",
         "time_ago": "18 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Qualcomm Layoffs: How Much Severance Will Ex-Employees Get In India?",
-        "source": "NDTV",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX0NYenJQX3FnWjJzeW9TazJwVHZTVjVBd0FybTdvajJCWGkzWWo5VnJzMmlxVEV3MjdMaUpxZkI5VGpIOGFSc0dPUlQyeU5rYUoxX0E5M2g4QklhRG1Rem9DNno1aXpBNkM1NUtINmszcWMwSlNILWdPdHhxc0swaVJkMUlSQmZncXRhZXFaMmJFQzBMTmhiRUVCWGR2RlVfVGFzM3g5cml3NFd2NkVz0gG3AUFVX3lxTE1nWFhXZXplZ0VRemphUEozXzYtNzFsd0dfRzdTLXEzM2E1WDJLQ21jVE9BRkJhNUFSMDAwZWJWeUloUU5lYUtCbGRUQ1JGdEtVQzZVSTVBaUIyN1JRVFhtak13RzVwNG02aDVEQk90Rkt3UV9GNm1jMkE1OWdDVVJtcWk0RWxYUGFwVUJoVUs2YUZwam40V1pGblZDV0JlRjJJRFZPM3pGbk1FMHozNXV5ZFMtTEpiNA?oc=5",
-        "time_ago": "22 hours ago",
+        "title": "India records increase in employment during July-Sep quarter",
+        "source": "ETHRWorld.com",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ25Na1o2Yzc5bTk3c1Q3eUNTMkxyOHpZcFBneFVvUFl2b0ZLMnpoNjhwbVdEWkl4Rk50NFd2MlNNN2J5SzhFbXV2aXQ0MjNXWXJKTGhEY0luWnJDOWI3a29SY2hlWG51Q2NYXzhzRktNTW0xWDZNNnBVR20tM1FHdGk5QzRwVWtnYXpvN0tRektBRzVaaVY1NC0xaHQyeEt6V21pUnRhbmhoSE5OTHhWY3FMX0l1OUpvaHB4QjNYeC1Yd9IBxwFBVV95cUxNeUR0dnJVQUM0ZzNwdHNYOVczc3dVelFzeG83ek1uU2JjY0d0RFpJUHpWV1pqQW9tYlZpaF9PX3VDTTZnZ3F0RVVnTWVXbmdaRmJVZ0hpR2RVWUM5Sm9pSU9jMnFjRldvMkZoTWI0OEkzSjJWTDQ0M2E1MGdmMGIzMWtWQlVic2NGMVM0NXBpMVNqSG9WMlJ3UEs4ZVZJb2tRaEZDRTdSVVYwSlp4Y3lHSUlLeWktUWZOSG02RnVnWHBmNmw5SG1N?oc=5",
+        "time_ago": "20 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Management Programs After Graduation: MBA, MiM and Early-Career Options in India and Abroad",
-        "source": "ANI News",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORmdGQzNsWWpwUzdUOXN0LWRNdGtWUFA5ajVTaHFtSDh3cjk0dl9oOGNQeGU5ZUlhRW1SekRJTGUtWXpET3FxaEQwT0g1UUZISzZCY0NqNk1CcGN0eWdlYmUzUEk4M3RYbFRNSFhGT0xWaWtvUFVWajhkeFM5bi1FUU9acXlEWmkzamlNLVlsRDRlUlRia0tyYjNYclZyNnpEOHo3OE5Wbm1LeUpXNHpDY3B6NklieWdjV0hibDRDdnFoeVpsN0MzbjBwNS1WdmVTVFpzdlhBcw?oc=5",
-        "time_ago": "15 hours ago",
+        "title": "Australian airline Qantas to axe 850 jobs at HQ, shift work to India",
+        "source": "The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQekt1bmpUaThCU3gxQU1vd1ZhMGFBZ1VuSl9XQnRzMjc0TDBXSVN6c3FBWENhOF9ZTVV3Q3pzWmFMa2xHbUZHTzNJTGV4OExNcEZLX3pzYzBPRU1MTktITzZLSzgtSjFXanBWRGZKYzJkQXRsTHRYV25HaWNEZzhLNjlaWE9sdTZfbGRlTnRJOWs4TlhlUzF1aXJnNXY2TmtRaU5kbnpGdG1aQlI3QUJzNE5oMllaZHh2X01SVktUa2tNcW9YQUZfQTY4WXJHTjI0elB0aG5TcW94RUpIelZBakRKTS1tYklF0gHuAUFVX3lxTE1fVnlZaWllWDQxY1pUd185Y0NORDFnUmNDeHA1TXFEVk4ycEl4dFRaRGt3bm1KZlptdGoyOUxaUUhFZTRKV1l2Q2JTdndtQU5fZUdWRUtaRVVTT0oxTkhiTTdlSWdMbzE0QzNuVzMzcXB5VEVZSVY5cWxNOEhGZnpuOEhxT3U0NVUtYnYxRHUycThtdGk4OFpCd2ZycFVNS05LU3p6SDhic1JzMEszVHhqOGcxUlpLcmdSTTNrck1uNnNoVnpWSzZJcmRpVXpQNDNqSnpUam5SRm9TVmJYWVpzSEZTaTNXbldxeWtKVEE?oc=5",
+        "time_ago": "Yesterday",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Qualcomm Begins India Job Cuts, Offers Three Months' Severance as Global Restructuring Hits Bengaluru",
-        "source": "BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iRUhZSFVfV210cUYyeWEyY3l1RmJNY04zc1NvTDV6c01PWFNhbE9NWDFSdzY5Sk5NNG5wMzRGWFdtcGtjNHZVZ0NpeUVTSVhMbWJqc2otT2FLeHE2V3d2d2Z5Ql9rNHNPTnNGamF2TTZhZVFDcEE?oc=5",
+        "title": "India’s Unemployment Rate Drops To 5.1% As Rural Joblessness Eases",
+        "source": "BW People",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQzRoOGVTaWo3N2ZNU1pYaHlqTVJ4aHI2SVdjd0xXbFcxMjJibm1NUlhLeXkzdmNDaXdtOUVjWm1UOGJ3ZGlrVDBWNTllV0JPcEJTYjJPeGhvVWtkdGxnRUhaOC00cjFNWEN5d255T1ppR0swUEo1d2EwcXVXYWxQMFVnR0dqNXBMcDgwR3RzUGpnWElQa1dYVTFsSUJTcUQtREg0N1dBYw?oc=5",
         "time_ago": "19 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Qualcomm Layoffs in India: Bengaluru Job Cuts Begin",
-        "source": "Business Outreach Magazine",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WaXM0bVBSX2xmSUxPVUVETFlXbHk3MUVlNjV0SFNzcWEwOFdpSlFkZmM4TmVmQ2o0YW5acXFaUDIweWY0MjlQVFNfakhhZFQzejBsUkFUc2theUFla2FObDFwX2h2eFNRQlE?oc=5",
-        "time_ago": "18 hours ago",
+        "title": "Qualcomm starts India job cuts as global workforce overhaul continues",
+        "source": "EdexLive",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa3NRMW8yZUhrY21oVkdjSkp4bkI5S3JtMy12cnRPd3hKREZDMkhRNFlTU1p2cWNkQ01hbDdqZzhVWUNMY2RKeWhIaURUcGVjYnY0WU1EbGtWbU96bGtWYUVJdC05YUpXdFRmTWQ0SzIwY3J1clB0RHJEVm1qNzQ2Mk9jVEhoMTdaclg3eks5eVBSQ2tUYThrcUxvUTJuTWlV0gGuAUFVX3lxTE5INEZSYWcycl9sZXB3Rm9WUGlZSzlpMjE2WFZfczN3bEVQUm1FMkx5aWFJZUFXRjB5RGp4MDRkdXBuNHF5RldsbURzclJlUlRvVEkyUm9TOHpJajZJMHpuV3Y5bmlWTjRaSWhBSkNxVFlEa3JIaXo5Qm9qNlRfY19RUEhUZUcxUVNMbGItSWVndXBfUE4wWkk3b3U1MldKalY5bkVEUzJINTlZbDNsZw?oc=5",
+        "time_ago": "10 hours ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "Qualcomm layoffs raise questions over severance support for affected employees in India",
+        "source": "HR Katha",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYWs4OVRhemRUMlNwczJuNkRVLURiR2FVajFqbEZjNGRteXljT0tsYk5RdlV6Y3FSelpqNjZjQTI2YU5pcFY0WkpuQWJlOUZnWU1hcGp0OXUzMW1iWkN3bTQ3YTNnSGczN3N2VUo5bjlGSzhzSklRQ3lpZ2FjMk1FOG0yaVl2UVl4Nm5MYkE0OWhUZDhpVEtPU01WTDdHSU9TdFBJY3hNbENoUWZybGtsbFdxendacXItcUI5bGxGTVZuUQ?oc=5",
+        "time_ago": "20 hours ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "India's unemployment rate falls to 5.1% in July-September as rural joblessness declines: Govt",
+        "source": "ANI News",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbU9jZTFNOUJJeDl2ZDB3XzVoRkdtdHUwVHljQTdmVERTMXFGc25TX3F6R1BKQ2w0R3FwLTdsdjVQVUVYYk1qVjd2dFZ1WE5faW5qT0x6ZS1jbjhCTFJhSFRxb1VyLUFaYVhyV0ZFNDJRUEYyQnF4VGlUeVA4ZC1nU0s2UVF3cHdnSTcxOVdvV3RuWEtMNkdodDBLbFMtTWxYTWo1Zl81WjhvakJTc29fai10VWFxVXlUSTc3eTkxcGpjWktLZ0RjcUFjVlFKZU4zQ0FUUnVUbw?oc=5",
+        "time_ago": "Yesterday",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -728,9 +704,49 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "India's unemployment rate falls to 5.1% in July-September as rural joblessness declines: Govt",
+        "title": "Qualcomm Begins India Job Cuts, Offers Three Months' Severance as Global Restructuring Hits Bengaluru",
+        "source": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iRUhZSFVfV210cUYyeWEyY3l1RmJNY04zc1NvTDV6c01PWFNhbE9NWDFSdzY5Sk5NNG5wMzRGWFdtcGtjNHZVZ0NpeUVTSVhMbWJqc2otT2FLeHE2V3d2d2Z5Ql9rNHNPTnNGamF2TTZhZVFDcEE?oc=5",
+        "time_ago": "19 hours ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "Management Programs After Graduation: MBA, MiM and Early-Career Options in India and Abroad",
         "source": "ANI News",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbU9jZTFNOUJJeDl2ZDB3XzVoRkdtdHUwVHljQTdmVERTMXFGc25TX3F6R1BKQ2w0R3FwLTdsdjVQVUVYYk1qVjd2dFZ1WE5faW5qT0x6ZS1jbjhCTFJhSFRxb1VyLUFaYVhyV0ZFNDJRUEYyQnF4VGlUeVA4ZC1nU0s2UVF3cHdnSTcxOVdvV3RuWEtMNkdodDBLbFMtTWxYTWo1Zl81WjhvakJTc29fai10VWFxVXlUSTc3eTkxcGpjWktLZ0RjcUFjVlFKZU4zQ0FUUnVUbw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORmdGQzNsWWpwUzdUOXN0LWRNdGtWUFA5ajVTaHFtSDh3cjk0dl9oOGNQeGU5ZUlhRW1SekRJTGUtWXpET3FxaEQwT0g1UUZISzZCY0NqNk1CcGN0eWdlYmUzUEk4M3RYbFRNSFhGT0xWaWtvUFVWajhkeFM5bi1FUU9acXlEWmkzamlNLVlsRDRlUlRia0tyYjNYclZyNnpEOHo3OE5Wbm1LeUpXNHpDY3B6NklieWdjV0hibDRDdnFoeVpsN0MzbjBwNS1WdmVTVFpzdlhBcw?oc=5",
+        "time_ago": "15 hours ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "Qantas Moves 850 Corporate Jobs to Accenture, Mostly in India",
+        "source": "Around Prague",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOakdieXFZWWdwTG41MWU5M0gtSVBldmlJNlF0c2hDOEIwU3VXLXg2dktnVlAwU3NaR2FsUVUtVENpLTM0cGg2SUF6RWs4NXRYZHo0Mks0MmFhV2tMU1gzU0dqdzcxQTVCZ2twQmZ1RkU4aHlDcG92M3pKX09fYS1ZeW1aRm1WMFdfV1BrQmo3NUdGS211VExmTV90akstRFhnMVE?oc=5",
+        "time_ago": "Yesterday",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "Qualcomm Begins Layoffs In India; 1,000 Jobs At Risk As Chipmaker Restructures Global Workforce: Report",
+        "source": "News18",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUmNyQ1hQZEEwUVZXZkU4TTVYZ3UxOWk0bzd1c01heHJlRlhrVXIwekhEeWtIMm1zckJmZl8yYXFSclk2N0tVRkZEX2RqRnptN0lRcEx4cVNXdlc3TjlSMkFpMGx2a0FDZGpxeWFmdndfTS1CTTA0X3JhYVYtUFdpdFBYenpGRDNpV091MW1wS2RMSzJ5dVRwWVAxTGJxMGZQQkJ4d2Y5WTZSNnNFaWM1bmFXdEhmcFZwcXA1SGFYM3EyMkdyZkVYUmpsc2dCR3dURUVFc0NSYW5VMjl6YTY3QzFlUVBHVVBnQmRGNHpwY9IB7wFBVV95cUxQUmNyQ1hQZEEwUVZXZkU4TTVYZ3UxOWk0bzd1c01heHJlRlhrVXIwekhEeWtIMm1zckJmZl8yYXFSclk2N0tVRkZEX2RqRnptN0lRcEx4cVNXdlc3TjlSMkFpMGx2a0FDZGpxeWFmdndfTS1CTTA0X3JhYVYtUFdpdFBYenpGRDNpV091MW1wS2RMSzJ5dVRwWVAxTGJxMGZQQkJ4d2Y5WTZSNnNFaWM1bmFXdEhmcFZwcXA1SGFYM3EyMkdyZkVYUmpsc2dCR3dURUVFc0NSYW5VMjl6YTY3QzFlUVBHVVBnQmRGNHpwYw?oc=5",
+        "time_ago": "22 hours ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "Qualcomm Layoffs: How Much Severance Will Ex-Employees Get In India?",
+        "source": "NDTV",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX0NYenJQX3FnWjJzeW9TazJwVHZTVjVBd0FybTdvajJCWGkzWWo5VnJzMmlxVEV3MjdMaUpxZkI5VGpIOGFSc0dPUlQyeU5rYUoxX0E5M2g4QklhRG1Rem9DNno1aXpBNkM1NUtINmszcWMwSlNILWdPdHhxc0swaVJkMUlSQmZncXRhZXFaMmJFQzBMTmhiRUVCWGR2RlVfVGFzM3g5cml3NFd2NkVz0gG3AUFVX3lxTE1nWFhXZXplZ0VRemphUEozXzYtNzFsd0dfRzdTLXEzM2E1WDJLQ21jVE9BRkJhNUFSMDAwZWJWeUloUU5lYUtCbGRUQ1JGdEtVQzZVSTVBaUIyN1JRVFhtak13RzVwNG02aDVEQk90Rkt3UV9GNm1jMkE1OWdDVVJtcWk0RWxYUGFwVUJoVUs2YUZwam40V1pGblZDV0JlRjJJRFZPM3pGbk1FMHozNXV5ZFMtTEpiNA?oc=5",
+        "time_ago": "23 hours ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "Qantas Airways to cut 850 Australian jobs, outsource work to India",
+        "source": "Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUy10Z2xqQmRCZWVfbnllaGxlOFpPcjA2cGRnZlZra1hSRVZ4NGNucGVpVkc0aHlmOHpBRkstbjUwaDVHQ1czbmpWbzlreVZOY2Y3cTY3eWlSTWM3MXNpUWhHLTAtb0c0VDlqdmQ1TlBEbktVODk0VWZaWGhpTlJJeGx2c0FxdGdBbVRXbGNvTDdUVkcyZHBTZFJTNWZFT3RVLWxWUWVuWDBsN2xnc2Z2alVBY3dqanozemVkTWt1QTdPZFVTOHhJdkh30gHPAUFVX3lxTE1aQnktanlxMnkyUDR2LXo3ZFllcXRJTHVqb1ZnRER2d0duNlAwaXJwcUtEaHg2azhrel9HMmUxSzdBTmNMU0RCU1lFX3JDUnM2d3M3ek5ZcnJWZjlZeGd0d19sS3hiT3R6Zzhtc2JMMlBTWUR2VWp1Yk1BWlFlTmpNcWVKc1R1VTJyWksyZVhLYVNGYWxjNHVJQ050SW9mNG01QmRUenhDU2NvOWRMYXlZMVVaejVDWHJaeUF4dV9TNGxJX3dONDVEbFh2Vk9RSQ?oc=5",
         "time_ago": "Yesterday",
         "category": "economy",
         "image": "assets/news-1.jpg"
@@ -744,14 +760,6 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Qualcomm Begins Layoffs In India; 1,000 Jobs At Risk As Chipmaker Restructures Global Workforce: Report",
-        "source": "News18",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUmNyQ1hQZEEwUVZXZkU4TTVYZ3UxOWk0bzd1c01heHJlRlhrVXIwekhEeWtIMm1zckJmZl8yYXFSclk2N0tVRkZEX2RqRnptN0lRcEx4cVNXdlc3TjlSMkFpMGx2a0FDZGpxeWFmdndfTS1CTTA0X3JhYVYtUFdpdFBYenpGRDNpV091MW1wS2RMSzJ5dVRwWVAxTGJxMGZQQkJ4d2Y5WTZSNnNFaWM1bmFXdEhmcFZwcXA1SGFYM3EyMkdyZkVYUmpsc2dCR3dURUVFc0NSYW5VMjl6YTY3QzFlUVBHVVBnQmRGNHpwY9IB7wFBVV95cUxQUmNyQ1hQZEEwUVZXZkU4TTVYZ3UxOWk0bzd1c01heHJlRlhrVXIwekhEeWtIMm1zckJmZl8yYXFSclk2N0tVRkZEX2RqRnptN0lRcEx4cVNXdlc3TjlSMkFpMGx2a0FDZGpxeWFmdndfTS1CTTA0X3JhYVYtUFdpdFBYenpGRDNpV091MW1wS2RMSzJ5dVRwWVAxTGJxMGZQQkJ4d2Y5WTZSNnNFaWM1bmFXdEhmcFZwcXA1SGFYM3EyMkdyZkVYUmpsc2dCR3dURUVFc0NSYW5VMjl6YTY3QzFlUVBHVVBnQmRGNHpwYw?oc=5",
-        "time_ago": "22 hours ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
         "title": "Kerala Travel Agency Director Arrested In Overseas Job Fraud Case",
         "source": "NDTV",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUmRlRDRidGNTUWpFNWVBWEkybmg3ZkhhSWlfVjNOa2hDU245emFwdUZjY21CMUpFT2ZiRzhlelpyTlFjZ3dNQ09JUERHdHZsLWFod3k4NFY1cDREc3d3bnlrVnk0elJ0YXdveXdqN2VDQlN1aEZEZzFJcTFyblZhd015WEp3Q2ZXTzVrd2Q3dktNdmNrOEZlSkZ2cm1Wd9IBpgFBVV95cUxQanoxVDE4czRqR3NKUDV3Y2VCS0tDdFJUOEtqS3pEUHJudVBKWmFGVEdBdVlOYTBwNkNpTTlDN2Jtd2IyMmJSeDBXRHJzR19HNzRmcXNLOWhlYkY4S1YxZlJBdGE1MWxEQWkwYWdZMXY4RWgwTmxPVGdFZ1RUaUxOa2lYb05pLUFkRFp4elJTb0l1UndtZU5Gc0g5MEZVbzV2dktsLWFB?oc=5",
@@ -760,10 +768,10 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Qantas Airways to cut 850 Australian jobs, outsource work to India",
-        "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUy10Z2xqQmRCZWVfbnllaGxlOFpPcjA2cGRnZlZra1hSRVZ4NGNucGVpVkc0aHlmOHpBRkstbjUwaDVHQ1czbmpWbzlreVZOY2Y3cTY3eWlSTWM3MXNpUWhHLTAtb0c0VDlqdmQ1TlBEbktVODk0VWZaWGhpTlJJeGx2c0FxdGdBbVRXbGNvTDdUVkcyZHBTZFJTNWZFT3RVLWxWUWVuWDBsN2xnc2Z2alVBY3dqanozemVkTWt1QTdPZFVTOHhJdkh30gHPAUFVX3lxTE1aQnktanlxMnkyUDR2LXo3ZFllcXRJTHVqb1ZnRER2d0duNlAwaXJwcUtEaHg2azhrel9HMmUxSzdBTmNMU0RCU1lFX3JDUnM2d3M3ek5ZcnJWZjlZeGd0d19sS3hiT3R6Zzhtc2JMMlBTWUR2VWp1Yk1BWlFlTmpNcWVKc1R1VTJyWksyZVhLYVNGYWxjNHVJQ050SW9mNG01QmRUenhDU2NvOWRMYXlZMVVaejVDWHJaeUF4dV9TNGxJX3dONDVEbFh2Vk9RSQ?oc=5",
-        "time_ago": "Yesterday",
+        "title": "Qualcomm Layoffs in India: Bengaluru Job Cuts Begin",
+        "source": "Business Outreach Magazine",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WaXM0bVBSX2xmSUxPVUVETFlXbHk3MUVlNjV0SFNzcWEwOFdpSlFkZmM4TmVmQ2o0YW5acXFaUDIweWY0MjlQVFNfakhhZFQzejBsUkFUc2theUFla2FObDFwX2h2eFNRQlE?oc=5",
+        "time_ago": "18 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -771,14 +779,6 @@
         "title": "Qantas AI Jobs are Coming to India as Outsourcing Deal Affects 850 Roles",
         "source": "Analytics India Magazine",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTHhZUFp3RWV1OXk3enFERC1YczJTeU0xZ1pENG9PalZpZ3ZvNG40NHM1eHVIMnBVTExXR1gtaV9oY2VpYW8wcUxteE5wTU5nR0d5bmhpNndBaHdRU0ljVDFrUmctbm1HSTAwQnYzS2hXQkZQa2QydFJTek41LTY0SU5JUTZzYm54TWVWTlp5NjF1MGdEMHJBeVhuLWRBTGNKNU5zdGtoX3ZkNWxBb1Ew?oc=5",
-        "time_ago": "Yesterday",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
-        "title": "Qantas Moves 850 Corporate Jobs to Accenture, Mostly in India",
-        "source": "Around Prague",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOakdieXFZWWdwTG41MWU5M0gtSVBldmlJNlF0c2hDOEIwU3VXLXg2dktnVlAwU3NaR2FsUVUtVENpLTM0cGg2SUF6RWs4NXRYZHo0Mks0MmFhV2tMU1gzU0dqdzcxQTVCZ2twQmZ1RkU4aHlDcG92M3pKX09fYS1ZeW1aRm1WMFdfV1BrQmo3NUdGS211VExmTV90akstRFhnMVE?oc=5",
         "time_ago": "Yesterday",
         "category": "economy",
         "image": "assets/news-1.jpg"
@@ -792,9 +792,33 @@
         "image": "assets/news-1.jpg"
       },
       {
+        "title": "Zoho founder Vembu warns India on AI-driven jobs crisis",
+        "source": "TechGig",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZUNxRXBpOWd4dnQyNzUyVXJaODhIT1FSOHJ2aEJmQ1ViMWd2MDhwR2lHaVU5NVpLWU5WaFBsU0Z5TUZkYnBBMlhVYUQwUXNrdXBFckVmZmhneTkzTGwySFQxdFdaM0pra051X1RWakkxTGw2NzRkUDByU2Z6ZjFOUkZGaWRRaUJJa3FHVWxhWFpvRGRGYWh6ZUJVYmFSSElpYnVuVmZn0gGmAUFVX3lxTFBlQ3FFcGk5Z3h2dDI3NTJVclo4OEhPUVI4cnZoQmZDVWIxZ3YwOHBHaUdpVTk1WktZTlZoUGxTRnlNRmRicEEyWFVhRDBRc2t1cEVyRWZmaGd5OTNMbDJIVDF0V1ozSmtrTnVfVFZqSTFMbDY3NGRQMHJTZnpmMU5SRkZpZFFpQklrcUdVbGFYWm9EZEZhaHplQlViYVJISWlidW5WZmc?oc=5",
+        "time_ago": "2 days ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
         "title": "Qantas to cut 850 jobs, shift roles to India",
         "source": "cfo.economictimes.indiatimes.com",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSFlYR2o0WGI2VkxWZ05mU1FzQzVVSUJJXzc2RVpwdGlaOFBfeTYzVmttb21Jd0xURmFHbHBDZDEyZFhrcTRXVTZBMF91SnRGWjF3UXpLRWdld0tieWlfSHVNTHdnZEZUY2N6aE92WGNQY2NDSlpnZWVPNUFRdDhDMy1mV21kdGVtMk1pVGQ0UWxYNU9DejFfSWZLVWticHFEWnljS2RFUEZfeFJDWmE0dGlyNmRVV0hxZ1pv0gHAAUFVX3lxTFBnSVhKLU9US1l0enJhR2lfN2FIMjVKdEx6QTQzOGxucGI1RXdJUmJYZWZueklHNno4ZVZwVzRLMnRObDNKQnFMV2Z4YllzWENBWEE0UURWUnVMcDQteVROaFpOaDBPV200SG1jbkx2dTNoODE2aUhCcWdGdGswbHptTVJtRDd6cnNhNEtiV3Z0UTItaHpjQ0c3QUljMUtweTF1NnNxNkxoOU00bXE3OFp5OFdINzZhT3dWc1BEbHhEcg?oc=5",
+        "time_ago": "Yesterday",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "Can India’s outsourcing industry keep growing while employing fewer people?",
+        "source": "Tech Edition",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcWZ0LURXSmdVZlRqOUlQVEhVeUtUZDZsWXE4Unl1WlluLTg1ZWRLMGFKWmVtc2ZYNTJGRUNtdjVSYmR0TDhLeXVWYmlSWEM0ZkhCZW9LblBGNW4xWlQ4SFpURmQwQ2wyWmlTOWZ5RFdwN0tRTVVqMnRQRGZzTXg2cHlDUUxwU3RRS2dqSGUzUXR5SHl1ZkJXMVNxYW1WUQ?oc=5",
+        "time_ago": "2 days ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "Qantas Airways to outsource 850 head-office jobs to Accenture, services to be largely delivered from India | Business News",
+        "source": "Hindustan Times",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTE1IYnlZM0xCS3hTTXdvSng5bDA2MGdYaFB2NWlyV3I4ejZiR1lzRVVqSUtpeVgtM1JvZXN0YVlUeVA4WW1aV2VnSHNncC1OZ3RYbTlEbjNpSFhBWlEwdFpnMkJKWmgzdkJoUDZ5SlJ0WnR3WmRabnpjT1Q0TEhuRWw5VDJNRkxwQ3E2UVBuZU9hYVNEMkVMbVg0VEp2UFh5VnlTdTI1Nkp5X29GblFMdkxObUFXd1RGOHowZVZ6bjMzZE40aUJKdzh0QXI0ODBYSkxENlJ0T3lwdm5yb25OaVZUVWVaZ3Q3dTFtRXhOUnBZbXlLbk0waEtR0gH_AUFVX3lxTFB6dy1uaWZsdnhpVDVBd2VoYWhyQWR6UTR4NkNNQk9rWlU5TXhtOFdEbzBsbWNWU2hvaUV4VFlwbHRIdnJreTJsQXN1ZmlnSFZaQml0TnFkWkJwcm1sLTVlRF9ta1NWa2phNEMtNmI2WmllNE1RYmVKZ2dXTEtpdTJhMnZIeUUxVThKRXBiT3Y5TFF6MTkzZENONW5oTGJ4RzN3a080OWYzQVR1TF9LUVBSTGRpenoweTM3R2xUaG5lM3hjcUJ4ckZRa2ZCNXVJU3FvV2sxWDNFWTNvd29pMFZWS09VRW1TUndIMjFmNFZDbnVYdFZfUDRzdlFieUZRRQ?oc=5",
         "time_ago": "Yesterday",
         "category": "economy",
         "image": "assets/news-1.jpg"
@@ -808,36 +832,12 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Zoho founder Vembu warns India on AI-driven jobs crisis",
-        "source": "TechGig",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZUNxRXBpOWd4dnQyNzUyVXJaODhIT1FSOHJ2aEJmQ1ViMWd2MDhwR2lHaVU5NVpLWU5WaFBsU0Z5TUZkYnBBMlhVYUQwUXNrdXBFckVmZmhneTkzTGwySFQxdFdaM0pra051X1RWakkxTGw2NzRkUDByU2Z6ZjFOUkZGaWRRaUJJa3FHVWxhWFpvRGRGYWh6ZUJVYmFSSElpYnVuVmZn0gGmAUFVX3lxTFBlQ3FFcGk5Z3h2dDI3NTJVclo4OEhPUVI4cnZoQmZDVWIxZ3YwOHBHaUdpVTk1WktZTlZoUGxTRnlNRmRicEEyWFVhRDBRc2t1cEVyRWZmaGd5OTNMbDJIVDF0V1ozSmtrTnVfVFZqSTFMbDY3NGRQMHJTZnpmMU5SRkZpZFFpQklrcUdVbGFYWm9EZEZhaHplQlViYVJISWlidW5WZmc?oc=5",
-        "time_ago": "2 days ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
         "title": "Government Has Wide Power To Retire Employees In Public Interest: Supreme Court",
         "source": "NDTV",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd2dWQmRYaERaTFVaUm1LalhGOGEtbm5yai10WUFQN2Rhc1c0VENya1B0V1ZfR0NlcmM5a1FFOXA5anFJd0NpQkt3a1piMkV3OERIQ0lQSHJVSmVwWjBvZVJsNEpIMFVpYkpNRll4eThWZExqWlJXNHpCWUZYaE1fdmx1LWNJRHluRzFwNHBhWXExbjJ3aTREOVl5SDBzNExvT1JpMjlVU2xaTjRnTjN1U3JCWExTZ9IBvgFBVV95cUxNM3MwbV9LT0h4Vm4xTkVfWlJkdzBFRDY5THpOVGl5QllVQ3ZRbkVTVG5wa3dLeV8yWXJZZGUyeS1feGtOVnFfS29rdDJfLXhkYUZyQl9icE05QTBUTjhhckF0NFpsbEpMc1I4YVdGSExraU1Xc2F3MGdYMkxwSlFsNVhYLWlocUNOcFFpaURyVjdoRHBkZURxQ2hQaWJfd0V0UmlYUU5aYWhxTWQxc3VMXzBzTFYxeGhuVW1zME5R?oc=5",
         "time_ago": "Yesterday",
         "category": "economy",
         "image": "assets/logo-court.svg"
-      },
-      {
-        "title": "Qantas Airways to outsource 850 head-office jobs to Accenture, services to be largely delivered from India | Business News",
-        "source": "Hindustan Times",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTE1IYnlZM0xCS3hTTXdvSng5bDA2MGdYaFB2NWlyV3I4ejZiR1lzRVVqSUtpeVgtM1JvZXN0YVlUeVA4WW1aV2VnSHNncC1OZ3RYbTlEbjNpSFhBWlEwdFpnMkJKWmgzdkJoUDZ5SlJ0WnR3WmRabnpjT1Q0TEhuRWw5VDJNRkxwQ3E2UVBuZU9hYVNEMkVMbVg0VEp2UFh5VnlTdTI1Nkp5X29GblFMdkxObUFXd1RGOHowZVZ6bjMzZE40aUJKdzh0QXI0ODBYSkxENlJ0T3lwdm5yb25OaVZUVWVaZ3Q3dTFtRXhOUnBZbXlLbk0waEtR0gH_AUFVX3lxTFB6dy1uaWZsdnhpVDVBd2VoYWhyQWR6UTR4NkNNQk9rWlU5TXhtOFdEbzBsbWNWU2hvaUV4VFlwbHRIdnJreTJsQXN1ZmlnSFZaQml0TnFkWkJwcm1sLTVlRF9ta1NWa2phNEMtNmI2WmllNE1RYmVKZ2dXTEtpdTJhMnZIeUUxVThKRXBiT3Y5TFF6MTkzZENONW5oTGJ4RzN3a080OWYzQVR1TF9LUVBSTGRpenoweTM3R2xUaG5lM3hjcUJ4ckZRa2ZCNXVJU3FvV2sxWDNFWTNvd29pMFZWS09VRW1TUndIMjFmNFZDbnVYdFZfUDRzdlFieUZRRQ?oc=5",
-        "time_ago": "Yesterday",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
-        "title": "Can India’s outsourcing industry keep growing while employing fewer people?",
-        "source": "Tech Edition",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcWZ0LURXSmdVZlRqOUlQVEhVeUtUZDZsWXE4Unl1WlluLTg1ZWRLMGFKWmVtc2ZYNTJGRUNtdjVSYmR0TDhLeXVWYmlSWEM0ZkhCZW9LblBGNW4xWlQ4SFpURmQwQ2wyWmlTOWZ5RFdwN0tRTVVqMnRQRGZzTXg2cHlDUUxwU3RRS2dqSGUzUXR5SHl1ZkJXMVNxYW1WUQ?oc=5",
-        "time_ago": "2 days ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
       },
       {
         "title": "Employees in India value work breaks, but few make time for them",
@@ -896,18 +896,18 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Qualcomm Layoffs Hit India: Bengaluru, Hyderabad Hit As 1,000 Jobs Face Uncertainty, Senior Engineers Affected",
-        "source": "Goodreturns",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOXzBjdWt5YW9JbzBEbUtNcTVEbXE2UnlPc0pGLTJKR1NoSU1ZdVBPV0NTSWthYTZEWkR4dkxaYzNlOWY4Y1FFWG1VYk1IYmozNms3RU5Lc0szSUo4eG8tT1FQeS1sNy1zYTdweUM3REhkcW1xbVFTZGdWYXdfRzVJQXNvVmN0dHFDZ0pCaXo4alpzS3lrdHAxY2dmX1ZxamtGR0dhdVlOZ3ZQMGRnSmYxelRlZ1dvRlQ4NXZJSmM1TnZOWE1wTlpORXlYS0N1SEh4SUc0WjZJdV8?oc=5",
-        "time_ago": "13 hours ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
         "title": "Corporate India turns to non-permanent hiring as business uncertainty deepens",
         "source": "Livemint",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUGlwenNYSG9PdWVUTGxZTjlTN2dVZEVnZ09ZY1VaR1BOcUR2QzJrTU5xQTI5dWVmVkFSQ3ZTV1JXWXZsUDNKMnJ3WWliYXlTVGNqSzVONUU1UHdZc1N2YlFZVFlIQmZrSTZRcWZOc1VOSnU1VGxCMC1CeWxTMy1yOGp6bEt2MTJ0Y2FfS1cyU3A5d3JLbk1WU2tSVWd3Q29qcXh0U2F0S0kzN2dtZ2xIX1F2RWRiYzJLczRtWVFPV0VzVnB30gHKAUFVX3lxTE44Nm9teUZuczlsN1RQbzZ5UWhJSS1fanBMbUJLLWJmMWkyLVdBd0F2Vlo4SGRndHFjYUozbVpiUzg1TUZ1ZWwyQmtPWWE4OEc4R2xiWndRZnhhTm9wMW9JV29NWGJsRERNQWtndmdNYWFPR3VYMXBZU3ZzdHNEN0NFVVZzdUVpYlg0S0xUa1VUZGdOMGRHN1hVckxaQzByUVRXNTJMMlhZQ2NJTnN0MmdPRjEzX2NZQjMtdUJjOUlfbHc3RjhVZ3ZsRFE?oc=5",
         "time_ago": "2 days ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "Qualcomm Layoffs Hit India: Bengaluru, Hyderabad Hit As 1,000 Jobs Face Uncertainty, Senior Engineers Affected",
+        "source": "Goodreturns",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOXzBjdWt5YW9JbzBEbUtNcTVEbXE2UnlPc0pGLTJKR1NoSU1ZdVBPV0NTSWthYTZEWkR4dkxaYzNlOWY4Y1FFWG1VYk1IYmozNms3RU5Lc0szSUo4eG8tT1FQeS1sNy1zYTdweUM3REhkcW1xbVFTZGdWYXdfRzVJQXNvVmN0dHFDZ0pCaXo4alpzS3lrdHAxY2dmX1ZxamtGR0dhdVlOZ3ZQMGRnSmYxelRlZ1dvRlQ4NXZJSmM1TnZOWE1wTlpORXlYS0N1SEh4SUc0WjZJdV8?oc=5",
+        "time_ago": "13 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -931,7 +931,7 @@
         "title": "Qualcomm Layoffs: 1,000 Jobs At Risk In India As Chipmaker Restructures Workforce",
         "source": "Asianet Newsable",
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMnY1TktnWGVKRUZhWDdNdjNHaFNEYkhqekNTd3F2bjFQeDdqalh2Yy1CYmhjX1JVUF8xeHlrQjlZNDMxMDJOZU1FTXdvd2g5N2ZfcG53d3pxSUw0TkdwME5tSDFzd3VJMEFzZU9DLVYtQWpMM3U1ejg2TFFLUExUb0o0eTd2NW9fSjFEaUd4ZldTMnd2aGxxakRkSjhHcVFXX2p0bHNHVE5Dd2tfMWw3SVdqOTFZR3I0aURVSTMwR2FDQmRkV0hCbDNCRG1TUThSa3hRZ0RXVXLSAd4BQVVfeXFMUDlwblJCQXUtMGxFeGUyVDFvYzNiSEdwRHlZZE9BWF92a2F0eC12ZWp5R1lHV0g5dkFrZ3V1TWtDVTlQTnkwZDM4ajVvdkk2ZHZybnJMb3NtY2NQdlA2S1BnYlpyWUxfdlVGX3hVTmI0VjA2bXphQW5aVEJBT0FmbTlkUVlYWWlFTVFtRG9OUjZfT3VjaFVUc3hQdnR0dC1DUjRuc2hIbFVWenZWd2tZdVNHdHYyT2VTYzk5TFpCRjdyZW1Lbk81eF9TNjZSOEtMRWdDbmFzd2FFUUViN1Z3?oc=5",
-        "time_ago": "20 hours ago",
+        "time_ago": "21 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -939,6 +939,14 @@
         "title": "Qualcomm begins India layoffs, 1,000 jobs at risk",
         "source": "The Financial Express",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1JHeHUxekR0RkpvUEk5MlRNQy11dUJNNzZHSWNENjY3UHpPRWFsamNRMk15Y0RtMUlVXzNTYmdoek1qRVRVTTdHWlZCUlVVYklndlJneW1QdnBjQlEtUTVwLTQzTzRTWHU0QmE4aGlFal9qaG56UTQ1V2RnRVE1VFJiaXBhczNSWkg0dGV1OFA2bnhCbzB5a2tRRFNMQzFJc1c0U3hTUktYczDSAbIBQVVfeXFMT1hLSnpIbTRleEFNTVAydU5fSURoZFRPX3pfZExyS2RDRlhBVlMyQkdMUXpTaDJHcUd4bXY2VlNIdjM3UDJWOG9EdUprX080TE9TclVXS2MxUEdqVFpzMlluajctUWNCSHNpSlYtSm5fMTRoUVZvZFg2Vmx5ekhzakxvVzV1dHBiaDl2UUJwazVBb0JacEZHUHR5T0hxUElSQ3dwYzR6dFdiNEk5bTFPcnlCUQ?oc=5",
+        "time_ago": "Yesterday",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "Qantas to bring 850 jobs to India via outsourcing deal with Accenture; Aussie unions raise concerns: Report",
+        "source": "Livemint",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOLV9EaW5MOEFmNEFqV0toLXdENUEtalo1X1ZNeHBsRGdIbC14UzVaNjdZNWE1RzJyRkJyR1FHZVZKVEt3QkFrTmx1LURmbl9ONEdaZmJfU2M4OFA4alJONUVFSTg1bUFBa0pOb05KVjFsaEdGdXZpNWJfZTdHM1JTdUtpRDR2anVXOEZ1M1RlaV9HZmdPVkRTV2gybU12b2JqVWJBajdMdGpqQkc1RVRjbXl6TDd0ZzdlZ243S3Vjbm5QcXFQZnZ0MUt4enpueFFMVm1IUURZc1NyVVRyalV6eldWbzlRT2xMSC1BWE5sdlBJSGxPU1JlLdIB_gFBVV95cUxQMDVJMGlFYVA2X1c0d2JXbXcyaWpLbEF0NXh4MGU2VXdXb0RCY3NDeTgzcXZLTTVablIxOGptTlJnb19KZFYtZS13cVJTUmp0WnM3UEhIVFhFRkUxYzVmWUhVUmdNMUY1WTlIamxTOFlxM2drMENaaUFBSEJYb0ZXUnpxeGVNU2wzNHIyQW1WTU05YUt2U2NJUUJvQk9WWUhpMGJyR2doeG5hRFJIU1lPcmZGSjlQMlRYV3lIUWg4TWRaWjdrR2VRMVRjRk9fM3l3S1RVVklOWGh6b1RIVlNQdGk1b3pWY2VfQ0txOGYxYlNPcWpxMUhJQ3czZ0piUQ?oc=5",
         "time_ago": "Yesterday",
         "category": "economy",
         "image": "assets/news-1.jpg"
@@ -976,6 +984,22 @@
         "image": "assets/news-1.jpg"
       },
       {
+        "title": "UK employers report weaker hiring but stronger pay growth in October",
+        "source": "ETHRWorld.com",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNkUwZkU3b3pjZzlFa1pjZzN3cHN0TkNmS3JfQjNNaWZXUHMtVk0tTzNTVS1TR1RuQThtRlo2QWxQUWY1bzltT0hhMzBUV2FjcUlxNmlsY213dmZJc3NvMG5ubTF6T1VYMk45RTVvTHVNT0hqazR6WEY2dkFPamRsZ3ZIbXJKUXhMa3ZJWmh1OThfUWE4UGEtMnVCeGR4cTNQV2dNYWREZjN4VUgtbUJ5SVVwY2VVRW5VV1NYRDJ0NjcteXh2UkJjaV9GZk3SAdIBQVVfeXFMUFNnNHh4cTZwdXNEeFM5OGpKSU1TcVhGb2ptcWZ0dndwZ1c3MnlxZU1UOXd2aW5pZTJ4WjdFUEg5elAxTDVLMk5BU1QxRHR6NnFXNzhwTHA5RlJpTmNrek9DcjN5WU1kaGtzNUNIOVhtZGpHQ3g0LWxVM0oyQU9wRnVBWk1oYmdDb2JYUWlrT2lOSUdTMzZRWGhtSnd1VWoxcWN3ZDF2NS01Vm4ybDNDMmlyX250LU5QMWZKUmtUQjFjZjVMeGRONzdJTG1LckhWZDln?oc=5",
+        "time_ago": "2 days ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "Britain’s job market cools as salary growth accelerates",
+        "source": "Investing.com",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVE1cWRZdlZRb0ZxT3U0cFhVNlo1ckV0NS1fWWcxZmFaSGhESnc3bWEtMXVVWG9EaUpTYW9DclctdmlCaXlqTUNqR3B4cGxzb1pPR3libEhJZHJ0VDVRaXdIRkx5bjBNTGtVNThEQTVlWW54dWJEdTRULU1RVTRPQVY1M1RWSXFwSmJzXzUzSWdJLTNsLVktMlhxWWZDSDhsZHNjMDZxTW1GSmp2ZkswZ0xkZjZKa1Z1ZWc?oc=5",
+        "time_ago": "2 days ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
         "title": "2 job exits, failed startup and multiple promotions: Techie's salary journey from Rs 37k to Rs 2.2 crore",
         "source": "Moneycontrol.com",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQlFoUGdzOFJIcVp1X0dKMS1YUElTalBweVo0WFZLX2dvN0JEaEFOWHhuVlk1ZWhMN0NKbS1sNWhRdkhGLW83YnlpRzhkMVZmSUk2Qksxam1sM1VkTTRNSlhBNHpyMnJGNTNpLXdEelc0a2VaWDdrMFZVU3pUVHUwQ1dIZlR2dF94SHFVLVBBdlNmRzVHdnJEX0dudk9wazFIZmR4anJBWEIzMUVZakdWSVVhZHZfVGVZdzFWMjVsdkdZUWpYb0tXZDdZUGpUS3V5b3Q3WG1qVVhDLXJZVDdvWmRuX3F0eXNzOEU2M3ZRbzBhT1HSAfMBQVVfeXFMTUJRaFBnczhSSHFadV9HSjEtWFBJU2pQcHlaNFhWS19nbzdCRGhBTlh4blZZNWVoTDdDSm0tbDVoUXZIRi1vN2J5aUc4ZDFWZklJNkJLMWptbDNVZE00TUpYQTR6cjJyRjUzaS13RHpXNGtlWlg3azBWVVN6VFR1MENXSGZUdnRfeEhxVS1QQXZTZkc1R3ZyRF9HbnZPcGsxSGZkeGpyQVhCMzFFWWpHVklVYWR2X1RlWXcxVjI1bHZHWVFqWG9LV2Q3WVBqVEt1eW90N1htalVYQy1yWVQ3b1pkbl9xdHlzczhFNjN2UW8wYU9R?oc=5",
@@ -988,6 +1012,14 @@
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tVkFlME1NTTdFOFpxeGduMWVveldYcVpIdEI5V09sMW9GclpFaGNGQzZlT05qRlkyOEtMMk1RUUJTTWZrdGl5Z0I4ODFYb0lLN0lHRW4xWVR1YmdkRVM2aVQxc2VwSnE5VFJYemtkUXg?oc=5",
         "time_ago": "12 hours ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "Civil servant who secretly held five jobs found guilty of fraud",
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UUDdTRzdiUHRCVHFGbThqdUFMWEtQWUVvdHhuU1dMQTdyY0F5clI0SDI2bXhEVFkyblJWemRWTW4zb3NoQlJyWHZFSXBkY2dlQmdtYVJpc2h5TUE?oc=5",
+        "time_ago": "Yesterday",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -1008,50 +1040,18 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Top 10 Upcoming Govt Job Vacancy In November 2026, Check Details",
-        "source": "PW",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU2NiMTNycWwtdFBlbEpsb1pmWVlPeFZ2M1lMWmtlZXptN0Jab293VWVFMnJzRmRMaFJhZy1Leld1QTg2SDFnc1VKZWcwR2Nrbm9TY0JuVDdocE1mRmdZdFc4MmFyVzZBVi0tQzJyd0ZldDU4elloam41QWhzX2p3cXhxS0hkYzB1elY4?oc=5",
-        "time_ago": "2 days ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
-        "title": "Thailand Work Visa 2026 for Indians: Non-Immigrant B, SMART Visa and BOI Work Permit — Eligibility and Guide",
-        "source": "Y-Axis Overseas Careers",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42dnUzOGMwcDE0aTZYZV83RlpsMlkzR1FPOE5pbFd1d3Fic0kycXd4U09wQzJ1RHB4ZEpXazZzN1hjUFdKTGgwSFlkcWRYSFE0S1RBXw?oc=5",
-        "time_ago": "2 days ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
-        "title": "UK employers report weaker hiring but stronger pay growth in October",
-        "source": "ETHRWorld.com",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNkUwZkU3b3pjZzlFa1pjZzN3cHN0TkNmS3JfQjNNaWZXUHMtVk0tTzNTVS1TR1RuQThtRlo2QWxQUWY1bzltT0hhMzBUV2FjcUlxNmlsY213dmZJc3NvMG5ubTF6T1VYMk45RTVvTHVNT0hqazR6WEY2dkFPamRsZ3ZIbXJKUXhMa3ZJWmh1OThfUWE4UGEtMnVCeGR4cTNQV2dNYWREZjN4VUgtbUJ5SVVwY2VVRW5VV1NYRDJ0NjcteXh2UkJjaV9GZk3SAdIBQVVfeXFMUFNnNHh4cTZwdXNEeFM5OGpKSU1TcVhGb2ptcWZ0dndwZ1c3MnlxZU1UOXd2aW5pZTJ4WjdFUEg5elAxTDVLMk5BU1QxRHR6NnFXNzhwTHA5RlJpTmNrek9DcjN5WU1kaGtzNUNIOVhtZGpHQ3g0LWxVM0oyQU9wRnVBWk1oYmdDb2JYUWlrT2lOSUdTMzZRWGhtSnd1VWoxcWN3ZDF2NS01Vm4ybDNDMmlyX250LU5QMWZKUmtUQjFjZjVMeGRONzdJTG1LckhWZDln?oc=5",
-        "time_ago": "2 days ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
-        "title": "Britain’s job market cools as salary growth accelerates",
-        "source": "Investing.com",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVE1cWRZdlZRb0ZxT3U0cFhVNlo1ckV0NS1fWWcxZmFaSGhESnc3bWEtMXVVWG9EaUpTYW9DclctdmlCaXlqTUNqR3B4cGxzb1pPR3libEhJZHJ0VDVRaXdIRkx5bjBNTGtVNThEQTVlWW54dWJEdTRULU1RVTRPQVY1M1RWSXFwSmJzXzUzSWdJLTNsLVktMlhxWWZDSDhsZHNjMDZxTW1GSmp2ZkswZ0xkZjZKa1Z1ZWc?oc=5",
-        "time_ago": "2 days ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
-        "title": "Civil servant who secretly held five jobs found guilty of fraud",
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UUDdTRzdiUHRCVHFGbThqdUFMWEtQWUVvdHhuU1dMQTdyY0F5clI0SDI2bXhEVFkyblJWemRWTW4zb3NoQlJyWHZFSXBkY2dlQmdtYVJpc2h5TUE?oc=5",
-        "time_ago": "Yesterday",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
         "title": "What severance is Qualcomm offering laid-off workers? Reportedly three months' pay, not confirmed",
         "source": "Nacionale",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEdpQmlMaG16dk1UQjJUUDZUbmlSdDdsVlJFV2QwQWV2ZUFsQkNfeFZLSTFZeGxwQlkyaXBiMkM4WkVTUTBGR3p3SHVKT3lWdGhyUDY2VHJMdDAwMExacmJWUTItbFNHY0FRMmRCZFlVZTZRMTlCVVJtZ0p0MTNGdnVRbVlYSnFzQ0JtYWM5aEJZcjlPeFhjUnJSLV92YmdZRTBjNQ?oc=5",
-        "time_ago": "13 hours ago",
+        "time_ago": "14 hours ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "Pay Transparency Meets a Labor Market That Is Hiring Less",
+        "source": "https://economy.ac/",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tckZzbDB6MkJscDMxYnh3WE1LM1ZXU0sxNW9kcExad2pPY2xVV2tnaVA5ZjRQT1hybHFyMlFYUmZBUGtfT09YSDUxckZFLXU4RVJfRUJVai1KQQ?oc=5",
+        "time_ago": "21 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -1072,18 +1072,10 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Pay Transparency Meets a Labor Market That Is Hiring Less",
-        "source": "https://economy.ac/",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tckZzbDB6MkJscDMxYnh3WE1LM1ZXU0sxNW9kcExad2pPY2xVV2tnaVA5ZjRQT1hybHFyMlFYUmZBUGtfT09YSDUxckZFLXU4RVJfRUJVai1KQQ?oc=5",
-        "time_ago": "21 hours ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
         "title": "GPSTR Recruitment 2026 Notification Out for 15000 Vacancies, Check Exam Date, Selection Process",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HTGk2TGl0dTAxOTR5Q1d6MEI3aDktOXpiQTk4U0lYQVdrSzhqUGJ6RU02YXA4bW1vMWJxc0dwM0d2VTVNZWFNekJMazFRcFhuZEw0alNGRlJXOWlWR1FXU3g2QWRMeTRvQ2VRTWVzSnF5YW9z?oc=5",
-        "time_ago": "8 hours ago",
+        "time_ago": "9 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -1096,12 +1088,28 @@
         "image": "assets/news-1.jpg"
       },
       {
+        "title": "Top 10 Upcoming Govt Job Vacancy In November 2026, Check Details",
+        "source": "PW",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU2NiMTNycWwtdFBlbEpsb1pmWVlPeFZ2M1lMWmtlZXptN0Jab293VWVFMnJzRmRMaFJhZy1Leld1QTg2SDFnc1VKZWcwR2Nrbm9TY0JuVDdocE1mRmdZdFc4MmFyVzZBVi0tQzJyd0ZldDU4elloam41QWhzX2p3cXhxS0hkYzB1elY4?oc=5",
+        "time_ago": "2 days ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
         "title": "NABARD Grade A 2026 Notification Soon for 80+ Vacancies, Exam Date, Eligibility and Application Form",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HU0NzS0RJX2tlNzRld3puZ0hMZ2xEdnFUQUFOSVUwTkNISVJVV3RsQ0Z0cTNiQ1BvNmRGNnF5YjYwM2Y2bjRPY05DaW9mcWdFaWZDS3djY0lGOXlYSWY0aGtlYUZiM3NR?oc=5",
         "time_ago": "2 days ago",
         "category": "economy",
         "image": "assets/logo-ibps.png"
+      },
+      {
+        "title": "Thailand Work Visa 2026 for Indians: Non-Immigrant B, SMART Visa and BOI Work Permit — Eligibility and Guide",
+        "source": "Y-Axis Overseas Careers",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42dnUzOGMwcDE0aTZYZV83RlpsMlkzR1FPOE5pbFd1d3Fic0kycXd4U09wQzJ1RHB4ZEpXazZzN1hjUFdKTGgwSFlkcWRYSFE0S1RBXw?oc=5",
+        "time_ago": "2 days ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
       },
       {
         "title": "Is CFA Worth It in 2027: Career Scope, Salary, AI and Complete Guide",
@@ -1128,18 +1136,18 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Top Tier 2 MBA Colleges in India: Check Fees, Expected CAT Cutoffs, Average Salary and ROI",
-        "source": "Jagran Josh",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSnJYaDBlUFRVUzlwZjhyVUNfVndJN2RnTmZLUXFjUnFRVVFHLUEwNzdUcThneHBEMTBoUGVacXg3TmN1Y2xKR0dJb3hMMlFMRUthdThaWWVGZnJrTlhmVjNpX1ZCRVRXZkQtY3dMWU1taDNGXzRMQ3drWmNiWEVSRWRNek9VLU5XT3RXUmxzZEsxWWQ4VGhFQ29oMlhLZUZXU1RkbWthVi1mX1QxMEtSdFFIQnZkZTVwUlVLdEF5eTBxUm9Yd0JHV3JWTFhsV0xyQlNuaHlOTy3SAdgBQVVfeXFMUEpyWGgwZVBUVVM5cGY4clVDX1Z3STdkZ05mS1FxY1JxUVVRRy1BMDc3VHE4Z3hwRDEwaFBlWnF4N05jdWNsSkdHSW94TDJRTEVLYXU4WlllRmZya05YZlYzaV9WQkVUV2ZELWN3TFlNbWgzRl80TEN3a1pjYlhFUkVkTXpPVS1OV090V1Jsc2RLMVlkOFRoRUNvaDJYS2VGV1NUZG1rYVYtZl9UMTBLUnRRSEJ2ZGU1cFJVS3RBeXkwcVJvWHdCR1dyVkxYbFdMckJTbmh5Tk8t?oc=5",
-        "time_ago": "Yesterday",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
         "title": "CWC Recruitment 2026 (327 Assistant Manager and Junior Executive Posts), Last Date To Apply 15 Nov",
         "source": "Career Power",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fdDVxNURObW9aMU9GNW9HejZLTEd3Y25sXzhnMWFDbjAybnpNaUdVd0xHYUxpU1R5ajlnMjZCa2JYNVF0ZXFvSWVGVGxmaml0QWxySXoxaWlGTXFLM2tWem5R?oc=5",
         "time_ago": "5 hours ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "Top Tier 2 MBA Colleges in India: Check Fees, Expected CAT Cutoffs, Average Salary and ROI",
+        "source": "Jagran Josh",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSnJYaDBlUFRVUzlwZjhyVUNfVndJN2RnTmZLUXFjUnFRVVFHLUEwNzdUcThneHBEMTBoUGVacXg3TmN1Y2xKR0dJb3hMMlFMRUthdThaWWVGZnJrTlhmVjNpX1ZCRVRXZkQtY3dMWU1taDNGXzRMQ3drWmNiWEVSRWRNek9VLU5XT3RXUmxzZEsxWWQ4VGhFQ29oMlhLZUZXU1RkbWthVi1mX1QxMEtSdFFIQnZkZTVwUlVLdEF5eTBxUm9Yd0JHV3JWTFhsV0xyQlNuaHlOTy3SAdgBQVVfeXFMUEpyWGgwZVBUVVM5cGY4clVDX1Z3STdkZ05mS1FxY1JxUVVRRy1BMDc3VHE4Z3hwRDEwaFBlWnF4N05jdWNsSkdHSW94TDJRTEVLYXU4WlllRmZya05YZlYzaV9WQkVUV2ZELWN3TFlNbWgzRl80TEN3a1pjYlhFUkVkTXpPVS1OV090V1Jsc2RLMVlkOFRoRUNvaDJYS2VGV1NUZG1rYVYtZl9UMTBLUnRRSEJ2ZGU1cFJVS3RBeXkwcVJvWHdCR1dyVkxYbFdMckJTbmh5Tk8t?oc=5",
+        "time_ago": "Yesterday",
         "category": "economy",
         "image": "assets/news-1.jpg"
       }
@@ -1253,7 +1261,7 @@
         "title": "AIIMS Jammu Recruitment 2026 – Apply Online for 4 Blood Transfusion Officer, Medical Officer Ayush and More Posts",
         "source": "FreeJobAlert.Com",
         "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWEtZOXRjMnlHWTNZclVrTU0wX3pPWmYwWlJhU3RfbEhYRDN3VGhybmpvSm9LN1dGRDQ5anMwYTBBSHktaHpmblJKRFA2TlNEMEYzT0I4dlA5ZjJiejk2cmZHVTEza1RXVGthb1Q0M3FOZXJXWEcwTS0tVHJva052UE1ES3UwRGRJSUhiT2s2dmt6MHEwdk15Mm1HWEhtc0ttbUtUQWxjdUxRTnlFMHdBZGE3bFhfdVZuTGRlOFRSQ3RkSUZMLVRYdGh4emVXakl3bERHRFhKYk1UYnRXa2VEejVDbVJ4SjBkN29jbA?oc=5",
-        "time_ago": "14 hours ago",
+        "time_ago": "15 hours ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -1269,7 +1277,7 @@
         "title": "BBAU Faculty Recruitment 2026 – Apply Online",
         "source": "FreeJobAlert.Com",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWliNVU4Uk5FYXhteFhvSjBmSFdXUk1OeTJUd3NjODkzNUk3bGs1ZzY3NlI3SmJkQ2haeDUzVWZiUFVhX0piM3c4d3NaRlNka25RWmI2Z19HYWRMbGYxYVBfdGw1OGs3Nks0YXlLQzhOQVBuVmwxbXZvMDJIQXctV1U5YUNDcUIxTGhJQmZhUW9EQQ?oc=5",
-        "time_ago": "14 hours ago",
+        "time_ago": "15 hours ago",
         "category": "government",
         "image": "assets/logo-teaching.svg"
       },
@@ -1312,6 +1320,14 @@
         "time_ago": "Yesterday",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "RRB Releases Answer Key for Junior Engineer Exam",
+        "source": "Udaipur Kiran",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MaURNNENNdmYwcklBaFhsTFVHcTRrMkNPRTFXcDlObVp0UlhTdnRUMGhLVmtIcWpGZ0JXaVB6bkQ5NndudXREMFpRYXdHcEcxVHFlZTgyeFEtVWc0NnhXZ01jYzJGWWllRFNsbVBqeHB5U3JIdDJaWi1FMldpekE?oc=5",
+        "time_ago": "12 hours ago",
+        "category": "government",
+        "image": "assets/logo-railway.png"
       },
       {
         "title": "Odisha Removes Attempt Limit for OCS Exam; Free Wi-Fi and 1 GB Daily Data for Students in 601 Colleges",
@@ -1373,7 +1389,7 @@
         "title": "CM to launch mega public services camp in Rishikesh today",
         "source": "Garhwal Post",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORmJHeVNEeEpDTWFHTDNhR050b3JFSXo1Sk1fZ0ptbkxLc0g2dnAzRk9QY3ZUS2JDRnhULUJnNS1TNU1FNEVpV1RFSzhQZDNSZkxUMU9pWk5faTJIY3NNTzFRWGpmWTVucUU3Q0RfT2VQc1JuQU1XOWtfUXhRZWdtcUpnck5FOTRO?oc=5",
-        "time_ago": "10 hours ago",
+        "time_ago": "11 hours ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -1493,7 +1509,7 @@
         "title": "You Will Know When The Time Comes: Sunetra Pawar Keeps NCP Merger Suspense Alive",
         "source": "Free Press Journal",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVGFjR1gzS3NiWUxyeUlBbC1LOTBBQXh5Y1BkV0NZQ1RSMUh2YVNKR0hTVktSeDJFUld2WmIxOU8xc1d2Wk9lM1Q1VFVRRGxTQTdSMWxCaGltWDRCaVA3aDZ1VXdhbkJBTi05S3Zpc0htWXJjMHoxWjFrVm9uZHdrN011YUw5cjdjYzREdzMtMjEwTEVkUVBxZkxSclFRTXE2eHJzVllEb0hBb1pXYkVQdGpLdDA5UzDSAbwBQVVfeXFMTjUwTFdDQTR0OTVLUVNVcFVkMEl5TU94aXJsaWVYUGpXa3pjUjdCRVBrS2NVMGZpNG51NDk2VHpuazRQdVgwRzl3ZVBsLWh0aGQ4ak5FTGlWbEJkTFp1cnRkd2NrRy1XWlRjTHR4SkFQRElmcEJreF9qdUpEUGJQZWFYM3JwNTBCOVRoeHJvMW1uUkZIM1Y3aU5DVlhacHIxZGhRTE1SUVAxcFE1ZVhZRlgxMmRKbXliaFYxbnI?oc=5",
-        "time_ago": "16 hours ago",
+        "time_ago": "17 hours ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -1517,7 +1533,7 @@
         "title": "71% want jobs and youth employment prioritised in 2027 Budget – KPMG/UNDP survey",
         "source": "MyJoyOnline",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX1kxZ2FWdElJTFk3SDJGMTBqYlZNU19SUjNLTDM3MFVlWkJucGVHMk53blV4MXQ0elRFYkxVY3NvSnBLMDctNWl6eEZ0SHlTOXg4NEJ3NVY3MkNSVG1qQndseHZLc1R6a2ZQUTJ3UkxEZkZlN29fWlFTZS1CR0paVThSekRWN1F5ZU9nd1ctaEVXcjRYZEx1R0cxaUNuRWFabjktb2M0ZlJaZw?oc=5",
-        "time_ago": "9 hours ago",
+        "time_ago": "10 hours ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -1581,10 +1597,26 @@
       "image": "assets/logo-railway.png"
     },
     {
+      "title": "Big Relief for OPSC Aspirants: Odisha Scraps Attempt Ceiling for Civil Services Exam",
+      "source": "Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV3kwbENKbEFtUkNnSVVRSTA4bmZkbEJVMFlsXzRiTk9KWWJaSjZURnUyRDRRWGFuUUpUckp3YTk5OF8zQWdHVEFWTzRZTnhRUGNpSk4xVFgyMG05MzVNYlgxMGY0Tld5bDBUbjFCZ2F1NkltYnBuWi1sT3dOa1dkcUcybEZqYlF2eVJSSndYUTBQUFVfZFlDUlFPYjl0VU85cVdIYkhLMXlmVkc5V2IwdDFXMVhjTGRGYkdqdnNnSGNpclBiSXZGQnJBQUI?oc=5",
+      "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/logo-upsc.png"
+    },
+    {
       "title": "MP SI Answer Key 2026 OUT: एमपी पुलिस सूबेदार, SI उत्तर कुंजी जारी, esb.mp.gov.in से डाउनलोड करें रिस्पॉन्स शीट PDF",
       "source": "Jagran Josh",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaS16akRqOEYzSng5ampzRVFyUVJfRWJteTRZRkc0dkk4SEtlbkpMRzREcUxsMl8yM0s4dEN1NDNBMGJHbV9Na3ROdTB3R250UGltSy15VUhaVXJkREVhcWZuc3FpQ3I2MXRlMEJ1cE1lQm84dExpNWwycDhLMHJrN2p5NEo0OUE3LWlyZFItUlNlbTFtbEcxUXF3M1pkLWFyOG5qTWxmLUFEVlBYMmFOamw5Y2t2TWRIMDBqdWkwejJ1R2tLOHNTNEpaWUs3aWVGSnFvVXlSUkjSAd8BQVVfeXFMT0VYVko5RkF3SmlfTGFxbFVNVW5fSFNaSEkyUDlROC1pN1J6dHVfZUZuQ29BSVJ5OEZxZmRZRm5sRGpNcVRIbkhGeDRzRkpXbW1nLXh4RkIzTE5QMDlVbnFGTzJkemE0LU9sRTFHblUzbE5YdWVkbEZDOVRrZWhmZ2ZMU3BRcThwclZKbHpWZUt4aTE5OHU2Mjd6bV8weWFfam5Cd0U4TTdHNEFwNkxSMjU1OXpDSzBxZHBFOFRLQV9vZGtkTUpfYW9QZWtpX1ByS2thaWZzQ0I3RDVHaTJLMA?oc=5",
       "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oUy1xMDJyck80QXdPWl9RaDVYSWRsVV9BbjRXd254bUk5NFlOTHdjN2dCcDgwMmpoNFFZWUg2bjcxVTg3aWFaaFpKd21ld3NEX3lLbnNIUlZwSUV5NERtRmFpYkxpVEZyTjhfVmtybGJ6OG9TYzNQbVlrb2Q?oc=5",
+      "time_ago": "5 hours ago",
       "category": "top_news",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -1595,14 +1627,6 @@
       "time_ago": "Yesterday",
       "category": "top_news",
       "image": "assets/logo-ibps.png"
-    },
-    {
-      "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online at @mpsconline.gov.in",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oUy1xMDJyck80QXdPWl9RaDVYSWRsVV9BbjRXd254bUk5NFlOTHdjN2dCcDgwMmpoNFFZWUg2bjcxVTg3aWFaaFpKd21ld3NEX3lLbnNIUlZwSUV5NERtRmFpYkxpVEZyTjhfVmtybGJ6OG9TYzNQbVlrb2Q?oc=5",
-      "time_ago": "5 hours ago",
-      "category": "top_news",
-      "image": "assets/parliament-hero-opt.jpg"
     },
     {
       "title": "UPSSSC Inter Level Recruitment 2026 Notification Out For 1784 Posts, Apply Online Starts",
@@ -1621,14 +1645,6 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
-      "title": "ICAR Technical Assistant Recruitment 2026 Notification OUT for 1393 Posts; Check Eligibility & Other Details Here",
-      "source": "Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOWi1tWFpzQkFlT1h4ZHE2QjBwY050RjNDN3hKMTFaQUtNcTUtN3phV00yb2xfY1oxcnZ3QTF1SDFSRk4xdTBHYnVOQmQ0VU16aXp0U1FWdzVHVkJFdnNjelJqd2ZaQTl2aGRCUzFub2g2LVZReFRqTGF2WmtYWDc5WWxzdEhJRDRhWVdzOXhtR3FpQ2RYcnVSSUxkZFI3d092aG03RE1KUDZ1aHlqUXRaNVNDRWhGWDRscTBnYS1KSEJobmJOR2thMzUtRnhsNHEzY0dPTG55UjlSYTNnaDF4WHdfNG1oT3NIeXcyazVTVHZSOTlObHY3U1JNZ1FBaG1CaU1J0gGDAkFVX3lxTE5aLW1YWnNCQWVPWHhkcTZCMHBjTnRGM0M3eEoxMVpBS01xNS03emFXTTJvbF9jWjFydndBMXVIMVJGTjF1MEdidU5CZDRVTXppenRTUVZ3NUdWQkV2c2N6Ump3ZlpBOXZoZEJTMW5vaDYtVlF4VGpMYXZaa1hYNzlZbHN0SElENGFZV3M5eG1HcWlDZFhydVJJTGRkUjd3T3ZobTdETUpQNnVoeWpRdFo1U0NFaEZYNGxxMGdhLUpIQmhuYk5Ha2EzNS1GeGw0cTNjR09MbnlSOVJhM2doMXhYd180bWhPc0h5dzJrNVNUdlI5OU5sdjdTUk1nUUFobUJpTUk?oc=5",
-      "time_ago": "11 hours ago",
-      "category": "top_news",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
       "title": "RRB Station Master Apply Online 2026 Started Now, Link Active for 1265 Posts",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdHhibWVtVllydDdrR3JMSFBnMUVzdGFNaGR2OF9fSFpCT0JEMWJCME56RDZIQmZ1M1A3ak1waTNLVW8xWEpzLWl3WW83LUV0VEl4bWZuRm9fOVZnUEFNQjNaMmVsUXRwb01EMXpkNDcwc3EzcE9DM2RPWExKcXlKNA?oc=5",
@@ -1637,12 +1653,12 @@
       "image": "assets/logo-railway.png"
     },
     {
-      "title": "UPSSSC Inter Level Recruitment 2026: Apply Online Begins for 1784 Posts, Check Eligibility and Direct Link",
+      "title": "ICAR Technical Assistant Recruitment 2026 Notification OUT for 1393 Posts; Check Eligibility & Other Details Here",
       "source": "Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTkJsRWQ0REh0Z25nLUQyekpYd1RZS1ZCZENwRjVpcnlNN0JpWVNRTHFwMmNycFBOUERwb0c3Rlg0dkJOWmxDRXFLd2NYUGRuNDJKN3FFQ1VoNk1tOGpkd3VlSWo5dDhhMG1kR0xmQ3l0TUNXV0xTYXlMMXZoa1RweU9VQWlkLVlra2xLX2tmWTJWWUxKSjBFX1hVNGV5YWtQUUljSkMtQ0N6N2dXeHZxUkQweGQtOE92bFNaNFBFRHl4SmVpTk5hbkQzbzhmV0RoR2dreTBBUVE1ZVQ1akpYOVJaa0xseklOanpnOVBvT1VjUzDSAfMBQVVfeXFMTU5CbEVkNERIdGduZy1EMnpKWHdUWUtWQmRDcEY1aXJ5TTdCaVlTUUxxcDJjcnBQTlBEcG9HN0ZYNHZCTlpsQ0VxS3djWFBkbjQySjdxRUNVaDZNbThqZHd1ZUlqOXQ4YTBtZEdMZkN5dE1DV1dMU2F5TDF2aGtUcHlPVUFpZC1Za2tsS19rZlkyVllMSkowRV9YVTRleWFrUFFJY0pDLUNDejdnV3h2cVJEMHhkLThPdmxTWjRQRUR5eEplaU5OYW5EM284ZldEaEdna3kwQVFRNWVUNWpKWDlSWmtMbHpJTmp6ZzlQb09VY1Mw?oc=5",
-      "time_ago": "Yesterday",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOWi1tWFpzQkFlT1h4ZHE2QjBwY050RjNDN3hKMTFaQUtNcTUtN3phV00yb2xfY1oxcnZ3QTF1SDFSRk4xdTBHYnVOQmQ0VU16aXp0U1FWdzVHVkJFdnNjelJqd2ZaQTl2aGRCUzFub2g2LVZReFRqTGF2WmtYWDc5WWxzdEhJRDRhWVdzOXhtR3FpQ2RYcnVSSUxkZFI3d092aG03RE1KUDZ1aHlqUXRaNVNDRWhGWDRscTBnYS1KSEJobmJOR2thMzUtRnhsNHEzY0dPTG55UjlSYTNnaDF4WHdfNG1oT3NIeXcyazVTVHZSOTlObHY3U1JNZ1FBaG1CaU1J0gGDAkFVX3lxTE5aLW1YWnNCQWVPWHhkcTZCMHBjTnRGM0M3eEoxMVpBS01xNS03emFXTTJvbF9jWjFydndBMXVIMVJGTjF1MEdidU5CZDRVTXppenRTUVZ3NUdWQkV2c2N6Ump3ZlpBOXZoZEJTMW5vaDYtVlF4VGpMYXZaa1hYNzlZbHN0SElENGFZV3M5eG1HcWlDZFhydVJJTGRkUjd3T3ZobTdETUpQNnVoeWpRdFo1U0NFaEZYNGxxMGdhLUpIQmhuYk5Ha2EzNS1GeGw0cTNjR09MbnlSOVJhM2doMXhYd180bWhPc0h5dzJrNVNUdlI5OU5sdjdTUk1nUUFobUJpTUk?oc=5",
+      "time_ago": "11 hours ago",
       "category": "top_news",
-      "image": "assets/logo-ssc.png"
+      "image": "assets/parliament-hero-opt.jpg"
     },
     {
       "title": "CAPF SI LDCE Recruitment 2026 Notification Out for 1167 Posts, Check Eligibility Criteria and Apply Online",
@@ -1693,6 +1709,14 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
+      "title": "UPSSSC Inter Level Recruitment 2026: Apply Online Begins for 1784 Posts, Check Eligibility and Direct Link",
+      "source": "Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTkJsRWQ0REh0Z25nLUQyekpYd1RZS1ZCZENwRjVpcnlNN0JpWVNRTHFwMmNycFBOUERwb0c3Rlg0dkJOWmxDRXFLd2NYUGRuNDJKN3FFQ1VoNk1tOGpkd3VlSWo5dDhhMG1kR0xmQ3l0TUNXV0xTYXlMMXZoa1RweU9VQWlkLVlra2xLX2tmWTJWWUxKSjBFX1hVNGV5YWtQUUljSkMtQ0N6N2dXeHZxUkQweGQtOE92bFNaNFBFRHl4SmVpTk5hbkQzbzhmV0RoR2dreTBBUVE1ZVQ1akpYOVJaa0xseklOanpnOVBvT1VjUzDSAfMBQVVfeXFMTU5CbEVkNERIdGduZy1EMnpKWHdUWUtWQmRDcEY1aXJ5TTdCaVlTUUxxcDJjcnBQTlBEcG9HN0ZYNHZCTlpsQ0VxS3djWFBkbjQySjdxRUNVaDZNbThqZHd1ZUlqOXQ4YTBtZEdMZkN5dE1DV1dMU2F5TDF2aGtUcHlPVUFpZC1Za2tsS19rZlkyVllMSkowRV9YVTRleWFrUFFJY0pDLUNDejdnV3h2cVJEMHhkLThPdmxTWjRQRUR5eEplaU5OYW5EM284ZldEaEdna3kwQVFRNWVUNWpKWDlSWmtMbHpJTmp6ZzlQb09VY1Mw?oc=5",
+      "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/logo-ssc.png"
+    },
+    {
       "title": "Chamarajanagar Anganwadi Recruitment 2026: Apply Online for 390 Worker & Helper Posts- Get Direct Link",
       "source": "Jagran Josh",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUUVrNk5ReFRFVGNRR2ZIdFFxUGFVTW5GTG1heWhvMWhwUU9mVTVaR2FwSzdGZkhadWlRWXVlVklTRmpkOVg5U1E3M1pJN0xmUU9QOFhOMUJtdmxNNDhTZ3pfOW1CX2hWZlpkSVhGQ3ozYjA3SHhMeU82SDlSa05SajZjZ3RnZlZ3OEFOVmY3dWZaekoxRkxWdUdyWU9tbnZwaWpDV3pSLUIzS09TN2lQOXBzTlJfMnhkVlgxcTFCdkhhNnVGYlIyYWVLWDNPbWdIQ0dVd1VPLVNoUXRfR3ptTjVLcWNMN2_SAecBQVVfeXFMUFFFazZOUXhURVRjUUdmSHRRcVBhVU1uRkxtYXlobzFocFFPZlU1WkdhcEs3RmZIWnVpUVl1ZVZJU0ZqZDlYOVNRNzNaSTdMZlFPUDhYTjFCbXZsTTQ4U2d6XzltQl9oVmZaZElYRkN6M2IwN0h4THlPNkg5UmtOUmo2Y2d0Z2ZWdzhBTlZmN3VmWnpKMUZMVnVHcllPbW52cGlqQ1d6Ui1CM0tPUzdpUDlwc05SXzJ4ZFZYMXExQnZIYTZ1RmJSMmFlS1gzT21nSENHVXdVTy1TaFF0X0d6bU41S3FjTDdv?oc=5",
@@ -1741,6 +1765,14 @@
       "image": "assets/logo-upsc.png"
     },
     {
+      "title": "JK Bank Clerk Salary 2026, Check In-Hand Salary, Pay Scale, Allowances and Perks",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hMHpEUzBBM2N1TTZqdHRZRkY3Nk5ySnA5enlMZVdkaWJETU12U1pMWEllVGlxSXVQQndHSElDMFFnNXdrRHRoY1RBQWFITGlnMGZSZG43Yy1MSTlKZTZQVTFkVFAzbkE?oc=5",
+      "time_ago": "11 hours ago",
+      "category": "top_news",
+      "image": "assets/logo-ibps.png"
+    },
+    {
       "title": "JK Bank PO Salary 2026, Check Pay Scale, In-Hand Salary, Allowances and Perks",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pQ2VDR2xWN3JXdWFBRFdQYTY4dXZ1Mk5sSHJ1TUJObXREcFlFQUVyb1g1WnM3ekR1M0c2bmd1eDFPNU1ueC1ucV9SZHdWdUhYRTZOeDFwVThyZUN6ZnU3RkRyTQ?oc=5",
@@ -1773,14 +1805,6 @@
       "image": "assets/logo-ssc.png"
     },
     {
-      "title": "KMAT 2026 Admit card expected anytime soon at kmatindia.com",
-      "source": "Shiksha.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ1FVOGs0OVZ6YlJUWmNHeFV6cVVQZEY3ekQ3R3hPZFFISEMtY2prMlp2d2RtaXR0V2Jtcno2YlYyUU9GRVJIS19XV01pVDFyREhVZlMwWENUOVlXSHN5YUNRMERGTEZxZkQ3eVp5N1FjZ0k0VXdvRHA1UlBkTFBCWXJ6SHVsNDlSVVNfY2M2d2IyWms?oc=5",
-      "time_ago": "4 hours ago",
-      "category": "editorial",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
       "title": "NICL AO Prelims Admit Card For 2026 Released; Exam To Be Held On November 17",
       "source": "NDTV Profit",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdkxLam9sV1J0dFM4Sm9ieENsODRYd3B2X2t6T2hHN25nVUJhWG1UQXpvTlA0cmdKQkxrSlRsMHB0Z3I0M1JjRi1Jc3lqdW9pU0M0eE5vdjV3RVJQRHhQckctRXZjc0hsVFJwSEo1bko3X25HWDlGa09hbU1IVDFlYlpxaDFsMk0tYUF6MV9EMTRZaVJNT09fUHc4MXduYk1SWlZ4QXNDVGdNd19OMjZNU3IxaVlSYWJuakthOHNn0gHGAUFVX3lxTE9UNjJTSDltZmhOVXN3Yko1Tm91bFljTk1mQ083OUlkdGRnd2hDOG5JN3lmWW1TWmVCOXNwUm1XYXJ2S2ViY1AxM1AxWEVuMlMyZFlURksyaHNqU1J1RFlnT19DYjFiMWhKUGg3RUtNVWZ4LURUWDdETXM5Q0k2alNHMDVYcnB0R1BLVUd1QVMybFA3X09iSUhoQXJ3TkplLTVRSEJVUzNWbkhKNWhkcnFXWVVwMU5GOXViNFQyNFhpNUdhQ3g4Zw?oc=5",
@@ -1789,20 +1813,20 @@
       "image": "assets/logo-upsc.png"
     },
     {
+      "title": "KMAT Admit Card 2026 Released: Direct Link to Download Hall Ticket",
+      "source": "Shiksha.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTzhDUWhqS2RQUUFtTVNYdjczMUllYko3a2NNS0IzaDNjUFlfckxEOEpQSVdwMFJrNWZQOGpMcGV2dEhMdUd6QWROWDVJeGxtQ3dWdDFrcjhDMy1ZQTdSTTJTX2hiXzFzMW1seHdxNUgwUEpiLU5HbDNEYkJQY1ZzRUplZ2Eyc1lYNGQ4MFc4dmNidE1wQVg0YUphaGM2TVROdVc2VVJMNVBvZTNXZnZqNTdn?oc=5",
+      "time_ago": "19 hours ago",
+      "category": "editorial",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
       "title": "RRB Probationary Officer Admit Card 2026 Out: Know How To Access, Important Exam Instructions",
       "source": "NDTV",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2d3MmVNWlo4QkY4andIU2lBYlgzMUFOV2lKdHNJdTlJTF9FNUhtMlFKRnNjM0Y4b0F6WkxPb2J3WjZ6eUVLdTMtNE44VlFZdXc5aGFzeUZlbDB4alVaZGtuckZUZS1yX3J4a2d5YXJEY25HRjJPb283QWs4U3NXdkNfMEhIa25XbjRMRzFsQi1QSnBIbmtlY3BpRExnTDdTamk1OV9rY1BRWmhNLTdBTUdBR3dyVXpnS1NYY1BUOGlmQzRZQnJkS2d3ZkVWcWdzeWfSAdoBQVVfeXFMT2tjZUNOR1h5WVQzeU9Ha0dyNWxjS09BSWNzajFpb2JzTkRkZklMZnFUekJGdFRsOU4zanFnTlJxOXo3ejlXZmluV2R3b1JJc3Z0SGxBVXkzX0hVVDZmdmpvRWh2andPUTJLcUZKSGdLbzVkcmZGVE9JRUxZbGQ2Y1BQclJ6VzZIWHRQNEhBdWhzLWgtT3dtM25IVjc4OVFOdloycVRETFc4UV9ZRmFZSllXZTV0akhnSjIwTW9WV0ozQ2FoRmtyMXRLeEZMQjA1aTdzR3dEQTNfdUE?oc=5",
       "time_ago": "Yesterday",
       "category": "editorial",
       "image": "assets/logo-railway.png"
-    },
-    {
-      "title": "Bihar STET Exam Date 2026 Out, Check Revised Exam Date and Schedule",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTTnRiODBwSlpLbTEyNVdSd092dk1EZkpjR1M3Uzl3dkVSS1NtYkxxNXQ1bmdPNV84SUZFcWlsQkNyVmwxRXAwTFlrYjZ4NGdiVFBMeW4teFc4MEU3UzVoOS1tSXVxWWxqSWl6ZzZjSFJOQzRCSm9RaQ?oc=5",
-      "time_ago": "12 hours ago",
-      "category": "editorial",
-      "image": "assets/logo-teaching.svg"
     },
     {
       "title": "BSF Tradesman Written Exam Date 2026: CBT on December 2, admit card from November 17",
@@ -1837,6 +1861,14 @@
       "image": "assets/logo-upsc.png"
     },
     {
+      "title": "UP Assistant Professor City Intimation Slip 2026 OUT, Download Exam City Slip at upessc.up.gov.in",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONldCYjg1YnBkRHB2YUlHazBBYWF2S3VFdkttVlhfdFBTSXZrTzg1X1lnTHR1MDdmU3lQd0NCVE5QazAtR2REa0tIV3pGa3dudTVkTG1mMUlYZnVTUWVxdUNrREk1UFZHU2VzenYxWGxRSlZUNC1Ib2drQ2owbEdaMXNRa25NeEtFZTRFSldtV044eklpVFhB?oc=5",
+      "time_ago": "Yesterday",
+      "category": "editorial",
+      "image": "assets/logo-ssc.png"
+    },
+    {
       "title": "NICL AO Admit Card 2026 Out at nationalinsurance.nic.co.in, candidates can download administrative officer admit card using registration details",
       "source": "Education Times",
       "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPWjZXLVN0akI5ekliNWtnZGlTbTM0Y2dzZFpfWVhoNFBIRnBLazYwMl9EbnQ5UGJ4R0VBdzU0WC1lRk05Z242dkJUcVlKSkw4bTNvNTNqN2xSOEFOdU0xZU1xYzBZb0o4bUpJUWM4LWprNXZTanVXZF9zeWh4MXdxcEJWU0g4QW1JcGx5NWpqRnNtcDlJa3doTnpyZmFXVlVCRlNLVzdIUUlFY1BNUDBlYnBQbDU1aFh1WlhmOV9Hd1ZHZmNnMDNKWENqUThvdGszREVCQkFCMWxmUFRhSzh1MnBiTkxqZUU2S2Q1aXhpZmlIcFJJYVhYX2sxNE5nRTA5dXRjdFZ4d3ltTGVWdWZMc2hnOEcxMWt5ei1IUTJzc2VIVWJEanA1V1VBZ1dxUQ?oc=5",
@@ -1853,41 +1885,17 @@
       "image": "assets/logo-railway.png"
     },
     {
-      "title": "KMAT Admit Card 2026 Released: Direct Link to Download Hall Ticket",
-      "source": "Shiksha.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTzhDUWhqS2RQUUFtTVNYdjczMUllYko3a2NNS0IzaDNjUFlfckxEOEpQSVdwMFJrNWZQOGpMcGV2dEhMdUd6QWROWDVJeGxtQ3dWdDFrcjhDMy1ZQTdSTTJTX2hiXzFzMW1seHdxNUgwUEpiLU5HbDNEYkJQY1ZzRUplZ2Eyc1lYNGQ4MFc4dmNidE1wQVg0YUphaGM2TVROdVc2VVJMNVBvZTNXZnZqNTdn?oc=5",
-      "time_ago": "18 hours ago",
-      "category": "editorial",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
-      "title": "UP Assistant Professor City Intimation Slip 2026 OUT, Download Exam City Slip at upessc.up.gov.in",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONldCYjg1YnBkRHB2YUlHazBBYWF2S3VFdkttVlhfdFBTSXZrTzg1X1lnTHR1MDdmU3lQd0NCVE5QazAtR2REa0tIV3pGa3dudTVkTG1mMUlYZnVTUWVxdUNrREk1UFZHU2VzenYxWGxRSlZUNC1Ib2drQ2owbEdaMXNRa25NeEtFZTRFSldtV044eklpVFhB?oc=5",
-      "time_ago": "Yesterday",
-      "category": "editorial",
-      "image": "assets/logo-ssc.png"
-    },
-    {
-      "title": "IBPS RRB Prelims PO Admit Card 2026 released at ibps.in, direct link to download here | Competitive Exams",
-      "source": "Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSWNvallEZy1jQllPaXdqQjFpR09idmZ5QmxHX3NpYTA4YTlJX1N0ZGxnQl9xZ19tR3RIR1JyVlpORzFaOHI3LVdvd2J0R2dzSElwMnp6YlZHVVVRbzJUSTFKS0pxV1RZY19NcW5VaHc4emNobHJKRGJOd1d0V0FuMXFzQkhPTklQQ3lORzloR0s4ZGd0aWdzTE5LV2dTOHA4WTNtSlp2a0Zma1lTWEpnQ0p5M3lQV2NmWVFoVlVTaEcyLXFoSkNiaXdSZlZ6LVlEeWJabDVmNVh6MTRKakczYWlISEpIU19GY2ozZXdnZ3N1S2diTk9z0gH8AUFVX3lxTE9JTmhIbE40YTk0bFR1VDBOX3pCcV9XTUZ6X0JuYm9VTHlfUFZyMUp2NFdGMGhnNHdtMl9UM0dpeXNmU1R6ZXBCX1FBY1hwVWl1TVBoUFdmWk1BR1dLdzVpUEgySnBGaE03eVdvQ0dEeFN1V1dWblJFTkFZTlJYOTNOQVhnek9NUkJVT0EzMHJfRzRXb0Q3dDRGLXdQejYycWJzYk5hZWJKMnlfWlhKVHg1YmpJdk9USEJoM2xaazY4TWNlZlp4OG5zX2dmdzd3Yjkwb1doUWdJVkluRVZjQlQ1ZzFJSXBXWmd2Z21ILU5ycVU5ek5kc2NQc3lhYQ?oc=5",
-      "time_ago": "Yesterday",
-      "category": "editorial",
-      "image": "assets/logo-railway.png"
-    },
-    {
-      "title": "NICL AO Admit Card 2026 Out @nationalinsurance.nic.co.in: Here's direct link to download prelims Hall Ticket",
-      "source": "Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPa1E0eU1qbHJzb2VXUTlITWNhY2tRUF95WEt6SzQzbm5ZMkxjUlJob09RWms1dVVCbldsbFcwWWNHMmdtWmtjMzc4bzBaWXp2WmFTTGZrTEN6ZVlnNUhEZ0N5eEZSVU9QV2RhQmRmQTVOcFJNVjVsSi12YkZnblF3SXVmWk9ldjAtaENfYzRsbGRZeFJEUDE3a2ZEZWpETWR4ZC1KQ25tRFdYUks3UG5VSmZQQXlWVEl4RFBwNDlwbENZd2U2am9QZ3c5TGdSLU10SEMycmVoc1FncEVfSFBEcndIVlVpRWVwclRqdGpyQU1PdWFrcnMwRThIRQ?oc=5",
+      "title": "NICL AO Prelims Admit Card 2026 Out: Direct Link To Check, Steps To Download",
+      "source": "News18",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQS2x1MGtwaDJEU2ZFQW1Lak0xY3RBZHdLeXhmUDJsdUg2N0RJdDZBSmh2SFNzd2xZSF9hQzRQWXkycFlPdVRGTlZwc21sSUowdG55UXpLUWwxS2pjbFM0RlJhQ2dERmVCYmRsakl3VGt1RXltVldTaEJFSi01OW1yV0lUR0tZakUzcC1qbUg2RkNDWVp4bXlqVWIyZURVbUpBaTE1Y1RQZE15SGN3MU1EU1R0NTNWYm1Rc1hoVFNPWVp5QlNKc09hLUVsNHN5UGM5UWZRY2JrdHR5WllnejFyTlpuNDZRN01GcnUyNdIB8gFBVV95cUxPU3gzdzdxVzhlSXpTUnNVb3ctTWI0NVVtbFcxYnMxdl9mdkZmZnY1Q29CYmdPYmsySVJqbjFaNVpXOS1rQjVQTUREV1BVbVFwMTE3WXNvT1g4WjVpVDVQWmdfVUZBQjdIdkVZM3ZWSjhfTlpPTjJOQzAxdzNSX3Jrdi0weFU1WEFPRGxhRWxGdHltZWQ3MTVveDhocUFIQUdMRFJ5UVNZRFlGckJ1aEdFbjMtSXFKa21ueWUzSnVQYmhndE8tRHJjVVRTdG9uV2pQa3dfemFVRjFIWi1yOFJ5VTFYUjRiZi1oRjE3QzUxSUFkZw?oc=5",
       "time_ago": "Yesterday",
       "category": "editorial",
       "image": "assets/logo-upsc.png"
     },
     {
-      "title": "IBPS RRB PO Admit Card 2026 released at ibps.in, download prelims hall ticket",
-      "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRnVKdTMzaWE1YmZHNWdzWHVuUjV5X2dCSjFpd2FfNmtBdWdVSFNFNXhpaXZJOTVuX1E4bUg5blB3dC1pbzVBZmdGSXBpOVhvWGZWakFpYlRvYWFHOFp4UklBZ1NLWnJxM0ItMmVXdmZXcHhoa0ZnZER0UFJHaThMVU5rLXkyU2RMVzlsQVEyOWtHYjlHSXM3T29Sa09hUEFHazdIdjY0M0hYQ3dnaWJPeXJXaV9Uam9WcW1RRXl1UlczXzRBcVlSMzZvSW5iOGhYc1ZPYTFubE9HNGZIWEN5MnZyMFM2LWxh0gHuAUFVX3lxTE9uU0RCWm11RHF0S0VkdXBQT0JWdmNSbXdHS3UwcTN2bTgycEk1d1cwUjN1T19VQkh5d29hWUY0MkpIR2pXb1EzQ0RKN3NYM1IyRWYyNFpJMEdJYU1wRTl3Z203UGdQX1BWVHdNLVdEbE5WTmlIRHp1YnFJYmZrX2c1MDY5ejNEWUN2emZSZzRJektmN3VTM2J0ZjdhVGxIRVNSaElGTW45WHNuRmFoZzZlYVB6NUlMVFVzRTRqYjREODdmSUl1VzdpMnhqSkpQY3cxc1htemFGSHNZT0xSY1VxblJUTkdPejNFcUtFelE?oc=5",
+      "title": "IBPS RRB Prelims PO Admit Card 2026 released at ibps.in, direct link to download here | Competitive Exams",
+      "source": "Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSWNvallEZy1jQllPaXdqQjFpR09idmZ5QmxHX3NpYTA4YTlJX1N0ZGxnQl9xZ19tR3RIR1JyVlpORzFaOHI3LVdvd2J0R2dzSElwMnp6YlZHVVVRbzJUSTFKS0pxV1RZY19NcW5VaHc4emNobHJKRGJOd1d0V0FuMXFzQkhPTklQQ3lORzloR0s4ZGd0aWdzTE5LV2dTOHA4WTNtSlp2a0Zma1lTWEpnQ0p5M3lQV2NmWVFoVlVTaEcyLXFoSkNiaXdSZlZ6LVlEeWJabDVmNVh6MTRKakczYWlISEpIU19GY2ozZXdnZ3N1S2diTk9z0gH8AUFVX3lxTE9JTmhIbE40YTk0bFR1VDBOX3pCcV9XTUZ6X0JuYm9VTHlfUFZyMUp2NFdGMGhnNHdtMl9UM0dpeXNmU1R6ZXBCX1FBY1hwVWl1TVBoUFdmWk1BR1dLdzVpUEgySnBGaE03eVdvQ0dEeFN1V1dWblJFTkFZTlJYOTNOQVhnek9NUkJVT0EzMHJfRzRXb0Q3dDRGLXdQejYycWJzYk5hZWJKMnlfWlhKVHg1YmpJdk9USEJoM2xaazY4TWNlZlp4OG5zX2dmdzd3Yjkwb1doUWdJVkluRVZjQlQ1ZzFJSXBXWmd2Z21ILU5ycVU5ek5kc2NQc3lhYQ?oc=5",
       "time_ago": "Yesterday",
       "category": "editorial",
       "image": "assets/logo-railway.png"
@@ -1901,17 +1909,17 @@
       "image": "assets/logo-teaching.svg"
     },
     {
-      "title": "NICL AO Prelims Admit Card 2026 Out: Direct Link To Check, Steps To Download",
-      "source": "News18",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQS2x1MGtwaDJEU2ZFQW1Lak0xY3RBZHdLeXhmUDJsdUg2N0RJdDZBSmh2SFNzd2xZSF9hQzRQWXkycFlPdVRGTlZwc21sSUowdG55UXpLUWwxS2pjbFM0RlJhQ2dERmVCYmRsakl3VGt1RXltVldTaEJFSi01OW1yV0lUR0tZakUzcC1qbUg2RkNDWVp4bXlqVWIyZURVbUpBaTE1Y1RQZE15SGN3MU1EU1R0NTNWYm1Rc1hoVFNPWVp5QlNKc09hLUVsNHN5UGM5UWZRY2JrdHR5WllnejFyTlpuNDZRN01GcnUyNdIB8gFBVV95cUxPU3gzdzdxVzhlSXpTUnNVb3ctTWI0NVVtbFcxYnMxdl9mdkZmZnY1Q29CYmdPYmsySVJqbjFaNVpXOS1rQjVQTUREV1BVbVFwMTE3WXNvT1g4WjVpVDVQWmdfVUZBQjdIdkVZM3ZWSjhfTlpPTjJOQzAxdzNSX3Jrdi0weFU1WEFPRGxhRWxGdHltZWQ3MTVveDhocUFIQUdMRFJ5UVNZRFlGckJ1aEdFbjMtSXFKa21ueWUzSnVQYmhndE8tRHJjVVRTdG9uV2pQa3dfemFVRjFIWi1yOFJ5VTFYUjRiZi1oRjE3QzUxSUFkZw?oc=5",
-      "time_ago": "Yesterday",
-      "category": "editorial",
-      "image": "assets/logo-upsc.png"
-    },
-    {
       "title": "IBPS RRB PO Admit Card 2026 Released: Direct Download Link Here",
       "source": "Sakshi Education",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWk1meXNLaDF1QUhSZ0hLT3dlZ1MtTE9iVGFpNmtZT2pVRnY5UlpZbFpJa0JtR1BzYjFaSnFGbGJwTGZUV18yeko5Y2pXMm1fUmdoSllwRGoxa2JlNHVtTFFMejRWR1U2Q0FtMUtEMGFHZy1CamJLNWZkb0JIcXh3YzJEOHZIUlc1bXlQemxuelhKeE9BZzQ1eGJVQmllOUtKcmhJOW9wSTJVVjdqQ3BsaHNvQmkyYWpBUGNZNDQybEg4ZTFI?oc=5",
+      "time_ago": "Yesterday",
+      "category": "editorial",
+      "image": "assets/logo-railway.png"
+    },
+    {
+      "title": "IBPS RRB PO Admit Card 2026 released at ibps.in, download prelims hall ticket",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRnVKdTMzaWE1YmZHNWdzWHVuUjV5X2dCSjFpd2FfNmtBdWdVSFNFNXhpaXZJOTVuX1E4bUg5blB3dC1pbzVBZmdGSXBpOVhvWGZWakFpYlRvYWFHOFp4UklBZ1NLWnJxM0ItMmVXdmZXcHhoa0ZnZER0UFJHaThMVU5rLXkyU2RMVzlsQVEyOWtHYjlHSXM3T29Sa09hUEFHazdIdjY0M0hYQ3dnaWJPeXJXaV9Uam9WcW1RRXl1UlczXzRBcVlSMzZvSW5iOGhYc1ZPYTFubE9HNGZIWEN5MnZyMFM2LWxh0gHuAUFVX3lxTE9uU0RCWm11RHF0S0VkdXBQT0JWdmNSbXdHS3UwcTN2bTgycEk1d1cwUjN1T19VQkh5d29hWUY0MkpIR2pXb1EzQ0RKN3NYM1IyRWYyNFpJMEdJYU1wRTl3Z203UGdQX1BWVHdNLVdEbE5WTmlIRHp1YnFJYmZrX2c1MDY5ejNEWUN2emZSZzRJektmN3VTM2J0ZjdhVGxIRVNSaElGTW45WHNuRmFoZzZlYVB6NUlMVFVzRTRqYjREODdmSUl1VzdpMnhqSkpQY3cxc1htemFGSHNZT0xSY1VxblJUTkdPejNFcUtFelE?oc=5",
       "time_ago": "Yesterday",
       "category": "editorial",
       "image": "assets/logo-railway.png"
@@ -2005,14 +2013,6 @@
       "image": "assets/logo-upsc.png"
     },
     {
-      "title": "UPSC Attestation Form 2026: Complete Online Filling Guide & Official Portal Details",
-      "source": "PW",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nd3JVVkZqN3hIN3BKaVZkSmNqRm5ISHp5YS04cTdGU0JocTcwLW5yQW5RUEZJcHZrT3NYWXdIN0Z1RjR1U0lRLTRYenI0OW4tX2ZTUXFMR1phZHU5Q3QzWmMteEFaRy1h?oc=5",
-      "time_ago": "7 hours ago",
-      "category": "editorial",
-      "image": "assets/logo-upsc.png"
-    },
-    {
       "title": "PLFS Quarterly Bulletin 2026: Key Findings, LFPR, WPR and Unemployment Rate",
       "source": "StudyIQ",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jZ2tiQW5yWHpGYk1qaXJVN3hHMzllZVllVGxud19ScDRDNE1Ha2ZtSjZpRlhSaHZzSFZZSndRVFJ1Q3BtZklnaEdxcFNrYWt3SmR4SmFMaDFZVkJpcHpYRl9ZaC1nVlhfeFJTMTVjbw?oc=5",
@@ -2029,6 +2029,14 @@
       "image": "assets/logo-court.svg"
     },
     {
+      "title": "Access Equality Index 2026: Goa Ranks First, Andhra Pradesh Second and Sikkim Third",
+      "source": "StudyIQ",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aTzJTN2FRYk1aQ1V5S2o1OGJURGwwcnFXcnY4di1fdUpZLVBKVkdnSlc4N0IxSHJtNjZsSjlhVkFVc2d0RHVra2JrbU9YUWlIX19HUU9kblp4VVpuekxrbHhKenhCTTQ0d0xYZw?oc=5",
+      "time_ago": "17 hours ago",
+      "category": "editorial",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
       "title": "National Legal Services Day 2026: History, Objectives, Significance and Free Legal Aid in India",
       "source": "StudyIQ",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DTnR6Uzk3UHV3Umd6bEpud1dwV29QcHo5Qk5Ib2NVR3lmNVhQZWh2Y0pFLWZzQUV4MUhuRWVqYl9sR1NkNUZOYnNObllZZFlkd1p0dm04OW9qX3M4ZXJQc2Q4UHNZempDN1RMWHBRTlhRZmVB?oc=5",
@@ -2037,10 +2045,18 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
+      "title": "World Science Day 2026: Theme, History, Objectives and the Role of Science Diplomacy in Global Development",
+      "source": "StudyIQ",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4OFhxNU9kaWpRN19Bek94Xzd0U3hLSjRKeVZjYVZzbVMxV05LNC1XQWVOZE1xaVN2N1Vpbkh1WXBpYVYxY0ktOG5GaDB1TDdPWk5NWHZ0eU5PM2NtOWltREQ1Q2g0UXc?oc=5",
+      "time_ago": "Yesterday",
+      "category": "editorial",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
       "title": "Supreme Court on Grandson’s Rights in Ancestral Property: Key Ruling in J. Rajesh v. M. Kumaran (2026)",
       "source": "StudyIQ",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnhqaFJIYXpwTXZCaFdjVnFrXzFUelEzdjNjOEtya3hjTFZSTm54LUV1SXhaMUh1NWU3aDVUU0I5ODBXdWI5RVFPSFdKN1VibFNqdmM0d29QeXk2NjJJQURHSWJNTGZ4SDYxMWowbG5rNkFaZEdoLThBbmZSMHp1NDJlazZIUW12SS1MZDZhdVN3TG8?oc=5",
-      "time_ago": "19 hours ago",
+      "time_ago": "20 hours ago",
       "category": "editorial",
       "image": "assets/logo-court.svg"
     },
@@ -2077,6 +2093,14 @@
       "image": "assets/news-1.jpg"
     },
     {
+      "title": "Qualcomm begins global layoffs; up to 1,000 jobs may be cut in India",
+      "source": "Fortune India",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd1Q4cktqb1hETnM3NzctOHk4djYycWtEOFhBSUV2MjZ0U18zeElGSUNsc0RaWkQtaUVWVnVGTFVZb0NRUmVnVkwzOWNCWHlxNHc4dGtGZm8zZi1DMGlmdGRpOUhLcDkzRzdnVmhmdF9ra1FpYzgyOURSdnlURUI2eW5hMkF1TnQ5V3hqczdheW1MbHFwbXI5T1M1WnZVX0NtR3ZBbWZ6TW1PcExnTXN3cnpzcXA0TWfSAcQBQVVfeXFMTjMzQ0FpY053OGxPT2VPOU03LWIxRHVCUVFwV3dQNHNDR3B0dzhqMWJRdkVTV01vcUEySHlicXVDRVE0UGxjeU5CQWxWdkFfajhTaXBCbnQtM2E0NkRWTUV6emJha0FkT2VNazZWUzBzRFNxdVRTZmtpd1dHaERCNW1fTFhBNEhJalYzV0dORTZBcG8yZ1huZmJEdGFKcHd1QlVGa0p2d1VtLWJhLU5jdG55NjZGczd5TUVtMWdoeFRvOVZuTQ?oc=5",
+      "time_ago": "18 hours ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
       "title": "Qualcomm layoffs 1,500 employees in India amid restructuring",
       "source": "The Times of India",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZmtjVTFRV3l5OGxLcFJkNnE2Qmk0dl9LYzlxXzd3TER5eGhaWU1KT2VsNWJFQV9qQU1xaWFnaXFTUnVWUGZORlVTTkRVNHRTbGlLWGlsNGg1ZTN1cXAxM1NLbDNCeHFmVXZBQWlPYlNPWTRPbGFpRkJjTXI2cldvWHRqUm5FNWxBOTRVak55UWpOelc2aHh0N0FZVkJrdjFuX1lUMG1MZjZQdHI0cklhOGYzbXVQSzdlOGZuOEt4Wm5HZjBwU2p1eDczdlJqZ1BBLU5GN3JOUk5FQzk5blHSAeMBQVVfeXFMUFdiRVhEdV9TVFJ2TDRBN1JuOXpSU2I4WTFkY0QtYy1wVzhVdGFPaU1UTmM1bzQ3YXRXaWlrV1lSRUl2U2hfb2QwX1VFM0FETmlQQTZ5LUhFUW9qeUNJcWtWRnQ5NDNIQ2VMTnFldmRjZWtmWW5ZLXBsdDIwWW1HdVY0QkQxT2VvMWZHeDVORklxMFYyWWNORGhpc19yRXZobVVfZXJlOE5yYXNuZFZKcFRERzNCOURvMmtxUmRlUXloR09KYjF0QkpFb3BVQzBJTE83ZDFkc1djMHVsbUk4d2FTVmc?oc=5",
@@ -2088,14 +2112,6 @@
       "title": "Qualcomm layoffs begin in India: More than 1,000 employees likely impacted",
       "source": "The Week",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcVJwRVZ5QVI2UG8tV1ZZWl9VRVZRZHpveF8xbVdaSGR5RzBFc0JkdmFLSWFMYkJSV0FNVGhwMjJyLUNNUy1fdDRWVEhrTnh0TGltaF9KN2pLOS1aZUgwMmRJUW1hUjJDRnNROFhFc2c1dDh6c1hvVXlndzFNeFlwU3JiVjVrU3hXNXRORnh30gGTAUFVX3lxTE5aQXN2VDV5WlZGTVFSaTB6Tm9PS0xNajhEc0pWYUNZUENMYUY2UUxzUEJmenZmTG52Tlo3Rmp5amJLYXVZcUZIeVh4QXN4YWpFT0hSQWJwZ3FQMWNDdmtfZVNvNzBTNmt3OUJTdE9TX01aOVFVeHdJMjhkS0daSl9TTTNfVE50SlhsQjJkRlNnd2o0Zw?oc=5",
-      "time_ago": "18 hours ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
-      "title": "Qualcomm begins global layoffs; up to 1,000 jobs may be cut in India",
-      "source": "Fortune India",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd1Q4cktqb1hETnM3NzctOHk4djYycWtEOFhBSUV2MjZ0U18zeElGSUNsc0RaWkQtaUVWVnVGTFVZb0NRUmVnVkwzOWNCWHlxNHc4dGtGZm8zZi1DMGlmdGRpOUhLcDkzRzdnVmhmdF9ra1FpYzgyOURSdnlURUI2eW5hMkF1TnQ5V3hqczdheW1MbHFwbXI5T1M1WnZVX0NtR3ZBbWZ6TW1PcExnTXN3cnpzcXA0TWfSAcQBQVVfeXFMTjMzQ0FpY053OGxPT2VPOU03LWIxRHVCUVFwV3dQNHNDR3B0dzhqMWJRdkVTV01vcUEySHlicXVDRVE0UGxjeU5CQWxWdkFfajhTaXBCbnQtM2E0NkRWTUV6emJha0FkT2VNazZWUzBzRFNxdVRTZmtpd1dHaERCNW1fTFhBNEhJalYzV0dORTZBcG8yZ1huZmJEdGFKcHd1QlVGa0p2d1VtLWJhLU5jdG55NjZGczd5TUVtMWdoeFRvOVZuTQ?oc=5",
       "time_ago": "18 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
@@ -2126,17 +2142,9 @@
     },
     {
       "title": "India's unemployment falls to 5.1% in Q2 as rural participation and employment rise",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNb0JqaTluVm9MeTdxekJJeEk1bVViaDhYYk9vaTdYbzJkb1FOVEpuSkkxdDJySUJMY3hGdm9RVENadEl2ZWlUY1d6bzZBQjc4MFN1OTVadjNxVTNqSmJpeWZ4TlBDOGNtMGYwV094TFN6RG00UWxsb0FTSTNZQVV5RW5mQ0xuclVsOXlCT2stTUwzSFdfQ3lia2hTclQ5YS15UkItMmdBT3NYbXJyQVhDdk5TVWE4MXBEakFzY0lCQWxHLUdMa3l4MnJUUnFBTk4yUFF1cDVnNDkzeVhGa2tkM1FEanhSYm9uUkZlZWtSSQ?oc=5",
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVzVWa2hybXVzQUg2NkN0NHpKeW1XaU9CM0xXYy1PQzFKMXA3SFhxeFZzc3J3XzJRcEJrZEFqdEk0ZzhwaW5KbUFjTmM4dnEwQjJ4M1BucGpBclkwcmp0dUE0LXZwV0liakdiVm9VSVE5QjlmOWJucW5oUmZ1VmhPTHhrNmppLUpQdUVNSHllQ1NXV3JITXJ5UC1TeFhWTHU5Wmd2dmJHRXlnSjN5YkRzdllzbU5iS2ZvTVM2eWRvaXNhdk45TmpZRTg5TdIB0AFBVV95cUxQbmh5S04wNTFXVjFsV2w1UXBCZUhlYkMyeWx2T1VSaUVkakNpR2VnZ3FoRDZRUlV4MjQ3SnVkX2Q1MXBDYkdDdEN5U0VCU0VyamlSbjduSjFZT1lpRWRER2U5Y0ZwRjBuRE10bjNRbVl4eVVJbEZBU0pvRWY4aHJtbnhiTkpfQnJTNkFUdk9zbzgwc0NIQnVycnhHUF9jRUpTeU0zbU1GVG92NkNwenB2N01UUjI5QUxmZFNHekhQUGFKVU9fMk1rTll4MWdzaWI4?oc=5",
       "time_ago": "Yesterday",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
-      "title": "Qualcomm's \"performance-focused\" layoffs reach India, but employees describe a broader restructuring",
-      "source": "CTech",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sb2tITnVIX0x6a1RSWjhNNjhjSUx0a2VObThKd2xvOWZqdURCZ0diWnZPa2xvMFJmcHlnTV9sLUpzVGV0LVMxVFBybmg0WWVDVi1kc0hZQjBuT01oQVk5czFpdHFYTms?oc=5",
-      "time_ago": "5 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2144,47 +2152,7 @@
       "title": "Qantas the latest in list of companies to outsource jobs to India - ABC News & Headlines – Australian Broadcasting Corporation",
       "source": "ABC News & Headlines – Australian Broadcasting Corporation",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbVlyS1F3WVFGenFKM2xvTXQ4a0x2NVlxWEhGQVRveDk1a0d3UDBJRXpmQ000NWJPSE9TZW9rOFB3TVBzV0tFeWZEQkJrbGZFMDNBaXhVa05jdFBZVTNlX1lvUXhKcjJtRS1BQjZtME1ZMl9Nbl9MMktxaHdkV0FTVHY0QkVzajRYV2VMbDlVZDU1MkpkSko2MnY2SUk2NG5pcktqeXJn?oc=5",
-      "time_ago": "29 minutes ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
-      "title": "Qualcomm layoffs raise questions over severance support for affected employees in India",
-      "source": "HR Katha",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYWs4OVRhemRUMlNwczJuNkRVLURiR2FVajFqbEZjNGRteXljT0tsYk5RdlV6Y3FSelpqNjZjQTI2YU5pcFY0WkpuQWJlOUZnWU1hcGp0OXUzMW1iWkN3bTQ3YTNnSGczN3N2VUo5bjlGSzhzSklRQ3lpZ2FjMk1FOG0yaVl2UVl4Nm5MYkE0OWhUZDhpVEtPU01WTDdHSU9TdFBJY3hNbENoUWZybGtsbFdxendacXItcUI5bGxGTVZuUQ?oc=5",
-      "time_ago": "20 hours ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
-      "title": "Qualcomm starts India job cuts as global workforce overhaul continues",
-      "source": "EdexLive",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa3NRMW8yZUhrY21oVkdjSkp4bkI5S3JtMy12cnRPd3hKREZDMkhRNFlTU1p2cWNkQ01hbDdqZzhVWUNMY2RKeWhIaURUcGVjYnY0WU1EbGtWbU96bGtWYUVJdC05YUpXdFRmTWQ0SzIwY3J1clB0RHJEVm1qNzQ2Mk9jVEhoMTdaclg3eks5eVBSQ2tUYThrcUxvUTJuTWlV0gGuAUFVX3lxTE5INEZSYWcycl9sZXB3Rm9WUGlZSzlpMjE2WFZfczN3bEVQUm1FMkx5aWFJZUFXRjB5RGp4MDRkdXBuNHF5RldsbURzclJlUlRvVEkyUm9TOHpJajZJMHpuV3Y5bmlWTjRaSWhBSkNxVFlEa3JIaXo5Qm9qNlRfY19RUEhUZUcxUVNMbGItSWVndXBfUE4wWkk3b3U1MldKalY5bkVEUzJINTlZbDNsZw?oc=5",
-      "time_ago": "10 hours ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
-      "title": "Beyond AI: Making sustainability India’s next engine of growth and employment",
-      "source": "ET Education",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYnlqLU9WU3BRVFVqeU9wSTBhLTlqSTlyazJaNlRsaEFHMFo0a1h4cC1hRWRNMi1ncGFDUzJndV9QTHBMUmpoczhqVWczZ0JpMDNJeG96bkNyNmtreUh5UUxLdXRfZnRPdElLaW41OTVCX0Q4ZzkzS0hocTZaT2xJeHpSVDkyLVVOZWE5LW0xM09TUGVoQnFkU25KaGNteDY2Wm84MTJpUnpLYmZ6cWVYU3h1WUdha3E3b1RYcnRjcW9DOFh5WmxJVzZoNjZuZFhoaFQ0bWE5Y05DMkJGMlpETGNpa9IB4wFBVV95cUxOYnlqLU9WU3BRVFVqeU9wSTBhLTlqSTlyazJaNlRsaEFHMFo0a1h4cC1hRWRNMi1ncGFDUzJndV9QTHBMUmpoczhqVWczZ0JpMDNJeG96bkNyNmtreUh5UUxLdXRfZnRPdElLaW41OTVCX0Q4ZzkzS0hocTZaT2xJeHpSVDkyLVVOZWE5LW0xM09TUGVoQnFkU25KaGNteDY2Wm84MTJpUnpLYmZ6cWVYU3h1WUdha3E3b1RYcnRjcW9DOFh5WmxJVzZoNjZuZFhoaFQ0bWE5Y05DMkJGMlpETGNpaw?oc=5",
-      "time_ago": "17 hours ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
-      "title": "India records increase in employment during July-Sep quarter",
-      "source": "ETHRWorld.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ25Na1o2Yzc5bTk3c1Q3eUNTMkxyOHpZcFBneFVvUFl2b0ZLMnpoNjhwbVdEWkl4Rk50NFd2MlNNN2J5SzhFbXV2aXQ0MjNXWXJKTGhEY0luWnJDOWI3a29SY2hlWG51Q2NYXzhzRktNTW0xWDZNNnBVR20tM1FHdGk5QzRwVWtnYXpvN0tRektBRzVaaVY1NC0xaHQyeEt6V21pUnRhbmhoSE5OTHhWY3FMX0l1OUpvaHB4QjNYeC1Yd9IBxwFBVV95cUxNeUR0dnJVQUM0ZzNwdHNYOVczc3dVelFzeG83ek1uU2JjY0d0RFpJUHpWV1pqQW9tYlZpaF9PX3VDTTZnZ3F0RVVnTWVXbmdaRmJVZ0hpR2RVWUM5Sm9pSU9jMnFjRldvMkZoTWI0OEkzSjJWTDQ0M2E1MGdmMGIzMWtWQlVic2NGMVM0NXBpMVNqSG9WMlJ3UEs4ZVZJb2tRaEZDRTdSVVYwSlp4Y3lHSUlLeWktUWZOSG02RnVnWHBmNmw5SG1N?oc=5",
-      "time_ago": "20 hours ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
-      "title": "Australian airline Qantas to axe 850 jobs at HQ, shift work to India",
-      "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQekt1bmpUaThCU3gxQU1vd1ZhMGFBZ1VuSl9XQnRzMjc0TDBXSVN6c3FBWENhOF9ZTVV3Q3pzWmFMa2xHbUZHTzNJTGV4OExNcEZLX3pzYzBPRU1MTktITzZLSzgtSjFXanBWRGZKYzJkQXRsTHRYV25HaWNEZzhLNjlaWE9sdTZfbGRlTnRJOWs4TlhlUzF1aXJnNXY2TmtRaU5kbnpGdG1aQlI3QUJzNE5oMllaZHh2X01SVktUa2tNcW9YQUZfQTY4WXJHTjI0elB0aG5TcW94RUpIelZBakRKTS1tYklF0gHuAUFVX3lxTE1fVnlZaWllWDQxY1pUd185Y0NORDFnUmNDeHA1TXFEVk4ycEl4dFRaRGt3bm1KZlptdGoyOUxaUUhFZTRKV1l2Q2JTdndtQU5fZUdWRUtaRVVTT0oxTkhiTTdlSWdMbzE0QzNuVzMzcXB5VEVZSVY5cWxNOEhGZnpuOEhxT3U0NVUtYnYxRHUycThtdGk4OFpCd2ZycFVNS05LU3p6SDhic1JzMEszVHhqOGcxUlpLcmdSTTNrck1uNnNoVnpWSzZJcmRpVXpQNDNqSnpUam5SRm9TVmJYWVpzSEZTaTNXbldxeWtKVEE?oc=5",
-      "time_ago": "Yesterday",
+      "time_ago": "39 minutes ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2205,42 +2173,66 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "India’s Unemployment Rate Drops To 5.1% As Rural Joblessness Eases",
-      "source": "BW People",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQzRoOGVTaWo3N2ZNU1pYaHlqTVJ4aHI2SVdjd0xXbFcxMjJibm1NUlhLeXkzdmNDaXdtOUVjWm1UOGJ3ZGlrVDBWNTllV0JPcEJTYjJPeGhvVWtkdGxnRUhaOC00cjFNWEN5d255T1ppR0swUEo1d2EwcXVXYWxQMFVnR0dqNXBMcDgwR3RzUGpnWElQa1dYVTFsSUJTcUQtREg0N1dBYw?oc=5",
+      "title": "Qualcomm's \"performance-focused\" layoffs reach India, but employees describe a broader restructuring",
+      "source": "CTech",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sb2tITnVIX0x6a1RSWjhNNjhjSUx0a2VObThKd2xvOWZqdURCZ0diWnZPa2xvMFJmcHlnTV9sLUpzVGV0LVMxVFBybmg0WWVDVi1kc0hZQjBuT01oQVk5czFpdHFYTms?oc=5",
+      "time_ago": "5 hours ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "Beyond AI: Making sustainability India’s next engine of growth and employment",
+      "source": "ET Education",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYnlqLU9WU3BRVFVqeU9wSTBhLTlqSTlyazJaNlRsaEFHMFo0a1h4cC1hRWRNMi1ncGFDUzJndV9QTHBMUmpoczhqVWczZ0JpMDNJeG96bkNyNmtreUh5UUxLdXRfZnRPdElLaW41OTVCX0Q4ZzkzS0hocTZaT2xJeHpSVDkyLVVOZWE5LW0xM09TUGVoQnFkU25KaGNteDY2Wm84MTJpUnpLYmZ6cWVYU3h1WUdha3E3b1RYcnRjcW9DOFh5WmxJVzZoNjZuZFhoaFQ0bWE5Y05DMkJGMlpETGNpa9IB4wFBVV95cUxOYnlqLU9WU3BRVFVqeU9wSTBhLTlqSTlyazJaNlRsaEFHMFo0a1h4cC1hRWRNMi1ncGFDUzJndV9QTHBMUmpoczhqVWczZ0JpMDNJeG96bkNyNmtreUh5UUxLdXRfZnRPdElLaW41OTVCX0Q4ZzkzS0hocTZaT2xJeHpSVDkyLVVOZWE5LW0xM09TUGVoQnFkU25KaGNteDY2Wm84MTJpUnpLYmZ6cWVYU3h1WUdha3E3b1RYcnRjcW9DOFh5WmxJVzZoNjZuZFhoaFQ0bWE5Y05DMkJGMlpETGNpaw?oc=5",
       "time_ago": "18 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Qualcomm Layoffs: How Much Severance Will Ex-Employees Get In India?",
-      "source": "NDTV",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX0NYenJQX3FnWjJzeW9TazJwVHZTVjVBd0FybTdvajJCWGkzWWo5VnJzMmlxVEV3MjdMaUpxZkI5VGpIOGFSc0dPUlQyeU5rYUoxX0E5M2g4QklhRG1Rem9DNno1aXpBNkM1NUtINmszcWMwSlNILWdPdHhxc0swaVJkMUlSQmZncXRhZXFaMmJFQzBMTmhiRUVCWGR2RlVfVGFzM3g5cml3NFd2NkVz0gG3AUFVX3lxTE1nWFhXZXplZ0VRemphUEozXzYtNzFsd0dfRzdTLXEzM2E1WDJLQ21jVE9BRkJhNUFSMDAwZWJWeUloUU5lYUtCbGRUQ1JGdEtVQzZVSTVBaUIyN1JRVFhtak13RzVwNG02aDVEQk90Rkt3UV9GNm1jMkE1OWdDVVJtcWk0RWxYUGFwVUJoVUs2YUZwam40V1pGblZDV0JlRjJJRFZPM3pGbk1FMHozNXV5ZFMtTEpiNA?oc=5",
-      "time_ago": "22 hours ago",
+      "title": "India records increase in employment during July-Sep quarter",
+      "source": "ETHRWorld.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ25Na1o2Yzc5bTk3c1Q3eUNTMkxyOHpZcFBneFVvUFl2b0ZLMnpoNjhwbVdEWkl4Rk50NFd2MlNNN2J5SzhFbXV2aXQ0MjNXWXJKTGhEY0luWnJDOWI3a29SY2hlWG51Q2NYXzhzRktNTW0xWDZNNnBVR20tM1FHdGk5QzRwVWtnYXpvN0tRektBRzVaaVY1NC0xaHQyeEt6V21pUnRhbmhoSE5OTHhWY3FMX0l1OUpvaHB4QjNYeC1Yd9IBxwFBVV95cUxNeUR0dnJVQUM0ZzNwdHNYOVczc3dVelFzeG83ek1uU2JjY0d0RFpJUHpWV1pqQW9tYlZpaF9PX3VDTTZnZ3F0RVVnTWVXbmdaRmJVZ0hpR2RVWUM5Sm9pSU9jMnFjRldvMkZoTWI0OEkzSjJWTDQ0M2E1MGdmMGIzMWtWQlVic2NGMVM0NXBpMVNqSG9WMlJ3UEs4ZVZJb2tRaEZDRTdSVVYwSlp4Y3lHSUlLeWktUWZOSG02RnVnWHBmNmw5SG1N?oc=5",
+      "time_ago": "20 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Management Programs After Graduation: MBA, MiM and Early-Career Options in India and Abroad",
-      "source": "ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORmdGQzNsWWpwUzdUOXN0LWRNdGtWUFA5ajVTaHFtSDh3cjk0dl9oOGNQeGU5ZUlhRW1SekRJTGUtWXpET3FxaEQwT0g1UUZISzZCY0NqNk1CcGN0eWdlYmUzUEk4M3RYbFRNSFhGT0xWaWtvUFVWajhkeFM5bi1FUU9acXlEWmkzamlNLVlsRDRlUlRia0tyYjNYclZyNnpEOHo3OE5Wbm1LeUpXNHpDY3B6NklieWdjV0hibDRDdnFoeVpsN0MzbjBwNS1WdmVTVFpzdlhBcw?oc=5",
-      "time_ago": "15 hours ago",
+      "title": "Australian airline Qantas to axe 850 jobs at HQ, shift work to India",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQekt1bmpUaThCU3gxQU1vd1ZhMGFBZ1VuSl9XQnRzMjc0TDBXSVN6c3FBWENhOF9ZTVV3Q3pzWmFMa2xHbUZHTzNJTGV4OExNcEZLX3pzYzBPRU1MTktITzZLSzgtSjFXanBWRGZKYzJkQXRsTHRYV25HaWNEZzhLNjlaWE9sdTZfbGRlTnRJOWs4TlhlUzF1aXJnNXY2TmtRaU5kbnpGdG1aQlI3QUJzNE5oMllaZHh2X01SVktUa2tNcW9YQUZfQTY4WXJHTjI0elB0aG5TcW94RUpIelZBakRKTS1tYklF0gHuAUFVX3lxTE1fVnlZaWllWDQxY1pUd185Y0NORDFnUmNDeHA1TXFEVk4ycEl4dFRaRGt3bm1KZlptdGoyOUxaUUhFZTRKV1l2Q2JTdndtQU5fZUdWRUtaRVVTT0oxTkhiTTdlSWdMbzE0QzNuVzMzcXB5VEVZSVY5cWxNOEhGZnpuOEhxT3U0NVUtYnYxRHUycThtdGk4OFpCd2ZycFVNS05LU3p6SDhic1JzMEszVHhqOGcxUlpLcmdSTTNrck1uNnNoVnpWSzZJcmRpVXpQNDNqSnpUam5SRm9TVmJYWVpzSEZTaTNXbldxeWtKVEE?oc=5",
+      "time_ago": "Yesterday",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Qualcomm Begins India Job Cuts, Offers Three Months' Severance as Global Restructuring Hits Bengaluru",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iRUhZSFVfV210cUYyeWEyY3l1RmJNY04zc1NvTDV6c01PWFNhbE9NWDFSdzY5Sk5NNG5wMzRGWFdtcGtjNHZVZ0NpeUVTSVhMbWJqc2otT2FLeHE2V3d2d2Z5Ql9rNHNPTnNGamF2TTZhZVFDcEE?oc=5",
+      "title": "India’s Unemployment Rate Drops To 5.1% As Rural Joblessness Eases",
+      "source": "BW People",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQzRoOGVTaWo3N2ZNU1pYaHlqTVJ4aHI2SVdjd0xXbFcxMjJibm1NUlhLeXkzdmNDaXdtOUVjWm1UOGJ3ZGlrVDBWNTllV0JPcEJTYjJPeGhvVWtkdGxnRUhaOC00cjFNWEN5d255T1ppR0swUEo1d2EwcXVXYWxQMFVnR0dqNXBMcDgwR3RzUGpnWElQa1dYVTFsSUJTcUQtREg0N1dBYw?oc=5",
       "time_ago": "19 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Qualcomm Layoffs in India: Bengaluru Job Cuts Begin",
-      "source": "Business Outreach Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WaXM0bVBSX2xmSUxPVUVETFlXbHk3MUVlNjV0SFNzcWEwOFdpSlFkZmM4TmVmQ2o0YW5acXFaUDIweWY0MjlQVFNfakhhZFQzejBsUkFUc2theUFla2FObDFwX2h2eFNRQlE?oc=5",
-      "time_ago": "18 hours ago",
+      "title": "Qualcomm starts India job cuts as global workforce overhaul continues",
+      "source": "EdexLive",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa3NRMW8yZUhrY21oVkdjSkp4bkI5S3JtMy12cnRPd3hKREZDMkhRNFlTU1p2cWNkQ01hbDdqZzhVWUNMY2RKeWhIaURUcGVjYnY0WU1EbGtWbU96bGtWYUVJdC05YUpXdFRmTWQ0SzIwY3J1clB0RHJEVm1qNzQ2Mk9jVEhoMTdaclg3eks5eVBSQ2tUYThrcUxvUTJuTWlV0gGuAUFVX3lxTE5INEZSYWcycl9sZXB3Rm9WUGlZSzlpMjE2WFZfczN3bEVQUm1FMkx5aWFJZUFXRjB5RGp4MDRkdXBuNHF5RldsbURzclJlUlRvVEkyUm9TOHpJajZJMHpuV3Y5bmlWTjRaSWhBSkNxVFlEa3JIaXo5Qm9qNlRfY19RUEhUZUcxUVNMbGItSWVndXBfUE4wWkk3b3U1MldKalY5bkVEUzJINTlZbDNsZw?oc=5",
+      "time_ago": "10 hours ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "Qualcomm layoffs raise questions over severance support for affected employees in India",
+      "source": "HR Katha",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYWs4OVRhemRUMlNwczJuNkRVLURiR2FVajFqbEZjNGRteXljT0tsYk5RdlV6Y3FSelpqNjZjQTI2YU5pcFY0WkpuQWJlOUZnWU1hcGp0OXUzMW1iWkN3bTQ3YTNnSGczN3N2VUo5bjlGSzhzSklRQ3lpZ2FjMk1FOG0yaVl2UVl4Nm5MYkE0OWhUZDhpVEtPU01WTDdHSU9TdFBJY3hNbENoUWZybGtsbFdxendacXItcUI5bGxGTVZuUQ?oc=5",
+      "time_ago": "20 hours ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "India's unemployment rate falls to 5.1% in July-September as rural joblessness declines: Govt",
+      "source": "ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbU9jZTFNOUJJeDl2ZDB3XzVoRkdtdHUwVHljQTdmVERTMXFGc25TX3F6R1BKQ2w0R3FwLTdsdjVQVUVYYk1qVjd2dFZ1WE5faW5qT0x6ZS1jbjhCTFJhSFRxb1VyLUFaYVhyV0ZFNDJRUEYyQnF4VGlUeVA4ZC1nU0s2UVF3cHdnSTcxOVdvV3RuWEtMNkdodDBLbFMtTWxYTWo1Zl81WjhvakJTc29fai10VWFxVXlUSTc3eTkxcGpjWktLZ0RjcUFjVlFKZU4zQ0FUUnVUbw?oc=5",
+      "time_ago": "Yesterday",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2253,9 +2245,49 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "India's unemployment rate falls to 5.1% in July-September as rural joblessness declines: Govt",
+      "title": "Qualcomm Begins India Job Cuts, Offers Three Months' Severance as Global Restructuring Hits Bengaluru",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iRUhZSFVfV210cUYyeWEyY3l1RmJNY04zc1NvTDV6c01PWFNhbE9NWDFSdzY5Sk5NNG5wMzRGWFdtcGtjNHZVZ0NpeUVTSVhMbWJqc2otT2FLeHE2V3d2d2Z5Ql9rNHNPTnNGamF2TTZhZVFDcEE?oc=5",
+      "time_ago": "19 hours ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "Management Programs After Graduation: MBA, MiM and Early-Career Options in India and Abroad",
       "source": "ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbU9jZTFNOUJJeDl2ZDB3XzVoRkdtdHUwVHljQTdmVERTMXFGc25TX3F6R1BKQ2w0R3FwLTdsdjVQVUVYYk1qVjd2dFZ1WE5faW5qT0x6ZS1jbjhCTFJhSFRxb1VyLUFaYVhyV0ZFNDJRUEYyQnF4VGlUeVA4ZC1nU0s2UVF3cHdnSTcxOVdvV3RuWEtMNkdodDBLbFMtTWxYTWo1Zl81WjhvakJTc29fai10VWFxVXlUSTc3eTkxcGpjWktLZ0RjcUFjVlFKZU4zQ0FUUnVUbw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORmdGQzNsWWpwUzdUOXN0LWRNdGtWUFA5ajVTaHFtSDh3cjk0dl9oOGNQeGU5ZUlhRW1SekRJTGUtWXpET3FxaEQwT0g1UUZISzZCY0NqNk1CcGN0eWdlYmUzUEk4M3RYbFRNSFhGT0xWaWtvUFVWajhkeFM5bi1FUU9acXlEWmkzamlNLVlsRDRlUlRia0tyYjNYclZyNnpEOHo3OE5Wbm1LeUpXNHpDY3B6NklieWdjV0hibDRDdnFoeVpsN0MzbjBwNS1WdmVTVFpzdlhBcw?oc=5",
+      "time_ago": "15 hours ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "Qantas Moves 850 Corporate Jobs to Accenture, Mostly in India",
+      "source": "Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOakdieXFZWWdwTG41MWU5M0gtSVBldmlJNlF0c2hDOEIwU3VXLXg2dktnVlAwU3NaR2FsUVUtVENpLTM0cGg2SUF6RWs4NXRYZHo0Mks0MmFhV2tMU1gzU0dqdzcxQTVCZ2twQmZ1RkU4aHlDcG92M3pKX09fYS1ZeW1aRm1WMFdfV1BrQmo3NUdGS211VExmTV90akstRFhnMVE?oc=5",
+      "time_ago": "Yesterday",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "Qualcomm Begins Layoffs In India; 1,000 Jobs At Risk As Chipmaker Restructures Global Workforce: Report",
+      "source": "News18",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUmNyQ1hQZEEwUVZXZkU4TTVYZ3UxOWk0bzd1c01heHJlRlhrVXIwekhEeWtIMm1zckJmZl8yYXFSclk2N0tVRkZEX2RqRnptN0lRcEx4cVNXdlc3TjlSMkFpMGx2a0FDZGpxeWFmdndfTS1CTTA0X3JhYVYtUFdpdFBYenpGRDNpV091MW1wS2RMSzJ5dVRwWVAxTGJxMGZQQkJ4d2Y5WTZSNnNFaWM1bmFXdEhmcFZwcXA1SGFYM3EyMkdyZkVYUmpsc2dCR3dURUVFc0NSYW5VMjl6YTY3QzFlUVBHVVBnQmRGNHpwY9IB7wFBVV95cUxQUmNyQ1hQZEEwUVZXZkU4TTVYZ3UxOWk0bzd1c01heHJlRlhrVXIwekhEeWtIMm1zckJmZl8yYXFSclk2N0tVRkZEX2RqRnptN0lRcEx4cVNXdlc3TjlSMkFpMGx2a0FDZGpxeWFmdndfTS1CTTA0X3JhYVYtUFdpdFBYenpGRDNpV091MW1wS2RMSzJ5dVRwWVAxTGJxMGZQQkJ4d2Y5WTZSNnNFaWM1bmFXdEhmcFZwcXA1SGFYM3EyMkdyZkVYUmpsc2dCR3dURUVFc0NSYW5VMjl6YTY3QzFlUVBHVVBnQmRGNHpwYw?oc=5",
+      "time_ago": "22 hours ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "Qualcomm Layoffs: How Much Severance Will Ex-Employees Get In India?",
+      "source": "NDTV",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX0NYenJQX3FnWjJzeW9TazJwVHZTVjVBd0FybTdvajJCWGkzWWo5VnJzMmlxVEV3MjdMaUpxZkI5VGpIOGFSc0dPUlQyeU5rYUoxX0E5M2g4QklhRG1Rem9DNno1aXpBNkM1NUtINmszcWMwSlNILWdPdHhxc0swaVJkMUlSQmZncXRhZXFaMmJFQzBMTmhiRUVCWGR2RlVfVGFzM3g5cml3NFd2NkVz0gG3AUFVX3lxTE1nWFhXZXplZ0VRemphUEozXzYtNzFsd0dfRzdTLXEzM2E1WDJLQ21jVE9BRkJhNUFSMDAwZWJWeUloUU5lYUtCbGRUQ1JGdEtVQzZVSTVBaUIyN1JRVFhtak13RzVwNG02aDVEQk90Rkt3UV9GNm1jMkE1OWdDVVJtcWk0RWxYUGFwVUJoVUs2YUZwam40V1pGblZDV0JlRjJJRFZPM3pGbk1FMHozNXV5ZFMtTEpiNA?oc=5",
+      "time_ago": "23 hours ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "Qantas Airways to cut 850 Australian jobs, outsource work to India",
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUy10Z2xqQmRCZWVfbnllaGxlOFpPcjA2cGRnZlZra1hSRVZ4NGNucGVpVkc0aHlmOHpBRkstbjUwaDVHQ1czbmpWbzlreVZOY2Y3cTY3eWlSTWM3MXNpUWhHLTAtb0c0VDlqdmQ1TlBEbktVODk0VWZaWGhpTlJJeGx2c0FxdGdBbVRXbGNvTDdUVkcyZHBTZFJTNWZFT3RVLWxWUWVuWDBsN2xnc2Z2alVBY3dqanozemVkTWt1QTdPZFVTOHhJdkh30gHPAUFVX3lxTE1aQnktanlxMnkyUDR2LXo3ZFllcXRJTHVqb1ZnRER2d0duNlAwaXJwcUtEaHg2azhrel9HMmUxSzdBTmNMU0RCU1lFX3JDUnM2d3M3ek5ZcnJWZjlZeGd0d19sS3hiT3R6Zzhtc2JMMlBTWUR2VWp1Yk1BWlFlTmpNcWVKc1R1VTJyWksyZVhLYVNGYWxjNHVJQ050SW9mNG01QmRUenhDU2NvOWRMYXlZMVVaejVDWHJaeUF4dV9TNGxJX3dONDVEbFh2Vk9RSQ?oc=5",
       "time_ago": "Yesterday",
       "category": "economy",
       "image": "assets/news-1.jpg"
@@ -2269,14 +2301,6 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Qualcomm Begins Layoffs In India; 1,000 Jobs At Risk As Chipmaker Restructures Global Workforce: Report",
-      "source": "News18",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUmNyQ1hQZEEwUVZXZkU4TTVYZ3UxOWk0bzd1c01heHJlRlhrVXIwekhEeWtIMm1zckJmZl8yYXFSclk2N0tVRkZEX2RqRnptN0lRcEx4cVNXdlc3TjlSMkFpMGx2a0FDZGpxeWFmdndfTS1CTTA0X3JhYVYtUFdpdFBYenpGRDNpV091MW1wS2RMSzJ5dVRwWVAxTGJxMGZQQkJ4d2Y5WTZSNnNFaWM1bmFXdEhmcFZwcXA1SGFYM3EyMkdyZkVYUmpsc2dCR3dURUVFc0NSYW5VMjl6YTY3QzFlUVBHVVBnQmRGNHpwY9IB7wFBVV95cUxQUmNyQ1hQZEEwUVZXZkU4TTVYZ3UxOWk0bzd1c01heHJlRlhrVXIwekhEeWtIMm1zckJmZl8yYXFSclk2N0tVRkZEX2RqRnptN0lRcEx4cVNXdlc3TjlSMkFpMGx2a0FDZGpxeWFmdndfTS1CTTA0X3JhYVYtUFdpdFBYenpGRDNpV091MW1wS2RMSzJ5dVRwWVAxTGJxMGZQQkJ4d2Y5WTZSNnNFaWM1bmFXdEhmcFZwcXA1SGFYM3EyMkdyZkVYUmpsc2dCR3dURUVFc0NSYW5VMjl6YTY3QzFlUVBHVVBnQmRGNHpwYw?oc=5",
-      "time_ago": "22 hours ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
       "title": "Kerala Travel Agency Director Arrested In Overseas Job Fraud Case",
       "source": "NDTV",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUmRlRDRidGNTUWpFNWVBWEkybmg3ZkhhSWlfVjNOa2hDU245emFwdUZjY21CMUpFT2ZiRzhlelpyTlFjZ3dNQ09JUERHdHZsLWFod3k4NFY1cDREc3d3bnlrVnk0elJ0YXdveXdqN2VDQlN1aEZEZzFJcTFyblZhd015WEp3Q2ZXTzVrd2Q3dktNdmNrOEZlSkZ2cm1Wd9IBpgFBVV95cUxQanoxVDE4czRqR3NKUDV3Y2VCS0tDdFJUOEtqS3pEUHJudVBKWmFGVEdBdVlOYTBwNkNpTTlDN2Jtd2IyMmJSeDBXRHJzR19HNzRmcXNLOWhlYkY4S1YxZlJBdGE1MWxEQWkwYWdZMXY4RWgwTmxPVGdFZ1RUaUxOa2lYb05pLUFkRFp4elJTb0l1UndtZU5Gc0g5MEZVbzV2dktsLWFB?oc=5",
@@ -2285,10 +2309,10 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Qantas Airways to cut 850 Australian jobs, outsource work to India",
-      "source": "Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUy10Z2xqQmRCZWVfbnllaGxlOFpPcjA2cGRnZlZra1hSRVZ4NGNucGVpVkc0aHlmOHpBRkstbjUwaDVHQ1czbmpWbzlreVZOY2Y3cTY3eWlSTWM3MXNpUWhHLTAtb0c0VDlqdmQ1TlBEbktVODk0VWZaWGhpTlJJeGx2c0FxdGdBbVRXbGNvTDdUVkcyZHBTZFJTNWZFT3RVLWxWUWVuWDBsN2xnc2Z2alVBY3dqanozemVkTWt1QTdPZFVTOHhJdkh30gHPAUFVX3lxTE1aQnktanlxMnkyUDR2LXo3ZFllcXRJTHVqb1ZnRER2d0duNlAwaXJwcUtEaHg2azhrel9HMmUxSzdBTmNMU0RCU1lFX3JDUnM2d3M3ek5ZcnJWZjlZeGd0d19sS3hiT3R6Zzhtc2JMMlBTWUR2VWp1Yk1BWlFlTmpNcWVKc1R1VTJyWksyZVhLYVNGYWxjNHVJQ050SW9mNG01QmRUenhDU2NvOWRMYXlZMVVaejVDWHJaeUF4dV9TNGxJX3dONDVEbFh2Vk9RSQ?oc=5",
-      "time_ago": "Yesterday",
+      "title": "Qualcomm Layoffs in India: Bengaluru Job Cuts Begin",
+      "source": "Business Outreach Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WaXM0bVBSX2xmSUxPVUVETFlXbHk3MUVlNjV0SFNzcWEwOFdpSlFkZmM4TmVmQ2o0YW5acXFaUDIweWY0MjlQVFNfakhhZFQzejBsUkFUc2theUFla2FObDFwX2h2eFNRQlE?oc=5",
+      "time_ago": "18 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2296,14 +2320,6 @@
       "title": "Qantas AI Jobs are Coming to India as Outsourcing Deal Affects 850 Roles",
       "source": "Analytics India Magazine",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTHhZUFp3RWV1OXk3enFERC1YczJTeU0xZ1pENG9PalZpZ3ZvNG40NHM1eHVIMnBVTExXR1gtaV9oY2VpYW8wcUxteE5wTU5nR0d5bmhpNndBaHdRU0ljVDFrUmctbm1HSTAwQnYzS2hXQkZQa2QydFJTek41LTY0SU5JUTZzYm54TWVWTlp5NjF1MGdEMHJBeVhuLWRBTGNKNU5zdGtoX3ZkNWxBb1Ew?oc=5",
-      "time_ago": "Yesterday",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
-      "title": "Qantas Moves 850 Corporate Jobs to Accenture, Mostly in India",
-      "source": "Around Prague",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOakdieXFZWWdwTG41MWU5M0gtSVBldmlJNlF0c2hDOEIwU3VXLXg2dktnVlAwU3NaR2FsUVUtVENpLTM0cGg2SUF6RWs4NXRYZHo0Mks0MmFhV2tMU1gzU0dqdzcxQTVCZ2twQmZ1RkU4aHlDcG92M3pKX09fYS1ZeW1aRm1WMFdfV1BrQmo3NUdGS211VExmTV90akstRFhnMVE?oc=5",
       "time_ago": "Yesterday",
       "category": "economy",
       "image": "assets/news-1.jpg"
@@ -2317,9 +2333,33 @@
       "image": "assets/news-1.jpg"
     },
     {
+      "title": "Zoho founder Vembu warns India on AI-driven jobs crisis",
+      "source": "TechGig",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZUNxRXBpOWd4dnQyNzUyVXJaODhIT1FSOHJ2aEJmQ1ViMWd2MDhwR2lHaVU5NVpLWU5WaFBsU0Z5TUZkYnBBMlhVYUQwUXNrdXBFckVmZmhneTkzTGwySFQxdFdaM0pra051X1RWakkxTGw2NzRkUDByU2Z6ZjFOUkZGaWRRaUJJa3FHVWxhWFpvRGRGYWh6ZUJVYmFSSElpYnVuVmZn0gGmAUFVX3lxTFBlQ3FFcGk5Z3h2dDI3NTJVclo4OEhPUVI4cnZoQmZDVWIxZ3YwOHBHaUdpVTk1WktZTlZoUGxTRnlNRmRicEEyWFVhRDBRc2t1cEVyRWZmaGd5OTNMbDJIVDF0V1ozSmtrTnVfVFZqSTFMbDY3NGRQMHJTZnpmMU5SRkZpZFFpQklrcUdVbGFYWm9EZEZhaHplQlViYVJISWlidW5WZmc?oc=5",
+      "time_ago": "2 days ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
       "title": "Qantas to cut 850 jobs, shift roles to India",
       "source": "cfo.economictimes.indiatimes.com",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSFlYR2o0WGI2VkxWZ05mU1FzQzVVSUJJXzc2RVpwdGlaOFBfeTYzVmttb21Jd0xURmFHbHBDZDEyZFhrcTRXVTZBMF91SnRGWjF3UXpLRWdld0tieWlfSHVNTHdnZEZUY2N6aE92WGNQY2NDSlpnZWVPNUFRdDhDMy1mV21kdGVtMk1pVGQ0UWxYNU9DejFfSWZLVWticHFEWnljS2RFUEZfeFJDWmE0dGlyNmRVV0hxZ1pv0gHAAUFVX3lxTFBnSVhKLU9US1l0enJhR2lfN2FIMjVKdEx6QTQzOGxucGI1RXdJUmJYZWZueklHNno4ZVZwVzRLMnRObDNKQnFMV2Z4YllzWENBWEE0UURWUnVMcDQteVROaFpOaDBPV200SG1jbkx2dTNoODE2aUhCcWdGdGswbHptTVJtRDd6cnNhNEtiV3Z0UTItaHpjQ0c3QUljMUtweTF1NnNxNkxoOU00bXE3OFp5OFdINzZhT3dWc1BEbHhEcg?oc=5",
+      "time_ago": "Yesterday",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "Can India’s outsourcing industry keep growing while employing fewer people?",
+      "source": "Tech Edition",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcWZ0LURXSmdVZlRqOUlQVEhVeUtUZDZsWXE4Unl1WlluLTg1ZWRLMGFKWmVtc2ZYNTJGRUNtdjVSYmR0TDhLeXVWYmlSWEM0ZkhCZW9LblBGNW4xWlQ4SFpURmQwQ2wyWmlTOWZ5RFdwN0tRTVVqMnRQRGZzTXg2cHlDUUxwU3RRS2dqSGUzUXR5SHl1ZkJXMVNxYW1WUQ?oc=5",
+      "time_ago": "2 days ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "Qantas Airways to outsource 850 head-office jobs to Accenture, services to be largely delivered from India | Business News",
+      "source": "Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTE1IYnlZM0xCS3hTTXdvSng5bDA2MGdYaFB2NWlyV3I4ejZiR1lzRVVqSUtpeVgtM1JvZXN0YVlUeVA4WW1aV2VnSHNncC1OZ3RYbTlEbjNpSFhBWlEwdFpnMkJKWmgzdkJoUDZ5SlJ0WnR3WmRabnpjT1Q0TEhuRWw5VDJNRkxwQ3E2UVBuZU9hYVNEMkVMbVg0VEp2UFh5VnlTdTI1Nkp5X29GblFMdkxObUFXd1RGOHowZVZ6bjMzZE40aUJKdzh0QXI0ODBYSkxENlJ0T3lwdm5yb25OaVZUVWVaZ3Q3dTFtRXhOUnBZbXlLbk0waEtR0gH_AUFVX3lxTFB6dy1uaWZsdnhpVDVBd2VoYWhyQWR6UTR4NkNNQk9rWlU5TXhtOFdEbzBsbWNWU2hvaUV4VFlwbHRIdnJreTJsQXN1ZmlnSFZaQml0TnFkWkJwcm1sLTVlRF9ta1NWa2phNEMtNmI2WmllNE1RYmVKZ2dXTEtpdTJhMnZIeUUxVThKRXBiT3Y5TFF6MTkzZENONW5oTGJ4RzN3a080OWYzQVR1TF9LUVBSTGRpenoweTM3R2xUaG5lM3hjcUJ4ckZRa2ZCNXVJU3FvV2sxWDNFWTNvd29pMFZWS09VRW1TUndIMjFmNFZDbnVYdFZfUDRzdlFieUZRRQ?oc=5",
       "time_ago": "Yesterday",
       "category": "economy",
       "image": "assets/news-1.jpg"
@@ -2333,36 +2373,12 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Zoho founder Vembu warns India on AI-driven jobs crisis",
-      "source": "TechGig",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZUNxRXBpOWd4dnQyNzUyVXJaODhIT1FSOHJ2aEJmQ1ViMWd2MDhwR2lHaVU5NVpLWU5WaFBsU0Z5TUZkYnBBMlhVYUQwUXNrdXBFckVmZmhneTkzTGwySFQxdFdaM0pra051X1RWakkxTGw2NzRkUDByU2Z6ZjFOUkZGaWRRaUJJa3FHVWxhWFpvRGRGYWh6ZUJVYmFSSElpYnVuVmZn0gGmAUFVX3lxTFBlQ3FFcGk5Z3h2dDI3NTJVclo4OEhPUVI4cnZoQmZDVWIxZ3YwOHBHaUdpVTk1WktZTlZoUGxTRnlNRmRicEEyWFVhRDBRc2t1cEVyRWZmaGd5OTNMbDJIVDF0V1ozSmtrTnVfVFZqSTFMbDY3NGRQMHJTZnpmMU5SRkZpZFFpQklrcUdVbGFYWm9EZEZhaHplQlViYVJISWlidW5WZmc?oc=5",
-      "time_ago": "2 days ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
       "title": "Government Has Wide Power To Retire Employees In Public Interest: Supreme Court",
       "source": "NDTV",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd2dWQmRYaERaTFVaUm1LalhGOGEtbm5yai10WUFQN2Rhc1c0VENya1B0V1ZfR0NlcmM5a1FFOXA5anFJd0NpQkt3a1piMkV3OERIQ0lQSHJVSmVwWjBvZVJsNEpIMFVpYkpNRll4eThWZExqWlJXNHpCWUZYaE1fdmx1LWNJRHluRzFwNHBhWXExbjJ3aTREOVl5SDBzNExvT1JpMjlVU2xaTjRnTjN1U3JCWExTZ9IBvgFBVV95cUxNM3MwbV9LT0h4Vm4xTkVfWlJkdzBFRDY5THpOVGl5QllVQ3ZRbkVTVG5wa3dLeV8yWXJZZGUyeS1feGtOVnFfS29rdDJfLXhkYUZyQl9icE05QTBUTjhhckF0NFpsbEpMc1I4YVdGSExraU1Xc2F3MGdYMkxwSlFsNVhYLWlocUNOcFFpaURyVjdoRHBkZURxQ2hQaWJfd0V0UmlYUU5aYWhxTWQxc3VMXzBzTFYxeGhuVW1zME5R?oc=5",
       "time_ago": "Yesterday",
       "category": "economy",
       "image": "assets/logo-court.svg"
-    },
-    {
-      "title": "Qantas Airways to outsource 850 head-office jobs to Accenture, services to be largely delivered from India | Business News",
-      "source": "Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTE1IYnlZM0xCS3hTTXdvSng5bDA2MGdYaFB2NWlyV3I4ejZiR1lzRVVqSUtpeVgtM1JvZXN0YVlUeVA4WW1aV2VnSHNncC1OZ3RYbTlEbjNpSFhBWlEwdFpnMkJKWmgzdkJoUDZ5SlJ0WnR3WmRabnpjT1Q0TEhuRWw5VDJNRkxwQ3E2UVBuZU9hYVNEMkVMbVg0VEp2UFh5VnlTdTI1Nkp5X29GblFMdkxObUFXd1RGOHowZVZ6bjMzZE40aUJKdzh0QXI0ODBYSkxENlJ0T3lwdm5yb25OaVZUVWVaZ3Q3dTFtRXhOUnBZbXlLbk0waEtR0gH_AUFVX3lxTFB6dy1uaWZsdnhpVDVBd2VoYWhyQWR6UTR4NkNNQk9rWlU5TXhtOFdEbzBsbWNWU2hvaUV4VFlwbHRIdnJreTJsQXN1ZmlnSFZaQml0TnFkWkJwcm1sLTVlRF9ta1NWa2phNEMtNmI2WmllNE1RYmVKZ2dXTEtpdTJhMnZIeUUxVThKRXBiT3Y5TFF6MTkzZENONW5oTGJ4RzN3a080OWYzQVR1TF9LUVBSTGRpenoweTM3R2xUaG5lM3hjcUJ4ckZRa2ZCNXVJU3FvV2sxWDNFWTNvd29pMFZWS09VRW1TUndIMjFmNFZDbnVYdFZfUDRzdlFieUZRRQ?oc=5",
-      "time_ago": "Yesterday",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
-      "title": "Can India’s outsourcing industry keep growing while employing fewer people?",
-      "source": "Tech Edition",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcWZ0LURXSmdVZlRqOUlQVEhVeUtUZDZsWXE4Unl1WlluLTg1ZWRLMGFKWmVtc2ZYNTJGRUNtdjVSYmR0TDhLeXVWYmlSWEM0ZkhCZW9LblBGNW4xWlQ4SFpURmQwQ2wyWmlTOWZ5RFdwN0tRTVVqMnRQRGZzTXg2cHlDUUxwU3RRS2dqSGUzUXR5SHl1ZkJXMVNxYW1WUQ?oc=5",
-      "time_ago": "2 days ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
     },
     {
       "title": "Employees in India value work breaks, but few make time for them",
@@ -2421,18 +2437,18 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Qualcomm Layoffs Hit India: Bengaluru, Hyderabad Hit As 1,000 Jobs Face Uncertainty, Senior Engineers Affected",
-      "source": "Goodreturns",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOXzBjdWt5YW9JbzBEbUtNcTVEbXE2UnlPc0pGLTJKR1NoSU1ZdVBPV0NTSWthYTZEWkR4dkxaYzNlOWY4Y1FFWG1VYk1IYmozNms3RU5Lc0szSUo4eG8tT1FQeS1sNy1zYTdweUM3REhkcW1xbVFTZGdWYXdfRzVJQXNvVmN0dHFDZ0pCaXo4alpzS3lrdHAxY2dmX1ZxamtGR0dhdVlOZ3ZQMGRnSmYxelRlZ1dvRlQ4NXZJSmM1TnZOWE1wTlpORXlYS0N1SEh4SUc0WjZJdV8?oc=5",
-      "time_ago": "13 hours ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
       "title": "Corporate India turns to non-permanent hiring as business uncertainty deepens",
       "source": "Livemint",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUGlwenNYSG9PdWVUTGxZTjlTN2dVZEVnZ09ZY1VaR1BOcUR2QzJrTU5xQTI5dWVmVkFSQ3ZTV1JXWXZsUDNKMnJ3WWliYXlTVGNqSzVONUU1UHdZc1N2YlFZVFlIQmZrSTZRcWZOc1VOSnU1VGxCMC1CeWxTMy1yOGp6bEt2MTJ0Y2FfS1cyU3A5d3JLbk1WU2tSVWd3Q29qcXh0U2F0S0kzN2dtZ2xIX1F2RWRiYzJLczRtWVFPV0VzVnB30gHKAUFVX3lxTE44Nm9teUZuczlsN1RQbzZ5UWhJSS1fanBMbUJLLWJmMWkyLVdBd0F2Vlo4SGRndHFjYUozbVpiUzg1TUZ1ZWwyQmtPWWE4OEc4R2xiWndRZnhhTm9wMW9JV29NWGJsRERNQWtndmdNYWFPR3VYMXBZU3ZzdHNEN0NFVVZzdUVpYlg0S0xUa1VUZGdOMGRHN1hVckxaQzByUVRXNTJMMlhZQ2NJTnN0MmdPRjEzX2NZQjMtdUJjOUlfbHc3RjhVZ3ZsRFE?oc=5",
       "time_ago": "2 days ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "Qualcomm Layoffs Hit India: Bengaluru, Hyderabad Hit As 1,000 Jobs Face Uncertainty, Senior Engineers Affected",
+      "source": "Goodreturns",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOXzBjdWt5YW9JbzBEbUtNcTVEbXE2UnlPc0pGLTJKR1NoSU1ZdVBPV0NTSWthYTZEWkR4dkxaYzNlOWY4Y1FFWG1VYk1IYmozNms3RU5Lc0szSUo4eG8tT1FQeS1sNy1zYTdweUM3REhkcW1xbVFTZGdWYXdfRzVJQXNvVmN0dHFDZ0pCaXo4alpzS3lrdHAxY2dmX1ZxamtGR0dhdVlOZ3ZQMGRnSmYxelRlZ1dvRlQ4NXZJSmM1TnZOWE1wTlpORXlYS0N1SEh4SUc0WjZJdV8?oc=5",
+      "time_ago": "13 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2456,7 +2472,7 @@
       "title": "Qualcomm Layoffs: 1,000 Jobs At Risk In India As Chipmaker Restructures Workforce",
       "source": "Asianet Newsable",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMnY1TktnWGVKRUZhWDdNdjNHaFNEYkhqekNTd3F2bjFQeDdqalh2Yy1CYmhjX1JVUF8xeHlrQjlZNDMxMDJOZU1FTXdvd2g5N2ZfcG53d3pxSUw0TkdwME5tSDFzd3VJMEFzZU9DLVYtQWpMM3U1ejg2TFFLUExUb0o0eTd2NW9fSjFEaUd4ZldTMnd2aGxxakRkSjhHcVFXX2p0bHNHVE5Dd2tfMWw3SVdqOTFZR3I0aURVSTMwR2FDQmRkV0hCbDNCRG1TUThSa3hRZ0RXVXLSAd4BQVVfeXFMUDlwblJCQXUtMGxFeGUyVDFvYzNiSEdwRHlZZE9BWF92a2F0eC12ZWp5R1lHV0g5dkFrZ3V1TWtDVTlQTnkwZDM4ajVvdkk2ZHZybnJMb3NtY2NQdlA2S1BnYlpyWUxfdlVGX3hVTmI0VjA2bXphQW5aVEJBT0FmbTlkUVlYWWlFTVFtRG9OUjZfT3VjaFVUc3hQdnR0dC1DUjRuc2hIbFVWenZWd2tZdVNHdHYyT2VTYzk5TFpCRjdyZW1Lbk81eF9TNjZSOEtMRWdDbmFzd2FFUUViN1Z3?oc=5",
-      "time_ago": "20 hours ago",
+      "time_ago": "21 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2464,6 +2480,14 @@
       "title": "Qualcomm begins India layoffs, 1,000 jobs at risk",
       "source": "The Financial Express",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1JHeHUxekR0RkpvUEk5MlRNQy11dUJNNzZHSWNENjY3UHpPRWFsamNRMk15Y0RtMUlVXzNTYmdoek1qRVRVTTdHWlZCUlVVYklndlJneW1QdnBjQlEtUTVwLTQzTzRTWHU0QmE4aGlFal9qaG56UTQ1V2RnRVE1VFJiaXBhczNSWkg0dGV1OFA2bnhCbzB5a2tRRFNMQzFJc1c0U3hTUktYczDSAbIBQVVfeXFMT1hLSnpIbTRleEFNTVAydU5fSURoZFRPX3pfZExyS2RDRlhBVlMyQkdMUXpTaDJHcUd4bXY2VlNIdjM3UDJWOG9EdUprX080TE9TclVXS2MxUEdqVFpzMlluajctUWNCSHNpSlYtSm5fMTRoUVZvZFg2Vmx5ekhzakxvVzV1dHBiaDl2UUJwazVBb0JacEZHUHR5T0hxUElSQ3dwYzR6dFdiNEk5bTFPcnlCUQ?oc=5",
+      "time_ago": "Yesterday",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "Qantas to bring 850 jobs to India via outsourcing deal with Accenture; Aussie unions raise concerns: Report",
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOLV9EaW5MOEFmNEFqV0toLXdENUEtalo1X1ZNeHBsRGdIbC14UzVaNjdZNWE1RzJyRkJyR1FHZVZKVEt3QkFrTmx1LURmbl9ONEdaZmJfU2M4OFA4alJONUVFSTg1bUFBa0pOb05KVjFsaEdGdXZpNWJfZTdHM1JTdUtpRDR2anVXOEZ1M1RlaV9HZmdPVkRTV2gybU12b2JqVWJBajdMdGpqQkc1RVRjbXl6TDd0ZzdlZ243S3Vjbm5QcXFQZnZ0MUt4enpueFFMVm1IUURZc1NyVVRyalV6eldWbzlRT2xMSC1BWE5sdlBJSGxPU1JlLdIB_gFBVV95cUxQMDVJMGlFYVA2X1c0d2JXbXcyaWpLbEF0NXh4MGU2VXdXb0RCY3NDeTgzcXZLTTVablIxOGptTlJnb19KZFYtZS13cVJTUmp0WnM3UEhIVFhFRkUxYzVmWUhVUmdNMUY1WTlIamxTOFlxM2drMENaaUFBSEJYb0ZXUnpxeGVNU2wzNHIyQW1WTU05YUt2U2NJUUJvQk9WWUhpMGJyR2doeG5hRFJIU1lPcmZGSjlQMlRYV3lIUWg4TWRaWjdrR2VRMVRjRk9fM3l3S1RVVklOWGh6b1RIVlNQdGk1b3pWY2VfQ0txOGYxYlNPcWpxMUhJQ3czZ0piUQ?oc=5",
       "time_ago": "Yesterday",
       "category": "economy",
       "image": "assets/news-1.jpg"
@@ -2501,6 +2525,22 @@
       "image": "assets/news-1.jpg"
     },
     {
+      "title": "UK employers report weaker hiring but stronger pay growth in October",
+      "source": "ETHRWorld.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNkUwZkU3b3pjZzlFa1pjZzN3cHN0TkNmS3JfQjNNaWZXUHMtVk0tTzNTVS1TR1RuQThtRlo2QWxQUWY1bzltT0hhMzBUV2FjcUlxNmlsY213dmZJc3NvMG5ubTF6T1VYMk45RTVvTHVNT0hqazR6WEY2dkFPamRsZ3ZIbXJKUXhMa3ZJWmh1OThfUWE4UGEtMnVCeGR4cTNQV2dNYWREZjN4VUgtbUJ5SVVwY2VVRW5VV1NYRDJ0NjcteXh2UkJjaV9GZk3SAdIBQVVfeXFMUFNnNHh4cTZwdXNEeFM5OGpKSU1TcVhGb2ptcWZ0dndwZ1c3MnlxZU1UOXd2aW5pZTJ4WjdFUEg5elAxTDVLMk5BU1QxRHR6NnFXNzhwTHA5RlJpTmNrek9DcjN5WU1kaGtzNUNIOVhtZGpHQ3g0LWxVM0oyQU9wRnVBWk1oYmdDb2JYUWlrT2lOSUdTMzZRWGhtSnd1VWoxcWN3ZDF2NS01Vm4ybDNDMmlyX250LU5QMWZKUmtUQjFjZjVMeGRONzdJTG1LckhWZDln?oc=5",
+      "time_ago": "2 days ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "Britain’s job market cools as salary growth accelerates",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVE1cWRZdlZRb0ZxT3U0cFhVNlo1ckV0NS1fWWcxZmFaSGhESnc3bWEtMXVVWG9EaUpTYW9DclctdmlCaXlqTUNqR3B4cGxzb1pPR3libEhJZHJ0VDVRaXdIRkx5bjBNTGtVNThEQTVlWW54dWJEdTRULU1RVTRPQVY1M1RWSXFwSmJzXzUzSWdJLTNsLVktMlhxWWZDSDhsZHNjMDZxTW1GSmp2ZkswZ0xkZjZKa1Z1ZWc?oc=5",
+      "time_ago": "2 days ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
       "title": "2 job exits, failed startup and multiple promotions: Techie's salary journey from Rs 37k to Rs 2.2 crore",
       "source": "Moneycontrol.com",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQlFoUGdzOFJIcVp1X0dKMS1YUElTalBweVo0WFZLX2dvN0JEaEFOWHhuVlk1ZWhMN0NKbS1sNWhRdkhGLW83YnlpRzhkMVZmSUk2Qksxam1sM1VkTTRNSlhBNHpyMnJGNTNpLXdEelc0a2VaWDdrMFZVU3pUVHUwQ1dIZlR2dF94SHFVLVBBdlNmRzVHdnJEX0dudk9wazFIZmR4anJBWEIzMUVZakdWSVVhZHZfVGVZdzFWMjVsdkdZUWpYb0tXZDdZUGpUS3V5b3Q3WG1qVVhDLXJZVDdvWmRuX3F0eXNzOEU2M3ZRbzBhT1HSAfMBQVVfeXFMTUJRaFBnczhSSHFadV9HSjEtWFBJU2pQcHlaNFhWS19nbzdCRGhBTlh4blZZNWVoTDdDSm0tbDVoUXZIRi1vN2J5aUc4ZDFWZklJNkJLMWptbDNVZE00TUpYQTR6cjJyRjUzaS13RHpXNGtlWlg3azBWVVN6VFR1MENXSGZUdnRfeEhxVS1QQXZTZkc1R3ZyRF9HbnZPcGsxSGZkeGpyQVhCMzFFWWpHVklVYWR2X1RlWXcxVjI1bHZHWVFqWG9LV2Q3WVBqVEt1eW90N1htalVYQy1yWVQ3b1pkbl9xdHlzczhFNjN2UW8wYU9R?oc=5",
@@ -2513,6 +2553,14 @@
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tVkFlME1NTTdFOFpxeGduMWVveldYcVpIdEI5V09sMW9GclpFaGNGQzZlT05qRlkyOEtMMk1RUUJTTWZrdGl5Z0I4ODFYb0lLN0lHRW4xWVR1YmdkRVM2aVQxc2VwSnE5VFJYemtkUXg?oc=5",
       "time_ago": "12 hours ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "Civil servant who secretly held five jobs found guilty of fraud",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UUDdTRzdiUHRCVHFGbThqdUFMWEtQWUVvdHhuU1dMQTdyY0F5clI0SDI2bXhEVFkyblJWemRWTW4zb3NoQlJyWHZFSXBkY2dlQmdtYVJpc2h5TUE?oc=5",
+      "time_ago": "Yesterday",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2533,50 +2581,18 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Top 10 Upcoming Govt Job Vacancy In November 2026, Check Details",
-      "source": "PW",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU2NiMTNycWwtdFBlbEpsb1pmWVlPeFZ2M1lMWmtlZXptN0Jab293VWVFMnJzRmRMaFJhZy1Leld1QTg2SDFnc1VKZWcwR2Nrbm9TY0JuVDdocE1mRmdZdFc4MmFyVzZBVi0tQzJyd0ZldDU4elloam41QWhzX2p3cXhxS0hkYzB1elY4?oc=5",
-      "time_ago": "2 days ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
-      "title": "Thailand Work Visa 2026 for Indians: Non-Immigrant B, SMART Visa and BOI Work Permit — Eligibility and Guide",
-      "source": "Y-Axis Overseas Careers",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42dnUzOGMwcDE0aTZYZV83RlpsMlkzR1FPOE5pbFd1d3Fic0kycXd4U09wQzJ1RHB4ZEpXazZzN1hjUFdKTGgwSFlkcWRYSFE0S1RBXw?oc=5",
-      "time_ago": "2 days ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
-      "title": "UK employers report weaker hiring but stronger pay growth in October",
-      "source": "ETHRWorld.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNkUwZkU3b3pjZzlFa1pjZzN3cHN0TkNmS3JfQjNNaWZXUHMtVk0tTzNTVS1TR1RuQThtRlo2QWxQUWY1bzltT0hhMzBUV2FjcUlxNmlsY213dmZJc3NvMG5ubTF6T1VYMk45RTVvTHVNT0hqazR6WEY2dkFPamRsZ3ZIbXJKUXhMa3ZJWmh1OThfUWE4UGEtMnVCeGR4cTNQV2dNYWREZjN4VUgtbUJ5SVVwY2VVRW5VV1NYRDJ0NjcteXh2UkJjaV9GZk3SAdIBQVVfeXFMUFNnNHh4cTZwdXNEeFM5OGpKSU1TcVhGb2ptcWZ0dndwZ1c3MnlxZU1UOXd2aW5pZTJ4WjdFUEg5elAxTDVLMk5BU1QxRHR6NnFXNzhwTHA5RlJpTmNrek9DcjN5WU1kaGtzNUNIOVhtZGpHQ3g0LWxVM0oyQU9wRnVBWk1oYmdDb2JYUWlrT2lOSUdTMzZRWGhtSnd1VWoxcWN3ZDF2NS01Vm4ybDNDMmlyX250LU5QMWZKUmtUQjFjZjVMeGRONzdJTG1LckhWZDln?oc=5",
-      "time_ago": "2 days ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
-      "title": "Britain’s job market cools as salary growth accelerates",
-      "source": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVE1cWRZdlZRb0ZxT3U0cFhVNlo1ckV0NS1fWWcxZmFaSGhESnc3bWEtMXVVWG9EaUpTYW9DclctdmlCaXlqTUNqR3B4cGxzb1pPR3libEhJZHJ0VDVRaXdIRkx5bjBNTGtVNThEQTVlWW54dWJEdTRULU1RVTRPQVY1M1RWSXFwSmJzXzUzSWdJLTNsLVktMlhxWWZDSDhsZHNjMDZxTW1GSmp2ZkswZ0xkZjZKa1Z1ZWc?oc=5",
-      "time_ago": "2 days ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
-      "title": "Civil servant who secretly held five jobs found guilty of fraud",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UUDdTRzdiUHRCVHFGbThqdUFMWEtQWUVvdHhuU1dMQTdyY0F5clI0SDI2bXhEVFkyblJWemRWTW4zb3NoQlJyWHZFSXBkY2dlQmdtYVJpc2h5TUE?oc=5",
-      "time_ago": "Yesterday",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
       "title": "What severance is Qualcomm offering laid-off workers? Reportedly three months' pay, not confirmed",
       "source": "Nacionale",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEdpQmlMaG16dk1UQjJUUDZUbmlSdDdsVlJFV2QwQWV2ZUFsQkNfeFZLSTFZeGxwQlkyaXBiMkM4WkVTUTBGR3p3SHVKT3lWdGhyUDY2VHJMdDAwMExacmJWUTItbFNHY0FRMmRCZFlVZTZRMTlCVVJtZ0p0MTNGdnVRbVlYSnFzQ0JtYWM5aEJZcjlPeFhjUnJSLV92YmdZRTBjNQ?oc=5",
-      "time_ago": "13 hours ago",
+      "time_ago": "14 hours ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "Pay Transparency Meets a Labor Market That Is Hiring Less",
+      "source": "https://economy.ac/",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tckZzbDB6MkJscDMxYnh3WE1LM1ZXU0sxNW9kcExad2pPY2xVV2tnaVA5ZjRQT1hybHFyMlFYUmZBUGtfT09YSDUxckZFLXU4RVJfRUJVai1KQQ?oc=5",
+      "time_ago": "21 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2597,18 +2613,10 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Pay Transparency Meets a Labor Market That Is Hiring Less",
-      "source": "https://economy.ac/",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tckZzbDB6MkJscDMxYnh3WE1LM1ZXU0sxNW9kcExad2pPY2xVV2tnaVA5ZjRQT1hybHFyMlFYUmZBUGtfT09YSDUxckZFLXU4RVJfRUJVai1KQQ?oc=5",
-      "time_ago": "21 hours ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
       "title": "GPSTR Recruitment 2026 Notification Out for 15000 Vacancies, Check Exam Date, Selection Process",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HTGk2TGl0dTAxOTR5Q1d6MEI3aDktOXpiQTk4U0lYQVdrSzhqUGJ6RU02YXA4bW1vMWJxc0dwM0d2VTVNZWFNekJMazFRcFhuZEw0alNGRlJXOWlWR1FXU3g2QWRMeTRvQ2VRTWVzSnF5YW9z?oc=5",
-      "time_ago": "8 hours ago",
+      "time_ago": "9 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2621,12 +2629,28 @@
       "image": "assets/news-1.jpg"
     },
     {
+      "title": "Top 10 Upcoming Govt Job Vacancy In November 2026, Check Details",
+      "source": "PW",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU2NiMTNycWwtdFBlbEpsb1pmWVlPeFZ2M1lMWmtlZXptN0Jab293VWVFMnJzRmRMaFJhZy1Leld1QTg2SDFnc1VKZWcwR2Nrbm9TY0JuVDdocE1mRmdZdFc4MmFyVzZBVi0tQzJyd0ZldDU4elloam41QWhzX2p3cXhxS0hkYzB1elY4?oc=5",
+      "time_ago": "2 days ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
       "title": "NABARD Grade A 2026 Notification Soon for 80+ Vacancies, Exam Date, Eligibility and Application Form",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HU0NzS0RJX2tlNzRld3puZ0hMZ2xEdnFUQUFOSVUwTkNISVJVV3RsQ0Z0cTNiQ1BvNmRGNnF5YjYwM2Y2bjRPY05DaW9mcWdFaWZDS3djY0lGOXlYSWY0aGtlYUZiM3NR?oc=5",
       "time_ago": "2 days ago",
       "category": "economy",
       "image": "assets/logo-ibps.png"
+    },
+    {
+      "title": "Thailand Work Visa 2026 for Indians: Non-Immigrant B, SMART Visa and BOI Work Permit — Eligibility and Guide",
+      "source": "Y-Axis Overseas Careers",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42dnUzOGMwcDE0aTZYZV83RlpsMlkzR1FPOE5pbFd1d3Fic0kycXd4U09wQzJ1RHB4ZEpXazZzN1hjUFdKTGgwSFlkcWRYSFE0S1RBXw?oc=5",
+      "time_ago": "2 days ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
     },
     {
       "title": "Is CFA Worth It in 2027: Career Scope, Salary, AI and Complete Guide",
@@ -2653,18 +2677,18 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Top Tier 2 MBA Colleges in India: Check Fees, Expected CAT Cutoffs, Average Salary and ROI",
-      "source": "Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSnJYaDBlUFRVUzlwZjhyVUNfVndJN2RnTmZLUXFjUnFRVVFHLUEwNzdUcThneHBEMTBoUGVacXg3TmN1Y2xKR0dJb3hMMlFMRUthdThaWWVGZnJrTlhmVjNpX1ZCRVRXZkQtY3dMWU1taDNGXzRMQ3drWmNiWEVSRWRNek9VLU5XT3RXUmxzZEsxWWQ4VGhFQ29oMlhLZUZXU1RkbWthVi1mX1QxMEtSdFFIQnZkZTVwUlVLdEF5eTBxUm9Yd0JHV3JWTFhsV0xyQlNuaHlOTy3SAdgBQVVfeXFMUEpyWGgwZVBUVVM5cGY4clVDX1Z3STdkZ05mS1FxY1JxUVVRRy1BMDc3VHE4Z3hwRDEwaFBlWnF4N05jdWNsSkdHSW94TDJRTEVLYXU4WlllRmZya05YZlYzaV9WQkVUV2ZELWN3TFlNbWgzRl80TEN3a1pjYlhFUkVkTXpPVS1OV090V1Jsc2RLMVlkOFRoRUNvaDJYS2VGV1NUZG1rYVYtZl9UMTBLUnRRSEJ2ZGU1cFJVS3RBeXkwcVJvWHdCR1dyVkxYbFdMckJTbmh5Tk8t?oc=5",
-      "time_ago": "Yesterday",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
       "title": "CWC Recruitment 2026 (327 Assistant Manager and Junior Executive Posts), Last Date To Apply 15 Nov",
       "source": "Career Power",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fdDVxNURObW9aMU9GNW9HejZLTEd3Y25sXzhnMWFDbjAybnpNaUdVd0xHYUxpU1R5ajlnMjZCa2JYNVF0ZXFvSWVGVGxmaml0QWxySXoxaWlGTXFLM2tWem5R?oc=5",
       "time_ago": "5 hours ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "Top Tier 2 MBA Colleges in India: Check Fees, Expected CAT Cutoffs, Average Salary and ROI",
+      "source": "Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSnJYaDBlUFRVUzlwZjhyVUNfVndJN2RnTmZLUXFjUnFRVVFHLUEwNzdUcThneHBEMTBoUGVacXg3TmN1Y2xKR0dJb3hMMlFMRUthdThaWWVGZnJrTlhmVjNpX1ZCRVRXZkQtY3dMWU1taDNGXzRMQ3drWmNiWEVSRWRNek9VLU5XT3RXUmxzZEsxWWQ4VGhFQ29oMlhLZUZXU1RkbWthVi1mX1QxMEtSdFFIQnZkZTVwUlVLdEF5eTBxUm9Yd0JHV3JWTFhsV0xyQlNuaHlOTy3SAdgBQVVfeXFMUEpyWGgwZVBUVVM5cGY4clVDX1Z3STdkZ05mS1FxY1JxUVVRRy1BMDc3VHE4Z3hwRDEwaFBlWnF4N05jdWNsSkdHSW94TDJRTEVLYXU4WlllRmZya05YZlYzaV9WQkVUV2ZELWN3TFlNbWgzRl80TEN3a1pjYlhFUkVkTXpPVS1OV090V1Jsc2RLMVlkOFRoRUNvaDJYS2VGV1NUZG1rYVYtZl9UMTBLUnRRSEJ2ZGU1cFJVS3RBeXkwcVJvWHdCR1dyVkxYbFdMckJTbmh5Tk8t?oc=5",
+      "time_ago": "Yesterday",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2776,7 +2800,7 @@
       "title": "AIIMS Jammu Recruitment 2026 – Apply Online for 4 Blood Transfusion Officer, Medical Officer Ayush and More Posts",
       "source": "FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWEtZOXRjMnlHWTNZclVrTU0wX3pPWmYwWlJhU3RfbEhYRDN3VGhybmpvSm9LN1dGRDQ5anMwYTBBSHktaHpmblJKRFA2TlNEMEYzT0I4dlA5ZjJiejk2cmZHVTEza1RXVGthb1Q0M3FOZXJXWEcwTS0tVHJva052UE1ES3UwRGRJSUhiT2s2dmt6MHEwdk15Mm1HWEhtc0ttbUtUQWxjdUxRTnlFMHdBZGE3bFhfdVZuTGRlOFRSQ3RkSUZMLVRYdGh4emVXakl3bERHRFhKYk1UYnRXa2VEejVDbVJ4SjBkN29jbA?oc=5",
-      "time_ago": "14 hours ago",
+      "time_ago": "15 hours ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -2792,7 +2816,7 @@
       "title": "BBAU Faculty Recruitment 2026 – Apply Online",
       "source": "FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWliNVU4Uk5FYXhteFhvSjBmSFdXUk1OeTJUd3NjODkzNUk3bGs1ZzY3NlI3SmJkQ2haeDUzVWZiUFVhX0piM3c4d3NaRlNka25RWmI2Z19HYWRMbGYxYVBfdGw1OGs3Nks0YXlLQzhOQVBuVmwxbXZvMDJIQXctV1U5YUNDcUIxTGhJQmZhUW9EQQ?oc=5",
-      "time_ago": "14 hours ago",
+      "time_ago": "15 hours ago",
       "category": "government",
       "image": "assets/logo-teaching.svg"
     },
@@ -2835,6 +2859,14 @@
       "time_ago": "Yesterday",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "RRB Releases Answer Key for Junior Engineer Exam",
+      "source": "Udaipur Kiran",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MaURNNENNdmYwcklBaFhsTFVHcTRrMkNPRTFXcDlObVp0UlhTdnRUMGhLVmtIcWpGZ0JXaVB6bkQ5NndudXREMFpRYXdHcEcxVHFlZTgyeFEtVWc0NnhXZ01jYzJGWWllRFNsbVBqeHB5U3JIdDJaWi1FMldpekE?oc=5",
+      "time_ago": "12 hours ago",
+      "category": "government",
+      "image": "assets/logo-railway.png"
     },
     {
       "title": "Odisha Removes Attempt Limit for OCS Exam; Free Wi-Fi and 1 GB Daily Data for Students in 601 Colleges",
@@ -2896,7 +2928,7 @@
       "title": "CM to launch mega public services camp in Rishikesh today",
       "source": "Garhwal Post",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORmJHeVNEeEpDTWFHTDNhR050b3JFSXo1Sk1fZ0ptbkxLc0g2dnAzRk9QY3ZUS2JDRnhULUJnNS1TNU1FNEVpV1RFSzhQZDNSZkxUMU9pWk5faTJIY3NNTzFRWGpmWTVucUU3Q0RfT2VQc1JuQU1XOWtfUXhRZWdtcUpnck5FOTRO?oc=5",
-      "time_ago": "10 hours ago",
+      "time_ago": "11 hours ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -3016,7 +3048,7 @@
       "title": "You Will Know When The Time Comes: Sunetra Pawar Keeps NCP Merger Suspense Alive",
       "source": "Free Press Journal",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVGFjR1gzS3NiWUxyeUlBbC1LOTBBQXh5Y1BkV0NZQ1RSMUh2YVNKR0hTVktSeDJFUld2WmIxOU8xc1d2Wk9lM1Q1VFVRRGxTQTdSMWxCaGltWDRCaVA3aDZ1VXdhbkJBTi05S3Zpc0htWXJjMHoxWjFrVm9uZHdrN011YUw5cjdjYzREdzMtMjEwTEVkUVBxZkxSclFRTXE2eHJzVllEb0hBb1pXYkVQdGpLdDA5UzDSAbwBQVVfeXFMTjUwTFdDQTR0OTVLUVNVcFVkMEl5TU94aXJsaWVYUGpXa3pjUjdCRVBrS2NVMGZpNG51NDk2VHpuazRQdVgwRzl3ZVBsLWh0aGQ4ak5FTGlWbEJkTFp1cnRkd2NrRy1XWlRjTHR4SkFQRElmcEJreF9qdUpEUGJQZWFYM3JwNTBCOVRoeHJvMW1uUkZIM1Y3aU5DVlhacHIxZGhRTE1SUVAxcFE1ZVhZRlgxMmRKbXliaFYxbnI?oc=5",
-      "time_ago": "16 hours ago",
+      "time_ago": "17 hours ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -3040,7 +3072,7 @@
       "title": "71% want jobs and youth employment prioritised in 2027 Budget – KPMG/UNDP survey",
       "source": "MyJoyOnline",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX1kxZ2FWdElJTFk3SDJGMTBqYlZNU19SUjNLTDM3MFVlWkJucGVHMk53blV4MXQ0elRFYkxVY3NvSnBLMDctNWl6eEZ0SHlTOXg4NEJ3NVY3MkNSVG1qQndseHZLc1R6a2ZQUTJ3UkxEZkZlN29fWlFTZS1CR0paVThSekRWN1F5ZU9nd1ctaEVXcjRYZEx1R0cxaUNuRWFabjktb2M0ZlJaZw?oc=5",
-      "time_ago": "9 hours ago",
+      "time_ago": "10 hours ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
