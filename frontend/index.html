@@ -123,6 +123,7 @@
 <script defer="" src="market_data.js?v=20261026_LIVE_063143"></script><link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="assets/tailwind.min.css">
+<link rel="stylesheet" href="assets/dark-mode.css?v=20261112_DARK">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
         /* Strict horizontal overflow protection on ALL screen sizes */
@@ -329,28 +330,28 @@
 <!-- LEFT COLUMN (Span 8 out of 12) -->
 <div class="lg:col-span-8 flex flex-col gap-6">
 <!-- 1. HERO BANNER CARD (Clean 2-Column: Left Search + Right Standalone Artwork) -->
-<div class="bg-white border border-neutral-200/90 rounded-2xl sm:rounded-3xl p-4 sm:p-6 lg:p-8 shadow-sm relative overflow-hidden">
+<div class="bg-white dark:bg-slate-900 border border-neutral-200/90 dark:border-slate-800 rounded-2xl sm:rounded-3xl p-4 sm:p-6 lg:p-8 shadow-sm relative overflow-hidden">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
 <!-- Left Content (7 Cols) -->
 <div class="lg:col-span-7 flex flex-col justify-center">
 <div id="dynamicHeroContainer" class="cursor-default select-none mb-4 sm:mb-6" title="Dynamic Govt Job Updates">
-    <h1 id="dynamicHeroHeading" class="text-2xl sm:text-3xl lg:text-[40px] font-black text-slate-900 tracking-tight leading-[1.15] mb-1.5 sm:mb-2 min-h-[58px] sm:min-h-[82px] lg:min-h-[92px] flex items-center transition-all duration-400 ease-out opacity-100 transform translate-y-0">
+    <h1 id="dynamicHeroHeading" class="text-2xl sm:text-3xl lg:text-[40px] font-black text-slate-900 dark:text-white tracking-tight leading-[1.15] mb-1.5 sm:mb-2 min-h-[58px] sm:min-h-[82px] lg:min-h-[92px] flex items-center transition-all duration-400 ease-out opacity-100 transform translate-y-0">
         Find Your <br class="hidden sm:inline"/>Government Job
     </h1>
-    <p id="dynamicHeroSubheading" class="text-slate-600 text-xs sm:text-sm font-medium min-h-[34px] sm:min-h-[40px] transition-all duration-400 ease-out opacity-100 transform translate-y-0 line-clamp-2">
+    <p id="dynamicHeroSubheading" class="text-slate-600 dark:text-slate-400 text-xs sm:text-sm font-medium min-h-[34px] sm:min-h-[40px] transition-all duration-400 ease-out opacity-100 transform translate-y-0 line-clamp-2">
         Latest Government Jobs, Admit Cards, Results, News and Updates – All in One Place
     </p>
 </div>
 <!-- Large Floating Search Bar with Live Suggestions Dropdown -->
 <div class="relative max-w-lg mb-4 sm:mb-6">
-<div class="bg-white rounded-2xl p-1 sm:p-1.5 shadow-sm border border-neutral-200 flex items-center gap-1.5 sm:gap-2 focus-within:ring-2 focus-within:ring-blue-600 transition-all">
+<div class="bg-white dark:bg-slate-950 rounded-2xl p-1 sm:p-1.5 shadow-sm border border-neutral-200 dark:border-slate-800 flex items-center gap-1.5 sm:gap-2 focus-within:ring-2 focus-within:ring-blue-600 transition-all">
 <div class="pl-3 text-neutral-400">
 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
 <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
 </svg>
 </div>
-<input autocomplete="off" class="w-full text-xs sm:text-sm text-neutral-900 placeholder-neutral-400 focus:outline-none bg-transparent" id="mainSearchInput" placeholder="Search for jobs, exams, organizations..." type="text"/>
-<button aria-label="Voice Search" class="text-neutral-400 hover:text-blue-600 p-1.5 sm:p-2 rounded-xl hover:bg-neutral-100 transition-all shrink-0 flex items-center justify-center" id="mainVoiceSearchBtn" title="Bol kar search karein (Voice Search)" type="button">
+<input autocomplete="off" class="w-full text-xs sm:text-sm text-neutral-900 dark:text-white placeholder-neutral-400 dark:placeholder-slate-500 focus:outline-none bg-transparent" id="mainSearchInput" placeholder="Search for jobs, exams, organizations..." type="text"/>
+<button aria-label="Voice Search" class="text-neutral-400 hover:text-blue-600 dark:hover:text-blue-400 p-1.5 sm:p-2 rounded-xl hover:bg-neutral-100 dark:hover:bg-slate-800 transition-all shrink-0 flex items-center justify-center" id="mainVoiceSearchBtn" title="Bol kar search karein (Voice Search)" type="button">
 <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
 <path d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
 </svg>
@@ -360,43 +361,43 @@
                                     </button>
 </div>
 <!-- Floating Live Autocomplete Dropdown -->
-<div class="hidden absolute top-full left-0 right-0 mt-2 bg-white rounded-2xl shadow-2xl border border-neutral-200/90 z-50 overflow-hidden max-h-96 overflow-y-auto" id="searchSuggestionsDropdown">
+<div class="hidden absolute top-full left-0 right-0 mt-2 bg-white dark:bg-slate-900 rounded-2xl shadow-2xl border border-neutral-200/90 dark:border-slate-800 z-50 overflow-hidden max-h-96 overflow-y-auto" id="searchSuggestionsDropdown">
 </div>
 </div>
 <!-- Quick Horizontal Category Pills Bar -->
-<div class="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar text-xs font-bold text-neutral-700">
-<button class="bg-neutral-50 hover:bg-neutral-100 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors" onclick="filterByTab('upsc')">
+<div class="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar text-xs font-bold text-neutral-700 dark:text-slate-300">
+<button class="bg-neutral-50 dark:bg-slate-800 hover:bg-neutral-100 dark:hover:bg-slate-700 px-3 py-1.5 rounded-xl border border-neutral-200/90 dark:border-slate-700 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors" onclick="filterByTab('upsc')">
 <span class="text-sm">🏛️</span> UPSC
                                 </button>
-<button class="bg-neutral-50 hover:bg-neutral-100 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors" onclick="filterByTab('ssc')">
+<button class="bg-neutral-50 dark:bg-slate-800 hover:bg-neutral-100 dark:hover:bg-slate-700 px-3 py-1.5 rounded-xl border border-neutral-200/90 dark:border-slate-700 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors" onclick="filterByTab('ssc')">
 <span class="text-sm">📝</span> SSC
                                 </button>
-<button class="bg-neutral-50 hover:bg-neutral-100 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors" onclick="filterByTab('banking')">
+<button class="bg-neutral-50 dark:bg-slate-800 hover:bg-neutral-100 dark:hover:bg-slate-700 px-3 py-1.5 rounded-xl border border-neutral-200/90 dark:border-slate-700 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors" onclick="filterByTab('banking')">
 <span class="text-sm">🏦</span> Bank
                                 </button>
-<button class="bg-neutral-50 hover:bg-neutral-100 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors" onclick="filterByTab('railways')">
+<button class="bg-neutral-50 dark:bg-slate-800 hover:bg-neutral-100 dark:hover:bg-slate-700 px-3 py-1.5 rounded-xl border border-neutral-200/90 dark:border-slate-700 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors" onclick="filterByTab('railways')">
 <span class="text-sm">🚆</span> Railways
                                 </button>
-<button class="bg-neutral-50 hover:bg-neutral-100 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors" onclick="filterByTab('state_psc')">
+<button class="bg-neutral-50 dark:bg-slate-800 hover:bg-neutral-100 dark:hover:bg-slate-700 px-3 py-1.5 rounded-xl border border-neutral-200/90 dark:border-slate-700 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors" onclick="filterByTab('state_psc')">
 <span class="text-sm">🏛️</span> State Govt
                                 </button>
-<button class="bg-neutral-50 hover:bg-neutral-100 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors" onclick="filterByTab('teaching')">
+<button class="bg-neutral-50 dark:bg-slate-800 hover:bg-neutral-100 dark:hover:bg-slate-700 px-3 py-1.5 rounded-xl border border-neutral-200/90 dark:border-slate-700 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors" onclick="filterByTab('teaching')">
 <span class="text-sm">🎓</span> Teaching
                                 </button>
-<button class="bg-neutral-50 hover:bg-neutral-100 px-3 py-1.5 rounded-xl border border-neutral-200/90 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors" onclick="filterByTab('defence')">
+<button class="bg-neutral-50 dark:bg-slate-800 hover:bg-neutral-100 dark:hover:bg-slate-700 px-3 py-1.5 rounded-xl border border-neutral-200/90 dark:border-slate-700 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors" onclick="filterByTab('defence')">
 <span class="text-sm">🛡️</span> Defence
                                 </button>
 <a class="bg-amber-50 hover:bg-amber-100 text-amber-800 dark:bg-amber-950/40 dark:text-amber-300 dark:border-amber-800 px-3 py-1.5 rounded-xl border border-amber-200/90 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors" href="schemes.html">
 <span class="text-sm">🏛️</span> Sarkari Yojana
                                 </a>
-<button class="bg-blue-50 hover:bg-blue-100 text-blue-700 px-3 py-1.5 rounded-xl border border-blue-200 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors" onclick="filterByTab('all')">
+<button class="bg-blue-50 hover:bg-blue-100 text-blue-700 dark:bg-blue-950/40 dark:text-blue-300 dark:border-blue-800 px-3 py-1.5 rounded-xl border border-blue-200 shadow-2xs flex items-center gap-1.5 whitespace-nowrap transition-colors" onclick="filterByTab('all')">
 <span>🔲</span> All Jobs
                                 </button>
 </div>
 </div>
 <!-- Right Artwork (5 Cols): Standalone Crisp Graphic -->
 <div class="hidden lg:flex lg:col-span-5 items-center justify-center">
-<div class="w-full rounded-2xl overflow-hidden shadow-sm border border-neutral-200/80 bg-neutral-50">
+<div class="w-full rounded-2xl overflow-hidden shadow-sm border border-neutral-200/80 dark:border-slate-800 bg-neutral-50 dark:bg-slate-900">
 <picture>
 <source srcset="assets/parliament-hero.webp" type="image/webp"/>
 <img alt="Indian Parliament Sansad Bhavan - RozgarOne" class="w-full h-auto max-h-[250px] object-cover" decoding="async" fetchpriority="high" loading="lazy" src="assets/parliament-hero.webp" width="600" height="250"/>
@@ -408,7 +409,7 @@
 <!-- 2. TOP 4 METRIC SUMMARY CARDS (GRID-COLS-4) -->
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3.5">
 <!-- Card 1: Latest Jobs (Blue) -->
-<div class="bg-white border border-neutral-200/90 hover:border-blue-400 rounded-xl sm:rounded-2xl p-3 sm:p-4 flex items-center justify-between cursor-pointer transition-all hover:shadow-sm group" onclick="filterByTab('latest_jobs')">
+<div class="bg-white dark:bg-slate-900 border border-neutral-200/90 dark:border-slate-800 hover:border-blue-400 dark:hover:border-blue-500 rounded-xl sm:rounded-2xl p-3 sm:p-4 flex items-center justify-between cursor-pointer transition-all hover:shadow-sm group" onclick="filterByTab('latest_jobs')">
 <div class="flex items-center gap-1.5 sm:gap-3">
 <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-blue-500 text-white flex items-center justify-center font-bold shadow-sm shrink-0">
 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
@@ -416,17 +417,17 @@
 </svg>
 </div>
 <div>
-<span class="text-[11px] font-semibold text-neutral-500 block">Total Govt Jobs</span>
-<span class="text-base sm:text-xl font-extrabold text-neutral-900 leading-tight block" id="heroTotalJobsMetric">1,471+</span>
-<span class="text-[10px] text-neutral-400 hidden sm:block">Active 2026 posts</span>
+<span class="text-[11px] font-semibold text-neutral-500 dark:text-slate-400 block">Total Govt Jobs</span>
+<span class="text-base sm:text-xl font-extrabold text-neutral-900 dark:text-white leading-tight block" id="heroTotalJobsMetric">1,471+</span>
+<span class="text-[10px] text-neutral-400 dark:text-slate-500 hidden sm:block">Active 2026 posts</span>
 </div>
 </div>
-<div class="w-7 h-7 rounded-full bg-neutral-50 group-hover:bg-blue-50 text-neutral-400 group-hover:text-blue-600 flex items-center justify-center transition-colors">
+<div class="w-7 h-7 rounded-full bg-neutral-50 dark:bg-slate-800 group-hover:bg-blue-50 dark:group-hover:bg-slate-700 text-neutral-400 group-hover:text-blue-600 dark:group-hover:text-blue-400 flex items-center justify-center transition-colors">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </div>
 </div>
 <!-- Card 2: Admit Cards (Green) -->
-<div class="bg-white border border-neutral-200/90 hover:border-emerald-400 rounded-xl sm:rounded-2xl p-3 sm:p-4 flex items-center justify-between cursor-pointer transition-all hover:shadow-sm group" onclick="filterByTab('admit_cards')">
+<div class="bg-white dark:bg-slate-900 border border-neutral-200/90 dark:border-slate-800 hover:border-emerald-400 dark:hover:border-emerald-500 rounded-xl sm:rounded-2xl p-3 sm:p-4 flex items-center justify-between cursor-pointer transition-all hover:shadow-sm group" onclick="filterByTab('admit_cards')">
 <div class="flex items-center gap-1.5 sm:gap-3">
 <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-emerald-500 text-white flex items-center justify-center font-bold shadow-sm shrink-0">
 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
@@ -434,17 +435,17 @@
 </svg>
 </div>
 <div>
-<span class="text-[11px] font-semibold text-neutral-500 block">Admit Cards</span>
-<span class="text-base sm:text-xl font-extrabold text-neutral-900 leading-tight block" id="heroAdmitCardsMetric">609+</span>
-<span class="text-[10px] text-neutral-400 hidden sm:block">Now available</span>
+<span class="text-[11px] font-semibold text-neutral-500 dark:text-slate-400 block">Admit Cards</span>
+<span class="text-base sm:text-xl font-extrabold text-neutral-900 dark:text-white leading-tight block" id="heroAdmitCardsMetric">609+</span>
+<span class="text-[10px] text-neutral-400 dark:text-slate-500 hidden sm:block">Now available</span>
 </div>
 </div>
-<div class="w-7 h-7 rounded-full bg-neutral-50 group-hover:bg-emerald-50 text-neutral-400 group-hover:text-emerald-600 flex items-center justify-center transition-colors">
+<div class="w-7 h-7 rounded-full bg-neutral-50 dark:bg-slate-800 group-hover:bg-emerald-50 dark:group-hover:bg-slate-700 text-neutral-400 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 flex items-center justify-center transition-colors">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </div>
 </div>
 <!-- Card 3: Results (Purple) -->
-<div class="bg-white border border-neutral-200/90 hover:border-purple-400 rounded-xl sm:rounded-2xl p-3 sm:p-4 flex items-center justify-between cursor-pointer transition-all hover:shadow-sm group" onclick="filterByTab('results')">
+<div class="bg-white dark:bg-slate-900 border border-neutral-200/90 dark:border-slate-800 hover:border-purple-400 dark:hover:border-purple-500 rounded-xl sm:rounded-2xl p-3 sm:p-4 flex items-center justify-between cursor-pointer transition-all hover:shadow-sm group" onclick="filterByTab('results')">
 <div class="flex items-center gap-1.5 sm:gap-3">
 <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-purple-600 text-white flex items-center justify-center font-bold shadow-sm shrink-0">
 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
@@ -452,17 +453,17 @@
 </svg>
 </div>
 <div>
-<span class="text-[11px] font-semibold text-neutral-500 block">Results</span>
-<span class="text-base sm:text-xl font-extrabold text-neutral-900 leading-tight block" id="heroResultsMetric">2,069+</span>
-<span class="text-[10px] text-neutral-400 hidden sm:block">Recently declared</span>
+<span class="text-[11px] font-semibold text-neutral-500 dark:text-slate-400 block">Results</span>
+<span class="text-base sm:text-xl font-extrabold text-neutral-900 dark:text-white leading-tight block" id="heroResultsMetric">2,069+</span>
+<span class="text-[10px] text-neutral-400 dark:text-slate-500 hidden sm:block">Recently declared</span>
 </div>
 </div>
-<div class="w-7 h-7 rounded-full bg-neutral-50 group-hover:bg-purple-50 text-neutral-400 group-hover:text-purple-600 flex items-center justify-center transition-colors">
+<div class="w-7 h-7 rounded-full bg-neutral-50 dark:bg-slate-800 group-hover:bg-purple-50 dark:group-hover:bg-slate-700 text-neutral-400 group-hover:text-purple-600 dark:group-hover:text-purple-400 flex items-center justify-center transition-colors">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </div>
 </div>
 <!-- Card 4: Closing Soon (Red) -->
-<div class="bg-white border border-neutral-200/90 hover:border-rose-400 rounded-xl sm:rounded-2xl p-3 sm:p-4 flex items-center justify-between cursor-pointer transition-all hover:shadow-sm group" onclick="window.location.href='closing-soon.html?live=1'">
+<div class="bg-white dark:bg-slate-900 border border-neutral-200/90 dark:border-slate-800 hover:border-rose-400 dark:hover:border-rose-500 rounded-xl sm:rounded-2xl p-3 sm:p-4 flex items-center justify-between cursor-pointer transition-all hover:shadow-sm group" onclick="window.location.href='closing-soon.html?live=1'">
 <div class="flex items-center gap-1.5 sm:gap-3">
 <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-rose-500 text-white flex items-center justify-center font-bold shadow-sm shrink-0">
 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
@@ -470,12 +471,12 @@
 </svg>
 </div>
 <div>
-<span class="text-[11px] font-semibold text-neutral-500 block">Closing Soon</span>
-<span class="text-base sm:text-xl font-extrabold text-neutral-900 leading-tight block" id="heroClosingSoonMetric">34+</span>
-<span class="text-[10px] text-neutral-400 hidden sm:block">Ending this month</span>
+<span class="text-[11px] font-semibold text-neutral-500 dark:text-slate-400 block">Closing Soon</span>
+<span class="text-base sm:text-xl font-extrabold text-neutral-900 dark:text-white leading-tight block" id="heroClosingSoonMetric">34+</span>
+<span class="text-[10px] text-neutral-400 dark:text-slate-500 hidden sm:block">Ending this month</span>
 </div>
 </div>
-<div class="w-7 h-7 rounded-full bg-neutral-50 group-hover:bg-rose-50 text-neutral-400 group-hover:text-rose-600 flex items-center justify-center transition-colors">
+<div class="w-7 h-7 rounded-full bg-neutral-50 dark:bg-slate-800 group-hover:bg-rose-50 dark:group-hover:bg-slate-700 text-neutral-400 group-hover:text-rose-600 dark:group-hover:text-rose-400 flex items-center justify-center transition-colors">
 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </div>
 </div>

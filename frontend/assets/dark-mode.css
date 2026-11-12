@@ -1,4 +1,4 @@
-/* RozgarOne Premium Dark Mode Stylesheet */
+/* RozgarOne Premium Unified Dark Mode Stylesheet */
 
 html.dark {
     color-scheme: dark;
@@ -24,17 +24,19 @@ html.dark body {
     color: #cbd5e1 !important;
 }
 
-/* Header & Sub-bars */
+/* Header & Navigation */
 html.dark header {
     background-color: #101726 !important;
     border-color: #1e293b !important;
 }
 
-html.dark header nav a.text-neutral-600 {
+html.dark header nav a.text-neutral-600,
+html.dark header nav a.text-slate-600 {
     color: #94a3b8 !important;
 }
 
 html.dark header nav a.text-neutral-600:hover,
+html.dark header nav a.text-slate-600:hover,
 html.dark header nav a.hover\:bg-neutral-100:hover {
     background-color: #1e293b !important;
     color: #ffffff !important;
@@ -54,8 +56,11 @@ html.dark .md\:hidden a:hover {
     color: #f1f5f9;
 }
 
-/* Background Replacements */
-html.dark .bg-white {
+/* Background Replacements - Surface & Cards */
+html.dark .bg-white,
+html.dark .bg-\[\#ffffff\],
+html.dark .bg-\[\#f8fafc\],
+html.dark .bg-\[\#f1f5f9\] {
     background-color: #131b2e !important;
 }
 
@@ -66,9 +71,17 @@ html.dark .bg-white\/95 {
 }
 
 html.dark .bg-neutral-50,
+html.dark .bg-neutral-50\/60,
+html.dark .bg-neutral-50\/70,
+html.dark .bg-neutral-50\/80,
+html.dark .bg-neutral-50\/90,
 html.dark .bg-slate-50,
+html.dark .bg-slate-50\/60,
+html.dark .bg-slate-50\/70,
+html.dark .bg-slate-50\/80,
+html.dark .bg-slate-50\/90,
 html.dark .bg-gray-50 {
-    background-color: #0b0f19 !important;
+    background-color: #0f172a !important;
 }
 
 html.dark .bg-neutral-100,
@@ -89,8 +102,12 @@ html.dark .border-gray-100,
 html.dark .border-neutral-200,
 html.dark .border-slate-200,
 html.dark .border-gray-200,
+html.dark .border-neutral-200\/90,
 html.dark .border-neutral-200\/80,
-html.dark .border-neutral-200\/60 {
+html.dark .border-neutral-200\/60,
+html.dark .border-slate-200\/90,
+html.dark .border-slate-200\/80,
+html.dark .border-slate-200\/60 {
     border-color: #1e293b !important;
 }
 
@@ -101,6 +118,7 @@ html.dark .border-slate-300 {
 
 html.dark .divide-neutral-100 > :not([hidden]) ~ :not([hidden]),
 html.dark .divide-neutral-200 > :not([hidden]) ~ :not([hidden]),
+html.dark .divide-slate-100 > :not([hidden]) ~ :not([hidden]),
 html.dark .divide-slate-200 > :not([hidden]) ~ :not([hidden]) {
     border-color: #1e293b !important;
 }
@@ -142,6 +160,15 @@ html.dark .text-slate-400 {
     color: #64748b !important;
 }
 
+/* Hero Section Specifics */
+html.dark #dynamicHeroHeading {
+    color: #ffffff !important;
+}
+
+html.dark #dynamicHeroSubheading {
+    color: #94a3b8 !important;
+}
+
 /* Forms & Inputs */
 html.dark input:not([type="checkbox"]):not([type="radio"]),
 html.dark select,
@@ -156,8 +183,14 @@ html.dark textarea::placeholder {
     color: #64748b !important;
 }
 
+html.dark #searchSuggestionsDropdown {
+    background-color: #131b2e !important;
+    border-color: #1e293b !important;
+}
+
 /* Hover States */
 html.dark .hover\:bg-neutral-50:hover,
+html.dark .hover\:bg-neutral-50\/80:hover,
 html.dark .hover\:bg-slate-50:hover,
 html.dark .hover\:bg-gray-50:hover {
     background-color: #1a2333 !important;
@@ -176,41 +209,52 @@ html.dark .hover\:text-slate-900:hover {
 /* Tints & Badges */
 html.dark .bg-blue-50,
 html.dark .bg-blue-50\/60,
-html.dark .bg-blue-50\/50 {
+html.dark .bg-blue-50\/50,
+html.dark .bg-blue-50\/70 {
     background-color: rgba(37, 99, 235, 0.18) !important;
     color: #93c5fd !important;
 }
 
 html.dark .bg-emerald-50,
-html.dark .bg-green-50 {
+html.dark .bg-green-50,
+html.dark .bg-emerald-50\/70 {
     background-color: rgba(16, 185, 129, 0.18) !important;
     color: #6ee7b7 !important;
 }
 
 html.dark .bg-rose-50,
-html.dark .bg-red-50 {
+html.dark .bg-red-50,
+html.dark .bg-rose-50\/60 {
     background-color: rgba(244, 63, 94, 0.18) !important;
     color: #fda4af !important;
 }
 
 html.dark .bg-amber-50,
-html.dark .bg-yellow-50 {
+html.dark .bg-yellow-50,
+html.dark .bg-amber-50\/60 {
     background-color: rgba(245, 158, 11, 0.18) !important;
     color: #fcd34d !important;
 }
 
-html.dark .bg-purple-50 {
+html.dark .bg-purple-50,
+html.dark .bg-purple-50\/60 {
     background-color: rgba(168, 85, 247, 0.18) !important;
     color: #d8b4fe !important;
 }
 
-html.dark .bg-indigo-50 {
+html.dark .bg-indigo-50,
+html.dark .bg-indigo-50\/60 {
     background-color: rgba(99, 102, 241, 0.18) !important;
     color: #a5b4fc !important;
 }
 
-/* Tables */
-html.dark table th {
+/* Tables & Table Cells (Post pages & Master Tables) */
+html.dark table {
+    color: #cbd5e1 !important;
+}
+
+html.dark table th,
+html.dark thead.bg-neutral-50 th {
     background-color: #101726 !important;
     color: #cbd5e1 !important;
     border-color: #1e293b !important;
@@ -221,8 +265,46 @@ html.dark table td {
     color: #cbd5e1 !important;
 }
 
-html.dark table tr:hover {
+html.dark table tr {
+    border-color: #1e293b !important;
+}
+
+html.dark table tr:hover,
+html.dark tr.hover\:bg-neutral-50\/60:hover {
     background-color: #1a2333 !important;
+}
+
+/* Post Detail Specific Components */
+html.dark #job-profile-section {
+    background-color: #131b2e !important;
+    border-color: #3b82f6 !important;
+}
+
+html.dark #job-profile-section .bg-gradient-to-r {
+    background: #101726 !important;
+    border-color: #1e293b !important;
+}
+
+html.dark #job-profile-section .bg-white\/80,
+html.dark #job-profile-section .bg-white {
+    background-color: #0b0f19 !important;
+    border-color: #1e293b !important;
+}
+
+html.dark #job-profile-section strong,
+html.dark #job-profile-section h4 {
+    color: #f1f5f9 !important;
+}
+
+html.dark a.bg-neutral-100 {
+    background-color: #1e293b !important;
+    color: #f1f5f9 !important;
+}
+
+html.dark button.bg-white {
+    background-color: #1e293b !important;
+    color: #f1f5f9 !important;
+    border-color: #2b3952 !important;
 }
 
 /* Modals & Popups */

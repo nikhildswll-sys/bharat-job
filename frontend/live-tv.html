@@ -46,6 +46,18 @@
             }
         }
     </script>
+    <link rel="stylesheet" href="assets/dark-mode.css?v=20261112">
+    <script>
+        (function() {
+            var t = localStorage.getItem('rozgar_theme');
+            if (t === 'dark') {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        })();
+    </script>
+    <script defer src="assets/theme.js"></script>
     <style>
         .no-scrollbar::-webkit-scrollbar { display: none; }
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
