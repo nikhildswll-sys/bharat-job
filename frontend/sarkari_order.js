@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "railway-rrb-group-d-level-1-recruitment-2026-online",
     "indian-army-tes-57th-2026",
     "railway-rrb-ntpc-ug-level-07-2026",
     "upsssc-inter-12th-level-2026",
@@ -23,10 +24,10 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-isolated-categories-2026",
     "upsssc-junior-engineer-je-electrical-2026",
     "isro-sdsc-shar-apprentice-2026",
-    "nicl-apprentice-2026",
-    "uppsc-various-posts-2026"
+    "nicl-apprentice-2026"
   ],
   "admit_cards": [
+    "railway-rrb-group-d-level-1-recruitment-2026-online",
     "rssb-teaching-associate-2026",
     "rpsc-protection-officer-recruitment-2026-last-date",
     "upsssc-moharir-2022",
@@ -50,10 +51,10 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-junior-assistant-2026",
     "ssc-cpo-si-paper-i-2025",
     "rrb-ntpc-inter-level-2025",
-    "concor-mt-assistant-officer-2026",
-    "bihar-board-class-10th-12th-2027"
+    "concor-mt-assistant-officer-2026"
   ],
   "results": [
+    "railway-rrb-group-d-level-1-recruitment-2026-online",
     "rrb-alp-2026",
     "pnb-bank-lbo-2026",
     "uiicl-ao-2026",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-cds-i-2026",
     "upsc-geo-scientist-2026",
     "up-co-operative-bank-various-post-2026",
-    "bihar-bpsc-aes-2025",
-    "upssscstenographer"
+    "bihar-bpsc-aes-2025"
   ],
   "answer_keys": [
     "rrb-alp",
