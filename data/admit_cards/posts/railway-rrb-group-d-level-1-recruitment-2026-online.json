@@ -8,7 +8,7 @@
   "organization": "Railway Recruitment Board (RRB)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Railway Recruitment Boards (RRB),will release theResulton itsofficial websitefor the recruitment ofGroup-D (Level-1) posts across various railway zones in India.Theexamwas conducted on03, 06, 09, 17, 21 & 25 August 2026.and thelast dateto submit the application form was09 March 2026.Candidates can also check theirResult Soonby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. CEN 09/2025)",
+  "short_info": "Railway Recruitment Boards (RRB),has released theResulton itsofficial websitefor the recruitment ofGroup-D (Level-1) posts across various railway zones in India.Theexamwas conducted on03, 06, 09, 17, 21 & 25 August 2026.and thelast dateto submit the application form was09 March 2026.Candidates can also check theirResult Soonby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. CEN 09/2025)",
   "total_vacancies": "22,195 Posts",
   "important_dates": {
     "Notification Date": "30 January 2026",
@@ -21,7 +21,7 @@
     "Exam City Details": "24 July 2026",
     "Admit Card": "31 July 2026",
     "Answer Key": "07 September 2026",
-    "Result Date": "Will Be Updated Here Soon"
+    "Result Date": "12 November 2026 Available Now"
   },
   "application_fee": {
     "General, OBC,": "₹ 500/",
@@ -227,7 +227,15 @@
       }
     ],
     "download_answer_key": [],
-    "download_result": [],
+    "download_result": [
+      {
+        "label": "RRB Bhopal",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/179448751636715-BHOPAL-RRB_Level1_CEN_09_2025_Provisional_Publishing_report-v1.0.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      }
+    ],
     "download_syllabus": [],
     "official_website": [
       {
@@ -283,6 +291,20 @@
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/02/CEN_-09-2025_English-59-74.pdf",
       "is_pdf": true,
       "is_official_portal": false
+    },
+    {
+      "label": "RRB Bhopal",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/179448751636715-BHOPAL-RRB_Level1_CEN_09_2025_Provisional_Publishing_report-v1.0.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "RRB Bhopal",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/179448751636815-BHOPAL-RRB_Level1_CEN_09_2025_Provisional_Publishing_report-v1.0_Cutoff.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
     },
     {
       "label": "Download Answer Key",
