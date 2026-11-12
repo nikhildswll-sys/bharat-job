@@ -1320,6 +1320,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-jrhms-12-11-2612-11-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "12/11/2612/11/2026",
+        "title": "JRHMS",
+        "post_name": "JRHMS Vacancy 2026 - 306 Specialist Medical Officer PostsJRHMS Specialist Medical Officer Vacancy 2026",
+        "vacancies": "Specialist Medical Officer – 306 Posts",
+        "qualification": "306 Posts",
+        "last_date": "DNB, PG Diploma, MS/MD",
+        "notification_url": "https://jrhms.jharkhand.gov.in/uploads/reports/8eb2c9b9-8ae6-46a5-a103-dc8a48c2236d.pdf",
+        "apply_url": "https://recruitment.jharkhand.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-dhs-ramgarh-05-11-2605-11-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -1419,23 +1436,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate, Diploma, DNB, MBBS, MS/MD",
         "notification_url": "https://cdn.s3waas.gov.in/s337f0e884fbad9667e38940169d0a3c95/uploads/17933632561062.pdf",
         "apply_url": "https://cdn.s3waas.gov.in/s337f0e884fbad9667e38940169d0a3c95/uploads/17933632561062.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-jrhms-28-10-2628-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "28/10/2628/10/2026",
-        "title": "JRHMS",
-        "post_name": "JRHMS Vacancy 2026 - 306 Specialist Medical Officer PostsJRHMS Specialist Medical Officer Vacancy 2026",
-        "vacancies": "Specialist Medical Officer – 306 Posts",
-        "qualification": "306 Posts",
-        "last_date": "DNB, PG Diploma, MS/MD",
-        "notification_url": "https://jrhms.jharkhand.gov.in/uploads/reports/cb18acc6-cff0-40f7-89ef-0b9475689e94.pdf",
-        "apply_url": "https://recruitment.jharkhand.gov.in/",
         "status": "Application Open"
     },
     {
