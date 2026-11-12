@@ -27,9 +27,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-3",
-            "title": "Current Affairs Today | 12 November 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
+            "title": "Current Affairs Today | Daily Current Affairs by Krati Ma'am",
             "channel": "Testbook",
-            "videoId": "GW_7VB3jT-E",
+            "videoId": "xJY72569gwQ",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
@@ -65,10 +65,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-GW_7VB3jT-E",
-                    "title": "Current Affairs Today | 12 November 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
+                    "id": "ca-xJY72569gwQ",
+                    "title": "Current Affairs Today | 26 October 2026 | Daily Current Affairs by Krati Ma'am",
                     "channel": "Testbook",
-                    "videoId": "GW_7VB3jT-E",
+                    "videoId": "xJY72569gwQ",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -79,10 +79,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-RKmE1on0FkI",
-                    "title": "SSC CHSL 2026 | Mock Test : 12 | GS Mock Test | Crazy Gk Trick | By Dushyant Sir",
+                    "id": "ca-IVsvl6K6Bps",
+                    "title": "Daily Current Affairs | Current Affairs Today | Crazy Gk Trick",
                     "channel": "Crazy GkTrick",
-                    "videoId": "RKmE1on0FkI",
+                    "videoId": "IVsvl6K6Bps",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -98,7 +98,36 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "maths",
             "name": "Speed Maths & Quantitative Aptitude",
             "description": "Vedic maths calculation speed, simplification short tricks, and chapterwise concept marathons.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "math-zDJg8tq8IRs",
+                    "title": "SSC CGL 2026 Maths 🔥 TOP Best 180 Questions Advance Maths | आ गया Latest माल | Gagan Pratap Sir",
+                    "channel": "Gagan Pratap Maths",
+                    "videoId": "zDJg8tq8IRs",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Maths",
+                        "Calculation Speed",
+                        "Short Tricks"
+                    ]
+                },
+                {
+                    "id": "math-nQnnxjDcWEA",
+                    "title": "SSC CGL 2026 Maths PYQ PDF FREE 🔥 करोड़ों का माल फ्री में! | Gagan Pratap Sir",
+                    "channel": "Gagan Pratap Maths",
+                    "videoId": "nQnnxjDcWEA",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Maths",
+                        "Calculation Speed",
+                        "Short Tricks"
+                    ]
+                }
+            ]
         },
         {
             "id": "reasoning",
@@ -134,22 +163,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "physical",
             "name": "Physical Efficiency (PET) & Medical Guide",
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
-            "videos": [
-                {
-                    "id": "phys-IAVLukLClW0",
-                    "title": "ARMY 1600 Meter Trial Running 4:30 Second में Complete कैसे करे ?",
-                    "channel": "Berhampur Physical Academy",
-                    "videoId": "IAVLukLClW0",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "form_guides",
