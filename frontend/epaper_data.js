@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8186769560887276943",
+      "id": "art-top-29975933197511839",
       "category": "Jobs & Recruitment Desk",
       "title": "SSC GD PET Admit Card 2026 Out, Download Call Letter and PST Schedule",
       "tag": "CONFIRMED",
@@ -259,72 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2897243025466473630",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DSSSB MTS Recruitment 2026: Apply Online Begins for 1260 MTS & JE Posts; Check Eligibility and Direct Link",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "DSSSB MTS Recruitment 2026: Apply Online Begins for 1260 MTS & JE Posts; Check Eligibility and Direct Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 6 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-289088286496547027",
-      "category": "Jobs & Recruitment Desk",
-      "title": "BSF SI Recruitment 2026: Apply Online Begins for 1167 Posts; Check Eligibility and Direct Link",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "BSF SI Recruitment 2026: Apply Online Begins for 1167 Posts; Check Eligibility and Direct Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5751571229809974154",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ICAR Technical Assistant Recruitment 2026 Notification OUT for 1393 Posts; Check Eligibility & Other Details Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "ICAR Technical Assistant Recruitment 2026 Notification OUT for 1393 Posts; Check Eligibility & Other Details Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 23 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5058228874102111991",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NICL Apprentice Notification 2026 Out For 200 Vacancies, Official PDF, Selection Process and Stipend",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "NICL Apprentice Notification 2026 Out For 200 Vacancies, Official PDF, Selection Process and Stipend. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1617215470579967372",
-      "category": "Jobs & Recruitment Desk",
-      "title": "OAVS Recruitment 2026: Last Date Today, Apply Online for 815 Principal & Teacher Posts, Check Details Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "OAVS Recruitment 2026: Last Date Today, Apply Online for 815 Principal & Teacher Posts, Check Details Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6075233310601885748",
+      "id": "art-top-7473933260516799102",
       "category": "Jobs & Recruitment Desk",
       "title": "Air India Recruitment 2026 | Airport Job Vacancy 2026 | Airline Job Vacancy 2026 | Airport Job 2026 Truist Championship Leaderboard (uXqHjCBPbl)",
       "tag": "CONFIRMED",
@@ -337,7 +272,72 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2073080352243185462",
+      "id": "art-top-8311225075140208165",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DSSSB MTS Recruitment 2026: Apply Online Begins for 1260 MTS & JE Posts; Check Eligibility and Direct Link",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "DSSSB MTS Recruitment 2026: Apply Online Begins for 1260 MTS & JE Posts; Check Eligibility and Direct Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: 6 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-550233737471246827",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BSF SI Recruitment 2026: Apply Online Begins for 1167 Posts; Check Eligibility and Direct Link",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "BSF SI Recruitment 2026: Apply Online Begins for 1167 Posts; Check Eligibility and Direct Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: 7 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3597187171272159499",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ICAR Technical Assistant Recruitment 2026 Notification OUT for 1393 Posts; Check Eligibility & Other Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "ICAR Technical Assistant Recruitment 2026 Notification OUT for 1393 Posts; Check Eligibility & Other Details Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: 23 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8788918522211179417",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NICL Apprentice Notification 2026 Out For 200 Vacancies, Official PDF, Selection Process and Stipend",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "NICL Apprentice Notification 2026 Out For 200 Vacancies, Official PDF, Selection Process and Stipend. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3594712189687775442",
+      "category": "Jobs & Recruitment Desk",
+      "title": "OAVS Recruitment 2026: Last Date Today, Apply Online for 815 Principal & Teacher Posts, Check Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "OAVS Recruitment 2026: Last Date Today, Apply Online for 815 Principal & Teacher Posts, Check Details Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-576638794026739255",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Admit Card 2026 OUT, Download Entrance Exam Hall Ticket",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Punjab ETT Admit Card 2026 OUT, Download Entrance Exam Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-2152988053816491623",
+      "id": "art-edt-8189026698323431967",
       "category": "Admit Cards & Exam Desk",
       "title": "KMAT 2026 admit card released at kmatindia.com; download hall ticket for November 14 exam: Check direct l",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4360195282449132125",
+      "id": "art-edt-2198124844022821728",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Admit Card 2026: Hall ticket out today at punjabdeledadmission.gndu.ac.in; direct link here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6889255176083059488",
+      "id": "art-edt-3817904924209090471",
       "category": "Admit Cards & Exam Desk",
       "title": "BTEUP Odd Semester Admit Card 2026 OUT at bteup.ac.in; Direct Link to Download Special Back Paper Hall Ticket PDF",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BTEUP Odd Semester Admit Card 2026 OUT at bteup.ac.in; Direct Link to Download Special Back Paper Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 41 minutes ago"
+        "Published: 51 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3173840095027436012",
+      "id": "art-edt-8326154949669395887",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC GD PET PST Admit Card 2026 Out: How to download the hall ticket?",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8770340792742931487",
+      "id": "art-edt-7360484934270291371",
       "category": "Admit Cards & Exam Desk",
       "title": "KMAT 2026 admit card released @kmatindia.com",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1715729503107207670",
+      "id": "art-eco-2222857942183545431",
       "category": "Economy & Industry Hiring",
       "title": "Is AI putting Indian IT jobs at risk? What Moody’s says about the future of work",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8565960556603079295",
+      "id": "art-eco-5496167238944684560",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm's layoff double blow: 1,000 Indian jobs at risk, extra pay to exit early - People Matters",
       "tag": "REPORTED",
@@ -429,23 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Qualcomm's layoff double blow: 1,000 Indian jobs at risk, extra pay to exit early - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
-        "Timeline: 6 hours ago"
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-713756629231598490",
-      "category": "Economy & Industry Hiring",
-      "title": "Qualcomm layoffs in India: 1,000 tech jobs at risk as IIT Hyderabad graduate loses Rs 26 lakh campus-placed job",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "Qualcomm layoffs in India: 1,000 tech jobs at risk as IIT Hyderabad graduate loses Rs 26 lakh campus-placed job. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Education Times",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5016803746014474529",
+      "id": "art-eco-2201480073587017737",
       "category": "Economy & Industry Hiring",
       "title": "9 years at Qualcomm, Rs 70 lakh salary, and now a layoff scare",
       "tag": "REPORTED",
@@ -457,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7479024011856415066",
+      "id": "art-eco-7956617644600213188",
+      "category": "Economy & Industry Hiring",
+      "title": "Qualcomm layoffs in India: 1,000 tech jobs at risk as IIT Hyderabad graduate loses Rs 26 lakh campus-placed job",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "Qualcomm layoffs in India: 1,000 tech jobs at risk as IIT Hyderabad graduate loses Rs 26 lakh campus-placed job. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Education Times",
+        "Timeline: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4188491861106443838",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm India layoffs: Over 1,000 jobs at risk amid global cuts",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5672992038223533069",
+      "id": "art-eco-1476869429937870845",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm Cuts Over 1,000 Jobs in India Amid Restructuring",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7052565295607598378",
+      "id": "art-gov-929258056278181294",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Government Jobs 2026: Army, JKSSB & ICMR Last Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: jeevanutsahnews.in",
-        "Update: 3 hours ago"
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-4116655350712950224",
+      "id": "art-gov-8195423260551380047",
       "category": "Governance & Schemes Desk",
       "title": "AP waives migration certificate number requirement for Telangana-origin job aspirants",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5817726858114373987",
+      "id": "art-gov-4003242182406341370",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8078280862836469257",
+      "id": "art-gov-5278385353531969190",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2116729701048725254",
+      "id": "art-gov-4419603178904292065",
       "category": "Governance & Schemes Desk",
       "title": "Telangana Medical Jobs 2026: Health Department to Recruit 2,929 Posts; 996 Vacancies Approved",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8230677764679987962",
+      "id": "art-gov-3688508109638209121",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB TGT Age Limit 2025-26: Delhi Govt. Approved One-Time Relaxation, Check Latest Status",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DSSSB TGT Age Limit 2025-26: Delhi Govt. Approved One-Time Relaxation, Check Latest Status. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     }
   ]
