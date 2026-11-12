@@ -1,7 +1,7 @@
 /**
  * RozgarOne Official Sarkari Yojana & Government Schemes Database
  * Auto-generated & verified periodically
- * Last Updated: 2026-11-12 04:11:17 UTC
+ * Last Updated: 2026-11-12 04:20:45 UTC
  */
 
 window.ROZGAR_SCHEMES_DATA = [
@@ -3411,9 +3411,9 @@ window.ROZGAR_SCHEMES_DATA = [
         "stipend": "Government Scheme / Verification Portal",
         "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
         "summary": "UP Police OTR Registration 2025 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://sarkariresult.com.cm/up-police-upprpb-one-time-registration-otr-online-form-2025/",
-        "status_url": "https://sarkariresult.com.cm/up-police-upprpb-one-time-registration-otr-online-form-2025/",
-        "guidelines_pdf": "https://sarkariresult.com.cm/up-police-upprpb-one-time-registration-otr-online-form-2025/",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
         "tags": [
             "youth",
             "yojana",
