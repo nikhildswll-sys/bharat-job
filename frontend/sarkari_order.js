@@ -116,7 +116,6 @@ window.SARKARI_SLUG_ORDER = {
     "nta-aissee",
     "nta-jee-mains-session-i",
     "nta-niftee",
-    "nta-swayam-2026",
     "bihar-bseb-deled-spot-admission-2025",
     "bcece-online-mop-up-counselling",
     "bihar-iti-cat-2025-offline-mop-up-counselling-date-extended",
@@ -126,6 +125,7 @@ window.SARKARI_SLUG_ORDER = {
     "central-sanskrit-university-csu-prak-shastri-online-form",
     "muit-admissions-online-form",
     "rajasthan-b-ed-2025-online-form",
-    "mp-rojgar-panjiyan-online-form"
+    "mp-rojgar-panjiyan-online-form",
+    "updeled-2024-online-counseling"
   ]
 };
