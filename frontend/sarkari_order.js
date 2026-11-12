@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-various-posts-2026"
   ],
   "admit_cards": [
+    "upsssc-platoon-commander-block-organizer-2026",
     "cisce-board-class-10th-12th-2027",
     "iim-cat-2026",
     "upsc-engineering-services-pre-2027",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-je-2026",
     "ssb-hc-ministerial-2026",
     "upsc-epfo-result-2025",
-    "jhtet-online-form-2026",
-    "nvs-class-6"
+    "jhtet-online-form-2026"
   ],
   "results": [
     "rrb-alp-2026",

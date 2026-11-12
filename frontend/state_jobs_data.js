@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-esic-12-11-2612-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "12/11/2612/11/2026",
+        "title": "ESIC",
+        "post_name": "ESIC Vacancy 2026 - 50 Senior Resident, Specialist and More PostsESIC Vacancy 2026",
+        "vacancies": "Senior Resident, Specialist and More – 50 Posts",
+        "qualification": "50 Posts",
+        "last_date": "MBBS, Post Graduate, MS/MD, DNB, DM, M.Ch, Diploma, PG Diploma",
+        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Walk_in_interview_for_recruitment_of_Senior_Resident_Senior_Resident_Contractual_against_GDMO_Full_Time_Contractual_Specialists_amp_Part_Time_Contractual_Super_Specialists_1794478877.pdf",
+        "apply_url": "https://www.esic.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-dsssb-12-11-2612-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate",
         "notification_url": "https://www.rrbapply.gov.in/assets/forms/CEN_09_2026_IsolatedCategory.pdf",
         "apply_url": "https://www.rrbapply.gov.in/#/auth/home",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-supreme-court-of-india-03-11-2603-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "03/11/2603/11/2026",
-        "title": "Supreme Court of India",
-        "post_name": "Supreme Court of India Vacancy 2026 - 130 Junior Court Attendant PostsSupreme Court of India Junior Court Attendant Vacancy 2026",
-        "vacancies": "Junior Court Attendant – 130 Posts",
-        "qualification": "130 Posts",
-        "last_date": "12TH, 10TH",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101560.pdf",
-        "apply_url": "https://www.sci.gov.in/",
         "status": "Application Open"
     },
     {
