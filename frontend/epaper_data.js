@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1613125476826090632",
+      "id": "art-top-1917571385691040156",
       "category": "Jobs & Recruitment Desk",
       "title": "Goa Collectorate Group C Recruitment 2026, Apply Online for 94 UDC, LDC & MTS Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4025699862289547891",
+      "id": "art-top-8336078955121840932",
       "category": "Jobs & Recruitment Desk",
       "title": "NICL Apprentice Notification 2026 Out For 200 Vacancies, Official PDF, Selection Process and Stipend",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NICL Apprentice Notification 2026 Out For 200 Vacancies, Official PDF, Selection Process and Stipend. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 7 hours ago",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5830982856216367268",
+      "id": "art-top-452848777501228299",
       "category": "Jobs & Recruitment Desk",
       "title": "Air India Recruitment 2026 | Airport Job Vacancy 2026 | Airline Job Vacancy 2026 | Airport Job 2026 Truist Championship Leaderboard (uXqHjCBPbl)",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6996888477763740315",
+      "id": "art-top-8669123497076701626",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB MTS Recruitment 2026: Apply Online Begins for 1260 MTS & JE Posts; Check Eligibility and Direct Link",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7013512466754317341",
+      "id": "art-top-5734441198217736739",
       "category": "Jobs & Recruitment Desk",
       "title": "SSC GD PET Admit Card 2026 Out, Download Call Letter and PST Schedule",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-820950281226563010",
+      "id": "art-top-2786060102810598995",
       "category": "Jobs & Recruitment Desk",
       "title": "BSF SI Recruitment 2026: Apply Online Begins for 1167 Posts; Check Eligibility and Direct Link",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4992464325197856980",
+      "id": "art-top-1326510730398446088",
       "category": "Jobs & Recruitment Desk",
       "title": "OAVS Recruitment 2026: Last Date Today, Apply Online for 815 Principal & Teacher Posts, Check Details Here",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5592932301598428446",
+      "id": "art-edt-908809435686123242",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Admit Card 2026 OUT, Download Entrance Exam Hall Ticket",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Punjab ETT Admit Card 2026 OUT, Download Entrance Exam Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 8 hours ago"
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-4809984644337555325",
+      "id": "art-edt-2684617261273126812",
       "category": "Admit Cards & Exam Desk",
       "title": "BTEUP Odd Semester Admit Card 2026 OUT at bteup.ac.in; Direct Link to Download Special Back Paper Hall Ticket PDF",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2413198127714437805",
+      "id": "art-edt-6618394551559765436",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Admit Card 2026: Hall ticket out today at punjabdeledadmission.gndu.ac.in; direct link here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5694796601293706198",
+      "id": "art-edt-4721156450846669499",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC GD PET PST Admit Card 2026 Out: How to download the hall ticket?",
       "tag": "REPORTED",
@@ -385,19 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5439003545362093615",
+      "id": "art-edt-7069838781803858131",
       "category": "Admit Cards & Exam Desk",
-      "title": "KMAT 2026 admit card released @kmatindia.com",
+      "title": "MHT CET 2026 Second Attempt Dates Announced; Exam Starts on May 10",
       "tag": "REPORTED",
       "sources": "Shiksha.com",
-      "body": "KMAT 2026 admit card released @kmatindia.com. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "MHT CET 2026 Second Attempt Dates Announced; Exam Starts on May 10. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 10 hours ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-6106462855469474745",
+      "id": "art-edt-1790121321582444879",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Admit Card 2026: Download Link, Release Date and Exam Details",
       "tag": "REPORTED",
@@ -409,7 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4207092721933992574",
+      "id": "art-eco-8463897565624157642",
+      "category": "Economy & Industry Hiring",
+      "title": "After poverty decline, green jobs can power India’s next growth story",
+      "tag": "REPORTED",
+      "sources": "The Indian Express",
+      "body": "After poverty decline, green jobs can power India’s next growth story. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Indian Express",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8383483805020252504",
       "category": "Economy & Industry Hiring",
       "title": "Is AI putting Indian IT jobs at risk? What Moody’s says about the future of work",
       "tag": "REPORTED",
@@ -421,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3436733038967548228",
+      "id": "art-eco-6284433165998499355",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm's layoff double blow: 1,000 Indian jobs at risk, extra pay to exit early - People Matters",
       "tag": "REPORTED",
@@ -429,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Qualcomm's layoff double blow: 1,000 Indian jobs at risk, extra pay to exit early - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
-        "Timeline: 10 hours ago"
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-2639294352213454125",
+      "id": "art-eco-7842152505383936385",
       "category": "Economy & Industry Hiring",
       "title": "IMF: India Needs High-Quality Jobs, Productivity for Growth",
       "tag": "REPORTED",
@@ -441,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IMF: India Needs High-Quality Jobs, Productivity for Growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Rediff MoneyWiz",
-        "Timeline: 26 minutes ago"
+        "Timeline: 35 minutes ago"
       ]
     },
     {
-      "id": "art-eco-8026561423769178372",
+      "id": "art-eco-6729353008470909285",
       "category": "Economy & Industry Hiring",
       "title": "9 years at Qualcomm, Rs 70 lakh salary, and now a layoff scare",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7458887015010653793",
+      "id": "art-eco-1217334889679370735",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm India layoffs: Over 1,000 jobs at risk amid global cuts",
       "tag": "REPORTED",
@@ -469,31 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3494121128732874022",
-      "category": "Economy & Industry Hiring",
-      "title": "Qualcomm layoffs in India: 1,000 tech jobs at risk as IIT Hyderabad graduate loses Rs 26 lakh campus-placed job",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "Qualcomm layoffs in India: 1,000 tech jobs at risk as IIT Hyderabad graduate loses Rs 26 lakh campus-placed job. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Education Times",
-        "Timeline: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3212603486465511918",
-      "category": "Governance & Schemes Desk",
-      "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date",
-      "tag": "CONFIRMED",
-      "sources": "jeevanutsahnews.in",
-      "body": "Government Jobs 2026: Army, JKSSB & ICMR Last Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: jeevanutsahnews.in",
-        "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2325110394000101788",
+      "id": "art-gov-7480053278449087420",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Result 2026 (OUT): Direct Link to Download Zone-Wise CBT Merit List PDF Here",
       "tag": "CONFIRMED",
@@ -501,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Result 2026 (OUT): Direct Link to Download Zone-Wise CBT Merit List PDF Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 54 minutes ago"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-8069731248375553105",
+      "id": "art-gov-1298621111043801302",
       "category": "Governance & Schemes Desk",
       "title": "AP waives migration certificate number requirement for Telangana-origin job aspirants",
       "tag": "CONFIRMED",
@@ -517,7 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3953113543660631586",
+      "id": "art-gov-6162104941059689320",
+      "category": "Governance & Schemes Desk",
+      "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date",
+      "tag": "CONFIRMED",
+      "sources": "jeevanutsahnews.in",
+      "body": "Government Jobs 2026: Army, JKSSB & ICMR Last Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: jeevanutsahnews.in",
+        "Update: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1678140335631786232",
       "category": "Governance & Schemes Desk",
       "title": "Telangana Medical Jobs 2026: Health Department to Recruit 2,929 Posts; 996 Vacancies Approved",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1300486371566193716",
+      "id": "art-gov-7832195830902142905",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4193543280619649203",
+      "id": "art-gov-5384559822970727119",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB TGT Age Limit 2025-26: Delhi Govt. Approved One-Time Relaxation, Check Latest Status",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DSSSB TGT Age Limit 2025-26: Delhi Govt. Approved One-Time Relaxation, Check Latest Status. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 3 hours ago"
+        "Update: 4 hours ago"
       ]
     }
   ]
