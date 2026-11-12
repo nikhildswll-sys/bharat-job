@@ -3,11 +3,9 @@ window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
-    "upessc-prt-assistant-teacher-2026",
     "upsssc-inter-12th-level-2026",
     "assam-rifles-technical-tradesman-2026",
     "railway-rrc-nr-apprentice-2026",
-    "dsssb-sweeper-chowkidar-2026",
     "armed-forces-afms-ssc-medical-officer-2026",
     "railway-rrb-ntpc-ug-level-07-2026",
     "upessc-up-tgt-2026",
@@ -24,7 +22,9 @@ window.SARKARI_SLUG_ORDER = {
     "nicl-apprentice-2026",
     "upessc-up-headmaster-2026",
     "uppsc-various-posts-2026",
-    "indian-bank-apprentice-2026"
+    "indian-bank-apprentice-2026",
+    "bihar-bceceb-sr-resident-tutor-phase-3-2026",
+    "pgcil-engineer-trainee-online-form-2026"
   ],
   "admit_cards": [
     "cisce-board-class-10th-12th-2027",

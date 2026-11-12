@@ -1,9 +1,9 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "12 November 2026, 04:31 IST",
+  "updated_at": "12 November 2026, 04:41 IST",
   "total": 13,
   "syllabus": [
     {
-      "title": "UPESSC PRT Assistant Teacher Re-Open Form 2026 (12405 Posts) – Last Date Today",
+      "title": "UPESSC PRT Assistant Teacher Re-Open Form 2026 (12405 Posts)",
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/upessc-prt-assistant-teacher-2026/",
       "slug": "upessc-prt-assistant-teacher",
