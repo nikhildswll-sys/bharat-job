@@ -1,6 +1,6 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "12 November 2026, 11:31 IST",
-  "total": 13,
+  "updated_at": "12 November 2026, 11:41 IST",
+  "total": 12,
   "syllabus": [
     {
       "title": "RRB NTPC 10+2 UG Online Form 2026 (1688 Posts)",
@@ -46,19 +46,6 @@ window.ROZGAR_SYLLABUS = {
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/bpsc-school-teacher-tre-4-0-2026/",
       "slug": "bpsc-school-teacher-tre-4-0",
-      "pattern": "Tier 1 & Tier 2 / Scheme",
-      "subjects": [
-        "General Awareness",
-        "Reasoning",
-        "Quantitative Aptitude",
-        "Technical Subject"
-      ]
-    },
-    {
-      "title": "ISRO ICRB Scientist / Engineer Admit Card 2026",
-      "category": "Official Exam Syllabus",
-      "url": "https://sarkariresult.com.cm/isro-icrb-scientist-engineer-2026/",
-      "slug": "isro-icrb-scientist-engineer",
       "pattern": "Tier 1 & Tier 2 / Scheme",
       "subjects": [
         "General Awareness",

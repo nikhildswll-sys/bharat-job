@@ -82,6 +82,7 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "answer_keys": [
     "rrb-alp",
+    "isro-icrb-scientist-engineer",
     "mp-police-si-subedar",
     "rrb-je",
     "upsssc-pet",
@@ -94,15 +95,13 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-section-controller-03",
     "rrb-technician",
     "bpsc-apo",
-    "mpesb-group-2-sub-group-4-patwari",
-    "utet"
+    "mpesb-group-2-sub-group-4-patwari"
   ],
   "syllabus": [
     "rrb-ntpc-inter-level-07",
     "upessc-prt-assistant-teacher",
     "rrb-je",
     "bpsc-school-teacher-tre-4-0",
-    "isro-icrb-scientist-engineer",
     "bihar-stet",
     "aai-junior-executive-manager",
     "nielit-ccc-exam",
