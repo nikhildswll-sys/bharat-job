@@ -1,7 +1,20 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "12 November 2026, 05:31 IST",
+  "updated_at": "12 November 2026, 05:41 IST",
   "total": 13,
   "syllabus": [
+    {
+      "title": "RRB NTPC 10+2 UG Online Form 2026 (1688 Posts)",
+      "category": "Official Exam Syllabus",
+      "url": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-07-2026/",
+      "slug": "rrb-ntpc-inter-level-07",
+      "pattern": "Tier 1 & Tier 2 / Scheme",
+      "subjects": [
+        "General Awareness",
+        "Reasoning",
+        "Quantitative Aptitude",
+        "Technical Subject"
+      ]
+    },
     {
       "title": "UPESSC PRT Assistant Teacher Re-Open Form 2026 (12405 Posts)",
       "category": "Official Exam Syllabus",
@@ -20,19 +33,6 @@ window.ROZGAR_SYLLABUS = {
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/rrb-je-2026/",
       "slug": "rrb-je",
-      "pattern": "Tier 1 & Tier 2 / Scheme",
-      "subjects": [
-        "General Awareness",
-        "Reasoning",
-        "Quantitative Aptitude",
-        "Technical Subject"
-      ]
-    },
-    {
-      "title": "RRB NTPC 10+2 UG Online Form 2026 (1688 Posts)",
-      "category": "Official Exam Syllabus",
-      "url": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-07-2026/",
-      "slug": "rrb-ntpc-inter-level-07",
       "pattern": "Tier 1 & Tier 2 / Scheme",
       "subjects": [
         "General Awareness",

@@ -1,6 +1,12 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "indian-army-tes-57th-2026",
+    "railway-rrb-ntpc-ug-level-07-2026",
+    "upsssc-inter-12th-level-2026",
+    "railway-rrb-station-master-2026",
+    "dsssb-mts-je-2026",
+    "assam-rifles-technical-tradesman-2026",
     "afcat-01-2027-nov26",
     "railway-rrc-nr-apprentice-2026",
     "upessc-up-tgt-2026",
@@ -10,12 +16,7 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-up-principal-inter-level-2026",
     "upessc-up-headmaster-2026",
     "rrc-nwr-apprentice-2026",
-    "indian-army-tes-57th-2026",
-    "dsssb-mts-je-2026",
-    "upsssc-inter-12th-level-2026",
-    "assam-rifles-technical-tradesman-2026",
     "armed-forces-afms-ssc-medical-officer-2026",
-    "railway-rrb-ntpc-ug-level-07-2026",
     "bihar-vidhan-sabha-office-attendant-2026",
     "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026",
     "up-anganwadi-bharti-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-junior-engineer-je-electrical-2026",
     "isro-sdsc-shar-apprentice-2026",
     "nicl-apprentice-2026",
-    "uppsc-various-posts-2026",
-    "indian-bank-apprentice-2026"
+    "uppsc-various-posts-2026"
   ],
   "admit_cards": [
     "cisce-board-class-10th-12th-2027",
@@ -97,9 +97,9 @@ window.SARKARI_SLUG_ORDER = {
     "nbems-various-post"
   ],
   "syllabus": [
+    "rrb-ntpc-inter-level-07",
     "upessc-prt-assistant-teacher",
     "rrb-je",
-    "rrb-ntpc-inter-level-07",
     "bpsc-school-teacher-tre-4-0",
     "isro-icrb-scientist-engineer",
     "bihar-stet",
