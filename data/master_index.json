@@ -237,6 +237,13 @@
           "is_official_portal": true
         },
         {
+          "label": "RRB Allahabad",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1794499321205Level_1_result_and_cutoff_under_CEN_09_2025.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
           "label": "RRB Bhopal",
           "text": "Download PDF",
           "url": "https://rrb.indianrailways.gov.in/-/image/179448751636715-BHOPAL-RRB_Level1_CEN_09_2025_Provisional_Publishing_report-v1.0.pdf/examsDocuments",
@@ -311,6 +318,20 @@
         "label": "RRB Patna",
         "text": "Download PDF",
         "url": "https://rrb.indianrailways.gov.in/-/image/1794489715525cbt_cutoff_09_2025.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Allahabad",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1794499321205Level_1_result_and_cutoff_under_CEN_09_2025.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Allahabad",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1794499321205Level_1_result_and_cutoff_under_CEN_09_2025.pdf/examsDocuments",
         "is_pdf": true,
         "is_official_portal": true
       },
