@@ -1,12 +1,12 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "dsssb-mts-je-2026",
     "afcat-01-2027-nov26",
     "indian-army-tes-57th-2026",
     "railway-rrb-ntpc-ug-level-07-2026",
     "upsssc-inter-12th-level-2026",
     "railway-rrb-station-master-2026",
-    "dsssb-mts-je-2026",
     "assam-rifles-technical-tradesman-2026",
     "railway-rrc-nr-apprentice-2026",
     "upessc-up-tgt-2026",
