@@ -79,18 +79,18 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
-        "id": "delhi-esic-12-11-2612-11-2026",
+        "id": "delhi-esic-delhi-12-11-2612-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
         "state_badge": "Delhi",
         "state_color": "sky",
         "official_portal": "https://dsssb.delhi.gov.in",
         "post_date": "12/11/2612/11/2026",
-        "title": "ESIC",
-        "post_name": "ESIC Vacancy 2026 - 50 Senior Resident, Specialist and More PostsESIC Vacancy 2026",
+        "title": "ESIC Delhi",
+        "post_name": "ESIC Delhi Vacancy 2026 - 50 Senior Resident, Specialist and More PostsESIC Delhi Vacancy 2026",
         "vacancies": "Senior Resident, Specialist and More – 50 Posts",
         "qualification": "50 Posts",
-        "last_date": "MBBS, Post Graduate, MS/MD, DNB, DM, M.Ch, Diploma, PG Diploma",
+        "last_date": "Post Graduate, DM, DNB, M.Ch, MBBS, MS/MD, PG Diploma",
         "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Walk_in_interview_for_recruitment_of_Senior_Resident_Senior_Resident_Contractual_against_GDMO_Full_Time_Contractual_Specialists_amp_Part_Time_Contractual_Super_Specialists_1794478877.pdf",
         "apply_url": "https://www.esic.gov.in",
         "status": "Application Open"
