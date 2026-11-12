@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6812630551805230994",
+      "id": "art-top-7139369377707246463",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8156336673056533917",
+      "id": "art-top-4278565471024067168",
       "category": "Jobs & Recruitment Desk",
       "title": "JK Bank Clerk and PO Recruitment 2026 Out for 1,397 Posts, Check Official PDF and Apply Online Link",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1476685359891319346",
+      "id": "art-top-8167013792715714366",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB ALP Vacancy Increased 2026: Posts Raised from 11,127 to 14,627, Check Revised Vacancy Details",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8453159503680333420",
+      "id": "art-top-4923768977009260766",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Apply Online 2026 Started Now, Link Active for 1265 Posts",
       "tag": "CONFIRMED",
@@ -298,20 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9067361860068669200",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Success Story: नौकरी के साथ रात में पढ़ाई, बिना कोचिंग बनीं SDM",
-      "tag": "CONFIRMED",
-      "sources": "YouTube",
-      "body": "Success Story: नौकरी के साथ रात में पढ़ाई, बिना कोचिंग बनीं SDM. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: YouTube",
-        "Reported: 20 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2965595701670677012",
+      "id": "art-top-728272335496453764",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB JE Answer Key 2026 (OUT): Download CBT 1 Response Sheet PDF at rrb.digialm.com - Direct Link Here",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5869689110002060320",
+      "id": "art-top-3685034802354289315",
       "category": "Jobs & Recruitment Desk",
       "title": "MP Police SI Answer Key 2026 Out, Download Link Active at esb.mp.gov.in",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-982351875997476",
+      "id": "art-top-1352524428746690110",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Big Relief for OPSC Aspirants: Odisha Scraps Attempt Ceiling for Civil Services Exam",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Big Relief for OPSC Aspirants: Odisha Scraps Attempt Ceiling for Civil Services Exam. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-7726611504404453572",
       "category": "Admit Cards & Exam Desk",
       "title": "NICL AO Prelims Admit Card For 2026 Released; Exam To Be Held On November 17",
       "tag": "REPORTED",
@@ -349,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7468740885189228829",
-      "category": "Admit Cards & Exam Desk",
-      "title": "KMAT Admit Card 2026 Released: Direct Link to Download Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "KMAT Admit Card 2026 Released: Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5576413882279020779",
+      "id": "art-edt-1491687636336596201",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB Probationary Officer Admit Card 2026 Out: Know How To Access, Important Exam Instructions",
       "tag": "REPORTED",
@@ -373,19 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2780752025811592886",
-      "category": "Admit Cards & Exam Desk",
-      "title": "BSF Tradesman Written Exam Date 2026: CBT on December 2, admit card from November 17",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "BSF Tradesman Written Exam Date 2026: CBT on December 2, admit card from November 17. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-648550770535824967",
+      "id": "art-edt-1014816846980347017",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSE, ISC Board Exam 2027 Timetable Released: Check Class 10 & 12 Exam Dates, Admit Card Details",
       "tag": "REPORTED",
@@ -397,19 +373,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9209125029090586660",
+      "id": "art-edt-7068555546248045232",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP Assistant Professor City Intimation Slip 2026 OUT, Download Exam City Slip at upessc.up.gov.in",
+      "title": "BSF Tradesman Written Exam Date 2026: CBT on December 2, admit card from November 17",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP Assistant Professor City Intimation Slip 2026 OUT, Download Exam City Slip at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Moneycontrol.com",
+      "body": "BSF Tradesman Written Exam Date 2026: CBT on December 2, admit card from November 17. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
+        "Source: Moneycontrol.com",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-8386497315909576655",
+      "id": "art-edt-9189678526785659255",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NICL AO Prelims Admit Card 2026 OUT at nationalinsurance.nic.co.in, check exam date and download steps",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "NICL AO Prelims Admit Card 2026 OUT at nationalinsurance.nic.co.in, check exam date and download steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-3925537899219562156",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NICL AO Prelims Admit Card 2026 released at nationalinsurance.nic.co.in, download link here | Competitive Exams",
+      "tag": "REPORTED",
+      "sources": "Hindustan Times",
+      "body": "NICL AO Prelims Admit Card 2026 released at nationalinsurance.nic.co.in, download link here | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Hindustan Times",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-6135086963877748441",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm India layoffs: Over 1,000 jobs at risk amid global cuts",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1214884321701017830",
-      "category": "Economy & Industry Hiring",
-      "title": "Qualcomm layoffs 1,500 employees in India amid restructuring",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Qualcomm layoffs 1,500 employees in India amid restructuring. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2164893974784454028",
+      "id": "art-eco-1696914137406053263",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm starts India layoffs, around 1,000 jobs potentially at risk",
       "tag": "REPORTED",
@@ -445,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2406255070005364791",
+      "id": "art-eco-6730633207932615320",
+      "category": "Economy & Industry Hiring",
+      "title": "Qualcomm layoffs 1,500 employees in India amid restructuring",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Qualcomm layoffs 1,500 employees in India amid restructuring. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5899729152016270057",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm layoffs begin in India: More than 1,000 employees likely impacted",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4918364165135482073",
+      "id": "art-eco-8696171594680121599",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm layoffs begin in India, here is what Indian employees may get as severance",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2991110261775549239",
+      "id": "art-eco-4666180040126357815",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm begins global layoffs; up to 1,000 jobs may be cut in India",
       "tag": "REPORTED",
@@ -481,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5558986814083511256",
-      "category": "Governance & Schemes Desk",
-      "title": "GPSTR Recruitment 2026 Notification Out for 15000 Vacancies, Check Exam Date, Selection Process",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "GPSTR Recruitment 2026 Notification Out for 15000 Vacancies, Check Exam Date, Selection Process. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5297175258107163268",
+      "id": "art-gov-5013337023063859406",
       "category": "Governance & Schemes Desk",
       "title": "AP waives migration certificate number requirement for Telangana-origin job aspirants",
       "tag": "CONFIRMED",
@@ -505,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-150363286380022730",
+      "id": "art-gov-3416089894322645280",
       "category": "Governance & Schemes Desk",
       "title": "Government Teacher Jobs: 254 PGT, TGT and PRT Posts Announced",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9163846423926098507",
+      "id": "art-gov-7692983369911677139",
       "category": "Governance & Schemes Desk",
       "title": "Telangana Medical Jobs 2026: Health Department to Recruit 2,929 Posts; 996 Vacancies Approved",
       "tag": "CONFIRMED",
@@ -525,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Telangana Medical Jobs 2026: Health Department to Recruit 2,929 Posts; 996 Vacancies Approved. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
-        "Update: 17 hours ago"
+        "Update: 18 hours ago"
       ]
     },
     {
-      "id": "art-gov-3021650744172349046",
+      "id": "art-gov-3138595544292365902",
       "category": "Governance & Schemes Desk",
       "title": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2471523213329542037",
+      "id": "art-gov-33504155888051022",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Adda247",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-15505061492060239",
+      "category": "Governance & Schemes Desk",
+      "title": "DoPT Director Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DoPT Director Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 13 hours ago"
       ]
     }
   ]
