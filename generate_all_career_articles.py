@@ -108,7 +108,7 @@ blog_hub_html = f"""<!DOCTYPE html>
                 <a href="/admit-card.html" class="hover:text-indigo-600 transition">Admit Card</a>
                 <a href="/results.html" class="hover:text-indigo-600 transition">Results</a>
                 <a href="/answer-key.html" class="hover:text-indigo-600 transition">Answer Keys</a>
-                <a href="/blog.html" class="text-indigo-600 dark:text-indigo-400 font-bold border-b-2 border-indigo-600 pb-1">Career Hub</a>
+                <a href="/blog.html?v=20261112_2" class="text-indigo-600 dark:text-indigo-400 font-bold border-b-2 border-indigo-600 pb-1">Career Hub</a>
             </nav>
             <div class="flex items-center gap-3">
                 <a href="/" class="text-xs sm:text-sm font-bold px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200 transition">
