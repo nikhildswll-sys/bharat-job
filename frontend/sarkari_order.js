@@ -30,7 +30,6 @@ window.SARKARI_SLUG_ORDER = {
     "cisce-board-class-10th-12th-2027",
     "iim-cat-2026",
     "upsc-engineering-services-pre-2027",
-    "rrb-alp-cen-01-2026",
     "bsf-constable-tradesman-2025",
     "nicl-ao-2026",
     "ibps-rrb-15th-2026",
@@ -51,9 +50,11 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-je-2026",
     "ssb-hc-ministerial-2026",
     "upsc-epfo-result-2025",
-    "jhtet-online-form-2026"
+    "jhtet-online-form-2026",
+    "nvs-class-6"
   ],
   "results": [
+    "rrb-alp-2026",
     "pnb-bank-lbo-2026",
     "uiicl-ao-2026",
     "drdo-ceptam-11",
@@ -80,6 +81,7 @@ window.SARKARI_SLUG_ORDER = {
     "upssscstenographer"
   ],
   "answer_keys": [
+    "rrb-alp",
     "mp-police-si-subedar",
     "rrb-je",
     "upsssc-pet",
@@ -93,8 +95,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-technician",
     "bpsc-apo",
     "mpesb-group-2-sub-group-4-patwari",
-    "utet",
-    "nbems-various-post"
+    "utet"
   ],
   "syllabus": [
     "rrb-ntpc-inter-level-07",

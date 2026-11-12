@@ -2,7 +2,7 @@ window.ROZGAR_DAILY_DIGEST = {
   "date_hi": "12 नवंबर 2026",
   "date_en": "12 November 2026",
   "day_hi": "गुरुवार",
-  "updated_at": "2026-11-12 14:11:34 IST",
+  "updated_at": "2026-11-12 14:21:34 IST",
   "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (12 नवंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
   "headline_en": "Daily Sarkari Employment Digest (12 November 2026): Top 5 Vacancy & Result Alerts",
   "bullets": [
@@ -30,9 +30,9 @@ window.ROZGAR_DAILY_DIGEST = {
     {
       "badge": "RESULT OUT",
       "badge_color": "rose",
-      "title_hi": "PNB Bank LBO Result 2026 आधिकारिक पोर्टल पर घोषित",
+      "title_hi": "RRB ALP CEN 01/2026 Answer Key 2026 आधिकारिक पोर्टल पर घोषित",
       "desc_hi": "परीक्षार्थी अपना रोल नंबर व स्कोर कार्ड सीधे आधिकारिक सर्वर लिंक से चेक कर सकते हैं।",
-      "url": "https://rozgarone.online/posts/pnb-bank-lbo-2026"
+      "url": "https://rozgarone.online/posts/rrb-alp-2026"
     },
     {
       "badge": "ADMIT CARD",
@@ -42,5 +42,5 @@ window.ROZGAR_DAILY_DIGEST = {
       "url": "https://rozgarone.online/posts/cisce-board-class-10th-12th-2027"
     }
   ],
-  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 12 नवंबर 2026 (गुरुवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *DSSSB MTS & JE Recruitment 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *AFCAT 01/2027 Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *Indian Army TES 57th Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *PNB Bank LBO Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/pnb-bank-lbo-2026\n\n5️⃣ *CISCE ICSE Board Class 10th & 12th Date Sheet 2027 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/cisce-board-class-10th-12th-2027\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
+  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 12 नवंबर 2026 (गुरुवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *DSSSB MTS & JE Recruitment 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *AFCAT 01/2027 Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *Indian Army TES 57th Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *RRB ALP CEN 01/2026 Answer Key 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/rrb-alp-2026\n\n5️⃣ *CISCE ICSE Board Class 10th & 12th Date Sheet 2027 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/cisce-board-class-10th-12th-2027\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
 };
