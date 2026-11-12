@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 7
+        "count": 8
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -807,6 +807,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "DM, DNB, Master of Dental Surgery, MS/MD",
         "notification_url": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/Download/Advertisement_details31102026.pdf",
         "apply_url": "https://www.aiimsbhopal.edu.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-hartron-12-11-2612-11-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "12/11/2612/11/2026",
+        "title": "HARTRON",
+        "post_name": "HARTRON Vacancy 2026 - 110 Data Entry Operator PostsHARTRON Data Entry Operator Vacancy 2026",
+        "vacancies": "Data Entry Operator – 110 Posts",
+        "qualification": "110 Posts",
+        "last_date": "BCA, B.Sc, Diploma",
+        "notification_url": "https://www.hartron.org.in/",
+        "apply_url": "https://www.hartron.org.in/",
         "status": "Application Open"
     },
     {
