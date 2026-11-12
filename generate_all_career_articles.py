@@ -119,23 +119,23 @@ blog_hub_html = f"""<!DOCTYPE html>
     </header>
 
     <!-- Hero Banner -->
-    <section class="bg-gradient-to-br from-indigo-900 via-indigo-800 to-slate-900 text-white py-12 sm:py-16 px-4">
-        <div class="max-w-4xl mx-auto text-center">
-            <span class="text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-indigo-500/30 text-indigo-200 border border-indigo-400/30 inline-block mb-3">
+    <section class="text-white py-12 sm:py-16 px-4 relative overflow-hidden" style="background: linear-gradient(135deg, #1e1b4b 0%, #312e81 45%, #0f172a 100%);">
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <span class="text-xs font-bold uppercase tracking-widest px-3.5 py-1.5 rounded-full inline-block mb-3.5 shadow-sm" style="background: rgba(99, 102, 241, 0.25); color: #c7d2fe; border: 1px solid rgba(165, 180, 252, 0.35);">
                 Editorial & Research Desk
             </span>
-            <h1 class="text-3xl sm:text-5xl font-black tracking-tight mb-4 leading-tight">
+            <h1 class="text-3xl sm:text-5xl font-black tracking-tight mb-4 leading-tight text-white drop-shadow-sm">
                 RozgarOne Career Hub
             </h1>
-            <p class="text-base sm:text-lg text-indigo-100 max-w-2xl mx-auto leading-relaxed">
+            <p class="text-base sm:text-lg max-w-2xl mx-auto leading-relaxed" style="color: #e0e7ff;">
                 In-depth, authentic exam blueprints, salary structures, syllabus breakdowns, and preparation roadmaps curated by verified career mentors and educators.
             </p>
 
             <!-- Search Filter Bar -->
             <div class="mt-8 max-w-xl mx-auto relative">
                 <input type="text" id="blog-search" placeholder="Search guides (e.g., SSC CGL, UPSC, Bank PO, Salary, 12th Pass)..." 
-                       class="w-full pl-11 pr-4 py-3 rounded-xl bg-white text-slate-900 dark:bg-slate-800 dark:text-white border-0 shadow-lg text-sm focus:ring-2 focus:ring-indigo-400 outline-none">
-                <i class="fas fa-search absolute left-4 top-3.5 text-slate-400 text-sm"></i>
+                       class="w-full pr-4 py-3 rounded-xl bg-white text-slate-900 dark:bg-slate-800 dark:text-white border-0 shadow-lg text-sm focus:ring-2 focus:ring-indigo-400 outline-none" style="padding-left: 2.75rem;">
+                <i class="fas fa-search absolute text-slate-400 text-sm" style="left: 1rem; top: 0.95rem;"></i>
             </div>
         </div>
     </section>
