@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-iaf-12-11-2612-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "12/11/2612/11/2026",
+        "title": "IAF",
+        "post_name": "IAF Vacancy 2026 - 284 Commissioned Officers in Flying and Ground Duty (Technical and Non-Technical) Branches PostsIAF Vacancy 2026",
+        "vacancies": "Commissioned Officers in Flying and Ground Duty (Technical and Non-Technical) Branches – 284 Posts",
+        "qualification": "284 Posts",
+        "last_date": "B.Tech/B.E, 12TH, MBA/PGDM",
+        "notification_url": "https://afcat.edcil.co.in/assets/images/news/Notification%20for%20AFCAT%2001%20of%202027.pdf",
+        "apply_url": "https://careerairforce.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-asrb-11-11-2611-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, 10TH",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101560.pdf",
         "apply_url": "https://www.sci.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-rrb-03-11-2603-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "03/11/2603/11/2026",
-        "title": "RRB",
-        "post_name": "RRB Vacancy 2026 - 1215 Station Master PostsRRB Station Master Vacancy 2026",
-        "vacancies": "Station Master – 1215 Posts",
-        "qualification": "1215 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments",
-        "apply_url": "https://www.rrbapply.gov.in/",
         "status": "Application Open"
     },
     {
