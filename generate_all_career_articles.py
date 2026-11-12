@@ -59,7 +59,7 @@ blog_hub_html = f"""<!DOCTYPE html>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-FEZYB4TQDB"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
+      function gtag(){{dataLayer.push(arguments);}}
       gtag('js', new Date());
       gtag('config', 'G-FEZYB4TQDB');
     </script>
