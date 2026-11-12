@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "nicl-apprentice-2026"
   ],
   "admit_cards": [
+    "rrb-paramedical-staff-05-2026",
     "railway-rrb-group-d-level-1-recruitment-2026-online",
     "rssb-teaching-associate-2026",
     "rpsc-protection-officer-recruitment-2026-last-date",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "indian-coast-guard-cgept-01-2027-02-2027",
     "upsssc-junior-assistant-2026",
     "ssc-cpo-si-paper-i-2025",
-    "rrb-ntpc-inter-level-2025",
-    "concor-mt-assistant-officer-2026"
+    "rrb-ntpc-inter-level-2025"
   ],
   "results": [
     "railway-rrb-group-d-level-1-recruitment-2026-online",

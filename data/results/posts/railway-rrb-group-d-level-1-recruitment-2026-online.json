@@ -229,6 +229,13 @@
     "download_answer_key": [],
     "download_result": [
       {
+        "label": "RRB Ranchi",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1794501876575PET_Result-merged.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
         "label": "RRB Patna",
         "text": "Download PDF",
         "url": "https://rrb.indianrailways.gov.in/-/image/1794489461686cbt_result_09_2025.pdf/examsDocuments",
@@ -239,6 +246,13 @@
         "label": "RRB Allahabad",
         "text": "Download PDF",
         "url": "https://rrb.indianrailways.gov.in/-/image/1794499321205Level_1_result_and_cutoff_under_CEN_09_2025.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Gorakhpur",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1794495634078LEVEL-1-09-2025_RESULT_PUBLICATION.pdf/examsDocuments",
         "is_pdf": true,
         "is_official_portal": true
       },
@@ -307,6 +321,20 @@
       "is_official_portal": false
     },
     {
+      "label": "RRB Ranchi",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1794501876575PET_Result-merged.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "RRB Ranchi",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1794501876575PET_Result-merged.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
       "label": "RRB Patna",
       "text": "Download PDF",
       "url": "https://rrb.indianrailways.gov.in/-/image/1794489461686cbt_result_09_2025.pdf/examsDocuments",
@@ -331,6 +359,20 @@
       "label": "RRB Allahabad",
       "text": "Download PDF",
       "url": "https://rrb.indianrailways.gov.in/-/image/1794499321205Level_1_result_and_cutoff_under_CEN_09_2025.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "RRB Gorakhpur",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1794495634078LEVEL-1-09-2025_RESULT_PUBLICATION.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "RRB Gorakhpur",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1794495878263LEVEL-01-CUT-OFF.pdf/examsDocuments",
       "is_pdf": true,
       "is_official_portal": true
     },

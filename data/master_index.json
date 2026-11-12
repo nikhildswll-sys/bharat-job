@@ -230,6 +230,13 @@
       "download_answer_key": [],
       "download_result": [
         {
+          "label": "RRB Ranchi",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1794501876575PET_Result-merged.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
           "label": "RRB Patna",
           "text": "Download PDF",
           "url": "https://rrb.indianrailways.gov.in/-/image/1794489461686cbt_result_09_2025.pdf/examsDocuments",
@@ -240,6 +247,13 @@
           "label": "RRB Allahabad",
           "text": "Download PDF",
           "url": "https://rrb.indianrailways.gov.in/-/image/1794499321205Level_1_result_and_cutoff_under_CEN_09_2025.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "RRB Gorakhpur",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1794495634078LEVEL-1-09-2025_RESULT_PUBLICATION.pdf/examsDocuments",
           "is_pdf": true,
           "is_official_portal": true
         },
@@ -308,6 +322,20 @@
         "is_official_portal": false
       },
       {
+        "label": "RRB Ranchi",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1794501876575PET_Result-merged.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Ranchi",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1794501876575PET_Result-merged.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
         "label": "RRB Patna",
         "text": "Download PDF",
         "url": "https://rrb.indianrailways.gov.in/-/image/1794489461686cbt_result_09_2025.pdf/examsDocuments",
@@ -332,6 +360,20 @@
         "label": "RRB Allahabad",
         "text": "Download PDF",
         "url": "https://rrb.indianrailways.gov.in/-/image/1794499321205Level_1_result_and_cutoff_under_CEN_09_2025.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Gorakhpur",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1794495634078LEVEL-1-09-2025_RESULT_PUBLICATION.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Gorakhpur",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1794495878263LEVEL-01-CUT-OFF.pdf/examsDocuments",
         "is_pdf": true,
         "is_official_portal": true
       },
@@ -5573,6 +5615,213 @@
       }
     ],
     "status": "Application Open"
+  },
+  {
+    "id": "rrb-paramedical-staff-05-2026",
+    "slug": "rrb-paramedical-staff-05-2026",
+    "source_url": "https://sarkariresult.com.cm/rrb-paramedical-staff-05-2026/",
+    "category_id": "admit_cards",
+    "title": "RRB Paramedical Staff Application Status 2026",
+    "short_title": "RRB Paramedical Staff Application Status 2026 - Out",
+    "organization": "Railway Recruitment Board (RRB)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Railway Recruitment Board (RRB),has released theExam Dateon itsofficial websitefor the recruitment ofParamedical Staff Posts.The exam will be conducted on23 & 25 November 2026,and the last date to submit the application form was14 October 2026.Candidates can also check theirExam Dateusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No : 05/2026)",
+    "total_vacancies": "590 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "15 September 2026",
+      "Online Apply Last Date": "14 October 2026",
+      "Last Date For Fee Payment": "16 October 2026",
+      "Correction Date": "17 – 26 October 2026",
+      "Exam Date": "23 & November 2026",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General / OBC / EWS": "₹ 500/",
+      "SC / ST / EBC": "₹ 250/",
+      "All Category female": "₹ 250/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "40 Years (For Post Wise)",
+      "Age Rule": "RRB provides age relaxation for the Paramedical Staff position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Nursing Superintendent",
+        "total": "590 Posts",
+        "eligibility": "Certificate as Registered Nurse and Midwife having passed 3 years course in General Nursing and Midwifery from a school of Nursing or other institution recognized by the Indian Nursing Council OR B.Sc Nursing. Note The Indian Nursing Council has also laid down certain special concessions for the above courses in respect of Auxiliary Nurse Midwives, Midwives and B grade Nurses, by way of reduced course period etc. Candidates obtaining the qualification prescribed above under these concessions will also be eligible for recruitment. Age Limit : 20-40 Years"
+      },
+      {
+        "post_name": "Pharmacist (Entry Grade)",
+        "total": "590 Posts",
+        "eligibility": "Bachelor Degree in Pharmacy (Allopathic) from a Central or State Government recognized University or Institute and registered as Pharmacist under the Pharmacy Act, 1948 OR Doctor of Pharmacy from a Central or State Government recognized University or Institute and registered as Pharmacist under the Pharmacy Act, 1948 Age Limit : 20-35 Years"
+      },
+      {
+        "post_name": "Radiographer (X-Ray Technician)",
+        "total": "590 Posts",
+        "eligibility": "Candidates must have passed 10+2 with Physics and Chemistry and possess a 2-year Diploma in Radiography, X-Ray Technician, or Radiodiagnosis Technology from a recognized institute. Science graduates with the above 2-year Diploma will be preferred. Equivalent/acceptable qualifications include B.Sc. Medical Technology in Radiography, B.Sc. Medical Radiography and Imaging Technology, B.Sc. (Radiography), B.Sc. Medical Imaging Technology, B.Sc. Radiological & Image Techniques, 2-year Diploma in Radiation Technology, or 10+2 with Physics and Chemistry along with a Bachelor’s degree in Radiation Technology. Age Limit : 19-33 Years"
+      },
+      {
+        "post_name": "Health & Malaria Inspector Grade-II",
+        "total": "590 Posts",
+        "eligibility": "Candidates must have a B.Sc. degree with Chemistry as a main or optional subject and must possess either a 1-year Diploma in Health/Sanitary Inspector or a 1-year National Trade Certificate (NTC) in Health Sanitary Inspector awarded by the National Council for Vocational Training (NCVT), Ministry of Labour and Employment, Government of India. Age Limit : 18-33 Years"
+      },
+      {
+        "post_name": "AUDIOLOGIST & SPEECH THERAPIST",
+        "total": "590 Posts",
+        "eligibility": "Bachelor in Audiology, Speech Language Pathology (BASLP) from a recognized University and must be registered with Rehabilitation Council of India (RCI). Age Limit : 21-30 Years"
+      },
+      {
+        "post_name": "Lab Assistant Grade-II",
+        "total": "590 Posts",
+        "eligibility": "Candidates must have passed 12th (10+2) in Science and possess either a Diploma in Medical Laboratory Technology (DMLT) or a Certificate Course in Medical Laboratory Technology equivalent to DMLT. The course must be from a recognized institution, of at least 1 year duration, completed on a full-time basis, with a prescribed examination successfully passed. B.Sc. in Medical Lab Technology after 10+2 Science is also an equivalent/acceptable qualification. Approved qualifications obtained through recognized Open and Distance Learning (ODL) institutions are also acceptable. Age Limit : 18-33 Years"
+      },
+      {
+        "post_name": "Dialysis Technician",
+        "total": "590 Posts",
+        "eligibility": "B.Sc. plus (a) Diploma in Haemodialysis (or) (b) two years satisfactory in-house Training / Experience in Haemodialysis work in a reputed institution (proof to be attached). NOTE: B.Sc. in Dialysis Techniques/ B.Sc. in Dialysis Technology/ B.Sc. in Renal Dialysis Technology are also equivalent/acceptable qualifications. Age Limit : 20-33 Years"
+      },
+      {
+        "post_name": "OPTOMETRIST",
+        "total": "590 Posts",
+        "eligibility": "B. Sc. In Optometry or Diploma in Ophthalmic Technician (the course should be of 3 to 4 years duration). The candidate should have Registration with the concerned Council/ Licensing body. Age Limit : 18-33 Years"
+      },
+      {
+        "post_name": "ECG Technician",
+        "total": "590 Posts",
+        "eligibility": "Candidates must have passed 10+2 or Graduation in Science and possess a Certificate, Diploma, or Degree in ECG Laboratory Technology, Cardiology, Cardiology Technician, or Cardiology Techniques from a reputed institution. The Certificate must be of at least 1 year duration. Qualifications obtained through approved Open and Distance Learning (ODL) mode from UGC-recognized institutions are also acceptable for Central Government employment. Age Limit : 18-33 Years"
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "CBT Exam Document Verification Medical Examination",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://www.rrbapply.gov.in/#/auth/landing",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Application Status Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/179450102303305_2026_App_Status_Notice.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1792295036161English_TS_Notice.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1789382253677CEN_05_2026_Paramedical_Categories_English.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "RRB Official Website",
+          "text": "Click Here",
+          "url": "https://rrb.indianrailways.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Check Short Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/rrb-paramedical-staff-052026-short-notice.webp",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Railway Recruitment Board (RRB),",
+        "text": "Click Here",
+        "url": "https://rrb.indianrailways.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Application Status",
+        "text": "Click Here",
+        "url": "https://www.rrbapply.gov.in/#/auth/landing",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Application Status Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/179450102303305_2026_App_Status_Notice.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1792295036161English_TS_Notice.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://www.rrbapply.gov.in/#/auth/landing",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Short Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/rrb-paramedical-staff-052026-short-notice.webp",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1789382253677CEN_05_2026_Paramedical_Categories_English.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Official Website",
+        "text": "Click Here",
+        "url": "https://rrb.indianrailways.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Admit Card Out"
   },
   {
     "id": "rssb-teaching-associate-2026",
@@ -11179,191 +11428,6 @@
         "url": "https://indianrailways.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
-      }
-    ],
-    "status": "Admit Card Out"
-  },
-  {
-    "id": "concor-mt-assistant-officer-2026",
-    "slug": "concor-mt-assistant-officer-2026",
-    "source_url": "https://sarkariresult.com.cm/concor-mt-assistant-officer-2026/",
-    "category_id": "admit_cards",
-    "title": "CONCOR MT, Assistant Officer Exam Date 2026",
-    "short_title": "CONCOR MT, Assistant Officer Exam Date 2026",
-    "organization": "CONCOR MT, Assistant Officer Exam Date 2026",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Container Corporation of India Ltd. (CONCOR),has released theExam Dateon itsofficial websitefor the recruitment ofManagement Trainee, Assistant Officer Posts.Theexamwill be conducted on21 November 2026,and the last date to submit the application form was30 September 2026.Candidates can also check theirExam Dateusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below..(Advt. No. : 05/2026)",
-    "total_vacancies": "77 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "31 August 2026",
-      "Online Apply Last Date": "30 September 2026",
-      "Last Date For Fee Payment": "30 September 2026",
-      "Exam Date": "21 November 2026",
-      "Admit Card": "Available Soon",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General, OBC, EWS": "Rs. 500/- (For AO)",
-      "SC / ST/ PH": "Rs. 00/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "Minimum Age": "18 Years",
-      "Maximum Age": "32 Years (Assistant Officer)",
-      "Age Rule": "CONCOR provides age relaxation for the MT, Assistant Officer as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Management Trainee (Commercial & Operations)",
-        "total": "77 Posts",
-        "eligibility": "Candidates must have a Graduate with (55% Marks) and 02 Years MBA or Equivalent PG Degree or Diploma with specialization in Marketing/ International Business/ Operations/ Logistics/ Supply Chain Management with (60% Marks)."
-      },
-      {
-        "post_name": "Management Trainee (Accounts)",
-        "total": "77 Posts",
-        "eligibility": "Candidates must have a Graduate with (55% Marks) and qualified Chartered Accountant."
-      },
-      {
-        "post_name": "Management Trainee (Accounts)/Compliance",
-        "total": "77 Posts",
-        "eligibility": "Candidates must have a Graduate with (55% Marks) and qualified Company Secretary."
-      },
-      {
-        "post_name": "Management Trainee (Technical)",
-        "total": "77 Posts",
-        "eligibility": "Candidates must have a Bachelor’s Degree in Engineering in Mechanical / Electrical/ Electronics with (60% Marks)."
-      },
-      {
-        "post_name": "Management Trainee (MIS)",
-        "total": "77 Posts",
-        "eligibility": "Candidates must have a B.E /B.Tech (Computer Engg./ Computer Science)/ MCA/ M.Sc(IT) / M.Sc (Computer Science)/ DOEACC B Level (60% Marks)."
-      },
-      {
-        "post_name": "Management Trainee (Civil)",
-        "total": "77 Posts",
-        "eligibility": "Candidates must have a Bachelor’s Degree in Civil Engineering with (60% Marks)."
-      },
-      {
-        "post_name": "Management Trainee (Personnel & Administration)",
-        "total": "77 Posts",
-        "eligibility": "Candidates must have a Graduate with (55% Marks) and 02 Years MBA/MSW or Equivalent PG Degree or Diploma with specialization in HRM/ Personnel Management/ Industrial Relations with (60% Marks)."
-      },
-      {
-        "post_name": "Assistant Officer (Commercial & Operations)",
-        "total": "77 Posts",
-        "eligibility": "Candidates must have a Graduate with (50% Marks) and 04 Years Experience OR 2 Years (for candidates having Institute of Rail Transport Diploma in multi modal transport or any other special course of minimum one year in shipping/logistics/ Trade along with qualification as mentioned above)."
-      },
-      {
-        "post_name": "Assistant Officer (Accounts)",
-        "total": "77 Posts",
-        "eligibility": "Candidates must have a B. Com with (50% Marks) and 04 Years Experience OR 2 Years (for candidates qualified in CA(Inter)/CMA (Inter) along with qualification as mentioned above."
-      },
-      {
-        "post_name": "Assistant Officer (Technical)",
-        "total": "77 Posts",
-        "eligibility": "Candidates must have a Diploma/Bachelor’s Degree in Mechanical/ Electrical/ Electronics with (50% Marks) and 3 Years Experience for candidates having diploma OR 1 Year (for candidates having Bachelor’s Degree in Engineering in Mechanical/ Electrical/Civil/Electronics with minimum 50% marks in aggregate from any university or institute duly approved by Govt / recognized by AICTE/ UGC)."
-      },
-      {
-        "post_name": "Assistant Officer (MIS)",
-        "total": "77 Posts",
-        "eligibility": "Candidates must have a Graduate with PGDCA or BCA or B.Sc (Hons) in Computer Science or DOEACC ‘A’ Level with (50% Marks) and 3 Years Experience (in IT support, software applications in reputed company), OR 1 Year (for candidates having MCA Degree/B.Tech/ BE (Computer Science/Computer Engg.)/ M.Sc (IT)/ M.Sc (Computer Science)/ DOEACC B level with minimum 50% marks)."
-      },
-      {
-        "post_name": "Assistant Officer (Civil)",
-        "total": "77 Posts",
-        "eligibility": "Candidates must have a Bachelor’s Degree / Diploma in Civil Engineering with (50% Marks) and 1 Year Experience for candidates having Bachelor’s Degree in Civil Engineering & 3 Years for candidates having Diploma in Civil Engineering."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "CBT Exam GD & Interview (If Applicable) Medical Examination Document Verification",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online",
-          "text": "Click Here",
-          "url": "https://rrb.digialm.com/EForms/configuredHtml/1181/101565/Index.html",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://cms.concorindia.co.in:8000/uploads/cms/pdf/Asf6Xc3Mnw5BWdp_FinalAdvertisement-18thAug2026(Published).pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "CONCOR Official Website",
-          "text": "Click Here",
-          "url": "https://www.concorindia.co.in/recruitment-notice?lang=hi",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Check Exam Date Notice",
-          "text": "Click Here",
-          "url": "https://www.concorindia.co.in/recruitment-notice?lang=hi",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Container Corporation of India Ltd. (CONCOR),",
-        "text": "Click Here",
-        "url": "http://concorindia.co.in/recruitment-notice?lang=en",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Exam Date Notice",
-        "text": "Click Here",
-        "url": "https://www.concorindia.co.in/recruitment-notice?lang=hi",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Apply Online",
-        "text": "Click Here",
-        "url": "https://rrb.digialm.com/EForms/configuredHtml/1181/101565/Index.html",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://cms.concorindia.co.in:8000/uploads/cms/pdf/Asf6Xc3Mnw5BWdp_FinalAdvertisement-18thAug2026(Published).pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "CONCOR Official Website",
-        "text": "Click Here",
-        "url": "https://www.concorindia.co.in/recruitment-notice?lang=hi",
-        "is_pdf": false,
-        "is_official_portal": false
       }
     ],
     "status": "Admit Card Out"
@@ -26682,6 +26746,191 @@
       }
     ],
     "status": "Syllabus Available"
+  },
+  {
+    "id": "concor-mt-assistant-officer-2026",
+    "slug": "concor-mt-assistant-officer-2026",
+    "source_url": "https://sarkariresult.com.cm/concor-mt-assistant-officer-2026/",
+    "category_id": "admit_cards",
+    "title": "CONCOR MT, Assistant Officer Exam Date 2026",
+    "short_title": "CONCOR MT, Assistant Officer Exam Date 2026",
+    "organization": "CONCOR MT, Assistant Officer Exam Date 2026",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Container Corporation of India Ltd. (CONCOR),has released theExam Dateon itsofficial websitefor the recruitment ofManagement Trainee, Assistant Officer Posts.Theexamwill be conducted on21 November 2026,and the last date to submit the application form was30 September 2026.Candidates can also check theirExam Dateusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below..(Advt. No. : 05/2026)",
+    "total_vacancies": "77 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "31 August 2026",
+      "Online Apply Last Date": "30 September 2026",
+      "Last Date For Fee Payment": "30 September 2026",
+      "Exam Date": "21 November 2026",
+      "Admit Card": "Available Soon",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, OBC, EWS": "Rs. 500/- (For AO)",
+      "SC / ST/ PH": "Rs. 00/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "32 Years (Assistant Officer)",
+      "Age Rule": "CONCOR provides age relaxation for the MT, Assistant Officer as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Management Trainee (Commercial & Operations)",
+        "total": "77 Posts",
+        "eligibility": "Candidates must have a Graduate with (55% Marks) and 02 Years MBA or Equivalent PG Degree or Diploma with specialization in Marketing/ International Business/ Operations/ Logistics/ Supply Chain Management with (60% Marks)."
+      },
+      {
+        "post_name": "Management Trainee (Accounts)",
+        "total": "77 Posts",
+        "eligibility": "Candidates must have a Graduate with (55% Marks) and qualified Chartered Accountant."
+      },
+      {
+        "post_name": "Management Trainee (Accounts)/Compliance",
+        "total": "77 Posts",
+        "eligibility": "Candidates must have a Graduate with (55% Marks) and qualified Company Secretary."
+      },
+      {
+        "post_name": "Management Trainee (Technical)",
+        "total": "77 Posts",
+        "eligibility": "Candidates must have a Bachelor’s Degree in Engineering in Mechanical / Electrical/ Electronics with (60% Marks)."
+      },
+      {
+        "post_name": "Management Trainee (MIS)",
+        "total": "77 Posts",
+        "eligibility": "Candidates must have a B.E /B.Tech (Computer Engg./ Computer Science)/ MCA/ M.Sc(IT) / M.Sc (Computer Science)/ DOEACC B Level (60% Marks)."
+      },
+      {
+        "post_name": "Management Trainee (Civil)",
+        "total": "77 Posts",
+        "eligibility": "Candidates must have a Bachelor’s Degree in Civil Engineering with (60% Marks)."
+      },
+      {
+        "post_name": "Management Trainee (Personnel & Administration)",
+        "total": "77 Posts",
+        "eligibility": "Candidates must have a Graduate with (55% Marks) and 02 Years MBA/MSW or Equivalent PG Degree or Diploma with specialization in HRM/ Personnel Management/ Industrial Relations with (60% Marks)."
+      },
+      {
+        "post_name": "Assistant Officer (Commercial & Operations)",
+        "total": "77 Posts",
+        "eligibility": "Candidates must have a Graduate with (50% Marks) and 04 Years Experience OR 2 Years (for candidates having Institute of Rail Transport Diploma in multi modal transport or any other special course of minimum one year in shipping/logistics/ Trade along with qualification as mentioned above)."
+      },
+      {
+        "post_name": "Assistant Officer (Accounts)",
+        "total": "77 Posts",
+        "eligibility": "Candidates must have a B. Com with (50% Marks) and 04 Years Experience OR 2 Years (for candidates qualified in CA(Inter)/CMA (Inter) along with qualification as mentioned above."
+      },
+      {
+        "post_name": "Assistant Officer (Technical)",
+        "total": "77 Posts",
+        "eligibility": "Candidates must have a Diploma/Bachelor’s Degree in Mechanical/ Electrical/ Electronics with (50% Marks) and 3 Years Experience for candidates having diploma OR 1 Year (for candidates having Bachelor’s Degree in Engineering in Mechanical/ Electrical/Civil/Electronics with minimum 50% marks in aggregate from any university or institute duly approved by Govt / recognized by AICTE/ UGC)."
+      },
+      {
+        "post_name": "Assistant Officer (MIS)",
+        "total": "77 Posts",
+        "eligibility": "Candidates must have a Graduate with PGDCA or BCA or B.Sc (Hons) in Computer Science or DOEACC ‘A’ Level with (50% Marks) and 3 Years Experience (in IT support, software applications in reputed company), OR 1 Year (for candidates having MCA Degree/B.Tech/ BE (Computer Science/Computer Engg.)/ M.Sc (IT)/ M.Sc (Computer Science)/ DOEACC B level with minimum 50% marks)."
+      },
+      {
+        "post_name": "Assistant Officer (Civil)",
+        "total": "77 Posts",
+        "eligibility": "Candidates must have a Bachelor’s Degree / Diploma in Civil Engineering with (50% Marks) and 1 Year Experience for candidates having Bachelor’s Degree in Civil Engineering & 3 Years for candidates having Diploma in Civil Engineering."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "CBT Exam GD & Interview (If Applicable) Medical Examination Document Verification",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online",
+          "text": "Click Here",
+          "url": "https://rrb.digialm.com/EForms/configuredHtml/1181/101565/Index.html",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://cms.concorindia.co.in:8000/uploads/cms/pdf/Asf6Xc3Mnw5BWdp_FinalAdvertisement-18thAug2026(Published).pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "CONCOR Official Website",
+          "text": "Click Here",
+          "url": "https://www.concorindia.co.in/recruitment-notice?lang=hi",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Click Here",
+          "url": "https://www.concorindia.co.in/recruitment-notice?lang=hi",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Container Corporation of India Ltd. (CONCOR),",
+        "text": "Click Here",
+        "url": "http://concorindia.co.in/recruitment-notice?lang=en",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Click Here",
+        "url": "https://www.concorindia.co.in/recruitment-notice?lang=hi",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://rrb.digialm.com/EForms/configuredHtml/1181/101565/Index.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://cms.concorindia.co.in:8000/uploads/cms/pdf/Asf6Xc3Mnw5BWdp_FinalAdvertisement-18thAug2026(Published).pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "CONCOR Official Website",
+        "text": "Click Here",
+        "url": "https://www.concorindia.co.in/recruitment-notice?lang=hi",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
+    "status": "Admit Card Out"
   },
   {
     "id": "uppsc-various-posts-2026",
@@ -74326,194 +74575,6 @@
     "is_expired": true,
     "deadline": "2026-08-20",
     "deadline_display": "20 August 2026 Extended"
-  },
-  {
-    "id": "rrb-paramedical-staff-05-2026",
-    "slug": "rrb-paramedical-staff-05-2026",
-    "source_url": "https://sarkariresult.com.cm/rrb-paramedical-staff-05-2026/",
-    "category_id": "admit_cards",
-    "title": "RRB Paramedical Staff Exam Date 2026",
-    "short_title": "RRB Paramedical Staff Exam Date 2026",
-    "organization": "Railway Recruitment Board (RRB)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Railway Recruitment Board (RRB),has released theExam Dateon itsofficial websitefor the recruitment ofParamedical Staff Posts.The exam will be conducted on23 & 25 November 2026,and the last date to submit the application form was14 October 2026.Candidates can also check theirExam Dateusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No : 05/2026)",
-    "total_vacancies": "590 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "15 September 2026",
-      "Online Apply Last Date": "14 October 2026",
-      "Last Date For Fee Payment": "16 October 2026",
-      "Correction Date": "17 – 26 October 2026",
-      "Exam Date": "23 & November 2026",
-      "Admit Card": "Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General / OBC / EWS": "₹ 500/",
-      "SC / ST / EBC": "₹ 250/",
-      "All Category female": "₹ 250/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "Minimum Age": "18 Years",
-      "Maximum Age": "40 Years (For Post Wise)",
-      "Age Rule": "RRB provides age relaxation for the Paramedical Staff position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "RRB Paramedical Staff",
-        "total": "365",
-        "eligibility": "Bachelor Degree / Relevant Qualification in Related Stream (See Notification for details)."
-      },
-      {
-        "post_name": "Dialysis Technician",
-        "total": "01",
-        "eligibility": "B.Sc. plus (a) Diploma in Haemodialysis (or) (b) two years satisfactory in-house Training / Experience in Haemodialysis work in a reputed institution (proof to be attached). NOTE: B.Sc. in Dialysis Techniques/ B.Sc. in Dialysis Technology/ B.Sc. in Renal Dialysis Technology are also equivalent/acceptable qualifications. Age Limit : 20-33 Years"
-      },
-      {
-        "post_name": "Health & Malaria Inspector Gr II",
-        "total": "43",
-        "eligibility": "Candidates must have a B.Sc. degree with Chemistry as a main or optional subject and must possess either a 1-year Diploma in Health/Sanitary Inspector or a 1-year National Trade Certificate (NTC) in Health Sanitary Inspector awarded by the National Council for Vocational Training (NCVT), Ministry of Labour and Employment, Government of India. Age Limit : 18-33 Years"
-      },
-      {
-        "post_name": "Audiologist & Speech Therapist",
-        "total": "01",
-        "eligibility": "Bachelor in Audiology, Speech Language Pathology (BASLP) from a recognized University and must be registered with Rehabilitation Council of India (RCI). Age Limit : 21-30 Years"
-      },
-      {
-        "post_name": "Pharmacist (Entry Grade)",
-        "total": "118",
-        "eligibility": "Bachelor Degree in Pharmacy (Allopathic) from a Central or State Government recognized University or Institute and registered as Pharmacist under the Pharmacy Act, 1948 OR Doctor of Pharmacy from a Central or State Government recognized University or Institute and registered as Pharmacist under the Pharmacy Act, 1948 Age Limit : 20-35 Years"
-      },
-      {
-        "post_name": "Radiographer X-Ray Technician",
-        "total": "25",
-        "eligibility": "Candidates must have passed 10+2 with Physics and Chemistry and possess a 2-year Diploma in Radiography, X-Ray Technician, or Radiodiagnosis Technology from a recognized institute. Science graduates with the above 2-year Diploma will be preferred. Equivalent/acceptable qualifications include B.Sc. Medical Technology in Radiography, B.Sc. Medical Radiography and Imaging Technology, B.Sc. (Radiography), B.Sc. Medical Imaging Technology, B.Sc. Radiological & Image Techniques, 2-year Diploma in Radiation Technology, or 10+2 with Physics and Chemistry along with a Bachelor’s degree in Radiation Technology. Age Limit : 19-33 Years"
-      },
-      {
-        "post_name": "ECG Technician",
-        "total": "04",
-        "eligibility": "Candidates must have passed 10+2 or Graduation in Science and possess a Certificate, Diploma, or Degree in ECG Laboratory Technology, Cardiology, Cardiology Technician, or Cardiology Techniques from a reputed institution. The Certificate must be of at least 1 year duration. Qualifications obtained through approved Open and Distance Learning (ODL) mode from UGC-recognized institutions are also acceptable for Central Government employment. Age Limit : 18-33 Years"
-      },
-      {
-        "post_name": "Optometrist",
-        "total": "02",
-        "eligibility": "B. Sc. In Optometry or Diploma in Ophthalmic Technician (the course should be of 3 to 4 years duration). The candidate should have Registration with the concerned Council/ Licensing body. Age Limit : 18-33 Years"
-      },
-      {
-        "post_name": "Lab Assistant Gr. II",
-        "total": "31",
-        "eligibility": "Candidates must have passed 12th (10+2) in Science and possess either a Diploma in Medical Laboratory Technology (DMLT) or a Certificate Course in Medical Laboratory Technology equivalent to DMLT. The course must be from a recognized institution, of at least 1 year duration, completed on a full-time basis, with a prescribed examination successfully passed. B.Sc. in Medical Lab Technology after 10+2 Science is also an equivalent/acceptable qualification. Approved qualifications obtained through recognized Open and Distance Learning (ODL) institutions are also acceptable. Age Limit : 18-33 Years"
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "CBT Exam Document Verification Medical Examination",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://www.rrbapply.gov.in/#/auth/landing",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1792295036161English_TS_Notice.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1789382253677CEN_05_2026_Paramedical_Categories_English.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "RRB Official Website",
-          "text": "Click Here",
-          "url": "https://rrb.indianrailways.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Check Short Notice",
-          "text": "Click Here",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/rrb-paramedical-staff-052026-short-notice.webp",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Railway Recruitment Board (RRB),",
-        "text": "Click Here",
-        "url": "https://rrb.indianrailways.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1792295036161English_TS_Notice.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://www.rrbapply.gov.in/#/auth/landing",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Short Notice",
-        "text": "Click Here",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/rrb-paramedical-staff-052026-short-notice.webp",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1789382253677CEN_05_2026_Paramedical_Categories_English.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "RRB Official Website",
-        "text": "Click Here",
-        "url": "https://rrb.indianrailways.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Admit Card Out",
-    "deadline": "2026-10-14",
-    "deadline_display": "14 October 2026"
   },
   {
     "id": "ssc-selection-phase-14-2026",
