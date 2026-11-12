@@ -1,12 +1,13 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "upessc-up-headmaster-2026",
+    "rrc-nwr-apprentice-2026",
     "indian-army-tes-57th-2026",
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
     "upsssc-inter-12th-level-2026",
     "assam-rifles-technical-tradesman-2026",
-    "railway-rrc-nr-apprentice-2026",
     "armed-forces-afms-ssc-medical-officer-2026",
     "railway-rrb-ntpc-ug-level-07-2026",
     "upessc-up-tgt-2026",
@@ -21,10 +22,8 @@ window.SARKARI_SLUG_ORDER = {
     "isro-sdsc-shar-apprentice-2026",
     "upsssc-junior-engg-adv-24-exam",
     "nicl-apprentice-2026",
-    "upessc-up-headmaster-2026",
     "uppsc-various-posts-2026",
-    "indian-bank-apprentice-2026",
-    "bihar-bceceb-sr-resident-tutor-phase-3-2026"
+    "indian-bank-apprentice-2026"
   ],
   "admit_cards": [
     "cisce-board-class-10th-12th-2027",
