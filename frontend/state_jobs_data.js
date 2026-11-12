@@ -482,8 +482,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Anganwadi Worker – 391 Posts",
         "qualification": "391 Posts",
         "last_date": "12TH, Intermediate",
-        "notification_url": "https://uppsc.up.nic.in",
-        "apply_url": "https://uppsc.up.nic.in",
+        "notification_url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1793693933_c0a05fe7.pdf",
+        "apply_url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1793693933_c0a05fe7.pdf",
         "status": "Application Open"
     },
     {
@@ -975,8 +975,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Senior Executive, Deputy Executive, and Assistant Executive – 32 Posts",
         "qualification": "32 Posts",
         "last_date": "B.Sc, B.Tech/B.E, CA, MBA/PGDM",
-        "notification_url": "https://hssc.gov.in",
-        "apply_url": "https://hssc.gov.in",
+        "notification_url": "https://www.recpdcl.in/assets/data/vacancy/Detailed_Advertisement_English_HR_2026_03_Dated_27102026.pdf",
+        "apply_url": "https://www.recindia.nic.in",
         "status": "Application Open"
     },
     {
@@ -1162,8 +1162,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Probationary Engineer – 350 Posts",
         "qualification": "350 Posts",
         "last_date": "B.Sc, B.Tech/B.E",
-        "notification_url": "https://mpsc.gov.in",
-        "apply_url": "https://mpsc.gov.in",
+        "notification_url": "https://bel-india.in/wp-content/uploads/2026/10/External-Ad-2026-English-1.pdf",
+        "apply_url": "https://bel-india.in/wp-content/uploads/2026/10/External-Ad-2026-English-1.pdf",
         "status": "Application Open"
     },
     {
@@ -1519,8 +1519,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Technician – 78 Posts",
         "qualification": "78 Posts",
         "last_date": "ITI",
-        "notification_url": "https://sssc.uk.gov.in",
-        "apply_url": "https://sssc.uk.gov.in",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/10/202610052099111360.pdf",
+        "apply_url": "https://sssc.uk.gov.in/",
         "status": "Application Open"
     }
 ];
