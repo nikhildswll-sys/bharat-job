@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-various-posts-2026"
   ],
   "admit_cards": [
+    "rpsc-protection-officer-recruitment-2026-last-date",
     "upsssc-moharir-2022",
     "upsssc-cane-supervisor-2026",
     "upsssc-havildar-instructor-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-ntpc-inter-level-2025",
     "concor-mt-assistant-officer-2026",
     "bihar-board-class-10th-12th-2027",
-    "bseb-slet-2026",
-    "ssc-je-2026"
+    "bseb-slet-2026"
   ],
   "results": [
     "rrb-alp-2026",
