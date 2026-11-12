@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7761686827373526689",
+      "id": "art-top-9065214866531501136",
       "category": "Jobs & Recruitment Desk",
       "title": "Goa Collectorate Group C Recruitment 2026, Apply Online for 94 UDC, LDC & MTS Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9122594972028261526",
+      "id": "art-top-7938387851996959088",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026 Out, Check Official PDF, Selection Porcess and Salary",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Indian Bank Apprentice Recruitment 2026 Out, Check Official PDF, Selection Porcess and Salary. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 14 hours ago",
+        "Reported: 15 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6692798704678691266",
+      "id": "art-top-1231876108383291426",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB MTS Recruitment 2026: Apply Online Begins for 1260 MTS & JE Posts; Check Eligibility and Direct Link",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4838902935238002471",
+      "id": "art-top-6850733932242412995",
       "category": "Jobs & Recruitment Desk",
       "title": "Air India Recruitment 2026 | Airport Job Vacancy 2026 | Airline Job Vacancy 2026 | Airport Job 2026 Truist Championship Leaderboard (uXqHjCBPbl)",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5785806889446231608",
+      "id": "art-top-1176534369134566778",
       "category": "Jobs & Recruitment Desk",
       "title": "NICL Apprentice Notification 2026 Out For 200 Vacancies, Official PDF, Selection Process and Stipend",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6184206553947024640",
+      "id": "art-top-8609513229744695369",
       "category": "Jobs & Recruitment Desk",
       "title": "BSF SI Recruitment 2026: Apply Online Begins for 1167 Posts; Check Eligibility and Direct Link",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7663240486839550208",
+      "id": "art-top-4411040698720987473",
       "category": "Jobs & Recruitment Desk",
       "title": "SSC GD PET Admit Card 2026 Out, Download Call Letter and PST Schedule",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2793374365886052028",
+      "id": "art-edt-4897386511225733731",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Admit Card 2026 OUT, Download Entrance Exam Hall Ticket",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7297920832669708293",
+      "id": "art-edt-3782382164755535891",
       "category": "Admit Cards & Exam Desk",
       "title": "BTEUP Odd Semester Admit Card 2026 OUT at bteup.ac.in; download hall ticket for November-December exams",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6135941344773822870",
+      "id": "art-edt-5850392866332348282",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Admit Card 2026: Hall ticket out today at punjabdeledadmission.gndu.ac.in; direct link here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2812231314671044778",
+      "id": "art-edt-908270135068844844",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC GD PET PST Admit Card 2026 Out: How to download the hall ticket?",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1624470878732908344",
+      "id": "art-edt-7007811679916047381",
       "category": "Admit Cards & Exam Desk",
       "title": "MHT CET 2026 Second Attempt Dates Announced; Exam Starts on May 10",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-133323971305628027",
+      "id": "art-edt-5712259089260451969",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Admit Card 2026: Download Link, Release Date and Exam Details",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5317840551740176362",
+      "id": "art-eco-937144330728791727",
       "category": "Economy & Industry Hiring",
       "title": "AI, talent gaps and labour reforms: Forces redefining India's employment landscape",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1913192063894873942",
+      "id": "art-eco-9031136982425939739",
       "category": "Economy & Industry Hiring",
       "title": "After poverty decline, green jobs can power India’s next growth story",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6934939901865126736",
+      "id": "art-eco-5387845329392615627",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm's layoff double blow: 1,000 Indian jobs at risk, extra pay to exit early - People Matters",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4276420079964137648",
+      "id": "art-eco-4928286947120785981",
       "category": "Economy & Industry Hiring",
       "title": "IMF: India Needs High-Quality Jobs, Productivity for Growth",
       "tag": "REPORTED",
@@ -453,23 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IMF: India Needs High-Quality Jobs, Productivity for Growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Rediff MoneyWiz",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-4165124845038760764",
-      "category": "Economy & Industry Hiring",
-      "title": "Graphic of the day: India’s 2026 job cuts mount",
-      "tag": "REPORTED",
-      "sources": "Forbes India",
-      "body": "Graphic of the day: India’s 2026 job cuts mount. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Forbes India",
-        "Timeline: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3735106734429566224",
+      "id": "art-eco-331630557447833338",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm India layoffs: Over 1,000 jobs at risk amid global cuts",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2229548354333157465",
+      "id": "art-eco-6181202979810438854",
+      "category": "Economy & Industry Hiring",
+      "title": "Qualcomm layoffs in India: 1,000 tech jobs at risk as IIT Hyderabad graduate loses Rs 26 lakh campus-placed job",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "Qualcomm layoffs in India: 1,000 tech jobs at risk as IIT Hyderabad graduate loses Rs 26 lakh campus-placed job. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Education Times",
+        "Timeline: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-9124064618675406530",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Result 2026 (OUT): Direct Link to Download Zone-Wise CBT Merit List PDF Here",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Result 2026 (OUT): Direct Link to Download Zone-Wise CBT Merit List PDF Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 7 hours ago"
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-7727309216388984504",
+      "id": "art-gov-2359256936811227972",
       "category": "Governance & Schemes Desk",
       "title": "AP waives migration certificate number requirement for Telangana-origin job aspirants",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8846241449371580058",
+      "id": "art-gov-5039863711345273023",
       "category": "Governance & Schemes Desk",
       "title": "Amid operational overhaul, NTA announces recruitment drive 2026 for 13 vacancies",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4980626816541326661",
+      "id": "art-gov-5542912488557673987",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3831333887323807067",
+      "id": "art-gov-6765814923273723533",
       "category": "Governance & Schemes Desk",
       "title": "Telangana Medical Jobs 2026: Health Department to Recruit 2,929 Posts; 996 Vacancies Approved",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-660565368303493245",
+      "id": "art-gov-7697378784658622343",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
