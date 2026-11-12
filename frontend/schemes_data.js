@@ -1,7 +1,7 @@
 /**
  * RozgarOne Official Sarkari Yojana & Government Schemes Database
  * Auto-generated & verified periodically
- * Last Updated: 2026-11-12 11:22:05 UTC
+ * Last Updated: 2026-11-12 11:31:40 UTC
  */
 
 window.ROZGAR_SCHEMES_DATA = [
@@ -3539,26 +3539,6 @@ window.ROZGAR_SCHEMES_DATA = [
             "yojana",
             "sarkari",
             "mp rojgar panjiyan online form 2025"
-        ]
-    },
-    {
-        "id": "updeled-2024-online-counseling",
-        "title": "UPDELED 2024 Online Counseling",
-        "hindi_title": "UPDELED 2024 Online Counseling",
-        "category": "student",
-        "ministry": "Government of India / State Administration",
-        "badge": "Student Welfare",
-        "stipend": "Government Scheme / Verification Portal",
-        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "UPDELED 2024 Online Counseling ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
-        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
-        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
-        "tags": [
-            "student",
-            "yojana",
-            "sarkari",
-            "updeled 2024 online counseling"
         ]
     }
 ];

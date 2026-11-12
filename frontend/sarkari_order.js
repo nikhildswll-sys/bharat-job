@@ -1,11 +1,11 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "dsssb-mts-je-2026",
-    "afcat-01-2027-nov26",
     "indian-army-tes-57th-2026",
     "railway-rrb-ntpc-ug-level-07-2026",
     "upsssc-inter-12th-level-2026",
+    "dsssb-mts-je-2026",
+    "afcat-01-2027-nov26",
     "railway-rrb-station-master-2026",
     "assam-rifles-technical-tradesman-2026",
     "railway-rrc-nr-apprentice-2026",
@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-various-posts-2026"
   ],
   "admit_cards": [
+    "upsssc-moharir-2022",
     "upsssc-cane-supervisor-2026",
     "upsssc-havildar-instructor-2026",
     "upsssc-platoon-commander-block-organizer-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "concor-mt-assistant-officer-2026",
     "bihar-board-class-10th-12th-2027",
     "bseb-slet-2026",
-    "ssc-je-2026",
-    "ssb-hc-ministerial-2026"
+    "ssc-je-2026"
   ],
   "results": [
     "rrb-alp-2026",
@@ -113,6 +113,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-epfo"
   ],
   "admission": [
+    "nta-csir-ugc-net-december",
     "nta-aissee",
     "nta-jee-mains-session-i",
     "nta-niftee",
@@ -126,7 +127,6 @@ window.SARKARI_SLUG_ORDER = {
     "central-sanskrit-university-csu-prak-shastri-online-form",
     "muit-admissions-online-form",
     "rajasthan-b-ed-2025-online-form",
-    "mp-rojgar-panjiyan-online-form",
-    "updeled-2024-online-counseling"
+    "mp-rojgar-panjiyan-online-form"
   ]
 };
