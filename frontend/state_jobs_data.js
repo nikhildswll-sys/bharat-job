@@ -73,7 +73,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Uttarakhand",
         "color": "purple",
         "portal": "https://sssc.uk.gov.in",
-        "count": 2
+        "count": 3
     }
 };
 
@@ -1419,6 +1419,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "DNB, PG Diploma, MS/MD",
         "notification_url": "https://jrhms.jharkhand.gov.in/uploads/reports/cb18acc6-cff0-40f7-89ef-0b9475689e94.pdf",
         "apply_url": "https://recruitment.jharkhand.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "uttarakhand-territorial-army-garhwal-rifles-12-11-2612-11-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "12/11/2612/11/2026",
+        "title": "Territorial Army, Garhwal Rifles",
+        "post_name": "Territorial Army, Garhwal Rifles Vacancy 2026 - 45 JCO, Soldier & Tradesmen PostsTerritorial Army, Garhwal Rifles Vacancy 2026",
+        "vacancies": "JCO, Soldier & Tradesmen – 45 Posts",
+        "qualification": "45 Posts",
+        "last_date": "Other",
+        "notification_url": "https://sssc.uk.gov.in",
+        "apply_url": "https://sssc.uk.gov.in",
         "status": "Application Open"
     },
     {
