@@ -229,6 +229,13 @@
     "download_answer_key": [],
     "download_result": [
       {
+        "label": "RRB Patna",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1794489461686cbt_result_09_2025.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
         "label": "RRB Bhopal",
         "text": "Download PDF",
         "url": "https://rrb.indianrailways.gov.in/-/image/179448751636715-BHOPAL-RRB_Level1_CEN_09_2025_Provisional_Publishing_report-v1.0.pdf/examsDocuments",
@@ -291,6 +298,20 @@
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/02/CEN_-09-2025_English-59-74.pdf",
       "is_pdf": true,
       "is_official_portal": false
+    },
+    {
+      "label": "RRB Patna",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1794489461686cbt_result_09_2025.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "RRB Patna",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1794489715525cbt_cutoff_09_2025.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
     },
     {
       "label": "RRB Bhopal",
