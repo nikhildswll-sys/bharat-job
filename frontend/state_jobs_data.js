@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-rrc-nr-12-11-2612-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "12/11/2612/11/2026",
+        "title": "RRC NR",
+        "post_name": "RRC NR Vacancy 2026 - 4651 Act Apprentice PostsRRC NR Act Apprentice Vacancy 2026",
+        "vacancies": "Act Apprentice – 4651 Posts",
+        "qualification": "4651 Posts",
+        "last_date": "ITI, 12TH, 10TH",
+        "notification_url": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf",
+        "apply_url": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-esic-delhi-12-11-2612-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -144,23 +161,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma, BVSC, BFSc",
         "notification_url": "https://asrb.gov.in/UserDocs/__/__6dc859e6-6651-4187-b328-648e46bb5986_Notification%20of%20Centralized%20Examination2026%20for%20the%20posts%20of%20T3%20%20T4%20in%20ICAR.pdf",
         "apply_url": "https://www.asrb.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-rrc-nr-11-11-2611-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "11/11/2611/11/2026",
-        "title": "RRC NR",
-        "post_name": "RRC NR Vacancy 2026 - 4651 Act Apprentice PostsRRC NR Act Apprentice Vacancy 2026",
-        "vacancies": "Act Apprentice – 4651 Posts",
-        "qualification": "4651 Posts",
-        "last_date": "ITI, 12TH, 10TH",
-        "notification_url": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf",
-        "apply_url": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf",
         "status": "Application Open"
     },
     {
