@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8134938716729561132",
+      "id": "art-top-4479155922580330592",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026 Out, Check Official PDF, Selection Porcess and Salary",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7023815688936772106",
+      "id": "art-top-5583046193725107820",
       "category": "Jobs & Recruitment Desk",
       "title": "SSC GD PET Admit Card 2026 Out, Download Call Letter and PST Schedule",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1301041370482839307",
+      "id": "art-top-1688678546237934635",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB MTS Recruitment 2026: Apply Online Begins for 1260 MTS & JE Posts; Check Eligibility and Direct Link",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4973066402222655339",
+      "id": "art-top-729390346569917277",
       "category": "Jobs & Recruitment Desk",
       "title": "BSF SI Recruitment 2026: Apply Online Begins for 1167 Posts; Check Eligibility and Direct Link",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1726424307249686255",
+      "id": "art-top-4810737983579104452",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB ALP Vacancy Increased 2026: Posts Raised from 11,127 to 14,627, Check Revised Vacancy Details",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6511209424605785915",
+      "id": "art-top-2258858449685828505",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR Technical Assistant Recruitment 2026 Notification OUT for 1393 Posts; Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2122860629010956632",
+      "id": "art-top-7912548567319529778",
       "category": "Jobs & Recruitment Desk",
       "title": "OAVS Recruitment 2026: Last Date Today, Apply Online for 815 Principal & Teacher Posts, Check Details Here",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7744865758544825390",
+      "id": "art-edt-8330263632649291296",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Admit Card 2026 OUT, Download Entrance Exam Hall Ticket",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Punjab ETT Admit Card 2026 OUT, Download Entrance Exam Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-4376022033613562944",
+      "id": "art-edt-5812989774942852815",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Admit Card 2026: Hall ticket out today at punjabdeledadmission.gndu.ac.in; direct link here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7068562345528691475",
+      "id": "art-edt-2170206270826636676",
       "category": "Admit Cards & Exam Desk",
       "title": "KMAT 2026 admit card released at kmatindia.com; download hall ticket for November 14 exam: Check direct l",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KMAT 2026 admit card released at kmatindia.com; download hall ticket for November 14 exam: Check direct l. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 48 minutes ago"
+        "Published: 58 minutes ago"
       ]
     },
     {
-      "id": "art-edt-2655280679371193809",
+      "id": "art-edt-1204996111476143054",
       "category": "Admit Cards & Exam Desk",
       "title": "KMAT 2026 admit card released @kmatindia.com",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4239141417651314326",
+      "id": "art-edt-1027719445840042303",
       "category": "Admit Cards & Exam Desk",
       "title": "KMAT 2026 Admit Card Released, Download PDF at kmatindia.com",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8985511467301371351",
+      "id": "art-edt-7055154367009406021",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Admit Card 2026, Download Hall Ticket & Check Exam Schedule",
       "tag": "REPORTED",
@@ -405,11 +405,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Punjab ETT Admit Card 2026, Download Hall Ticket & Check Exam Schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 45 minutes ago"
+        "Published: 55 minutes ago"
       ]
     },
     {
-      "id": "art-eco-6784892137262282427",
+      "id": "art-eco-7466937582244183154",
+      "category": "Economy & Industry Hiring",
+      "title": "Is AI putting Indian IT jobs at risk? What Moody’s says about the future of work",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Is AI putting Indian IT jobs at risk? What Moody’s says about the future of work. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 33 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-1357327783137143312",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm's layoff double blow: 1,000 Indian jobs at risk, extra pay to exit early - People Matters",
       "tag": "REPORTED",
@@ -417,23 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Qualcomm's layoff double blow: 1,000 Indian jobs at risk, extra pay to exit early - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-4914232038014837753",
-      "category": "Economy & Industry Hiring",
-      "title": "Qualcomm layoffs 1,500 employees in India amid restructuring",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Qualcomm layoffs 1,500 employees in India amid restructuring. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4652399320769051575",
+      "id": "art-eco-6384634346440313016",
       "category": "Economy & Industry Hiring",
       "title": "9 years at Qualcomm, Rs 70 lakh salary, and now a layoff scare",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7576341681275938304",
+      "id": "art-eco-3613904933753529623",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm layoffs in India: 1,000 tech jobs at risk as IIT Hyderabad graduate loses Rs 26 lakh campus-placed job",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8426709218479708983",
+      "id": "art-eco-2877374397845820937",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm India layoffs: Over 1,000 jobs at risk amid global cuts",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5751553497472497617",
+      "id": "art-eco-1439130109961865050",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm Cuts Over 1,000 Jobs in India Amid Restructuring",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Qualcomm Cuts Over 1,000 Jobs in India Amid Restructuring. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: RS Web Solutions",
-        "Timeline: 41 minutes ago"
+        "Timeline: 51 minutes ago"
       ]
     },
     {
-      "id": "art-gov-3007921377434815903",
+      "id": "art-gov-3208122040116829477",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Government Jobs 2026: Army, JKSSB & ICMR Last Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: jeevanutsahnews.in",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-7576040286339235440",
+      "id": "art-gov-2088160198456171734",
       "category": "Governance & Schemes Desk",
       "title": "AP waives migration certificate number requirement for Telangana-origin job aspirants",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-171415647791410802",
+      "id": "art-gov-5601322942543285874",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1278853146730084065",
+      "id": "art-gov-149189980485177394",
       "category": "Governance & Schemes Desk",
       "title": "Telangana Medical Jobs 2026: Health Department to Recruit 2,929 Posts; 996 Vacancies Approved",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7068332202447733837",
+      "id": "art-gov-3506924541216636922",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2024681158599889541",
+      "id": "art-gov-832173750258665133",
       "category": "Governance & Schemes Desk",
       "title": "ISRO Scientist Engineer Answer Key 2026 Released: Download Response Sheet PDF at isro.gov.in",
       "tag": "CONFIRMED",
