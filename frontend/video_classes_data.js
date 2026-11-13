@@ -79,10 +79,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-IVsvl6K6Bps",
-                    "title": "Daily Current Affairs | Current Affairs Today | Crazy Gk Trick",
+                    "id": "ca-33CMsz4s1_M",
+                    "title": "14 November 2026 | Daily Current Affairs | Current Affairs Today | Current News | Crazy Gk Trick",
                     "channel": "Crazy GkTrick",
-                    "videoId": "IVsvl6K6Bps",
+                    "videoId": "33CMsz4s1_M",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
