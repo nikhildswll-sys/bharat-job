@@ -112,7 +112,6 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-epfo"
   ],
   "admission": [
-    "nta-csir-ugc-net-december",
     "nta-aissee",
     "nta-jee-mains-session-i",
     "nta-niftee",
@@ -126,6 +125,7 @@ window.SARKARI_SLUG_ORDER = {
     "muit-admissions-online-form",
     "rajasthan-b-ed-2025-online-form",
     "mp-rojgar-panjiyan-online-form",
-    "updeled-2024-online-counseling"
+    "updeled-2024-online-counseling",
+    "haryana-htet-online-form"
   ]
 };

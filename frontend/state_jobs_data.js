@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-gtbh-delhi-13-11-2613-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "13/11/2613/11/2026",
+        "title": "GTBH Delhi",
+        "post_name": "GTBH Delhi Vacancy 2026 - 58 Senior Resident Doctor PostsGTBH Delhi Senior Resident Doctor Vacancy 2026",
+        "vacancies": "Senior Resident Doctor – 58 Posts",
+        "qualification": "58 Posts",
+        "last_date": "Post Graduate, DNB, PG Diploma",
+        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wgtb_36.pdf",
+        "apply_url": "https://gtbh.delhi.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-rrc-nr-12-11-2612-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Diploma",
         "notification_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1790339814.pdf",
         "apply_url": "https://www.bsf.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-rrb-05-11-2605-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "05/11/2605/11/2026",
-        "title": "RRB",
-        "post_name": "RRB Vacancy 2026 - 191 Various Posts of Isolated Categories PostsRRB Various Posts of Isolated Categories Vacancy 2026",
-        "vacancies": "Various Posts of Isolated Categories – 191 Posts",
-        "qualification": "191 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://www.rrbapply.gov.in/assets/forms/CEN_09_2026_IsolatedCategory.pdf",
-        "apply_url": "https://www.rrbapply.gov.in/#/auth/home",
         "status": "Application Open"
     },
     {
