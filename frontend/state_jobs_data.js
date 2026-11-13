@@ -380,8 +380,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Anganwadi Sahayika – 112 Posts",
         "qualification": "112 Posts",
         "last_date": "12TH",
-        "notification_url": "https://uppsc.up.nic.in",
-        "apply_url": "https://uppsc.up.nic.in",
+        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1793956980.pdf",
+        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1793956980.pdf",
         "status": "Application Open"
     },
     {
@@ -584,8 +584,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Principal, Peon and More – 158 Posts",
         "qualification": "158 Posts",
         "last_date": "Graduate, B.Tech/B.E, M.E/M.Tech, Post Graduate, M.Sc, M.A, B.Ed, 12TH, Diploma, Intermediate",
-        "notification_url": "https://uppsc.up.nic.in",
-        "apply_url": "https://uppsc.up.nic.in",
+        "notification_url": "https://cdn.s3waas.gov.in/s3a2557a7b2e94197ff767970b67041697/uploads/2026/10/17931727196666.pdf",
+        "apply_url": "https://kheri.nic.in/",
         "status": "Application Open"
     },
     {
