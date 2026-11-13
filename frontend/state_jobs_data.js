@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 8
+        "count": 6
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -892,40 +892,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma",
         "notification_url": "https://rites.com/Upload/Career/CL_12_26_pdf-2026-Nov-02-17-43-47.pdf",
         "apply_url": "https://rites.com/Upload/Career/CL_12_26_pdf-2026-Nov-02-17-43-47.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-esic-gurugram-02-11-2602-11-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "02/11/2602/11/2026",
-        "title": "ESIC Gurugram",
-        "post_name": "ESIC Gurugram Vacancy 2026 - 39 Full-Time Contractual Specialist and Senior Residents (03 Years) PostsESIC Gurugram Vacancy 2026",
-        "vacancies": "Full-Time Contractual Specialist and Senior Residents (03 Years) – 39 Posts",
-        "qualification": "39 Posts",
-        "last_date": "MBBS, MS/MD, PG Diploma",
-        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Walk_in_interview_on_13_11_2026_for_the_appointment_of_Full_Time_Contractual_Specialists_and_Senior_Resident_on_Contractual_basis_at_ESIC_Model_Hospital_Gurugram_Haryana_1793595097.pdf",
-        "apply_url": "https://esic.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-esic-faridabad-02-11-2602-11-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "02/11/2602/11/2026",
-        "title": "ESIC Faridabad",
-        "post_name": "ESIC Faridabad Vacancy 2026 - 66 Junior Resident and Tutor/Demonstrator PostsESIC Faridabad Vacancy 2026",
-        "vacancies": "Junior Resident and Tutor/Demonstrator – 66 Posts",
-        "qualification": "66 Posts",
-        "last_date": "MBBS, M.Phil/Ph.D, M.Sc",
-        "notification_url": "https://c/attachments/recruitmentfile/ADVERTISEMENT_FORRECRUITMENTOFJUNIORRESIDENTAND_TUTOR_DEMONSTRATOR_ONCONTRACTUALBASIS_1793604550.pdf",
-        "apply_url": "https://esic.gov.in",
         "status": "Application Open"
     },
     {
