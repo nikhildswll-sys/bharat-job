@@ -90,6 +90,13 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
+      "recruitment": "Exim Bank Management Trainee, Manager Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
       "recruitment": "Railway RRB Non Technical Popular Categories NTPC 10+2 Under Graduate Level CEN 07/2026 Recruitment 2026 for 1688 Post",
       "posts": "Check Notice",
       "key_date": "Application Open",
@@ -221,13 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "Railway RRB Isolated Categories Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5391777615869266780",
+      "id": "art-top-5498613231804594340",
       "category": "Jobs & Recruitment Desk",
       "title": "SSC GD Physical Admit Card 2026 Out, Download GD Exam PET/PST Call Letter PDF",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1413568984372788213",
+      "id": "art-top-6455632403135787266",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB Class 4 Recruitment 2026: Last Date Extended to November 27, Apply Online for 2863 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3455116746623276391",
+      "id": "art-top-3259886629020392844",
       "category": "Jobs & Recruitment Desk",
       "title": "Goa Collectorate Group C Recruitment 2026, Apply Online for 94 UDC, LDC & MTS Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7067653140978757727",
+      "id": "art-top-9108982960734393467",
       "category": "Jobs & Recruitment Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 (OUT): Direct Link to Download Hall Ticket PDF Here",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6357813606026681892",
+      "id": "art-top-2627342110353196280",
       "category": "Jobs & Recruitment Desk",
       "title": "CAPF SI LDCE Recruitment 2026 Notification Out for 1167 Posts, Check Eligibility Criteria and Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-19065283500390198",
+      "id": "art-top-7764294793535128470",
       "category": "Jobs & Recruitment Desk",
       "title": "UP CM Yogi Adityanath Announces 1 Lakh Govt Jobs by Jan 26; Distributes Appointment Letters to 1,146 Junior Assistants",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3585311817576960508",
+      "id": "art-top-2162430322716948495",
       "category": "Jobs & Recruitment Desk",
       "title": "TSLPRB Telangana SI Hall Ticket 2026 at tgprb.in : Download Sub Inspector Admit Card PDF Direct Link shortly",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3281629078031098691",
+      "id": "art-edt-2762767448750859618",
       "category": "Admit Cards & Exam Desk",
       "title": "JKSSB FAA admit card 2026 out at jkssb.nic.in; download hall ticket for November 15 exam: Check direct li",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2079550624204403388",
+      "id": "art-edt-9159073866323692660",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 Admit Card 2026 releasing tomorrow, Nov 14 at allindiabarexamination.com: Check steps to download and essential checklist to avoid exam day errors",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-245950093135047948",
+      "id": "art-edt-668188707526465684",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 Admit Card 2026 Expected Soon: See Details Here",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIBE 22 Admit Card 2026 Expected Soon: See Details Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 41 minutes ago"
+        "Published: 51 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8786155952066271470",
+      "id": "art-edt-9102371005957803623",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Odisha Exam 2027 - Application Begins, Exam Date, Admit Card, Result",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NMMS Odisha Exam 2027 - Application Begins, Exam Date, Admit Card, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-3329126128084440604",
+      "id": "art-edt-6356294287693169310",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Admit Card 2026 OUT, Download Entrance Exam Hall Ticket",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2725783805900708547",
+      "id": "art-edt-5371187118350281750",
       "category": "Admit Cards & Exam Desk",
-      "title": "PFRDA Phase 2 Admit Card 2026 released at pfrda.org.in, check download steps and exam details",
+      "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "PFRDA Phase 2 Admit Card 2026 released at pfrda.org.in, check download steps and exam details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Times of India",
-        "Published: 4 hours ago"
+        "Source: PW",
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-3428053904829738910",
+      "id": "art-eco-7443463356227085090",
       "category": "Economy & Industry Hiring",
       "title": "India’s Manufacturing Incentives Fall Short on Jobs, Report Says",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1914327816565223344",
+      "id": "art-eco-4017562700695961198",
       "category": "Economy & Industry Hiring",
       "title": "Kia India To Invest $2 Billion In Andhra Pradesh, Create 12,000 Jobs",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4749927590452520266",
+      "id": "art-eco-5729225966307587581",
       "category": "Economy & Industry Hiring",
       "title": "India needs to create high-quality jobs, increase productivity growth: IMF",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6535261631130311623",
+      "id": "art-eco-6862876981887700360",
       "category": "Economy & Industry Hiring",
       "title": "PLI schemes create 8.49 lakh jobs, 3 sectors account for 72% of employment",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8070966421179130235",
+      "id": "art-eco-2373066487092027546",
       "category": "Economy & Industry Hiring",
       "title": "AI, talent gaps and labour reforms: Forces redefining India's employment landscape",
       "tag": "REPORTED",
@@ -469,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1799975775900152324",
+      "id": "art-eco-2170258009265677189",
       "category": "Economy & Industry Hiring",
-      "title": "After poverty decline, green jobs can power India’s next growth story",
+      "title": "Qualcomm starts India layoffs, around 1,000 jobs potentially at risk",
       "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "After poverty decline, green jobs can power India’s next growth story. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "Qualcomm starts India layoffs, around 1,000 jobs potentially at risk. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Indian Express",
-        "Timeline: 22 hours ago"
+        "Source: Business Standard",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-gov-4165406722613974148",
+      "id": "art-gov-7764391078888545850",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs for Agriculture Students October 2026: Latest Vacancies and Updates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-528440344939364761",
+      "id": "art-gov-717318130469642492",
       "category": "Governance & Schemes Desk",
       "title": "AP waives migration certificate number requirement for Telangana-origin job aspirants",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4566454089499336383",
+      "id": "art-gov-3944951342754835439",
       "category": "Governance & Schemes Desk",
       "title": "Amid operational overhaul, NTA announces recruitment drive 2026 for 13 vacancies",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4918866793484343757",
+      "id": "art-gov-8043277302242848860",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2398303771368926156",
+      "id": "art-gov-5193001887045711856",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8559425800924439385",
+      "id": "art-gov-6073563707447551608",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Technical Assistant Recruitment 2026 Apply Online, 1,393 Vacancies, Eligibility and Last Date",
       "tag": "CONFIRMED",

@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 9
+        "count": 8
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -620,23 +620,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate",
         "notification_url": "https://vidhansabha.bihar.gov.in/pdf/recruitment/2026/Advertisment/Advertisemnt%20No.-01-2024%20(ASO%20and%20ACT).pdf",
         "apply_url": "https://vidhansabha.bihar.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-iocl-06-11-2606-11-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "06/11/2606/11/2026",
-        "title": "IOCL",
-        "post_name": "IOCL Vacancy 2026 - 272 Trade Apprentice, Technician Apprentice PostsIOCL Vacancy 2026",
-        "vacancies": "Trade Apprentice, Technician Apprentice – 272 Posts",
-        "qualification": "272 Posts",
-        "last_date": "Diploma, B.Sc",
-        "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/31e0cb05bdde42bb94384c45b80ae37f.pdf",
-        "apply_url": "https://apprenticeshipindia.gov.in/",
         "status": "Application Open"
     },
     {

@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "exim-bank-mt-manager-2026",
     "railway-rrb-ntpc-ug-level-07-2026",
     "isro-ursc-various-post-2026",
     "upsssc-inter-12th-level-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-isolated-categories-2026",
     "upsssc-junior-engineer-je-electrical-2026",
     "isro-sdsc-shar-apprentice-2026",
-    "nicl-apprentice-2026",
-    "uppsc-various-posts-2026"
+    "nicl-apprentice-2026"
   ],
   "admit_cards": [
     "ukpsc-upper-pcs-2026",
