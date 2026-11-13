@@ -28,6 +28,9 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "admit_cards": [
     "2026-ssc-cpo-si-sep26",
+    "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
+    "cisf-constable-fire-dv-pet-pst-exam-date",
+    "cisf-constable-driver-trade-test-dv-admit-card-2025",
     "upsc-civil-services-ias-ifs-2026",
     "ukpsc-upper-pcs-2026",
     "allahabad-hc-private-secretary-gr-i-2026",
@@ -48,9 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-alp-cen-01-2025",
     "upessc-ap-sep-2026",
     "cbse-board-class-10th-12th-2027",
-    "delhi-high-court-spa-pa-2026",
-    "indian-coast-guard-cgept-01-2027-02-2027",
-    "upsssc-junior-assistant-2026"
+    "delhi-high-court-spa-pa-2026"
   ],
   "results": [
     "utet-2026",
