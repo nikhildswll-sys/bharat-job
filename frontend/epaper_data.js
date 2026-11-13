@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7629542001427117737",
+      "id": "art-top-2439373765519248136",
       "category": "Jobs & Recruitment Desk",
       "title": "India Exim Bank Recruitment 2026 Notification OUT for 120 MT & Manager Posts; Check Eligibility and Other Details Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1482313296866849949",
+      "id": "art-top-848130535963737579",
       "category": "Jobs & Recruitment Desk",
       "title": "SSC GD Physical Admit Card 2026 Out, Download GD Exam PET/PST Call Letter PDF",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SSC GD Physical Admit Card 2026 Out, Download GD Exam PET/PST Call Letter PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 2 hours ago",
+        "Reported: 4 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4336212017381362331",
+      "id": "art-top-4887976075528475634",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB Class 4 Recruitment 2026: Last Date Extended to November 27, Apply Online for 2863 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7313495708725736425",
+      "id": "art-top-8413968922535546583",
       "category": "Jobs & Recruitment Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 (OUT): Direct Link to Download Hall Ticket PDF Here",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8258576944406825877",
+      "id": "art-top-6012228616655255116",
       "category": "Jobs & Recruitment Desk",
       "title": "Air India Recruitment 2026 | Airport Job Vacancy 2026 | Airline Job Vacancy 2026 | Airport Job 2026 Truist Championship Leaderboard (uXqHjCBPbl)",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7149648777703206551",
+      "id": "art-top-7226085017371011317",
       "category": "Jobs & Recruitment Desk",
       "title": "Goa Collectorate Group C Recruitment 2026, Apply Online for 94 UDC, LDC & MTS Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5665399900801356070",
+      "id": "art-top-8738815782978924267",
       "category": "Jobs & Recruitment Desk",
       "title": "UP CM Yogi Adityanath Announces 1 Lakh Govt Jobs by Jan 26; Distributes Appointment Letters to 1,146 Junior Assistants",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6417540135314706360",
+      "id": "art-edt-5781240611683475358",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 Admit Card 2026 Releasing Tomorrow: Know How To Download, Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9137357491274855514",
+      "id": "art-edt-9189146356635725225",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 admit card 2026 releasing tomorrow; check exam-day guidelines",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5814524233731675102",
+      "id": "art-edt-4272321789013088041",
       "category": "Admit Cards & Exam Desk",
       "title": "JKSSB FAA admit card 2026 out at jkssb.nic.in; download hall ticket for November 15 exam: Check direct li",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7092778372981360020",
+      "id": "art-edt-175289949726090003",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 Admit Card 2026 releasing tomorrow, Nov 14 at allindiabarexamination.com: Check steps to download and essential checklist to avoid exam day errors",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7046523944534066933",
+      "id": "art-edt-8493722447363360223",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 Admit Card 2026 Expected Soon: See Details Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9031115943806301366",
+      "id": "art-edt-5390605227671964209",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Admit Card 2026 OUT, Download Entrance Exam Hall Ticket",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1256468372719436941",
+      "id": "art-eco-192318628231277345",
       "category": "Economy & Industry Hiring",
       "title": "India’s Manufacturing Incentives Fall Short on Jobs, Report Says",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6078358469053926952",
+      "id": "art-eco-4334593286484851290",
       "category": "Economy & Industry Hiring",
       "title": "India needs to create high-quality jobs, increase productivity growth: IMF",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4681652526187016348",
+      "id": "art-eco-5858761715347303570",
       "category": "Economy & Industry Hiring",
       "title": "PLI schemes create 8.49 lakh jobs, 3 sectors account for 72% of employment",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8697187506181590043",
+      "id": "art-eco-129607457007076816",
       "category": "Economy & Industry Hiring",
       "title": "Kia India To Invest $2 Billion In Andhra Pradesh, Create 12,000 Jobs",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6197800704130433289",
+      "id": "art-eco-8954272846288896942",
       "category": "Economy & Industry Hiring",
       "title": "AI, talent gaps and labour reforms: Forces redefining India's employment landscape",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3929562658616576752",
+      "id": "art-eco-3450061648952849777",
       "category": "Economy & Industry Hiring",
       "title": "Accenture freezes salary hikes in India, but gives employees bonuses of up to 26%: Who qualifies?",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3589028790855074764",
+      "id": "art-gov-1424879867665467719",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6966511125778897688",
+      "id": "art-gov-4284388656801358248",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs for Agriculture Students October 2026: Latest Vacancies and Updates",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7327922433606464101",
+      "id": "art-gov-7952082405818463598",
       "category": "Governance & Schemes Desk",
       "title": "Health and care sector latest developments",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7070422764639620879",
+      "id": "art-gov-908542631805390037",
       "category": "Governance & Schemes Desk",
       "title": "Amid operational overhaul, NTA announces recruitment drive 2026 for 13 vacancies",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9009516556699416707",
+      "id": "art-gov-787246805802775049",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5107177875964598090",
+      "id": "art-gov-5288579523321741488",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Result 2026 (OUT): Direct Link to Download Zone-Wise CBT Merit List PDF Here",
       "tag": "CONFIRMED",
