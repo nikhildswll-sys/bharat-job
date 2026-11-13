@@ -402,23 +402,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-gsvm-medical-college-11-11-2611-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "11/11/2611/11/2026",
-        "title": "GSVM Medical College",
-        "post_name": "GSVM Medical College Vacancy 2026 - 131 Professor, Associate Professor and More PostsGSVM Medical College Vacancy 2026",
-        "vacancies": "Professor, Associate Professor and More – 131 Posts",
-        "qualification": "131 Posts",
-        "last_date": "Other",
-        "notification_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/11/Notice-no-271.pdf",
-        "apply_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/11/Notice-no-271.pdf",
-        "status": "Application Open"
-    },
-    {
         "id": "up-upsssc-10-11-2610-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -586,6 +569,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, B.Tech/B.E, M.E/M.Tech, Post Graduate, M.Sc, M.A, B.Ed, 12TH, Diploma, Intermediate",
         "notification_url": "https://cdn.s3waas.gov.in/s3a2557a7b2e94197ff767970b67041697/uploads/2026/10/17931727196666.pdf",
         "apply_url": "https://kheri.nic.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-uppsc-26-10-2626-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "26/10/2626/10/2026",
+        "title": "UPPSC",
+        "post_name": "UPPSC Vacancy 2026 - 501 Samiksha Adhikari, ARO, Care Taker and More PostsUPPSC Vacancy 2026",
+        "vacancies": "Samiksha Adhikari, ARO, Care Taker and More – 501 Posts",
+        "qualification": "501 Posts",
+        "last_date": "Any Bachelors Degree, B.Com, Diploma",
+        "notification_url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=307&flag=E&FID=947",
+        "apply_url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=307&flag=E&FID=947",
         "status": "Application Open"
     },
     {
