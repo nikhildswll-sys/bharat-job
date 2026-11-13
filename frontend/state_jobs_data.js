@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-powergrid-13-11-2613-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "13/11/2613/11/2026",
+        "title": "POWERGRID",
+        "post_name": "POWERGRID Vacancy 2026 - 33 Trainee Engineer (Electronics) PostsPOWERGRID Trainee Engineer (Electronics) Vacancy 2026",
+        "vacancies": "Trainee Engineer (Electronics) – 33 Posts",
+        "qualification": "33 Posts",
+        "last_date": "B.Sc, B.Tech/B.E",
+        "notification_url": "https://www.powergrid.in/sites/default/files/job_opportunities_document/Detailed%20Advt%20Trainee%20Engineer%20through%20GATE%202026_0.pdf",
+        "apply_url": "https://www.powergrid.in/sites/default/files/job_opportunities_document/Detailed%20Advt%20Trainee%20Engineer%20through%20GATE%202026_0.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-gtbh-delhi-13-11-2613-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, ITI, 12TH, 10TH",
         "notification_url": "https://ongcindia.com/documents/77751/2660534/Advertisement-engagement-Apprentices2026-27.pdf/e926a825-c08b-6403-60f1-ea0232bcaab8",
         "apply_url": "https://apprenticeshipindia.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-bsf-05-11-2605-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "05/11/2605/11/2026",
-        "title": "BSF",
-        "post_name": "BSF Vacancy 2026 - 34 Sub-Inspector PostsBSF Sub-Inspector Vacancy 2026",
-        "vacancies": "Sub-Inspector – 34 Posts",
-        "qualification": "34 Posts",
-        "last_date": "12TH, Diploma",
-        "notification_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1790339814.pdf",
-        "apply_url": "https://www.bsf.gov.in/",
         "status": "Application Open"
     },
     {
