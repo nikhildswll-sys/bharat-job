@@ -36,9 +36,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-4",
-            "title": "Sansad TV Vishesh: Diwali Special | त्योहार, महत्व और परंपराएं | 07 November, 2026",
-            "channel": "Sansad TV",
-            "videoId": "TPXKke7TyZ0",
+            "title": "Sansad TV Vishesh: Cabinet Decisions & Parliamentary Analysis",
+            "channel": "Sansad TV Official",
+            "videoId": "ubcG98Lx0oY",
             "duration": "25:40",
             "badge": "CABINET & BILLS",
             "description": "Special analytical coverage on government welfare schemes, economic reforms, and parliamentary updates."
@@ -79,10 +79,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-IVsvl6K6Bps",
-                    "title": "Daily Current Affairs | Current Affairs Today | Crazy Gk Trick",
-                    "channel": "Crazy GkTrick",
-                    "videoId": "IVsvl6K6Bps",
+                    "id": "ca-NNRzmcgAbPk",
+                    "title": "Weekly Current Affairs 2026 | November 1-12| All Important MCQs | by Nitish Kumar",
+                    "channel": "Edupot : Shape & Grow",
+                    "videoId": "NNRzmcgAbPk",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -98,7 +98,36 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "maths",
             "name": "Speed Maths & Quantitative Aptitude",
             "description": "Vedic maths calculation speed, simplification short tricks, and chapterwise concept marathons.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "math-zDJg8tq8IRs",
+                    "title": "SSC CGL 2026 Maths 🔥 TOP Best 180 Questions Advance Maths | आ गया Latest माल | Gagan Pratap Sir",
+                    "channel": "Gagan Pratap Maths",
+                    "videoId": "zDJg8tq8IRs",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Maths",
+                        "Calculation Speed",
+                        "Short Tricks"
+                    ]
+                },
+                {
+                    "id": "math-nQnnxjDcWEA",
+                    "title": "SSC CGL 2026 Maths PYQ PDF FREE 🔥 करोड़ों का माल फ्री में! | Gagan Pratap Sir",
+                    "channel": "Gagan Pratap Maths",
+                    "videoId": "nQnnxjDcWEA",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Maths",
+                        "Calculation Speed",
+                        "Short Tricks"
+                    ]
+                }
+            ]
         },
         {
             "id": "reasoning",
@@ -122,73 +151,13 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "hindi",
             "name": "Hindi Vyakaran (General Hindi)",
             "description": "Special Hindi grammar coverage for UP Police, SSC GD, CTET, and State SI examinations.",
-            "videos": [
-                {
-                    "id": "hin-z-Sh9Rf4wHg",
-                    "title": "UPSSSC PET Hindi 2026 | PET Hindi गागर में सागर Marathon | Hindi + Gadyansh Marathon By Sachin Sir",
-                    "channel": "UPSSSC EXAMS RWA",
-                    "videoId": "z-Sh9Rf4wHg",
-                    "duration": "50:00",
-                    "views": "Top Class",
-                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
-                    "tags": [
-                        "Hindi Vyakaran",
-                        "Sandhi",
-                        "Samas",
-                        "Ras Chhand"
-                    ]
-                },
-                {
-                    "id": "hin-sgtPTrcSX2Q",
-                    "title": "UPSSSC PET 2026 Hindi | Divyastra Series | Complete Hindi Grammer  Revision | Theory + PYQ + MCQ",
-                    "channel": "UPSSSC EXAMS RWA",
-                    "videoId": "sgtPTrcSX2Q",
-                    "duration": "50:00",
-                    "views": "Top Class",
-                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
-                    "tags": [
-                        "Hindi Vyakaran",
-                        "Sandhi",
-                        "Samas",
-                        "Ras Chhand"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "computer",
             "name": "Computer Awareness & Practical",
             "description": "Tier-2 qualifying computer marathons, MS Office shortcuts, hardware, and networking basics.",
-            "videos": [
-                {
-                    "id": "comp-ImIqoSe101k",
-                    "title": "MS Excel Part 3 🔥 | SSC CGL Mains 2026 & RRB NTPC Computer | SSCWaleBhaiya",
-                    "channel": "SSCWaleBhaiya",
-                    "videoId": "ImIqoSe101k",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
-                    "tags": [
-                        "MS Office",
-                        "Networking",
-                        "Computer Theory"
-                    ]
-                },
-                {
-                    "id": "comp-OKcfo_j-ka4",
-                    "title": "RRB NTPC GRAD & UG | GK PYQ SERIES |  HISTORY LEC : 1 | PARMAR SIR",
-                    "channel": "PARMAR RAILWAY",
-                    "videoId": "OKcfo_j-ka4",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
-                    "tags": [
-                        "MS Office",
-                        "Networking",
-                        "Computer Theory"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "physical",
