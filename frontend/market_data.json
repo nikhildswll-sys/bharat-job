@@ -1,5 +1,5 @@
 {
-  "timestamp": "13 Nov 2026 | 05:51 PM IST",
+  "timestamp": "13 Nov 2026 | 06:02 PM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -56,18 +56,18 @@
       "name": "Euro (EUR)",
       "code": "EUR",
       "symbol": "€",
-      "rate": 104.1,
-      "change": "+0.13",
-      "percent": "+0.12%",
+      "rate": 104.13,
+      "change": "+0.15",
+      "percent": "+0.14%",
       "is_up": true
     },
     {
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 124.56,
-      "change": "+0.12",
-      "percent": "+0.10%",
+      "rate": 124.58,
+      "change": "+0.14",
+      "percent": "+0.11%",
       "is_up": true
     },
     {
@@ -76,25 +76,25 @@
       "symbol": "د.إ",
       "rate": 25.6,
       "change": "+0.05",
-      "percent": "+0.18%",
+      "percent": "+0.19%",
       "is_up": true
     },
     {
       "name": "Canadian Dollar (CAD)",
       "code": "CAD",
       "symbol": "C$",
-      "rate": 66.05,
-      "change": "+0.12",
-      "percent": "+0.19%",
+      "rate": 66.06,
+      "change": "+0.14",
+      "percent": "+0.21%",
       "is_up": true
     },
     {
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 63.96,
-      "change": "-0.04",
-      "percent": "-0.06%",
+      "rate": 63.97,
+      "change": "-0.03",
+      "percent": "-0.05%",
       "is_up": false
     },
     {
@@ -129,17 +129,17 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹135,780",
-      "raw_price": 135780.0,
-      "percent": "+0.32%",
+      "price": "₹135,790",
+      "raw_price": 135790.0,
+      "percent": "+0.34%",
       "is_up": true
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹124,370",
-      "raw_price": 124370.0,
-      "percent": "+0.32%",
+      "price": "₹124,380",
+      "raw_price": 124380.0,
+      "percent": "+0.34%",
       "is_up": true
     },
     {
@@ -147,7 +147,7 @@
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "-0.15%",
+      "percent": "-0.20%",
       "is_up": false
     },
     {
