@@ -827,20 +827,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-hartron-12-11-2612-11-2026",
+        "id": "haryana-hartron-13-11-2613-11-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
         "state_badge": "Haryana",
         "state_color": "indigo",
         "official_portal": "https://hssc.gov.in",
-        "post_date": "12/11/2612/11/2026",
+        "post_date": "13/11/2613/11/2026",
         "title": "HARTRON",
         "post_name": "HARTRON Vacancy 2026 - 110 Data Entry Operator PostsHARTRON Data Entry Operator Vacancy 2026",
         "vacancies": "Data Entry Operator – 110 Posts",
         "qualification": "110 Posts",
-        "last_date": "BCA, B.Sc, Diploma",
-        "notification_url": "https://www.hartron.org.in/wp-content/uploads/2026/11/Advertisement-1.pdf",
-        "apply_url": "https://www.hartron.org.in/",
+        "last_date": "BCA, B.Sc, Diploma, ITI",
+        "notification_url": "https://www.hartron.org.in/wp-content/uploads/2026/11/Eligibility_Criteria-1.pdf",
+        "apply_url": "https://hartron.org.in/",
         "status": "Application Open"
     },
     {
