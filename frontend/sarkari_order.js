@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-various-posts-2026"
   ],
   "admit_cards": [
+    "ukpsc-upper-pcs-2026",
     "allahabad-hc-private-secretary-gr-i-2026",
     "rrb-paramedical-staff-05-2026",
     "rssb-teaching-associate-2026",
@@ -45,7 +46,6 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-alp-cen-01-2025",
     "upessc-ap-sep-2026",
     "cbse-board-class-10th-12th-2027",
-    "ukpsc-upper-pcs-2026",
     "delhi-high-court-spa-pa-2026",
     "indian-coast-guard-cgept-01-2027-02-2027",
     "upsssc-junior-assistant-2026",
