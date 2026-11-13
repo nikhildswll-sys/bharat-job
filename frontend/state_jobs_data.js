@@ -1116,23 +1116,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-irel-02-11-2602-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "02/11/2602/11/2026",
-        "title": "IREL",
-        "post_name": "IREL Vacancy 2026 - 131 Tradesman Trainee PostsIREL Tradesman Trainee Vacancy 2026",
-        "vacancies": "Tradesman Trainee – 131 Posts",
-        "qualification": "131 Posts",
-        "last_date": "ITI",
-        "notification_url": "https://www.irel.co.in/documents/20126/167125/Updated+Annx-2_Draft+Full+Advt.+-+36-2026+-+Final+%281%29.pdf/71ce0a05-b782-a651-c7ff-26e40da05979?t=1792824581621",
-        "apply_url": "https://www.irel.co.in/documents/20126/167125/Updated+Annx-2_Draft+Full+Advt.+-+36-2026+-+Final+%281%29.pdf/71ce0a05-b782-a651-c7ff-26e40da05979?t=1792824581621",
-        "status": "Application Open"
-    },
-    {
         "id": "maharashtra-echs-mumbai-02-11-2602-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1181,6 +1164,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, B.Tech/B.E, CA, Diploma, MCA",
         "notification_url": "https://mmrcl-private.s3.amazonaws.com/media/private/hr/advertisement/Advt_04-2026_kOHebu8.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6ODU52H5SW2BT6CA%2F20261031%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261031T042140Z&X-Amz-Expires=10800&X-Amz-SignedHeaders=host&X-Amz-Signature=1d7495fc55e3d7168072dc132d0d86ac8677ed68134deeb7ae559c0ad86ca9d4",
         "apply_url": "https://mmrcl-private.s3.amazonaws.com/media/private/hr/advertisement/Advt_04-2026_kOHebu8.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6ODU52H5SW2BT6CA%2F20261031%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261031T042140Z&X-Amz-Expires=10800&X-Amz-SignedHeaders=host&X-Amz-Signature=1d7495fc55e3d7168072dc132d0d86ac8677ed68134deeb7ae559c0ad86ca9d4",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-dgma-30-10-2630-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "30/10/2630/10/2026",
+        "title": "DGMA",
+        "post_name": "DGMA Vacancy 2026 - 30 Management Support Associate PostsDGMA Management Support Associate Vacancy 2026",
+        "vacancies": "Management Support Associate – 30 Posts",
+        "qualification": "30 Posts",
+        "last_date": "Any Graduate",
+        "notification_url": "https://dgma.gov.in/download/1793268900_6ae31ca4a3491_corrigendum.pdf",
+        "apply_url": "https://dgma.gov.in",
         "status": "Application Open"
     },
     {
