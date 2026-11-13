@@ -1,9 +1,8 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "railway-rrb-group-d-level-1-recruitment-2026-online",
-    "indian-army-tes-57th-2026",
     "railway-rrb-ntpc-ug-level-07-2026",
+    "isro-ursc-various-post-2026",
     "upsssc-inter-12th-level-2026",
     "dsssb-mts-je-2026",
     "afcat-01-2027-nov26",
@@ -24,11 +23,11 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-isolated-categories-2026",
     "upsssc-junior-engineer-je-electrical-2026",
     "isro-sdsc-shar-apprentice-2026",
-    "nicl-apprentice-2026"
+    "nicl-apprentice-2026",
+    "uppsc-various-posts-2026"
   ],
   "admit_cards": [
     "rrb-paramedical-staff-05-2026",
-    "railway-rrb-group-d-level-1-recruitment-2026-online",
     "rssb-teaching-associate-2026",
     "rpsc-protection-officer-recruitment-2026-last-date",
     "upsssc-moharir-2022",
@@ -51,7 +50,8 @@ window.SARKARI_SLUG_ORDER = {
     "indian-coast-guard-cgept-01-2027-02-2027",
     "upsssc-junior-assistant-2026",
     "ssc-cpo-si-paper-i-2025",
-    "rrb-ntpc-inter-level-2025"
+    "rrb-ntpc-inter-level-2025",
+    "concor-mt-assistant-officer-2026"
   ],
   "results": [
     "railway-rrb-group-d-level-1-recruitment-2026-online",
