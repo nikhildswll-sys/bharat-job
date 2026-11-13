@@ -856,7 +856,7 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Data Entry Operator – 110 Posts",
         "qualification": "110 Posts",
         "last_date": "BCA, B.Sc, Diploma",
-        "notification_url": "https://www.hartron.org.in/",
+        "notification_url": "https://www.hartron.org.in/wp-content/uploads/2026/11/Advertisement-1.pdf",
         "apply_url": "https://www.hartron.org.in/",
         "status": "Application Open"
     },
