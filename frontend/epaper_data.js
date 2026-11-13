@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7261751359137011072",
+      "id": "art-top-7338710163223038805",
       "category": "Jobs & Recruitment Desk",
       "title": "India Exim Bank Recruitment 2026 Notification OUT for 120 MT & Manager Posts; Check Eligibility and Other Details Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3858743046475690054",
+      "id": "art-top-7298884818565337457",
       "category": "Jobs & Recruitment Desk",
       "title": "SSC GD Physical Admit Card 2026 Out, Download GD Exam PET/PST Call Letter PDF",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5870619282760390307",
+      "id": "art-top-6437047554377796605",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB Class 4 Recruitment 2026: Last Date Extended to November 27, Apply Online for 2863 Vacancies",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JKSSB Class 4 Recruitment 2026: Last Date Extended to November 27, Apply Online for 2863 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Jagran Josh",
-        "Reported: 20 hours ago",
+        "Reported: 21 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8721391093285765110",
+      "id": "art-top-3104856528402146687",
       "category": "Jobs & Recruitment Desk",
       "title": "Air India Recruitment 2026 | Airport Job Vacancy 2026 | Airline Job Vacancy 2026 | Airport Job 2026 Truist Championship Leaderboard (uXqHjCBPbl)",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3574202119515712415",
+      "id": "art-top-1085785458136451160",
       "category": "Jobs & Recruitment Desk",
       "title": "Goa Collectorate Group C Recruitment 2026, Apply Online for 94 UDC, LDC & MTS Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-923528303921976443",
+      "id": "art-top-6463292271762375397",
       "category": "Jobs & Recruitment Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 (OUT): Direct Link to Download Hall Ticket PDF Here",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-802876327897415734",
+      "id": "art-top-8242773992434378812",
       "category": "Jobs & Recruitment Desk",
       "title": "UP CM Yogi Adityanath Announces 1 Lakh Govt Jobs by Jan 26; Distributes Appointment Letters to 1,146 Junior Assistants",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1394719402910402650",
+      "id": "art-edt-3157286264881757342",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 Admit Card 2026 Releasing Tomorrow: Know How To Download, Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5272841833887647295",
+      "id": "art-edt-8749638630306786181",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 admit card 2026 releasing tomorrow; check exam-day guidelines",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4635031315373681537",
+      "id": "art-edt-4874444691263330565",
       "category": "Admit Cards & Exam Desk",
       "title": "SSB Odisha Junior Assistant Admit Card 2026 Dates Out at ssbodisha.ac.in, Check Exam City Details",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SSB Odisha Junior Assistant Admit Card 2026 Dates Out at ssbodisha.ac.in, Check Exam City Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-9023146991470879004",
+      "id": "art-edt-1279337959235245455",
       "category": "Admit Cards & Exam Desk",
       "title": "JKSSB FAA admit card 2026 out at jkssb.nic.in; download hall ticket for November 15 exam: Check direct li",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JKSSB FAA admit card 2026 out at jkssb.nic.in; download hall ticket for November 15 exam: Check direct li. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 12 hours ago"
+        "Published: 13 hours ago"
       ]
     },
     {
-      "id": "art-edt-1151113457374286850",
+      "id": "art-edt-4691203470141964101",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 Admit Card 2026 releasing tomorrow, Nov 14 at allindiabarexamination.com: Check steps to download and essential checklist to avoid exam day errors",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7155721061336673387",
+      "id": "art-edt-130639367161369546",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 Admit Card 2026 Expected Soon: See Details Here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9193940505970940984",
+      "id": "art-eco-8268624481801384998",
       "category": "Economy & Industry Hiring",
       "title": "India’s Manufacturing Incentives Fall Short on Jobs, Report Says",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-579208988660971822",
-      "category": "Economy & Industry Hiring",
-      "title": "PLI schemes create 8.49 lakh jobs, 3 sectors account for 72% of employment",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "PLI schemes create 8.49 lakh jobs, 3 sectors account for 72% of employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1892787036609961263",
+      "id": "art-eco-250354342519704109",
       "category": "Economy & Industry Hiring",
       "title": "AI, talent gaps and labour reforms: Forces redefining India's employment landscape",
       "tag": "REPORTED",
@@ -445,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8579220146490443842",
+      "id": "art-eco-4547425815242883087",
+      "category": "Economy & Industry Hiring",
+      "title": "PLI schemes create 8.49 lakh jobs, 3 sectors account for 72% of employment",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "PLI schemes create 8.49 lakh jobs, 3 sectors account for 72% of employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Timeline: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-974534231507910687",
       "category": "Economy & Industry Hiring",
       "title": "India needs to create high-quality jobs, increase productivity growth: IMF",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1408893600234189800",
+      "id": "art-eco-2832808550100278502",
       "category": "Economy & Industry Hiring",
       "title": "Accenture freezes salary hikes in India, but gives employees bonuses of up to 26%: Who qualifies?",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Accenture freezes salary hikes in India, but gives employees bonuses of up to 26%: Who qualifies?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Education Times",
-        "Timeline: 9 hours ago"
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-5653210639398929395",
+      "id": "art-eco-3760818483127220385",
       "category": "Economy & Industry Hiring",
       "title": "India Today HR Insights | In AI age how to motivate employees",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2956705086963643033",
+      "id": "art-gov-8924109708918239306",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5788243318768347715",
+      "id": "art-gov-7684710689969114212",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs for Agriculture Students October 2026: Latest Vacancies and Updates",
       "tag": "CONFIRMED",
@@ -505,19 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7287962280307386661",
-      "category": "Governance & Schemes Desk",
-      "title": "Amid operational overhaul, NTA announces recruitment drive 2026 for 13 vacancies",
-      "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "Amid operational overhaul, NTA announces recruitment drive 2026 for 13 vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Careers360",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-6628977564574866720",
+      "id": "art-gov-2406513301177167962",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -529,7 +517,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-171454053756210643",
+      "id": "art-gov-3227210824909476763",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB NTPC Apply Online 2026 for UG Posts, Last Date 13 November, Check Application Fee",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "RRB NTPC Apply Online 2026 for UG Posts, Last Date 13 November, Check Application Fee. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8586275903404572941",
+      "category": "Governance & Schemes Desk",
+      "title": "Amid operational overhaul, NTA announces recruitment drive 2026 for 13 vacancies",
+      "tag": "CONFIRMED",
+      "sources": "Careers360",
+      "body": "Amid operational overhaul, NTA announces recruitment drive 2026 for 13 vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Careers360",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6396619284712304783",
       "category": "Governance & Schemes Desk",
       "title": "Health and care sector latest developments",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: The NHS Alliance",
         "Update: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3470313825679415879",
-      "category": "Governance & Schemes Desk",
-      "title": "DSSSB TGT Age Limit 2025-26: Delhi Govt. Approved One-Time Relaxation, Check Latest Status",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "DSSSB TGT Age Limit 2025-26: Delhi Govt. Approved One-Time Relaxation, Check Latest Status. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 14 hours ago"
       ]
     }
   ]
