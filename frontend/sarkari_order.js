@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "concor-mt-assistant-officer-2026"
   ],
   "results": [
+    "utet-2026",
     "railway-rrb-group-d-level-1-recruitment-2026-online",
     "rrb-alp-2026",
     "pnb-bank-lbo-2026",
@@ -77,10 +78,10 @@ window.SARKARI_SLUG_ORDER = {
     "indianbankso",
     "upsc-cds-i-2026",
     "upsc-geo-scientist-2026",
-    "up-co-operative-bank-various-post-2026",
-    "bihar-bpsc-aes-2025"
+    "up-co-operative-bank-various-post-2026"
   ],
   "answer_keys": [
+    "upsssc-lower-pcs",
     "rrb-alp",
     "isro-icrb-scientist-engineer",
     "mp-police-si-subedar",
@@ -94,8 +95,7 @@ window.SARKARI_SLUG_ORDER = {
     "isro-assistant",
     "rrb-section-controller-03",
     "rrb-technician",
-    "bpsc-apo",
-    "mpesb-group-2-sub-group-4-patwari"
+    "bpsc-apo"
   ],
   "syllabus": [
     "rrb-ntpc-inter-level-07",
