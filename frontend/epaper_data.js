@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1606110241851891267",
+      "id": "art-top-5462826061960643090",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB Class 4 Recruitment 2026: Last Date Extended to November 27, Apply Online for 2863 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1113173429182432701",
+      "id": "art-top-8505587069890769512",
       "category": "Jobs & Recruitment Desk",
       "title": "CAPF SI LDCE Recruitment 2026 Notification Out for 1167 Posts, Check Eligibility Criteria and Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8428010934751541597",
+      "id": "art-top-442410408354358374",
       "category": "Jobs & Recruitment Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 (OUT): Direct Link to Download Hall Ticket PDF Here",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-46630753052839620",
+      "id": "art-top-1529436936492927051",
       "category": "Jobs & Recruitment Desk",
       "title": "SSC GD PET Admit Card 2026 Out, Download Call Letter and PST Schedule",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9181791540054072931",
+      "id": "art-top-5079413583283068284",
       "category": "Jobs & Recruitment Desk",
       "title": "UP CM Yogi Adityanath Announces 1 Lakh Govt Jobs by Jan 26; Distributes Appointment Letters to 1,146 Junior Assistants",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5547594538987608444",
+      "id": "art-top-922513241180694449",
       "category": "Jobs & Recruitment Desk",
       "title": "SSC GD Physical Admit Card 2026 OUT: Download Constable PET/PST Call Letter at ssc.gov.in",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SSC GD Physical Admit Card 2026 OUT: Download Constable PET/PST Call Letter at ssc.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Jagran Josh",
-        "Reported: 4 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5741012410401091908",
+      "id": "art-top-7053671853878830921",
       "category": "Jobs & Recruitment Desk",
       "title": "Goa Collectorate Group C Recruitment 2026, Apply Online for 94 UDC, LDC & MTS Posts",
       "tag": "CONFIRMED",
@@ -337,19 +337,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6685834605297091876",
+      "id": "art-edt-5833501633939647623",
       "category": "Admit Cards & Exam Desk",
-      "title": "CAT 2026: AI-based facial recognition to verify candidates at all exam centres, physical admit card check",
+      "title": "JKSSB FAA admit card 2026 out at jkssb.nic.in; download hall ticket for November 15 exam: Check direct li",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "CAT 2026: AI-based facial recognition to verify candidates at all exam centres, physical admit card check. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "JKSSB FAA admit card 2026 out at jkssb.nic.in; download hall ticket for November 15 exam: Check direct li. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 1 hour ago"
+        "Published: 10 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8645611980950094969",
+      "id": "art-edt-6732484284589812813",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Odisha Exam 2027 - Application Begins, Exam Date, Admit Card, Result",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-298787498508361657",
+      "id": "art-edt-8274906919936049357",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Admit Card 2026 OUT, Download Entrance Exam Hall Ticket",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Punjab ETT Admit Card 2026 OUT, Download Entrance Exam Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 23 hours ago"
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-6994279340727686231",
+      "id": "art-edt-6715350888369547189",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Admit Card 2026: Hall ticket out today at punjabdeledadmission.gndu.ac.in; direct link here",
       "tag": "REPORTED",
@@ -385,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5957175948084126373",
+      "id": "art-edt-3460201453105960834",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CAT 2026: AI-based facial recognition to verify candidates at all exam centres, physical admit card check",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "CAT 2026: AI-based facial recognition to verify candidates at all exam centres, physical admit card check. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-8187090254623117002",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC GD PET PST Admit Card 2026 Out: How to download the hall ticket?",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1203238618086929195",
-      "category": "Admit Cards & Exam Desk",
-      "title": "MHT CET 2026 Second Attempt Dates Announced; Exam Starts on May 10",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "MHT CET 2026 Second Attempt Dates Announced; Exam Starts on May 10. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1052564774982532124",
+      "id": "art-eco-7885903479022120729",
       "category": "Economy & Industry Hiring",
       "title": "India’s Manufacturing Incentives Fall Short on Jobs, Report Says",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4560837844725150532",
+      "id": "art-eco-8221505121199229856",
       "category": "Economy & Industry Hiring",
       "title": "India needs to create high-quality jobs, increase productivity growth: IMF",
       "tag": "REPORTED",
@@ -433,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6855888112626733073",
+      "id": "art-eco-1820071933876023609",
+      "category": "Economy & Industry Hiring",
+      "title": "PLI schemes create 8.49 lakh jobs, 3 sectors account for 72% of employment",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "PLI schemes create 8.49 lakh jobs, 3 sectors account for 72% of employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1708123109883732488",
       "category": "Economy & Industry Hiring",
       "title": "AI, talent gaps and labour reforms: Forces redefining India's employment landscape",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5008079093670086381",
+      "id": "art-eco-9032098904816996157",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm starts India layoffs, around 1,000 jobs potentially at risk",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-760224487880509132",
+      "id": "art-eco-2459697377918947370",
       "category": "Economy & Industry Hiring",
       "title": "Graphic of the day: India’s 2026 job cuts mount",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2000236055095597695",
-      "category": "Economy & Industry Hiring",
-      "title": "Qualcomm layoffs begin in India, here is what Indian employees may get as severance",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Qualcomm layoffs begin in India, here is what Indian employees may get as severance. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-gov-7776826574720796584",
+      "id": "art-gov-7599714330501857520",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8012389000159997590",
+      "id": "art-gov-2998228687583324278",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs for Agriculture Students October 2026: Latest Vacancies and Updates",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8942894777649052001",
+      "id": "art-gov-1492235649196593590",
       "category": "Governance & Schemes Desk",
       "title": "AP waives migration certificate number requirement for Telangana-origin job aspirants",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7567561846188190623",
+      "id": "art-gov-4287592602631472356",
       "category": "Governance & Schemes Desk",
       "title": "Amid operational overhaul, NTA announces recruitment drive 2026 for 13 vacancies",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Amid operational overhaul, NTA announces recruitment drive 2026 for 13 vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Careers360",
-        "Update: 14 hours ago"
+        "Update: 15 hours ago"
       ]
     },
     {
-      "id": "art-gov-7977334703953067097",
+      "id": "art-gov-7989971909433734894",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4332693284881103852",
+      "id": "art-gov-5922817293935241507",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Result 2026 (OUT): Direct Link to Download Zone-Wise CBT Merit List PDF Here",
       "tag": "CONFIRMED",
