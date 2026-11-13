@@ -759,6 +759,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-manit-bhopal-13-11-2613-11-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "13/11/2613/11/2026",
+        "title": "MANIT Bhopal",
+        "post_name": "MANIT Bhopal Vacancy 2026 - 55 Senior / Junior Assistant, Technician and More PostsMANIT Bhopal Vacancy 2026",
+        "vacancies": "Senior / Junior Assistant, Technician and More – 55 Posts",
+        "qualification": "55 Posts",
+        "last_date": "Any Bachelors Degree, ITI, BPEd, M.Sc, MCA",
+        "notification_url": "https://www.manit.ac.in/sites/default/files/documents/Advertisment_for_the_post_of_various_Group_B_and_Group_C_nonteaching_positions.pdf",
+        "apply_url": "https://www.manit.ac.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-ncl-13-11-2613-11-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -773,23 +790,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.A, B.Com, ITI",
         "notification_url": "https://www.nclcil.in/media/documents/MMSKY_Hindi_Notification_No._864.pdf",
         "apply_url": "https://www.nclcil.in/media/documents/MMSKY_Hindi_Notification_No._864.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-manit-bhopal-12-11-2612-11-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "12/11/2612/11/2026",
-        "title": "MANIT Bhopal",
-        "post_name": "MANIT Bhopal Vacancy 2026 - 55 Senior / Junior Assistant, Technician and More PostsMANIT Bhopal Vacancy 2026",
-        "vacancies": "Senior / Junior Assistant, Technician and More – 55 Posts",
-        "qualification": "55 Posts",
-        "last_date": "Any Bachelors Degree, ITI, BPEd, M.Sc, MCA",
-        "notification_url": "https://www.manit.ac.in/",
-        "apply_url": "https://www.manit.ac.in/",
         "status": "Application Open"
     },
     {
