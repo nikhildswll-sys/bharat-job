@@ -759,18 +759,18 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-ncl-12-11-2612-11-2026",
+        "id": "mp-ncl-13-11-2613-11-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
         "state_badge": "MP",
         "state_color": "emerald",
         "official_portal": "https://esb.mp.gov.in",
-        "post_date": "12/11/2612/11/2026",
+        "post_date": "13/11/2613/11/2026",
         "title": "NCL",
         "post_name": "NCL Vacancy 2026 - 100 ITI Electrician, ITI Fitter and More PostsNCL Vacancy 2026",
         "vacancies": "ITI Electrician, ITI Fitter and More – 100 Posts",
         "qualification": "100 Posts",
-        "last_date": "ITI, B.Com, B.A",
+        "last_date": "B.A, B.Com, ITI",
         "notification_url": "https://www.nclcil.in/media/documents/MMSKY_Hindi_Notification_No._864.pdf",
         "apply_url": "https://www.nclcil.in/media/documents/MMSKY_Hindi_Notification_No._864.pdf",
         "status": "Application Open"
