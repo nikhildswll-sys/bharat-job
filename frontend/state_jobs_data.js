@@ -589,6 +589,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "bihar-esic-mch-bihta-13-11-2613-11-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "13/11/2613/11/2026",
+        "title": "ESIC MCH Bihta",
+        "post_name": "ESIC MCH Bihta Vacancy 2026 - 59 Professor, Associate Professor and More PostsESIC MCH Bihta Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 59 Posts",
+        "qualification": "59 Posts",
+        "last_date": "MBBS",
+        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Corrigendum_about_advertisement_no_15_of_2026_1794569226.pdf",
+        "apply_url": "https://www.mcpatna.esic.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "bihar-igims-09-11-2609-11-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
@@ -620,23 +637,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate",
         "notification_url": "https://vidhansabha.bihar.gov.in/pdf/recruitment/2026/Advertisment/Advertisemnt%20No.-01-2024%20(ASO%20and%20ACT).pdf",
         "apply_url": "https://vidhansabha.bihar.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-esic-mch-bihta-05-11-2605-11-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "05/11/2605/11/2026",
-        "title": "ESIC MCH Bihta",
-        "post_name": "ESIC MCH Bihta Vacancy 2026 - 59 Professor, Associate Professor and More PostsESIC MCH Bihta Vacancy 2026",
-        "vacancies": "Professor, Associate Professor and More – 59 Posts",
-        "qualification": "59 Posts",
-        "last_date": "MBBS",
-        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Recruitment_of_Teaching_Faculty_on_contract_basis_at_ESIC_Medical_College_amp_Hospital_Bihta_Patna_1793877628.pdf",
-        "apply_url": "https://www.mcpatna.esic.gov.in",
         "status": "Application Open"
     },
     {

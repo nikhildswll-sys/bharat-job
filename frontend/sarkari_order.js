@@ -1,13 +1,13 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "exim-bank-mt-manager-2026",
     "railway-rrb-ntpc-ug-level-07-2026",
     "isro-ursc-various-post-2026",
     "upsssc-inter-12th-level-2026",
-    "dsssb-mts-je-2026",
-    "afcat-01-2027-nov26",
     "railway-rrb-station-master-2026",
+    "afcat-01-2027-nov26",
+    "exim-bank-mt-manager-2026",
+    "dsssb-mts-je-2026",
     "assam-rifles-technical-tradesman-2026",
     "railway-rrc-nr-apprentice-2026",
     "upessc-up-tgt-2026",
@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "nicl-apprentice-2026"
   ],
   "admit_cards": [
+    "upsc-civil-services-ias-ifs-2026",
     "ukpsc-upper-pcs-2026",
     "allahabad-hc-private-secretary-gr-i-2026",
     "rrb-paramedical-staff-05-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "indian-coast-guard-cgept-01-2027-02-2027",
     "upsssc-junior-assistant-2026",
     "ssc-cpo-si-paper-i-2025",
-    "rrb-ntpc-inter-level-2025",
-    "concor-mt-assistant-officer-2026"
+    "rrb-ntpc-inter-level-2025"
   ],
   "results": [
     "utet-2026",
@@ -65,7 +65,6 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-71th-2026",
     "rajasthan-set-jun",
     "haryana-htet-2025",
-    "upsc-civil-services-ias-ifs-2026",
     "upsc-nda-na-i-2026",
     "ssc-chte-2025",
     "bpsc-dso-2026",
@@ -78,7 +77,8 @@ window.SARKARI_SLUG_ORDER = {
     "indianbankso",
     "upsc-cds-i-2026",
     "upsc-geo-scientist-2026",
-    "up-co-operative-bank-various-post-2026"
+    "up-co-operative-bank-various-post-2026",
+    "bihar-bpsc-aes-2025"
   ],
   "answer_keys": [
     "upsssc-lower-pcs",
