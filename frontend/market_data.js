@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "14 Nov 2026 | 10:41 AM IST",
+    "timestamp": "14 Nov 2026 | 10:51 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -21,22 +21,22 @@ window.ROZGAR_MARKET = {
         {
             "name": "NIFTY 50",
             "price": "25,144.30",
-            "change": "-155.00",
-            "percent": "-0.61%",
+            "change": "-110.80",
+            "percent": "-0.44%",
             "is_up": false
         },
         {
             "name": "BANK NIFTY",
             "price": "61,034.10",
-            "change": "-484.40",
-            "percent": "-0.79%",
-            "is_up": false
+            "change": "+241.70",
+            "percent": "+0.40%",
+            "is_up": true
         },
         {
             "name": "NIFTY IT",
             "price": "31,931.15",
-            "change": "-232.45",
-            "percent": "-0.72%",
+            "change": "-364.45",
+            "percent": "-1.13%",
             "is_up": false
         },
         {
@@ -136,7 +136,7 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹135,460",
             "raw_price": 135460.0,
-            "percent": "+0.06%",
+            "percent": "+0.03%",
             "is_up": true
         },
         {
@@ -144,7 +144,7 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹124,080",
             "raw_price": 124080.0,
-            "percent": "+0.06%",
+            "percent": "+0.03%",
             "is_up": true
         },
         {
@@ -152,7 +152,7 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-2.83%",
+            "percent": "-1.89%",
             "is_up": false
         },
         {
