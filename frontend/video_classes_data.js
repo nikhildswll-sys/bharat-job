@@ -18,27 +18,27 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-2",
-            "title": "14 November 2026 | The Hindu Analysis in Hindi | Daily Current Affairs Analysis | UPSC Atul Jain",
-            "channel": "Let's Crack UPSC CSE Hindi",
-            "videoId": "wuyE9jFmRcw",
+            "title": "The Hindu Editorial & Current Affairs Analysis | UPSC Atul Jain",
+            "channel": "UPSC Hindi Atul Jain",
+            "videoId": "njvhbG8tZp0",
             "duration": "55:30",
             "badge": "EDITORIAL ANALYSIS",
             "description": "Deep dive into today's major editorial columns, international relations, economic policies, and governance developments."
         },
         {
             "id": "news-3",
-            "title": "SSC CHSL 2026 GK GS Marathon | SSC CHSL Top 100 Questions | Based on Eduquity Pattern | Krati Ma'am",
+            "title": "Current Affairs Today | Daily Current Affairs by Krati Ma'am",
             "channel": "Testbook",
-            "videoId": "Uudil05PC-U",
+            "videoId": "xJY72569gwQ",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
         },
         {
             "id": "news-4",
-            "title": "Sansad TV Vishesh: Cabinet Decisions & Parliamentary Analysis",
-            "channel": "Sansad TV Official",
-            "videoId": "ubcG98Lx0oY",
+            "title": "Sansad TV Vishesh: Diwali Special | त्योहार, महत्व और परंपराएं | 07 November, 2026",
+            "channel": "Sansad TV",
+            "videoId": "TPXKke7TyZ0",
             "duration": "25:40",
             "badge": "CABINET & BILLS",
             "description": "Special analytical coverage on government welfare schemes, economic reforms, and parliamentary updates."
@@ -65,10 +65,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-Uudil05PC-U",
-                    "title": "SSC CHSL 2026 GK GS Marathon | SSC CHSL Top 100 Questions | Based on Eduquity Pattern | Krati Ma'am",
+                    "id": "ca-xJY72569gwQ",
+                    "title": "Current Affairs Today | 26 October 2026 | Daily Current Affairs by Krati Ma'am",
                     "channel": "Testbook",
-                    "videoId": "Uudil05PC-U",
+                    "videoId": "xJY72569gwQ",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -79,10 +79,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-HcqKO8brXds",
-                    "title": "SSC CHSL 2026 | Mock Test : 14 | GS Mock Test | Crazy Gk Trick | By Dushyant Sir",
+                    "id": "ca-IVsvl6K6Bps",
+                    "title": "Daily Current Affairs | Current Affairs Today | Crazy Gk Trick",
                     "channel": "Crazy GkTrick",
-                    "videoId": "HcqKO8brXds",
+                    "videoId": "IVsvl6K6Bps",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -98,22 +98,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "maths",
             "name": "Speed Maths & Quantitative Aptitude",
             "description": "Vedic maths calculation speed, simplification short tricks, and chapterwise concept marathons.",
-            "videos": [
-                {
-                    "id": "math-VYOM71ByWn4",
-                    "title": "Simplification : All Types in 1 Video 🔥 by Aditya Ranjan Sir Maths | Series Questions",
-                    "channel": "Maths WIZARD Aditya Ranjan",
-                    "videoId": "VYOM71ByWn4",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
-                    "tags": [
-                        "Maths",
-                        "Calculation Speed",
-                        "Short Tricks"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "reasoning",
@@ -125,71 +110,13 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "gk",
             "name": "General Studies, Polity & Static GK",
             "description": "Indian Constitution, historical events, geography maps, and static general awareness.",
-            "videos": [
-                {
-                    "id": "gk-yzLh11PW8j8",
-                    "title": "संविधान के सभी संशोधन एक ही Class में ! | Polity by Khan Sir | KGS Railway Exams",
-                    "channel": "KGS Railway Exams",
-                    "videoId": "yzLh11PW8j8",
-                    "duration": "48:00",
-                    "views": "Top Class",
-                    "exam": "UPSC, SSC, State PSC, Police, Railways",
-                    "tags": [
-                        "Indian Polity",
-                        "Samvidhan",
-                        "Static GK"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "english",
             "name": "English Grammar, Vocab & Comprehension",
             "description": "Essential 120 grammar rules, cloze tests, error detection, and daily root words vocabulary.",
-            "videos": [
-                {
-                    "id": "eng-OBGS4We9Ybw",
-                    "title": "120 RULES OF GRAMMAR | पूरी GRAMMAR अब ​मुट्ठी में | सारे RULES एक ही VIDEO में | Nimisha Bansal",
-                    "channel": "NIMISHA BANSAL",
-                    "videoId": "OBGS4We9Ybw",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
-                },
-                {
-                    "id": "eng-n99O5LrbuhI",
-                    "title": "CGL 2026 | FILL IN THE BLANKS | All PYQ in ONE Class | English by Neetu Singh | KD LIVE",
-                    "channel": "English by Neetu Mam",
-                    "videoId": "n99O5LrbuhI",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
-                },
-                {
-                    "id": "eng-pptbfuTkcdg",
-                    "title": "SSC CHSL 2026 English Class 03 |Top 100 Grammar Concepts & PYQs | Neetu Singh Ma'am",
-                    "channel": "KD LIVE",
-                    "videoId": "pptbfuTkcdg",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "hindi",
