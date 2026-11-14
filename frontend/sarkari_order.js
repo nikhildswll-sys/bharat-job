@@ -1,16 +1,16 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "railway-rrb-ntpc-ug-level-07-2026",
+    "upsssc-inter-12th-level-2026",
+    "railway-rrb-station-master-2026",
     "assam-rifles-technical-tradesman-2026",
     "railway-rrc-nr-apprentice-2026",
     "upessc-up-tgt-2026",
     "uppsc-ro-aro-oct26",
     "upessc-up-principal-inter-level-2026",
     "upessc-up-headmaster-2026",
-    "railway-rrb-ntpc-ug-level-07-2026",
     "isro-ursc-various-post-2026",
-    "upsssc-inter-12th-level-2026",
-    "railway-rrb-station-master-2026",
     "afcat-01-2027-nov26",
     "exim-bank-mt-manager-2026",
     "dsssb-mts-je-2026",
