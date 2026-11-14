@@ -114,10 +114,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "math-zDJg8tq8IRs",
-                    "title": "SSC CGL 2026 Maths 🔥 TOP Best 180 Questions Advance Maths | आ गया Latest माल | Gagan Pratap Sir",
-                    "channel": "Gagan Pratap Maths",
-                    "videoId": "zDJg8tq8IRs",
+                    "id": "math-olVXT3Q38mM",
+                    "title": "Maths Pocket Book For All Exams| Gagan Pratap Sir | Formula Revision & Calculation Tricks",
+                    "channel": "Madhuri In bloom🌸",
+                    "videoId": "olVXT3Q38mM",
                     "duration": "35:00",
                     "views": "Top Class",
                     "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
@@ -128,10 +128,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "math-nQnnxjDcWEA",
-                    "title": "SSC CGL 2026 Maths PYQ PDF FREE 🔥 करोड़ों का माल फ्री में! | Gagan Pratap Sir",
+                    "id": "math-zDJg8tq8IRs",
+                    "title": "SSC CGL 2026 Maths 🔥 TOP Best 180 Questions Advance Maths | आ गया Latest माल | Gagan Pratap Sir",
                     "channel": "Gagan Pratap Maths",
-                    "videoId": "nQnnxjDcWEA",
+                    "videoId": "zDJg8tq8IRs",
                     "duration": "35:00",
                     "views": "Top Class",
                     "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
@@ -296,21 +296,6 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Special Hindi grammar coverage for UP Police, SSC GD, CTET, and State SI examinations.",
             "videos": [
                 {
-                    "id": "hin-OYwCszNlJ00",
-                    "title": "UP CONSTABLE HINDI VYAKARAN MARATHON CLASS | UP POLICE HINDI VYAKARAN | UPP HINDI CLASS - VIVEK SIR",
-                    "channel": "Examपुर",
-                    "videoId": "OYwCszNlJ00",
-                    "duration": "50:00",
-                    "views": "Top Class",
-                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
-                    "tags": [
-                        "Hindi Vyakaran",
-                        "Sandhi",
-                        "Samas",
-                        "Ras Chhand"
-                    ]
-                },
-                {
                     "id": "hin-z-Sh9Rf4wHg",
                     "title": "UPSSSC PET Hindi 2026 | PET Hindi गागर में सागर Marathon | Hindi + Gadyansh Marathon By Sachin Sir",
                     "channel": "UPSSSC EXAMS RWA",
@@ -383,24 +368,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
             "videos": [
                 {
-                    "id": "phys-Naf-ame_hIE",
-                    "title": "🚨WBP KP Police Physical Test 2026🔥Running Test ও Age Relaxation নিয়ে বড় আপডেট! PMT & PET #shorts",
-                    "channel": "AMBITION COACHING",
-                    "videoId": "Naf-ame_hIE",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                },
-                {
-                    "id": "phys-imPyg6g7EHc",
-                    "title": "JK Police Constable & SPO Physical Test 2026 | Complete Ground Standards Running & Preparation Guide",
-                    "channel": "AIJD UPDATES",
-                    "videoId": "imPyg6g7EHc",
+                    "id": "phys-DDKnAmpX1YE",
+                    "title": "1600 meter running kI jabaradast technique……watch full video",
+                    "channel": "Commando career Academy",
+                    "videoId": "DDKnAmpX1YE",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
