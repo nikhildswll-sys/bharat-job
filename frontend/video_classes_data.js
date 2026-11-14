@@ -348,20 +348,6 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Tier-2 qualifying computer marathons, MS Office shortcuts, hardware, and networking basics.",
             "videos": [
                 {
-                    "id": "comp-GKVLzuRNcds",
-                    "title": "Computer Awareness Marathon | IBPS RRB PO/Clerk 2024 Computer Marathon | RRB Computer Marathon | GBO",
-                    "channel": "Arora Educator",
-                    "videoId": "GKVLzuRNcds",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
-                    "tags": [
-                        "MS Office",
-                        "Networking",
-                        "Computer Theory"
-                    ]
-                },
-                {
                     "id": "comp-ImIqoSe101k",
                     "title": "MS Excel Part 3 🔥 | SSC CGL Mains 2026 & RRB NTPC Computer | SSCWaleBhaiya",
                     "channel": "SSCWaleBhaiya",
@@ -396,20 +382,6 @@ window.ROZGAR_VIDEO_CLASSES = {
             "name": "Physical Efficiency (PET) & Medical Guide",
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
             "videos": [
-                {
-                    "id": "phys-DDKnAmpX1YE",
-                    "title": "1600 meter running kI jabaradast technique……watch full video",
-                    "channel": "Commando career Academy",
-                    "videoId": "DDKnAmpX1YE",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                },
                 {
                     "id": "phys-Naf-ame_hIE",
                     "title": "🚨WBP KP Police Physical Test 2026🔥Running Test ও Age Relaxation নিয়ে বড় আপডেট! PMT & PET #shorts",
