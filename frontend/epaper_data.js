@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4070784639261720305",
+      "id": "art-top-7945449361248199116",
       "category": "Jobs & Recruitment Desk",
       "title": "India Exim Bank Recruitment 2026 Notification OUT for 120 MT & Manager Posts; Check Eligibility and Other Details Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5148302685258958448",
+      "id": "art-top-7360889565752844367",
       "category": "Jobs & Recruitment Desk",
       "title": "SSC GD Physical Admit Card 2026 Out, Download GD Exam PET/PST Call Letter PDF",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SSC GD Physical Admit Card 2026 Out, Download GD Exam PET/PST Call Letter PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 23 minutes ago",
+        "Reported: 33 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2773778318259070767",
+      "id": "art-top-4959547425750294339",
       "category": "Jobs & Recruitment Desk",
       "title": "UP CM Yogi Adityanath Announces 1 Lakh Govt Jobs by Jan 26; Distributes Appointment Letters to 1,146 Junior Assistants",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2198531369103867185",
+      "id": "art-top-4273207471323913394",
       "category": "Jobs & Recruitment Desk",
       "title": "Goa Collectorate Group C Recruitment 2026, Apply Online for 94 UDC, LDC & MTS Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1359785981172842277",
+      "id": "art-top-1765854902601277774",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB Class 4 Recruitment 2026: Last Date Extended to November 27, Apply Online for 2863 Vacancies",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6083784945355715549",
+      "id": "art-top-3458688796305014603",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB MTS Recruitment 2026: Apply Online Begins for 1260 MTS & JE Posts; Check Eligibility and Direct Link",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5402329130881708221",
+      "id": "art-top-103757612792399443",
       "category": "Jobs & Recruitment Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 (OUT): Direct Link to Download Hall Ticket PDF Here",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2371716410076215759",
+      "id": "art-edt-5805780924444821846",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 Admit Card 2026 Releasing Tomorrow: Know How To Download, Exam Details",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIBE 22 Admit Card 2026 Releasing Tomorrow: Know How To Download, Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 13 hours ago"
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-edt-1586489950267547359",
+      "id": "art-edt-5876570882922627836",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 admit card 2026 releasing tomorrow; check exam-day guidelines",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6491391390841079336",
+      "id": "art-edt-3512911210629179477",
       "category": "Admit Cards & Exam Desk",
       "title": "SSB Odisha Junior Assistant Admit Card 2026 Dates Out at ssbodisha.ac.in, Check Exam City Details",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-469427778132491861",
+      "id": "art-edt-8333941035655914884",
       "category": "Admit Cards & Exam Desk",
       "title": "JKSSB FAA admit card 2026 out at jkssb.nic.in; download hall ticket for November 15 exam: Check direct li",
       "tag": "REPORTED",
@@ -385,19 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6722843759780738785",
+      "id": "art-edt-3451838958316497768",
       "category": "Admit Cards & Exam Desk",
-      "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
+      "title": "Punjab ETT Admit Card 2026: Hall ticket out today at punjabdeledadmission.gndu.ac.in; direct link here",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Moneycontrol.com",
+      "body": "Punjab ETT Admit Card 2026: Hall ticket out today at punjabdeledadmission.gndu.ac.in; direct link here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
+        "Source: Moneycontrol.com",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-7844336656718884234",
+      "id": "art-edt-3210917580510049162",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 Admit Card 2026 Expected Soon: See Details Here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-771897745232870559",
+      "id": "art-eco-4026271492022435503",
       "category": "Economy & Industry Hiring",
       "title": "India’s Manufacturing Incentives Fall Short on Jobs, Report Says",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1453655418598222070",
+      "id": "art-eco-8463348220884348138",
       "category": "Economy & Industry Hiring",
       "title": "AI, talent gaps and labour reforms: Forces redefining India's employment landscape",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-369739606964736317",
+      "id": "art-eco-1191481421031767880",
       "category": "Economy & Industry Hiring",
       "title": "India needs to create high-quality jobs, increase productivity growth: IMF",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3780557490539047832",
+      "id": "art-eco-252632062102542929",
       "category": "Economy & Industry Hiring",
       "title": "PLI schemes create 8.49 lakh jobs, 3 sectors account for 72% of employment",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PLI schemes create 8.49 lakh jobs, 3 sectors account for 72% of employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Timeline: 22 hours ago"
+        "Timeline: 23 hours ago"
       ]
     },
     {
-      "id": "art-eco-1754196717941419531",
+      "id": "art-eco-8084918652994473637",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm starts India layoffs, around 1,000 jobs potentially at risk",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7672091779317190179",
+      "id": "art-eco-3683653342126391277",
       "category": "Economy & Industry Hiring",
       "title": "Accenture freezes salary hikes in India, but gives employees bonuses of up to 26%: Who qualifies?",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4372383292417717334",
+      "id": "art-gov-49586243796405891",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8490515791049301788",
+      "id": "art-gov-6252851574120650421",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs for Agriculture Students October 2026: Latest Vacancies and Updates",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6157033821672912078",
+      "id": "art-gov-5910642719373482549",
       "category": "Governance & Schemes Desk",
       "title": "Amid operational overhaul, NTA announces recruitment drive 2026 for 13 vacancies",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-163313018824465710",
+      "id": "art-gov-3979613280623764887",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2178609464765653962",
+      "id": "art-gov-1711398668200294707",
       "category": "Governance & Schemes Desk",
       "title": "Jamia Hamdard Associate Professor Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -537,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Jamia Hamdard Associate Professor Recruitment 2026 – Walkin. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 8 hours ago"
+        "Update: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-6253262995005459481",
+      "id": "art-gov-5872022782438190071",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB TGT Age Limit 2025-26: Delhi Govt. Approved One-Time Relaxation, Check Latest Status",
       "tag": "CONFIRMED",
