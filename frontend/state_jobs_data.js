@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ucms-14-11-2614-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "14/11/2614/11/2026",
+        "title": "UCMS",
+        "post_name": "UCMS Vacancy 2026 - 54 Assistant Professor PostsUCMS Assistant Professor Vacancy 2026",
+        "vacancies": "Assistant Professor – 54 Posts",
+        "qualification": "54 Posts",
+        "last_date": "MBBS, M.Phil/Ph.D, MS/MD, DNB, DM, M.Sc, M.Ed",
+        "notification_url": "https://ucms-bucket-mumbai.s3.ap-south-1.amazonaws.com/recruitment/2/194/8L8eLYl9Jg7GmQsAEX0STafQLXoopH5rDJ5FfGDA.pdf",
+        "apply_url": "https://www.ucms.ac.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-rrb-14-11-2614-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, MS/MD",
         "notification_url": "https://join.afms.gov.in/",
         "apply_url": "https://join.afms.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-jssh-09-11-2609-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "09/11/2609/11/2026",
-        "title": "JSSH",
-        "post_name": "JSSH Vacancy 2026 - 70 Senior Resident PostsJSSH Senior Resident Vacancy 2026",
-        "vacancies": "Senior Resident – 70 Posts",
-        "qualification": "70 Posts",
-        "last_date": "Post Graduate, Diploma, DM, DNB, MBBS, MS/MD",
-        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wjsshs_19.pdf",
-        "apply_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wjsshs_19.pdf",
         "status": "Application Open"
     },
     {
