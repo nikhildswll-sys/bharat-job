@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "nicl-apprentice-2026"
   ],
   "admit_cards": [
+    "rrb-paramedical-staff-05-2026",
     "2026-ssc-cpo-si-sep26",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
     "cisf-constable-fire-dv-pet-pst-exam-date",
@@ -34,7 +35,6 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-civil-services-ias-ifs-2026",
     "ukpsc-upper-pcs-2026",
     "allahabad-hc-private-secretary-gr-i-2026",
-    "rrb-paramedical-staff-05-2026",
     "rssb-teaching-associate-2026",
     "rpsc-protection-officer-recruitment-2026-last-date",
     "upsssc-moharir-2022",
