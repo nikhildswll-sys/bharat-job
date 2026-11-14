@@ -3,20 +3,20 @@
   "slug": "supreme-court-junior-court-assistant-2026",
   "source_url": "https://sarkariresult.com.cm/supreme-court-junior-court-assistant-2026/",
   "category_id": "admit_cards",
-  "title": "Supreme Court of India Junior Court Assistant Exam City Details 2026",
-  "short_title": "Supreme Court of India Junior Court Assistant Exam City Details 2026",
+  "title": "Supreme Court of India Junior Court Assistant Admit Card 2026",
+  "short_title": "Supreme Court of India Junior Court Assistant Admit Card 2026",
   "organization": "Supreme Court of India (SCI)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Supreme Court of India SCI,has released theExam City Detailson itsofficial websitefor the Recruitment ofJunior Court AssistantPosts.This recruitment is for250positions.SCI Application Formhas started on07 October 2026& the candidates can apply until28 October 2026. Minimum age is18 Years& The Maximum Age required Is 30 Yearsas on01 September 2026.Candidates must check the complete details forSupreme Court of India Junior Court Assistant Recruitment 2026.Link are given below.",
+  "short_info": "Supreme Court of India SCI,has released theAdmit Cardon itsofficial websitefor the Recruitment ofJunior Court AssistantPosts.This recruitment is for250positions.SCI Application Formhas started on07 October 2026& the candidates can apply until28 October 2026. Minimum age is18 Years& The Maximum Age required Is 30 Yearsas on01 September 2026.Candidates must download theirSupreme Court of India Junior Court Assistant Admit Card 2026.Link are given below.",
   "total_vacancies": "250 Posts",
   "important_dates": {
     "Apply Online Start Date": "07 October 2026",
     "Apply Online Last Date": "28 October 2026",
     "Last Date For Fee Payment": "28 October 2026",
     "Exam Date": "20 November 2026",
-    "Exam City Details": "09 November 2026 Available Now",
-    "Admit Card": "Before Exam",
+    "Exam City Details": "09 November 2026",
+    "Admit Card": "14 November 2026 Available Now",
     "Result Declared Date": "Will Be Updated Here Soon"
   },
   "application_fee": {
@@ -60,7 +60,15 @@
         "is_official_portal": true
       }
     ],
-    "download_admit_card": [],
+    "download_admit_card": [
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/100521/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
     "download_answer_key": [],
     "download_result": [],
     "download_syllabus": [],
@@ -89,6 +97,13 @@
       "url": "https://www.sci.gov.in/",
       "is_pdf": false,
       "is_official_portal": true
+    },
+    {
+      "label": "Download Admit Card",
+      "text": "Click Here",
+      "url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/100521/login.html",
+      "is_pdf": false,
+      "is_official_portal": false
     },
     {
       "label": "Download Exam City Details",

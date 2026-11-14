@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "nicl-apprentice-2026"
   ],
   "admit_cards": [
+    "supreme-court-junior-court-assistant-2026",
     "rrb-paramedical-staff-05-2026",
     "2026-ssc-cpo-si-sep26",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
@@ -47,7 +48,6 @@ window.SARKARI_SLUG_ORDER = {
     "bsf-constable-tradesman-2025",
     "nicl-ao-2026",
     "ibps-rrb-15th-2026",
-    "supreme-court-junior-court-assistant-2026",
     "rrb-alp-cen-01-2025",
     "upessc-ap-sep-2026",
     "cbse-board-class-10th-12th-2027",
