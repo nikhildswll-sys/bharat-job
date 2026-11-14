@@ -95,6 +95,13 @@
     ],
     "download_notification": [
       {
+        "label": "Check Exam City Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1794634614350City_Intimation_Notice_05_2026_Hindi-merged.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
         "label": "Check Application Status Notice",
         "text": "Download PDF",
         "url": "https://rrb.indianrailways.gov.in/-/image/179450102303305_2026_App_Status_Notice.pdf/examsDocuments",
@@ -160,6 +167,13 @@
       "url": "https://rrb.digialm.com//EForms/configuredHtml/33244/103377/VCEkJmRHV2o6qDNSV4/login.html",
       "is_pdf": false,
       "is_official_portal": false
+    },
+    {
+      "label": "Check Exam City Notice",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1794634614350City_Intimation_Notice_05_2026_Hindi-merged.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
     },
     {
       "label": "Download Application Status",
