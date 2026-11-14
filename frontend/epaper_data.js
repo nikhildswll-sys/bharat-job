@@ -246,33 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4365075625894782609",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CWC Vacancy 2026: Apply Online Last Date Tomorrow for 327 Posts, Check Eligibility & Direct Link Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CWC Vacancy 2026: Apply Online Last Date Tomorrow for 327 Posts, Check Eligibility & Direct Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 15 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7402698643077183547",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DSSSB MTS Apply Online 2026 Link Active at delhi.dsssb.gov.in, Online Form For 1075 Posts Till 11 Dec",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "DSSSB MTS Apply Online 2026 Link Active at delhi.dsssb.gov.in, Online Form For 1075 Posts Till 11 Dec. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8177318143986229731",
+      "id": "art-top-1962092023025936483",
       "category": "Jobs & Recruitment Desk",
       "title": "Territorial Army Officer Recruitment 2026: Notification Out for JCO, Soldier/General Duty Posts; Check Rally Schedule",
       "tag": "CONFIRMED",
@@ -285,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2014222051875936198",
+      "id": "art-top-4302340214646119917",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DSSSB MTS Apply Online 2026 Link Active at delhi.dsssb.gov.in, Online Form For 1075 Posts Till 11 Dec",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "DSSSB MTS Apply Online 2026 Link Active at delhi.dsssb.gov.in, Online Form For 1075 Posts Till 11 Dec. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6619785682920995493",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB NTPC Apply Online 2026 for UG Posts, Last Date Extended Till 15 November",
       "tag": "CONFIRMED",
@@ -298,20 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6266095450017578313",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB Paramedical Exam City 2026 Out at rrb.indianrailways.gov.in , Download City Intimation Slip",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Paramedical Exam City 2026 Out at rrb.indianrailways.gov.in , Download City Intimation Slip. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 37 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3715617251847174167",
+      "id": "art-top-5116144403466173158",
       "category": "Jobs & Recruitment Desk",
       "title": "UPSC IFS Admit Card 2026 (OUT): Direct Link to Download Forest Mains Hall Ticket PDF Here",
       "tag": "CONFIRMED",
@@ -324,7 +298,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6283187049465399645",
+      "id": "art-top-8648564339695390774",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RRB Paramedical Exam City 2026 Out at rrb.indianrailways.gov.in , Download City Intimation Slip",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "RRB Paramedical Exam City 2026 Out at rrb.indianrailways.gov.in , Download City Intimation Slip. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 47 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8736209614131289281",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RRB Group D Result 2026 (OUT): Direct Link to Download Zone-Wise CBT Merit List PDF Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D Result 2026 (OUT): Direct Link to Download Zone-Wise CBT Merit List PDF Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: 6 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8936304134552430874",
       "category": "Jobs & Recruitment Desk",
       "title": "SSC GD Physical Admit Card 2026 Out, Download GD Exam PET/PST Call Letter PDF",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5578103655002733452",
+      "id": "art-edt-3234799205089023764",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 Admit Card 2026: Hall Ticket release date, how to download and required documents",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7372140638837990279",
+      "id": "art-edt-2851926322920514516",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 admit card 2026: BCI to release hall tickets today at allindiabarexamination.com; check how to do",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5628069447660129608",
+      "id": "art-edt-30542731514107379",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 admit card 2026: BCI to release XXII hall ticket today; Examination on November 29",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-656647357957753164",
+      "id": "art-edt-6028674082785427385",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 Admit Card 2026 Releasing Tomorrow: Know How To Download, Exam Details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1374510341088690578",
+      "id": "art-edt-4897083361905907153",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Uttar Pradesh 2026-27: Provisional Answer Key Out, Cut Off, Result",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-642119972596304601",
+      "id": "art-edt-1450067815261252361",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 admit card 2026 releasing tomorrow; check exam-day guidelines",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5300515981899876051",
+      "id": "art-eco-4941132317535588373",
       "category": "Economy & Industry Hiring",
       "title": "India’s Manufacturing Incentives Fall Short on Jobs, Report Says",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7095246574165747056",
+      "id": "art-eco-9168223048706534709",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm layoffs 1,500 employees in India amid restructuring",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5519482825638248111",
+      "id": "art-eco-1865655034578359020",
       "category": "Economy & Industry Hiring",
       "title": "India needs to create high-quality jobs, increase productivity growth: IMF",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1013824963525722403",
+      "id": "art-eco-5779037999596369646",
       "category": "Economy & Industry Hiring",
       "title": "After poverty decline, green jobs can power India’s next growth story",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2869122286029732779",
+      "id": "art-eco-3121788306474507155",
       "category": "Economy & Industry Hiring",
       "title": "India can clock growth beyond 8%: World Bank’s Ajay Banga",
       "tag": "REPORTED",
@@ -469,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6803416372600922417",
+      "id": "art-eco-5377164135508553499",
       "category": "Economy & Industry Hiring",
-      "title": "Accenture freezes salary hikes in India, but gives employees bonuses of up to 26%: Who qualifies?",
+      "title": "9 years at Qualcomm, Rs 70 lakh salary, and now a layoff scare",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "Accenture freezes salary hikes in India, but gives employees bonuses of up to 26%: Who qualifies?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "9 years at Qualcomm, Rs 70 lakh salary, and now a layoff scare. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Education Times",
-        "Timeline: Yesterday"
+        "Source: India Today",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-gov-7321698660757330939",
+      "id": "art-gov-5074738520607790850",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs for Agriculture Students October 2026: Latest Vacancies and Updates",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1724261106223388606",
-      "category": "Governance & Schemes Desk",
-      "title": "Amid operational overhaul, NTA announces recruitment drive 2026 for 13 vacancies",
-      "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "Amid operational overhaul, NTA announces recruitment drive 2026 for 13 vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Careers360",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2611116248773549638",
+      "id": "art-gov-5897073897619744889",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Technical Assistant Recruitment 2026 Apply Online, 1,393 Vacancies, Eligibility and Last Date",
       "tag": "CONFIRMED",
@@ -517,7 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-943560153605530773",
+      "id": "art-gov-4505890249832867967",
+      "category": "Governance & Schemes Desk",
+      "title": "Amid operational overhaul, NTA announces recruitment drive 2026 for 13 vacancies",
+      "tag": "CONFIRMED",
+      "sources": "Careers360",
+      "body": "Amid operational overhaul, NTA announces recruitment drive 2026 for 13 vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Careers360",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8255226243704166919",
       "category": "Governance & Schemes Desk",
       "title": "Supreme Court JCA Admit Card 2026: सुप्रीम कोर्ट जूनियर कोर्ट असिस्टेंट का एडमिट कार्ड sci.gov.in जारी, हॉल टिकट डाउनलोड करें",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3254366853476941166",
+      "id": "art-gov-8166941506459183910",
       "category": "Governance & Schemes Desk",
       "title": "NHB Agribusiness Consultant Recruitment 2026 Notification Out For 03 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7771889629242474733",
+      "id": "art-gov-3103094630216558706",
       "category": "Governance & Schemes Desk",
       "title": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.",
       "tag": "CONFIRMED",
