@@ -27,18 +27,18 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-3",
-            "title": "Current Affairs Today | Daily Current Affairs by Krati Ma'am",
+            "title": "SSC CHSL 2026 Polity Marathon | SSC CHSL Polity Most Expected MCQs | SSC CHSL Polity | Krati Ma'am",
             "channel": "Testbook",
-            "videoId": "xJY72569gwQ",
+            "videoId": "kO8LerTUAs8",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
         },
         {
             "id": "news-4",
-            "title": "Sansad TV Vishesh: Cabinet Decisions & Parliamentary Analysis",
-            "channel": "Sansad TV Official",
-            "videoId": "ubcG98Lx0oY",
+            "title": "Vishesh : लेखा परीक्षा, जवाबदेही और सुशासन | 09 November, 2026",
+            "channel": "Sansad TV",
+            "videoId": "Y3Fawo76NoU",
             "duration": "25:40",
             "badge": "CABINET & BILLS",
             "description": "Special analytical coverage on government welfare schemes, economic reforms, and parliamentary updates."
@@ -112,6 +112,34 @@ window.ROZGAR_VIDEO_CLASSES = {
                         "Calculation Speed",
                         "Short Tricks"
                     ]
+                },
+                {
+                    "id": "math-R0ncuKly8uI",
+                    "title": "SSC CGL 2026 MATHS | BEST 200 QUESTIONS 😍 SSC CGL COMPLETE ARITHMETIC + ADVANCE MATHS",
+                    "channel": "Maths Mania",
+                    "videoId": "R0ncuKly8uI",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Maths",
+                        "Calculation Speed",
+                        "Short Tricks"
+                    ]
+                },
+                {
+                    "id": "math-zDJg8tq8IRs",
+                    "title": "SSC CGL 2026 Maths 🔥 TOP Best 180 Questions Advance Maths | आ गया Latest माल | Gagan Pratap Sir",
+                    "channel": "Gagan Pratap Maths",
+                    "videoId": "zDJg8tq8IRs",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Maths",
+                        "Calculation Speed",
+                        "Short Tricks"
+                    ]
                 }
             ]
         },
@@ -125,36 +153,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "gk",
             "name": "General Studies, Polity & Static GK",
             "description": "Indian Constitution, historical events, geography maps, and static general awareness.",
-            "videos": [
-                {
-                    "id": "gk-um9YtsiujRg",
-                    "title": "October 2026 Monthly Current Affairs| Top 150 MCQs | Parcham Classes October One Shot Monthly CA",
-                    "channel": "Parcham Classes",
-                    "videoId": "um9YtsiujRg",
-                    "duration": "48:00",
-                    "views": "Top Class",
-                    "exam": "UPSC, SSC, State PSC, Police, Railways",
-                    "tags": [
-                        "Indian Polity",
-                        "Samvidhan",
-                        "Static GK"
-                    ]
-                },
-                {
-                    "id": "gk-ezwa-gvG4MA",
-                    "title": "Monthly Current Affairs October 2026 | One Shot Revision | National Schems, Bills & Projects",
-                    "channel": "Parcham Classes",
-                    "videoId": "ezwa-gvG4MA",
-                    "duration": "48:00",
-                    "views": "Top Class",
-                    "exam": "UPSC, SSC, State PSC, Police, Railways",
-                    "tags": [
-                        "Indian Polity",
-                        "Samvidhan",
-                        "Static GK"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "english",
@@ -166,38 +165,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "hindi",
             "name": "Hindi Vyakaran (General Hindi)",
             "description": "Special Hindi grammar coverage for UP Police, SSC GD, CTET, and State SI examinations.",
-            "videos": [
-                {
-                    "id": "hin-z-Sh9Rf4wHg",
-                    "title": "UPSSSC PET Hindi 2026 | PET Hindi गागर में सागर Marathon | Hindi + Gadyansh Marathon By Sachin Sir",
-                    "channel": "UPSSSC EXAMS RWA",
-                    "videoId": "z-Sh9Rf4wHg",
-                    "duration": "50:00",
-                    "views": "Top Class",
-                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
-                    "tags": [
-                        "Hindi Vyakaran",
-                        "Sandhi",
-                        "Samas",
-                        "Ras Chhand"
-                    ]
-                },
-                {
-                    "id": "hin-sgtPTrcSX2Q",
-                    "title": "UPSSSC PET 2026 Hindi | Divyastra Series | Complete Hindi Grammer  Revision | Theory + PYQ + MCQ",
-                    "channel": "UPSSSC EXAMS RWA",
-                    "videoId": "sgtPTrcSX2Q",
-                    "duration": "50:00",
-                    "views": "Top Class",
-                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
-                    "tags": [
-                        "Hindi Vyakaran",
-                        "Sandhi",
-                        "Samas",
-                        "Ras Chhand"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "computer",
@@ -209,36 +177,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "physical",
             "name": "Physical Efficiency (PET) & Medical Guide",
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
-            "videos": [
-                {
-                    "id": "phys-Z2fRJQVGVVM",
-                    "title": "Police bharti kullu girls 800 mtr running | police bharti kullu 2026",
-                    "channel": "Himachal Se Munda",
-                    "videoId": "Z2fRJQVGVVM",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                },
-                {
-                    "id": "phys-zqaGMm25DoI",
-                    "title": "Police bharti kullu boys 1500 mtr running | kullu police bharti 2026",
-                    "channel": "Himachal Se Munda",
-                    "videoId": "zqaGMm25DoI",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "form_guides",
