@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4543952386926374710",
+      "id": "art-top-8804305924390363002",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date",
       "tag": "CONFIRMED",
@@ -259,20 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4840520775809269386",
-      "category": "Jobs & Recruitment Desk",
-      "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
-      "tag": "CONFIRMED",
-      "sources": "YouTube",
-      "body": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: YouTube",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2027492979348547598",
+      "id": "art-top-7832094969398468613",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -285,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2878678964597376693",
+      "id": "art-top-670962376341347176",
       "category": "Jobs & Recruitment Desk",
       "title": "Territorial Army Officer Recruitment 2026: Notification Out for JCO, Soldier/General Duty Posts; Check Rally Schedule",
       "tag": "CONFIRMED",
@@ -298,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1852500393638637718",
+      "id": "art-top-7786112399497371230",
       "category": "Jobs & Recruitment Desk",
       "title": "Assam Rifles Recruitment 2026: Apply Online Starts for 354 Group C posts, Check Eligibility Here",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5465716114216617792",
+      "id": "art-top-940133034627041280",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Group D CBT Exam Result 2026 Out for All 16 Zones, Download Zone Wise Result PDFs",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4952578521101663983",
+      "id": "art-top-8613100431688417828",
       "category": "Jobs & Recruitment Desk",
       "title": "CWC Vacancy 2026: Apply Online Last Date Tomorrow for 327 Posts, Check Eligibility & Direct Link Here",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7810012264991877509",
+      "id": "art-top-7541638667607861125",
+      "category": "Jobs & Recruitment Desk",
+      "title": "HPSCB General Manager Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "HPSCB General Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-4131129526919683917",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable 2026 Admit Card Releasing Soon: Know How To Access, Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8555626166581151724",
+      "id": "art-edt-2982006965105847675",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC releases SI CPO 2026 exam city details at ssc.gov.in; admit card to be released soon: Check direct li",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5887831219237202984",
+      "id": "art-edt-6497856955362187589",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor Admit Card 2026 OUT at upessc.up.gov.in: Direct Link To Download Hall Ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1198108828824334635",
+      "id": "art-edt-8317701215742403115",
       "category": "Admit Cards & Exam Desk",
       "title": "APPSC Assistant Professor Exam Date 2026 Out, Check Official Schedule Here",
       "tag": "REPORTED",
@@ -385,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8414737566104157900",
+      "id": "art-edt-403424738645829679",
+      "category": "Admit Cards & Exam Desk",
+      "title": "AIBE 22 Admit Card 2026: Hall Ticket release date, how to download and required documents",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "AIBE 22 Admit Card 2026: Hall Ticket release date, how to download and required documents. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-2358845601030577824",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -397,31 +409,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6919238927940173796",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Punjab ETT Entrance Exam 2026: Answer Key (Today), Objection Window, Result",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "Punjab ETT Entrance Exam 2026: Answer Key (Today), Objection Window, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6038778228658004910",
+      "id": "art-eco-8066656508260744103",
       "category": "Economy & Industry Hiring",
-      "title": "Govt jobs only through bribes earlier, now transparency: Adityanath’s swipe at Akhilesh, Shivpal Yadav",
+      "title": "Yogi targets ‘chaacha-bhatija’, says SP-era jobs came through bribes and recommendations",
       "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "Govt jobs only through bribes earlier, now transparency: Adityanath’s swipe at Akhilesh, Shivpal Yadav. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "Yogi targets ‘chaacha-bhatija’, says SP-era jobs came through bribes and recommendations. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Moneycontrol.com",
+        "Source: The Times of India",
         "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-3105131738500291506",
+      "id": "art-eco-1243929667047049743",
+      "category": "Economy & Industry Hiring",
+      "title": "He wanted to quit Qualcomm. A layoff got him 15 months' salary instead",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "He wanted to quit Qualcomm. A layoff got him 15 months' salary instead. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5313738502959787079",
+      "category": "Economy & Industry Hiring",
+      "title": "India's unemployment rate falls to 5.1% in July-Sep as rural joblessness declines: Govt",
+      "tag": "REPORTED",
+      "sources": "EdexLive",
+      "body": "India's unemployment rate falls to 5.1% in July-Sep as rural joblessness declines: Govt. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: EdexLive",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8501670039122323512",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s Labour Market: Why Increased Women’s Participation Coexists with High Unemployment",
+      "tag": "REPORTED",
+      "sources": "The Policy Edge",
+      "body": "India’s Labour Market: Why Increased Women’s Participation Coexists with High Unemployment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Policy Edge",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8144011357131238241",
       "category": "Economy & Industry Hiring",
       "title": "India’s Manufacturing Incentives Fall Short on Jobs, Report Says",
       "tag": "REPORTED",
@@ -433,55 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2883595410468174503",
+      "id": "art-eco-1642653578921177500",
       "category": "Economy & Industry Hiring",
-      "title": "India needs to create high-quality jobs, increase productivity growth: IMF",
+      "title": "'I’m getting married next week': Employee says manager confirmed layoff days before wedding, shares ordea",
       "tag": "REPORTED",
-      "sources": "The Hindu",
-      "body": "India needs to create high-quality jobs, increase productivity growth: IMF. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "'I’m getting married next week': Employee says manager confirmed layoff days before wedding, shares ordea. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Hindu",
-        "Timeline: 2 days ago"
+        "Source: The Times of India",
+        "Timeline: 17 hours ago"
       ]
     },
     {
-      "id": "art-eco-7480524106607770634",
-      "category": "Economy & Industry Hiring",
-      "title": "Neo-middle class driving India’s demand, jobs & economic growth: PM Modi",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "Neo-middle class driving India’s demand, jobs & economic growth: PM Modi. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-6684308985721617816",
-      "category": "Economy & Industry Hiring",
-      "title": "India Exim Bank Recruitment 2026 Notification OUT for 120 MT & Manager Posts; Check Eligibility and Other Details Here",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "India Exim Bank Recruitment 2026 Notification OUT for 120 MT & Manager Posts; Check Eligibility and Other Details Here. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-6345001601165118413",
-      "category": "Economy & Industry Hiring",
-      "title": "India can become global car manufacturing hub: Piyush Goyal",
-      "tag": "REPORTED",
-      "sources": "DD News",
-      "body": "India can become global car manufacturing hub: Piyush Goyal. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: DD News",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-9161825956570143539",
+      "id": "art-gov-1537185914927500571",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -493,7 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3496685189421177023",
+      "id": "art-gov-1097242823028471036",
+      "category": "Governance & Schemes Desk",
+      "title": "Civil Defence, Correctional, Fire and Immigration Services Board (CDCFIB) -",
+      "tag": "CONFIRMED",
+      "sources": "MSME Africa",
+      "body": "Civil Defence, Correctional, Fire and Immigration Services Board (CDCFIB) -. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: MSME Africa",
+        "Update: 2 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-6040209630946894832",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC UG Recruitment 2026: Last Date Extended to November 15, Apply Online for 1688 Vacancies at rrbapply.gov.in",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-506246711578786517",
+      "id": "art-gov-6351501118556596331",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB TGT Age Limit 2025-26: Delhi Govt. Approved One-Time Relaxation, Check Latest Status",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-130382392844569774",
+      "id": "art-gov-1852543966416325795",
       "category": "Governance & Schemes Desk",
       "title": "ONGC Apprentice 2026-27: Trade-wise Eligibility & Seats",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-332761564130842199",
+      "id": "art-gov-764009820646872165",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Adda247",
         "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-6734663005262017354",
-      "category": "Governance & Schemes Desk",
-      "title": "NHB Agribusiness Consultant Recruitment 2026 Notification Out For 03 Posts, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "NHB Agribusiness Consultant Recruitment 2026 Notification Out For 03 Posts, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
       ]
     }
   ]
