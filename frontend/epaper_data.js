@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6594592174015903498",
+      "id": "art-top-2081382157394846103",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6254928502682679434",
+      "id": "art-top-94166372491377979",
       "category": "Jobs & Recruitment Desk",
       "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-298591660789328077",
+      "id": "art-top-7226484050019060382",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -285,20 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2690517566132429873",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Assam Rifles Recruitment 2026: Apply Online Starts for 354 Group C posts, Check Eligibility Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Assam Rifles Recruitment 2026: Apply Online Starts for 354 Group C posts, Check Eligibility Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 11 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-476485682935503296",
+      "id": "art-top-7237903372684898776",
       "category": "Jobs & Recruitment Desk",
       "title": "CWC Vacancy 2026: Apply Online Last Date Tomorrow for 327 Posts, Check Eligibility & Direct Link Here",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1189817948065545795",
+      "id": "art-top-3741154678806682418",
       "category": "Jobs & Recruitment Desk",
       "title": "Territorial Army Officer Recruitment 2026: Notification Out for JCO, Soldier/General Duty Posts; Check Rally Schedule",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1453513370485266079",
+      "id": "art-top-8625866838144423537",
       "category": "Jobs & Recruitment Desk",
       "title": "KKHSOU Recruitment 2026 – Apply Online for 53 Assistant Professor Posts",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1782355111932774135",
+      "id": "art-top-2893043550797635539",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIML Recruitment 2026 – Apply Online for 3 Junior Manager, Junior Programme Assistant Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIML Recruitment 2026 – Apply Online for 3 Junior Manager, Junior Programme Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-1593823150064671218",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable 2026 Admit Card Releasing Soon: Know How To Access, Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8150571552291054595",
+      "id": "art-edt-2224815409752559218",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC releases SI CPO 2026 exam city details at ssc.gov.in; admit card to be released soon: Check direct li",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-110187260970010262",
+      "id": "art-edt-8138933901410240453",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor Admit Card 2026 OUT at upessc.up.gov.in: Direct Link To Download Hall Ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5994687845618705322",
+      "id": "art-edt-5368345614699581925",
       "category": "Admit Cards & Exam Desk",
       "title": "APPSC Assistant Professor Exam Date 2026 Out, Check Official Schedule Here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7982264527447537757",
+      "id": "art-edt-1576594879214890249",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 13 hours ago"
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-edt-7939551597845970960",
+      "id": "art-edt-1261133337294056813",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Entrance Exam 2026: Answer Key (Today), Objection Window, Result",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Punjab ETT Entrance Exam 2026: Answer Key (Today), Objection Window, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 11 hours ago"
+        "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-9007116095257531347",
+      "id": "art-eco-2578746563569080327",
       "category": "Economy & Industry Hiring",
       "title": "Yogi targets ‘chaacha-bhatija’, says SP-era jobs came through bribes and recommendations",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8857846591091521985",
+      "id": "art-eco-4156574545338605713",
       "category": "Economy & Industry Hiring",
       "title": "New Labour Codes in India Explained: 4 New Labour laws, salary changes, working hours and employee benefits",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4069538255045436891",
+      "id": "art-eco-2562486243658100159",
       "category": "Economy & Industry Hiring",
       "title": "He wanted to quit Qualcomm. A layoff got him 15 months' salary instead",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4049631082469640009",
+      "id": "art-eco-862926738229763278",
       "category": "Economy & Industry Hiring",
       "title": "India's unemployment rate falls to 5.1% in July-Sep as rural joblessness declines: Govt",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's unemployment rate falls to 5.1% in July-Sep as rural joblessness declines: Govt. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: EdexLive",
-        "Timeline: 13 hours ago"
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-951736827142297889",
+      "id": "art-eco-8118707367482281764",
       "category": "Economy & Industry Hiring",
       "title": "India’s Labour Market: Why Increased Women’s Participation Coexists with High Unemployment",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6078964027986278842",
+      "id": "art-eco-2965071721205850532",
       "category": "Economy & Industry Hiring",
       "title": "India’s Manufacturing Incentives Fall Short on Jobs, Report Says",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3130145278555608172",
+      "id": "art-gov-727925075323553470",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-164373824140356627",
+      "id": "art-gov-866710880044085357",
       "category": "Governance & Schemes Desk",
       "title": "Civil Defence, Correctional, Fire and Immigration Services Board (CDCFIB) -",
       "tag": "CONFIRMED",
@@ -501,23 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Civil Defence, Correctional, Fire and Immigration Services Board (CDCFIB) -. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: MSME Africa",
-        "Update: 31 minutes ago"
+        "Update: 42 minutes ago"
       ]
     },
     {
-      "id": "art-gov-6884022987941831152",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB NTPC UG Recruitment 2026: Last Date Extended to November 15, Apply Online for 1688 Vacancies at rrbapply.gov.in",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB NTPC UG Recruitment 2026: Last Date Extended to November 15, Apply Online for 1688 Vacancies at rrbapply.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-5843338999837101783",
+      "id": "art-gov-4159158794250917427",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB TGT Age Limit 2025-26: Delhi Govt. Approved One-Time Relaxation, Check Latest Status",
       "tag": "CONFIRMED",
@@ -529,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7786430284417614987",
-      "category": "Governance & Schemes Desk",
-      "title": "ONGC Apprentice 2026-27: Trade-wise Eligibility & Seats",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "ONGC Apprentice 2026-27: Trade-wise Eligibility & Seats. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-728575582994866526",
+      "id": "art-gov-1359283874831243098",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -550,6 +526,30 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Adda247",
         "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3265388437853148620",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB NTPC UG Recruitment 2026: Last Date Extended to November 15, Apply Online for 1688 Vacancies at rrbapply.gov.in",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RRB NTPC UG Recruitment 2026: Last Date Extended to November 15, Apply Online for 1688 Vacancies at rrbapply.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3885112048438642787",
+      "category": "Governance & Schemes Desk",
+      "title": "NHB Agribusiness Consultant Recruitment 2026 Notification Out For 03 Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "NHB Agribusiness Consultant Recruitment 2026 Notification Out For 03 Posts, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
       ]
     }
   ]

@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 5
+        "count": 3
     },
     "haryana": {
         "name": "Haryana",
@@ -93,23 +93,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, M.Phil/Ph.D, MS/MD, DNB, DM, M.Sc, M.Ed",
         "notification_url": "https://ucms-bucket-mumbai.s3.ap-south-1.amazonaws.com/recruitment/2/194/8L8eLYl9Jg7GmQsAEX0STafQLXoopH5rDJ5FfGDA.pdf",
         "apply_url": "https://www.ucms.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-rrb-14-11-2614-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "14/11/2614/11/2026",
-        "title": "RRB",
-        "post_name": "RRB Vacancy 2026 - Junior Clerk Cum Typist, Accounts Clerk Cum Typist and More PostsRRB Vacancy 2026",
-        "vacancies": "Junior Clerk Cum Typist, Accounts Clerk Cum Typist and More – 1,688 Posts",
-        "qualification": "Not Mentioned",
-        "last_date": "12TH",
-        "notification_url": "https://www.rrbapply.gov.in/assets/forms/corrigendum1_07_2026_NTPC_UG.pdf",
-        "apply_url": "https://www.rrbapply.gov.in/",
         "status": "Application Open"
     },
     {
@@ -331,6 +314,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, MS/MD",
         "notification_url": "https://join.afms.gov.in/",
         "apply_url": "https://join.afms.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-jssh-09-11-2609-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "09/11/2609/11/2026",
+        "title": "JSSH",
+        "post_name": "JSSH Vacancy 2026 - 70 Senior Resident PostsJSSH Senior Resident Vacancy 2026",
+        "vacancies": "Senior Resident – 70 Posts",
+        "qualification": "70 Posts",
+        "last_date": "Post Graduate, Diploma, DM, DNB, MBBS, MS/MD",
+        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wjsshs_19.pdf",
+        "apply_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wjsshs_19.pdf",
         "status": "Application Open"
     },
     {
@@ -776,23 +776,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-esic-mch-indore-09-11-2609-11-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "09/11/2609/11/2026",
-        "title": "ESIC MCH Indore",
-        "post_name": "ESIC MCH Indore Vacancy 2026 - 79 Professor, Associate Professor and More PostsESIC MCH Indore Vacancy 2026",
-        "vacancies": "Professor, Associate Professor and More – 79 Posts",
-        "qualification": "79 Posts",
-        "last_date": "MBBS",
-        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Walk_in_interview_for_Recruitment_of_Teaching_Faculty_and_Senior_Residents_on_contract_basis_at_ESIC_Medical_College_amp_Hospital_Indore_M_P_1793981135.pdf",
-        "apply_url": "https://www.esic.gov.in/recruitments",
-        "status": "Application Open"
-    },
-    {
         "id": "mp-hcl-04-11-2604-11-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -807,23 +790,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "ITI",
         "notification_url": "https://hindustancopper.com/Upload/Notice/0-639293279747275000-NoticeFILE.pdf",
         "apply_url": "https://www.apprenticeshipindia.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-aiims-bhopal-31-10-2631-10-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "31/10/2631/10/2026",
-        "title": "AIIMS Bhopal",
-        "post_name": "AIIMS Bhopal Vacancy 2026 - 92 Senior Resident (Non-Academic) PostsAIIMS Bhopal Senior Resident (Non-Academic) Vacancy 2026",
-        "vacancies": "Senior Resident (Non-Academic) – 92 Posts",
-        "qualification": "92 Posts",
-        "last_date": "DM, DNB, Master of Dental Surgery, MS/MD",
-        "notification_url": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/Download/Advertisement_details31102026.pdf",
-        "apply_url": "https://www.aiimsbhopal.edu.in/",
         "status": "Application Open"
     },
     {
@@ -1031,23 +997,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-sameer-05-11-2605-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "05/11/2605/11/2026",
-        "title": "SAMEER",
-        "post_name": "SAMEER Vacancy 2026 - 140 Project Fellow, Project Engineer and More PostsSAMEER Vacancy 2026",
-        "vacancies": "Project Fellow, Project Engineer and More – 140 Posts",
-        "qualification": "140 Posts",
-        "last_date": "B.A, B.Com, B.Sc, B.Tech/B.E, Diploma, ITI, M.Sc, M.E/M.Tech, MBA/PGDM, M.Phil/Ph.D",
-        "notification_url": "https://sameer.gov.in/storage/recruitment/vsZVIgfdR5l8s3RrQzWl22Y8C7AWv4XoYt38OqN4.pdf",
-        "apply_url": "https://recruitment.sameer.gov.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "maharashtra-sbi-04-11-2604-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1181,6 +1130,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate",
         "notification_url": "https://dgma.gov.in/download/1793268900_6ae31ca4a3491_corrigendum.pdf",
         "apply_url": "https://dgma.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-merc-24-10-2624-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "24/10/2624/10/2026",
+        "title": "MERC",
+        "post_name": "MERC Vacancy 2026 - 33 Chairperson PostsMERC Chairperson Vacancy 2026",
+        "vacancies": "Chairperson – 33 Posts",
+        "qualification": "33 Posts",
+        "last_date": "Other",
+        "notification_url": "https://merc.gov.in/wp-content/uploads/2026/10/Detailed-Advertisement-Chairperson-CGRF.pdf",
+        "apply_url": "https://merc.gov.in/",
         "status": "Application Open"
     },
     {
