@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6213933516923964192",
+      "id": "art-top-1443581278990025445",
       "category": "Jobs & Recruitment Desk",
       "title": "PSSSB JE Recruitment 2026: Apply Online Closing Soon for 262 Junior Engineer Posts, Check Direct Link Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2618803629154432573",
+      "id": "art-top-8897094640628119962",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 8 minutes ago",
+        "Reported: 4 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1528670024502665091",
+      "id": "art-top-4058139195148949343",
+      "category": "Jobs & Recruitment Desk",
+      "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
+      "tag": "CONFIRMED",
+      "sources": "YouTube",
+      "body": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: YouTube",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8485929239598843699",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Group D CBT Exam Result 2026 Out for All 16 Zones, Download Zone Wise Result PDFs",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8746618405739188855",
+      "id": "art-top-7759329407794522912",
       "category": "Jobs & Recruitment Desk",
       "title": "CWC Vacancy 2026: Apply Online Last Date Tomorrow for 327 Posts, Check Eligibility & Direct Link Here",
       "tag": "CONFIRMED",
@@ -298,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5448883055744873821",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MP Police Constable Admit Card 2026 at esb.mp.gov.in: Download Hall Ticket PDF - Link Active Shortly",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "MP Police Constable Admit Card 2026 at esb.mp.gov.in: Download Hall Ticket PDF - Link Active Shortly. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6088998999955224190",
+      "id": "art-top-6755629384118270475",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Apply Online Started, Check Application Link, Fee and Last Date",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-995747050647766290",
+      "id": "art-top-39044170961964689",
       "category": "Jobs & Recruitment Desk",
-      "title": "Punjab BBMB 2,000+ Posts Recruitment Update 2026, Cabinet Approves Service Rules, Notification Awaited",
+      "title": "NLC India Limited Recruitment 2026: Apply Online Begins for 145 GET Posts; Check Eligibility & Direct Link Here",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Punjab BBMB 2,000+ Posts Recruitment Update 2026, Cabinet Approves Service Rules, Notification Awaited. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Jagran Josh",
+      "body": "NLC India Limited Recruitment 2026: Apply Online Begins for 145 GET Posts; Check Eligibility & Direct Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 21 hours ago",
+        "Source: Jagran Josh",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-997976458692964913",
+      "id": "art-edt-3746792683116491142",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable 2026 Admit Card Releasing Soon: Know How To Access, Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-877794304061058066",
+      "id": "art-edt-7193312036871721473",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor Admit Card 2026 at upessc.up.gov.in: Direct Link To Download Hall Ticket",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Assistant Professor Admit Card 2026 at upessc.up.gov.in: Direct Link To Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-2033171418891751711",
+      "id": "art-edt-4273873044685561953",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 admit card 2026 released at allindiabarexamination.com: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6070792213148166132",
+      "id": "art-edt-3043306219848586571",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -385,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5743620383861257860",
-      "category": "Admit Cards & Exam Desk",
-      "title": "AIBE 22 admit card 2026 out at allindiabarexamination.com; exam on November 29",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "AIBE 22 admit card 2026 out at allindiabarexamination.com; exam on November 29. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4570123003568113291",
+      "id": "art-edt-5284400298170112919",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 admit card 2026 releasing tomorrow; check exam-day guidelines",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8274507611923999399",
+      "id": "art-edt-8257160166020630385",
+      "category": "Admit Cards & Exam Desk",
+      "title": "AIBE 22 admit card 2026 out at allindiabarexamination.com; exam on November 29",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "AIBE 22 admit card 2026 out at allindiabarexamination.com; exam on November 29. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5115988729755880949",
       "category": "Economy & Industry Hiring",
       "title": "A Job Half Done",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7574435344771380562",
-      "category": "Economy & Industry Hiring",
-      "title": "I hope you die: Inside Jensen Huang's reported tirades at Nvidia board meetings",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "I hope you die: Inside Jensen Huang's reported tirades at Nvidia board meetings. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7894948738469085545",
+      "id": "art-eco-7598865332890590633",
       "category": "Economy & Industry Hiring",
       "title": "India’s Manufacturing Incentives Fall Short on Jobs, Report Says",
       "tag": "REPORTED",
@@ -445,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7553346794420787589",
+      "id": "art-eco-6082626551445285218",
+      "category": "Economy & Industry Hiring",
+      "title": "I hope you die: Inside Jensen Huang's reported tirades at Nvidia board meetings",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "I hope you die: Inside Jensen Huang's reported tirades at Nvidia board meetings. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5893936007277425322",
       "category": "Economy & Industry Hiring",
       "title": "India needs to create high-quality jobs, increase productivity growth: IMF",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9149968936690378265",
+      "id": "art-eco-4138811260859258470",
       "category": "Economy & Industry Hiring",
       "title": "'I’m getting married next week': Employee says manager confirmed layoff days before wedding, shares ordea",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2603590616030151192",
+      "id": "art-eco-7627426888370819437",
       "category": "Economy & Industry Hiring",
       "title": "India can clock growth beyond 8%: World Bank’s Ajay Banga",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-795725887430891299",
+      "id": "art-gov-4786471902911069672",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3998100976653188429",
+      "id": "art-gov-3720370199683976927",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC UG Recruitment 2026: Last Date Extended to November 15, Apply Online for 1688 Vacancies at rrbapply.gov.in",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7880757342523656012",
+      "id": "art-gov-4018321177120517378",
       "category": "Governance & Schemes Desk",
       "title": "How to Apply for DSSSB MTS and JE Recruitment 2026",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8636475568725325633",
+      "id": "art-gov-394805983195160520",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Technical Assistant Recruitment 2026 Apply Online, 1,393 Vacancies, Eligibility and Last Date",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3142794865058564940",
+      "id": "art-gov-5253229692292613943",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB TGT Age Limit 2025-26: Delhi Govt. Approved One-Time Relaxation, Check Latest Status",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2088581277251346957",
+      "id": "art-gov-3632307768880602118",
       "category": "Governance & Schemes Desk",
       "title": "ONGC Apprentice 2026-27: Trade-wise Eligibility & Seats",
       "tag": "CONFIRMED",

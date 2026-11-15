@@ -36,9 +36,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-4",
-            "title": "Vishesh : लेखा परीक्षा, जवाबदेही और सुशासन | 09 November, 2026",
+            "title": "Sansad TV Vishesh: Diwali Special | त्योहार, महत्व और परंपराएं | 07 November, 2026",
             "channel": "Sansad TV",
-            "videoId": "Y3Fawo76NoU",
+            "videoId": "TPXKke7TyZ0",
             "duration": "25:40",
             "badge": "CABINET & BILLS",
             "description": "Special analytical coverage on government welfare schemes, economic reforms, and parliamentary updates."
@@ -114,10 +114,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "math-zDJg8tq8IRs",
-                    "title": "SSC CGL 2026 Maths 🔥 TOP Best 180 Questions Advance Maths | आ गया Latest माल | Gagan Pratap Sir",
-                    "channel": "Gagan Pratap Maths",
-                    "videoId": "zDJg8tq8IRs",
+                    "id": "math-R0ncuKly8uI",
+                    "title": "SSC CGL 2026 MATHS | BEST 200 QUESTIONS 😍 SSC CGL COMPLETE ARITHMETIC + ADVANCE MATHS",
+                    "channel": "Maths Mania",
+                    "videoId": "R0ncuKly8uI",
                     "duration": "35:00",
                     "views": "Top Class",
                     "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
@@ -128,10 +128,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "math-nQnnxjDcWEA",
-                    "title": "SSC CGL 2026 Maths PYQ PDF FREE 🔥 करोड़ों का माल फ्री में! | Gagan Pratap Sir",
+                    "id": "math-zDJg8tq8IRs",
+                    "title": "SSC CGL 2026 Maths 🔥 TOP Best 180 Questions Advance Maths | आ गया Latest माल | Gagan Pratap Sir",
                     "channel": "Gagan Pratap Maths",
-                    "videoId": "nQnnxjDcWEA",
+                    "videoId": "zDJg8tq8IRs",
                     "duration": "35:00",
                     "views": "Top Class",
                     "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
@@ -163,10 +163,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "reas-iZmJQlS6xtM",
-                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC 12th Level Reasoning Marathon 2026 | Reasoning by Vinay Sir",
+                    "id": "reas-CFBcafSfmaY",
+                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC Reasoning Marathon Class 2026 | NTPC Reasoning by Vinay Sir",
                     "channel": "Railway Testbook",
-                    "videoId": "iZmJQlS6xtM",
+                    "videoId": "CFBcafSfmaY",
                     "duration": "40:00",
                     "views": "Top Class",
                     "exam": "RRB NTPC, Group D, SSC CGL, Police",
@@ -177,10 +177,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "reas-ybFbWeZ67zE",
-                    "title": "NTPC Reasoning Practice Set 2026 | NTPC UG Top 30 Reasoning MCQs | NTPC Reasoning by Vinay Sir",
-                    "channel": "Railway Testbook",
-                    "videoId": "ybFbWeZ67zE",
+                    "id": "reas-Co2nFrNz_bw",
+                    "title": "RRB NTPC Reasoning Marathon 2025 | OPERATION कामयाब | Railway NTPC Reasoning Marathon | By Vinay Sir",
+                    "channel": "Adda247 Railway Exams",
+                    "videoId": "Co2nFrNz_bw",
                     "duration": "40:00",
                     "views": "Top Class",
                     "exam": "RRB NTPC, Group D, SSC CGL, Police",
