@@ -104,22 +104,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "reasoning",
             "name": "Reasoning Ability & Logic Puzzles",
             "description": "High-scoring syllogisms, blood relations, seating arrangements, and speed tricks.",
-            "videos": [
-                {
-                    "id": "reas-cx5iprDHD9A",
-                    "title": "coding decoding L-01 || ssc gd 2027 || Reasoning by Rahul sir #codingdecoding #reasoning",
-                    "channel": "Rank booster hub",
-                    "videoId": "cx5iprDHD9A",
-                    "duration": "40:00",
-                    "views": "Top Class",
-                    "exam": "RRB NTPC, Group D, SSC CGL, Police",
-                    "tags": [
-                        "Reasoning",
-                        "Puzzles",
-                        "Logical Tricks"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "gk",
