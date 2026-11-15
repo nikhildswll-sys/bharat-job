@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7190763590403269248",
+      "id": "art-top-4798740151610533772",
       "category": "Jobs & Recruitment Desk",
       "title": "CWC Vacancy 2026: Apply Online Last Date Tomorrow for 327 Posts, Check Eligibility & Direct Link Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-82392047362965747",
+      "id": "art-top-2288779348445331180",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7898995622290193315",
+      "id": "art-top-4813285429730806483",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Group D CBT Exam Result 2026 Out for All 16 Zones, Download Zone Wise Result PDFs",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8428353326584401446",
+      "id": "art-top-2430130745444831096",
       "category": "Jobs & Recruitment Desk",
       "title": "India Exim Bank Recruitment 2026 Notification OUT for 120 MT & Manager Posts; Check Eligibility and Other Details Here",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2446471790724600896",
+      "id": "art-top-7340796042661242972",
       "category": "Jobs & Recruitment Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 (OUT): Direct Link to Download Hall Ticket PDF Here",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2662602123429446276",
+      "id": "art-top-2099145716772503875",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB MTS Apply Online 2026 Link Active at delhi.dsssb.gov.in, Online Form For 1075 Posts Till 11 Dec",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1918230840704257659",
+      "id": "art-top-602896082227314330",
       "category": "Jobs & Recruitment Desk",
       "title": "SBI Clerk Prelims Cutoff 2026 at sbi.co.in: Check State-wise Cut-off Marks, Download PDF",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4612470802127032401",
+      "id": "art-edt-7385859740244081402",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE XXII Admit Card 2026 Out: Know Important Exam Instructions, Other Details",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIBE XXII Admit Card 2026 Out: Know Important Exam Instructions, Other Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 15 hours ago"
+        "Published: 16 hours ago"
       ]
     },
     {
-      "id": "art-edt-5012238476773349144",
+      "id": "art-edt-1418979948577739343",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 admit card 2026 released at allindiabarexamination.com: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-426022313442124482",
+      "id": "art-edt-6816589087802800658",
       "category": "Admit Cards & Exam Desk",
       "title": "ICG CGPET Admit Card 2026 Out Today at joinindiancoastguard.cdac.in: Download 01/02-2027 Batch Hall Ticket Link shortly",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICG CGPET Admit Card 2026 Out Today at joinindiancoastguard.cdac.in: Download 01/02-2027 Batch Hall Ticket Link shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 24 minutes ago"
+        "Published: 34 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8974568270585178215",
+      "id": "art-edt-5871708970291146043",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 Admit Card 2026: Hall Ticket release date, how to download and required documents",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5873216302590387390",
+      "id": "art-edt-1697256138785086580",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 admit card 2026 releasing tomorrow; check exam-day guidelines",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3755860414146103878",
+      "id": "art-edt-8869021281408918310",
       "category": "Admit Cards & Exam Desk",
       "title": "SSB Odisha Junior Assistant Admit Card 2026 Dates Out at ssbodisha.ac.in, Check Exam City Details",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4399353784246506076",
+      "id": "art-eco-7459075798519467780",
       "category": "Economy & Industry Hiring",
       "title": "'The Last of Us' series brought more than $141 million in production spending to Alberta; a study found i",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5297999312626384818",
+      "id": "art-eco-3449560026333701872",
       "category": "Economy & Industry Hiring",
       "title": "India’s Manufacturing Incentives Fall Short on Jobs, Report Says",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6336864789816506528",
+      "id": "art-eco-1885397170210534060",
       "category": "Economy & Industry Hiring",
       "title": "India needs to create high-quality jobs, increase productivity growth: IMF",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2373406167379131208",
+      "id": "art-eco-4198378831788844057",
       "category": "Economy & Industry Hiring",
       "title": "After poverty decline, green jobs can power India’s next growth story",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6293269802633061567",
+      "id": "art-eco-3871741656660826769",
       "category": "Economy & Industry Hiring",
       "title": "'I’m getting married next week': Qualcomm employee says manager confirmed layoff during wedding leave",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5456680593845425961",
+      "id": "art-eco-7344360940274011672",
       "category": "Economy & Industry Hiring",
       "title": "Graphic of the day: India’s 2026 job cuts mount",
       "tag": "REPORTED",
@@ -481,7 +481,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8410678468569555831",
+      "id": "art-gov-3841891475868511686",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D Result 2026 (OUT): Direct Link to Download Zone-Wise CBT Merit List PDF Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D Result 2026 (OUT): Direct Link to Download Zone-Wise CBT Merit List PDF Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 23 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3169345364293614649",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Technical Assistant Recruitment 2026 Apply Online, 1,393 Vacancies, Eligibility and Last Date",
       "tag": "CONFIRMED",
@@ -493,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2039587338037662693",
+      "id": "art-gov-6381912455457308787",
       "category": "Governance & Schemes Desk",
       "title": "How to Apply for DSSSB MTS and JE Recruitment 2026",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2892934099314255751",
+      "id": "art-gov-1377273722099435574",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB TGT Age Limit 2025-26: Delhi Govt. Approved One-Time Relaxation, Check Latest Status",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2489438159778759271",
+      "id": "art-gov-5277129804871481323",
       "category": "Governance & Schemes Desk",
       "title": "ONGC Apprentice 2026-27: Trade-wise Eligibility & Seats",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4897548214616707224",
+      "id": "art-gov-6729362415528167429",
       "category": "Governance & Schemes Desk",
       "title": "Supreme Court JCA Admit Card 2026: सुप्रीम कोर्ट जूनियर कोर्ट असिस्टेंट का एडमिट कार्ड sci.gov.in जारी, हॉल टिकट डाउनलोड करें",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Jagran Josh",
         "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3280082514046882264",
-      "category": "Governance & Schemes Desk",
-      "title": "NHB Agribusiness Consultant Recruitment 2026 Notification Out For 03 Posts, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "NHB Agribusiness Consultant Recruitment 2026 Notification Out For 03 Posts, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 19 hours ago"
       ]
     }
   ]
