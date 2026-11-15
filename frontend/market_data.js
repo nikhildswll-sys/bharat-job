@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "16 Nov 2026 | 12:11 AM IST",
+    "timestamp": "16 Nov 2026 | 12:21 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -61,10 +61,10 @@ window.ROZGAR_MARKET = {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 103.96,
-            "change": "-0.02",
-            "percent": "-0.01%",
-            "is_up": false
+            "rate": 104.0,
+            "change": "+0.02",
+            "percent": "+0.02%",
+            "is_up": true
         },
         {
             "name": "British Pound (GBP)",

@@ -116,7 +116,36 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "english",
             "name": "English Grammar, Vocab & Comprehension",
             "description": "Essential 120 grammar rules, cloze tests, error detection, and daily root words vocabulary.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "eng-LCz63dzINBU",
+                    "title": "English Spoken Ke Liye Best App💯💝 || #spokenenglish #bestapps #english #neetumam #ashortaday #viral",
+                    "channel": "Team Neetu Ma'am",
+                    "videoId": "LCz63dzINBU",
+                    "duration": "45:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
+                    "tags": [
+                        "Grammar Rules",
+                        "Error Detection",
+                        "Vocabulary"
+                    ]
+                },
+                {
+                    "id": "eng-1LO1H0P36qc",
+                    "title": "SSC CGL 2026 | Detecting Errors के सभी PYQ एक ही CLASS में 🔥 | English Grammar |  By Neetu Ma’am",
+                    "channel": "English by Neetu Mam",
+                    "videoId": "1LO1H0P36qc",
+                    "duration": "45:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
+                    "tags": [
+                        "Grammar Rules",
+                        "Error Detection",
+                        "Vocabulary"
+                    ]
+                }
+            ]
         },
         {
             "id": "hindi",
