@@ -246,33 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6385038768082214881",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB Group D CBT Exam Result 2026 Out for All 16 Zones, Download Zone Wise Result PDFs",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Group D CBT Exam Result 2026 Out for All 16 Zones, Download Zone Wise Result PDFs. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5515009545405489257",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Assam Rifles Recruitment 2026: Apply Online Starts for 354 Group C posts, Check Eligibility Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Assam Rifles Recruitment 2026: Apply Online Starts for 354 Group C posts, Check Eligibility Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 6 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-434764577775172241",
+      "id": "art-top-1121210825851753094",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date",
       "tag": "CONFIRMED",
@@ -285,7 +259,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4154469681555849976",
+      "id": "art-top-4482185342785365767",
+      "category": "Jobs & Recruitment Desk",
+      "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
+      "tag": "CONFIRMED",
+      "sources": "YouTube",
+      "body": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: YouTube",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4920915137112528386",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Assam Rifles Recruitment 2026: Apply Online Starts for 354 Group C posts, Check Eligibility Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Assam Rifles Recruitment 2026: Apply Online Starts for 354 Group C posts, Check Eligibility Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: 6 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7313778531018466124",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8684507934928920882",
+      "id": "art-top-4749876547318250050",
       "category": "Jobs & Recruitment Desk",
       "title": "CWC Vacancy 2026: Apply Online Last Date Tomorrow for 327 Posts, Check Eligibility & Direct Link Here",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2816103557789143542",
+      "id": "art-top-4732032560877201454",
       "category": "Jobs & Recruitment Desk",
       "title": "Territorial Army Officer Recruitment 2026: Notification Out for JCO, Soldier/General Duty Posts; Check Rally Schedule",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8308381488626720764",
+      "id": "art-top-4515559507436016506",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC Apply Online 2026 for UG Posts, Last Date Extended Till 15 November",
+      "title": "Manipur Agriculture Recruitment 2026 Notification Out For 138 ATM, BTM Posts, Apply Online",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "RRB NTPC Apply Online 2026 for UG Posts, Last Date Extended Till 15 November. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Manipur Agriculture Recruitment 2026 Notification Out For 138 ATM, BTM Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: Yesterday",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1224954971867370114",
+      "id": "art-edt-5593272602071154893",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable 2026 Admit Card Releasing Soon: Know How To Access, Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3261975178534255971",
+      "id": "art-edt-4529236847188257407",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC releases SI CPO 2026 exam city details at ssc.gov.in; admit card to be released soon: Check direct li",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SSC releases SI CPO 2026 exam city details at ssc.gov.in; admit card to be released soon: Check direct li. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 59 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-3877219785431112508",
+      "id": "art-edt-1804915023492851651",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor Admit Card 2026 OUT at upessc.up.gov.in: Direct Link To Download Hall Ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8178456531445649541",
+      "id": "art-edt-3730175013961188421",
       "category": "Admit Cards & Exam Desk",
       "title": "APPSC Assistant Professor Exam Date 2026 Out, Check Official Schedule Here",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "APPSC Assistant Professor Exam Date 2026 Out, Check Official Schedule Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-3072004177208731016",
+      "id": "art-edt-5177961574282556560",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1700636208061739136",
+      "id": "art-edt-388123689409923421",
       "category": "Admit Cards & Exam Desk",
       "title": "AIBE 22 admit card 2026 released at allindiabarexamination.com: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8436822053670468940",
+      "id": "art-eco-8092093203704950787",
       "category": "Economy & Industry Hiring",
       "title": "Yogi targets ‘chaacha-bhatija’, says SP-era jobs came through bribes and recommendations",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3242235247331522255",
+      "id": "art-eco-305060272120732177",
       "category": "Economy & Industry Hiring",
       "title": "He wanted to quit Qualcomm. A layoff got him 15 months' salary instead",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6014353414485557160",
+      "id": "art-eco-6540694459481644051",
       "category": "Economy & Industry Hiring",
       "title": "India's unemployment rate falls to 5.1% in July-Sep as rural joblessness declines: Govt",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2054799597570568792",
+      "id": "art-eco-1646870532463639153",
       "category": "Economy & Industry Hiring",
       "title": "India’s Labour Market: Why Increased Women’s Participation Coexists with High Unemployment",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6048780285944590345",
+      "id": "art-eco-2237766341701256938",
       "category": "Economy & Industry Hiring",
       "title": "India’s Manufacturing Incentives Fall Short on Jobs, Report Says",
       "tag": "REPORTED",
@@ -469,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6374119362767659387",
+      "id": "art-eco-5826356490747911135",
       "category": "Economy & Industry Hiring",
-      "title": "India needs to create high-quality jobs, increase productivity growth: IMF",
+      "title": "How the government’s flagship PLI schemes are lagging in job creation",
       "tag": "REPORTED",
-      "sources": "The Hindu",
-      "body": "India needs to create high-quality jobs, increase productivity growth: IMF. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Indian Express",
+      "body": "How the government’s flagship PLI schemes are lagging in job creation. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Hindu",
-        "Timeline: 2 days ago"
+        "Source: The Indian Express",
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-4747999838514684364",
+      "id": "art-gov-1722245559979728079",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: BioTecNika",
-        "Update: 8 hours ago"
+        "Update: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-465515205687651184",
+      "id": "art-gov-872045273058331907",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC UG Recruitment 2026: Last Date Extended to November 15, Apply Online for 1688 Vacancies at rrbapply.gov.in",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8194288753015009014",
+      "id": "art-gov-9076380330497398931",
       "category": "Governance & Schemes Desk",
       "title": "ONGC Apprentice 2026-27: Trade-wise Eligibility & Seats",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3968523715841986805",
+      "id": "art-gov-4904964607916686649",
       "category": "Governance & Schemes Desk",
       "title": "Supreme Court JCA Admit Card 2026: सुप्रीम कोर्ट जूनियर कोर्ट असिस्टेंट का एडमिट कार्ड sci.gov.in जारी, हॉल टिकट डाउनलोड करें",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4228299257949713456",
+      "id": "art-gov-4990475513850385143",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB TGT Age Limit 2025-26: Delhi Govt. Approved One-Time Relaxation, Check Latest Status",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8342349354197665957",
+      "id": "art-gov-871723770548865699",
       "category": "Governance & Schemes Desk",
       "title": "NHB Agribusiness Consultant Recruitment 2026 Notification Out For 03 Posts, Apply Online",
       "tag": "CONFIRMED",
