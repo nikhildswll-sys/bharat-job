@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2081382157394846103",
+      "id": "art-top-4492045336523716528",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-94166372491377979",
+      "id": "art-top-9102644319180387364",
       "category": "Jobs & Recruitment Desk",
       "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7226484050019060382",
+      "id": "art-top-372167076758982576",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7237903372684898776",
+      "id": "art-top-4209204102434180490",
       "category": "Jobs & Recruitment Desk",
       "title": "CWC Vacancy 2026: Apply Online Last Date Tomorrow for 327 Posts, Check Eligibility & Direct Link Here",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3741154678806682418",
+      "id": "art-top-5293963172541081931",
       "category": "Jobs & Recruitment Desk",
       "title": "Territorial Army Officer Recruitment 2026: Notification Out for JCO, Soldier/General Duty Posts; Check Rally Schedule",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8625866838144423537",
+      "id": "art-top-1859865307815891710",
       "category": "Jobs & Recruitment Desk",
       "title": "KKHSOU Recruitment 2026 – Apply Online for 53 Assistant Professor Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2893043550797635539",
+      "id": "art-top-7909150271011648274",
       "category": "Jobs & Recruitment Desk",
       "title": "IIML Recruitment 2026 – Apply Online for 3 Junior Manager, Junior Programme Assistant Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1593823150064671218",
+      "id": "art-edt-5657399940209517914",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable 2026 Admit Card Releasing Soon: Know How To Access, Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2224815409752559218",
+      "id": "art-edt-5658366056528811940",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC releases SI CPO 2026 exam city details at ssc.gov.in; admit card to be released soon: Check direct li",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8138933901410240453",
+      "id": "art-edt-2299555739132703078",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor Admit Card 2026 OUT at upessc.up.gov.in: Direct Link To Download Hall Ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5368345614699581925",
+      "id": "art-edt-2802215097845492015",
       "category": "Admit Cards & Exam Desk",
       "title": "APPSC Assistant Professor Exam Date 2026 Out, Check Official Schedule Here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1576594879214890249",
+      "id": "art-edt-955108145590978440",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -393,23 +393,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 10 hours ago"
+        "Published: 11 hours ago"
       ]
     },
     {
-      "id": "art-edt-1261133337294056813",
+      "id": "art-edt-3526102212296181912",
       "category": "Admit Cards & Exam Desk",
-      "title": "Punjab ETT Entrance Exam 2026: Answer Key (Today), Objection Window, Result",
+      "title": "AIBE 22 Admit Card 2026: Hall Ticket release date, how to download and required documents",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "Punjab ETT Entrance Exam 2026: Answer Key (Today), Objection Window, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Moneycontrol.com",
+      "body": "AIBE 22 Admit Card 2026: Hall Ticket release date, how to download and required documents. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
-        "Published: 12 hours ago"
+        "Source: Moneycontrol.com",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-2578746563569080327",
+      "id": "art-eco-105465220241781194",
       "category": "Economy & Industry Hiring",
       "title": "Yogi targets ‘chaacha-bhatija’, says SP-era jobs came through bribes and recommendations",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Yogi targets ‘chaacha-bhatija’, says SP-era jobs came through bribes and recommendations. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 7 hours ago"
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-4156574545338605713",
+      "id": "art-eco-828394550691378991",
       "category": "Economy & Industry Hiring",
       "title": "New Labour Codes in India Explained: 4 New Labour laws, salary changes, working hours and employee benefits",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2562486243658100159",
+      "id": "art-eco-2339613464778554192",
       "category": "Economy & Industry Hiring",
       "title": "He wanted to quit Qualcomm. A layoff got him 15 months' salary instead",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-862926738229763278",
+      "id": "art-eco-8002288410359854146",
       "category": "Economy & Industry Hiring",
       "title": "India's unemployment rate falls to 5.1% in July-Sep as rural joblessness declines: Govt",
       "tag": "REPORTED",
@@ -457,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8118707367482281764",
-      "category": "Economy & Industry Hiring",
-      "title": "India’s Labour Market: Why Increased Women’s Participation Coexists with High Unemployment",
-      "tag": "REPORTED",
-      "sources": "The Policy Edge",
-      "body": "India’s Labour Market: Why Increased Women’s Participation Coexists with High Unemployment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Policy Edge",
-        "Timeline: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2965071721205850532",
+      "id": "art-eco-2875436339932134800",
       "category": "Economy & Industry Hiring",
       "title": "India’s Manufacturing Incentives Fall Short on Jobs, Report Says",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-727925075323553470",
+      "id": "art-eco-7130812174431914514",
+      "category": "Economy & Industry Hiring",
+      "title": "'I’m getting married next week': Employee says manager confirmed layoff days before wedding, shares ordea",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "'I’m getting married next week': Employee says manager confirmed layoff days before wedding, shares ordea. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5376024336181193888",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-866710880044085357",
+      "id": "art-gov-8525627454524268853",
       "category": "Governance & Schemes Desk",
       "title": "Civil Defence, Correctional, Fire and Immigration Services Board (CDCFIB) -",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Civil Defence, Correctional, Fire and Immigration Services Board (CDCFIB) -. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: MSME Africa",
-        "Update: 42 minutes ago"
+        "Update: 51 minutes ago"
       ]
     },
     {
-      "id": "art-gov-4159158794250917427",
+      "id": "art-gov-5465960892479880190",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB TGT Age Limit 2025-26: Delhi Govt. Approved One-Time Relaxation, Check Latest Status",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1359283874831243098",
+      "id": "art-gov-6226308891488242083",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3265388437853148620",
+      "id": "art-gov-493148753815823118",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC UG Recruitment 2026: Last Date Extended to November 15, Apply Online for 1688 Vacancies at rrbapply.gov.in",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3885112048438642787",
+      "id": "art-gov-8772396519851824592",
       "category": "Governance & Schemes Desk",
       "title": "NHB Agribusiness Consultant Recruitment 2026 Notification Out For 03 Posts, Apply Online",
       "tag": "CONFIRMED",
