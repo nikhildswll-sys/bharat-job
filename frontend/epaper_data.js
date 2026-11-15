@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8026781378727397549",
+      "id": "art-top-3224687184111255107",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5320422289659091083",
+      "id": "art-top-3875765421144499920",
       "category": "Jobs & Recruitment Desk",
       "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-943991662465549814",
+      "id": "art-top-2895120240931552300",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3428622323970554928",
+      "id": "art-top-99760760824057350",
       "category": "Jobs & Recruitment Desk",
       "title": "Territorial Army Officer Recruitment 2026: Notification Out for JCO, Soldier/General Duty Posts; Check Rally Schedule",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-26224989134591331",
+      "id": "art-top-5159859876017154682",
       "category": "Jobs & Recruitment Desk",
       "title": "KKHSOU Recruitment 2026 – Apply Online for 53 Assistant Professor Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1987426900852510466",
+      "id": "art-top-2540423345827038220",
       "category": "Jobs & Recruitment Desk",
       "title": "IGNOU Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IGNOU Recruitment 2026: 3 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
+        "Reported: 13 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-74189440243447815",
+      "id": "art-top-7960074436290270416",
       "category": "Jobs & Recruitment Desk",
       "title": "GMRC Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7480919549258373625",
+      "id": "art-edt-470032651837130445",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable 2026 Admit Card Releasing Soon: Know How To Access, Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7682709200286458145",
+      "id": "art-edt-226326727554308099",
       "category": "Admit Cards & Exam Desk",
       "title": "UP assistant professor 2026 admit card out at upessc.up.gov.in; exam on November 19, 20",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4914155769610816812",
+      "id": "art-edt-8871290616766260779",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC releases SI CPO 2026 exam city details at ssc.gov.in; admit card to be released soon: Check direct li",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5015602358990876178",
+      "id": "art-edt-9157657959646306401",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor Admit Card 2026 OUT at upessc.up.gov.in: Direct Link To Download Hall Ticket",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1568720266509667097",
+      "id": "art-edt-1711810750078771754",
       "category": "Admit Cards & Exam Desk",
       "title": "APPSC Assistant Professor Exam Date 2026 Out, Check Official Schedule Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7513640060309654479",
+      "id": "art-edt-5794334940069648126",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 13 hours ago"
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-992373374125074247",
+      "id": "art-eco-8015561130159330070",
       "category": "Economy & Industry Hiring",
       "title": "Job security essential for every paid employment",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Job security essential for every paid employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Hans India",
-        "Timeline: 37 minutes ago"
+        "Timeline: 46 minutes ago"
       ]
     },
     {
-      "id": "art-eco-3120615815618790132",
+      "id": "art-eco-1507845278426651777",
       "category": "Economy & Industry Hiring",
       "title": "Yogi targets ‘chaacha-bhatija’, says SP-era jobs came through bribes and recommendations",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Yogi targets ‘chaacha-bhatija’, says SP-era jobs came through bribes and recommendations. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 10 hours ago"
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-5265820513512859148",
+      "id": "art-eco-4436640475322906181",
       "category": "Economy & Industry Hiring",
       "title": "New Labour Codes in India Explained: 4 New Labour laws, salary changes, working hours and employee benefits",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6704771488087690964",
+      "id": "art-eco-7299247153654367594",
       "category": "Economy & Industry Hiring",
       "title": "He wanted to quit Qualcomm. A layoff got him 15 months' salary instead",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7432352450615559808",
+      "id": "art-eco-4434101986792719375",
       "category": "Economy & Industry Hiring",
       "title": "India’s Labour Market: Why Increased Women’s Participation Coexists with High Unemployment",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7876428698726110565",
+      "id": "art-eco-5410423414128806085",
       "category": "Economy & Industry Hiring",
       "title": "India’s Manufacturing Incentives Fall Short on Jobs, Report Says",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-588795770533891846",
+      "id": "art-gov-7319396708444941834",
       "category": "Governance & Schemes Desk",
       "title": "Best Engineering Branch for Diploma Students for Government Jobs",
       "tag": "CONFIRMED",
@@ -489,23 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Best Engineering Branch for Diploma Students for Government Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: PW",
-        "Update: 48 minutes ago"
+        "Update: 57 minutes ago"
       ]
     },
     {
-      "id": "art-gov-8325006814202438382",
-      "category": "Governance & Schemes Desk",
-      "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
-      "tag": "CONFIRMED",
-      "sources": "BioTecNika",
-      "body": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: BioTecNika",
-        "Update: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7473109034641487943",
+      "id": "art-gov-8547183993505599433",
       "category": "Governance & Schemes Desk",
       "title": "Civil Defence, Correctional, Fire and Immigration Services Board (CDCFIB) -",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3917125190045525298",
+      "id": "art-gov-56687876404657871",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB TGT Age Limit 2025-26: Delhi Govt. Approved One-Time Relaxation, Check Latest Status",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5386991013314910756",
+      "id": "art-gov-793729741642378004",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -541,14 +529,26 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4827699913854424824",
+      "id": "art-gov-7993201898593334969",
       "category": "Governance & Schemes Desk",
-      "title": "NHB Agribusiness Consultant Recruitment 2026 Notification Out For 03 Posts, Apply Online",
+      "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "NHB Agribusiness Consultant Recruitment 2026 Notification Out For 03 Posts, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "BioTecNika",
+      "body": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
+        "Source: BioTecNika",
+        "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6990034447437596766",
+      "category": "Governance & Schemes Desk",
+      "title": "ONGC Apprentice 2026-27: Trade-wise Eligibility & Seats",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "ONGC Apprentice 2026-27: Trade-wise Eligibility & Seats. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
         "Update: Yesterday"
       ]
     }
