@@ -163,10 +163,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "reas-CFBcafSfmaY",
-                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC Reasoning Marathon Class 2026 | NTPC Reasoning by Vinay Sir",
+                    "id": "reas-iZmJQlS6xtM",
+                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC 12th Level Reasoning Marathon 2026 | Reasoning by Vinay Sir",
                     "channel": "Railway Testbook",
-                    "videoId": "CFBcafSfmaY",
+                    "videoId": "iZmJQlS6xtM",
                     "duration": "40:00",
                     "views": "Top Class",
                     "exam": "RRB NTPC, Group D, SSC CGL, Police",
@@ -177,10 +177,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "reas-iZmJQlS6xtM",
-                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC 12th Level Reasoning Marathon 2026 | Reasoning by Vinay Sir",
+                    "id": "reas-ybFbWeZ67zE",
+                    "title": "NTPC Reasoning Practice Set 2026 | NTPC UG Top 30 Reasoning MCQs | NTPC Reasoning by Vinay Sir",
                     "channel": "Railway Testbook",
-                    "videoId": "iZmJQlS6xtM",
+                    "videoId": "ybFbWeZ67zE",
                     "duration": "40:00",
                     "views": "Top Class",
                     "exam": "RRB NTPC, Group D, SSC CGL, Police",
