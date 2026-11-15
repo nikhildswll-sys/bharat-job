@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "15 Nov 2026 | 11:51 PM IST",
+    "timestamp": "16 Nov 2026 | 12:02 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -61,9 +61,9 @@ window.ROZGAR_MARKET = {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 103.86,
-            "change": "-0.12",
-            "percent": "-0.11%",
+            "rate": 103.96,
+            "change": "-0.02",
+            "percent": "-0.02%",
             "is_up": false
         },
         {
@@ -134,16 +134,16 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹135,400",
-            "raw_price": 135400.0,
+            "price": "₹135,440",
+            "raw_price": 135440.0,
             "percent": "+0.03%",
             "is_up": true
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹124,030",
-            "raw_price": 124030.0,
+            "price": "₹124,060",
+            "raw_price": 124060.0,
             "percent": "+0.03%",
             "is_up": true
         },
@@ -200,9 +200,9 @@ window.ROZGAR_MARKET = {
         {
             "name": "IRCTC (Indian Railway)",
             "sector": "Railway PSU",
-            "price": "₹457.70",
-            "change": "-13.25",
-            "percent": "-2.81%",
+            "price": "₹457.80",
+            "change": "-13.15",
+            "percent": "-2.79%",
             "is_up": false
         }
     ],
