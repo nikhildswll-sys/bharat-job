@@ -1,8 +1,8 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "railway-rrb-ntpc-ug-level-07-2026",
     "assam-rifles-technical-tradesman-2026",
+    "railway-rrb-ntpc-ug-level-07-2026",
     "supreme-court-sci-court-master-2026",
     "cwc-assistant-manager-junior-executive-2026",
     "upsssc-inter-12th-level-2026",
