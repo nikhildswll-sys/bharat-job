@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "16 Nov 2026 | 12:02 AM IST",
+    "timestamp": "16 Nov 2026 | 12:11 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -63,7 +63,7 @@ window.ROZGAR_MARKET = {
             "symbol": "€",
             "rate": 103.96,
             "change": "-0.02",
-            "percent": "-0.02%",
+            "percent": "-0.01%",
             "is_up": false
         },
         {
