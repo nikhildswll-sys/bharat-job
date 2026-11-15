@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5448322636077837682",
+      "id": "art-top-9046238818998408574",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Official PDF and Exam Date",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2818159083700307245",
+      "id": "art-top-4046421589918321721",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3778558178838858742",
+      "id": "art-top-7006803019497649571",
       "category": "Jobs & Recruitment Desk",
       "title": "Territorial Army Officer Recruitment 2026: Notification Out for JCO, Soldier/General Duty Posts; Check Rally Schedule",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4476695049047687939",
+      "id": "art-top-8947095641470958977",
       "category": "Jobs & Recruitment Desk",
       "title": "Assam Rifles Recruitment 2026: Apply Online Starts for 354 Group C posts, Check Eligibility Here",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6335966853809710062",
+      "id": "art-top-8287764648997591259",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Group D CBT Exam Result 2026 Out for All 16 Zones, Download Zone Wise Result PDFs",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1283896765375058241",
+      "id": "art-top-2783294884124395768",
       "category": "Jobs & Recruitment Desk",
       "title": "CWC Vacancy 2026: Apply Online Last Date Tomorrow for 327 Posts, Check Eligibility & Direct Link Here",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1004435866496941756",
+      "id": "art-top-170430734530658331",
       "category": "Jobs & Recruitment Desk",
-      "title": "SCI Junior Court Assistant Admit Card 2026 (OUT): Download Hall Ticket PDF Link Active",
+      "title": "HPSCB General Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "SCI Junior Court Assistant Admit Card 2026 (OUT): Download Hall Ticket PDF Link Active. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "HPSCB General Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Jagran Josh",
+        "Source: FreeJobAlert.Com",
         "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-3890750911944609683",
+      "id": "art-edt-2225928220799049275",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable 2026 Admit Card Releasing Soon: Know How To Access, Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2755775580590371632",
+      "id": "art-edt-2111946210312519600",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC releases SI CPO 2026 exam city details at ssc.gov.in; admit card to be released soon: Check direct li",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8650087379667744284",
+      "id": "art-edt-1610263471883750948",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor Admit Card 2026 OUT at upessc.up.gov.in: Direct Link To Download Hall Ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-821216387371580586",
+      "id": "art-edt-8604488363047669376",
       "category": "Admit Cards & Exam Desk",
       "title": "APPSC Assistant Professor Exam Date 2026 Out, Check Official Schedule Here",
       "tag": "REPORTED",
@@ -385,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2798290866550719457",
-      "category": "Admit Cards & Exam Desk",
-      "title": "AIBE 22 Admit Card 2026 Expected Soon: See Details Here",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "AIBE 22 Admit Card 2026 Expected Soon: See Details Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6893307342183514571",
+      "id": "art-edt-5458162714611210676",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -405,11 +393,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 12 hours ago"
+        "Published: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-2245741016134998343",
+      "id": "art-edt-4150997521373843624",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Punjab ETT Entrance Exam 2026: Answer Key (Today), Objection Window, Result",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "Punjab ETT Entrance Exam 2026: Answer Key (Today), Objection Window, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4297306874045353451",
       "category": "Economy & Industry Hiring",
       "title": "Yogi targets ‘chaacha-bhatija’, says SP-era jobs came through bribes and recommendations",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4048206376116542091",
+      "id": "art-eco-9011914740607253076",
       "category": "Economy & Industry Hiring",
       "title": "He wanted to quit Qualcomm. A layoff got him 15 months' salary instead",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6813071720723564180",
+      "id": "art-eco-6578698074741329945",
       "category": "Economy & Industry Hiring",
       "title": "India's unemployment rate falls to 5.1% in July-Sep as rural joblessness declines: Govt",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6263325835301954632",
+      "id": "art-eco-1150681831360048763",
       "category": "Economy & Industry Hiring",
       "title": "India’s Labour Market: Why Increased Women’s Participation Coexists with High Unemployment",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-254941215600763573",
+      "id": "art-eco-895581388066177291",
       "category": "Economy & Industry Hiring",
       "title": "India’s Manufacturing Incentives Fall Short on Jobs, Report Says",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7333030197056826069",
+      "id": "art-eco-2492247467686778468",
       "category": "Economy & Industry Hiring",
       "title": "'I’m getting married next week': Employee says manager confirmed layoff days before wedding, shares ordea",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7844144443545163625",
+      "id": "art-gov-4656992916396838260",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-541821962347860092",
+      "id": "art-gov-4019952749077817174",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC UG Recruitment 2026: Last Date Extended to November 15, Apply Online for 1688 Vacancies at rrbapply.gov.in",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-614746302833335956",
+      "id": "art-gov-9032454775478142998",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB TGT Age Limit 2025-26: Delhi Govt. Approved One-Time Relaxation, Check Latest Status",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1915576992084232057",
+      "id": "art-gov-4992519717684784726",
       "category": "Governance & Schemes Desk",
       "title": "ONGC Apprentice 2026-27: Trade-wise Eligibility & Seats",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5720836407871414825",
+      "id": "art-gov-2831803296722714166",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4724673336041973076",
+      "id": "art-gov-388813802680088493",
       "category": "Governance & Schemes Desk",
       "title": "NHB Agribusiness Consultant Recruitment 2026 Notification Out For 03 Posts, Apply Online",
       "tag": "CONFIRMED",
