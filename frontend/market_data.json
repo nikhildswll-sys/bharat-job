@@ -1,5 +1,5 @@
 {
-  "timestamp": "16 Nov 2026 | 03:11 AM IST",
+  "timestamp": "16 Nov 2026 | 03:21 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -83,18 +83,18 @@
       "name": "Canadian Dollar (CAD)",
       "code": "CAD",
       "symbol": "C$",
-      "rate": 66.03,
-      "change": "+0.11",
-      "percent": "+0.16%",
+      "rate": 66.05,
+      "change": "+0.13",
+      "percent": "+0.20%",
       "is_up": true
     },
     {
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 63.83,
-      "change": "-0.17",
-      "percent": "-0.27%",
+      "rate": 63.89,
+      "change": "-0.12",
+      "percent": "-0.18%",
       "is_up": false
     },
     {
