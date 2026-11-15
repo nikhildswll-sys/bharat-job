@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "15 Nov 2026 | 09:11 AM IST",
+    "timestamp": "15 Nov 2026 | 09:21 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -14,8 +14,8 @@ window.ROZGAR_MARKET = {
         {
             "name": "BSE SENSEX",
             "price": "81,592.45",
-            "change": "-318.55",
-            "percent": "-0.39%",
+            "change": "-286.95",
+            "percent": "-0.35%",
             "is_up": false
         },
         {
