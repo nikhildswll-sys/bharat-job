@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "15 Nov 2026 | 10:51 PM IST",
+    "timestamp": "15 Nov 2026 | 11:02 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -80,8 +80,8 @@ window.ROZGAR_MARKET = {
             "code": "AED",
             "symbol": "د.إ",
             "rate": 25.61,
-            "change": "+0.06",
-            "percent": "+0.22%",
+            "change": "+0.05",
+            "percent": "+0.21%",
             "is_up": true
         },
         {
