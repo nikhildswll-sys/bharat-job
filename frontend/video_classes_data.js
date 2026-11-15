@@ -18,27 +18,27 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-2",
-            "title": "16 November 2026 | The Hindu Analysis in Hindi | Daily Current Affairs Analysis | UPSC Atul Jain",
-            "channel": "Let's Crack UPSC CSE Hindi",
-            "videoId": "qYyzJxU9448",
+            "title": "The Hindu Editorial & Current Affairs Analysis | UPSC Atul Jain",
+            "channel": "UPSC Hindi Atul Jain",
+            "videoId": "njvhbG8tZp0",
             "duration": "55:30",
             "badge": "EDITORIAL ANALYSIS",
             "description": "Deep dive into today's major editorial columns, international relations, economic policies, and governance developments."
         },
         {
             "id": "news-3",
-            "title": "SSC CHSL 2026 Polity Marathon | SSC CHSL Polity Most Expected MCQs | SSC CHSL Polity | Krati Ma'am",
+            "title": "Current Affairs Today | Daily Current Affairs by Krati Ma'am",
             "channel": "Testbook",
-            "videoId": "kO8LerTUAs8",
+            "videoId": "xJY72569gwQ",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
         },
         {
             "id": "news-4",
-            "title": "Sansad TV Vishesh: Diwali Special | त्योहार, महत्व और परंपराएं | 07 November, 2026",
-            "channel": "Sansad TV",
-            "videoId": "TPXKke7TyZ0",
+            "title": "Sansad TV Vishesh: Cabinet Decisions & Parliamentary Analysis",
+            "channel": "Sansad TV Official",
+            "videoId": "ubcG98Lx0oY",
             "duration": "25:40",
             "badge": "CABINET & BILLS",
             "description": "Special analytical coverage on government welfare schemes, economic reforms, and parliamentary updates."
@@ -98,22 +98,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "maths",
             "name": "Speed Maths & Quantitative Aptitude",
             "description": "Vedic maths calculation speed, simplification short tricks, and chapterwise concept marathons.",
-            "videos": [
-                {
-                    "id": "math-VYOM71ByWn4",
-                    "title": "Simplification : All Types in 1 Video 🔥 by Aditya Ranjan Sir Maths | Series Questions",
-                    "channel": "Maths WIZARD Aditya Ranjan",
-                    "videoId": "VYOM71ByWn4",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
-                    "tags": [
-                        "Maths",
-                        "Calculation Speed",
-                        "Short Tricks"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "reasoning",
@@ -125,22 +110,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "gk",
             "name": "General Studies, Polity & Static GK",
             "description": "Indian Constitution, historical events, geography maps, and static general awareness.",
-            "videos": [
-                {
-                    "id": "gk-yzLh11PW8j8",
-                    "title": "संविधान के सभी संशोधन एक ही Class में ! | Polity by Khan Sir | KGS Railway Exams",
-                    "channel": "KGS Railway Exams",
-                    "videoId": "yzLh11PW8j8",
-                    "duration": "48:00",
-                    "views": "Top Class",
-                    "exam": "UPSC, SSC, State PSC, Police, Railways",
-                    "tags": [
-                        "Indian Polity",
-                        "Samvidhan",
-                        "Static GK"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "english",
@@ -164,36 +134,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "physical",
             "name": "Physical Efficiency (PET) & Medical Guide",
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
-            "videos": [
-                {
-                    "id": "phys-Z2fRJQVGVVM",
-                    "title": "Police bharti kullu girls 800 mtr running | police bharti kullu 2026",
-                    "channel": "Himachal Se Munda",
-                    "videoId": "Z2fRJQVGVVM",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                },
-                {
-                    "id": "phys-zqaGMm25DoI",
-                    "title": "Police bharti kullu boys 1500 mtr running | kullu police bharti 2026",
-                    "channel": "Himachal Se Munda",
-                    "videoId": "zqaGMm25DoI",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "form_guides",
