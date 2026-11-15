@@ -895,6 +895,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-gmc-baramati-16-11-2616-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "16/11/2616/11/2026",
+        "title": "GMC Baramati",
+        "post_name": "GMC Baramati Vacancy 2026 - 51 Professor, Associate Professor and More PostsGMC Baramati Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 51 Posts",
+        "qualification": "51 Posts",
+        "last_date": "Other",
+        "notification_url": "https://dmer.maharashtra.gov.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
+        "apply_url": "https://dmer.maharashtra.gov.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-exim-bank-13-11-2613-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1130,23 +1147,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate",
         "notification_url": "https://dgma.gov.in/download/1793268900_6ae31ca4a3491_corrigendum.pdf",
         "apply_url": "https://dgma.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-merc-24-10-2624-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "24/10/2624/10/2026",
-        "title": "MERC",
-        "post_name": "MERC Vacancy 2026 - 33 Chairperson PostsMERC Chairperson Vacancy 2026",
-        "vacancies": "Chairperson – 33 Posts",
-        "qualification": "33 Posts",
-        "last_date": "Other",
-        "notification_url": "https://merc.gov.in/wp-content/uploads/2026/10/Detailed-Advertisement-Chairperson-CGRF.pdf",
-        "apply_url": "https://merc.gov.in/",
         "status": "Application Open"
     },
     {
