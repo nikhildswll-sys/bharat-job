@@ -2,9 +2,11 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "railway-rrb-ntpc-ug-level-07-2026",
+    "assam-rifles-technical-tradesman-2026",
+    "supreme-court-sci-court-master-2026",
+    "cwc-assistant-manager-junior-executive-2026",
     "upsssc-inter-12th-level-2026",
     "railway-rrb-station-master-2026",
-    "assam-rifles-technical-tradesman-2026",
     "railway-rrc-nr-apprentice-2026",
     "upessc-up-tgt-2026",
     "uppsc-ro-aro-oct26",
@@ -22,9 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026",
     "up-anganwadi-bharti-2026",
     "rrb-isolated-categories-2026",
-    "upsssc-junior-engineer-je-electrical-2026",
-    "isro-sdsc-shar-apprentice-2026",
-    "nicl-apprentice-2026"
+    "upsssc-junior-engineer-je-electrical-2026"
   ],
   "admit_cards": [
     "supreme-court-junior-court-assistant-2026",
