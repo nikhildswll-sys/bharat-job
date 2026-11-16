@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "upsc-ora-06-2025",
     "bihar-bpsc-auditor-2026",
     "upsssc-inter-12th-level-2026",
     "assam-rifles-technical-tradesman-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026",
     "up-anganwadi-bharti-2026",
     "rrb-isolated-categories-2026",
-    "upsssc-junior-engineer-je-electrical-2026",
-    "isro-sdsc-shar-apprentice-2026"
+    "upsssc-junior-engineer-je-electrical-2026"
   ],
   "admit_cards": [
     "sbi-po-2026",
