@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "bsf-constable-tradesman-2025"
   ],
   "results": [
+    "up-police-constable",
     "railway-rrb-group-d-level-1-recruitment-2026-online",
     "utet-2026",
     "rrb-alp-2026",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "indianbankso",
     "upsc-cds-i-2026",
     "upsc-geo-scientist-2026",
-    "up-co-operative-bank-various-post-2026",
-    "bihar-bpsc-aes-2025"
+    "up-co-operative-bank-various-post-2026"
   ],
   "answer_keys": [
     "upsssc-lower-pcs",
