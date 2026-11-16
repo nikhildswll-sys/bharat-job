@@ -54,13 +54,13 @@ window.SARKARI_SLUG_ORDER = {
     "bsf-constable-tradesman-2025"
   ],
   "results": [
-    "up-police-constable",
     "railway-rrb-group-d-level-1-recruitment-2026-online",
+    "up-police-constable",
+    "drdo-ceptam-11",
     "utet-2026",
     "rrb-alp-2026",
     "pnb-bank-lbo-2026",
     "uiicl-ao-2026",
-    "drdo-ceptam-11",
     "upsssc-pet-2026",
     "upsssc-bcg-technician-2024",
     "bpsc-71th-2026",
