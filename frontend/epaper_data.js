@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-168844626562542447",
+      "id": "art-top-8239064390346475729",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5496917864807903851",
+      "id": "art-top-4717944916223412430",
       "category": "Jobs & Recruitment Desk",
       "title": "PSSSB JE Recruitment 2026: Apply Online Closing Soon for 262 Junior Engineer Posts, Check Direct Link Here",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8940737353591548960",
+      "id": "art-top-4699904780555683206",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kanpur Project Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Kanpur Project Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8816332887167717501",
+      "id": "art-top-933422405275187385",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC Biostatistician Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2617340286971988063",
+      "id": "art-top-8973062507105317746",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Project Scientist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1843488909023801594",
+      "id": "art-top-5496556600041908023",
       "category": "Jobs & Recruitment Desk",
       "title": "DMHO Yadadri Bhuvanagiri Recruitment 2026 – Apply Offline for 18 Staff Nurse, ANM and More Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3525432542192068412",
+      "id": "art-top-105019206767328755",
       "category": "Jobs & Recruitment Desk",
       "title": "KCAEFT Research Associate Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2201924885180443598",
+      "id": "art-edt-884606192441186330",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5627669993801909323",
+      "id": "art-edt-8593389188353742327",
       "category": "Admit Cards & Exam Desk",
       "title": "UPESSC Assistant Professor admit card 2026 released for 1,936 posts, check exam dates and shift timings",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4888398613690363490",
+      "id": "art-edt-5425648781712850925",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable Admit Card 2026: Hall ticket expected soon at esb.mp.gov.in, exam on November 19",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2431161740252583458",
+      "id": "art-edt-8654805308006036217",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police constable admit card 2026 out soon: MPESB TAC release date, exam from November 19, 2026, download steps and documents at esb.mp.gov.in",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7341569150571288047",
+      "id": "art-edt-4300407610056952941",
       "category": "Admit Cards & Exam Desk",
       "title": "IGNOU Hall Ticket December 2026: Direct Link to Download TEE Admit Card PDF Soon at ignou.ac.in",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7455270846868192945",
+      "id": "art-edt-1040413666779429085",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable admit card 2026 expected soon; written exam scheduled from November 19, check downloa",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MP Police Constable admit card 2026 expected soon; written exam scheduled from November 19, check downloa. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 6 minutes ago"
+        "Published: 16 minutes ago"
       ]
     },
     {
-      "id": "art-eco-9168222679260318781",
+      "id": "art-eco-2262237382440137065",
       "category": "Economy & Industry Hiring",
       "title": "India's Unemployment Rate Drops to 4.9%, Female Participation Rises: Check Key Reasons, Latest Data About Jobs",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7289304736477621305",
+      "id": "art-eco-3921873374019153259",
       "category": "Economy & Industry Hiring",
       "title": "The indirect layoff: How India Inc is replacing permanent jobs with consultants",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1689237442062491605",
+      "id": "art-eco-5464158408046592056",
       "category": "Economy & Industry Hiring",
       "title": "Agniveer: Is India rethinking its short-term military recruitment scheme?",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6310820243256240536",
+      "id": "art-eco-3197376642899138158",
       "category": "Economy & Industry Hiring",
       "title": "Steve Jobs to Jensen Huang, 10 tech founders who were fired from the companies they founded",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5344744439006158159",
+      "id": "art-eco-6716692093143855738",
       "category": "Economy & Industry Hiring",
       "title": "Accenture offers India employees bonuses of up to 26%",
       "tag": "REPORTED",
@@ -469,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-375450307400741754",
+      "id": "art-eco-4967531557678764015",
       "category": "Economy & Industry Hiring",
-      "title": "Accenture offers top performers bonuses of up to 26% in India",
+      "title": "The invisible economy: Why India's growth agenda Must Account for Women's Unpaid Work",
       "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "Accenture offers top performers bonuses of up to 26% in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "YourStory.com",
+      "body": "The invisible economy: Why India's growth agenda Must Account for Women's Unpaid Work. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: HR Katha",
-        "Timeline: 4 hours ago"
+        "Source: YourStory.com",
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-8998255721218715191",
+      "id": "art-gov-2691536433418000036",
       "category": "Governance & Schemes Desk",
       "title": "Best Engineering Branch for Diploma Students for Government Jobs",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Best Engineering Branch for Diploma Students for Government Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: PW",
-        "Update: 15 hours ago"
+        "Update: 16 hours ago"
       ]
     },
     {
-      "id": "art-gov-1280560944634866896",
+      "id": "art-gov-6013037255094469584",
       "category": "Governance & Schemes Desk",
       "title": "Civil Defence, Correctional, Fire and Immigration Services Board (CDCFIB) -",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Civil Defence, Correctional, Fire and Immigration Services Board (CDCFIB) -. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: MSME Africa",
-        "Update: 12 hours ago"
+        "Update: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-3037054686167271017",
+      "id": "art-gov-7220061058516584002",
       "category": "Governance & Schemes Desk",
       "title": "Coconut Development Board Recruitment 2026: 35 Vacancies for LDC, Officer and Other Posts",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7050539033736211727",
+      "id": "art-gov-7175891741013779527",
       "category": "Governance & Schemes Desk",
       "title": "SBRL Junior Research Fellow (JRF) Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2902105300628263570",
+      "id": "art-gov-8417020572155267696",
       "category": "Governance & Schemes Desk",
       "title": "CWC Exam Date 2026, Offical Schedule Soon For 327 Assistant Manager and Junior Executive Posts",
       "tag": "CONFIRMED",
@@ -537,19 +537,19 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CWC Exam Date 2026, Offical Schedule Soon For 327 Assistant Manager and Junior Executive Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 4 hours ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-1373056392946328983",
+      "id": "art-gov-8572446276829602688",
       "category": "Governance & Schemes Desk",
-      "title": "RRI Assistant Administrative Officer I Recruitment 2026 – Apply Offline",
+      "title": "AFT Recruitment 2026 – Apply Offline for 15 LDC, DEO and More Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "RRI Assistant Administrative Officer I Recruitment 2026 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "AFT Recruitment 2026 – Apply Offline for 15 LDC, DEO and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 6 hours ago"
+        "Update: 1 hour ago"
       ]
     }
   ]
