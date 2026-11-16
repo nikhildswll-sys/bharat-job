@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-519076772052382939",
+      "id": "art-top-135561999540348509",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4039821133240574382",
+      "id": "art-top-1156019797307724821",
       "category": "Jobs & Recruitment Desk",
       "title": "PSSSB JE Recruitment 2026: Apply Online Closing Soon for 262 Junior Engineer Posts, Check Direct Link Here",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2282046889009433593",
+      "id": "art-top-2861950115245218850",
       "category": "Jobs & Recruitment Desk",
       "title": "KSCSTE Recruitment 2026 – Apply Online for 2 Project Scientist, Project Associate Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5195058315906214970",
+      "id": "art-top-50039426802867262",
       "category": "Jobs & Recruitment Desk",
       "title": "GTTC Recruitment 2026: 7 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-677748682376295391",
+      "id": "art-top-7267419491938301209",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-CGCRI Research Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-27036877939416307",
+      "id": "art-top-1683869997270861704",
       "category": "Jobs & Recruitment Desk",
       "title": "UoH Guest Faculty Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UoH Guest Faculty Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
+        "Reported: 11 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2026845003727232079",
+      "id": "art-top-5881666176417745773",
       "category": "Jobs & Recruitment Desk",
       "title": "SCD TN Recruitment 2026 – Apply Offline for 21 Expert, District Representative and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3776063606099979340",
+      "id": "art-edt-2018243875399732853",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 admit card to be released on this date, check download steps and exam details",
       "tag": "REPORTED",
@@ -349,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2704321172767131566",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8040633514459382987",
+      "id": "art-edt-8103503999067886471",
       "category": "Admit Cards & Exam Desk",
       "title": "MPHC Assistant Grade 3 Admit Card 2026 (OUT): Check Direct Link to Download Hall Ticket PDF at mphc.gov.in",
       "tag": "REPORTED",
@@ -373,19 +361,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3619305752949232082",
+      "id": "art-edt-7796699513013733780",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP Assistant Professor Admit Card 2026 for November 19 and 20 exams released @upessc.up.gov.in; direct...",
+      "title": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20",
       "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "UP Assistant Professor Admit Card 2026 for November 19 and 20 exams released @upessc.up.gov.in; direct.... Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV",
+      "body": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: 20 hours ago"
+        "Source: NDTV",
+        "Published: 21 hours ago"
       ]
     },
     {
-      "id": "art-edt-3084096268386032139",
+      "id": "art-edt-8263289825975142757",
+      "category": "Admit Cards & Exam Desk",
+      "title": "SBI Clerk Mains Exam Date 2026 announced; exam on November 26 and 27, check admit card, pattern and shift...",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "SBI Clerk Mains Exam Date 2026 announced; exam on November 26 and 27, check admit card, pattern and shift.... Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Published: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8598317950084700456",
       "category": "Admit Cards & Exam Desk",
       "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
       "tag": "REPORTED",
@@ -397,159 +397,87 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5622561517407929008",
+      "id": "art-edt-1112284600061414894",
       "category": "Admit Cards & Exam Desk",
-      "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
+      "title": "MP Police constable admit card 2026 out soon: MPESB TAC release date, exam from November 19, 2026, download steps and documents at esb.mp.gov.in",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "MP Police constable admit card 2026 out soon: MPESB TAC release date, exam from November 19, 2026, download steps and documents at esb.mp.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 9 hours ago"
+        "Source: Education Times",
+        "Published: 18 hours ago"
       ]
     },
     {
-      "id": "art-eco-9014539210109450944",
-      "category": "Economy & Industry Hiring",
-      "title": "Mega job fair on Nov 18",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Mega job fair on Nov 18. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-472125700040767193",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Unemployment Rate Drops to 4.9%, Female Participation Rises: Check Key Reasons, Latest Data About Jobs",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "India's Unemployment Rate Drops to 4.9%, Female Participation Rises: Check Key Reasons, Latest Data About Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-850305492736822757",
-      "category": "Economy & Industry Hiring",
-      "title": "The indirect layoff: How India Inc is replacing permanent jobs with consultants",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "The indirect layoff: How India Inc is replacing permanent jobs with consultants. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4412891394284183690",
-      "category": "Economy & Industry Hiring",
-      "title": "Beyond Coding: How AI Is Redefining Career Growth and Hiring in India’s IT Industry",
-      "tag": "REPORTED",
-      "sources": "CXOToday.com",
-      "body": "Beyond Coding: How AI Is Redefining Career Growth and Hiring in India’s IT Industry. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: CXOToday.com",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8457426545841155678",
-      "category": "Economy & Industry Hiring",
-      "title": "US Employment: Hiring Advice Across Fifty States Needs Local Evidence",
-      "tag": "REPORTED",
-      "sources": "Kalkine India",
-      "body": "US Employment: Hiring Advice Across Fifty States Needs Local Evidence. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Kalkine India",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5657156503627964039",
-      "category": "Economy & Industry Hiring",
-      "title": "Job security essential for every paid employment",
-      "tag": "REPORTED",
-      "sources": "The Hans India",
-      "body": "Job security essential for every paid employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Hans India",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-8101377079693217235",
+      "id": "art-gov-6757368327385469277",
       "category": "Governance & Schemes Desk",
-      "title": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation",
+      "title": "UK govt to expand youth job guarantee program amid rising inactivity",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Business Standard",
+      "body": "UK govt to expand youth job guarantee program amid rising inactivity. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-613001119660246379",
-      "category": "Governance & Schemes Desk",
-      "title": "Best Engineering Branch for Diploma Students for Government Jobs",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Best Engineering Branch for Diploma Students for Government Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
+        "Source: Business Standard",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-6202601792773284686",
+      "id": "art-gov-854978306912370939",
       "category": "Governance & Schemes Desk",
-      "title": "CWC Exam Date 2026, Offical Schedule Soon For 327 Assistant Manager and Junior Executive Posts",
+      "title": "Biffa to offer 2,000 placements under Government youth scheme",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "CWC Exam Date 2026, Offical Schedule Soon For 327 Assistant Manager and Junior Executive Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "letsrecycle.com",
+      "body": "Biffa to offer 2,000 placements under Government youth scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
-        "Update: 5 hours ago"
+        "Source: letsrecycle.com",
+        "Update: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-2943424728630377249",
+      "id": "art-gov-1690896364968262950",
       "category": "Governance & Schemes Desk",
-      "title": "Coconut Development Board Recruitment 2026: 35 Vacancies for LDC, Officer and Other Posts",
+      "title": "Government expands jobs guarantee across Great Britain to tackle youth unemployment",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "Coconut Development Board Recruitment 2026: 35 Vacancies for LDC, Officer and Other Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Public Sector Executive",
+      "body": "Government expands jobs guarantee across Great Britain to tackle youth unemployment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
+        "Source: Public Sector Executive",
         "Update: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-2363030005303272895",
+      "id": "art-gov-4136281035651409192",
       "category": "Governance & Schemes Desk",
-      "title": "SBRL Junior Research Fellow (JRF) Recruitment 2026: Walk-in",
+      "title": "Burnham pledges early intervention and ‘benefits backstop’ to tackle youth jobs crisis | Youth unemployment",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SBRL Junior Research Fellow (JRF) Recruitment 2026: Walk-in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Guardian",
+      "body": "Burnham pledges early intervention and ‘benefits backstop’ to tackle youth jobs crisis | Youth unemployment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 11 hours ago"
+        "Source: The Guardian",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-8886462914152287467",
+      "id": "art-gov-6706491117876060036",
       "category": "Governance & Schemes Desk",
-      "title": "AFT Recruitment 2026 – Apply Offline for 15 LDC, DEO and More Posts",
+      "title": "Taxpayer-funded youth jobs scheme to be expanded in bid to tackle Neets rise",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AFT Recruitment 2026 – Apply Offline for 15 LDC, DEO and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "London Evening Standard",
+      "body": "Taxpayer-funded youth jobs scheme to be expanded in bid to tackle Neets rise. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 11 hours ago"
+        "Source: London Evening Standard",
+        "Update: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3757257577350144040",
+      "category": "Governance & Schemes Desk",
+      "title": "Under-25s 'guaranteed' a job under new government youth employment scheme",
+      "tag": "CONFIRMED",
+      "sources": "LBC",
+      "body": "Under-25s 'guaranteed' a job under new government youth employment scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: LBC",
+        "Update: Yesterday"
       ]
     }
   ]
