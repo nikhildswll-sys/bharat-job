@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3801129375334660637",
+      "id": "art-top-8159570807895587278",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6843882185262328840",
+      "id": "art-top-5094579677707684388",
       "category": "Jobs & Recruitment Desk",
       "title": "PSSSB JE Recruitment 2026: Apply Online Closing Soon for 262 Junior Engineer Posts, Check Direct Link Here",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5393881752290317910",
+      "id": "art-top-8921659789347342690",
       "category": "Jobs & Recruitment Desk",
       "title": "Territorial Army Officer Recruitment 2026: Notification Out for JCO, Soldier/General Duty Posts; Check Rally Schedule",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7491868212119078446",
+      "id": "art-top-8366235097766780903",
       "category": "Jobs & Recruitment Desk",
       "title": "DSLSA Intern Recruitment 2026 – Apply Online for 200 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5733160341176841405",
+      "id": "art-top-2117795694082395845",
       "category": "Jobs & Recruitment Desk",
       "title": "KKHSOU Assistant Professor Recruitment 2026 – Apply Online for 53 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8168937655196095106",
+      "id": "art-top-2373646569939946399",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Hyderabad Research Associate Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-980839524713244070",
+      "id": "art-top-8800101692334639545",
       "category": "Jobs & Recruitment Desk",
       "title": "Burari Hospital Senior Resident (Orthopedics) Recruitment 2026: Walk-in for 5 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6590559319968066640",
+      "id": "art-edt-1046883287977183150",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7103201149110269563",
+      "id": "art-edt-1243069097122211623",
       "category": "Admit Cards & Exam Desk",
       "title": "UPESSC Assistant Professor admit card 2026 released for 1,936 posts, check exam dates and shift timings",
       "tag": "REPORTED",
@@ -361,19 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3181805745488730620",
-      "category": "Admit Cards & Exam Desk",
-      "title": "HP TET Admit Card 2026 at hpbose.org: Download Teacher Eligibility Test Hall ticket PDF Direct Link soon",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "HP TET Admit Card 2026 at hpbose.org: Download Teacher Eligibility Test Hall ticket PDF Direct Link soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-926148000216273366",
+      "id": "art-edt-6443895494664754448",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor Admit Card 2026 for November 19 and 20 exams released @upessc.up.gov.in; direct...",
       "tag": "REPORTED",
@@ -385,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2878935657870996233",
+      "id": "art-edt-6519351797578900003",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police constable admit card 2026 out soon: MPESB TAC release date, exam from November 19, 2026, download steps and documents at esb.mp.gov.in",
       "tag": "REPORTED",
@@ -397,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4843128248626018944",
+      "id": "art-edt-6951551299612234894",
+      "category": "Admit Cards & Exam Desk",
+      "title": "MP Police Constable Admit Card 2026 Out (Today) at esb.mp.gov.in: Download Hall Ticket PDF Link soon",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "MP Police Constable Admit Card 2026 Out (Today) at esb.mp.gov.in: Download Hall Ticket PDF Link soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2444962596331753402",
       "category": "Admit Cards & Exam Desk",
       "title": "UPESSC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4687770487395513465",
+      "id": "art-eco-7025232894302396921",
       "category": "Economy & Industry Hiring",
       "title": "The indirect layoff: How India Inc is replacing permanent jobs with consultants",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6448227443202305519",
+      "id": "art-eco-1692048626301284545",
       "category": "Economy & Industry Hiring",
       "title": "Job security essential for every paid employment",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4625217322040002891",
+      "id": "art-eco-1748704618568757896",
       "category": "Economy & Industry Hiring",
       "title": "PLI schemes attract ₹2.40 lakh crore investment, but job creation lags",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PLI schemes attract ₹2.40 lakh crore investment, but job creation lags. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Manufacturing Today India",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-4709263474594385023",
+      "id": "art-eco-5321614901887948753",
       "category": "Economy & Industry Hiring",
       "title": "Agniveer: Is India rethinking its short-term military recruitment scheme?",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Agniveer: Is India rethinking its short-term military recruitment scheme?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: BBC",
-        "Timeline: 6 hours ago"
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-7890275550717071114",
+      "id": "art-eco-5622926325823282906",
       "category": "Economy & Industry Hiring",
       "title": "Cabinet approves 2% DA and DR hike for central govt employees, pensioners from January this year",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3614931056026209066",
+      "id": "art-eco-5154789819377929703",
       "category": "Economy & Industry Hiring",
       "title": "Layoffs and retrenchment: why 15 days’ wages is not enough for employee reskilling",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5292309719639597457",
+      "id": "art-gov-3962710637916057113",
       "category": "Governance & Schemes Desk",
       "title": "Best Engineering Branch for Diploma Students for Government Jobs",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4296922565999351592",
+      "id": "art-gov-1751450676594098886",
       "category": "Governance & Schemes Desk",
       "title": "Civil Defence, Correctional, Fire and Immigration Services Board (CDCFIB) -",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4096369741330833778",
+      "id": "art-gov-3109484762206313689",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2567788592528772034",
+      "id": "art-gov-4073637306783204788",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7714884613446337647",
+      "id": "art-gov-6576578655860944348",
       "category": "Governance & Schemes Desk",
       "title": "RRI Assistant Administrative Officer I Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7948639988131271878",
+      "id": "art-gov-4195061724983862001",
       "category": "Governance & Schemes Desk",
       "title": "Coconut Development Board (CDB) Recruitment 2026 Notification Out For 35 LDC Clerk & Various Other Posts",
       "tag": "CONFIRMED",
