@@ -18,9 +18,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-2",
-            "title": "16 November 2026 | The Hindu Analysis in Hindi | Daily Current Affairs Analysis | UPSC Atul Jain",
+            "title": "17 November 2026 | The Hindu Analysis in Hindi | Daily Current Affairs Analysis | UPSC Atul Jain",
             "channel": "Let's Crack UPSC CSE Hindi",
-            "videoId": "qYyzJxU9448",
+            "videoId": "Rinb_fItMjk",
             "duration": "55:30",
             "badge": "EDITORIAL ANALYSIS",
             "description": "Deep dive into today's major editorial columns, international relations, economic policies, and governance developments."
@@ -177,10 +177,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "reas-iZmJQlS6xtM",
-                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC 12th Level Reasoning Marathon 2026 | Reasoning by Vinay Sir",
-                    "channel": "Railway Testbook",
-                    "videoId": "iZmJQlS6xtM",
+                    "id": "reas-Co2nFrNz_bw",
+                    "title": "RRB NTPC Reasoning Marathon 2025 | OPERATION कामयाब | Railway NTPC Reasoning Marathon | By Vinay Sir",
+                    "channel": "Adda247 Railway Exams",
+                    "videoId": "Co2nFrNz_bw",
                     "duration": "40:00",
                     "views": "Top Class",
                     "exam": "RRB NTPC, Group D, SSC CGL, Police",
@@ -401,34 +401,6 @@ window.ROZGAR_VIDEO_CLASSES = {
                     "title": "1600 meter running kI jabaradast technique……watch full video",
                     "channel": "Commando career Academy",
                     "videoId": "DDKnAmpX1YE",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                },
-                {
-                    "id": "phys-b5T4B54BASo",
-                    "title": "Goa Police PET Date 2026 OUT 🔥 Female 17 Nov, Male 20 Nov | Full Schedule & Physical Test Details",
-                    "channel": "Govt Job Updates",
-                    "videoId": "b5T4B54BASo",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                },
-                {
-                    "id": "phys-Sxdx4hdxACU",
-                    "title": "Hp Police",
-                    "channel": "Vishal Chintyal",
-                    "videoId": "Sxdx4hdxACU",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
