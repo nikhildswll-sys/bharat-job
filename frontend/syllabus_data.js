@@ -1,9 +1,9 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "16 November 2026, 04:31 IST",
+  "updated_at": "16 November 2026, 04:41 IST",
   "total": 12,
   "syllabus": [
     {
-      "title": "RRB NTPC 10+2 UG Online Form 2026 (1688 Posts) – Last Date Today",
+      "title": "RRB NTPC 10+2 UG Correction / Edit Form 2026",
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-07-2026/",
       "slug": "rrb-ntpc-inter-level-07",
