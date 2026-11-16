@@ -3,12 +3,12 @@
   "slug": "indian-coast-guard-cgept-01-2027-02-2027",
   "source_url": "https://sarkariresult.com.cm/indian-coast-guard-cgept-01-2027-02-2027/",
   "category_id": "admit_cards",
-  "title": "Indian Coast Guard CGEPT 01/2027 & 02/2027 Exam City Details",
-  "short_title": "Indian Coast Guard CGEPT 01/2027 & 02/2027 Exam City Details - Out",
-  "organization": "Indian Coast Guard CGEPT 01/2027 & 02/2027 Exam City Details",
+  "title": "Indian Coast Guard CGEPT 01/2027 & 02/2027 Admit Card",
+  "short_title": "Indian Coast Guard CGEPT 01/2027 & 02/2027 Admit Card",
+  "organization": "Indian Coast Guard CGEPT 01/2027 & 02/2027 Admit Card",
   "post_date": "",
   "update_date": "",
-  "short_info": "Join Indian Coast Guard (CGEPT),has released theExam City Detailson itsofficial websitefor the Recruitment ofCoast Guard Navik GD & Yantrik 01/2027 & 02/2027.The Stage-I Exam will be conducted on17 & 18 November 2026.& the last date to submit the Application form was21 October 2026.Candidates must check the complete details regarding theIndian Coast Guard CGEPT 01/2027 & 02/2027 Exam City,which are given below.",
+  "short_info": "Join Indian Coast Guard (CGEPT),has released theAdmit Cardon itsofficial websitefor the Recruitment ofCoast Guard Navik GD & Yantrik 01/2027 & 02/2027.The Stage-I Exam will be conducted on17 & 18 November 2026.& the last date to submit the Application form was21 October 2026.Candidates must check the complete details regarding theIndian Coast Guard CGEPT 01/2027 & 02/2027 Exam City,which are given below.",
   "total_vacancies": "365 Posts",
   "important_dates": {
     "Online Apply Start Date": "06 October 2026",
@@ -16,8 +16,8 @@
     "Last Date For Fee Payment": "21 October 2026",
     "Correction Date": "27 – 28 October 2026",
     "Stage-I Exam Date": "17 & 18 November 2026",
-    "Exam City Details": "06 November 2026 Available Now",
-    "Stage-I Admit Card": "Before Exam",
+    "Exam City Details": "06 November 2026",
+    "Stage-I Admit Card": "15 November 2026 Available Now",
     "Result Date": "Will Be Updated Here Soon"
   },
   "application_fee": {
@@ -184,7 +184,15 @@
         "is_official_portal": false
       }
     ],
-    "download_admit_card": [],
+    "download_admit_card": [
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://cgept.parikshasaarthi.in/candidate/login",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
     "download_answer_key": [],
     "download_result": [],
     "download_syllabus": [],
@@ -218,6 +226,13 @@
       "label": "You May Also Check : SSC CHSL 10+2 Recruitment 2026",
       "text": "Click Here",
       "url": "https://joinindiancoastguard.cdac.in/",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Download Admit Card",
+      "text": "Click Here",
+      "url": "https://cgept.parikshasaarthi.in/candidate/login",
       "is_pdf": false,
       "is_official_portal": false
     },
