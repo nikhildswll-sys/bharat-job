@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-junior-engineer-je-electrical-2026"
   ],
   "admit_cards": [
+    "sbi-junior-associates-clerk-2026",
     "mp-high-court-assistant-grade-iii-2026",
     "sbi-po-2026",
     "upessc-ap-sep-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "cisce-board-class-10th-12th-2027",
     "iim-cat-2026",
     "upsc-engineering-services-pre-2027",
-    "bsf-constable-tradesman-2025",
-    "nicl-ao-2026"
+    "bsf-constable-tradesman-2025"
   ],
   "results": [
     "utet-2026",
