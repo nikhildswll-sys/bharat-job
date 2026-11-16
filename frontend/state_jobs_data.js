@@ -90,7 +90,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "DSLSA Vacancy 2026 - 200 Intern (Winter Internship Program 2026-27) PostsDSLSA Intern (Winter Internship Program 2026-27) Vacancy 2026",
         "vacancies": "Intern (Winter Internship Program 2026-27) – 200 Posts",
         "qualification": "200 Posts",
-        "last_date": "12TH",
+        "last_date": "LLB, LLM",
         "notification_url": "https://dsssb.delhi.gov.in",
         "apply_url": "https://dsssb.delhi.gov.in",
         "status": "Application Open"
@@ -923,7 +923,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "GMC Baramati Vacancy 2026 - 51 Professor, Associate Professor and More PostsGMC Baramati Vacancy 2026",
         "vacancies": "Professor, Associate Professor and More – 51 Posts",
         "qualification": "51 Posts",
-        "last_date": "DNB, M.Ch, MBBS, MS/MD",
+        "last_date": "Post Graduate, M.Phil/Ph.D",
         "notification_url": "https://dmer.maharashtra.gov.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
         "apply_url": "https://dmer.maharashtra.gov.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
         "status": "Application Open"

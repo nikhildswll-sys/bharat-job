@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "nicl-apprentice-2026"
   ],
   "admit_cards": [
+    "upessc-ap-sep-2026",
     "indian-coast-guard-cgept-01-2027-02-2027",
     "mpesb-subedar-steno-asi-2026",
     "supreme-court-junior-court-assistant-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "bsf-constable-tradesman-2025",
     "nicl-ao-2026",
     "ibps-rrb-15th-2026",
-    "rrb-alp-cen-01-2025",
-    "upessc-ap-sep-2026"
+    "rrb-alp-cen-01-2025"
   ],
   "results": [
     "utet-2026",
