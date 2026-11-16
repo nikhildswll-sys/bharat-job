@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 3
+        "count": 4
     },
     "haryana": {
         "name": "Haryana",
@@ -78,6 +78,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 };
 
 window.ROZGAR_STATE_JOBS = [
+    {
+        "id": "delhi-dslsa-16-11-2616-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "16/11/2616/11/2026",
+        "title": "DSLSA",
+        "post_name": "DSLSA Vacancy 2026 - 200 Intern (Winter Internship Program 2026-27) PostsDSLSA Intern (Winter Internship Program 2026-27) Vacancy 2026",
+        "vacancies": "Intern (Winter Internship Program 2026-27) – 200 Posts",
+        "qualification": "200 Posts",
+        "last_date": "12TH",
+        "notification_url": "https://dsssb.delhi.gov.in",
+        "apply_url": "https://dsssb.delhi.gov.in",
+        "status": "Application Open"
+    },
     {
         "id": "delhi-jmi-16-11-2616-11-2026",
         "state_id": "delhi",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, MS/MD",
         "notification_url": "https://join.afms.gov.in/",
         "apply_url": "https://join.afms.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-jssh-09-11-2609-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "09/11/2609/11/2026",
-        "title": "JSSH",
-        "post_name": "JSSH Vacancy 2026 - 70 Senior Resident PostsJSSH Senior Resident Vacancy 2026",
-        "vacancies": "Senior Resident – 70 Posts",
-        "qualification": "70 Posts",
-        "last_date": "Post Graduate, Diploma, DM, DNB, MBBS, MS/MD",
-        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wjsshs_19.pdf",
-        "apply_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wjsshs_19.pdf",
         "status": "Application Open"
     },
     {
@@ -742,6 +742,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-dsywmp-16-11-2616-11-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "16/11/2616/11/2026",
+        "title": "DSYWMP",
+        "post_name": "DSYWMP Vacancy 2026 - 53 High Technical Instructor cum Advisor PostsDSYWMP High Technical Instructor cum Advisor Vacancy 2026",
+        "vacancies": "High Technical Instructor cum Advisor – 53 Posts",
+        "qualification": "53 Posts",
+        "last_date": "Other",
+        "notification_url": "https://dsywmp.gov.in/assets/Documents/AdvertisementAbcdeRecriutment.pdf",
+        "apply_url": "https://www.dsywmp.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-manit-bhopal-13-11-2613-11-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -906,7 +923,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "GMC Baramati Vacancy 2026 - 51 Professor, Associate Professor and More PostsGMC Baramati Vacancy 2026",
         "vacancies": "Professor, Associate Professor and More – 51 Posts",
         "qualification": "51 Posts",
-        "last_date": "Other",
+        "last_date": "DNB, M.Ch, MBBS, MS/MD",
         "notification_url": "https://dmer.maharashtra.gov.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
         "apply_url": "https://dmer.maharashtra.gov.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
         "status": "Application Open"
