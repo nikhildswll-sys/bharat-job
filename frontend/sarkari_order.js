@@ -7,6 +7,7 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-station-master-2026",
     "railway-rrc-nr-apprentice-2026",
     "upessc-up-tgt-2026",
+    "asrb-icar-technical-assistant-2026",
     "uppsc-ro-aro-oct26",
     "upessc-up-principal-inter-level-2026",
     "upessc-up-headmaster-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "up-anganwadi-bharti-2026",
     "rrb-isolated-categories-2026",
     "upsssc-junior-engineer-je-electrical-2026",
-    "isro-sdsc-shar-apprentice-2026",
-    "nicl-apprentice-2026"
+    "isro-sdsc-shar-apprentice-2026"
   ],
   "admit_cards": [
     "sbi-po-2026",
