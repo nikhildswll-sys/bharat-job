@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1996357916244003358",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Jamia Millia Islamia Non Teaching Recruitment 2026 Out for 85 Posts, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Jamia Millia Islamia Non Teaching Recruitment 2026 Out for 85 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 5 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7292978908999268375",
+      "id": "art-top-6288532839366767506",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -267,161 +254,186 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 34 minutes ago",
+        "Reported: 44 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4923777021279023542",
+      "id": "art-top-7163164523296289803",
       "category": "Jobs & Recruitment Desk",
-      "title": "SBI Clerk Prelims Answer Key 2026 Out for 1538 Backlog Vacancies, Check Response Sheet",
+      "title": "PSSSB JE Recruitment 2026: Apply Online Closing Soon for 262 Junior Engineer Posts, Check Direct Link Here",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SBI Clerk Prelims Answer Key 2026 Out for 1538 Backlog Vacancies, Check Response Sheet. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Jagran Josh",
+      "body": "PSSSB JE Recruitment 2026: Apply Online Closing Soon for 262 Junior Engineer Posts, Check Direct Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-637235522712063288",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IBPS 3rd Reserve List 2026 Out, Download List PO and SO Posts",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "IBPS 3rd Reserve List 2026 Out, Download List PO and SO Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 40 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7690175354486503567",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GSSSB MPHW Recruitment 2026 Out, Apply Online for 100 Multi-Purpose Health Worker Posts",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "GSSSB MPHW Recruitment 2026 Out, Apply Online for 100 Multi-Purpose Health Worker Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 9 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5657614877158845278",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Kerala High Court Assistant Recruitment 2026 Notification Out For 90 Posts, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Kerala High Court Assistant Recruitment 2026 Notification Out For 90 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: Jagran Josh",
         "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4735042162321184567",
+      "id": "art-top-285638388313893913",
       "category": "Jobs & Recruitment Desk",
-      "title": "SSC CPO City Intimation Slip 2026 Out, Check Paper 1 Exam City @ssc.gov.in",
+      "title": "KSCSTE Recruitment 2026 – Apply Online for 2 Project Scientist, Project Associate Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SSC CPO City Intimation Slip 2026 Out, Check Paper 1 Exam City @ssc.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "KSCSTE Recruitment 2026 – Apply Online for 2 Project Scientist, Project Associate Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 4 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6699770827069203700",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC holds workshop with state PSCs to strengthen recruitment, examination systems",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "UPSC holds workshop with state PSCs to strengthen recruitment, examination systems. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2488816882600524789",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC CMS 2027 Application Form: Start Date, Last Date and Process",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC CMS 2027 Application Form: Start Date, Last Date and Process. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5597751371668657510",
-      "category": "Admit Cards & Exam Desk",
-      "title": "International Day for Tolerance 2026: Date, History, Significance and UNESCO Declaration",
-      "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "International Day for Tolerance 2026: Date, History, Significance and UNESCO Declaration. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: StudyIQ",
-        "Published: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1404432966513373924",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC Recruitment Rules 2026: Protocol Officer Eligibility, Qualification and Selection Process",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC Recruitment Rules 2026: Protocol Officer Eligibility, Qualification and Selection Process. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4018832326287480462",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC CMS 2027 Exam Date: Complete Schedule and Important Dates",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC CMS 2027 Exam Date: Complete Schedule and Important Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2733784147429999318",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Civil Surgeon Dharashiv Medical Officer - ART Recruitment 2026 – Walkin",
-      "tag": "REPORTED",
+      "id": "art-top-2027151955448419906",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GTTC Recruitment 2026: 7 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Civil Surgeon Dharashiv Medical Officer - ART Recruitment 2026 – Walkin. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "GTTC Recruitment 2026: 7 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
+        "Reported: 6 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8505817591112025251",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CSIR-CGCRI Research Associate I Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CSIR-CGCRI Research Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6288452145992758012",
+      "category": "Jobs & Recruitment Desk",
+      "title": "UoH Guest Faculty Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "UoH Guest Faculty Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6497208406050684354",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SCD TN Recruitment 2026 – Apply Offline for 21 Expert, District Representative and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SCD TN Recruitment 2026 – Apply Offline for 21 Expert, District Representative and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 9 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-6511745133091963451",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CLAT 2027 admit card to be released on this date, check download steps and exam details",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "CLAT 2027 admit card to be released on this date, check download steps and exam details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-77605921149182013",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1023552108164083034",
+      "category": "Admit Cards & Exam Desk",
+      "title": "MPHC Assistant Grade 3 Admit Card 2026 (OUT): Check Direct Link to Download Hall Ticket PDF at mphc.gov.in",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "MPHC Assistant Grade 3 Admit Card 2026 (OUT): Check Direct Link to Download Hall Ticket PDF at mphc.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-560791878916779473",
+      "category": "Admit Cards & Exam Desk",
+      "title": "MP Police Constable Admit Card 2026: Hall ticket expected soon at esb.mp.gov.in, exam on November 19",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "MP Police Constable Admit Card 2026: Hall ticket expected soon at esb.mp.gov.in, exam on November 19. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Published: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8692047995310214625",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
         "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-3586215591609754765",
-      "category": "Economy & Industry Hiring",
-      "title": "The Rs 175-Crore Paycheque",
+      "id": "art-edt-2885274560953410870",
+      "category": "Admit Cards & Exam Desk",
+      "title": "MP Police constable admit card 2026 out soon: MPESB TAC release date, exam from November 19, 2026, download steps and documents at esb.mp.gov.in",
       "tag": "REPORTED",
-      "sources": "MillenniumPost",
-      "body": "The Rs 175-Crore Paycheque. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Education Times",
+      "body": "MP Police constable admit card 2026 out soon: MPESB TAC release date, exam from November 19, 2026, download steps and documents at esb.mp.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: MillenniumPost",
-        "Timeline: 1 hour ago"
+        "Source: Education Times",
+        "Published: 16 hours ago"
       ]
     },
     {
-      "id": "art-eco-4446048391298254675",
+      "id": "art-eco-7364544098038546277",
+      "category": "Economy & Industry Hiring",
+      "title": "Mega job fair on Nov 18",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Mega job fair on Nov 18. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2131701293538256923",
+      "category": "Economy & Industry Hiring",
+      "title": "India's Unemployment Rate Drops to 4.9%, Female Participation Rises: Check Key Reasons, Latest Data About Jobs",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "India's Unemployment Rate Drops to 4.9%, Female Participation Rises: Check Key Reasons, Latest Data About Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-538374361504553355",
       "category": "Economy & Industry Hiring",
       "title": "The indirect layoff: How India Inc is replacing permanent jobs with consultants",
       "tag": "REPORTED",
@@ -433,55 +445,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2996857429920198428",
+      "id": "art-eco-494330595001792648",
       "category": "Economy & Industry Hiring",
-      "title": "India’s semiconductor industry boom may add over 1 lakh jobs in India in 3 years, with 67,500 openings in",
+      "title": "Beyond Coding: How AI Is Redefining Career Growth and Hiring in India’s IT Industry",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "India’s semiconductor industry boom may add over 1 lakh jobs in India in 3 years, with 67,500 openings in. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "CXOToday.com",
+      "body": "Beyond Coding: How AI Is Redefining Career Growth and Hiring in India’s IT Industry. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: Yesterday"
+        "Source: CXOToday.com",
+        "Timeline: 40 minutes ago"
       ]
     },
     {
-      "id": "art-eco-652311816686994092",
+      "id": "art-eco-5054430371929437882",
       "category": "Economy & Industry Hiring",
-      "title": "Tech graduate offers 2 months' salary in exchange for job referral: 'All I'm asking for is an opportunity'",
+      "title": "US Employment: Hiring Advice Across Fifty States Needs Local Evidence",
       "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "Tech graduate offers 2 months' salary in exchange for job referral: 'All I'm asking for is an opportunity'. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Kalkine India",
+      "body": "US Employment: Hiring Advice Across Fifty States Needs Local Evidence. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: Yesterday"
+        "Source: Kalkine India",
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-7514820519969012628",
+      "id": "art-eco-8840514754912875938",
       "category": "Economy & Industry Hiring",
-      "title": "Qualcomm layoffs: IIT engineer gets 15 months' salary as severance package after job loss, calls it a 'blessing in disguise’",
+      "title": "IndiGo Employee Found Dead After Outing With Friend, Cops Probe Murder Angle",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "Qualcomm layoffs: IIT engineer gets 15 months' salary as severance package after job loss, calls it a 'blessing in disguise’. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "IndiGo Employee Found Dead After Outing With Friend, Cops Probe Murder Angle. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Education Times",
-        "Timeline: 16 hours ago"
+        "Source: NDTV",
+        "Timeline: 19 hours ago"
       ]
     },
     {
-      "id": "art-eco-136516422484099691",
-      "category": "Economy & Industry Hiring",
-      "title": "Chief Economic Advisor V Anantha Nageswaran: ‘Job creation is happening but whether they are paying adequately seems to be the problem’",
-      "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "Chief Economic Advisor V Anantha Nageswaran: ‘Job creation is happening but whether they are paying adequately seems to be the problem’. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Indian Express",
-        "Timeline: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6849230909689985746",
+      "id": "art-gov-7905408521990352827",
       "category": "Governance & Schemes Desk",
       "title": "UK to expand jobs guarantee scheme for young people",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-183313416603535532",
+      "id": "art-gov-4661366914011978716",
       "category": "Governance & Schemes Desk",
       "title": "Biffa to recruit 2,000 staff under Government youth scheme",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6823516454373078206",
+      "id": "art-gov-1664002766405292100",
       "category": "Governance & Schemes Desk",
       "title": "90,000 young people furthest from work to be given guaranteed job, no matter where they live",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6279484133467592508",
+      "id": "art-gov-3673808276028087004",
       "category": "Governance & Schemes Desk",
       "title": "Government expands jobs guarantee across Great Britain to tackle youth unemployment",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2689434069928280897",
+      "id": "art-gov-6294622493413350308",
       "category": "Governance & Schemes Desk",
       "title": "British government to expand, accelerate youth job guarantee programme",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4025448262754074991",
+      "id": "art-gov-6073047513338110368",
       "category": "Governance & Schemes Desk",
       "title": "Taxpayer-funded youth jobs scheme to be expanded in bid to tackle Neets rise",
       "tag": "CONFIRMED",
