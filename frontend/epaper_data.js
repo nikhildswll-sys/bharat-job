@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3021818670100685261",
+      "id": "art-top-817878634524691443",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9090397379128840797",
+      "id": "art-top-38820756028313996",
       "category": "Jobs & Recruitment Desk",
       "title": "PSSSB JE Recruitment 2026: Apply Online Closing Soon for 262 Junior Engineer Posts, Check Direct Link Here",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-489287632700897384",
+      "id": "art-top-59666333752933282",
       "category": "Jobs & Recruitment Desk",
       "title": "KSCSTE Recruitment 2026 – Apply Online for 2 Project Scientist, Project Associate Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2773175012363264622",
+      "id": "art-top-7537464421218698683",
       "category": "Jobs & Recruitment Desk",
       "title": "GTTC Recruitment 2026: 7 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3008228825026389138",
+      "id": "art-top-90801712764938917",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-CGCRI Research Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8336143712285106119",
+      "id": "art-top-5445010307345175436",
       "category": "Jobs & Recruitment Desk",
       "title": "UoH Guest Faculty Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6344104086452325215",
+      "id": "art-top-5868716709333254474",
       "category": "Jobs & Recruitment Desk",
       "title": "FACT Diesel Mechanic Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8587164091316944680",
+      "id": "art-edt-332458321038005014",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable admit card 2026 expected soon; written exam scheduled from November 19, check downloa",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MP Police Constable admit card 2026 expected soon; written exam scheduled from November 19, check downloa. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-1045286525664632367",
+      "id": "art-edt-3237490221253783772",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 13 hours ago"
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-edt-8435214947737476914",
+      "id": "art-edt-6375563536227801375",
       "category": "Admit Cards & Exam Desk",
       "title": "SBI Clerk Mains Exam Date 2026 announced; exam on November 26 and 27, check admit card, pattern and shift...",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SBI Clerk Mains Exam Date 2026 announced; exam on November 26 and 27, check admit card, pattern and shift.... Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-6705880398236293034",
+      "id": "art-edt-5118463865020539349",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSSSC Cane Supervisor Admit Card 2026: Download Hall Ticket PDF Link Active Here Shortly",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6477633623396121405",
+      "id": "art-edt-5055885393401829871",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police constable admit card 2026 out soon: MPESB TAC release date, exam from November 19, 2026, download steps and documents at esb.mp.gov.in",
       "tag": "REPORTED",
@@ -393,23 +393,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MP Police constable admit card 2026 out soon: MPESB TAC release date, exam from November 19, 2026, download steps and documents at esb.mp.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 10 hours ago"
+        "Published: 11 hours ago"
       ]
     },
     {
-      "id": "art-edt-6637094705037284573",
+      "id": "art-edt-2213378396358309920",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPESSC Assistant Professor admit card 2026 released for 1,936 posts, check exam dates and shift timings",
+      "title": "CLAT 2027 admit card to be released on this date, check download steps and exam details",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "UPESSC Assistant Professor admit card 2026 released for 1,936 posts, check exam dates and shift timings. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "CLAT 2027 admit card to be released on this date, check download steps and exam details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 13 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-1270899890942229307",
+      "id": "art-eco-2663411849689947817",
       "category": "Economy & Industry Hiring",
       "title": "India's Unemployment Rate Drops to 4.9%, Female Participation Rises: Check Key Reasons, Latest Data About Jobs",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-714973536590494421",
+      "id": "art-eco-4986106921586108973",
       "category": "Economy & Industry Hiring",
       "title": "The indirect layoff: How India Inc is replacing permanent jobs with consultants",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7714273603313581025",
+      "id": "art-eco-1834082369169989431",
       "category": "Economy & Industry Hiring",
       "title": "Agniveer: Is India rethinking its short-term military recruitment scheme?",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4041181930239089099",
+      "id": "art-eco-8495285046640786760",
       "category": "Economy & Industry Hiring",
       "title": "US Employment: Hiring Advice Across Fifty States Needs Local Evidence",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5597500257886717068",
+      "id": "art-eco-4350910999877622632",
       "category": "Economy & Industry Hiring",
       "title": "Accenture offers top performers bonuses of up to 26% in India",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7749736106013823615",
+      "id": "art-eco-2663491078683050943",
       "category": "Economy & Industry Hiring",
       "title": "Steve Jobs to Jensen Huang, 10 tech founders who were fired from the companies they founded",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5151838729245169709",
+      "id": "art-gov-3245256051976173107",
       "category": "Governance & Schemes Desk",
       "title": "Best Engineering Branch for Diploma Students for Government Jobs",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8783219770787015250",
+      "id": "art-gov-8104221022255689718",
       "category": "Governance & Schemes Desk",
       "title": "Civil Defence, Correctional, Fire and Immigration Services Board (CDCFIB) -",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3820689973199291966",
+      "id": "art-gov-2282537570927201392",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-498319239723283532",
+      "id": "art-gov-6813620212073405605",
       "category": "Governance & Schemes Desk",
       "title": "Coconut Development Board Recruitment 2026: 35 Vacancies for LDC, Officer and Other Posts",
       "tag": "CONFIRMED",
@@ -529,19 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9004075111193465293",
-      "category": "Governance & Schemes Desk",
-      "title": "SBRL Junior Research Fellow (JRF) Recruitment 2026: Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SBRL Junior Research Fellow (JRF) Recruitment 2026: Walk-in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5292845505383818828",
+      "id": "art-gov-3641811113791513971",
       "category": "Governance & Schemes Desk",
       "title": "CWC Exam Date 2026, Offical Schedule Soon For 327 Assistant Manager and Junior Executive Posts",
       "tag": "CONFIRMED",
@@ -549,6 +537,18 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CWC Exam Date 2026, Offical Schedule Soon For 327 Assistant Manager and Junior Executive Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-5362079002095843498",
+      "category": "Governance & Schemes Desk",
+      "title": "SBRL Junior Research Fellow (JRF) Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SBRL Junior Research Fellow (JRF) Recruitment 2026: Walk-in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Update: 4 hours ago"
       ]
     }
