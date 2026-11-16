@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2164348795969299238",
+      "id": "art-top-7951654520705169452",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Jamia Millia Islamia Non Teaching Recruitment 2026 Out for 85 Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Jamia Millia Islamia Non Teaching Recruitment 2026 Out for 85 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4247860281396521880",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -254,162 +267,149 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 11 minutes ago",
+        "Reported: 22 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3140821580778802659",
+      "id": "art-top-6798898978830086740",
       "category": "Jobs & Recruitment Desk",
-      "title": "PSSSB JE Recruitment 2026: Apply Online Closing Soon for 262 Junior Engineer Posts, Check Direct Link Here",
+      "title": "SBI Clerk Prelims Answer Key 2026 Out for 1538 Backlog Vacancies, Check Response Sheet",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "PSSSB JE Recruitment 2026: Apply Online Closing Soon for 262 Junior Engineer Posts, Check Direct Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "SBI Clerk Prelims Answer Key 2026 Out for 1538 Backlog Vacancies, Check Response Sheet. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Reported: Yesterday",
+        "Source: Adda247",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4799411941771222754",
+      "id": "art-top-8939959015062690688",
       "category": "Jobs & Recruitment Desk",
-      "title": "KSCSTE Recruitment 2026 – Apply Online for 2 Project Scientist, Project Associate Posts",
+      "title": "GSSSB MPHW Recruitment 2026 Out, Apply Online for 100 Multi-Purpose Health Worker Posts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KSCSTE Recruitment 2026 – Apply Online for 2 Project Scientist, Project Associate Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "GSSSB MPHW Recruitment 2026 Out, Apply Online for 100 Multi-Purpose Health Worker Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-265192454833461402",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GTTC Recruitment 2026: 7 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GTTC Recruitment 2026: 7 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5786439553733080096",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CSIR-CGCRI Research Associate I Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CSIR-CGCRI Research Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8219272542391534036",
-      "category": "Jobs & Recruitment Desk",
-      "title": "UoH Guest Faculty Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "UoH Guest Faculty Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1655387034236360735",
-      "category": "Jobs & Recruitment Desk",
-      "title": "FACT Diesel Mechanic Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "FACT Diesel Mechanic Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1087072402219340348",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC holds workshop with state PSCs to strengthen recruitment, examination systems",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "UPSC holds workshop with state PSCs to strengthen recruitment, examination systems. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-3379220160574828492",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IBPS 3rd Reserve List 2026 Out, Download List PO and SO Posts",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "IBPS 3rd Reserve List 2026 Out, Download List PO and SO Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Careers360",
-        "Published: 5 hours ago"
+        "Source: Adda247",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-2025567571155313195",
+      "id": "art-top-6824744494641732725",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Kerala High Court Assistant Recruitment 2026 Notification Out For 90 Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Kerala High Court Assistant Recruitment 2026 Notification Out For 90 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8407797924066732571",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SSC CPO City Intimation Slip 2026 Out, Check Paper 1 Exam City @ssc.gov.in",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "SSC CPO City Intimation Slip 2026 Out, Check Paper 1 Exam City @ssc.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-4608026362036243346",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC CMS 2027 Application Form: Start Date, Last Date and Process",
+      "title": "CLAT 2027 admit card to be released on this date, check download steps and exam details",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "CLAT 2027 admit card to be released on this date, check download steps and exam details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8288958317135966878",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-255907186372040710",
+      "category": "Admit Cards & Exam Desk",
+      "title": "MPHC Assistant Grade 3 Admit Card 2026 (OUT): Check Direct Link to Download Hall Ticket PDF at mphc.gov.in",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "MPHC Assistant Grade 3 Admit Card 2026 (OUT): Check Direct Link to Download Hall Ticket PDF at mphc.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1892574600527181244",
+      "category": "Admit Cards & Exam Desk",
+      "title": "MP Police Constable Admit Card 2026: Hall ticket expected soon at esb.mp.gov.in, exam on November 19",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "MP Police Constable Admit Card 2026: Hall ticket expected soon at esb.mp.gov.in, exam on November 19. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Published: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5801588606185169382",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
       "sources": "PW",
-      "body": "UPSC CMS 2027 Application Form: Start Date, Last Date and Process. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 2 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-2262363459863917261",
+      "id": "art-edt-3126231551313897397",
       "category": "Admit Cards & Exam Desk",
-      "title": "International Day for Tolerance 2026: Date, History, Significance and UNESCO Declaration",
+      "title": "MP Police constable admit card 2026 out soon: MPESB TAC release date, exam from November 19, 2026, download steps and documents at esb.mp.gov.in",
       "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "International Day for Tolerance 2026: Date, History, Significance and UNESCO Declaration. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "MP Police constable admit card 2026 out soon: MPESB TAC release date, exam from November 19, 2026, download steps and documents at esb.mp.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: StudyIQ",
+        "Source: Education Times",
         "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-edt-7997954486395114979",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC Recruitment Rules 2026: Protocol Officer Eligibility, Qualification and Selection Process",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC Recruitment Rules 2026: Protocol Officer Eligibility, Qualification and Selection Process. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5320307099131970373",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC CMS 2027 Exam Date: Complete Schedule and Important Dates",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC CMS 2027 Exam Date: Complete Schedule and Important Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6685981526178495121",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Kerala PSC Interview Schedule 2026 Out - Check HSST Junior Physics and Training Instructor Dates",
-      "tag": "REPORTED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Kerala PSC Interview Schedule 2026 Out - Check HSST Junior Physics and Training Instructor Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Published: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7655687563839497593",
+      "id": "art-eco-7218553299595097973",
       "category": "Economy & Industry Hiring",
       "title": "Mega job fair on Nov 18",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6864012245418795679",
+      "id": "art-eco-819645493913130840",
       "category": "Economy & Industry Hiring",
       "title": "India's Unemployment Rate Drops to 4.9%, Female Participation Rises: Check Key Reasons, Latest Data About Jobs",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8789610875295114543",
+      "id": "art-eco-3483482546212002631",
       "category": "Economy & Industry Hiring",
       "title": "The indirect layoff: How India Inc is replacing permanent jobs with consultants",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1849536048889251870",
+      "id": "art-eco-5164869319461058428",
       "category": "Economy & Industry Hiring",
       "title": "Agniveer: Is India rethinking its short-term military recruitment scheme?",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3300547166508083459",
+      "id": "art-eco-3117498826612535097",
       "category": "Economy & Industry Hiring",
       "title": "US Employment: Hiring Advice Across Fifty States Needs Local Evidence",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6529862153834949064",
+      "id": "art-eco-6799026267288212730",
       "category": "Economy & Industry Hiring",
       "title": "Accenture offers top performers bonuses of up to 26% in India",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5122123910185514573",
+      "id": "art-gov-8986577201754544059",
       "category": "Governance & Schemes Desk",
-      "title": "GPSTR Recruitment 2026 Notification Out for 15000 Vacancies, Apply Online, Last Date Today",
+      "title": "UK to expand jobs guarantee scheme for young people",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "GPSTR Recruitment 2026 Notification Out for 15000 Vacancies, Apply Online, Last Date Today. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Reuters",
+      "body": "UK to expand jobs guarantee scheme for young people. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
+        "Source: Reuters",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-6870386155200434935",
+      "id": "art-gov-9076583632908480207",
       "category": "Governance & Schemes Desk",
-      "title": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation",
+      "title": "Biffa to recruit 2,000 staff under Government youth scheme",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "letsrecycle.com",
+      "body": "Biffa to recruit 2,000 staff under Government youth scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
-        "Update: 5 hours ago"
+        "Source: letsrecycle.com",
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-7107664259526341034",
+      "id": "art-gov-4369501198794478328",
       "category": "Governance & Schemes Desk",
-      "title": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online",
+      "title": "90,000 young people furthest from work to be given guaranteed job, no matter where they live",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "GOV.UK",
+      "body": "90,000 young people furthest from work to be given guaranteed job, no matter where they live. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 3 hours ago"
+        "Source: GOV.UK",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2327734328779624628",
+      "id": "art-gov-6325061412972362367",
       "category": "Governance & Schemes Desk",
-      "title": "Best Engineering Branch for Diploma Students for Government Jobs",
+      "title": "Government expands jobs guarantee across Great Britain to tackle youth unemployment",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Best Engineering Branch for Diploma Students for Government Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Public Sector Executive",
+      "body": "Government expands jobs guarantee across Great Britain to tackle youth unemployment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
-        "Update: 23 hours ago"
+        "Source: Public Sector Executive",
+        "Update: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-6021032172235980489",
+      "id": "art-gov-2203934409094700423",
       "category": "Governance & Schemes Desk",
-      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
+      "title": "British government to expand, accelerate youth job guarantee programme",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Straits Times",
+      "body": "British government to expand, accelerate youth job guarantee programme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 7 hours ago"
+        "Source: The Straits Times",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-9123996043143047722",
+      "id": "art-gov-6294496935249192746",
       "category": "Governance & Schemes Desk",
-      "title": "DAV CBT Exam Date 2026 Out for Teachers Posts",
+      "title": "Taxpayer-funded youth jobs scheme to be expanded in bid to tackle Neets rise",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "DAV CBT Exam Date 2026 Out for Teachers Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "London Evening Standard",
+      "body": "Taxpayer-funded youth jobs scheme to be expanded in bid to tackle Neets rise. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 8 hours ago"
+        "Source: London Evening Standard",
+        "Update: 15 hours ago"
       ]
     }
   ]
