@@ -1,10 +1,10 @@
 window.ROZGAR_DAILY_DIGEST = {
-  "date_hi": "16 नवंबर 2026",
-  "date_en": "16 November 2026",
-  "day_hi": "सोमवार",
-  "updated_at": "2026-11-16 23:52:24 IST",
-  "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (16 नवंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
-  "headline_en": "Daily Sarkari Employment Digest (16 November 2026): Top 5 Vacancy & Result Alerts",
+  "date_hi": "17 नवंबर 2026",
+  "date_en": "17 November 2026",
+  "day_hi": "मंगलवार",
+  "updated_at": "2026-11-17 00:02:33 IST",
+  "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (17 नवंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
+  "headline_en": "Daily Sarkari Employment Digest (17 November 2026): Top 5 Vacancy & Result Alerts",
   "bullets": [
     {
       "badge": "LATEST RECRUITMENT",
@@ -42,5 +42,5 @@ window.ROZGAR_DAILY_DIGEST = {
       "url": "https://rozgarone.online/posts/sbi-junior-associates-clerk-2026"
     }
   ],
-  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 16 नवंबर 2026 (सोमवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *BPSC Auditor Mains Online Form 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *Assam Rifles Technical / Tradesman Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *Exim Bank Management Trainee, Manager Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *Railway RRB Group D CBT-I Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/railway-rrb-group-d-level-1-recruitment-2026-online\n\n5️⃣ *SBI Junior Associates Clerk Mains Exam Date 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/sbi-junior-associates-clerk-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
+  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 17 नवंबर 2026 (मंगलवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *BPSC Auditor Mains Online Form 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *Assam Rifles Technical / Tradesman Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *Exim Bank Management Trainee, Manager Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *Railway RRB Group D CBT-I Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/railway-rrb-group-d-level-1-recruitment-2026-online\n\n5️⃣ *SBI Junior Associates Clerk Mains Exam Date 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/sbi-junior-associates-clerk-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
 };
