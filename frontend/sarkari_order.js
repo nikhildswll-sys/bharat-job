@@ -1,7 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "upsc-ora-06-2025",
+    "upsc-13-2026-various-posts-2026",
     "bihar-bpsc-auditor-2026",
     "upsssc-inter-12th-level-2026",
     "assam-rifles-technical-tradesman-2026",
@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-junior-engineer-je-electrical-2026"
   ],
   "admit_cards": [
+    "mp-high-court-assistant-grade-iii-2026",
     "sbi-po-2026",
     "upessc-ap-sep-2026",
     "indian-coast-guard-cgept-01-2027-02-2027",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "iim-cat-2026",
     "upsc-engineering-services-pre-2027",
     "bsf-constable-tradesman-2025",
-    "nicl-ao-2026",
-    "ibps-rrb-15th-2026"
+    "nicl-ao-2026"
   ],
   "results": [
     "utet-2026",
