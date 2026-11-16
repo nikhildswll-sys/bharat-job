@@ -1,10 +1,11 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "upsc-13-2026-various-posts-2026",
     "bihar-bpsc-auditor-2026",
-    "upsssc-inter-12th-level-2026",
     "assam-rifles-technical-tradesman-2026",
+    "exim-bank-mt-manager-2026",
+    "upsssc-inter-12th-level-2026",
+    "upsc-13-2026-various-posts-2026",
     "railway-rrb-station-master-2026",
     "railway-rrc-nr-apprentice-2026",
     "upessc-up-tgt-2026",
@@ -14,7 +15,6 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-up-headmaster-2026",
     "isro-ursc-various-post-2026",
     "afcat-01-2027-nov26",
-    "exim-bank-mt-manager-2026",
     "dsssb-mts-je-2026",
     "ukpsc-lower-pcs-2026",
     "upsssc-junior-engg-adv-24-exam",
