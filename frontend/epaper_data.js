@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8982019653392263035",
+      "id": "art-top-2404807238305977369",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1050568199933583038",
+      "id": "art-top-4496596375882538926",
       "category": "Jobs & Recruitment Desk",
       "title": "PSSSB JE Recruitment 2026: Apply Online Closing Soon for 262 Junior Engineer Posts, Check Direct Link Here",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7532803476306614049",
+      "id": "art-top-3752995268488067502",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kanpur Project Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6281854165650604410",
+      "id": "art-top-6380186740409200985",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Project Scientist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6944597043880970966",
+      "id": "art-top-4205354649656107768",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC Biostatistician Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2081576770228907948",
+      "id": "art-top-6669769642284744389",
       "category": "Jobs & Recruitment Desk",
       "title": "DMHO Yadadri Bhuvanagiri Recruitment 2026 – Apply Offline for 18 Staff Nurse, ANM and More Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8053119326296397191",
+      "id": "art-top-6965812212627948457",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Recruitment 2026 – Apply Online for 2 Project Research Scientist & Other Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3263320273265044304",
+      "id": "art-edt-4531005705088589009",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6651230975666302711",
+      "id": "art-edt-8954523900123121793",
       "category": "Admit Cards & Exam Desk",
       "title": "UPESSC Assistant Professor admit card 2026 released for 1,936 posts, check exam dates and shift timings",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6439444014460105484",
+      "id": "art-edt-1297636549107682428",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable Admit Card 2026: Hall ticket expected soon at esb.mp.gov.in, exam on November 19",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MP Police Constable Admit Card 2026: Hall ticket expected soon at esb.mp.gov.in, exam on November 19. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-5564417094492781880",
+      "id": "art-edt-3239333996353757532",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police constable admit card 2026 out soon: MPESB TAC release date, exam from November 19, 2026, download steps and documents at esb.mp.gov.in",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-639347108795414658",
+      "id": "art-edt-1958102364832865625",
       "category": "Admit Cards & Exam Desk",
       "title": "IGNOU Hall Ticket December 2026: Direct Link to Download TEE Admit Card PDF Soon at ignou.ac.in",
       "tag": "REPORTED",
@@ -397,19 +397,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5795680520150939747",
+      "id": "art-edt-4714264002646435189",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
+      "title": "CLAT 2027 admit card to be released on this date, check download steps and exam details",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Times of India",
+      "body": "CLAT 2027 admit card to be released on this date, check download steps and exam details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
-        "Published: 23 hours ago"
+        "Source: The Times of India",
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-7983907329070711775",
+      "id": "art-eco-5693956585164479780",
+      "category": "Economy & Industry Hiring",
+      "title": "India's Unemployment Rate Drops to 4.9%, Female Participation Rises: Check Key Reasons, Latest Data About Jobs",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "India's Unemployment Rate Drops to 4.9%, Female Participation Rises: Check Key Reasons, Latest Data About Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-5913551649985894092",
       "category": "Economy & Industry Hiring",
       "title": "The indirect layoff: How India Inc is replacing permanent jobs with consultants",
       "tag": "REPORTED",
@@ -421,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5242801232166613019",
+      "id": "art-eco-7498066979054713011",
+      "category": "Economy & Industry Hiring",
+      "title": "Agniveer: Is India rethinking its short-term military recruitment scheme?",
+      "tag": "REPORTED",
+      "sources": "BBC",
+      "body": "Agniveer: Is India rethinking its short-term military recruitment scheme?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BBC",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8800471196874401294",
       "category": "Economy & Industry Hiring",
       "title": "Steve Jobs to Jensen Huang, 10 tech founders who were fired from the companies they founded",
       "tag": "REPORTED",
@@ -429,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Steve Jobs to Jensen Huang, 10 tech founders who were fired from the companies they founded. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-4697643849090049288",
+      "id": "art-eco-5773604121292865714",
       "category": "Economy & Industry Hiring",
       "title": "Accenture offers India employees bonuses of up to 26%",
       "tag": "REPORTED",
@@ -445,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1335509785402739104",
+      "id": "art-eco-5605241908001196688",
       "category": "Economy & Industry Hiring",
       "title": "Accenture offers top performers bonuses of up to 26% in India",
       "tag": "REPORTED",
@@ -457,31 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1892711997092895453",
-      "category": "Economy & Industry Hiring",
-      "title": "The invisible economy: Why India's growth agenda Must Account for Women's Unpaid Work",
-      "tag": "REPORTED",
-      "sources": "YourStory.com",
-      "body": "The invisible economy: Why India's growth agenda Must Account for Women's Unpaid Work. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: YourStory.com",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4137263876695709572",
-      "category": "Economy & Industry Hiring",
-      "title": "IBM CEO On AI's Job Impact And India's Quantum Leap",
-      "tag": "REPORTED",
-      "sources": "Rediff",
-      "body": "IBM CEO On AI's Job Impact And India's Quantum Leap. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Rediff",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7971663412511598622",
+      "id": "art-gov-5900993035464640330",
       "category": "Governance & Schemes Desk",
       "title": "Best Engineering Branch for Diploma Students for Government Jobs",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-617215267838519558",
+      "id": "art-gov-4180295989419490005",
       "category": "Governance & Schemes Desk",
       "title": "Civil Defence, Correctional, Fire and Immigration Services Board (CDCFIB) -",
       "tag": "CONFIRMED",
@@ -505,31 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1328573308801679148",
+      "id": "art-gov-8784597895164729288",
       "category": "Governance & Schemes Desk",
-      "title": "DSSSB TGT Age Limit 2025-26: Delhi Govt. Approved One-Time Relaxation, Check Latest Status",
+      "title": "DAV Recruitment 2026-27 Notification Out for Teachers Posts, Last Date is 11 Oct",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "DSSSB TGT Age Limit 2025-26: Delhi Govt. Approved One-Time Relaxation, Check Latest Status. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "DAV Recruitment 2026-27 Notification Out for Teachers Posts, Last Date is 11 Oct. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 6 hours ago"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-7337317208414028140",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-853312458007203024",
+      "id": "art-gov-1167979964714818269",
       "category": "Governance & Schemes Desk",
       "title": "Coconut Development Board Recruitment 2026: 35 Vacancies for LDC, Officer and Other Posts",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5436659179103330485",
+      "id": "art-gov-7238700360877285973",
       "category": "Governance & Schemes Desk",
       "title": "SBRL Junior Research Fellow (JRF) Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -549,7 +537,19 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SBRL Junior Research Fellow (JRF) Recruitment 2026: Walk-in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 50 minutes ago"
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-482236074454256539",
+      "category": "Governance & Schemes Desk",
+      "title": "ISRO recruitment 2026: Applications reopen for 97 posts, Class 10 pass to graduates can apply until tonight",
+      "tag": "CONFIRMED",
+      "sources": "Bhaskar English",
+      "body": "ISRO recruitment 2026: Applications reopen for 97 posts, Class 10 pass to graduates can apply until tonight. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Bhaskar English",
+        "Update: 7 hours ago"
       ]
     }
   ]
