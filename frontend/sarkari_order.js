@@ -2,8 +2,8 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "bihar-bpsc-auditor-2026",
-    "assam-rifles-technical-tradesman-2026",
     "upsssc-inter-12th-level-2026",
+    "assam-rifles-technical-tradesman-2026",
     "railway-rrb-station-master-2026",
     "railway-rrc-nr-apprentice-2026",
     "upessc-up-tgt-2026",

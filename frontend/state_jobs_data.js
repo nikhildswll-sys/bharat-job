@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-jmi-16-11-2616-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "16/11/2616/11/2026",
+        "title": "JMI",
+        "post_name": "JMI Vacancy 2026 - 85 UDC, Assistant and More PostsJMI Vacancy 2026",
+        "vacancies": "UDC, Assistant and More – 85 Posts",
+        "qualification": "85 Posts",
+        "last_date": "10TH, 12TH, Graduate, Post Graduate, B.Sc, B.Tech/B.E, Diploma, ITI, MBA/PGDM, M.Sc, PG Diploma",
+        "notification_url": "https://jmi.ac.in/upload/advertisement/Advt_nt-No-012026-27_2026nov10.pdf",
+        "apply_url": "https://www.jmi.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ucms-14-11-2614-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -246,23 +263,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, DNB, MBBS",
         "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wsgm_17.pdf",
         "apply_url": "https://www.health.delhigovt.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-jmi-11-11-2611-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "11/11/2611/11/2026",
-        "title": "JMI",
-        "post_name": "JMI Vacancy 2026 - 85 UDC, Assistant and More PostsJMI Vacancy 2026",
-        "vacancies": "UDC, Assistant and More – 85 Posts",
-        "qualification": "85 Posts",
-        "last_date": "10TH, 12TH, Graduate, Post Graduate, B.Sc, B.Tech/B.E, Diploma, ITI, MBA/PGDM, M.Sc, PG Diploma",
-        "notification_url": "https://jmi.ac.in/upload/advertisement/Advt_nt-No-012026-27_2026nov10.pdf",
-        "apply_url": "https://www.jmi.ac.in",
         "status": "Application Open"
     },
     {
