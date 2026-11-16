@@ -465,8 +465,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Anganwadi Sahayika – 315 Posts",
         "qualification": "315 Posts",
         "last_date": "12TH",
-        "notification_url": "https://uppsc.up.nic.in",
-        "apply_url": "https://uppsc.up.nic.in",
+        "notification_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1793786155_897410f7.pdf",
+        "apply_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1793786155_897410f7.pdf",
         "status": "Application Open"
     },
     {
@@ -958,8 +958,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Clerk-Typist, Staff Nurse and More – 16,797 Posts",
         "qualification": "Not Mentioned",
         "last_date": "Any Bachelors Degree, Diploma, 10TH",
-        "notification_url": "https://mpsc.gov.in/",
-        "apply_url": "https://mpsc.gov.in/",
+        "notification_url": "https://mpsc.gov.in",
+        "apply_url": "https://mpsc.gov.in",
         "status": "Application Open"
     },
     {
