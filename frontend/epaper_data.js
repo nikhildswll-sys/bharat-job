@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1496755557018965011",
+      "id": "art-top-3806950051034777483",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 4 minutes ago",
+        "Reported: 15 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4501272306679777017",
+      "id": "art-top-4745303675154165909",
       "category": "Jobs & Recruitment Desk",
       "title": "PSSSB JE Recruitment 2026: Apply Online Closing Soon for 262 Junior Engineer Posts, Check Direct Link Here",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1831143178186128466",
+      "id": "art-top-6152756475290807138",
       "category": "Jobs & Recruitment Desk",
       "title": "KSCSTE Recruitment 2026 – Apply Online for 2 Project Scientist, Project Associate Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1410828471963890799",
+      "id": "art-top-5251479331376879065",
       "category": "Jobs & Recruitment Desk",
       "title": "GTTC Recruitment 2026: 7 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GTTC Recruitment 2026: 7 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7722956886536517888",
+      "id": "art-top-8492008317630514828",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-CGCRI Research Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3031358165356883943",
+      "id": "art-top-8960398260615177875",
       "category": "Jobs & Recruitment Desk",
       "title": "UoH Guest Faculty Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-959417766412823594",
+      "id": "art-top-3814715825236006494",
       "category": "Jobs & Recruitment Desk",
-      "title": "FACT Diesel Mechanic Recruitment 2026 – Apply Online",
+      "title": "SCD TN Recruitment 2026 – Apply Offline for 21 Expert, District Representative and More Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "FACT Diesel Mechanic Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "SCD TN Recruitment 2026 – Apply Offline for 21 Expert, District Representative and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
+        "Reported: 9 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-7168315541942039998",
+      "id": "art-edt-2408601708481442674",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 admit card to be released on this date, check download steps and exam details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3763199405222020645",
+      "id": "art-edt-4963673148480517047",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-703235014926553001",
+      "id": "art-edt-893532853073232703",
       "category": "Admit Cards & Exam Desk",
       "title": "MPHC Assistant Grade 3 Admit Card 2026 (OUT): Check Direct Link to Download Hall Ticket PDF at mphc.gov.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2801596956383425321",
+      "id": "art-edt-1737927265984863677",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable Admit Card 2026: Hall ticket expected soon at esb.mp.gov.in, exam on November 19",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1804122747038902146",
+      "id": "art-edt-4456270454010580905",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5823819006996371689",
+      "id": "art-edt-6044537303859389871",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police constable admit card 2026 out soon: MPESB TAC release date, exam from November 19, 2026, download steps and documents at esb.mp.gov.in",
       "tag": "REPORTED",
@@ -409,75 +409,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-645460469256997487",
-      "category": "Governance & Schemes Desk",
-      "title": "UK to expand jobs guarantee scheme for young people",
-      "tag": "CONFIRMED",
-      "sources": "Reuters",
-      "body": "UK to expand jobs guarantee scheme for young people. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-6139674508872476743",
+      "category": "Economy & Industry Hiring",
+      "title": "Mega job fair on Nov 18",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Mega job fair on Nov 18. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Reuters",
-        "Update: Yesterday"
+        "Source: The Times of India",
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-1519485187033351742",
-      "category": "Governance & Schemes Desk",
-      "title": "Biffa to recruit 2,000 staff under Government youth scheme",
-      "tag": "CONFIRMED",
-      "sources": "letsrecycle.com",
-      "body": "Biffa to recruit 2,000 staff under Government youth scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-8848093523972107887",
+      "category": "Economy & Industry Hiring",
+      "title": "India's Unemployment Rate Drops to 4.9%, Female Participation Rises: Check Key Reasons, Latest Data About Jobs",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "India's Unemployment Rate Drops to 4.9%, Female Participation Rises: Check Key Reasons, Latest Data About Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: letsrecycle.com",
-        "Update: 11 hours ago"
+        "Source: Jagran Josh",
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-6930294635139457056",
-      "category": "Governance & Schemes Desk",
-      "title": "90,000 young people furthest from work to be given guaranteed job, no matter where they live",
-      "tag": "CONFIRMED",
-      "sources": "GOV.UK",
-      "body": "90,000 young people furthest from work to be given guaranteed job, no matter where they live. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-3361637863039609184",
+      "category": "Economy & Industry Hiring",
+      "title": "The indirect layoff: How India Inc is replacing permanent jobs with consultants",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "The indirect layoff: How India Inc is replacing permanent jobs with consultants. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: GOV.UK",
-        "Update: Yesterday"
+        "Source: India Today",
+        "Timeline: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-1991312748358100751",
-      "category": "Governance & Schemes Desk",
-      "title": "Government expands jobs guarantee across Great Britain to tackle youth unemployment",
-      "tag": "CONFIRMED",
-      "sources": "Public Sector Executive",
-      "body": "Government expands jobs guarantee across Great Britain to tackle youth unemployment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-3483933719438821332",
+      "category": "Economy & Industry Hiring",
+      "title": "Agniveer: Is India rethinking its short-term military recruitment scheme?",
+      "tag": "REPORTED",
+      "sources": "BBC",
+      "body": "Agniveer: Is India rethinking its short-term military recruitment scheme?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Public Sector Executive",
-        "Update: 11 hours ago"
+        "Source: BBC",
+        "Timeline: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-8933807509885961149",
-      "category": "Governance & Schemes Desk",
-      "title": "British government to expand, accelerate youth job guarantee programme",
-      "tag": "CONFIRMED",
-      "sources": "The Straits Times",
-      "body": "British government to expand, accelerate youth job guarantee programme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-2335302891828072716",
+      "category": "Economy & Industry Hiring",
+      "title": "US Employment: Hiring Advice Across Fifty States Needs Local Evidence",
+      "tag": "REPORTED",
+      "sources": "Kalkine India",
+      "body": "US Employment: Hiring Advice Across Fifty States Needs Local Evidence. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Straits Times",
-        "Update: Yesterday"
+        "Source: Kalkine India",
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-7386318586216738497",
-      "category": "Governance & Schemes Desk",
-      "title": "Under-25s 'guaranteed' a job under new government youth employment scheme",
-      "tag": "CONFIRMED",
-      "sources": "LBC",
-      "body": "Under-25s 'guaranteed' a job under new government youth employment scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-1074002065833760041",
+      "category": "Economy & Industry Hiring",
+      "title": "Accenture offers top performers bonuses of up to 26% in India",
+      "tag": "REPORTED",
+      "sources": "HR Katha",
+      "body": "Accenture offers top performers bonuses of up to 26% in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: LBC",
-        "Update: Yesterday"
+        "Source: HR Katha",
+        "Timeline: 12 hours ago"
       ]
     }
   ]
