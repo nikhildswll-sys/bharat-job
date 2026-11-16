@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies",
+    "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "Adda247 • 16 November 2026",
-    "content": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-9127003529734771857",
+      "id": "art-top-4090973620165215501",
       "category": "Jobs & Recruitment Desk",
-      "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
+      "title": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 53 minutes ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5515438078655700277",
+      "id": "art-top-7911099446815660087",
       "category": "Jobs & Recruitment Desk",
       "title": "PSSSB JE Recruitment 2026: Apply Online Closing Soon for 262 Junior Engineer Posts, Check Direct Link Here",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4248278876587227078",
+      "id": "art-top-2088573952555024808",
       "category": "Jobs & Recruitment Desk",
       "title": "UDD Recruitment 2026 – Apply Offline for 6 Program Manager, Manager MIS and More Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5547350345917874574",
+      "id": "art-top-358049877430803217",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Recruitment 2026 – Apply Online for 2 Project Research Scientist & Other Posts",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS Recruitment 2026 – Apply Online for 2 Project Research Scientist & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5120937440116155660",
+      "id": "art-top-6143215497582425115",
       "category": "Jobs & Recruitment Desk",
       "title": "Dr. PDKV Recruitment 2026 – Walkin for 2 Young Professional, Project Assistant Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5594798365739721368",
+      "id": "art-top-5063771376456221364",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC-ACTREC Audiologist Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1914739985803014033",
+      "id": "art-top-2301905211485887836",
       "category": "Jobs & Recruitment Desk",
       "title": "KKHSOU Assistant Professor Recruitment 2026 – Apply Online for 53 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2984512095779609048",
+      "id": "art-edt-6279525290440710799",
       "category": "Admit Cards & Exam Desk",
       "title": "UPESSC Assistant Professor admit card 2026 released for 1,936 posts, check exam dates and shift timings",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4769946900578332204",
+      "id": "art-edt-5810845376767490835",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7776023555584121647",
+      "id": "art-edt-46451548279582355",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable Admit Card 2026: Hall ticket expected soon at esb.mp.gov.in, exam on November 19",
       "tag": "REPORTED",
@@ -373,19 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3020698131627118828",
+      "id": "art-edt-5394403226607865604",
       "category": "Admit Cards & Exam Desk",
-      "title": "IGNOU Hall Ticket December 2026: Direct Link to Download TEE Admit Card PDF Soon at ignou.ac.in",
+      "title": "OPSC AEE Admit Card 2026 at opsc.gov.in: Download Exam Date and Hall Ticket PDF Direct Link Update",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "IGNOU Hall Ticket December 2026: Direct Link to Download TEE Admit Card PDF Soon at ignou.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "OPSC AEE Admit Card 2026 at opsc.gov.in: Download Exam Date and Hall Ticket PDF Direct Link Update. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
         "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-5645883347926177077",
+      "id": "art-edt-417618644451305971",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police constable admit card 2026 out soon: MPESB TAC release date, exam from November 19, 2026, download steps and documents at esb.mp.gov.in",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4828273369897836903",
+      "id": "art-edt-114956857362128947",
       "category": "Admit Cards & Exam Desk",
       "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7068081794864435134",
+      "id": "art-eco-4060199211801433829",
       "category": "Economy & Industry Hiring",
       "title": "The indirect layoff: How India Inc is replacing permanent jobs with consultants",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "The indirect layoff: How India Inc is replacing permanent jobs with consultants. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 7 hours ago"
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-1151987771750796232",
+      "id": "art-eco-4856431582195516567",
       "category": "Economy & Industry Hiring",
       "title": "Job security essential for every paid employment",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5396157462290734579",
+      "id": "art-eco-3471963525613906774",
       "category": "Economy & Industry Hiring",
       "title": "Accenture offers India employees bonuses of up to 26%",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Accenture offers India employees bonuses of up to 26%. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Communications Today",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-1432441202655373305",
+      "id": "art-eco-960563409177111829",
       "category": "Economy & Industry Hiring",
       "title": "Cabinet approves 2% DA and DR hike for central govt employees, pensioners from January this year",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Cabinet approves 2% DA and DR hike for central govt employees, pensioners from January this year. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: News On AIR",
-        "Timeline: 8 hours ago"
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-5478740028432991363",
+      "id": "art-eco-810655323891052747",
       "category": "Economy & Industry Hiring",
       "title": "India’s Labour Market: Why Increased Women’s Participation Coexists with High Unemployment",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8430808768097563604",
+      "id": "art-eco-2622745132573210922",
       "category": "Economy & Industry Hiring",
       "title": "Is AI widening the gender gap at work? Pew Research finds women's employment growth lagging behind men's",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Is AI widening the gender gap at work? Pew Research finds women's employment growth lagging behind men's. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-7934054513848720151",
+      "id": "art-gov-6969826992536357238",
       "category": "Governance & Schemes Desk",
       "title": "Best Engineering Branch for Diploma Students for Government Jobs",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3301194531938883147",
+      "id": "art-gov-284243038499423316",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1164817068944223450",
+      "id": "art-gov-5070640363652143268",
       "category": "Governance & Schemes Desk",
       "title": "Civil Defence, Correctional, Fire and Immigration Services Board (CDCFIB) -",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1159566354560403324",
+      "id": "art-gov-86010145224026927",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB TGT Age Limit 2025-26: Delhi Govt. Approved One-Time Relaxation, Check Latest Status",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7259324589699877210",
+      "id": "art-gov-967461718479036744",
       "category": "Governance & Schemes Desk",
       "title": "Coconut Development Board Recruitment 2026: 35 Vacancies for LDC, Officer and Other Posts",
       "tag": "CONFIRMED",
@@ -537,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Coconut Development Board Recruitment 2026: 35 Vacancies for LDC, Officer and Other Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
-        "Update: 22 minutes ago"
+        "Update: 33 minutes ago"
       ]
     },
     {
-      "id": "art-gov-5468482898379649648",
+      "id": "art-gov-5645183474494546826",
       "category": "Governance & Schemes Desk",
       "title": "RRI Assistant Administrative Officer I Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
