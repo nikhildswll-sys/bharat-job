@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "rssb-junior-engineer-2026",
     "assam-rifles-technical-tradesman-2026",
     "railway-rrb-station-master-2026",
     "up-anganwadi-bharti-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "ukpsc-lower-pcs-2026",
     "upsssc-junior-engg-adv-24-exam",
     "rrc-nwr-apprentice-2026",
-    "bihar-vidhan-sabha-office-attendant-2026",
-    "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026"
+    "bihar-vidhan-sabha-office-attendant-2026"
   ],
   "admit_cards": [
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
