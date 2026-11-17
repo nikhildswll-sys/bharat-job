@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5529220745490174320",
+      "id": "art-top-576701718059624140",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 26 minutes ago",
+        "Reported: 37 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-966150001996357652",
+      "id": "art-top-5079096839811089806",
       "category": "Jobs & Recruitment Desk",
       "title": "PSSSB JE Recruitment 2026: Apply Online Closing Soon for 262 Junior Engineer Posts, Check Direct Link Here",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2579985954548823302",
+      "id": "art-top-8181436474848348936",
       "category": "Jobs & Recruitment Desk",
       "title": "PMI New York Clerk/Typist Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PMI New York Clerk/Typist Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1041987538150510336",
+      "id": "art-top-4132735748515592767",
       "category": "Jobs & Recruitment Desk",
       "title": "GTTC Recruitment 2026: 7 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2267659288228292809",
+      "id": "art-top-4161027455819179855",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-CGCRI Research Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8073793525278514788",
+      "id": "art-top-6028877621914696317",
       "category": "Jobs & Recruitment Desk",
       "title": "UAS Dharwad Laboratory Technician Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5439898959165622377",
+      "id": "art-top-5429896495770063897",
       "category": "Jobs & Recruitment Desk",
       "title": "UoH Guest Faculty Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4157041692114831181",
+      "id": "art-edt-1081212956457331596",
       "category": "Admit Cards & Exam Desk",
       "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
       "tag": "REPORTED",
@@ -349,7 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-752473092107919199",
+      "id": "art-edt-7749532667823945766",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CLAT Admit Card 2027: Expected Release Date, Download Link and Exam Date",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "CLAT Admit Card 2027: Expected Release Date, Download Link and Exam Date. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 27 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-9218418334111127366",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Constable Tradesman Admit Card 2026 out today at rectt.bsf.gov.in; check direct link",
       "tag": "REPORTED",
@@ -357,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BSF Constable Tradesman Admit Card 2026 out today at rectt.bsf.gov.in; check direct link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-596052221986135025",
+      "id": "art-edt-8885196794035166325",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable admit card 2026 expected soon; written exam scheduled from November 19, check downloa",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5983521463024163033",
+      "id": "art-edt-1098664792460574648",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Admit Card 2026: Download Link, Release Date and Exam Details",
       "tag": "REPORTED",
@@ -385,19 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4419543526410194799",
-      "category": "Admit Cards & Exam Desk",
-      "title": "GSSSB Accountant Admit Card 2026 Out at gsssb.gujarat.gov.in: Download Auditor, Sub-Accountant/Sub-Auditor Hall Ticket PDF Link Here",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "GSSSB Accountant Admit Card 2026 Out at gsssb.gujarat.gov.in: Download Auditor, Sub-Accountant/Sub-Auditor Hall Ticket PDF Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-7671439853922858534",
+      "id": "art-edt-3976986711657540591",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20",
       "tag": "REPORTED",
@@ -409,31 +409,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6715888592420379252",
+      "id": "art-eco-3106031753927299588",
       "category": "Economy & Industry Hiring",
-      "title": "US government proposes new rules for Green Cards; tells companies: American Workers are the best in the w",
+      "title": "10 Best Career Options After BBA Without MBA in 2026-27: High-Paying Jobs, Salary & Growth",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "10 Best Career Options After BBA Without MBA in 2026-27: High-Paying Jobs, Salary & Growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7766184136135530849",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s semiconductor industry boom may add over 1 lakh jobs in India in 3 years, with 67,500 openings in",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "US government proposes new rules for Green Cards; tells companies: American Workers are the best in the w. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "India’s semiconductor industry boom may add over 1 lakh jobs in India in 3 years, with 67,500 openings in. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 4 hours ago"
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-1903701539865815469",
+      "id": "art-eco-2889224522912706622",
       "category": "Economy & Industry Hiring",
-      "title": "AI to reshape, not replace, jobs in India’s design and manufacturing sectors: Autodesk",
+      "title": "Tech graduate offers 2 months' salary in exchange for job referral: 'All I'm asking for is an opportunity'",
       "tag": "REPORTED",
-      "sources": "The Hindu",
-      "body": "AI to reshape, not replace, jobs in India’s design and manufacturing sectors: Autodesk. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Moneycontrol.com",
+      "body": "Tech graduate offers 2 months' salary in exchange for job referral: 'All I'm asking for is an opportunity'. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Hindu",
-        "Timeline: 5 hours ago"
+        "Source: Moneycontrol.com",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-7459442006324928042",
+      "id": "art-eco-2077504186981100501",
       "category": "Economy & Industry Hiring",
       "title": "The indirect layoff: How India Inc is replacing permanent jobs with consultants",
       "tag": "REPORTED",
@@ -445,39 +457,99 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4862441743900730626",
+      "id": "art-eco-3176203578776992085",
       "category": "Economy & Industry Hiring",
-      "title": "Beyond Coding: How AI Is Redefining Career Growth and Hiring in India’s IT Industry",
+      "title": "BBA in Finance Scope, Jobs & Salary in India 2026-27: Career Paths, Top Recruiters & Growth",
       "tag": "REPORTED",
-      "sources": "CXOToday.com",
-      "body": "Beyond Coding: How AI Is Redefining Career Growth and Hiring in India’s IT Industry. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Jagran Josh",
+      "body": "BBA in Finance Scope, Jobs & Salary in India 2026-27: Career Paths, Top Recruiters & Growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: CXOToday.com",
-        "Timeline: 9 hours ago"
+        "Source: Jagran Josh",
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-1535126302063338915",
+      "id": "art-eco-2733616917097262567",
       "category": "Economy & Industry Hiring",
-      "title": "Agniveer: Is India rethinking its short-term military recruitment scheme?",
+      "title": "The Rs 175-Crore Paycheque",
       "tag": "REPORTED",
-      "sources": "BBC",
-      "body": "Agniveer: Is India rethinking its short-term military recruitment scheme?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "MillenniumPost",
+      "body": "The Rs 175-Crore Paycheque. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: BBC",
-        "Timeline: Yesterday"
+        "Source: MillenniumPost",
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-4936627552306045148",
-      "category": "Economy & Industry Hiring",
-      "title": "Job security essential for every paid employment",
-      "tag": "REPORTED",
-      "sources": "The Hans India",
-      "body": "Job security essential for every paid employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "id": "art-gov-1616156301410971010",
+      "category": "Governance & Schemes Desk",
+      "title": "UK expands guaranteed jobs programme nationwide to tackle youth unemployment",
+      "tag": "CONFIRMED",
+      "sources": "People Matters Global",
+      "body": "UK expands guaranteed jobs programme nationwide to tackle youth unemployment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Hans India",
-        "Timeline: Yesterday"
+        "Source: People Matters Global",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7071396167370419640",
+      "category": "Governance & Schemes Desk",
+      "title": "Burnham pledges early intervention and ‘benefits backstop’ to tackle youth jobs crisis | Youth unemployment",
+      "tag": "CONFIRMED",
+      "sources": "The Guardian",
+      "body": "Burnham pledges early intervention and ‘benefits backstop’ to tackle youth jobs crisis | Youth unemployment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Guardian",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8220553887562333067",
+      "category": "Governance & Schemes Desk",
+      "title": "Biffa to offer 2,000 placements under Government youth scheme",
+      "tag": "CONFIRMED",
+      "sources": "letsrecycle.com",
+      "body": "Biffa to offer 2,000 placements under Government youth scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: letsrecycle.com",
+        "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6263257462190838158",
+      "category": "Governance & Schemes Desk",
+      "title": "Government expands jobs guarantee across Great Britain to tackle youth unemployment",
+      "tag": "CONFIRMED",
+      "sources": "Public Sector Executive",
+      "body": "Government expands jobs guarantee across Great Britain to tackle youth unemployment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Public Sector Executive",
+        "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8771380688708156420",
+      "category": "Governance & Schemes Desk",
+      "title": "British govt to expand youth job",
+      "tag": "CONFIRMED",
+      "sources": "Daily Observer",
+      "body": "British govt to expand youth job. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Daily Observer",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6438395554176971172",
+      "category": "Governance & Schemes Desk",
+      "title": "Tourism Alliance pledges to create 50,000 jobs for 18-24-year-olds - Travel Weekly",
+      "tag": "CONFIRMED",
+      "sources": "Travel Weekly - Home",
+      "body": "Tourism Alliance pledges to create 50,000 jobs for 18-24-year-olds - Travel Weekly. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Travel Weekly - Home",
+        "Update: 13 hours ago"
       ]
     }
   ]
