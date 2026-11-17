@@ -2,7 +2,7 @@ window.ROZGAR_DAILY_DIGEST = {
   "date_hi": "17 नवंबर 2026",
   "date_en": "17 November 2026",
   "day_hi": "मंगलवार",
-  "updated_at": "2026-11-17 13:21:59 IST",
+  "updated_at": "2026-11-17 13:32:27 IST",
   "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (17 नवंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
   "headline_en": "Daily Sarkari Employment Digest (17 November 2026): Top 5 Vacancy & Result Alerts",
   "bullets": [
@@ -37,10 +37,10 @@ window.ROZGAR_DAILY_DIGEST = {
     {
       "badge": "ADMIT CARD",
       "badge_color": "purple",
-      "title_hi": "BSF Constable Tradesman Written Exam / Admit Card Notice 2026 परीक्षा के लिए हॉल टिकट जारी",
+      "title_hi": "Bihar Library Eligibility Test BLET Dummy admit Card 2026 परीक्षा के लिए हॉल टिकट जारी",
       "desc_hi": "उम्मीदवार अपने परीक्षा शहर व शिफ्ट टाइमिंग का विवरण तुरंत डाउनलोड करें।",
-      "url": "https://rozgarone.online/posts/bsf-constable-tradesman-2025"
+      "url": "https://rozgarone.online/posts/bseb-slet-2026"
     }
   ],
-  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 17 नवंबर 2026 (मंगलवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UP Anganwadi Bharti Recruitment 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *Assam Rifles Technical / Tradesman Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *Railway RRB Station Master Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *Railway RRB Group D CBT-I Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/railway-rrb-group-d-level-1-recruitment-2026-online\n\n5️⃣ *BSF Constable Tradesman Written Exam / Admit Card Notice 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/bsf-constable-tradesman-2025\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
+  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 17 नवंबर 2026 (मंगलवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UP Anganwadi Bharti Recruitment 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *Assam Rifles Technical / Tradesman Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *Railway RRB Station Master Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *Railway RRB Group D CBT-I Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/railway-rrb-group-d-level-1-recruitment-2026-online\n\n5️⃣ *Bihar Library Eligibility Test BLET Dummy admit Card 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/bseb-slet-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
 };

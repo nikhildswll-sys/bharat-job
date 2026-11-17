@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026"
   ],
   "admit_cards": [
+    "bseb-slet-2026",
     "bsf-constable-tradesman-2025",
     "sbi-junior-associates-clerk-2026",
     "mp-high-court-assistant-grade-iii-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-havildar-instructor-2026",
     "upsssc-platoon-commander-block-organizer-2026",
     "cisce-board-class-10th-12th-2027",
-    "iim-cat-2026",
-    "upsc-engineering-services-pre-2027"
+    "iim-cat-2026"
   ],
   "results": [
     "railway-rrb-group-d-level-1-recruitment-2026-online",
