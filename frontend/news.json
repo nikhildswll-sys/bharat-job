@@ -1,8 +1,225 @@
 {
-  "updated_at": "17 November 2026, 12:32 AM",
-  "total_count": 138,
+  "updated_at": "17 November 2026, 12:41 AM",
+  "total_count": 162,
   "categories": {
-    "top_news": [],
+    "top_news": [
+      {
+        "title": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2lXaFFWb1oxdHRwZGRZQUhhXzg2YTc1aUdwSGhHSENVd0w3VWd3eFJUSks2ejVDMkFXYmNFc0hkTTZfR0JlOUVmNUZjS1NiTFlxT0Zva3loR2kzckZBOEJ0M1pkRDREbTFuUUhhSm9xSEUxYnBqYmJHQTluc19SOFkxUQ?oc=5",
+        "time_ago": "38 minutes ago",
+        "category": "top_news",
+        "image": "assets/logo-railway.png"
+      },
+      {
+        "title": "हमेशा ख़ाली जाने वाले Vacancy 2026 | 10th Pass Govt Job 2026 | New Vacancy 2026 | Sarkari Naukari",
+        "source": "YouTube",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUT01yWndWWlVKUlJsWWFMcHpEbXBIOGtlcDBzTHdmWExKRGFrdW1SNFJqTUF5MW5xMml3b2NPZDRpRzRuX0VyUnZFQzZyTWRrN0Nhd3F3RWRnWU1j?oc=5",
+        "time_ago": "13 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tQ0E5dDQtS1dNTWY1TkpxS0RMb0l0QWlMNTJIRGRiRnVHcDZtb0lkRkpsWEhpYkFpMlhjQV9hM29ZTThmZ1pkS2hzM2tRVy1JWXk0SFJxd25jbUxjS3NkZnJzVUpkcTRQNVNZZHM5T2E5a3F2SEFlQTdESQ?oc=5",
+        "time_ago": "40 minutes ago",
+        "category": "top_news",
+        "image": "assets/logo-upsc.png"
+      },
+      {
+        "title": "PSSSB JE Recruitment 2026: Apply Online Closing Soon for 262 Junior Engineer Posts, Check Direct Link Here",
+        "source": "Jagran Josh",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOczFKUGRUN0ZoUE5wQVJSWXFzNjYxTF8zQ3dJTTBYN1pkTVJGbGNkQWNHNnJ2aER2M1p4X09teVNvajNLeVRSOFlzeTloTUNEd053bHpJUC04ME5SU0YtNk5HTGxMMXVSR2NsN3RGR0IyNm1yTWRCcjRpSXRwZ0V5UGNhZmNtTnZWZ25ac0dRSHF5UVlubjFuT19BYjJLbGJPVVJULVZLTnRMOC1SZm1HXzNwTFJUcHlfaWU4U1F0WWllUGthWmpiOTlMRV9Bb0dNSVBxdUQzNFhxbzVUeVdtYlNEc3N2R1hmTms00gHrAUFVX3lxTE5zMUpQZFQ3RmhQTnBBUlJZcXM2NjFMXzNDd0lNMFg3WmRNUkZsY2RBY0c2cnZoRHYzWnhfT215U29qM0t5VFI4WXN5OWhNQ0R3TndseklQLTgwTlJTRi02TkdMbEwxdVJHY2w3dEZHQjI2bXJNZEJyNGlJdHBnRXlQY2FmY21OdlZnblpzR1FIcXlRWW5uMW5PX0FiMktsYk9VUlQtVktOdEw4LVJmbUdfM3BMUlRweV9pZThTUXRZaWVQa2FaamI5OUxFX0FvR01JUHF1RDM0WHFvNVR5V21iU0Rzc3ZHWGZOazQ?oc=5",
+        "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/logo-defence.svg"
+      },
+      {
+        "title": "PMI New York Clerk/Typist Recruitment 2026 – Apply Offline",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWTNxSkVNbEhKYjk2ek03SHNKU00xVm1EaFlnZTAzTk5IdXVGWlFsSlhYMkRyYk1IbDZmdTJQMG91T1Z1VllYdUJFUzFQNUpVUjdtcXNXX082Z1loaTdHdTlfcjNBNGdMM3FPWUFENENITXZyTC1lRDVhcVZCbU9XVjNVSlZoVHp3QmtGOWtLdXN4QQ?oc=5",
+        "time_ago": "1 hour ago",
+        "category": "top_news",
+        "image": "assets/logo-ibps.png"
+      },
+      {
+        "title": "CSIR-CGCRI Research Associate I Recruitment 2026 – Apply Online",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRGZzb0tDTHNxcS1sTTRfYmxmbjUtVkNfcFpyeHZ1aUFkOVpzSHdCQ2hlZElrdXhxekVxbjB1VDY5SHdHVEtoX0pBTTJ4S1VwbmZ0TGZnQjRjRGI0MVNhYnJFZGE1ZWQ4cFI2c0NPdUJSQjRsSmx4N0hPUEhTSkVibFFRTEZudHVFUXpEeGpBR3hpeEdMV2pPeDhFRk1lZTJO?oc=5",
+        "time_ago": "10 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "UoH Guest Faculty Recruitment 2026 – Apply Online",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSmVPY2QxTnZ4a2dXMWYtdFhzeUJkRUNHeWFvNGdKcmE3aHRvNVZyeDZFX3NFSW13TUhwS0t2RlpmU1JWM21ZZGtlUXVmam9IZ1RYcTlLb0p6TzNVX3BfT2piYlZWX0FmVkdSck5KUDUzRGgzaWM4dlhpUGtKb3N0N1ZSWkFpbGc?oc=5",
+        "time_ago": "12 hours ago",
+        "category": "top_news",
+        "image": "assets/logo-teaching.svg"
+      },
+      {
+        "title": "SCD TN Recruitment 2026 – Apply Offline for 21 Expert, District Representative and More Posts",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZTRsa1RMbGp3aWVYLVBCS0g0OGtSczE5VG92RFN0YTJkdUFfU2NwRGNDY3pkTkZicDBLeWdsczFiVVhsM0FEYTFkWHhkZEtmTTZqYlA4LXhoUlF4R0lIVkIyNkh3MG5xbFZ4VHNvckVQQlIwekVpN2hRSnB4Zmt2em1sek82UWxqTXp6aE53dTVqVlRPNlVIU2ZpM3VGTTBYMWc?oc=5",
+        "time_ago": "12 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "FACT Diesel Mechanic Recruitment 2026 – Apply Online",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYzY0dEc4WWVkMXppbnJNeHRhSkdvVmRqejU4b3NZR3JBSlMzY3BSdnhxdFNONzRJdU5maDRFb2Q0R2dJaXhncGNQUnNCTzl2ZVFHSThOazVlYlVUR2Z3d2NBT1lHS3o1eUJJRzg1dkJDaXVCTEg5YnUxWmVZdEFOZHdoVm1pd1RxLTdr?oc=5",
+        "time_ago": "12 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "DMHO Yadadri Bhuvanagiri Recruitment 2026 – Apply Offline for 18 Staff Nurse, ANM and More Posts",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcF9keGJNQ19aUVF3aW5WODIyZkVGSjF3UFVJLTJIb3RlVFBvbzQyeHNrNVZxRHJnamo3b0FLR3hzV1FmRFFlQmZ5YVNIbkdCYkU2bTB4Z1ozeEZfNnR3MFpUU3FIM2hDSDdaY3UyS0FFWHBJbkpPRllDTC1BM2ppQ2ZnUm5TWnAtYXRLak05bDVEWmNqbjVxRGtnSE5fMHQ3M29BSm5uZDhmYy1FaFpzU1ZB?oc=5",
+        "time_ago": "13 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "TMC Biostatistician Recruitment 2026 – Apply Online",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX3N4SmVkRlY3VzJRT0hDSW03a0dSMnh5RnU3bVg2cXM0VVdYM2tpNUdYR3hOTjd1cUkzVjhQUTVwZTEzVFk3dWx5T0pLVnd2ZWRmcUJ5M0VOVkFJQUpTNEV4bVQ4am5rMzZHTzA4Vm1Oa1czX1l3cVpoQU1SenJ6ZXdGel8tUkZXWGc?oc=5",
+        "time_ago": "13 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "KKHSOU Assistant Professor Recruitment 2026 – Apply Online for 53 Posts",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZGxxRmdWb3RzSkdudllLV2F2Z3FOX3VWNWg3UXBFY3lsaFUyd3RVR2lBMWt6QjNuQi1hZG01aEpIUFNycVhtT2l1Zjl2ZEFXMXU1Q2lRX0RMR09mN1o4N2pVTW5KeUxSbENibnZQaFowRi12Tm43eFg4ZGVNYndBYlZoSFBJRGtTd2NnRXc3SlI4dUFQZnFnODk4WlNZa2VtWnJF?oc=5",
+        "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/logo-teaching.svg"
+      },
+      {
+        "title": "IIT Hyderabad Research Associate Recruitment 2026 – Apply Online",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVlBncTZNTnV4TVlkTDJSdHdPbHBWbF9sUmwxYjJuRGhDdTdHQ0lWYXZnekpKSnNSOEpXVVVuSnZNMWxJa3N0Qm9FVGdrd1ZrSVFGMHJ3ZHVISEMwM2w0aWtHMm9TSFo2OTVSbzQ0TUI4dF9rcjBYVFFqVExjeUwyUm5ncFVXUGNheExQVkkydF81c09QSHZaY0h0bXB5RGJQRmNrbTUtRW9WcmpUOHZlalh3?oc=5",
+        "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "KSCSTE Recruitment 2026 – Apply Online for 2 Project Scientist, Project Associate Posts",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHFsTVJTY3h6Mzk5bGFjQ3RsejFneWJqNi0zUUNZVFBzaVhVdF9wSGJZZmZFOERPVmZ6X2lfcW5pelBFLV9hclREZlRNU2lEcHB5b3dlNzBNWE5wR3RPNEhCbHh5R09iQzlBUG1DLWFmRjBET3VvRDctRjhYNC1BT05aWGZaajhKR0tjRFYzV01BMzdKSGNJQ0dtU0UtZHRoYi1fNnB6azM?oc=5",
+        "time_ago": "10 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "GTTC Recruitment 2026: 7 Vacancies, Apply Online",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOGo3VUxuVjNESlZGX3gtVTNOQkE3X29NaEcydUtmT2NHdDl2MHh6MGJaWHROeXBDYVpnUzh0UE9pZER1MUlEMm5NOTJrUTdWc2w4OUQxSFFmcWV2RkZkb3lKX3VBTldzd1dKbEJCTnY0M05acjJKQVc0NlNPeFdzbnBsbzc4TmZMQmMtU19nRGhCRWUzM0dZQjZodXNXQQ?oc=5",
+        "time_ago": "9 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "UDD Recruitment 2026 – Apply Offline for 6 Program Manager, Manager MIS and More Posts",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNEEyam5oZGdFSmhjNFVySG5LUUttSmx6NEJJVDVVbmVPVkozbU9tZjAzc3RUbEQwTWh2MTY3U2Vpc2V2X2Y5Ml9KSEVmbzFUSzZaRlBIX1FZVjdoQkhfbnRoMW9NZzZjUGxobm0yVUFHWlhxcy1tNnJNc0lGQ1pHMW4yZGc0YWNsdUhTUTMyR0hoZnZiZVE0SllR?oc=5",
+        "time_ago": "17 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "IRMA ISEED Programme Assistant Recruitment 2026 – Apply Online",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORHozaDJwVjdtbGZfNk56WTJlVXBELW81ODUyRWlaVjJ3ZHRvcXJPVXhlOUxEZlN2SklSc1FuUElPX3VmcGpuSjlKSlh6anR1SklQYjJxWElnei1yVXRsaWZCYkNOdVZlSkhQbklaeExrVFFLMFRFV2hqTGVaaWZsd3JKQ19UMjZVeW9nWlIyalJONWlJdFd1SQ?oc=5",
+        "time_ago": "10 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "IIT Kanpur Project Engineer Recruitment 2026 – Apply Online",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMExJeEZXTExhTVJoWjZTalVOTTVWM3NmanJBSnR6Qi1JSzNiUEotdThEVlZ3azgyS1ZWZjFuNjhFdkFhUzA5MUphdnpELWJsYlk0dVVXZTVJM24yVmFlMzhwSTRtSDNQQ083MUtzbzJZbl9LWkdrMTJ6dVdIYUpvYjUyX2ljZV9wTHZfLTNMbGpVNmVaQ1JhNUI0dk5FV3p5M2NwbW91TlhNUVNCMi1HSg?oc=5",
+        "time_ago": "13 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "Civil Surgeon Dharashiv Medical Officer - ART Recruitment 2026 – Walkin",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN0ZLTE5JellxSHZSNGxlQi0yS1ZoQ1R5N25uRmZ4NjFqM3RSSTRDNjY1RENpUWs0bzFldVFER0xWVHhWcGwyRG5NOGZSRnhid25HQ2ZzR3ZzME1mWlJ5a2prWkpFVjhYZjgwakhoU1otQ2UyaEtIWUx3MnBCd2hOOUVPNWpGOEdjcGFQV0tTOFp4RkJXd2dHbWtVcDV1QWRscVUtRnl1WTgzUQ?oc=5",
+        "time_ago": "10 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "UAS Dharwad Laboratory Technician Recruitment 2026 – Walkin",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX0RaZWI2amIteFNjZFhQckxnM1NxRV95SkR2RGE4R2UxWmgxaG5xWjM3dEZ5d2t4Z2Z1NWwwQkpBYlZ2RzV3SEt0X2lKYnZlX3JsNXNUT2pSRnZGRHJBN3dTcHlSVHNxaTFYcDZrdFRTc2dWaEVwVktSMGFBS1Rfbk45ZmhNS1VxMkZhWm1EV1BXdU01UUVGR2pvelY?oc=5",
+        "time_ago": "11 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "IIT Delhi Project Scientist Recruitment 2026 – Apply Online",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNDNIOVNZckZpeGdjYzRHWFJzbmEzLVN4X1VYdEsySkdSVkVMSDVhZXBwZ0o1bkdPMU5vWUNsM2RDeTlZYVhXTDNfZ2prYWNDZkZ3dnIwZi00SVFidHNReXcxU1FjNC1VYzNTMVB0ZlFiY05DY1hzSWhMLWZzRUVUcHlVWnRlT2FDM0pHV1hQbmRRNF9GOEUzNkx5amJBUHRDRW9tZGNGN1RzWllzWGxoRk9jZw?oc=5",
+        "time_ago": "13 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "IIT Bhilai Project Assistant Recruitment 2026 – Apply Online",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFRpZmJOekJMMWpsZUlRa1NiVmVoWFZMNTI3MlZuTWwyWjh4MllkbTRFdmhZWjBHclFmNTJrN0dnbmx6dHpMaWJiWERQSk5mdTNmM19heHdNVmNHc3dBWDZRXzZMMnRjTXU2T0g1dXlSUVRTV0hubXJ3cUNlcF96ckJFb19DZTVIZG1kLThQUm40VXh5bmFwbnQwVnlMT2p0NnpN?oc=5",
+        "time_ago": "15 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "ICAR-CIFRI Young Professional II Recruitment 2026 – Apply Online",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbEJPb1ZCbDBHWjZfTVMybks3SWZ4UVRWSy1tR1ZaQldzdWtPQXRMQVlFaWZGVlVzWUZ4QTJuVGRheGdvZ0tVOVJCQ193TUNZcExTTklYbmlmbTJUeUxraDZVdVlUSU5UNndQN0RGbVc4d1p3c1VUYXlfLWViWnRtQ0xqU3JUZmFwNDBJNktORW43aXZKOTNaelY1ZlpSUV8xWDhr?oc=5",
+        "time_ago": "10 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "Dr. PDKV Recruitment 2026 – Walkin for 2 Young Professional, Project Assistant Posts",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTVQ3OWQ1cUdMREFoMVVhZUl3UHFTZjhGXzVYYXhlYzVzaFE0SzdxVzNubGJDWnZjZlJJc3RfdjJHSUtSaW83eTFISl9oR2FlSExidkxlZHQ4dmR4UUYwZVF2QnJFU0ZKMmtJdk1mSThiMHhjTEFqS1BoSWRoSjc3aEo2RmtxXzhpODJMM1M4NFhneXNyYW54b1RjN2dJVkVIeFdjQlR0Z1dGblk?oc=5",
+        "time_ago": "17 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "ni-msme Faculty Associate Recruitment 2026 – Walkin",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ1kzZm91Vl9UTkJ6Z3Jsc2JSdVVhT3kyalc5TFR6dl9SQ0NFYlk5cF9Ddy1MRDlHbkRXcElQQzVHdm1qVUdwMGlXNTRENDhjaTlzOGVLaWdpc29vY3Bmd1czRXN2aUxhNDJRU1VZU2ZtUlpmMjdvdDBaVTlmOGNNdGtEb2J2NVZtUEpwQjhKUjRRcFhfSHBGYQ?oc=5",
+        "time_ago": "16 hours ago",
+        "category": "top_news",
+        "image": "assets/logo-teaching.svg"
+      },
+      {
+        "title": "TMC-ACTREC Audiologist Recruitment 2026 – Walkin",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOU9iOTJqOHBfSXVFdk84bmo4X1RXVUxVc2s5SE1GVm1NYzFXOXJaR1VicHE4b1FacWdkVVRfQmxoRkxySFFPX29XWXFvQUZHMjdGSlIxLWUzMFRYalJiMDhDQXlLMTJBSTROZTBua2g3ZlhKV1E3cWxISUdOUEVjVkJmMmo1UXJkMVBhR2J3?oc=5",
+        "time_ago": "17 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "KCAEFT Research Associate Recruitment 2026 – Walkin",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYnAzeDBKd254T0dYajBVMTVlYm9qdC1hNEJydVBPSzNkbWhPVnNydi1UdkU5dkZKc1VkVWdaYVBZMXg4SnlUSGdOTGRBYmE4Um1aeWdpR05rVktkOTVHcElOU1ZZSk1IRmdIQk1jc2JSdU1ESVF1RVRkcmVHSWlhT2R1Wm9UTlpMMC1DUVJ1d2NRQQ?oc=5",
+        "time_ago": "13 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      }
+    ],
     "editorial": [
       {
         "title": "CLAT 2027 admit card to be released on this date, check download steps and exam details",
@@ -192,17 +409,9 @@
         "title": "SSC CPO 2026 exam city details released @ssc.gov.in; admit card to be out soon, check details here",
         "source": "Moneycontrol.com",
         "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYmxGeEJFYm15WEU0OTFNLVhXTWROYWZmM0gwakNTcTNsUzZRc1ZDSDczdXYxSGNoeElZZHRKTnVpQ0V2b1hNVXJSeUE2VWpseHpKcVZWMzY2Y0EyanZLc0FuNllvLVZFdlVSdmlsc04xYzRQM3RyRHFnekh3c1RKVS1ZSHdQam1Ub0lINHBrd3Q5S0RJVDV2bmEtdks2RV9wN0ROLWh6WmtYbWhuS1hjZWxheXBPM3JEMmlvM2RoRGlMajA3dENuc2ExOXJGdTBEejhsV3luTE1zQXZiUWpaSkFTTTlkSXRIbGltddIB8gFBVV95cUxQSWhmUTdqTmEyUEJuNENfbWJhdkdlbkVLU0lKUGlOU2lpZ25NZW92cWQ3b0dwZG9FSHRhd1hTZzl5a3JSajdWSlotSmd3YUZ4eVRFNml4d3Y1cFRad1d3bWhnaGk1UmRTTUdrd1dnOFJXQnFhazZLRlBjNk1PM3c2WnhyZU8taXl1bm85SGNLblpXbXpTMHhPNUoxcWl4VXlNQ0Z6MVp3cmpLMXJKbm1TQkVfN3ZfMjhXcDJFUlZBREZqTjVTWDVpTTBOZkx0Sl9MNkFHZEhpaDI5TmtyMkJYdV91U0pEWmRaVU0xeGNqQmRKdw?oc=5",
-        "time_ago": "20 hours ago",
+        "time_ago": "21 hours ago",
         "category": "editorial",
         "image": "assets/logo-ssc.png"
-      },
-      {
-        "title": "DAV CBT Exam Date 2026 Out for Teachers Posts",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50TWFEdVdUVU1peUVnTUwxZWI2dmhPSkZSSVhNNGJ5OVhzcl81QXJWQjlVS2JlWXdaQjdPUnVYNm0xbThaeXlVNkd2MGNMZ0Zjc0RrRFZOa05vQmM4TFdjQjNaMkprYWNxV1BleVR3TC1IUQ?oc=5",
-        "time_ago": "5 hours ago",
-        "category": "editorial",
-        "image": "assets/logo-teaching.svg"
       },
       {
         "title": "UP Assistant Professor Admit Card 2026 OUT at upessc.up.gov.in: Direct Link To Download Hall Ticket",
@@ -211,6 +420,14 @@
         "time_ago": "Yesterday",
         "category": "editorial",
         "image": "assets/logo-ssc.png"
+      },
+      {
+        "title": "DAV CBT Exam Date 2026 Out for Teachers Posts",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50TWFEdVdUVU1peUVnTUwxZWI2dmhPSkZSSVhNNGJ5OVhzcl81QXJWQjlVS2JlWXdaQjdPUnVYNm0xbThaeXlVNkd2MGNMZ0Zjc0RrRFZOa05vQmM4TFdjQjNaMkprYWNxV1BleVR3TC1IUQ?oc=5",
+        "time_ago": "6 hours ago",
+        "category": "editorial",
+        "image": "assets/logo-teaching.svg"
       },
       {
         "title": "SSC CPO 2026 exam city details released at website, check details here",
@@ -304,7 +521,7 @@
         "title": "UPESSC Assistant Professor Admit Card 2026 Out: Check Exam Dates And Download Hall Ticket",
         "source": "ABP Live English",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNm0xWWxPMHVaYm4zWE5jcnVnZlF6VzRpd1Y4RlktWVFYOXVXTXd5YkdMQmlYdlhvZHdxN3czempXU2xTazhxYWlVNGpjWnhfRjduRjl6bUJKYS1ZVnozVkFXT3dDWlUzdnpmdHIzMjJKWFhTdThXYTA3TmxOMGJvMV9OQmNiNkc3c2x5UEJvLXB2MndDMHBxS18zRHRtVUpieVRVc09oVmRTUVBvMkFHeHd3dEtvTjRMRzJfek01bXVCNUM0d3I4aHVKc9IB0AFBVV95cUxPV0FVU3RPV3RZLVJjWTRRUTdMSjhvbkU3M2dlX2RqczMxREpQZUplMGV3d2o3blJqSWQ0SV94NHEyYlA0YlNzYlo5V0xFNGpaVnRKWWU5OHlwREdZR0tiSU5LcWRCT2tTazAxZjRyb2JnTWNkaElsMDdCa1RyR0RSU2NIdjdRa09SaGRBRDl6UlJBckdMV1pIY0VjMFZkNE5YaUhLczBYZVduS0RQV3EzSG1UVFZ0S0l5MnFXLUxkcXplOTBjZHZzbTBlSXRZcHo5?oc=5",
-        "time_ago": "21 hours ago",
+        "time_ago": "22 hours ago",
         "category": "editorial",
         "image": "assets/logo-ssc.png"
       },
@@ -443,54 +660,6 @@
         "time_ago": "Yesterday",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
-        "title": "UPSC holds workshop with state PSCs to strengthen recruitment, examination systems",
-        "source": "Careers360",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX1hydkZPeW1xV09QZjFjcjdDY3hfTHVEUTFnZ3NhOGNmcld3ZDZ3bm83YUZvekIzWXJwd3VJbW5PUGdvVzhEQmpJcW0tcjE2ZGVjQ2xINlVRMFhDRWh6bGYtTWlMUWNZcGJJSk9zQ3V4cWRoSnh4aXVUMWhjbVNCNUc0U0pjNHloemdUdDVld0RKSFhnOFdqN3daWkJlWUJtRUU5dEYySlhyZWpSOHVWQ0hic0l5ZjJtLVVVM0pmRmVUUUw3YlNLSTY0VUtVVGRHU1ZOQUlCONIB3AFBVV95cUxQQmszLUhkTERRQU9kaVpsWWxsTV9OUnZ5S09wcUViZHZRdUJjQW9pWG9pQllCTFk1eGwzVzZKSG02a1FCQTZ4X3RjT0pWVnJYbXplQ3VsUTJ6am1KVktFUzNuTmZ0S3ptYTY3VzF5ZUpkZzdmRHRqVzBTMTBFLWxsd24xaTRxNWNVOE91RnpHSE1vWjBEd2NpX3NfYTh4TklNNF9lbUtFV3FmMkhyb05BYWhtaXNtUkE5cmVIYy0wSUU1Z1dwZFpOSFNDc2JGYldDWWxyRDloRUoxMnJR?oc=5",
-        "time_ago": "10 hours ago",
-        "category": "editorial",
-        "image": "assets/logo-upsc.png"
-      },
-      {
-        "title": "UPSC CMS 2027 Application Form: Start Date, Last Date and Process",
-        "source": "PW",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sVnlla0NtQUlNUVhvY0c4RGY2UGJxQzZZNU9GZFQtV1J0Vm84SVJuZElSVThwSUp0ZzBtUnlhTk05S1hNR0RMcjJJb0VJLVMyczRSNDNrRHRwdW8?oc=5",
-        "time_ago": "7 hours ago",
-        "category": "editorial",
-        "image": "assets/logo-upsc.png"
-      },
-      {
-        "title": "International Day for Tolerance 2026: Date, History, Significance and UNESCO Declaration",
-        "source": "StudyIQ",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fXzQxVTZWcFpscEN3S1d4M1BMd3BZUF85d19zb3BMZ3ZTcEN3cWZwNnYtMlRBcVZ5TUwxZFkzSG1qZ291UWpFU0M3eUxZWEJqckIzOFoxUTNDVzE1eTVnSWlOQ1dqc3NzVjdkZkg2N3NRX2JDUFhVSHNB?oc=5",
-        "time_ago": "19 hours ago",
-        "category": "editorial",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
-        "title": "UPSC Recruitment Rules 2026: Protocol Officer Eligibility, Qualification and Selection Process",
-        "source": "PW",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0MmdldUpOdGRSWDZpVWdWVjJpVVU0LU4xZV9aQzktRHJ5VmlZVlViNXAxS1gzc1ZFaVJFSENaUXZtZVpwcWYySGdXUzY4d2pzc3VzeGJMS3BEcnlLdlE0MFM3RQ?oc=5",
-        "time_ago": "12 hours ago",
-        "category": "editorial",
-        "image": "assets/logo-upsc.png"
-      },
-      {
-        "title": "UPSC CMS 2027 Exam Date: Complete Schedule and Important Dates",
-        "source": "PW",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OYnRvQmxKZmJzVEZISnN6VnM3a0Y2Tm1QSGJWa09ObWQ1dTZhU19Hcl9ObC1IQ0FWejdBU3U5T1RFQ0RHZThiNkFCQTVSZFRMZHZSVk04UDVoYWFmMU1RaGtHV25fVDBG?oc=5",
-        "time_ago": "13 hours ago",
-        "category": "editorial",
-        "image": "assets/logo-upsc.png"
-      },
-      {
-        "title": "Kerala PSC Interview Schedule 2026 Out - Check HSST Junior Physics and Training Instructor Dates",
-        "source": "FreeJobAlert.Com",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVEpJUm5sSlc1SHJhUkdrRDBFUWg2eHY0TUxqSThLOHM2R3dhbmQ5cWY5N0xzRGp0Q2pKNHpUd0ZScm5XNllUMVlFOFFpVW1OdUE4UVVWWE41QkhtanJBQ1piSk1FTDA0MVNEcGp3Smc4dlJLNjBhREdhWEx4clRNc3J4NGJwOEk?oc=5",
-        "time_ago": "18 hours ago",
-        "category": "editorial",
-        "image": "assets/logo-railway.png"
       }
     ],
     "economy": [
@@ -658,7 +827,7 @@
         "title": "Central Bank of India Signs MoU with South Coast Railway to Offer Special Benefits to Employees",
         "source": "Indian Masterminds",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORnRBSnFSVEFzbHpyTHlBcEN3NWp2TzJhLURKVWt1V2lCbzhlRzN0dUw2bWVocDJ1cTNyd2xmcUN2TjJQQ1MzRDlDWWZUdjJ1b1lqcVF6eEZVeHZfUmNNN2JNb2VydDR3a3RaT3lQRHZzQUItdGVMRkdZeTE4U1JOeUdnYXBmNGM0MzE5a18tMVVGWl9Ra3BJU0FBTVlxNWlpNmphbHVNMFpWQQ?oc=5",
-        "time_ago": "14 hours ago",
+        "time_ago": "15 hours ago",
         "category": "economy",
         "image": "assets/logo-railway.png"
       },
@@ -743,20 +912,12 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Recent Minimum Wage Changes by Country: November 2026",
+        "title": "Latest Minimum Wage Changes by Country, November 2026",
         "source": "WageIndicator",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbzlMOHhGdGJLbEUzMjBkeUxwUFowVUItTEpxQUFtR2Z2QUdFd3lTbFZ6aHdfdWp5Ql8telN3ZzdFQ0p1ZHBPTjFsWWhLcERNd2xsWWM1elUwbEZDQV9YRUVwVERhME8yU1JYOWRMR1o2VGMxUEM3ZE5NVTRpZklCNkl2SVROYmppM2V5SDNNLW51U0xxdTlLMm5Pcnk?oc=5",
-        "time_ago": "5 hours ago",
+        "time_ago": "6 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
-      },
-      {
-        "title": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2lXaFFWb1oxdHRwZGRZQUhhXzg2YTc1aUdwSGhHSENVd0w3VWd3eFJUSks2ejVDMkFXYmNFc0hkTTZfR0JlOUVmNUZjS1NiTFlxT0Zva3loR2kzckZBOEJ0M1pkRDREbTFuUUhhSm9xSEUxYnBqYmJHQTluc19SOFkxUQ?oc=5",
-        "time_ago": "1 hour ago",
-        "category": "economy",
-        "image": "assets/logo-railway.png"
       },
       {
         "title": "He wanted to quit Qualcomm. A layoff got him 15 months' salary instead",
@@ -778,9 +939,17 @@
         "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MZHBTY1c4Z1J0LWxuVkZoOWh5dTZUVkp0RDBPRnM2NVAyUlY0TVZJejJEa0oxX1RCSUlDU08tdWJRalVyRnU4bTBhYjFHWk0tQlVGSmNmUGkzR09yOUN1ZFFXUXBoZHRzV0Z0dl9qdmtPaDQ?oc=5",
-        "time_ago": "11 hours ago",
+        "time_ago": "12 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZVWNDV19VWjVzOGZFSmpuUHV3SVBaM01nRDV6TXE4d29QNG81Y2dlWjBPVHdrZVg5V051OHM2MUtFaE11ZHNfSXE5VUl3a3EzVnVPRkwyZDd5OTZGSXhjQUJOUzUwRC1GWG1wOVhpaENRMmp5bHJsVURCSGZIQQ?oc=5",
+        "time_ago": "2 hours ago",
+        "category": "economy",
+        "image": "assets/logo-teaching.svg"
       },
       {
         "title": "GPSTR Recruitment 2026 Notification Out for 15000 Vacancies, Apply Online, Last Date Today",
@@ -797,14 +966,6 @@
         "time_ago": "2 days ago",
         "category": "economy",
         "image": "assets/logo-ibps.png"
-      },
-      {
-        "title": "GSSSB MPHW Recruitment 2026 Out, Apply Online for 100 Multi-Purpose Health Worker Posts",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EaGgzcmFFeldVRFlKaHE0emhVNzBMNXFRVjVOZ0Y5UHhlWDdxaGo1UVQ2emE1TFFnWHdRTXhGSEh1eDczdWhFblUwTXR4YlFHOHVRUVhlNlQ0WldHS3Y2OTZHT2ZzQzZIN1JjVzdldU04cDR2cmFfeGVrMUE?oc=5",
-        "time_ago": "11 hours ago",
-        "category": "economy",
-        "image": "assets/logo-defence.svg"
       },
       {
         "title": "Supreme Court JCA Exam Date 2026 Out for 250 Posts, Check Exam Schedule, Pattern, and More",
@@ -897,14 +1058,6 @@
     ],
     "government": [
       {
-        "title": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZVWNDV19VWjVzOGZFSmpuUHV3SVBaM01nRDV6TXE4d29QNG81Y2dlWjBPVHdrZVg5V051OHM2MUtFaE11ZHNfSXE5VUl3a3EzVnVPRkwyZDd5OTZGSXhjQUJOUzUwRC1GWG1wOVhpaENRMmp5bHJsVURCSGZIQQ?oc=5",
-        "time_ago": "2 hours ago",
-        "category": "government",
-        "image": "assets/logo-teaching.svg"
-      },
-      {
         "title": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation",
         "source": "PW",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xYWNMNlhqU3JMT0F5ZWxTQ2stNzY5TmRSMk5KUTFsTnlSYWE3QXNSMHM4N2hMeWttdGplREJ5aWR4RlN0d2Jqc0gtbmRIRHRENEYtbEdlTTJyUWs1emctaUNCR2VaQVZLR3VZNmt3Yw?oc=5",
@@ -953,18 +1106,18 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
-        "title": "ISRO recruitment 2026: Applications reopen for 97 posts, Class 10 pass to graduates can apply until tonight",
-        "source": "Bhaskar English",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ3E5Ni05SVRuYTRSOTBJZzN1NFV4OTBpSU1oaEJkbXV4WTd0UXR1TXFtNDNCN1BLX3paclhpUTlVTkhFVVdQNm5tY3NsQ1hxdWlncUk0dEJJeWl4TjZFdy1xa180cDdUYXk2YkVSaDRRd21yVDlfeUgtTTkzT2J6SWtzT3hMNHBpdXlILWVmNEtYcWN5dWY5cS01UUx5OEVuQXVFTklfYjVvaU10UXVlSmdWMmNPbU9IUkhXbdIBvAFBVV95cUxPQ3E5Ni05SVRuYTRSOTBJZzN1NFV4OTBpSU1oaEJkbXV4WTd0UXR1TXFtNDNCN1BLX3paclhpUTlVTkhFVVdQNm5tY3NsQ1hxdWlncUk0dEJJeWl4TjZFdy1xa180cDdUYXk2YkVSaDRRd21yVDlfeUgtTTkzT2J6SWtzT3hMNHBpdXlILWVmNEtYcWN5dWY5cS01UUx5OEVuQXVFTklfYjVvaU10UXVlSmdWMmNPbU9IUkhXbQ?oc=5",
-        "time_ago": "19 hours ago",
-        "category": "government",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
         "title": "AFT Recruitment 2026 – Apply Offline for 15 LDC, DEO and More Posts",
         "source": "FreeJobAlert.Com",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWnFZaW9DY1I2a1QzdU9WWEROeXloNnJQUlNZNUVIN3FRMkxqdjdMQXlmTUwycERPUG00MzJteHloZ1FVNUVyXzNaRGNhZWRnREFlNTdLY3hqRkZ1dV9Qdk1vM2d6R3I5YklnRGVrVzN1LVZSVE1kMVNwSFNYODRHTTZFRkRzSnVSS2ZCNzVqTkxqV1BCSHc?oc=5",
         "time_ago": "12 hours ago",
+        "category": "government",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "ISRO recruitment 2026: Applications reopen for 97 posts, Class 10 pass to graduates can apply until tonight",
+        "source": "Bhaskar English",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ3E5Ni05SVRuYTRSOTBJZzN1NFV4OTBpSU1oaEJkbXV4WTd0UXR1TXFtNDNCN1BLX3paclhpUTlVTkhFVVdQNm5tY3NsQ1hxdWlncUk0dEJJeWl4TjZFdy1xa180cDdUYXk2YkVSaDRRd21yVDlfeUgtTTkzT2J6SWtzT3hMNHBpdXlILWVmNEtYcWN5dWY5cS01UUx5OEVuQXVFTklfYjVvaU10UXVlSmdWMmNPbU9IUkhXbdIBvAFBVV95cUxPQ3E5Ni05SVRuYTRSOTBJZzN1NFV4OTBpSU1oaEJkbXV4WTd0UXR1TXFtNDNCN1BLX3paclhpUTlVTkhFVVdQNm5tY3NsQ1hxdWlncUk0dEJJeWl4TjZFdy1xa180cDdUYXk2YkVSaDRRd21yVDlfeUgtTTkzT2J6SWtzT3hMNHBpdXlILWVmNEtYcWN5dWY5cS01UUx5OEVuQXVFTklfYjVvaU10UXVlSmdWMmNPbU9IUkhXbQ?oc=5",
+        "time_ago": "19 hours ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -1001,14 +1154,6 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
-        "title": "IIT Gandhinagar Project Assistant I Recruitment 2026 – Apply Online",
-        "source": "FreeJobAlert.Com",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU1l2WFYzdjJSYkpUM0lQMUd1TFp6YXEwcERURjZwdHJkY0xQdWVKMnN0MkRJaHBBR3hwRkJDR1JxYkVvTW5RQjdjQW1FMVRHQjYxWWdGSkhzamFzNU9lelgtVW5xVHljOVZwYWpnSmFjRzBHUEFTaW1xYk9KbW1hNk83SmtRWGY4bGdIZ19jcXVlM0VJN2hvRDVKcUE0UFZiTzFzUWEyeE4?oc=5",
-        "time_ago": "12 hours ago",
-        "category": "government",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
         "title": "NCM Consultant Recruitment 2026 – Apply Offline",
         "source": "FreeJobAlert.Com",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRlhjRWxCdWJRNTcxSC1RcmplRmRwVnZUY1Blb2R3QzRvdGhHdmt1ZDNiUDNIaFhzVnNRa3d5a0dqMlp3cTQwZXhVTmZGMU9RalJhLTlTWjg3dlVPeGdnYk15bHA3ZGl2ZG8tVS1OSjBFM1NleHdJblE3RmRwNkdHbnlWQ01xOGROT0o1cF9uTndsdw?oc=5",
@@ -1033,6 +1178,14 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
+        "title": "IIT Gandhinagar Project Assistant I Recruitment 2026 – Apply Online",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU1l2WFYzdjJSYkpUM0lQMUd1TFp6YXEwcERURjZwdHJkY0xQdWVKMnN0MkRJaHBBR3hwRkJDR1JxYkVvTW5RQjdjQW1FMVRHQjYxWWdGSkhzamFzNU9lelgtVW5xVHljOVZwYWpnSmFjRzBHUEFTaW1xYk9KbW1hNk83SmtRWGY4bGdIZ19jcXVlM0VJN2hvRDVKcUE0UFZiTzFzUWEyeE4?oc=5",
+        "time_ago": "12 hours ago",
+        "category": "government",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
         "title": "Chandigarh Engineering Department Executive Engineer Recruitment 2026 – Apply Offline",
         "source": "FreeJobAlert.Com",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXhKWmx3Xy1SeUtnc21pMUpEY3dOUVdUOW9xS3dyNHptck1ZRkJaSU05QnlhaUhBcFJ2cVh2S1JWVmhFTjJteExzbXFaX3pmWUlLUUNqd25tQkYyM09PNDRiNHFTNjdNZjFlZFBwdC1OOVFWX2pNdXFXUDdCNkp5ZzNWZUhVdWFnd1dCOUlrLWhDRVVtZkdGNVh3YjQteGNEODM0VTVrWlpLSGlLejFLRlR4Z1hxZw?oc=5",
@@ -1041,26 +1194,18 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
-        "title": "RRI Assistant Administrative Officer I Recruitment 2026 – Apply Offline",
-        "source": "FreeJobAlert.Com",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUVhYWlpQS19vQTlBTFg2NmtrYmE0dHpvam15N0VIbEE1QzlRRHczRlZYSFBLRzUwNTVSYWpfNzdVLXBwcWNBaS1NWm9VNjdEWWNYRnhmLWlnSkUzZTdrazlQd09DYjY4alpDZFZsMU4zNUYzWXdhMkR3TmowR01KOW1uQjRVTGttenhOUUhoN0pySnhkY0hHazRKVEJzemg2MTdz?oc=5",
-        "time_ago": "17 hours ago",
-        "category": "government",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
-        "title": "ICAR-CIFRI Young Professional II Recruitment 2026 – Apply Online",
-        "source": "FreeJobAlert.Com",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbEJPb1ZCbDBHWjZfTVMybks3SWZ4UVRWSy1tR1ZaQldzdWtPQXRMQVlFaWZGVlVzWUZ4QTJuVGRheGdvZ0tVOVJCQ193TUNZcExTTklYbmlmbTJUeUxraDZVdVlUSU5UNndQN0RGbVc4d1p3c1VUYXlfLWViWnRtQ0xqU3JUZmFwNDBJNktORW43aXZKOTNaelY1ZlpSUV8xWDhr?oc=5",
-        "time_ago": "10 hours ago",
-        "category": "government",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
         "title": "CSIR-CGCRI Project Associate I Recruitment 2026 – Apply Online",
         "source": "FreeJobAlert.Com",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbzJCamlkWk1TSnpKSm1aMXEyZnl6UTFmcnpPZGxkRDR3ZTdoUF9qYmhuVHh0T0ItUUZMaGJjMTNZc3daR3M4UUYwUmZNaDBOVENXYW5jbUk4bUJtTmNYb2drMGsyY1pQcDZzMGtyU0E3ajBieUctUlBsS3lsclhVZUtrMFJOMG1odWpSc0tjaHREc2NNRGJ6WF9COGszSlda?oc=5",
         "time_ago": "10 hours ago",
+        "category": "government",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "RRI Assistant Administrative Officer I Recruitment 2026 – Apply Offline",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUVhYWlpQS19vQTlBTFg2NmtrYmE0dHpvam15N0VIbEE1QzlRRHczRlZYSFBLRzUwNTVSYWpfNzdVLXBwcWNBaS1NWm9VNjdEWWNYRnhmLWlnSkUzZTdrazlQd09DYjY4alpDZFZsMU4zNUYzWXdhMkR3TmowR01KOW1uQjRVTGttenhOUUhoN0pySnhkY0hHazRKVEJzemg2MTdz?oc=5",
+        "time_ago": "18 hours ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -1111,10 +1256,274 @@
         "time_ago": "Yesterday",
         "category": "government",
         "image": "assets/logo-railway.png"
+      },
+      {
+        "title": "UK govt to expand youth job guarantee program amid rising inactivity",
+        "source": "Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbE9ZYVJuQUdPYjdidS1Sc3AzZ0lHRGg2WkE1RnN5UWlyN0ZGUklwSGppckQwLXpUNHlnbU1TeG0xZTJrLUNWTm5qSE5Ta2xMaFV0M0p6RzBVX1VGWUMxejh5TWR3QXgzenk0NmU1em80cVFtRkpRWktKa0hsUnF2YUNHQjZkLTdjdk1RY1RsYjBMWjJjV3pnUkpFYUE3SS1GelBrOEZtZGYxTTRtdEdDTm9LYnYyQVNDRG45Q2cybDRzRHI5QzhTU2puR3B4d9IB0wFBVV95cUxPekxsMnEzN1FYT0E3VmVwUFQwekdHT05lZzdIamMwR21VVXZKbzc0ZU5qbDJLTmsxYk9Vbi1ZMUlwX0xMNEotYkpQc2xVMUhkSmw5SURvLTQyM2RPNzctVFRXYUlWWWc5N2tBTVdhZW4xbzZqNmJPc2F1TnoxWmdsX2tVVm1NVUtHRFhOeXF0dDMyRmV0M0Z5R3h5SW5UZmluTHNMZnZaU05uSFNIZE5LNWkxWllqT1BjSnlPcTVXV01kZk0xQ01oMzVWcE5HekNyakdn?oc=5",
+        "time_ago": "Yesterday",
+        "category": "government",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "Biffa to offer 2,000 placements under Government youth scheme",
+        "source": "letsrecycle.com",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTjR3VV9FZ1hwZjc5NWZfTUc3Xy1nZFBVZG0xNHVXTGlka3lFYWQ1ZGZDeEhkWUJvOEpHa3NjOEVWU3dScGowX1pUS2MtcUpiOVVfWHVPNEZtWDZUV3ZPUTlKQ210MkMwRDRKZmZCWFVJak5GWXM2LUUzX0JyOG5sSDl1MkNZaDl2Q0h6WHp6UnVCUDExd1E?oc=5",
+        "time_ago": "14 hours ago",
+        "category": "government",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "Government expands jobs guarantee across Great Britain to tackle youth unemployment",
+        "source": "Public Sector Executive",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTElrMXMyUGdmSmxZc0I5TDhDU2ktOGo2ZklacnBjLXd3QzJYaUhLRV95WnI3Q3prMi1zM0xRd045dURKd1oxVDZ3V2ZOY2tvQi1MSHlEbUlnSFJ5b1pGUFhZTWVObFFtQUduYV80OTVWWEI5bGthb1c2REcxNDhsSjR2R1AzWkxPUkVfaUVDT0hkMGpjZkJ5N0llTlRzNGFWSVUydVpYMXh3NDRJZFp2U1IwMC1SLUhEaUpxdGphVWhfRmhCV0E?oc=5",
+        "time_ago": "15 hours ago",
+        "category": "government",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "Burnham pledges early intervention and ‘benefits backstop’ to tackle youth jobs crisis | Youth unemployment",
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdlZDZzBxUDZoVEVpOGxTNFFSYjZKdndOankwWkdsQTBoMkd0MmtEUlZwaktHdzNCRGZxTWtVbmhVdWtDRDdrS04yMUE2RmRkam41OHRVQk5reDdWTWhLcm81WXpYVzhzaGlaalh4dHNrSVhIT1pxZUtjR1FTbXA1WDlmWS01MHVFeWFJblE2TTFoYmFyNkJrRTgtcDZBRXFwejh0SGY1R1Vqb0U1cWRPU0hlX0hldkRIRVpmZDdsUlNqaE0?oc=5",
+        "time_ago": "Yesterday",
+        "category": "government",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "Taxpayer-funded youth jobs scheme to be expanded in bid to tackle Neets rise",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSGdtOEVNNVRkQ1RBWkdxaDVsQnVkdGVkTURoXzZ4TDBXYjNjRFBQRGc5NUt2UGd1YlR1dDhHRC1hcTRVLVYtY1BTNmtyUVZRaV9LN2hrTWNtVDRsRnBMX1dxNWJ1WHJhRUFvU3Iwc1dBUHRJTXo0NWJYaWt6cGhoWlRSeHMtcVI4eGdqTE54dlhfZzNGOVd0YkVQSjF0RzBLYnRpTU1BemdiS2xFN0V3VFFOWFd1NDhMRGZGNV9FeVdQUQ?oc=5",
+        "time_ago": "14 hours ago",
+        "category": "government",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "Under-25s 'guaranteed' a job under new government youth employment scheme",
+        "source": "LBC",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdkk0UDJNUFBpdzMyYVNVbjB5QmVTT1g1X3g3TzhpN3FSOS03MU0tYjJYYlZDOTF0bFB6M2luZjVEcXNrNHl5dVlZMzlPN3BNMXRqUWU2UGlERTRCcTZEUFVrTGlvODRrbEc4YmtaVkc5NXIyRVl4UUVJTDd4NHRzMnNmWldZZkhsTlRqVHZFcDNvY2RuY2FydTFvd1A?oc=5",
+        "time_ago": "Yesterday",
+        "category": "government",
+        "image": "assets/parliament-hero-opt.jpg"
       }
     ]
   },
   "all": [
+    {
+      "title": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2lXaFFWb1oxdHRwZGRZQUhhXzg2YTc1aUdwSGhHSENVd0w3VWd3eFJUSks2ejVDMkFXYmNFc0hkTTZfR0JlOUVmNUZjS1NiTFlxT0Zva3loR2kzckZBOEJ0M1pkRDREbTFuUUhhSm9xSEUxYnBqYmJHQTluc19SOFkxUQ?oc=5",
+      "time_ago": "38 minutes ago",
+      "category": "top_news",
+      "image": "assets/logo-railway.png"
+    },
+    {
+      "title": "हमेशा ख़ाली जाने वाले Vacancy 2026 | 10th Pass Govt Job 2026 | New Vacancy 2026 | Sarkari Naukari",
+      "source": "YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUT01yWndWWlVKUlJsWWFMcHpEbXBIOGtlcDBzTHdmWExKRGFrdW1SNFJqTUF5MW5xMml3b2NPZDRpRzRuX0VyUnZFQzZyTWRrN0Nhd3F3RWRnWU1j?oc=5",
+      "time_ago": "13 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tQ0E5dDQtS1dNTWY1TkpxS0RMb0l0QWlMNTJIRGRiRnVHcDZtb0lkRkpsWEhpYkFpMlhjQV9hM29ZTThmZ1pkS2hzM2tRVy1JWXk0SFJxd25jbUxjS3NkZnJzVUpkcTRQNVNZZHM5T2E5a3F2SEFlQTdESQ?oc=5",
+      "time_ago": "40 minutes ago",
+      "category": "top_news",
+      "image": "assets/logo-upsc.png"
+    },
+    {
+      "title": "PSSSB JE Recruitment 2026: Apply Online Closing Soon for 262 Junior Engineer Posts, Check Direct Link Here",
+      "source": "Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOczFKUGRUN0ZoUE5wQVJSWXFzNjYxTF8zQ3dJTTBYN1pkTVJGbGNkQWNHNnJ2aER2M1p4X09teVNvajNLeVRSOFlzeTloTUNEd053bHpJUC04ME5SU0YtNk5HTGxMMXVSR2NsN3RGR0IyNm1yTWRCcjRpSXRwZ0V5UGNhZmNtTnZWZ25ac0dRSHF5UVlubjFuT19BYjJLbGJPVVJULVZLTnRMOC1SZm1HXzNwTFJUcHlfaWU4U1F0WWllUGthWmpiOTlMRV9Bb0dNSVBxdUQzNFhxbzVUeVdtYlNEc3N2R1hmTms00gHrAUFVX3lxTE5zMUpQZFQ3RmhQTnBBUlJZcXM2NjFMXzNDd0lNMFg3WmRNUkZsY2RBY0c2cnZoRHYzWnhfT215U29qM0t5VFI4WXN5OWhNQ0R3TndseklQLTgwTlJTRi02TkdMbEwxdVJHY2w3dEZHQjI2bXJNZEJyNGlJdHBnRXlQY2FmY21OdlZnblpzR1FIcXlRWW5uMW5PX0FiMktsYk9VUlQtVktOdEw4LVJmbUdfM3BMUlRweV9pZThTUXRZaWVQa2FaamI5OUxFX0FvR01JUHF1RDM0WHFvNVR5V21iU0Rzc3ZHWGZOazQ?oc=5",
+      "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/logo-defence.svg"
+    },
+    {
+      "title": "PMI New York Clerk/Typist Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWTNxSkVNbEhKYjk2ek03SHNKU00xVm1EaFlnZTAzTk5IdXVGWlFsSlhYMkRyYk1IbDZmdTJQMG91T1Z1VllYdUJFUzFQNUpVUjdtcXNXX082Z1loaTdHdTlfcjNBNGdMM3FPWUFENENITXZyTC1lRDVhcVZCbU9XVjNVSlZoVHp3QmtGOWtLdXN4QQ?oc=5",
+      "time_ago": "1 hour ago",
+      "category": "top_news",
+      "image": "assets/logo-ibps.png"
+    },
+    {
+      "title": "CSIR-CGCRI Research Associate I Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRGZzb0tDTHNxcS1sTTRfYmxmbjUtVkNfcFpyeHZ1aUFkOVpzSHdCQ2hlZElrdXhxekVxbjB1VDY5SHdHVEtoX0pBTTJ4S1VwbmZ0TGZnQjRjRGI0MVNhYnJFZGE1ZWQ4cFI2c0NPdUJSQjRsSmx4N0hPUEhTSkVibFFRTEZudHVFUXpEeGpBR3hpeEdMV2pPeDhFRk1lZTJO?oc=5",
+      "time_ago": "10 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "UoH Guest Faculty Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSmVPY2QxTnZ4a2dXMWYtdFhzeUJkRUNHeWFvNGdKcmE3aHRvNVZyeDZFX3NFSW13TUhwS0t2RlpmU1JWM21ZZGtlUXVmam9IZ1RYcTlLb0p6TzNVX3BfT2piYlZWX0FmVkdSck5KUDUzRGgzaWM4dlhpUGtKb3N0N1ZSWkFpbGc?oc=5",
+      "time_ago": "12 hours ago",
+      "category": "top_news",
+      "image": "assets/logo-teaching.svg"
+    },
+    {
+      "title": "SCD TN Recruitment 2026 – Apply Offline for 21 Expert, District Representative and More Posts",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZTRsa1RMbGp3aWVYLVBCS0g0OGtSczE5VG92RFN0YTJkdUFfU2NwRGNDY3pkTkZicDBLeWdsczFiVVhsM0FEYTFkWHhkZEtmTTZqYlA4LXhoUlF4R0lIVkIyNkh3MG5xbFZ4VHNvckVQQlIwekVpN2hRSnB4Zmt2em1sek82UWxqTXp6aE53dTVqVlRPNlVIU2ZpM3VGTTBYMWc?oc=5",
+      "time_ago": "12 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "FACT Diesel Mechanic Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYzY0dEc4WWVkMXppbnJNeHRhSkdvVmRqejU4b3NZR3JBSlMzY3BSdnhxdFNONzRJdU5maDRFb2Q0R2dJaXhncGNQUnNCTzl2ZVFHSThOazVlYlVUR2Z3d2NBT1lHS3o1eUJJRzg1dkJDaXVCTEg5YnUxWmVZdEFOZHdoVm1pd1RxLTdr?oc=5",
+      "time_ago": "12 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "DMHO Yadadri Bhuvanagiri Recruitment 2026 – Apply Offline for 18 Staff Nurse, ANM and More Posts",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcF9keGJNQ19aUVF3aW5WODIyZkVGSjF3UFVJLTJIb3RlVFBvbzQyeHNrNVZxRHJnamo3b0FLR3hzV1FmRFFlQmZ5YVNIbkdCYkU2bTB4Z1ozeEZfNnR3MFpUU3FIM2hDSDdaY3UyS0FFWHBJbkpPRllDTC1BM2ppQ2ZnUm5TWnAtYXRLak05bDVEWmNqbjVxRGtnSE5fMHQ3M29BSm5uZDhmYy1FaFpzU1ZB?oc=5",
+      "time_ago": "13 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "TMC Biostatistician Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX3N4SmVkRlY3VzJRT0hDSW03a0dSMnh5RnU3bVg2cXM0VVdYM2tpNUdYR3hOTjd1cUkzVjhQUTVwZTEzVFk3dWx5T0pLVnd2ZWRmcUJ5M0VOVkFJQUpTNEV4bVQ4am5rMzZHTzA4Vm1Oa1czX1l3cVpoQU1SenJ6ZXdGel8tUkZXWGc?oc=5",
+      "time_ago": "13 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "KKHSOU Assistant Professor Recruitment 2026 – Apply Online for 53 Posts",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZGxxRmdWb3RzSkdudllLV2F2Z3FOX3VWNWg3UXBFY3lsaFUyd3RVR2lBMWt6QjNuQi1hZG01aEpIUFNycVhtT2l1Zjl2ZEFXMXU1Q2lRX0RMR09mN1o4N2pVTW5KeUxSbENibnZQaFowRi12Tm43eFg4ZGVNYndBYlZoSFBJRGtTd2NnRXc3SlI4dUFQZnFnODk4WlNZa2VtWnJF?oc=5",
+      "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/logo-teaching.svg"
+    },
+    {
+      "title": "IIT Hyderabad Research Associate Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVlBncTZNTnV4TVlkTDJSdHdPbHBWbF9sUmwxYjJuRGhDdTdHQ0lWYXZnekpKSnNSOEpXVVVuSnZNMWxJa3N0Qm9FVGdrd1ZrSVFGMHJ3ZHVISEMwM2w0aWtHMm9TSFo2OTVSbzQ0TUI4dF9rcjBYVFFqVExjeUwyUm5ncFVXUGNheExQVkkydF81c09QSHZaY0h0bXB5RGJQRmNrbTUtRW9WcmpUOHZlalh3?oc=5",
+      "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "KSCSTE Recruitment 2026 – Apply Online for 2 Project Scientist, Project Associate Posts",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHFsTVJTY3h6Mzk5bGFjQ3RsejFneWJqNi0zUUNZVFBzaVhVdF9wSGJZZmZFOERPVmZ6X2lfcW5pelBFLV9hclREZlRNU2lEcHB5b3dlNzBNWE5wR3RPNEhCbHh5R09iQzlBUG1DLWFmRjBET3VvRDctRjhYNC1BT05aWGZaajhKR0tjRFYzV01BMzdKSGNJQ0dtU0UtZHRoYi1fNnB6azM?oc=5",
+      "time_ago": "10 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "GTTC Recruitment 2026: 7 Vacancies, Apply Online",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOGo3VUxuVjNESlZGX3gtVTNOQkE3X29NaEcydUtmT2NHdDl2MHh6MGJaWHROeXBDYVpnUzh0UE9pZER1MUlEMm5NOTJrUTdWc2w4OUQxSFFmcWV2RkZkb3lKX3VBTldzd1dKbEJCTnY0M05acjJKQVc0NlNPeFdzbnBsbzc4TmZMQmMtU19nRGhCRWUzM0dZQjZodXNXQQ?oc=5",
+      "time_ago": "9 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "UDD Recruitment 2026 – Apply Offline for 6 Program Manager, Manager MIS and More Posts",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNEEyam5oZGdFSmhjNFVySG5LUUttSmx6NEJJVDVVbmVPVkozbU9tZjAzc3RUbEQwTWh2MTY3U2Vpc2V2X2Y5Ml9KSEVmbzFUSzZaRlBIX1FZVjdoQkhfbnRoMW9NZzZjUGxobm0yVUFHWlhxcy1tNnJNc0lGQ1pHMW4yZGc0YWNsdUhTUTMyR0hoZnZiZVE0SllR?oc=5",
+      "time_ago": "17 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "IRMA ISEED Programme Assistant Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORHozaDJwVjdtbGZfNk56WTJlVXBELW81ODUyRWlaVjJ3ZHRvcXJPVXhlOUxEZlN2SklSc1FuUElPX3VmcGpuSjlKSlh6anR1SklQYjJxWElnei1yVXRsaWZCYkNOdVZlSkhQbklaeExrVFFLMFRFV2hqTGVaaWZsd3JKQ19UMjZVeW9nWlIyalJONWlJdFd1SQ?oc=5",
+      "time_ago": "10 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "IIT Kanpur Project Engineer Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMExJeEZXTExhTVJoWjZTalVOTTVWM3NmanJBSnR6Qi1JSzNiUEotdThEVlZ3azgyS1ZWZjFuNjhFdkFhUzA5MUphdnpELWJsYlk0dVVXZTVJM24yVmFlMzhwSTRtSDNQQ083MUtzbzJZbl9LWkdrMTJ6dVdIYUpvYjUyX2ljZV9wTHZfLTNMbGpVNmVaQ1JhNUI0dk5FV3p5M2NwbW91TlhNUVNCMi1HSg?oc=5",
+      "time_ago": "13 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "Civil Surgeon Dharashiv Medical Officer - ART Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN0ZLTE5JellxSHZSNGxlQi0yS1ZoQ1R5N25uRmZ4NjFqM3RSSTRDNjY1RENpUWs0bzFldVFER0xWVHhWcGwyRG5NOGZSRnhid25HQ2ZzR3ZzME1mWlJ5a2prWkpFVjhYZjgwakhoU1otQ2UyaEtIWUx3MnBCd2hOOUVPNWpGOEdjcGFQV0tTOFp4RkJXd2dHbWtVcDV1QWRscVUtRnl1WTgzUQ?oc=5",
+      "time_ago": "10 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "UAS Dharwad Laboratory Technician Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX0RaZWI2amIteFNjZFhQckxnM1NxRV95SkR2RGE4R2UxWmgxaG5xWjM3dEZ5d2t4Z2Z1NWwwQkpBYlZ2RzV3SEt0X2lKYnZlX3JsNXNUT2pSRnZGRHJBN3dTcHlSVHNxaTFYcDZrdFRTc2dWaEVwVktSMGFBS1Rfbk45ZmhNS1VxMkZhWm1EV1BXdU01UUVGR2pvelY?oc=5",
+      "time_ago": "11 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "IIT Delhi Project Scientist Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNDNIOVNZckZpeGdjYzRHWFJzbmEzLVN4X1VYdEsySkdSVkVMSDVhZXBwZ0o1bkdPMU5vWUNsM2RDeTlZYVhXTDNfZ2prYWNDZkZ3dnIwZi00SVFidHNReXcxU1FjNC1VYzNTMVB0ZlFiY05DY1hzSWhMLWZzRUVUcHlVWnRlT2FDM0pHV1hQbmRRNF9GOEUzNkx5amJBUHRDRW9tZGNGN1RzWllzWGxoRk9jZw?oc=5",
+      "time_ago": "13 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "IIT Bhilai Project Assistant Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFRpZmJOekJMMWpsZUlRa1NiVmVoWFZMNTI3MlZuTWwyWjh4MllkbTRFdmhZWjBHclFmNTJrN0dnbmx6dHpMaWJiWERQSk5mdTNmM19heHdNVmNHc3dBWDZRXzZMMnRjTXU2T0g1dXlSUVRTV0hubXJ3cUNlcF96ckJFb19DZTVIZG1kLThQUm40VXh5bmFwbnQwVnlMT2p0NnpN?oc=5",
+      "time_ago": "15 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "ICAR-CIFRI Young Professional II Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbEJPb1ZCbDBHWjZfTVMybks3SWZ4UVRWSy1tR1ZaQldzdWtPQXRMQVlFaWZGVlVzWUZ4QTJuVGRheGdvZ0tVOVJCQ193TUNZcExTTklYbmlmbTJUeUxraDZVdVlUSU5UNndQN0RGbVc4d1p3c1VUYXlfLWViWnRtQ0xqU3JUZmFwNDBJNktORW43aXZKOTNaelY1ZlpSUV8xWDhr?oc=5",
+      "time_ago": "10 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "Dr. PDKV Recruitment 2026 – Walkin for 2 Young Professional, Project Assistant Posts",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTVQ3OWQ1cUdMREFoMVVhZUl3UHFTZjhGXzVYYXhlYzVzaFE0SzdxVzNubGJDWnZjZlJJc3RfdjJHSUtSaW83eTFISl9oR2FlSExidkxlZHQ4dmR4UUYwZVF2QnJFU0ZKMmtJdk1mSThiMHhjTEFqS1BoSWRoSjc3aEo2RmtxXzhpODJMM1M4NFhneXNyYW54b1RjN2dJVkVIeFdjQlR0Z1dGblk?oc=5",
+      "time_ago": "17 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "ni-msme Faculty Associate Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ1kzZm91Vl9UTkJ6Z3Jsc2JSdVVhT3kyalc5TFR6dl9SQ0NFYlk5cF9Ddy1MRDlHbkRXcElQQzVHdm1qVUdwMGlXNTRENDhjaTlzOGVLaWdpc29vY3Bmd1czRXN2aUxhNDJRU1VZU2ZtUlpmMjdvdDBaVTlmOGNNdGtEb2J2NVZtUEpwQjhKUjRRcFhfSHBGYQ?oc=5",
+      "time_ago": "16 hours ago",
+      "category": "top_news",
+      "image": "assets/logo-teaching.svg"
+    },
+    {
+      "title": "TMC-ACTREC Audiologist Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOU9iOTJqOHBfSXVFdk84bmo4X1RXVUxVc2s5SE1GVm1NYzFXOXJaR1VicHE4b1FacWdkVVRfQmxoRkxySFFPX29XWXFvQUZHMjdGSlIxLWUzMFRYalJiMDhDQXlLMTJBSTROZTBua2g3ZlhKV1E3cWxISUdOUEVjVkJmMmo1UXJkMVBhR2J3?oc=5",
+      "time_ago": "17 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "KCAEFT Research Associate Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYnAzeDBKd254T0dYajBVMTVlYm9qdC1hNEJydVBPSzNkbWhPVnNydi1UdkU5dkZKc1VkVWdaYVBZMXg4SnlUSGdOTGRBYmE4Um1aeWdpR05rVktkOTVHcElOU1ZZSk1IRmdIQk1jc2JSdU1ESVF1RVRkcmVHSWlhT2R1Wm9UTlpMMC1DUVJ1d2NRQQ?oc=5",
+      "time_ago": "13 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
     {
       "title": "CLAT 2027 admit card to be released on this date, check download steps and exam details",
       "source": "The Times of India",
@@ -1303,17 +1712,9 @@
       "title": "SSC CPO 2026 exam city details released @ssc.gov.in; admit card to be out soon, check details here",
       "source": "Moneycontrol.com",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYmxGeEJFYm15WEU0OTFNLVhXTWROYWZmM0gwakNTcTNsUzZRc1ZDSDczdXYxSGNoeElZZHRKTnVpQ0V2b1hNVXJSeUE2VWpseHpKcVZWMzY2Y0EyanZLc0FuNllvLVZFdlVSdmlsc04xYzRQM3RyRHFnekh3c1RKVS1ZSHdQam1Ub0lINHBrd3Q5S0RJVDV2bmEtdks2RV9wN0ROLWh6WmtYbWhuS1hjZWxheXBPM3JEMmlvM2RoRGlMajA3dENuc2ExOXJGdTBEejhsV3luTE1zQXZiUWpaSkFTTTlkSXRIbGltddIB8gFBVV95cUxQSWhmUTdqTmEyUEJuNENfbWJhdkdlbkVLU0lKUGlOU2lpZ25NZW92cWQ3b0dwZG9FSHRhd1hTZzl5a3JSajdWSlotSmd3YUZ4eVRFNml4d3Y1cFRad1d3bWhnaGk1UmRTTUdrd1dnOFJXQnFhazZLRlBjNk1PM3c2WnhyZU8taXl1bm85SGNLblpXbXpTMHhPNUoxcWl4VXlNQ0Z6MVp3cmpLMXJKbm1TQkVfN3ZfMjhXcDJFUlZBREZqTjVTWDVpTTBOZkx0Sl9MNkFHZEhpaDI5TmtyMkJYdV91U0pEWmRaVU0xeGNqQmRKdw?oc=5",
-      "time_ago": "20 hours ago",
+      "time_ago": "21 hours ago",
       "category": "editorial",
       "image": "assets/logo-ssc.png"
-    },
-    {
-      "title": "DAV CBT Exam Date 2026 Out for Teachers Posts",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50TWFEdVdUVU1peUVnTUwxZWI2dmhPSkZSSVhNNGJ5OVhzcl81QXJWQjlVS2JlWXdaQjdPUnVYNm0xbThaeXlVNkd2MGNMZ0Zjc0RrRFZOa05vQmM4TFdjQjNaMkprYWNxV1BleVR3TC1IUQ?oc=5",
-      "time_ago": "5 hours ago",
-      "category": "editorial",
-      "image": "assets/logo-teaching.svg"
     },
     {
       "title": "UP Assistant Professor Admit Card 2026 OUT at upessc.up.gov.in: Direct Link To Download Hall Ticket",
@@ -1322,6 +1723,14 @@
       "time_ago": "Yesterday",
       "category": "editorial",
       "image": "assets/logo-ssc.png"
+    },
+    {
+      "title": "DAV CBT Exam Date 2026 Out for Teachers Posts",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50TWFEdVdUVU1peUVnTUwxZWI2dmhPSkZSSVhNNGJ5OVhzcl81QXJWQjlVS2JlWXdaQjdPUnVYNm0xbThaeXlVNkd2MGNMZ0Zjc0RrRFZOa05vQmM4TFdjQjNaMkprYWNxV1BleVR3TC1IUQ?oc=5",
+      "time_ago": "6 hours ago",
+      "category": "editorial",
+      "image": "assets/logo-teaching.svg"
     },
     {
       "title": "SSC CPO 2026 exam city details released at website, check details here",
@@ -1415,7 +1824,7 @@
       "title": "UPESSC Assistant Professor Admit Card 2026 Out: Check Exam Dates And Download Hall Ticket",
       "source": "ABP Live English",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNm0xWWxPMHVaYm4zWE5jcnVnZlF6VzRpd1Y4RlktWVFYOXVXTXd5YkdMQmlYdlhvZHdxN3czempXU2xTazhxYWlVNGpjWnhfRjduRjl6bUJKYS1ZVnozVkFXT3dDWlUzdnpmdHIzMjJKWFhTdThXYTA3TmxOMGJvMV9OQmNiNkc3c2x5UEJvLXB2MndDMHBxS18zRHRtVUpieVRVc09oVmRTUVBvMkFHeHd3dEtvTjRMRzJfek01bXVCNUM0d3I4aHVKc9IB0AFBVV95cUxPV0FVU3RPV3RZLVJjWTRRUTdMSjhvbkU3M2dlX2RqczMxREpQZUplMGV3d2o3blJqSWQ0SV94NHEyYlA0YlNzYlo5V0xFNGpaVnRKWWU5OHlwREdZR0tiSU5LcWRCT2tTazAxZjRyb2JnTWNkaElsMDdCa1RyR0RSU2NIdjdRa09SaGRBRDl6UlJBckdMV1pIY0VjMFZkNE5YaUhLczBYZVduS0RQV3EzSG1UVFZ0S0l5MnFXLUxkcXplOTBjZHZzbTBlSXRZcHo5?oc=5",
-      "time_ago": "21 hours ago",
+      "time_ago": "22 hours ago",
       "category": "editorial",
       "image": "assets/logo-ssc.png"
     },
@@ -1554,54 +1963,6 @@
       "time_ago": "Yesterday",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
-      "title": "UPSC holds workshop with state PSCs to strengthen recruitment, examination systems",
-      "source": "Careers360",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX1hydkZPeW1xV09QZjFjcjdDY3hfTHVEUTFnZ3NhOGNmcld3ZDZ3bm83YUZvekIzWXJwd3VJbW5PUGdvVzhEQmpJcW0tcjE2ZGVjQ2xINlVRMFhDRWh6bGYtTWlMUWNZcGJJSk9zQ3V4cWRoSnh4aXVUMWhjbVNCNUc0U0pjNHloemdUdDVld0RKSFhnOFdqN3daWkJlWUJtRUU5dEYySlhyZWpSOHVWQ0hic0l5ZjJtLVVVM0pmRmVUUUw3YlNLSTY0VUtVVGRHU1ZOQUlCONIB3AFBVV95cUxQQmszLUhkTERRQU9kaVpsWWxsTV9OUnZ5S09wcUViZHZRdUJjQW9pWG9pQllCTFk1eGwzVzZKSG02a1FCQTZ4X3RjT0pWVnJYbXplQ3VsUTJ6am1KVktFUzNuTmZ0S3ptYTY3VzF5ZUpkZzdmRHRqVzBTMTBFLWxsd24xaTRxNWNVOE91RnpHSE1vWjBEd2NpX3NfYTh4TklNNF9lbUtFV3FmMkhyb05BYWhtaXNtUkE5cmVIYy0wSUU1Z1dwZFpOSFNDc2JGYldDWWxyRDloRUoxMnJR?oc=5",
-      "time_ago": "10 hours ago",
-      "category": "editorial",
-      "image": "assets/logo-upsc.png"
-    },
-    {
-      "title": "UPSC CMS 2027 Application Form: Start Date, Last Date and Process",
-      "source": "PW",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sVnlla0NtQUlNUVhvY0c4RGY2UGJxQzZZNU9GZFQtV1J0Vm84SVJuZElSVThwSUp0ZzBtUnlhTk05S1hNR0RMcjJJb0VJLVMyczRSNDNrRHRwdW8?oc=5",
-      "time_ago": "7 hours ago",
-      "category": "editorial",
-      "image": "assets/logo-upsc.png"
-    },
-    {
-      "title": "International Day for Tolerance 2026: Date, History, Significance and UNESCO Declaration",
-      "source": "StudyIQ",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fXzQxVTZWcFpscEN3S1d4M1BMd3BZUF85d19zb3BMZ3ZTcEN3cWZwNnYtMlRBcVZ5TUwxZFkzSG1qZ291UWpFU0M3eUxZWEJqckIzOFoxUTNDVzE1eTVnSWlOQ1dqc3NzVjdkZkg2N3NRX2JDUFhVSHNB?oc=5",
-      "time_ago": "19 hours ago",
-      "category": "editorial",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
-      "title": "UPSC Recruitment Rules 2026: Protocol Officer Eligibility, Qualification and Selection Process",
-      "source": "PW",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0MmdldUpOdGRSWDZpVWdWVjJpVVU0LU4xZV9aQzktRHJ5VmlZVlViNXAxS1gzc1ZFaVJFSENaUXZtZVpwcWYySGdXUzY4d2pzc3VzeGJMS3BEcnlLdlE0MFM3RQ?oc=5",
-      "time_ago": "12 hours ago",
-      "category": "editorial",
-      "image": "assets/logo-upsc.png"
-    },
-    {
-      "title": "UPSC CMS 2027 Exam Date: Complete Schedule and Important Dates",
-      "source": "PW",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OYnRvQmxKZmJzVEZISnN6VnM3a0Y2Tm1QSGJWa09ObWQ1dTZhU19Hcl9ObC1IQ0FWejdBU3U5T1RFQ0RHZThiNkFCQTVSZFRMZHZSVk04UDVoYWFmMU1RaGtHV25fVDBG?oc=5",
-      "time_ago": "13 hours ago",
-      "category": "editorial",
-      "image": "assets/logo-upsc.png"
-    },
-    {
-      "title": "Kerala PSC Interview Schedule 2026 Out - Check HSST Junior Physics and Training Instructor Dates",
-      "source": "FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVEpJUm5sSlc1SHJhUkdrRDBFUWg2eHY0TUxqSThLOHM2R3dhbmQ5cWY5N0xzRGp0Q2pKNHpUd0ZScm5XNllUMVlFOFFpVW1OdUE4UVVWWE41QkhtanJBQ1piSk1FTDA0MVNEcGp3Smc4dlJLNjBhREdhWEx4clRNc3J4NGJwOEk?oc=5",
-      "time_ago": "18 hours ago",
-      "category": "editorial",
-      "image": "assets/logo-railway.png"
     },
     {
       "title": "Mega job fair on Nov 18",
@@ -1767,7 +2128,7 @@
       "title": "Central Bank of India Signs MoU with South Coast Railway to Offer Special Benefits to Employees",
       "source": "Indian Masterminds",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORnRBSnFSVEFzbHpyTHlBcEN3NWp2TzJhLURKVWt1V2lCbzhlRzN0dUw2bWVocDJ1cTNyd2xmcUN2TjJQQ1MzRDlDWWZUdjJ1b1lqcVF6eEZVeHZfUmNNN2JNb2VydDR3a3RaT3lQRHZzQUItdGVMRkdZeTE4U1JOeUdnYXBmNGM0MzE5a18tMVVGWl9Ra3BJU0FBTVlxNWlpNmphbHVNMFpWQQ?oc=5",
-      "time_ago": "14 hours ago",
+      "time_ago": "15 hours ago",
       "category": "economy",
       "image": "assets/logo-railway.png"
     },
@@ -1852,20 +2213,12 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Recent Minimum Wage Changes by Country: November 2026",
+      "title": "Latest Minimum Wage Changes by Country, November 2026",
       "source": "WageIndicator",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbzlMOHhGdGJLbEUzMjBkeUxwUFowVUItTEpxQUFtR2Z2QUdFd3lTbFZ6aHdfdWp5Ql8telN3ZzdFQ0p1ZHBPTjFsWWhLcERNd2xsWWM1elUwbEZDQV9YRUVwVERhME8yU1JYOWRMR1o2VGMxUEM3ZE5NVTRpZklCNkl2SVROYmppM2V5SDNNLW51U0xxdTlLMm5Pcnk?oc=5",
-      "time_ago": "5 hours ago",
+      "time_ago": "6 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
-    },
-    {
-      "title": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2lXaFFWb1oxdHRwZGRZQUhhXzg2YTc1aUdwSGhHSENVd0w3VWd3eFJUSks2ejVDMkFXYmNFc0hkTTZfR0JlOUVmNUZjS1NiTFlxT0Zva3loR2kzckZBOEJ0M1pkRDREbTFuUUhhSm9xSEUxYnBqYmJHQTluc19SOFkxUQ?oc=5",
-      "time_ago": "1 hour ago",
-      "category": "economy",
-      "image": "assets/logo-railway.png"
     },
     {
       "title": "He wanted to quit Qualcomm. A layoff got him 15 months' salary instead",
@@ -1887,9 +2240,17 @@
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MZHBTY1c4Z1J0LWxuVkZoOWh5dTZUVkp0RDBPRnM2NVAyUlY0TVZJejJEa0oxX1RCSUlDU08tdWJRalVyRnU4bTBhYjFHWk0tQlVGSmNmUGkzR09yOUN1ZFFXUXBoZHRzV0Z0dl9qdmtPaDQ?oc=5",
-      "time_ago": "11 hours ago",
+      "time_ago": "12 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZVWNDV19VWjVzOGZFSmpuUHV3SVBaM01nRDV6TXE4d29QNG81Y2dlWjBPVHdrZVg5V051OHM2MUtFaE11ZHNfSXE5VUl3a3EzVnVPRkwyZDd5OTZGSXhjQUJOUzUwRC1GWG1wOVhpaENRMmp5bHJsVURCSGZIQQ?oc=5",
+      "time_ago": "2 hours ago",
+      "category": "economy",
+      "image": "assets/logo-teaching.svg"
     },
     {
       "title": "GPSTR Recruitment 2026 Notification Out for 15000 Vacancies, Apply Online, Last Date Today",
@@ -1906,14 +2267,6 @@
       "time_ago": "2 days ago",
       "category": "economy",
       "image": "assets/logo-ibps.png"
-    },
-    {
-      "title": "GSSSB MPHW Recruitment 2026 Out, Apply Online for 100 Multi-Purpose Health Worker Posts",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EaGgzcmFFeldVRFlKaHE0emhVNzBMNXFRVjVOZ0Y5UHhlWDdxaGo1UVQ2emE1TFFnWHdRTXhGSEh1eDczdWhFblUwTXR4YlFHOHVRUVhlNlQ0WldHS3Y2OTZHT2ZzQzZIN1JjVzdldU04cDR2cmFfeGVrMUE?oc=5",
-      "time_ago": "11 hours ago",
-      "category": "economy",
-      "image": "assets/logo-defence.svg"
     },
     {
       "title": "Supreme Court JCA Exam Date 2026 Out for 250 Posts, Check Exam Schedule, Pattern, and More",
@@ -2004,14 +2357,6 @@
       "image": "assets/logo-railway.png"
     },
     {
-      "title": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZVWNDV19VWjVzOGZFSmpuUHV3SVBaM01nRDV6TXE4d29QNG81Y2dlWjBPVHdrZVg5V051OHM2MUtFaE11ZHNfSXE5VUl3a3EzVnVPRkwyZDd5OTZGSXhjQUJOUzUwRC1GWG1wOVhpaENRMmp5bHJsVURCSGZIQQ?oc=5",
-      "time_ago": "2 hours ago",
-      "category": "government",
-      "image": "assets/logo-teaching.svg"
-    },
-    {
       "title": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation",
       "source": "PW",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xYWNMNlhqU3JMT0F5ZWxTQ2stNzY5TmRSMk5KUTFsTnlSYWE3QXNSMHM4N2hMeWttdGplREJ5aWR4RlN0d2Jqc0gtbmRIRHRENEYtbEdlTTJyUWs1emctaUNCR2VaQVZLR3VZNmt3Yw?oc=5",
@@ -2060,18 +2405,18 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
-      "title": "ISRO recruitment 2026: Applications reopen for 97 posts, Class 10 pass to graduates can apply until tonight",
-      "source": "Bhaskar English",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ3E5Ni05SVRuYTRSOTBJZzN1NFV4OTBpSU1oaEJkbXV4WTd0UXR1TXFtNDNCN1BLX3paclhpUTlVTkhFVVdQNm5tY3NsQ1hxdWlncUk0dEJJeWl4TjZFdy1xa180cDdUYXk2YkVSaDRRd21yVDlfeUgtTTkzT2J6SWtzT3hMNHBpdXlILWVmNEtYcWN5dWY5cS01UUx5OEVuQXVFTklfYjVvaU10UXVlSmdWMmNPbU9IUkhXbdIBvAFBVV95cUxPQ3E5Ni05SVRuYTRSOTBJZzN1NFV4OTBpSU1oaEJkbXV4WTd0UXR1TXFtNDNCN1BLX3paclhpUTlVTkhFVVdQNm5tY3NsQ1hxdWlncUk0dEJJeWl4TjZFdy1xa180cDdUYXk2YkVSaDRRd21yVDlfeUgtTTkzT2J6SWtzT3hMNHBpdXlILWVmNEtYcWN5dWY5cS01UUx5OEVuQXVFTklfYjVvaU10UXVlSmdWMmNPbU9IUkhXbQ?oc=5",
-      "time_ago": "19 hours ago",
-      "category": "government",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
       "title": "AFT Recruitment 2026 – Apply Offline for 15 LDC, DEO and More Posts",
       "source": "FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWnFZaW9DY1I2a1QzdU9WWEROeXloNnJQUlNZNUVIN3FRMkxqdjdMQXlmTUwycERPUG00MzJteHloZ1FVNUVyXzNaRGNhZWRnREFlNTdLY3hqRkZ1dV9Qdk1vM2d6R3I5YklnRGVrVzN1LVZSVE1kMVNwSFNYODRHTTZFRkRzSnVSS2ZCNzVqTkxqV1BCSHc?oc=5",
       "time_ago": "12 hours ago",
+      "category": "government",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "ISRO recruitment 2026: Applications reopen for 97 posts, Class 10 pass to graduates can apply until tonight",
+      "source": "Bhaskar English",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ3E5Ni05SVRuYTRSOTBJZzN1NFV4OTBpSU1oaEJkbXV4WTd0UXR1TXFtNDNCN1BLX3paclhpUTlVTkhFVVdQNm5tY3NsQ1hxdWlncUk0dEJJeWl4TjZFdy1xa180cDdUYXk2YkVSaDRRd21yVDlfeUgtTTkzT2J6SWtzT3hMNHBpdXlILWVmNEtYcWN5dWY5cS01UUx5OEVuQXVFTklfYjVvaU10UXVlSmdWMmNPbU9IUkhXbdIBvAFBVV95cUxPQ3E5Ni05SVRuYTRSOTBJZzN1NFV4OTBpSU1oaEJkbXV4WTd0UXR1TXFtNDNCN1BLX3paclhpUTlVTkhFVVdQNm5tY3NsQ1hxdWlncUk0dEJJeWl4TjZFdy1xa180cDdUYXk2YkVSaDRRd21yVDlfeUgtTTkzT2J6SWtzT3hMNHBpdXlILWVmNEtYcWN5dWY5cS01UUx5OEVuQXVFTklfYjVvaU10UXVlSmdWMmNPbU9IUkhXbQ?oc=5",
+      "time_ago": "19 hours ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -2108,14 +2453,6 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
-      "title": "IIT Gandhinagar Project Assistant I Recruitment 2026 – Apply Online",
-      "source": "FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU1l2WFYzdjJSYkpUM0lQMUd1TFp6YXEwcERURjZwdHJkY0xQdWVKMnN0MkRJaHBBR3hwRkJDR1JxYkVvTW5RQjdjQW1FMVRHQjYxWWdGSkhzamFzNU9lelgtVW5xVHljOVZwYWpnSmFjRzBHUEFTaW1xYk9KbW1hNk83SmtRWGY4bGdIZ19jcXVlM0VJN2hvRDVKcUE0UFZiTzFzUWEyeE4?oc=5",
-      "time_ago": "12 hours ago",
-      "category": "government",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
       "title": "NCM Consultant Recruitment 2026 – Apply Offline",
       "source": "FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRlhjRWxCdWJRNTcxSC1RcmplRmRwVnZUY1Blb2R3QzRvdGhHdmt1ZDNiUDNIaFhzVnNRa3d5a0dqMlp3cTQwZXhVTmZGMU9RalJhLTlTWjg3dlVPeGdnYk15bHA3ZGl2ZG8tVS1OSjBFM1NleHdJblE3RmRwNkdHbnlWQ01xOGROT0o1cF9uTndsdw?oc=5",
@@ -2140,6 +2477,14 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
+      "title": "IIT Gandhinagar Project Assistant I Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU1l2WFYzdjJSYkpUM0lQMUd1TFp6YXEwcERURjZwdHJkY0xQdWVKMnN0MkRJaHBBR3hwRkJDR1JxYkVvTW5RQjdjQW1FMVRHQjYxWWdGSkhzamFzNU9lelgtVW5xVHljOVZwYWpnSmFjRzBHUEFTaW1xYk9KbW1hNk83SmtRWGY4bGdIZ19jcXVlM0VJN2hvRDVKcUE0UFZiTzFzUWEyeE4?oc=5",
+      "time_ago": "12 hours ago",
+      "category": "government",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
       "title": "Chandigarh Engineering Department Executive Engineer Recruitment 2026 – Apply Offline",
       "source": "FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXhKWmx3Xy1SeUtnc21pMUpEY3dOUVdUOW9xS3dyNHptck1ZRkJaSU05QnlhaUhBcFJ2cVh2S1JWVmhFTjJteExzbXFaX3pmWUlLUUNqd25tQkYyM09PNDRiNHFTNjdNZjFlZFBwdC1OOVFWX2pNdXFXUDdCNkp5ZzNWZUhVdWFnd1dCOUlrLWhDRVVtZkdGNVh3YjQteGNEODM0VTVrWlpLSGlLejFLRlR4Z1hxZw?oc=5",
@@ -2148,26 +2493,18 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
-      "title": "RRI Assistant Administrative Officer I Recruitment 2026 – Apply Offline",
-      "source": "FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUVhYWlpQS19vQTlBTFg2NmtrYmE0dHpvam15N0VIbEE1QzlRRHczRlZYSFBLRzUwNTVSYWpfNzdVLXBwcWNBaS1NWm9VNjdEWWNYRnhmLWlnSkUzZTdrazlQd09DYjY4alpDZFZsMU4zNUYzWXdhMkR3TmowR01KOW1uQjRVTGttenhOUUhoN0pySnhkY0hHazRKVEJzemg2MTdz?oc=5",
-      "time_ago": "17 hours ago",
-      "category": "government",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
-      "title": "ICAR-CIFRI Young Professional II Recruitment 2026 – Apply Online",
-      "source": "FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbEJPb1ZCbDBHWjZfTVMybks3SWZ4UVRWSy1tR1ZaQldzdWtPQXRMQVlFaWZGVlVzWUZ4QTJuVGRheGdvZ0tVOVJCQ193TUNZcExTTklYbmlmbTJUeUxraDZVdVlUSU5UNndQN0RGbVc4d1p3c1VUYXlfLWViWnRtQ0xqU3JUZmFwNDBJNktORW43aXZKOTNaelY1ZlpSUV8xWDhr?oc=5",
-      "time_ago": "10 hours ago",
-      "category": "government",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
       "title": "CSIR-CGCRI Project Associate I Recruitment 2026 – Apply Online",
       "source": "FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbzJCamlkWk1TSnpKSm1aMXEyZnl6UTFmcnpPZGxkRDR3ZTdoUF9qYmhuVHh0T0ItUUZMaGJjMTNZc3daR3M4UUYwUmZNaDBOVENXYW5jbUk4bUJtTmNYb2drMGsyY1pQcDZzMGtyU0E3ajBieUctUlBsS3lsclhVZUtrMFJOMG1odWpSc0tjaHREc2NNRGJ6WF9COGszSlda?oc=5",
       "time_ago": "10 hours ago",
+      "category": "government",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "RRI Assistant Administrative Officer I Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUVhYWlpQS19vQTlBTFg2NmtrYmE0dHpvam15N0VIbEE1QzlRRHczRlZYSFBLRzUwNTVSYWpfNzdVLXBwcWNBaS1NWm9VNjdEWWNYRnhmLWlnSkUzZTdrazlQd09DYjY4alpDZFZsMU4zNUYzWXdhMkR3TmowR01KOW1uQjRVTGttenhOUUhoN0pySnhkY0hHazRKVEJzemg2MTdz?oc=5",
+      "time_ago": "18 hours ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -2218,6 +2555,54 @@
       "time_ago": "Yesterday",
       "category": "government",
       "image": "assets/logo-railway.png"
+    },
+    {
+      "title": "UK govt to expand youth job guarantee program amid rising inactivity",
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbE9ZYVJuQUdPYjdidS1Sc3AzZ0lHRGg2WkE1RnN5UWlyN0ZGUklwSGppckQwLXpUNHlnbU1TeG0xZTJrLUNWTm5qSE5Ta2xMaFV0M0p6RzBVX1VGWUMxejh5TWR3QXgzenk0NmU1em80cVFtRkpRWktKa0hsUnF2YUNHQjZkLTdjdk1RY1RsYjBMWjJjV3pnUkpFYUE3SS1GelBrOEZtZGYxTTRtdEdDTm9LYnYyQVNDRG45Q2cybDRzRHI5QzhTU2puR3B4d9IB0wFBVV95cUxPekxsMnEzN1FYT0E3VmVwUFQwekdHT05lZzdIamMwR21VVXZKbzc0ZU5qbDJLTmsxYk9Vbi1ZMUlwX0xMNEotYkpQc2xVMUhkSmw5SURvLTQyM2RPNzctVFRXYUlWWWc5N2tBTVdhZW4xbzZqNmJPc2F1TnoxWmdsX2tVVm1NVUtHRFhOeXF0dDMyRmV0M0Z5R3h5SW5UZmluTHNMZnZaU05uSFNIZE5LNWkxWllqT1BjSnlPcTVXV01kZk0xQ01oMzVWcE5HekNyakdn?oc=5",
+      "time_ago": "Yesterday",
+      "category": "government",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "Biffa to offer 2,000 placements under Government youth scheme",
+      "source": "letsrecycle.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTjR3VV9FZ1hwZjc5NWZfTUc3Xy1nZFBVZG0xNHVXTGlka3lFYWQ1ZGZDeEhkWUJvOEpHa3NjOEVWU3dScGowX1pUS2MtcUpiOVVfWHVPNEZtWDZUV3ZPUTlKQ210MkMwRDRKZmZCWFVJak5GWXM2LUUzX0JyOG5sSDl1MkNZaDl2Q0h6WHp6UnVCUDExd1E?oc=5",
+      "time_ago": "14 hours ago",
+      "category": "government",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "Government expands jobs guarantee across Great Britain to tackle youth unemployment",
+      "source": "Public Sector Executive",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTElrMXMyUGdmSmxZc0I5TDhDU2ktOGo2ZklacnBjLXd3QzJYaUhLRV95WnI3Q3prMi1zM0xRd045dURKd1oxVDZ3V2ZOY2tvQi1MSHlEbUlnSFJ5b1pGUFhZTWVObFFtQUduYV80OTVWWEI5bGthb1c2REcxNDhsSjR2R1AzWkxPUkVfaUVDT0hkMGpjZkJ5N0llTlRzNGFWSVUydVpYMXh3NDRJZFp2U1IwMC1SLUhEaUpxdGphVWhfRmhCV0E?oc=5",
+      "time_ago": "15 hours ago",
+      "category": "government",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "Burnham pledges early intervention and ‘benefits backstop’ to tackle youth jobs crisis | Youth unemployment",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdlZDZzBxUDZoVEVpOGxTNFFSYjZKdndOankwWkdsQTBoMkd0MmtEUlZwaktHdzNCRGZxTWtVbmhVdWtDRDdrS04yMUE2RmRkam41OHRVQk5reDdWTWhLcm81WXpYVzhzaGlaalh4dHNrSVhIT1pxZUtjR1FTbXA1WDlmWS01MHVFeWFJblE2TTFoYmFyNkJrRTgtcDZBRXFwejh0SGY1R1Vqb0U1cWRPU0hlX0hldkRIRVpmZDdsUlNqaE0?oc=5",
+      "time_ago": "Yesterday",
+      "category": "government",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "Taxpayer-funded youth jobs scheme to be expanded in bid to tackle Neets rise",
+      "source": "London Evening Standard",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSGdtOEVNNVRkQ1RBWkdxaDVsQnVkdGVkTURoXzZ4TDBXYjNjRFBQRGc5NUt2UGd1YlR1dDhHRC1hcTRVLVYtY1BTNmtyUVZRaV9LN2hrTWNtVDRsRnBMX1dxNWJ1WHJhRUFvU3Iwc1dBUHRJTXo0NWJYaWt6cGhoWlRSeHMtcVI4eGdqTE54dlhfZzNGOVd0YkVQSjF0RzBLYnRpTU1BemdiS2xFN0V3VFFOWFd1NDhMRGZGNV9FeVdQUQ?oc=5",
+      "time_ago": "14 hours ago",
+      "category": "government",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "Under-25s 'guaranteed' a job under new government youth employment scheme",
+      "source": "LBC",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdkk0UDJNUFBpdzMyYVNVbjB5QmVTT1g1X3g3TzhpN3FSOS03MU0tYjJYYlZDOTF0bFB6M2luZjVEcXNrNHl5dVlZMzlPN3BNMXRqUWU2UGlERTRCcTZEUFVrTGlvODRrbEc4YmtaVkc5NXIyRVl4UUVJTDd4NHRzMnNmWldZZkhsTlRqVHZFcDNvY2RuY2FydTFvd1A?oc=5",
+      "time_ago": "Yesterday",
+      "category": "government",
+      "image": "assets/parliament-hero-opt.jpg"
     }
   ]
 }
