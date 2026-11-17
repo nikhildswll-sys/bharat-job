@@ -1,5 +1,5 @@
 {
-  "timestamp": "17 Nov 2026 | 09:51 AM IST",
+  "timestamp": "17 Nov 2026 | 10:01 AM IST",
   "market_status": {
     "status": "OPEN",
     "badge_color": "emerald",
@@ -8,30 +8,30 @@
   "indices": [
     {
       "name": "BSE SENSEX",
-      "price": "82,153.55",
-      "change": "+48.76",
-      "percent": "+0.06%",
+      "price": "82,327.61",
+      "change": "+222.82",
+      "percent": "+0.27%",
       "is_up": true
     },
     {
       "name": "NIFTY 50",
-      "price": "25,372.50",
-      "change": "+81.40",
-      "percent": "+0.32%",
+      "price": "25,366.00",
+      "change": "+74.90",
+      "percent": "+0.30%",
       "is_up": true
     },
     {
       "name": "BANK NIFTY",
-      "price": "61,959.70",
-      "change": "+383.80",
-      "percent": "+0.62%",
+      "price": "62,009.80",
+      "change": "+433.90",
+      "percent": "+0.70%",
       "is_up": true
     },
     {
       "name": "NIFTY IT",
-      "price": "31,956.95",
-      "change": "+15.90",
-      "percent": "+0.05%",
+      "price": "32,000.55",
+      "change": "+59.50",
+      "percent": "+0.19%",
       "is_up": true
     },
     {
@@ -56,9 +56,9 @@
       "name": "Euro (EUR)",
       "code": "EUR",
       "symbol": "€",
-      "rate": 103.11,
+      "rate": 103.1,
       "change": "-0.20",
-      "percent": "-0.19%",
+      "percent": "-0.20%",
       "is_up": false
     },
     {
@@ -66,7 +66,7 @@
       "code": "GBP",
       "symbol": "£",
       "rate": 123.6,
-      "change": "-0.19",
+      "change": "-0.18",
       "percent": "-0.15%",
       "is_up": false
     },
@@ -75,17 +75,17 @@
       "code": "AED",
       "symbol": "د.إ",
       "rate": 25.46,
-      "change": "-0.06",
-      "percent": "-0.25%",
+      "change": "-0.07",
+      "percent": "-0.27%",
       "is_up": false
     },
     {
       "name": "Canadian Dollar (CAD)",
       "code": "CAD",
       "symbol": "C$",
-      "rate": 65.49,
-      "change": "-0.19",
-      "percent": "-0.29%",
+      "rate": 65.48,
+      "change": "-0.20",
+      "percent": "-0.31%",
       "is_up": false
     },
     {
@@ -129,17 +129,17 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹134,120",
-      "raw_price": 134120.0,
-      "percent": "+0.48%",
+      "price": "₹133,920",
+      "raw_price": 133920.0,
+      "percent": "+0.46%",
       "is_up": true
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹122,850",
-      "raw_price": 122850.0,
-      "percent": "+0.48%",
+      "price": "₹122,670",
+      "raw_price": 122670.0,
+      "percent": "+0.46%",
       "is_up": true
     },
     {
@@ -147,7 +147,7 @@
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "+0.92%",
+      "percent": "+0.90%",
       "is_up": true
     },
     {
@@ -163,41 +163,41 @@
     {
       "name": "State Bank of India",
       "sector": "Banking / PSU",
-      "price": "₹1,106.25",
-      "change": "+15.75",
-      "percent": "+1.44%",
+      "price": "₹1,111.55",
+      "change": "+21.05",
+      "percent": "+1.93%",
       "is_up": true
     },
     {
       "name": "Reliance Industries",
       "sector": "Energy & Telecom",
-      "price": "₹1,342.10",
-      "change": "-2.70",
-      "percent": "-0.20%",
+      "price": "₹1,336.90",
+      "change": "-7.90",
+      "percent": "-0.59%",
       "is_up": false
     },
     {
       "name": "Tata Consultancy Services",
       "sector": "IT Services",
-      "price": "₹2,430.50",
-      "change": "+25.50",
-      "percent": "+1.06%",
+      "price": "₹2,441.90",
+      "change": "+36.90",
+      "percent": "+1.53%",
       "is_up": true
     },
     {
       "name": "HDFC Bank",
       "sector": "Banking / Finance",
-      "price": "₹813.50",
-      "change": "-3.00",
-      "percent": "-0.37%",
+      "price": "₹812.70",
+      "change": "-3.80",
+      "percent": "-0.47%",
       "is_up": false
     },
     {
       "name": "IRCTC (Indian Railway)",
       "sector": "Railway PSU",
-      "price": "₹454.30",
-      "change": "+2.65",
-      "percent": "+0.59%",
+      "price": "₹454.05",
+      "change": "+2.40",
+      "percent": "+0.53%",
       "is_up": true
     }
   ],
