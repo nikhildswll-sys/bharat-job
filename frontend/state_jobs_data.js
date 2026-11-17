@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-delhi-university-17-11-2617-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "17/11/2617/11/2026",
+        "title": "Delhi University",
+        "post_name": "Delhi University Vacancy 2026 - 126 Senior Assistant and Assistant PostsDelhi University Vacancy 2026",
+        "vacancies": "Senior Assistant and Assistant – 126 Posts",
+        "qualification": "126 Posts",
+        "last_date": "Any Bachelors Degree",
+        "notification_url": "https://www.du.ac.in/uploads/new-web/17112026-date-extension-sr-and-Assistant%20Advt.%20323%20&%20325.pdf",
+        "apply_url": "https://www.du.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-rrb-17-11-2617-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -96,7 +113,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-delhi-university-17-11-2617-11-2026",
+        "id": "delhi-delhi-university-17-11-2617-11-2026-2",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
         "state_badge": "Delhi",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, DNB, MBBS",
         "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wsgm_17.pdf",
         "apply_url": "https://www.health.delhigovt.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-gstat-09-11-2609-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "09/11/2609/11/2026",
-        "title": "GSTAT",
-        "post_name": "GSTAT Vacancy 2026 - 237 Stenographer, UDC and More PostsGSTAT Vacancy 2026",
-        "vacancies": "Stenographer, UDC and More – 237 Posts",
-        "qualification": "237 Posts",
-        "last_date": "Graduate, B.Com, LLB",
-        "notification_url": "https://dor.gov.in/files/inline-documents/Vacancy_GSTAT.pdf",
-        "apply_url": "https://www.cbic.gov.in",
         "status": "Application Open"
     },
     {
