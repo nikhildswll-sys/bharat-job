@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5734393388394905770",
+      "id": "art-top-3353669237720373419",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 22 minutes ago",
+        "Reported: 6 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6128305938679907860",
+      "id": "art-top-4724808178245427808",
       "category": "Jobs & Recruitment Desk",
       "title": "PSSSB JE Recruitment 2026: Apply Online Closing Soon for 262 Junior Engineer Posts, Check Direct Link Here",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1415408144663343225",
+      "id": "art-top-4036946992344746027",
       "category": "Jobs & Recruitment Desk",
       "title": "PMI New York Clerk/Typist Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9135995665621807897",
+      "id": "art-top-1170835063420733645",
       "category": "Jobs & Recruitment Desk",
       "title": "GTTC Recruitment 2026: 7 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GTTC Recruitment 2026: 7 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 14 hours ago",
+        "Reported: 15 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7780417661840695437",
+      "id": "art-top-2031065324660588953",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-CGCRI Research Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5557654426057743723",
+      "id": "art-top-3695579765389486091",
       "category": "Jobs & Recruitment Desk",
       "title": "UoH Guest Faculty Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,92 +324,104 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6191589353317972392",
+      "id": "art-top-246510626667664044",
       "category": "Jobs & Recruitment Desk",
-      "title": "UAS Dharwad Laboratory Technician Recruitment 2026 – Walkin",
+      "title": "IIT Kanpur Project Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "UAS Dharwad Laboratory Technician Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIT Kanpur Project Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 16 hours ago",
+        "Reported: 18 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-3915924805003956822",
+      "id": "art-edt-2204222014704521346",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
+      "title": "UPSC holds workshop with state PSCs to strengthen recruitment, examination systems",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Careers360",
+      "body": "UPSC holds workshop with state PSCs to strengthen recruitment, examination systems. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
-        "Published: 1 hour ago"
+        "Source: Careers360",
+        "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-edt-2843082112598943683",
+      "id": "art-edt-5008580927718778647",
       "category": "Admit Cards & Exam Desk",
-      "title": "BSF Constable Tradesman Admit Card 2026 out today at rectt.bsf.gov.in; check direct link",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "BSF Constable Tradesman Admit Card 2026 out today at rectt.bsf.gov.in; check direct link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-1294729771922591437",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CLAT 2027 admit card to be released on this date, check download steps and exam details",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "CLAT 2027 admit card to be released on this date, check download steps and exam details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7054577772793322278",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Punjab ETT Admit Card 2026: Download Link, Release Date and Exam Details",
+      "title": "UPSC CMS 2027 Application Form: Start Date, Last Date and Process",
       "tag": "REPORTED",
       "sources": "PW",
-      "body": "Punjab ETT Admit Card 2026: Download Link, Release Date and Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "UPSC CMS 2027 Application Form: Start Date, Last Date and Process. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 3 hours ago"
+        "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-edt-2493445364938561839",
+      "id": "art-edt-6438031191431179949",
       "category": "Admit Cards & Exam Desk",
-      "title": "GSSSB Accountant Admit Card 2026 Out at gsssb.gujarat.gov.in: Download Auditor, Sub-Accountant/Sub-Auditor Hall Ticket PDF Link Here",
+      "title": "International Day for Tolerance 2026: Date, History, Significance and UNESCO Declaration",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "GSSSB Accountant Admit Card 2026 Out at gsssb.gujarat.gov.in: Download Auditor, Sub-Accountant/Sub-Auditor Hall Ticket PDF Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "StudyIQ",
+      "body": "International Day for Tolerance 2026: Date, History, Significance and UNESCO Declaration. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-6145056740271014403",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
+        "Source: StudyIQ",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-7016667786552014792",
+      "id": "art-edt-4214005269735342167",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPSC Recruitment Rules 2026: Protocol Officer Eligibility, Qualification and Selection Process",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "UPSC Recruitment Rules 2026: Protocol Officer Eligibility, Qualification and Selection Process. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2907590983072216976",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPSC CMS 2027 Exam Date: Complete Schedule and Important Dates",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "UPSC CMS 2027 Exam Date: Complete Schedule and Important Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7463911737630800810",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPSC Pushes AI-Based Exam Security, Digital Reforms at Workshop for State PSC Secretaries",
+      "tag": "REPORTED",
+      "sources": "Indian Masterminds",
+      "body": "UPSC Pushes AI-Based Exam Security, Digital Reforms at Workshop for State PSC Secretaries. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Indian Masterminds",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-5764665626864993784",
+      "category": "Economy & Industry Hiring",
+      "title": "US government proposes new rules for Green Cards; tells companies: American Workers are the best in the w",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "US government proposes new rules for Green Cards; tells companies: American Workers are the best in the w. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8847488201585567966",
       "category": "Economy & Industry Hiring",
       "title": "AI to reshape, not replace, jobs in India’s design and manufacturing sectors: Autodesk",
       "tag": "REPORTED",
@@ -417,35 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI to reshape, not replace, jobs in India’s design and manufacturing sectors: Autodesk. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Hindu",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-4488339071059311211",
-      "category": "Economy & Industry Hiring",
-      "title": "Mega job fair on Nov 18",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Mega job fair on Nov 18. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1786188091433547931",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Unemployment Rate Drops to 4.9%, Female Participation Rises: Check Key Reasons, Latest Data About Jobs",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "India's Unemployment Rate Drops to 4.9%, Female Participation Rises: Check Key Reasons, Latest Data About Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Timeline: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2446148784542289922",
+      "id": "art-eco-341013258941804212",
       "category": "Economy & Industry Hiring",
       "title": "The indirect layoff: How India Inc is replacing permanent jobs with consultants",
       "tag": "REPORTED",
@@ -457,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3030411587122827394",
+      "id": "art-eco-3302780503860478723",
       "category": "Economy & Industry Hiring",
       "title": "Beyond Coding: How AI Is Redefining Career Growth and Hiring in India’s IT Industry",
       "tag": "REPORTED",
@@ -465,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Beyond Coding: How AI Is Redefining Career Growth and Hiring in India’s IT Industry. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: CXOToday.com",
-        "Timeline: 8 hours ago"
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-1537633400094064206",
+      "id": "art-eco-7012788602710205721",
       "category": "Economy & Industry Hiring",
       "title": "Agniveer: Is India rethinking its short-term military recruitment scheme?",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7089869594435049102",
+      "id": "art-eco-4135924489702971609",
+      "category": "Economy & Industry Hiring",
+      "title": "Job security essential for every paid employment",
+      "tag": "REPORTED",
+      "sources": "The Hans India",
+      "body": "Job security essential for every paid employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Hans India",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3933005304502415458",
       "category": "Governance & Schemes Desk",
       "title": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3654185220115696169",
-      "category": "Governance & Schemes Desk",
-      "title": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6396160653770559784",
+      "id": "art-gov-7812939801186233363",
       "category": "Governance & Schemes Desk",
       "title": "Best Engineering Branch for Diploma Students for Government Jobs",
       "tag": "CONFIRMED",
@@ -517,7 +505,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2945335458291404993",
+      "id": "art-gov-5599185520491389807",
+      "category": "Governance & Schemes Desk",
+      "title": "GPSTR Recruitment 2026 Notification Out for 15000 Vacancies, Apply Online, Last Date Today",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "GPSTR Recruitment 2026 Notification Out for 15000 Vacancies, Apply Online, Last Date Today. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2254300832951550324",
+      "category": "Governance & Schemes Desk",
+      "title": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3075154897900328645",
+      "category": "Governance & Schemes Desk",
+      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3084927025398994286",
       "category": "Governance & Schemes Desk",
       "title": "Coconut Development Board Recruitment 2026: 35 Vacancies for LDC, Officer and Other Posts",
       "tag": "CONFIRMED",
@@ -526,30 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Sakshi Education",
         "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3361471998835071396",
-      "category": "Governance & Schemes Desk",
-      "title": "CWC Exam Date 2026, Offical Schedule Soon For 327 Assistant Manager and Junior Executive Posts",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "CWC Exam Date 2026, Offical Schedule Soon For 327 Assistant Manager and Junior Executive Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7871637620283481555",
-      "category": "Governance & Schemes Desk",
-      "title": "SBRL Junior Research Fellow (JRF) Recruitment 2026: Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SBRL Junior Research Fellow (JRF) Recruitment 2026: Walk-in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 18 hours ago"
       ]
     }
   ]
