@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 8
+        "count": 9
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -586,6 +586,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Bachelors Degree, B.Com, Diploma",
         "notification_url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=307&flag=E&FID=947",
         "apply_url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=307&flag=E&FID=947",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-dlsa-west-champaran-17-11-2617-11-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "17/11/2617/11/2026",
+        "title": "DLSA West Champaran",
+        "post_name": "DLSA West Champaran Vacancy 2026 - 150 Para Legal Volunteer PostsDLSA West Champaran Para Legal Volunteer Vacancy 2026",
+        "vacancies": "Para Legal Volunteer – 150 Posts",
+        "qualification": "150 Posts",
+        "last_date": "10TH",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec02b22b257ad0519d4500539da3c8bc/uploads/2026/11/2026111799.pdf",
+        "apply_url": "https://bettiah.dcourts.gov.in/",
         "status": "Application Open"
     },
     {
