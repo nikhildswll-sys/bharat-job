@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7303232903760764593",
+      "id": "art-top-644162221093995542",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RRB Group D Physical Test Date 2026, Check Exam Schedule",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "RRB Group D Physical Test Date 2026, Check Exam Schedule. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5506894715129089269",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -254,90 +267,77 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 50 minutes ago",
+        "Reported: 2 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2915353302353985929",
+      "id": "art-top-733227650577157509",
       "category": "Jobs & Recruitment Desk",
-      "title": "PSSSB JE Recruitment 2026: Apply Online Closing Soon for 262 Junior Engineer Posts, Check Direct Link Here",
+      "title": "Jamia Millia Islamia Non Teaching Recruitment 2026 Out for 85 Posts, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "PSSSB JE Recruitment 2026: Apply Online Closing Soon for 262 Junior Engineer Posts, Check Direct Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "Jamia Millia Islamia Non Teaching Recruitment 2026 Out for 85 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Reported: Yesterday",
+        "Source: Adda247",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-9150194351586292920",
+      "id": "art-top-4800299712523252191",
       "category": "Jobs & Recruitment Desk",
-      "title": "PMI New York Clerk/Typist Recruitment 2026 – Apply Offline",
+      "title": "IBPS 3rd Reserve List 2026 Out, Download List PO and SO Posts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PMI New York Clerk/Typist Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "IBPS 3rd Reserve List 2026 Out, Download List PO and SO Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1137203830543712984",
+      "id": "art-top-8991446399331680032",
       "category": "Jobs & Recruitment Desk",
-      "title": "GTTC Recruitment 2026: 7 Vacancies, Apply Online",
+      "title": "GSSSB MPHW Recruitment 2026 Out, Apply Online for 100 Multi-Purpose Health Worker Posts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GTTC Recruitment 2026: 7 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "GSSSB MPHW Recruitment 2026 Out, Apply Online for 100 Multi-Purpose Health Worker Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 9 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-121973495214488418",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CSIR-CGCRI Research Associate I Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CSIR-CGCRI Research Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4200478864316528209",
-      "category": "Jobs & Recruitment Desk",
-      "title": "UoH Guest Faculty Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "UoH Guest Faculty Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Reported: 12 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8879785923645432351",
+      "id": "art-top-2609255609824359479",
       "category": "Jobs & Recruitment Desk",
-      "title": "SCD TN Recruitment 2026 – Apply Offline for 21 Expert, District Representative and More Posts",
+      "title": "Kerala High Court Assistant Recruitment 2026 Notification Out For 90 Posts, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SCD TN Recruitment 2026 – Apply Offline for 21 Expert, District Representative and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "Kerala High Court Assistant Recruitment 2026 Notification Out For 90 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 13 hours ago",
+        "Source: Adda247",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-8503319022408626807",
+      "id": "art-top-4721505513248982966",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SSC CPO City Intimation Slip 2026 Out, Check Paper 1 Exam City @ssc.gov.in",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "SSC CPO City Intimation Slip 2026 Out, Check Paper 1 Exam City @ssc.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 7 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-1360648955730910291",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 admit card to be released on this date, check download steps and exam details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8770771664028741032",
+      "id": "art-edt-865431713831354583",
       "category": "Admit Cards & Exam Desk",
       "title": "MPHC Assistant Grade 3 Admit Card 2026 (OUT): Check Direct Link to Download Hall Ticket PDF at mphc.gov.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6128137461615656502",
+      "id": "art-edt-1878005353492981257",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4164793282161360196",
+      "id": "art-edt-6407519510038638999",
       "category": "Admit Cards & Exam Desk",
       "title": "SBI Clerk Mains Exam Date 2026 announced; exam on November 26 and 27, check admit card, pattern and shift...",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4352479981733779189",
+      "id": "art-edt-4395622842704104926",
       "category": "Admit Cards & Exam Desk",
       "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7687688799435721776",
+      "id": "art-edt-3435549346310647625",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -409,31 +409,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5361657312895593375",
+      "id": "art-eco-4667349363244390818",
       "category": "Economy & Industry Hiring",
-      "title": "Mega job fair on Nov 18",
+      "title": "The Rs 175-Crore Paycheque",
+      "tag": "REPORTED",
+      "sources": "MillenniumPost",
+      "body": "The Rs 175-Crore Paycheque. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: MillenniumPost",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8010025020425674760",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s semiconductor industry boom may add over 1 lakh jobs in India in 3 years, with 67,500 openings in",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "Mega job fair on Nov 18. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "India’s semiconductor industry boom may add over 1 lakh jobs in India in 3 years, with 67,500 openings in. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 6 hours ago"
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-4224507865259246648",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Unemployment Rate Drops to 4.9%, Female Participation Rises: Check Key Reasons, Latest Data About Jobs",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "India's Unemployment Rate Drops to 4.9%, Female Participation Rises: Check Key Reasons, Latest Data About Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Timeline: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6506844019736172672",
+      "id": "art-eco-440870809324837888",
       "category": "Economy & Industry Hiring",
       "title": "The indirect layoff: How India Inc is replacing permanent jobs with consultants",
       "tag": "REPORTED",
@@ -441,47 +441,47 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "The indirect layoff: How India Inc is replacing permanent jobs with consultants. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 22 hours ago"
+        "Timeline: 23 hours ago"
       ]
     },
     {
-      "id": "art-eco-1727610130083074028",
+      "id": "art-eco-3956407969169279419",
       "category": "Economy & Industry Hiring",
-      "title": "Beyond Coding: How AI Is Redefining Career Growth and Hiring in India’s IT Industry",
+      "title": "Tech graduate offers 2 months' salary in exchange for job referral: 'All I'm asking for is an opportunity'",
       "tag": "REPORTED",
-      "sources": "CXOToday.com",
-      "body": "Beyond Coding: How AI Is Redefining Career Growth and Hiring in India’s IT Industry. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Moneycontrol.com",
+      "body": "Tech graduate offers 2 months' salary in exchange for job referral: 'All I'm asking for is an opportunity'. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: CXOToday.com",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8205105359374235941",
-      "category": "Economy & Industry Hiring",
-      "title": "Agniveer: Is India rethinking its short-term military recruitment scheme?",
-      "tag": "REPORTED",
-      "sources": "BBC",
-      "body": "Agniveer: Is India rethinking its short-term military recruitment scheme?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BBC",
+        "Source: Moneycontrol.com",
         "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-6472921019862340277",
+      "id": "art-eco-4755119407129349496",
       "category": "Economy & Industry Hiring",
-      "title": "US Employment: Hiring Advice Across Fifty States Needs Local Evidence",
+      "title": "Chief Economic Advisor V Anantha Nageswaran: ‘Job creation is happening but whether they are paying adequately seems to be the problem’",
       "tag": "REPORTED",
-      "sources": "Kalkine India",
-      "body": "US Employment: Hiring Advice Across Fifty States Needs Local Evidence. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Indian Express",
+      "body": "Chief Economic Advisor V Anantha Nageswaran: ‘Job creation is happening but whether they are paying adequately seems to be the problem’. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Kalkine India",
-        "Timeline: 10 hours ago"
+        "Source: The Indian Express",
+        "Timeline: 23 hours ago"
       ]
     },
     {
-      "id": "art-gov-2999230657298849181",
+      "id": "art-eco-774546566079387346",
+      "category": "Economy & Industry Hiring",
+      "title": "Qualcomm layoffs: IIT engineer gets 15 months' salary as severance package after job loss, calls it a 'blessing in disguise’",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "Qualcomm layoffs: IIT engineer gets 15 months' salary as severance package after job loss, calls it a 'blessing in disguise’. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Education Times",
+        "Timeline: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4037836090479292861",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8397692947318065120",
+      "id": "art-gov-2401941869193101942",
       "category": "Governance & Schemes Desk",
       "title": "Best Engineering Branch for Diploma Students for Government Jobs",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8876333938810465109",
+      "id": "art-gov-5011443097587001657",
       "category": "Governance & Schemes Desk",
       "title": "CWC Exam Date 2026, Offical Schedule Soon For 327 Assistant Manager and Junior Executive Posts",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-766681013176879461",
+      "id": "art-gov-6791347517616010041",
       "category": "Governance & Schemes Desk",
       "title": "Coconut Development Board Recruitment 2026: 35 Vacancies for LDC, Officer and Other Posts",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1564561931245454592",
+      "id": "art-gov-2695343911908729552",
       "category": "Governance & Schemes Desk",
       "title": "SBRL Junior Research Fellow (JRF) Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8288709198113906486",
+      "id": "art-gov-9135399749242853629",
       "category": "Governance & Schemes Desk",
       "title": "AFT Recruitment 2026 – Apply Offline for 15 LDC, DEO and More Posts",
       "tag": "CONFIRMED",
