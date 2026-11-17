@@ -73,7 +73,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Uttarakhand",
         "color": "purple",
         "portal": "https://sssc.uk.gov.in",
-        "count": 3
+        "count": 4
     }
 };
 
@@ -1402,6 +1402,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate, Diploma, DNB, MBBS, MS/MD",
         "notification_url": "https://cdn.s3waas.gov.in/s337f0e884fbad9667e38940169d0a3c95/uploads/17933632561062.pdf",
         "apply_url": "https://cdn.s3waas.gov.in/s337f0e884fbad9667e38940169d0a3c95/uploads/17933632561062.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "uttarakhand-uksssc-18-11-2618-11-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "18/11/2618/11/2026",
+        "title": "UKSSSC",
+        "post_name": "UKSSSC Vacancy 2026 - 1694 Uttarakhand Constable Civil Police, Fireman and More PostsUKSSSC Vacancy 2026",
+        "vacancies": "Uttarakhand Constable Civil Police, Fireman and More – 1694 Posts",
+        "qualification": "1694 Posts",
+        "last_date": "12TH, Intermediate",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf",
+        "apply_url": "https://www.sssc.uk.gov.in",
         "status": "Application Open"
     },
     {
