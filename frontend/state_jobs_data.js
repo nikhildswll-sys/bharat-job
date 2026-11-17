@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-delhi-university-17-11-2617-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "17/11/2617/11/2026",
+        "title": "Delhi University",
+        "post_name": "Delhi University Vacancy 2026 - 215 Assistant PostsDelhi University Assistant Vacancy 2026",
+        "vacancies": "Assistant – 215 Posts",
+        "qualification": "215 Posts",
+        "last_date": "Any Bachelors Degree",
+        "notification_url": "https://www.du.ac.in/uploads/new-web/17112026-date-extension-sr-and-Assistant%20Advt.%20323%20&%20325.pdf",
+        "apply_url": "https://www.du.ac.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-dslsa-16-11-2616-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, Diploma, DNB",
         "notification_url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2006.11.2026%20-%20Advertisement%20for%20the%20post%20of%20Senior%20Resident%20on%20Regular%20basis.pdf",
         "apply_url": "https://www.vmmc-sjh.mohfw.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-afms-09-11-2609-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "09/11/2609/11/2026",
-        "title": "AFMS",
-        "post_name": "AFMS Vacancy 2026 - 120 Medical Officer (Short Service Commission) PostsAFMS Medical Officer (Short Service Commission) Vacancy 2026",
-        "vacancies": "Medical Officer (Short Service Commission) – 120 Posts",
-        "qualification": "120 Posts",
-        "last_date": "MBBS, MS/MD",
-        "notification_url": "https://join.afms.gov.in/",
-        "apply_url": "https://join.afms.gov.in/",
         "status": "Application Open"
     },
     {
