@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ssc-17-11-2617-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "17/11/2617/11/2026",
+        "title": "SSC",
+        "post_name": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
+        "vacancies": "Stenographers Grade C – 320 Posts",
+        "qualification": "320 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
+        "apply_url": "https://ssc.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-delhi-university-17-11-2617-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate",
         "notification_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1794383748.pdf",
         "apply_url": "https://bsf.mha.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-sgmh-11-11-2611-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "11/11/2611/11/2026",
-        "title": "SGMH",
-        "post_name": "SGMH Vacancy 2026 - 38 Senior Residents Doctors PostsSGMH Senior Residents Doctors Vacancy 2026",
-        "vacancies": "Senior Residents Doctors – 38 Posts",
-        "qualification": "38 Posts",
-        "last_date": "Diploma, DNB, MBBS",
-        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wsgm_17.pdf",
-        "apply_url": "https://www.health.delhigovt.nic.in",
         "status": "Application Open"
     },
     {
