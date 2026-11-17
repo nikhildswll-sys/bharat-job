@@ -1,8 +1,113 @@
 {
-  "updated_at": "17 November 2026, 02:02 AM",
-  "total_count": 144,
+  "updated_at": "17 November 2026, 02:12 AM",
+  "total_count": 155,
   "categories": {
-    "top_news": [],
+    "top_news": [
+      {
+        "title": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2lXaFFWb1oxdHRwZGRZQUhhXzg2YTc1aUdwSGhHSENVd0w3VWd3eFJUSks2ejVDMkFXYmNFc0hkTTZfR0JlOUVmNUZjS1NiTFlxT0Zva3loR2kzckZBOEJ0M1pkRDREbTFuUUhhSm9xSEUxYnBqYmJHQTluc19SOFkxUQ?oc=5",
+        "time_ago": "10 minutes ago",
+        "category": "top_news",
+        "image": "assets/logo-railway.png"
+      },
+      {
+        "title": "RRB Group D Physical Test Date 2026, Check Exam Schedule",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyR0RPMnBYeWx3bEQ0Z0JDZ25yRW52blRKLUVUYTNEcElHcDRTTEItUm5XYlZJOVU0cEpjRjNwUTlZYXdxR3ZXOHQ3UHFZVnpDOEI0dnRPOEpJWGtGQkhpMkxyVXV4VE9tTEV5TzlhSDAwRTQ?oc=5",
+        "time_ago": "2 hours ago",
+        "category": "top_news",
+        "image": "assets/logo-railway.png"
+      },
+      {
+        "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tQ0E5dDQtS1dNTWY1TkpxS0RMb0l0QWlMNTJIRGRiRnVHcDZtb0lkRkpsWEhpYkFpMlhjQV9hM29ZTThmZ1pkS2hzM2tRVy1JWXk0SFJxd25jbUxjS3NkZnJzVUpkcTRQNVNZZHM5T2E5a3F2SEFlQTdESQ?oc=5",
+        "time_ago": "12 minutes ago",
+        "category": "top_news",
+        "image": "assets/logo-upsc.png"
+      },
+      {
+        "title": "Jamia Millia Islamia Non Teaching Recruitment 2026 Out for 85 Posts, Apply Online",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNGlJNFY3MENyanB5YjVVVHlUck1DQi1DUHU0ck4zMnhoSVphYVVuNkFyX3hnR215Y1hyRTgxV0RYUmQwNlhOdG45elFncFNQUFJTQlZrdzlyb1ptcmM3dnNwZ21IcHdpclhNelZuVHdoRGl6SnV0eE1fTmFhN2xPRFRNZXBzZmtYWHcwMkxKZXI?oc=5",
+        "time_ago": "9 hours ago",
+        "category": "top_news",
+        "image": "assets/logo-teaching.svg"
+      },
+      {
+        "title": "IBPS 3rd Reserve List 2026 Out, Download List PO and SO Posts",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tc3lhcldKQjhIZlhFTkx0MW13OWxtQzFuVVA3VzFROG5sMzF2V0dUXzNyUUxySWU3eWdVVjBmOE1RZmVWVGlhZHJwQktIR2h2RjkwT21PN2FFM0RiNU9VeW1haw?oc=5",
+        "time_ago": "2 hours ago",
+        "category": "top_news",
+        "image": "assets/logo-ibps.png"
+      },
+      {
+        "title": "GSSSB MPHW Recruitment 2026 Out, Apply Online for 100 Multi-Purpose Health Worker Posts",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EaGgzcmFFeldVRFlKaHE0emhVNzBMNXFRVjVOZ0Y5UHhlWDdxaGo1UVQ2emE1TFFnWHdRTXhGSEh1eDczdWhFblUwTXR4YlFHOHVRUVhlNlQ0WldHS3Y2OTZHT2ZzQzZIN1JjVzdldU04cDR2cmFfeGVrMUE?oc=5",
+        "time_ago": "13 hours ago",
+        "category": "top_news",
+        "image": "assets/logo-defence.svg"
+      },
+      {
+        "title": "Kerala High Court Assistant Recruitment 2026 Notification Out For 90 Posts, Apply Online",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYXNpdmRuRkp3RC1xQ3lvUnJvZ3ViQ1JuOWJLdVJjdFV3NHhBS0ZQLWJYLXJjWGQ2cllPdzBPdU9oUXJEWW5fVkdVSmNibWNPTml4VmQzUFByZW1lVUZQenpDc0Y5ZnhRT3RPbGdXMGlNcGE0a0g0ZVFUR2c0TnhfTE5qd0M4TzZEY1E?oc=5",
+        "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/logo-court.svg"
+      },
+      {
+        "title": "SSC CPO City Intimation Slip 2026 Out, Check Paper 1 Exam City @ssc.gov.in",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WdXZoWnJHZkszQ3FEbGQza2hpUmZkbFpMdkh3WG8wVXo3cHhORG9BWHVTRmo2QTNFam9ZcmdrZzdubG1ZQXZVRTdueklwa3NyRzJ4MXgzNjNXVU1ieTQtNUZvUEVJYmZOaGUzOTBJQzlpTEllOXVB?oc=5",
+        "time_ago": "8 hours ago",
+        "category": "top_news",
+        "image": "assets/logo-ssc.png"
+      },
+      {
+        "title": "SBI Clerk Prelims Answer Key 2026 Out for 1538 Backlog Vacancies, Check Response Sheet",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ta21CMkdrRm94X2hNS2R1aFQ1UGJick41Q0MyWURNV0VaLUFTUHR4VWt5OUtzYWdaOWt2aWpsOXFtVzhZdjl5Y2JuTTE5cThvS0F6Z3pOc01XTkNvRGpLTGZOZnRWQlAtNktvZGJYY254aVFwaGlWWA?oc=5",
+        "time_ago": "7 hours ago",
+        "category": "top_news",
+        "image": "assets/logo-upsc.png"
+      },
+      {
+        "title": "Assam Rifles Recruitment 2026- Apply Online Starts for 354 Technical & Tradesman Posts",
+        "source": "Career Power",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY1lOZjE0Nk10WjdwVDc2QjJMRXhqaG5hRFl5MGhnT1B1eHpYemdBcTJyTXVnRjUxMDJUcG1fVlpMb3NJd2dmd3lwcy1yQUdzVEVRUnJONlNNM0k3alBzSUdqMkVScl9KeTFLT0dkWXJHcmh6ZmdpaWkwaFpNa1cwT1NxWC0?oc=5",
+        "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "Odisha SSB Junior Assistant Exam City 2026 Out at ssb.odisha.gov.in, Download City Intimation Slip",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOHFMUVBQOWVkZjJLaURNTUppTlhxOWdTSl9JNVdMLXlNZlREYnNWX21KcnhpVktGRVBudWZKeEdwU1Q1TnRDWnNabF95aDRGbWg2Ty1PbXo3XzNCQURpbmtYOWlQbnNKRXFCZlE1ZjdvWXV2bDZKakFVaXNSYVVQYjM5U2tfUUk?oc=5",
+        "time_ago": "16 hours ago",
+        "category": "top_news",
+        "image": "assets/logo-defence.svg"
+      },
+      {
+        "title": "ASRB ICAR Recruitment 2026: 1393 Vacancies Announced; Registration starts on Nov 18",
+        "source": "Careers360",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oSVloNjZ3Y2Y1STljZHkxdEFCdDZqY3ZvVUZWaG9QTVZtenRuT05jQUlEclVCdkEtS2NsR2ZjaEJjMjhkLWMxR05lYmUtUV8zdlhBZU9wNmtma3NsYW04WTJFQnZwSnZDNDZ5R0k0ZGdhVXc?oc=5",
+        "time_ago": "21 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "AIBE 22 Admit Card 2026 Out, Download BCI (XXII) Exam Hall Ticket PDF at allindiabarexamination.com",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02RmFxTkloelZILS1UVWFYSUdwQy1LOEZwNVd0NFlBaUh3emtRcThNS1NOb05qYVNvWW5KdzVaQ0ptMjhvQ3VXM2RrdFZUcDdtT0dtbHdxWWRhck5lQWlYMllCelRvVUZ3dlFR?oc=5",
+        "time_ago": "16 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      }
+    ],
     "editorial": [
       {
         "title": "CLAT 2027 admit card to be released on this date, check download steps and exam details",
@@ -24,7 +129,7 @@
         "title": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20",
         "source": "NDTV",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT0lhem8tcUdiTGh1ZXZmaVNuSkJiY05tcHZ6dEk5SzBaWFRqc2l1SzNJeUVQSno5NlRlWHZTTmViRVM4N1JBcWZvUWNwTnYzdFl6cXk4ZXRCYmZhQ3l3ejNucVZDRFU4VWhoWXd4d2xEM0x0UGxCdXlDcGthWm1NZ2NXNHpZSkxxd2oyYkd4aEN3SVRCdHJnM2hrZXVwY0REckI1TUIydFZnTHJ2bmtmWUN30gG6AUFVX3lxTFBtQlBlbnIxdGhsNUU0RG8wNTNKVDVuWjhiR3ExN1h1SEZCSkNPSTFCMzdiZldFMUdZM1dhcXFSYTNYaDN1al81d1R4MEpob2ZVTGI2WG8xTVpzdDVqb3hudmFjZm5TM0E1V3UxLWhEN2NYQnQ0bkRIb3NQT3E0dGxFb0x4MWh1Sk5ud0RiTTNfV1FJSmNVZ2xnS25RbFkyQlRXSDUyV1BoblBFSF9rWXZKV1VzNXBYQ3NsUQ?oc=5",
-        "time_ago": "23 hours ago",
+        "time_ago": "Yesterday",
         "category": "editorial",
         "image": "assets/logo-teaching.svg"
       },
@@ -56,7 +161,7 @@
         "title": "MP Police constable admit card 2026 out soon: MPESB TAC release date, exam from November 19, 2026, download steps and documents at esb.mp.gov.in",
         "source": "Education Times",
         "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNTm9OeVlKTzM1OUhKeVhKY002anVocTJBT1lEY1NOSkZRRGZVSVJtX1VyWjdoU2xhSFNlSDk1QlV2VGMxUlhxTnlRcnB5Q0xybFlyb1F4TktzUllYNXc5NkdFMkFETGs0QW5sQU12aG9YdG1PWDNWeERKaTZZZDlWOHZhTmlEendJYTFUaWhobUk1Yzk3cFREaGFVSi1xaFNOaHB5ZnRaUmNfYmMxWm1iMGZ6LWFWTHNTd0FqMkhxTGhFcW1yUDFhaS1xdGdfT2JJbUdiS29lWmtJdUFZQlN1eHRrSV9xZWY0YkN0cXM0R0JKWUJucHlJS2Fua2lVR3RGRVVWQUFqVWdrUmVrRFZacUdnaVRvN0d6b29faHl4VEk5WFlOMnUzQ2R3?oc=5",
-        "time_ago": "20 hours ago",
+        "time_ago": "21 hours ago",
         "category": "editorial",
         "image": "assets/logo-police.png"
       },
@@ -72,31 +177,31 @@
         "title": "SBI Clerk Mains Exam Date 2026 announced; exam on November 26 and 27, check admit card, pattern and shift...",
         "source": "Moneycontrol.com",
         "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVldqb1Z2ZWhDQ3JTYU1HUnczRjN4cVBfQmkxNXZUYVhJN2FBbzZya1lQNnRXQVp2N293RndtNnFLbFpOWVNwMGxuVEtaNHZMMmk3eXdJQktUX29HdWduSVNhVHk0VGUzd0luUmJ2MXg3WXBNbm5TQWhjZlo0YzBTeURIN3hBMEo2ZVpweGRyRWlTVGN3TkN0OEk4U21hRWpLZ01LYmQ4M01pcW5lYjQ1TnI4c1VHSlYzOHNxbXppckg2Vk9vRm5sekk0ZXBCamNfVEgwNGh5Vm1rcnpPbmJoS292OUtfbmpLaEtEWEg3UEtjVW5sdHF0dHhTdEZJV09j0gGGAkFVX3lxTE5yUXd3ekx5bm5iUFUzZXNSU1Nod3llNERvS2ZPZ1BCUW5LbzRMMW9KTnZ3STVGaUQ5T2dHTDlHUzBvUjNUZnBtMnpHZzlBTTdzQXllWEMxUjNMb0JBeFVBRkJuN3RvY1lVYl85ZXN1WFhXVVJkTU5lbndyQVVUQ2xudXZSM001aVpmWndVUEk1RTJUZjR6dDRidE1MV3VFTklqd0pzcU00ajgtbDBlSkNtd3UtLVJPaUM4ODl6QUhvU280ODdvV1Y0TGZZTWlTNmttZzU1d3pYLXRVUmU2TnJTMEY4VklDYm5iUmNuUlVGX3hIVWdzdEVtdnJnNXNPSVphMmVwYWc?oc=5",
-        "time_ago": "13 hours ago",
+        "time_ago": "14 hours ago",
         "category": "editorial",
         "image": "assets/logo-upsc.png"
+      },
+      {
+        "title": "UPSSSC Cane Supervisor Admit Card 2026: Download Hall Ticket PDF Link Active Here Shortly",
+        "source": "Jagran Josh",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeGQ3bzQzMjZKRlQtUzd1cDYtNExwODE2S2tNQWFfZkZ5QjdYdndPTmZCZWVETmZfQTMwemJWNl9jU1FGTW9sbTl6QnltLW43dVhXWU9qdHYycFhRd25Kd0swT2dHRG9QOGdvZ3pHUndHYllhN3IzMnlNbzVfUkRWbkxqLUd3c3JIVXBQbExPLU1ZcHZhTkoxMG5Rb0V0alZmVjJpWFMwMnhsaVcxbzZtTy1yZTJRLW1HZXRMREt3RdIBvwFBVV95cUxPeGQ3bzQzMjZKRlQtUzd1cDYtNExwODE2S2tNQWFfZkZ5QjdYdndPTmZCZWVETmZfQTMwemJWNl9jU1FGTW9sbTl6QnltLW43dVhXWU9qdHYycFhRd25Kd0swT2dHRG9QOGdvZ3pHUndHYllhN3IzMnlNbzVfUkRWbkxqLUd3c3JIVXBQbExPLU1ZcHZhTkoxMG5Rb0V0alZmVjJpWFMwMnhsaVcxbzZtTy1yZTJRLW1HZXRMREt3RQ?oc=5",
+        "time_ago": "13 hours ago",
+        "category": "editorial",
+        "image": "assets/logo-ssc.png"
+      },
+      {
+        "title": "MP Police Constable admit card 2026 expected soon; written exam scheduled from November 19, check downloa",
+        "source": "The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPU3E1NXZQOUdFbE5LNkZrMExNWl9CSTlHbmlwTFd4aGd0ekFydHdPMmNTYjktMU5XMVJUMGVPSTE3Ml84NVNjMWtETlR5aE1fekdYOThkSmtFOXZ3RTl3WllMdnFPT3RjT05mSTMtRmRYOWprWC1FTEtxQ2U5VS1hWDNYMnVRekJ0LUNRcFF2d3hHSWdic3pLWkhiQTlaZDBOUmJwWGE2YTIxQ1RmazlrLVdSZzg4T2w5bC1JbzRNSzNJaFRydkFqNE5tbzJja1dmZHVaNFl4S2NSMF9HTWVnYVplTzZ1U3ptOUMxckZlcUZ6TXpGSE9FNEpQNnJlaGl3NUxubEs1ZGJWSnB0Zkx4V1RBZm9Ed9IBmwJBVV95cUxORG1uanZKRmVBc2pwZFY4TWI0YmlCclZNRXJuZXR4YVRfXzduUksyQVpxYmZ4RUsyOTRXZzJuMkxVM2w0NEJhTThiSms2S0RXWEkwRmU2ZEwyLWdFb2tGM1g5V3BCWUJQUjNyYnlTdnZobnpPbzQtTTJTOTJvaGNHcUc5b2lhbGt3b1hEUjZJZk11RHAyQnBNNDJCWFRzcE8yVkdreGI4a1JnanNqdW1CUDBCbU5wcUJrMmNBbGI2M1E1VWtSYTZYakFfTXNfMEpob3NQSm9XeGxiR0FJTVJIYS04ZHczWlpWSy1EQ2ZXM2xPSFRCR1pYd2JodHJ2RkFZV0ZTamZqNHJBZmNob1lMSmU4WHBBeF9SaWNn?oc=5",
+        "time_ago": "13 hours ago",
+        "category": "editorial",
+        "image": "assets/logo-police.png"
       },
       {
         "title": "MP Police Constable 2026 Admit Card Releasing Soon: Know How To Access, Exam Details",
         "source": "NDTV",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQzJHbFBRMEdtR2piVHM1Rjh0TFJmc0czUlUwelNZMTZyNmthVUVCRUNzOTVvb29wY1dSTkFYWVRUQUNVSFZGcVROcjZHOXpGWHJMMU5SSzdQblVjbXdoM0NHeVZCWjBNY09VQVQ0WUlSY2ZzOEJ5M3l4cUdTRzAyYllqc3BaTm8wdGpjZko2SE9GMDhnVllQSTk4WnJFMlc0WlkwUXA3bnhKeGVGeDN0TWc2ZmY4LXBXc0tzRGNRONIBxwFBVV95cUxQZjZuM1dzdzZ2b1RweFBWOXlvYmZNems1S2dNVlFRTEdmdlFMMUVlcFdpZFRoY3k3cFlkR3hERmVMNmtESFRPM1cwbnd2bmlDbl9hYUF1SE96bzlxcXBfVl9oNmFKU3hka29wQWl2WENqTFh2QlhDbnlxRC1SNURPeF85bkFMaHR4aEhxU25LUk9tNFBRTzVhVnpSdFVXaUdWQXdSSVRDNkI3YUM0MFd1RG5GQjliUDBJbHUzdERJMDZCSF9ITUc4?oc=5",
         "time_ago": "Yesterday",
-        "category": "editorial",
-        "image": "assets/logo-police.png"
-      },
-      {
-        "title": "IGNOU Hall Ticket December 2026: Direct Link to Download TEE Admit Card PDF Soon at ignou.ac.in",
-        "source": "Jagran Josh",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYkRDMHVfcmRWSjRtalVSSlNabGhVSlItdUtEUzVPZGtqTmxGYU55UlVjZkNBYTZ6MEF0cnVxcF84VkdZOFZicjlEYlB6aVJ3RlBvR21BSUluUVJMVW0wS0NVX01Ua2NDcThseUUtcXU0ek9tTlBoXzJLa2h6SVlaVzNtczd1M3FXS0dhTmdMVnd5RTUwempyQk9QdXlvTEZTOS1DLTF0aG9SYjZJdGpEV29sNmlJanJsamtSb0NHeVlUWVBSa2tEaVFoT3VLXzg5LXJZODgyYU5MT3fSAdsBQVVfeXFMTWJEQzB1X3JkVko0bWpVUkpTWmxoVUpSLXVLRFM1T2Rrak5sRmFOeVJVY2ZDQWE2ejBBdHJ1cXBfOFZHWThWYnI5RGJQemlSd0ZQb0dtQUlJblFSTFVtMEtDVV9NVGtjQ3E4bHlFLXF1NHpPbU5QaF8yS2toeklZWlczbXM3dTNxV0tHYU5nTFZ3eUU1MHpqckJPUHV5b0xGUzktQy0xdGhvUmI2SXRqRFdvbDZpSWpybGprUm9DR3lZVFlQUmtrRGlRaE91S184OS1yWTg4MmFOTE93?oc=5",
-        "time_ago": "17 hours ago",
-        "category": "editorial",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
-        "title": "MP Police Constable admit card 2026 expected soon; written exam scheduled from November 19, check downloa",
-        "source": "The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPU3E1NXZQOUdFbE5LNkZrMExNWl9CSTlHbmlwTFd4aGd0ekFydHdPMmNTYjktMU5XMVJUMGVPSTE3Ml84NVNjMWtETlR5aE1fekdYOThkSmtFOXZ3RTl3WllMdnFPT3RjT05mSTMtRmRYOWprWC1FTEtxQ2U5VS1hWDNYMnVRekJ0LUNRcFF2d3hHSWdic3pLWkhiQTlaZDBOUmJwWGE2YTIxQ1RmazlrLVdSZzg4T2w5bC1JbzRNSzNJaFRydkFqNE5tbzJja1dmZHVaNFl4S2NSMF9HTWVnYVplTzZ1U3ptOUMxckZlcUZ6TXpGSE9FNEpQNnJlaGl3NUxubEs1ZGJWSnB0Zkx4V1RBZm9Ed9IBmwJBVV95cUxORG1uanZKRmVBc2pwZFY4TWI0YmlCclZNRXJuZXR4YVRfXzduUksyQVpxYmZ4RUsyOTRXZzJuMkxVM2w0NEJhTThiSms2S0RXWEkwRmU2ZEwyLWdFb2tGM1g5V3BCWUJQUjNyYnlTdnZobnpPbzQtTTJTOTJvaGNHcUc5b2lhbGt3b1hEUjZJZk11RHAyQnBNNDJCWFRzcE8yVkdreGI4a1JnanNqdW1CUDBCbU5wcUJrMmNBbGI2M1E1VWtSYTZYakFfTXNfMEpob3NQSm9XeGxiR0FJTVJIYS04ZHczWlpWSy1EQ2ZXM2xPSFRCR1pYd2JodHJ2RkFZV0ZTamZqNHJBZmNob1lMSmU4WHBBeF9SaWNn?oc=5",
-        "time_ago": "12 hours ago",
         "category": "editorial",
         "image": "assets/logo-police.png"
       },
@@ -109,12 +214,12 @@
         "image": "assets/logo-ssc.png"
       },
       {
-        "title": "HP TET Admit Card 2026 at hpbose.org: Download Teacher Eligibility Test Hall ticket PDF Direct Link soon",
+        "title": "IGNOU Hall Ticket December 2026: Direct Link to Download TEE Admit Card PDF Soon at ignou.ac.in",
         "source": "Jagran Josh",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYzQ5UGw3cEVBMTlqYVNBY1BIVUF3T0I4bklvRkJLaXloYlFBcFNuMmxfaXFFREpTOXRxaGwzcGpkeWNESm9ZOE11d2t3TTA2VnVWY0N5dVVWWU05WnpOM2ZQWVZZTnRqRkJvZGhkTU11QUxqa1Q2QVlmVURUVlc2c2pHOWlOWHFHaHBSc3pJZmxNcUQ0WGJ4Y095Mi1LRnZXcHNPck9nQllwOUlLelRfUzRmRGIyYUg2QW1SMjV4amNlU1RINk9jbHo0Rld6SzdoTnQ4UTB3SEZwdTdzQzR0SdIB5wFBVV95cUxQdWhHNmdzRThKczYwdzJaZUV2V1YtRkE5ZjVFbE9DMlJCZjBGenBXTGJUUDFjRXU1X3MzZHc4YzhITjdfRXFuZGZhTnFvb3dtRUdBX0Z3UWY4WjN2SFdXQzRUMzg4UXV6RDBPWmF3U0R0VlEyX3plQm1hQ1hMTUJZeWVCb3pXMTNUd3VPNGRQRDV5bmx0d2ZYYXhDMGNZLTBWY0I4aDNidlJmQkQxS1luaHpESHVNN2hLbnlsZERvc3Jmb3EtNElPUHY5RUtpYzBIYlROOHRMVGFJWU1tZmZ3dkxBZzhtU2c?oc=5",
-        "time_ago": "20 hours ago",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYkRDMHVfcmRWSjRtalVSSlNabGhVSlItdUtEUzVPZGtqTmxGYU55UlVjZkNBYTZ6MEF0cnVxcF84VkdZOFZicjlEYlB6aVJ3RlBvR21BSUluUVJMVW0wS0NVX01Ua2NDcThseUUtcXU0ek9tTlBoXzJLa2h6SVlaVzNtczd1M3FXS0dhTmdMVnd5RTUwempyQk9QdXlvTEZTOS1DLTF0aG9SYjZJdGpEV29sNmlJanJsamtSb0NHeVlUWVBSa2tEaVFoT3VLXzg5LXJZODgyYU5MT3fSAdsBQVVfeXFMTWJEQzB1X3JkVko0bWpVUkpTWmxoVUpSLXVLRFM1T2Rrak5sRmFOeVJVY2ZDQWE2ejBBdHJ1cXBfOFZHWThWYnI5RGJQemlSd0ZQb0dtQUlJblFSTFVtMEtDVV9NVGtjQ3E4bHlFLXF1NHpPbU5QaF8yS2toeklZWlczbXM3dTNxV0tHYU5nTFZ3eUU1MHpqckJPUHV5b0xGUzktQy0xdGhvUmI2SXRqRFdvbDZpSWpybGprUm9DR3lZVFlQUmtrRGlRaE91S184OS1yWTg4MmFOTE93?oc=5",
+        "time_ago": "18 hours ago",
         "category": "editorial",
-        "image": "assets/logo-teaching.svg"
+        "image": "assets/parliament-hero-opt.jpg"
       },
       {
         "title": "OPSC APP admit card 2026 released at opsc.gov.in: Assistant Public Prosecutor exam on November 22, check",
@@ -133,12 +238,12 @@
         "image": "assets/logo-ssc.png"
       },
       {
-        "title": "UPSSSC Cane Supervisor Admit Card 2026: Download Hall Ticket PDF Link Active Here Shortly",
+        "title": "HP TET Admit Card 2026 at hpbose.org: Download Teacher Eligibility Test Hall ticket PDF Direct Link soon",
         "source": "Jagran Josh",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeGQ3bzQzMjZKRlQtUzd1cDYtNExwODE2S2tNQWFfZkZ5QjdYdndPTmZCZWVETmZfQTMwemJWNl9jU1FGTW9sbTl6QnltLW43dVhXWU9qdHYycFhRd25Kd0swT2dHRG9QOGdvZ3pHUndHYllhN3IzMnlNbzVfUkRWbkxqLUd3c3JIVXBQbExPLU1ZcHZhTkoxMG5Rb0V0alZmVjJpWFMwMnhsaVcxbzZtTy1yZTJRLW1HZXRMREt3RdIBvwFBVV95cUxPeGQ3bzQzMjZKRlQtUzd1cDYtNExwODE2S2tNQWFfZkZ5QjdYdndPTmZCZWVETmZfQTMwemJWNl9jU1FGTW9sbTl6QnltLW43dVhXWU9qdHYycFhRd25Kd0swT2dHRG9QOGdvZ3pHUndHYllhN3IzMnlNbzVfUkRWbkxqLUd3c3JIVXBQbExPLU1ZcHZhTkoxMG5Rb0V0alZmVjJpWFMwMnhsaVcxbzZtTy1yZTJRLW1HZXRMREt3RQ?oc=5",
-        "time_ago": "13 hours ago",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYzQ5UGw3cEVBMTlqYVNBY1BIVUF3T0I4bklvRkJLaXloYlFBcFNuMmxfaXFFREpTOXRxaGwzcGpkeWNESm9ZOE11d2t3TTA2VnVWY0N5dVVWWU05WnpOM2ZQWVZZTnRqRkJvZGhkTU11QUxqa1Q2QVlmVURUVlc2c2pHOWlOWHFHaHBSc3pJZmxNcUQ0WGJ4Y095Mi1LRnZXcHNPck9nQllwOUlLelRfUzRmRGIyYUg2QW1SMjV4amNlU1RINk9jbHo0Rld6SzdoTnQ4UTB3SEZwdTdzQzR0SdIB5wFBVV95cUxQdWhHNmdzRThKczYwdzJaZUV2V1YtRkE5ZjVFbE9DMlJCZjBGenBXTGJUUDFjRXU1X3MzZHc4YzhITjdfRXFuZGZhTnFvb3dtRUdBX0Z3UWY4WjN2SFdXQzRUMzg4UXV6RDBPWmF3U0R0VlEyX3plQm1hQ1hMTUJZeWVCb3pXMTNUd3VPNGRQRDV5bmx0d2ZYYXhDMGNZLTBWY0I4aDNidlJmQkQxS1luaHpESHVNN2hLbnlsZERvc3Jmb3EtNElPUHY5RUtpYzBIYlROOHRMVGFJWU1tZmZ3dkxBZzhtU2c?oc=5",
+        "time_ago": "20 hours ago",
         "category": "editorial",
-        "image": "assets/logo-ssc.png"
+        "image": "assets/logo-teaching.svg"
       },
       {
         "title": "MP Police Constable admit card 2026 expected to be released soon for over 7,500 vacancies, exam is on Nov",
@@ -173,18 +278,18 @@
         "image": "assets/logo-ssc.png"
       },
       {
-        "title": "DAV CBT Exam Date 2026 Out for Teachers Posts",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50TWFEdVdUVU1peUVnTUwxZWI2dmhPSkZSSVhNNGJ5OVhzcl81QXJWQjlVS2JlWXdaQjdPUnVYNm0xbThaeXlVNkd2MGNMZ0Zjc0RrRFZOa05vQmM4TFdjQjNaMkprYWNxV1BleVR3TC1IUQ?oc=5",
-        "time_ago": "7 hours ago",
-        "category": "editorial",
-        "image": "assets/logo-teaching.svg"
-      },
-      {
         "title": "OPSC AEE Admit Card 2026 at opsc.gov.in: Download Exam Date and Hall Ticket PDF Direct Link Update",
         "source": "Jagran Josh",
         "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTWpxMlZyaUxtOTkxWFBBcENRMVpjSGVkZGlobEZrWFhFYnlqa3VGSUxrdV9ORV9JVmZQeS1fU3p5VmJCb3hiOW40ZzZoU3lwR08wLWdleTQwcGZ6b2UtbTJwRmNMb1BlWkphWnpWWjRpNWZHaXpJNHBuQmhFRzdjRHhJYjg0cHZkUGRqVC15czRVeGpFQ0xYMEtNRTJlOWcwbUlMS2NnN1NuZWl5Mjd4anFLYjktd3Q1emhpdlRnQnM4TWJqMUU2Q0NnQlFPNnBKbG9WVU5Mc0NJbUlk0gHcAUFVX3lxTFBNanEyVnJpTG05OTFYUEFwQ1ExWmNIZWRkaWhsRmtYWEVieWprdUZJTGt1X05FX0lWZlB5LV9TenlWYkJveGI5bjRnNmhTeXBHTzAtZ2V5NDBwZnpvZS1tMnBGY0xvUGVaSmFaelZaNGk1Zkdpekk0cG5CaEVHN2NEeEliODRwdmRQZGpULXlzNFV4akVDTFgwS01FMmU5ZzBtSUxLY2c3U25laXkyN3hqcUtiOS13dDV6aGl2VGdCczhNYmoxRTZDQ2dCUU82cEpsb1ZVTkxzQ0ltSWQ?oc=5",
         "time_ago": "17 hours ago",
+        "category": "editorial",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "OPSC APP Admit Card 2026 Out at opsc.gov.in: Download Assistant Public Prosecutor Hall Ticket PDF Direct Link Here",
+        "source": "Jagran Josh",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPXzNfRUhkb01mbVZscWg0ZlpkQXFiVHRGN0MzbHlsSGNZQURndUFEaWRLb1RJbjFVQm1DR3R0cUhPV0pEN1JlZDN2YjlKc1dRUkxPSG52MmhDdV9NWnQ1Y3dlVDk3UWM1eVRMRzZPa3UzQldJUkJIMzRrcGZfUUpXazFkNVY5MGgtelpRc1pIMU5MY0Z4cTZWRHRLZnNWMmlwa0ZDYlVFUGpTbGpiUC1RSjdfLWgzRzFCSUJwOEVyaWMxTzc4Yk8yLUhyc2NubDZJaTU4dHJOS0l3NjNjclNwSTdPT1l3ZUVuLTVGZTRFQjJKMVpIbUJvddIB-AFBVV95cUxPXzNfRUhkb01mbVZscWg0ZlpkQXFiVHRGN0MzbHlsSGNZQURndUFEaWRLb1RJbjFVQm1DR3R0cUhPV0pEN1JlZDN2YjlKc1dRUkxPSG52MmhDdV9NWnQ1Y3dlVDk3UWM1eVRMRzZPa3UzQldJUkJIMzRrcGZfUUpXazFkNVY5MGgtelpRc1pIMU5MY0Z4cTZWRHRLZnNWMmlwa0ZDYlVFUGpTbGpiUC1RSjdfLWgzRzFCSUJwOEVyaWMxTzc4Yk8yLUhyc2NubDZJaTU4dHJOS0l3NjNjclNwSTdPT1l3ZUVuLTVGZTRFQjJKMVpIbUJvdQ?oc=5",
+        "time_ago": "14 hours ago",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -197,12 +302,12 @@
         "image": "assets/logo-defence.svg"
       },
       {
-        "title": "OPSC APP Admit Card 2026 Out at opsc.gov.in: Download Assistant Public Prosecutor Hall Ticket PDF Direct Link Here",
-        "source": "Jagran Josh",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPXzNfRUhkb01mbVZscWg0ZlpkQXFiVHRGN0MzbHlsSGNZQURndUFEaWRLb1RJbjFVQm1DR3R0cUhPV0pEN1JlZDN2YjlKc1dRUkxPSG52MmhDdV9NWnQ1Y3dlVDk3UWM1eVRMRzZPa3UzQldJUkJIMzRrcGZfUUpXazFkNVY5MGgtelpRc1pIMU5MY0Z4cTZWRHRLZnNWMmlwa0ZDYlVFUGpTbGpiUC1RSjdfLWgzRzFCSUJwOEVyaWMxTzc4Yk8yLUhyc2NubDZJaTU4dHJOS0l3NjNjclNwSTdPT1l3ZUVuLTVGZTRFQjJKMVpIbUJvddIB-AFBVV95cUxPXzNfRUhkb01mbVZscWg0ZlpkQXFiVHRGN0MzbHlsSGNZQURndUFEaWRLb1RJbjFVQm1DR3R0cUhPV0pEN1JlZDN2YjlKc1dRUkxPSG52MmhDdV9NWnQ1Y3dlVDk3UWM1eVRMRzZPa3UzQldJUkJIMzRrcGZfUUpXazFkNVY5MGgtelpRc1pIMU5MY0Z4cTZWRHRLZnNWMmlwa0ZDYlVFUGpTbGpiUC1RSjdfLWgzRzFCSUJwOEVyaWMxTzc4Yk8yLUhyc2NubDZJaTU4dHJOS0l3NjNjclNwSTdPT1l3ZUVuLTVGZTRFQjJKMVpIbUJvdQ?oc=5",
-        "time_ago": "14 hours ago",
+        "title": "DAV CBT Exam Date 2026 Out for Teachers Posts",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50TWFEdVdUVU1peUVnTUwxZWI2dmhPSkZSSVhNNGJ5OVhzcl81QXJWQjlVS2JlWXdaQjdPUnVYNm0xbThaeXlVNkd2MGNMZ0Zjc0RrRFZOa05vQmM4TFdjQjNaMkprYWNxV1BleVR3TC1IUQ?oc=5",
+        "time_ago": "7 hours ago",
         "category": "editorial",
-        "image": "assets/parliament-hero-opt.jpg"
+        "image": "assets/logo-teaching.svg"
       },
       {
         "title": "SSC CPO 2026 exam city details released @ssc.gov.in; admit card to be out soon, check details here",
@@ -216,7 +321,15 @@
         "title": "SSC CPO 2026 exam city details released at website, check details here",
         "source": "Business Standard",
         "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOWpyWEtucGlGRDBGZXVrVno0RzdNYl9GSkFNZDB0X1hnUXphQ1huUktLOUtXRTZ0REs3TFBtZ0ZGWUR4WTQwUUY2S2s4MTNQZnZWZzdfRFZmdm5HRlhVeWpMcFZBSjBWZFVOX2Ridk9qTnhpN2VZS0tVdFI0RnR3YkpIcUlhQXRpWjQxWFhKQmR3NnlHWjRtWVBrc2VmOWZLUExYYW1YS3JyUzdNNGRhVWI1NjBfSWx4NTV5VTZBMG5nXzJ5SDJFQlhwSG9FVjRMSGdfejBsTXhzdGPSAeABQVVfeXFMTzdsU1ZLdmduUXVyUnBUbVhFVXBJbnhyMm1pX3JwOFZTZUdVbUtrb2YtZ2wwWTRkUlNackNZYVdLQURNMkJZTVM4V3h3SVkwQlNwdXQtUUt3dnhUM3YxLXdPWWVLeS1UNVNEMzRPc3lfVXNZdlZJN2pYdlN2RkFtNm14Mjd2N2V6SlZYM3BqNWhNSXFRMTNUSHRIODBBY25lSFVUSlZvbGxrY2NucDdaYXdpQnhTaGxJYVkzMS1YZDg2WFZOaEN5OU9rU0w1RnZNdkhDQ1poWGJYVUpBak1JUGY?oc=5",
-        "time_ago": "19 hours ago",
+        "time_ago": "20 hours ago",
+        "category": "editorial",
+        "image": "assets/logo-ssc.png"
+      },
+      {
+        "title": "UP assistant professor 2026 admit card out at upessc.up.gov.in; exam on November 19, 20",
+        "source": "Careers360",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVUtybXFYWm8tMmNybU5EMnJncWdFOE1zY3VkRFBPX2lPQkhlckkxcmowRXdSandldDQ4NzNBX0Y1Slc3V09aaXMwSlhsOVlqQVN3Vk4wSjduNEp3UTFkOGdKMy11SWVZT2xCa1FVMXlVaG1pcF9GWmxCNkE3MWhnSWFUbkEwLVd4dmpfLXdNZ3poRTJCcXcxSDVMUVVGMmM1NEN0N19Ca3o3X1Zycm5qcVVsTkxleEhCR19zc3QzeGVhenVxR3VaWmZ4V01mNWZYTUtuZE84MDBIaEg4TmpqMXowa1VDLXlnNlZF0gHwAUFVX3lxTE5PdmkxVDJWa3laTzBzSHB5QnV4RnBpdVgzTGN6N1Uxd1dxc3RqVW52SFRscmM4cURrbU41X0ktU1ZRdkhvYWU5SDdhNG4xemQ2YkxoZ045QmVDd1FfSE9iaTlESkFpRmpnUEVHMVMwUjNHMnBtcGtOa0xYd05qUTM4NVdHcS03QmhCWUJCZHgyamJMUTJFSkt0ZHdkcWYySzdCOFAwNmc4Y2xKREdSM3p3UGZMQmw0RC1MeXZOVnlBclBJZXBDcUt0Z3k1ODI0NmN0UFA4OWhpZnRLTlZ5UExyWGRPQ3pwT2R3c09TWUtEVA?oc=5",
+        "time_ago": "Yesterday",
         "category": "editorial",
         "image": "assets/logo-ssc.png"
       },
@@ -229,12 +342,12 @@
         "image": "assets/logo-ssc.png"
       },
       {
-        "title": "UP assistant professor 2026 admit card out at upessc.up.gov.in; exam on November 19, 20",
-        "source": "Careers360",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVUtybXFYWm8tMmNybU5EMnJncWdFOE1zY3VkRFBPX2lPQkhlckkxcmowRXdSandldDQ4NzNBX0Y1Slc3V09aaXMwSlhsOVlqQVN3Vk4wSjduNEp3UTFkOGdKMy11SWVZT2xCa1FVMXlVaG1pcF9GWmxCNkE3MWhnSWFUbkEwLVd4dmpfLXdNZ3poRTJCcXcxSDVMUVVGMmM1NEN0N19Ca3o3X1Zycm5qcVVsTkxleEhCR19zc3QzeGVhenVxR3VaWmZ4V01mNWZYTUtuZE84MDBIaEg4TmpqMXowa1VDLXlnNlZF0gHwAUFVX3lxTE5PdmkxVDJWa3laTzBzSHB5QnV4RnBpdVgzTGN6N1Uxd1dxc3RqVW52SFRscmM4cURrbU41X0ktU1ZRdkhvYWU5SDdhNG4xemQ2YkxoZ045QmVDd1FfSE9iaTlESkFpRmpnUEVHMVMwUjNHMnBtcGtOa0xYd05qUTM4NVdHcS03QmhCWUJCZHgyamJMUTJFSkt0ZHdkcWYySzdCOFAwNmc4Y2xKREdSM3p3UGZMQmw0RC1MeXZOVnlBclBJZXBDcUt0Z3k1ODI0NmN0UFA4OWhpZnRLTlZ5UExyWGRPQ3pwT2R3c09TWUtEVA?oc=5",
-        "time_ago": "Yesterday",
+        "title": "HP Patwari Admit Card 2026 at hprca.hp.gov.in: Download Hall Ticket PDF Direct Link soon",
+        "source": "Jagran Josh",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTThlUmEwemQ4TkluWmtXR0JXY0tJNzhQa3hSbzRPd29Qa0xBcEVrVFN4bENlYmFzNDFNaW45SmNfa0gtME9WdDlXYUZHbG44RmpfLWVabDU4SGlCb2c3bnFkclBvTjNYdkFJd28yRVBXOGZVTHEtX09yV1VEM1FtaDRDVFFaUGNWVV9Jc1NLSEJvV0xaQUw2VUZHOExrOEtvZ1ZNMndJX2N1a19UeVVYNUh6bkhYRFdybjVzY1E0RDV2WTZEUFhHeUVFd9IB0gFBVV95cUxNWG1wMFktLU1sSERCLXYxYURVZ1NJNTVhWXJDQi1vRXBnSmxnS3lrUjB0STMtX1JwU05Yd1ZpVUxKazdFY1pNbjd1OVFSX0lOaGROOGtLZmNVYVNCTHpiOU1LRDNZd2ZnbEJkR3hMUEJweWVMTW9tVnU3ZnFSQk1zVXlIQ2dUekE1RDE5UnN2VjJHTHlYak9UWkwxZzdUR3JsM2UySnFrb1VrT0J6T0MxNzZQX1h1eHRqdnlyb0wtZHg4ZFY0aTlNTnVGZDFaWmtSVFE?oc=5",
+        "time_ago": "22 hours ago",
         "category": "editorial",
-        "image": "assets/logo-ssc.png"
+        "image": "assets/parliament-hero-opt.jpg"
       },
       {
         "title": "MP Police Constable Admit Card 2026 Out (Today) at esb.mp.gov.in: Download Hall Ticket PDF Link soon",
@@ -251,14 +364,6 @@
         "time_ago": "Yesterday",
         "category": "editorial",
         "image": "assets/logo-ssc.png"
-      },
-      {
-        "title": "HP Patwari Admit Card 2026 at hprca.hp.gov.in: Download Hall Ticket PDF Direct Link soon",
-        "source": "Jagran Josh",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTThlUmEwemQ4TkluWmtXR0JXY0tJNzhQa3hSbzRPd29Qa0xBcEVrVFN4bENlYmFzNDFNaW45SmNfa0gtME9WdDlXYUZHbG44RmpfLWVabDU4SGlCb2c3bnFkclBvTjNYdkFJd28yRVBXOGZVTHEtX09yV1VEM1FtaDRDVFFaUGNWVV9Jc1NLSEJvV0xaQUw2VUZHOExrOEtvZ1ZNMndJX2N1a19UeVVYNUh6bkhYRFdybjVzY1E0RDV2WTZEUFhHeUVFd9IB0gFBVV95cUxNWG1wMFktLU1sSERCLXYxYURVZ1NJNTVhWXJDQi1vRXBnSmxnS3lrUjB0STMtX1JwU05Yd1ZpVUxKazdFY1pNbjd1OVFSX0lOaGROOGtLZmNVYVNCTHpiOU1LRDNZd2ZnbEJkR3hMUEJweWVMTW9tVnU3ZnFSQk1zVXlIQ2dUekE1RDE5UnN2VjJHTHlYak9UWkwxZzdUR3JsM2UySnFrb1VrT0J6T0MxNzZQX1h1eHRqdnlyb0wtZHg4ZFY0aTlNTnVGZDFaWmtSVFE?oc=5",
-        "time_ago": "22 hours ago",
-        "category": "editorial",
-        "image": "assets/parliament-hero-opt.jpg"
       },
       {
         "title": "AIBE 22 admit card 2026 released at allindiabarexamination.com: Direct link to download hall ticket here",
@@ -301,18 +406,18 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
-        "title": "UPESSC Assistant Professor Admit Card 2026 Out: Check Exam Dates And Download Hall Ticket",
-        "source": "ABP Live English",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNm0xWWxPMHVaYm4zWE5jcnVnZlF6VzRpd1Y4RlktWVFYOXVXTXd5YkdMQmlYdlhvZHdxN3czempXU2xTazhxYWlVNGpjWnhfRjduRjl6bUJKYS1ZVnozVkFXT3dDWlUzdnpmdHIzMjJKWFhTdThXYTA3TmxOMGJvMV9OQmNiNkc3c2x5UEJvLXB2MndDMHBxS18zRHRtVUpieVRVc09oVmRTUVBvMkFHeHd3dEtvTjRMRzJfek01bXVCNUM0d3I4aHVKc9IB0AFBVV95cUxPV0FVU3RPV3RZLVJjWTRRUTdMSjhvbkU3M2dlX2RqczMxREpQZUplMGV3d2o3blJqSWQ0SV94NHEyYlA0YlNzYlo5V0xFNGpaVnRKWWU5OHlwREdZR0tiSU5LcWRCT2tTazAxZjRyb2JnTWNkaElsMDdCa1RyR0RSU2NIdjdRa09SaGRBRDl6UlJBckdMV1pIY0VjMFZkNE5YaUhLczBYZVduS0RQV3EzSG1UVFZ0S0l5MnFXLUxkcXplOTBjZHZzbTBlSXRZcHo5?oc=5",
-        "time_ago": "23 hours ago",
-        "category": "editorial",
-        "image": "assets/logo-ssc.png"
-      },
-      {
         "title": "UPESSC Assistant Professor Admit Card 2026 Out - Download Hall Ticket at upessc.up.gov.in",
         "source": "FreeJobAlert.Com",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVjNyeTlrZjJma3lRSVcteXZCZUpURHBLbVVrMXA1RGRNU2puQkRBX2g2QS1pblhYYXlNcHUxQXlsX1g3SGdDX0U4cUJZdzFWT3lqTnhnY3F3UHhsbm9LWEIwV21CcTRGcTlkX2NoeWM1b2V6ZGxlZWZTQXp1MmFTZEtjQ01Jd2ZtdVVFa2lfcVpnUQ?oc=5",
         "time_ago": "20 hours ago",
+        "category": "editorial",
+        "image": "assets/logo-ssc.png"
+      },
+      {
+        "title": "UPESSC Assistant Professor Admit Card 2026 Out: Check Exam Dates And Download Hall Ticket",
+        "source": "ABP Live English",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNm0xWWxPMHVaYm4zWE5jcnVnZlF6VzRpd1Y4RlktWVFYOXVXTXd5YkdMQmlYdlhvZHdxN3czempXU2xTazhxYWlVNGpjWnhfRjduRjl6bUJKYS1ZVnozVkFXT3dDWlUzdnpmdHIzMjJKWFhTdThXYTA3TmxOMGJvMV9OQmNiNkc3c2x5UEJvLXB2MndDMHBxS18zRHRtVUpieVRVc09oVmRTUVBvMkFHeHd3dEtvTjRMRzJfek01bXVCNUM0d3I4aHVKc9IB0AFBVV95cUxPV0FVU3RPV3RZLVJjWTRRUTdMSjhvbkU3M2dlX2RqczMxREpQZUplMGV3d2o3blJqSWQ0SV94NHEyYlA0YlNzYlo5V0xFNGpaVnRKWWU5OHlwREdZR0tiSU5LcWRCT2tTazAxZjRyb2JnTWNkaElsMDdCa1RyR0RSU2NIdjdRa09SaGRBRDl6UlJBckdMV1pIY0VjMFZkNE5YaUhLczBYZVduS0RQV3EzSG1UVFZ0S0l5MnFXLUxkcXplOTBjZHZzbTBlSXRZcHo5?oc=5",
+        "time_ago": "23 hours ago",
         "category": "editorial",
         "image": "assets/logo-ssc.png"
       },
@@ -333,18 +438,18 @@
         "image": "assets/logo-ssc.png"
       },
       {
-        "title": "Ewing Christian College Time Table 2026 Out - Check UG Exam Dates Online @ ecc.ac.in",
-        "source": "FreeJobAlert.Com",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDdQQ3QtQ0EtSjBnTlJ6VTB3cUx0dWs5Y2NEVF9DZDRPWW1RZE1MaTcyQmF3LTI1MnhOYnBrS2hnc2lrUFZFUkVvODlFZDkwN3Zieko1TjF2OGotczczdmh4V2gweXNGcm9KdjlRWnUyTjVPS3ZtZkdFM29VWWMzZVJKeUZ0QTBnTkcwLU5JZlVGQlRpRHJKUDJQNWE2SlhOYTdwNzZQRTdxWGtLN014dVk0aXlQMEE?oc=5",
-        "time_ago": "14 hours ago",
-        "category": "editorial",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
         "title": "AIBE 22 admit card 2026 OUT at allindiabarexamination.com; how to download, login credentials",
         "source": "India TV News",
         "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeVdIOHpZSWRkMHVCenpMdW0wOTBFV1lOc3RQUXBiTHVpRm1RUnZhWW5SSmNEcDVjUkpRc2t5bHlvUW9pemR4WC1ORy1HOTQzZGJtU3l1dEZXVTRVb0steU9OOFBlT25sS1M0LUsxYVVPWWp2T2d5TW1TOGUyZTZhY2I3TXlRSEQtcS02ZXIwT1RuZTBQX1BSX2tNY05zRlFjTmk3TlZObXp4SEdPVzZzZlhOb0NJSVBKMjA0LVdsX3lUOWNBLXQ4VG5pMEpLcndrODg4SWh1OC13aWM3X1pCTDhyRjZEVjds0gHuAUFVX3lxTFBXekZ3eG00UXZTaTZNOHJUdS1UZXQtN0M4dzR1OGRWaGZYTXBMT3RKWU5Cemphczh5WDZjMGp0V3g0ekdwejJ2ZEFuUk5NWjJ5Wi1TX3B0NkVBZVpaNDlFcVA2YVo2UVd1cC1Jb0ZRcWhEbGwtTXRabnR1cFdZMDhZWXE0MFZPM0d5YVpGcl9iNldrSWJuWFdZa09ua0NpTXN1NF9COHRyLVMzQl85OXdXMXl2V2I0Y01ZTjZLTURULXpKNjNkWlRrdXRYNU0tTzlkQWhUVElzdGN0SGJ6ejREUnpsN0didlZCczdzcXc?oc=5",
         "time_ago": "Yesterday",
+        "category": "editorial",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "Ewing Christian College Time Table 2026 Out - Check UG Exam Dates Online @ ecc.ac.in",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDdQQ3QtQ0EtSjBnTlJ6VTB3cUx0dWs5Y2NEVF9DZDRPWW1RZE1MaTcyQmF3LTI1MnhOYnBrS2hnc2lrUFZFUkVvODlFZDkwN3Zieko1TjF2OGotczczdmh4V2gweXNGcm9KdjlRWnUyTjVPS3ZtZkdFM29VWWMzZVJKeUZ0QTBnTkcwLU5JZlVGQlRpRHJKUDJQNWE2SlhOYTdwNzZQRTdxWGtLN014dVk0aXlQMEE?oc=5",
+        "time_ago": "15 hours ago",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -376,7 +481,7 @@
         "title": "VMOU Result 2026 Out - Check UG & PG Result Online @ vmou.ac.in",
         "source": "FreeJobAlert.Com",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2RJWUc4eW0ydG44Rk9OOHRQTmtKRUI2bXFCc1dqSjlwVXFQVk1Kb3R6OGlWbldzM25xUk1zdlM3cnhhc1FwQjRQUlZxcFdydEdJQTFpMHhFLUJVWlRNUWtrVmxHLUZHZVJ0WWRYUGpLcTBRSGx2UTVPazM3Z19Ya2t0WFZCbzQ2cUFmTV9ZMjk3eW5lUVhZdjE1Q1Q?oc=5",
-        "time_ago": "13 hours ago",
+        "time_ago": "14 hours ago",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -389,20 +494,20 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
-        "title": "RDVV Time Table 2026 Out - Check UG & PG Exam Date Online @ rdunijbpin.org",
-        "source": "FreeJobAlert.Com",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN1hOeGVtNXYwVUczUXlTR2FIcnFNbk4xODU1MXZNZ01ERmxLbXBDVXFxVzR2TzJ2bU03YU9lbGhfVXhsYTZ5Q1NfTjdCNWc5NUIxZFRzcUhva1VkZkp5RHdqNy1qVURDbVhIdWp5MjQ2MlVfQ1RHRmNiX3RTcl9aZHFvcTduNTNmRm9aMzRJRV9rTUwzd1NMX09wMVFhRnJiZXk0d3d3?oc=5",
-        "time_ago": "20 hours ago",
-        "category": "editorial",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
         "title": "MP Police Constable Admit Card 2026: MPESB Likely To Release GD Constable Hall Tickets Tomorrow; Direct Link Here",
         "source": "The Daily Jagran",
         "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdWFHS3JXUXMxY1FMZlZuSXJETTNoUkVfaHBBaEtocExkXzk1VURlQ0tSVWRWUXBXTXo5cWJjSGFSX3ROTXVoU3dPRlZNN2ZrSEJrQ29oVnZlLVAwZUZhUXdyZUtfZWVXOTlqMkNHNkxYeWZaY2pYVmFPRDV2RkRKS01sNUNuNU9HZGtMdHJRZV82MU93NXZ2WmppdFYtcXhEb2tZZzVwbzFnbDlaSWRmS3ZvN0Z1QjRMamc3dTJUdkZGNVhzRmpYcmhoV0drRUdmQW00bnNIS2JuN2NKdm1MOTNobzN6N2tfenZTT3ZvS0VCenJVRkhZajhR0gGAAkFVX3lxTE9NaG8zMkMwWlBhVFgtcWZDZzk2SjlyNHFhQUx6VVhKUHFkc2ZRZ1k5b0JQazZrQ0dwRnBDbk1jc2x2X1I5SWI3VkMweV9WTUJtaFlMMEY4d2txM0ZXY09jUl9WUXBTUnRBbjRQaWtMY0tmX3lHTldlMUpUZ2JiYnc0YUxpcjZZV1ZwUDRVc3o4cEZCek1UV3JXUVk1YlNIWHhXXzhkZ0pQSGhkWTMzRUhZQWo0ZF9QUU81NjVEZ25vRDdxYWUxczNjeUhpWjJpRUNDc2dZbC05S0xFZTJsVWNTRUtOQjM3Q2hocEpNYW83RmxpdVpOQWNNM1poUkVhWGE?oc=5",
         "time_ago": "15 hours ago",
         "category": "editorial",
         "image": "assets/logo-police.png"
+      },
+      {
+        "title": "RDVV Time Table 2026 Out - Check UG & PG Exam Date Online @ rdunijbpin.org",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN1hOeGVtNXYwVUczUXlTR2FIcnFNbk4xODU1MXZNZ01ERmxLbXBDVXFxVzR2TzJ2bU03YU9lbGhfVXhsYTZ5Q1NfTjdCNWc5NUIxZFRzcUhva1VkZkp5RHdqNy1qVURDbVhIdWp5MjQ2MlVfQ1RHRmNiX3RTcl9aZHFvcTduNTNmRm9aMzRJRV9rTUwzd1NMX09wMVFhRnJiZXk0d3d3?oc=5",
+        "time_ago": "20 hours ago",
+        "category": "editorial",
+        "image": "assets/parliament-hero-opt.jpg"
       },
       {
         "title": "AIBE 22 Admit Card 2026 Released; Download Link Active At allindiabarexamination.com",
@@ -424,15 +529,7 @@
         "title": "Punjabi University Patiala M.Com Date Sheet 2026 Out - Check Exam Schedule Online @ punjabiuniversity.ac.in",
         "source": "FreeJobAlert.Com",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR3pMSVlneGFDWjhXRGozY21FemtIVkpoQ2hLOXI2elFsR0FOamFGRHBKcDg1TDFlZnFlUHhJY3V2RGNLVUwxOTRMdWhkb0JQZDRzSUktSC1zN0FyOUk1V3p3RUFnVGR5Y3VDNk52WjV0ZUoxRm4zZU1uNVoxOFFremVYSDRXVXp6X2FYaV92eGJ5djc4TW4zOFJQV0xSZC1fMXRhLTZfOE5DUGVSTTh6bEN5cVlxdFM0MXBiUEM1NVZDdw?oc=5",
-        "time_ago": "21 hours ago",
-        "category": "editorial",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
-        "title": "Education News Today, November 15: CSEET Result, JEE Advanced 2027",
-        "source": "Dainik Jagran MP CG",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSktMS0xPMHdsOW40Ym1DcE0yOFFnV2YxbTYxT1JiRzBqNWFVYnQ1YUVCQjA3UDBRYnRMWFRodmdCZ29jM05Jc0VXeGVOQ3pIWFB0ejRKTmtLd3Q2ZlBKbGhTQnZBUVljNnAzc1Z5SkozOFh2TlhmaUZiNkdET1BZTmEyRTZSUFk5d0ZLcUNueGtyTUEzRy1QMkdjNUdsLU1TcEozWU1VRmN2NjFjVHQxbUUxeF9PdHpydGpIUXdOb0lLZw?oc=5",
-        "time_ago": "Yesterday",
+        "time_ago": "22 hours ago",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -440,6 +537,14 @@
         "title": "AIBE XXII Admit Card 2026 OUT: BCI Releases AIBE 22 Hall Tickets At allindiabarexamination.com; Direct Link Here",
         "source": "The Daily Jagran",
         "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRF9BdmhQUjJRcVd1aGR2MFdNeGVxSWZwWEVrb3J4OWF4aU1ZUkdfazkzMUVQWVFKZTJ2QUdMMUFwTGdQRFllSHpFQjZ6N0hKOGtHcXJhWHdkVEFHZWR5d01fWW9XcVRRdVU2NmEzN3ZWU3R0Zm1pb0g5NVJvWDE3bTVqQ1kxS0tHZXF5REZybUp6ekw0TkI3dDhhWGhDc3ZEUk5reGVVeGhPbUFoYmFBZzhHTlRPSXNrNEdjVS00QkFvcUhrNS1OdlZFaEdxNGJHdWlfS1FWUHFjRE4yYWRTcVJGRnlWeGhLMHotRXZMREhSNXZRNTM00gH-AUFVX3lxTE9KMk01ckY5Vy1LOEgyVzJWUEhaVTNrTmpBSTNqdzFOeTlsZndiUVRRcHFqeEtiRHpVYlB5R0I2QXRaYmRfRXlEUFJZVElQaEpRVzJEcngxeF9kZmYtNzhIb2tQazFBTjRiVk5yVWhZREp0eFhaSVZkWkZ6VDAtNzNUVkR4M0NoemkwaEFJV0VmQzE5ZmhDdTY3X3lod2xMZDREVWtPWGZhZWdndDFSREJQY0VUYmtFLXlCbGZCQTYtd2dtVXVBeVFPempRUzhKM0xZNGp3WlBWSXJGRjVUV1kxLUY3WW1ZaFBzcjA1US1LeWIyQmZsYkctNUoxQzhn?oc=5",
+        "time_ago": "Yesterday",
+        "category": "editorial",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "Education News Today, November 15: CSEET Result, JEE Advanced 2027",
+        "source": "Dainik Jagran MP CG",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSktMS0xPMHdsOW40Ym1DcE0yOFFnV2YxbTYxT1JiRzBqNWFVYnQ1YUVCQjA3UDBRYnRMWFRodmdCZ29jM05Jc0VXeGVOQ3pIWFB0ejRKTmtLd3Q2ZlBKbGhTQnZBUVljNnAzc1Z5SkozOFh2TlhmaUZiNkdET1BZTmEyRTZSUFk5d0ZLcUNueGtyTUEzRy1QMkdjNUdsLU1TcEozWU1VRmN2NjFjVHQxbUUxeF9PdHpydGpIUXdOb0lLZw?oc=5",
         "time_ago": "Yesterday",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
@@ -488,7 +593,7 @@
         "title": "Civil Surgeon Dharashiv Medical Officer - ART Recruitment 2026 – Walkin",
         "source": "FreeJobAlert.Com",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN0ZLTE5JellxSHZSNGxlQi0yS1ZoQ1R5N25uRmZ4NjFqM3RSSTRDNjY1RENpUWs0bzFldVFER0xWVHhWcGwyRG5NOGZSRnhid25HQ2ZzR3ZzME1mWlJ5a2prWkpFVjhYZjgwakhoU1otQ2UyaEtIWUx3MnBCd2hOOUVPNWpGOEdjcGFQV0tTOFp4RkJXd2dHbWtVcDV1QWRscVUtRnl1WTgzUQ?oc=5",
-        "time_ago": "11 hours ago",
+        "time_ago": "12 hours ago",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -496,7 +601,7 @@
         "title": "Kerala PSC Interview Schedule 2026 Out - Check HSST Junior Physics and Training Instructor Dates",
         "source": "FreeJobAlert.Com",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVEpJUm5sSlc1SHJhUkdrRDBFUWg2eHY0TUxqSThLOHM2R3dhbmQ5cWY5N0xzRGp0Q2pKNHpUd0ZScm5XNllUMVlFOFFpVW1OdUE4UVVWWE41QkhtanJBQ1piSk1FTDA0MVNEcGp3Smc4dlJLNjBhREdhWEx4clRNc3J4NGJwOEk?oc=5",
-        "time_ago": "19 hours ago",
+        "time_ago": "20 hours ago",
         "category": "editorial",
         "image": "assets/logo-railway.png"
       }
@@ -570,7 +675,7 @@
         "title": "IndiGo Employee Found Dead After Outing With Friend, Cops Probe Murder Angle",
         "source": "NDTV",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSzY1TkdESVJ2VVVxaXhBWXgxazVLYnNzM25ld1lZRHdkMkYtWHVoOTVoZzB0MS1ESFdWZFFWQVUyMjhPSmRDSlF6Tm9Bb251bGtHY1V6Vy1Kam85RTJ4Si1vLXNCc1RSeC1qdC1RZ2ctaTVZX2RGdW5IeENEbS1ycGJzNUVYdXQza01xeW9wcExGR3QtV01jbjRnUmZ6dGtfT0dDZk1NYld1em1ZNlF5VS1HdExpaWxlbjJGY1Z4WXVBeUVJcXJIdFkwWUp6U01WYlpMR29EMnh2aTNJN3fSAeYBQVVfeXFMTlctR2o4NzFwV1E3ay0wWnZmejNIQVhIRkhJT1lrMVlrNU9sZ0NOVXZnazFpX2w3UGNJZDRfbGExWWJKcDhpSHpVMW1BMGVDMVkxTmZhLUhkMWNZMUZ5VWdXM2JYd2I2ZjBVNnBkX25JOEtFei1wbWMwdzNoenRWZEF5WjlybTBUT2lRa0QtX3lxbXFiWWdkNUw1UWNnRGRnTHZmLU41MWo1T3Zkc0RiSTBUeGc5cHEtb1h2ODZFVnZvSVk3ZTRMWTA0RDFlSU1lLVpMWF9zX1RlMTMwTHZjbEtXQXZBLUE?oc=5",
-        "time_ago": "23 hours ago",
+        "time_ago": "Yesterday",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -602,7 +707,7 @@
         "title": "IBM CEO On AI's Job Impact And India's Quantum Leap",
         "source": "Rediff",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON3ZfbTBJQVUyV0dQMEFHbk5abnlzZ0gxUkhBekpsT2ZaMDRzeWhhbk5wNVdRSHNJLUJDbUJYTjBqLTdTOUJRbjlDdnRneHlKRnM0SUptT2ZTMFJKeWxRbzVCMUQzcnRnRHpzemxYS242aGplUWpJMzNzZTlpSWRWcFlBU3VteG1hZHFRZXNWeHhoTmx0UXVCMmktak4tN2w4WjFLV3lKb9IBqgFBVV95cUxOM1p0N1hyV3V5OURtaEZQbC1yS2Z1NGFnc1VPVC1zVFc3aEVrelpfX1prMG1kd2FsSGVkRWJxRGJQX3pKZFAxLUZ5akR2SlI4VG9tVmJJUGNndHhCYXVJV3NzRDZRNGZtTUU2bF80MmNTdWpHZ1Z4bXRQcGhjUDNPWWhzanFmcTBxUXlQLVAxb0pDdTU2aUQ3bm1KT0pVSlBxSGFCVEVCSlR3dw?oc=5",
-        "time_ago": "17 hours ago",
+        "time_ago": "18 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -647,18 +752,18 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Freshers are not disappearing, their jobs are changing: Cognizant India chief on AI's impact on hiring",
-        "source": "Business Today",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNGRBaWplbm80c2Nwc21qbW44NG13bGdYTmdnZFVTMWlhaXpNbFJ2VVN5bzRNTWNuc0lGYXZRcnlGaTU1MnB3ODhHLXNIaHpkWGlSTHB3MnRuc2JiRTlQT3RHWHBuQmFDbVk4WmNfSFdxcEdrM1d1cTFWYmVPWXBPTHZyWmZfLS1OeGNqNWFQWm4tZzdTRnk0UGJETUZQUWZpaENsR1VwVWU1Wl9HLU8waVc5WkZOeWRLYlBRbXNXd2NIbFdEQ3NzRVNfUXVkMUF3SDNMUmx6YVItZFJnSjVnZE9ERHRsTXItV2VyZ1J30gHzAUFVX3lxTE50RS1XVldiQ3J6QWZaZ3RJTlA3d2NZQU1oU25Ddl9jaXIxeFZERDJjb3hPdHFrUWNTQnd4TkFPNERkdE9FSjlESnNGREI2N2I1WHAwV2VuMlpxYlBWcmNuTlhtRHcxSDUxalJpWm9zdTZvdmtSMUZ1ZW1uZmVOcXVIazZzdl9LS0NXWm1JYm9xWjVmLXJneDFOemVVWXFNM2djTGJ3Wkd0MW9hNjdkVFhUWFRpTExRVUdyaFVwZzdibzRoVVQzQzlKa0VubGlzUmY0eU9PUTNhNDdzcEZ5WUp0YlYtQ2Rqd3VFSG1rZDQzNnpLZw?oc=5",
-        "time_ago": "20 hours ago",
+        "title": "India Registers Improvement In Employment In Oct, Rural Areas Lead",
+        "source": "Ommcom News",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd2xLWmdKMktjRjk1Vkdqd205RkYyaWhJZW1QMi1JNXExcHlrejRQT2R1Unk5eWRNQTAzRUd5SW1CSjFNUDZ4cTdEZXpDLWxBMGJfcXEzSlZxMGs2VmpNcC1XNW9xYThMWFFPeEJSX0RFY2l4V1V5NVZVclk5VlYyQ1ZLTTk4TzRMYnFPbkhjczNDQ2FVdFJOT3UzVXdwMHJMZjVSbklB?oc=5",
+        "time_ago": "14 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "India registers improvement in employment in Oct, rural areas lead",
-        "source": "The Hawk",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU1JpcnUzYXpXVFdKQWFJYkcwb0lrWDROV2IyU0NtRHJ5VTB3aDRYclo3Z1Z6RGJrZDd0LVJzZkVsSVhPbGYzSmRjQTdWY1o2dDRzRlRIUzJPdFloNm8zajZ3RGRDRV9kZ1ZZRFB4V3NYNDBVb3NiekN5ZmRwT1Q5Z0ZvVkhBaS1OZ2ozWXh3a0VabXN1a0ZnSWlpRE1Cd01OX2EwT0hyTGx3YzBZcVplX1Z2VFE?oc=5",
-        "time_ago": "15 hours ago",
+        "title": "Freshers are not disappearing, their jobs are changing: Cognizant India chief on AI's impact on hiring",
+        "source": "Business Today",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNGRBaWplbm80c2Nwc21qbW44NG13bGdYTmdnZFVTMWlhaXpNbFJ2VVN5bzRNTWNuc0lGYXZRcnlGaTU1MnB3ODhHLXNIaHpkWGlSTHB3MnRuc2JiRTlQT3RHWHBuQmFDbVk4WmNfSFdxcEdrM1d1cTFWYmVPWXBPTHZyWmZfLS1OeGNqNWFQWm4tZzdTRnk0UGJETUZQUWZpaENsR1VwVWU1Wl9HLU8waVc5WkZOeWRLYlBRbXNXd2NIbFdEQ3NzRVNfUXVkMUF3SDNMUmx6YVItZFJnSjVnZE9ERHRsTXItV2VyZ1J30gHzAUFVX3lxTE50RS1XVldiQ3J6QWZaZ3RJTlA3d2NZQU1oU25Ddl9jaXIxeFZERDJjb3hPdHFrUWNTQnd4TkFPNERkdE9FSjlESnNGREI2N2I1WHAwV2VuMlpxYlBWcmNuTlhtRHcxSDUxalJpWm9zdTZvdmtSMUZ1ZW1uZmVOcXVIazZzdl9LS0NXWm1JYm9xWjVmLXJneDFOemVVWXFNM2djTGJ3Wkd0MW9hNjdkVFhUWFRpTExRVUdyaFVwZzdibzRoVVQzQzlKa0VubGlzUmY0eU9PUTNhNDdzcEZ5WUp0YlYtQ2Rqd3VFSG1rZDQzNnpLZw?oc=5",
+        "time_ago": "20 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -743,14 +848,6 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "WorkIndia takes broker-free hiring beyond metros",
-        "source": "Deccan Herald",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbVJFY2dRcmhrRkJQeEc0eXBBeHFkd2hrZHNUaDRTSFpDczhfalo2M0dGZkxEWThhWW5IYjdFMHkzRWlaVFE0UDBIMHhzVTgxaDVRV2FsT2hLNndrbFpVbjdDeVJmWnliT0syNmlOVnBXN1E3NHpNWDlmLUtkNFpEVHpuOHJtQ3U5QmYwVXdSdlduXzZMZVBHZkhMNm5KdE9USW82NnUzcmNfTzVMRjdxeHdHb9IBswFBVV95cUxPbVJFY2dRcmhrRkJQeEc0eXBBeHFkd2hrZHNUaDRTSFpDczhfalo2M0dGZkxEWThhWW5IYjdFMHkzRWlaVFE0UDBIMHhzVTgxaDVRV2FsT2hLNndrbFpVbjdDeVJmWnliT0syNmlOVnBXN1E3NHpNWDlmLUtkNFpEVHpuOHJtQ3U5QmYwVXdSdlduXzZMZVBHZkhMNm5KdE9USW82NnUzcmNfTzVMRjdxeHdHbw?oc=5",
-        "time_ago": "Yesterday",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
         "title": "Latest Minimum Wage Changes by Country, November 2026",
         "source": "WageIndicator",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbzlMOHhGdGJLbEUzMjBkeUxwUFowVUItTEpxQUFtR2Z2QUdFd3lTbFZ6aHdfdWp5Ql8telN3ZzdFQ0p1ZHBPTjFsWWhLcERNd2xsWWM1elUwbEZDQV9YRUVwVERhME8yU1JYOWRMR1o2VGMxUEM3ZE5NVTRpZklCNkl2SVROYmppM2V5SDNNLW51U0xxdTlLMm5Pcnk?oc=5",
@@ -759,12 +856,12 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2lXaFFWb1oxdHRwZGRZQUhhXzg2YTc1aUdwSGhHSENVd0w3VWd3eFJUSks2ejVDMkFXYmNFc0hkTTZfR0JlOUVmNUZjS1NiTFlxT0Zva3loR2kzckZBOEJ0M1pkRDREbTFuUUhhSm9xSEUxYnBqYmJHQTluc19SOFkxUQ?oc=5",
-        "time_ago": "1 hour ago",
+        "title": "Job Alert: Centre announces Chief Planner vacancy in Town Planning Org; Salary up to Rs 2.18 lakh",
+        "source": "Babushahi.com",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTnE2WHNhMjlWbmV4Yk1oOW9rRXpoMkRBdmtsbHlXQmp0SEx5d09qYlBQTzF5NzBXeGo4TURCTVg2UUhmQjlEUHkyak9UbUZCNENaamV2VWdkN1FCWWhVZy1PQTl4LW4zOWp1OUZsTllZeWxHY0NJT09JRTBNM1RNdzFzUUFvMW5aU3NkWDhNZ1h0WmZzYVlKZzJWbXJnOHhCMnlpaHJOYkU5YTlfYmc0SHFlclEyMWZ0OWZ2WU9SUk16QlZURUNKU2poUC1kTGJIdHRjcDJCTlY0ems4d20wZGFIV2VIYlBPX29mMA?oc=5",
+        "time_ago": "16 hours ago",
         "category": "economy",
-        "image": "assets/logo-railway.png"
+        "image": "assets/news-1.jpg"
       },
       {
         "title": "He wanted to quit Qualcomm. A layoff got him 15 months' salary instead",
@@ -850,7 +947,7 @@
         "title": "Computer Science Graduate Promises 2 Months' Salary To Anyone Who Helps Him Get Hired: ‘Never Thought I’d R",
         "source": "News18",
         "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTzJFd0RKSWgzbHlxODV2SFM4T0lKdHAzTjdibWFfSURpMldjNjczdlNHQW1QU3lmbWlVQ1pMNkkxUFJzVnRFaTVDT3dCekk1YVk5dkdzLUFhYW5kTl9uRkRUS0dsZWxxZDNGRWhGUkd0bDBOZ1Z6bDBwanJHM0l4clliSmh5b045MzNZTDNLZjd2VWRTMDJDczkzcXpDcGZsX2VKeEduMWpndmdXNTNQUkxUR1hTOG9qeHVRR2dQcEhibHFxeXNRV0RJVXk2STdPZ296UlpPTXNsdHEwSkdPVTBqNWQ0RklZMXgw0gHwAUFVX3lxTE5RajczamUxVjBrT24tVXV5M29xZTNMY2ZuRHRyNWhSbTJNLTh2WTFrb28yVHRDQ1BqbFQ3THJMdnMyN0pYenA0OGlSODlZcUJlS0dnM3RsUE9URXhaU3BsZ0lPWHY3Y0hIelNYNUJwYTVkcm5yUk4tWkdtSGdEcVZGX3BsLTA4ZHBRQjd4VWY5eFhTbHFtck5SLTZwSUdMRlVPa3dNMEtQUmRrS1h0YmU3aktyLUxfZEEzYm5zZWVMbkZ5bERFODVfcW52LXZPa2ZIYlF2cEFXMVpQd2ZyWlRYdXFzcndSb3Zpc0wxTEhqcg?oc=5",
-        "time_ago": "20 hours ago",
+        "time_ago": "21 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -921,14 +1018,6 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
-        "title": "RRB Group D Physical Test Date 2026, Check Exam Schedule",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyR0RPMnBYeWx3bEQ0Z0JDZ25yRW52blRKLUVUYTNEcElHcDRTTEItUm5XYlZJOVU0cEpjRjNwUTlZYXdxR3ZXOHQ3UHFZVnpDOEI0dnRPOEpJWGtGQkhpMkxyVXV4VE9tTEV5TzlhSDAwRTQ?oc=5",
-        "time_ago": "2 hours ago",
-        "category": "government",
-        "image": "assets/logo-railway.png"
-      },
-      {
         "title": "Coconut Development Board Recruitment 2026: 35 Vacancies for LDC, Officer and Other Posts",
         "source": "Sakshi Education",
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcEIwMC1GcXR2N3NsRklVdVBrMENObXhHdXhpYTlnd05aS2FDTm5Na2ExS1FwQzcwdGJadDluVHRkZ01BSTItNmxjYXp4ZXJ5M2wyWG0tNTJMdXpnTDczd2hDZDYwUVE2Z2xvc1FLdXJSMkxMbC1BTGgzbXJYRGljWnpoMTh4SWlvZHV5eFNHZWgtWF9GdEJXb1JPUGFISUVpUlR0cGVwNTdBUHQ2LWc1M1FYbE1ZMXlvUnozSGs0OElrbXRoN19MNEh6dzJ2bjA?oc=5",
@@ -980,7 +1069,7 @@
         "title": "Coconut Development Board (CDB) Recruitment 2026 Notification Out For 35 LDC Clerk & Various Other Posts",
         "source": "Career Power",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nZ1F5NDRQLUtxNGxIVjJtT1hZQU5rbUJqenR3clh6RmdRTktiUmpkTU9iVkZfWTNicHA2Um5FUkJHQVNTTmR4WVd4aUo4X2JZTUtVeUlaRWc0U1M4ZkREbnV1V01hUU5PRWpRaXhjampNXzlsLXViS1BXUDFjYzg?oc=5",
-        "time_ago": "19 hours ago",
+        "time_ago": "20 hours ago",
         "category": "government",
         "image": "assets/logo-ibps.png"
       },
@@ -1028,7 +1117,7 @@
         "title": "Chandigarh Engineering Department Executive Engineer Recruitment 2026 – Apply Offline",
         "source": "FreeJobAlert.Com",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXhKWmx3Xy1SeUtnc21pMUpEY3dOUVdUOW9xS3dyNHptck1ZRkJaSU05QnlhaUhBcFJ2cVh2S1JWVmhFTjJteExzbXFaX3pmWUlLUUNqd25tQkYyM09PNDRiNHFTNjdNZjFlZFBwdC1OOVFWX2pNdXFXUDdCNkp5ZzNWZUhVdWFnd1dCOUlrLWhDRVVtZkdGNVh3YjQteGNEODM0VTVrWlpLSGlLejFLRlR4Z1hxZw?oc=5",
-        "time_ago": "14 hours ago",
+        "time_ago": "15 hours ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -1129,18 +1218,18 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
-        "title": "Government expands jobs guarantee across Great Britain to tackle youth unemployment",
-        "source": "Public Sector Executive",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTElrMXMyUGdmSmxZc0I5TDhDU2ktOGo2ZklacnBjLXd3QzJYaUhLRV95WnI3Q3prMi1zM0xRd045dURKd1oxVDZ3V2ZOY2tvQi1MSHlEbUlnSFJ5b1pGUFhZTWVObFFtQUduYV80OTVWWEI5bGthb1c2REcxNDhsSjR2R1AzWkxPUkVfaUVDT0hkMGpjZkJ5N0llTlRzNGFWSVUydVpYMXh3NDRJZFp2U1IwMC1SLUhEaUpxdGphVWhfRmhCV0E?oc=5",
-        "time_ago": "17 hours ago",
-        "category": "government",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
         "title": "Burnham pledges early intervention and ‘benefits backstop’ to tackle youth jobs crisis | Youth unemployment",
         "source": "The Guardian",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdlZDZzBxUDZoVEVpOGxTNFFSYjZKdndOankwWkdsQTBoMkd0MmtEUlZwaktHdzNCRGZxTWtVbmhVdWtDRDdrS04yMUE2RmRkam41OHRVQk5reDdWTWhLcm81WXpYVzhzaGlaalh4dHNrSVhIT1pxZUtjR1FTbXA1WDlmWS01MHVFeWFJblE2TTFoYmFyNkJrRTgtcDZBRXFwejh0SGY1R1Vqb0U1cWRPU0hlX0hldkRIRVpmZDdsUlNqaE0?oc=5",
         "time_ago": "Yesterday",
+        "category": "government",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "Government expands jobs guarantee across Great Britain to tackle youth unemployment",
+        "source": "Public Sector Executive",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTElrMXMyUGdmSmxZc0I5TDhDU2ktOGo2ZklacnBjLXd3QzJYaUhLRV95WnI3Q3prMi1zM0xRd045dURKd1oxVDZ3V2ZOY2tvQi1MSHlEbUlnSFJ5b1pGUFhZTWVObFFtQUduYV80OTVWWEI5bGthb1c2REcxNDhsSjR2R1AzWkxPUkVfaUVDT0hkMGpjZkJ5N0llTlRzNGFWSVUydVpYMXh3NDRJZFp2U1IwMC1SLUhEaUpxdGphVWhfRmhCV0E?oc=5",
+        "time_ago": "17 hours ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -1164,6 +1253,110 @@
   },
   "all": [
     {
+      "title": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2lXaFFWb1oxdHRwZGRZQUhhXzg2YTc1aUdwSGhHSENVd0w3VWd3eFJUSks2ejVDMkFXYmNFc0hkTTZfR0JlOUVmNUZjS1NiTFlxT0Zva3loR2kzckZBOEJ0M1pkRDREbTFuUUhhSm9xSEUxYnBqYmJHQTluc19SOFkxUQ?oc=5",
+      "time_ago": "10 minutes ago",
+      "category": "top_news",
+      "image": "assets/logo-railway.png"
+    },
+    {
+      "title": "RRB Group D Physical Test Date 2026, Check Exam Schedule",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyR0RPMnBYeWx3bEQ0Z0JDZ25yRW52blRKLUVUYTNEcElHcDRTTEItUm5XYlZJOVU0cEpjRjNwUTlZYXdxR3ZXOHQ3UHFZVnpDOEI0dnRPOEpJWGtGQkhpMkxyVXV4VE9tTEV5TzlhSDAwRTQ?oc=5",
+      "time_ago": "2 hours ago",
+      "category": "top_news",
+      "image": "assets/logo-railway.png"
+    },
+    {
+      "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tQ0E5dDQtS1dNTWY1TkpxS0RMb0l0QWlMNTJIRGRiRnVHcDZtb0lkRkpsWEhpYkFpMlhjQV9hM29ZTThmZ1pkS2hzM2tRVy1JWXk0SFJxd25jbUxjS3NkZnJzVUpkcTRQNVNZZHM5T2E5a3F2SEFlQTdESQ?oc=5",
+      "time_ago": "12 minutes ago",
+      "category": "top_news",
+      "image": "assets/logo-upsc.png"
+    },
+    {
+      "title": "Jamia Millia Islamia Non Teaching Recruitment 2026 Out for 85 Posts, Apply Online",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNGlJNFY3MENyanB5YjVVVHlUck1DQi1DUHU0ck4zMnhoSVphYVVuNkFyX3hnR215Y1hyRTgxV0RYUmQwNlhOdG45elFncFNQUFJTQlZrdzlyb1ptcmM3dnNwZ21IcHdpclhNelZuVHdoRGl6SnV0eE1fTmFhN2xPRFRNZXBzZmtYWHcwMkxKZXI?oc=5",
+      "time_ago": "9 hours ago",
+      "category": "top_news",
+      "image": "assets/logo-teaching.svg"
+    },
+    {
+      "title": "IBPS 3rd Reserve List 2026 Out, Download List PO and SO Posts",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tc3lhcldKQjhIZlhFTkx0MW13OWxtQzFuVVA3VzFROG5sMzF2V0dUXzNyUUxySWU3eWdVVjBmOE1RZmVWVGlhZHJwQktIR2h2RjkwT21PN2FFM0RiNU9VeW1haw?oc=5",
+      "time_ago": "2 hours ago",
+      "category": "top_news",
+      "image": "assets/logo-ibps.png"
+    },
+    {
+      "title": "GSSSB MPHW Recruitment 2026 Out, Apply Online for 100 Multi-Purpose Health Worker Posts",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EaGgzcmFFeldVRFlKaHE0emhVNzBMNXFRVjVOZ0Y5UHhlWDdxaGo1UVQ2emE1TFFnWHdRTXhGSEh1eDczdWhFblUwTXR4YlFHOHVRUVhlNlQ0WldHS3Y2OTZHT2ZzQzZIN1JjVzdldU04cDR2cmFfeGVrMUE?oc=5",
+      "time_ago": "13 hours ago",
+      "category": "top_news",
+      "image": "assets/logo-defence.svg"
+    },
+    {
+      "title": "Kerala High Court Assistant Recruitment 2026 Notification Out For 90 Posts, Apply Online",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYXNpdmRuRkp3RC1xQ3lvUnJvZ3ViQ1JuOWJLdVJjdFV3NHhBS0ZQLWJYLXJjWGQ2cllPdzBPdU9oUXJEWW5fVkdVSmNibWNPTml4VmQzUFByZW1lVUZQenpDc0Y5ZnhRT3RPbGdXMGlNcGE0a0g0ZVFUR2c0TnhfTE5qd0M4TzZEY1E?oc=5",
+      "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/logo-court.svg"
+    },
+    {
+      "title": "SSC CPO City Intimation Slip 2026 Out, Check Paper 1 Exam City @ssc.gov.in",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WdXZoWnJHZkszQ3FEbGQza2hpUmZkbFpMdkh3WG8wVXo3cHhORG9BWHVTRmo2QTNFam9ZcmdrZzdubG1ZQXZVRTdueklwa3NyRzJ4MXgzNjNXVU1ieTQtNUZvUEVJYmZOaGUzOTBJQzlpTEllOXVB?oc=5",
+      "time_ago": "8 hours ago",
+      "category": "top_news",
+      "image": "assets/logo-ssc.png"
+    },
+    {
+      "title": "SBI Clerk Prelims Answer Key 2026 Out for 1538 Backlog Vacancies, Check Response Sheet",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ta21CMkdrRm94X2hNS2R1aFQ1UGJick41Q0MyWURNV0VaLUFTUHR4VWt5OUtzYWdaOWt2aWpsOXFtVzhZdjl5Y2JuTTE5cThvS0F6Z3pOc01XTkNvRGpLTGZOZnRWQlAtNktvZGJYY254aVFwaGlWWA?oc=5",
+      "time_ago": "7 hours ago",
+      "category": "top_news",
+      "image": "assets/logo-upsc.png"
+    },
+    {
+      "title": "Assam Rifles Recruitment 2026- Apply Online Starts for 354 Technical & Tradesman Posts",
+      "source": "Career Power",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY1lOZjE0Nk10WjdwVDc2QjJMRXhqaG5hRFl5MGhnT1B1eHpYemdBcTJyTXVnRjUxMDJUcG1fVlpMb3NJd2dmd3lwcy1yQUdzVEVRUnJONlNNM0k3alBzSUdqMkVScl9KeTFLT0dkWXJHcmh6ZmdpaWkwaFpNa1cwT1NxWC0?oc=5",
+      "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "Odisha SSB Junior Assistant Exam City 2026 Out at ssb.odisha.gov.in, Download City Intimation Slip",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOHFMUVBQOWVkZjJLaURNTUppTlhxOWdTSl9JNVdMLXlNZlREYnNWX21KcnhpVktGRVBudWZKeEdwU1Q1TnRDWnNabF95aDRGbWg2Ty1PbXo3XzNCQURpbmtYOWlQbnNKRXFCZlE1ZjdvWXV2bDZKakFVaXNSYVVQYjM5U2tfUUk?oc=5",
+      "time_ago": "16 hours ago",
+      "category": "top_news",
+      "image": "assets/logo-defence.svg"
+    },
+    {
+      "title": "ASRB ICAR Recruitment 2026: 1393 Vacancies Announced; Registration starts on Nov 18",
+      "source": "Careers360",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oSVloNjZ3Y2Y1STljZHkxdEFCdDZqY3ZvVUZWaG9QTVZtenRuT05jQUlEclVCdkEtS2NsR2ZjaEJjMjhkLWMxR05lYmUtUV8zdlhBZU9wNmtma3NsYW04WTJFQnZwSnZDNDZ5R0k0ZGdhVXc?oc=5",
+      "time_ago": "21 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "AIBE 22 Admit Card 2026 Out, Download BCI (XXII) Exam Hall Ticket PDF at allindiabarexamination.com",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02RmFxTkloelZILS1UVWFYSUdwQy1LOEZwNVd0NFlBaUh3emtRcThNS1NOb05qYVNvWW5KdzVaQ0ptMjhvQ3VXM2RrdFZUcDdtT0dtbHdxWWRhck5lQWlYMllCelRvVUZ3dlFR?oc=5",
+      "time_ago": "16 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
       "title": "CLAT 2027 admit card to be released on this date, check download steps and exam details",
       "source": "The Times of India",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQkE5c3VPRXd1SGdmYS1uQmd3TVpKWnJqMHJjYXp2OWg1YmMxREhpMmR2WjBxQUw2eW9fbUl5LVZJYm9LM2lVMXZCcEtBRGpmbDUzc283UnkxZFJNTW84MkEwcE4tMzRMUzRFbUxRWnNHd29MNGl1WXFmYjFacGt0clZnNnZfOTYxNU5sX0REQURYOWJhSC1IWHNtNDhWN2h0N05GMUJ2LTFqcHZ6eDdocVRlVmRxODlzNDBBNVV3aFdsdTdjdHV0c0JIb2tjd1BCVFNCNVZUejViZWlGSFFmVWNXc3dqalZnMUY1Rk1iVmt5T1ZzenfSAfsBQVVfeXFMUFJsTWlPQ2M5SHBQVmpSaWpVQUIwcmQzZ0ZfM2JiWkdzS2FpdFE1ZFdRaFFVQVBRX25RMFNYTnM0cUlvZzJwQUNCQ2RTQl9mcDUxYldUbjItQnJXN2p6djZ0Y3l1QWxnNk1EMkFSTFYtYVFnYmEtblNWejhkNktyZzRfaFhYcFpia0NYbUxLSmZMc3U2RWt3SnF5VEdvRDlhWVJ0N0ZXeThTYzFsZDJidHlIcE9iRFVyeE1MZFhZbm1nVzl5TGlLektoRXZVSndJa3FHUEFXdEtiMjBRV1NoZmNfU3h2a3Y1enZYU2swTXF1RXQzdXFYWG9RYk0?oc=5",
@@ -1183,7 +1376,7 @@
       "title": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20",
       "source": "NDTV",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT0lhem8tcUdiTGh1ZXZmaVNuSkJiY05tcHZ6dEk5SzBaWFRqc2l1SzNJeUVQSno5NlRlWHZTTmViRVM4N1JBcWZvUWNwTnYzdFl6cXk4ZXRCYmZhQ3l3ejNucVZDRFU4VWhoWXd4d2xEM0x0UGxCdXlDcGthWm1NZ2NXNHpZSkxxd2oyYkd4aEN3SVRCdHJnM2hrZXVwY0REckI1TUIydFZnTHJ2bmtmWUN30gG6AUFVX3lxTFBtQlBlbnIxdGhsNUU0RG8wNTNKVDVuWjhiR3ExN1h1SEZCSkNPSTFCMzdiZldFMUdZM1dhcXFSYTNYaDN1al81d1R4MEpob2ZVTGI2WG8xTVpzdDVqb3hudmFjZm5TM0E1V3UxLWhEN2NYQnQ0bkRIb3NQT3E0dGxFb0x4MWh1Sk5ud0RiTTNfV1FJSmNVZ2xnS25RbFkyQlRXSDUyV1BoblBFSF9rWXZKV1VzNXBYQ3NsUQ?oc=5",
-      "time_ago": "23 hours ago",
+      "time_ago": "Yesterday",
       "category": "editorial",
       "image": "assets/logo-teaching.svg"
     },
@@ -1215,7 +1408,7 @@
       "title": "MP Police constable admit card 2026 out soon: MPESB TAC release date, exam from November 19, 2026, download steps and documents at esb.mp.gov.in",
       "source": "Education Times",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNTm9OeVlKTzM1OUhKeVhKY002anVocTJBT1lEY1NOSkZRRGZVSVJtX1VyWjdoU2xhSFNlSDk1QlV2VGMxUlhxTnlRcnB5Q0xybFlyb1F4TktzUllYNXc5NkdFMkFETGs0QW5sQU12aG9YdG1PWDNWeERKaTZZZDlWOHZhTmlEendJYTFUaWhobUk1Yzk3cFREaGFVSi1xaFNOaHB5ZnRaUmNfYmMxWm1iMGZ6LWFWTHNTd0FqMkhxTGhFcW1yUDFhaS1xdGdfT2JJbUdiS29lWmtJdUFZQlN1eHRrSV9xZWY0YkN0cXM0R0JKWUJucHlJS2Fua2lVR3RGRVVWQUFqVWdrUmVrRFZacUdnaVRvN0d6b29faHl4VEk5WFlOMnUzQ2R3?oc=5",
-      "time_ago": "20 hours ago",
+      "time_ago": "21 hours ago",
       "category": "editorial",
       "image": "assets/logo-police.png"
     },
@@ -1231,31 +1424,31 @@
       "title": "SBI Clerk Mains Exam Date 2026 announced; exam on November 26 and 27, check admit card, pattern and shift...",
       "source": "Moneycontrol.com",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVldqb1Z2ZWhDQ3JTYU1HUnczRjN4cVBfQmkxNXZUYVhJN2FBbzZya1lQNnRXQVp2N293RndtNnFLbFpOWVNwMGxuVEtaNHZMMmk3eXdJQktUX29HdWduSVNhVHk0VGUzd0luUmJ2MXg3WXBNbm5TQWhjZlo0YzBTeURIN3hBMEo2ZVpweGRyRWlTVGN3TkN0OEk4U21hRWpLZ01LYmQ4M01pcW5lYjQ1TnI4c1VHSlYzOHNxbXppckg2Vk9vRm5sekk0ZXBCamNfVEgwNGh5Vm1rcnpPbmJoS292OUtfbmpLaEtEWEg3UEtjVW5sdHF0dHhTdEZJV09j0gGGAkFVX3lxTE5yUXd3ekx5bm5iUFUzZXNSU1Nod3llNERvS2ZPZ1BCUW5LbzRMMW9KTnZ3STVGaUQ5T2dHTDlHUzBvUjNUZnBtMnpHZzlBTTdzQXllWEMxUjNMb0JBeFVBRkJuN3RvY1lVYl85ZXN1WFhXVVJkTU5lbndyQVVUQ2xudXZSM001aVpmWndVUEk1RTJUZjR6dDRidE1MV3VFTklqd0pzcU00ajgtbDBlSkNtd3UtLVJPaUM4ODl6QUhvU280ODdvV1Y0TGZZTWlTNmttZzU1d3pYLXRVUmU2TnJTMEY4VklDYm5iUmNuUlVGX3hIVWdzdEVtdnJnNXNPSVphMmVwYWc?oc=5",
-      "time_ago": "13 hours ago",
+      "time_ago": "14 hours ago",
       "category": "editorial",
       "image": "assets/logo-upsc.png"
+    },
+    {
+      "title": "UPSSSC Cane Supervisor Admit Card 2026: Download Hall Ticket PDF Link Active Here Shortly",
+      "source": "Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeGQ3bzQzMjZKRlQtUzd1cDYtNExwODE2S2tNQWFfZkZ5QjdYdndPTmZCZWVETmZfQTMwemJWNl9jU1FGTW9sbTl6QnltLW43dVhXWU9qdHYycFhRd25Kd0swT2dHRG9QOGdvZ3pHUndHYllhN3IzMnlNbzVfUkRWbkxqLUd3c3JIVXBQbExPLU1ZcHZhTkoxMG5Rb0V0alZmVjJpWFMwMnhsaVcxbzZtTy1yZTJRLW1HZXRMREt3RdIBvwFBVV95cUxPeGQ3bzQzMjZKRlQtUzd1cDYtNExwODE2S2tNQWFfZkZ5QjdYdndPTmZCZWVETmZfQTMwemJWNl9jU1FGTW9sbTl6QnltLW43dVhXWU9qdHYycFhRd25Kd0swT2dHRG9QOGdvZ3pHUndHYllhN3IzMnlNbzVfUkRWbkxqLUd3c3JIVXBQbExPLU1ZcHZhTkoxMG5Rb0V0alZmVjJpWFMwMnhsaVcxbzZtTy1yZTJRLW1HZXRMREt3RQ?oc=5",
+      "time_ago": "13 hours ago",
+      "category": "editorial",
+      "image": "assets/logo-ssc.png"
+    },
+    {
+      "title": "MP Police Constable admit card 2026 expected soon; written exam scheduled from November 19, check downloa",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPU3E1NXZQOUdFbE5LNkZrMExNWl9CSTlHbmlwTFd4aGd0ekFydHdPMmNTYjktMU5XMVJUMGVPSTE3Ml84NVNjMWtETlR5aE1fekdYOThkSmtFOXZ3RTl3WllMdnFPT3RjT05mSTMtRmRYOWprWC1FTEtxQ2U5VS1hWDNYMnVRekJ0LUNRcFF2d3hHSWdic3pLWkhiQTlaZDBOUmJwWGE2YTIxQ1RmazlrLVdSZzg4T2w5bC1JbzRNSzNJaFRydkFqNE5tbzJja1dmZHVaNFl4S2NSMF9HTWVnYVplTzZ1U3ptOUMxckZlcUZ6TXpGSE9FNEpQNnJlaGl3NUxubEs1ZGJWSnB0Zkx4V1RBZm9Ed9IBmwJBVV95cUxORG1uanZKRmVBc2pwZFY4TWI0YmlCclZNRXJuZXR4YVRfXzduUksyQVpxYmZ4RUsyOTRXZzJuMkxVM2w0NEJhTThiSms2S0RXWEkwRmU2ZEwyLWdFb2tGM1g5V3BCWUJQUjNyYnlTdnZobnpPbzQtTTJTOTJvaGNHcUc5b2lhbGt3b1hEUjZJZk11RHAyQnBNNDJCWFRzcE8yVkdreGI4a1JnanNqdW1CUDBCbU5wcUJrMmNBbGI2M1E1VWtSYTZYakFfTXNfMEpob3NQSm9XeGxiR0FJTVJIYS04ZHczWlpWSy1EQ2ZXM2xPSFRCR1pYd2JodHJ2RkFZV0ZTamZqNHJBZmNob1lMSmU4WHBBeF9SaWNn?oc=5",
+      "time_ago": "13 hours ago",
+      "category": "editorial",
+      "image": "assets/logo-police.png"
     },
     {
       "title": "MP Police Constable 2026 Admit Card Releasing Soon: Know How To Access, Exam Details",
       "source": "NDTV",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQzJHbFBRMEdtR2piVHM1Rjh0TFJmc0czUlUwelNZMTZyNmthVUVCRUNzOTVvb29wY1dSTkFYWVRUQUNVSFZGcVROcjZHOXpGWHJMMU5SSzdQblVjbXdoM0NHeVZCWjBNY09VQVQ0WUlSY2ZzOEJ5M3l4cUdTRzAyYllqc3BaTm8wdGpjZko2SE9GMDhnVllQSTk4WnJFMlc0WlkwUXA3bnhKeGVGeDN0TWc2ZmY4LXBXc0tzRGNRONIBxwFBVV95cUxQZjZuM1dzdzZ2b1RweFBWOXlvYmZNems1S2dNVlFRTEdmdlFMMUVlcFdpZFRoY3k3cFlkR3hERmVMNmtESFRPM1cwbnd2bmlDbl9hYUF1SE96bzlxcXBfVl9oNmFKU3hka29wQWl2WENqTFh2QlhDbnlxRC1SNURPeF85bkFMaHR4aEhxU25LUk9tNFBRTzVhVnpSdFVXaUdWQXdSSVRDNkI3YUM0MFd1RG5GQjliUDBJbHUzdERJMDZCSF9ITUc4?oc=5",
       "time_ago": "Yesterday",
-      "category": "editorial",
-      "image": "assets/logo-police.png"
-    },
-    {
-      "title": "IGNOU Hall Ticket December 2026: Direct Link to Download TEE Admit Card PDF Soon at ignou.ac.in",
-      "source": "Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYkRDMHVfcmRWSjRtalVSSlNabGhVSlItdUtEUzVPZGtqTmxGYU55UlVjZkNBYTZ6MEF0cnVxcF84VkdZOFZicjlEYlB6aVJ3RlBvR21BSUluUVJMVW0wS0NVX01Ua2NDcThseUUtcXU0ek9tTlBoXzJLa2h6SVlaVzNtczd1M3FXS0dhTmdMVnd5RTUwempyQk9QdXlvTEZTOS1DLTF0aG9SYjZJdGpEV29sNmlJanJsamtSb0NHeVlUWVBSa2tEaVFoT3VLXzg5LXJZODgyYU5MT3fSAdsBQVVfeXFMTWJEQzB1X3JkVko0bWpVUkpTWmxoVUpSLXVLRFM1T2Rrak5sRmFOeVJVY2ZDQWE2ejBBdHJ1cXBfOFZHWThWYnI5RGJQemlSd0ZQb0dtQUlJblFSTFVtMEtDVV9NVGtjQ3E4bHlFLXF1NHpPbU5QaF8yS2toeklZWlczbXM3dTNxV0tHYU5nTFZ3eUU1MHpqckJPUHV5b0xGUzktQy0xdGhvUmI2SXRqRFdvbDZpSWpybGprUm9DR3lZVFlQUmtrRGlRaE91S184OS1yWTg4MmFOTE93?oc=5",
-      "time_ago": "17 hours ago",
-      "category": "editorial",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
-      "title": "MP Police Constable admit card 2026 expected soon; written exam scheduled from November 19, check downloa",
-      "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPU3E1NXZQOUdFbE5LNkZrMExNWl9CSTlHbmlwTFd4aGd0ekFydHdPMmNTYjktMU5XMVJUMGVPSTE3Ml84NVNjMWtETlR5aE1fekdYOThkSmtFOXZ3RTl3WllMdnFPT3RjT05mSTMtRmRYOWprWC1FTEtxQ2U5VS1hWDNYMnVRekJ0LUNRcFF2d3hHSWdic3pLWkhiQTlaZDBOUmJwWGE2YTIxQ1RmazlrLVdSZzg4T2w5bC1JbzRNSzNJaFRydkFqNE5tbzJja1dmZHVaNFl4S2NSMF9HTWVnYVplTzZ1U3ptOUMxckZlcUZ6TXpGSE9FNEpQNnJlaGl3NUxubEs1ZGJWSnB0Zkx4V1RBZm9Ed9IBmwJBVV95cUxORG1uanZKRmVBc2pwZFY4TWI0YmlCclZNRXJuZXR4YVRfXzduUksyQVpxYmZ4RUsyOTRXZzJuMkxVM2w0NEJhTThiSms2S0RXWEkwRmU2ZEwyLWdFb2tGM1g5V3BCWUJQUjNyYnlTdnZobnpPbzQtTTJTOTJvaGNHcUc5b2lhbGt3b1hEUjZJZk11RHAyQnBNNDJCWFRzcE8yVkdreGI4a1JnanNqdW1CUDBCbU5wcUJrMmNBbGI2M1E1VWtSYTZYakFfTXNfMEpob3NQSm9XeGxiR0FJTVJIYS04ZHczWlpWSy1EQ2ZXM2xPSFRCR1pYd2JodHJ2RkFZV0ZTamZqNHJBZmNob1lMSmU4WHBBeF9SaWNn?oc=5",
-      "time_ago": "12 hours ago",
       "category": "editorial",
       "image": "assets/logo-police.png"
     },
@@ -1268,12 +1461,12 @@
       "image": "assets/logo-ssc.png"
     },
     {
-      "title": "HP TET Admit Card 2026 at hpbose.org: Download Teacher Eligibility Test Hall ticket PDF Direct Link soon",
+      "title": "IGNOU Hall Ticket December 2026: Direct Link to Download TEE Admit Card PDF Soon at ignou.ac.in",
       "source": "Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYzQ5UGw3cEVBMTlqYVNBY1BIVUF3T0I4bklvRkJLaXloYlFBcFNuMmxfaXFFREpTOXRxaGwzcGpkeWNESm9ZOE11d2t3TTA2VnVWY0N5dVVWWU05WnpOM2ZQWVZZTnRqRkJvZGhkTU11QUxqa1Q2QVlmVURUVlc2c2pHOWlOWHFHaHBSc3pJZmxNcUQ0WGJ4Y095Mi1LRnZXcHNPck9nQllwOUlLelRfUzRmRGIyYUg2QW1SMjV4amNlU1RINk9jbHo0Rld6SzdoTnQ4UTB3SEZwdTdzQzR0SdIB5wFBVV95cUxQdWhHNmdzRThKczYwdzJaZUV2V1YtRkE5ZjVFbE9DMlJCZjBGenBXTGJUUDFjRXU1X3MzZHc4YzhITjdfRXFuZGZhTnFvb3dtRUdBX0Z3UWY4WjN2SFdXQzRUMzg4UXV6RDBPWmF3U0R0VlEyX3plQm1hQ1hMTUJZeWVCb3pXMTNUd3VPNGRQRDV5bmx0d2ZYYXhDMGNZLTBWY0I4aDNidlJmQkQxS1luaHpESHVNN2hLbnlsZERvc3Jmb3EtNElPUHY5RUtpYzBIYlROOHRMVGFJWU1tZmZ3dkxBZzhtU2c?oc=5",
-      "time_ago": "20 hours ago",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYkRDMHVfcmRWSjRtalVSSlNabGhVSlItdUtEUzVPZGtqTmxGYU55UlVjZkNBYTZ6MEF0cnVxcF84VkdZOFZicjlEYlB6aVJ3RlBvR21BSUluUVJMVW0wS0NVX01Ua2NDcThseUUtcXU0ek9tTlBoXzJLa2h6SVlaVzNtczd1M3FXS0dhTmdMVnd5RTUwempyQk9QdXlvTEZTOS1DLTF0aG9SYjZJdGpEV29sNmlJanJsamtSb0NHeVlUWVBSa2tEaVFoT3VLXzg5LXJZODgyYU5MT3fSAdsBQVVfeXFMTWJEQzB1X3JkVko0bWpVUkpTWmxoVUpSLXVLRFM1T2Rrak5sRmFOeVJVY2ZDQWE2ejBBdHJ1cXBfOFZHWThWYnI5RGJQemlSd0ZQb0dtQUlJblFSTFVtMEtDVV9NVGtjQ3E4bHlFLXF1NHpPbU5QaF8yS2toeklZWlczbXM3dTNxV0tHYU5nTFZ3eUU1MHpqckJPUHV5b0xGUzktQy0xdGhvUmI2SXRqRFdvbDZpSWpybGprUm9DR3lZVFlQUmtrRGlRaE91S184OS1yWTg4MmFOTE93?oc=5",
+      "time_ago": "18 hours ago",
       "category": "editorial",
-      "image": "assets/logo-teaching.svg"
+      "image": "assets/parliament-hero-opt.jpg"
     },
     {
       "title": "OPSC APP admit card 2026 released at opsc.gov.in: Assistant Public Prosecutor exam on November 22, check",
@@ -1292,12 +1485,12 @@
       "image": "assets/logo-ssc.png"
     },
     {
-      "title": "UPSSSC Cane Supervisor Admit Card 2026: Download Hall Ticket PDF Link Active Here Shortly",
+      "title": "HP TET Admit Card 2026 at hpbose.org: Download Teacher Eligibility Test Hall ticket PDF Direct Link soon",
       "source": "Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeGQ3bzQzMjZKRlQtUzd1cDYtNExwODE2S2tNQWFfZkZ5QjdYdndPTmZCZWVETmZfQTMwemJWNl9jU1FGTW9sbTl6QnltLW43dVhXWU9qdHYycFhRd25Kd0swT2dHRG9QOGdvZ3pHUndHYllhN3IzMnlNbzVfUkRWbkxqLUd3c3JIVXBQbExPLU1ZcHZhTkoxMG5Rb0V0alZmVjJpWFMwMnhsaVcxbzZtTy1yZTJRLW1HZXRMREt3RdIBvwFBVV95cUxPeGQ3bzQzMjZKRlQtUzd1cDYtNExwODE2S2tNQWFfZkZ5QjdYdndPTmZCZWVETmZfQTMwemJWNl9jU1FGTW9sbTl6QnltLW43dVhXWU9qdHYycFhRd25Kd0swT2dHRG9QOGdvZ3pHUndHYllhN3IzMnlNbzVfUkRWbkxqLUd3c3JIVXBQbExPLU1ZcHZhTkoxMG5Rb0V0alZmVjJpWFMwMnhsaVcxbzZtTy1yZTJRLW1HZXRMREt3RQ?oc=5",
-      "time_ago": "13 hours ago",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYzQ5UGw3cEVBMTlqYVNBY1BIVUF3T0I4bklvRkJLaXloYlFBcFNuMmxfaXFFREpTOXRxaGwzcGpkeWNESm9ZOE11d2t3TTA2VnVWY0N5dVVWWU05WnpOM2ZQWVZZTnRqRkJvZGhkTU11QUxqa1Q2QVlmVURUVlc2c2pHOWlOWHFHaHBSc3pJZmxNcUQ0WGJ4Y095Mi1LRnZXcHNPck9nQllwOUlLelRfUzRmRGIyYUg2QW1SMjV4amNlU1RINk9jbHo0Rld6SzdoTnQ4UTB3SEZwdTdzQzR0SdIB5wFBVV95cUxQdWhHNmdzRThKczYwdzJaZUV2V1YtRkE5ZjVFbE9DMlJCZjBGenBXTGJUUDFjRXU1X3MzZHc4YzhITjdfRXFuZGZhTnFvb3dtRUdBX0Z3UWY4WjN2SFdXQzRUMzg4UXV6RDBPWmF3U0R0VlEyX3plQm1hQ1hMTUJZeWVCb3pXMTNUd3VPNGRQRDV5bmx0d2ZYYXhDMGNZLTBWY0I4aDNidlJmQkQxS1luaHpESHVNN2hLbnlsZERvc3Jmb3EtNElPUHY5RUtpYzBIYlROOHRMVGFJWU1tZmZ3dkxBZzhtU2c?oc=5",
+      "time_ago": "20 hours ago",
       "category": "editorial",
-      "image": "assets/logo-ssc.png"
+      "image": "assets/logo-teaching.svg"
     },
     {
       "title": "MP Police Constable admit card 2026 expected to be released soon for over 7,500 vacancies, exam is on Nov",
@@ -1332,18 +1525,18 @@
       "image": "assets/logo-ssc.png"
     },
     {
-      "title": "DAV CBT Exam Date 2026 Out for Teachers Posts",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50TWFEdVdUVU1peUVnTUwxZWI2dmhPSkZSSVhNNGJ5OVhzcl81QXJWQjlVS2JlWXdaQjdPUnVYNm0xbThaeXlVNkd2MGNMZ0Zjc0RrRFZOa05vQmM4TFdjQjNaMkprYWNxV1BleVR3TC1IUQ?oc=5",
-      "time_ago": "7 hours ago",
-      "category": "editorial",
-      "image": "assets/logo-teaching.svg"
-    },
-    {
       "title": "OPSC AEE Admit Card 2026 at opsc.gov.in: Download Exam Date and Hall Ticket PDF Direct Link Update",
       "source": "Jagran Josh",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTWpxMlZyaUxtOTkxWFBBcENRMVpjSGVkZGlobEZrWFhFYnlqa3VGSUxrdV9ORV9JVmZQeS1fU3p5VmJCb3hiOW40ZzZoU3lwR08wLWdleTQwcGZ6b2UtbTJwRmNMb1BlWkphWnpWWjRpNWZHaXpJNHBuQmhFRzdjRHhJYjg0cHZkUGRqVC15czRVeGpFQ0xYMEtNRTJlOWcwbUlMS2NnN1NuZWl5Mjd4anFLYjktd3Q1emhpdlRnQnM4TWJqMUU2Q0NnQlFPNnBKbG9WVU5Mc0NJbUlk0gHcAUFVX3lxTFBNanEyVnJpTG05OTFYUEFwQ1ExWmNIZWRkaWhsRmtYWEVieWprdUZJTGt1X05FX0lWZlB5LV9TenlWYkJveGI5bjRnNmhTeXBHTzAtZ2V5NDBwZnpvZS1tMnBGY0xvUGVaSmFaelZaNGk1Zkdpekk0cG5CaEVHN2NEeEliODRwdmRQZGpULXlzNFV4akVDTFgwS01FMmU5ZzBtSUxLY2c3U25laXkyN3hqcUtiOS13dDV6aGl2VGdCczhNYmoxRTZDQ2dCUU82cEpsb1ZVTkxzQ0ltSWQ?oc=5",
       "time_ago": "17 hours ago",
+      "category": "editorial",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "OPSC APP Admit Card 2026 Out at opsc.gov.in: Download Assistant Public Prosecutor Hall Ticket PDF Direct Link Here",
+      "source": "Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPXzNfRUhkb01mbVZscWg0ZlpkQXFiVHRGN0MzbHlsSGNZQURndUFEaWRLb1RJbjFVQm1DR3R0cUhPV0pEN1JlZDN2YjlKc1dRUkxPSG52MmhDdV9NWnQ1Y3dlVDk3UWM1eVRMRzZPa3UzQldJUkJIMzRrcGZfUUpXazFkNVY5MGgtelpRc1pIMU5MY0Z4cTZWRHRLZnNWMmlwa0ZDYlVFUGpTbGpiUC1RSjdfLWgzRzFCSUJwOEVyaWMxTzc4Yk8yLUhyc2NubDZJaTU4dHJOS0l3NjNjclNwSTdPT1l3ZUVuLTVGZTRFQjJKMVpIbUJvddIB-AFBVV95cUxPXzNfRUhkb01mbVZscWg0ZlpkQXFiVHRGN0MzbHlsSGNZQURndUFEaWRLb1RJbjFVQm1DR3R0cUhPV0pEN1JlZDN2YjlKc1dRUkxPSG52MmhDdV9NWnQ1Y3dlVDk3UWM1eVRMRzZPa3UzQldJUkJIMzRrcGZfUUpXazFkNVY5MGgtelpRc1pIMU5MY0Z4cTZWRHRLZnNWMmlwa0ZDYlVFUGpTbGpiUC1RSjdfLWgzRzFCSUJwOEVyaWMxTzc4Yk8yLUhyc2NubDZJaTU4dHJOS0l3NjNjclNwSTdPT1l3ZUVuLTVGZTRFQjJKMVpIbUJvdQ?oc=5",
+      "time_ago": "14 hours ago",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -1356,12 +1549,12 @@
       "image": "assets/logo-defence.svg"
     },
     {
-      "title": "OPSC APP Admit Card 2026 Out at opsc.gov.in: Download Assistant Public Prosecutor Hall Ticket PDF Direct Link Here",
-      "source": "Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPXzNfRUhkb01mbVZscWg0ZlpkQXFiVHRGN0MzbHlsSGNZQURndUFEaWRLb1RJbjFVQm1DR3R0cUhPV0pEN1JlZDN2YjlKc1dRUkxPSG52MmhDdV9NWnQ1Y3dlVDk3UWM1eVRMRzZPa3UzQldJUkJIMzRrcGZfUUpXazFkNVY5MGgtelpRc1pIMU5MY0Z4cTZWRHRLZnNWMmlwa0ZDYlVFUGpTbGpiUC1RSjdfLWgzRzFCSUJwOEVyaWMxTzc4Yk8yLUhyc2NubDZJaTU4dHJOS0l3NjNjclNwSTdPT1l3ZUVuLTVGZTRFQjJKMVpIbUJvddIB-AFBVV95cUxPXzNfRUhkb01mbVZscWg0ZlpkQXFiVHRGN0MzbHlsSGNZQURndUFEaWRLb1RJbjFVQm1DR3R0cUhPV0pEN1JlZDN2YjlKc1dRUkxPSG52MmhDdV9NWnQ1Y3dlVDk3UWM1eVRMRzZPa3UzQldJUkJIMzRrcGZfUUpXazFkNVY5MGgtelpRc1pIMU5MY0Z4cTZWRHRLZnNWMmlwa0ZDYlVFUGpTbGpiUC1RSjdfLWgzRzFCSUJwOEVyaWMxTzc4Yk8yLUhyc2NubDZJaTU4dHJOS0l3NjNjclNwSTdPT1l3ZUVuLTVGZTRFQjJKMVpIbUJvdQ?oc=5",
-      "time_ago": "14 hours ago",
+      "title": "DAV CBT Exam Date 2026 Out for Teachers Posts",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50TWFEdVdUVU1peUVnTUwxZWI2dmhPSkZSSVhNNGJ5OVhzcl81QXJWQjlVS2JlWXdaQjdPUnVYNm0xbThaeXlVNkd2MGNMZ0Zjc0RrRFZOa05vQmM4TFdjQjNaMkprYWNxV1BleVR3TC1IUQ?oc=5",
+      "time_ago": "7 hours ago",
       "category": "editorial",
-      "image": "assets/parliament-hero-opt.jpg"
+      "image": "assets/logo-teaching.svg"
     },
     {
       "title": "SSC CPO 2026 exam city details released @ssc.gov.in; admit card to be out soon, check details here",
@@ -1375,7 +1568,15 @@
       "title": "SSC CPO 2026 exam city details released at website, check details here",
       "source": "Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOWpyWEtucGlGRDBGZXVrVno0RzdNYl9GSkFNZDB0X1hnUXphQ1huUktLOUtXRTZ0REs3TFBtZ0ZGWUR4WTQwUUY2S2s4MTNQZnZWZzdfRFZmdm5HRlhVeWpMcFZBSjBWZFVOX2Ridk9qTnhpN2VZS0tVdFI0RnR3YkpIcUlhQXRpWjQxWFhKQmR3NnlHWjRtWVBrc2VmOWZLUExYYW1YS3JyUzdNNGRhVWI1NjBfSWx4NTV5VTZBMG5nXzJ5SDJFQlhwSG9FVjRMSGdfejBsTXhzdGPSAeABQVVfeXFMTzdsU1ZLdmduUXVyUnBUbVhFVXBJbnhyMm1pX3JwOFZTZUdVbUtrb2YtZ2wwWTRkUlNackNZYVdLQURNMkJZTVM4V3h3SVkwQlNwdXQtUUt3dnhUM3YxLXdPWWVLeS1UNVNEMzRPc3lfVXNZdlZJN2pYdlN2RkFtNm14Mjd2N2V6SlZYM3BqNWhNSXFRMTNUSHRIODBBY25lSFVUSlZvbGxrY2NucDdaYXdpQnhTaGxJYVkzMS1YZDg2WFZOaEN5OU9rU0w1RnZNdkhDQ1poWGJYVUpBak1JUGY?oc=5",
-      "time_ago": "19 hours ago",
+      "time_ago": "20 hours ago",
+      "category": "editorial",
+      "image": "assets/logo-ssc.png"
+    },
+    {
+      "title": "UP assistant professor 2026 admit card out at upessc.up.gov.in; exam on November 19, 20",
+      "source": "Careers360",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVUtybXFYWm8tMmNybU5EMnJncWdFOE1zY3VkRFBPX2lPQkhlckkxcmowRXdSandldDQ4NzNBX0Y1Slc3V09aaXMwSlhsOVlqQVN3Vk4wSjduNEp3UTFkOGdKMy11SWVZT2xCa1FVMXlVaG1pcF9GWmxCNkE3MWhnSWFUbkEwLVd4dmpfLXdNZ3poRTJCcXcxSDVMUVVGMmM1NEN0N19Ca3o3X1Zycm5qcVVsTkxleEhCR19zc3QzeGVhenVxR3VaWmZ4V01mNWZYTUtuZE84MDBIaEg4TmpqMXowa1VDLXlnNlZF0gHwAUFVX3lxTE5PdmkxVDJWa3laTzBzSHB5QnV4RnBpdVgzTGN6N1Uxd1dxc3RqVW52SFRscmM4cURrbU41X0ktU1ZRdkhvYWU5SDdhNG4xemQ2YkxoZ045QmVDd1FfSE9iaTlESkFpRmpnUEVHMVMwUjNHMnBtcGtOa0xYd05qUTM4NVdHcS03QmhCWUJCZHgyamJMUTJFSkt0ZHdkcWYySzdCOFAwNmc4Y2xKREdSM3p3UGZMQmw0RC1MeXZOVnlBclBJZXBDcUt0Z3k1ODI0NmN0UFA4OWhpZnRLTlZ5UExyWGRPQ3pwT2R3c09TWUtEVA?oc=5",
+      "time_ago": "Yesterday",
       "category": "editorial",
       "image": "assets/logo-ssc.png"
     },
@@ -1388,12 +1589,12 @@
       "image": "assets/logo-ssc.png"
     },
     {
-      "title": "UP assistant professor 2026 admit card out at upessc.up.gov.in; exam on November 19, 20",
-      "source": "Careers360",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVUtybXFYWm8tMmNybU5EMnJncWdFOE1zY3VkRFBPX2lPQkhlckkxcmowRXdSandldDQ4NzNBX0Y1Slc3V09aaXMwSlhsOVlqQVN3Vk4wSjduNEp3UTFkOGdKMy11SWVZT2xCa1FVMXlVaG1pcF9GWmxCNkE3MWhnSWFUbkEwLVd4dmpfLXdNZ3poRTJCcXcxSDVMUVVGMmM1NEN0N19Ca3o3X1Zycm5qcVVsTkxleEhCR19zc3QzeGVhenVxR3VaWmZ4V01mNWZYTUtuZE84MDBIaEg4TmpqMXowa1VDLXlnNlZF0gHwAUFVX3lxTE5PdmkxVDJWa3laTzBzSHB5QnV4RnBpdVgzTGN6N1Uxd1dxc3RqVW52SFRscmM4cURrbU41X0ktU1ZRdkhvYWU5SDdhNG4xemQ2YkxoZ045QmVDd1FfSE9iaTlESkFpRmpnUEVHMVMwUjNHMnBtcGtOa0xYd05qUTM4NVdHcS03QmhCWUJCZHgyamJMUTJFSkt0ZHdkcWYySzdCOFAwNmc4Y2xKREdSM3p3UGZMQmw0RC1MeXZOVnlBclBJZXBDcUt0Z3k1ODI0NmN0UFA4OWhpZnRLTlZ5UExyWGRPQ3pwT2R3c09TWUtEVA?oc=5",
-      "time_ago": "Yesterday",
+      "title": "HP Patwari Admit Card 2026 at hprca.hp.gov.in: Download Hall Ticket PDF Direct Link soon",
+      "source": "Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTThlUmEwemQ4TkluWmtXR0JXY0tJNzhQa3hSbzRPd29Qa0xBcEVrVFN4bENlYmFzNDFNaW45SmNfa0gtME9WdDlXYUZHbG44RmpfLWVabDU4SGlCb2c3bnFkclBvTjNYdkFJd28yRVBXOGZVTHEtX09yV1VEM1FtaDRDVFFaUGNWVV9Jc1NLSEJvV0xaQUw2VUZHOExrOEtvZ1ZNMndJX2N1a19UeVVYNUh6bkhYRFdybjVzY1E0RDV2WTZEUFhHeUVFd9IB0gFBVV95cUxNWG1wMFktLU1sSERCLXYxYURVZ1NJNTVhWXJDQi1vRXBnSmxnS3lrUjB0STMtX1JwU05Yd1ZpVUxKazdFY1pNbjd1OVFSX0lOaGROOGtLZmNVYVNCTHpiOU1LRDNZd2ZnbEJkR3hMUEJweWVMTW9tVnU3ZnFSQk1zVXlIQ2dUekE1RDE5UnN2VjJHTHlYak9UWkwxZzdUR3JsM2UySnFrb1VrT0J6T0MxNzZQX1h1eHRqdnlyb0wtZHg4ZFY0aTlNTnVGZDFaWmtSVFE?oc=5",
+      "time_ago": "22 hours ago",
       "category": "editorial",
-      "image": "assets/logo-ssc.png"
+      "image": "assets/parliament-hero-opt.jpg"
     },
     {
       "title": "MP Police Constable Admit Card 2026 Out (Today) at esb.mp.gov.in: Download Hall Ticket PDF Link soon",
@@ -1410,14 +1611,6 @@
       "time_ago": "Yesterday",
       "category": "editorial",
       "image": "assets/logo-ssc.png"
-    },
-    {
-      "title": "HP Patwari Admit Card 2026 at hprca.hp.gov.in: Download Hall Ticket PDF Direct Link soon",
-      "source": "Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTThlUmEwemQ4TkluWmtXR0JXY0tJNzhQa3hSbzRPd29Qa0xBcEVrVFN4bENlYmFzNDFNaW45SmNfa0gtME9WdDlXYUZHbG44RmpfLWVabDU4SGlCb2c3bnFkclBvTjNYdkFJd28yRVBXOGZVTHEtX09yV1VEM1FtaDRDVFFaUGNWVV9Jc1NLSEJvV0xaQUw2VUZHOExrOEtvZ1ZNMndJX2N1a19UeVVYNUh6bkhYRFdybjVzY1E0RDV2WTZEUFhHeUVFd9IB0gFBVV95cUxNWG1wMFktLU1sSERCLXYxYURVZ1NJNTVhWXJDQi1vRXBnSmxnS3lrUjB0STMtX1JwU05Yd1ZpVUxKazdFY1pNbjd1OVFSX0lOaGROOGtLZmNVYVNCTHpiOU1LRDNZd2ZnbEJkR3hMUEJweWVMTW9tVnU3ZnFSQk1zVXlIQ2dUekE1RDE5UnN2VjJHTHlYak9UWkwxZzdUR3JsM2UySnFrb1VrT0J6T0MxNzZQX1h1eHRqdnlyb0wtZHg4ZFY0aTlNTnVGZDFaWmtSVFE?oc=5",
-      "time_ago": "22 hours ago",
-      "category": "editorial",
-      "image": "assets/parliament-hero-opt.jpg"
     },
     {
       "title": "AIBE 22 admit card 2026 released at allindiabarexamination.com: Direct link to download hall ticket here",
@@ -1460,18 +1653,18 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
-      "title": "UPESSC Assistant Professor Admit Card 2026 Out: Check Exam Dates And Download Hall Ticket",
-      "source": "ABP Live English",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNm0xWWxPMHVaYm4zWE5jcnVnZlF6VzRpd1Y4RlktWVFYOXVXTXd5YkdMQmlYdlhvZHdxN3czempXU2xTazhxYWlVNGpjWnhfRjduRjl6bUJKYS1ZVnozVkFXT3dDWlUzdnpmdHIzMjJKWFhTdThXYTA3TmxOMGJvMV9OQmNiNkc3c2x5UEJvLXB2MndDMHBxS18zRHRtVUpieVRVc09oVmRTUVBvMkFHeHd3dEtvTjRMRzJfek01bXVCNUM0d3I4aHVKc9IB0AFBVV95cUxPV0FVU3RPV3RZLVJjWTRRUTdMSjhvbkU3M2dlX2RqczMxREpQZUplMGV3d2o3blJqSWQ0SV94NHEyYlA0YlNzYlo5V0xFNGpaVnRKWWU5OHlwREdZR0tiSU5LcWRCT2tTazAxZjRyb2JnTWNkaElsMDdCa1RyR0RSU2NIdjdRa09SaGRBRDl6UlJBckdMV1pIY0VjMFZkNE5YaUhLczBYZVduS0RQV3EzSG1UVFZ0S0l5MnFXLUxkcXplOTBjZHZzbTBlSXRZcHo5?oc=5",
-      "time_ago": "23 hours ago",
-      "category": "editorial",
-      "image": "assets/logo-ssc.png"
-    },
-    {
       "title": "UPESSC Assistant Professor Admit Card 2026 Out - Download Hall Ticket at upessc.up.gov.in",
       "source": "FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVjNyeTlrZjJma3lRSVcteXZCZUpURHBLbVVrMXA1RGRNU2puQkRBX2g2QS1pblhYYXlNcHUxQXlsX1g3SGdDX0U4cUJZdzFWT3lqTnhnY3F3UHhsbm9LWEIwV21CcTRGcTlkX2NoeWM1b2V6ZGxlZWZTQXp1MmFTZEtjQ01Jd2ZtdVVFa2lfcVpnUQ?oc=5",
       "time_ago": "20 hours ago",
+      "category": "editorial",
+      "image": "assets/logo-ssc.png"
+    },
+    {
+      "title": "UPESSC Assistant Professor Admit Card 2026 Out: Check Exam Dates And Download Hall Ticket",
+      "source": "ABP Live English",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNm0xWWxPMHVaYm4zWE5jcnVnZlF6VzRpd1Y4RlktWVFYOXVXTXd5YkdMQmlYdlhvZHdxN3czempXU2xTazhxYWlVNGpjWnhfRjduRjl6bUJKYS1ZVnozVkFXT3dDWlUzdnpmdHIzMjJKWFhTdThXYTA3TmxOMGJvMV9OQmNiNkc3c2x5UEJvLXB2MndDMHBxS18zRHRtVUpieVRVc09oVmRTUVBvMkFHeHd3dEtvTjRMRzJfek01bXVCNUM0d3I4aHVKc9IB0AFBVV95cUxPV0FVU3RPV3RZLVJjWTRRUTdMSjhvbkU3M2dlX2RqczMxREpQZUplMGV3d2o3blJqSWQ0SV94NHEyYlA0YlNzYlo5V0xFNGpaVnRKWWU5OHlwREdZR0tiSU5LcWRCT2tTazAxZjRyb2JnTWNkaElsMDdCa1RyR0RSU2NIdjdRa09SaGRBRDl6UlJBckdMV1pIY0VjMFZkNE5YaUhLczBYZVduS0RQV3EzSG1UVFZ0S0l5MnFXLUxkcXplOTBjZHZzbTBlSXRZcHo5?oc=5",
+      "time_ago": "23 hours ago",
       "category": "editorial",
       "image": "assets/logo-ssc.png"
     },
@@ -1492,18 +1685,18 @@
       "image": "assets/logo-ssc.png"
     },
     {
-      "title": "Ewing Christian College Time Table 2026 Out - Check UG Exam Dates Online @ ecc.ac.in",
-      "source": "FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDdQQ3QtQ0EtSjBnTlJ6VTB3cUx0dWs5Y2NEVF9DZDRPWW1RZE1MaTcyQmF3LTI1MnhOYnBrS2hnc2lrUFZFUkVvODlFZDkwN3Zieko1TjF2OGotczczdmh4V2gweXNGcm9KdjlRWnUyTjVPS3ZtZkdFM29VWWMzZVJKeUZ0QTBnTkcwLU5JZlVGQlRpRHJKUDJQNWE2SlhOYTdwNzZQRTdxWGtLN014dVk0aXlQMEE?oc=5",
-      "time_ago": "14 hours ago",
-      "category": "editorial",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
       "title": "AIBE 22 admit card 2026 OUT at allindiabarexamination.com; how to download, login credentials",
       "source": "India TV News",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeVdIOHpZSWRkMHVCenpMdW0wOTBFV1lOc3RQUXBiTHVpRm1RUnZhWW5SSmNEcDVjUkpRc2t5bHlvUW9pemR4WC1ORy1HOTQzZGJtU3l1dEZXVTRVb0steU9OOFBlT25sS1M0LUsxYVVPWWp2T2d5TW1TOGUyZTZhY2I3TXlRSEQtcS02ZXIwT1RuZTBQX1BSX2tNY05zRlFjTmk3TlZObXp4SEdPVzZzZlhOb0NJSVBKMjA0LVdsX3lUOWNBLXQ4VG5pMEpLcndrODg4SWh1OC13aWM3X1pCTDhyRjZEVjds0gHuAUFVX3lxTFBXekZ3eG00UXZTaTZNOHJUdS1UZXQtN0M4dzR1OGRWaGZYTXBMT3RKWU5Cemphczh5WDZjMGp0V3g0ekdwejJ2ZEFuUk5NWjJ5Wi1TX3B0NkVBZVpaNDlFcVA2YVo2UVd1cC1Jb0ZRcWhEbGwtTXRabnR1cFdZMDhZWXE0MFZPM0d5YVpGcl9iNldrSWJuWFdZa09ua0NpTXN1NF9COHRyLVMzQl85OXdXMXl2V2I0Y01ZTjZLTURULXpKNjNkWlRrdXRYNU0tTzlkQWhUVElzdGN0SGJ6ejREUnpsN0didlZCczdzcXc?oc=5",
       "time_ago": "Yesterday",
+      "category": "editorial",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "Ewing Christian College Time Table 2026 Out - Check UG Exam Dates Online @ ecc.ac.in",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDdQQ3QtQ0EtSjBnTlJ6VTB3cUx0dWs5Y2NEVF9DZDRPWW1RZE1MaTcyQmF3LTI1MnhOYnBrS2hnc2lrUFZFUkVvODlFZDkwN3Zieko1TjF2OGotczczdmh4V2gweXNGcm9KdjlRWnUyTjVPS3ZtZkdFM29VWWMzZVJKeUZ0QTBnTkcwLU5JZlVGQlRpRHJKUDJQNWE2SlhOYTdwNzZQRTdxWGtLN014dVk0aXlQMEE?oc=5",
+      "time_ago": "15 hours ago",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -1535,7 +1728,7 @@
       "title": "VMOU Result 2026 Out - Check UG & PG Result Online @ vmou.ac.in",
       "source": "FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2RJWUc4eW0ydG44Rk9OOHRQTmtKRUI2bXFCc1dqSjlwVXFQVk1Kb3R6OGlWbldzM25xUk1zdlM3cnhhc1FwQjRQUlZxcFdydEdJQTFpMHhFLUJVWlRNUWtrVmxHLUZHZVJ0WWRYUGpLcTBRSGx2UTVPazM3Z19Ya2t0WFZCbzQ2cUFmTV9ZMjk3eW5lUVhZdjE1Q1Q?oc=5",
-      "time_ago": "13 hours ago",
+      "time_ago": "14 hours ago",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -1548,20 +1741,20 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
-      "title": "RDVV Time Table 2026 Out - Check UG & PG Exam Date Online @ rdunijbpin.org",
-      "source": "FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN1hOeGVtNXYwVUczUXlTR2FIcnFNbk4xODU1MXZNZ01ERmxLbXBDVXFxVzR2TzJ2bU03YU9lbGhfVXhsYTZ5Q1NfTjdCNWc5NUIxZFRzcUhva1VkZkp5RHdqNy1qVURDbVhIdWp5MjQ2MlVfQ1RHRmNiX3RTcl9aZHFvcTduNTNmRm9aMzRJRV9rTUwzd1NMX09wMVFhRnJiZXk0d3d3?oc=5",
-      "time_ago": "20 hours ago",
-      "category": "editorial",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
       "title": "MP Police Constable Admit Card 2026: MPESB Likely To Release GD Constable Hall Tickets Tomorrow; Direct Link Here",
       "source": "The Daily Jagran",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdWFHS3JXUXMxY1FMZlZuSXJETTNoUkVfaHBBaEtocExkXzk1VURlQ0tSVWRWUXBXTXo5cWJjSGFSX3ROTXVoU3dPRlZNN2ZrSEJrQ29oVnZlLVAwZUZhUXdyZUtfZWVXOTlqMkNHNkxYeWZaY2pYVmFPRDV2RkRKS01sNUNuNU9HZGtMdHJRZV82MU93NXZ2WmppdFYtcXhEb2tZZzVwbzFnbDlaSWRmS3ZvN0Z1QjRMamc3dTJUdkZGNVhzRmpYcmhoV0drRUdmQW00bnNIS2JuN2NKdm1MOTNobzN6N2tfenZTT3ZvS0VCenJVRkhZajhR0gGAAkFVX3lxTE9NaG8zMkMwWlBhVFgtcWZDZzk2SjlyNHFhQUx6VVhKUHFkc2ZRZ1k5b0JQazZrQ0dwRnBDbk1jc2x2X1I5SWI3VkMweV9WTUJtaFlMMEY4d2txM0ZXY09jUl9WUXBTUnRBbjRQaWtMY0tmX3lHTldlMUpUZ2JiYnc0YUxpcjZZV1ZwUDRVc3o4cEZCek1UV3JXUVk1YlNIWHhXXzhkZ0pQSGhkWTMzRUhZQWo0ZF9QUU81NjVEZ25vRDdxYWUxczNjeUhpWjJpRUNDc2dZbC05S0xFZTJsVWNTRUtOQjM3Q2hocEpNYW83RmxpdVpOQWNNM1poUkVhWGE?oc=5",
       "time_ago": "15 hours ago",
       "category": "editorial",
       "image": "assets/logo-police.png"
+    },
+    {
+      "title": "RDVV Time Table 2026 Out - Check UG & PG Exam Date Online @ rdunijbpin.org",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN1hOeGVtNXYwVUczUXlTR2FIcnFNbk4xODU1MXZNZ01ERmxLbXBDVXFxVzR2TzJ2bU03YU9lbGhfVXhsYTZ5Q1NfTjdCNWc5NUIxZFRzcUhva1VkZkp5RHdqNy1qVURDbVhIdWp5MjQ2MlVfQ1RHRmNiX3RTcl9aZHFvcTduNTNmRm9aMzRJRV9rTUwzd1NMX09wMVFhRnJiZXk0d3d3?oc=5",
+      "time_ago": "20 hours ago",
+      "category": "editorial",
+      "image": "assets/parliament-hero-opt.jpg"
     },
     {
       "title": "AIBE 22 Admit Card 2026 Released; Download Link Active At allindiabarexamination.com",
@@ -1583,15 +1776,7 @@
       "title": "Punjabi University Patiala M.Com Date Sheet 2026 Out - Check Exam Schedule Online @ punjabiuniversity.ac.in",
       "source": "FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR3pMSVlneGFDWjhXRGozY21FemtIVkpoQ2hLOXI2elFsR0FOamFGRHBKcDg1TDFlZnFlUHhJY3V2RGNLVUwxOTRMdWhkb0JQZDRzSUktSC1zN0FyOUk1V3p3RUFnVGR5Y3VDNk52WjV0ZUoxRm4zZU1uNVoxOFFremVYSDRXVXp6X2FYaV92eGJ5djc4TW4zOFJQV0xSZC1fMXRhLTZfOE5DUGVSTTh6bEN5cVlxdFM0MXBiUEM1NVZDdw?oc=5",
-      "time_ago": "21 hours ago",
-      "category": "editorial",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
-      "title": "Education News Today, November 15: CSEET Result, JEE Advanced 2027",
-      "source": "Dainik Jagran MP CG",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSktMS0xPMHdsOW40Ym1DcE0yOFFnV2YxbTYxT1JiRzBqNWFVYnQ1YUVCQjA3UDBRYnRMWFRodmdCZ29jM05Jc0VXeGVOQ3pIWFB0ejRKTmtLd3Q2ZlBKbGhTQnZBUVljNnAzc1Z5SkozOFh2TlhmaUZiNkdET1BZTmEyRTZSUFk5d0ZLcUNueGtyTUEzRy1QMkdjNUdsLU1TcEozWU1VRmN2NjFjVHQxbUUxeF9PdHpydGpIUXdOb0lLZw?oc=5",
-      "time_ago": "Yesterday",
+      "time_ago": "22 hours ago",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -1599,6 +1784,14 @@
       "title": "AIBE XXII Admit Card 2026 OUT: BCI Releases AIBE 22 Hall Tickets At allindiabarexamination.com; Direct Link Here",
       "source": "The Daily Jagran",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRF9BdmhQUjJRcVd1aGR2MFdNeGVxSWZwWEVrb3J4OWF4aU1ZUkdfazkzMUVQWVFKZTJ2QUdMMUFwTGdQRFllSHpFQjZ6N0hKOGtHcXJhWHdkVEFHZWR5d01fWW9XcVRRdVU2NmEzN3ZWU3R0Zm1pb0g5NVJvWDE3bTVqQ1kxS0tHZXF5REZybUp6ekw0TkI3dDhhWGhDc3ZEUk5reGVVeGhPbUFoYmFBZzhHTlRPSXNrNEdjVS00QkFvcUhrNS1OdlZFaEdxNGJHdWlfS1FWUHFjRE4yYWRTcVJGRnlWeGhLMHotRXZMREhSNXZRNTM00gH-AUFVX3lxTE9KMk01ckY5Vy1LOEgyVzJWUEhaVTNrTmpBSTNqdzFOeTlsZndiUVRRcHFqeEtiRHpVYlB5R0I2QXRaYmRfRXlEUFJZVElQaEpRVzJEcngxeF9kZmYtNzhIb2tQazFBTjRiVk5yVWhZREp0eFhaSVZkWkZ6VDAtNzNUVkR4M0NoemkwaEFJV0VmQzE5ZmhDdTY3X3lod2xMZDREVWtPWGZhZWdndDFSREJQY0VUYmtFLXlCbGZCQTYtd2dtVXVBeVFPempRUzhKM0xZNGp3WlBWSXJGRjVUV1kxLUY3WW1ZaFBzcjA1US1LeWIyQmZsYkctNUoxQzhn?oc=5",
+      "time_ago": "Yesterday",
+      "category": "editorial",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "Education News Today, November 15: CSEET Result, JEE Advanced 2027",
+      "source": "Dainik Jagran MP CG",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSktMS0xPMHdsOW40Ym1DcE0yOFFnV2YxbTYxT1JiRzBqNWFVYnQ1YUVCQjA3UDBRYnRMWFRodmdCZ29jM05Jc0VXeGVOQ3pIWFB0ejRKTmtLd3Q2ZlBKbGhTQnZBUVljNnAzc1Z5SkozOFh2TlhmaUZiNkdET1BZTmEyRTZSUFk5d0ZLcUNueGtyTUEzRy1QMkdjNUdsLU1TcEozWU1VRmN2NjFjVHQxbUUxeF9PdHpydGpIUXdOb0lLZw?oc=5",
       "time_ago": "Yesterday",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
@@ -1647,7 +1840,7 @@
       "title": "Civil Surgeon Dharashiv Medical Officer - ART Recruitment 2026 – Walkin",
       "source": "FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN0ZLTE5JellxSHZSNGxlQi0yS1ZoQ1R5N25uRmZ4NjFqM3RSSTRDNjY1RENpUWs0bzFldVFER0xWVHhWcGwyRG5NOGZSRnhid25HQ2ZzR3ZzME1mWlJ5a2prWkpFVjhYZjgwakhoU1otQ2UyaEtIWUx3MnBCd2hOOUVPNWpGOEdjcGFQV0tTOFp4RkJXd2dHbWtVcDV1QWRscVUtRnl1WTgzUQ?oc=5",
-      "time_ago": "11 hours ago",
+      "time_ago": "12 hours ago",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -1655,7 +1848,7 @@
       "title": "Kerala PSC Interview Schedule 2026 Out - Check HSST Junior Physics and Training Instructor Dates",
       "source": "FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVEpJUm5sSlc1SHJhUkdrRDBFUWg2eHY0TUxqSThLOHM2R3dhbmQ5cWY5N0xzRGp0Q2pKNHpUd0ZScm5XNllUMVlFOFFpVW1OdUE4UVVWWE41QkhtanJBQ1piSk1FTDA0MVNEcGp3Smc4dlJLNjBhREdhWEx4clRNc3J4NGJwOEk?oc=5",
-      "time_ago": "19 hours ago",
+      "time_ago": "20 hours ago",
       "category": "editorial",
       "image": "assets/logo-railway.png"
     },
@@ -1727,7 +1920,7 @@
       "title": "IndiGo Employee Found Dead After Outing With Friend, Cops Probe Murder Angle",
       "source": "NDTV",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSzY1TkdESVJ2VVVxaXhBWXgxazVLYnNzM25ld1lZRHdkMkYtWHVoOTVoZzB0MS1ESFdWZFFWQVUyMjhPSmRDSlF6Tm9Bb251bGtHY1V6Vy1Kam85RTJ4Si1vLXNCc1RSeC1qdC1RZ2ctaTVZX2RGdW5IeENEbS1ycGJzNUVYdXQza01xeW9wcExGR3QtV01jbjRnUmZ6dGtfT0dDZk1NYld1em1ZNlF5VS1HdExpaWxlbjJGY1Z4WXVBeUVJcXJIdFkwWUp6U01WYlpMR29EMnh2aTNJN3fSAeYBQVVfeXFMTlctR2o4NzFwV1E3ay0wWnZmejNIQVhIRkhJT1lrMVlrNU9sZ0NOVXZnazFpX2w3UGNJZDRfbGExWWJKcDhpSHpVMW1BMGVDMVkxTmZhLUhkMWNZMUZ5VWdXM2JYd2I2ZjBVNnBkX25JOEtFei1wbWMwdzNoenRWZEF5WjlybTBUT2lRa0QtX3lxbXFiWWdkNUw1UWNnRGRnTHZmLU41MWo1T3Zkc0RiSTBUeGc5cHEtb1h2ODZFVnZvSVk3ZTRMWTA0RDFlSU1lLVpMWF9zX1RlMTMwTHZjbEtXQXZBLUE?oc=5",
-      "time_ago": "23 hours ago",
+      "time_ago": "Yesterday",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -1759,7 +1952,7 @@
       "title": "IBM CEO On AI's Job Impact And India's Quantum Leap",
       "source": "Rediff",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON3ZfbTBJQVUyV0dQMEFHbk5abnlzZ0gxUkhBekpsT2ZaMDRzeWhhbk5wNVdRSHNJLUJDbUJYTjBqLTdTOUJRbjlDdnRneHlKRnM0SUptT2ZTMFJKeWxRbzVCMUQzcnRnRHpzemxYS242aGplUWpJMzNzZTlpSWRWcFlBU3VteG1hZHFRZXNWeHhoTmx0UXVCMmktak4tN2w4WjFLV3lKb9IBqgFBVV95cUxOM1p0N1hyV3V5OURtaEZQbC1yS2Z1NGFnc1VPVC1zVFc3aEVrelpfX1prMG1kd2FsSGVkRWJxRGJQX3pKZFAxLUZ5akR2SlI4VG9tVmJJUGNndHhCYXVJV3NzRDZRNGZtTUU2bF80MmNTdWpHZ1Z4bXRQcGhjUDNPWWhzanFmcTBxUXlQLVAxb0pDdTU2aUQ3bm1KT0pVSlBxSGFCVEVCSlR3dw?oc=5",
-      "time_ago": "17 hours ago",
+      "time_ago": "18 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -1804,18 +1997,18 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Freshers are not disappearing, their jobs are changing: Cognizant India chief on AI's impact on hiring",
-      "source": "Business Today",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNGRBaWplbm80c2Nwc21qbW44NG13bGdYTmdnZFVTMWlhaXpNbFJ2VVN5bzRNTWNuc0lGYXZRcnlGaTU1MnB3ODhHLXNIaHpkWGlSTHB3MnRuc2JiRTlQT3RHWHBuQmFDbVk4WmNfSFdxcEdrM1d1cTFWYmVPWXBPTHZyWmZfLS1OeGNqNWFQWm4tZzdTRnk0UGJETUZQUWZpaENsR1VwVWU1Wl9HLU8waVc5WkZOeWRLYlBRbXNXd2NIbFdEQ3NzRVNfUXVkMUF3SDNMUmx6YVItZFJnSjVnZE9ERHRsTXItV2VyZ1J30gHzAUFVX3lxTE50RS1XVldiQ3J6QWZaZ3RJTlA3d2NZQU1oU25Ddl9jaXIxeFZERDJjb3hPdHFrUWNTQnd4TkFPNERkdE9FSjlESnNGREI2N2I1WHAwV2VuMlpxYlBWcmNuTlhtRHcxSDUxalJpWm9zdTZvdmtSMUZ1ZW1uZmVOcXVIazZzdl9LS0NXWm1JYm9xWjVmLXJneDFOemVVWXFNM2djTGJ3Wkd0MW9hNjdkVFhUWFRpTExRVUdyaFVwZzdibzRoVVQzQzlKa0VubGlzUmY0eU9PUTNhNDdzcEZ5WUp0YlYtQ2Rqd3VFSG1rZDQzNnpLZw?oc=5",
-      "time_ago": "20 hours ago",
+      "title": "India Registers Improvement In Employment In Oct, Rural Areas Lead",
+      "source": "Ommcom News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd2xLWmdKMktjRjk1Vkdqd205RkYyaWhJZW1QMi1JNXExcHlrejRQT2R1Unk5eWRNQTAzRUd5SW1CSjFNUDZ4cTdEZXpDLWxBMGJfcXEzSlZxMGs2VmpNcC1XNW9xYThMWFFPeEJSX0RFY2l4V1V5NVZVclk5VlYyQ1ZLTTk4TzRMYnFPbkhjczNDQ2FVdFJOT3UzVXdwMHJMZjVSbklB?oc=5",
+      "time_ago": "14 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "India registers improvement in employment in Oct, rural areas lead",
-      "source": "The Hawk",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU1JpcnUzYXpXVFdKQWFJYkcwb0lrWDROV2IyU0NtRHJ5VTB3aDRYclo3Z1Z6RGJrZDd0LVJzZkVsSVhPbGYzSmRjQTdWY1o2dDRzRlRIUzJPdFloNm8zajZ3RGRDRV9kZ1ZZRFB4V3NYNDBVb3NiekN5ZmRwT1Q5Z0ZvVkhBaS1OZ2ozWXh3a0VabXN1a0ZnSWlpRE1Cd01OX2EwT0hyTGx3YzBZcVplX1Z2VFE?oc=5",
-      "time_ago": "15 hours ago",
+      "title": "Freshers are not disappearing, their jobs are changing: Cognizant India chief on AI's impact on hiring",
+      "source": "Business Today",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNGRBaWplbm80c2Nwc21qbW44NG13bGdYTmdnZFVTMWlhaXpNbFJ2VVN5bzRNTWNuc0lGYXZRcnlGaTU1MnB3ODhHLXNIaHpkWGlSTHB3MnRuc2JiRTlQT3RHWHBuQmFDbVk4WmNfSFdxcEdrM1d1cTFWYmVPWXBPTHZyWmZfLS1OeGNqNWFQWm4tZzdTRnk0UGJETUZQUWZpaENsR1VwVWU1Wl9HLU8waVc5WkZOeWRLYlBRbXNXd2NIbFdEQ3NzRVNfUXVkMUF3SDNMUmx6YVItZFJnSjVnZE9ERHRsTXItV2VyZ1J30gHzAUFVX3lxTE50RS1XVldiQ3J6QWZaZ3RJTlA3d2NZQU1oU25Ddl9jaXIxeFZERDJjb3hPdHFrUWNTQnd4TkFPNERkdE9FSjlESnNGREI2N2I1WHAwV2VuMlpxYlBWcmNuTlhtRHcxSDUxalJpWm9zdTZvdmtSMUZ1ZW1uZmVOcXVIazZzdl9LS0NXWm1JYm9xWjVmLXJneDFOemVVWXFNM2djTGJ3Wkd0MW9hNjdkVFhUWFRpTExRVUdyaFVwZzdibzRoVVQzQzlKa0VubGlzUmY0eU9PUTNhNDdzcEZ5WUp0YlYtQ2Rqd3VFSG1rZDQzNnpLZw?oc=5",
+      "time_ago": "20 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -1900,14 +2093,6 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "WorkIndia takes broker-free hiring beyond metros",
-      "source": "Deccan Herald",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbVJFY2dRcmhrRkJQeEc0eXBBeHFkd2hrZHNUaDRTSFpDczhfalo2M0dGZkxEWThhWW5IYjdFMHkzRWlaVFE0UDBIMHhzVTgxaDVRV2FsT2hLNndrbFpVbjdDeVJmWnliT0syNmlOVnBXN1E3NHpNWDlmLUtkNFpEVHpuOHJtQ3U5QmYwVXdSdlduXzZMZVBHZkhMNm5KdE9USW82NnUzcmNfTzVMRjdxeHdHb9IBswFBVV95cUxPbVJFY2dRcmhrRkJQeEc0eXBBeHFkd2hrZHNUaDRTSFpDczhfalo2M0dGZkxEWThhWW5IYjdFMHkzRWlaVFE0UDBIMHhzVTgxaDVRV2FsT2hLNndrbFpVbjdDeVJmWnliT0syNmlOVnBXN1E3NHpNWDlmLUtkNFpEVHpuOHJtQ3U5QmYwVXdSdlduXzZMZVBHZkhMNm5KdE9USW82NnUzcmNfTzVMRjdxeHdHbw?oc=5",
-      "time_ago": "Yesterday",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
       "title": "Latest Minimum Wage Changes by Country, November 2026",
       "source": "WageIndicator",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbzlMOHhGdGJLbEUzMjBkeUxwUFowVUItTEpxQUFtR2Z2QUdFd3lTbFZ6aHdfdWp5Ql8telN3ZzdFQ0p1ZHBPTjFsWWhLcERNd2xsWWM1elUwbEZDQV9YRUVwVERhME8yU1JYOWRMR1o2VGMxUEM3ZE5NVTRpZklCNkl2SVROYmppM2V5SDNNLW51U0xxdTlLMm5Pcnk?oc=5",
@@ -1916,12 +2101,12 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2lXaFFWb1oxdHRwZGRZQUhhXzg2YTc1aUdwSGhHSENVd0w3VWd3eFJUSks2ejVDMkFXYmNFc0hkTTZfR0JlOUVmNUZjS1NiTFlxT0Zva3loR2kzckZBOEJ0M1pkRDREbTFuUUhhSm9xSEUxYnBqYmJHQTluc19SOFkxUQ?oc=5",
-      "time_ago": "1 hour ago",
+      "title": "Job Alert: Centre announces Chief Planner vacancy in Town Planning Org; Salary up to Rs 2.18 lakh",
+      "source": "Babushahi.com",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTnE2WHNhMjlWbmV4Yk1oOW9rRXpoMkRBdmtsbHlXQmp0SEx5d09qYlBQTzF5NzBXeGo4TURCTVg2UUhmQjlEUHkyak9UbUZCNENaamV2VWdkN1FCWWhVZy1PQTl4LW4zOWp1OUZsTllZeWxHY0NJT09JRTBNM1RNdzFzUUFvMW5aU3NkWDhNZ1h0WmZzYVlKZzJWbXJnOHhCMnlpaHJOYkU5YTlfYmc0SHFlclEyMWZ0OWZ2WU9SUk16QlZURUNKU2poUC1kTGJIdHRjcDJCTlY0ems4d20wZGFIV2VIYlBPX29mMA?oc=5",
+      "time_ago": "16 hours ago",
       "category": "economy",
-      "image": "assets/logo-railway.png"
+      "image": "assets/news-1.jpg"
     },
     {
       "title": "He wanted to quit Qualcomm. A layoff got him 15 months' salary instead",
@@ -2007,7 +2192,7 @@
       "title": "Computer Science Graduate Promises 2 Months' Salary To Anyone Who Helps Him Get Hired: ‘Never Thought I’d R",
       "source": "News18",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTzJFd0RKSWgzbHlxODV2SFM4T0lKdHAzTjdibWFfSURpMldjNjczdlNHQW1QU3lmbWlVQ1pMNkkxUFJzVnRFaTVDT3dCekk1YVk5dkdzLUFhYW5kTl9uRkRUS0dsZWxxZDNGRWhGUkd0bDBOZ1Z6bDBwanJHM0l4clliSmh5b045MzNZTDNLZjd2VWRTMDJDczkzcXpDcGZsX2VKeEduMWpndmdXNTNQUkxUR1hTOG9qeHVRR2dQcEhibHFxeXNRV0RJVXk2STdPZ296UlpPTXNsdHEwSkdPVTBqNWQ0RklZMXgw0gHwAUFVX3lxTE5RajczamUxVjBrT24tVXV5M29xZTNMY2ZuRHRyNWhSbTJNLTh2WTFrb28yVHRDQ1BqbFQ3THJMdnMyN0pYenA0OGlSODlZcUJlS0dnM3RsUE9URXhaU3BsZ0lPWHY3Y0hIelNYNUJwYTVkcm5yUk4tWkdtSGdEcVZGX3BsLTA4ZHBRQjd4VWY5eFhTbHFtck5SLTZwSUdMRlVPa3dNMEtQUmRrS1h0YmU3aktyLUxfZEEzYm5zZWVMbkZ5bERFODVfcW52LXZPa2ZIYlF2cEFXMVpQd2ZyWlRYdXFzcndSb3Zpc0wxTEhqcg?oc=5",
-      "time_ago": "20 hours ago",
+      "time_ago": "21 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -2076,14 +2261,6 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
-      "title": "RRB Group D Physical Test Date 2026, Check Exam Schedule",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyR0RPMnBYeWx3bEQ0Z0JDZ25yRW52blRKLUVUYTNEcElHcDRTTEItUm5XYlZJOVU0cEpjRjNwUTlZYXdxR3ZXOHQ3UHFZVnpDOEI0dnRPOEpJWGtGQkhpMkxyVXV4VE9tTEV5TzlhSDAwRTQ?oc=5",
-      "time_ago": "2 hours ago",
-      "category": "government",
-      "image": "assets/logo-railway.png"
-    },
-    {
       "title": "Coconut Development Board Recruitment 2026: 35 Vacancies for LDC, Officer and Other Posts",
       "source": "Sakshi Education",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcEIwMC1GcXR2N3NsRklVdVBrMENObXhHdXhpYTlnd05aS2FDTm5Na2ExS1FwQzcwdGJadDluVHRkZ01BSTItNmxjYXp4ZXJ5M2wyWG0tNTJMdXpnTDczd2hDZDYwUVE2Z2xvc1FLdXJSMkxMbC1BTGgzbXJYRGljWnpoMTh4SWlvZHV5eFNHZWgtWF9GdEJXb1JPUGFISUVpUlR0cGVwNTdBUHQ2LWc1M1FYbE1ZMXlvUnozSGs0OElrbXRoN19MNEh6dzJ2bjA?oc=5",
@@ -2135,7 +2312,7 @@
       "title": "Coconut Development Board (CDB) Recruitment 2026 Notification Out For 35 LDC Clerk & Various Other Posts",
       "source": "Career Power",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nZ1F5NDRQLUtxNGxIVjJtT1hZQU5rbUJqenR3clh6RmdRTktiUmpkTU9iVkZfWTNicHA2Um5FUkJHQVNTTmR4WVd4aUo4X2JZTUtVeUlaRWc0U1M4ZkREbnV1V01hUU5PRWpRaXhjampNXzlsLXViS1BXUDFjYzg?oc=5",
-      "time_ago": "19 hours ago",
+      "time_ago": "20 hours ago",
       "category": "government",
       "image": "assets/logo-ibps.png"
     },
@@ -2183,7 +2360,7 @@
       "title": "Chandigarh Engineering Department Executive Engineer Recruitment 2026 – Apply Offline",
       "source": "FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXhKWmx3Xy1SeUtnc21pMUpEY3dOUVdUOW9xS3dyNHptck1ZRkJaSU05QnlhaUhBcFJ2cVh2S1JWVmhFTjJteExzbXFaX3pmWUlLUUNqd25tQkYyM09PNDRiNHFTNjdNZjFlZFBwdC1OOVFWX2pNdXFXUDdCNkp5ZzNWZUhVdWFnd1dCOUlrLWhDRVVtZkdGNVh3YjQteGNEODM0VTVrWlpLSGlLejFLRlR4Z1hxZw?oc=5",
-      "time_ago": "14 hours ago",
+      "time_ago": "15 hours ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -2284,18 +2461,18 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
-      "title": "Government expands jobs guarantee across Great Britain to tackle youth unemployment",
-      "source": "Public Sector Executive",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTElrMXMyUGdmSmxZc0I5TDhDU2ktOGo2ZklacnBjLXd3QzJYaUhLRV95WnI3Q3prMi1zM0xRd045dURKd1oxVDZ3V2ZOY2tvQi1MSHlEbUlnSFJ5b1pGUFhZTWVObFFtQUduYV80OTVWWEI5bGthb1c2REcxNDhsSjR2R1AzWkxPUkVfaUVDT0hkMGpjZkJ5N0llTlRzNGFWSVUydVpYMXh3NDRJZFp2U1IwMC1SLUhEaUpxdGphVWhfRmhCV0E?oc=5",
-      "time_ago": "17 hours ago",
-      "category": "government",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
       "title": "Burnham pledges early intervention and ‘benefits backstop’ to tackle youth jobs crisis | Youth unemployment",
       "source": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdlZDZzBxUDZoVEVpOGxTNFFSYjZKdndOankwWkdsQTBoMkd0MmtEUlZwaktHdzNCRGZxTWtVbmhVdWtDRDdrS04yMUE2RmRkam41OHRVQk5reDdWTWhLcm81WXpYVzhzaGlaalh4dHNrSVhIT1pxZUtjR1FTbXA1WDlmWS01MHVFeWFJblE2TTFoYmFyNkJrRTgtcDZBRXFwejh0SGY1R1Vqb0U1cWRPU0hlX0hldkRIRVpmZDdsUlNqaE0?oc=5",
       "time_ago": "Yesterday",
+      "category": "government",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "Government expands jobs guarantee across Great Britain to tackle youth unemployment",
+      "source": "Public Sector Executive",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTElrMXMyUGdmSmxZc0I5TDhDU2ktOGo2ZklacnBjLXd3QzJYaUhLRV95WnI3Q3prMi1zM0xRd045dURKd1oxVDZ3V2ZOY2tvQi1MSHlEbUlnSFJ5b1pGUFhZTWVObFFtQUduYV80OTVWWEI5bGthb1c2REcxNDhsSjR2R1AzWkxPUkVfaUVDT0hkMGpjZkJ5N0llTlRzNGFWSVUydVpYMXh3NDRJZFp2U1IwMC1SLUhEaUpxdGphVWhfRmhCV0E?oc=5",
+      "time_ago": "17 hours ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
