@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 6
+        "count": 5
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -521,23 +521,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-csir-nbri-03-11-2603-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "03/11/2603/11/2026",
-        "title": "CSIR NBRI",
-        "post_name": "CSIR NBRI Vacancy 2026 - 35 Research Associate, Senior Research Fellow, Young Professional II, Young Professional I PostsCSIR NBRI Vacancy 2026",
-        "vacancies": "Research Associate, Senior Research Fellow, Young Professional II, Young Professional I – 35 Posts",
-        "qualification": "35 Posts",
-        "last_date": "Graduate, B.A, Diploma, M.Phil/Ph.D, M.Sc",
-        "notification_url": "https://nbri.res.in/uploads/RecruitmentFile/1793365556.pdf",
-        "apply_url": "http://www.nbri.res.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "up-upsssc-03-11-2603-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -586,6 +569,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, B.Tech/B.E, M.E/M.Tech, Post Graduate, M.Sc, M.A, B.Ed, 12TH, Diploma, Intermediate",
         "notification_url": "https://cdn.s3waas.gov.in/s3a2557a7b2e94197ff767970b67041697/uploads/2026/10/17931727196666.pdf",
         "apply_url": "https://kheri.nic.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-uppsc-26-10-2626-10-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "26/10/2626/10/2026",
+        "title": "UPPSC",
+        "post_name": "UPPSC Vacancy 2026 - 501 Samiksha Adhikari, ARO, Care Taker and More PostsUPPSC Vacancy 2026",
+        "vacancies": "Samiksha Adhikari, ARO, Care Taker and More – 501 Posts",
+        "qualification": "501 Posts",
+        "last_date": "Any Bachelors Degree, B.Com, Diploma",
+        "notification_url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=307&flag=E&FID=947",
+        "apply_url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=307&flag=E&FID=947",
         "status": "Application Open"
     },
     {
@@ -909,23 +909,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, Post Graduate, B.A, B.Des, B.Pharma, B.Sc, B.Tech/B.E, B.Voc, BCA, M.A, M.Des, M.E/M.Tech, M.Phil/Ph.D, M.Sc, M.Voc, MCA",
         "notification_url": "https://svsu.ac.in/wp-content/uploads/2026/10/Advt%20for%20Skill%20Instructor.pdf",
         "apply_url": "https://svsu.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-recpdcl-28-10-2628-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "28/10/2628/10/2026",
-        "title": "RECPDCL",
-        "post_name": "RECPDCL Vacancy 2026 - 32 Senior Executive, Deputy Executive, and Assistant Executive PostsRECPDCL Vacancy 2026",
-        "vacancies": "Senior Executive, Deputy Executive, and Assistant Executive – 32 Posts",
-        "qualification": "32 Posts",
-        "last_date": "B.Sc, B.Tech/B.E, CA, MBA/PGDM",
-        "notification_url": "https://www.recpdcl.in/assets/data/vacancy/Detailed_Advertisement_English_HR_2026_03_Dated_27102026.pdf",
-        "apply_url": "https://www.recindia.nic.in",
         "status": "Application Open"
     },
     {
