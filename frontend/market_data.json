@@ -1,37 +1,37 @@
 {
-  "timestamp": "17 Nov 2026 | 03:21 PM IST",
+  "timestamp": "17 Nov 2026 | 03:32 PM IST",
   "market_status": {
-    "status": "OPEN",
-    "badge_color": "emerald",
-    "message": "Market is currently Open (Trading Active)"
+    "status": "CLOSED",
+    "badge_color": "slate",
+    "message": "Market Closed (Showing Closing Rates • Opens next session at 9:15 AM IST)"
   },
   "indices": [
     {
       "name": "BSE SENSEX",
-      "price": "82,587.83",
-      "change": "+995.33",
-      "percent": "+1.22%",
+      "price": "82,582.42",
+      "change": "+989.92",
+      "percent": "+1.21%",
       "is_up": true
     },
     {
       "name": "NIFTY 50",
-      "price": "25,413.00",
-      "change": "+268.70",
-      "percent": "+1.07%",
+      "price": "25,387.40",
+      "change": "+243.10",
+      "percent": "+0.97%",
       "is_up": true
     },
     {
       "name": "BANK NIFTY",
-      "price": "62,322.85",
-      "change": "+1,288.75",
-      "percent": "+2.11%",
+      "price": "62,273.25",
+      "change": "+1,239.15",
+      "percent": "+2.03%",
       "is_up": true
     },
     {
       "name": "NIFTY IT",
-      "price": "31,666.90",
-      "change": "-264.30",
-      "percent": "-0.83%",
+      "price": "31,654.10",
+      "change": "-277.10",
+      "percent": "-0.87%",
       "is_up": false
     },
     {
@@ -47,70 +47,70 @@
       "name": "US Dollar (USD)",
       "code": "USD",
       "symbol": "$",
-      "rate": 93.53,
-      "change": "-0.38",
-      "percent": "-0.40%",
+      "rate": 93.46,
+      "change": "-0.45",
+      "percent": "-0.48%",
       "is_up": false
     },
     {
       "name": "Euro (EUR)",
       "code": "EUR",
       "symbol": "€",
-      "rate": 102.93,
-      "change": "-0.38",
-      "percent": "-0.37%",
+      "rate": 102.81,
+      "change": "-0.50",
+      "percent": "-0.48%",
       "is_up": false
     },
     {
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 123.45,
-      "change": "-0.33",
-      "percent": "-0.27%",
+      "rate": 123.32,
+      "change": "-0.46",
+      "percent": "-0.37%",
       "is_up": false
     },
     {
       "name": "UAE Dirham (AED)",
       "code": "AED",
       "symbol": "د.إ",
-      "rate": 25.42,
-      "change": "-0.11",
-      "percent": "-0.42%",
+      "rate": 25.4,
+      "change": "-0.12",
+      "percent": "-0.48%",
       "is_up": false
     },
     {
       "name": "Canadian Dollar (CAD)",
       "code": "CAD",
       "symbol": "C$",
-      "rate": 65.42,
-      "change": "-0.26",
-      "percent": "-0.40%",
+      "rate": 65.38,
+      "change": "-0.30",
+      "percent": "-0.46%",
       "is_up": false
     },
     {
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 62.99,
-      "change": "-0.29",
-      "percent": "-0.45%",
+      "rate": 62.93,
+      "change": "-0.35",
+      "percent": "-0.55%",
       "is_up": false
     },
     {
       "name": "Singapore Dollar (SGD)",
       "code": "SGD",
       "symbol": "S$",
-      "rate": 72.61,
-      "change": "-0.26",
-      "percent": "-0.35%",
+      "rate": 72.56,
+      "change": "-0.31",
+      "percent": "-0.42%",
       "is_up": false
     },
     {
       "name": "Saudi Riyal (SAR)",
       "code": "SAR",
       "symbol": "﷼",
-      "rate": 24.94,
+      "rate": 24.92,
       "change": "-0.08",
       "percent": "-0.32%",
       "is_up": false
@@ -119,7 +119,7 @@
       "name": "Kuwaiti Dinar (KWD)",
       "code": "KWD",
       "symbol": "KD",
-      "rate": 303.98,
+      "rate": 303.75,
       "change": "-1.05",
       "percent": "-0.34%",
       "is_up": false
@@ -129,17 +129,17 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹133,820",
-      "raw_price": 133820.0,
-      "percent": "+0.39%",
+      "price": "₹133,700",
+      "raw_price": 133700.0,
+      "percent": "+0.44%",
       "is_up": true
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹122,580",
-      "raw_price": 122580.0,
-      "percent": "+0.39%",
+      "price": "₹122,470",
+      "raw_price": 122470.0,
+      "percent": "+0.44%",
       "is_up": true
     },
     {
@@ -147,15 +147,15 @@
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "+1.02%",
+      "percent": "+1.09%",
       "is_up": true
     },
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
-      "price": "$92.78 (₹8,678)",
-      "raw_price": 92.78,
-      "percent": "+0.37%",
+      "price": "$92.62 (₹8,656)",
+      "raw_price": 92.62,
+      "percent": "+0.19%",
       "is_up": true
     }
   ],
@@ -163,41 +163,41 @@
     {
       "name": "State Bank of India",
       "sector": "Banking / PSU",
-      "price": "₹1,110.00",
-      "change": "+19.50",
-      "percent": "+1.79%",
+      "price": "₹1,108.60",
+      "change": "+18.10",
+      "percent": "+1.66%",
       "is_up": true
     },
     {
       "name": "Reliance Industries",
       "sector": "Energy & Telecom",
-      "price": "₹1,368.00",
-      "change": "+23.20",
-      "percent": "+1.73%",
+      "price": "₹1,367.00",
+      "change": "+22.20",
+      "percent": "+1.65%",
       "is_up": true
     },
     {
       "name": "Tata Consultancy Services",
       "sector": "IT Services",
-      "price": "₹2,408.10",
-      "change": "+3.10",
-      "percent": "+0.13%",
+      "price": "₹2,406.60",
+      "change": "+1.60",
+      "percent": "+0.07%",
       "is_up": true
     },
     {
       "name": "HDFC Bank",
       "sector": "Banking / Finance",
-      "price": "₹814.00",
-      "change": "-2.50",
-      "percent": "-0.31%",
+      "price": "₹814.95",
+      "change": "-1.55",
+      "percent": "-0.19%",
       "is_up": false
     },
     {
       "name": "IRCTC (Indian Railway)",
       "sector": "Railway PSU",
-      "price": "₹448.95",
-      "change": "-2.70",
-      "percent": "-0.60%",
+      "price": "₹449.35",
+      "change": "-2.30",
+      "percent": "-0.51%",
       "is_up": false
     }
   ],
