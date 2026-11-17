@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-cmp-degree-college-17-11-2617-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "17/11/2617/11/2026",
+        "title": "CMP Degree College",
+        "post_name": "CMP Degree College Vacancy 2026 - 33 Assistant Professor PostsCMP Degree College Assistant Professor Vacancy 2026",
+        "vacancies": "Assistant Professor – 33 Posts",
+        "qualification": "33 Posts",
+        "last_date": "M.Phil/Ph.D",
+        "notification_url": "https://cmpcollege.ac.in/storage/uploads/media//1794849857_kFz15Q.pdf",
+        "apply_url": "https://www.cmpcollege.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-up-anganwadi-pilibhit-13-11-2613-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, B.Tech/B.E, M.E/M.Tech, Post Graduate, M.Sc, M.A, B.Ed, 12TH, Diploma, Intermediate",
         "notification_url": "https://cdn.s3waas.gov.in/s3a2557a7b2e94197ff767970b67041697/uploads/2026/10/17931727196666.pdf",
         "apply_url": "https://kheri.nic.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-uppsc-26-10-2626-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "26/10/2626/10/2026",
-        "title": "UPPSC",
-        "post_name": "UPPSC Vacancy 2026 - 501 Samiksha Adhikari, ARO, Care Taker and More PostsUPPSC Vacancy 2026",
-        "vacancies": "Samiksha Adhikari, ARO, Care Taker and More – 501 Posts",
-        "qualification": "501 Posts",
-        "last_date": "Any Bachelors Degree, B.Com, Diploma",
-        "notification_url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=307&flag=E&FID=947",
-        "apply_url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=307&flag=E&FID=947",
         "status": "Application Open"
     },
     {
