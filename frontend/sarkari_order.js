@@ -1,9 +1,9 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "up-anganwadi-bharti-2026",
     "assam-rifles-technical-tradesman-2026",
     "railway-rrb-station-master-2026",
+    "up-anganwadi-bharti-2026",
     "upsssc-inter-12th-level-2026",
     "exim-bank-mt-manager-2026",
     "armed-forces-afms-ssc-medical-officer-2026",
@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026"
   ],
   "admit_cards": [
+    "rssb-cet-12th-level-2026",
     "bseb-slet-2026",
     "bsf-constable-tradesman-2025",
     "sbi-junior-associates-clerk-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-cane-supervisor-2026",
     "upsssc-havildar-instructor-2026",
     "upsssc-platoon-commander-block-organizer-2026",
-    "cisce-board-class-10th-12th-2027",
-    "iim-cat-2026"
+    "cisce-board-class-10th-12th-2027"
   ],
   "results": [
     "railway-rrb-group-d-level-1-recruitment-2026-online",
