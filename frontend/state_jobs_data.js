@@ -227,8 +227,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Senior Resident Doctor – 58 Posts",
         "qualification": "58 Posts",
         "last_date": "Post Graduate, DNB, PG Diploma",
-        "notification_url": "https://dsssb.delhi.gov.in",
-        "apply_url": "https://dsssb.delhi.gov.in",
+        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wgtb_36.pdf",
+        "apply_url": "https://gtbh.delhi.gov.in",
         "status": "Application Open"
     },
     {
