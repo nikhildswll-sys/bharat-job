@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7568104257829506930",
+      "id": "art-top-1858169066583955404",
+      "category": "Jobs & Recruitment Desk",
+      "title": "हमेशा ख़ाली जाने वाले Vacancy 2026 | 10th Pass Govt Job 2026 | New Vacancy 2026 | Sarkari Naukari",
+      "tag": "CONFIRMED",
+      "sources": "YouTube",
+      "body": "हमेशा ख़ाली जाने वाले Vacancy 2026 | 10th Pass Govt Job 2026 | New Vacancy 2026 | Sarkari Naukari. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: YouTube",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8524591939648637519",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1909345321419152513",
+      "id": "art-top-5885782250946952182",
       "category": "Jobs & Recruitment Desk",
       "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
       "tag": "CONFIRMED",
@@ -267,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: YouTube",
-        "Reported: 23 hours ago",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5227393709926344140",
+      "id": "art-top-3728202068348828330",
       "category": "Jobs & Recruitment Desk",
       "title": "GFGNL General Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GFGNL General Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4450970120575966345",
+      "id": "art-top-4540945088190990903",
       "category": "Jobs & Recruitment Desk",
       "title": "GFGNL Junior Technical Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GFGNL Junior Technical Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1941940370219076479",
+      "id": "art-top-3974405171167947085",
       "category": "Jobs & Recruitment Desk",
       "title": "TRAI Consultant (Retired Govt. Servant) Recruitment 2026: 2 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2419454517271193086",
+      "id": "art-top-3227982750900772082",
       "category": "Jobs & Recruitment Desk",
       "title": "PMI New York Clerk/Typist Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3433007290274993617",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GTTC Recruitment 2026: 7 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GTTC Recruitment 2026: 7 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 20 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-3641308793661560994",
+      "id": "art-edt-1057092800009249232",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar SLET Admit Card 2026 OUT: Download School Librarian Hall Ticket PDF at sletregistration.cbrt.co.in",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar SLET Admit Card 2026 OUT: Download School Librarian Hall Ticket PDF at sletregistration.cbrt.co.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-8767646699074050709",
+      "id": "art-edt-8129462282190406475",
       "category": "Admit Cards & Exam Desk",
       "title": "MVPP Admit Card 2026-27 Out: Download Link, Exam Date and Instructions",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MVPP Admit Card 2026-27 Out: Download Link, Exam Date and Instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-2980289826044768092",
+      "id": "art-edt-7682456610015037343",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Constable Tradesman Admit Card 2026 out at rectt.bsf.gov.in; check direct link here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7184681842837792909",
+      "id": "art-edt-7815626328241357406",
       "category": "Admit Cards & Exam Desk",
       "title": "SSB Odisha Junior Assistant, Junior Clerk Exam 2026: Revised schedule released, December 1 added as extra",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8379330576829376914",
+      "id": "art-edt-1989989845897282752",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Librarian Admit Card 2026 Out, Download Hall Ticket Link Active",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6291743640196604118",
+      "id": "art-edt-1872129022856359409",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Assistant Professor Admit Card 2026: Exam To Be Held On November 19, 20",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5054248152591827306",
+      "id": "art-eco-5231538069623595729",
       "category": "Economy & Industry Hiring",
       "title": "US government proposes new rules for Green Cards; tells companies: American Workers are the best in the w",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8330807123221171224",
+      "id": "art-eco-8019289342678818816",
       "category": "Economy & Industry Hiring",
       "title": "AI to reshape, not replace, jobs in India’s design and manufacturing sectors: Autodesk",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6509827614810702412",
+      "id": "art-eco-1241121131928668794",
       "category": "Economy & Industry Hiring",
       "title": "India's green economy to create millions of jobs. Are universities ready?",
       "tag": "REPORTED",
@@ -445,31 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-263150950780498262",
+      "id": "art-eco-2752032527877365535",
       "category": "Economy & Industry Hiring",
-      "title": "Agniveer: Is India rethinking its short-term military recruitment scheme?",
+      "title": "Cellebrite Layoffs: 85 jobs cut, but India impact remains unclear",
       "tag": "REPORTED",
-      "sources": "BBC",
-      "body": "Agniveer: Is India rethinking its short-term military recruitment scheme?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "DQ",
+      "body": "Cellebrite Layoffs: 85 jobs cut, but India impact remains unclear. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: BBC",
-        "Timeline: Yesterday"
+        "Source: DQ",
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-8370784678020714438",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Unemployment Rate Drops to 4.9%, Female Participation Rises: Check Key Reasons, Latest Data About Jobs",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "India's Unemployment Rate Drops to 4.9%, Female Participation Rises: Check Key Reasons, Latest Data About Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Timeline: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8645172933831677381",
+      "id": "art-eco-7606495492703527438",
       "category": "Economy & Industry Hiring",
       "title": "Beyond Coding: How AI Is Redefining Career Growth and Hiring in India’s IT Industry",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4755171281068013666",
+      "id": "art-eco-9146628422549095850",
+      "category": "Economy & Industry Hiring",
+      "title": "India's Unemployment Rate Drops to 4.9%, Female Participation Rises: Check Key Reasons, Latest Data About Jobs",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "India's Unemployment Rate Drops to 4.9%, Female Participation Rises: Check Key Reasons, Latest Data About Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Timeline: 23 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1687252941547833553",
       "category": "Governance & Schemes Desk",
       "title": "Himachal Government Rules Out Regularisation of Special Scheme Teachers",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6131903511089241962",
+      "id": "art-gov-6076367669177965654",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3712576847919342175",
+      "id": "art-gov-8646917298854670993",
       "category": "Governance & Schemes Desk",
       "title": "Best Engineering Branch for Diploma Students for Government Jobs",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-546330994519519369",
+      "id": "art-gov-4635567418825197895",
       "category": "Governance & Schemes Desk",
       "title": "West Bengal to waive application fees for government job exams: CM Suvendu",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "West Bengal to waive application fees for government job exams: CM Suvendu. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Careers360",
-        "Update: 4 hours ago"
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-7236731247354991860",
+      "id": "art-gov-8801653088453907872",
       "category": "Governance & Schemes Desk",
       "title": "Coconut Development Board Recruitment 2026: 35 Vacancies for LDC, Officer and Other Posts",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1581346427654326326",
+      "id": "art-gov-2422469702784219161",
       "category": "Governance & Schemes Desk",
       "title": "CSIR-CGCRI Project Associate - I (PAT - I) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",

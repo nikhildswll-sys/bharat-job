@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-rrb-17-11-2617-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "17/11/2617/11/2026",
+        "title": "RRB",
+        "post_name": "RRB Vacancy 2026 - 1265 Station Master PostsRRB Station Master Vacancy 2026",
+        "vacancies": "Station Master – 1265 Posts",
+        "qualification": "1265 Posts",
+        "last_date": "Any Graduate",
+        "notification_url": "https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments",
+        "apply_url": "https://www.rrbapply.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-delhi-university-17-11-2617-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, B.Com, LLB",
         "notification_url": "https://dor.gov.in/files/inline-documents/Vacancy_GSTAT.pdf",
         "apply_url": "https://www.cbic.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-vmmc-safdarjung-hospital-09-11-2609-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "09/11/2609/11/2026",
-        "title": "VMMC & Safdarjung Hospital",
-        "post_name": "VMMC & Safdarjung Hospital Vacancy 2026 - 470 Senior Resident PostsVMMC & Safdarjung Hospital Senior Resident Vacancy 2026",
-        "vacancies": "Senior Resident – 470 Posts",
-        "qualification": "470 Posts",
-        "last_date": "MBBS, Diploma, DNB",
-        "notification_url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2006.11.2026%20-%20Advertisement%20for%20the%20post%20of%20Senior%20Resident%20on%20Regular%20basis.pdf",
-        "apply_url": "https://www.vmmc-sjh.mohfw.gov.in",
         "status": "Application Open"
     },
     {
@@ -929,6 +929,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-rrc-central-railway-17-11-2617-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "17/11/2617/11/2026",
+        "title": "RRC Central Railway",
+        "post_name": "RRC Central Railway Vacancy 2026 - 2861 Act Apprentice PostsRRC Central Railway Act Apprentice Vacancy 2026",
+        "vacancies": "Act Apprentice – 2861 Posts",
+        "qualification": "2861 Posts",
+        "last_date": "ITI",
+        "notification_url": "https://rrccr.com/rrwc/Files/f3eac96f-d89e-422b-8e7f-fd17de727582.pdf",
+        "apply_url": "https://rrccr.com/rrwc/Files/f3eac96f-d89e-422b-8e7f-fd17de727582.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-wcl-17-11-2617-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1096,23 +1113,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate, MBA/PGDM",
         "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-Contractual-04-11-2026-03-18.pdf",
         "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-Contractual-04-11-2026-03-18.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-rrc-central-railway-04-11-2604-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "04/11/2604/11/2026",
-        "title": "RRC Central Railway",
-        "post_name": "RRC Central Railway Vacancy 2026 - 2861 Act Apprentice PostsRRC Central Railway Act Apprentice Vacancy 2026",
-        "vacancies": "Act Apprentice – 2861 Posts",
-        "qualification": "2861 Posts",
-        "last_date": "ITI",
-        "notification_url": "https://rrccr.com/rrwc/Files/f3eac96f-d89e-422b-8e7f-fd17de727582.pdf",
-        "apply_url": "https://rrccr.com/rrwc/Files/f3eac96f-d89e-422b-8e7f-fd17de727582.pdf",
         "status": "Application Open"
     },
     {
