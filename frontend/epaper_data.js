@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-523651563772373747",
+      "id": "art-top-8492410412724328479",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 35 minutes ago",
+        "Reported: 12 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1065248393181447098",
+      "id": "art-top-2243376759168493987",
       "category": "Jobs & Recruitment Desk",
       "title": "PSSSB JE Recruitment 2026: Apply Online Closing Soon for 262 Junior Engineer Posts, Check Direct Link Here",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4278459848646814527",
+      "id": "art-top-4042821411510787743",
       "category": "Jobs & Recruitment Desk",
       "title": "PMI New York Clerk/Typist Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3215116620917073865",
+      "id": "art-top-4894741457317981998",
       "category": "Jobs & Recruitment Desk",
       "title": "GTTC Recruitment 2026: 7 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3223816113717057954",
+      "id": "art-top-5521854775656714346",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-CGCRI Research Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1076509471705165580",
+      "id": "art-top-2456287198076539087",
       "category": "Jobs & Recruitment Desk",
       "title": "UAS Dharwad Laboratory Technician Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6167067421927123167",
+      "id": "art-top-777462198810396731",
       "category": "Jobs & Recruitment Desk",
       "title": "UoH Guest Faculty Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UoH Guest Faculty Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 16 hours ago",
+        "Reported: 17 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-416664422148948435",
+      "id": "art-edt-1160432664683054947",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC holds workshop with state PSCs to strengthen recruitment, examination systems",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4926034309730741792",
+      "id": "art-edt-3305948066828161225",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC CMS 2027 Application Form: Start Date, Last Date and Process",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2981486103528504715",
+      "id": "art-edt-7025623953846741568",
       "category": "Admit Cards & Exam Desk",
       "title": "International Day for Tolerance 2026: Date, History, Significance and UNESCO Declaration",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6279612979658359890",
+      "id": "art-edt-7458108679285115259",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC Recruitment Rules 2026: Protocol Officer Eligibility, Qualification and Selection Process",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6930787604084966825",
+      "id": "art-edt-7000649939209327672",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC CMS 2027 Exam Date: Complete Schedule and Important Dates",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4168746045467219871",
+      "id": "art-edt-8320385759036620763",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC Pushes AI-Based Exam Security, Digital Reforms at Workshop for State PSC Secretaries",
       "tag": "REPORTED",
@@ -409,147 +409,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5245430293705876609",
+      "id": "art-eco-8472983975104783210",
       "category": "Economy & Industry Hiring",
-      "title": "AI to reshape, not replace, jobs in India’s design and manufacturing sectors: Autodesk",
+      "title": "10 Best Career Options After BBA Without MBA in 2026-27: High-Paying Jobs, Salary & Growth",
       "tag": "REPORTED",
-      "sources": "The Hindu",
-      "body": "AI to reshape, not replace, jobs in India’s design and manufacturing sectors: Autodesk. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Jagran Josh",
+      "body": "10 Best Career Options After BBA Without MBA in 2026-27: High-Paying Jobs, Salary & Growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Hindu",
-        "Timeline: 4 hours ago"
+        "Source: Jagran Josh",
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-8040954661620961963",
+      "id": "art-eco-7180333557506490147",
       "category": "Economy & Industry Hiring",
-      "title": "Microsoft told him to move back to India after H-1B denial. He built Snapdeal",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Microsoft told him to move back to India after H-1B denial. He built Snapdeal. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1835272766067017189",
-      "category": "Economy & Industry Hiring",
-      "title": "Mega job fair on Nov 18",
+      "title": "India’s semiconductor industry boom may add over 1 lakh jobs in India in 3 years, with 67,500 openings in",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "Mega job fair on Nov 18. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "India’s semiconductor industry boom may add over 1 lakh jobs in India in 3 years, with 67,500 openings in. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-212052168555889288",
-      "category": "Economy & Industry Hiring",
-      "title": "Beyond Coding: How AI Is Redefining Career Growth and Hiring in India’s IT Industry",
-      "tag": "REPORTED",
-      "sources": "CXOToday.com",
-      "body": "Beyond Coding: How AI Is Redefining Career Growth and Hiring in India’s IT Industry. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: CXOToday.com",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4155238311112730107",
-      "category": "Economy & Industry Hiring",
-      "title": "Agniveer: Is India rethinking its short-term military recruitment scheme?",
-      "tag": "REPORTED",
-      "sources": "BBC",
-      "body": "Agniveer: Is India rethinking its short-term military recruitment scheme?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BBC",
         "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-6035722093623262211",
+      "id": "art-eco-8953921909978266575",
       "category": "Economy & Industry Hiring",
-      "title": "US Employment: Hiring Advice Across Fifty States Needs Local Evidence",
+      "title": "Tech graduate offers 2 months' salary in exchange for job referral: 'All I'm asking for is an opportunity'",
       "tag": "REPORTED",
-      "sources": "Kalkine India",
-      "body": "US Employment: Hiring Advice Across Fifty States Needs Local Evidence. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Moneycontrol.com",
+      "body": "Tech graduate offers 2 months' salary in exchange for job referral: 'All I'm asking for is an opportunity'. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Kalkine India",
-        "Timeline: 15 hours ago"
+        "Source: Moneycontrol.com",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-8392340140800096662",
-      "category": "Governance & Schemes Desk",
-      "title": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "AEES Teacher Recruitment 2026 Out for 254 Posts, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-6831312283053050674",
+      "category": "Economy & Industry Hiring",
+      "title": "The indirect layoff: How India Inc is replacing permanent jobs with consultants",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "The indirect layoff: How India Inc is replacing permanent jobs with consultants. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 5 hours ago"
+        "Source: India Today",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5215731930566989302",
-      "category": "Governance & Schemes Desk",
-      "title": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-8661289336193552607",
+      "category": "Economy & Industry Hiring",
+      "title": "BBA in Finance Scope, Jobs & Salary in India 2026-27: Career Paths, Top Recruiters & Growth",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "BBA in Finance Scope, Jobs & Salary in India 2026-27: Career Paths, Top Recruiters & Growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: PW",
-        "Update: 14 hours ago"
+        "Source: Jagran Josh",
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-2644457899936335571",
-      "category": "Governance & Schemes Desk",
-      "title": "Best Engineering Branch for Diploma Students for Government Jobs",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Best Engineering Branch for Diploma Students for Government Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-5439561042374363615",
+      "category": "Economy & Industry Hiring",
+      "title": "The Rs 175-Crore Paycheque",
+      "tag": "REPORTED",
+      "sources": "MillenniumPost",
+      "body": "The Rs 175-Crore Paycheque. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: PW",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4363676104039813097",
-      "category": "Governance & Schemes Desk",
-      "title": "Coconut Development Board Recruitment 2026: 35 Vacancies for LDC, Officer and Other Posts",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "Coconut Development Board Recruitment 2026: 35 Vacancies for LDC, Officer and Other Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7164196476359029473",
-      "category": "Governance & Schemes Desk",
-      "title": "CWC Exam Date 2026, Offical Schedule Soon For 327 Assistant Manager and Junior Executive Posts",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "CWC Exam Date 2026, Offical Schedule Soon For 327 Assistant Manager and Junior Executive Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3498234729660908831",
-      "category": "Governance & Schemes Desk",
-      "title": "SBRL Junior Research Fellow (JRF) Recruitment 2026: Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SBRL Junior Research Fellow (JRF) Recruitment 2026: Walk-in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 17 hours ago"
+        "Source: MillenniumPost",
+        "Timeline: 10 hours ago"
       ]
     }
   ]
