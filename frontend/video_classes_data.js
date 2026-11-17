@@ -27,18 +27,18 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-3",
-            "title": "Current Affairs Today | Daily Current Affairs by Krati Ma'am",
+            "title": "Current Affairs Today | 17 November 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
             "channel": "Testbook",
-            "videoId": "xJY72569gwQ",
+            "videoId": "AH909mpVb0I",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
         },
         {
             "id": "news-4",
-            "title": "Sansad TV Vishesh: Cabinet Decisions & Parliamentary Analysis",
-            "channel": "Sansad TV Official",
-            "videoId": "ubcG98Lx0oY",
+            "title": "Sansad TV Vishesh : भगवान बिरसा मुंडा- धरती आबा | #JanjatiyaGauravDiwas | 15 November, 2026",
+            "channel": "Sansad TV",
+            "videoId": "rG5E1LpZZWA",
             "duration": "25:40",
             "badge": "CABINET & BILLS",
             "description": "Special analytical coverage on government welfare schemes, economic reforms, and parliamentary updates."
@@ -51,10 +51,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 17 November 2026.",
             "videos": [
                 {
-                    "id": "ca-cmDJ6R72T1A",
-                    "title": "Next Dose | 26 October 2026 Current Affairs | Daily Current Affairs | Next Exam",
-                    "channel": "Next Exam",
-                    "videoId": "cmDJ6R72T1A",
+                    "id": "ca-6KdpQMo2UYc",
+                    "title": "🔥17 November 2026 | Daily Current Affairs | Top 10 Most Important Questions | Current Affairs Today",
+                    "channel": "KD Current Affairs",
+                    "videoId": "6KdpQMo2UYc",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -79,10 +79,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-IVsvl6K6Bps",
-                    "title": "Daily Current Affairs | Current Affairs Today | Crazy Gk Trick",
-                    "channel": "Crazy GkTrick",
-                    "videoId": "IVsvl6K6Bps",
+                    "id": "ca-bks1JA4hgT0",
+                    "title": "15 November Current Affairs/ #currentaffairs #currentaffairstoday #dailycurrentaffairs",
+                    "channel": "Zen- G Education",
+                    "videoId": "bks1JA4hgT0",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -98,7 +98,22 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "maths",
             "name": "Speed Maths & Quantitative Aptitude",
             "description": "Vedic maths calculation speed, simplification short tricks, and chapterwise concept marathons.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "math-VYOM71ByWn4",
+                    "title": "Simplification : All Types in 1 Video 🔥 by Aditya Ranjan Sir Maths | Series Questions",
+                    "channel": "Maths WIZARD Aditya Ranjan",
+                    "videoId": "VYOM71ByWn4",
+                    "duration": "35:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
+                    "tags": [
+                        "Maths",
+                        "Calculation Speed",
+                        "Short Tricks"
+                    ]
+                }
+            ]
         },
         {
             "id": "reasoning",
@@ -118,6 +133,34 @@ window.ROZGAR_VIDEO_CLASSES = {
                         "Puzzles",
                         "Logical Tricks"
                     ]
+                },
+                {
+                    "id": "reas-CFBcafSfmaY",
+                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC Reasoning Marathon Class 2026 | NTPC Reasoning by Vinay Sir",
+                    "channel": "Railway Testbook",
+                    "videoId": "CFBcafSfmaY",
+                    "duration": "40:00",
+                    "views": "Top Class",
+                    "exam": "RRB NTPC, Group D, SSC CGL, Police",
+                    "tags": [
+                        "Reasoning",
+                        "Puzzles",
+                        "Logical Tricks"
+                    ]
+                },
+                {
+                    "id": "reas-Co2nFrNz_bw",
+                    "title": "RRB NTPC Reasoning Marathon 2025 | OPERATION कामयाब | Railway NTPC Reasoning Marathon | By Vinay Sir",
+                    "channel": "Adda247 Railway Exams",
+                    "videoId": "Co2nFrNz_bw",
+                    "duration": "40:00",
+                    "views": "Top Class",
+                    "exam": "RRB NTPC, Group D, SSC CGL, Police",
+                    "tags": [
+                        "Reasoning",
+                        "Puzzles",
+                        "Logical Tricks"
+                    ]
                 }
             ]
         },
@@ -125,42 +168,56 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "gk",
             "name": "General Studies, Polity & Static GK",
             "description": "Indian Constitution, historical events, geography maps, and static general awareness.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "gk-yzLh11PW8j8",
+                    "title": "संविधान के सभी संशोधन एक ही Class में ! | Polity by Khan Sir | KGS Railway Exams",
+                    "channel": "KGS Railway Exams",
+                    "videoId": "yzLh11PW8j8",
+                    "duration": "48:00",
+                    "views": "Top Class",
+                    "exam": "UPSC, SSC, State PSC, Police, Railways",
+                    "tags": [
+                        "Indian Polity",
+                        "Samvidhan",
+                        "Static GK"
+                    ]
+                },
+                {
+                    "id": "gk-um9YtsiujRg",
+                    "title": "October 2026 Monthly Current Affairs| Top 150 MCQs | Parcham Classes October One Shot Monthly CA",
+                    "channel": "Parcham Classes",
+                    "videoId": "um9YtsiujRg",
+                    "duration": "48:00",
+                    "views": "Top Class",
+                    "exam": "UPSC, SSC, State PSC, Police, Railways",
+                    "tags": [
+                        "Indian Polity",
+                        "Samvidhan",
+                        "Static GK"
+                    ]
+                },
+                {
+                    "id": "gk-a9gUrh4omAg",
+                    "title": "October 2026 Monthly Current Affairs in One Shot | Awards, Sports, Index, International, Finance",
+                    "channel": "Parcham Classes",
+                    "videoId": "a9gUrh4omAg",
+                    "duration": "48:00",
+                    "views": "Top Class",
+                    "exam": "UPSC, SSC, State PSC, Police, Railways",
+                    "tags": [
+                        "Indian Polity",
+                        "Samvidhan",
+                        "Static GK"
+                    ]
+                }
+            ]
         },
         {
             "id": "english",
             "name": "English Grammar, Vocab & Comprehension",
             "description": "Essential 120 grammar rules, cloze tests, error detection, and daily root words vocabulary.",
-            "videos": [
-                {
-                    "id": "eng-Eeu4ljAUEC0",
-                    "title": "English Grammar का सबसे Important Topic 😱 TENSE | Class -03 | By Neetu Ma’am",
-                    "channel": "Neetu Mam English",
-                    "videoId": "Eeu4ljAUEC0",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
-                },
-                {
-                    "id": "eng-n1yKKl3Nh4s",
-                    "title": "SSC 2026 | 90% QUESTIONS MERI CLASS SE | Bas Ek Batch Padho Aur Dekho Kamaal  | LIVE DEMO 02 7:30 PM",
-                    "channel": "English by Neetu Mam",
-                    "videoId": "n1yKKl3Nh4s",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "hindi",
@@ -168,10 +225,25 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Special Hindi grammar coverage for UP Police, SSC GD, CTET, and State SI examinations.",
             "videos": [
                 {
-                    "id": "hin-OYwCszNlJ00",
-                    "title": "UP CONSTABLE HINDI VYAKARAN MARATHON CLASS | UP POLICE HINDI VYAKARAN | UPP HINDI CLASS - VIVEK SIR",
-                    "channel": "Examपुर",
-                    "videoId": "OYwCszNlJ00",
+                    "id": "hin-z-Sh9Rf4wHg",
+                    "title": "UPSSSC PET Hindi 2026 | PET Hindi गागर में सागर Marathon | Hindi + Gadyansh Marathon By Sachin Sir",
+                    "channel": "UPSSSC EXAMS RWA",
+                    "videoId": "z-Sh9Rf4wHg",
+                    "duration": "50:00",
+                    "views": "Top Class",
+                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
+                    "tags": [
+                        "Hindi Vyakaran",
+                        "Sandhi",
+                        "Samas",
+                        "Ras Chhand"
+                    ]
+                },
+                {
+                    "id": "hin-sgtPTrcSX2Q",
+                    "title": "UPSSSC PET 2026 Hindi | Divyastra Series | Complete Hindi Grammer  Revision | Theory + PYQ + MCQ",
+                    "channel": "UPSSSC EXAMS RWA",
+                    "videoId": "sgtPTrcSX2Q",
                     "duration": "50:00",
                     "views": "Top Class",
                     "exam": "UP Police, SSC GD, CTET, Bihar Police",
@@ -194,22 +266,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "physical",
             "name": "Physical Efficiency (PET) & Medical Guide",
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
-            "videos": [
-                {
-                    "id": "phys-IAVLukLClW0",
-                    "title": "ARMY 1600 Meter Trial Running 4:30 Second में Complete कैसे करे ?",
-                    "channel": "Berhampur Physical Academy",
-                    "videoId": "IAVLukLClW0",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "form_guides",
