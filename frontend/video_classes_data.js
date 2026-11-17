@@ -36,9 +36,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-4",
-            "title": "Sansad TV Vishesh: Cabinet Decisions & Parliamentary Analysis",
-            "channel": "Sansad TV Official",
-            "videoId": "ubcG98Lx0oY",
+            "title": "Sansad TV Vishesh : भगवान बिरसा मुंडा- धरती आबा | #JanjatiyaGauravDiwas | 15 November, 2026",
+            "channel": "Sansad TV",
+            "videoId": "rG5E1LpZZWA",
             "duration": "25:40",
             "badge": "CABINET & BILLS",
             "description": "Special analytical coverage on government welfare schemes, economic reforms, and parliamentary updates."
