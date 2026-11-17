@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrc-nwr-apprentice-2026"
   ],
   "admit_cards": [
+    "rrb-ntpc-inter-level-2025",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
     "cisf-constable-fire-dv-pet-pst-exam-date",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-moharir-2022",
     "upsssc-cane-supervisor-2026",
     "upsssc-havildar-instructor-2026",
-    "upsssc-platoon-commander-block-organizer-2026",
-    "cisce-board-class-10th-12th-2027"
+    "upsssc-platoon-commander-block-organizer-2026"
   ],
   "results": [
     "railway-rrb-group-d-level-1-recruitment-2026-online",
