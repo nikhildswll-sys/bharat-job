@@ -90,7 +90,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
         "vacancies": "Stenographers Grade C – 320 Posts",
         "qualification": "320 Posts",
-        "last_date": "Graduate",
+        "last_date": "Any Graduate",
         "notification_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
         "apply_url": "https://ssc.gov.in/",
         "status": "Application Open"
