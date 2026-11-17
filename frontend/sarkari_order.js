@@ -27,8 +27,9 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026"
   ],
   "admit_cards": [
-    "cisf-constable-fire-dv-pet-pst-exam-date",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
+    "cisf-constable-driver-trade-test-dv-admit-card-2025",
+    "cisf-constable-fire-dv-pet-pst-exam-date",
     "civilservices2018",
     "rssb-cet-12th-level-2026",
     "bseb-slet-2026",
@@ -42,7 +43,6 @@ window.SARKARI_SLUG_ORDER = {
     "supreme-court-junior-court-assistant-2026",
     "rrb-paramedical-staff-05-2026",
     "2026-ssc-cpo-si-sep26",
-    "cisf-constable-driver-trade-test-dv-admit-card-2025",
     "ukpsc-upper-pcs-2026",
     "allahabad-hc-private-secretary-gr-i-2026",
     "rssb-teaching-associate-2026",
