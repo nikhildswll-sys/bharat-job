@@ -259,34 +259,6 @@ window.ROZGAR_VIDEO_CLASSES = {
                         "Error Detection",
                         "Vocabulary"
                     ]
-                },
-                {
-                    "id": "eng-_UHop4iaClY",
-                    "title": "Neetu Ma'am Exposing System💯☠️ || #neetumam #exposed #ssccgl #ashortaday #viralshorts",
-                    "channel": "Team Neetu Ma'am",
-                    "videoId": "_UHop4iaClY",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
-                },
-                {
-                    "id": "eng-1NcScyqOUJw",
-                    "title": "Article का एक Concept जिससे दसों सवाल पूछा है SSC ने 2025-26 में !😱| @EnglishNeetuSingh",
-                    "channel": "English by Neetu Mam",
-                    "videoId": "1NcScyqOUJw",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
                 }
             ]
         },
@@ -309,36 +281,6 @@ window.ROZGAR_VIDEO_CLASSES = {
                         "Samas",
                         "Ras Chhand"
                     ]
-                },
-                {
-                    "id": "hin-z-Sh9Rf4wHg",
-                    "title": "UPSSSC PET Hindi 2026 | PET Hindi गागर में सागर Marathon | Hindi + Gadyansh Marathon By Sachin Sir",
-                    "channel": "UPSSSC EXAMS RWA",
-                    "videoId": "z-Sh9Rf4wHg",
-                    "duration": "50:00",
-                    "views": "Top Class",
-                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
-                    "tags": [
-                        "Hindi Vyakaran",
-                        "Sandhi",
-                        "Samas",
-                        "Ras Chhand"
-                    ]
-                },
-                {
-                    "id": "hin-sgtPTrcSX2Q",
-                    "title": "UPSSSC PET 2026 Hindi | Divyastra Series | Complete Hindi Grammer  Revision | Theory + PYQ + MCQ",
-                    "channel": "UPSSSC EXAMS RWA",
-                    "videoId": "sgtPTrcSX2Q",
-                    "duration": "50:00",
-                    "views": "Top Class",
-                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
-                    "tags": [
-                        "Hindi Vyakaran",
-                        "Sandhi",
-                        "Samas",
-                        "Ras Chhand"
-                    ]
                 }
             ]
         },
@@ -347,20 +289,6 @@ window.ROZGAR_VIDEO_CLASSES = {
             "name": "Computer Awareness & Practical",
             "description": "Tier-2 qualifying computer marathons, MS Office shortcuts, hardware, and networking basics.",
             "videos": [
-                {
-                    "id": "comp-GKVLzuRNcds",
-                    "title": "Computer Awareness Marathon | IBPS RRB PO/Clerk 2024 Computer Marathon | RRB Computer Marathon | GBO",
-                    "channel": "Arora Educator",
-                    "videoId": "GKVLzuRNcds",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
-                    "tags": [
-                        "MS Office",
-                        "Networking",
-                        "Computer Theory"
-                    ]
-                },
                 {
                     "id": "comp-7QBZ1XvET_U",
                     "title": "MATH RRB NTPC {GRADUATE} CBT-1 2026 || 24TH MARCH 2ND SHIFT 2026 ||@Testbook @parmarssc",
@@ -401,34 +329,6 @@ window.ROZGAR_VIDEO_CLASSES = {
                     "title": "1600 meter running kI jabaradast technique……watch full video",
                     "channel": "Commando career Academy",
                     "videoId": "DDKnAmpX1YE",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                },
-                {
-                    "id": "phys-a4_dAvP5njU",
-                    "title": "🚨OSSSC Excise Constable | PMT & PET | Physical Measurement Test & Physical Efficiency Test |",
-                    "channel": "Odia Medium Classes Education",
-                    "videoId": "a4_dAvP5njU",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                },
-                {
-                    "id": "phys-15mTKIsaf8E",
-                    "title": "mp police physical 70+आसानी से मारोगे ! #mppolice2026",
-                    "channel": "Aspirant Akshay",
-                    "videoId": "15mTKIsaf8E",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
