@@ -2,8 +2,10 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "uksssc-police-constable-2026",
-    "upsssc-inter-12th-level-2026",
     "assam-rifles-technical-tradesman-2026",
+    "rrb-ntpc-graduate-level-06-2026",
+    "ibps-rrb-15th-august26",
+    "upsssc-inter-12th-level-2026",
     "armed-forces-afms-ssc-medical-officer-2026",
     "nicl-apprentice-2026",
     "pgcil-engineer-trainee-online-form-2026",
@@ -23,8 +25,7 @@ window.SARKARI_SLUG_ORDER = {
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
     "ukpsc-lower-pcs-2026",
-    "upsssc-junior-engg-adv-24-exam",
-    "rrc-nwr-apprentice-2026"
+    "upsssc-junior-engg-adv-24-exam"
   ],
   "admit_cards": [
     "rrb-ntpc-inter-level-2025",
@@ -99,7 +100,6 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "syllabus": [
     "rrb-ntpc-inter-level-07",
-    "upessc-prt-assistant-teacher",
     "rrb-je",
     "bpsc-school-teacher-tre-4-0",
     "bihar-stet",
