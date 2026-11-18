@@ -3,12 +3,12 @@
   "slug": "rrb-paramedical-staff-05-2026",
   "source_url": "https://sarkariresult.com.cm/rrb-paramedical-staff-05-2026/",
   "category_id": "admit_cards",
-  "title": "RRB Paramedical Staff Exam City Details 2026",
-  "short_title": "RRB Paramedical Staff Exam City Details 2026 - Out",
+  "title": "RRB Paramedical Staff Admit Card 2026",
+  "short_title": "RRB Paramedical Staff Admit Card 2026 - Out",
   "organization": "Railway Recruitment Board (RRB)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Railway Recruitment Board (RRB),has released theExam City Detailson itsofficial websitefor the recruitment ofParamedical Staff Posts.The exam will be conducted on23 & 25 November 2026,and the last date to submit the application form was14 October 2026.Candidates can also check their Exam City Detailsusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No : 05/2026)",
+  "short_info": "Railway Recruitment Board (RRB),has released theAdmit Cardon itsofficial websitefor the recruitment ofParamedical Staff Posts.The exam will be conducted on23 & 25 November 2026,and the last date to submit the application form was14 October 2026.Candidates can also download their Admit Cardusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No : 05/2026)",
   "total_vacancies": "590 Posts",
   "important_dates": {
     "Online Apply Start Date": "15 September 2026",
@@ -123,7 +123,15 @@
         "is_official_portal": true
       }
     ],
-    "download_admit_card": [],
+    "download_admit_card": [
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://rrb.digialm.com//EForms/configuredHtml/33244/103377/VCEkJmRHV2o6qDNSV4/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
     "download_answer_key": [],
     "download_result": [],
     "download_syllabus": [],
@@ -160,6 +168,13 @@
       "url": "https://rrb.indianrailways.gov.in/",
       "is_pdf": false,
       "is_official_portal": true
+    },
+    {
+      "label": "Download Admit Card",
+      "text": "Click Here",
+      "url": "https://rrb.digialm.com//EForms/configuredHtml/33244/103377/VCEkJmRHV2o6qDNSV4/login.html",
+      "is_pdf": false,
+      "is_official_portal": false
     },
     {
       "label": "Download Exam City Details",

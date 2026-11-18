@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-junior-engg-adv-24-exam"
   ],
   "admit_cards": [
+    "rrb-paramedical-staff-05-2026",
     "rrb-ntpc-inter-level-2025",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
@@ -43,7 +44,6 @@ window.SARKARI_SLUG_ORDER = {
     "indian-coast-guard-cgept-01-2027-02-2027",
     "mpesb-subedar-steno-asi-2026",
     "supreme-court-junior-court-assistant-2026",
-    "rrb-paramedical-staff-05-2026",
     "2026-ssc-cpo-si-sep26",
     "ukpsc-upper-pcs-2026",
     "allahabad-hc-private-secretary-gr-i-2026",
