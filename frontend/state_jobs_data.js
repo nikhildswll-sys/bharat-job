@@ -31,7 +31,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Rajasthan",
         "color": "orange",
         "portal": "https://rsmssb.rajasthan.gov.in",
-        "count": 1
+        "count": 2
     },
     "mp": {
         "name": "Madhya Pradesh",
@@ -742,6 +742,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "rajasthan-rssb-18-11-2618-11-2026",
+        "state_id": "rajasthan",
+        "state_name": "Rajasthan",
+        "state_badge": "Rajasthan",
+        "state_color": "orange",
+        "official_portal": "https://rsmssb.rajasthan.gov.in",
+        "post_date": "18/11/2618/11/2026",
+        "title": "RSSB",
+        "post_name": "RSSB Vacancy 2026 - 874 Junior Engineer PostsRSSB Junior Engineer Vacancy 2026",
+        "vacancies": "Junior Engineer – 874 Posts",
+        "qualification": "874 Posts",
+        "last_date": "B.Tech/B.E, Diploma",
+        "notification_url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1786782151.pdf",
+        "apply_url": "https://sso.rajasthan.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "rajasthan-rrc-north-western-railway-21-10-2621-10-2026",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
@@ -1413,10 +1430,10 @@ window.ROZGAR_STATE_JOBS = [
         "official_portal": "https://sssc.uk.gov.in",
         "post_date": "18/11/2618/11/2026",
         "title": "UKSSSC",
-        "post_name": "UKSSSC Vacancy 2026 - 1694 Uttarakhand Constable Civil Police, Fireman and More PostsUKSSSC Vacancy 2026",
-        "vacancies": "Uttarakhand Constable Civil Police, Fireman and More – 1694 Posts",
+        "post_name": "UKSSSC Vacancy 2026 - 1694 Constable, Fireman and More PostsUKSSSC Vacancy 2026",
+        "vacancies": "Constable, Fireman and More – 1694 Posts",
         "qualification": "1694 Posts",
-        "last_date": "12TH, Intermediate",
+        "last_date": "12TH",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf",
         "apply_url": "https://www.sssc.uk.gov.in",
         "status": "Application Open"
