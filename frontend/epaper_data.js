@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1994377336990871165",
+      "id": "art-top-1340450401551506963",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5817146598988454178",
+      "id": "art-top-1263226324645827674",
       "category": "Jobs & Recruitment Desk",
       "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-549285773002609174",
+      "id": "art-top-8176639822233031804",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6720710517660388914",
+      "id": "art-top-4930996359082334630",
       "category": "Jobs & Recruitment Desk",
       "title": "KV No.1 AFS Jorhat Recruitment 2026 – Walkin for 6 PRT, PGT and More Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1047916392244198673",
+      "id": "art-top-2243010842838342079",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Project Assistant (Electrical Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3638241035734254556",
+      "id": "art-top-5707247227446773689",
       "category": "Jobs & Recruitment Desk",
       "title": "Shivaji University Recruitment 2026 – Apply Online for 2 Clerk, Theatre Operator Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5048580476771678421",
+      "id": "art-top-7509464411240344748",
       "category": "Jobs & Recruitment Desk",
       "title": "UPMRC General Manager Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5752071293421629990",
+      "id": "art-edt-5112794472303036419",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Tradesman Admit Card 2026 OUT: Download Hall Ticket PDF, Check CBT Exam Date and Shift Timings",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2550244008728499814",
+      "id": "art-edt-5510140076447854642",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Tradesman Admit Card 2026 released: Download CBT hall ticket for December 2 examination",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BSF Tradesman Admit Card 2026 released: Download CBT hall ticket for December 2 examination. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 42 minutes ago"
+        "Published: 52 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4715226586108440861",
+      "id": "art-edt-9038565162149812160",
       "category": "Admit Cards & Exam Desk",
       "title": "SSB Odisha Junior Assistant Admit Card 2026 Today: Download Hall Ticket @ ssbodisha.ac.in, Steps and Exam...",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SSB Odisha Junior Assistant Admit Card 2026 Today: Download Hall Ticket @ ssbodisha.ac.in, Steps and Exam.... Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 56 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-6500267404483225016",
+      "id": "art-edt-3227183842292659023",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable Admit Card 2026 OUT Soon at esb.mp.gov.in: Check direct link to download hall ticket",
       "tag": "REPORTED",
@@ -385,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6179718934531201574",
+      "id": "art-edt-2813893656576914101",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Odisha SSB Junior Assistant Admit Card 2026 (OUT) Today: Download Hall Ticket PDF at ssbodisha.ac.in",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "Odisha SSB Junior Assistant Admit Card 2026 (OUT) Today: Download Hall Ticket PDF at ssbodisha.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 12 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-852383345128224794",
       "category": "Admit Cards & Exam Desk",
       "title": "KEA KREIS Teacher Hall Ticket 2026 Out, Download PDF",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2263686863187737317",
-      "category": "Admit Cards & Exam Desk",
-      "title": "MVPP Admit Card 2026-27 Out: Download Link, Exam Date and Instructions",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "MVPP Admit Card 2026-27 Out: Download Link, Exam Date and Instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7319943961760297950",
+      "id": "art-eco-321073542015882235",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm India layoffs: 47.7% of employees question managerial bias in job cuts - People Matters",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6425782274344439084",
+      "id": "art-eco-5126342984500001582",
       "category": "Economy & Industry Hiring",
       "title": "Cellebrite cuts 85 jobs. Is India team impacted?",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Cellebrite cuts 85 jobs. Is India team impacted?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: HR Katha",
-        "Timeline: 45 minutes ago"
+        "Timeline: 55 minutes ago"
       ]
     },
     {
-      "id": "art-eco-5642045809718430950",
+      "id": "art-eco-6948499953665179367",
       "category": "Economy & Industry Hiring",
       "title": "Two-day employment fair begins",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5039391806852181451",
+      "id": "art-eco-7037362112257310617",
       "category": "Economy & Industry Hiring",
       "title": "TCS in race for Bosch's India tech operations in potential 3,000-employee deal: Report",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9082947328923997168",
+      "id": "art-eco-3445768303014088769",
       "category": "Economy & Industry Hiring",
       "title": "The indirect layoff: How India Inc is replacing permanent jobs with consultants",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7946489647269017557",
+      "id": "art-eco-7509223248465499959",
       "category": "Economy & Industry Hiring",
       "title": "AI to reshape, not replace, jobs in India’s design and manufacturing sectors: Autodesk",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-415849815155762928",
+      "id": "art-gov-3640904205439108939",
       "category": "Governance & Schemes Desk",
       "title": "Himachal Government Rules Out Regularisation of Special Scheme Teachers",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8886672161448606355",
+      "id": "art-gov-5365649540478305838",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9047774307397315590",
+      "id": "art-gov-5339078001341516296",
       "category": "Governance & Schemes Desk",
       "title": "Decline in Railway Job Vacancies Over Three Years",
       "tag": "CONFIRMED",
@@ -517,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2998092930832292367",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Station Master 2026 Notification Out, 1265 Posts, Eligibility, Form Filling by 25 November",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB Station Master 2026 Notification Out, 1265 Posts, Eligibility, Form Filling by 25 November. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-8863945641443967775",
+      "id": "art-gov-6191505595912252808",
       "category": "Governance & Schemes Desk",
       "title": "ICAR-CMFRI Project Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-357786861347624187",
+      "id": "art-gov-5319732712575567559",
       "category": "Governance & Schemes Desk",
       "title": "Coconut Development Board Recruitment 2026: 35 Vacancies for LDC, Officer and Other Posts",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Sakshi Education",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-932447092086488020",
+      "category": "Governance & Schemes Desk",
+      "title": "Delhi University Extends Application Deadline for 215 Assistant Posts",
+      "tag": "CONFIRMED",
+      "sources": "Udaipur Kiran",
+      "body": "Delhi University Extends Application Deadline for 215 Assistant Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Udaipur Kiran",
+        "Update: 2 hours ago"
       ]
     }
   ]
