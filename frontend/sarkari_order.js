@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "ukpsc-lower-pcs-2026"
   ],
   "admit_cards": [
+    "ssc-cpo-si-paper-i-2025",
     "2026-aibe-22th-aug26",
     "upsssc-platoon-commander-block-organizer-2026",
     "upsssc-havildar-instructor-2026",
@@ -51,10 +52,11 @@ window.SARKARI_SLUG_ORDER = {
     "ukpsc-upper-pcs-2026",
     "allahabad-hc-private-secretary-gr-i-2026",
     "rssb-teaching-associate-2026",
-    "rpsc-protection-officer-recruitment-2026-last-date",
-    "upsssc-moharir-2022"
+    "rpsc-protection-officer-recruitment-2026-last-date"
   ],
   "results": [
+    "upsssc-vidhan-bhawan-guard-fire-guard-2026",
+    "upsssc-auditor-assistant-accountant-2026",
     "ssc-chsl-2026",
     "railway-rrb-group-d-level-1-recruitment-2026-online",
     "up-police-constable",
@@ -77,9 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "rbi-bank-office-attendant-2026",
     "bsf-hc-ro-rm-2025",
     "ssc-constable-gd-2025",
-    "indianbankso",
-    "upsc-cds-i-2026",
-    "upsc-geo-scientist-2026"
+    "indianbankso"
   ],
   "answer_keys": [
     "upsssc-lower-pcs",
