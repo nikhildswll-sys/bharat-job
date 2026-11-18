@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-272896425266208551",
+      "id": "art-top-619369478861440434",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7760209180344307476",
+      "id": "art-top-3005535021670063161",
       "category": "Jobs & Recruitment Desk",
       "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7792268174778132704",
+      "id": "art-top-3784316342958422220",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5956119778539525668",
+      "id": "art-top-5021895185719664885",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Project Assistant (Electrical Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7517269911632027649",
+      "id": "art-top-5730542239210267188",
       "category": "Jobs & Recruitment Desk",
       "title": "Shivaji University Recruitment 2026 – Apply Online for 2 Clerk, Theatre Operator Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4284606679830101132",
+      "id": "art-top-1259581617024283727",
       "category": "Jobs & Recruitment Desk",
       "title": "SEBI Part-time Counsellor Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SEBI Part-time Counsellor Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
+        "Reported: 11 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7220583657144946405",
+      "id": "art-top-8703501049941771000",
       "category": "Jobs & Recruitment Desk",
       "title": "DHS Recruitment 2026: Walk-in for Specialist Medical Officer & Medical Officer Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-533964721116450185",
+      "id": "art-edt-4778353685632033032",
       "category": "Admit Cards & Exam Desk",
       "title": "KEA KREIS Teacher Hall Ticket 2026 Out, Download PDF",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KEA KREIS Teacher Hall Ticket 2026 Out, Download PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 13 hours ago"
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-edt-4781030391024566420",
+      "id": "art-edt-4704408855144698065",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar SLET Admit Card 2026 OUT: Download School Librarian Hall Ticket PDF at sletregistration.cbrt.co.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-416485985788583702",
+      "id": "art-edt-2865079141570489420",
       "category": "Admit Cards & Exam Desk",
       "title": "MVPP Admit Card 2026-27 Out: Download Link, Exam Date and Instructions",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7746409591773028346",
+      "id": "art-edt-7139120184554436733",
       "category": "Admit Cards & Exam Desk",
       "title": "JRRSU BEd admit card 2026 released for Shiksha Shastri 1st, 2nd year exams: Direct link to download hall",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8158371786366122855",
+      "id": "art-edt-76564195621113783",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Constable Tradesman Admit Card 2026 out at rectt.bsf.gov.in; check direct link here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2344142229688397398",
+      "id": "art-edt-3223720253819694156",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar SLET Admit Card 2026 Released; School Librarian CBT to Begin on November 23",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-731173427044497448",
+      "id": "art-eco-6595305305523658669",
       "category": "Economy & Industry Hiring",
       "title": "Two-day employment fair begins",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-918506545652945659",
+      "id": "art-eco-4835845917930899263",
       "category": "Economy & Industry Hiring",
       "title": "India’s inland water bodies could generate 1.8 crore jobs and add $40 billion to economy, finds new report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5968389390101498268",
+      "id": "art-eco-7668899808604496611",
       "category": "Economy & Industry Hiring",
       "title": "The indirect layoff: How India Inc is replacing permanent jobs with consultants",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5120695216482910630",
+      "id": "art-eco-1592407497073311036",
       "category": "Economy & Industry Hiring",
       "title": "Cellebrite Layoffs: 85 jobs cut, but India impact remains unclear",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6813817421202376044",
+      "id": "art-eco-7328829690534499200",
       "category": "Economy & Industry Hiring",
       "title": "AI to reshape, not replace, jobs in India’s design and manufacturing sectors: Autodesk",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1281440644606218746",
+      "id": "art-eco-605206936421941701",
       "category": "Economy & Industry Hiring",
       "title": "India's Unemployment Rate Drops to 4.9%, Female Participation Rises: Check Key Reasons, Latest Data About Jobs",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5048884461701015965",
+      "id": "art-gov-3075321558202959154",
       "category": "Governance & Schemes Desk",
       "title": "West Bengal to waive application fees for government job exams: CM Suvendu",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1789917504354912854",
+      "id": "art-gov-8735889529263697753",
       "category": "Governance & Schemes Desk",
       "title": "Himachal Government Rules Out Regularisation of Special Scheme Teachers",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-207668255488451852",
+      "id": "art-gov-8676874903305378340",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7953676574430602997",
+      "id": "art-gov-5343569774596740868",
       "category": "Governance & Schemes Desk",
       "title": "ICAR-CMFRI Project Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2745363672059630920",
+      "id": "art-gov-5224737295439956586",
       "category": "Governance & Schemes Desk",
       "title": "Coconut Development Board Recruitment 2026: 35 Vacancies for LDC, Officer and Other Posts",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6347331253502652881",
+      "id": "art-gov-2398168179724761247",
       "category": "Governance & Schemes Desk",
       "title": "CEA Recruitment 2026 Invites Applications for Private Secretary and Stenographer Grade-I Posts",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CEA Recruitment 2026 Invites Applications for Private Secretary and Stenographer Grade-I Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The Impressive Times",
-        "Update: 16 hours ago"
+        "Update: 17 hours ago"
       ]
     }
   ]
