@@ -51,10 +51,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 18 November 2026.",
             "videos": [
                 {
-                    "id": "ca-cmDJ6R72T1A",
-                    "title": "Next Dose | 26 October 2026 Current Affairs | Daily Current Affairs | Next Exam",
-                    "channel": "Next Exam",
-                    "videoId": "cmDJ6R72T1A",
+                    "id": "ca-WuxZMx8h4Os",
+                    "title": "Next Dose 29 | 17 Nov 2026 General Science | General Science in Hindi ..?? #generalscience",
+                    "channel": "RK Vivek Class",
+                    "videoId": "WuxZMx8h4Os",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -65,10 +65,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-xJY72569gwQ",
-                    "title": "Current Affairs Today | 26 October 2026 | Daily Current Affairs by Krati Ma'am",
+                    "id": "ca-hGgMZF37lr8",
+                    "title": "SSC GD GK GS 2027 | SSC GD GK GS Practice Set -18 | SSC GD 2027 Classes | SSC GK GS by Krati Ma'am",
                     "channel": "Testbook",
-                    "videoId": "xJY72569gwQ",
+                    "videoId": "hGgMZF37lr8",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
