@@ -737,8 +737,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Para Legal Volunteer – 100 Posts",
         "qualification": "100 Posts",
         "last_date": "10TH",
-        "notification_url": "https://bpsc.bih.nic.in",
-        "apply_url": "https://bpsc.bih.nic.in",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0407211688a0869d995947a8fb11b2/uploads/2026/10/2026101655.pdf",
+        "apply_url": "https://sheohar.dcourts.gov.in/",
         "status": "Application Open"
     },
     {
@@ -856,8 +856,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Senior Executive, Deputy Executive, and Assistant Executive – 32 Posts",
         "qualification": "32 Posts",
         "last_date": "B.Sc, B.Tech/B.E, CA, MBA/PGDM",
-        "notification_url": "https://hssc.gov.in",
-        "apply_url": "https://hssc.gov.in",
+        "notification_url": "https://www.recpdcl.in/assets/data/vacancy/Detailed_Advertisement_English_HR_2026_03_Dated_27102026.pdf",
+        "apply_url": "https://www.recindia.nic.in",
         "status": "Application Open"
     },
     {
@@ -1264,8 +1264,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Clerk, Office Superintendent and More – 123 Posts",
         "qualification": "123 Posts",
         "last_date": "B.Com, B.Tech/B.E, 12TH, Any Masters Degree, CA, M.Phil/Ph.D, M.Lib",
-        "notification_url": "https://sssb.punjab.gov.in",
-        "apply_url": "https://sssb.punjab.gov.in",
+        "notification_url": "https://mbspsu.ac.in/api/assets/announcements/ANN-c6aa3323-b003-49eb-8740-bc432afce8d7/ANN-c6aa3323-b003-49eb-8740-bc432afce8d7-1.pdf",
+        "apply_url": "https://www.mbspsu.ac.in/careers",
         "status": "Application Open"
     },
     {
