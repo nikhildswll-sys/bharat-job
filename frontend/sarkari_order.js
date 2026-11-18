@@ -28,6 +28,8 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-junior-engg-adv-24-exam"
   ],
   "admit_cards": [
+    "upsssc-platoon-commander-block-organizer-2026",
+    "upsssc-havildar-instructor-2026",
     "rrb-paramedical-staff-05-2026",
     "rrb-ntpc-inter-level-2025",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
@@ -50,9 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-teaching-associate-2026",
     "rpsc-protection-officer-recruitment-2026-last-date",
     "upsssc-moharir-2022",
-    "upsssc-cane-supervisor-2026",
-    "upsssc-havildar-instructor-2026",
-    "upsssc-platoon-commander-block-organizer-2026"
+    "upsssc-cane-supervisor-2026"
   ],
   "results": [
     "ssc-chsl-2026",

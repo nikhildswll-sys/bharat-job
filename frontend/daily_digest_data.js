@@ -2,7 +2,7 @@ window.ROZGAR_DAILY_DIGEST = {
   "date_hi": "18 नवंबर 2026",
   "date_en": "18 November 2026",
   "day_hi": "बुधवार",
-  "updated_at": "2026-11-18 15:11:44 IST",
+  "updated_at": "2026-11-18 15:21:41 IST",
   "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (18 नवंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
   "headline_en": "Daily Sarkari Employment Digest (18 November 2026): Top 5 Vacancy & Result Alerts",
   "bullets": [
@@ -37,10 +37,10 @@ window.ROZGAR_DAILY_DIGEST = {
     {
       "badge": "ADMIT CARD",
       "badge_color": "purple",
-      "title_hi": "RRB Paramedical Staff Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी",
+      "title_hi": "UPSSSC Platoon Commander / Block Organizer Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी",
       "desc_hi": "उम्मीदवार अपने परीक्षा शहर व शिफ्ट टाइमिंग का विवरण तुरंत डाउनलोड करें।",
-      "url": "https://rozgarone.online/posts/rrb-paramedical-staff-05-2026"
+      "url": "https://rozgarone.online/posts/upsssc-platoon-commander-block-organizer-2026"
     }
   ],
-  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 18 नवंबर 2026 (बुधवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *Railway RRB Station Master Recruitment 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *UPSSSC Inter (12th) Level Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *UKSSSC Constable Various Post Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *SSC 10+2 CHSL 2025 Tier-II Marks आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/ssc-chsl-2026\n\n5️⃣ *RRB Paramedical Staff Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/rrb-paramedical-staff-05-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
+  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 18 नवंबर 2026 (बुधवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *Railway RRB Station Master Recruitment 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *UPSSSC Inter (12th) Level Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *UKSSSC Constable Various Post Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *SSC 10+2 CHSL 2025 Tier-II Marks आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/ssc-chsl-2026\n\n5️⃣ *UPSSSC Platoon Commander / Block Organizer Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/upsssc-platoon-commander-block-organizer-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
 };
