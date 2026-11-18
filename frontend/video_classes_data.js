@@ -51,10 +51,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 18 November 2026.",
             "videos": [
                 {
-                    "id": "ca-c6ZXTnyS3zQ",
-                    "title": "17 November 2026 Current Affairs Oneliner in Hindi | Daily Current Affairs | BPSC  Current Affairs",
-                    "channel": "SUCCESS DIARY STUDY POINTS",
-                    "videoId": "c6ZXTnyS3zQ",
+                    "id": "ca-RLbl_vUErhI",
+                    "title": "ENG VS AUS",
+                    "channel": "BD Study point",
+                    "videoId": "RLbl_vUErhI",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
