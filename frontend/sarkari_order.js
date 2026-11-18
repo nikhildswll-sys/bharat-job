@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "ukpsc-lower-pcs-2026"
   ],
   "admit_cards": [
+    "sbi-clerk-backlog-aug26",
     "ssc-cpo-si-paper-i-2025",
     "2026-aibe-22th-aug26",
     "upsssc-platoon-commander-block-organizer-2026",
@@ -41,7 +42,6 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-cet-12th-level-2026",
     "bseb-slet-2026",
     "bsf-constable-tradesman-2025",
-    "sbi-junior-associates-clerk-2026",
     "mp-high-court-assistant-grade-iii-2026",
     "sbi-po-2026",
     "upessc-ap-sep-2026",
@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
     "rpsc-protection-officer-recruitment-2026-last-date"
   ],
   "results": [
+    "sbi-clerk-backlog-aug26",
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
     "upsssc-auditor-assistant-accountant-2026",
     "ssc-chsl-2026",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-cgl-2026",
     "rbi-bank-office-attendant-2026",
     "bsf-hc-ro-rm-2025",
-    "ssc-constable-gd-2025",
-    "indianbankso"
+    "ssc-constable-gd-2025"
   ],
   "answer_keys": [
     "upsssc-lower-pcs",
