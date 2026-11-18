@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5195470597975317949",
+      "id": "art-top-8498201588138994115",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2942205983883338259",
+      "id": "art-top-2015225201061380240",
       "category": "Jobs & Recruitment Desk",
       "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5576503732640597862",
+      "id": "art-top-4395997293876728732",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7475576404323290048",
+      "id": "art-top-1885052080266731683",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Project Assistant (Electrical Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Delhi Project Assistant (Electrical Engineering) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
+        "Reported: 11 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2430896009908029142",
+      "id": "art-top-8199153012089541374",
       "category": "Jobs & Recruitment Desk",
       "title": "Shivaji University Recruitment 2026 – Apply Online for 2 Clerk, Theatre Operator Posts",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Shivaji University Recruitment 2026 – Apply Online for 2 Clerk, Theatre Operator Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
+        "Reported: 13 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6907912518539916577",
+      "id": "art-top-168650297705126654",
       "category": "Jobs & Recruitment Desk",
       "title": "SEBI Part-time Counsellor Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3389259622013243231",
+      "id": "art-top-5176977940786270536",
       "category": "Jobs & Recruitment Desk",
       "title": "DHS Recruitment 2026: Walk-in for Specialist Medical Officer & Medical Officer Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5971418503976910108",
+      "id": "art-edt-8125736385308525741",
       "category": "Admit Cards & Exam Desk",
       "title": "KEA KREIS Teacher Hall Ticket 2026 Out, Download PDF",
       "tag": "REPORTED",
@@ -349,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6416573442940195161",
-      "category": "Admit Cards & Exam Desk",
-      "title": "JRRSU BEd admit card 2026 released for Shiksha Shastri 1st, 2nd year exams: Direct link to download hall",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "JRRSU BEd admit card 2026 released for Shiksha Shastri 1st, 2nd year exams: Direct link to download hall. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-612050770714691454",
+      "id": "art-edt-7714801653840578331",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar SLET Admit Card 2026 OUT: Download School Librarian Hall Ticket PDF at sletregistration.cbrt.co.in",
       "tag": "REPORTED",
@@ -373,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8314419906500735595",
+      "id": "art-edt-4706483210743368195",
+      "category": "Admit Cards & Exam Desk",
+      "title": "JRRSU BEd admit card 2026 released for Shiksha Shastri 1st, 2nd year exams: Direct link to download hall",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "JRRSU BEd admit card 2026 released for Shiksha Shastri 1st, 2nd year exams: Direct link to download hall. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4748003544365979353",
       "category": "Admit Cards & Exam Desk",
       "title": "MVPP Admit Card 2026-27 Out: Download Link, Exam Date and Instructions",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7027885931408724430",
+      "id": "art-edt-6130595123179286002",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar SLET Admit Card 2026 Released; School Librarian CBT to Begin on November 23",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5042784434314802970",
+      "id": "art-edt-4464226808846133027",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Constable Tradesman Admit Card 2026 out at rectt.bsf.gov.in; check direct link here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7586442758803138921",
+      "id": "art-eco-8300060931930461136",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm India layoffs: 47.7% of employees question managerial bias in job cuts - People Matters",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4383224719581719697",
+      "id": "art-eco-7442985245811905894",
       "category": "Economy & Industry Hiring",
       "title": "Two-day employment fair begins",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Two-day employment fair begins. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 9 hours ago"
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-2239821935664366817",
+      "id": "art-eco-220250241102386466",
       "category": "Economy & Industry Hiring",
       "title": "TCS in race for Bosch's India tech operations in potential 3,000-employee deal: Report",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TCS in race for Bosch's India tech operations in potential 3,000-employee deal: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Timeline: 7 minutes ago"
+        "Timeline: 17 minutes ago"
       ]
     },
     {
-      "id": "art-eco-2451223493320726384",
+      "id": "art-eco-115171764192101026",
       "category": "Economy & Industry Hiring",
       "title": "The indirect layoff: How India Inc is replacing permanent jobs with consultants",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7971358995893730532",
+      "id": "art-eco-4998056708981115745",
       "category": "Economy & Industry Hiring",
       "title": "India’s inland water bodies could generate 1.8 crore jobs and add $40 billion to economy, finds new report",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9116593460438854511",
+      "id": "art-eco-1457932308496818639",
       "category": "Economy & Industry Hiring",
       "title": "AI to reshape, not replace, jobs in India’s design and manufacturing sectors: Autodesk",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7240552017575033468",
+      "id": "art-gov-2902493301510335071",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation",
       "tag": "CONFIRMED",
@@ -493,7 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2554373362477371053",
+      "id": "art-gov-5762696991552946358",
+      "category": "Governance & Schemes Desk",
+      "title": "West Bengal to waive application fees for government job exams: CM Suvendu",
+      "tag": "CONFIRMED",
+      "sources": "Careers360",
+      "body": "West Bengal to waive application fees for government job exams: CM Suvendu. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Careers360",
+        "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1216611337591770252",
       "category": "Governance & Schemes Desk",
       "title": "Himachal Government Rules Out Regularisation of Special Scheme Teachers",
       "tag": "CONFIRMED",
@@ -501,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Himachal Government Rules Out Regularisation of Special Scheme Teachers. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The News Himachal",
-        "Update: 23 hours ago"
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-471979185707786880",
+      "id": "art-gov-4351457593802933376",
       "category": "Governance & Schemes Desk",
       "title": "ICAR-CMFRI Project Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3257242405969225266",
+      "id": "art-gov-7831046489633524294",
       "category": "Governance & Schemes Desk",
       "title": "Coconut Development Board Recruitment 2026: 35 Vacancies for LDC, Officer and Other Posts",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5346701124966062521",
+      "id": "art-gov-2898639793678340366",
       "category": "Governance & Schemes Desk",
       "title": "RLTRI General Duty Medical Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2332533240741356241",
-      "category": "Governance & Schemes Desk",
-      "title": "ISRO recruitment 2026: Applications reopen for 97 posts, Class 10 pass to graduates can apply until tonight",
-      "tag": "CONFIRMED",
-      "sources": "Bhaskar English",
-      "body": "ISRO recruitment 2026: Applications reopen for 97 posts, Class 10 pass to graduates can apply until tonight. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Bhaskar English",
-        "Update: Yesterday"
       ]
     }
   ]
