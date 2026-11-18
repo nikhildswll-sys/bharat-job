@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-district-programme-officer-icds-gha-18-11-2618-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "18/11/2618/11/2026",
+        "title": "District Programme Officer (ICDS), Ghazipur",
+        "post_name": "District Programme Officer (ICDS), Ghazipur Vacancy 2026 - 174 Anganwadi Worker PostsDistrict Programme Officer (ICDS), Ghazipur Anganwadi Worker Vacancy 2026",
+        "vacancies": "Anganwadi Worker – 174 Posts",
+        "qualification": "174 Posts",
+        "last_date": "12TH, Intermediate",
+        "notification_url": "https://cdn.s3waas.gov.in/s3f2fc990265c712c49d51a18a32b39f0c/uploads/2026/11/17950068819220.pdf",
+        "apply_url": "https://cdn.s3waas.gov.in/s3f2fc990265c712c49d51a18a32b39f0c/uploads/2026/11/17950068819220.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-bhu-18-11-2618-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma",
         "notification_url": "https://upsssc.gov.in//ViewPdf.aspx?tOQhA8AoFpX1hbV8LrZksgD0m5bycco4YBnJ4U0rztw=",
         "apply_url": "https://upsssc.gov.in//AllNotifications.aspx",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-npcil-29-10-2629-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "29/10/2629/10/2026",
-        "title": "NPCIL",
-        "post_name": "NPCIL Vacancy 2026 - 80 Trade Apprentice, Diploma Apprentice and Graduate Apprentice PostsNPCIL Vacancy 2026",
-        "vacancies": "Trade Apprentice, Diploma Apprentice and Graduate Apprentice – 80 Posts",
-        "qualification": "80 Posts",
-        "last_date": "B.A, B.B.A, B.Com, B.Sc, B.Tech/B.E, Diploma, ITI",
-        "notification_url": "https://www.npcilcareers.co.in/NAPSA20262910/documents/advt.pdf",
-        "apply_url": "https://www.npcil.nic.in/",
         "status": "Application Open"
     },
     {
