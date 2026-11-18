@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2926355285205012445",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5101641087866410422",
+      "id": "art-top-8547772071955130797",
       "category": "Jobs & Recruitment Desk",
       "title": "रेलवे भर्ती 2026 | No Exam Job | Railway Vacancy 2026, 10th pass govt jobs 2026 | New Vacancy 2026",
       "tag": "CONFIRMED",
@@ -272,20 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2491414795685368014",
+      "id": "art-top-1449278665976543382",
       "category": "Jobs & Recruitment Desk",
-      "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
+      "title": "KV No.1 AFS Jorhat Recruitment 2026 – Apply for PRT, PGT and More Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "KV No.1 AFS Jorhat Recruitment 2026 – Apply for PRT, PGT and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
+        "Source: FreeJobAlert.Com",
+        "Reported: 12 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3635925650751168498",
+      "id": "art-top-9109226284052529589",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Project Assistant (Electrical Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2921956119226549696",
+      "id": "art-top-665427703687647327",
       "category": "Jobs & Recruitment Desk",
       "title": "Shivaji University Recruitment 2026 – Apply Online for 2 Clerk, Theatre Operator Posts",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3659691059591832631",
+      "id": "art-top-7214569746946852212",
       "category": "Jobs & Recruitment Desk",
       "title": "UPMRC General Manager Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4078167048465536641",
+      "id": "art-top-5000061906465246682",
       "category": "Jobs & Recruitment Desk",
       "title": "DHS Recruitment 2026: Walk-in for Specialist Medical Officer & Medical Officer Posts",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6116125246270821795",
+      "id": "art-top-3872073666688135520",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NLC India Executive Recruitment 2026 Notification Out for 145 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NLC India Executive Recruitment 2026 Notification Out for 145 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-7015736803078889705",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Tradesman Admit Card 2026 OUT: Download Hall Ticket PDF, Check CBT Exam Date and Shift Timings",
       "tag": "REPORTED",
@@ -349,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6199858229580992067",
-      "category": "Admit Cards & Exam Desk",
-      "title": "BSF Tradesman Admit Card 2026 released: Download CBT hall ticket for December 2 examination",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "BSF Tradesman Admit Card 2026 released: Download CBT hall ticket for December 2 examination. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5947766128973155615",
+      "id": "art-edt-645694655364351205",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -373,7 +361,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8608625887748515166",
+      "id": "art-edt-4717603512451859655",
+      "category": "Admit Cards & Exam Desk",
+      "title": "BSF Tradesman Admit Card 2026 released: Download CBT hall ticket for December 2 examination",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "BSF Tradesman Admit Card 2026 released: Download CBT hall ticket for December 2 examination. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4027705917732380346",
+      "category": "Admit Cards & Exam Desk",
+      "title": "JSSC Special Teacher Admit Card 2026 Out, Download Hall ticket",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "JSSC Special Teacher Admit Card 2026 Out, Download Hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4681523291146990038",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable Admit Card 2026 OUT Soon at esb.mp.gov.in: Check direct link to download hall ticket",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5222945598565978813",
+      "id": "art-edt-4757167448494772976",
       "category": "Admit Cards & Exam Desk",
       "title": "SSB Odisha Junior Assistant Admit Card 2026 Today: Download Hall Ticket @ ssbodisha.ac.in, Steps and Exam...",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-566445814144417256",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Odisha SSB Junior Assistant Admit Card 2026 (OUT) Today: Download Hall Ticket PDF at ssbodisha.ac.in",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "Odisha SSB Junior Assistant Admit Card 2026 (OUT) Today: Download Hall Ticket PDF at ssbodisha.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-3217275102173815709",
+      "id": "art-eco-7141628855749495710",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm India layoffs: 47.7% of employees question managerial bias in job cuts - People Matters",
       "tag": "REPORTED",
@@ -417,23 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Qualcomm India layoffs: 47.7% of employees question managerial bias in job cuts - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
-        "Timeline: 5 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-9197514878074229244",
-      "category": "Economy & Industry Hiring",
-      "title": "Intel lays off more employees in fresh cuts targeting global IT workforce",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Intel lays off more employees in fresh cuts targeting global IT workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3345587715662524814",
+      "id": "art-eco-8580182650533311414",
       "category": "Economy & Industry Hiring",
       "title": "Cellebrite cuts 85 jobs. Is India team impacted?",
       "tag": "REPORTED",
@@ -445,19 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7249843350858089514",
+      "id": "art-eco-6790598568524453972",
       "category": "Economy & Industry Hiring",
-      "title": "Two-day employment fair begins",
+      "title": "Intel lays off more employees in fresh cuts targeting global IT workforce",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Two-day employment fair begins. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "Intel lays off more employees in fresh cuts targeting global IT workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 14 hours ago"
+        "Source: India Today",
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-6581339215043282168",
+      "id": "art-eco-9090511520134962409",
       "category": "Economy & Industry Hiring",
       "title": "India Inc’s employee-welfare push falls short as health cover remains inadequate: Report",
       "tag": "REPORTED",
@@ -469,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3419028888687309311",
+      "id": "art-eco-5992569028401515389",
       "category": "Economy & Industry Hiring",
       "title": "TCS in race for Bosch's India tech operations in potential 3,000-employee deal: Report",
       "tag": "REPORTED",
@@ -481,7 +469,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-793472587211835627",
+      "id": "art-eco-5894477178675615072",
+      "category": "Economy & Industry Hiring",
+      "title": "Two-day employment fair begins",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Two-day employment fair begins. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8915524900621942967",
+      "category": "Governance & Schemes Desk",
+      "title": "West Bengal to waive application fees for government job exams: CM Suvendu",
+      "tag": "CONFIRMED",
+      "sources": "Careers360",
+      "body": "West Bengal to waive application fees for government job exams: CM Suvendu. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Careers360",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8843962861702829131",
       "category": "Governance & Schemes Desk",
       "title": "Himachal Government Rules Out Regularisation of Special Scheme Teachers",
       "tag": "CONFIRMED",
@@ -493,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4445512812765379507",
+      "id": "art-gov-2381031963002037765",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8653375009253778533",
+      "id": "art-gov-7612795872507203799",
       "category": "Governance & Schemes Desk",
       "title": "Decline in Railway Job Vacancies Over Three Years",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8526088887050354895",
+      "id": "art-gov-8278430532835634609",
       "category": "Governance & Schemes Desk",
       "title": "RRB Station Master 2026 Notification Out, 1265 Posts, Eligibility, Form Filling by 25 November",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1492792978621782279",
+      "id": "art-gov-5628053837633886268",
       "category": "Governance & Schemes Desk",
       "title": "ICAR-CMFRI Project Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -537,19 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAR-CMFRI Project Assistant Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6606337461249592491",
-      "category": "Governance & Schemes Desk",
-      "title": "Coconut Development Board Recruitment 2026: 35 Vacancies for LDC, Officer and Other Posts",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "Coconut Development Board Recruitment 2026: 35 Vacancies for LDC, Officer and Other Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
+        "Update: 18 hours ago"
       ]
     }
   ]
