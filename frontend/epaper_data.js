@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-954994854044910465",
+      "id": "art-top-8071244028670585312",
       "category": "Jobs & Recruitment Desk",
       "title": "Govt ITI Durg Recruitment 2026: 4 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4156661625706432202",
+      "id": "art-top-2086258356178387401",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Bhopal Project Research Scientist I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5825525093746365227",
+      "id": "art-top-479278784846469869",
       "category": "Jobs & Recruitment Desk",
       "title": "DLSA Panipat General Counsellor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DLSA Panipat General Counsellor Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2303750111982423663",
+      "id": "art-top-8585532360178700790",
       "category": "Jobs & Recruitment Desk",
       "title": "AVS Junior Administrative Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5948883307563031541",
+      "id": "art-top-2571605535386774810",
       "category": "Jobs & Recruitment Desk",
       "title": "CCRUM Administrative Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3280678838004407706",
+      "id": "art-top-3210635540072445089",
       "category": "Jobs & Recruitment Desk",
       "title": "OSSSC Medical Laboratory Technician Recruitment 2026 – Apply Online for 380 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4624082662130287981",
+      "id": "art-top-1490482041548780862",
       "category": "Jobs & Recruitment Desk",
       "title": "RITES Project Manager Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2738910687611516873",
+      "id": "art-edt-7578879233544884146",
       "category": "Admit Cards & Exam Desk",
       "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5587578788176359085",
+      "id": "art-edt-7731791387523030762",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Tradesman Admit Card 2026 OUT: Download Hall Ticket PDF, Check CBT Exam Date and Shift Timings",
       "tag": "REPORTED",
@@ -361,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7168712951259533920",
+      "id": "art-edt-5853208432288164736",
+      "category": "Admit Cards & Exam Desk",
+      "title": "HP TET Admit Card 2026 (OUT): Direct Link to Download TET Hall Ticket PDF at hpbose.org",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "HP TET Admit Card 2026 (OUT): Direct Link to Download TET Hall Ticket PDF at hpbose.org. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-3869166529487098073",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Tradesman Admit Card 2026 released: Download CBT hall ticket for December 2 examination",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5397737638381640395",
+      "id": "art-edt-382197276896445032",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -381,23 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 10 hours ago"
+        "Published: 11 hours ago"
       ]
     },
     {
-      "id": "art-edt-2556195608535412095",
-      "category": "Admit Cards & Exam Desk",
-      "title": "KEA KREIS Teacher Hall Ticket 2026 OUT at cetonline.karnataka.gov.in: Download Teacher Admit Card PDF Link Active",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "KEA KREIS Teacher Hall Ticket 2026 OUT at cetonline.karnataka.gov.in: Download Teacher Admit Card PDF Link Active. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6074068638671518416",
+      "id": "art-edt-4836912461305368514",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Librarian Admit Card 2026 Out, Download Hall Ticket Link Active",
       "tag": "REPORTED",
@@ -405,23 +405,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar Librarian Admit Card 2026 Out, Download Hall Ticket Link Active. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 3 minutes ago"
+        "Published: 13 minutes ago"
       ]
     },
     {
-      "id": "art-eco-122744878542328449",
+      "id": "art-eco-1909784792477697360",
       "category": "Economy & Industry Hiring",
-      "title": "Salesforce layoffs hit India, Employee says they were put on garden leave and offered severance",
+      "title": "Salesforce is cutting more jobs, India employees impacted",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "Salesforce layoffs hit India, Employee says they were put on garden leave and offered severance. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Salesforce is cutting more jobs, India employees impacted. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 2 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-6638553440957667342",
+      "id": "art-eco-119879532952912843",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm India layoffs: 47.7% of employees question managerial bias in job cuts - People Matters",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-736740628142369125",
+      "id": "art-eco-5488775311227230540",
       "category": "Economy & Industry Hiring",
       "title": "TCS in talks to acquire Bosch's India tech operations, potentially absorbing 3,000 employees",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5912399458397306976",
+      "id": "art-eco-8950274469870208006",
       "category": "Economy & Industry Hiring",
       "title": "In US, Rahul Gandhi says India 'sitting on economic disaster', flags jobs, manufacturing crisis",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-236050990016002380",
+      "id": "art-eco-3603823254772211067",
       "category": "Economy & Industry Hiring",
       "title": "Salesforce cuts jobs again, India teams likely affected: Report | It had cut 86 jobs in California on August 7 | Inshorts",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Salesforce cuts jobs again, India teams likely affected: Report | It had cut 86 jobs in California on August 7 | Inshorts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Inshorts",
-        "Timeline: 51 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-4820775724917057191",
+      "id": "art-eco-6162904437167836817",
       "category": "Economy & Industry Hiring",
       "title": "Agentic AI engineer demand surges 260% in India as IT firms take up to 12 weeks to fill roles",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-115987922113696812",
+      "id": "art-gov-7699976411009827280",
       "category": "Governance & Schemes Desk",
       "title": "West Bengal to waive application fees for government job exams: CM Suvendu",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2312567775972714485",
+      "id": "art-gov-8329387052341181353",
       "category": "Governance & Schemes Desk",
       "title": "Himachal Government Rules Out Regularisation of Special Scheme Teachers",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3751612029203482671",
+      "id": "art-gov-6903459662087188111",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-237816452394168928",
+      "id": "art-gov-3852142700935163834",
       "category": "Governance & Schemes Desk",
       "title": "PESB Director (Finance) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -529,24 +529,24 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5435419160133052071",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Station Master 2026 Notification Out, 1265 Posts, Eligibility, Form Filling by 25 November",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB Station Master 2026 Notification Out, 1265 Posts, Eligibility, Form Filling by 25 November. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6437301932587398113",
+      "id": "art-gov-8430410444293514820",
       "category": "Governance & Schemes Desk",
       "title": "Decline in Railway Job Vacancies Over Three Years",
       "tag": "CONFIRMED",
       "sources": "Udaipur Kiran",
       "body": "Decline in Railway Job Vacancies Over Three Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Udaipur Kiran",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3248253648098875849",
+      "category": "Governance & Schemes Desk",
+      "title": "Delhi University Extends Application Deadline for 215 Assistant Posts",
+      "tag": "CONFIRMED",
+      "sources": "Udaipur Kiran",
+      "body": "Delhi University Extends Application Deadline for 215 Assistant Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Udaipur Kiran",
         "Update: 10 hours ago"
