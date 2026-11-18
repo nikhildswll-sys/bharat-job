@@ -34,9 +34,29 @@
   "vacancies": [],
   "vacancy_details": [
     {
-      "post_name": "Running",
-      "total": "1694 Posts",
-      "eligibility": "3 KM in 10-20 Minute"
+      "post_name": "Constable",
+      "total": "1410",
+      "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
+    },
+    {
+      "post_name": "Constable IRB / PAC",
+      "total": "284",
+      "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
+    },
+    {
+      "post_name": "Height (Male)",
+      "total": "165 CMS",
+      "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
+    },
+    {
+      "post_name": "Height (Female)",
+      "total": "152 CMS",
+      "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
+    },
+    {
+      "post_name": "Chest",
+      "total": "78.8-83.8 CMS",
+      "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
     }
   ],
   "category_wise_vacancies": [],
