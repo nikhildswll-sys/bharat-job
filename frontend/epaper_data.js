@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-308971742619194002",
+      "id": "art-top-6515620051387588427",
+      "category": "Jobs & Recruitment Desk",
+      "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5386858491889804268",
       "category": "Jobs & Recruitment Desk",
       "title": "Govt ITI Durg Recruitment 2026: 4 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5418310559112745297",
+      "id": "art-top-4612345032622908685",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Bhopal Project Research Scientist I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-905257841727838551",
+      "id": "art-top-3833563637020110108",
       "category": "Jobs & Recruitment Desk",
       "title": "DLSA Panipat General Counsellor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,20 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6611175401432788714",
-      "category": "Jobs & Recruitment Desk",
-      "title": "OSSSC Medical Laboratory Technician Recruitment 2026 – Apply Online for 380 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "OSSSC Medical Laboratory Technician Recruitment 2026 – Apply Online for 380 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 9 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2616555383772947694",
+      "id": "art-top-3447822346879033141",
       "category": "Jobs & Recruitment Desk",
       "title": "AVS Junior Administrative Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1461259396011042376",
+      "id": "art-top-2804535289895495907",
       "category": "Jobs & Recruitment Desk",
       "title": "CCRUM Administrative Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,92 +324,92 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-693259629816770191",
+      "id": "art-top-8271320679777151199",
       "category": "Jobs & Recruitment Desk",
-      "title": "RITES Project Manager Recruitment 2026 – Apply Offline",
+      "title": "OSSSC Medical Laboratory Technician Recruitment 2026 – Apply Online for 380 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "RITES Project Manager Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "OSSSC Medical Laboratory Technician Recruitment 2026 – Apply Online for 380 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
+        "Reported: 9 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-2516487189962141367",
+      "id": "art-edt-5060499609535546185",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-9066434022996425607",
-      "category": "Admit Cards & Exam Desk",
-      "title": "BSF Tradesman Admit Card 2026 OUT: Download Hall Ticket PDF, Check CBT Exam Date and Shift Timings",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "BSF Tradesman Admit Card 2026 OUT: Download Hall Ticket PDF, Check CBT Exam Date and Shift Timings. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-549774548263140667",
-      "category": "Admit Cards & Exam Desk",
-      "title": "BSF Tradesman Admit Card 2026 released: Download CBT hall ticket for December 2 examination",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "BSF Tradesman Admit Card 2026 released: Download CBT hall ticket for December 2 examination. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5756935198152614813",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7954334407094082960",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Librarian Admit Card 2026 Out, Download Hall Ticket Link Active",
+      "title": "UPSC IFoS Exam Date 2027: Prelims and Mains Dates",
       "tag": "REPORTED",
       "sources": "PW",
-      "body": "Bihar Librarian Admit Card 2026 Out, Download Hall Ticket Link Active. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "UPSC IFoS Exam Date 2027: Prelims and Mains Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 24 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-8336367315345806690",
+      "id": "art-edt-8162675863441369373",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSSSC Havaldar Instructor Admit Card 2026 (OUT): Download Mains Hall Ticket PDF at upsssc gov in",
+      "title": "Electric Aircraft, China’s CE-25A Completes First Piloted Flight",
+      "tag": "REPORTED",
+      "sources": "Vajiram & Ravi",
+      "body": "Electric Aircraft, China’s CE-25A Completes First Piloted Flight. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Vajiram & Ravi",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-7949360660231039248",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPSC CMS 2027 Application Form: Start Date, Last Date and Process",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "UPSC CMS 2027 Application Form: Start Date, Last Date and Process. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-8640133068573916787",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPSC ESE 2026 Final Result, Expected Date, Merit List & PDF",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "UPSC ESE 2026 Final Result, Expected Date, Merit List & PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-2900324144139477324",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UKPSC PCS Pre Admit Card 2026 Out, Download Link, Exam Date and Hall Ticket Details",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "UKPSC PCS Pre Admit Card 2026 Out, Download Link, Exam Date and Hall Ticket Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-150880251605051292",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Mizoram PSC Exam Calendar 2026-27 Out at mpsc.mizoram.gov.in: Download Detailed Schedule PDF Direct Link Here",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "UPSSSC Havaldar Instructor Admit Card 2026 (OUT): Download Mains Hall Ticket PDF at upsssc gov in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "Mizoram PSC Exam Calendar 2026-27 Out at mpsc.mizoram.gov.in: Download Detailed Schedule PDF Direct Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 2 hours ago"
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-6225012612551409590",
+      "id": "art-eco-1076906159153888256",
       "category": "Economy & Industry Hiring",
       "title": "Salesforce is cutting more jobs, India employees impacted",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5165641441545932723",
+      "id": "art-eco-4789829966487112769",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm India layoffs: 47.7% of employees question managerial bias in job cuts - People Matters",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2035467871780292437",
+      "id": "art-eco-3179413261015187423",
       "category": "Economy & Industry Hiring",
       "title": "TCS in talks to acquire Bosch's India tech operations, potentially absorbing 3,000 employees",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TCS in talks to acquire Bosch's India tech operations, potentially absorbing 3,000 employees. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: HR Katha",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-2153015278889815716",
+      "id": "art-eco-6877288831646949582",
       "category": "Economy & Industry Hiring",
       "title": "In US, Rahul Gandhi says India 'sitting on economic disaster', flags jobs, manufacturing crisis",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4603938993955118129",
+      "id": "art-eco-140705904668237098",
       "category": "Economy & Industry Hiring",
       "title": "Salesforce cuts jobs again, India teams likely affected: Report | It had cut 86 jobs in California on August 7 | Inshorts",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1306573453524712476",
+      "id": "art-eco-2526024942642428905",
       "category": "Economy & Industry Hiring",
       "title": "Agentic AI engineer demand surges 260% in India as IT firms take up to 12 weeks to fill roles",
       "tag": "REPORTED",
@@ -481,31 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-63169687305044017",
-      "category": "Governance & Schemes Desk",
-      "title": "Himachal Government Rules Out Regularisation of Special Scheme Teachers",
-      "tag": "CONFIRMED",
-      "sources": "The News Himachal",
-      "body": "Himachal Government Rules Out Regularisation of Special Scheme Teachers. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The News Himachal",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-7672777322678792373",
-      "category": "Governance & Schemes Desk",
-      "title": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-337185740530762819",
+      "id": "art-gov-3633184910757887358",
       "category": "Governance & Schemes Desk",
       "title": "West Bengal to waive application fees for government job exams: CM Suvendu",
       "tag": "CONFIRMED",
@@ -517,7 +493,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1029016378497860197",
+      "id": "art-gov-7689615605556696900",
+      "category": "Governance & Schemes Desk",
+      "title": "Himachal Government Rules Out Regularisation of Special Scheme Teachers",
+      "tag": "CONFIRMED",
+      "sources": "The News Himachal",
+      "body": "Himachal Government Rules Out Regularisation of Special Scheme Teachers. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The News Himachal",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8399218499542244871",
+      "category": "Governance & Schemes Desk",
+      "title": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "Top 10 Agriculture Exams 2027: List of Government Jobs, Expected Recruitment and Preparation. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1051981287401654523",
       "category": "Governance & Schemes Desk",
       "title": "PESB Director (Finance) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8243625369348841786",
+      "id": "art-gov-8815519756889709601",
       "category": "Governance & Schemes Desk",
       "title": "RRB Station Master 2026 Notification Out, 1265 Posts, Eligibility, Form Filling by 25 November",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6504906526798624175",
+      "id": "art-gov-1573531007218652947",
       "category": "Governance & Schemes Desk",
       "title": "Decline in Railway Job Vacancies Over Three Years",
       "tag": "CONFIRMED",
