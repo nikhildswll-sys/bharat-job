@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "asrb-icar-technical-assistant-2026",
     "pgcil-engineer-trainee-online-form-2026",
     "haryana-htet-online-form-2026",
     "railway-rrb-station-master-2026",
@@ -18,7 +19,6 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-13-2026-various-posts-2026",
     "railway-rrc-nr-apprentice-2026",
     "upessc-up-tgt-2026",
-    "asrb-icar-technical-assistant-2026",
     "uppsc-ro-aro-oct26",
     "upessc-up-principal-inter-level-2026",
     "upessc-up-headmaster-2026",
