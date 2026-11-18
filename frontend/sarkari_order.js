@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "haryana-htet-online-form-2026",
     "railway-rrb-station-master-2026",
     "upsssc-inter-12th-level-2026",
     "uksssc-police-constable-2026",
@@ -24,10 +25,10 @@ window.SARKARI_SLUG_ORDER = {
     "isro-ursc-various-post-2026",
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
-    "ukpsc-lower-pcs-2026",
-    "upsssc-junior-engg-adv-24-exam"
+    "ukpsc-lower-pcs-2026"
   ],
   "admit_cards": [
+    "2026-aibe-22th-aug26",
     "upsssc-platoon-commander-block-organizer-2026",
     "upsssc-havildar-instructor-2026",
     "rrb-paramedical-staff-05-2026",
@@ -51,8 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "allahabad-hc-private-secretary-gr-i-2026",
     "rssb-teaching-associate-2026",
     "rpsc-protection-officer-recruitment-2026-last-date",
-    "upsssc-moharir-2022",
-    "upsssc-cane-supervisor-2026"
+    "upsssc-moharir-2022"
   ],
   "results": [
     "ssc-chsl-2026",
