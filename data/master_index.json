@@ -10636,6 +10636,613 @@
     "status": "Admit Card Out"
   },
   {
+    "id": "ssc-chsl-2026",
+    "slug": "ssc-chsl-2026",
+    "source_url": "https://sarkariresult.com.cm/ssc-chsl-2026/",
+    "category_id": "results",
+    "title": "SSC 10+2 CHSL 2025 Tier-II Marks",
+    "short_title": "SSC 10+2 CHSL 2025 Tier-II Marks",
+    "organization": "Staff Selection Commission (SSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Staff Selection Commission (SSC)has released theTier-II Marks / Final Answer Keyon itsofficial websitefor the recruitment of theCHSL (10+2) Examination 2026. TheTier-II re-examwill be conducted on22 April 2026 (rescheduled), and the last date to submit the application form was18 July 2025. Candidates can also check theirFinal Answer Keyusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. The direct link is provided below.",
+    "total_vacancies": "3522 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "23 June 2025",
+      "Online Apply Last Date": "18 July 2025",
+      "Last Date For Fee Payment": "19 July 2025",
+      "Correction Date": "25-26 July 2025",
+      "Tier-I Exam Start": "12 November 2025",
+      "Tier-I Exam City Details": "05 November 2025",
+      "Admit Card": "09 November 2025",
+      "Answer Key": "20 April 2026",
+      "Result Date": "27 February 2026",
+      "Tier-II Exam Date": "10 April 2026",
+      "Tier-II Exam City Details": "17 April 2026",
+      "Tier-II Admit Card": "17 April 2026",
+      "Tier-II Exam Date Reschedule": "22 April 2026",
+      "Post Preference Cum Option Form": "19 – 25 June 2026"
+    },
+    "application_fee": {
+      "General/ OBC/ EWS": "₹ 100/",
+      "SC/ ST/ Female": "₹ 0/",
+      "PH Candidates": "₹ 0/"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "27 Years",
+      "Age Rule": "SSC provides age relaxation for the 10+2 CHSL position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "LDC & PA/ SA",
+        "total": "3522 Posts",
+        "eligibility": "Candidates must have passed the 12th class (also known as Intermediate) examination from any recognized board in India to be eligible for the post."
+      },
+      {
+        "post_name": "DEO",
+        "total": "3522 Posts",
+        "eligibility": "Candidates must have passed 12th standard in the Science stream with Mathematics as one of the subjects from a recognized board or its equivalent."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Tier-I Exam Tier-II Exam",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/candidate-portal/one-time-registration/home-page",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Date Extend Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_22062026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Post Preference Cum Option Form Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important_Notice_19062026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Tier-II Answer Key Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write%20Up%20for%20CHSLE%202025%20Tier-II.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Reschedule Exam Date Notice (Tier-II)",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20Notice-Re-schedule%20of%20Examination_10042026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Tier-II Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice2_09032026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Tier-I Final Answer Key Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Answer_key_19032026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Answer Key Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_08122025.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Exam City Details Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_for_CHSL_2025_05112025.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Self Slot Booking Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Self_Check_notice18102025.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Self_Check_notice18102025.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Tentative Vacancy Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CHSL_05082025.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Correction Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_22072025.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Official Notification",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/06/Notice_of_adv_chsl_2025-1.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Tier-II Exam City / Admit Card",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Tier-II Admit Card",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Tier-II Exam City /Admit Card",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23032026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Tier-I Admit Card",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Download Tier-II Marks",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Tier-II Final Answer Key / Marks Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Final Result",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/List_07102026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download FRTA Result",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROLL_17082026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Tier-I Marks / Score Card",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Tier-I Result",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/LIST1_27022026.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download Tier-I Result",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/LIST2_27022026.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download Tier-I Result",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/LIST3_27022026.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "SSC Official Website",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Download Tier-II Final Answer Key",
+          "text": "Click Here",
+          "url": "https://sscexams.cbexams.com/CHSLETier2f2025finalanswerkesdiewNov06/loginnew.aspx",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download Tier-II Answer Key",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Tier-I Final Answer Key",
+          "text": "Click Here",
+          "url": "https://sscexams.cbexams.com/chsl2025finalkeylandingpagedh/LoginNew.aspx",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download Answer Key",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Staff Selection Commission (SSC)",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Tier-II Marks",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Tier-II Final Answer Key",
+        "text": "Click Here",
+        "url": "https://sscexams.cbexams.com/CHSLETier2f2025finalanswerkesdiewNov06/loginnew.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Tier-II Final Answer Key / Marks Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Final Result",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/List_07102026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Final Cutoff",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/writeup_final_chsl_2025_07102026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download FRTA Result",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROLL_17082026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Cutoff",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/FRTA_CHSLE_2025_17082026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Online Option Form Link",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Date Extend Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_22062026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Sample Option Form",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/option_preference_form_19062026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Post Preference Cum Option Form Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important_Notice_19062026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Final Vacancy Details",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/final_vacancies_18062026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Tier-II Answer Key",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Tier-II Answer Key Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write%20Up%20for%20CHSLE%202025%20Tier-II.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Tier-II Exam City / Admit Card",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Reschedule Exam Date Notice (Tier-II)",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20Notice-Re-schedule%20of%20Examination_10042026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Tier-II Admit Card",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Tier-II Exam City Details",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Tier-II Exam City /Admit Card",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23032026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Tier-II Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice2_09032026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Tier-I Marks / Score Card",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Tier-I Final Answer Key",
+        "text": "Click Here",
+        "url": "https://sscexams.cbexams.com/chsl2025finalkeylandingpagedh/LoginNew.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Tier-I Final Answer Key Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Answer_key_19032026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Tier-I Result",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/LIST1_27022026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Tier-I Result",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/LIST2_27022026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Tier-I Result",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/LIST3_27022026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Tier-I Cutoff",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_27022026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Answer Key",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Answer Key Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_08122025.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Tier-I Admit Card",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Exam City Details",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Exam City Details Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_for_CHSL_2025_05112025.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Online Self Slot Booking For Tie-I Exam",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Self Slot Booking Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Self_Check_notice18102025.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Self_Check_notice18102025.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Tentative Vacancy Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CHSL_05082025.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Online Correction Link",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Correction Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_22072025.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/candidate-portal/one-time-registration/home-page",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Official Notification",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/06/Notice_of_adv_chsl_2025-1.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "SSC Official Website",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Result Declared"
+  },
+  {
     "id": "railway-rrb-group-d-level-1-recruitment-2026-online",
     "slug": "railway-rrb-group-d-level-1-recruitment-2026-online",
     "source_url": "https://sarkariresult.com.cm/railway-rrb-group-d-level-1-recruitment-2026-online/",
@@ -17343,237 +17950,6 @@
     "status": "Result Declared",
     "deadline": "2025-09-23",
     "deadline_display": "23 September 2025"
-  },
-  {
-    "id": "up-co-operative-bank-various-post-2026",
-    "slug": "up-co-operative-bank-various-post-2026",
-    "source_url": "https://sarkariresult.com.cm/up-co-operative-bank-various-post-2026/",
-    "category_id": "results",
-    "title": "UPCISB UP Co-operative Bank Various Post Result 2026",
-    "short_title": "UPCISB UP Co-operative Bank Various Post Result 2026",
-    "organization": "UPCISB UP Co-operative Bank Various Post Result 2026",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "U.P. Co-Operative Institutional Service Board (UPCISB),has released theResulton theofficial websitefor the recruitment ofManager, Junior Manager, Assistant/ Cashier (Banking Assistant/Clerical Staff), Assistant/Typist & Assistant Engineer (Civil) in Combined Co-operative Banking and Technical Services Posts.Theexamwill be conducted on07 – 08 September 2026. and thelast dateto submit the application form was15 April 2026.Candidates can also check theirResultby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No: -A1 / S.R. / 2026)",
-    "total_vacancies": "116 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "25 March 2026",
-      "Online Apply Last Date": "15 April 2026",
-      "Last Date For Fee Payment": "15 April 2026",
-      "Exam Date": "07 – 08 September 2026",
-      "Exam City Details": "31 August 2026 Receiving By Email",
-      "Admit Card": "05 September 2026",
-      "Result Date": "30 October 2026 Available Now"
-    },
-    "application_fee": {
-      "OBC": "₹ 500/- For UP Candidates",
-      "SC": "₹ 250/- For UP Candidates",
-      "PH Candidates": "₹ 00/"
-    },
-    "age_limit": {
-      "Minimum Age": "21 Years",
-      "Maximum Age": "40 Years.",
-      "Age Rule": "Age Relaxation Extra as per UPCISB Examination 2026"
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Manager",
-        "total": "07",
-        "eligibility": "Candidates must have either a Bachelor’s Degree in Commerce or a Bachelor’s Degree with Economics, Mathematics, or Statistics with at least 55% marks along with basic computer knowledge (O Level or equivalent), or a B.Tech / B.E. in Computer Science or IT, BCA, or MCA with minimum 55% marks, or a BBA / MBA in Banking, Finance, or HR or a full-time PGDM in Banking, Finance, or HR from a recognized institution."
-      },
-      {
-        "post_name": "Junior Manager",
-        "total": "45",
-        "eligibility": "Candidates must have either a Bachelor’s Degree in Commerce or a Bachelor’s Degree with Economics, Mathematics, or Statistics with at least 55% marks along with basic computer knowledge (O Level or equivalent), or a B.Tech / B.E. (CS/IT), BCA, or MCA with minimum 55% marks, or a BBA / MBA in Banking, Finance, or HR or a full-time PGDM in Banking, Finance, or HR from a recognized institution."
-      },
-      {
-        "post_name": "Assistant/ Cashier (Banking Assistant/Clerical Staff)",
-        "total": "57",
-        "eligibility": "Candidates must have a Bachelor’s Degree with at least 55% marks from any recognized university or institution established by law in India, along with a minimum CCC certificate in computer, which is mandatory."
-      },
-      {
-        "post_name": "Assistant/Typist",
-        "total": "02",
-        "eligibility": "Candidates must have a Graduation degree from a recognized university or institute established by law in India, along with typing speed of 30 words per minute in Hindi and 40 words per minute in English. Additionally, a minimum CCC certificate in computer is mandatory."
-      },
-      {
-        "post_name": "Assistant Engineer (Civil)",
-        "total": "05",
-        "eligibility": "Candidates must have a Bachelor’s Degree in Civil Engineering from a recognized university or institution established by law in India, or an equivalent qualification recognized by the Government."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Prelims Written Exam (If Required) Mains Written Exam Typing Test (For Assistant / Typist) Medical Examination Document Verification",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online",
-          "text": "Click Here",
-          "url": "https://ibpsreg.ibps.in/upcisbfeb26/",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Re-Exam Date Notice",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/NoticeBoard-1.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Exam Date Notice",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/04/ImportantNotice.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://upcisb.upsdc.gov.in/Content/A.1_S.R_2026_Hindi.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://upcisb.upsdc.gov.in/Content/A.1_S.R_2026_English.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [
-        {
-          "label": "Download Admit Card",
-          "text": "Click Here",
-          "url": "https://ibpsreg.ibps.in/upcisbfeb26/oecla_jun26/login.php?appid=e87add4dbe0535bc45783f1dd503ea40",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Exam City / Admit Card Notice",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/08/NoticeBoard-2.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ],
-      "download_answer_key": [],
-      "download_result": [
-        {
-          "label": "Download Result",
-          "text": "Click Here",
-          "url": "https://drive.google.com/file/d/1MjO3a2iZmsCdf7B1Et3bD-dB17Seq8Ih/view?usp=sharing",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "UPCISB Official Website",
-          "text": "Click Here",
-          "url": "https://upcisb.upsdc.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "U.P. Co-Operative Institutional Service Board (UPCISB),",
-        "text": "Click Here",
-        "url": "https://upcisb.upsdc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Result",
-        "text": "Click Here",
-        "url": "https://drive.google.com/file/d/1MjO3a2iZmsCdf7B1Et3bD-dB17Seq8Ih/view?usp=sharing",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Admit Card",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/upcisbfeb26/oecla_jun26/login.php?appid=e87add4dbe0535bc45783f1dd503ea40",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Exam City / Admit Card Notice",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/08/NoticeBoard-2.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Re-Exam Date Notice",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/NoticeBoard-1.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Exam Postponed",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/ImportantNotice-2.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Exam Date Notice",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/04/ImportantNotice.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Apply Online",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/upcisbfeb26/",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://upcisb.upsdc.gov.in/Content/A.1_S.R_2026_Hindi.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://upcisb.upsdc.gov.in/Content/A.1_S.R_2026_English.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "UPCISB Official Website",
-        "text": "Click Here",
-        "url": "https://upcisb.upsdc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Result Declared",
-    "deadline": "2026-04-15",
-    "deadline_display": "15 April 2026"
   },
   {
     "id": "rrc-nwr-apprentice-2026",
@@ -26491,6 +26867,237 @@
       }
     ],
     "status": "Syllabus Available"
+  },
+  {
+    "id": "up-co-operative-bank-various-post-2026",
+    "slug": "up-co-operative-bank-various-post-2026",
+    "source_url": "https://sarkariresult.com.cm/up-co-operative-bank-various-post-2026/",
+    "category_id": "results",
+    "title": "UPCISB UP Co-operative Bank Various Post Result 2026",
+    "short_title": "UPCISB UP Co-operative Bank Various Post Result 2026",
+    "organization": "UPCISB UP Co-operative Bank Various Post Result 2026",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "U.P. Co-Operative Institutional Service Board (UPCISB),has released theResulton theofficial websitefor the recruitment ofManager, Junior Manager, Assistant/ Cashier (Banking Assistant/Clerical Staff), Assistant/Typist & Assistant Engineer (Civil) in Combined Co-operative Banking and Technical Services Posts.Theexamwill be conducted on07 – 08 September 2026. and thelast dateto submit the application form was15 April 2026.Candidates can also check theirResultby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No: -A1 / S.R. / 2026)",
+    "total_vacancies": "116 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "25 March 2026",
+      "Online Apply Last Date": "15 April 2026",
+      "Last Date For Fee Payment": "15 April 2026",
+      "Exam Date": "07 – 08 September 2026",
+      "Exam City Details": "31 August 2026 Receiving By Email",
+      "Admit Card": "05 September 2026",
+      "Result Date": "30 October 2026 Available Now"
+    },
+    "application_fee": {
+      "OBC": "₹ 500/- For UP Candidates",
+      "SC": "₹ 250/- For UP Candidates",
+      "PH Candidates": "₹ 00/"
+    },
+    "age_limit": {
+      "Minimum Age": "21 Years",
+      "Maximum Age": "40 Years.",
+      "Age Rule": "Age Relaxation Extra as per UPCISB Examination 2026"
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Manager",
+        "total": "07",
+        "eligibility": "Candidates must have either a Bachelor’s Degree in Commerce or a Bachelor’s Degree with Economics, Mathematics, or Statistics with at least 55% marks along with basic computer knowledge (O Level or equivalent), or a B.Tech / B.E. in Computer Science or IT, BCA, or MCA with minimum 55% marks, or a BBA / MBA in Banking, Finance, or HR or a full-time PGDM in Banking, Finance, or HR from a recognized institution."
+      },
+      {
+        "post_name": "Junior Manager",
+        "total": "45",
+        "eligibility": "Candidates must have either a Bachelor’s Degree in Commerce or a Bachelor’s Degree with Economics, Mathematics, or Statistics with at least 55% marks along with basic computer knowledge (O Level or equivalent), or a B.Tech / B.E. (CS/IT), BCA, or MCA with minimum 55% marks, or a BBA / MBA in Banking, Finance, or HR or a full-time PGDM in Banking, Finance, or HR from a recognized institution."
+      },
+      {
+        "post_name": "Assistant/ Cashier (Banking Assistant/Clerical Staff)",
+        "total": "57",
+        "eligibility": "Candidates must have a Bachelor’s Degree with at least 55% marks from any recognized university or institution established by law in India, along with a minimum CCC certificate in computer, which is mandatory."
+      },
+      {
+        "post_name": "Assistant/Typist",
+        "total": "02",
+        "eligibility": "Candidates must have a Graduation degree from a recognized university or institute established by law in India, along with typing speed of 30 words per minute in Hindi and 40 words per minute in English. Additionally, a minimum CCC certificate in computer is mandatory."
+      },
+      {
+        "post_name": "Assistant Engineer (Civil)",
+        "total": "05",
+        "eligibility": "Candidates must have a Bachelor’s Degree in Civil Engineering from a recognized university or institution established by law in India, or an equivalent qualification recognized by the Government."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Prelims Written Exam (If Required) Mains Written Exam Typing Test (For Assistant / Typist) Medical Examination Document Verification",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online",
+          "text": "Click Here",
+          "url": "https://ibpsreg.ibps.in/upcisbfeb26/",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Re-Exam Date Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/NoticeBoard-1.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/04/ImportantNotice.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://upcisb.upsdc.gov.in/Content/A.1_S.R_2026_Hindi.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://upcisb.upsdc.gov.in/Content/A.1_S.R_2026_English.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Admit Card",
+          "text": "Click Here",
+          "url": "https://ibpsreg.ibps.in/upcisbfeb26/oecla_jun26/login.php?appid=e87add4dbe0535bc45783f1dd503ea40",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Exam City / Admit Card Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/08/NoticeBoard-2.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Download Result",
+          "text": "Click Here",
+          "url": "https://drive.google.com/file/d/1MjO3a2iZmsCdf7B1Et3bD-dB17Seq8Ih/view?usp=sharing",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "UPCISB Official Website",
+          "text": "Click Here",
+          "url": "https://upcisb.upsdc.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "U.P. Co-Operative Institutional Service Board (UPCISB),",
+        "text": "Click Here",
+        "url": "https://upcisb.upsdc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Result",
+        "text": "Click Here",
+        "url": "https://drive.google.com/file/d/1MjO3a2iZmsCdf7B1Et3bD-dB17Seq8Ih/view?usp=sharing",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/upcisbfeb26/oecla_jun26/login.php?appid=e87add4dbe0535bc45783f1dd503ea40",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Exam City / Admit Card Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/08/NoticeBoard-2.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Re-Exam Date Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/NoticeBoard-1.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Exam Postponed",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/ImportantNotice-2.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/04/ImportantNotice.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/upcisbfeb26/",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://upcisb.upsdc.gov.in/Content/A.1_S.R_2026_Hindi.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://upcisb.upsdc.gov.in/Content/A.1_S.R_2026_English.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "UPCISB Official Website",
+        "text": "Click Here",
+        "url": "https://upcisb.upsdc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Result Declared",
+    "deadline": "2026-04-15",
+    "deadline_display": "15 April 2026"
   },
   {
     "id": "rrc-cr-apprentice-2026",

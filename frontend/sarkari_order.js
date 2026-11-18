@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-platoon-commander-block-organizer-2026"
   ],
   "results": [
+    "ssc-chsl-2026",
     "railway-rrb-group-d-level-1-recruitment-2026-online",
     "up-police-constable",
     "drdo-ceptam-11",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-constable-gd-2025",
     "indianbankso",
     "upsc-cds-i-2026",
-    "upsc-geo-scientist-2026",
-    "up-co-operative-bank-various-post-2026"
+    "upsc-geo-scientist-2026"
   ],
   "answer_keys": [
     "upsssc-lower-pcs",
