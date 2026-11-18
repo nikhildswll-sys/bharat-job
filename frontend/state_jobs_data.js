@@ -737,8 +737,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Para Legal Volunteer – 100 Posts",
         "qualification": "100 Posts",
         "last_date": "10TH",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec0407211688a0869d995947a8fb11b2/uploads/2026/10/2026101655.pdf",
-        "apply_url": "https://sheohar.dcourts.gov.in/",
+        "notification_url": "https://bpsc.bih.nic.in",
+        "apply_url": "https://bpsc.bih.nic.in",
         "status": "Application Open"
     },
     {
@@ -856,8 +856,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Senior Executive, Deputy Executive, and Assistant Executive – 32 Posts",
         "qualification": "32 Posts",
         "last_date": "B.Sc, B.Tech/B.E, CA, MBA/PGDM",
-        "notification_url": "https://www.recpdcl.in/assets/data/vacancy/Detailed_Advertisement_English_HR_2026_03_Dated_27102026.pdf",
-        "apply_url": "https://www.recindia.nic.in",
+        "notification_url": "https://hssc.gov.in",
+        "apply_url": "https://hssc.gov.in",
         "status": "Application Open"
     },
     {
@@ -943,6 +943,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, Post Graduate, B.A, B.Des, B.Pharma, B.Sc, B.Tech/B.E, B.Voc, BCA, M.A, M.Des, M.E/M.Tech, M.Phil/Ph.D, M.Sc, M.Voc, MCA",
         "notification_url": "https://svsu.ac.in/wp-content/uploads/2026/10/Advt%20for%20Skill%20Instructor.pdf",
         "apply_url": "https://svsu.ac.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-mbpa-18-11-2618-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "18/11/2618/11/2026",
+        "title": "MbPA",
+        "post_name": "MbPA Vacancy 2026 - 48 Graduate Apprentice PostsMbPA Graduate Apprentice Vacancy 2026",
+        "vacancies": "Graduate Apprentice – 48 Posts",
+        "qualification": "48 Posts",
+        "last_date": "B.Sc, B.Com, B.A, BCA",
+        "notification_url": "https://mumbaiport.gov.in/WriteReadData/RTF1984/1795013754.pdf",
+        "apply_url": "https://nats.education.gov.in",
         "status": "Application Open"
     },
     {
@@ -1184,23 +1201,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-mmrcl-31-10-2631-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "31/10/2631/10/2026",
-        "title": "MMRCL",
-        "post_name": "MMRCL Vacancy 2026 - 35 Junior Engineer, Assistant Engineer and More PostsMMRCL Vacancy 2026",
-        "vacancies": "Junior Engineer, Assistant Engineer and More – 35 Posts",
-        "qualification": "35 Posts",
-        "last_date": "Graduate, B.Tech/B.E, CA, Diploma, MCA",
-        "notification_url": "https://mmrcl-private.s3.amazonaws.com/media/private/hr/advertisement/Advt_04-2026_kOHebu8.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6ODU52H5SW2BT6CA%2F20261031%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261031T042140Z&X-Amz-Expires=10800&X-Amz-SignedHeaders=host&X-Amz-Signature=1d7495fc55e3d7168072dc132d0d86ac8677ed68134deeb7ae559c0ad86ca9d4",
-        "apply_url": "https://mmrcl-private.s3.amazonaws.com/media/private/hr/advertisement/Advt_04-2026_kOHebu8.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6ODU52H5SW2BT6CA%2F20261031%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261031T042140Z&X-Amz-Expires=10800&X-Amz-SignedHeaders=host&X-Amz-Signature=1d7495fc55e3d7168072dc132d0d86ac8677ed68134deeb7ae559c0ad86ca9d4",
-        "status": "Application Open"
-    },
-    {
         "id": "punjab-esic-ludhiana-11-11-2611-11-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -1264,8 +1264,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Clerk, Office Superintendent and More – 123 Posts",
         "qualification": "123 Posts",
         "last_date": "B.Com, B.Tech/B.E, 12TH, Any Masters Degree, CA, M.Phil/Ph.D, M.Lib",
-        "notification_url": "https://mbspsu.ac.in/api/assets/announcements/ANN-c6aa3323-b003-49eb-8740-bc432afce8d7/ANN-c6aa3323-b003-49eb-8740-bc432afce8d7-1.pdf",
-        "apply_url": "https://www.mbspsu.ac.in/careers",
+        "notification_url": "https://sssb.punjab.gov.in",
+        "apply_url": "https://sssb.punjab.gov.in",
         "status": "Application Open"
     },
     {
