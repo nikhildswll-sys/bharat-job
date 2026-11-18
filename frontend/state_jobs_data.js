@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-bhu-18-11-2618-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "18/11/2618/11/2026",
+        "title": "BHU",
+        "post_name": "BHU Vacancy 2026 - 633 Medical Officer, Nursing Officer and More PostsBHU Vacancy 2026",
+        "vacancies": "Medical Officer, Nursing Officer and More – 633 Posts",
+        "qualification": "633 Posts",
+        "last_date": "B.A, BCA, B.Sc, MBBS, Diploma, ITI, 12TH, 10TH, DNB, M.A, M.Sc, PG Diploma, MS/MD, MSW, MLT",
+        "notification_url": "https://www.bhu.ac.in/Images/files/Advt%20No_%2006-2026-27%20hospital%20group%20A%20B%20%26%20C%202026.pdf",
+        "apply_url": "https://bhunt.samarth.edu.in/index.php/site/login",
+        "status": "Application Open"
+    },
+    {
         "id": "up-rlbcau-18-11-2618-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -348,23 +365,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "M.Phil/Ph.D, Post Graduate",
         "notification_url": "https://rlbcau.ac.in/wp-content/uploads/2026/11/Advt_09_26.pdf",
         "apply_url": "https://rlbcau.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-bhu-18-11-2618-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "18/11/2618/11/2026",
-        "title": "BHU",
-        "post_name": "BHU Vacancy 2026 - 601 Medical Officer, Nursing Officer and More PostsBHU Vacancy 2026",
-        "vacancies": "Medical Officer, Nursing Officer and More – 601 Posts",
-        "qualification": "601 Posts",
-        "last_date": "10TH, 12TH, B.A, B.Sc, BCA, Diploma, DNB, ITI, M.A, M.Sc, MBBS, MLT, MS/MD, MSW, PG Diploma",
-        "notification_url": "https://www.bhu.ac.in/Images/files/Advt%20No_%2006-2026-27%20hospital%20group%20A%20B%20%26%20C%202026.pdf",
-        "apply_url": "https://bhunt.samarth.edu.in/index.php/site/login",
         "status": "Application Open"
     },
     {
