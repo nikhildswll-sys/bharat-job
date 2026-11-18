@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 4
+        "count": 3
     },
     "haryana": {
         "name": "Haryana",
@@ -756,23 +756,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "ITI, 10TH",
         "notification_url": "https://rrcjaipur.in/storeWebFiles/1008_11718187.PDF",
         "apply_url": "https://rrcjaipur.in/storeWebFiles/1008_11718187.PDF",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-dsywmp-16-11-2616-11-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "16/11/2616/11/2026",
-        "title": "DSYWMP",
-        "post_name": "DSYWMP Vacancy 2026 - 53 High Technical Instructor cum Advisor PostsDSYWMP High Technical Instructor cum Advisor Vacancy 2026",
-        "vacancies": "High Technical Instructor cum Advisor – 53 Posts",
-        "qualification": "53 Posts",
-        "last_date": "Other",
-        "notification_url": "https://dsywmp.gov.in/assets/Documents/AdvertisementAbcdeRecriutment.pdf",
-        "apply_url": "https://www.dsywmp.gov.in",
         "status": "Application Open"
     },
     {
