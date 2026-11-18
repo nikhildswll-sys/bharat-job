@@ -1150,23 +1150,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-bel-02-11-2602-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "02/11/2602/11/2026",
-        "title": "BEL",
-        "post_name": "BEL Vacancy 2026 - 350 Probationary Engineer PostsBEL Probationary Engineer Vacancy 2026",
-        "vacancies": "Probationary Engineer – 350 Posts",
-        "qualification": "350 Posts",
-        "last_date": "B.Sc, B.Tech/B.E",
-        "notification_url": "https://bel-india.in/wp-content/uploads/2026/10/External-Ad-2026-English-1.pdf",
-        "apply_url": "https://bel-india.in/wp-content/uploads/2026/10/External-Ad-2026-English-1.pdf",
-        "status": "Application Open"
-    },
-    {
         "id": "maharashtra-echs-mumbai-02-11-2602-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1198,6 +1181,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Ed, 12TH, Any Masters Degree, M.Ed, M.E/M.Tech, MCA",
         "notification_url": "https://aees.gov.in/",
         "apply_url": "https://aees.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-mmrcl-31-10-2631-10-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "31/10/2631/10/2026",
+        "title": "MMRCL",
+        "post_name": "MMRCL Vacancy 2026 - 35 Junior Engineer, Assistant Engineer and More PostsMMRCL Vacancy 2026",
+        "vacancies": "Junior Engineer, Assistant Engineer and More – 35 Posts",
+        "qualification": "35 Posts",
+        "last_date": "Graduate, B.Tech/B.E, CA, Diploma, MCA",
+        "notification_url": "https://mmrcl-private.s3.amazonaws.com/media/private/hr/advertisement/Advt_04-2026_kOHebu8.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6ODU52H5SW2BT6CA%2F20261031%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261031T042140Z&X-Amz-Expires=10800&X-Amz-SignedHeaders=host&X-Amz-Signature=1d7495fc55e3d7168072dc132d0d86ac8677ed68134deeb7ae559c0ad86ca9d4",
+        "apply_url": "https://mmrcl-private.s3.amazonaws.com/media/private/hr/advertisement/Advt_04-2026_kOHebu8.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6ODU52H5SW2BT6CA%2F20261031%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261031T042140Z&X-Amz-Expires=10800&X-Amz-SignedHeaders=host&X-Amz-Signature=1d7495fc55e3d7168072dc132d0d86ac8677ed68134deeb7ae559c0ad86ca9d4",
         "status": "Application Open"
     },
     {

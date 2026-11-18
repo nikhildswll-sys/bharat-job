@@ -1,10 +1,10 @@
 window.ROZGAR_DAILY_DIGEST = {
-  "date_hi": "18 नवंबर 2026",
-  "date_en": "18 November 2026",
-  "day_hi": "बुधवार",
-  "updated_at": "2026-11-18 23:52:00 IST",
-  "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (18 नवंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
-  "headline_en": "Daily Sarkari Employment Digest (18 November 2026): Top 5 Vacancy & Result Alerts",
+  "date_hi": "19 नवंबर 2026",
+  "date_en": "19 November 2026",
+  "day_hi": "गुरुवार",
+  "updated_at": "2026-11-19 00:02:17 IST",
+  "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (19 नवंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
+  "headline_en": "Daily Sarkari Employment Digest (19 November 2026): Top 5 Vacancy & Result Alerts",
   "bullets": [
     {
       "badge": "LATEST RECRUITMENT",
@@ -42,5 +42,5 @@ window.ROZGAR_DAILY_DIGEST = {
       "url": "https://rozgarone.online/posts/ssc-cpo-si-paper-i-2025"
     }
   ],
-  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 18 नवंबर 2026 (बुधवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UPTET February Exam Recruitment 2027 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *ASRB ICAR Technical Assistant Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *PGCIL Engineer Trainee Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *SBI Junior Associates Clerk Pre Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/sbi-junior-associates-clerk-2026\n\n5️⃣ *SSC CPO SI Paper-II Exam City Details 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/ssc-cpo-si-paper-i-2025\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
+  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 19 नवंबर 2026 (गुरुवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UPTET February Exam Recruitment 2027 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *ASRB ICAR Technical Assistant Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *PGCIL Engineer Trainee Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *SBI Junior Associates Clerk Pre Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/sbi-junior-associates-clerk-2026\n\n5️⃣ *SSC CPO SI Paper-II Exam City Details 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/ssc-cpo-si-paper-i-2025\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
 };
