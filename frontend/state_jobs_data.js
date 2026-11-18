@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-rlbcau-18-11-2618-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "18/11/2618/11/2026",
+        "title": "RLBCAU",
+        "post_name": "RLBCAU Vacancy 2026 - 82 Professor, Associate Professor and More PostsRLBCAU Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 82 Posts",
+        "qualification": "82 Posts",
+        "last_date": "M.Phil/Ph.D, Post Graduate",
+        "notification_url": "https://rlbcau.ac.in/wp-content/uploads/2026/11/Advt_09_26.pdf",
+        "apply_url": "https://rlbcau.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-bhu-18-11-2618-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.A, B.B.A, B.Com, B.Sc, B.Tech/B.E, Diploma, ITI",
         "notification_url": "https://www.npcilcareers.co.in/NAPSA20262910/documents/advt.pdf",
         "apply_url": "https://www.npcil.nic.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-district-basic-education-office-lak-28-10-2628-10-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "28/10/2628/10/2026",
-        "title": "District Basic Education Office Lakhimpur",
-        "post_name": "District Basic Education Office Lakhimpur Vacancy 2026 - 158 Principal, Peon and More PostsDistrict Basic Education Office Lakhimpur Vacancy 2026",
-        "vacancies": "Principal, Peon and More – 158 Posts",
-        "qualification": "158 Posts",
-        "last_date": "Graduate, B.Tech/B.E, M.E/M.Tech, Post Graduate, M.Sc, M.A, B.Ed, 12TH, Diploma, Intermediate",
-        "notification_url": "https://cdn.s3waas.gov.in/s3a2557a7b2e94197ff767970b67041697/uploads/2026/10/17931727196666.pdf",
-        "apply_url": "https://kheri.nic.in/",
         "status": "Application Open"
     },
     {
