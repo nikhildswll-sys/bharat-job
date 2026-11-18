@@ -567,8 +567,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Anganwadi Worker – 391 Posts",
         "qualification": "391 Posts",
         "last_date": "12TH, Intermediate",
-        "notification_url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1793693933_c0a05fe7.pdf",
-        "apply_url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1793693933_c0a05fe7.pdf",
+        "notification_url": "https://uppsc.up.nic.in",
+        "apply_url": "https://uppsc.up.nic.in",
         "status": "Application Open"
     },
     {
