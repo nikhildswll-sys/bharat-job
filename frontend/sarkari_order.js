@@ -1,6 +1,10 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "armed-forces-afms-ssc-medical-officer-2026",
+    "nicl-apprentice-2026",
+    "pgcil-engineer-trainee-online-form-2026",
+    "bhel-artisan-various-trade-post-2026",
     "uksssc-police-constable-2026",
     "rssb-junior-engineer-2026",
     "assam-rifles-technical-tradesman-2026",
@@ -8,10 +12,6 @@ window.SARKARI_SLUG_ORDER = {
     "up-anganwadi-bharti-2026",
     "upsssc-inter-12th-level-2026",
     "exim-bank-mt-manager-2026",
-    "armed-forces-afms-ssc-medical-officer-2026",
-    "nicl-apprentice-2026",
-    "pgcil-engineer-trainee-online-form-2026",
-    "bhel-artisan-various-trade-post-2026",
     "upsc-13-2026-various-posts-2026",
     "railway-rrc-nr-apprentice-2026",
     "upessc-up-tgt-2026",
