@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ntpc-19-11-2619-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "19/11/2619/11/2026",
+        "title": "NTPC",
+        "post_name": "NTPC Vacancy 2026 - 40 Manager (Finance), Deputy Manager (Finance) PostsNTPC Vacancy 2026",
+        "vacancies": "Manager (Finance), Deputy Manager (Finance) – 40 Posts",
+        "qualification": "40 Posts",
+        "last_date": "Graduate, CA, ICWA",
+        "notification_url": "https://careers.ntpc.co.in/recruitment/",
+        "apply_url": "https://careers.ntpc.co.in/recruitment/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-vmmc-safdarjung-hospital-19-11-2619-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma, ITI, 10TH",
         "notification_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_06_2026_j_e_electrical_mts_1.pdf",
         "apply_url": "https://dsssbonline.nic.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-iaf-12-11-2612-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "12/11/2612/11/2026",
-        "title": "IAF",
-        "post_name": "IAF Vacancy 2026 - 284 Commissioned Officers in Flying and Ground Duty (Technical and Non-Technical) Branches PostsIAF Vacancy 2026",
-        "vacancies": "Commissioned Officers in Flying and Ground Duty (Technical and Non-Technical) Branches – 284 Posts",
-        "qualification": "284 Posts",
-        "last_date": "B.Tech/B.E, 12TH, MBA/PGDM",
-        "notification_url": "https://afcat.edcil.co.in/assets/images/news/Notification%20for%20AFCAT%2001%20of%202027.pdf",
-        "apply_url": "https://careerairforce.gov.in/",
         "status": "Application Open"
     },
     {
