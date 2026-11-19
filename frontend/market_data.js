@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "19 Nov 2026 | 09:01 AM IST",
+    "timestamp": "19 Nov 2026 | 09:11 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -20,23 +20,23 @@ window.ROZGAR_MARKET = {
         },
         {
             "name": "NIFTY 50",
-            "price": "25,227.95",
-            "change": "-63.15",
-            "percent": "-0.25%",
+            "price": "25,186.80",
+            "change": "-104.30",
+            "percent": "-0.41%",
             "is_up": false
         },
         {
             "name": "BANK NIFTY",
-            "price": "62,038.65",
-            "change": "+462.75",
-            "percent": "+0.75%",
+            "price": "62,081.30",
+            "change": "+505.40",
+            "percent": "+0.82%",
             "is_up": true
         },
         {
             "name": "NIFTY IT",
-            "price": "31,262.30",
-            "change": "-678.80",
-            "percent": "-2.13%",
+            "price": "31,043.75",
+            "change": "-897.35",
+            "percent": "-2.81%",
             "is_up": false
         },
         {
@@ -52,70 +52,70 @@ window.ROZGAR_MARKET = {
             "name": "US Dollar (USD)",
             "code": "USD",
             "symbol": "$",
-            "rate": 93.45,
-            "change": "-0.01",
-            "percent": "-0.01%",
+            "rate": 93.4,
+            "change": "-0.06",
+            "percent": "-0.06%",
             "is_up": false
         },
         {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 102.59,
-            "change": "-0.01",
-            "percent": "-0.01%",
+            "rate": 102.34,
+            "change": "-0.26",
+            "percent": "-0.25%",
             "is_up": false
         },
         {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 122.91,
-            "change": "+0.03",
-            "percent": "+0.02%",
-            "is_up": true
+            "rate": 122.61,
+            "change": "-0.27",
+            "percent": "-0.22%",
+            "is_up": false
         },
         {
             "name": "UAE Dirham (AED)",
             "code": "AED",
             "symbol": "د.إ",
-            "rate": 25.39,
-            "change": "-0.01",
-            "percent": "-0.04%",
+            "rate": 25.38,
+            "change": "-0.02",
+            "percent": "-0.08%",
             "is_up": false
         },
         {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 65.08,
-            "change": "-0.14",
-            "percent": "-0.21%",
+            "rate": 65.06,
+            "change": "-0.17",
+            "percent": "-0.25%",
             "is_up": false
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 62.54,
-            "change": "-0.22",
-            "percent": "-0.35%",
+            "rate": 62.33,
+            "change": "-0.43",
+            "percent": "-0.68%",
             "is_up": false
         },
         {
             "name": "Singapore Dollar (SGD)",
             "code": "SGD",
             "symbol": "S$",
-            "rate": 72.42,
-            "change": "-0.07",
-            "percent": "-0.09%",
+            "rate": 72.39,
+            "change": "-0.10",
+            "percent": "-0.14%",
             "is_up": false
         },
         {
             "name": "Saudi Riyal (SAR)",
             "code": "SAR",
             "symbol": "﷼",
-            "rate": 24.92,
+            "rate": 24.91,
             "change": "-0.08",
             "percent": "-0.32%",
             "is_up": false
@@ -124,7 +124,7 @@ window.ROZGAR_MARKET = {
             "name": "Kuwaiti Dinar (KWD)",
             "code": "KWD",
             "symbol": "KD",
-            "rate": 303.71,
+            "rate": 303.56,
             "change": "-1.05",
             "percent": "-0.34%",
             "is_up": false
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹128,360",
-            "raw_price": 128360.0,
-            "percent": "-0.93%",
+            "price": "₹128,190",
+            "raw_price": 128190.0,
+            "percent": "-0.76%",
             "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹117,580",
-            "raw_price": 117580.0,
-            "percent": "-0.93%",
+            "price": "₹117,420",
+            "raw_price": 117420.0,
+            "percent": "-0.76%",
             "is_up": false
         },
         {
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-0.93%",
+            "percent": "-0.53%",
             "is_up": false
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$89.02 (₹8,319)",
-            "raw_price": 89.02,
-            "percent": "-0.17%",
+            "price": "$88.96 (₹8,309)",
+            "raw_price": 88.96,
+            "percent": "-0.24%",
             "is_up": false
         }
     ],
