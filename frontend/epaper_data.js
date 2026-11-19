@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6604344538275070006",
+      "id": "art-top-3593645000728078673",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026, Notification Out for 1500 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4569995845771910844",
+      "id": "art-top-8335698712551177316",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-735864071382677027",
+      "id": "art-top-5118738559733685398",
       "category": "Jobs & Recruitment Desk",
       "title": "NDSA Young Professional Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8291271042746475513",
+      "id": "art-top-728199758519347981",
       "category": "Jobs & Recruitment Desk",
       "title": "SBI Clerk Mains Admit Card 2026 Out @sbi.bank.in, Download Call Letter for 26 and 27 November Exam",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-875903528873929733",
+      "id": "art-top-8306102582820591397",
       "category": "Jobs & Recruitment Desk",
       "title": "CRPF Recruitment 2026: Walk-in for 19 Vacancies",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5714132801363061311",
+      "id": "art-top-3321823843337729139",
       "category": "Jobs & Recruitment Desk",
       "title": "IWAI Upper Division Clerk Recruitment 2026 - Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1820406848472934205",
+      "id": "art-top-54919445669635682",
       "category": "Jobs & Recruitment Desk",
       "title": "CSPDCL Recruitment 2026 - Apply Online for 1,501 AE, JE, DEO and Other Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2321384442752453587",
+      "id": "art-edt-7474761096749051491",
       "category": "Admit Cards & Exam Desk",
       "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8492508273235769718",
+      "id": "art-edt-1098383416159723481",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level Admit Card 2026 on November 26, exam city details from November 21",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Rajasthan CET 12th Level Admit Card 2026 on November 26, exam city details from November 21. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 9 hours ago"
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-edt-7631346658737096763",
+      "id": "art-edt-8115184593073979499",
       "category": "Admit Cards & Exam Desk",
       "title": "Haryana NMMSS Admit Card 2026 (OUT): Download Hall Ticket at bseh.org.in; Check Exam Date, Instructions",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6144125219037304889",
+      "id": "art-edt-7569355954851691554",
       "category": "Admit Cards & Exam Desk",
       "title": "Haryana NMMSS Admit Card 2026 Released Today: Hall Ticket Download Link, Exam Date, Steps to Access and...",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Haryana NMMSS Admit Card 2026 Released Today: Hall Ticket Download Link, Exam Date, Steps to Access and.... Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 14 hours ago"
+        "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-edt-3632178660350981886",
+      "id": "art-edt-1003051567198380140",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Sent Up Exam 2027 Begins Today; Students Must Pass to Get Board Exam Admit Card",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8534438531958668863",
+      "id": "art-edt-3813423612007660543",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8328553095393534427",
+      "id": "art-eco-692292751152074646",
       "category": "Economy & Industry Hiring",
       "title": "UBS plans job relocations to India",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-999778753583985445",
+      "id": "art-eco-167063262928666389",
       "category": "Economy & Industry Hiring",
       "title": "Row Over Jobs Scam Snowballs In Andhra Pradesh, YSRCP Demands CBI Probe",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1971974541220504595",
+      "id": "art-eco-3852329844019098187",
       "category": "Economy & Industry Hiring",
       "title": "Tax cuts given, but where are jobs, higher wages? PM Modi asks India Inc",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2220366362080888157",
+      "id": "art-eco-9009306538278298973",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi questions India Inc over hiring and salary hikes after corporate tax cuts - People Matters",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PM Modi questions India Inc over hiring and salary hikes after corporate tax cuts - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
-        "Timeline: 11 hours ago"
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-4852723044911523533",
+      "id": "art-eco-3151352850238883588",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi tells India Inc. to create more jobs and raise wages",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-921149913221044586",
+      "id": "art-eco-4874762382221204221",
       "category": "Economy & Industry Hiring",
       "title": "India and UK sign agreement on social security for employees on short-term overseas assignments",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2878205659784745503",
+      "id": "art-gov-6440204289830042473",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -493,63 +493,63 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6629197174377092690",
+      "id": "art-gov-2979408615988481981",
       "category": "Governance & Schemes Desk",
-      "title": "PESB Director (Finance) Recruitment 2026 – Apply Online",
+      "title": "Rajasthan JEN Recruitment 2026: Vacancies Increased from 874 to 1909, Check Revised Notification & Direct Apply Link Here",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PESB Director (Finance) Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "Rajasthan JEN Recruitment 2026: Vacancies Increased from 874 to 1909, Check Revised Notification & Direct Apply Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4241922340565634939",
-      "category": "Governance & Schemes Desk",
-      "title": "Decline in Railway Job Vacancies Over Three Years",
-      "tag": "CONFIRMED",
-      "sources": "Udaipur Kiran",
-      "body": "Decline in Railway Job Vacancies Over Three Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Udaipur Kiran",
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-3312349185234570944",
+      "id": "art-gov-4721518265758623865",
       "category": "Governance & Schemes Desk",
-      "title": "PESB Director (Finance) Recruitment 2026: Apply Online",
+      "title": "Telangana AYUSH Recruitment: MHSRB Announces 70 Posts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PESB Director (Finance) Recruitment 2026: Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Hyderabad Mail",
+      "body": "Telangana AYUSH Recruitment: MHSRB Announces 70 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Hyderabad Mail",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3437704410745138093",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3936980300881915807",
+      "category": "Governance & Schemes Desk",
+      "title": "ASRB ICAR Recruitment 2026: Apply Online for 1,393 T-3 & T-4 Posts at asrb.gov.in- Link Active",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "ASRB ICAR Recruitment 2026: Apply Online for 1,393 T-3 & T-4 Posts at asrb.gov.in- Link Active. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-3590634027288594854",
+      "id": "art-gov-8132711287477983028",
       "category": "Governance & Schemes Desk",
-      "title": "Delhi University Extends Application Deadline for 215 Assistant Posts",
+      "title": "Rajasthan CET (12th Level) Admit Card 2026: राजस्थान एसईटी एडमिट कार्ड डेट जारी, जानें कब आएगा हॉल टिकट",
       "tag": "CONFIRMED",
-      "sources": "Udaipur Kiran",
-      "body": "Delhi University Extends Application Deadline for 215 Assistant Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "Rajasthan CET (12th Level) Admit Card 2026: राजस्थान एसईटी एडमिट कार्ड डेट जारी, जानें कब आएगा हॉल टिकट. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Udaipur Kiran",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1026563427692324628",
-      "category": "Governance & Schemes Desk",
-      "title": "SAI Medical Officer Recruitment 2027 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SAI Medical Officer Recruitment 2027 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
+        "Source: Jagran Josh",
+        "Update: 10 hours ago"
       ]
     }
   ]
