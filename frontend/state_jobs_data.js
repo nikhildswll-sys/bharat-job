@@ -912,6 +912,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-mumbai-port-authority-19-11-2619-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "19/11/2619/11/2026",
+        "title": "Mumbai Port Authority",
+        "post_name": "Mumbai Port Authority Vacancy 2026 - 96 Computer Operator and Programming Assistant PostsMumbai Port Authority Vacancy 2026",
+        "vacancies": "Computer Operator and Programming Assistant – 96 Posts",
+        "qualification": "96 Posts",
+        "last_date": "10TH, ITI, 12TH",
+        "notification_url": "https://mumbaiport.gov.in/WriteReadData/RTF1984/1795013740.pdf",
+        "apply_url": "https://mumbaiport.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-mbpa-18-11-2618-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1147,23 +1164,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Ed, 12TH, Any Masters Degree, M.Ed, M.E/M.Tech, MCA",
         "notification_url": "https://aees.gov.in/",
         "apply_url": "https://aees.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-mmrcl-31-10-2631-10-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "31/10/2631/10/2026",
-        "title": "MMRCL",
-        "post_name": "MMRCL Vacancy 2026 - 35 Junior Engineer, Assistant Engineer and More PostsMMRCL Vacancy 2026",
-        "vacancies": "Junior Engineer, Assistant Engineer and More – 35 Posts",
-        "qualification": "35 Posts",
-        "last_date": "Graduate, B.Tech/B.E, CA, Diploma, MCA",
-        "notification_url": "https://mmrcl-private.s3.amazonaws.com/media/private/hr/advertisement/Advt_04-2026_kOHebu8.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6ODU52H5SW2BT6CA%2F20261031%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261031T042140Z&X-Amz-Expires=10800&X-Amz-SignedHeaders=host&X-Amz-Signature=1d7495fc55e3d7168072dc132d0d86ac8677ed68134deeb7ae559c0ad86ca9d4",
-        "apply_url": "https://mmrcl-private.s3.amazonaws.com/media/private/hr/advertisement/Advt_04-2026_kOHebu8.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6ODU52H5SW2BT6CA%2F20261031%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261031T042140Z&X-Amz-Expires=10800&X-Amz-SignedHeaders=host&X-Amz-Signature=1d7495fc55e3d7168072dc132d0d86ac8677ed68134deeb7ae559c0ad86ca9d4",
         "status": "Application Open"
     },
     {
