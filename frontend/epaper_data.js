@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
+    "title": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "Adda247 • 19 November 2026",
-    "content": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,33 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1184796843346494675",
+      "id": "art-top-1825094882446389386",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies",
+      "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "RRB Station Master Recruitment 2026 Out, Apply Online Started for 1265 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 3 hours ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3630404194871004708",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SBI Clerk Mains Admit Card 2026 Out, Download Junior Associate Call Letter at sbi.bank.in",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SBI Clerk Mains Admit Card 2026 Out, Download Junior Associate Call Letter at sbi.bank.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 18 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5286993993603805620",
+      "id": "art-top-1145187718052432705",
       "category": "Jobs & Recruitment Desk",
       "title": "CRPF Recruitment 2026: Walk-in for 19 Vacancies",
       "tag": "CONFIRMED",
@@ -285,20 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8347327054767798824",
+      "id": "art-top-738008719050136466",
       "category": "Jobs & Recruitment Desk",
-      "title": "AVFU Un-Skilled Worker Recruitment 2026: Walk-in",
+      "title": "SBI Clerk Mains Admit Card 2026 Out, Download Junior Associate Call Letter at sbi.bank.in",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AVFU Un-Skilled Worker Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "SBI Clerk Mains Admit Card 2026 Out, Download Junior Associate Call Letter at sbi.bank.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 14 hours ago",
+        "Source: Adda247",
+        "Reported: 18 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-679919964104804767",
+      "id": "art-top-658426081457923179",
       "category": "Jobs & Recruitment Desk",
       "title": "CSPDCL Recruitment 2026 - Apply Online for 1,501 AE, JE, DEO and Other Posts",
       "tag": "CONFIRMED",
@@ -311,20 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-520049819796926234",
+      "id": "art-top-953203861189844016",
       "category": "Jobs & Recruitment Desk",
-      "title": "MGU Recruitment 2026: 5 Vacancies, Apply Online",
+      "title": "AVFU Un-Skilled Worker Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "MGU Recruitment 2026: 5 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "AVFU Un-Skilled Worker Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 17 hours ago",
+        "Reported: 15 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7957957033996016431",
+      "id": "art-top-5808680387480872819",
       "category": "Jobs & Recruitment Desk",
       "title": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +319,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 hours ago",
+        "Reported: 22 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-8858304167942282144",
+      "id": "art-top-3254279506713929440",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Delhi University Recruitment 2026 Last Date Extended – Apply Online for 126 Senior Assistant, Assistant Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Delhi University Recruitment 2026 Last Date Extended – Apply Online for 126 Senior Assistant, Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-4485673218109444271",
       "category": "Admit Cards & Exam Desk",
       "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 3 hours ago"
+        "Published: 46 minutes ago"
       ]
     },
     {
-      "id": "art-edt-1557187258591131992",
+      "id": "art-edt-4790114332381026533",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8955300959649352426",
+      "id": "art-edt-1093900048743895859",
       "category": "Admit Cards & Exam Desk",
       "title": "Haryana NMMSS Admit Card 2026 Released Today: Hall Ticket Download Link, Exam Date, Steps to Access and...",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2418764545259609327",
+      "id": "art-edt-7240267933635477139",
       "category": "Admit Cards & Exam Desk",
       "title": "Haryana NMMSS Admit Card 2026: Download Hall Ticket at bseh.org.in; Check Exam Date, Instructions",
       "tag": "REPORTED",
@@ -381,23 +381,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Haryana NMMSS Admit Card 2026: Download Hall Ticket at bseh.org.in; Check Exam Date, Instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-7779023133475472593",
+      "id": "art-edt-1777245265344505286",
       "category": "Admit Cards & Exam Desk",
-      "title": "HP TET November 2026 admit cards released for TGT Arts and JBT exams; check direct hall tickets download",
+      "title": "HP Patwari Admit Card 2026 released at hprca.hp.gov.in, download hall ticket",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "HP TET November 2026 admit cards released for TGT Arts and JBT exams; check direct hall tickets download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "HP Patwari Admit Card 2026 released at hprca.hp.gov.in, download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
         "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-6826768502783895279",
+      "id": "art-edt-8510268156379196748",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Sent Up Exam 2027 Begins Today; Students Must Pass to Get Board Exam Admit Card",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5569283794990350548",
+      "id": "art-eco-1823988254517580317",
       "category": "Economy & Industry Hiring",
       "title": "Salesforce Layoffs 2026: Fifth Round of Job Cuts Hits India; What Is Garden Leave and Will Employees Get Salary?",
       "tag": "REPORTED",
@@ -421,19 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-115766486082916608",
+      "id": "art-eco-2666340181558152726",
       "category": "Economy & Industry Hiring",
-      "title": "PM Modi questions India Inc over hiring and salary hikes after corporate tax cuts - People Matters",
+      "title": "Salesforce layoffs 2026: India employees report cuts, some put on garden leave - People Matters",
       "tag": "REPORTED",
       "sources": "People Matters - HR News",
-      "body": "PM Modi questions India Inc over hiring and salary hikes after corporate tax cuts - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Salesforce layoffs 2026: India employees report cuts, some put on garden leave - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
-        "Timeline: 21 minutes ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-6171560862429961055",
+      "id": "art-eco-3498552510514891709",
       "category": "Economy & Industry Hiring",
       "title": "Salesforce Layoffs 2026: India Employees Report Job Cuts And Severance",
       "tag": "REPORTED",
@@ -445,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6132947017964332071",
+      "id": "art-eco-3567134133055361056",
+      "category": "Economy & Industry Hiring",
+      "title": "Tax cuts given, but where are jobs, higher wages? PM Modi asks India Inc",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "Tax cuts given, but where are jobs, higher wages? PM Modi asks India Inc. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 56 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-2828237078803768027",
       "category": "Economy & Industry Hiring",
       "title": "Salesforce layoffs: What is ‘garden leave’ offered to employees in India? How the notice-period arrangement works and what it means for affected staff",
       "tag": "REPORTED",
@@ -457,19 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2653725100865742859",
-      "category": "Economy & Industry Hiring",
-      "title": "Tax cuts given, but where are jobs, higher wages? PM Modi asks India Inc",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Tax cuts given, but where are jobs, higher wages? PM Modi asks India Inc. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 46 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-2261183634606348996",
+      "id": "art-eco-8928979835558140260",
       "category": "Economy & Industry Hiring",
       "title": "Have you raised wages, created jobs? Modi challenges India Inc after tax cuts, trade deals",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7590616808840333367",
+      "id": "art-gov-4028594194275675908",
       "category": "Governance & Schemes Desk",
-      "title": "PESB Director (Finance) Recruitment 2026 – Apply Online",
+      "title": "UK puts forward plans to curb youth welfare payments and tackle joblessness",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PESB Director (Finance) Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Reuters",
+      "body": "UK puts forward plans to curb youth welfare payments and tackle joblessness. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 2 hours ago"
+        "Source: Reuters",
+        "Update: 23 hours ago"
       ]
     },
     {
-      "id": "art-gov-827760865704630084",
+      "id": "art-gov-5746297104830416831",
       "category": "Governance & Schemes Desk",
-      "title": "Decline in Railway Job Vacancies Over Three Years",
+      "title": "Neet ideas: what’s in Alan Milburn’s report on young people not in education, employment or training?",
       "tag": "CONFIRMED",
-      "sources": "Udaipur Kiran",
-      "body": "Decline in Railway Job Vacancies Over Three Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Guardian",
+      "body": "Neet ideas: what’s in Alan Milburn’s report on young people not in education, employment or training?. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Udaipur Kiran",
+        "Source: The Guardian",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2007607533867109860",
+      "id": "art-gov-835842623263640230",
       "category": "Governance & Schemes Desk",
-      "title": "PESB Director (Finance) Recruitment 2026: Apply Online",
+      "title": "Milburn report live: PM wants review to be ‘watershed moment’ in youth unemployment crisis",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PESB Director (Finance) Recruitment 2026: Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Yahoo News New Zealand",
+      "body": "Milburn report live: PM wants review to be ‘watershed moment’ in youth unemployment crisis. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7712925520861275525",
-      "category": "Governance & Schemes Desk",
-      "title": "Delhi University Extends Application Deadline for 215 Assistant Posts",
-      "tag": "CONFIRMED",
-      "sources": "Udaipur Kiran",
-      "body": "Delhi University Extends Application Deadline for 215 Assistant Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Udaipur Kiran",
+        "Source: Yahoo News New Zealand",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-3491528577087237479",
+      "id": "art-gov-679836862543903835",
       "category": "Governance & Schemes Desk",
-      "title": "UP Police SI Final Result Declared: 203 Candidates Selected",
+      "title": "Alan Milburn’s report proposes National Insurance cuts and UK youth employment reforms",
       "tag": "CONFIRMED",
-      "sources": "Udaipur Kiran",
-      "body": "UP Police SI Final Result Declared: 203 Candidates Selected. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Beinsure",
+      "body": "Alan Milburn’s report proposes National Insurance cuts and UK youth employment reforms. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Udaipur Kiran",
-        "Update: Yesterday"
+        "Source: Beinsure",
+        "Update: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-4380230110931553501",
+      "id": "art-gov-765363140308721603",
       "category": "Governance & Schemes Desk",
-      "title": "NEIGRIHMS Junior Resident Doctors Recruitment 2026 – Apply Online for 17 Posts",
+      "title": "Milburn Review – ‘Neet zero’ blueprint key measures and government response",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NEIGRIHMS Junior Resident Doctors Recruitment 2026 – Apply Online for 17 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "CYP Now",
+      "body": "Milburn Review – ‘Neet zero’ blueprint key measures and government response. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 20 hours ago"
+        "Source: CYP Now",
+        "Update: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7473564605898038660",
+      "category": "Governance & Schemes Desk",
+      "title": "UK retailers urge government to cut hiring costs under Milburn youth jobs plan",
+      "tag": "CONFIRMED",
+      "sources": "Retail Insight Network",
+      "body": "UK retailers urge government to cut hiring costs under Milburn youth jobs plan. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Retail Insight Network",
+        "Update: Yesterday"
       ]
     }
   ]
