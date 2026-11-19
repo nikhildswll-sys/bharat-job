@@ -65,10 +65,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-xJY72569gwQ",
-                    "title": "Current Affairs Today | 26 October 2026 | Daily Current Affairs by Krati Ma'am",
+                    "id": "ca-qsEa30xB26M",
+                    "title": "Current Affairs Today | 19 November 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
                     "channel": "Testbook",
-                    "videoId": "xJY72569gwQ",
+                    "videoId": "qsEa30xB26M",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -106,24 +106,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "High-scoring syllogisms, blood relations, seating arrangements, and speed tricks.",
             "videos": [
                 {
-                    "id": "reas-CFBcafSfmaY",
-                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC Reasoning Marathon Class 2026 | NTPC Reasoning by Vinay Sir",
-                    "channel": "Railway Testbook",
-                    "videoId": "CFBcafSfmaY",
-                    "duration": "40:00",
-                    "views": "Top Class",
-                    "exam": "RRB NTPC, Group D, SSC CGL, Police",
-                    "tags": [
-                        "Reasoning",
-                        "Puzzles",
-                        "Logical Tricks"
-                    ]
-                },
-                {
-                    "id": "reas-Co2nFrNz_bw",
-                    "title": "RRB NTPC Reasoning Marathon 2025 | OPERATION कामयाब | Railway NTPC Reasoning Marathon | By Vinay Sir",
-                    "channel": "Adda247 Railway Exams",
-                    "videoId": "Co2nFrNz_bw",
+                    "id": "reas-MKbv-0T__54",
+                    "title": "PUZZLE | New Pattern के साथ दमदार Practice |Reasoning for SSC,Railway & All Govt. Exams | Balram Sir",
+                    "channel": "SelectionWay Classes",
+                    "videoId": "MKbv-0T__54",
                     "duration": "40:00",
                     "views": "Top Class",
                     "exam": "RRB NTPC, Group D, SSC CGL, Police",
@@ -147,10 +133,24 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Essential 120 grammar rules, cloze tests, error detection, and daily root words vocabulary.",
             "videos": [
                 {
-                    "id": "eng-OBGS4We9Ybw",
-                    "title": "120 RULES OF GRAMMAR | पूरी GRAMMAR अब ​मुट्ठी में | सारे RULES एक ही VIDEO में | Nimisha Bansal",
-                    "channel": "NIMISHA BANSAL",
-                    "videoId": "OBGS4We9Ybw",
+                    "id": "eng-YyDBruy_qB4",
+                    "title": "Offline & Online Classes Me Diffrence😱☠️ || #onlineclasses #offlineclass #diffrence #neetumam #viral",
+                    "channel": "Team Neetu Ma'am",
+                    "videoId": "YyDBruy_qB4",
+                    "duration": "45:00",
+                    "views": "Top Class",
+                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
+                    "tags": [
+                        "Grammar Rules",
+                        "Error Detection",
+                        "Vocabulary"
+                    ]
+                },
+                {
+                    "id": "eng-_UHop4iaClY",
+                    "title": "Neetu Ma'am Exposing System💯☠️ || #neetumam #exposed #ssccgl #ashortaday #viralshorts",
+                    "channel": "Team Neetu Ma'am",
+                    "videoId": "_UHop4iaClY",
                     "duration": "45:00",
                     "views": "Top Class",
                     "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
@@ -166,7 +166,38 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "hindi",
             "name": "Hindi Vyakaran (General Hindi)",
             "description": "Special Hindi grammar coverage for UP Police, SSC GD, CTET, and State SI examinations.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "hin-z-Sh9Rf4wHg",
+                    "title": "UPSSSC PET Hindi 2026 | PET Hindi गागर में सागर Marathon | Hindi + Gadyansh Marathon By Sachin Sir",
+                    "channel": "UPSSSC EXAMS RWA",
+                    "videoId": "z-Sh9Rf4wHg",
+                    "duration": "50:00",
+                    "views": "Top Class",
+                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
+                    "tags": [
+                        "Hindi Vyakaran",
+                        "Sandhi",
+                        "Samas",
+                        "Ras Chhand"
+                    ]
+                },
+                {
+                    "id": "hin-sgtPTrcSX2Q",
+                    "title": "UPSSSC PET 2026 Hindi | Divyastra Series | Complete Hindi Grammer  Revision | Theory + PYQ + MCQ",
+                    "channel": "UPSSSC EXAMS RWA",
+                    "videoId": "sgtPTrcSX2Q",
+                    "duration": "50:00",
+                    "views": "Top Class",
+                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
+                    "tags": [
+                        "Hindi Vyakaran",
+                        "Sandhi",
+                        "Samas",
+                        "Ras Chhand"
+                    ]
+                }
+            ]
         },
         {
             "id": "computer",
