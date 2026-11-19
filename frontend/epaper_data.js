@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-25528922496222742",
+      "id": "art-top-3058469698961025564",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 2 hours ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6024779371760335738",
+      "id": "art-top-7856606982813437888",
       "category": "Jobs & Recruitment Desk",
       "title": "SBI Clerk Mains Admit Card 2026 Out, Download Junior Associate Call Letter at sbi.bank.in",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2936463204420254896",
+      "id": "art-top-6944117009592713018",
       "category": "Jobs & Recruitment Desk",
       "title": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-313572553977360543",
+      "id": "art-top-7705412678525494124",
       "category": "Jobs & Recruitment Desk",
       "title": "MGU Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4937353942926699956",
+      "id": "art-top-4327577238035020853",
       "category": "Jobs & Recruitment Desk",
       "title": "Chandigarh Social Welfare Department Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -306,25 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Chandigarh Social Welfare Department Recruitment 2026: 3 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 15 hours ago",
+        "Reported: 16 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5216471114482726630",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Delhi University Recruitment 2026 Last Date Extended – Apply Online for 126 Senior Assistant, Assistant Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Delhi University Recruitment 2026 Last Date Extended – Apply Online for 126 Senior Assistant, Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8767520610885463926",
+      "id": "art-top-2682886127287562810",
       "category": "Jobs & Recruitment Desk",
       "title": "Mamlatdar Office Bhanvad Sanchalak cum Cook Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3752224383935052048",
+      "id": "art-top-3763907908997202120",
+      "category": "Jobs & Recruitment Desk",
+      "title": "OSSSC Medical Laboratory Technician Recruitment 2026 – Apply Online for 380 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "OSSSC Medical Laboratory Technician Recruitment 2026 – Apply Online for 380 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 22 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-7453017270728193071",
       "category": "Admit Cards & Exam Desk",
       "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8224038661215935923",
+      "id": "art-edt-448697610232503647",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Librarian Admit Card 2026 Out, Download Hall Ticket Link Active",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2923375429244162580",
+      "id": "art-edt-1693824634218061581",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Tradesman Admit Card 2026 OUT: Download Hall Ticket PDF, Check CBT Exam Date and Shift Timings",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5115407029514236694",
+      "id": "art-edt-3192777112961200930",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSSSC Havaldar Instructor admit card 2026 released at upsssc.gov.in: Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6486952800965516704",
+      "id": "art-edt-3111309789344617237",
       "category": "Admit Cards & Exam Desk",
       "title": "HP TET admit card 2026 out at hpbose.org; TGT Arts, JBT exams on November 22",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HP TET admit card 2026 out at hpbose.org; TGT Arts, JBT exams on November 22. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 13 hours ago"
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-edt-2373299444295341481",
+      "id": "art-edt-1389926515658198534",
       "category": "Admit Cards & Exam Desk",
       "title": "KEA KREIS Teacher Hall Ticket 2026 OUT at cetonline.karnataka.gov.in: Download Teacher Admit Card PDF Link Active",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KEA KREIS Teacher Hall Ticket 2026 OUT at cetonline.karnataka.gov.in: Download Teacher Admit Card PDF Link Active. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 16 hours ago"
+        "Published: 17 hours ago"
       ]
     },
     {
-      "id": "art-eco-8802281932029280589",
+      "id": "art-eco-5386413336732714115",
       "category": "Economy & Industry Hiring",
       "title": "Salesforce is cutting more jobs, India employees impacted",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4508970905729715682",
-      "category": "Economy & Industry Hiring",
-      "title": "TCS in talks to acquire Bosch's India tech operations, potentially absorbing 3,000 employees",
-      "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "TCS in talks to acquire Bosch's India tech operations, potentially absorbing 3,000 employees. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: HR Katha",
-        "Timeline: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3173248044827870538",
+      "id": "art-eco-1396977819221241901",
       "category": "Economy & Industry Hiring",
       "title": "Employee worked 4 years, 9 months and 12 days, not 5 years, and Bengaluru Metro denied him Rs 1.75 lakh g",
       "tag": "REPORTED",
@@ -445,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6789188221211393761",
+      "id": "art-eco-4932171935782461127",
+      "category": "Economy & Industry Hiring",
+      "title": "TCS in talks to acquire Bosch's India tech operations, potentially absorbing 3,000 employees",
+      "tag": "REPORTED",
+      "sources": "HR Katha",
+      "body": "TCS in talks to acquire Bosch's India tech operations, potentially absorbing 3,000 employees. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: HR Katha",
+        "Timeline: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4437370988940068117",
       "category": "Economy & Industry Hiring",
       "title": "Bunnings cuts 350 tech jobs, shifts work to TCS teams in India",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bunnings cuts 350 tech jobs, shifts work to TCS teams in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: TechGig",
-        "Timeline: 11 hours ago"
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-3321711339320641778",
+      "id": "art-eco-5097088605310214346",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm India layoffs: 47.7% of employees question managerial bias in job cuts - People Matters",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4138761169103195908",
+      "id": "art-eco-2689835157147761177",
       "category": "Economy & Industry Hiring",
       "title": "In US, Rahul Gandhi says India 'sitting on economic disaster', flags jobs, manufacturing crisis",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9092022463837381690",
+      "id": "art-gov-1331556793519840906",
       "category": "Governance & Schemes Desk",
       "title": "West Bengal to waive application fees for government job exams: CM Suvendu",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4852868075806465221",
+      "id": "art-gov-8804030437600796329",
       "category": "Governance & Schemes Desk",
       "title": "PESB Director Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3878624471352934192",
+      "id": "art-gov-2695536930079198039",
       "category": "Governance & Schemes Desk",
       "title": "Decline in Railway Job Vacancies Over Three Years",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Decline in Railway Job Vacancies Over Three Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Udaipur Kiran",
-        "Update: 22 hours ago"
+        "Update: 23 hours ago"
       ]
     },
     {
-      "id": "art-gov-9020703749752433842",
+      "id": "art-gov-1330280450163052680",
       "category": "Governance & Schemes Desk",
       "title": "Delhi University Extends Application Deadline for 215 Assistant Posts",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Delhi University Extends Application Deadline for 215 Assistant Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Udaipur Kiran",
-        "Update: 22 hours ago"
+        "Update: 23 hours ago"
       ]
     },
     {
-      "id": "art-gov-7756794824120978096",
+      "id": "art-gov-277134886077869820",
       "category": "Governance & Schemes Desk",
       "title": "NEIGRIHMS Junior Resident Doctors Recruitment 2026 – Apply Online for 17 Posts",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3625682207276091909",
+      "id": "art-gov-1922859104473654216",
       "category": "Governance & Schemes Desk",
       "title": "UP Police SI Final Result Declared: 203 Candidates Selected",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Police SI Final Result Declared: 203 Candidates Selected. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Udaipur Kiran",
-        "Update: 22 hours ago"
+        "Update: 23 hours ago"
       ]
     }
   ]
