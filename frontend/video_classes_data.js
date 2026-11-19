@@ -18,18 +18,18 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-2",
-            "title": "20 November 2026 | The Hindu Analysis in Hindi | Daily Current Affairs Analysis | UPSC Atul Jain",
-            "channel": "Let's Crack UPSC CSE Hindi",
-            "videoId": "0Pdg9xlirSQ",
+            "title": "The Hindu Editorial & Current Affairs Analysis | UPSC Atul Jain",
+            "channel": "UPSC Hindi Atul Jain",
+            "videoId": "njvhbG8tZp0",
             "duration": "55:30",
             "badge": "EDITORIAL ANALYSIS",
             "description": "Deep dive into today's major editorial columns, international relations, economic policies, and governance developments."
         },
         {
             "id": "news-3",
-            "title": "Current Affairs Today | Daily Current Affairs by Krati Ma'am",
+            "title": "Current Affairs Today | 19 November 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
             "channel": "Testbook",
-            "videoId": "xJY72569gwQ",
+            "videoId": "qsEa30xB26M",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
@@ -51,10 +51,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 19 November 2026.",
             "videos": [
                 {
-                    "id": "ca-cmDJ6R72T1A",
-                    "title": "Next Dose | 26 October 2026 Current Affairs | Daily Current Affairs | Next Exam",
-                    "channel": "Next Exam",
-                    "videoId": "cmDJ6R72T1A",
+                    "id": "ca-Kx-zB5VsBvM",
+                    "title": "Next Dose 32 | 19 Nov 2026 General Studies | General Studies in Hindi ..??",
+                    "channel": "RK Vivek Class",
+                    "videoId": "Kx-zB5VsBvM",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -79,10 +79,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-IVsvl6K6Bps",
-                    "title": "Daily Current Affairs | Current Affairs Today | Crazy Gk Trick",
-                    "channel": "Crazy GkTrick",
-                    "videoId": "IVsvl6K6Bps",
+                    "id": "ca-7iCZOI6LyPY",
+                    "title": "19 November 2026 Current Affairs//Daily Current Affairs #important #currentaffairs//Vikram Kumar #yt",
+                    "channel": "Shankar Study Adda357",
+                    "videoId": "7iCZOI6LyPY",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -122,23 +122,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "hindi",
             "name": "Hindi Vyakaran (General Hindi)",
             "description": "Special Hindi grammar coverage for UP Police, SSC GD, CTET, and State SI examinations.",
-            "videos": [
-                {
-                    "id": "hin-OYwCszNlJ00",
-                    "title": "UP CONSTABLE HINDI VYAKARAN MARATHON CLASS | UP POLICE HINDI VYAKARAN | UPP HINDI CLASS - VIVEK SIR",
-                    "channel": "Examपुर",
-                    "videoId": "OYwCszNlJ00",
-                    "duration": "50:00",
-                    "views": "Top Class",
-                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
-                    "tags": [
-                        "Hindi Vyakaran",
-                        "Sandhi",
-                        "Samas",
-                        "Ras Chhand"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "computer",
@@ -146,24 +130,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Tier-2 qualifying computer marathons, MS Office shortcuts, hardware, and networking basics.",
             "videos": [
                 {
-                    "id": "comp-35WXvhaXFLg",
-                    "title": "MATH RRB NTPC {GRADUATE} CBT-1 2026 || 17TH MARCH 2ND SHIFT 2026 ||@Testbook @parmarssc",
-                    "channel": "SSC EaZy",
-                    "videoId": "35WXvhaXFLg",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
-                    "tags": [
-                        "MS Office",
-                        "Networking",
-                        "Computer Theory"
-                    ]
-                },
-                {
-                    "id": "comp-7QBZ1XvET_U",
-                    "title": "MATH RRB NTPC {GRADUATE} CBT-1 2026 || 24TH MARCH 2ND SHIFT 2026 ||@Testbook @parmarssc",
-                    "channel": "SSC EaZy",
-                    "videoId": "7QBZ1XvET_U",
+                    "id": "comp-GKVLzuRNcds",
+                    "title": "Computer Awareness Marathon | IBPS RRB PO/Clerk 2024 Computer Marathon | RRB Computer Marathon | GBO",
+                    "channel": "Arora Educator",
+                    "videoId": "GKVLzuRNcds",
                     "duration": "35:00",
                     "views": "Top Class",
                     "exam": "SSC CGL Tier-2, Delhi Police, RRB",
@@ -179,7 +149,36 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "physical",
             "name": "Physical Efficiency (PET) & Medical Guide",
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "phys-bdEjbWFx4s8",
+                    "title": "AP Police 2026 How Many Physical Test Marks Are Needed for Selection? | Constable & SI PET Explained",
+                    "channel": "iDream Vidhya",
+                    "videoId": "bdEjbWFx4s8",
+                    "duration": "15:00",
+                    "views": "Top Class",
+                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
+                    "tags": [
+                        "1600m Running",
+                        "Physical Test",
+                        "Medical Prep"
+                    ]
+                },
+                {
+                    "id": "phys-WAP4nyyllUQ",
+                    "title": "HP Police 100m",
+                    "channel": "Vishal Chintyal",
+                    "videoId": "WAP4nyyllUQ",
+                    "duration": "15:00",
+                    "views": "Top Class",
+                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
+                    "tags": [
+                        "1600m Running",
+                        "Physical Test",
+                        "Medical Prep"
+                    ]
+                }
+            ]
         },
         {
             "id": "form_guides",
