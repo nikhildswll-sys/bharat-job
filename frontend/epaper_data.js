@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4941539474826072645",
+      "id": "art-top-6141503110525868374",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7066752511348154728",
+      "id": "art-top-1002739242178548215",
       "category": "Jobs & Recruitment Desk",
       "title": "OSSSC Medical Lab Technician Recruitment 2026 Notification Out For 380 Posts at osssc.gov.in, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2161039006989368702",
+      "id": "art-top-1261842527562320743",
       "category": "Jobs & Recruitment Desk",
       "title": "SBI Clerk Mains Admit Card 2026 Out, Download Junior Associate Call Letter at sbi.bank.in",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8803224311713893453",
+      "id": "art-top-6332381554206046006",
       "category": "Jobs & Recruitment Desk",
       "title": "NAU Recruitment 2026: Walk-in for 3 Vacancies",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NAU Recruitment 2026: Walk-in for 3 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5325932546128602245",
+      "id": "art-top-7671071680206413110",
       "category": "Jobs & Recruitment Desk",
       "title": "NDSA Young Professional Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8843215339985424516",
+      "id": "art-top-992898309473331129",
       "category": "Jobs & Recruitment Desk",
       "title": "IWAI Upper Division Clerk Recruitment 2026 - Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2620965763781769850",
+      "id": "art-top-5581495772366525529",
       "category": "Jobs & Recruitment Desk",
       "title": "AVFU Un-Skilled Worker Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -332,24 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AVFU Un-Skilled Worker Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 hours ago",
+        "Reported: 21 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6590333753683878865",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4943035921775685183",
+      "id": "art-edt-4359230131586921619",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level Admit Card 2026 on November 26, exam city details from November 21",
       "tag": "REPORTED",
@@ -361,19 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-952939284909540640",
+      "id": "art-edt-1493453117889895664",
       "category": "Admit Cards & Exam Desk",
-      "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
+      "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Adda247",
+      "body": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
-        "Published: 12 hours ago"
+        "Source: Adda247",
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-8031900725777090063",
+      "id": "art-edt-5585019917897863676",
       "category": "Admit Cards & Exam Desk",
       "title": "Haryana NMMSS Admit Card 2026 (OUT): Download Hall Ticket at bseh.org.in; Check Exam Date, Instructions",
       "tag": "REPORTED",
@@ -381,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Haryana NMMSS Admit Card 2026 (OUT): Download Hall Ticket at bseh.org.in; Check Exam Date, Instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 7 hours ago"
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-5160184381160111306",
+      "id": "art-edt-6226084782365411965",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Sent Up Exam 2027 Begins Today; Students Must Pass to Get Board Exam Admit Card",
       "tag": "REPORTED",
@@ -397,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3223241583006715131",
+      "id": "art-edt-8327725995232349914",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-2451580227151435333",
       "category": "Admit Cards & Exam Desk",
       "title": "Haryana NMMSS Admit Card 2026 Released Today: Hall Ticket Download Link, Exam Date, Steps to Access and...",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6661083020985031293",
+      "id": "art-eco-265415967508959120",
       "category": "Economy & Industry Hiring",
       "title": "Tax cuts given, but where are jobs, higher wages? PM Modi asks India Inc",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3306376313225141237",
+      "id": "art-eco-4875885882196183410",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi questions India Inc over hiring and salary hikes after corporate tax cuts - People Matters",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2155060749431471312",
+      "id": "art-eco-3918979628687812184",
       "category": "Economy & Industry Hiring",
       "title": "Salesforce Layoffs 2026: Fifth Round of Job Cuts Hits India; What Is Garden Leave and Will Employees Get Salary?",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-832504601668615654",
+      "id": "art-eco-4900342732547198044",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm CEO Says Layoffs 'Performance-Based', Employees Allege 'Favouritism'",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6938180178519125299",
+      "id": "art-eco-5550490264565002458",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi pulls up India Inc over Make in India, employment, wages, quality, and lack of FTA planning",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PM Modi pulls up India Inc over Make in India, employment, wages, quality, and lack of FTA planning. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Hindu",
-        "Timeline: 7 hours ago"
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-403173472431715840",
+      "id": "art-eco-5837132128888450566",
       "category": "Economy & Industry Hiring",
       "title": "Salesforce Layoffs 2026: India Employees Report Job Cuts And Severance",
       "tag": "REPORTED",
@@ -481,74 +481,74 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4076483190313051929",
+      "id": "art-gov-910203540657669015",
       "category": "Governance & Schemes Desk",
-      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
+      "title": "UK puts forward plans to curb youth welfare payments and tackle joblessness",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Reuters",
+      "body": "UK puts forward plans to curb youth welfare payments and tackle joblessness. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-5170310585056162354",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-8719119497510698887",
-      "category": "Governance & Schemes Desk",
-      "title": "PESB Director (Finance) Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PESB Director (Finance) Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7830765109394523403",
-      "category": "Governance & Schemes Desk",
-      "title": "Decline in Railway Job Vacancies Over Three Years",
-      "tag": "CONFIRMED",
-      "sources": "Udaipur Kiran",
-      "body": "Decline in Railway Job Vacancies Over Three Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Udaipur Kiran",
+        "Source: Reuters",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-1851750175874814803",
+      "id": "art-gov-7068889304616506980",
       "category": "Governance & Schemes Desk",
-      "title": "PESB Director (Finance) Recruitment 2026: Apply Online",
+      "title": "The Milburn report sets out a plan to improve the lives of young people who are Neet – experts respond",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PESB Director (Finance) Recruitment 2026: Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Conversation",
+      "body": "The Milburn report sets out a plan to improve the lives of young people who are Neet – experts respond. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: The Conversation",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5792328028442363496",
+      "id": "art-gov-8906134009372650789",
       "category": "Governance & Schemes Desk",
-      "title": "Delhi University Extends Application Deadline for 215 Assistant Posts",
+      "title": "Neet ideas: what’s in Alan Milburn’s report on young people not in education, employment or training?",
       "tag": "CONFIRMED",
-      "sources": "Udaipur Kiran",
-      "body": "Delhi University Extends Application Deadline for 215 Assistant Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Guardian",
+      "body": "Neet ideas: what’s in Alan Milburn’s report on young people not in education, employment or training?. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Udaipur Kiran",
+        "Source: The Guardian",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3600207559196431239",
+      "category": "Governance & Schemes Desk",
+      "title": "Milburn report live: PM wants review to be ‘watershed moment’ in youth unemployment crisis",
+      "tag": "CONFIRMED",
+      "sources": "Yahoo News New Zealand",
+      "body": "Milburn report live: PM wants review to be ‘watershed moment’ in youth unemployment crisis. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Yahoo News New Zealand",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4216782882173813882",
+      "category": "Governance & Schemes Desk",
+      "title": "Alan Milburn’s report proposes National Insurance cuts and UK youth employment reforms",
+      "tag": "CONFIRMED",
+      "sources": "Beinsure",
+      "body": "Alan Milburn’s report proposes National Insurance cuts and UK youth employment reforms. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Beinsure",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1155909933318552515",
+      "category": "Governance & Schemes Desk",
+      "title": "UK youth-crisis plan will meet hard global reality",
+      "tag": "CONFIRMED",
+      "sources": "Breakingviews",
+      "body": "UK youth-crisis plan will meet hard global reality. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Breakingviews",
         "Update: Yesterday"
       ]
     }
