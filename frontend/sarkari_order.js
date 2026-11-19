@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrc-nwr-apprentice-2026"
   ],
   "admit_cards": [
+    "upsssc-cane-supervisor-2026",
     "boi-so-2026",
     "rssb-cet-12th-level-2026",
     "nta-ugc-net-december2026",
@@ -50,10 +51,10 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-ap-sep-2026",
     "indian-coast-guard-cgept-01-2027-02-2027",
     "mpesb-subedar-steno-asi-2026",
-    "supreme-court-junior-court-assistant-2026",
-    "2026-ssc-cpo-si-sep26"
+    "supreme-court-junior-court-assistant-2026"
   ],
   "results": [
+    "bpsc-apo-2026",
     "ssc-je-2026",
     "uppsc-lt-grade-assistant-teacher-2026",
     "upsc-nda-first-2024",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-female-supervisor-2026",
     "ssc-cgl-2026",
     "rbi-bank-office-attendant-2026",
-    "bsf-hc-ro-rm-2025",
-    "ssc-constable-gd-2025"
+    "bsf-hc-ro-rm-2025"
   ],
   "answer_keys": [
     "ssc-je",

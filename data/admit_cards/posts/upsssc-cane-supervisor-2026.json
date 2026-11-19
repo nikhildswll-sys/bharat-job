@@ -3,12 +3,12 @@
   "slug": "upsssc-cane-supervisor-2026",
   "source_url": "https://sarkariresult.com.cm/upsssc-cane-supervisor-2026/",
   "category_id": "admit_cards",
-  "title": "UPSSSC Cane Supervisor Mains Exam Fee Payment 2026",
-  "short_title": "UPSSSC Cane Supervisor Mains Exam Fee Payment 2026",
+  "title": "UPSSSC Cane Supervisor Exam City Details 2026",
+  "short_title": "UPSSSC Cane Supervisor Exam City Details 2026",
   "organization": "Staff Selection Commission (SSC)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)hasreleased the Mains exam Fee Payment Linkonits official websitefor the recruitment ofCane Supervisor posts.Theexamwill be conducted on29 November 2026,and the last date to submit the application form was09 July 2026.Candidates can also check theirMains Exam Fee Paymentusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. 13 Exam 2026)",
+  "short_info": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)hasreleased the Exam City Detailsonits official websitefor the recruitment ofCane Supervisor posts.Theexamwill be conducted on29 November 2026,and the last date to submit the application form was09 July 2026.Candidates can also check theirExam City Detailsusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. 13 Exam 2026)",
   "total_vacancies": "1182 Posts",
   "important_dates": {
     "Online Apply Start Date": "07 July 2026",
@@ -17,6 +17,7 @@
     "Correction Last Date": "04 August 2026",
     "Eligibility Result": "12 October 2026",
     "Exam Date": "29 November 2026",
+    "Exam City Details": "19 November 2026 Available Now",
     "Admit Card": "Before Exam",
     "Result Date": "Will Be Updated Here Soon"
   },
@@ -53,6 +54,13 @@
       }
     ],
     "download_notification": [
+      {
+        "label": "Check Exam City Notice",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?z0y10G08dRW6kj+Xf009yvezY8H6Gpyr1vELlNH/BIA=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
       {
         "label": "Check Mains Exam Fee Payment Notice",
         "text": "Download PDF",
@@ -119,6 +127,20 @@
       "text": "Click Here",
       "url": "https://upsssc.gov.in/",
       "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Download Exam City Details",
+      "text": "Download PDF",
+      "url": "https://upsssc.gov.in/ViewPdf.aspx?z0y10G08dRW6kj+Xf009yvezY8H6Gpyr1vELlNH/BIA=",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "Check Exam City Notice",
+      "text": "Download PDF",
+      "url": "https://upsssc.gov.in/ViewPdf.aspx?z0y10G08dRW6kj+Xf009yvezY8H6Gpyr1vELlNH/BIA=",
+      "is_pdf": true,
       "is_official_portal": true
     },
     {
