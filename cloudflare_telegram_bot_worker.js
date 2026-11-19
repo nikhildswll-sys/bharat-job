@@ -4,7 +4,7 @@
  * Powered by Live RozgarOne API & Data
  */
 
-const BOT_TOKEN = "8436024834:AAEcIv31LaCxAPEqAMRHxMKQ6gSiF0ZhfY4";
+const BOT_TOKEN = "YOUR_TELEGRAM_BOT_TOKEN";
 const TELEGRAM_API = `https://api.telegram.org/bot${BOT_TOKEN}`;
 const WEBSITE_URL = "https://rozgarone.online";
 

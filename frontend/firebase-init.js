@@ -5,13 +5,13 @@ import { getFirestore, collection, addDoc, serverTimestamp } from "https://www.g
 
 // Web app Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyCQkDNI9xtfpStrJeJCtT8XYtIB7d8tYIU",
+  apiKey: "YOUR_FIREBASE_API_KEY",
   authDomain: "rozgarone-98695.firebaseapp.com",
   projectId: "rozgarone-98695",
   storageBucket: "rozgarone-98695.firebasestorage.app",
-  messagingSenderId: "506745847771",
-  appId: "1:506745847771:web:942900e282428eac3731fe",
-  measurementId: "G-FEZYB4TQDB"
+  messagingSenderId: "YOUR_SENDER_ID",
+  appId: "1:YOUR_SENDER_ID:web:942900e282428eac3731fe",
+  measurementId: "G-XXXXXXXXXX"
 };
 
 // Initialize Firebase & Analytics safely

@@ -18,7 +18,7 @@ def get_token():
             return m.group(1)
     except Exception:
         pass
-    return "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"
+    return "YOUR_GITHUB_PAT_TOKEN"
 
 def trigger_dispatch():
     token = get_token()

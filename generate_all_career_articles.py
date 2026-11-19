@@ -56,12 +56,12 @@ blog_hub_html = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FEZYB4TQDB"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){{dataLayer.push(arguments);}}
       gtag('js', new Date());
-      gtag('config', 'G-FEZYB4TQDB');
+      gtag('config', 'G-XXXXXXXXXX');
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -70,8 +70,8 @@ blog_hub_html = f"""<!DOCTYPE html>
     <link rel="canonical" href="https://rozgarone.online/blog">
     
     <!-- Google AdSense Official Tag -->
-    <meta name="google-adsense-account" content="ca-pub-1086281363527230">
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1086281363527230" crossorigin="anonymous"></script>
+    <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXXXXXXXX">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
 
     <!-- Open Graph -->
     <meta property="og:title" content="RozgarOne Career Hub &mdash; Original Exam Preparation Guides 2026">
@@ -169,7 +169,7 @@ blog_hub_html = f"""<!DOCTYPE html>
         <div class="p-2 bg-slate-100 dark:bg-slate-800/30 rounded-xl text-center min-h-[90px] flex items-center justify-center border border-dashed border-slate-300 dark:border-slate-700">
             <ins class="adsbygoogle"
                  style="display:block"
-                 data-ad-client="ca-pub-1086281363527230"
+                 data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
                  data-ad-slot="responsive"
                  data-ad-format="auto"
                  data-full-width-responsive="true"></ins>

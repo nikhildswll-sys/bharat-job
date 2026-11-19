@@ -26,7 +26,7 @@ from datetime import datetime
 # ==========================================
 # CONFIGURATION
 # ==========================================
-_DEFAULT_BOT_TOKEN = "8436024834:AAEcIv31LaCxAPEqAMRHxMKQ6gSiF0ZhfY4"
+_DEFAULT_BOT_TOKEN = "YOUR_TELEGRAM_BOT_TOKEN"
 _DEFAULT_CHAT_ID = "@rozgarone"
 
 _env_token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()

@@ -143,8 +143,8 @@ def generate_article_page(article, related_articles):
     <link rel="canonical" href="https://rozgarone.online/blog/{article['slug']}">
     
     <!-- Google AdSense Official Tag -->
-    <meta name="google-adsense-account" content="ca-pub-1086281363527230">
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1086281363527230" crossorigin="anonymous"></script>
+    <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXXXXXXXX">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
 
     <!-- Open Graph -->
     <meta property="og:title" content="{article['title']} - RozgarOne Career Hub">
@@ -242,7 +242,7 @@ def generate_article_page(article, related_articles):
         <div class="my-6 p-2 bg-slate-100 dark:bg-slate-800/30 rounded-xl text-center min-h-[90px] flex items-center justify-center border border-dashed border-slate-300 dark:border-slate-700">
             <ins class="adsbygoogle"
                  style="display:block"
-                 data-ad-client="ca-pub-1086281363527230"
+                 data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
                  data-ad-slot="responsive"
                  data-ad-format="auto"
                  data-full-width-responsive="true"></ins>
@@ -259,7 +259,7 @@ def generate_article_page(article, related_articles):
         <div class="my-8 p-2 bg-slate-100 dark:bg-slate-800/30 rounded-xl text-center min-h-[90px] flex items-center justify-center border border-dashed border-slate-300 dark:border-slate-700">
             <ins class="adsbygoogle"
                  style="display:block"
-                 data-ad-client="ca-pub-1086281363527230"
+                 data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
                  data-ad-slot="responsive"
                  data-ad-format="auto"
                  data-full-width-responsive="true"></ins>

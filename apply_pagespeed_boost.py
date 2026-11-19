@@ -30,12 +30,12 @@ else:
     html = re.sub(r'<link [^>]*Plus\+Jakarta\+Sans[^>]*>', new_font, html)
 
 # 3. Google AdSense defer
-adsense_pattern = re.compile(r'<script async="" crossorigin="anonymous" src="https://pagead2\.googlesyndication\.com/pagead/js/adsbygoogle\.js\?client=ca-pub-1086281363527230"></script>')
+adsense_pattern = re.compile(r'<script async="" crossorigin="anonymous" src="https://pagead2\.googlesyndication\.com/pagead/js/adsbygoogle\.js\?client=ca-pub-XXXXXXXXXXXXXXXX"></script>')
 new_adsense = '''<script>
 window.addEventListener('load', function() {
     setTimeout(function() {
         var s = document.createElement('script');
-        s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1086281363527230";
+        s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX";
         s.crossOrigin = "anonymous";
         s.async = true;
         document.head.appendChild(s);

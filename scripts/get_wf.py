@@ -1,6 +1,6 @@
 import requests
 
-token = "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"
+token = "YOUR_GITHUB_PAT_TOKEN"
 headers = {
     "Authorization": f"Bearer {token}",
     "Accept": "application/vnd.github+json"

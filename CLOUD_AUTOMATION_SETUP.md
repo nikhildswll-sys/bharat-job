@@ -34,7 +34,7 @@ Add these 3 headers:
 
 | Header Name (Key) | Header Value |
 |---|---|
-| `Authorization` | `Bearer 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` |
+| `Authorization` | `Bearer YOUR_GITHUB_PAT_TOKEN` |
 | `Accept` | `application/vnd.github.v3+json` |
 | `User-Agent` | `CronJob/1.0` |
 

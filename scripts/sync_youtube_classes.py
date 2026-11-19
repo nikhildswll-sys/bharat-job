@@ -11,7 +11,7 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FRONTEND_DIR = os.path.join(BASE_DIR, "frontend")
 OUTPUT_FILE = os.path.join(FRONTEND_DIR, "video_classes_data.js")
 
-API_KEY = os.environ.get("YOUTUBE_API_KEY", "AIzaSyBvAOX1eI-LvOpbENDDos-SaoOeevCDvp0")
+API_KEY = os.environ.get("YOUTUBE_API_KEY", "YOUR_YOUTUBE_API_KEY")
 
 HEADERS = {
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
