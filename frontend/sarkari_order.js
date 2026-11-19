@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrc-nwr-apprentice-2026"
   ],
   "admit_cards": [
+    "nta-ugc-net-december2026",
     "ntpc-ngel-engineer-and-executive-post-2026",
     "bpsc-71th-2026",
     "sbi-junior-associates-clerk-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "mpesb-subedar-steno-asi-2026",
     "supreme-court-junior-court-assistant-2026",
     "2026-ssc-cpo-si-sep26",
-    "ukpsc-upper-pcs-2026",
-    "allahabad-hc-private-secretary-gr-i-2026"
+    "ukpsc-upper-pcs-2026"
   ],
   "results": [
     "uppsc-lt-grade-assistant-teacher-2026",

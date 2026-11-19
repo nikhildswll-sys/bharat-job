@@ -100,10 +100,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Vedic maths calculation speed, simplification short tricks, and chapterwise concept marathons.",
             "videos": [
                 {
-                    "id": "math-VYOM71ByWn4",
-                    "title": "Simplification : All Types in 1 Video 🔥 by Aditya Ranjan Sir Maths | Series Questions",
-                    "channel": "Maths WIZARD Aditya Ranjan",
-                    "videoId": "VYOM71ByWn4",
+                    "id": "math-t27154K4Fao",
+                    "title": "Profit & Loss Maths Class 01 🔥 | लाभ और हानि  | All Competitive Exams 2026-27 | Aditya Ranjan Sir",
+                    "channel": "Vidyagram",
+                    "videoId": "t27154K4Fao",
                     "duration": "35:00",
                     "views": "Top Class",
                     "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
@@ -397,10 +397,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
             "videos": [
                 {
-                    "id": "phys-IAVLukLClW0",
-                    "title": "ARMY 1600 Meter Trial Running 4:30 Second में Complete कैसे करे ?",
-                    "channel": "Berhampur Physical Academy",
-                    "videoId": "IAVLukLClW0",
+                    "id": "phys-DDKnAmpX1YE",
+                    "title": "1600 meter running kI jabaradast technique……watch full video",
+                    "channel": "Commando career Academy",
+                    "videoId": "DDKnAmpX1YE",
                     "duration": "15:00",
                     "views": "Top Class",
                     "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
