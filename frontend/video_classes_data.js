@@ -100,10 +100,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Vedic maths calculation speed, simplification short tricks, and chapterwise concept marathons.",
             "videos": [
                 {
-                    "id": "math-t27154K4Fao",
-                    "title": "Profit & Loss Maths Class 01 🔥 | लाभ और हानि  | All Competitive Exams 2026-27 | Aditya Ranjan Sir",
-                    "channel": "Vidyagram",
-                    "videoId": "t27154K4Fao",
+                    "id": "math-VYOM71ByWn4",
+                    "title": "Simplification : All Types in 1 Video 🔥 by Aditya Ranjan Sir Maths | Series Questions",
+                    "channel": "Maths WIZARD Aditya Ranjan",
+                    "videoId": "VYOM71ByWn4",
                     "duration": "35:00",
                     "views": "Top Class",
                     "exam": "SSC CGL, CHSL, MTS, CPO, RRB",
@@ -245,50 +245,7 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "english",
             "name": "English Grammar, Vocab & Comprehension",
             "description": "Essential 120 grammar rules, cloze tests, error detection, and daily root words vocabulary.",
-            "videos": [
-                {
-                    "id": "eng-OBGS4We9Ybw",
-                    "title": "120 RULES OF GRAMMAR | पूरी GRAMMAR अब ​मुट्ठी में | सारे RULES एक ही VIDEO में | Nimisha Bansal",
-                    "channel": "NIMISHA BANSAL",
-                    "videoId": "OBGS4We9Ybw",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
-                },
-                {
-                    "id": "eng-YyDBruy_qB4",
-                    "title": "Offline & Online Classes Me Diffrence😱☠️ || #onlineclasses #offlineclass #diffrence #neetumam #viral",
-                    "channel": "Team Neetu Ma'am",
-                    "videoId": "YyDBruy_qB4",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
-                },
-                {
-                    "id": "eng-_UHop4iaClY",
-                    "title": "Neetu Ma'am Exposing System💯☠️ || #neetumam #exposed #ssccgl #ashortaday #viralshorts",
-                    "channel": "Team Neetu Ma'am",
-                    "videoId": "_UHop4iaClY",
-                    "duration": "45:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL, CHSL, CPO, CDS, Banking",
-                    "tags": [
-                        "Grammar Rules",
-                        "Error Detection",
-                        "Vocabulary"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "hindi",
@@ -360,34 +317,6 @@ window.ROZGAR_VIDEO_CLASSES = {
                         "Networking",
                         "Computer Theory"
                     ]
-                },
-                {
-                    "id": "comp-35WXvhaXFLg",
-                    "title": "MATH RRB NTPC {GRADUATE} CBT-1 2026 || 17TH MARCH 2ND SHIFT 2026 ||@Testbook @parmarssc",
-                    "channel": "SSC EaZy",
-                    "videoId": "35WXvhaXFLg",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
-                    "tags": [
-                        "MS Office",
-                        "Networking",
-                        "Computer Theory"
-                    ]
-                },
-                {
-                    "id": "comp-7QBZ1XvET_U",
-                    "title": "MATH RRB NTPC {GRADUATE} CBT-1 2026 || 24TH MARCH 2ND SHIFT 2026 ||@Testbook @parmarssc",
-                    "channel": "SSC EaZy",
-                    "videoId": "7QBZ1XvET_U",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
-                    "tags": [
-                        "MS Office",
-                        "Networking",
-                        "Computer Theory"
-                    ]
                 }
             ]
         },
@@ -396,20 +325,6 @@ window.ROZGAR_VIDEO_CLASSES = {
             "name": "Physical Efficiency (PET) & Medical Guide",
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
             "videos": [
-                {
-                    "id": "phys-DDKnAmpX1YE",
-                    "title": "1600 meter running kI jabaradast technique……watch full video",
-                    "channel": "Commando career Academy",
-                    "videoId": "DDKnAmpX1YE",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                },
                 {
                     "id": "phys-WAP4nyyllUQ",
                     "title": "HP Police 100m",
