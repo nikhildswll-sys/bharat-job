@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 6
+        "count": 4
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -1150,41 +1150,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-esic-ludhiana-11-11-2611-11-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "11/11/2611/11/2026",
-        "title": "ESIC Ludhiana",
-        "post_name": "ESIC Ludhiana Vacancy 2026 - 112 Assistant Professor, Senior Resident and More PostsESIC Ludhiana Vacancy 2026",
-        "vacancies": "Assistant Professor, Senior Resident and More – 112 Posts",
-        "qualification": "112 Posts",
-        "last_date": "DM, DNB, M.Phil/Ph.D, M.Sc, MS/MD, PG Diploma",
-        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/ROLLING_ADVERTISEMENT_FOR_RECRUITMENT_OF_TEACHING_FACULTY_TUTORS_AND_SENIOR_RESIDENTS_ON_CONTRACTUAL_BASIS_1794374719.pdf",
-        "apply_url": "https://www.mcludhiana.esic.gov.in",
-        "status": "Application Open"
-    },
-    {
         "id": "punjab-aiims-bathinda-10-11-2610-11-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "10/11/2610/11/2026",
-        "title": "AIIMS Bathinda",
-        "post_name": "AIIMS Bathinda Vacancy 2026 - 33 Senior Resident PostsAIIMS Bathinda Senior Resident Vacancy 2026",
-        "vacancies": "Senior Resident – 33 Posts",
-        "qualification": "33 Posts",
-        "last_date": "M.Phil/Ph.D, MS/MD, DNB",
-        "notification_url": "https://aiimsbathinda.edu.in/images/Reqruitment/20261109105128.pdf",
-        "apply_url": "https://aiimsbathinda.edu.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-aiims-bathinda-10-11-2610-11-2026-2",
         "state_id": "punjab",
         "state_name": "Punjab",
         "state_badge": "Punjab",
