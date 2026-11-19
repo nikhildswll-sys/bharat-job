@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-c-dot-19-11-2619-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "19/11/2619/11/2026",
+        "title": "C-DOT",
+        "post_name": "C-DOT Vacancy 2026 - 50 Intern PostsC-DOT Intern Vacancy 2026",
+        "vacancies": "Intern – 50 Posts",
+        "qualification": "50 Posts",
+        "last_date": "B.Tech/B.E, CS",
+        "notification_url": "https://cdot.in/cdotweb/assets/docs/curr_openings/adv/Notification_PaidInternship_2027.pdf",
+        "apply_url": "https://cdot.in/cdotweb/assets/docs/curr_openings/adv/Notification_PaidInternship_2027.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-asrb-19-11-2619-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -110,23 +127,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, ITI, 12TH, 10TH",
         "notification_url": "https://ongcindia.com/documents/77751/2660534/Advertisement-engagement-Apprentices2026-27.pdf/e926a825-c08b-6403-60f1-ea0232bcaab8",
         "apply_url": "https://apprenticeshipindia.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-c-dot-19-11-2619-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "19/11/2619/11/2026",
-        "title": "C-DOT",
-        "post_name": "C-DOT Vacancy 2026 - 50 Intern PostsC-DOT Intern Vacancy 2026",
-        "vacancies": "Intern – 50 Posts",
-        "qualification": "50 Posts",
-        "last_date": "B.Tech/B.E, CS",
-        "notification_url": "https://cdot.in/cdotweb/assets/docs/curr_openings/adv/Notification_PaidInternship_2027.pdf",
-        "apply_url": "https://cdot.in/cdotweb/assets/docs/curr_openings/adv/Notification_PaidInternship_2027.pdf",
         "status": "Application Open"
     },
     {
