@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5999983738218740247",
+      "id": "art-top-2537612593119282050",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6159124036508678145",
+      "id": "art-top-2354557367870485550",
       "category": "Jobs & Recruitment Desk",
       "title": "SBI Clerk Mains Admit Card 2026 Out, Download Junior Associate Call Letter at sbi.bank.in",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6251981405980273991",
+      "id": "art-top-622119684624787900",
       "category": "Jobs & Recruitment Desk",
       "title": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9156677047793418425",
+      "id": "art-top-7980146881894303548",
       "category": "Jobs & Recruitment Desk",
       "title": "MGU Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2618713012756582212",
+      "id": "art-top-408992545045064812",
       "category": "Jobs & Recruitment Desk",
       "title": "Chandigarh Social Welfare Department Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Chandigarh Social Welfare Department Recruitment 2026: 3 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 14 hours ago",
+        "Reported: 15 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3469592875550630252",
+      "id": "art-top-6406745204703129054",
       "category": "Jobs & Recruitment Desk",
       "title": "Mamlatdar Office Bhanvad Sanchalak cum Cook Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3068385222828144896",
+      "id": "art-top-394850285643433420",
       "category": "Jobs & Recruitment Desk",
       "title": "OSSSC Medical Laboratory Technician Recruitment 2026 – Apply Online for 380 Posts",
       "tag": "CONFIRMED",
@@ -337,151 +337,151 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2940132160119832669",
+      "id": "art-edt-7577941855208938454",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC IFoS Exam Date 2027: Prelims and Mains Dates",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC IFoS Exam Date 2027: Prelims and Mains Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8358876727093360284",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Mizoram PSC Exam Calendar 2026-27 Out at mpsc.mizoram.gov.in: Download Detailed Schedule PDF Direct Link Here",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "Mizoram PSC Exam Calendar 2026-27 Out at mpsc.mizoram.gov.in: Download Detailed Schedule PDF Direct Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-4653269793326713831",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC ESE 2026 Final Result, Expected Date, Merit List & PDF",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC ESE 2026 Final Result, Expected Date, Merit List & PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-2896689715216072629",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Electric Aircraft, China’s CE-25A Completes First Piloted Flight",
-      "tag": "REPORTED",
-      "sources": "Vajiram & Ravi",
-      "body": "Electric Aircraft, China’s CE-25A Completes First Piloted Flight. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Vajiram & Ravi",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-4743388979297710390",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Mizoram PSC Exam Calendar 2026-27 Out, at mpsc.mizoram.gov.in, Download Schedule PDF",
+      "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
       "tag": "REPORTED",
       "sources": "Adda247",
-      "body": "Mizoram PSC Exam Calendar 2026-27 Out, at mpsc.mizoram.gov.in, Download Schedule PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: Yesterday"
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-5763725945647784087",
+      "id": "art-edt-381736637048699359",
       "category": "Admit Cards & Exam Desk",
-      "title": "UKPSC PCS Pre Admit Card 2026 Out, Download Link, Exam Date and Hall Ticket Details",
+      "title": "BSF Tradesman Admit Card 2026 OUT: Download Hall Ticket PDF, Check CBT Exam Date and Shift Timings",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UKPSC PCS Pre Admit Card 2026 Out, Download Link, Exam Date and Hall Ticket Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV",
+      "body": "BSF Tradesman Admit Card 2026 OUT: Download Hall Ticket PDF, Check CBT Exam Date and Shift Timings. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
+        "Source: NDTV",
+        "Published: 21 hours ago"
       ]
     },
     {
-      "id": "art-eco-5594523586838641006",
-      "category": "Economy & Industry Hiring",
-      "title": "Salesforce is cutting more jobs, India employees impacted",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Salesforce is cutting more jobs, India employees impacted. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7508379694723151547",
-      "category": "Economy & Industry Hiring",
-      "title": "TCS in talks to acquire Bosch's India tech operations, potentially absorbing 3,000 employees",
-      "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "TCS in talks to acquire Bosch's India tech operations, potentially absorbing 3,000 employees. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: HR Katha",
-        "Timeline: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-422188939610473513",
-      "category": "Economy & Industry Hiring",
-      "title": "Private bikes, delivery services can generate 18 cr jobs: Gadkari",
+      "id": "art-edt-3818647484343788948",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPSSSC Havaldar Instructor admit card 2026 released at upsssc.gov.in: Check steps to download hall ticket",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "Private bikes, delivery services can generate 18 cr jobs: Gadkari. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "UPSSSC Havaldar Instructor admit card 2026 released at upsssc.gov.in: Check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 8 hours ago"
+        "Published: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-5943577584832435020",
-      "category": "Economy & Industry Hiring",
-      "title": "Bunnings cuts 350 tech jobs, shifts work to TCS teams in India",
+      "id": "art-edt-1237363673789564547",
+      "category": "Admit Cards & Exam Desk",
+      "title": "HP TET admit card 2026 out at hpbose.org; TGT Arts, JBT exams on November 22",
       "tag": "REPORTED",
-      "sources": "TechGig",
-      "body": "Bunnings cuts 350 tech jobs, shifts work to TCS teams in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Careers360",
+      "body": "HP TET admit card 2026 out at hpbose.org; TGT Arts, JBT exams on November 22. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: TechGig",
-        "Timeline: 10 hours ago"
+        "Source: Careers360",
+        "Published: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-5023625339910554223",
-      "category": "Economy & Industry Hiring",
-      "title": "Qualcomm India layoffs: 47.7% of employees question managerial bias in job cuts - People Matters",
+      "id": "art-edt-2480989934637107586",
+      "category": "Admit Cards & Exam Desk",
+      "title": "KEA KREIS Teacher Hall Ticket 2026 OUT at cetonline.karnataka.gov.in: Download Teacher Admit Card PDF Link Active",
       "tag": "REPORTED",
-      "sources": "People Matters - HR News",
-      "body": "Qualcomm India layoffs: 47.7% of employees question managerial bias in job cuts - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Jagran Josh",
+      "body": "KEA KREIS Teacher Hall Ticket 2026 OUT at cetonline.karnataka.gov.in: Download Teacher Admit Card PDF Link Active. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: People Matters - HR News",
+        "Source: Jagran Josh",
+        "Published: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7079507290414859444",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar Librarian Admit Card 2026 Out, Download Hall Ticket Link Active",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "Bihar Librarian Admit Card 2026 Out, Download Hall Ticket Link Active. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6102559164942200864",
+      "category": "Economy & Industry Hiring",
+      "title": "Sweden wants Indian tech talent: 18,000 STEM vacancies a year, work permit rules, salary and steps to apply",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "Sweden wants Indian tech talent: 18,000 STEM vacancies a year, work permit rules, salary and steps to apply. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Education Times",
+        "Timeline: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7368818610701162649",
+      "category": "Economy & Industry Hiring",
+      "title": "BBA in Finance Scope, Jobs & Salary in India 2026-27: Career Paths, Top Recruiters & Growth",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "BBA in Finance Scope, Jobs & Salary in India 2026-27: Career Paths, Top Recruiters & Growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Jagran Josh",
         "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-4013438336326493864",
+      "id": "art-eco-14548125448937276",
       "category": "Economy & Industry Hiring",
-      "title": "In US, Rahul Gandhi says India 'sitting on economic disaster', flags jobs, manufacturing crisis",
+      "title": "Highest Paying Tech Jobs in 2027: Top 25 Roles to Consider",
       "tag": "REPORTED",
-      "sources": "The New Indian Express",
-      "body": "In US, Rahul Gandhi says India 'sitting on economic disaster', flags jobs, manufacturing crisis. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Simplilearn.com",
+      "body": "Highest Paying Tech Jobs in 2027: Top 25 Roles to Consider. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The New Indian Express",
-        "Timeline: 20 hours ago"
+        "Source: Simplilearn.com",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-gov-5783080153151504018",
+      "id": "art-eco-4630286778541754754",
+      "category": "Economy & Industry Hiring",
+      "title": "Palm Oil Sector: Opportunities for Sectoral Collective Bargaining and Living Wages",
+      "tag": "REPORTED",
+      "sources": "WageIndicator",
+      "body": "Palm Oil Sector: Opportunities for Sectoral Collective Bargaining and Living Wages. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: WageIndicator",
+        "Timeline: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7292862437406407108",
+      "category": "Economy & Industry Hiring",
+      "title": "Career After M Pharma: A Complete Guide on Career Options After Master of Pharmacy",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "Career After M Pharma: A Complete Guide on Career Options After Master of Pharmacy. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Timeline: 2 days ago"
+      ]
+    },
+    {
+      "id": "art-eco-5729285115687158465",
+      "category": "Economy & Industry Hiring",
+      "title": "Assam Rifles Recruitment 2026 Out, Apply Online for 354 Technical & Tradesman Posts",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "Assam Rifles Recruitment 2026 Out, Apply Online for 354 Technical & Tradesman Posts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Adda247",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6521737139187268663",
       "category": "Governance & Schemes Desk",
       "title": "West Bengal to waive application fees for government job exams: CM Suvendu",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-131789165861473669",
+      "id": "art-gov-6644481155299710001",
       "category": "Governance & Schemes Desk",
       "title": "PESB Director (Finance) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-759396385443522155",
+      "id": "art-gov-5960212063216583558",
       "category": "Governance & Schemes Desk",
       "title": "Decline in Railway Job Vacancies Over Three Years",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Decline in Railway Job Vacancies Over Three Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Udaipur Kiran",
-        "Update: 21 hours ago"
+        "Update: 22 hours ago"
       ]
     },
     {
-      "id": "art-gov-391817707945242610",
+      "id": "art-gov-1324878061357880237",
       "category": "Governance & Schemes Desk",
       "title": "Delhi University Extends Application Deadline for 215 Assistant Posts",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Delhi University Extends Application Deadline for 215 Assistant Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Udaipur Kiran",
-        "Update: 21 hours ago"
+        "Update: 22 hours ago"
       ]
     },
     {
-      "id": "art-gov-4634189324649231993",
+      "id": "art-gov-2794107774688035662",
       "category": "Governance & Schemes Desk",
       "title": "NEIGRIHMS Junior Resident Doctors Recruitment 2026 – Apply Online for 17 Posts",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4906788875169729834",
+      "id": "art-gov-1075112233120712824",
       "category": "Governance & Schemes Desk",
-      "title": "WBP SI Result Out at prb.wb.gov.in, Download Final CCE Cut Off & Merit List PDF",
+      "title": "UP Police SI Final Result Declared: 203 Candidates Selected",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "WBP SI Result Out at prb.wb.gov.in, Download Final CCE Cut Off & Merit List PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Udaipur Kiran",
+      "body": "UP Police SI Final Result Declared: 203 Candidates Selected. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 11 hours ago"
+        "Source: Udaipur Kiran",
+        "Update: 22 hours ago"
       ]
     }
   ]
