@@ -3,19 +3,19 @@
   "slug": "rssb-cet-12th-level-2026",
   "source_url": "https://sarkariresult.com.cm/rssb-cet-12th-level-2026/",
   "category_id": "admit_cards",
-  "title": "RSSB CET 12th Level Exam Date 2026",
-  "short_title": "RSSB CET 12th Level Exam Date 2026",
-  "organization": "RSSB CET 12th Level Exam Date 2026",
+  "title": "RSSB CET 12th Level Exam City / Admit Card Date 2026",
+  "short_title": "RSSB CET 12th Level Exam City / Admit Card Date 2026",
+  "organization": "RSSB CET 12th Level Exam City / Admit Card Date 2026",
   "post_date": "",
   "update_date": "",
-  "short_info": "Rajasthan Staff Selection Board (RSSB-Jaipur)has releasedthe Exam Dateon itsofficial websitefor the examination ofCommon Eligibility Test (CET Inter Level ) 10+2 Level Examination 2026.Theexamwill be conducted on1 – 3 December 2026,and the last date to submit the application form was23 July 2026.Candidates can also check theirExam Dateusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. : 08/2026)",
+  "short_info": "Rajasthan Staff Selection Board (RSSB-Jaipur)has releasedthe Exam City / Admit Card Dateon itsofficial websitefor the examination ofCommon Eligibility Test (CET Inter Level ) 10+2 Level Examination 2026.Theexamwill be conducted on1 – 3 December 2026,and the last date to submit the application form was23 July 2026.Candidates can also check theirExam Dateusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. : 08/2026)",
   "total_vacancies": "N/A",
   "important_dates": {
     "Online Apply Start Date": "24 June 2026",
     "Online Apply Last Date": "23 July 2026",
     "Last Date For Fee Payment": "23 July 2026",
     "Exam Date": "01 – 03 December 2026",
-    "Admit Card": "Before Exam",
+    "Admit Card": "26 November 2026 Available Soon",
     "Result Date": "Will Be Updated Here Soon"
   },
   "application_fee": {
@@ -66,7 +66,15 @@
         "is_official_portal": true
       }
     ],
-    "download_admit_card": [],
+    "download_admit_card": [
+      {
+        "label": "Check Exam City / Admit Card Date Notice",
+        "text": "Download PDF",
+        "url": "https://rssb.rajasthan.gov.in/storage/news_item/1795081384.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      }
+    ],
     "download_answer_key": [],
     "download_result": [],
     "download_syllabus": [],
@@ -102,6 +110,13 @@
       "text": "Click Here",
       "url": "https://rssb.rajasthan.gov.in/",
       "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Check Exam City / Admit Card Date Notice",
+      "text": "Download PDF",
+      "url": "https://rssb.rajasthan.gov.in/storage/news_item/1795081384.pdf",
+      "is_pdf": true,
       "is_official_portal": true
     },
     {

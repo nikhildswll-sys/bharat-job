@@ -2,7 +2,7 @@ window.ROZGAR_DAILY_DIGEST = {
   "date_hi": "19 नवंबर 2026",
   "date_en": "19 November 2026",
   "day_hi": "गुरुवार",
-  "updated_at": "2026-11-19 15:41:45 IST",
+  "updated_at": "2026-11-19 16:34:08 IST",
   "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (19 नवंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
   "headline_en": "Daily Sarkari Employment Digest (19 November 2026): Top 5 Vacancy & Result Alerts",
   "bullets": [
@@ -37,10 +37,10 @@ window.ROZGAR_DAILY_DIGEST = {
     {
       "badge": "ADMIT CARD",
       "badge_color": "purple",
-      "title_hi": "NTA UGC NET JRF December Exam Schedule 2026 परीक्षा के लिए हॉल टिकट जारी",
+      "title_hi": "RSSB CET 12th Level Exam City / Admit Card Date 2026 परीक्षा के लिए हॉल टिकट जारी",
       "desc_hi": "उम्मीदवार अपने परीक्षा शहर व शिफ्ट टाइमिंग का विवरण तुरंत डाउनलोड करें।",
-      "url": "https://rozgarone.online/posts/nta-ugc-net-december-2026-2"
+      "url": "https://rozgarone.online/posts/rssb-cet-12th-level-2026"
     }
   ],
-  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 19 नवंबर 2026 (गुरुवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UPTET February Exam Recruitment 2027 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *Railway RRB Station Master Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *Haryana HTET Online Form 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *UPPSC LT Grade Assistant Teacher Mains Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/uppsc-lt-grade-assistant-teacher-2026\n\n5️⃣ *NTA UGC NET JRF December Exam Schedule 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/nta-ugc-net-december-2026-2\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
+  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 19 नवंबर 2026 (गुरुवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UPTET February Exam Recruitment 2027 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *Railway RRB Station Master Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *Haryana HTET Online Form 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *UPPSC LT Grade Assistant Teacher Mains Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/uppsc-lt-grade-assistant-teacher-2026\n\n5️⃣ *RSSB CET 12th Level Exam City / Admit Card Date 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/rssb-cet-12th-level-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
 };

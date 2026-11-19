@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrc-nwr-apprentice-2026"
   ],
   "admit_cards": [
+    "rssb-cet-12th-level-2026",
     "nta-ugc-net-december2026",
     "ntpc-ngel-engineer-and-executive-post-2026",
     "bpsc-71th-2026",
@@ -41,7 +42,6 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
     "cisf-constable-fire-dv-pet-pst-exam-date",
     "civilservices2018",
-    "rssb-cet-12th-level-2026",
     "bseb-slet-2026",
     "bsf-constable-tradesman-2025",
     "mp-high-court-assistant-grade-iii-2026",
