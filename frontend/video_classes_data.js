@@ -27,9 +27,9 @@ window.ROZGAR_VIDEO_CLASSES = {
         },
         {
             "id": "news-3",
-            "title": "Current Affairs Today | 19 November 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
+            "title": "Current Affairs Today | Daily Current Affairs by Krati Ma'am",
             "channel": "Testbook",
-            "videoId": "qsEa30xB26M",
+            "videoId": "xJY72569gwQ",
             "duration": "45:00",
             "badge": "EXAM HEADLINES",
             "description": "Complete exam-focused breakdown of today's notifications, cabinet decisions, appointments, and sports news."
@@ -51,10 +51,10 @@ window.ROZGAR_VIDEO_CLASSES = {
             "description": "Daily fresh morning news headlines, editorial analyses, and current affairs for 19 November 2026.",
             "videos": [
                 {
-                    "id": "ca-Kx-zB5VsBvM",
-                    "title": "Next Dose 32 | 19 Nov 2026 General Studies | General Studies in Hindi ..??",
-                    "channel": "RK Vivek Class",
-                    "videoId": "Kx-zB5VsBvM",
+                    "id": "ca-cmDJ6R72T1A",
+                    "title": "Next Dose | 26 October 2026 Current Affairs | Daily Current Affairs | Next Exam",
+                    "channel": "Next Exam",
+                    "videoId": "cmDJ6R72T1A",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -79,10 +79,10 @@ window.ROZGAR_VIDEO_CLASSES = {
                     ]
                 },
                 {
-                    "id": "ca-7iCZOI6LyPY",
-                    "title": "19 November 2026 Current Affairs//Daily Current Affairs #important #currentaffairs//Vikram Kumar #yt",
-                    "channel": "Shankar Study Adda357",
-                    "videoId": "7iCZOI6LyPY",
+                    "id": "ca-IVsvl6K6Bps",
+                    "title": "Daily Current Affairs | Current Affairs Today | Crazy Gk Trick",
+                    "channel": "Crazy GkTrick",
+                    "videoId": "IVsvl6K6Bps",
                     "duration": "45:00",
                     "views": "Fresh Today",
                     "exam": "SSC CGL, GD, RRB NTPC, Banking, State PSC",
@@ -104,7 +104,36 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "reasoning",
             "name": "Reasoning Ability & Logic Puzzles",
             "description": "High-scoring syllogisms, blood relations, seating arrangements, and speed tricks.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "reas-CFBcafSfmaY",
+                    "title": "RRB NTPC MARATHON CLASS 2026 | RRB NTPC Reasoning Marathon Class 2026 | NTPC Reasoning by Vinay Sir",
+                    "channel": "Railway Testbook",
+                    "videoId": "CFBcafSfmaY",
+                    "duration": "40:00",
+                    "views": "Top Class",
+                    "exam": "RRB NTPC, Group D, SSC CGL, Police",
+                    "tags": [
+                        "Reasoning",
+                        "Puzzles",
+                        "Logical Tricks"
+                    ]
+                },
+                {
+                    "id": "reas-Co2nFrNz_bw",
+                    "title": "RRB NTPC Reasoning Marathon 2025 | OPERATION कामयाब | Railway NTPC Reasoning Marathon | By Vinay Sir",
+                    "channel": "Adda247 Railway Exams",
+                    "videoId": "Co2nFrNz_bw",
+                    "duration": "40:00",
+                    "views": "Top Class",
+                    "exam": "RRB NTPC, Group D, SSC CGL, Police",
+                    "tags": [
+                        "Reasoning",
+                        "Puzzles",
+                        "Logical Tricks"
+                    ]
+                }
+            ]
         },
         {
             "id": "gk",
@@ -122,63 +151,50 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "hindi",
             "name": "Hindi Vyakaran (General Hindi)",
             "description": "Special Hindi grammar coverage for UP Police, SSC GD, CTET, and State SI examinations.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "hin-z-Sh9Rf4wHg",
+                    "title": "UPSSSC PET Hindi 2026 | PET Hindi गागर में सागर Marathon | Hindi + Gadyansh Marathon By Sachin Sir",
+                    "channel": "UPSSSC EXAMS RWA",
+                    "videoId": "z-Sh9Rf4wHg",
+                    "duration": "50:00",
+                    "views": "Top Class",
+                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
+                    "tags": [
+                        "Hindi Vyakaran",
+                        "Sandhi",
+                        "Samas",
+                        "Ras Chhand"
+                    ]
+                },
+                {
+                    "id": "hin-sgtPTrcSX2Q",
+                    "title": "UPSSSC PET 2026 Hindi | Divyastra Series | Complete Hindi Grammer  Revision | Theory + PYQ + MCQ",
+                    "channel": "UPSSSC EXAMS RWA",
+                    "videoId": "sgtPTrcSX2Q",
+                    "duration": "50:00",
+                    "views": "Top Class",
+                    "exam": "UP Police, SSC GD, CTET, Bihar Police",
+                    "tags": [
+                        "Hindi Vyakaran",
+                        "Sandhi",
+                        "Samas",
+                        "Ras Chhand"
+                    ]
+                }
+            ]
         },
         {
             "id": "computer",
             "name": "Computer Awareness & Practical",
             "description": "Tier-2 qualifying computer marathons, MS Office shortcuts, hardware, and networking basics.",
-            "videos": [
-                {
-                    "id": "comp-GKVLzuRNcds",
-                    "title": "Computer Awareness Marathon | IBPS RRB PO/Clerk 2024 Computer Marathon | RRB Computer Marathon | GBO",
-                    "channel": "Arora Educator",
-                    "videoId": "GKVLzuRNcds",
-                    "duration": "35:00",
-                    "views": "Top Class",
-                    "exam": "SSC CGL Tier-2, Delhi Police, RRB",
-                    "tags": [
-                        "MS Office",
-                        "Networking",
-                        "Computer Theory"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "physical",
             "name": "Physical Efficiency (PET) & Medical Guide",
             "description": "1600-meter stamina building, police chest/height measurements, and medical tips.",
-            "videos": [
-                {
-                    "id": "phys-bdEjbWFx4s8",
-                    "title": "AP Police 2026 How Many Physical Test Marks Are Needed for Selection? | Constable & SI PET Explained",
-                    "channel": "iDream Vidhya",
-                    "videoId": "bdEjbWFx4s8",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                },
-                {
-                    "id": "phys-WAP4nyyllUQ",
-                    "title": "HP Police 100m",
-                    "channel": "Vishal Chintyal",
-                    "videoId": "WAP4nyyllUQ",
-                    "duration": "15:00",
-                    "views": "Top Class",
-                    "exam": "Army Agniveer, UP/Delhi Police, SSC GD",
-                    "tags": [
-                        "1600m Running",
-                        "Physical Test",
-                        "Medical Prep"
-                    ]
-                }
-            ]
+            "videos": []
         },
         {
             "id": "form_guides",
