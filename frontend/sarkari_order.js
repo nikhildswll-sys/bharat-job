@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrc-nwr-apprentice-2026"
   ],
   "admit_cards": [
+    "bank-of-india-so-sep26",
     "rssb-cet-12th-level-2026",
     "nta-ugc-net-december2026",
     "ntpc-ngel-engineer-and-executive-post-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "indian-coast-guard-cgept-01-2027-02-2027",
     "mpesb-subedar-steno-asi-2026",
     "supreme-court-junior-court-assistant-2026",
-    "2026-ssc-cpo-si-sep26",
-    "ukpsc-upper-pcs-2026"
+    "2026-ssc-cpo-si-sep26"
   ],
   "results": [
     "uppsc-lt-grade-assistant-teacher-2026",
