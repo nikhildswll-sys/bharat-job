@@ -27,7 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrc-nwr-apprentice-2026"
   ],
   "admit_cards": [
-    "bank-of-india-so-sep26",
+    "boi-so-2026",
     "rssb-cet-12th-level-2026",
     "nta-ugc-net-december2026",
     "ntpc-ngel-engineer-and-executive-post-2026",
