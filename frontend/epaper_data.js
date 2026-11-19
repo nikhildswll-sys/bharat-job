@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7106784154808271791",
+      "id": "art-top-1674087035444042229",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 2 hours ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7991168505301695228",
+      "id": "art-top-6996609361603261688",
       "category": "Jobs & Recruitment Desk",
       "title": "SBI Clerk Mains Admit Card 2026 Out, Download Junior Associate Call Letter at sbi.bank.in",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-328017343978454771",
+      "id": "art-top-7885276633925002932",
       "category": "Jobs & Recruitment Desk",
       "title": "CSPDCL Recruitment 2026 - Apply Online for 1,501 AE, JE, DEO and Other Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5992604482783756154",
+      "id": "art-top-8896592720828750266",
       "category": "Jobs & Recruitment Desk",
       "title": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6591401727257668940",
+      "id": "art-top-6853165681279459093",
       "category": "Jobs & Recruitment Desk",
       "title": "MGU Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5363551896349080335",
+      "id": "art-top-4669086521094507615",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Chandigarh Social Welfare Department Recruitment 2026: 3 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Chandigarh Social Welfare Department Recruitment 2026: 3 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 18 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6795746478988173490",
       "category": "Jobs & Recruitment Desk",
       "title": "Delhi University Recruitment 2026 Last Date Extended – Apply Online for 126 Senior Assistant, Assistant Posts",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5954704465999011359",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Chandigarh Social Welfare Department Recruitment 2026: 3 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Chandigarh Social Welfare Department Recruitment 2026: 3 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 17 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-2200889746006497151",
+      "id": "art-edt-1470915900695523341",
       "category": "Admit Cards & Exam Desk",
       "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 37 minutes ago"
+        "Published: 46 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4090465026802808527",
+      "id": "art-edt-8705968255762370513",
       "category": "Admit Cards & Exam Desk",
       "title": "HP Patwari Admit Card 2026 released at hprca.hp.gov.in, download hall ticket",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3719898283841921239",
+      "id": "art-edt-8145223252072313514",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Librarian Admit Card 2026 Out, Download Hall Ticket Link Active",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-285117493056569833",
+      "id": "art-edt-6126528680657312691",
       "category": "Admit Cards & Exam Desk",
       "title": "HP TET admit card 2026 out at hpbose.org; TGT Arts, JBT exams on November 22",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HP TET admit card 2026 out at hpbose.org; TGT Arts, JBT exams on November 22. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 15 hours ago"
+        "Published: 16 hours ago"
       ]
     },
     {
-      "id": "art-edt-8805089534989003144",
+      "id": "art-edt-8964885113978943032",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Tradesman Admit Card 2026 OUT: Download Hall Ticket PDF, Check CBT Exam Date and Shift Timings",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2402079123721894372",
+      "id": "art-edt-2939104555480825537",
       "category": "Admit Cards & Exam Desk",
       "title": "KEA KREIS Teacher Hall Ticket 2026 OUT at cetonline.karnataka.gov.in: Download Teacher Admit Card PDF Link Active",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KEA KREIS Teacher Hall Ticket 2026 OUT at cetonline.karnataka.gov.in: Download Teacher Admit Card PDF Link Active. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 18 hours ago"
+        "Published: 19 hours ago"
       ]
     },
     {
-      "id": "art-eco-1509207882239686412",
+      "id": "art-eco-2658149657493975543",
       "category": "Economy & Industry Hiring",
       "title": "Salesforce layoffs 2026: India employees report cuts, some put on garden leave - People Matters",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-387487998733227204",
+      "id": "art-eco-4206969236254453409",
       "category": "Economy & Industry Hiring",
       "title": "As Intel employees report new job cuts, company says: As part of our broader strategy to become a more fo",
       "tag": "REPORTED",
@@ -433,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2686932981297185062",
+      "id": "art-eco-1705391119733487102",
+      "category": "Economy & Industry Hiring",
+      "title": "Salesforce layoffs reach India as restructuring continues",
+      "tag": "REPORTED",
+      "sources": "HR Katha",
+      "body": "Salesforce layoffs reach India as restructuring continues. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: HR Katha",
+        "Timeline: 53 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-4246744249227351976",
       "category": "Economy & Industry Hiring",
       "title": "Salesforce is cutting more jobs, India employees impacted",
       "tag": "REPORTED",
@@ -445,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2381368293066114899",
-      "category": "Economy & Industry Hiring",
-      "title": "Salesforce layoffs reach India as restructuring continues",
-      "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "Salesforce layoffs reach India as restructuring continues. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: HR Katha",
-        "Timeline: 43 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-4212913915798212548",
+      "id": "art-eco-1410121374544143015",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm India Job Cuts, 47.7% Workforce Alleges Bias",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1712563373056456225",
+      "id": "art-eco-7755611730067978776",
       "category": "Economy & Industry Hiring",
       "title": "Bunnings cuts 350 tech jobs, shifts work to TCS teams in India",
       "tag": "REPORTED",
@@ -477,79 +477,79 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bunnings cuts 350 tech jobs, shifts work to TCS teams in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: TechGig",
-        "Timeline: 13 hours ago"
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-291679999754900975",
+      "id": "art-gov-4099757030315105691",
       "category": "Governance & Schemes Desk",
-      "title": "UK puts forward plans to curb youth welfare payments and tackle joblessness",
+      "title": "West Bengal to waive application fees for government job exams: CM Suvendu",
       "tag": "CONFIRMED",
-      "sources": "Reuters",
-      "body": "UK puts forward plans to curb youth welfare payments and tackle joblessness. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Careers360",
+      "body": "West Bengal to waive application fees for government job exams: CM Suvendu. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Reuters",
-        "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1795883804888600138",
-      "category": "Governance & Schemes Desk",
-      "title": "Tuesday briefing: Andy Burnham’s government wants to get young people into work. Will cutting their benefits help?",
-      "tag": "CONFIRMED",
-      "sources": "The Guardian",
-      "body": "Tuesday briefing: Andy Burnham’s government wants to get young people into work. Will cutting their benefits help?. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Guardian",
+        "Source: Careers360",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-3375952123992506528",
+      "id": "art-gov-509336793922755724",
       "category": "Governance & Schemes Desk",
-      "title": "Milburn Review – ‘Neet zero’ blueprint key measures and government response",
+      "title": "West Bengal to Waive Govt Job Exam Fees, Add Two Years to Upper Age Limit From 2027, CM Says; No Order Yet",
       "tag": "CONFIRMED",
-      "sources": "CYP Now",
-      "body": "Milburn Review – ‘Neet zero’ blueprint key measures and government response. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "West Bengal to Waive Govt Job Exam Fees, Add Two Years to Upper Age Limit From 2027, CM Says; No Order Yet. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: CYP Now",
-        "Update: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6121672483247758165",
-      "category": "Governance & Schemes Desk",
-      "title": "Milburn report live: PM wants review to be ‘watershed moment’ in youth unemployment crisis",
-      "tag": "CONFIRMED",
-      "sources": "Yahoo News New Zealand",
-      "body": "Milburn report live: PM wants review to be ‘watershed moment’ in youth unemployment crisis. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Yahoo News New Zealand",
+        "Source: AglaSem News",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5246866411551822722",
+      "id": "art-gov-8352773409173583156",
       "category": "Governance & Schemes Desk",
-      "title": "UK retailers urge government to cut hiring costs under Milburn youth jobs plan",
+      "title": "Decline in Railway Job Vacancies Over Three Years",
       "tag": "CONFIRMED",
-      "sources": "Retail Insight Network",
-      "body": "UK retailers urge government to cut hiring costs under Milburn youth jobs plan. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Udaipur Kiran",
+      "body": "Decline in Railway Job Vacancies Over Three Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Retail Insight Network",
-        "Update: 22 hours ago"
+        "Source: Udaipur Kiran",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2928907160941948887",
+      "id": "art-gov-5165807007286471938",
       "category": "Governance & Schemes Desk",
-      "title": "BBC Surrey. . Young people in south-east England who are not in work say not having a job can leave life \"quite limited\" and a financial struggle. More here: https://bbc.in/4t9oGse",
+      "title": "RLDA Recruitment 2026: 6 Posts, Offline Form",
       "tag": "CONFIRMED",
-      "sources": "Facebook",
-      "body": "BBC Surrey. . Young people in south-east England who are not in work say not having a job can leave life \"quite limited\" and a financial struggle. More here: https://bbc.in/4t9oGse. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "RLDA Recruitment 2026: 6 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Facebook",
+        "Source: FreeJobAlert.Com",
+        "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-9212574780234214876",
+      "category": "Governance & Schemes Desk",
+      "title": "Delhi University Extends Application Deadline for 215 Assistant Posts",
+      "tag": "CONFIRMED",
+      "sources": "Udaipur Kiran",
+      "body": "Delhi University Extends Application Deadline for 215 Assistant Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Udaipur Kiran",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5202350817928346638",
+      "category": "Governance & Schemes Desk",
+      "title": "AIIMS Deoghar Recruitment 2026: 4 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIIMS Deoghar Recruitment 2026: 4 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 17 hours ago"
       ]
     }
   ]
