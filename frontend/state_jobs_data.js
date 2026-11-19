@@ -958,8 +958,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Computer Operator and Programming Assistant – 96 Posts",
         "qualification": "96 Posts",
         "last_date": "10TH, ITI, 12TH",
-        "notification_url": "https://mpsc.gov.in",
-        "apply_url": "https://mpsc.gov.in",
+        "notification_url": "https://mumbaiport.gov.in/WriteReadData/RTF1984/1795013740.pdf",
+        "apply_url": "https://mumbaiport.gov.in",
         "status": "Application Open"
     },
     {
