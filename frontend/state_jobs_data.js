@@ -912,6 +912,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-mbpa-19-11-2619-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "19/11/2619/11/2026",
+        "title": "MbPA",
+        "post_name": "MbPA Vacancy 2026 - 48 Graduate Apprentice PostsMbPA Graduate Apprentice Vacancy 2026",
+        "vacancies": "Graduate Apprentice – 48 Posts",
+        "qualification": "48 Posts",
+        "last_date": "B.A, BCA, B.Com, B.Sc",
+        "notification_url": "https://mumbaiport.gov.in/WriteReadData/RTF1984/1795013754.pdf",
+        "apply_url": "https://nats.education.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-mumbai-port-authority-19-11-2619-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -926,23 +943,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, ITI, 12TH",
         "notification_url": "https://mumbaiport.gov.in/WriteReadData/RTF1984/1795013740.pdf",
         "apply_url": "https://mumbaiport.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-mbpa-18-11-2618-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "18/11/2618/11/2026",
-        "title": "MbPA",
-        "post_name": "MbPA Vacancy 2026 - 48 Graduate Apprentice PostsMbPA Graduate Apprentice Vacancy 2026",
-        "vacancies": "Graduate Apprentice – 48 Posts",
-        "qualification": "48 Posts",
-        "last_date": "B.Sc, B.Com, B.A, BCA",
-        "notification_url": "https://mumbaiport.gov.in/WriteReadData/RTF1984/1795013754.pdf",
-        "apply_url": "https://nats.education.gov.in",
         "status": "Application Open"
     },
     {
