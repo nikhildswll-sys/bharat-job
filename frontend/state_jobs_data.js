@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-powergrid-19-11-2619-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "19/11/2619/11/2026",
+        "title": "POWERGRID",
+        "post_name": "POWERGRID Vacancy 2026 - 319 Engineer Trainee PostsPOWERGRID Engineer Trainee Vacancy 2026",
+        "vacancies": "Engineer Trainee – 319 Posts",
+        "qualification": "319 Posts",
+        "last_date": "B.Sc, B.Tech/B.E",
+        "notification_url": "https://www.powergrid.in/sites/default/files/job_opportunities_document/ET2026throughGATe2026.pdf",
+        "apply_url": "https://www.powergrid.in/sites/default/files/job_opportunities_document/ET2026throughGATe2026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ssc-17-11-2617-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma, BVSC, BFSc",
         "notification_url": "https://asrb.gov.in/UserDocs/__/__6dc859e6-6651-4187-b328-648e46bb5986_Notification%20of%20Centralized%20Examination2026%20for%20the%20posts%20of%20T3%20%20T4%20in%20ICAR.pdf",
         "apply_url": "https://www.asrb.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-bsf-11-11-2611-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "11/11/2611/11/2026",
-        "title": "BSF",
-        "post_name": "BSF Vacancy 2026 - 1167 Sub Inspector (GD) PostsBSF Sub Inspector (GD) Vacancy 2026",
-        "vacancies": "Sub Inspector (GD) – 1167 Posts",
-        "qualification": "1167 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1794383748.pdf",
-        "apply_url": "https://bsf.mha.gov.in",
         "status": "Application Open"
     },
     {
