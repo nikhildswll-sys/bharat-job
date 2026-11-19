@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 8
+        "count": 7
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -688,23 +688,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate, DNB, M.Phil/Ph.D, M.Sc, MBBS",
         "notification_url": "https://bceceboard.bihar.gov.in/pdf_Pros/PROS_3SR26.pdf",
         "apply_url": "https://bceceboard.bihar.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-dlsa-bhojpur-30-10-2630-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "30/10/2630/10/2026",
-        "title": "DLSA Bhojpur",
-        "post_name": "DLSA Bhojpur Vacancy 2026 - 140 Para Legal Volunteer PostsDLSA Bhojpur Para Legal Volunteer Vacancy 2026",
-        "vacancies": "Para Legal Volunteer – 140 Posts",
-        "qualification": "140 Posts",
-        "last_date": "10TH",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec012bb0502c80b7432eee4c5847a5fd/uploads/2026/10/2026102942.pdf",
-        "apply_url": "https://bhojpur.dcourts.gov.in",
         "status": "Application Open"
     },
     {
