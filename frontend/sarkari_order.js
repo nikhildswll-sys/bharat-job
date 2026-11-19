@@ -2,18 +2,14 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "uptet-2027-feb-exam",
-    "asrb-icar-technical-assistant-2026",
-    "pgcil-engineer-trainee-online-form-2026",
-    "haryana-htet-online-form-2026",
     "railway-rrb-station-master-2026",
-    "upsssc-inter-12th-level-2026",
-    "uksssc-police-constable-2026",
+    "haryana-htet-online-form-2026",
+    "asrb-icar-technical-assistant-2026",
     "assam-rifles-technical-tradesman-2026",
-    "rrb-ntpc-graduate-level-06-2026",
+    "uksssc-police-constable-2026",
+    "upsssc-inter-12th-level-2026",
+    "pgcil-engineer-trainee-online-form-2026",
     "ibps-rrb-15th-august26",
-    "armed-forces-afms-ssc-medical-officer-2026",
-    "nicl-apprentice-2026",
-    "bhel-artisan-various-trade-post-2026",
     "rssb-junior-engineer-2026",
     "up-anganwadi-bharti-2026",
     "exim-bank-mt-manager-2026",
@@ -25,7 +21,10 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-up-headmaster-2026",
     "isro-ursc-various-post-2026",
     "afcat-01-2027-nov26",
-    "dsssb-mts-je-2026"
+    "dsssb-mts-je-2026",
+    "ukpsc-lower-pcs-2026",
+    "upsssc-junior-engg-adv-24-exam",
+    "rrc-nwr-apprentice-2026"
   ],
   "admit_cards": [
     "sbi-clerk-backlog-aug26",

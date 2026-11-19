@@ -4,11 +4,11 @@
   "source_url": "https://sarkariresult.com.cm/asrb-icar-technical-assistant-2026/",
   "category_id": "latest_jobs",
   "title": "ASRB ICAR Technical Assistant Recruitment 2026",
-  "short_title": "ASRB ICAR Technical Assistant Online Form 2026 - Start",
+  "short_title": "ASRB ICAR Technical Assistant Online Form 2026",
   "organization": "ASRB ICAR Technical Assistant",
   "post_date": "",
   "update_date": "",
-  "short_info": "Agricultural Scientists Recruitment Board (ASRB)has released aNotificationon itsofficial websitefor the recruitment ofTechnical Assistant posts.This recruitment is for1393 posts.ASRBApplication Form will start on18 November 2026& the candidates can apply until17 December 2026. TheMinimum age required is 21 Years & The Maximum Age Is 30 Years as on 17 December 2026.Candidates must check the complete details forASRB ICAR Technical Assistant Recruitment 2026which has given below.(Advt.No: 2(2)/2025-Exam)",
+  "short_info": "Agricultural Scientists Recruitment Board (ASRB)has released aNotificationon itsofficial websitefor the recruitment ofTechnical Assistant posts.This recruitment is for1393 posts.ASRBApplication Form has started on18 November 2026& the candidates can apply until17 December 2026. TheMinimum age required is 21 Years & The Maximum Age Is 30 Years as on 17 December 2026.Candidates must check the complete details forASRB ICAR Technical Assistant Recruitment 2026which has given below.(Advt.No: 2(2)/2025-Exam)",
   "total_vacancies": "1393 Posts",
   "important_dates": {
     "Online Apply Start Date": "18 November 2026",
@@ -82,7 +82,15 @@
   "how_to_apply": [],
   "selection_procedure": "CBT Exam Written Exam Document Verification",
   "important_links": {
-    "apply_online": [],
+    "apply_online": [
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://apps.cbexams.com/AsrbT3T4jkljReg2026/Default.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
     "download_notification": [
       {
         "label": "Download Official Notification",
@@ -128,6 +136,13 @@
       "url": "https://asrb.gov.in/",
       "is_pdf": false,
       "is_official_portal": true
+    },
+    {
+      "label": "Apply Online Link",
+      "text": "Click Here",
+      "url": "https://apps.cbexams.com/AsrbT3T4jkljReg2026/Default.aspx",
+      "is_pdf": false,
+      "is_official_portal": false
     },
     {
       "label": "Download Official Notification",
