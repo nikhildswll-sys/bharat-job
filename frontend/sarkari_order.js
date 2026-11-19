@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrc-nwr-apprentice-2026"
   ],
   "admit_cards": [
+    "ntpc-ngel-engineer-and-executive-post-2026",
     "bpsc-71th-2026",
     "sbi-junior-associates-clerk-2026",
     "ssc-cpo-si-paper-i-2025",
@@ -50,10 +51,11 @@ window.SARKARI_SLUG_ORDER = {
     "supreme-court-junior-court-assistant-2026",
     "2026-ssc-cpo-si-sep26",
     "ukpsc-upper-pcs-2026",
-    "allahabad-hc-private-secretary-gr-i-2026",
-    "rssb-teaching-associate-2026"
+    "allahabad-hc-private-secretary-gr-i-2026"
   ],
   "results": [
+    "uppsc-lt-grade-assistant-teacher-2026",
+    "upsc-nda-first-2024",
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
     "upsssc-auditor-assistant-accountant-2026",
     "ssc-chsl-2026",
@@ -68,7 +70,6 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-bcg-technician-2024",
     "rajasthan-set-jun",
     "haryana-htet-2025",
-    "upsc-nda-na-i-2026",
     "ssc-chte-2025",
     "bpsc-dso-2026",
     "pfrda-assistant-manager-2026",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "rbi-bank-office-attendant-2026",
     "bsf-hc-ro-rm-2025",
     "ssc-constable-gd-2025",
-    "indianbankso",
-    "upsc-cds-i-2026"
+    "indianbankso"
   ],
   "answer_keys": [
     "upsssc-lower-pcs",
