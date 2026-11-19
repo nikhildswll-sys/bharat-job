@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-vmmc-safdarjung-hospital-19-11-2619-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "19/11/2619/11/2026",
+        "title": "VMMC & Safdarjung Hospital",
+        "post_name": "VMMC & Safdarjung Hospital Vacancy 2026 - 470 Senior Resident PostsVMMC & Safdarjung Hospital Senior Resident Vacancy 2026",
+        "vacancies": "Senior Resident – 470 Posts",
+        "qualification": "470 Posts",
+        "last_date": "MBBS, Diploma, DNB",
+        "notification_url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2006.11.2026%20-%20Advertisement%20for%20the%20post%20of%20Senior%20Resident%20on%20Regular%20basis.pdf",
+        "apply_url": "https://www.vmmc-sjh.mohfw.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-powergrid-19-11-2619-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, 12TH, MBA/PGDM",
         "notification_url": "https://afcat.edcil.co.in/assets/images/news/Notification%20for%20AFCAT%2001%20of%202027.pdf",
         "apply_url": "https://careerairforce.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-asrb-11-11-2611-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "11/11/2611/11/2026",
-        "title": "ASRB",
-        "post_name": "ASRB Vacancy 2026 - 1393 Technical Assistant and Senior Technical Assistant PostsASRB Vacancy 2026",
-        "vacancies": "Technical Assistant and Senior Technical Assistant – 1393 Posts",
-        "qualification": "1393 Posts",
-        "last_date": "B.Tech/B.E, Diploma, BVSC, BFSc",
-        "notification_url": "https://asrb.gov.in/UserDocs/__/__6dc859e6-6651-4187-b328-648e46bb5986_Notification%20of%20Centralized%20Examination2026%20for%20the%20posts%20of%20T3%20%20T4%20in%20ICAR.pdf",
-        "apply_url": "https://www.asrb.gov.in/",
         "status": "Application Open"
     },
     {
