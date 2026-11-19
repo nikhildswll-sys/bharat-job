@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6792515752576138876",
+      "id": "art-top-2332588251412086806",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026, Notification Out for 1500 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Indian Bank Apprentice Recruitment 2026, Notification Out for 1500 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 4 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6359877243318410318",
+      "id": "art-top-4783641375041934708",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1913126492463553816",
+      "id": "art-top-4521999169095140017",
       "category": "Jobs & Recruitment Desk",
       "title": "NAU Recruitment 2026: Walk-in for 3 Vacancies",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NAU Recruitment 2026: Walk-in for 3 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 9 hours ago",
+        "Reported: 10 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5996743429414000563",
+      "id": "art-top-1618350749518187344",
       "category": "Jobs & Recruitment Desk",
       "title": "SBI Clerk Mains Admit Card 2026 Out @sbi.bank.in, Download Call Letter for 26 and 27 November Exam",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7043838684418611605",
+      "id": "art-top-6600543818591948389",
       "category": "Jobs & Recruitment Desk",
       "title": "NDSA Young Professional Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4712919739194336138",
+      "id": "art-top-6795247329634177558",
       "category": "Jobs & Recruitment Desk",
       "title": "IWAI Upper Division Clerk Recruitment 2026 - Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8245649606748179980",
+      "id": "art-top-5017477202217466299",
       "category": "Jobs & Recruitment Desk",
       "title": "CSPDCL Recruitment 2026 - Apply Online for 1,501 AE, JE, DEO and Other Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2283169124632637612",
+      "id": "art-edt-7805853021979576916",
       "category": "Admit Cards & Exam Desk",
       "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3591646612929856318",
+      "id": "art-edt-3714568855350385530",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level Admit Card 2026 on November 26, exam city details from November 21",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3668870296827955840",
+      "id": "art-edt-5613374554518157095",
       "category": "Admit Cards & Exam Desk",
       "title": "Haryana NMMSS Admit Card 2026 (OUT): Download Hall Ticket at bseh.org.in; Check Exam Date, Instructions",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Haryana NMMSS Admit Card 2026 (OUT): Download Hall Ticket at bseh.org.in; Check Exam Date, Instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 14 hours ago"
+        "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-edt-4983452297556181431",
+      "id": "art-edt-2207733844947418744",
       "category": "Admit Cards & Exam Desk",
       "title": "Haryana NMMSS Admit Card 2026 Released Today: Hall Ticket Download Link, Exam Date, Steps to Access and...",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1770930807687748231",
+      "id": "art-edt-8601821024189517630",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Sent Up Exam 2027 Begins Today; Students Must Pass to Get Board Exam Admit Card",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-685532847710378014",
+      "id": "art-edt-2817987319467748701",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9011860451985481682",
+      "id": "art-eco-935626599553124825",
       "category": "Economy & Industry Hiring",
       "title": "IT contract staffing grows 10.1 per cent in India",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IT contract staffing grows 10.1 per cent in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: TechGig",
-        "Timeline: 48 minutes ago"
+        "Timeline: 58 minutes ago"
       ]
     },
     {
-      "id": "art-eco-2756487186154480775",
+      "id": "art-eco-5128623711450192936",
       "category": "Economy & Industry Hiring",
       "title": "UBS plans job relocations to India",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6431862888663323652",
+      "id": "art-eco-740649612877266148",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi questions India Inc over hiring and salary hikes after corporate tax cuts - People Matters",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4102020368997680698",
+      "id": "art-eco-8218796487026084273",
       "category": "Economy & Industry Hiring",
       "title": "Tax cuts given, but where are jobs, higher wages? PM Modi asks India Inc",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4942017391628341810",
+      "id": "art-eco-8291786760751052062",
       "category": "Economy & Industry Hiring",
       "title": "Row Over Jobs Scam Snowballs In Andhra Pradesh, YSRCP Demands CBI Probe",
       "tag": "REPORTED",
@@ -465,23 +465,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Row Over Jobs Scam Snowballs In Andhra Pradesh, YSRCP Demands CBI Probe. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV",
-        "Timeline: 5 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-5352567310200788969",
+      "id": "art-eco-572521356445071900",
       "category": "Economy & Industry Hiring",
-      "title": "Sports Becoming a More Viable Career Path in India: Envoy Periasamy Kumaran",
+      "title": "India and UK sign agreement on social security for employees on short-term overseas assignments",
       "tag": "REPORTED",
       "sources": "DD News",
-      "body": "Sports Becoming a More Viable Career Path in India: Envoy Periasamy Kumaran. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "India and UK sign agreement on social security for employees on short-term overseas assignments. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD News",
-        "Timeline: 14 hours ago"
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-gov-8519486466704757117",
+      "id": "art-gov-6594785470458824933",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -489,67 +489,67 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
+        "Update: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7535193686978716938",
+      "category": "Governance & Schemes Desk",
+      "title": "Rajasthan JEN Recruitment 2026: Vacancies Increased from 874 to 1909, Check Revised Notification & Direct Apply Link Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Rajasthan JEN Recruitment 2026: Vacancies Increased from 874 to 1909, Check Revised Notification & Direct Apply Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-9024615491244757474",
+      "category": "Governance & Schemes Desk",
+      "title": "Telangana AYUSH Recruitment: MHSRB Announces 70 Posts",
+      "tag": "CONFIRMED",
+      "sources": "Hyderabad Mail",
+      "body": "Telangana AYUSH Recruitment: MHSRB Announces 70 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Hyderabad Mail",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1434496317848496764",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
         "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-2594640957671520747",
+      "id": "art-gov-1378732591768205480",
       "category": "Governance & Schemes Desk",
-      "title": "PESB Director (Finance) Recruitment 2026 – Apply Online",
+      "title": "ASRB ICAR Recruitment 2026: Apply Online for 1,393 T-3 & T-4 Posts at asrb.gov.in- Link Active",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PESB Director (Finance) Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "ASRB ICAR Recruitment 2026: Apply Online for 1,393 T-3 & T-4 Posts at asrb.gov.in- Link Active. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2368205542491337914",
-      "category": "Governance & Schemes Desk",
-      "title": "Decline in Railway Job Vacancies Over Three Years",
-      "tag": "CONFIRMED",
-      "sources": "Udaipur Kiran",
-      "body": "Decline in Railway Job Vacancies Over Three Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Udaipur Kiran",
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2288141307324496829",
+      "id": "art-gov-3485450025849994934",
       "category": "Governance & Schemes Desk",
-      "title": "PESB Director (Finance) Recruitment 2026: Apply Online",
+      "title": "Rajasthan CET (12th Level) Admit Card 2026: राजस्थान एसईटी एडमिट कार्ड डेट जारी, जानें कब आएगा हॉल टिकट",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PESB Director (Finance) Recruitment 2026: Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "Rajasthan CET (12th Level) Admit Card 2026: राजस्थान एसईटी एडमिट कार्ड डेट जारी, जानें कब आएगा हॉल टिकट. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-9209044181158960662",
-      "category": "Governance & Schemes Desk",
-      "title": "Delhi University Extends Application Deadline for 215 Assistant Posts",
-      "tag": "CONFIRMED",
-      "sources": "Udaipur Kiran",
-      "body": "Delhi University Extends Application Deadline for 215 Assistant Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Udaipur Kiran",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4065679602665138409",
-      "category": "Governance & Schemes Desk",
-      "title": "SAI Medical Officer Recruitment 2027 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SAI Medical Officer Recruitment 2027 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
+        "Source: Jagran Josh",
+        "Update: 12 hours ago"
       ]
     }
   ]
