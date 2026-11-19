@@ -3,12 +3,12 @@
   "slug": "upsssc-moharir-2022",
   "source_url": "https://sarkariresult.com.cm/upsssc-moharir-2022/",
   "category_id": "admit_cards",
-  "title": "UPSSSC Moharir Mains Exam Fee Payment 2026",
-  "short_title": "UPSSSC Moharir 2022 Mains Exam Fee Payment",
+  "title": "UPSSSC Moharir Exam City Details 2026",
+  "short_title": "UPSSSC Moharir 2022 Exam City Details",
   "organization": "Staff Selection Commission (SSC)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)hasreleased the Mains Exam Fee Paymentonits official websitefor the recruitment ofMoharir posts.Theexamwill be conducted on29 November 2026,and the last date to submit the application form was18 November 2022.Candidates can also check theirMains Exam Fee Paymentusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. 7 Exam 2022)",
+  "short_info": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)hasreleased the Exam City Detailsonits official websitefor the recruitment ofMoharir posts.Theexamwill be conducted on29 November 2026,and the last date to submit the application form was18 November 2022.Candidates can also check theirExam City Detailsusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. 7 Exam 2022)",
   "total_vacancies": "92 Posts",
   "important_dates": {
     "Online Apply Start Date": "29 October 2022",
@@ -17,6 +17,7 @@
     "Correction Last Date": "25 November 2022",
     "Eligibility Result": "12 October 2026",
     "Exam Date": "29 November 2026",
+    "Exam City Details": "19 November 2026 Available Now",
     "Admit Card": "Before Exam",
     "Result Date": "Will Be Updated Here Soon"
   },
@@ -53,6 +54,13 @@
       }
     ],
     "download_notification": [
+      {
+        "label": "Check Exam City Notice",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?z0y10G08dRWvA1ri0zzAsBITvoWvzrktAtu9WRSrChU=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
       {
         "label": "Check Mains Exam Fee Payment Notice",
         "text": "Download PDF",
@@ -111,6 +119,20 @@
       "text": "Click Here",
       "url": "https://upsssc.gov.in/",
       "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Download Exam City Details",
+      "text": "Click Here",
+      "url": "https://upsssc.gov.in/upssscadvdistinti/AdmitCard_wc.aspx?ID=MAIN&L=ac",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Check Exam City Notice",
+      "text": "Download PDF",
+      "url": "https://upsssc.gov.in/ViewPdf.aspx?z0y10G08dRWvA1ri0zzAsBITvoWvzrktAtu9WRSrChU=",
+      "is_pdf": true,
       "is_official_portal": true
     },
     {

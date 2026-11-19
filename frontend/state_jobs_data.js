@@ -912,6 +912,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-vasantidevi-patil-institute-of-phar-19-11-2619-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "19/11/2619/11/2026",
+        "title": "Vasantidevi Patil Institute of Pharmacy",
+        "post_name": "Vasantidevi Patil Institute of Pharmacy Vacancy 2026 - 32 Professor, Associate Professor and More PostsVasantidevi Patil Institute of Pharmacy Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 32 Posts",
+        "qualification": "32 Posts",
+        "last_date": "Post Graduate",
+        "notification_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Nov/19-Nov/kodoli.pdf",
+        "apply_url": "https://www.unishivaji.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-ongc-19-11-2619-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1147,23 +1164,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "BDS, B.Pharma, B.Sc, MBBS, Diploma, 12TH, 10TH, GNM, 8TH, BPT, MS/MD, DMLT",
         "notification_url": "https://www.echs.gov.in/assets/advertisement/Advt%20for%20Stn%20HQ%20INS%20Angra%20on%2027%20Nov.pdf",
         "apply_url": "https://www.echs.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-aees-02-11-2602-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "02/11/2602/11/2026",
-        "title": "AEES",
-        "post_name": "AEES Vacancy 2026 - 254 PGT, TGT, PRT and More PostsAEES Vacancy 2026",
-        "vacancies": "PGT, TGT, PRT and More – 254 Posts",
-        "qualification": "254 Posts",
-        "last_date": "B.Ed, 12TH, Any Masters Degree, M.Ed, M.E/M.Tech, MCA",
-        "notification_url": "https://aees.gov.in/",
-        "apply_url": "https://aees.gov.in/",
         "status": "Application Open"
     },
     {

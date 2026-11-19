@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrc-nwr-apprentice-2026"
   ],
   "admit_cards": [
+    "upsssc-moharir-2022",
     "upsssc-cane-supervisor-2026",
     "boi-so-2026",
     "rssb-cet-12th-level-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "sbi-po-2026",
     "upessc-ap-sep-2026",
     "indian-coast-guard-cgept-01-2027-02-2027",
-    "mpesb-subedar-steno-asi-2026",
-    "supreme-court-junior-court-assistant-2026"
+    "mpesb-subedar-steno-asi-2026"
   ],
   "results": [
     "bpsc-apo-2026",
