@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "2026-ssc-cpo-si-sep26"
   ],
   "results": [
+    "ssc-je-2026",
     "uppsc-lt-grade-assistant-teacher-2026",
     "upsc-nda-first-2024",
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
@@ -77,10 +78,10 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-cgl-2026",
     "rbi-bank-office-attendant-2026",
     "bsf-hc-ro-rm-2025",
-    "ssc-constable-gd-2025",
-    "indianbankso"
+    "ssc-constable-gd-2025"
   ],
   "answer_keys": [
+    "ssc-je",
     "upsssc-lower-pcs",
     "rrb-alp",
     "isro-icrb-scientist-engineer",
@@ -94,8 +95,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-constable-gd",
     "isro-assistant",
     "rrb-section-controller-03",
-    "rrb-technician",
-    "bpsc-apo"
+    "rrb-technician"
   ],
   "syllabus": [
     "rrb-ntpc-inter-level-07",
