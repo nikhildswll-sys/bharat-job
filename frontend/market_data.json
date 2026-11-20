@@ -1,5 +1,5 @@
 {
-  "timestamp": "20 Nov 2026 | 09:41 PM IST",
+  "timestamp": "20 Nov 2026 | 09:52 PM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -57,17 +57,17 @@
       "code": "EUR",
       "symbol": "€",
       "rate": 101.8,
-      "change": "-0.55",
-      "percent": "-0.54%",
+      "change": "-0.54",
+      "percent": "-0.53%",
       "is_up": false
     },
     {
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 121.39,
-      "change": "-0.69",
-      "percent": "-0.56%",
+      "rate": 121.4,
+      "change": "-0.67",
+      "percent": "-0.55%",
       "is_up": false
     },
     {
@@ -76,25 +76,25 @@
       "symbol": "د.إ",
       "rate": 25.18,
       "change": "-0.17",
-      "percent": "-0.66%",
+      "percent": "-0.65%",
       "is_up": false
     },
     {
       "name": "Canadian Dollar (CAD)",
       "code": "CAD",
       "symbol": "C$",
-      "rate": 64.69,
-      "change": "-0.35",
-      "percent": "-0.54%",
+      "rate": 64.7,
+      "change": "-0.34",
+      "percent": "-0.52%",
       "is_up": false
     },
     {
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 61.57,
-      "change": "-0.58",
-      "percent": "-0.93%",
+      "rate": 61.6,
+      "change": "-0.55",
+      "percent": "-0.88%",
       "is_up": false
     },
     {
@@ -129,17 +129,17 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹121,630",
-      "raw_price": 121630.0,
-      "percent": "-3.88%",
+      "price": "₹121,510",
+      "raw_price": 121510.0,
+      "percent": "-3.60%",
       "is_up": false
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹111,410",
-      "raw_price": 111410.0,
-      "percent": "-3.88%",
+      "price": "₹111,300",
+      "raw_price": 111300.0,
+      "percent": "-3.60%",
       "is_up": false
     },
     {
@@ -147,15 +147,15 @@
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "-6.69%",
+      "percent": "-6.15%",
       "is_up": false
     },
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
-      "price": "$88.67 (₹8,216)",
-      "raw_price": 88.67,
-      "percent": "-0.86%",
+      "price": "$88.70 (₹8,219)",
+      "raw_price": 88.7,
+      "percent": "-0.83%",
       "is_up": false
     }
   ],
