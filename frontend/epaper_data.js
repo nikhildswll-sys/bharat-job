@@ -246,134 +246,122 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1857573929214525475",
+      "id": "art-top-6703172722148411390",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB Station Master Syllabus 2026, Check Exam Pattern (English Subject Included)",
+      "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "RRB Station Master Syllabus 2026, Check Exam Pattern (English Subject Included). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3532982492056718844",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Exim Bank Recruitment 2026 | 120 Vacancy | CTC ₹25-30 Lakh | Direct Recruitment | Sarkari Naukri",
+      "tag": "CONFIRMED",
+      "sources": "YouTube",
+      "body": "Exim Bank Recruitment 2026 | 120 Vacancy | CTC ₹25-30 Lakh | Direct Recruitment | Sarkari Naukri. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: YouTube",
+        "Reported: 17 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8442566740246200053",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Indian Bank Apprentice Recruitment 2026, Notification Out for 1500 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Indian Bank Apprentice Recruitment 2026, Notification Out for 1500 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 5 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1150835568869269798",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ISRO URSC to Recruit 61 Technician-B, Driver Posts – Apply Online, Last Date Extended",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ISRO URSC to Recruit 61 Technician-B, Driver Posts – Apply Online, Last Date Extended. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7614153852708063969",
+      "id": "art-top-4709738532133749952",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB Station Master Apply Online 2026, Get Direct Link, Fee and Last Date (25 Nov)",
+      "title": "SBI Clerk Mains Admit Card 2026 Out @sbi.bank.in, Download Call Letter for 26 and 27 November Exam",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "RRB Station Master Apply Online 2026, Get Direct Link, Fee and Last Date (25 Nov). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "SBI Clerk Mains Admit Card 2026 Out @sbi.bank.in, Download Call Letter for 26 and 27 November Exam. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 4 hours ago",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4124244915384699764",
+      "id": "art-top-4367706635175651140",
       "category": "Jobs & Recruitment Desk",
-      "title": "BOI SO Exam Date 2026 Out for 205 Posts, Check Schedule and Exam Pattern",
+      "title": "OSSC CHSL Specialist Recruitment 2026 – Apply Online for 132 Technical Assistant, Weaving Supervisor and More Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "BOI SO Exam Date 2026 Out for 205 Posts, Check Schedule and Exam Pattern. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "OSSC CHSL Specialist Recruitment 2026 – Apply Online for 132 Technical Assistant, Weaving Supervisor and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 20 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 18 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6558129806343801905",
+      "id": "art-top-4039280467493341544",
       "category": "Jobs & Recruitment Desk",
-      "title": "KFD Beat Forester Recruitment 2026 Notification Out for 450 Vacancies, Apply Online from 23rd November",
+      "title": "Mahabubnagar District Court Court Attendant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KFD Beat Forester Recruitment 2026 Notification Out for 450 Vacancies, Apply Online from 23rd November. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Mahabubnagar District Court Court Attendant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 15 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 16 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2693063119436383192",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB Nursing Superintendent Admit Card 2026 Out at rrb.indianrailways.gov.in, Download Hall Ticket PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Nursing Superintendent Admit Card 2026 Out at rrb.indianrailways.gov.in, Download Hall Ticket PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 23 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7233366669909863608",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Goa Home Guard Recruitment 2026 Notification Out for 176 Posts, Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Goa Home Guard Recruitment 2026 Notification Out for 176 Posts, Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 19 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2898972645267254835",
-      "category": "Jobs & Recruitment Desk",
-      "title": "HSSC Forest Guard PST Date 2026 Out, Admit Card Released, Check Schedule",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "HSSC Forest Guard PST Date 2026 Out, Admit Card Released, Check Schedule. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 19 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-7166969319477237663",
+      "id": "art-edt-4306288862392348435",
       "category": "Admit Cards & Exam Desk",
-      "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
+      "title": "KEA KREIS Teacher Hall Ticket 2026 Out, Download PDF",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Adda247",
+      "body": "KEA KREIS Teacher Hall Ticket 2026 Out, Download PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
+        "Source: Adda247",
         "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-8566492137636249542",
+      "id": "art-edt-7232548698170876406",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4185767864450330317",
-      "category": "Admit Cards & Exam Desk",
-      "title": "SKAU Admit Card 2026 out at skau.eapplynow.com: Staff Nurse, Pharmacist and Clerk exam on November 22",
+      "title": "UPPSC PCS 2026: When will the Preliminary admit card be released?",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "SKAU Admit Card 2026 out at skau.eapplynow.com: Staff Nurse, Pharmacist and Clerk exam on November 22. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "UPPSC PCS 2026: When will the Preliminary admit card be released?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 3 hours ago"
+        "Published: 10 minutes ago"
       ]
     },
     {
-      "id": "art-edt-625368591464327067",
+      "id": "art-edt-3213269039602721450",
       "category": "Admit Cards & Exam Desk",
       "title": "Kolkata Police Constable Admit Card 2026 out today at prb.wb.gov.in; check direct link here",
       "tag": "REPORTED",
@@ -385,19 +373,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-774010430960333528",
+      "id": "art-edt-4132847377672903068",
       "category": "Admit Cards & Exam Desk",
-      "title": "Rajasthan CET 12th City Slip 2026 Releasing Tomorrow: Download Exam District And Admit Card PDF Link Here",
+      "title": "HP Patwari Admit Card 2026: Commission Releases The GPS Location Of Exam Centers, Here's Download Link",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "Rajasthan CET 12th City Slip 2026 Releasing Tomorrow: Download Exam District And Admit Card PDF Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "HP Patwari Admit Card 2026: Commission Releases The GPS Location Of Exam Centers, Here's Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 1 hour ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-3819070288668272446",
+      "id": "art-edt-3646746045614484977",
+      "category": "Admit Cards & Exam Desk",
+      "title": "TS EAMCET Exam Date 2027: Schedule, Registration, Admit Card, Result",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "TS EAMCET Exam Date 2027: Schedule, Registration, Admit Card, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1884478004047800657",
       "category": "Admit Cards & Exam Desk",
       "title": "HS 3rd semester exam date 2026-27 West Bengal Board (OUT): Check Exam Schedule & Guidelines",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7030618918480139011",
+      "id": "art-eco-5984828886467956313",
       "category": "Economy & Industry Hiring",
       "title": "IT contract staffing grows 10.1 per cent in India",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5355482276287038806",
+      "id": "art-eco-2304492800948800561",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi questions India Inc over hiring and salary hikes after corporate tax cuts - People Matters",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7417794930829700150",
+      "id": "art-eco-3640927541564054967",
       "category": "Economy & Industry Hiring",
       "title": "UPSC Chairman Ajay Kumar on AI in education, India's talent ambitions and the future of jobs",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6755698841331424127",
+      "id": "art-eco-4390111389747569635",
       "category": "Economy & Industry Hiring",
       "title": "Gurugram CEO calls out employees who look busy but get surprisingly little work done",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6981906376026380132",
+      "id": "art-eco-1433626016149187579",
       "category": "Economy & Industry Hiring",
       "title": "Modi’s Manufacturing Mission Is Only Half Done",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Modi’s Manufacturing Mission Is Only Half Done. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Bloomberg.com",
-        "Timeline: 22 hours ago"
+        "Timeline: 23 hours ago"
       ]
     },
     {
-      "id": "art-eco-5943823009071010887",
+      "id": "art-eco-70476552913229725",
       "category": "Economy & Industry Hiring",
       "title": "Row Over Jobs Scam Snowballs In Andhra Pradesh, YSRCP Demands CBI Probe",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1802232886455120275",
+      "id": "art-gov-6632522603254962968",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5317422036052850184",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1291499048049747765",
+      "id": "art-gov-8422262763075836013",
       "category": "Governance & Schemes Desk",
       "title": "CSB Junior Research Fellow Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -513,11 +501,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CSB Junior Research Fellow Recruitment 2026 – Walkin. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 47 minutes ago"
+        "Update: 56 minutes ago"
       ]
     },
     {
-      "id": "art-gov-8670557007024287484",
+      "id": "art-gov-560596220983067693",
+      "category": "Governance & Schemes Desk",
+      "title": "Gujarat Police (GPRB) Recruitment 2026: Apply Online for 3,000 Lokrakshak , Head Constable Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Gujarat Police (GPRB) Recruitment 2026: Apply Online for 3,000 Lokrakshak , Head Constable Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-2407913915905378472",
       "category": "Governance & Schemes Desk",
       "title": "PESB Director (Finance) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PESB Director (Finance) Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 23 hours ago"
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-4023164110992879870",
+      "id": "art-gov-5123185769704394378",
       "category": "Governance & Schemes Desk",
       "title": "PESB Director (Finance) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -541,12 +541,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2924945781403213708",
+      "id": "art-gov-6366105688561326879",
       "category": "Governance & Schemes Desk",
-      "title": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online",
+      "title": "NEIGRIHMS Junior Resident Doctors Recruitment 2026 – Apply Online for 17 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "NEIGRIHMS Junior Resident Doctors Recruitment 2026 – Apply Online for 17 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: Yesterday"
