@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "bseb-slet-2026"
   ],
   "results": [
+    "up-special-tet-2026",
     "upessc-principal-2026",
     "ibps-po-mt-xvi-2026",
     "bpsc-apo-2026",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-chte-2025",
     "bpsc-dso-2026",
     "pfrda-assistant-manager-2026",
-    "rssb-female-supervisor-2026",
-    "ssc-cgl-2026"
+    "rssb-female-supervisor-2026"
   ],
   "answer_keys": [
     "ssc-je",
@@ -90,12 +90,12 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-je",
     "upsssc-pet",
     "rajasthan-set",
-    "up-special-tet",
     "ssc-cgl",
     "bsf-hc-ro-rm",
     "ssc-constable-gd",
     "isro-assistant",
-    "rrb-section-controller-03"
+    "rrb-section-controller-03",
+    "rrb-technician"
   ],
   "syllabus": [
     "rrb-ntpc-inter-level-07",
