@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7564779087716581910",
+      "id": "art-top-8819390451116489610",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026, Notification Out for 1500 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,20 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1694991534273551345",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SBI Clerk Mains Admit Card 2026 Out @sbi.bank.in, Download Call Letter for 26 and 27 November Exam",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SBI Clerk Mains Admit Card 2026 Out @sbi.bank.in, Download Call Letter for 26 and 27 November Exam. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1416951593671812570",
+      "id": "art-top-6996336004483467333",
       "category": "Jobs & Recruitment Desk",
       "title": "ISRO URSC to Recruit 61 Technician-B, Driver Posts – Apply Online, Last Date Extended",
       "tag": "CONFIRMED",
@@ -285,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7191684153351665641",
+      "id": "art-top-8387869382351603154",
       "category": "Jobs & Recruitment Desk",
       "title": "OSSC CHSL Specialist Recruitment 2026 – Apply Online for 132 Technical Assistant, Weaving Supervisor and More Posts",
       "tag": "CONFIRMED",
@@ -298,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5835699010126429052",
+      "id": "art-top-1665169456010945155",
       "category": "Jobs & Recruitment Desk",
       "title": "Mahabubnagar District Court Court Attendant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7401283508498237049",
+      "id": "art-top-7035891283915441768",
       "category": "Jobs & Recruitment Desk",
       "title": "NAU Recruitment 2026: Walk-in for 3 Vacancies",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7763304040813198673",
+      "id": "art-top-1188499172268207734",
       "category": "Jobs & Recruitment Desk",
       "title": "Panjab University Project Assistant (Life Sciences/Public Health) Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1171265783232674014",
+      "id": "art-top-3474885667609415957",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NDSA Young Professional Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NDSA Young Professional Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 21 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-1288009949944323066",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4612116478342096000",
+      "id": "art-edt-3042993672714355573",
       "category": "Admit Cards & Exam Desk",
       "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1009540805802460544",
+      "id": "art-edt-656843703208754442",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS 2026: When will the Preliminary admit card be released?",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPPSC PCS 2026: When will the Preliminary admit card be released?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 40 minutes ago"
+        "Published: 50 minutes ago"
       ]
     },
     {
-      "id": "art-edt-1259306759604788538",
+      "id": "art-edt-2010941617707053179",
       "category": "Admit Cards & Exam Desk",
       "title": "Kolkata Police Constable Admit Card 2026 out today at prb.wb.gov.in; check direct link here",
       "tag": "REPORTED",
@@ -385,19 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4567733472496415964",
+      "id": "art-edt-6349243486794661167",
       "category": "Admit Cards & Exam Desk",
-      "title": "Kolkata Police Constable Admit Card 2026 (OUT): Download Hall Ticket PDF at wbpolice.gov.in",
+      "title": "HP Patwari Admit Card 2026: Commission Releases The GPS Location Of Exam Centers, Here's Download Link",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "Kolkata Police Constable Admit Card 2026 (OUT): Download Hall Ticket PDF at wbpolice.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "HP Patwari Admit Card 2026: Commission Releases The GPS Location Of Exam Centers, Here's Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 1 hour ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-540676662813152537",
+      "id": "art-edt-4299845562313443222",
       "category": "Admit Cards & Exam Desk",
       "title": "HS 3rd semester exam date 2026-27 West Bengal Board (OUT): Check Exam Schedule & Guidelines",
       "tag": "REPORTED",
@@ -409,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1572681044712801818",
-      "category": "Economy & Industry Hiring",
-      "title": "'My Last Day Is My 12th Workiversary': Salesforce Manager's Viral Post After Layoff",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "'My Last Day Is My 12th Workiversary': Salesforce Manager's Viral Post After Layoff. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-6252731656660677433",
+      "id": "art-eco-316176125181925245",
       "category": "Economy & Industry Hiring",
       "title": "IT contract staffing grows 10.1 per cent in India",
       "tag": "REPORTED",
@@ -433,19 +421,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-659203087783975007",
+      "id": "art-eco-8748168661197069479",
       "category": "Economy & Industry Hiring",
-      "title": "UPSC Chairman Ajay Kumar on AI in education, India's talent ambitions and the future of jobs",
+      "title": "'My Last Day Is My 12th Workiversary': Salesforce Manager's Viral Post After Layoff",
       "tag": "REPORTED",
-      "sources": "ET Education",
-      "body": "UPSC Chairman Ajay Kumar on AI in education, India's talent ambitions and the future of jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "'My Last Day Is My 12th Workiversary': Salesforce Manager's Viral Post After Layoff. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ET Education",
+        "Source: NDTV",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-9045223773511451341",
+      "category": "Economy & Industry Hiring",
+      "title": "PM to India Inc: Where are the jobs? Modi questions slow hiring and wage growth gap",
+      "tag": "REPORTED",
+      "sources": "Telegraph India",
+      "body": "PM to India Inc: Where are the jobs? Modi questions slow hiring and wage growth gap. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Telegraph India",
         "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-7538013198739471405",
+      "id": "art-eco-4363228388054008592",
+      "category": "Economy & Industry Hiring",
+      "title": "Modi presses India Inc to raise wages, create jobs",
+      "tag": "REPORTED",
+      "sources": "PRESS Insider",
+      "body": "Modi presses India Inc to raise wages, create jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: PRESS Insider",
+        "Timeline: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-90120695332220636",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi questions India Inc over hiring and salary hikes after corporate tax cuts - People Matters",
       "tag": "REPORTED",
@@ -457,31 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7125075929476219303",
+      "id": "art-eco-354006645067159006",
       "category": "Economy & Industry Hiring",
-      "title": "Gurugram CEO calls out employees who look busy but get surprisingly little work done",
+      "title": "UPSC Chairman Ajay Kumar on AI in education, India's talent ambitions and the future of jobs",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Gurugram CEO calls out employees who look busy but get surprisingly little work done. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "ET Education",
+      "body": "UPSC Chairman Ajay Kumar on AI in education, India's talent ambitions and the future of jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: 3 hours ago"
+        "Source: ET Education",
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-1580847087179245816",
-      "category": "Economy & Industry Hiring",
-      "title": "Modi’s Manufacturing Mission Is Only Half Done",
-      "tag": "REPORTED",
-      "sources": "Bloomberg.com",
-      "body": "Modi’s Manufacturing Mission Is Only Half Done. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Bloomberg.com",
-        "Timeline: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-286450790310570512",
+      "id": "art-gov-2834662168197768731",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8716185652616275509",
+      "id": "art-gov-3797864997819111958",
       "category": "Governance & Schemes Desk",
       "title": "CSB Junior Research Fellow Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -505,19 +505,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2607596999527379695",
+      "id": "art-gov-5217639571295703645",
       "category": "Governance & Schemes Desk",
-      "title": "Gujarat Police (GPRB) Recruitment 2026: Apply Online for 3,000 Lokrakshak , Head Constable Posts",
+      "title": "Gujarat Police Bharti 2026 - Apply Online for 3000 Constable and Technical Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Gujarat Police (GPRB) Recruitment 2026: Apply Online for 3,000 Lokrakshak , Head Constable Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Gujarat Police Bharti 2026 - Apply Online for 3000 Constable and Technical Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-5024457964330647686",
+      "id": "art-gov-558720688676577469",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Paramedical Official Mock Test 2026 Link Out - Practice CBT for CEN 05/2026",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "RRB Paramedical Official Mock Test 2026 Link Out - Practice CBT for CEN 05/2026. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 6 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-1667664213441510056",
       "category": "Governance & Schemes Desk",
       "title": "PESB Director (Finance) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-842840330954290032",
+      "id": "art-gov-5791679955680315910",
       "category": "Governance & Schemes Desk",
       "title": "PESB Director (Finance) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4181258278368064738",
-      "category": "Governance & Schemes Desk",
-      "title": "NADA Administrative Assistant Recruitment 2027 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NADA Administrative Assistant Recruitment 2027 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 22 hours ago"
       ]
     }
   ]

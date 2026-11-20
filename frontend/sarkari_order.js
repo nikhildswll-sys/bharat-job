@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-ro-aro-oct26"
   ],
   "admit_cards": [
+    "2026-ssc-cpo-si-sep26",
     "upsssc-cane-supervisor-2026",
     "upsssc-moharir-2022",
     "boi-so-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "mp-high-court-assistant-grade-iii-2026",
     "sbi-po-2026",
     "upessc-ap-sep-2026",
-    "indian-coast-guard-cgept-01-2027-02-2027",
-    "mpesb-subedar-steno-asi-2026"
+    "indian-coast-guard-cgept-01-2027-02-2027"
   ],
   "results": [
     "bpsc-apo-2026",

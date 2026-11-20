@@ -3,12 +3,12 @@
   "slug": "2026-ssc-cpo-si-sep26",
   "source_url": "https://sarkariresult.com.cm/2026-ssc-cpo-si-sep26/",
   "category_id": "admit_cards",
-  "title": "SSC CPO SI CAPF Paper-I Exam City Details 2026",
-  "short_title": "SSC CPO SI CAPF Paper-I Exam City Details 2026",
+  "title": "SSC CPO SI CAPF Paper-I Admit Card 2026",
+  "short_title": "SSC CPO SI CAPF Paper-I Admit Card 2026",
   "organization": "Staff Selection Commission (SSC)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Staff Selection Commission (SSC),has released theExam City Detailson itsofficial websitefor the recruitment of theSub-Inspector in Delhi Police and Central Armed Police Forces CAPF Posts. Theexamwill be conducted on23 – 28 November 2026,and the last date to submit the application form was30 September 2026.Candidates can also check theirExam City Detailsusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
+  "short_info": "Staff Selection Commission (SSC),has released theAdmit Cardon itsofficial websitefor the recruitment of theSub-Inspector in Delhi Police and Central Armed Police Forces CAPF Posts. Theexamwill be conducted on23 – 28 November 2026,and the last date to submit the application form was30 September 2026.Candidates can also check theirAdmit Cardusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
   "total_vacancies": "1871 Posts",
   "important_dates": {
     "Online Apply Start Date": "10 September 2026",
@@ -16,8 +16,8 @@
     "Last Date For Fee Payment": "01 October 2026",
     "Correction Date": "08 – 10 October 2026",
     "Exam Date": "23 – 28 November 2026",
-    "Exam City Details": "13 November 2026 Available Now",
-    "Admit Card": "Available Soon",
+    "Exam City Details": "13 November 2026",
+    "Admit Card": "20 November 2026 Available Now",
     "Result Declared Date": "Will Be Updated Here Soon"
   },
   "application_fee": {
@@ -83,7 +83,15 @@
         "is_official_portal": true
       }
     ],
-    "download_admit_card": [],
+    "download_admit_card": [
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
     "download_answer_key": [],
     "download_result": [],
     "download_syllabus": [],
@@ -118,6 +126,13 @@
       "label": "Staff Selection Commission (SSC),",
       "text": "Click Here",
       "url": "https://ssc.gov.in/",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Download Admit Card",
+      "text": "Click Here",
+      "url": "https://ssc.gov.in/login",
       "is_pdf": false,
       "is_official_portal": true
     },
