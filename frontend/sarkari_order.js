@@ -50,12 +50,11 @@ window.SARKARI_SLUG_ORDER = {
     "bseb-slet-2026",
     "bsf-constable-tradesman-2025",
     "mp-high-court-assistant-grade-iii-2026",
-    "sbi-po-2026",
-    "upessc-ap-sep-2026"
+    "sbi-po-2026"
   ],
   "results": [
-    "ssc-je-2026",
     "bpsc-apo-2026",
+    "ssc-je-2026",
     "uppsc-lt-grade-assistant-teacher-2026",
     "upsc-nda-first-2024",
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
