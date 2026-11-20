@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-nfsu-20-11-2620-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "20/11/2620/11/2026",
+        "title": "NFSU",
+        "post_name": "NFSU Vacancy 2026 - 42 Laboratory Assistant, Associate Professor and More PostsNFSU Vacancy 2026",
+        "vacancies": "Laboratory Assistant, Associate Professor and More – 42 Posts",
+        "qualification": "42 Posts",
+        "last_date": "B.Tech/B.E, M.Phil/Ph.D, M.Sc, M.A, MCA",
+        "notification_url": "https://beta.nfsu.ac.in/data/pdfs/Contarctual_Recruitment/Advertisement%20for%20engagement%20of%20Teaching_technical_contractual.pdf",
+        "apply_url": "https://www.nfsu.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-c-dot-19-11-2619-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Sc, B.Tech/B.E",
         "notification_url": "https://www.powergrid.in/sites/default/files/job_opportunities_document/Detailed%20Advt%20Trainee%20Engineer%20through%20GATE%202026_0.pdf",
         "apply_url": "https://www.powergrid.in/sites/default/files/job_opportunities_document/Detailed%20Advt%20Trainee%20Engineer%20through%20GATE%202026_0.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-rrc-nr-12-11-2612-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "12/11/2612/11/2026",
-        "title": "RRC NR",
-        "post_name": "RRC NR Vacancy 2026 - 4651 Act Apprentice PostsRRC NR Act Apprentice Vacancy 2026",
-        "vacancies": "Act Apprentice – 4651 Posts",
-        "qualification": "4651 Posts",
-        "last_date": "ITI, 12TH, 10TH",
-        "notification_url": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf",
-        "apply_url": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf",
         "status": "Application Open"
     },
     {
