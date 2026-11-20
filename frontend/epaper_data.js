@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-9080881166758040253",
+      "id": "art-top-1329271486089745427",
       "category": "Jobs & Recruitment Desk",
       "title": "NLC India Executive Recruitment 2026 Notification Out for 145 Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5275632247254783540",
+      "id": "art-top-4666077303254840666",
       "category": "Jobs & Recruitment Desk",
       "title": "Mahabubnagar District Court Court Attendant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3644448304264370654",
+      "id": "art-top-942083834222453908",
       "category": "Jobs & Recruitment Desk",
       "title": "IMU Recruitment 2026 – Apply Online for 20 Lab Assistant, Faculty and More Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1454066110445390005",
+      "id": "art-top-1125675769566476645",
       "category": "Jobs & Recruitment Desk",
       "title": "NITC Office Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6717860729833513194",
+      "id": "art-top-3171200230168132694",
       "category": "Jobs & Recruitment Desk",
       "title": "OSSC CHSL Specialist Recruitment 2026 – Apply Online for 132 Technical Assistant, Weaving Supervisor and More Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-762595791043101363",
+      "id": "art-top-5622532845225296925",
       "category": "Jobs & Recruitment Desk",
       "title": "Panjab University Project Assistant (Life Sciences/Public Health) Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1139253172335768588",
+      "id": "art-top-8938162712316637318",
       "category": "Jobs & Recruitment Desk",
       "title": "NAU Recruitment 2026: Walk-in for 3 Vacancies",
       "tag": "CONFIRMED",
@@ -337,7 +337,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8754908327159905846",
+      "id": "art-edt-2957106701609566184",
+      "category": "Admit Cards & Exam Desk",
+      "title": "JSSC Special Teacher Admit Card 2026 Out, Download Hall ticket",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "JSSC Special Teacher Admit Card 2026 Out, Download Hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-7171624475184707455",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -349,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-465944760118898909",
+      "id": "art-edt-8797999315828291357",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS 2026: When will the Preliminary admit card be released?",
       "tag": "REPORTED",
@@ -361,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3198590159136560362",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET Exam Schedule 2026 OUT for December Session, Check Subject-Wise Dates & Shifts",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UGC NET Exam Schedule 2026 OUT for December Session, Check Subject-Wise Dates & Shifts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7253875855169532413",
+      "id": "art-edt-4573456926382397813",
       "category": "Admit Cards & Exam Desk",
       "title": "TSLPRB Telangana SI Admit Card 2026: Download Sub Inspector Hall Ticket PDF, Link Here Soon",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7497231692570687664",
+      "id": "art-edt-2047278403108842875",
       "category": "Admit Cards & Exam Desk",
       "title": "Kolkata Police Constable Admit Card 2026 out today at prb.wb.gov.in; check direct link here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5581137428495825501",
+      "id": "art-edt-5638517139457090425",
       "category": "Admit Cards & Exam Desk",
       "title": "HS 3rd semester exam date 2026-27 West Bengal Board (OUT): Check Exam Schedule & Guidelines",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2651780573786277940",
+      "id": "art-eco-6919710063719765704",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -421,7 +421,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4415376538353368996",
+      "id": "art-eco-3518385516098202177",
+      "category": "Economy & Industry Hiring",
+      "title": "Degrees don't guarantee jobs: Kailash Hospitals founder Mahesh Sharma on skills gap",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Degrees don't guarantee jobs: Kailash Hospitals founder Mahesh Sharma on skills gap. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1646587005695578961",
+      "category": "Economy & Industry Hiring",
+      "title": "Corporate Responsibility in India – Jobs, Wages and Domestic Manufacturing",
+      "tag": "REPORTED",
+      "sources": "Vajiram & Ravi",
+      "body": "Corporate Responsibility in India – Jobs, Wages and Domestic Manufacturing. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Vajiram & Ravi",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8334397466423030480",
+      "category": "Economy & Industry Hiring",
+      "title": "IT contract staffing grows 10.1 per cent in India",
+      "tag": "REPORTED",
+      "sources": "TechGig",
+      "body": "IT contract staffing grows 10.1 per cent in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: TechGig",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6852416718986479865",
       "category": "Economy & Industry Hiring",
       "title": "'My Last Day Is My 12th Workiversary': Salesforce Manager's Viral Post After Layoff",
       "tag": "REPORTED",
@@ -433,19 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2725679335348649915",
-      "category": "Economy & Industry Hiring",
-      "title": "IT contract staffing grows 10.1 per cent in India",
-      "tag": "REPORTED",
-      "sources": "TechGig",
-      "body": "IT contract staffing grows 10.1 per cent in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: TechGig",
-        "Timeline: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1696377056237144421",
+      "id": "art-eco-8027523652421699072",
       "category": "Economy & Industry Hiring",
       "title": "PM to India Inc: Where are the jobs? Modi questions slow hiring and wage growth gap",
       "tag": "REPORTED",
@@ -457,43 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3723321041427918953",
-      "category": "Economy & Industry Hiring",
-      "title": "UPSC Chairman Ajay Kumar on AI in education, India's talent ambitions and the future of jobs",
-      "tag": "REPORTED",
-      "sources": "ET Education",
-      "body": "UPSC Chairman Ajay Kumar on AI in education, India's talent ambitions and the future of jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ET Education",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8400573108280736941",
-      "category": "Economy & Industry Hiring",
-      "title": "‘PM echoed Rahul Gandhi's concerns’: Congress after Modi questions India Inc on jobs, salaries",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "‘PM echoed Rahul Gandhi's concerns’: Congress after Modi questions India Inc on jobs, salaries. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5952000780067388072",
-      "category": "Governance & Schemes Desk",
-      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-4797212912106538358",
+      "id": "art-gov-434847483151550703",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police Recruitment 2026 Notification OUT for 3000 Class 3 Posts; Check Vacancy & Other Details Here",
       "tag": "CONFIRMED",
@@ -505,7 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5157205917779601873",
+      "id": "art-gov-3468022186415455219",
+      "category": "Governance & Schemes Desk",
+      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6263300292525651650",
       "category": "Governance & Schemes Desk",
       "title": "CSB Junior Research Fellow Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -517,36 +517,36 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8557129967043740138",
-      "category": "Governance & Schemes Desk",
-      "title": "MbPA Recruitment 2026: 7 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MbPA Recruitment 2026: 7 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-3590592527004342079",
-      "category": "Governance & Schemes Desk",
-      "title": "SECL Director (Technical) Vacancy 2026 – PESB Recruitment Notification",
-      "tag": "CONFIRMED",
-      "sources": "PSU Connect",
-      "body": "SECL Director (Technical) Vacancy 2026 – PESB Recruitment Notification. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PSU Connect",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3912124251817326660",
+      "id": "art-gov-7041799464202928113",
       "category": "Governance & Schemes Desk",
       "title": "RRB Paramedical Official Mock Test 2026 Link Out - Practice CBT for CEN 05/2026",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
       "body": "RRB Paramedical Official Mock Test 2026 Link Out - Practice CBT for CEN 05/2026. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2324523738288663393",
+      "category": "Governance & Schemes Desk",
+      "title": "PESB Director (Finance) Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "PESB Director (Finance) Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8509790444511269079",
+      "category": "Governance & Schemes Desk",
+      "title": "CUJ Medical Officer (Contract basis) Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CUJ Medical Officer (Contract basis) Recruitment 2026: Walk-in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 2 hours ago"

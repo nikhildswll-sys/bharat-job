@@ -99,6 +99,7 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "syllabus": [
     "rrb-ntpc-inter-level-07",
+    "asrb-icar-technical-assistant",
     "rrb-je",
     "bpsc-school-teacher-tre-4-0",
     "bihar-stet",

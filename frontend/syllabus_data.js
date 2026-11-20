@@ -1,12 +1,25 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "20 November 2026, 10:31 IST",
-  "total": 11,
+  "updated_at": "20 November 2026, 10:41 IST",
+  "total": 12,
   "syllabus": [
     {
       "title": "RRB NTPC 10+2 UG Correction / Edit Form 2026",
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-07-2026/",
       "slug": "rrb-ntpc-inter-level-07",
+      "pattern": "Tier 1 & Tier 2 / Scheme",
+      "subjects": [
+        "General Awareness",
+        "Reasoning",
+        "Quantitative Aptitude",
+        "Technical Subject"
+      ]
+    },
+    {
+      "title": "ASRB ICAR Technical Assistant Online Form 2026",
+      "category": "Official Exam Syllabus",
+      "url": "https://sarkariresult.com.cm/asrb-icar-technical-assistant-2026/",
+      "slug": "asrb-icar-technical-assistant",
       "pattern": "Tier 1 & Tier 2 / Scheme",
       "subjects": [
         "General Awareness",
