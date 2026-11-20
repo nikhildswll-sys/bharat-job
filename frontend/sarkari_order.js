@@ -54,8 +54,8 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-ap-sep-2026"
   ],
   "results": [
-    "bpsc-apo-2026",
     "ssc-je-2026",
+    "bpsc-apo-2026",
     "uppsc-lt-grade-assistant-teacher-2026",
     "upsc-nda-first-2024",
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
@@ -81,8 +81,8 @@ window.SARKARI_SLUG_ORDER = {
     "bsf-hc-ro-rm-2025"
   ],
   "answer_keys": [
-    "allahabad-hc-private-secretary-gr-i",
     "ssc-je",
+    "allahabad-hc-private-secretary-gr-i",
     "upsssc-lower-pcs",
     "rrb-alp",
     "isro-icrb-scientist-engineer",
