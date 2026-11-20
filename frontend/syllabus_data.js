@@ -1,6 +1,6 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "20 November 2026, 11:01 IST",
-  "total": 14,
+  "updated_at": "20 November 2026, 11:12 IST",
+  "total": 15,
   "syllabus": [
     {
       "title": "RRB NTPC 10+2 UG Correction / Edit Form 2026",
@@ -59,6 +59,19 @@ window.ROZGAR_SYLLABUS = {
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/rrb-isolated-categories-2026/",
       "slug": "rrb-isolated-categories",
+      "pattern": "Tier 1 & Tier 2 / Scheme",
+      "subjects": [
+        "General Awareness",
+        "Reasoning",
+        "Quantitative Aptitude",
+        "Technical Subject"
+      ]
+    },
+    {
+      "title": "UPPSC Various Posts Online Form 2026",
+      "category": "Official Exam Syllabus",
+      "url": "https://sarkariresult.com.cm/uppsc-various-posts-2026/",
+      "slug": "uppsc-various-posts",
       "pattern": "Tier 1 & Tier 2 / Scheme",
       "subjects": [
         "General Awareness",

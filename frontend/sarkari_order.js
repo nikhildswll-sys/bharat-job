@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-ro-aro-oct26"
   ],
   "admit_cards": [
+    "nta-csir-ugc-net-december-2026",
     "bpsc-exam-calendar-2026",
     "bpsc-72nd-pre-2026",
     "2026-ssc-cpo-si-sep26",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "civilservices2018",
     "bseb-slet-2026",
     "bsf-constable-tradesman-2025",
-    "mp-high-court-assistant-grade-iii-2026",
-    "sbi-po-2026"
+    "mp-high-court-assistant-grade-iii-2026"
   ],
   "results": [
     "bpsc-apo-2026",
@@ -103,6 +103,7 @@ window.SARKARI_SLUG_ORDER = {
     "asrb-icar-technical-assistant",
     "rrb-je",
     "rrb-isolated-categories",
+    "uppsc-various-posts",
     "bpsc-school-teacher-tre-4-0",
     "bihar-stet",
     "aai-junior-executive-manager",
