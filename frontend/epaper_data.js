@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7044268569511257646",
+      "id": "art-top-8822501529951125231",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026, Notification Out for 1500 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,20 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6590854890637771979",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ICMR-NIRWH Project Technical Support II Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ICMR-NIRWH Project Technical Support II Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4568107974767561334",
+      "id": "art-top-3705634486419095150",
       "category": "Jobs & Recruitment Desk",
       "title": "NLC India Executive Recruitment 2026 Notification Out for 145 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3828818204985190026",
+      "id": "art-top-1813105766990183425",
       "category": "Jobs & Recruitment Desk",
       "title": "BRLPS Young Professional Recruitment 2026 – Apply Online for 66 Posts",
       "tag": "CONFIRMED",
@@ -298,12 +285,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7349673062558576170",
+      "id": "art-top-4063290991862436135",
       "category": "Jobs & Recruitment Desk",
-      "title": "IISER Mohali Assistant Professor Recruitment 2026 - Apply Online for 21 Posts",
+      "title": "Mahabubnagar District Court Court Attendant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IISER Mohali Assistant Professor Recruitment 2026 - Apply Online for 21 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Mahabubnagar District Court Court Attendant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 5 hours ago",
@@ -311,20 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5052986509959614240",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Guwahati Project Technician (Civil Engineering) Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Guwahati Project Technician (Civil Engineering) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2462224194752663926",
+      "id": "art-top-6938500345631368132",
       "category": "Jobs & Recruitment Desk",
       "title": "IMU Recruitment 2026 – Apply Online for 20 Lab Assistant, Faculty and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +311,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3735779143071425036",
+      "id": "art-top-5483817150236042309",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NITC Office Assistant Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NITC Office Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 19 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7158166119046263",
+      "category": "Jobs & Recruitment Desk",
+      "title": "OSSC CHSL Specialist Recruitment 2026 – Apply Online for 132 Technical Assistant, Weaving Supervisor and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "OSSC CHSL Specialist Recruitment 2026 – Apply Online for 132 Technical Assistant, Weaving Supervisor and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-8129851370414560385",
       "category": "Admit Cards & Exam Desk",
       "title": "JSSC Special Teacher Admit Card 2026 Out, Download Hall ticket",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3262786407882587337",
+      "id": "art-edt-2993566636523808611",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 5 hours ago"
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-3892189019633961514",
+      "id": "art-edt-9182197573659893102",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS 2026: When will the Preliminary admit card be released?",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-408994077540917600",
+      "id": "art-edt-130215232819912915",
       "category": "Admit Cards & Exam Desk",
       "title": "JKSSB SI Admit Card 2026 Release Date Announced, Download Hall Ticket PDF at jkssb.nic.in",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-187061765444332577",
+      "id": "art-edt-4644341475210347922",
       "category": "Admit Cards & Exam Desk",
       "title": "Kolkata Police Constable Admit Card 2026 out today at prb.wb.gov.in; check direct link here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1113787449110447334",
+      "id": "art-edt-8627217095029775289",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam Schedule 2026 OUT for December Session, Check Subject-Wise Dates & Shifts",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9170830094117330986",
+      "id": "art-eco-3824798745542530010",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2804454736272588848",
+      "id": "art-eco-4528609518070620787",
       "category": "Economy & Industry Hiring",
       "title": "Companies cannot hike salaries without profits: CIEL HR chief on PM Modi's remark",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3576732053187184460",
+      "id": "art-eco-7094386265817772632",
       "category": "Economy & Industry Hiring",
       "title": "IT contract staffing grows 10.1 per cent in India",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1178697294442509233",
+      "id": "art-eco-2800972860855864252",
       "category": "Economy & Industry Hiring",
       "title": "'My Last Day Is My 12th Workiversary': Salesforce Manager's Viral Post After Layoff",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6593171336646245566",
+      "id": "art-eco-2526386730022339871",
       "category": "Economy & Industry Hiring",
       "title": "PM to India Inc: Where are the jobs? Modi questions slow hiring and wage growth gap",
       "tag": "REPORTED",
@@ -469,87 +469,87 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-87464087754608201",
+      "id": "art-eco-2765145615280333191",
       "category": "Economy & Industry Hiring",
-      "title": "‘PM echoed Rahul Gandhi's concerns’: Congress after Modi questions India Inc on jobs, salaries",
+      "title": "PM Modi questions India Inc over hiring and salary hikes after corporate tax cuts - People Matters",
       "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "‘PM echoed Rahul Gandhi's concerns’: Congress after Modi questions India Inc on jobs, salaries. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "People Matters - HR News",
+      "body": "PM Modi questions India Inc over hiring and salary hikes after corporate tax cuts - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 5 hours ago"
+        "Source: People Matters - HR News",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-6856812899394190192",
+      "id": "art-gov-1123172662437621094",
       "category": "Governance & Schemes Desk",
-      "title": "Government scheme offers no job guarantee for young people",
+      "title": "Gujarat Police Recruitment 2026 Notification OUT for 3000 Class 3 Posts; Check Vacancy & Other Details Here",
       "tag": "CONFIRMED",
-      "sources": "Morning Star | The People’s Daily",
-      "body": "Government scheme offers no job guarantee for young people. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "Gujarat Police Recruitment 2026 Notification OUT for 3000 Class 3 Posts; Check Vacancy & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Morning Star | The People’s Daily",
-        "Update: 11 hours ago"
+        "Source: Jagran Josh",
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-7791466822389808979",
+      "id": "art-gov-9140238278483911073",
       "category": "Governance & Schemes Desk",
-      "title": "Unemployment rate declined from 6% to 3.2% due to flagship schemes: L Murugan",
+      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
-      "sources": "DD News",
-      "body": "Unemployment rate declined from 6% to 3.2% due to flagship schemes: L Murugan. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: DD News",
+        "Source: Adda247",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-72059525447853038",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
         "Update: 23 hours ago"
       ]
     },
     {
-      "id": "art-gov-8757548964046686263",
+      "id": "art-gov-9222294621727884952",
       "category": "Governance & Schemes Desk",
-      "title": "Labour’s Plan to Get Young People Working Is Mostly a Plan to Get Big Business Paid",
+      "title": "SCI Director (Bulk Carriers & Tankers) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Novara Media",
-      "body": "Labour’s Plan to Get Young People Working Is Mostly a Plan to Get Big Business Paid. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "SCI Director (Bulk Carriers & Tankers) Recruitment 2026: Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Novara Media",
+        "Source: FreeJobAlert.Com",
+        "Update: 41 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-7383228030923980994",
+      "category": "Governance & Schemes Desk",
+      "title": "Chennai Port Authority Pilot Recruitment 2027 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Chennai Port Authority Pilot Recruitment 2027 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-1926759974905675240",
+      "id": "art-gov-1574373396331361164",
       "category": "Governance & Schemes Desk",
-      "title": "What Does The Milburn Review Tell Us About The Hard Choices Facing The Government?",
+      "title": "CSB Junior Research Fellow Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
-      "sources": "NIESR",
-      "body": "What Does The Milburn Review Tell Us About The Hard Choices Facing The Government?. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "CSB Junior Research Fellow Recruitment 2026 – Walkin. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: NIESR",
-        "Update: 58 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-7950265173564013660",
-      "category": "Governance & Schemes Desk",
-      "title": "UK Treasury opposes flagship plan to tackle youth unemployment",
-      "tag": "CONFIRMED",
-      "sources": "Financial Times",
-      "body": "UK Treasury opposes flagship plan to tackle youth unemployment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Financial Times",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1504130216230765420",
-      "category": "Governance & Schemes Desk",
-      "title": "What Milburn’s Neet review means for the engineering and tech sectors",
-      "tag": "CONFIRMED",
-      "sources": "Engineering and Technology Magazine",
-      "body": "What Milburn’s Neet review means for the engineering and tech sectors. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Engineering and Technology Magazine",
-        "Update: Yesterday"
+        "Source: FreeJobAlert.Com",
+        "Update: 6 hours ago"
       ]
     }
   ]
