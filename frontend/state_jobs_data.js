@@ -600,7 +600,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "BRLPS Vacancy 2026 - 66 Young Professional PostsBRLPS Young Professional Vacancy 2026",
         "vacancies": "Young Professional – 66 Posts",
         "qualification": "66 Posts",
-        "last_date": "Graduate",
+        "last_date": "Post Graduate",
         "notification_url": "https://brlps.in/UplodFiles/Career/2026_Advertisement-%20YP%20Recruitment%20-%20for%20Publication.pdf",
         "apply_url": "https://brlps.in/UplodFiles/Career/2026_Advertisement-%20YP%20Recruitment%20-%20for%20Publication.pdf",
         "status": "Application Open"

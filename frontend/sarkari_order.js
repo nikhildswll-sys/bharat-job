@@ -99,8 +99,10 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "syllabus": [
     "rrb-ntpc-inter-level-07",
+    "ukpsc-lower-pcs",
     "asrb-icar-technical-assistant",
     "rrb-je",
+    "rrb-isolated-categories",
     "bpsc-school-teacher-tre-4-0",
     "bihar-stet",
     "aai-junior-executive-manager",

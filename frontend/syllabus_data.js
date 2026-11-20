@@ -1,12 +1,25 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "20 November 2026, 10:51 IST",
-  "total": 12,
+  "updated_at": "20 November 2026, 11:01 IST",
+  "total": 14,
   "syllabus": [
     {
       "title": "RRB NTPC 10+2 UG Correction / Edit Form 2026",
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-07-2026/",
       "slug": "rrb-ntpc-inter-level-07",
+      "pattern": "Tier 1 & Tier 2 / Scheme",
+      "subjects": [
+        "General Awareness",
+        "Reasoning",
+        "Quantitative Aptitude",
+        "Technical Subject"
+      ]
+    },
+    {
+      "title": "UKPSC Lower PCS Online Form 2026",
+      "category": "Official Exam Syllabus",
+      "url": "https://sarkariresult.com.cm/ukpsc-lower-pcs-2026/",
+      "slug": "ukpsc-lower-pcs",
       "pattern": "Tier 1 & Tier 2 / Scheme",
       "subjects": [
         "General Awareness",
@@ -33,6 +46,19 @@ window.ROZGAR_SYLLABUS = {
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/rrb-je-2026/",
       "slug": "rrb-je",
+      "pattern": "Tier 1 & Tier 2 / Scheme",
+      "subjects": [
+        "General Awareness",
+        "Reasoning",
+        "Quantitative Aptitude",
+        "Technical Subject"
+      ]
+    },
+    {
+      "title": "Railway RRB Isolated Categories Online Form 2026",
+      "category": "Official Exam Syllabus",
+      "url": "https://sarkariresult.com.cm/rrb-isolated-categories-2026/",
+      "slug": "rrb-isolated-categories",
       "pattern": "Tier 1 & Tier 2 / Scheme",
       "subjects": [
         "General Awareness",
