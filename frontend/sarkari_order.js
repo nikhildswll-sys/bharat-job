@@ -81,6 +81,7 @@ window.SARKARI_SLUG_ORDER = {
     "bsf-hc-ro-rm-2025"
   ],
   "answer_keys": [
+    "allahabad-hc-private-secretary-gr-i",
     "ssc-je",
     "upsssc-lower-pcs",
     "rrb-alp",
@@ -94,8 +95,7 @@ window.SARKARI_SLUG_ORDER = {
     "bsf-hc-ro-rm",
     "ssc-constable-gd",
     "isro-assistant",
-    "rrb-section-controller-03",
-    "rrb-technician"
+    "rrb-section-controller-03"
   ],
   "syllabus": [
     "rrb-ntpc-inter-level-07",
