@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "ongc-apprentice",
     "isro-ursc-various-post-2026",
     "railway-rrb-station-master-2026",
     "uptet-2027-feb-exam",
@@ -23,23 +24,22 @@ window.SARKARI_SLUG_ORDER = {
     "exim-bank-mt-manager-2026",
     "upsc-13-2026-various-posts-2026",
     "uppsc-ro-aro-oct26",
-    "upessc-up-principal-inter-level-2026",
-    "upessc-up-headmaster-2026"
+    "upessc-up-principal-inter-level-2026"
   ],
   "admit_cards": [
-    "upsssc-moharir-2022",
     "upsssc-cane-supervisor-2026",
+    "upsssc-moharir-2022",
     "boi-so-2026",
     "rssb-cet-12th-level-2026",
     "nta-ugc-net-december2026",
     "ntpc-ngel-engineer-and-executive-post-2026",
+    "ssc-cpo-si-paper-i-2025",
+    "rrb-paramedical-staff-05-2026",
+    "2026-aibe-22th-aug26",
     "bpsc-71th-2026",
     "sbi-junior-associates-clerk-2026",
-    "ssc-cpo-si-paper-i-2025",
-    "2026-aibe-22th-aug26",
     "upsssc-platoon-commander-block-organizer-2026",
     "upsssc-havildar-instructor-2026",
-    "rrb-paramedical-staff-05-2026",
     "rrb-ntpc-inter-level-2025",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
