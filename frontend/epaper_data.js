@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2661877123466371932",
+      "id": "art-top-8183879736791327128",
       "category": "Jobs & Recruitment Desk",
       "title": "NLC India Executive Recruitment 2026 Notification Out for 145 Posts",
       "tag": "CONFIRMED",
@@ -259,20 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3019360799169686337",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ISRO URSC to Recruit 61 Technician-B, Driver Posts – Apply Online, Last Date Extended",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ISRO URSC to Recruit 61 Technician-B, Driver Posts – Apply Online, Last Date Extended. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3398707621090732696",
+      "id": "art-top-4291016975693741297",
       "category": "Jobs & Recruitment Desk",
       "title": "Mahabubnagar District Court Court Attendant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -280,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Mahabubnagar District Court Court Attendant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 58 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4930384651192919225",
+      "id": "art-top-5747667520136294602",
       "category": "Jobs & Recruitment Desk",
       "title": "OSSC CHSL Specialist Recruitment 2026 – Apply Online for 132 Technical Assistant, Weaving Supervisor and More Posts",
       "tag": "CONFIRMED",
@@ -298,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6171427735782437769",
+      "id": "art-top-6812880746652114366",
       "category": "Jobs & Recruitment Desk",
       "title": "NAU Recruitment 2026: Walk-in for 3 Vacancies",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4978410852198451518",
+      "id": "art-top-686503061043896417",
       "category": "Jobs & Recruitment Desk",
       "title": "Panjab University Project Assistant (Life Sciences/Public Health) Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6211864550472158249",
+      "id": "art-top-2858727905317390734",
       "category": "Jobs & Recruitment Desk",
       "title": "IWAI Upper Division Clerk Recruitment 2026 - Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3968609443459250689",
+      "id": "art-top-3428976559558029530",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-6316607829276551264",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -349,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4239724705970195637",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5933361167261497553",
+      "id": "art-edt-3575366640440265765",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS 2026: When will the Preliminary admit card be released?",
       "tag": "REPORTED",
@@ -369,11 +357,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPPSC PCS 2026: When will the Preliminary admit card be released?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-4014000003893327323",
+      "id": "art-edt-6756549998368381273",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UGC NET Exam Schedule 2026 OUT for December Session, Check Subject-Wise Dates & Shifts",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "UGC NET Exam Schedule 2026 OUT for December Session, Check Subject-Wise Dates & Shifts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 30 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-1831880811016726925",
       "category": "Admit Cards & Exam Desk",
       "title": "Kolkata Police Constable Admit Card 2026 out today at prb.wb.gov.in; check direct link here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-790897645959164365",
+      "id": "art-edt-1128857950516137679",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC CPO Admit Card 2026 (OUT): Download Sub Inspector CBT Hall Ticket PDF at ssc.gov.in",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9002440372914393216",
+      "id": "art-edt-2520284148501029200",
       "category": "Admit Cards & Exam Desk",
       "title": "HS 3rd semester exam date 2026-27 West Bengal Board (OUT): Check Exam Schedule & Guidelines",
       "tag": "REPORTED",
@@ -405,11 +405,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HS 3rd semester exam date 2026-27 West Bengal Board (OUT): Check Exam Schedule & Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 4 hours ago"
+        "Published: 44 minutes ago"
       ]
     },
     {
-      "id": "art-eco-2939654677469292871",
+      "id": "art-eco-3879112428006374789",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
+      "tag": "REPORTED",
+      "sources": "DD News",
+      "body": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: DD News",
+        "Timeline: 5 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-3910812087496550333",
       "category": "Economy & Industry Hiring",
       "title": "IT contract staffing grows 10.1 per cent in India",
       "tag": "REPORTED",
@@ -421,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-980599183151607191",
+      "id": "art-eco-8190825118729176026",
       "category": "Economy & Industry Hiring",
       "title": "'My Last Day Is My 12th Workiversary': Salesforce Manager's Viral Post After Layoff",
       "tag": "REPORTED",
@@ -433,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2689395934745352914",
+      "id": "art-eco-3531839343525886819",
       "category": "Economy & Industry Hiring",
       "title": "PM to India Inc: Where are the jobs? Modi questions slow hiring and wage growth gap",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1204415799134249020",
+      "id": "art-eco-3192470507318663293",
       "category": "Economy & Industry Hiring",
       "title": "UPSC Chairman Ajay Kumar on AI in education, India's talent ambitions and the future of jobs",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-511550850081221788",
+      "id": "art-eco-708070734460671650",
       "category": "Economy & Industry Hiring",
       "title": "‘PM echoed Rahul Gandhi's concerns’: Congress after Modi questions India Inc on jobs, salaries",
       "tag": "REPORTED",
@@ -466,90 +478,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Moneycontrol.com",
         "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-4757017869437714156",
-      "category": "Economy & Industry Hiring",
-      "title": "PM Modi questions India Inc over hiring and salary hikes after corporate tax cuts - People Matters",
-      "tag": "REPORTED",
-      "sources": "People Matters - HR News",
-      "body": "PM Modi questions India Inc over hiring and salary hikes after corporate tax cuts - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: People Matters - HR News",
-        "Timeline: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-9045092529860421894",
-      "category": "Governance & Schemes Desk",
-      "title": "Gujarat Police Recruitment 2026 Notification OUT for 3000 Class 3 Posts; Check Vacancy & Other Details Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Gujarat Police Recruitment 2026 Notification OUT for 3000 Class 3 Posts; Check Vacancy & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-1442535842921455543",
-      "category": "Governance & Schemes Desk",
-      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6847559431182581859",
-      "category": "Governance & Schemes Desk",
-      "title": "CSB Junior Research Fellow Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CSB Junior Research Fellow Recruitment 2026 – Walkin. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3701482581691222303",
-      "category": "Governance & Schemes Desk",
-      "title": "MbPA Recruitment 2026: 7 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MbPA Recruitment 2026: 7 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 11 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-4710926629260158704",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Paramedical Official Mock Test 2026 Link Out - Practice CBT for CEN 05/2026",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "RRB Paramedical Official Mock Test 2026 Link Out - Practice CBT for CEN 05/2026. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-4888700649123104236",
-      "category": "Governance & Schemes Desk",
-      "title": "PESB Director (Finance) Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PESB Director (Finance) Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
       ]
     }
   ]

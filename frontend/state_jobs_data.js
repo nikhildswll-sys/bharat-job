@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 7
+        "count": 8
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -586,6 +586,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Intermediate",
         "notification_url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1793693933_c0a05fe7.pdf",
         "apply_url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1793693933_c0a05fe7.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-brlps-20-11-2620-11-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "20/11/2620/11/2026",
+        "title": "BRLPS",
+        "post_name": "BRLPS Vacancy 2026 - 66 Young Professional PostsBRLPS Young Professional Vacancy 2026",
+        "vacancies": "Young Professional – 66 Posts",
+        "qualification": "66 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://brlps.in/UplodFiles/Career/2026_Advertisement-%20YP%20Recruitment%20-%20for%20Publication.pdf",
+        "apply_url": "https://brlps.in/UplodFiles/Career/2026_Advertisement-%20YP%20Recruitment%20-%20for%20Publication.pdf",
         "status": "Application Open"
     },
     {
