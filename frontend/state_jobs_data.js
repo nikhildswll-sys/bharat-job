@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-nsic-21-11-2621-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "21/11/2621/11/2026",
+        "title": "NSIC",
+        "post_name": "NSIC Vacancy 2026 - 42 General Manager, Deputy General Manager and More PostsNSIC Vacancy 2026",
+        "vacancies": "General Manager, Deputy General Manager and More – 42 Posts",
+        "qualification": "42 Posts",
+        "last_date": "B.Tech/B.E, MBA/PGDM, Diploma, CA, ICWA",
+        "notification_url": "https://www.nsic.co.in/documents/PDFs/Careers/career_20261120164031.pdf",
+        "apply_url": "https://www.nsic.co.in/documents/PDFs/Careers/career_20261120164031.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-sfio-21-11-2621-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, 12TH, Graduate, Post Graduate, B.Sc, B.Tech/B.E, Diploma, ITI, MBA/PGDM, M.Sc, PG Diploma",
         "notification_url": "https://jmi.ac.in/upload/advertisement/Advt_nt-No-012026-27_2026nov10.pdf",
         "apply_url": "https://www.jmi.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ucms-14-11-2614-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "14/11/2614/11/2026",
-        "title": "UCMS",
-        "post_name": "UCMS Vacancy 2026 - 54 Assistant Professor PostsUCMS Assistant Professor Vacancy 2026",
-        "vacancies": "Assistant Professor – 54 Posts",
-        "qualification": "54 Posts",
-        "last_date": "MBBS, M.Phil/Ph.D, MS/MD, DNB, DM, M.Sc, M.Ed",
-        "notification_url": "https://ucms-bucket-mumbai.s3.ap-south-1.amazonaws.com/recruitment/2/194/8L8eLYl9Jg7GmQsAEX0STafQLXoopH5rDJ5FfGDA.pdf",
-        "apply_url": "https://www.ucms.ac.in/",
         "status": "Application Open"
     },
     {
