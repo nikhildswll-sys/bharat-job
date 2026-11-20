@@ -1116,23 +1116,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-sdo-shirpur-05-11-2605-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "05/11/2605/11/2026",
-        "title": "SDO Shirpur",
-        "post_name": "SDO Shirpur Vacancy 2026 - 34 Mahasul Sevak (Kotwal) PostsSDO Shirpur Mahasul Sevak (Kotwal) Vacancy 2026",
-        "vacancies": "Mahasul Sevak (Kotwal) – 34 Posts",
-        "qualification": "34 Posts",
-        "last_date": "4th",
-        "notification_url": "https://cdn.s3waas.gov.in/s3a86c450b76fb8c371afead6410d55534/uploads/2026/11/17938564632678.pdf",
-        "apply_url": "https://cdn.s3waas.gov.in/s3a86c450b76fb8c371afead6410d55534/uploads/2026/11/17938564632678.pdf",
-        "status": "Application Open"
-    },
-    {
         "id": "maharashtra-sbi-04-11-2604-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1181,6 +1164,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "BDS, B.Pharma, B.Sc, MBBS, Diploma, 12TH, 10TH, GNM, 8TH, BPT, MS/MD, DMLT",
         "notification_url": "https://www.echs.gov.in/assets/advertisement/Advt%20for%20Stn%20HQ%20INS%20Angra%20on%2027%20Nov.pdf",
         "apply_url": "https://www.echs.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-aees-02-11-2602-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/11/2602/11/2026",
+        "title": "AEES",
+        "post_name": "AEES Vacancy 2026 - 254 PGT, TGT, PRT and More PostsAEES Vacancy 2026",
+        "vacancies": "PGT, TGT, PRT and More – 254 Posts",
+        "qualification": "254 Posts",
+        "last_date": "B.Ed, 12TH, Any Masters Degree, M.Ed, M.E/M.Tech, MCA",
+        "notification_url": "https://aees.gov.in/",
+        "apply_url": "https://aees.gov.in/",
         "status": "Application Open"
     },
     {
