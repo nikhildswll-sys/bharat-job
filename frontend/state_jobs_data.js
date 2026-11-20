@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 3
+        "count": 4
     },
     "haryana": {
         "name": "Haryana",
@@ -739,6 +739,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "ITI, 10TH",
         "notification_url": "https://rrcjaipur.in/storeWebFiles/1008_11718187.PDF",
         "apply_url": "https://rrcjaipur.in/storeWebFiles/1008_11718187.PDF",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-ncl-20-11-2620-11-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "20/11/2620/11/2026",
+        "title": "NCL",
+        "post_name": "NCL Vacancy 2026 - 52 Clerk, Lab Technician and More PostsNCL Vacancy 2026",
+        "vacancies": "Clerk, Lab Technician and More – 52 Posts",
+        "qualification": "52 Posts",
+        "last_date": "B.Sc, B.Com, B.A",
+        "notification_url": "https://www.nclcil.in/media/documents/Notification_PMIS.pdf",
+        "apply_url": "https://www.pminternship.mca.gov.in",
         "status": "Application Open"
     },
     {
