@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-13-2026-various-posts-2026"
   ],
   "admit_cards": [
+    "mp-high-court-stenographer-assistant-2026",
     "nta-swayam-2026-2",
     "nta-csir-ugc-net-december-2026",
     "bpsc-exam-calendar-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
     "cisf-constable-fire-dv-pet-pst-exam-date",
     "civilservices2018",
-    "bseb-slet-2026",
-    "bsf-constable-tradesman-2025"
+    "bseb-slet-2026"
   ],
   "results": [
     "upessc-principal-2026",
