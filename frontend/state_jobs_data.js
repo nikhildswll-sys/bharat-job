@@ -912,18 +912,18 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-vasantidevi-patil-institute-of-phar-19-11-2619-11-2026",
+        "id": "maharashtra-vasantidevi-patil-institute-of-phar-20-11-2620-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
         "state_badge": "Maharashtra",
         "state_color": "blue",
         "official_portal": "https://mpsc.gov.in",
-        "post_date": "19/11/2619/11/2026",
+        "post_date": "20/11/2620/11/2026",
         "title": "Vasantidevi Patil Institute of Pharmacy",
         "post_name": "Vasantidevi Patil Institute of Pharmacy Vacancy 2026 - 32 Professor, Associate Professor and More PostsVasantidevi Patil Institute of Pharmacy Vacancy 2026",
         "vacancies": "Professor, Associate Professor and More – 32 Posts",
         "qualification": "32 Posts",
-        "last_date": "Post Graduate",
+        "last_date": "B.Pharma, D.Pharm, M.Pharma",
         "notification_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Nov/19-Nov/kodoli.pdf",
         "apply_url": "https://www.unishivaji.ac.in",
         "status": "Application Open"
