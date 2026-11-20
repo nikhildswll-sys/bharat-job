@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-sfio-21-11-2621-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "21/11/2621/11/2026",
+        "title": "SFIO",
+        "post_name": "SFIO Vacancy 2026 - 42 Joint Director, Deputy Director and More PostsSFIO Vacancy 2026",
+        "vacancies": "Joint Director, Deputy Director and More – 42 Posts",
+        "qualification": "42 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3d51b416788b6ee70eb0c381c06efc9f1/uploads/2026/11/202611181705251613.pdf",
+        "apply_url": "https://www.sfio.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ongc-20-11-2620-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, M.Phil/Ph.D, MS/MD, DNB, DM, M.Sc, M.Ed",
         "notification_url": "https://ucms-bucket-mumbai.s3.ap-south-1.amazonaws.com/recruitment/2/194/8L8eLYl9Jg7GmQsAEX0STafQLXoopH5rDJ5FfGDA.pdf",
         "apply_url": "https://www.ucms.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-powergrid-13-11-2613-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "13/11/2613/11/2026",
-        "title": "POWERGRID",
-        "post_name": "POWERGRID Vacancy 2026 - 33 Trainee Engineer (Electronics) PostsPOWERGRID Trainee Engineer (Electronics) Vacancy 2026",
-        "vacancies": "Trainee Engineer (Electronics) – 33 Posts",
-        "qualification": "33 Posts",
-        "last_date": "B.Sc, B.Tech/B.E",
-        "notification_url": "https://www.powergrid.in/sites/default/files/job_opportunities_document/Detailed%20Advt%20Trainee%20Engineer%20through%20GATE%202026_0.pdf",
-        "apply_url": "https://www.powergrid.in/sites/default/files/job_opportunities_document/Detailed%20Advt%20Trainee%20Engineer%20through%20GATE%202026_0.pdf",
         "status": "Application Open"
     },
     {
