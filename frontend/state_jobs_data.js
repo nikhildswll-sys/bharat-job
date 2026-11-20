@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-uppsc-20-11-2620-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "20/11/2620/11/2026",
+        "title": "UPPSC",
+        "post_name": "UPPSC Vacancy 2026 - 365 Civil Judge PostsUPPSC Civil Judge Vacancy 2026",
+        "vacancies": "Civil Judge – 365 Posts",
+        "qualification": "365 Posts",
+        "last_date": "LLB",
+        "notification_url": "https://uppsc.up.nic.in/",
+        "apply_url": "https://uppsc.up.nic.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-icds-ghazipur-19-11-2619-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Intermediate",
         "notification_url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1793693933_c0a05fe7.pdf",
         "apply_url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1793693933_c0a05fe7.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-upsssc-03-11-2603-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "03/11/2603/11/2026",
-        "title": "UPSSSC",
-        "post_name": "UPSSSC Vacancy 2026 - 1156 Junior Engineer, Technical Assistant and More PostsUPSSSC Vacancy 2026",
-        "vacancies": "Junior Engineer, Technical Assistant and More – 1156 Posts",
-        "qualification": "1156 Posts",
-        "last_date": "Diploma",
-        "notification_url": "https://upsssc.gov.in//ViewPdf.aspx?tOQhA8AoFpX1hbV8LrZksgD0m5bycco4YBnJ4U0rztw=",
-        "apply_url": "https://upsssc.gov.in//AllNotifications.aspx",
         "status": "Application Open"
     },
     {
