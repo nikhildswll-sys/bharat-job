@@ -1,19 +1,20 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "uppsc-civil-judge-pcs-j-2026",
-    "isro-ursc-various-post-2026",
-    "ongc-apprentice",
     "railway-rrb-station-master-2026",
+    "upessc-up-tgt-2026",
+    "uppsc-civil-judge-pcs-j-2026",
+    "ongc-apprentice",
+    "isro-ursc-various-post-2026",
+    "railway-rrc-nr-apprentice-2026",
+    "sbi-specialist-officer-sco-2026",
     "uptet-2027-feb-exam",
     "upsssc-inter-12th-level-2026",
     "ibps-rrb-15th-august26",
     "haryana-htet-online-form-2026",
     "nta-jee-mains-session-i-2027",
-    "rrc-cr-apprentice-2026",
     "assam-rifles-technical-tradesman-2026",
     "up-anganwadi-bharti-2026",
-    "upessc-up-tgt-2026",
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
     "ukpsc-lower-pcs-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "pgcil-engineer-trainee-online-form-2026",
     "rssb-junior-engineer-2026",
     "exim-bank-mt-manager-2026",
-    "upsc-13-2026-various-posts-2026",
-    "uppsc-ro-aro-oct26"
+    "upsc-13-2026-various-posts-2026"
   ],
   "admit_cards": [
     "nta-swayam-2026-2",
