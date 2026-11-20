@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "isro-ursc-various-post-2026",
     "uptet-2027-feb-exam",
     "railway-rrb-station-master-2026",
     "haryana-htet-online-form-2026",
@@ -19,7 +20,6 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-ro-aro-oct26",
     "upessc-up-principal-inter-level-2026",
     "upessc-up-headmaster-2026",
-    "isro-ursc-various-post-2026",
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
     "ukpsc-lower-pcs-2026",
