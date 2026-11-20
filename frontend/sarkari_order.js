@@ -1,9 +1,9 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "isro-ursc-various-post-2026",
     "uppsc-civil-judge-pcs-j-2026",
     "ongc-apprentice",
-    "isro-ursc-various-post-2026",
     "railway-rrb-station-master-2026",
     "uptet-2027-feb-exam",
     "upsssc-inter-12th-level-2026",
