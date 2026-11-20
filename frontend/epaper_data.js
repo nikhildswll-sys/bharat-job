@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2126183906884122537",
+      "id": "art-top-1418937239684889630",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3086557524538644148",
+      "id": "art-top-5197552716057985630",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026, Notification Out for 1500 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2261772947755405229",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ISRO URSC to Recruit 61 Technician-B, Driver Posts – Apply Online, Last Date Extended",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ISRO URSC to Recruit 61 Technician-B, Driver Posts – Apply Online, Last Date Extended. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2102355724093048283",
+      "id": "art-top-3062193180327607813",
       "category": "Jobs & Recruitment Desk",
       "title": "SBI Clerk Mains Admit Card 2026 Out @sbi.bank.in, Download Call Letter for 26 and 27 November Exam",
       "tag": "CONFIRMED",
@@ -298,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6594052758451171126",
+      "id": "art-top-6178528510488302458",
+      "category": "Jobs & Recruitment Desk",
+      "title": "OSSC CHSL Specialist Recruitment 2026 – Apply Online for 132 Technical Assistant, Weaving Supervisor and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "OSSC CHSL Specialist Recruitment 2026 – Apply Online for 132 Technical Assistant, Weaving Supervisor and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 18 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3365015008006085131",
       "category": "Jobs & Recruitment Desk",
       "title": "Mahabubnagar District Court Court Attendant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4757686148278029301",
+      "id": "art-top-2227381651971992969",
       "category": "Jobs & Recruitment Desk",
       "title": "NAU Recruitment 2026: Walk-in for 3 Vacancies",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7024741958317992125",
+      "id": "art-top-1680369320882905225",
       "category": "Jobs & Recruitment Desk",
       "title": "Panjab University Project Assistant (Life Sciences/Public Health) Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5584593048815413266",
+      "id": "art-edt-1789690942434428926",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1872028834165644669",
+      "id": "art-edt-823807211086535879",
       "category": "Admit Cards & Exam Desk",
       "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7351850211782105216",
+      "id": "art-edt-5429119164005007297",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level Admit Card 2026 on November 26, exam city details from November 21",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2868782579127391282",
+      "id": "art-edt-5090076058939328156",
       "category": "Admit Cards & Exam Desk",
       "title": "Kolkata Police Constable Admit Card 2026 out today at prb.wb.gov.in; check direct link here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8095596569011627283",
+      "id": "art-edt-393286384663991467",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th City Slip 2026 Releasing Tomorrow: Download Exam District And Admit Card PDF Link Here",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Rajasthan CET 12th City Slip 2026 Releasing Tomorrow: Download Exam District And Admit Card PDF Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 49 minutes ago"
+        "Published: 59 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3557094763847402005",
+      "id": "art-edt-5785460560154084094",
       "category": "Admit Cards & Exam Desk",
       "title": "HS 3rd semester exam date 2026-27 West Bengal Board (OUT): Check Exam Schedule & Guidelines",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3790578860349281558",
+      "id": "art-eco-2950691127067405152",
       "category": "Economy & Industry Hiring",
       "title": "IT contract staffing grows 10.1 per cent in India",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6104306653753780604",
+      "id": "art-eco-891467184238544634",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi questions India Inc over hiring and salary hikes after corporate tax cuts - People Matters",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8873092759095566089",
+      "id": "art-eco-2220326319982766555",
       "category": "Economy & Industry Hiring",
       "title": "UPSC Chairman Ajay Kumar on AI in education, India's talent ambitions and the future of jobs",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4548059099445119078",
+      "id": "art-eco-8517267792711875614",
       "category": "Economy & Industry Hiring",
       "title": "Gurugram CEO calls out employees who look busy but get surprisingly little work done",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8315263956848934678",
+      "id": "art-eco-8102846632245716702",
       "category": "Economy & Industry Hiring",
       "title": "Modi’s Manufacturing Mission Is Only Half Done",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9077580735666563758",
+      "id": "art-eco-7524500051851711252",
       "category": "Economy & Industry Hiring",
       "title": "Row Over Jobs Scam Snowballs In Andhra Pradesh, YSRCP Demands CBI Probe",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2283073682129927599",
+      "id": "art-gov-6852094354508279062",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-202748150119796379",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8483907282657006950",
+      "id": "art-gov-7330604367542162227",
       "category": "Governance & Schemes Desk",
       "title": "CSB Junior Research Fellow Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -513,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CSB Junior Research Fellow Recruitment 2026 – Walkin. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 27 minutes ago"
+        "Update: 36 minutes ago"
       ]
     },
     {
-      "id": "art-gov-4063669064603312936",
+      "id": "art-gov-8725777312224002401",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police (GPRB) Recruitment 2026: Apply Online for 3,000 Lokrakshak , Head Constable Posts",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7781324718634376147",
+      "id": "art-gov-6869734729246780014",
       "category": "Governance & Schemes Desk",
       "title": "PESB Director (Finance) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -541,12 +529,24 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1828238913627084307",
+      "id": "art-gov-646516487925803467",
       "category": "Governance & Schemes Desk",
       "title": "PESB Director (Finance) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
       "body": "PESB Director (Finance) Recruitment 2026: Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1851082060727510617",
+      "category": "Governance & Schemes Desk",
+      "title": "SAI Medical Officer Recruitment 2027 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SAI Medical Officer Recruitment 2027 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: Yesterday"
