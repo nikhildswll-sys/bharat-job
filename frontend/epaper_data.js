@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8074018877850214964",
+      "id": "art-top-9082630450748577302",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026, Notification Out for 1500 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,20 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3609398108178287549",
+      "id": "art-top-2532367148167974352",
       "category": "Jobs & Recruitment Desk",
-      "title": "ICMR-NIRWH Project Technical Support II Recruitment 2026 – Apply Online",
+      "title": "Exim Bank Recruitment 2026 | 120 Vacancy | CTC ₹25-30 Lakh | Direct Recruitment | Sarkari Naukri",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ICMR-NIRWH Project Technical Support II Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "YouTube",
+      "body": "Exim Bank Recruitment 2026 | 120 Vacancy | CTC ₹25-30 Lakh | Direct Recruitment | Sarkari Naukri. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Source: YouTube",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-233751003693434996",
+      "id": "art-top-4092010892450034824",
       "category": "Jobs & Recruitment Desk",
       "title": "SBI Clerk Mains Admit Card 2026 Out @sbi.bank.in, Download Call Letter for 26 and 27 November Exam",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2428689507559603675",
+      "id": "art-top-9218461103008332345",
       "category": "Jobs & Recruitment Desk",
       "title": "NLC India Executive Recruitment 2026 Notification Out for 145 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8248575313629198938",
+      "id": "art-top-5242486778053061328",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ICMR-NIRWH Project Technical Support II Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ICMR-NIRWH Project Technical Support II Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1333514677524296523",
       "category": "Jobs & Recruitment Desk",
       "title": "BRLPS Young Professional Recruitment 2026 – Apply Online for 66 Posts",
       "tag": "CONFIRMED",
@@ -311,12 +324,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7673168658743772454",
+      "id": "art-top-1447026557497147140",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIT Guwahati Project Technician (Civil Engineering) Recruitment 2026 – Apply Online",
+      "title": "IISER Mohali Assistant Professor Recruitment 2026 - Apply Online for 21 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IIT Guwahati Project Technician (Civil Engineering) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IISER Mohali Assistant Professor Recruitment 2026 - Apply Online for 21 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 6 hours ago",
@@ -324,32 +337,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2814709559954089324",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Mahabubnagar District Court Court Attendant Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Mahabubnagar District Court Court Attendant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-491298060950601133",
+      "id": "art-edt-8213233810339463517",
       "category": "Admit Cards & Exam Desk",
-      "title": "JSSC Special Teacher Admit Card 2026 Out, Download Hall ticket",
+      "title": "KEA KREIS Teacher Hall Ticket 2026 Out, Download PDF",
       "tag": "REPORTED",
       "sources": "Adda247",
-      "body": "JSSC Special Teacher Admit Card 2026 Out, Download Hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "KEA KREIS Teacher Hall Ticket 2026 Out, Download PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 5 hours ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-882073157917589357",
+      "id": "art-edt-2766907949469187330",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3338343790252938602",
+      "id": "art-edt-1337559333058453434",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS 2026: When will the Preliminary admit card be released?",
       "tag": "REPORTED",
@@ -373,31 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6858571959558977002",
+      "id": "art-edt-119655720192032422",
       "category": "Admit Cards & Exam Desk",
-      "title": "JKSSB SI Admit Card 2026 Release Date Announced, Download Hall Ticket PDF at jkssb.nic.in",
+      "title": "HP TET Admit Card 2026 Out at hpbose.org: Download Teacher Eligibility Test Hall ticket PDF, Direct Link",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "JKSSB SI Admit Card 2026 Release Date Announced, Download Hall Ticket PDF at jkssb.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "HP TET Admit Card 2026 Out at hpbose.org: Download Teacher Eligibility Test Hall ticket PDF, Direct Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 4 hours ago"
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-edt-8432619458249403765",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2286393317029293580",
+      "id": "art-edt-2570911880373017476",
       "category": "Admit Cards & Exam Desk",
       "title": "Kolkata Police Constable Admit Card 2026 out today at prb.wb.gov.in; check direct link here",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4147768156150233013",
+      "id": "art-edt-7361242241901910608",
+      "category": "Admit Cards & Exam Desk",
+      "title": "JSSC Special Teacher Admit Card 2026 Out, Download Hall ticket",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "JSSC Special Teacher Admit Card 2026 Out, Download Hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3641025392144940175",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7954121379332672086",
+      "id": "art-eco-9030431920802615212",
       "category": "Economy & Industry Hiring",
       "title": "Companies cannot hike salaries without profits: CIEL HR chief on PM Modi's remark",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7845300394713435464",
+      "id": "art-eco-2805095489461515161",
       "category": "Economy & Industry Hiring",
       "title": "'No layoffs, 3x jobs': Anil Agarwal's big condition for privatising India's PSUs",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "'No layoffs, 3x jobs': Anil Agarwal's big condition for privatising India's PSUs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Timeline: 47 minutes ago"
+        "Timeline: 56 minutes ago"
       ]
     },
     {
-      "id": "art-eco-1210916907880680482",
+      "id": "art-eco-8752103349727648911",
       "category": "Economy & Industry Hiring",
       "title": "IT contract staffing grows 10.1 per cent in India",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1325717658583955655",
+      "id": "art-eco-1000610422337027115",
       "category": "Economy & Industry Hiring",
       "title": "PM to India Inc: Where are the jobs? Modi questions slow hiring and wage growth gap",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1117852210460088755",
+      "id": "art-eco-3564869337999562338",
       "category": "Economy & Industry Hiring",
       "title": "'My Last Day Is My 12th Workiversary': Salesforce Manager's Viral Post After Layoff",
       "tag": "REPORTED",
@@ -481,7 +481,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1257743014404938762",
+      "id": "art-gov-3406878415914795302",
+      "category": "Governance & Schemes Desk",
+      "title": "Top 5 Government Jobs After Diploma in Engineering",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "Top 5 Government Jobs After Diploma in Engineering. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 10 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-5032304194605009822",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police Recruitment 2026 Notification OUT for 3000 Class 3 Posts; Check Vacancy & Other Details Here",
       "tag": "CONFIRMED",
@@ -493,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4716110296535060833",
+      "id": "art-gov-8287884343364694251",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -505,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3818336060431579054",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-6457436142098135045",
+      "id": "art-gov-8538597534730273100",
       "category": "Governance & Schemes Desk",
       "title": "SCI Director (Bulk Carriers & Tankers) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -529,19 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1804283261167183824",
-      "category": "Governance & Schemes Desk",
-      "title": "CSB Junior Research Fellow Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CSB Junior Research Fellow Recruitment 2026 – Walkin. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3135737388789897613",
+      "id": "art-gov-2105000799938246584",
       "category": "Governance & Schemes Desk",
       "title": "Chennai Port Authority Pilot Recruitment 2027 – Apply Online",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8049839435587635435",
+      "category": "Governance & Schemes Desk",
+      "title": "CSB Junior Research Fellow Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CSB Junior Research Fellow Recruitment 2026 – Walkin. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 7 hours ago"
       ]
     }
   ]
