@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "uppsc-civil-judge-pcs-j-2026",
     "ongc-apprentice",
     "isro-ursc-various-post-2026",
     "railway-rrb-station-master-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-junior-engineer-2026",
     "exim-bank-mt-manager-2026",
     "upsc-13-2026-various-posts-2026",
-    "uppsc-ro-aro-oct26",
-    "upessc-up-principal-inter-level-2026"
+    "uppsc-ro-aro-oct26"
   ],
   "admit_cards": [
     "upsssc-cane-supervisor-2026",
