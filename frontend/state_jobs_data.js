@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ongc-20-11-2620-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "20/11/2620/11/2026",
+        "title": "ONGC",
+        "post_name": "ONGC Vacancy 2026 - 3047 Apprentice PostsONGC Apprentice Vacancy 2026",
+        "vacancies": "Apprentice – 3047 Posts",
+        "qualification": "3047 Posts",
+        "last_date": "Diploma, ITI, 12TH, 10TH",
+        "notification_url": "https://ongcindia.com/documents/77751/2660534/Advertisement-engagement-Apprentices2026-27.pdf/e926a825-c08b-6403-60f1-ea0232bcaab8",
+        "apply_url": "https://apprenticeshipindia.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-nfsu-20-11-2620-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -127,23 +144,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma, BVSC, BFSc",
         "notification_url": "https://asrb.gov.in/UserDocs/__/__6dc859e6-6651-4187-b328-648e46bb5986_Notification%20of%20Centralized%20Examination2026%20for%20the%20posts%20of%20T3%20%20T4%20in%20ICAR.pdf",
         "apply_url": "https://www.asrb.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ongc-19-11-2619-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "19/11/2619/11/2026",
-        "title": "ONGC",
-        "post_name": "ONGC Vacancy 2026 - 3047 Apprentice PostsONGC Apprentice Vacancy 2026",
-        "vacancies": "Apprentice – 3047 Posts",
-        "qualification": "3047 Posts",
-        "last_date": "Diploma, ITI, 12TH, 10TH",
-        "notification_url": "https://ongcindia.com/documents/77751/2660534/Advertisement-engagement-Apprentices2026-27.pdf/e926a825-c08b-6403-60f1-ea0232bcaab8",
-        "apply_url": "https://apprenticeshipindia.gov.in/",
         "status": "Application Open"
     },
     {
@@ -912,6 +912,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-ongc-20-11-2620-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "20/11/2620/11/2026",
+        "title": "ONGC",
+        "post_name": "ONGC Vacancy 2026 - 3047 Apprentice PostsONGC Apprentice Vacancy 2026",
+        "vacancies": "Apprentice – 3047 Posts",
+        "qualification": "3047 Posts",
+        "last_date": "Diploma, ITI, 12TH, 10TH",
+        "notification_url": "https://ongcindia.com/documents/77751/2660534/Advertisement-engagement-Apprentices2026-27.pdf/e926a825-c08b-6403-60f1-ea0232bcaab8",
+        "apply_url": "https://apprenticeshipindia.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-vasantidevi-patil-institute-of-phar-20-11-2620-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -926,23 +943,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Pharma, D.Pharm, M.Pharma",
         "notification_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Nov/19-Nov/kodoli.pdf",
         "apply_url": "https://www.unishivaji.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-ongc-19-11-2619-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "19/11/2619/11/2026",
-        "title": "ONGC",
-        "post_name": "ONGC Vacancy 2026 - 3047 Apprentice PostsONGC Apprentice Vacancy 2026",
-        "vacancies": "Apprentice – 3047 Posts",
-        "qualification": "3047 Posts",
-        "last_date": "Diploma, ITI, 12TH, 10TH",
-        "notification_url": "https://ongcindia.com/documents/77751/2660534/Advertisement-engagement-Apprentices2026-27.pdf/e926a825-c08b-6403-60f1-ea0232bcaab8",
-        "apply_url": "https://apprenticeshipindia.gov.in/",
         "status": "Application Open"
     },
     {
