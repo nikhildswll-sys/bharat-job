@@ -4,11 +4,11 @@
   "source_url": "https://sarkariresult.com.cm/uppsc-civil-judge-pcs-j-2026/",
   "category_id": "latest_jobs",
   "title": "UPPSC Civil Judge PCS J Recruitment 2026",
-  "short_title": "UPPSC Civil Judge PCS J Online Form 2026",
+  "short_title": "UPPSC Civil Judge PCS J Online Form 2026 - Start",
   "organization": "Uttar Pradesh Public Service Commission (UPPSC)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Uttar Pradesh Public Service Commission (UPPSC),has releaseda short noticeon itsofficial websitefor the recruitment ofCivil Judge (Junior Division) PCS J Posts. This recruitmentis being conducted for365 vacancies.TheUPPSCApplication Form will start on20 November 2026& the candidates can apply until21 December 2026. The Minimum age required is22 Years &The Maximum Age Is35 Years as on 01 July 2027.Candidates must check the complete details forUPPSC Civil Judge PCS J Recruitment 2026which are given below.(Advt No : A-6/E-1/2026)",
+  "short_info": "Uttar Pradesh Public Service Commission (UPPSC),has releaseda Notificationon itsofficial websitefor the recruitment ofCivil Judge (Junior Division) PCS J Posts. This recruitmentis being conducted for365 vacancies.TheUPPSCApplication Form has started on20 November 2026& the candidates can apply until21 December 2026. The Minimum age required is22 Years &The Maximum Age Is35 Years as on 01 July 2027.Candidates must check the complete details forUPPSC Civil Judge PCS J Recruitment 2026which are given below.(Advt No : A-6/E-1/2026)",
   "total_vacancies": "365 Posts",
   "important_dates": {
     "Online Apply Start Date": "20 November 2026",
@@ -43,8 +43,31 @@
   "how_to_apply": [],
   "selection_procedure": "Pre Exam Mains Exam Interview (Viva-Voce) Document Verification",
   "important_links": {
-    "apply_online": [],
-    "download_notification": [],
+    "apply_online": [
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "download_notification": [
+      {
+        "label": "Check Official Notification",
+        "text": "Click Here",
+        "url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=406&flag=H&FID=953",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Click Here",
+        "url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=406&flag=E&FID=954",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
     "download_admit_card": [],
     "download_answer_key": [],
     "download_result": [],
@@ -91,11 +114,32 @@
       "is_official_portal": true
     },
     {
+      "label": "Apply Online",
+      "text": "Click Here",
+      "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
       "label": "Check Short Notice",
       "text": "Click Here",
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/UPPSC-Civil-Judge-2026-Short-Notice.jpg",
       "is_pdf": false,
       "is_official_portal": false
+    },
+    {
+      "label": "Check Official Notification",
+      "text": "Click Here",
+      "url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=406&flag=H&FID=953",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Check Official Notification",
+      "text": "Click Here",
+      "url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=406&flag=E&FID=954",
+      "is_pdf": false,
+      "is_official_portal": true
     },
     {
       "label": "UPPSC Official Website",

@@ -2,21 +2,21 @@ window.ROZGAR_DAILY_DIGEST = {
   "date_hi": "20 नवंबर 2026",
   "date_en": "20 November 2026",
   "day_hi": "शुक्रवार",
-  "updated_at": "2026-11-20 16:43:52 IST",
+  "updated_at": "2026-11-20 16:51:49 IST",
   "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (20 नवंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
   "headline_en": "Daily Sarkari Employment Digest (20 November 2026): Top 5 Vacancy & Result Alerts",
   "bullets": [
     {
       "badge": "LATEST RECRUITMENT",
       "badge_color": "blue",
-      "title_hi": "ISRO URSC Various Post Recruitment 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय",
+      "title_hi": "UPPSC Civil Judge PCS J Recruitment 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय",
       "desc_hi": "विभाग द्वारा आधिकारिक विज्ञापन जारी। इच्छुक उम्मीदवार पात्रता व अंतिम तिथि की जांच कर RozgarOne पर सीधे ऑनलाइन आवेदन कर सकते हैं।",
       "url": "https://rozgarone.online/latest-jobs"
     },
     {
       "badge": "TOP VACANCY",
       "badge_color": "emerald",
-      "title_hi": "UPPSC Civil Judge PCS J Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू",
+      "title_hi": "ISRO URSC Various Post Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू",
       "desc_hi": "कुल Various रिक्तियों के लिए शैक्षिक योग्यता और आयु सीमा की पूर्ण जानकारी पोर्टल पर उपलब्ध है।",
       "url": "https://rozgarone.online/latest-jobs"
     },
@@ -30,9 +30,9 @@ window.ROZGAR_DAILY_DIGEST = {
     {
       "badge": "RESULT OUT",
       "badge_color": "rose",
-      "title_hi": "Bihar BPSC APO Result 2026 आधिकारिक पोर्टल पर घोषित",
+      "title_hi": "IBPS CRP PO MT XVI Mains Result 2026 आधिकारिक पोर्टल पर घोषित",
       "desc_hi": "परीक्षार्थी अपना रोल नंबर व स्कोर कार्ड सीधे आधिकारिक सर्वर लिंक से चेक कर सकते हैं।",
-      "url": "https://rozgarone.online/posts/bpsc-apo-2026"
+      "url": "https://rozgarone.online/posts/ibps-po-mt-xvi-2026"
     },
     {
       "badge": "ADMIT CARD",
@@ -42,5 +42,5 @@ window.ROZGAR_DAILY_DIGEST = {
       "url": "https://rozgarone.online/posts/nta-csir-ugc-net-december-2026"
     }
   ],
-  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 20 नवंबर 2026 (शुक्रवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *ISRO URSC Various Post Recruitment 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *UPPSC Civil Judge PCS J Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *ONGC Apprentice in Various Post Result 2019 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *Bihar BPSC APO Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/bpsc-apo-2026\n\n5️⃣ *NTA CSIR UGC NET December Exam Schedule 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/nta-csir-ugc-net-december-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
+  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 20 नवंबर 2026 (शुक्रवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UPPSC Civil Judge PCS J Recruitment 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *ISRO URSC Various Post Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *ONGC Apprentice in Various Post Result 2019 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *IBPS CRP PO MT XVI Mains Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/ibps-po-mt-xvi-2026\n\n5️⃣ *NTA CSIR UGC NET December Exam Schedule 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/nta-csir-ugc-net-december-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
 };

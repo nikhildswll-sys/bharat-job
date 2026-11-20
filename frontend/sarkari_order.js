@@ -1,8 +1,8 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "isro-ursc-various-post-2026",
     "uppsc-civil-judge-pcs-j-2026",
+    "isro-ursc-various-post-2026",
     "ongc-apprentice",
     "railway-rrb-station-master-2026",
     "uptet-2027-feb-exam",
@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "mp-high-court-assistant-grade-iii-2026"
   ],
   "results": [
+    "ibps-po-mt-xvi-2026",
     "bpsc-apo-2026",
     "ssc-je-2026",
     "uppsc-lt-grade-assistant-teacher-2026",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "pfrda-assistant-manager-2026",
     "rssb-female-supervisor-2026",
     "ssc-cgl-2026",
-    "rbi-bank-office-attendant-2026",
-    "bsf-hc-ro-rm-2025"
+    "rbi-bank-office-attendant-2026"
   ],
   "answer_keys": [
     "ssc-je",
