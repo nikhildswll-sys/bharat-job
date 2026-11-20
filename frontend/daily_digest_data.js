@@ -2,7 +2,7 @@ window.ROZGAR_DAILY_DIGEST = {
   "date_hi": "20 नवंबर 2026",
   "date_en": "20 November 2026",
   "day_hi": "शुक्रवार",
-  "updated_at": "2026-11-20 15:41:56 IST",
+  "updated_at": "2026-11-20 15:51:55 IST",
   "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (20 नवंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
   "headline_en": "Daily Sarkari Employment Digest (20 November 2026): Top 5 Vacancy & Result Alerts",
   "bullets": [
@@ -37,10 +37,10 @@ window.ROZGAR_DAILY_DIGEST = {
     {
       "badge": "ADMIT CARD",
       "badge_color": "purple",
-      "title_hi": "Bihar BPSC 72 Pre New Exam Date 2026 परीक्षा के लिए हॉल टिकट जारी",
+      "title_hi": "BPSC Exam Calendar 2026-27 परीक्षा के लिए हॉल टिकट जारी",
       "desc_hi": "उम्मीदवार अपने परीक्षा शहर व शिफ्ट टाइमिंग का विवरण तुरंत डाउनलोड करें।",
-      "url": "https://rozgarone.online/posts/bpsc-72nd-pre-2026"
+      "url": "https://rozgarone.online/posts/bpsc-exam-calendar-2026"
     }
   ],
-  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 20 नवंबर 2026 (शुक्रवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UPPSC Civil Judge PCS J Recruitment 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *ONGC Apprentice in Various Post Result 2019 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *ISRO URSC Various Post Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *Bihar BPSC APO Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/bpsc-apo-2026\n\n5️⃣ *Bihar BPSC 72 Pre New Exam Date 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/bpsc-72nd-pre-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
+  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 20 नवंबर 2026 (शुक्रवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UPPSC Civil Judge PCS J Recruitment 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *ONGC Apprentice in Various Post Result 2019 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *ISRO URSC Various Post Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *Bihar BPSC APO Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/bpsc-apo-2026\n\n5️⃣ *BPSC Exam Calendar 2026-27 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/bpsc-exam-calendar-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
 };

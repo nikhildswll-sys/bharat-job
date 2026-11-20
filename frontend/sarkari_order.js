@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-ro-aro-oct26"
   ],
   "admit_cards": [
+    "bpsc-exam-calendar-2026",
     "bpsc-72nd-pre-2026",
     "2026-ssc-cpo-si-sep26",
     "upsssc-cane-supervisor-2026",
