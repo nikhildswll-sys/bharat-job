@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "bsf-constable-tradesman-2025"
   ],
   "results": [
+    "upessc-principal-2026",
     "ibps-po-mt-xvi-2026",
     "bpsc-apo-2026",
     "ssc-je-2026",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-dso-2026",
     "pfrda-assistant-manager-2026",
     "rssb-female-supervisor-2026",
-    "ssc-cgl-2026",
-    "rbi-bank-office-attendant-2026"
+    "ssc-cgl-2026"
   ],
   "answer_keys": [
     "ssc-je",
