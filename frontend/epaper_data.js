@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3941673307739336463",
+      "id": "art-top-7168243129319180610",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4898938597508060178",
+      "id": "art-top-640557695545069284",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026, Notification Out for 1500 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3247349227152822496",
+      "id": "art-top-5552153832406347293",
       "category": "Jobs & Recruitment Desk",
       "title": "NAU Recruitment 2026: Walk-in for 3 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8353850774439598066",
+      "id": "art-top-5245853318158385850",
       "category": "Jobs & Recruitment Desk",
       "title": "SBI Clerk Mains Admit Card 2026 Out @sbi.bank.in, Download Call Letter for 26 and 27 November Exam",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-646928027267107384",
+      "id": "art-top-4997262243047919180",
       "category": "Jobs & Recruitment Desk",
       "title": "Mahabubnagar District Court Court Attendant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5808495491112254212",
+      "id": "art-top-7733326294078348061",
       "category": "Jobs & Recruitment Desk",
       "title": "NDSA Young Professional Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2246330064814790429",
+      "id": "art-top-3377016395498912674",
       "category": "Jobs & Recruitment Desk",
       "title": "IWAI Upper Division Clerk Recruitment 2026 - Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5485500355227852694",
+      "id": "art-edt-4025348992713483169",
       "category": "Admit Cards & Exam Desk",
       "title": "UPHESC Assistant Professor Admit Card 2026 OUT, Download Call letter PDF Now",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7269688945419322836",
+      "id": "art-edt-2978962029265764110",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level Admit Card 2026 on November 26, exam city details from November 21",
       "tag": "REPORTED",
@@ -361,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1137729702189740111",
+      "id": "art-edt-5069833905924916879",
+      "category": "Admit Cards & Exam Desk",
+      "title": "HP Patwari Admit Card 2026: Commission Releases The GPS Location Of Exam Centers, Here's Download Link",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "HP Patwari Admit Card 2026: Commission Releases The GPS Location Of Exam Centers, Here's Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 8 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-1597273241218063435",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-770955705239821301",
+      "id": "art-edt-8776875490087392989",
       "category": "Admit Cards & Exam Desk",
       "title": "HS 3rd semester exam date 2026-27 West Bengal Board (OUT): Check Exam Schedule & Guidelines",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6026354286383514152",
+      "id": "art-edt-3449601460004709164",
       "category": "Admit Cards & Exam Desk",
       "title": "KEA KREIS Teacher Hall Ticket 2026 Out, Download PDF",
       "tag": "REPORTED",
@@ -393,23 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KEA KREIS Teacher Hall Ticket 2026 Out, Download PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 44 minutes ago"
+        "Published: 53 minutes ago"
       ]
     },
     {
-      "id": "art-edt-6693474801178967040",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Haryana NMMSS Admit Card 2026 (OUT): Download Hall Ticket at bseh.org.in; Check Exam Date, Instructions",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "Haryana NMMSS Admit Card 2026 (OUT): Download Hall Ticket at bseh.org.in; Check Exam Date, Instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8469787746976331251",
+      "id": "art-eco-8903150956208913668",
       "category": "Economy & Industry Hiring",
       "title": "IT contract staffing grows 10.1 per cent in India",
       "tag": "REPORTED",
@@ -417,23 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IT contract staffing grows 10.1 per cent in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: TechGig",
-        "Timeline: 5 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-8179116671448320924",
-      "category": "Economy & Industry Hiring",
-      "title": "PM to India Inc: Where are the jobs? Modi questions slow hiring and wage growth gap",
-      "tag": "REPORTED",
-      "sources": "Telegraph India",
-      "body": "PM to India Inc: Where are the jobs? Modi questions slow hiring and wage growth gap. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Telegraph India",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-3910196088760240723",
+      "id": "art-eco-6235332153788532807",
       "category": "Economy & Industry Hiring",
       "title": "UPSC Chairman Ajay Kumar on AI in education, India's talent ambitions and the future of jobs",
       "tag": "REPORTED",
@@ -441,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPSC Chairman Ajay Kumar on AI in education, India's talent ambitions and the future of jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ET Education",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-5499913255954166277",
+      "id": "art-eco-5107529056781953500",
       "category": "Economy & Industry Hiring",
       "title": "\"I Gave Tax Cuts, Have You Hiked Salaries, Created Jobs?\" PM Modi Asks India Inc",
       "tag": "REPORTED",
@@ -457,19 +445,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2844800776196491412",
+      "id": "art-eco-4371269559857350416",
       "category": "Economy & Industry Hiring",
-      "title": "Sports Becoming a More Viable Career Path in India: Envoy Periasamy Kumaran",
+      "title": "PM Modi questions India Inc over hiring and salary hikes after corporate tax cuts - People Matters",
       "tag": "REPORTED",
-      "sources": "DD News",
-      "body": "Sports Becoming a More Viable Career Path in India: Envoy Periasamy Kumaran. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "People Matters - HR News",
+      "body": "PM Modi questions India Inc over hiring and salary hikes after corporate tax cuts - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: DD News",
-        "Timeline: 20 hours ago"
+        "Source: People Matters - HR News",
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-eco-7858114648792013228",
+      "id": "art-eco-7936030719773692293",
+      "category": "Economy & Industry Hiring",
+      "title": "Tax cuts given, but where are jobs, higher wages? PM Modi asks India Inc",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "Tax cuts given, but where are jobs, higher wages? PM Modi asks India Inc. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1674576953874114643",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi pulls up industry leaders over static wages, employment, manufacturing standards",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6063134795548287102",
+      "id": "art-gov-6612785442529830488",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -489,23 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-3206259798278850271",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1719032541349498783",
+      "id": "art-gov-2725369692683928952",
       "category": "Governance & Schemes Desk",
       "title": "PESB Director (Finance) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4060220985117150407",
+      "id": "art-gov-2851316562716549021",
       "category": "Governance & Schemes Desk",
       "title": "Decline in Railway Job Vacancies Over Three Years",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8852204401464916807",
+      "id": "art-gov-5704106657193460087",
       "category": "Governance & Schemes Desk",
       "title": "PESB Director (Finance) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1969652240632809781",
+      "id": "art-gov-4366448898579503153",
       "category": "Governance & Schemes Desk",
       "title": "Delhi University Extends Application Deadline for 215 Assistant Posts",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Udaipur Kiran",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7456730219194621190",
+      "category": "Governance & Schemes Desk",
+      "title": "NADA Administrative Assistant Recruitment 2027 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NADA Administrative Assistant Recruitment 2027 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 18 hours ago"
       ]
     }
   ]
