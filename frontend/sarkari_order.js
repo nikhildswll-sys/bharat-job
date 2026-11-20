@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-ro-aro-oct26"
   ],
   "admit_cards": [
+    "nta-swayam-2026-2",
     "nta-csir-ugc-net-december-2026",
     "bpsc-exam-calendar-2026",
     "bpsc-72nd-pre-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-fire-dv-pet-pst-exam-date",
     "civilservices2018",
     "bseb-slet-2026",
-    "bsf-constable-tradesman-2025",
-    "mp-high-court-assistant-grade-iii-2026"
+    "bsf-constable-tradesman-2025"
   ],
   "results": [
     "ibps-po-mt-xvi-2026",
