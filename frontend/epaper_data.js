@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-9138643675354802981",
+      "id": "art-top-6909712276594859209",
       "category": "Jobs & Recruitment Desk",
       "title": "Top 8 Government Job Vacancy in December 2026 | Upcoming 10 सरकारी नौकरी के FORM | Vacancy 2026",
       "tag": "CONFIRMED",
@@ -259,20 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2318580858729544867",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Haryana HARTRON Data Entry Operator Recruitment 2026, Apply Online for 110 Posts",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Haryana HARTRON Data Entry Operator Recruitment 2026, Apply Online for 110 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2788111538549814861",
+      "id": "art-top-1894129017315223756",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Project Research Scientist I Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4463021013222485174",
+      "id": "art-top-8483378981890383666",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Gurucharan University Recruitment 2026 – Apply Online for 14 Assistant Professor, Controller of Examination Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Gurucharan University Recruitment 2026 – Apply Online for 14 Assistant Professor, Controller of Examination Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 6 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4034685539717343845",
       "category": "Jobs & Recruitment Desk",
       "title": "KV Dharwad Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4382233467959704871",
+      "id": "art-top-7076013226127281054",
       "category": "Jobs & Recruitment Desk",
       "title": "Tiruvannamalai District Health Society Staff Nurse Recruitment 2026 – Apply Offline for 60 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7032001292827153267",
+      "id": "art-top-7052783568891058098",
       "category": "Jobs & Recruitment Desk",
       "title": "IHMCT Lower Division Clerk Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6423983224008850364",
+      "id": "art-top-3505018972075746927",
       "category": "Jobs & Recruitment Desk",
-      "title": "JRHMS Community Health Officer Recruitment 2026 – Apply Online for 1038 Posts",
+      "title": "DEPwD Hyderabad Recruitment 2026 – Apply Offline for 83 Junior Assistant, Sweeper and More Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "JRHMS Community Health Officer Recruitment 2026 – Apply Online for 1038 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "DEPwD Hyderabad Recruitment 2026 – Apply Offline for 83 Junior Assistant, Sweeper and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-4326894701859659165",
+      "id": "art-edt-7923395480905886216",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 Admit Card Out For Undergraduate And Postgraduate: Exam On December 6",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8520511867250212737",
+      "id": "art-edt-4951850917915255369",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 admit card released for UG, PG exams; download hall tickets at consortiumofnlus.ac.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1921661994110849365",
+      "id": "art-edt-6225045002685898021",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 admit card expected soon; check release timeline, exam date and important details",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8408957661227381201",
+      "id": "art-edt-6226280776418975669",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2174511591921050777",
+      "id": "art-edt-8426364223946332978",
       "category": "Admit Cards & Exam Desk",
       "title": "BSEB 2nd dummy admit card 2027 out for Class 10, 12 exams; correction window till Nov 26",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BSEB 2nd dummy admit card 2027 out for Class 10, 12 exams; correction window till Nov 26. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-3463590795265525544",
+      "id": "art-edt-9021640985044758262",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Admit Card 2026: Download Link, Release Date and Exam Details",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Punjab ETT Admit Card 2026: Download Link, Release Date and Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-2191189797544592479",
+      "id": "art-eco-1391393232005852051",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -417,23 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD News",
-        "Timeline: 27 minutes ago"
+        "Timeline: 37 minutes ago"
       ]
     },
     {
-      "id": "art-eco-3672821967508539899",
-      "category": "Economy & Industry Hiring",
-      "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
-      "tag": "REPORTED",
-      "sources": "Reuters",
-      "body": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Reuters",
-        "Timeline: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-49725049768498575",
+      "id": "art-eco-9061413849874677679",
       "category": "Economy & Industry Hiring",
       "title": "Demand for experienced professionals rising as job market shifts: PwC India chief - India Today",
       "tag": "REPORTED",
@@ -445,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8180842741864749595",
+      "id": "art-eco-2422464792644680136",
+      "category": "Economy & Industry Hiring",
+      "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
+      "tag": "REPORTED",
+      "sources": "Reuters",
+      "body": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Reuters",
+        "Timeline: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1954794246280346527",
       "category": "Economy & Industry Hiring",
       "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8537709836107983320",
+      "id": "art-eco-4869595697692238018",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi questions India Inc over hiring and salary hikes after corporate tax cuts - People Matters",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4659623919722727978",
+      "id": "art-eco-845098682198236362",
       "category": "Economy & Industry Hiring",
       "title": "'My Last Day Is My 12th Workiversary': Salesforce Manager's Viral Post After Layoff",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4387909543584242837",
+      "id": "art-gov-6599317597167341567",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8614400970305504385",
+      "id": "art-gov-1674078438382557187",
       "category": "Governance & Schemes Desk",
       "title": "Top 5 Government Jobs After Diploma in Engineering",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5062125001070819303",
+      "id": "art-gov-2941600404574693447",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police Recruitment 2026 Notification OUT for 3000 Class 3 Posts; Check Vacancy & Other Details Here",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-149975550831416391",
+      "id": "art-gov-6898344900937476248",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -525,23 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-8140031324565023830",
-      "category": "Governance & Schemes Desk",
-      "title": "TCIL Recruitment 2026 – PESB Invites Applications for Director (Technical) Post, Salary Up to ₹3.40 Lakh",
-      "tag": "CONFIRMED",
-      "sources": "The Impressive Times",
-      "body": "TCIL Recruitment 2026 – PESB Invites Applications for Director (Technical) Post, Salary Up to ₹3.40 Lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Impressive Times",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-5655034014199369772",
+      "id": "art-gov-4287270818029505394",
       "category": "Governance & Schemes Desk",
       "title": "CSGRC Junior Research Fellow Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7441558421863007568",
+      "category": "Governance & Schemes Desk",
+      "title": "TCIL Recruitment 2026 – PESB Invites Applications for Director (Technical) Post, Salary Up to ₹3.40 Lakh",
+      "tag": "CONFIRMED",
+      "sources": "The Impressive Times",
+      "body": "TCIL Recruitment 2026 – PESB Invites Applications for Director (Technical) Post, Salary Up to ₹3.40 Lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Impressive Times",
+        "Update: 1 hour ago"
       ]
     }
   ]
