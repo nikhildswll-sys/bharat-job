@@ -90,6 +90,13 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
+      "recruitment": "SIDBI Bank Grade A & B Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
       "recruitment": "Railway RRB Station Master Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
@@ -221,13 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "UPSSSC Combined Junior Engineer (Mechanical) Main Examination 2026 Apply Online for 1156 Post",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,110 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6328697077399068813",
+      "id": "art-top-6825425541528934740",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB Nursing Superintendent Admit Card 2026 Out at rrb.indianrailways.gov.in, Download Hall Ticket PDF",
+      "title": "Indian Bank Apprentice Recruitment 2026, Notification Out for 1500 Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "RRB Nursing Superintendent Admit Card 2026 Out at rrb.indianrailways.gov.in, Download Hall Ticket PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Indian Bank Apprentice Recruitment 2026, Notification Out for 1500 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2122075471793896150",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IHMCT Lower Division Clerk Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IHMCT Lower Division Clerk Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3683072181376626703",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NHM MP Staff Nurse Recruitment 2026 - Apply Online for 301 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NHM MP Staff Nurse Recruitment 2026 - Apply Online for 301 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1634464105944186364",
+      "id": "art-top-8377308949789929302",
       "category": "Jobs & Recruitment Desk",
-      "title": "BSF Tradesman Admit Card 2026 Out at rectt.bsf.gov.in, Download Constable CBT Call Letter PDF",
+      "title": "Dharmapuri District Health Society Staff Nurse Recruitment 2026 – Apply Offline for 57 Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "BSF Tradesman Admit Card 2026 Out at rectt.bsf.gov.in, Download Constable CBT Call Letter PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Dharmapuri District Health Society Staff Nurse Recruitment 2026 – Apply Offline for 57 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 38 minutes ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5732033604306093551",
+      "id": "art-top-4165425334033538201",
       "category": "Jobs & Recruitment Desk",
-      "title": "HP Patwari Admit Card 2026 Out at hprca.hp.gov.in, Download Call Letter PDF & Guidelines",
+      "title": "TN NHM Staff Nurse Recruitment 2026 – Apply Offline for 1,695 Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "HP Patwari Admit Card 2026 Out at hprca.hp.gov.in, Download Call Letter PDF & Guidelines. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "TN NHM Staff Nurse Recruitment 2026 – Apply Offline for 1,695 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 1 hour ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6848280057580031339",
+      "id": "art-top-2979610456101046639",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB Station Master Syllabus 2026, Check Exam Pattern (English Subject Included)",
+      "title": "OHRC Internship Programme Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Station Master Syllabus 2026, Check Exam Pattern (English Subject Included). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "OHRC Internship Programme Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
+        "Source: FreeJobAlert.Com",
+        "Reported: 13 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-85662508102752078",
+      "id": "art-top-5218500020262106545",
       "category": "Jobs & Recruitment Desk",
-      "title": "BOI SO Exam Date 2026 Out for 205 Posts, Check Schedule and Exam Pattern",
+      "title": "SLBSNSU Sr. Consultant (liaisoning and Coordination) Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "BOI SO Exam Date 2026 Out for 205 Posts, Check Schedule and Exam Pattern. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "SLBSNSU Sr. Consultant (liaisoning and Coordination) Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 22 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-260433937883956028",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MP High Court Stenographer Exam Date 2026 Out at esb.mp.gov.in, Check Assistant Grade 3 Exam Schedule",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "MP High Court Stenographer Exam Date 2026 Out at esb.mp.gov.in, Check Assistant Grade 3 Exam Schedule. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: 15 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7162979414611267436",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB Station Master Apply Online 2026, Get Direct Link, Fee and Last Date (25 Nov)",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Station Master Apply Online 2026, Get Direct Link, Fee and Last Date (25 Nov). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-9098764237644723679",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CLAT 2027 Admit Card Out For Undergraduate And Postgraduate: Exam On December 6",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "CLAT 2027 Admit Card Out For Undergraduate And Postgraduate: Exam On December 6. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 47 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-1118580815935828429",
+      "id": "art-edt-7106243810489244193",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 admit card expected soon; check release timeline, exam date and important details",
       "tag": "REPORTED",
@@ -361,7 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9118177826377743913",
+      "id": "art-edt-6825968434519235006",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CLAT 2027 Admit Card Out For Undergraduate And Postgraduate: Exam On December 6",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "CLAT 2027 Admit Card Out For Undergraduate And Postgraduate: Exam On December 6. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 56 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-839109439842119108",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 admit card released for UG, PG exams; download hall tickets at consortiumofnlus.ac.in",
       "tag": "REPORTED",
@@ -369,11 +369,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CLAT 2027 admit card released for UG, PG exams; download hall tickets at consortiumofnlus.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 38 minutes ago"
+        "Published: 48 minutes ago"
       ]
     },
     {
-      "id": "art-edt-5530927340628531328",
+      "id": "art-edt-2304528860294911296",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CLAT 2027 Admit Card Out: Check Download Link For UG, PG Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "CLAT 2027 Admit Card Out: Check Download Link For UG, PG Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 8 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-6488142465876270758",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1641520109715515277",
+      "id": "art-edt-963993594586507515",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB Paramedical admit card 2026 released; check CEN 05/2026 hall ticket download link",
       "tag": "REPORTED",
@@ -393,35 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Paramedical admit card 2026 released; check CEN 05/2026 hall ticket download link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-7550060417801001437",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CLAT 2027 Admit Card OUT! Get NLU CLAT UG, PG Hall Ticket Link @consortiumofnlus.ac.in",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CLAT 2027 Admit Card OUT! Get NLU CLAT UG, PG Hall Ticket Link @consortiumofnlus.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-3001679645130447810",
-      "category": "Economy & Industry Hiring",
-      "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
-      "tag": "REPORTED",
-      "sources": "Reuters",
-      "body": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Reuters",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-9169419627119069581",
+      "id": "art-eco-6844929306551199684",
       "category": "Economy & Industry Hiring",
       "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
       "tag": "REPORTED",
@@ -433,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3681151028186469860",
+      "id": "art-eco-4349422930437195655",
+      "category": "Economy & Industry Hiring",
+      "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
+      "tag": "REPORTED",
+      "sources": "Reuters",
+      "body": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Reuters",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2879278371526704542",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3377006873851810824",
+      "id": "art-eco-5913047341441968297",
       "category": "Economy & Industry Hiring",
       "title": "Sabse badi bimari, sarkari naukri ho hamari: HR leader's blunt advice to job seekers",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-857143960404390887",
+      "id": "art-eco-2183578159586060103",
       "category": "Economy & Industry Hiring",
       "title": "'No layoffs, 3x jobs': Anil Agarwal's big condition for privatising India's PSUs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2064690404711214639",
+      "id": "art-eco-2710011819562790874",
       "category": "Economy & Industry Hiring",
       "title": "'My Last Day Is My 12th Workiversary': Salesforce Manager's Viral Post After Layoff",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4311417785169671432",
+      "id": "art-gov-8659121701578445886",
       "category": "Governance & Schemes Desk",
       "title": "Top 5 Government Jobs After Diploma in Engineering",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8341806516250325842",
+      "id": "art-gov-1157501804918947617",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4709002993092877292",
+      "id": "art-gov-4142701441342783601",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police Recruitment 2026 Notification OUT for 3000 Class 3 Posts; Check Vacancy & Other Details Here",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1281958154948254832",
+      "id": "art-gov-3676927745493083745",
       "category": "Governance & Schemes Desk",
       "title": "SCI Director (Bulk Carriers & Tankers) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -529,19 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1011150837768109917",
-      "category": "Governance & Schemes Desk",
-      "title": "SLBSNSU Sr. Consultant (liaisoning and Coordination) Recruitment 2026: Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SLBSNSU Sr. Consultant (liaisoning and Coordination) Recruitment 2026: Walk-in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6644523615397355748",
+      "id": "art-gov-9076364162626730244",
       "category": "Governance & Schemes Desk",
       "title": "RITES Chairman & Managing Director Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-493891890466915109",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 6 hours ago"
       ]
     }
   ]

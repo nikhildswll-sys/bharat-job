@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "sidbi-bank-grade-a-b-2026",
     "railway-rrb-station-master-2026",
     "uppsc-civil-judge-pcs-j-2026",
     "upessc-up-tgt-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-junior-engg-adv-24-exam",
     "asrb-icar-technical-assistant-2026",
     "uksssc-police-constable-2026",
-    "pgcil-engineer-trainee-online-form-2026",
-    "rssb-junior-engineer-2026"
+    "pgcil-engineer-trainee-online-form-2026"
   ],
   "admit_cards": [
     "mp-high-court-stenographer-assistant-2026",

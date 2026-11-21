@@ -1,5 +1,154 @@
 [
   {
+    "id": "sidbi-bank-grade-a-b-2026",
+    "slug": "sidbi-bank-grade-a-b-2026",
+    "source_url": "https://sarkariresult.com.cm/sidbi-bank-grade-a-b-2026/",
+    "category_id": "latest_jobs",
+    "title": "SIDBI Bank Grade A & B Recruitment 2026",
+    "short_title": "SIDBI Bank Grade A & B Online Form 2026",
+    "organization": "SIDBI Bank Grade A & B",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Small Industries Development Bank of India (SIDBI),has released aNotificationon itsofficial websitefor theBank Grade A, B Examination 2026.This recruitmentis being conducted for68 vacancies.TheSIDBIApplication Form has started on21 November 2026& the candidates can apply until11 December 2026. The Minimum age required is21 – 25 Years &The Maximum Age Is30 – 33 Years as on 21 November 2026.Candidates must check the complete details forSIDBI Bank Grade A & B Recruitment 2026which are given below.(Advt.No: 8 /Grade ‘A’ and ‘B’ / 2026-27)",
+    "total_vacancies": "68 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "21 November 2026",
+      "Online Apply Last Date": "11 December 2026",
+      "Last Date For Fee Payment": "11 December 2026",
+      "Phase-I Exam Date": "27 December 2026",
+      "Phase-I Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General/ OBC/ EWS Candidates": "₹ 1100/",
+      "SC/ ST/PwBD Candidates": "₹ 175/"
+    },
+    "age_limit": {
+      "Minimum Age": "21 Years",
+      "Maximum Age": "30 Years"
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "General Stream",
+        "total": "68 Posts",
+        "eligibility": "Candidates must have a graduation degree in Commerce, Economics, Mathematics, Statistics, Business Administration, or Engineering, or hold professional qualifications like CS, CMA, CFA, CA, MBA, or PGDM with at least 60% marks (50% for SC/ST/PwBD). Those without CA, MBA, or PGDM must also have 2 years of experience in MSME or Corporate Credit."
+      },
+      {
+        "post_name": "General",
+        "total": "68 Posts",
+        "eligibility": "Candidates must have Graduation/PG with min 60% marks & experience 5 years in RBI/SEBI/Banks/NBFCs"
+      },
+      {
+        "post_name": "Legal",
+        "total": "68 Posts",
+        "eligibility": "Candidates must have Bachelor’s in Law (LLB), Enrolled with Bar Council & experience 5 years in Legal Departments"
+      },
+      {
+        "post_name": "IT",
+        "total": "68 Posts",
+        "eligibility": "Candidates must have B.E./B.Tech in CS/IT or MCA with 60% marks & experience 5 years with relevant skill set"
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Phase I: Objective Test Phase II: Descriptive & (Possibly) Subjective Test Psychometric Test Interview Final Merit List",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://ibpsreg.ibps.in/sidbimay26/",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://www.sidbi.in/head/uploads/career_document/SIDBI_DETAILED_WEB_ADVT_HINDI_21112026_21_11_2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://www.sidbi.in/head/uploads/career_document/SIDBI_DETAILED_WEB_ADVT_ENGLISH_211126_21_11_2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "SIDBI Official Website",
+          "text": "Click Here",
+          "url": "https://www.sidbi.in/index",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Small Industries Development Bank of India (SIDBI),",
+        "text": "Click Here",
+        "url": "https://www.sidbi.in/index",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/sidbimay26/",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.sidbi.in/head/uploads/career_document/SIDBI_DETAILED_WEB_ADVT_HINDI_21112026_21_11_2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.sidbi.in/head/uploads/career_document/SIDBI_DETAILED_WEB_ADVT_ENGLISH_211126_21_11_2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Scribe Declaration Form",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/sidbimay26/",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "SIDBI Official Website",
+        "text": "Click Here",
+        "url": "https://www.sidbi.in/index",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
+    "status": "Application Open"
+  },
+  {
     "id": "railway-rrb-station-master-2026",
     "slug": "railway-rrb-station-master-2026",
     "source_url": "https://sarkariresult.com.cm/railway-rrb-station-master-2026/",
@@ -5041,129 +5190,6 @@
         "url": "https://www.powergrid.in/en/job-opportunities#nolinks",
         "is_pdf": false,
         "is_official_portal": false
-      }
-    ],
-    "status": "Application Open"
-  },
-  {
-    "id": "rssb-junior-engineer-2026",
-    "slug": "rssb-junior-engineer-2026",
-    "source_url": "https://sarkariresult.com.cm/rssb-junior-engineer-2026/",
-    "category_id": "latest_jobs",
-    "title": "RSSB Junior Engineer Recruitment 2026",
-    "short_title": "RSSB Junior Engineer Online Form 2026 - Re-Open",
-    "organization": "RSSB Junior Engineer",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Rajasthan Staff Selection Board (RSSB),has released anotificationon itsofficial websitefor the recruitment ofJunior Engineer (JE)Posts.This recruitment is for1909positions.RSSB Application Formwill start on18 November 2026& the candidates can apply until17 December 2026. Minimum age required is18 Years & The Maximum Age Is 40 Years as on 01 January 2027.Candidates must check the complete details forRSSB Junior Engineer Recruitment 2026.which has given below.(Advt. No. 10/2026)",
-    "total_vacancies": "1909 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "16 August 2026",
-      "Online Apply Last Date": "17 December 2026",
-      "Last Date For Fee Payment": "17 December 2026",
-      "Re-Open Online Apply Start Date": "18 November 2026",
-      "Exam Date": "03 – 05 February 2026",
-      "Admit Card": "Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General, EWS, OBC (Creamy Layer)": "₹ 600/",
-      "EWS, OBC (Non Creamy Layer)": "₹ 400/",
-      "SC, ST, PH": "₹ 400/",
-      "Correction Charge": "₹ 300/"
-    },
-    "age_limit": {
-      "Minimum Age": "18 Years",
-      "Maximum Age": "40 Years",
-      "Age Rule": "RSSB provides age relaxation for the Junior Engineer position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Junior Engineer",
-        "total": "1909 Posts",
-        "eligibility": "Candidates must have completed their Degree or Diploma in Engineering from a university established by law in India or from a recognized Institution. Practical knowledge of Hindi written in Devanagari script and knowledge of Rajasthani culture. Read Official Notification For Post Wise Qualification."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Written Exam Document Verification Medical Examination",
-    "important_links": {
-      "apply_online": [],
-      "download_notification": [
-        {
-          "label": "Check Form Re-Open Notice",
-          "text": "Download PDF",
-          "url": "https://rssb.rajasthan.gov.in/storage/news_item/1794922507.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1786782151.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "RSSB Official Website",
-          "text": "Click Here",
-          "url": "https://rssb.rajasthan.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Rajasthan Staff Selection Board (RSSB),",
-        "text": "Click Here",
-        "url": "https://rssb.rajasthan.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "17 December 2026",
-        "text": "Click Here",
-        "url": "https://rssb.rajasthan.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Form Re-Open Notice",
-        "text": "Download PDF",
-        "url": "https://rssb.rajasthan.gov.in/storage/news_item/1794922507.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1786782151.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "RSSB Official Website",
-        "text": "Click Here",
-        "url": "https://rssb.rajasthan.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
       }
     ],
     "status": "Application Open"
@@ -27404,6 +27430,129 @@
       }
     ],
     "status": "Syllabus Available"
+  },
+  {
+    "id": "rssb-junior-engineer-2026",
+    "slug": "rssb-junior-engineer-2026",
+    "source_url": "https://sarkariresult.com.cm/rssb-junior-engineer-2026/",
+    "category_id": "latest_jobs",
+    "title": "RSSB Junior Engineer Recruitment 2026",
+    "short_title": "RSSB Junior Engineer Online Form 2026 - Re-Open",
+    "organization": "RSSB Junior Engineer",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Rajasthan Staff Selection Board (RSSB),has released anotificationon itsofficial websitefor the recruitment ofJunior Engineer (JE)Posts.This recruitment is for1909positions.RSSB Application Formwill start on18 November 2026& the candidates can apply until17 December 2026. Minimum age required is18 Years & The Maximum Age Is 40 Years as on 01 January 2027.Candidates must check the complete details forRSSB Junior Engineer Recruitment 2026.which has given below.(Advt. No. 10/2026)",
+    "total_vacancies": "1909 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "16 August 2026",
+      "Online Apply Last Date": "17 December 2026",
+      "Last Date For Fee Payment": "17 December 2026",
+      "Re-Open Online Apply Start Date": "18 November 2026",
+      "Exam Date": "03 – 05 February 2026",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, EWS, OBC (Creamy Layer)": "₹ 600/",
+      "EWS, OBC (Non Creamy Layer)": "₹ 400/",
+      "SC, ST, PH": "₹ 400/",
+      "Correction Charge": "₹ 300/"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "40 Years",
+      "Age Rule": "RSSB provides age relaxation for the Junior Engineer position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Junior Engineer",
+        "total": "1909 Posts",
+        "eligibility": "Candidates must have completed their Degree or Diploma in Engineering from a university established by law in India or from a recognized Institution. Practical knowledge of Hindi written in Devanagari script and knowledge of Rajasthani culture. Read Official Notification For Post Wise Qualification."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Written Exam Document Verification Medical Examination",
+    "important_links": {
+      "apply_online": [],
+      "download_notification": [
+        {
+          "label": "Check Form Re-Open Notice",
+          "text": "Download PDF",
+          "url": "https://rssb.rajasthan.gov.in/storage/news_item/1794922507.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1786782151.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "RSSB Official Website",
+          "text": "Click Here",
+          "url": "https://rssb.rajasthan.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Rajasthan Staff Selection Board (RSSB),",
+        "text": "Click Here",
+        "url": "https://rssb.rajasthan.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "17 December 2026",
+        "text": "Click Here",
+        "url": "https://rssb.rajasthan.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Form Re-Open Notice",
+        "text": "Download PDF",
+        "url": "https://rssb.rajasthan.gov.in/storage/news_item/1794922507.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1786782151.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RSSB Official Website",
+        "text": "Click Here",
+        "url": "https://rssb.rajasthan.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open"
   },
   {
     "id": "exim-bank-mt-manager-2026",
