@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3154350804306132770",
+      "id": "art-top-1094446891911058294",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026, Notification Out for 1500 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3089248124777035500",
+      "id": "art-top-7487939950778234672",
       "category": "Jobs & Recruitment Desk",
       "title": "Dharmapuri District Health Society Staff Nurse Recruitment 2026 – Apply Offline for 57 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5387833678712631991",
+      "id": "art-top-7104474576658568877",
       "category": "Jobs & Recruitment Desk",
       "title": "DHS Staff Nurse Recruitment 2026 – Apply Offline for 56 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8184980424531970081",
+      "id": "art-top-5244515545753634520",
       "category": "Jobs & Recruitment Desk",
       "title": "Haryana Fisheries Department Clerk Recruitment 2026 – Apply Offline for 20 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7219467765864327743",
+      "id": "art-top-6698010649366271040",
       "category": "Jobs & Recruitment Desk",
       "title": "TN NHM Staff Nurse Recruitment 2026 – Apply Offline for 1,695 Posts",
       "tag": "CONFIRMED",
@@ -311,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2819689219241298829",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NLC India Executive Recruitment 2026 Notification Out for 145 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NLC India Executive Recruitment 2026 Notification Out for 145 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 19 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7308736546197558290",
+      "id": "art-top-8067056558478844082",
       "category": "Jobs & Recruitment Desk",
       "title": "UAS Dharwad Part time teacher in Animal Science Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5400779937785591134",
+      "id": "art-top-4412283261042484385",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NLC India Executive Recruitment 2026 Notification Out for 145 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NLC India Executive Recruitment 2026 Notification Out for 145 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 20 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-2058302084940497674",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 admit card expected soon; check release timeline, exam date and important details",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CLAT 2027 admit card expected soon; check release timeline, exam date and important details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 48 minutes ago"
+        "Published: 59 minutes ago"
       ]
     },
     {
-      "id": "art-edt-9163591159398295229",
+      "id": "art-edt-3705373099182708087",
       "category": "Admit Cards & Exam Desk",
       "title": "KEA KREIS Teacher Hall Ticket 2026 Out, Download PDF",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6022314483171241814",
+      "id": "art-edt-7306192999364368227",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6523964916379206849",
+      "id": "art-edt-4840165056148092015",
       "category": "Admit Cards & Exam Desk",
       "title": "JKSSB SI Admit Card 2026 Release Date Announced, Download Hall Ticket PDF at jkssb.nic.in",
       "tag": "REPORTED",
@@ -385,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-130784560687957407",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPPSC PCS 2026: When will the Preliminary admit card be released?",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "UPPSC PCS 2026: When will the Preliminary admit card be released?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3418945125560821502",
+      "id": "art-edt-4880916661654974522",
       "category": "Admit Cards & Exam Desk",
       "title": "Haryana NMMSS Admit Card 2026 Released Today: Hall Ticket Download Link, Exam Date, Steps to Access and...",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5908981484251888310",
+      "id": "art-edt-289229491750406425",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPPSC PCS 2026: When will the Preliminary admit card be released?",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "UPPSC PCS 2026: When will the Preliminary admit card be released?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6723038590030935218",
       "category": "Economy & Industry Hiring",
       "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5339587886183086257",
+      "id": "art-eco-8787632692214013373",
       "category": "Economy & Industry Hiring",
       "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7618826622038881072",
+      "id": "art-eco-2068358096209707312",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-876582523530262759",
+      "id": "art-eco-8674035050344069906",
       "category": "Economy & Industry Hiring",
       "title": "Sabse badi bimari, sarkari naukri ho hamari: HR leader's blunt advice to job seekers",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-145688520204471965",
+      "id": "art-eco-9196596335962161681",
       "category": "Economy & Industry Hiring",
       "title": "'No layoffs, 3x jobs': Anil Agarwal's big condition for privatising India's PSUs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2190025776801449205",
+      "id": "art-eco-8414217836227774430",
       "category": "Economy & Industry Hiring",
       "title": "'My Last Day Is My 12th Workiversary': Salesforce Manager's Viral Post After Layoff",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8534744905719128066",
+      "id": "art-gov-975289558236442581",
       "category": "Governance & Schemes Desk",
       "title": "Top 5 Government Jobs After Diploma in Engineering",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2589070842869220281",
+      "id": "art-gov-1454121978684939987",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3047983756507286663",
+      "id": "art-gov-2373489684423091439",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police Recruitment 2026 Notification OUT for 3000 Class 3 Posts; Check Vacancy & Other Details Here",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2733053106999511053",
+      "id": "art-gov-1970924355939745520",
       "category": "Governance & Schemes Desk",
       "title": "SCI Director (Bulk Carriers & Tankers) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SCI Director (Bulk Carriers & Tankers) Recruitment 2026: Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 14 hours ago"
+        "Update: 15 hours ago"
       ]
     },
     {
-      "id": "art-gov-9221572272652871858",
+      "id": "art-gov-8176144835940257520",
       "category": "Governance & Schemes Desk",
       "title": "RITES Chairman & Managing Director Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5977307056765351107",
+      "id": "art-gov-4119637427111966574",
       "category": "Governance & Schemes Desk",
       "title": "Chennai Port Authority Pilot Recruitment 2027 – Apply Online",
       "tag": "CONFIRMED",
