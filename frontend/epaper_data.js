@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-668516281141069293",
+      "id": "art-top-5458271582758071901",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Exim Bank Recruitment 2026 | 120 Vacancy | CTC ₹25-30 Lakh | Direct Recruitment | Sarkari Naukri",
+      "tag": "CONFIRMED",
+      "sources": "YouTube",
+      "body": "Exim Bank Recruitment 2026 | 120 Vacancy | CTC ₹25-30 Lakh | Direct Recruitment | Sarkari Naukri. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: YouTube",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7659676176354090157",
       "category": "Jobs & Recruitment Desk",
       "title": "IHMCT Lower Division Clerk Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8357909443617335290",
+      "id": "art-top-1952437224668038219",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Income Tax Department Chartered Accountant Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Income Tax Department Chartered Accountant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 6 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3125406650717340426",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM MP Staff Nurse Recruitment 2026 - Apply Online for 301 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6255502482339405835",
+      "id": "art-top-2174952715486828013",
       "category": "Jobs & Recruitment Desk",
       "title": "District Health Society Tirupathur Staff Nurse Recruitment 2026 – Apply Offline for 54 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4538267919506394661",
+      "id": "art-top-209042581132321539",
+      "category": "Jobs & Recruitment Desk",
+      "title": "UCMS Recruitment 2026 – Apply Online for 21 Assistant, Professional Assistant and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "UCMS Recruitment 2026 – Apply Online for 21 Assistant, Professional Assistant and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 6 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3885346963361326412",
       "category": "Jobs & Recruitment Desk",
       "title": "Dharmapuri District Health Society Staff Nurse Recruitment 2026 – Apply Offline for 57 Posts",
       "tag": "CONFIRMED",
@@ -298,46 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7035996815968857267",
-      "category": "Jobs & Recruitment Desk",
-      "title": "OHRC Internship Programme Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "OHRC Internship Programme Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 16 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6504398094913272164",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SLBSNSU Sr. Consultant (liaisoning and Coordination) Recruitment 2026: Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SLBSNSU Sr. Consultant (liaisoning and Coordination) Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 18 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6687746375893684213",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DHS Staff Nurse Recruitment 2026 – Apply Offline for 56 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DHS Staff Nurse Recruitment 2026 – Apply Offline for 56 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 20 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-8247210394827963311",
+      "id": "art-edt-5820247516461930448",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 Admit Card Out For Undergraduate And Postgraduate: Exam On December 6",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-614579543856834977",
+      "id": "art-edt-6510888665738029402",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 admit card released for UG, PG exams; download hall tickets at consortiumofnlus.ac.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4438978942740485369",
+      "id": "art-edt-2335981048915573842",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 admit card expected soon; check release timeline, exam date and important details",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CLAT 2027 admit card expected soon; check release timeline, exam date and important details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 7 hours ago"
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-6889443226921320869",
+      "id": "art-edt-6102111723278379775",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 Admit Card Released: Check Download Link For UG, PG Hall Ticket, Exam Date, Timing Details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6487375568758908790",
+      "id": "art-edt-3779184618893776398",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7018826360678964095",
+      "id": "art-edt-5526695845761576147",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB Paramedical admit card 2026 released; check CEN 05/2026 hall ticket download link",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5267447645200341637",
+      "id": "art-eco-3101151087946481875",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8292187472127518721",
+      "id": "art-eco-5483448596822627845",
       "category": "Economy & Industry Hiring",
       "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
       "tag": "REPORTED",
@@ -433,55 +433,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8733768576244466235",
+      "id": "art-eco-8094010115681050807",
       "category": "Economy & Industry Hiring",
-      "title": "Experience in demand: PwC India chief says companies seek skilled professionals",
+      "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7497427614373363610",
+      "category": "Economy & Industry Hiring",
+      "title": "PwC India chairperson shares insights on careers, hiring trends and company growth - India Today",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "Experience in demand: PwC India chief says companies seek skilled professionals. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "PwC India chairperson shares insights on careers, hiring trends and company growth - India Today. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
         "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-6747512585086059368",
+      "id": "art-eco-6915987921935245659",
       "category": "Economy & Industry Hiring",
-      "title": "How India Inc Reacted to PM's Wake-Up Call: 'Doing Our Bit'",
+      "title": "'My Last Day Is My 12th Workiversary': Salesforce Manager's Viral Post After Layoff",
       "tag": "REPORTED",
-      "sources": "Rediff",
-      "body": "How India Inc Reacted to PM's Wake-Up Call: 'Doing Our Bit'. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "'My Last Day Is My 12th Workiversary': Salesforce Manager's Viral Post After Layoff. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Rediff",
-        "Timeline: 3 hours ago"
+        "Source: NDTV",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-2254514252286296894",
+      "id": "art-eco-7465199955415120702",
       "category": "Economy & Industry Hiring",
-      "title": "Time for corporate India to put money where fresh jobs are",
+      "title": "'No layoffs, 3x jobs': Anil Agarwal's big condition for privatising India's PSUs",
       "tag": "REPORTED",
-      "sources": "The New Indian Express",
-      "body": "Time for corporate India to put money where fresh jobs are. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Moneycontrol.com",
+      "body": "'No layoffs, 3x jobs': Anil Agarwal's big condition for privatising India's PSUs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The New Indian Express",
-        "Timeline: 15 hours ago"
+        "Source: Moneycontrol.com",
+        "Timeline: 21 hours ago"
       ]
     },
     {
-      "id": "art-eco-6512650314615863752",
-      "category": "Economy & Industry Hiring",
-      "title": "Moonlighting In India: Intellectual Property Ownership, Confidentiality And Employment Restrictions",
-      "tag": "REPORTED",
-      "sources": "Legal 500",
-      "body": "Moonlighting In India: Intellectual Property Ownership, Confidentiality And Employment Restrictions. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Legal 500",
-        "Timeline: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6458996558404039577",
+      "id": "art-gov-1163202497233490743",
       "category": "Governance & Schemes Desk",
       "title": "Top 5 Government Jobs After Diploma in Engineering",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4542845353673196052",
+      "id": "art-gov-6960280275040525829",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6147976449834923885",
+      "id": "art-gov-3416199422828580974",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police Recruitment 2026 Notification OUT for 3000 Class 3 Posts; Check Vacancy & Other Details Here",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3071001082978961142",
+      "id": "art-gov-5096086147649020691",
       "category": "Governance & Schemes Desk",
       "title": "CSGRC Junior Research Fellow Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4193657710786448310",
+      "id": "art-gov-4020426491332345648",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7937044080221080863",
+      "id": "art-gov-3269534134068764463",
       "category": "Governance & Schemes Desk",
       "title": "SCI Director (Bulk Carriers & Tankers) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
