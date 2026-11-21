@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-district-programme-officer-icds-bal-21-11-2621-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "21/11/2621/11/2026",
+        "title": "District Programme Officer, ICDS, Ballia",
+        "post_name": "District Programme Officer, ICDS, Ballia Vacancy 2026 - 486 Anganwadi Sahayika PostsDistrict Programme Officer, ICDS, Ballia Anganwadi Sahayika Vacancy 2026",
+        "vacancies": "Anganwadi Sahayika – 486 Posts",
+        "qualification": "486 Posts",
+        "last_date": "12TH, Intermediate",
+        "notification_url": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/11/17952599469186.pdf",
+        "apply_url": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/11/17952599469186.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-sidbi-21-11-2621-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH",
         "notification_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1793786155_897410f7.pdf",
         "apply_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1793786155_897410f7.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-up-anganwadi-ballia-04-11-2604-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "04/11/2604/11/2026",
-        "title": "UP Anganwadi Ballia",
-        "post_name": "UP Anganwadi Ballia Vacancy 2026 - 242 Anganwadi Worker PostsUP Anganwadi Ballia Anganwadi Worker Vacancy 2026",
-        "vacancies": "Anganwadi Worker – 242 Posts",
-        "qualification": "242 Posts",
-        "last_date": "12TH",
-        "notification_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1793788125_fe3d1005.pdf",
-        "apply_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1793788125_fe3d1005.pdf",
         "status": "Application Open"
     },
     {
