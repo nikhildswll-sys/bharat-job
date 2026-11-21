@@ -1286,6 +1286,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-jrhms-21-11-2621-11-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "21/11/2621/11/2026",
+        "title": "JRHMS",
+        "post_name": "JRHMS Vacancy 2026 - 1038 Community Health Officer PostsJRHMS Community Health Officer Vacancy 2026",
+        "vacancies": "Community Health Officer – 1038 Posts",
+        "qualification": "1038 Posts",
+        "last_date": "B.Sc",
+        "notification_url": "https://jrhms.jharkhand.gov.in/uploads/reports/2a268726-7b4a-4ed4-bd2d-c08b4c836a5f.pdf",
+        "apply_url": "http://jrhms.jharkhand.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-jharkhand-home-guard-12-11-2612-11-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -1351,23 +1368,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBA/PGDM, B.Tech/B.E, Post Graduate, B.Sc, M.Sc, M.Com, BCA, MCA, CA, Graduate",
         "notification_url": "https://recruitment.jharkhand.gov.in/RecruitmentDoc/Public/02-11-2026/02112026013436351JSHPS.PDF",
         "apply_url": "https://recruitment.jharkhand.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-jrhms-02-11-2602-11-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "02/11/2602/11/2026",
-        "title": "JRHMS",
-        "post_name": "JRHMS Vacancy 2026 - 1038 Community Health Officer PostsJRHMS Community Health Officer Vacancy 2026",
-        "vacancies": "Community Health Officer – 1038 Posts",
-        "qualification": "1038 Posts",
-        "last_date": "B.Sc",
-        "notification_url": "https://jrhms.jharkhand.gov.in/uploads/reports/a06bf5c1-c60c-49f8-b1dd-d18759428df7.pdf",
-        "apply_url": "http://jrhms.jharkhand.gov.in",
         "status": "Application Open"
     },
     {
