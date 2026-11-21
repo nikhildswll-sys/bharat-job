@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "pgcil-engineer-trainee-online-form-2026"
   ],
   "admit_cards": [
+    "uiicl-ao-2026",
     "clat-2026",
     "rssb-cet-12th-level-2026",
     "sbi-po-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-havildar-instructor-2026",
     "rrb-ntpc-inter-level-2025",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
-    "cisf-constable-driver-trade-test-dv-admit-card-2025",
-    "cisf-constable-fire-dv-pet-pst-exam-date"
+    "cisf-constable-driver-trade-test-dv-admit-card-2025"
   ],
   "results": [
     "up-special-tet-2026",
@@ -70,7 +70,6 @@ window.SARKARI_SLUG_ORDER = {
     "utet-2026",
     "rrb-alp-2026",
     "pnb-bank-lbo-2026",
-    "uiicl-ao-2026",
     "upsssc-pet-2026",
     "upsssc-bcg-technician-2024",
     "rajasthan-set-jun",
@@ -78,7 +77,8 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-chte-2025",
     "bpsc-dso-2026",
     "pfrda-assistant-manager-2026",
-    "rssb-female-supervisor-2026"
+    "rssb-female-supervisor-2026",
+    "ssc-cgl-2026"
   ],
   "answer_keys": [
     "ssc-je",
