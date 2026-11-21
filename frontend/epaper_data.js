@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5373192972745174059",
+      "id": "art-top-3148308951861714739",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026, Notification Out for 1500 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7860784499032116176",
+      "id": "art-top-3598259861637726770",
       "category": "Jobs & Recruitment Desk",
       "title": "IHMCT Lower Division Clerk Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4034672107780407309",
+      "id": "art-top-5874720143495848282",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM MP Staff Nurse Recruitment 2026 - Apply Online for 301 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6730143714044724011",
+      "id": "art-top-3538117488627578316",
       "category": "Jobs & Recruitment Desk",
       "title": "Dharmapuri District Health Society Staff Nurse Recruitment 2026 – Apply Offline for 57 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-183886284834081355",
+      "id": "art-top-4799379777447845962",
       "category": "Jobs & Recruitment Desk",
       "title": "OHRC Internship Programme Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6225009805104129722",
+      "id": "art-top-5043231093197367992",
       "category": "Jobs & Recruitment Desk",
       "title": "SLBSNSU Sr. Consultant (liaisoning and Coordination) Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5294889940483453858",
+      "id": "art-top-3093769481063321772",
       "category": "Jobs & Recruitment Desk",
       "title": "Haryana Fisheries Department Clerk Recruitment 2026 – Apply Offline for 20 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8330650495090846651",
+      "id": "art-edt-3542415309801353577",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 Admit Card Out For Undergraduate And Postgraduate: Exam On December 6",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CLAT 2027 Admit Card Out For Undergraduate And Postgraduate: Exam On December 6. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 17 minutes ago"
+        "Published: 27 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8703973722223295225",
+      "id": "art-edt-8285038814831725484",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 admit card expected soon; check release timeline, exam date and important details",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CLAT 2027 admit card expected soon; check release timeline, exam date and important details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-8348354308887043656",
+      "id": "art-edt-6366363501783715861",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 admit card released for UG, PG exams; download hall tickets at consortiumofnlus.ac.in",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CLAT 2027 admit card released for UG, PG exams; download hall tickets at consortiumofnlus.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 8 minutes ago"
+        "Published: 18 minutes ago"
       ]
     },
     {
-      "id": "art-edt-2343314863402389734",
+      "id": "art-edt-3074829462203965958",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 40 minutes ago"
+        "Published: 50 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4491701261152132734",
+      "id": "art-edt-8962213889227718421",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB Paramedical admit card 2026 released; check CEN 05/2026 hall ticket download link",
       "tag": "REPORTED",
@@ -397,31 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3234808570650694536",
+      "id": "art-edt-2186185566955445563",
       "category": "Admit Cards & Exam Desk",
-      "title": "How to Download CLAT admit card 2027, Check Direct Link & Steps",
+      "title": "CLAT 2027 Admit Card OUT! Get NLU CLAT UG, PG Hall Ticket Link @consortiumofnlus.ac.in",
       "tag": "REPORTED",
       "sources": "Shiksha.com",
-      "body": "How to Download CLAT admit card 2027, Check Direct Link & Steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "CLAT 2027 Admit Card OUT! Get NLU CLAT UG, PG Hall Ticket Link @consortiumofnlus.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 46 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-1765697778842638783",
-      "category": "Economy & Industry Hiring",
-      "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
-      "tag": "REPORTED",
-      "sources": "Reuters",
-      "body": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Reuters",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8711044446321752923",
+      "id": "art-eco-2578609933924833460",
       "category": "Economy & Industry Hiring",
       "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
       "tag": "REPORTED",
@@ -433,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8156765182268477195",
+      "id": "art-eco-5943217169689841196",
+      "category": "Economy & Industry Hiring",
+      "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
+      "tag": "REPORTED",
+      "sources": "Reuters",
+      "body": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Reuters",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-41033292343718456",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5078146989623891587",
+      "id": "art-eco-3435252639170730612",
       "category": "Economy & Industry Hiring",
       "title": "Sabse badi bimari, sarkari naukri ho hamari: HR leader's blunt advice to job seekers",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7475763201040439814",
+      "id": "art-eco-7599110446457616203",
       "category": "Economy & Industry Hiring",
       "title": "'No layoffs, 3x jobs': Anil Agarwal's big condition for privatising India's PSUs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-171852049163837425",
+      "id": "art-eco-2223856608505047094",
       "category": "Economy & Industry Hiring",
       "title": "'My Last Day Is My 12th Workiversary': Salesforce Manager's Viral Post After Layoff",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6997884424379887066",
+      "id": "art-gov-5970988981791252541",
       "category": "Governance & Schemes Desk",
       "title": "Top 5 Government Jobs After Diploma in Engineering",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-600521659601169736",
+      "id": "art-gov-468042356236517724",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2973505936235931644",
+      "id": "art-gov-467411159546861961",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police Recruitment 2026 Notification OUT for 3000 Class 3 Posts; Check Vacancy & Other Details Here",
       "tag": "CONFIRMED",
@@ -517,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-946538209101691278",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5494912180540497279",
+      "id": "art-gov-7996788248961554514",
       "category": "Governance & Schemes Desk",
       "title": "SCI Director (Bulk Carriers & Tankers) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3507633033853827904",
+      "id": "art-gov-9185263699557522040",
       "category": "Governance & Schemes Desk",
       "title": "RITES Chairman & Managing Director Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5987764164354730459",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 6 hours ago"
       ]
     }
   ]
