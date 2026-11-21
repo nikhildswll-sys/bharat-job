@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "pgcil-engineer-trainee-online-form-2026"
   ],
   "admit_cards": [
+    "clat-2026",
     "rssb-cet-12th-level-2026",
     "sbi-po-2026",
     "mp-high-court-stenographer-assistant-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-ntpc-inter-level-2025",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
-    "cisf-constable-fire-dv-pet-pst-exam-date",
-    "civilservices2018"
+    "cisf-constable-fire-dv-pet-pst-exam-date"
   ],
   "results": [
     "up-special-tet-2026",
