@@ -946,6 +946,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-exim-bank-21-11-2621-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "21/11/2621/11/2026",
+        "title": "Exim Bank",
+        "post_name": "Exim Bank Vacancy 2026 - 120 Management Trainee & Manager PostsExim Bank Management Trainee & Manager Vacancy 2026",
+        "vacancies": "Management Trainee & Manager – 120 Posts",
+        "qualification": "120 Posts",
+        "last_date": "Any Post Graduate, CA, MBA/PGDM, Member of ICAI",
+        "notification_url": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026%201.pdf",
+        "apply_url": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026%201.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-ongc-20-11-2620-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1062,23 +1079,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate, M.Phil/Ph.D",
         "notification_url": "https://dmer.maharashtra.gov.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
         "apply_url": "https://dmer.maharashtra.gov.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-exim-bank-13-11-2613-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "13/11/2613/11/2026",
-        "title": "Exim Bank",
-        "post_name": "Exim Bank Vacancy 2026 - 120 Management Trainee & Manager PostsExim Bank Management Trainee & Manager Vacancy 2026",
-        "vacancies": "Management Trainee & Manager – 120 Posts",
-        "qualification": "120 Posts",
-        "last_date": "Any Graduate, B.Tech/B.E, LLB, Any Post Graduate, CA, MBA/PGDM, MCA",
-        "notification_url": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026%201.pdf",
-        "apply_url": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026%201.pdf",
         "status": "Application Open"
     },
     {
