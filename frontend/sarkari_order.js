@@ -1,10 +1,10 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "upessc-up-tgt-2026",
     "sidbi-bank-grade-a-b-2026",
     "railway-rrb-station-master-2026",
     "uppsc-civil-judge-pcs-j-2026",
-    "upessc-up-tgt-2026",
     "uptet-2027-feb-exam",
     "railway-rrc-nr-apprentice-2026",
     "upsssc-inter-12th-level-2026",
