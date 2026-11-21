@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "21 Nov 2026 | 05:51 PM IST",
+    "timestamp": "21 Nov 2026 | 06:01 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -158,9 +158,9 @@ window.ROZGAR_MARKET = {
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$111.20 (₹10,305)",
-            "raw_price": 111.2,
-            "percent": "+2.23%",
+            "price": "$89.95 (₹8,336)",
+            "raw_price": 89.95,
+            "percent": "+0.57%",
             "is_up": true
         }
     ],
@@ -176,9 +176,9 @@ window.ROZGAR_MARKET = {
         {
             "name": "Reliance Industries",
             "sector": "Energy & Telecom",
-            "price": "₹1,209.00",
-            "change": "+7.00",
-            "percent": "+0.58%",
+            "price": "₹1,377.50",
+            "change": "+1.90",
+            "percent": "+0.14%",
             "is_up": true
         },
         {
@@ -192,17 +192,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "HDFC Bank",
             "sector": "Banking / Finance",
-            "price": "₹706.95",
-            "change": "-5.05",
-            "percent": "-0.71%",
-            "is_up": false
+            "price": "₹846.00",
+            "change": "+24.20",
+            "percent": "+2.94%",
+            "is_up": true
         },
         {
             "name": "IRCTC (Indian Railway)",
             "sector": "Railway PSU",
-            "price": "₹450.65",
-            "change": "-4.95",
-            "percent": "-1.09%",
+            "price": "₹448.80",
+            "change": "-1.10",
+            "percent": "-0.24%",
             "is_up": false
         }
     ],
