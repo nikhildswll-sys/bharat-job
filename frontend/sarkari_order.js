@@ -27,7 +27,6 @@ window.SARKARI_SLUG_ORDER = {
     "pgcil-engineer-trainee-online-form-2026"
   ],
   "admit_cards": [
-    "rssb-cet-12th-level-2026",
     "sbi-po-2026",
     "mp-high-court-stenographer-assistant-2026",
     "nta-swayam-2026-2",
@@ -38,6 +37,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-cane-supervisor-2026",
     "upsssc-moharir-2022",
     "boi-so-2026",
+    "rssb-cet-12th-level-2026",
     "nta-ugc-net-december2026",
     "ntpc-ngel-engineer-and-executive-post-2026",
     "ssc-cpo-si-paper-i-2025",
