@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-539021752093212623",
+      "id": "art-top-3387579796853187254",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026, Notification Out for 1500 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4539816504407979883",
+      "id": "art-top-7053370494471467507",
       "category": "Jobs & Recruitment Desk",
       "title": "Dharmapuri District Health Society Staff Nurse Recruitment 2026 – Apply Offline for 57 Posts",
       "tag": "CONFIRMED",
@@ -272,20 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3855106615770042469",
+      "id": "art-top-2381096863370919410",
       "category": "Jobs & Recruitment Desk",
-      "title": "Haryana Fisheries Department Clerk Recruitment 2026 – Apply Offline for 20 Posts",
+      "title": "DHS Staff Nurse Recruitment 2026 – Apply Offline for 56 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Haryana Fisheries Department Clerk Recruitment 2026 – Apply Offline for 20 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "DHS Staff Nurse Recruitment 2026 – Apply Offline for 56 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 15 hours ago",
+        "Reported: 14 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7145183420531962477",
+      "id": "art-top-4441215223870148468",
       "category": "Jobs & Recruitment Desk",
       "title": "SLBSNSU Sr. Consultant (liaisoning and Coordination) Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -293,12 +293,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SLBSNSU Sr. Consultant (liaisoning and Coordination) Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
+        "Reported: 12 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1176990828343217369",
+      "id": "art-top-831782335767607629",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Haryana Fisheries Department Clerk Recruitment 2026 – Apply Offline for 20 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Haryana Fisheries Department Clerk Recruitment 2026 – Apply Offline for 20 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 16 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2586365257913957177",
       "category": "Jobs & Recruitment Desk",
       "title": "TN NHM Staff Nurse Recruitment 2026 – Apply Offline for 1,695 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8156380465314191816",
+      "id": "art-top-6236041092105497310",
       "category": "Jobs & Recruitment Desk",
       "title": "UAS Dharwad Part time teacher in Animal Science Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -319,25 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UAS Dharwad Part time teacher in Animal Science Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 14 hours ago",
+        "Reported: 15 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3504317380522887044",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NLC India Executive Recruitment 2026 Notification Out for 145 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NLC India Executive Recruitment 2026 Notification Out for 145 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 20 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-8988007176206059230",
+      "id": "art-edt-5844331472390355263",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 admit card expected soon; check release timeline, exam date and important details",
       "tag": "REPORTED",
@@ -349,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6912131789563772267",
-      "category": "Admit Cards & Exam Desk",
-      "title": "KEA KREIS Teacher Hall Ticket 2026 Out, Download PDF",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "KEA KREIS Teacher Hall Ticket 2026 Out, Download PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5693230563452028252",
+      "id": "art-edt-5608485039735091918",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th City Slip 2026 Out Today: Check Download Exam District PDF Link Here",
       "tag": "REPORTED",
@@ -369,35 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Rajasthan CET 12th City Slip 2026 Out Today: Check Download Exam District PDF Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 48 minutes ago"
+        "Published: 57 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8274305652626817014",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-8571567254824457384",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPPSC PCS 2026: When will the Preliminary admit card be released?",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "UPPSC PCS 2026: When will the Preliminary admit card be released?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5902347865131214830",
+      "id": "art-edt-3158079315954317259",
       "category": "Admit Cards & Exam Desk",
       "title": "JSSC Special Teacher Admit Card 2026 Out, Download Hall ticket",
       "tag": "REPORTED",
@@ -409,19 +373,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9118806072378194183",
-      "category": "Economy & Industry Hiring",
-      "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
+      "id": "art-edt-4332428920667398539",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
-      "sources": "Reuters",
-      "body": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Careers360",
+      "body": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Reuters",
-        "Timeline: 3 hours ago"
+        "Source: Careers360",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-6722696217230319226",
+      "id": "art-edt-9021659494106847673",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Haryana NMMSS Admit Card 2026 Released Today: Hall Ticket Download Link, Exam Date, Steps to Access and...",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "Haryana NMMSS Admit Card 2026 Released Today: Hall Ticket Download Link, Exam Date, Steps to Access and.... Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-7164020875050912203",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPPSC PCS 2026: When will the Preliminary admit card be released?",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "UPPSC PCS 2026: When will the Preliminary admit card be released?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4476043960460068587",
       "category": "Economy & Industry Hiring",
       "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
       "tag": "REPORTED",
@@ -433,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-346438147809678268",
+      "id": "art-eco-3832594959105581319",
+      "category": "Economy & Industry Hiring",
+      "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
+      "tag": "REPORTED",
+      "sources": "Reuters",
+      "body": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Reuters",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1567725321848435089",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5878909373721112556",
+      "id": "art-eco-7778544817104118415",
       "category": "Economy & Industry Hiring",
       "title": "Sabse badi bimari, sarkari naukri ho hamari: HR leader's blunt advice to job seekers",
       "tag": "REPORTED",
@@ -457,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8244877930916319137",
-      "category": "Economy & Industry Hiring",
-      "title": "'No layoffs, 3x jobs': Anil Agarwal's big condition for privatising India's PSUs",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "'No layoffs, 3x jobs': Anil Agarwal's big condition for privatising India's PSUs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7597771407530665250",
+      "id": "art-eco-319002876963024235",
       "category": "Economy & Industry Hiring",
       "title": "'My Last Day Is My 12th Workiversary': Salesforce Manager's Viral Post After Layoff",
       "tag": "REPORTED",
@@ -481,75 +469,87 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7638727990623475248",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Cabinet approves purchase of 25 lakh tablets for youth",
-      "tag": "CONFIRMED",
-      "sources": "DD News",
-      "body": "UP Cabinet approves purchase of 25 lakh tablets for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-1924168586017435336",
+      "category": "Economy & Industry Hiring",
+      "title": "'No layoffs, 3x jobs': Anil Agarwal's big condition for privatising India's PSUs",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "'No layoffs, 3x jobs': Anil Agarwal's big condition for privatising India's PSUs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: DD News",
-        "Update: 17 hours ago"
+        "Source: Moneycontrol.com",
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-8919913832457262189",
+      "id": "art-gov-7469469206945013683",
       "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
+      "title": "Top 5 Government Jobs After Diploma in Engineering",
       "tag": "CONFIRMED",
-      "sources": "www.pib.gov.in",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "PW",
+      "body": "Top 5 Government Jobs After Diploma in Engineering. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: www.pib.gov.in",
-        "Update: Yesterday"
+        "Source: PW",
+        "Update: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-6826762139057167910",
+      "id": "art-gov-7877300166123147383",
       "category": "Governance & Schemes Desk",
-      "title": "Beyond Government Jobs",
+      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
-      "sources": "Greater Kashmir",
-      "body": "Beyond Government Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Greater Kashmir",
-        "Update: 9 hours ago"
+        "Source: Adda247",
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-4224090653274238376",
+      "id": "art-gov-8560110607226871562",
       "category": "Governance & Schemes Desk",
-      "title": "What Does The Milburn Review Tell Us About The Hard Choices Facing The Government?",
+      "title": "Gujarat Police Recruitment 2026 Notification OUT for 3000 Class 3 Posts; Check Vacancy & Other Details Here",
       "tag": "CONFIRMED",
-      "sources": "NIESR",
-      "body": "What Does The Milburn Review Tell Us About The Hard Choices Facing The Government?. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "Gujarat Police Recruitment 2026 Notification OUT for 3000 Class 3 Posts; Check Vacancy & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: NIESR",
-        "Update: 12 hours ago"
+        "Source: Jagran Josh",
+        "Update: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-6512389960425092457",
+      "id": "art-gov-2046652574018490551",
       "category": "Governance & Schemes Desk",
-      "title": "What is the EU-UK youth experience scheme and when will it start?",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
-      "sources": "BBC",
-      "body": "What is the EU-UK youth experience scheme and when will it start?. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: BBC",
-        "Update: 11 hours ago"
+        "Source: Adda247",
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-284589236761120503",
+      "id": "art-gov-4823665690323349508",
       "category": "Governance & Schemes Desk",
-      "title": "Government scheme offers no job guarantee for young people",
+      "title": "SCI Director (Bulk Carriers & Tankers) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Morning Star | The People’s Daily",
-      "body": "Government scheme offers no job guarantee for young people. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "SCI Director (Bulk Carriers & Tankers) Recruitment 2026: Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Morning Star | The People’s Daily",
-        "Update: Yesterday"
+        "Source: FreeJobAlert.Com",
+        "Update: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8903599103808963415",
+      "category": "Governance & Schemes Desk",
+      "title": "RITES Chairman & Managing Director Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "RITES Chairman & Managing Director Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 15 hours ago"
       ]
     }
   ]
