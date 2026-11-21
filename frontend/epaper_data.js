@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5935662930219307022",
+      "id": "art-top-302348908590150816",
       "category": "Jobs & Recruitment Desk",
       "title": "Top 8 Government Job Vacancy in December 2026 | Upcoming 10 सरकारी नौकरी के FORM | Vacancy 2026",
       "tag": "CONFIRMED",
@@ -259,20 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2667942107075368284",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KV Rubber Board Kottayam Primary Teacher Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KV Rubber Board Kottayam Primary Teacher Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3098055025102430134",
+      "id": "art-top-5144408669068808023",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Project Research Scientist I Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-534962188505350733",
+      "id": "art-top-735868273204314561",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KV Rubber Board Kottayam Primary Teacher Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KV Rubber Board Kottayam Primary Teacher Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 6 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8103946170970659623",
       "category": "Jobs & Recruitment Desk",
       "title": "Gurucharan University Recruitment 2026 – Apply Online for 14 Assistant Professor, Controller of Examination Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7013039278395551825",
+      "id": "art-top-6221133311629331402",
       "category": "Jobs & Recruitment Desk",
       "title": "KV Dharwad Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5183561686840132382",
+      "id": "art-top-1429477968814120372",
       "category": "Jobs & Recruitment Desk",
       "title": "Tiruvannamalai District Health Society Staff Nurse Recruitment 2026 – Apply Offline for 60 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3620478158953363066",
+      "id": "art-top-7087583341874746744",
       "category": "Jobs & Recruitment Desk",
       "title": "IHMCT Lower Division Clerk Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,84 +332,84 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IHMCT Lower Division Clerk Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 17 hours ago",
+        "Reported: 18 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1681365571103764913",
+      "id": "art-edt-7013777327336916125",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC CMS 2027 Application Form: Start Date, Last Date and Process",
+      "title": "CLAT 2027 Admit Card Out For Undergraduate And Postgraduate: Exam On December 6",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC CMS 2027 Application Form: Start Date, Last Date and Process. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV",
+      "body": "CLAT 2027 Admit Card Out For Undergraduate And Postgraduate: Exam On December 6. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 34 minutes ago"
+        "Source: NDTV",
+        "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-edt-6019349359251060587",
+      "id": "art-edt-4575780168596572604",
       "category": "Admit Cards & Exam Desk",
-      "title": "Punjab High Court stays PCS recruitment: Opposition demands CBI probe, ouster of PPSC chief",
+      "title": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3970299515186975475",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CLAT 2027 admit card released for UG, PG exams; download hall tickets at consortiumofnlus.ac.in",
       "tag": "REPORTED",
       "sources": "The Indian Express",
-      "body": "Punjab High Court stays PCS recruitment: Opposition demands CBI probe, ouster of PPSC chief. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "CLAT 2027 admit card released for UG, PG exams; download hall tickets at consortiumofnlus.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: Yesterday"
+        "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-edt-6907415555423942889",
+      "id": "art-edt-6375796966977380816",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC CMS 2027 Exam Date: Complete Schedule and Important Dates",
+      "title": "RRB Paramedical admit card 2026 released; check CEN 05/2026 hall ticket download link",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "RRB Paramedical admit card 2026 released; check CEN 05/2026 hall ticket download link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8286245205446770261",
+      "category": "Admit Cards & Exam Desk",
+      "title": "BSEB 2nd dummy admit card 2027 out for Class 10, 12 exams; correction window till Nov 26",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "BSEB 2nd dummy admit card 2027 out for Class 10, 12 exams; correction window till Nov 26. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7472046034870310456",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Punjab ETT Admit Card 2026: Download Link, Release Date and Exam Details",
       "tag": "REPORTED",
       "sources": "PW",
-      "body": "UPSC CMS 2027 Exam Date: Complete Schedule and Important Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "Punjab ETT Admit Card 2026: Download Link, Release Date and Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 8 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-1695891804890616405",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UKPSC PCS Pre Admit Card 2026 Out, Download Link, Exam Date and Hall Ticket Details",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UKPSC PCS Pre Admit Card 2026 Out, Download Link, Exam Date and Hall Ticket Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 8 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-316063042142472397",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC Interview Schedule 2026 Out, Dates, PDF & Timings",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC Interview Schedule 2026 Out, Dates, PDF & Timings. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-6886673967377769236",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC IFoS Exam Date 2027: Prelims and Mains Dates",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC IFoS Exam Date 2027: Prelims and Mains Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-3718112234355039534",
+      "id": "art-eco-5478520134619943395",
       "category": "Economy & Industry Hiring",
       "title": "Demand for experienced professionals rising as job market shifts: PwC India chief - India Today",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Demand for experienced professionals rising as job market shifts: PwC India chief - India Today. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 12 hours ago"
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-3447853706535003303",
+      "id": "art-eco-2671506129244719851",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -433,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-956704579062101382",
-      "category": "Economy & Industry Hiring",
-      "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-5027701015041768679",
+      "id": "art-eco-7975606818027646455",
       "category": "Economy & Industry Hiring",
       "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
       "tag": "REPORTED",
@@ -457,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2315547737710261613",
+      "id": "art-eco-5942258077246443815",
+      "category": "Economy & Industry Hiring",
+      "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-8118995453627861263",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi questions India Inc over hiring and salary hikes after corporate tax cuts - People Matters",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6165439507248843111",
+      "id": "art-eco-341347715100738241",
       "category": "Economy & Industry Hiring",
       "title": "'My Last Day Is My 12th Workiversary': Salesforce Manager's Viral Post After Layoff",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8415376138534844280",
+      "id": "art-gov-2481712631509207630",
       "category": "Governance & Schemes Desk",
       "title": "Top 5 Government Jobs After Diploma in Engineering",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9101193013545707651",
+      "id": "art-gov-5350810409935662802",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9114810858619039304",
+      "id": "art-gov-2429284091276853102",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police Recruitment 2026 Notification OUT for 3000 Class 3 Posts; Check Vacancy & Other Details Here",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4257774311517830418",
+      "id": "art-gov-4211183198016731849",
       "category": "Governance & Schemes Desk",
       "title": "TCIL Recruitment 2026 – PESB Invites Applications for Director (Technical) Post, Salary Up to ₹3.40 Lakh",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2455249237862972522",
+      "id": "art-gov-4034928977127874800",
       "category": "Governance & Schemes Desk",
       "title": "CSGRC Junior Research Fellow Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6865617647320937733",
+      "id": "art-gov-1677954014353189462",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
