@@ -8,7 +8,7 @@
   "organization": "SBI Probationary Officers PO Interview letter 2026",
   "post_date": "",
   "update_date": "",
-  "short_info": "State Bank of India (SBI),will releaseInterview Letteron itsofficial websitefor theProbationary Officer PO Examination 2026.Theinterviewwill be conducted on01 December 2026,and thelast dateto submit the application form was08 July 2026.Candidates can check theirInterview Letterusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. CRPD/PO/2026-27/09)",
+  "short_info": "State Bank of India (SBI),has releasedInterview Letteron itsofficial websitefor theProbationary Officer PO Examination 2026.Theinterviewwill be conducted on01 December 2026,and thelast dateto submit the application form was08 July 2026.Candidates can check theirInterview Letterusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. CRPD/PO/2026-27/09)",
   "total_vacancies": "1500 Posts",
   "important_dates": {
     "Online Apply Start Date": "18 June 2026",
@@ -22,7 +22,7 @@
     "Mains Admit Card": "02 September 2026",
     "Mains Result": "15 October 2026",
     "Interview Start Date": "01 December 2026",
-    "Interview Letter": "Available Soon"
+    "Interview Letter": "21 November 2026 Available Now"
   },
   "application_fee": {
     "General, OBC, EWS": "₹ 750/",
@@ -128,6 +128,13 @@
       "label": "State Bank of India (SBI),",
       "text": "Click Here",
       "url": "https://sbi.co.in/",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Download Interview Letter",
+      "text": "Click Here",
+      "url": "https://ibpsreg.ibps.in/sbipojun26/geicla_novm26/login.php?appid=c13394dc2fab18c4ca2c73aa0e903f65",
       "is_pdf": false,
       "is_official_portal": false
     },
