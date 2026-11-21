@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-sidbi-21-11-2621-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "21/11/2621/11/2026",
+        "title": "SIDBI",
+        "post_name": "SIDBI Vacancy 2026 - 68 General, Specialist Stream PostsSIDBI Vacancy 2026",
+        "vacancies": "General, Specialist Stream – 68 Posts",
+        "qualification": "68 Posts",
+        "last_date": "MBA/PGDM, B.Tech/B.E, MCA, Diploma, CA, CS, ICWA, PG Diploma, PGDM",
+        "notification_url": "https://www.sidbi.in/head/uploads/career_document/SIDBI_DETAILED_WEB_ADVT_ENGLISH_211126_21_11_2026.pdf",
+        "apply_url": "https://www.sidbi.in/head/uploads/career_document/SIDBI_DETAILED_WEB_ADVT_ENGLISH_211126_21_11_2026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-uppsc-20-11-2620-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH",
         "notification_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1793788125_fe3d1005.pdf",
         "apply_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1793788125_fe3d1005.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-district-programme-office-budaun-04-11-2604-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "04/11/2604/11/2026",
-        "title": "District Programme Office, Budaun",
-        "post_name": "District Programme Office, Budaun Vacancy 2026 - 391 Anganwadi Worker PostsDistrict Programme Office, Budaun Anganwadi Worker Vacancy 2026",
-        "vacancies": "Anganwadi Worker – 391 Posts",
-        "qualification": "391 Posts",
-        "last_date": "12TH, Intermediate",
-        "notification_url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1793693933_c0a05fe7.pdf",
-        "apply_url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1793693933_c0a05fe7.pdf",
         "status": "Application Open"
     },
     {
