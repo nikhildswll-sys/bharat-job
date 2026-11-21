@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 8
+        "count": 7
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -66,7 +66,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Jharkhand",
         "color": "teal",
         "portal": "https://jssc.nic.in",
-        "count": 8
+        "count": 7
     },
     "uttarakhand": {
         "name": "Uttarakhand",
@@ -654,23 +654,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate",
         "notification_url": "https://vidhansabha.bihar.gov.in/pdf/recruitment/2026/Advertisment/Advertisemnt%20No.-01-2024%20(ASO%20and%20ACT).pdf",
         "apply_url": "https://vidhansabha.bihar.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-dlsa-lakhisarai-05-11-2605-11-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "05/11/2605/11/2026",
-        "title": "DLSA Lakhisarai",
-        "post_name": "DLSA Lakhisarai Vacancy 2026 - 100 Para Legal Volunteer PostsDLSA Lakhisarai Para Legal Volunteer Vacancy 2026",
-        "vacancies": "Para Legal Volunteer – 100 Posts",
-        "qualification": "100 Posts",
-        "last_date": "10TH",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec05d8c9d05ec6e86d5bbad7a2f88a17/uploads/2026/11/2026110599.pdf",
-        "apply_url": "https://lakhisarai.dcourts.gov.in/",
         "status": "Application Open"
     },
     {
@@ -1402,23 +1385,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, MBA/PGDM",
         "notification_url": "https://rimsranchi.ac.in/",
         "apply_url": "https://rimsranchi.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-dmft-dhanbad-31-10-2631-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "31/10/2631/10/2026",
-        "title": "DMFT Dhanbad",
-        "post_name": "DMFT Dhanbad Vacancy 2026 - 74 Medical Officer, General Physician and More PostsDMFT Dhanbad Vacancy 2026",
-        "vacancies": "Medical Officer, General Physician and More – 74 Posts",
-        "qualification": "74 Posts",
-        "last_date": "Post Graduate, Diploma, DNB, MBBS, MS/MD",
-        "notification_url": "https://cdn.s3waas.gov.in/s337f0e884fbad9667e38940169d0a3c95/uploads/17933632561062.pdf",
-        "apply_url": "https://cdn.s3waas.gov.in/s337f0e884fbad9667e38940169d0a3c95/uploads/17933632561062.pdf",
         "status": "Application Open"
     },
     {
