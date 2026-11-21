@@ -1,6 +1,9 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "railway-rrb-station-master-2026",
+    "uppsc-civil-judge-pcs-j-2026",
+    "upessc-up-tgt-2026",
     "uptet-2027-feb-exam",
     "railway-rrc-nr-apprentice-2026",
     "upsssc-inter-12th-level-2026",
@@ -9,9 +12,6 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-up-headmaster-2026",
     "upessc-up-principal-inter-level-2026",
     "rrc-nwr-apprentice-2026",
-    "railway-rrb-station-master-2026",
-    "upessc-up-tgt-2026",
-    "uppsc-civil-judge-pcs-j-2026",
     "sbi-specialist-officer-sco-2026",
     "ibps-rrb-15th-august26",
     "haryana-htet-online-form-2026",
