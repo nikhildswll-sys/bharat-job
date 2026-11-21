@@ -1,5 +1,5 @@
 {
-  "timestamp": "21 Nov 2026 | 03:42 PM IST",
+  "timestamp": "21 Nov 2026 | 03:51 PM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -9,8 +9,8 @@
     {
       "name": "BSE SENSEX",
       "price": "83,919.71",
-      "change": "+897.96",
-      "percent": "+1.08%",
+      "change": "+1,887.91",
+      "percent": "+2.30%",
       "is_up": true
     },
     {
