@@ -345,7 +345,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "SIDBI Vacancy 2026 - 68 General, Specialist Stream PostsSIDBI Vacancy 2026",
         "vacancies": "General, Specialist Stream – 68 Posts",
         "qualification": "68 Posts",
-        "last_date": "MBA/PGDM, B.Tech/B.E, MCA, Diploma, CA, CS, ICWA, PG Diploma, PGDM",
+        "last_date": "B.Tech/B.E, LLB, Any Post Graduate, CA, CS, ICWA, M.A, MBA/PGDM, MCA",
         "notification_url": "https://www.sidbi.in/head/uploads/career_document/SIDBI_DETAILED_WEB_ADVT_ENGLISH_211126_21_11_2026.pdf",
         "apply_url": "https://www.sidbi.in/head/uploads/career_document/SIDBI_DETAILED_WEB_ADVT_ENGLISH_211126_21_11_2026.pdf",
         "status": "Application Open"
