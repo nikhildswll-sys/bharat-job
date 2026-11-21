@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6309884454008077039",
+      "id": "art-top-2912335659590997657",
       "category": "Jobs & Recruitment Desk",
       "title": "Canara Bank Doctor Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Canara Bank Doctor Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7388071255456094124",
+      "id": "art-top-3122662982428098599",
       "category": "Jobs & Recruitment Desk",
       "title": "KV Dharwad Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -272,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6658047477899340393",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JRHMS Community Health Officer Recruitment 2026 – Apply Online for 1038 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JRHMS Community Health Officer Recruitment 2026 – Apply Online for 1038 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2821106250784119404",
+      "id": "art-top-3807648630497295186",
       "category": "Jobs & Recruitment Desk",
       "title": "IHMCT Lower Division Clerk Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1877623901014643993",
+      "id": "art-top-3916427176516225863",
       "category": "Jobs & Recruitment Desk",
       "title": "DEPwD Hyderabad Recruitment 2026 – Apply Offline for 83 Junior Assistant, Sweeper and More Posts",
       "tag": "CONFIRMED",
@@ -311,12 +298,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3421322492307146096",
+      "id": "art-top-2276388437947311748",
       "category": "Jobs & Recruitment Desk",
-      "title": "Income Tax Department Chartered Accountant Recruitment 2026 – Apply Online",
+      "title": "NHM MP Staff Nurse Recruitment 2026 - Apply Online for 301 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Income Tax Department Chartered Accountant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NHM MP Staff Nurse Recruitment 2026 - Apply Online for 301 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 9 hours ago",
@@ -324,12 +311,25 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-810401367142885743",
+      "id": "art-top-4180235012808530509",
       "category": "Jobs & Recruitment Desk",
-      "title": "BEML ITI Trainee Recruitment 2026 - Apply Online for 44 Fitter, Electrician Posts",
+      "title": "Dharmapuri District Health Society Staff Nurse Recruitment 2026 – Apply Offline for 57 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "BEML ITI Trainee Recruitment 2026 - Apply Online for 44 Fitter, Electrician Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Dharmapuri District Health Society Staff Nurse Recruitment 2026 – Apply Offline for 57 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 17 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7291486485994038204",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MPUAT Recruitment 2026: Walk-in for 2 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MPUAT Recruitment 2026: Walk-in for 2 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 2 hours ago",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2213776733220486142",
+      "id": "art-edt-8448226430418670645",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 Admit Card Out For Undergraduate And Postgraduate: Exam On December 6",
       "tag": "REPORTED",
@@ -349,7 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3432369876224997213",
+      "id": "art-edt-7964550064639346517",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar Board 2nd Dummy Admit Card 2027 Class 10, 12 Released: Download BSEB Matric, Inter Dummy Admit Card",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "Bihar Board 2nd Dummy Admit Card 2027 Class 10, 12 Released: Download BSEB Matric, Inter Dummy Admit Card. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-2527545601861987985",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 admit card released for UG, PG exams; download hall tickets at consortiumofnlus.ac.in",
       "tag": "REPORTED",
@@ -361,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1576351448579431094",
+      "id": "art-edt-6343487390577846400",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 admit card expected soon; check release timeline, exam date and important details",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6490197383223832444",
+      "id": "art-edt-2805853693871527796",
       "category": "Admit Cards & Exam Desk",
       "title": "BSEB 2nd dummy admit card 2027 out for Class 10, 12 exams; correction window till Nov 26",
       "tag": "REPORTED",
@@ -381,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BSEB 2nd dummy admit card 2027 out for Class 10, 12 exams; correction window till Nov 26. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-7270872204086736144",
+      "id": "art-edt-5882699168383608067",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6206064756471016852",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CLAT 2027 Admit Card Released: Check Download Link For UG, PG Hall Ticket, Exam Date, Timing Details",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "CLAT 2027 Admit Card Released: Check Download Link For UG, PG Hall Ticket, Exam Date, Timing Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-255480766086875646",
+      "id": "art-eco-7725610100378615432",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3254674732252289896",
+      "id": "art-eco-9056658634764774793",
       "category": "Economy & Industry Hiring",
       "title": "Demand for experienced professionals rising as job market shifts: PwC India chief - India Today",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5829320690809424759",
+      "id": "art-eco-9209355791253970110",
       "category": "Economy & Industry Hiring",
       "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Reuters",
-        "Timeline: 12 hours ago"
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-3252495664429492369",
+      "id": "art-eco-7981495093377244325",
       "category": "Economy & Industry Hiring",
       "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3491942239969695510",
+      "id": "art-eco-7186525647754024882",
       "category": "Economy & Industry Hiring",
       "title": "US feels like a golden prison: Google engineer on H-1B visa says he's moving to the UK without a job, say",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3439762766135098799",
+      "id": "art-eco-3476967017737462590",
       "category": "Economy & Industry Hiring",
       "title": "IT contract staffing grows 10.1 per cent in India",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5994741774253746359",
+      "id": "art-gov-6180098184197379389",
       "category": "Governance & Schemes Desk",
       "title": "Top 5 Government Jobs After Diploma in Engineering",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5189327438964663961",
+      "id": "art-gov-1199502332784270369",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5080959069503715740",
+      "id": "art-gov-5135895560612224835",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police Recruitment 2026 Notification OUT for 3000 Class 3 Posts; Check Vacancy & Other Details Here",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4806365602196300934",
+      "id": "art-gov-6685487469758522133",
       "category": "Governance & Schemes Desk",
       "title": "CSGRC Junior Research Fellow Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5804898919327633692",
+      "id": "art-gov-7151699170740857009",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4721463729228206373",
+      "id": "art-gov-3309111027226332426",
       "category": "Governance & Schemes Desk",
       "title": "GSSSB Assistant Technical, Class III Recruitment 2026 – Apply Online for 14 Posts",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GSSSB Assistant Technical, Class III Recruitment 2026 – Apply Online for 14 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     }
   ]

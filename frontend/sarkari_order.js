@@ -54,6 +54,8 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-driver-trade-test-dv-admit-card-2025"
   ],
   "results": [
+    "upsssc-leo-2026",
+    "upsssc-veterinary-pharmacist-2026",
     "up-special-tet-2026",
     "upessc-up-principal-inter-level-2026",
     "ibps-po-mt-xvi-2026",
@@ -76,9 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "haryana-htet-2025",
     "ssc-chte-2025",
     "bpsc-dso-2026",
-    "pfrda-assistant-manager-2026",
-    "rssb-female-supervisor-2026",
-    "ssc-cgl-2026"
+    "pfrda-assistant-manager-2026"
   ],
   "answer_keys": [
     "ssc-je",
