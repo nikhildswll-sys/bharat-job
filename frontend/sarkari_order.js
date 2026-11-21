@@ -4,8 +4,6 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-station-master-2026",
     "upessc-up-tgt-2026",
     "uppsc-civil-judge-pcs-j-2026",
-    "ongc-apprentice",
-    "isro-ursc-various-post-2026",
     "railway-rrc-nr-apprentice-2026",
     "sbi-specialist-officer-sco-2026",
     "uptet-2027-feb-exam",
@@ -24,7 +22,9 @@ window.SARKARI_SLUG_ORDER = {
     "pgcil-engineer-trainee-online-form-2026",
     "rssb-junior-engineer-2026",
     "exim-bank-mt-manager-2026",
-    "upsc-13-2026-various-posts-2026"
+    "upsc-13-2026-various-posts-2026",
+    "uppsc-ro-aro-oct26",
+    "upessc-up-principal-inter-level-2026"
   ],
   "admit_cards": [
     "mp-high-court-stenographer-assistant-2026",
@@ -55,7 +55,7 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "results": [
     "up-special-tet-2026",
-    "upessc-principal-2026",
+    "upessc-up-principal-inter-level-2026",
     "ibps-po-mt-xvi-2026",
     "bpsc-apo-2026",
     "ssc-je-2026",

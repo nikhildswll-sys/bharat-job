@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 4
+        "count": 5
     },
     "haryana": {
         "name": "Haryana",
@@ -756,6 +756,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "ITI, 10TH",
         "notification_url": "https://rrcjaipur.in/storeWebFiles/1008_11718187.PDF",
         "apply_url": "https://rrcjaipur.in/storeWebFiles/1008_11718187.PDF",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-nhm-mp-21-11-2621-11-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "21/11/2621/11/2026",
+        "title": "NHM MP",
+        "post_name": "NHM MP Vacancy 2026 - 301 Staff Nurse PostsNHM MP Staff Nurse Vacancy 2026",
+        "vacancies": "Staff Nurse – 301 Posts",
+        "qualification": "301 Posts",
+        "last_date": "B.Sc, 12TH, GNM",
+        "notification_url": "https://iforms.mponline.gov.in/",
+        "apply_url": "https://iforms.mponline.gov.in/",
         "status": "Application Open"
     },
     {
