@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-476124038220199474",
+      "id": "art-top-1672454473991763003",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM MP Staff Nurse Recruitment 2026 Notification Out For 301 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2395897801088060884",
+      "id": "art-top-4880728384928399996",
       "category": "Jobs & Recruitment Desk",
       "title": "IHMCT Lower Division Clerk Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2711648880551769719",
+      "id": "art-top-8410701164777532393",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM MP Staff Nurse Recruitment 2026 - Apply Online for 301 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4027679711891485201",
+      "id": "art-top-3230280398577921667",
       "category": "Jobs & Recruitment Desk",
       "title": "JRHMS Community Health Officer Recruitment 2026 – Apply Online for 1038 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2091324432645013997",
+      "id": "art-top-6565545017015583226",
       "category": "Jobs & Recruitment Desk",
       "title": "KV Dharwad Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9215750304337246167",
+      "id": "art-top-8944666389992737659",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Project Research Scientist I Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8581825525201170663",
+      "id": "art-top-8135217142229855858",
       "category": "Jobs & Recruitment Desk",
       "title": "DEPwD Hyderabad Recruitment 2026 – Apply Offline for 83 Junior Assistant, Sweeper and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-896221178241973586",
+      "id": "art-edt-5635891829955964645",
       "category": "Admit Cards & Exam Desk",
       "title": "CISF ASI admit card 2026: Hall ticket to be released on November 27 for ASI, Constable posts; check exam schedule",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4357389169928240309",
+      "id": "art-edt-4130133082343422303",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1201670731826598366",
+      "id": "art-edt-2698413957240185754",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Exam Day Guidelines: Check Do's And Don'ts For Management Test",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-219511833844195392",
+      "id": "art-edt-5714910099642574449",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 2nd Dummy Admit Card 2027 Class 10, 12 Released! Check steps to download BSEB matric, inter dummy admit card here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8384988752923717874",
+      "id": "art-edt-5233379302670060544",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3584426429303967829",
+      "id": "art-edt-7920683377434377213",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026: Download Prelims Hall Ticket PDF at uppsc.up.nic.in- Link Here Soon",
       "tag": "REPORTED",
@@ -409,19 +409,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4636879609123836225",
+      "id": "art-eco-175716884445443918",
       "category": "Economy & Industry Hiring",
-      "title": "Companies cannot hike salaries without profits: CIEL HR chief on PM Modi's remark",
+      "title": "Akash Anand targets BJP over jobs, schools and security ahead of Uttar Pradesh polls",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "Companies cannot hike salaries without profits: CIEL HR chief on PM Modi's remark. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Akash Anand targets BJP over jobs, schools and security ahead of Uttar Pradesh polls. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7997880069252620551",
+      "category": "Economy & Industry Hiring",
+      "title": "Assam Man Missing After Job Trip. Family Fears He's Fighting Russia's War",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Assam Man Missing After Job Trip. Family Fears He's Fighting Russia's War. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8345239857278338452",
+      "category": "Economy & Industry Hiring",
+      "title": "India registers improvement in employment in October, rural areas lead",
+      "tag": "REPORTED",
+      "sources": "EdexLive",
+      "body": "India registers improvement in employment in October, rural areas lead. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: EdexLive",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1541423022564292015",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
+      "tag": "REPORTED",
+      "sources": "DD News",
+      "body": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: DD News",
         "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-7723276471411505732",
+      "id": "art-eco-8962828200310115403",
       "category": "Economy & Industry Hiring",
       "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
       "tag": "REPORTED",
@@ -433,123 +469,87 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2265019753475049566",
-      "category": "Economy & Industry Hiring",
-      "title": "14 High-Demand Jobs in 2027",
-      "tag": "REPORTED",
-      "sources": "Coursera",
-      "body": "14 High-Demand Jobs in 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Coursera",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-6580851850756116601",
+      "id": "art-eco-1078702263649194727",
       "category": "Economy & Industry Hiring",
       "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
       "tag": "REPORTED",
-      "sources": "Reuters",
+      "sources": "TradingView",
       "body": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Reuters",
+        "Source: TradingView",
         "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-3367432146544568449",
-      "category": "Economy & Industry Hiring",
-      "title": "Job shortage & low pay aren’t sole reason GenZ’s disillusioned world over. WSJ analyses 6 economic trends",
-      "tag": "REPORTED",
-      "sources": "ThePrint",
-      "body": "Job shortage & low pay aren’t sole reason GenZ’s disillusioned world over. WSJ analyses 6 economic trends. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ThePrint",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-1013074338585538342",
-      "category": "Economy & Industry Hiring",
-      "title": "We cut tax, but where are the hires, salary hikes: PM Modi to industry",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "We cut tax, but where are the hires, salary hikes: PM Modi to industry. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-gov-2128987045037511253",
+      "id": "art-gov-2044317966823202246",
       "category": "Governance & Schemes Desk",
-      "title": "Amit Shah Says Northeast Development, Youth Employment Top Priority for Modi Government",
+      "title": "Coconut Development Board Recruits for 35 Group A, B and C Posts",
       "tag": "CONFIRMED",
-      "sources": "DD News",
-      "body": "Amit Shah Says Northeast Development, Youth Employment Top Priority for Modi Government. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Elets eGov",
+      "body": "Coconut Development Board Recruits for 35 Group A, B and C Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: DD News",
-        "Update: 8 hours ago"
+        "Source: Elets eGov",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-6298925900894673096",
+      "id": "art-gov-5944686327134324464",
       "category": "Governance & Schemes Desk",
-      "title": "Chintan Shivir Deliberations will accelerate progress towards attaining Prime Minister’s Vision for Empowered Shram Shakti and Viksit Bharat: Union Minister Dr. Mansukh Mandaviya",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
-      "sources": "www.pib.gov.in",
-      "body": "Chintan Shivir Deliberations will accelerate progress towards attaining Prime Minister’s Vision for Empowered Shram Shakti and Viksit Bharat: Union Minister Dr. Mansukh Mandaviya. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: www.pib.gov.in",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8301677525143129128",
-      "category": "Governance & Schemes Desk",
-      "title": "Dr Manjunath Bhandary appointed as Chief Whip of Karnataka Legislative Council",
-      "tag": "CONFIRMED",
-      "sources": "Mangalore Today",
-      "body": "Dr Manjunath Bhandary appointed as Chief Whip of Karnataka Legislative Council. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Mangalore Today",
+        "Source: Adda247",
         "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-2140663069342307161",
+      "id": "art-gov-2781348918910398554",
       "category": "Governance & Schemes Desk",
-      "title": "'Congress ignored Arunachal development, provided inadequate funds': HM Amit Shah",
+      "title": "Telangana Assistant Professor Vacancy 2026 OUT for 526 Posts, Notification on 1 December",
       "tag": "CONFIRMED",
-      "sources": "The New Indian Express",
-      "body": "'Congress ignored Arunachal development, provided inadequate funds': HM Amit Shah. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Telangana Assistant Professor Vacancy 2026 OUT for 526 Posts, Notification on 1 December. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The New Indian Express",
-        "Update: 10 hours ago"
+        "Source: Adda247",
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-6556684169658245450",
+      "id": "art-gov-5090254000119899271",
       "category": "Governance & Schemes Desk",
-      "title": "Congress And Akali Dal-BJP Govts Ruined Punjab’s Youth: CM Bhagwant Singh Mann",
+      "title": "Telangana Police SI Hall Ticket 2026 Out at tgprb.in, Download TSLPRB SI Admit Card PDF",
       "tag": "CONFIRMED",
-      "sources": "Cityairnews",
-      "body": "Congress And Akali Dal-BJP Govts Ruined Punjab’s Youth: CM Bhagwant Singh Mann. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Telangana Police SI Hall Ticket 2026 Out at tgprb.in, Download TSLPRB SI Admit Card PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Cityairnews",
-        "Update: 6 hours ago"
+        "Source: Adda247",
+        "Update: 23 hours ago"
       ]
     },
     {
-      "id": "art-gov-7490669462236505884",
+      "id": "art-gov-4157546723457386911",
       "category": "Governance & Schemes Desk",
-      "title": "Welfare schemes must reach every member of Bovi community: Ramappa",
+      "title": "UP TGT Notification 2026 Out, Apply Online Form 2026 for 17735 Posts, Check Fee and Last Date",
       "tag": "CONFIRMED",
-      "sources": "The Hindu",
-      "body": "Welfare schemes must reach every member of Bovi community: Ramappa. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UP TGT Notification 2026 Out, Apply Online Form 2026 for 17735 Posts, Check Fee and Last Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Hindu",
+        "Source: Adda247",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-453148655373564025",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 15 hours ago"
       ]
     }
   ]
