@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2253319076794821439",
+      "id": "art-top-2765826105370838916",
       "category": "Jobs & Recruitment Desk",
       "title": "Top 8 Government Job Vacancy in December 2026 | Upcoming 10 सरकारी नौकरी के FORM | Vacancy 2026",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9013950004984357355",
+      "id": "art-top-8586394558944356876",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM MP Staff Nurse Recruitment 2026 Notification Out For 301 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7624701025519262472",
+      "id": "art-top-4446292895065507553",
       "category": "Jobs & Recruitment Desk",
       "title": "KV Rubber Board Kottayam Primary Teacher Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5268746537259881304",
+      "id": "art-top-3472933742597119623",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Project Research Scientist I Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2488831692921665379",
+      "id": "art-top-1900037388352924298",
       "category": "Jobs & Recruitment Desk",
       "title": "IHMCT Lower Division Clerk Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6234752657938864315",
+      "id": "art-top-2508527754485426479",
       "category": "Jobs & Recruitment Desk",
       "title": "Gurucharan University Recruitment 2026 – Apply Online for 14 Assistant Professor, Controller of Examination Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3989591735119588989",
+      "id": "art-top-657056253723269070",
       "category": "Jobs & Recruitment Desk",
       "title": "KV Dharwad Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -337,19 +337,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4213879704403991213",
+      "id": "art-edt-5767541443236457317",
       "category": "Admit Cards & Exam Desk",
-      "title": "Telangana Police SI hall ticket 2026 released at tgprb.in; 1.6 lakh candidates to appear for November 29",
+      "title": "Odisha SSB Junior Assistant admit card 2026: Hall ticket download details, exam dates and postponement no",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "Telangana Police SI hall ticket 2026 released at tgprb.in; 1.6 lakh candidates to appear for November 29. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "Odisha SSB Junior Assistant admit card 2026: Hall ticket download details, exam dates and postponement no. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 4 hours ago"
+        "Published: 14 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4771147274586387717",
+      "id": "art-edt-3305343996772579392",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Exam Day Guidelines: Check Do's And Don'ts For Management Test",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CAT 2026 Exam Day Guidelines: Check Do's And Don'ts For Management Test. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 53 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-8732564182680242658",
+      "id": "art-edt-5410871009967239046",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4840765542762627553",
+      "id": "art-edt-3939154729293640931",
       "category": "Admit Cards & Exam Desk",
       "title": "UIIC AO Mains Admit Card 2026 (OUT): Download Tier 2 Exam Hall Ticket PDF at uiic.co.in- Link Here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1426438119266536998",
+      "id": "art-edt-3211477125464228793",
       "category": "Admit Cards & Exam Desk",
       "title": "BSEB 2nd Dummy Admit Card 2027 out; corrections allowed till November 26",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5382794506386326144",
+      "id": "art-edt-1041344574461968634",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1059221121360150807",
+      "id": "art-eco-8091932503239173778",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2823881107120706854",
-      "category": "Economy & Industry Hiring",
-      "title": "Kroger lays off American workers, moves jobs to India",
-      "tag": "REPORTED",
-      "sources": "Yahoo Finance",
-      "body": "Kroger lays off American workers, moves jobs to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Yahoo Finance",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2132056585164976008",
+      "id": "art-eco-3878467501438355384",
       "category": "Economy & Industry Hiring",
       "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
       "tag": "REPORTED",
@@ -445,31 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-612610792085591952",
-      "category": "Economy & Industry Hiring",
-      "title": "'Stop complaining, look inwards': Congress hits back after PM Modi pulls up India Inc over jobs, salaries",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "'Stop complaining, look inwards': Congress hits back after PM Modi pulls up India Inc over jobs, salaries. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-6871700635203589417",
-      "category": "Economy & Industry Hiring",
-      "title": "Time for corporate India to put money where fresh jobs are",
-      "tag": "REPORTED",
-      "sources": "The New Indian Express",
-      "body": "Time for corporate India to put money where fresh jobs are. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The New Indian Express",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-3798025210190185258",
+      "id": "art-eco-7638507327259531156",
       "category": "Economy & Industry Hiring",
       "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
       "tag": "REPORTED",
@@ -481,7 +445,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8681126565440114061",
+      "id": "art-eco-446245695085882487",
+      "category": "Economy & Industry Hiring",
+      "title": "Companies cannot hike salaries without profits: CIEL HR chief on PM Modi's remark",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Companies cannot hike salaries without profits: CIEL HR chief on PM Modi's remark. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-2576427397029743491",
+      "category": "Economy & Industry Hiring",
+      "title": "IT contract staffing grows 10.1 per cent in India",
+      "tag": "REPORTED",
+      "sources": "TechGig",
+      "body": "IT contract staffing grows 10.1 per cent in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: TechGig",
+        "Timeline: 2 days ago"
+      ]
+    },
+    {
+      "id": "art-eco-6155685986205049267",
+      "category": "Economy & Industry Hiring",
+      "title": "Salesforce Layoffs 2026: Fifth Round of Job Cuts Hits India; What Is Garden Leave and Will Employees Get Salary?",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "Salesforce Layoffs 2026: Fifth Round of Job Cuts Hits India; What Is Garden Leave and Will Employees Get Salary?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8739726745017203221",
       "category": "Governance & Schemes Desk",
       "title": "Coconut Development Board Recruits for 35 Group A, B and C Posts",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6205512605917739508",
+      "id": "art-gov-8036621952110426641",
       "category": "Governance & Schemes Desk",
       "title": "Top 5 Government Jobs After Diploma in Engineering",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6357006312322986396",
+      "id": "art-gov-2675565574233678524",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 11 hours ago"
+        "Update: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-2959928463246353439",
+      "id": "art-gov-8940271866204673197",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB under fire as FAA exam cheating racket triggers protests",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6599204350737855849",
+      "id": "art-gov-6795888836264318131",
       "category": "Governance & Schemes Desk",
       "title": "Assam Rifles Recruitment 2026 Out, Apply Online for 354 Technical & Tradesman Posts",
       "tag": "CONFIRMED",
@@ -537,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Assam Rifles Recruitment 2026 Out, Apply Online for 354 Technical & Tradesman Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 52 minutes ago"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-7916227306147631411",
+      "id": "art-gov-3656438046535159519",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 2 hours ago"
+        "Update: 1 hour ago"
       ]
     }
   ]
