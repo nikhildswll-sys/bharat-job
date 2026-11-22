@@ -90,6 +90,34 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
+      "recruitment": "AEES Teaching Various Post Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UPESSC UP Headmaster Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UPESSC UP Principal Inter Level Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "Railway RRC NWR Apprentice Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
       "recruitment": "UPESSC UP TGT Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
@@ -125,13 +153,6 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Railway RRC NR Apprentice Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
       "recruitment": "UPSSSC Inter (12th) Level Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
@@ -147,27 +168,6 @@ window.ROZGAR_EPAPER_DATA = {
     },
     {
       "recruitment": "UPPSC RO / ARO Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "UPESSC UP Headmaster Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "UPESSC UP Principal Inter Level Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "Railway RRC NWR Apprentice Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-9174886068331361556",
+      "id": "art-top-6626480373300081690",
       "category": "Jobs & Recruitment Desk",
       "title": "Top 8 Government Job Vacancy in December 2026 | Upcoming 10 सरकारी नौकरी के FORM | Vacancy 2026",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5198068029899436833",
+      "id": "art-top-2315735436096026243",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Project Research Scientist I Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4211319925234032067",
+      "id": "art-top-4356593723423160612",
       "category": "Jobs & Recruitment Desk",
       "title": "KV Rubber Board Kottayam Primary Teacher Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1903307581694133780",
+      "id": "art-top-5692534513987897279",
       "category": "Jobs & Recruitment Desk",
       "title": "Gurucharan University Recruitment 2026 – Apply Online for 14 Assistant Professor, Controller of Examination Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-847734131370362938",
+      "id": "art-top-7705403445629032310",
       "category": "Jobs & Recruitment Desk",
       "title": "KV Dharwad Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -311,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8279441798273391641",
+      "id": "art-top-1348373208185566547",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BEML ITI Trainee Recruitment 2026 - Apply Online for 44 Fitter, Electrician Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BEML ITI Trainee Recruitment 2026 - Apply Online for 44 Fitter, Electrician Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 19 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4995601211975850612",
       "category": "Jobs & Recruitment Desk",
       "title": "MAKAUT Training and Placement Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2214773642307343921",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DEPwD Hyderabad Recruitment 2026 – Apply Offline for 83 Junior Assistant, Sweeper and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DEPwD Hyderabad Recruitment 2026 – Apply Offline for 83 Junior Assistant, Sweeper and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 20 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6392811042263483318",
+      "id": "art-edt-2057612253288076399",
       "category": "Admit Cards & Exam Desk",
       "title": "BSEB 2nd Dummy Admit Card 2027 released: Class 10, 12 students get time till November 26 to correct error",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2700451710847066910",
+      "id": "art-edt-8427432075696231342",
       "category": "Admit Cards & Exam Desk",
       "title": "BSEB Class 10, 12 Second Dummy Admit Cards 2027 Out: Check Download Link, Correction Details",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8488650237063215350",
+      "id": "art-edt-4044304983296405958",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4640426490746616084",
+      "id": "art-edt-4999186925267395875",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th City Slip 2026 Out at rssb.rajasthan.gov.in: Download Rajasthan CET Exam City Details Link",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-76227306560761660",
+      "id": "art-edt-8155423977786849463",
       "category": "Admit Cards & Exam Desk",
       "title": "BSEB 2nd Dummy Admit Card 2027 out; corrections allowed till November 26",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-778277686870532576",
+      "id": "art-edt-5611688052302925546",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8620433609493252481",
+      "id": "art-eco-5682808769937520010",
       "category": "Economy & Industry Hiring",
       "title": "Sports Becoming a More Viable Career Path in India: Envoy Periasamy Kumaran",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7966788532222656201",
+      "id": "art-eco-3194944116826965292",
       "category": "Economy & Industry Hiring",
       "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3837334389433187218",
+      "id": "art-eco-4528243611350811009",
       "category": "Economy & Industry Hiring",
       "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
       "tag": "REPORTED",
@@ -445,19 +445,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3503069754694283815",
+      "id": "art-eco-6243097136615398124",
       "category": "Economy & Industry Hiring",
-      "title": "Demand for experienced professionals rising as job market shifts: PwC India chief - India Today",
+      "title": "Companies cannot hike salaries without profits: CIEL HR chief on PM Modi's remark",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "Demand for experienced professionals rising as job market shifts: PwC India chief - India Today. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Companies cannot hike salaries without profits: CIEL HR chief on PM Modi's remark. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 22 hours ago"
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-4239156613691712382",
+      "id": "art-eco-184403712227514078",
+      "category": "Economy & Industry Hiring",
+      "title": "Kiss cam CEO Andy Byron returns to tech with new job at Materialize after Coldplay scandal",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Kiss cam CEO Andy Byron returns to tech with new job at Materialize after Coldplay scandal. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3640352213593095409",
       "category": "Economy & Industry Hiring",
       "title": "IT contract staffing grows 10.1 per cent in India",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8501642872381149005",
-      "category": "Economy & Industry Hiring",
-      "title": "Salesforce Layoffs 2026: Fifth Round of Job Cuts Hits India; What Is Garden Leave and Will Employees Get Salary?",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "Salesforce Layoffs 2026: Fifth Round of Job Cuts Hits India; What Is Garden Leave and Will Employees Get Salary?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-7189951975114969555",
+      "id": "art-gov-4154080629314466635",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5797027690204375189",
+      "id": "art-gov-8207414253098637831",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB under fire as FAA exam cheating racket triggers protests",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1100281458768544092",
+      "id": "art-gov-7434221044400677423",
       "category": "Governance & Schemes Desk",
       "title": "Top 5 Government Jobs After Diploma in Engineering",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4563068327136337627",
+      "id": "art-gov-1205509311059920565",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police Recruitment 2026 Notification OUT for 3000 Class 3 Posts; Check Vacancy & Other Details Here",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2012066146958238488",
+      "id": "art-gov-6769255028202439286",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-515489558997998504",
+      "id": "art-gov-6641995160489262924",
       "category": "Governance & Schemes Desk",
       "title": "Telangana Police SI Hall Ticket 2026 Out at tgprb.in, Download TSLPRB SI Admit Card PDF",
       "tag": "CONFIRMED",
