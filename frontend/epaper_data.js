@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4026981641584481611",
+      "id": "art-top-5126555934705495385",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM MP Staff Nurse Recruitment 2026 Notification Out For 301 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8144951247292915080",
+      "id": "art-top-1917002900097410168",
       "category": "Jobs & Recruitment Desk",
       "title": "IHMCT Lower Division Clerk Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,33 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-95050780673680989",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NHM MP Staff Nurse Recruitment 2026 - Apply Online for 301 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NHM MP Staff Nurse Recruitment 2026 - Apply Online for 301 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6366453842211300207",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JRHMS Community Health Officer Recruitment 2026 – Apply Online for 1038 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JRHMS Community Health Officer Recruitment 2026 – Apply Online for 1038 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5411605841057039495",
+      "id": "art-top-8955909504003188912",
       "category": "Jobs & Recruitment Desk",
       "title": "APS LBS Marg Recruitment 2026 – Walkin for 2 PRT, Chemistry Lab Attendant Posts",
       "tag": "CONFIRMED",
@@ -311,12 +285,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-970171536964013081",
+      "id": "art-top-5332494871796982641",
       "category": "Jobs & Recruitment Desk",
-      "title": "KV Dharwad Recruitment 2026: Walk-in for 5 Vacancies",
+      "title": "NHM MP Staff Nurse Recruitment 2026 - Apply Online for 301 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "KV Dharwad Recruitment 2026: Walk-in for 5 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NHM MP Staff Nurse Recruitment 2026 - Apply Online for 301 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: Yesterday",
@@ -324,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2581566425868159275",
+      "id": "art-top-3018253300352330003",
+      "category": "Jobs & Recruitment Desk",
+      "title": "JRHMS Community Health Officer Recruitment 2026 – Apply Online for 1038 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "JRHMS Community Health Officer Recruitment 2026 – Apply Online for 1038 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4994899962451651315",
       "category": "Jobs & Recruitment Desk",
       "title": "Gurucharan University Recruitment 2026 – Apply Online for 14 Assistant Professor, Controller of Examination Posts",
       "tag": "CONFIRMED",
@@ -337,79 +324,56 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4027927655037426923",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Odisha SSB Junior Assistant admit card 2026: Hall ticket download details, exam dates and postponement no",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Odisha SSB Junior Assistant admit card 2026: Hall ticket download details, exam dates and postponement no. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-6646351747302830479",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KV Dharwad Recruitment 2026: Walk-in for 5 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KV Dharwad Recruitment 2026: Walk-in for 5 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: The Times of India",
-        "Published: 3 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-2034171968414531588",
+      "id": "art-edt-2482064355138444660",
       "category": "Admit Cards & Exam Desk",
-      "title": "CAT 2026 Exam Day Guidelines: Check Do's And Don'ts For Management Test",
+      "title": "UPSC CMS 2027 Application Form: Start Date, Last Date and Process",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "CAT 2026 Exam Day Guidelines: Check Do's And Don'ts For Management Test. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPSC CMS 2027 Application Form: Start Date, Last Date and Process. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: NDTV",
-        "Published: 4 hours ago"
+        "Source: PW",
+        "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-edt-3246241452188137563",
+      "id": "art-edt-5816158661578821823",
       "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Board 2nd Dummy Admit Card 2027 Class 10, 12 Released! Check steps to download BSEB matric, inter dummy admit card here",
+      "title": "UKPSC PCS Pre Admit Card 2026 Out, Download Link, Exam Date and Hall Ticket Details",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "Bihar Board 2nd Dummy Admit Card 2027 Class 10, 12 Released! Check steps to download BSEB matric, inter dummy admit card here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UKPSC PCS Pre Admit Card 2026 Out, Download Link, Exam Date and Hall Ticket Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Education Times",
-        "Published: 3 hours ago"
+        "Source: PW",
+        "Published: 49 minutes ago"
       ]
     },
     {
-      "id": "art-edt-7740868714291064451",
+      "id": "art-edt-2167310779769533849",
       "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December",
+      "title": "UPSC Interview 2026 Required Details Submission Last Date: 25 नवंबर तक करें Online Submission",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPSC Interview 2026 Required Details Submission Last Date: 25 नवंबर तक करें Online Submission. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
-        "Published: 1 hour ago"
+        "Source: PW",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-7311096868822049849",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UIIC AO Mains Admit Card 2026 (OUT): Download Tier 2 Exam Hall Ticket PDF at uiic.co.in- Link Here",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "UIIC AO Mains Admit Card 2026 (OUT): Download Tier 2 Exam Hall Ticket PDF at uiic.co.in- Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7352253780549937656",
-      "category": "Admit Cards & Exam Desk",
-      "title": "BSEB 2nd Dummy Admit Card 2027 out; corrections allowed till November 26",
-      "tag": "REPORTED",
-      "sources": "FlipItMoney",
-      "body": "BSEB 2nd Dummy Admit Card 2027 out; corrections allowed till November 26. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: FlipItMoney",
-        "Published: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2123327820416636221",
+      "id": "art-eco-8651078844449330590",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -421,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7720335915465737554",
+      "id": "art-eco-8010667896610731224",
       "category": "Economy & Industry Hiring",
       "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
       "tag": "REPORTED",
@@ -433,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-112729429421321071",
+      "id": "art-eco-1293497950161480570",
       "category": "Economy & Industry Hiring",
       "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
       "tag": "REPORTED",
@@ -445,31 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-663008648649782274",
+      "id": "art-eco-4375837373824672495",
       "category": "Economy & Industry Hiring",
-      "title": "Degrees don't guarantee jobs: Kailash Hospitals founder Mahesh Sharma on skills gap",
+      "title": "Companies cannot hike salaries without profits: CIEL HR chief on PM Modi's remark",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "Degrees don't guarantee jobs: Kailash Hospitals founder Mahesh Sharma on skills gap. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Companies cannot hike salaries without profits: CIEL HR chief on PM Modi's remark. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
         "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-6213865210202131694",
-      "category": "Economy & Industry Hiring",
-      "title": "IT contract staffing grows 10.1 per cent in India",
-      "tag": "REPORTED",
-      "sources": "TechGig",
-      "body": "IT contract staffing grows 10.1 per cent in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: TechGig",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-1764835173413982417",
+      "id": "art-eco-64064251328493822",
       "category": "Economy & Industry Hiring",
       "title": "Salesforce Layoffs 2026: Fifth Round of Job Cuts Hits India; What Is Garden Leave and Will Employees Get Salary?",
       "tag": "REPORTED",
@@ -481,75 +433,87 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3644101566632254887",
-      "category": "Governance & Schemes Desk",
-      "title": "Coconut Development Board Recruits for 35 Group A, B and C Posts",
-      "tag": "CONFIRMED",
-      "sources": "Elets eGov",
-      "body": "Coconut Development Board Recruits for 35 Group A, B and C Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-961736559463612593",
+      "category": "Economy & Industry Hiring",
+      "title": "IT contract staffing grows 10.1 per cent in India",
+      "tag": "REPORTED",
+      "sources": "TechGig",
+      "body": "IT contract staffing grows 10.1 per cent in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Elets eGov",
-        "Update: 18 hours ago"
+        "Source: TechGig",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-gov-8073190990452306995",
+      "id": "art-gov-3022115454847292754",
       "category": "Governance & Schemes Desk",
-      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
+      "title": "Amit Shah Says Northeast Development, Youth Employment Top Priority for Modi Government",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "DD India",
+      "body": "Amit Shah Says Northeast Development, Youth Employment Top Priority for Modi Government. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 5 hours ago"
+        "Source: DD India",
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-4781066279174433915",
+      "id": "art-gov-9073233100724363343",
       "category": "Governance & Schemes Desk",
-      "title": "JKSSB under fire as FAA exam cheating racket triggers protests",
+      "title": "Empowering Youth, Transforming India",
+      "tag": "CONFIRMED",
+      "sources": "pib.gov.in",
+      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: pib.gov.in",
+        "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8402583290394218525",
+      "category": "Governance & Schemes Desk",
+      "title": "Welfare schemes must reach every member of Bovi community: Ramappa",
+      "tag": "CONFIRMED",
+      "sources": "The Hindu",
+      "body": "Welfare schemes must reach every member of Bovi community: Ramappa. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Hindu",
+        "Update: 23 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8872096564881418610",
+      "category": "Governance & Schemes Desk",
+      "title": "Beyond Government Jobs",
       "tag": "CONFIRMED",
       "sources": "Greater Kashmir",
-      "body": "JKSSB under fire as FAA exam cheating racket triggers protests. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Beyond Government Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Greater Kashmir",
-        "Update: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4974045629406832367",
-      "category": "Governance & Schemes Desk",
-      "title": "Top 5 Government Jobs After Diploma in Engineering",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Top 5 Government Jobs After Diploma in Engineering. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7866715481566105865",
+      "id": "art-gov-1964689468726815061",
       "category": "Governance & Schemes Desk",
-      "title": "Students intensify indefinite strike over J&K recruitment scam despite cold wave",
+      "title": "Govt reports only 34% job placements in skill schemes",
       "tag": "CONFIRMED",
-      "sources": "FlipItMoney",
-      "body": "Students intensify indefinite strike over J&K recruitment scam despite cold wave. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Times of India",
+      "body": "Govt reports only 34% job placements in skill schemes. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FlipItMoney",
-        "Update: 7 hours ago"
+        "Source: The Times of India",
+        "Update: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-2489448411851669403",
+      "id": "art-gov-3248048222470585653",
       "category": "Governance & Schemes Desk",
-      "title": "UP TGT Notification 2026 Out, Apply Online Form 2026 for 17735 Posts, Check Fee and Last Date",
+      "title": "Rajnath Singh arrives in Uttarakhand to address concluding session of BJP State Working Committee meet",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP TGT Notification 2026 Out, Apply Online Form 2026 for 17735 Posts, Check Fee and Last Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "www.indiagazette.com",
+      "body": "Rajnath Singh arrives in Uttarakhand to address concluding session of BJP State Working Committee meet. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 3 hours ago"
+        "Source: www.indiagazette.com",
+        "Update: 6 hours ago"
       ]
     }
   ]
