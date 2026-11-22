@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6129011588523200419",
+      "id": "art-top-5170717386790138932",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM MP Staff Nurse Recruitment 2026 Notification Out For 301 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8252443203303110149",
+      "id": "art-top-141863553837080241",
       "category": "Jobs & Recruitment Desk",
       "title": "IHMCT Lower Division Clerk Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,33 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6608608306850816842",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GRSA Resource Person Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GRSA Resource Person Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7996588610125827538",
-      "category": "Jobs & Recruitment Desk",
-      "title": "APS LBS Marg Recruitment 2026 – Walkin for 2 PRT, Chemistry Lab Attendant Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "APS LBS Marg Recruitment 2026 – Walkin for 2 PRT, Chemistry Lab Attendant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2838074248151333404",
+      "id": "art-top-3220724366121075409",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM MP Staff Nurse Recruitment 2026 - Apply Online for 301 Posts",
       "tag": "CONFIRMED",
@@ -311,20 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-441171706951560017",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KGMU Project Research Scientist I Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KGMU Project Research Scientist I Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4142743163082839510",
+      "id": "art-top-7831652119711282343",
       "category": "Jobs & Recruitment Desk",
       "title": "JRHMS Community Health Officer Recruitment 2026 – Apply Online for 1038 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +298,46 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6572859582704673291",
+      "id": "art-top-5641637060432844148",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KV Dharwad Recruitment 2026: Walk-in for 5 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KV Dharwad Recruitment 2026: Walk-in for 5 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6883706575971155576",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MPUAT Recruitment 2026: Walk-in for 2 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MPUAT Recruitment 2026: Walk-in for 2 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1391289883912402346",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KGMU Project Research Scientist I Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KGMU Project Research Scientist I Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-8411920839470005229",
       "category": "Admit Cards & Exam Desk",
       "title": "CISF ASI admit card 2026: Hall ticket to be released on November 27 for ASI, Constable posts; check exam schedule",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CISF ASI admit card 2026: Hall ticket to be released on November 27 for ASI, Constable posts; check exam schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-1771084159457355032",
+      "id": "art-edt-2699770609723039236",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Exam Day Guidelines: Check Do's And Don'ts For Management Test",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5456567181490598649",
+      "id": "art-edt-2255192952945601395",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 2nd Dummy Admit Card 2027 Class 10, 12 Released! Check steps to download BSEB matric, inter dummy admit card here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4493330844112231101",
+      "id": "art-edt-1786091243241113814",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7815504515753573659",
+      "id": "art-edt-1452122272238055523",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9015511617689398734",
+      "id": "art-edt-3522395834342789902",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026: Download Prelims Hall Ticket PDF at uppsc.up.nic.in- Link Here Soon",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPPSC PCS Admit Card 2026: Download Prelims Hall Ticket PDF at uppsc.up.nic.in- Link Here Soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-8001638586172621080",
+      "id": "art-eco-6974938479296389474",
       "category": "Economy & Industry Hiring",
       "title": "India registers improvement in employment in October, rural areas lead",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1346321240902012038",
+      "id": "art-eco-5160924485368011890",
       "category": "Economy & Industry Hiring",
       "title": "Assam Man Missing After Job Trip. Family Fears He's Fighting Russia's War",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2430250312387837677",
+      "id": "art-eco-7931788567745552688",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6526009319413310359",
+      "id": "art-eco-763851105428923706",
       "category": "Economy & Industry Hiring",
       "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5243357867414728231",
+      "id": "art-eco-2077199923970305754",
       "category": "Economy & Industry Hiring",
       "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1237080434644038765",
+      "id": "art-eco-6663301395654373232",
       "category": "Economy & Industry Hiring",
       "title": "Companies cannot hike salaries without profits: CIEL HR chief on PM Modi's remark",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2386852653276624285",
+      "id": "art-gov-2514984684596117666",
       "category": "Governance & Schemes Desk",
       "title": "Coconut Development Board Recruits for 35 Group A, B and C Posts",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2209330224294717046",
+      "id": "art-gov-2432826069227243911",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -505,31 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-752771992429168449",
-      "category": "Governance & Schemes Desk",
-      "title": "Black unemployment hints at a job market in worse shape than it seems",
-      "tag": "CONFIRMED",
-      "sources": "Inquirer.com",
-      "body": "Black unemployment hints at a job market in worse shape than it seems. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Inquirer.com",
-        "Update: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3548177494674832643",
-      "category": "Governance & Schemes Desk",
-      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6781260329198698548",
+      "id": "art-gov-4875009535072278540",
       "category": "Governance & Schemes Desk",
       "title": "Telangana Police SI Hall Ticket 2026 Out at tgprb.in, Download TSLPRB SI Admit Card PDF",
       "tag": "CONFIRMED",
@@ -541,15 +517,39 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4499969189744854318",
+      "id": "art-gov-7481727673049328587",
       "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 11 hours ago"
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2924281837974827822",
+      "category": "Governance & Schemes Desk",
+      "title": "Telangana Assistant Professor Vacancy 2026 OUT for 526 Posts, Notification on 1 December",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Telangana Assistant Professor Vacancy 2026 OUT for 526 Posts, Notification on 1 December. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3451216679563957233",
+      "category": "Governance & Schemes Desk",
+      "title": "UP TGT Notification 2026 Out, Apply Online Form 2026 for 17735 Posts, Check Fee and Last Date",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UP TGT Notification 2026 Out, Apply Online Form 2026 for 17735 Posts, Check Fee and Last Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
       ]
     }
   ]
