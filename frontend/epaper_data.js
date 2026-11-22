@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-377763563255222096",
+      "id": "art-top-1571944315926952942",
       "category": "Jobs & Recruitment Desk",
       "title": "Top 8 Government Job Vacancy in December 2026 | Upcoming 10 सरकारी नौकरी के FORM | Vacancy 2026",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2702566671619972580",
+      "id": "art-top-673602248324716686",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Project Research Scientist I Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KGMU Project Research Scientist I Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 16 hours ago",
+        "Reported: 17 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8873894148081327329",
+      "id": "art-top-6584846598930730399",
       "category": "Jobs & Recruitment Desk",
       "title": "KV Rubber Board Kottayam Primary Teacher Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5011790868921547120",
+      "id": "art-top-3364670817790951671",
       "category": "Jobs & Recruitment Desk",
       "title": "Gurucharan University Recruitment 2026 – Apply Online for 14 Assistant Professor, Controller of Examination Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-938763178127536845",
+      "id": "art-top-9145548300541103376",
       "category": "Jobs & Recruitment Desk",
       "title": "KV Dharwad Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KV Dharwad Recruitment 2026: Walk-in for 5 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 18 hours ago",
+        "Reported: 19 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5355532465339340711",
+      "id": "art-top-143828633805278824",
       "category": "Jobs & Recruitment Desk",
       "title": "MAKAUT Training and Placement Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5420234676469464969",
+      "id": "art-top-2766450967349587583",
       "category": "Jobs & Recruitment Desk",
       "title": "DEPwD Hyderabad Recruitment 2026 – Apply Offline for 83 Junior Assistant, Sweeper and More Posts",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DEPwD Hyderabad Recruitment 2026 – Apply Offline for 83 Junior Assistant, Sweeper and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 19 hours ago",
+        "Reported: 20 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5898969493366618005",
+      "id": "art-edt-874163931238297109",
       "category": "Admit Cards & Exam Desk",
       "title": "BSEB 2nd Dummy Admit Card 2027 released: Class 10, 12 students get time till November 26 to correct error",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4326840597999387675",
+      "id": "art-edt-3976651497357702743",
       "category": "Admit Cards & Exam Desk",
       "title": "BSEB Class 10, 12 Second Dummy Admit Cards 2027 Out: Check Download Link, Correction Details",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6500269808626024197",
+      "id": "art-edt-5481632187670586870",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December",
       "tag": "REPORTED",
@@ -369,23 +369,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 33 minutes ago"
+        "Published: 43 minutes ago"
       ]
     },
     {
-      "id": "art-edt-6820712239111631434",
+      "id": "art-edt-7896257701641615972",
       "category": "Admit Cards & Exam Desk",
-      "title": "CLAT 2027 admit card released for UG, PG exams; download hall tickets at consortiumofnlus.ac.in",
+      "title": "Rajasthan CET 12th City Slip 2026 Out at rssb.rajasthan.gov.in: Download Rajasthan CET Exam City Details Link",
       "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "CLAT 2027 admit card released for UG, PG exams; download hall tickets at consortiumofnlus.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "Rajasthan CET 12th City Slip 2026 Out at rssb.rajasthan.gov.in: Download Rajasthan CET Exam City Details Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Indian Express",
-        "Published: 23 hours ago"
+        "Source: Jagran Josh",
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-7053112939872804443",
+      "id": "art-edt-655646686031187750",
+      "category": "Admit Cards & Exam Desk",
+      "title": "BSEB 2nd Dummy Admit Card 2027 out; corrections allowed till November 26",
+      "tag": "REPORTED",
+      "sources": "FlipItMoney",
+      "body": "BSEB 2nd Dummy Admit Card 2027 out; corrections allowed till November 26. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: FlipItMoney",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-5887612268963946335",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6158446309726289909",
-      "category": "Admit Cards & Exam Desk",
-      "title": "BSEB 2nd dummy admit card 2027 out for Class 10, 12 exams; correction window till Nov 26",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "BSEB 2nd dummy admit card 2027 out for Class 10, 12 exams; correction window till Nov 26. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5894824487834444726",
+      "id": "art-eco-7371828644136161178",
       "category": "Economy & Industry Hiring",
       "title": "Sports Becoming a More Viable Career Path in India: Envoy Periasamy Kumaran",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3888458036221891187",
-      "category": "Economy & Industry Hiring",
-      "title": "Demand for experienced professionals rising as job market shifts: PwC India chief - India Today",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Demand for experienced professionals rising as job market shifts: PwC India chief - India Today. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7224179259130993782",
+      "id": "art-eco-6857274126731525015",
       "category": "Economy & Industry Hiring",
       "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
       "tag": "REPORTED",
@@ -445,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4890773988090016668",
+      "id": "art-eco-5083261351505037360",
+      "category": "Economy & Industry Hiring",
+      "title": "Demand for experienced professionals rising as job market shifts: PwC India chief - India Today",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Demand for experienced professionals rising as job market shifts: PwC India chief - India Today. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3116399865127079129",
       "category": "Economy & Industry Hiring",
       "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6072538221275439812",
+      "id": "art-eco-3755173668823993941",
       "category": "Economy & Industry Hiring",
       "title": "IT contract staffing grows 10.1 per cent in India",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1873887252778748488",
+      "id": "art-eco-7393922536611290737",
       "category": "Economy & Industry Hiring",
       "title": "Salesforce Layoffs 2026: Fifth Round of Job Cuts Hits India; What Is Garden Leave and Will Employees Get Salary?",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6298269845117999103",
+      "id": "art-gov-1692509878343243342",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8776349596840488847",
+      "id": "art-gov-3304864161744782620",
+      "category": "Governance & Schemes Desk",
+      "title": "JKSSB under fire as FAA exam cheating racket triggers protests",
+      "tag": "CONFIRMED",
+      "sources": "Greater Kashmir",
+      "body": "JKSSB under fire as FAA exam cheating racket triggers protests. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Greater Kashmir",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-96535035111632327",
       "category": "Governance & Schemes Desk",
       "title": "Top 5 Government Jobs After Diploma in Engineering",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1633447958101080652",
+      "id": "art-gov-1495327692338205922",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police Recruitment 2026 Notification OUT for 3000 Class 3 Posts; Check Vacancy & Other Details Here",
       "tag": "CONFIRMED",
@@ -517,19 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6742097340794006363",
-      "category": "Governance & Schemes Desk",
-      "title": "JKSSB under fire as FAA exam cheating racket triggers protests",
-      "tag": "CONFIRMED",
-      "sources": "Greater Kashmir",
-      "body": "JKSSB under fire as FAA exam cheating racket triggers protests. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Greater Kashmir",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5169928013324121003",
+      "id": "art-gov-6996052202495095883",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -537,19 +537,19 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-2080506868038565665",
+      "id": "art-gov-2931667947458675390",
       "category": "Governance & Schemes Desk",
-      "title": "TCIL Recruitment 2026 – PESB Invites Applications for Director (Technical) Post, Salary Up to ₹3.40 Lakh",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
-      "sources": "The Impressive Times",
-      "body": "TCIL Recruitment 2026 – PESB Invites Applications for Director (Technical) Post, Salary Up to ₹3.40 Lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Impressive Times",
-        "Update: 13 hours ago"
+        "Source: Adda247",
+        "Update: 1 hour ago"
       ]
     }
   ]
