@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 7
+        "count": 5
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -844,23 +844,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-hartron-13-11-2613-11-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "13/11/2613/11/2026",
-        "title": "HARTRON",
-        "post_name": "HARTRON Vacancy 2026 - 110 Data Entry Operator PostsHARTRON Data Entry Operator Vacancy 2026",
-        "vacancies": "Data Entry Operator – 110 Posts",
-        "qualification": "110 Posts",
-        "last_date": "BCA, B.Sc, Diploma, ITI",
-        "notification_url": "https://www.hartron.org.in/wp-content/uploads/2026/11/Eligibility_Criteria-1.pdf",
-        "apply_url": "https://hartron.org.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "haryana-ccs-hau-09-11-2609-11-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -892,23 +875,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.A, B.Arch, BCA, B.B.A, B.Com, B.Sc, B.Tech/B.E, Diploma, ITI",
         "notification_url": "https://rites.com/Upload/Career/Advertisment_for_Engagement_of_Apprentices_for_FY_2026_27_(2)_pdf-2026-Nov-04-16-7-17.pdf",
         "apply_url": "https://nats.education.gov.in/student_type.php",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-rites-03-11-2603-11-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "03/11/2603/11/2026",
-        "title": "RITES",
-        "post_name": "RITES Vacancy 2026 - 31 Senior Technical Assistant PostsRITES Senior Technical Assistant Vacancy 2026",
-        "vacancies": "Senior Technical Assistant – 31 Posts",
-        "qualification": "31 Posts",
-        "last_date": "Diploma",
-        "notification_url": "https://rites.com/Upload/Career/CL_12_26_pdf-2026-Nov-02-17-43-47.pdf",
-        "apply_url": "https://rites.com/Upload/Career/CL_12_26_pdf-2026-Nov-02-17-43-47.pdf",
         "status": "Application Open"
     },
     {
