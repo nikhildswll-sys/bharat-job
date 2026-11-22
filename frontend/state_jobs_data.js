@@ -31,7 +31,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Rajasthan",
         "color": "orange",
         "portal": "https://rsmssb.rajasthan.gov.in",
-        "count": 2
+        "count": 1
     },
     "mp": {
         "name": "Madhya Pradesh",
@@ -725,23 +725,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "rajasthan-rrc-north-western-railway-21-10-2621-10-2026",
-        "state_id": "rajasthan",
-        "state_name": "Rajasthan",
-        "state_badge": "Rajasthan",
-        "state_color": "orange",
-        "official_portal": "https://rsmssb.rajasthan.gov.in",
-        "post_date": "21/10/2621/10/2026",
-        "title": "RRC North Western Railway",
-        "post_name": "RRC North Western Railway Vacancy 2026 - 2008 Act Apprentice PostsRRC North Western Railway Act Apprentice Vacancy 2026",
-        "vacancies": "Act Apprentice – 2008 Posts",
-        "qualification": "2008 Posts",
-        "last_date": "ITI, 10TH",
-        "notification_url": "https://rrcjaipur.in/storeWebFiles/1008_11718187.PDF",
-        "apply_url": "https://rrcjaipur.in/storeWebFiles/1008_11718187.PDF",
-        "status": "Application Open"
-    },
-    {
         "id": "mp-nhm-mp-21-11-2621-11-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1184,20 +1167,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-aees-02-11-2602-11-2026",
+        "id": "maharashtra-mmrcl-31-10-2631-10-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
         "state_badge": "Maharashtra",
         "state_color": "blue",
         "official_portal": "https://mpsc.gov.in",
-        "post_date": "02/11/2602/11/2026",
-        "title": "AEES",
-        "post_name": "AEES Vacancy 2026 - 254 PGT, TGT, PRT and More PostsAEES Vacancy 2026",
-        "vacancies": "PGT, TGT, PRT and More – 254 Posts",
-        "qualification": "254 Posts",
-        "last_date": "B.Ed, 12TH, Any Masters Degree, M.Ed, M.E/M.Tech, MCA",
-        "notification_url": "https://aees.gov.in/",
-        "apply_url": "https://aees.gov.in/",
+        "post_date": "31/10/2631/10/2026",
+        "title": "MMRCL",
+        "post_name": "MMRCL Vacancy 2026 - 35 Junior Engineer, Assistant Engineer and More PostsMMRCL Vacancy 2026",
+        "vacancies": "Junior Engineer, Assistant Engineer and More – 35 Posts",
+        "qualification": "35 Posts",
+        "last_date": "Graduate, B.Tech/B.E, CA, Diploma, MCA",
+        "notification_url": "https://mmrcl-private.s3.amazonaws.com/media/private/hr/advertisement/Advt_04-2026_kOHebu8.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6ODU52H5SW2BT6CA%2F20261031%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261031T042140Z&X-Amz-Expires=10800&X-Amz-SignedHeaders=host&X-Amz-Signature=1d7495fc55e3d7168072dc132d0d86ac8677ed68134deeb7ae559c0ad86ca9d4",
+        "apply_url": "https://mmrcl-private.s3.amazonaws.com/media/private/hr/advertisement/Advt_04-2026_kOHebu8.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6ODU52H5SW2BT6CA%2F20261031%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261031T042140Z&X-Amz-Expires=10800&X-Amz-SignedHeaders=host&X-Amz-Signature=1d7495fc55e3d7168072dc132d0d86ac8677ed68134deeb7ae559c0ad86ca9d4",
         "status": "Application Open"
     },
     {
