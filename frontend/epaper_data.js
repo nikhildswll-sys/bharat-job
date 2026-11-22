@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3143380924423471010",
+      "id": "art-top-1613818620229900487",
       "category": "Jobs & Recruitment Desk",
       "title": "Top 8 Government Job Vacancy in December 2026 | Upcoming 10 सरकारी नौकरी के FORM | Vacancy 2026",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3519810244137240535",
+      "id": "art-top-860522044465942940",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM MP Staff Nurse Recruitment 2026 Notification Out For 301 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2163024462838462019",
+      "id": "art-top-3846941436031565891",
       "category": "Jobs & Recruitment Desk",
       "title": "KV Rubber Board Kottayam Primary Teacher Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5369133293395433213",
+      "id": "art-top-2554358425437485337",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Project Research Scientist I Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6039630429399833733",
+      "id": "art-top-8069256816654790036",
       "category": "Jobs & Recruitment Desk",
       "title": "IHMCT Lower Division Clerk Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5446779227509284278",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Gurucharan University Recruitment 2026 – Apply Online for 14 Assistant Professor, Controller of Examination Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Gurucharan University Recruitment 2026 – Apply Online for 14 Assistant Professor, Controller of Examination Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 22 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2029828334542634963",
+      "id": "art-top-1557481019182730052",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Roorkee Project Assistant (Hydrology) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-536236769149407141",
+      "id": "art-top-2490382088752465721",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Gurucharan University Recruitment 2026 – Apply Online for 14 Assistant Professor, Controller of Examination Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Gurucharan University Recruitment 2026 – Apply Online for 14 Assistant Professor, Controller of Examination Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 22 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-281638303201799130",
       "category": "Admit Cards & Exam Desk",
       "title": "Odisha SSB Junior Assistant admit card 2026: Hall ticket download details, exam dates and postponement no",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Odisha SSB Junior Assistant admit card 2026: Hall ticket download details, exam dates and postponement no. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 44 minutes ago"
+        "Published: 55 minutes ago"
       ]
     },
     {
-      "id": "art-edt-5836270442903454456",
+      "id": "art-edt-4001340756796627005",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Exam Day Guidelines: Check Do's And Don'ts For Management Test",
       "tag": "REPORTED",
@@ -361,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2200819747645041729",
+      "id": "art-edt-5688960893549507135",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar Board 2nd Dummy Admit Card 2027 Class 10, 12 Released! Check steps to download BSEB matric, inter dummy admit card here",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "Bihar Board 2nd Dummy Admit Card 2027 Class 10, 12 Released! Check steps to download BSEB matric, inter dummy admit card here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 11 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-4532844764370210729",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December",
       "tag": "REPORTED",
@@ -369,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-3817574223030404128",
+      "id": "art-edt-1390713344176104221",
       "category": "Admit Cards & Exam Desk",
       "title": "UIIC AO Mains Admit Card 2026 (OUT): Download Tier 2 Exam Hall Ticket PDF at uiic.co.in- Link Here",
       "tag": "REPORTED",
@@ -381,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UIIC AO Mains Admit Card 2026 (OUT): Download Tier 2 Exam Hall Ticket PDF at uiic.co.in- Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-8726483502004840127",
+      "id": "art-edt-107876919788263433",
       "category": "Admit Cards & Exam Desk",
       "title": "BSEB 2nd Dummy Admit Card 2027 out; corrections allowed till November 26",
       "tag": "REPORTED",
@@ -397,31 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7868707876830680853",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4739507245829523129",
-      "category": "Economy & Industry Hiring",
-      "title": "‘Pretending to speak for ordinary people’: Vijayan on PM Modi's remarks on corporate jobs, wages",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "‘Pretending to speak for ordinary people’: Vijayan on PM Modi's remarks on corporate jobs, wages. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3622379257096931189",
+      "id": "art-eco-5816653405448288719",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -433,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7236051042340501151",
-      "category": "Economy & Industry Hiring",
-      "title": "Kroger lays off American workers, moves jobs to India",
-      "tag": "REPORTED",
-      "sources": "Yahoo Finance",
-      "body": "Kroger lays off American workers, moves jobs to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Yahoo Finance",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5294129352003634849",
+      "id": "art-eco-6230298756173785534",
       "category": "Economy & Industry Hiring",
       "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
       "tag": "REPORTED",
@@ -457,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1139894557116380903",
+      "id": "art-eco-5125011792455626596",
       "category": "Economy & Industry Hiring",
       "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
       "tag": "REPORTED",
@@ -469,87 +445,111 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2293219596726877198",
+      "id": "art-eco-6125013696794529565",
       "category": "Economy & Industry Hiring",
-      "title": "Degrees don't guarantee jobs: Kailash Hospitals founder Mahesh Sharma on skills gap",
+      "title": "Companies cannot hike salaries without profits: CIEL HR chief on PM Modi's remark",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "Degrees don't guarantee jobs: Kailash Hospitals founder Mahesh Sharma on skills gap. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Companies cannot hike salaries without profits: CIEL HR chief on PM Modi's remark. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-1602874211684303633",
+      "category": "Economy & Industry Hiring",
+      "title": "IT contract staffing grows 10.1 per cent in India",
+      "tag": "REPORTED",
+      "sources": "TechGig",
+      "body": "IT contract staffing grows 10.1 per cent in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: TechGig",
         "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-gov-4017625840185785267",
-      "category": "Governance & Schemes Desk",
-      "title": "Coconut Development Board Recruits for 35 Group A, B and C Posts",
-      "tag": "CONFIRMED",
-      "sources": "Elets eGov",
-      "body": "Coconut Development Board Recruits for 35 Group A, B and C Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-9061069455122992371",
+      "category": "Economy & Industry Hiring",
+      "title": "Salesforce Layoffs 2026: Fifth Round of Job Cuts Hits India; What Is Garden Leave and Will Employees Get Salary?",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "Salesforce Layoffs 2026: Fifth Round of Job Cuts Hits India; What Is Garden Leave and Will Employees Get Salary?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Elets eGov",
-        "Update: 14 hours ago"
+        "Source: Jagran Josh",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-gov-4998748157222810368",
+      "id": "art-gov-4422121808611947197",
       "category": "Governance & Schemes Desk",
-      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
+      "title": "Welfare schemes must reach every member of Bovi community: Ramappa",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Hindu",
+      "body": "Welfare schemes must reach every member of Bovi community: Ramappa. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
+        "Source: The Hindu",
+        "Update: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-7251104061792155915",
+      "id": "art-gov-8797614399424535665",
       "category": "Governance & Schemes Desk",
-      "title": "Top 5 Government Jobs After Diploma in Engineering",
+      "title": "Empowering Youth, Transforming India",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Top 5 Government Jobs After Diploma in Engineering. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "pib.gov.in",
+      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
+        "Source: pib.gov.in",
+        "Update: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5874967595014708404",
+      "category": "Governance & Schemes Desk",
+      "title": "Beyond Government Jobs",
+      "tag": "CONFIRMED",
+      "sources": "Greater Kashmir",
+      "body": "Beyond Government Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Greater Kashmir",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2842828150079953482",
+      "id": "art-gov-3480673783849471662",
       "category": "Governance & Schemes Desk",
-      "title": "JKSSB under fire as FAA exam cheating racket triggers protests",
+      "title": "'Congress ignored Arunachal development, provided inadequate funds': HM Amit Shah",
       "tag": "CONFIRMED",
-      "sources": "Greater Kashmir",
-      "body": "JKSSB under fire as FAA exam cheating racket triggers protests. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The New Indian Express",
+      "body": "'Congress ignored Arunachal development, provided inadequate funds': HM Amit Shah. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Greater Kashmir",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6329002581042105514",
-      "category": "Governance & Schemes Desk",
-      "title": "Students intensify indefinite strike over J&K recruitment scam despite cold wave",
-      "tag": "CONFIRMED",
-      "sources": "FlipItMoney",
-      "body": "Students intensify indefinite strike over J&K recruitment scam despite cold wave. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FlipItMoney",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4576386618864988005",
-      "category": "Governance & Schemes Desk",
-      "title": "Assam Rifles Recruitment 2026 Out, Apply Online for 354 Technical & Tradesman Posts",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Assam Rifles Recruitment 2026 Out, Apply Online for 354 Technical & Tradesman Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: The New Indian Express",
         "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-3985347141633180972",
+      "category": "Governance & Schemes Desk",
+      "title": "Govt reports only 34% job placements in skill schemes",
+      "tag": "CONFIRMED",
+      "sources": "The Times of India",
+      "body": "Govt reports only 34% job placements in skill schemes. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Times of India",
+        "Update: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1823158533512746829",
+      "category": "Governance & Schemes Desk",
+      "title": "What Does The Milburn Review Tell Us About The Hard Choices Facing The Government?",
+      "tag": "CONFIRMED",
+      "sources": "NIESR",
+      "body": "What Does The Milburn Review Tell Us About The Hard Choices Facing The Government?. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: NIESR",
+        "Update: Yesterday"
       ]
     }
   ]
