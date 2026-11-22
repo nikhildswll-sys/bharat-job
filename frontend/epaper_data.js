@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1874536949265058877",
+      "id": "art-top-64700401256981555",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM MP Staff Nurse Recruitment 2026 Notification Out For 301 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5749048799160647528",
+      "id": "art-top-7824119629666698609",
       "category": "Jobs & Recruitment Desk",
       "title": "IHMCT Lower Division Clerk Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,33 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-783274026890217269",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KV Rubber Board Kottayam Primary Teacher Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KV Rubber Board Kottayam Primary Teacher Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 20 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5245259829760132468",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Roorkee Project Assistant (Hydrology) Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Roorkee Project Assistant (Hydrology) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6045896603448955496",
+      "id": "art-top-3553058939011490913",
       "category": "Jobs & Recruitment Desk",
       "title": "APS LBS Marg Recruitment 2026 – Walkin for 2 PRT, Chemistry Lab Attendant Posts",
       "tag": "CONFIRMED",
@@ -306,25 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "APS LBS Marg Recruitment 2026 – Walkin for 2 PRT, Chemistry Lab Attendant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3124990384630672625",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GRSA Resource Person Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GRSA Resource Person Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 21 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-218703158535723869",
+      "id": "art-top-7071897732680388195",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Project Research Scientist I Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +298,46 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4885808324681562088",
+      "id": "art-top-1164188855101620764",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NHM MP Staff Nurse Recruitment 2026 - Apply Online for 301 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NHM MP Staff Nurse Recruitment 2026 - Apply Online for 301 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8200243903542898589",
+      "category": "Jobs & Recruitment Desk",
+      "title": "JRHMS Community Health Officer Recruitment 2026 – Apply Online for 1038 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "JRHMS Community Health Officer Recruitment 2026 – Apply Online for 1038 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-955881478270028140",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Gurucharan University Recruitment 2026 – Apply Online for 14 Assistant Professor, Controller of Examination Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Gurucharan University Recruitment 2026 – Apply Online for 14 Assistant Professor, Controller of Examination Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-2161856395271960081",
       "category": "Admit Cards & Exam Desk",
       "title": "Odisha SSB Junior Assistant admit card 2026: Hall ticket download details, exam dates and postponement no",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5862056866206395295",
+      "id": "art-edt-564283248798287308",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Exam Day Guidelines: Check Do's And Don'ts For Management Test",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-766891880582590768",
+      "id": "art-edt-2520297134569762529",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 2nd Dummy Admit Card 2027 Class 10, 12 Released! Check steps to download BSEB matric, inter dummy admit card here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6170266095219375261",
+      "id": "art-edt-354799593793099502",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2708582954718483928",
+      "id": "art-edt-939547154879720764",
       "category": "Admit Cards & Exam Desk",
       "title": "UIIC AO Mains Admit Card 2026 (OUT): Download Tier 2 Exam Hall Ticket PDF at uiic.co.in- Link Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-874219294880135905",
+      "id": "art-edt-7310531004853815901",
       "category": "Admit Cards & Exam Desk",
       "title": "BSEB 2nd Dummy Admit Card 2027 out; corrections allowed till November 26",
       "tag": "REPORTED",
@@ -409,7 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9191162568409080584",
+      "id": "art-eco-3631634415745279070",
+      "category": "Economy & Industry Hiring",
+      "title": "‘Pretending to speak for ordinary people’: Vijayan on PM Modi's remarks on corporate jobs, wages",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "‘Pretending to speak for ordinary people’: Vijayan on PM Modi's remarks on corporate jobs, wages. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-845859559218425677",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -421,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1064388501328671838",
+      "id": "art-eco-2537786394922510712",
       "category": "Economy & Industry Hiring",
       "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
       "tag": "REPORTED",
@@ -433,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3087296165744642096",
+      "id": "art-eco-2897662142624713720",
+      "category": "Economy & Industry Hiring",
+      "title": "Time for corporate India to put money where fresh jobs are",
+      "tag": "REPORTED",
+      "sources": "The New Indian Express",
+      "body": "Time for corporate India to put money where fresh jobs are. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The New Indian Express",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-8685189002606317590",
       "category": "Economy & Industry Hiring",
       "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
       "tag": "REPORTED",
@@ -445,43 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6660571390597158352",
+      "id": "art-eco-2162285326745590068",
       "category": "Economy & Industry Hiring",
-      "title": "Companies cannot hike salaries without profits: CIEL HR chief on PM Modi's remark",
+      "title": "Degrees don't guarantee jobs: Kailash Hospitals founder Mahesh Sharma on skills gap",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "Companies cannot hike salaries without profits: CIEL HR chief on PM Modi's remark. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Degrees don't guarantee jobs: Kailash Hospitals founder Mahesh Sharma on skills gap. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
         "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-7576031187167787022",
-      "category": "Economy & Industry Hiring",
-      "title": "IT contract staffing grows 10.1 per cent in India",
-      "tag": "REPORTED",
-      "sources": "TechGig",
-      "body": "IT contract staffing grows 10.1 per cent in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: TechGig",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-2567519802604626507",
-      "category": "Economy & Industry Hiring",
-      "title": "Salesforce Layoffs 2026: Fifth Round of Job Cuts Hits India; What Is Garden Leave and Will Employees Get Salary?",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "Salesforce Layoffs 2026: Fifth Round of Job Cuts Hits India; What Is Garden Leave and Will Employees Get Salary?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-gov-6876088168826081904",
+      "id": "art-gov-2632356338638517791",
       "category": "Governance & Schemes Desk",
       "title": "Coconut Development Board Recruits for 35 Group A, B and C Posts",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-797182418056004806",
+      "id": "art-gov-6943801832310279378",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2295782307604729075",
+      "id": "art-gov-857235294781295771",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB under fire as FAA exam cheating racket triggers protests",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2728680780702898160",
+      "id": "art-gov-896163643226967291",
       "category": "Governance & Schemes Desk",
       "title": "Top 5 Government Jobs After Diploma in Engineering",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7314627973039482860",
+      "id": "art-gov-1019748099383700743",
       "category": "Governance & Schemes Desk",
       "title": "Students intensify indefinite strike over J&K recruitment scam despite cold wave",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1734364452268666868",
+      "id": "art-gov-6329485237473103869",
       "category": "Governance & Schemes Desk",
       "title": "UP TGT Notification 2026 Out, Apply Online Form 2026 for 17735 Posts, Check Fee and Last Date",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Notification 2026 Out, Apply Online Form 2026 for 17735 Posts, Check Fee and Last Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     }
   ]
