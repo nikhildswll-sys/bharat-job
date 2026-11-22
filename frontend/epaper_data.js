@@ -246,25 +246,12 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8192287103616420286",
+      "id": "art-top-7647449188470154259",
       "category": "Jobs & Recruitment Desk",
-      "title": "RSSB CET Exam City 2026 Out at recruitment.rajasthan.gov.in, Download CET 12th Level Intimation Slip",
+      "title": "NHM MP Staff Nurse Recruitment 2026 Notification Out For 301 Posts, Apply Online",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "RSSB CET Exam City 2026 Out at recruitment.rajasthan.gov.in, Download CET 12th Level Intimation Slip. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4523067909382690202",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SSC CPO Admit Card 2026 Out at ssc.gov.in, Download Hall Ticket and Call Letter PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SSC CPO Admit Card 2026 Out at ssc.gov.in, Download Hall Ticket and Call Letter PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NHM MP Staff Nurse Recruitment 2026 Notification Out For 301 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
         "Reported: Yesterday",
@@ -272,72 +259,85 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4198590930146519147",
+      "id": "art-top-517212332009466297",
       "category": "Jobs & Recruitment Desk",
-      "title": "BSF Tradesman Admit Card 2026 Out at rectt.bsf.gov.in, Download Constable CBT Call Letter PDF",
+      "title": "IHMCT Lower Division Clerk Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "BSF Tradesman Admit Card 2026 Out at rectt.bsf.gov.in, Download Constable CBT Call Letter PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "IHMCT Lower Division Clerk Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1923339760258221988",
+      "id": "art-top-5423263495330497125",
       "category": "Jobs & Recruitment Desk",
-      "title": "KSFES Recruitment 2026 Notification Out For 476 Firefighter & Fire Station Officer Posts, Apply Online",
+      "title": "NHM MP Staff Nurse Recruitment 2026 - Apply Online for 301 Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KSFES Recruitment 2026 Notification Out For 476 Firefighter & Fire Station Officer Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "NHM MP Staff Nurse Recruitment 2026 - Apply Online for 301 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4891669237564485387",
+      "id": "art-top-5145508461456497854",
       "category": "Jobs & Recruitment Desk",
-      "title": "SSC GD Physical Admit Card 2026 Out, Download GD Exam PET/PST Call Letter PDF",
+      "title": "JRHMS Community Health Officer Recruitment 2026 – Apply Online for 1038 Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SSC GD Physical Admit Card 2026 Out, Download GD Exam PET/PST Call Letter PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "JRHMS Community Health Officer Recruitment 2026 – Apply Online for 1038 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8069380621910606246",
+      "id": "art-top-7247741018869590576",
       "category": "Jobs & Recruitment Desk",
-      "title": "IBPS RRB PO Prelims Exam Analysis 2026 Shift 1 for 21 November, Check Difficulty Level and Good Attempts",
+      "title": "KV Dharwad Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "IBPS RRB PO Prelims Exam Analysis 2026 Shift 1 for 21 November, Check Difficulty Level and Good Attempts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "KV Dharwad Recruitment 2026: Walk-in for 5 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5329909031252024129",
+      "id": "art-top-6606658999908729205",
       "category": "Jobs & Recruitment Desk",
-      "title": "SIDBI Grade A and B Notification 2026 Out 68 Posts, Apply Online Starts",
+      "title": "DEPwD Hyderabad Recruitment 2026 – Apply Offline for 83 Junior Assistant, Sweeper and More Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SIDBI Grade A and B Notification 2026 Out 68 Posts, Apply Online Starts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "DEPwD Hyderabad Recruitment 2026 – Apply Offline for 83 Junior Assistant, Sweeper and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1916851178912846411",
+      "id": "art-top-3441021243248414930",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BEML ITI Trainee Recruitment 2026 - Apply Online for 44 Fitter, Electrician Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BEML ITI Trainee Recruitment 2026 - Apply Online for 44 Fitter, Electrician Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-7370406682041573127",
       "category": "Admit Cards & Exam Desk",
       "title": "CISF ASI admit card 2026: Hall ticket to be released on November 27 for ASI, Constable posts; check exam schedule",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-932390738911234802",
+      "id": "art-edt-8633767923730730909",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-5906996785609655645",
+      "id": "art-edt-8633642081129305736",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Exam Day Guidelines: Check Do's And Don'ts For Management Test",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7240717136318197926",
+      "id": "art-edt-140399556946655457",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 2nd Dummy Admit Card 2027 Class 10, 12 Released! Check steps to download BSEB matric, inter dummy admit card here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4802776082621150402",
+      "id": "art-edt-447299954728603932",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 8 hours ago"
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-4581751111897875978",
+      "id": "art-edt-1338549104057132715",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026: Download Prelims Hall Ticket PDF at uppsc.up.nic.in- Link Here Soon",
       "tag": "REPORTED",
@@ -409,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8435663076039045573",
-      "category": "Economy & Industry Hiring",
-      "title": "India Maps Skilled Job Roles with 20 Countries for Overseas Employment",
-      "tag": "REPORTED",
-      "sources": "DD News",
-      "body": "India Maps Skilled Job Roles with 20 Countries for Overseas Employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: DD News",
-        "Timeline: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3610972603574522205",
+      "id": "art-eco-7167317349007816340",
       "category": "Economy & Industry Hiring",
       "title": "Amit Shah Says Northeast Development, Youth Employment Top Priority for Modi Government",
       "tag": "REPORTED",
@@ -429,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Amit Shah Says Northeast Development, Youth Employment Top Priority for Modi Government. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD India",
-        "Timeline: 11 hours ago"
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-6798084232777147046",
+      "id": "art-eco-8250903269993159610",
       "category": "Economy & Industry Hiring",
       "title": "Akash Anand targets BJP over jobs, schools and security ahead of Uttar Pradesh polls",
       "tag": "REPORTED",
@@ -441,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Akash Anand targets BJP over jobs, schools and security ahead of Uttar Pradesh polls. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 6 hours ago"
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-7128166748266928305",
+      "id": "art-eco-2442379378799600014",
       "category": "Economy & Industry Hiring",
       "title": "India registers improvement in employment in October, rural areas lead",
       "tag": "REPORTED",
@@ -457,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4587928055695793937",
+      "id": "art-eco-8001808434596614022",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
+      "tag": "REPORTED",
+      "sources": "DD News",
+      "body": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: DD News",
+        "Timeline: 2 days ago"
+      ]
+    },
+    {
+      "id": "art-eco-847684485902779116",
       "category": "Economy & Industry Hiring",
       "title": "Assam Man Missing After Job Trip. Family Fears He's Fighting Russia's War",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5747358280127251283",
+      "id": "art-eco-218601243239856093",
       "category": "Economy & Industry Hiring",
       "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
       "tag": "REPORTED",
@@ -481,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7774589540289971193",
-      "category": "Governance & Schemes Desk",
-      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-7790388505487487365",
+      "id": "art-gov-3077381639984388611",
       "category": "Governance & Schemes Desk",
       "title": "Coconut Development Board Recruits for 35 Group A, B and C Posts",
       "tag": "CONFIRMED",
@@ -505,19 +493,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-800460094339574468",
+      "id": "art-gov-6655920370062755904",
       "category": "Governance & Schemes Desk",
-      "title": "Black unemployment hints at a job market in worse shape than it seems",
+      "title": "Amid cold wave, students’ indefinite strike against J&K recruitment board scam gathers steam",
       "tag": "CONFIRMED",
-      "sources": "Inquirer.com",
-      "body": "Black unemployment hints at a job market in worse shape than it seems. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Hindu",
+      "body": "Amid cold wave, students’ indefinite strike against J&K recruitment board scam gathers steam. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Inquirer.com",
-        "Update: 13 hours ago"
+        "Source: The Hindu",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-6329293527392894036",
+      "id": "art-gov-2597822845242014859",
+      "category": "Governance & Schemes Desk",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5178895055363791135",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -529,7 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6550581982437734122",
+      "id": "art-gov-240658164844367035",
+      "category": "Governance & Schemes Desk",
+      "title": "Telangana Assistant Professor Vacancy 2026 OUT for 526 Posts, Notification on 1 December",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Telangana Assistant Professor Vacancy 2026 OUT for 526 Posts, Notification on 1 December. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-9084541128053608142",
       "category": "Governance & Schemes Desk",
       "title": "Telangana Police SI Hall Ticket 2026 Out at tgprb.in, Download TSLPRB SI Admit Card PDF",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Adda247",
         "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2053930584807471522",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 18 hours ago"
       ]
     }
   ]
