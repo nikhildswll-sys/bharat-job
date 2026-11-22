@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "23 Nov 2026 | 03:41 AM IST",
+    "timestamp": "23 Nov 2026 | 03:51 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -134,16 +134,16 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹120,440",
-            "raw_price": 120440.0,
+            "price": "₹121,240",
+            "raw_price": 121240.0,
             "percent": "+0.00%",
             "is_up": true
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹110,320",
-            "raw_price": 110320.0,
+            "price": "₹111,060",
+            "raw_price": 111060.0,
             "percent": "+0.00%",
             "is_up": true
         },
