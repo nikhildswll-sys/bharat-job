@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3678731816577071306",
+      "id": "art-top-3714693357939617205",
       "category": "Jobs & Recruitment Desk",
       "title": "Top 8 Government Job Vacancy in December 2026 | Upcoming 10 सरकारी नौकरी के FORM | Vacancy 2026",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7606587571983544383",
+      "id": "art-top-2743911067723932563",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM MP Staff Nurse Recruitment 2026 Notification Out For 301 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5006558848598705160",
+      "id": "art-top-3583081967494494917",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Project Research Scientist I Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2282270641831883752",
+      "id": "art-top-5864860331889078871",
       "category": "Jobs & Recruitment Desk",
       "title": "KV Rubber Board Kottayam Primary Teacher Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3987197211142406429",
+      "id": "art-top-8012572705991464271",
       "category": "Jobs & Recruitment Desk",
       "title": "Gurucharan University Recruitment 2026 – Apply Online for 14 Assistant Professor, Controller of Examination Posts",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Gurucharan University Recruitment 2026 – Apply Online for 14 Assistant Professor, Controller of Examination Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 19 hours ago",
+        "Reported: 20 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7449607907359776012",
+      "id": "art-top-1281236597629945640",
       "category": "Jobs & Recruitment Desk",
       "title": "KV Dharwad Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7367598674040769679",
+      "id": "art-top-3131776343816881966",
       "category": "Jobs & Recruitment Desk",
       "title": "IHMCT Lower Division Clerk Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2943893216238342117",
+      "id": "art-edt-6554265893788872406",
       "category": "Admit Cards & Exam Desk",
       "title": "BSEB 2nd Dummy Admit Card 2027 released: Class 10, 12 students get time till November 26 to correct error",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3535702034574268598",
+      "id": "art-edt-4885076144035452214",
       "category": "Admit Cards & Exam Desk",
       "title": "BSEB Class 10, 12 Second Dummy Admit Cards 2027 Out: Check Download Link, Correction Details",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4475615520125690126",
+      "id": "art-edt-1566027178753166849",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December",
       "tag": "REPORTED",
@@ -373,19 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5180517081897626909",
+      "id": "art-edt-1219193877534662795",
       "category": "Admit Cards & Exam Desk",
-      "title": "UIIC AO Mains Admit Card 2026 (OUT): Download Tier 2 Exam Hall Ticket PDF at uiic.co.in- Link Here",
+      "title": "Rajasthan CET 12th City Slip 2026 Out at rssb.rajasthan.gov.in: Download Rajasthan CET Exam City Details Link",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "UIIC AO Mains Admit Card 2026 (OUT): Download Tier 2 Exam Hall Ticket PDF at uiic.co.in- Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "Rajasthan CET 12th City Slip 2026 Out at rssb.rajasthan.gov.in: Download Rajasthan CET Exam City Details Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 1 hour ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-1275922375014372983",
+      "id": "art-edt-2780642060774437515",
       "category": "Admit Cards & Exam Desk",
       "title": "BSEB 2nd Dummy Admit Card 2027 out; corrections allowed till November 26",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2118956027248684563",
+      "id": "art-edt-8044379025158821784",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3383223615848910063",
+      "id": "art-eco-926371208537750037",
       "category": "Economy & Industry Hiring",
       "title": "Sports Becoming a More Viable Career Path in India: Envoy Periasamy Kumaran",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4421317342283083162",
+      "id": "art-eco-6565260975279991720",
       "category": "Economy & Industry Hiring",
       "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5372069383665903720",
+      "id": "art-eco-7707019250372986341",
       "category": "Economy & Industry Hiring",
       "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4486851157945717258",
+      "id": "art-eco-9109909650321649912",
       "category": "Economy & Industry Hiring",
       "title": "Companies cannot hike salaries without profits: CIEL HR chief on PM Modi's remark",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5585004542175845145",
+      "id": "art-eco-1485475280008206999",
       "category": "Economy & Industry Hiring",
       "title": "IT contract staffing grows 10.1 per cent in India",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8148252432827313309",
+      "id": "art-eco-3577994571249440427",
       "category": "Economy & Industry Hiring",
       "title": "Salesforce Layoffs 2026: Fifth Round of Job Cuts Hits India; What Is Garden Leave and Will Employees Get Salary?",
       "tag": "REPORTED",
@@ -481,43 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4910868612043991098",
-      "category": "Governance & Schemes Desk",
-      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6413571499997914465",
-      "category": "Governance & Schemes Desk",
-      "title": "Top 5 Government Jobs After Diploma in Engineering",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Top 5 Government Jobs After Diploma in Engineering. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3639686348044955754",
-      "category": "Governance & Schemes Desk",
-      "title": "Gujarat Police Recruitment 2026 Notification OUT for 3000 Class 3 Posts; Check Vacancy & Other Details Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Gujarat Police Recruitment 2026 Notification OUT for 3000 Class 3 Posts; Check Vacancy & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4654760008088625779",
+      "id": "art-gov-3332632198311169576",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB under fire as FAA exam cheating racket triggers protests",
       "tag": "CONFIRMED",
@@ -529,7 +493,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2714692036682534039",
+      "id": "art-gov-8073337026786842299",
+      "category": "Governance & Schemes Desk",
+      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5445912778633783799",
+      "category": "Governance & Schemes Desk",
+      "title": "Top 5 Government Jobs After Diploma in Engineering",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "Top 5 Government Jobs After Diploma in Engineering. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-2391689091104011662",
+      "category": "Governance & Schemes Desk",
+      "title": "Delhi to make education job ads gender-neutral after SC intervention on transgender applicants",
+      "tag": "CONFIRMED",
+      "sources": "ThePrint",
+      "body": "Delhi to make education job ads gender-neutral after SC intervention on transgender applicants. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ThePrint",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1191721920584726590",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -537,19 +537,19 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-7409965556435630978",
+      "id": "art-gov-4443766272684912147",
       "category": "Governance & Schemes Desk",
-      "title": "Telangana Police SI Hall Ticket 2026 Out at tgprb.in, Download TSLPRB SI Admit Card PDF",
+      "title": "Punjab Govt to soon begin recruitment of Master Cadre teachers to strengthen Govt schools: Harjot Bains",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Telangana Police SI Hall Ticket 2026 Out at tgprb.in, Download TSLPRB SI Admit Card PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Babushahi.com",
+      "body": "Punjab Govt to soon begin recruitment of Master Cadre teachers to strengthen Govt schools: Harjot Bains. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 10 hours ago"
+        "Source: Babushahi.com",
+        "Update: Yesterday"
       ]
     }
   ]
