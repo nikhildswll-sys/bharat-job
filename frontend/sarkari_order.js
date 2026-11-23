@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-junior-engg-adv-24-exam"
   ],
   "admit_cards": [
+    "up-special-tet-exam",
     "bihar-board-class-10th-12th-2027",
     "uiicl-ao-2026",
     "clat-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "sbi-junior-associates-clerk-2026",
     "upsssc-platoon-commander-block-organizer-2026",
     "upsssc-havildar-instructor-2026",
-    "rrb-ntpc-inter-level-2025",
-    "cisf-constable-tradesmen-trade-test-dv-admit-card-2025"
+    "rrb-ntpc-inter-level-2025"
   ],
   "results": [
     "upsssc-computer-operator-2026",
