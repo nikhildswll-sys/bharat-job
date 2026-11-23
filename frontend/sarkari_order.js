@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-havildar-instructor-2026"
   ],
   "results": [
+    "bpsc-dso-ad-mains-admit-card-2026",
     "nicl-assistant-2026",
     "upsssc-computer-operator-2026",
     "upsssc-leo-2026",
@@ -77,10 +78,10 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-pet-2026",
     "upsssc-bcg-technician-2024",
     "rajasthan-set-jun",
-    "haryana-htet-2025",
-    "ssc-chte-2025"
+    "haryana-htet-2025"
   ],
   "answer_keys": [
+    "mpesb-subedar-steno-asi",
     "upessc-ap-sep",
     "ssc-je",
     "allahabad-hc-private-secretary-gr-i",
@@ -94,8 +95,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-cgl",
     "bsf-hc-ro-rm",
     "ssc-constable-gd",
-    "isro-assistant",
-    "rrb-section-controller-03"
+    "isro-assistant"
   ],
   "syllabus": [
     "rrb-ntpc-inter-level-07",
