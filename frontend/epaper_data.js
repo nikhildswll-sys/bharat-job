@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5531429004454095412",
+      "id": "art-top-8779459941373707105",
       "category": "Jobs & Recruitment Desk",
       "title": "UPESSC TGT Recruitment Notification 2026 - Apply Online 17,735 Assistant Teacher Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3926961724213143062",
+      "id": "art-top-5897126391229226150",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Trainee Recruitment 2027 - 415 Engineer, Executive and Supervisor Trainee posts, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5415555784391481823",
+      "id": "art-top-3606952126203111829",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Junior Research Fellow (Mechanical Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6902510560345255172",
+      "id": "art-top-6713479087257722297",
       "category": "Jobs & Recruitment Desk",
       "title": "APS LBS Marg Recruitment 2026 – Walkin for 2 PRT, Chemistry Lab Attendant Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3036619929442336521",
+      "id": "art-top-1037391936367194417",
       "category": "Jobs & Recruitment Desk",
       "title": "Shahajiraje Mahavidyalaya Principal Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4270805965449830604",
+      "id": "art-top-4501146821734060022",
       "category": "Jobs & Recruitment Desk",
       "title": "Darbhanga Judgeship Recruitment 2026 – Apply Offline for 3 Stenographer, Clerk, Peon / Orderly Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7606856043400810678",
+      "id": "art-top-8918868624310202623",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Project Associate Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4458412911419302765",
+      "id": "art-edt-145658463217435691",
       "category": "Admit Cards & Exam Desk",
       "title": "DAV Admit Card 2026 OUT for Teaching & Non-Teaching, Download Hall Ticket PDF Direct Link",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5540531671360942044",
+      "id": "art-edt-8848191383122793653",
       "category": "Admit Cards & Exam Desk",
       "title": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7939675385986993593",
+      "id": "art-edt-6722543206246687613",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2026 Release Date Announced, Download Exam Hall Ticket PDF at nationallawuniversitydelhi.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7609498436364891061",
+      "id": "art-edt-946349112991591232",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 2nd Dummy Admit Card 2027 Out for Class 10, 12 Exams: BSEB Issues Correction Notice",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar Board 2nd Dummy Admit Card 2027 Out for Class 10, 12 Exams: BSEB Issues Correction Notice. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Telegraph India",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-3609444516383875299",
+      "id": "art-edt-6323228528784000760",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 city intimation slip released at ugcnet.nta.nic.in: Exam dates, download steps, admit card date and exam pattern",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7370515509682012968",
+      "id": "art-edt-7564563185906953336",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8351452337588430081",
+      "id": "art-eco-7135021300233476736",
       "category": "Economy & Industry Hiring",
       "title": "A Jobs Critique Misses Corporate India’s Wider Employment Engine",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "A Jobs Critique Misses Corporate India’s Wider Employment Engine. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Core",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-8297366182146339080",
+      "id": "art-eco-6702385069596820577",
       "category": "Economy & Industry Hiring",
       "title": "Jobs boom ahead? These industries, roles and cities will drive 2027 hiring",
       "tag": "REPORTED",
@@ -433,19 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8683592775275968271",
+      "id": "art-eco-7962768034451766706",
       "category": "Economy & Industry Hiring",
-      "title": "9 million Americans hold multiple jobs. Is polyworking next for India?",
+      "title": "'Na khaunga, na khane dunga' only for beef: Tharoor on PM's India Inc indictment",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "9 million Americans hold multiple jobs. Is polyworking next for India?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "'Na khaunga, na khane dunga' only for beef: Tharoor on PM's India Inc indictment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 2 hours ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-8990829821147496926",
+      "id": "art-eco-5322915149755123797",
       "category": "Economy & Industry Hiring",
       "title": "Shashi Tharoor First Backs PM On Corporate Pay, Then Slams Centre Over Jobs",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1562366434372462086",
+      "id": "art-eco-792843197774996767",
       "category": "Economy & Industry Hiring",
       "title": "Shashi Tharoor agrees with PM Modi on corporate tax cuts, then takes a jibe",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-285225693250921651",
+      "id": "art-eco-2811017871380055373",
       "category": "Economy & Industry Hiring",
       "title": "Pope Francis Migrant Centre In Bengaluru Offers Free Accommodation And Meals To Job Seekers From Across India",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6995098180681781894",
+      "id": "art-gov-2990404127625480252",
       "category": "Governance & Schemes Desk",
       "title": "Coconut Development Board Recruits for 35 Group A, B and C Posts",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3154365229314254486",
+      "id": "art-gov-1407942575473739104",
       "category": "Governance & Schemes Desk",
       "title": "Amid cold wave, students’ indefinite strike against J&K recruitment board scam gathers steam",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6232336096449132526",
+      "id": "art-gov-7704017596576931834",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -517,31 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8750561644079111860",
-      "category": "Governance & Schemes Desk",
-      "title": "CDB Chief Coconut Development Officer Recruitment 2027 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CDB Chief Coconut Development Officer Recruitment 2027 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5661322321126086726",
-      "category": "Governance & Schemes Desk",
-      "title": "Telangana Assistant Professor Vacancy 2026 OUT for 526 Posts, Notification on 1 December",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Telangana Assistant Professor Vacancy 2026 OUT for 526 Posts, Notification on 1 December. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-5267467958737432212",
+      "id": "art-gov-7909623955253053051",
       "category": "Governance & Schemes Desk",
       "title": "AIIMS Raipur Senior Resident Recruitment 2026 – Walkin for 25 Posts",
       "tag": "CONFIRMED",
@@ -550,6 +526,30 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4647955296145096735",
+      "category": "Governance & Schemes Desk",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-4179145654474258103",
+      "category": "Governance & Schemes Desk",
+      "title": "ICAR-CMFRI Recruitment 2026 – Walkin for 2 Young Professional, Skilled Staff Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ICAR-CMFRI Recruitment 2026 – Walkin for 2 Young Professional, Skilled Staff Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 2 hours ago"
       ]
     }
   ]
