@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "upessc-up-principal-inter-level-2026",
     "bihar-bceceb-sr-resident-tutor-phase-3-2026",
     "pgcil-engineer-trainee-online-form-2026",
     "railway-rrb-station-master-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "dsssb-mts-je-2026",
     "ukpsc-lower-pcs-2026",
     "upsssc-junior-engg-adv-24-exam",
-    "asrb-icar-technical-assistant-2026",
-    "uksssc-police-constable-2026"
+    "asrb-icar-technical-assistant-2026"
   ],
   "admit_cards": [
     "uiicl-ao-2026",
@@ -58,7 +58,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-leo-2026",
     "upsssc-veterinary-pharmacist-2026",
     "up-special-tet-2026",
-    "upessc-principal-2026",
+    "upessc-up-principal-inter-level-2026",
     "ibps-po-mt-xvi-2026",
     "bpsc-apo-2026",
     "ssc-je-2026",
