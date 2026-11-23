@@ -567,8 +567,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Store Keeper cum Clerk, Farm Clerk and More – 1784 Posts",
         "qualification": "1784 Posts",
         "last_date": "12TH",
-        "notification_url": "https://uppsc.up.nic.in",
-        "apply_url": "https://uppsc.up.nic.in",
+        "notification_url": "https://upsssc.gov.in/ViewPdf.aspx?A1uALP5dVk8G3ajXHXgxzRj3GO5Wz2DUNIJtsUuMY2I=",
+        "apply_url": "https://upsssc.gov.in",
         "status": "Application Open"
     },
     {
