@@ -90,6 +90,27 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
+      "recruitment": "Bihar BCECEB Sr. Resident/ Tutor Phase-III Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "PGCIL Engineer Trainee Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "Railway RRB Station Master Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
       "recruitment": "UPESSC UP TGT Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
@@ -111,20 +132,6 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Bihar BCECEB Sr. Resident/ Tutor Phase-III Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "PGCIL Engineer Trainee Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
       "recruitment": "Supreme Court SCI Court Assistant Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
@@ -140,13 +147,6 @@ window.ROZGAR_EPAPER_DATA = {
     },
     {
       "recruitment": "SIDBI Bank Grade A & B Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "Railway RRB Station Master Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8120502581771708632",
+      "id": "art-top-724877467307908283",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM MP Staff Nurse Recruitment 2026 Notification Out For 301 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -259,20 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2918844751164715630",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Kharagpur Project Associate Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Kharagpur Project Associate Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-886795896187780621",
+      "id": "art-top-6458528939595190210",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Junior Research Fellow (Mechanical Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6094453106830343794",
+      "id": "art-top-2296470671154300336",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT Kharagpur Project Associate Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Kharagpur Project Associate Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8793896993787030152",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Junior Research Fellow (Computer Science and Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,20 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6079552926483115518",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Roorkee Project Assistant (Hydrology) Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Roorkee Project Assistant (Hydrology) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 20 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2226495816176064271",
+      "id": "art-top-3938833435259985895",
       "category": "Jobs & Recruitment Desk",
       "title": "APS LBS Marg Recruitment 2026 – Walkin for 2 PRT, Chemistry Lab Attendant Posts",
       "tag": "CONFIRMED",
@@ -324,12 +311,25 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-318863958287192746",
+      "id": "art-top-7255291247493119586",
       "category": "Jobs & Recruitment Desk",
-      "title": "NHM MP Staff Nurse Recruitment 2026 - Apply Online for 301 Posts",
+      "title": "IIT Roorkee Project Assistant (Hydrology) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NHM MP Staff Nurse Recruitment 2026 - Apply Online for 301 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIT Roorkee Project Assistant (Hydrology) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 20 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3905902418405299108",
+      "category": "Jobs & Recruitment Desk",
+      "title": "JRHMS Community Health Officer Recruitment 2026 – Apply Online for 1038 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "JRHMS Community Health Officer Recruitment 2026 – Apply Online for 1038 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: Yesterday",
@@ -337,19 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1585787780609916637",
-      "category": "Admit Cards & Exam Desk",
-      "title": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-5886527066320571208",
+      "id": "art-edt-4665495165822914440",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable Exam Date 2026 Postponed: Download Admit Card And New Schedule PDF Soon",
       "tag": "REPORTED",
@@ -361,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-402611707809367796",
+      "id": "art-edt-3406897183247104034",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 city intimation slip out November 23 at ugcnet.nta.nic.in: Exam dates, download steps, admit card date and exam pattern",
       "tag": "REPORTED",
@@ -369,23 +357,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET December 2026 city intimation slip out November 23 at ugcnet.nta.nic.in: Exam dates, download steps, admit card date and exam pattern. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-2638915698228793169",
+      "id": "art-edt-3674728748914246307",
       "category": "Admit Cards & Exam Desk",
-      "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
+      "title": "CISF ASI admit card 2026: Hall ticket to be released on November 27 for ASI, Constable posts; check exam schedule",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Times of India",
+      "body": "CISF ASI admit card 2026: Hall ticket to be released on November 27 for ASI, Constable posts; check exam schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 1 hour ago"
+        "Source: The Times of India",
+        "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-edt-7836940004576318842",
+      "id": "art-edt-5414200669036493512",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Entrance Result 2026 Out, Download Result PDF",
       "tag": "REPORTED",
@@ -397,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8261698066330379904",
+      "id": "art-edt-8787607039788008475",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Exam Day Guidelines: Check Do's And Don'ts For Management Test",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1156920254207994769",
+      "id": "art-edt-1886200359503269504",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8504076699216097591",
       "category": "Economy & Industry Hiring",
       "title": "Jobs, salaries and corruption: Shashi Tharoor backs PM Modi's criticism of corporate India",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Jobs, salaries and corruption: Shashi Tharoor backs PM Modi's criticism of corporate India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 25 minutes ago"
+        "Timeline: 34 minutes ago"
       ]
     },
     {
-      "id": "art-eco-4056294576281897290",
+      "id": "art-eco-6098790398638085071",
       "category": "Economy & Industry Hiring",
       "title": "Pope Francis Migrant Centre In Bengaluru Offers Free Accommodation And Meals To Job Seekers From Across India",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Pope Francis Migrant Centre In Bengaluru Offers Free Accommodation And Meals To Job Seekers From Across India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Catholic Connect",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-2125972199706059870",
+      "id": "art-eco-9157265341310036484",
       "category": "Economy & Industry Hiring",
       "title": "India Maps Skilled Job Roles with 20 Countries for Overseas Employment",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7539044254315152841",
+      "id": "art-eco-7975340392338786677",
       "category": "Economy & Industry Hiring",
       "title": "India registers improvement in employment in October, rural areas lead",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-440694265160168251",
+      "id": "art-eco-9165242443342791255",
       "category": "Economy & Industry Hiring",
       "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8256095110068606829",
+      "id": "art-eco-6924145941121886748",
       "category": "Economy & Industry Hiring",
       "title": "Assam Man Missing After Job Trip. Family Fears He's Fighting Russia's War",
       "tag": "REPORTED",
@@ -481,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3597376841911839551",
-      "category": "Governance & Schemes Desk",
-      "title": "Amid cold wave, students’ indefinite strike against J&K recruitment board scam gathers steam",
-      "tag": "CONFIRMED",
-      "sources": "The Hindu",
-      "body": "Amid cold wave, students’ indefinite strike against J&K recruitment board scam gathers steam. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Hindu",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1169581647282041425",
+      "id": "art-gov-2413909897994828701",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -505,43 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1027972874031881536",
+      "id": "art-gov-3660596297224061265",
       "category": "Governance & Schemes Desk",
-      "title": "Black unemployment hints at a job market in worse shape than it seems",
+      "title": "Amid cold wave, students’ indefinite strike against J&K recruitment board scam gathers steam",
       "tag": "CONFIRMED",
-      "sources": "Inquirer.com",
-      "body": "Black unemployment hints at a job market in worse shape than it seems. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Hindu",
+      "body": "Amid cold wave, students’ indefinite strike against J&K recruitment board scam gathers steam. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Inquirer.com",
-        "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-672521325321182621",
-      "category": "Governance & Schemes Desk",
-      "title": "UP TGT Notification 2026 Out, Apply Online Form 2026 for 17735 Posts, Check Fee and Last Date",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP TGT Notification 2026 Out, Apply Online Form 2026 for 17735 Posts, Check Fee and Last Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: The Hindu",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-8958153305495352686",
-      "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-8947545596417608578",
+      "id": "art-gov-221354744896592449",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -550,6 +514,42 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Adda247",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1925151268635745074",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB Recruitment 2026: 1,260 JE and MTS Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "Dainik Jagran MP CG",
+      "body": "DSSSB Recruitment 2026: 1,260 JE and MTS Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Dainik Jagran MP CG",
+        "Update: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1339641137227518327",
+      "category": "Governance & Schemes Desk",
+      "title": "Shipping Corporation of India Recruitment 2026 – Applications Invited for Director Post, Salary Up to ₹3.40 Lakh",
+      "tag": "CONFIRMED",
+      "sources": "The Impressive Times",
+      "body": "Shipping Corporation of India Recruitment 2026 – Applications Invited for Director Post, Salary Up to ₹3.40 Lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Impressive Times",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-9161594591554437611",
+      "category": "Governance & Schemes Desk",
+      "title": "Telangana Assistant Professor Vacancy 2026 OUT for 526 Posts, Notification on 1 December",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Telangana Assistant Professor Vacancy 2026 OUT for 526 Posts, Notification on 1 December. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 2 hours ago"
       ]
     }
   ]

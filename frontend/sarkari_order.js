@@ -1,15 +1,15 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "bihar-bceceb-sr-resident-tutor-phase-3-2026",
+    "pgcil-engineer-trainee-online-form-2026",
+    "railway-rrb-station-master-2026",
     "upessc-up-tgt-2026",
     "uppsc-ro-aro-oct26",
     "upsssc-inter-12th-level-2026",
-    "bihar-bceceb-sr-resident-tutor-phase-3-2026",
-    "pgcil-engineer-trainee-online-form-2026",
     "supreme-court-assistant-2026",
     "aees-teaching-various-post-2026",
     "sidbi-bank-grade-a-b-2026",
-    "railway-rrb-station-master-2026",
     "uppsc-civil-judge-pcs-j-2026",
     "uptet-2027-feb-exam",
     "railway-rrc-nr-apprentice-2026",
@@ -81,6 +81,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-dso-2026"
   ],
   "answer_keys": [
+    "upessc-ap-sep",
     "ssc-je",
     "allahabad-hc-private-secretary-gr-i",
     "upsssc-lower-pcs",
@@ -94,8 +95,7 @@ window.SARKARI_SLUG_ORDER = {
     "bsf-hc-ro-rm",
     "ssc-constable-gd",
     "isro-assistant",
-    "rrb-section-controller-03",
-    "rrb-technician"
+    "rrb-section-controller-03"
   ],
   "syllabus": [
     "rrb-ntpc-inter-level-07",
