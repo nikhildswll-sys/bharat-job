@@ -27,8 +27,8 @@ window.SARKARI_SLUG_ORDER = {
     "ukpsc-lower-pcs-2026"
   ],
   "admit_cards": [
-    "delhi-high-court-spa-pa-2026",
     "upessc-prt-assistant-teacher-2026",
+    "delhi-high-court-spa-pa-2026",
     "bihar-board-class-10th-12th-2027",
     "uiicl-ao-2026",
     "clat-2026",

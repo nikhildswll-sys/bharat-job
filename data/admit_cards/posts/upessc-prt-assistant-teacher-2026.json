@@ -61,6 +61,13 @@
     ],
     "download_notification": [
       {
+        "label": "Check Exam City Notice",
+        "text": "Download PDF",
+        "url": "https://www.upessc.up.gov.in/Notice/4f0d-a2f4-44cb-732a-e70f.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
         "label": "Check Form Re-Open Notice",
         "text": "Download PDF",
         "url": "https://www.upessc.up.gov.in/Notice/2f5b-2b53-4364-eeff-c38d.pdf",
@@ -126,6 +133,13 @@
       "url": "https://apply.upessc.org/login",
       "is_pdf": false,
       "is_official_portal": false
+    },
+    {
+      "label": "Check Exam City Notice",
+      "text": "Download PDF",
+      "url": "https://www.upessc.up.gov.in/Notice/4f0d-a2f4-44cb-732a-e70f.pdf",
+      "is_pdf": true,
+      "is_official_portal": true
     },
     {
       "label": "Apply Online Link",
