@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-bhel-23-11-2623-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "23/11/2623/11/2026",
+        "title": "BHEL",
+        "post_name": "BHEL Vacancy 2026 - 415 Engineer/Executive Trainee & Supervisor Trainee PostsBHEL Engineer/Executive Trainee & Supervisor Trainee Vacancy 2026",
+        "vacancies": "Engineer/Executive Trainee & Supervisor Trainee – 415 Posts",
+        "qualification": "415 Posts",
+        "last_date": "B.B.A, B.Com, B.Tech/B.E, CA, Diploma, ICWA",
+        "notification_url": "https://dsssb.delhi.gov.in",
+        "apply_url": "https://dsssb.delhi.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-nsic-21-11-2621-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Bachelors Degree",
         "notification_url": "https://www.du.ac.in/uploads/new-web/17112026-date-extension-sr-and-Assistant%20Advt.%20323%20&%20325.pdf",
         "apply_url": "https://www.du.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-dslsa-16-11-2616-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "16/11/2616/11/2026",
-        "title": "DSLSA",
-        "post_name": "DSLSA Vacancy 2026 - 200 Intern (Winter Internship Program 2026-27) PostsDSLSA Intern (Winter Internship Program 2026-27) Vacancy 2026",
-        "vacancies": "Intern (Winter Internship Program 2026-27) – 200 Posts",
-        "qualification": "200 Posts",
-        "last_date": "LLB, LLM",
-        "notification_url": "https://dsssb.delhi.gov.in",
-        "apply_url": "https://dsssb.delhi.gov.in",
         "status": "Application Open"
     },
     {
