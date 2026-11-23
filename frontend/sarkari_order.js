@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-havildar-instructor-2026"
   ],
   "results": [
+    "upsssc-excise-constable-2026",
     "bpsc-dso-ad-mains-admit-card-2026",
     "nicl-assistant-2026",
     "upsssc-computer-operator-2026",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "pnb-bank-lbo-2026",
     "upsssc-pet-2026",
     "upsssc-bcg-technician-2024",
-    "rajasthan-set-jun",
-    "haryana-htet-2025"
+    "rajasthan-set-jun"
   ],
   "answer_keys": [
     "mpesb-subedar-steno-asi",
