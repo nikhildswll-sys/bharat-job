@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-792074029477526696",
+      "id": "art-top-1382322601673011961",
       "category": "Jobs & Recruitment Desk",
       "title": "APS LBS Marg Recruitment 2026 – Walkin for 2 PRT, Chemistry Lab Attendant Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "APS LBS Marg Recruitment 2026 – Walkin for 2 PRT, Chemistry Lab Attendant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1219222725432091913",
+      "id": "art-top-5777237329659048102",
       "category": "Jobs & Recruitment Desk",
       "title": "UPESSC TGT Recruitment Notification 2026 - Apply Online 17,735 Assistant Teacher Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC TGT Recruitment Notification 2026 - Apply Online 17,735 Assistant Teacher Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4195760103945827786",
+      "id": "art-top-665317592630555276",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Trainee Recruitment 2027 - 415 Engineer, Executive and Supervisor Trainee posts, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8462385849315605446",
+      "id": "art-top-8575174848372972922",
       "category": "Jobs & Recruitment Desk",
       "title": "TN NHM Staff Nurse Recruitment 2026 – Apply Offline for 1,695 Posts",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TN NHM Staff Nurse Recruitment 2026 – Apply Offline for 1,695 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7793191233508317605",
+      "id": "art-top-8795648557207161896",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Junior Research Fellow (Mechanical Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2819254512366282129",
+      "id": "art-top-3551877069357103982",
       "category": "Jobs & Recruitment Desk",
       "title": "Rohtas Civil Court Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6724467029697410402",
+      "id": "art-top-7744980239536410102",
       "category": "Jobs & Recruitment Desk",
       "title": "Shahajiraje Mahavidyalaya Principal Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,79 +337,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1165382261335277546",
+      "id": "art-edt-4667012403834567696",
       "category": "Admit Cards & Exam Desk",
-      "title": "DAV Admit Card 2026 OUT for Teaching & Non-Teaching, Download Hall Ticket PDF Direct Link",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "DAV Admit Card 2026 OUT for Teaching & Non-Teaching, Download Hall Ticket PDF Direct Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3069966352266149597",
-      "category": "Admit Cards & Exam Desk",
-      "title": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8522307036888512012",
-      "category": "Admit Cards & Exam Desk",
-      "title": "AILET Admit Card 2026 Release Date Announced, Download Exam Hall Ticket PDF at nationallawuniversitydelhi.in",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "AILET Admit Card 2026 Release Date Announced, Download Exam Hall Ticket PDF at nationallawuniversitydelhi.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7344987830482822696",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Board 2nd Dummy Admit Card 2027 Out for Class 10, 12 Exams: BSEB Issues Correction Notice",
-      "tag": "REPORTED",
-      "sources": "Telegraph India",
-      "body": "Bihar Board 2nd Dummy Admit Card 2027 Out for Class 10, 12 Exams: BSEB Issues Correction Notice. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Telegraph India",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-917993413487459999",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET December 2026 city intimation slip released at ugcnet.nta.nic.in: Exam dates, download steps, admit card date and exam pattern",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "UGC NET December 2026 city intimation slip released at ugcnet.nta.nic.in: Exam dates, download steps, admit card date and exam pattern. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8596092821564868643",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
+      "title": "UKPSC PCS Pre Admit Card 2026 Out, Download Link, Exam Date and Hall Ticket Details",
       "tag": "REPORTED",
       "sources": "PW",
-      "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "UKPSC PCS Pre Admit Card 2026 Out, Download Link, Exam Date and Hall Ticket Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 6 hours ago"
+        "Published: 16 minutes ago"
       ]
     },
     {
-      "id": "art-eco-1344026246570993973",
+      "id": "art-edt-985080667661927244",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPSC CMS 2027 Application Form: Start Date, Last Date and Process",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "UPSC CMS 2027 Application Form: Start Date, Last Date and Process. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-6660515813747376688",
+      "category": "Admit Cards & Exam Desk",
+      "title": "MA Ke Baad Kya Kare? Higher Education & Career Options 2026",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "MA Ke Baad Kya Kare? Higher Education & Career Options 2026. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-4778704179687075883",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Uppcs pre 2026 के 18 सवाल पक्के Miscellaneous papa video by Gyan sir SCS uppsc up psc pcs ro aro beo",
+      "tag": "REPORTED",
+      "sources": "YouTube",
+      "body": "Uppcs pre 2026 के 18 सवाल पक्के Miscellaneous papa video by Gyan sir SCS uppsc up psc pcs ro aro beo. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: YouTube",
+        "Published: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7290114201746450389",
       "category": "Economy & Industry Hiring",
       "title": "A Jobs Critique Misses Corporate India’s Wider Employment Engine",
       "tag": "REPORTED",
@@ -421,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2284520691850864858",
+      "id": "art-eco-2945131027906478975",
       "category": "Economy & Industry Hiring",
       "title": "Jobs boom ahead? These industries, roles and cities will drive 2027 hiring",
       "tag": "REPORTED",
@@ -429,23 +405,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Jobs boom ahead? These industries, roles and cities will drive 2027 hiring. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-7125883334254834752",
+      "id": "art-eco-2312904290876229857",
       "category": "Economy & Industry Hiring",
-      "title": "'Na khaunga, na khane dunga' only for beef: Tharoor on PM's India Inc indictment",
+      "title": "9 million Americans hold multiple jobs. Is polyworking next for India?",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "'Na khaunga, na khane dunga' only for beef: Tharoor on PM's India Inc indictment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "9 million Americans hold multiple jobs. Is polyworking next for India?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 1 hour ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-4200274832780738998",
+      "id": "art-eco-2831877449125943172",
       "category": "Economy & Industry Hiring",
       "title": "Shashi Tharoor First Backs PM On Corporate Pay, Then Slams Centre Over Jobs",
       "tag": "REPORTED",
@@ -457,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4024420255112028172",
+      "id": "art-eco-5770785118079247872",
+      "category": "Economy & Industry Hiring",
+      "title": "1974-built rig changes hands as Dolphin Drilling and SPM forge joint venture for drilling jobs in India",
+      "tag": "REPORTED",
+      "sources": "Offshore Energy",
+      "body": "1974-built rig changes hands as Dolphin Drilling and SPM forge joint venture for drilling jobs in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Offshore Energy",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7760876881021837519",
       "category": "Economy & Industry Hiring",
       "title": "Shashi Tharoor agrees with PM Modi on corporate tax cuts, then takes a jibe",
       "tag": "REPORTED",
@@ -469,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5901497088165330460",
-      "category": "Economy & Industry Hiring",
-      "title": "Okta Appoints Rohan Vaidya As India VP And General Manager, Reaches 1,000 Employees",
-      "tag": "REPORTED",
-      "sources": "BW Disrupt",
-      "body": "Okta Appoints Rohan Vaidya As India VP And General Manager, Reaches 1,000 Employees. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BW Disrupt",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8287631264537174926",
+      "id": "art-gov-3217264705935126946",
       "category": "Governance & Schemes Desk",
       "title": "Coconut Development Board Recruits for 35 Group A, B and C Posts",
       "tag": "CONFIRMED",
@@ -493,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2271848095064411707",
+      "id": "art-gov-2908135247129836892",
       "category": "Governance & Schemes Desk",
       "title": "Amid cold wave, students’ indefinite strike against J&K recruitment board scam gathers steam",
       "tag": "CONFIRMED",
@@ -505,7 +481,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-953848172813051618",
+      "id": "art-gov-4154155157450569888",
+      "category": "Governance & Schemes Desk",
+      "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-123354720698430487",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -517,39 +505,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1089912326747750803",
+      "id": "art-gov-279734560029437899",
       "category": "Governance & Schemes Desk",
-      "title": "CDB Chief Coconut Development Officer Recruitment 2027 – Apply Offline",
+      "title": "AIIMS Raipur Recruitment 2026: Walk-in for 25 Vacancies",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "CDB Chief Coconut Development Officer Recruitment 2027 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "AIIMS Raipur Recruitment 2026: Walk-in for 25 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-1988711701321610631",
+      "id": "art-gov-4594822429948553333",
       "category": "Governance & Schemes Desk",
-      "title": "ICAR-CMFRI Recruitment 2026 – Walkin for 2 Young Professional, Skilled Staff Posts",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ICAR-CMFRI Recruitment 2026 – Walkin for 2 Young Professional, Skilled Staff Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4616973557540261689",
-      "category": "Governance & Schemes Desk",
-      "title": "Shipping Corporation of India Recruitment 2026 – Applications Invited for Director Post, Salary Up to ₹3.40 Lakh",
-      "tag": "CONFIRMED",
-      "sources": "The Impressive Times",
-      "body": "Shipping Corporation of India Recruitment 2026 – Applications Invited for Director Post, Salary Up to ₹3.40 Lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Impressive Times",
-        "Update: Yesterday"
+        "Source: Adda247",
+        "Update: 1 hour ago"
       ]
     }
   ]

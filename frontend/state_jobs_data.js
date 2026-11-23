@@ -1229,7 +1229,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "AIIMS Deoghar Vacancy 2026 - 159 Senior Resident (Non-Academic) PostsAIIMS Deoghar Senior Resident (Non-Academic) Vacancy 2026",
         "vacancies": "Senior Resident (Non-Academic) – 159 Posts",
         "qualification": "159 Posts",
-        "last_date": "MS/MD, DNB",
+        "last_date": "DNB, Master of Dental Surgery, MS/MD",
         "notification_url": "https://www.aiimsdeoghar.edu.in/Content/resources/document/Recruitment/rolling_adv_appl_form_sr_na_23112026123807185.pdf",
         "apply_url": "https://www.aiimsdeoghar.edu.in",
         "status": "Application Open"
