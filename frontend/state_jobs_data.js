@@ -66,7 +66,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Jharkhand",
         "color": "teal",
         "portal": "https://jssc.nic.in",
-        "count": 7
+        "count": 8
     },
     "uttarakhand": {
         "name": "Uttarakhand",
@@ -1215,6 +1215,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, Graduate, B.A, B.Com, B.Sc, Diploma, ITI",
         "notification_url": "https://bbmb.gov.in/writereaddata/Portal/JobOpening/130_1_Apprenticeship_training_Canal_Power_House.pdf",
         "apply_url": "https://apprenticeshipindia.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "jharkhand-aiims-deoghar-23-11-2623-11-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "23/11/2623/11/2026",
+        "title": "AIIMS Deoghar",
+        "post_name": "AIIMS Deoghar Vacancy 2026 - 159 Senior Resident (Non-Academic) PostsAIIMS Deoghar Senior Resident (Non-Academic) Vacancy 2026",
+        "vacancies": "Senior Resident (Non-Academic) – 159 Posts",
+        "qualification": "159 Posts",
+        "last_date": "MS/MD, DNB",
+        "notification_url": "https://www.aiimsdeoghar.edu.in/Content/resources/document/Recruitment/rolling_adv_appl_form_sr_na_23112026123807185.pdf",
+        "apply_url": "https://www.aiimsdeoghar.edu.in",
         "status": "Application Open"
     },
     {
