@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 7
+        "count": 6
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -266,23 +266,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-powergrid-19-11-2619-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "19/11/2619/11/2026",
-        "title": "POWERGRID",
-        "post_name": "POWERGRID Vacancy 2026 - 319 Engineer Trainee PostsPOWERGRID Engineer Trainee Vacancy 2026",
-        "vacancies": "Engineer Trainee – 319 Posts",
-        "qualification": "319 Posts",
-        "last_date": "B.Sc, B.Tech/B.E",
-        "notification_url": "https://www.powergrid.in/sites/default/files/job_opportunities_document/ET2026throughGATe2026.pdf",
-        "apply_url": "https://www.powergrid.in/sites/default/files/job_opportunities_document/ET2026throughGATe2026.pdf",
-        "status": "Application Open"
-    },
-    {
         "id": "delhi-ssc-17-11-2617-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -331,6 +314,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate",
         "notification_url": "https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments",
         "apply_url": "https://www.rrbapply.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-delhi-university-17-11-2617-11-2026-2",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "17/11/2617/11/2026",
+        "title": "Delhi University",
+        "post_name": "Delhi University Vacancy 2026 - 215 Assistant PostsDelhi University Assistant Vacancy 2026",
+        "vacancies": "Assistant – 215 Posts",
+        "qualification": "215 Posts",
+        "last_date": "Any Bachelors Degree",
+        "notification_url": "https://www.du.ac.in/uploads/new-web/17112026-date-extension-sr-and-Assistant%20Advt.%20323%20&%20325.pdf",
+        "apply_url": "https://www.du.ac.in/",
         "status": "Application Open"
     },
     {
@@ -671,23 +671,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH",
         "notification_url": "https://cdn.s3waas.gov.in/s3f4be00279ee2e0a53eafdaa94a151e2c/uploads/2026/10/17934473665794.pdf",
         "apply_url": "https://begusarai.bih.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-bceceb-30-10-2630-10-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "30/10/2630/10/2026",
-        "title": "BCECEB",
-        "post_name": "BCECEB Vacancy 2026 - 575 Senior Resident / Tutor PostsBCECEB Senior Resident / Tutor Vacancy 2026",
-        "vacancies": "Senior Resident / Tutor – 575 Posts",
-        "qualification": "575 Posts",
-        "last_date": "Post Graduate, DNB, M.Phil/Ph.D, M.Sc, MBBS",
-        "notification_url": "https://bceceboard.bihar.gov.in/pdf_Pros/PROS_3SR26.pdf",
-        "apply_url": "https://bceceboard.bihar.gov.in/",
         "status": "Application Open"
     },
     {
