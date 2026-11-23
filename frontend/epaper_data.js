@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4404403133737671561",
+      "id": "art-top-8536434761972287955",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR Recruitment 2026 Out for 1,393 T-3 & T-4 Posts, Apply Online Starts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-214586819310789521",
+      "id": "art-top-6109003439394702807",
       "category": "Jobs & Recruitment Desk",
       "title": "IIEST Shibpur Research Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7614385078500732239",
+      "id": "art-top-1403238128145512958",
       "category": "Jobs & Recruitment Desk",
       "title": "Kerala High Court Office Attendant Recruitment 2026 - Apply Online for 17 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2904833564564497707",
+      "id": "art-top-8074339093241025829",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Gandhinagar Junior Research Fellow (MSE) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3166767267724805904",
+      "id": "art-top-8015033479953657104",
       "category": "Jobs & Recruitment Desk",
       "title": "Punjab and Haryana High Court Chandigarh Chowkidar Recruitment 2026 – Apply Online for 22 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7449984375082843096",
+      "id": "art-top-3748992174490679550",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Trainee Recruitment 2027 - 415 Engineer, Executive and Supervisor Trainee posts, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4508604026275050834",
+      "id": "art-top-2535876473765847921",
       "category": "Jobs & Recruitment Desk",
       "title": "UPESSC TGT Recruitment Notification 2026 - Apply Online 17,735 Assistant Teacher Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5216770052294265314",
+      "id": "art-edt-3394642327045663636",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh Super TET Exam City Slip 2026 Out: Steps To Check, Admit Card Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7572165782431100293",
+      "id": "art-edt-1495127137110462126",
       "category": "Admit Cards & Exam Desk",
       "title": "Super TET City Intimation Slip 2026 OUT, Download Exam City Details PDF",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3302323941498390176",
+      "id": "art-edt-2447358528944015506",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET 2026 exam city slip out at apply.upessc.org; check how to download",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-334496750664054470",
+      "id": "art-edt-6244536611116452009",
       "category": "Admit Cards & Exam Desk",
       "title": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1991791006474102995",
+      "id": "art-edt-334016006294554232",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET 2026 exam city slip released @upessc.up.gov.in for 12,405 Assistant Teacher posts; check...",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4062667713843238022",
+      "id": "art-edt-3771353714864370272",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 2nd Dummy Admit Card 2027 Out for Class 10, 12 Exams: BSEB Issues Correction Notice",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7574051695913817020",
+      "id": "art-eco-5380644175821347227",
       "category": "Economy & Industry Hiring",
       "title": "IT buzz: Google and Microsoft freezing hiring in India in 2027, Google eyes fresh layoffs",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1103517223083952009",
+      "id": "art-eco-5108944548457860627",
       "category": "Economy & Industry Hiring",
       "title": "Layoffs and AI fears: 72% of India's tech workers want to switch careers",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6444208584182056237",
+      "id": "art-eco-7651449949809976601",
       "category": "Economy & Industry Hiring",
       "title": "A Jobs Critique Misses Corporate India’s Wider Employment Engine",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "A Jobs Critique Misses Corporate India’s Wider Employment Engine. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Core",
-        "Timeline: 12 hours ago"
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-2726799132641706120",
+      "id": "art-eco-2328390074412611195",
       "category": "Economy & Industry Hiring",
       "title": "Google and Microsoft Allegedly Freezing Hiring in India in 2027",
       "tag": "REPORTED",
@@ -457,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-232883727159416788",
-      "category": "Economy & Industry Hiring",
-      "title": "India Notifies ESI (General) Regulations 2026: Key Employer Obligations",
-      "tag": "REPORTED",
-      "sources": "India Briefing",
-      "body": "India Notifies ESI (General) Regulations 2026: Key Employer Obligations. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Briefing",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2461776916435069894",
+      "id": "art-eco-5167623707072834711",
       "category": "Economy & Industry Hiring",
       "title": "India’s white-collar hiring to grow 8.16% in 2027, 1.38 crore jobs projected: foundit",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5182265137004109302",
+      "id": "art-eco-6235321472229864921",
+      "category": "Economy & Industry Hiring",
+      "title": "India Notifies ESI (General) Regulations 2026: Key Employer Obligations",
+      "tag": "REPORTED",
+      "sources": "India Briefing",
+      "body": "India Notifies ESI (General) Regulations 2026: Key Employer Obligations. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Briefing",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6452855133794861343",
       "category": "Governance & Schemes Desk",
       "title": "Government jobs 2026: Over 5,000 Vacancies in BSF, Gujarat Police, SBI, Railways and IOCL; Check eligibility and last dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3149394374629405920",
+      "id": "art-gov-4767617682298007085",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB under fire as FAA exam cheating racket triggers protests",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5745820005388720040",
+      "id": "art-gov-369571447581522049",
       "category": "Governance & Schemes Desk",
       "title": "Students intensify indefinite strike over J&K recruitment scam despite cold wave",
       "tag": "CONFIRMED",
@@ -517,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4429101018971605117",
-      "category": "Governance & Schemes Desk",
-      "title": "CG Vyapam Lecturer Exam Date 2026 Out for 854 Vacancies, Check Apply Online Link",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "CG Vyapam Lecturer Exam Date 2026 Out for 854 Vacancies, Check Apply Online Link. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4778111978011501311",
+      "id": "art-gov-8317175071540505236",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -541,7 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4946428087603951199",
+      "id": "art-gov-1659605573921006365",
+      "category": "Governance & Schemes Desk",
+      "title": "CG Vyapam Lecturer Exam Date 2026 Out for 854 Vacancies, Check Apply Online Link",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "CG Vyapam Lecturer Exam Date 2026 Out for 854 Vacancies, Check Apply Online Link. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5128233651189547174",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
