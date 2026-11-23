@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-upessc-23-11-2623-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "23/11/2623/11/2026",
+        "title": "UPESSC",
+        "post_name": "UPESSC Vacancy 2026 - 17735 Assistant Teacher (Graduate Pay Scale) PostsUPESSC Assistant Teacher (Graduate Pay Scale) Vacancy 2026",
+        "vacancies": "Assistant Teacher (Graduate Pay Scale) – 17735 Posts",
+        "qualification": "17735 Posts",
+        "last_date": "Any Graduate, B.Ed, Diploma, 12TH, BPEd, Intermediate",
+        "notification_url": "https://upessc.up.gov.in/Notice/1a99-45fb-4883-4b80-2663.pdf",
+        "apply_url": "https://upessc.up.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-district-programme-officer-icds-bal-21-11-2621-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, 12TH",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1793878155.pdf",
         "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1793878155.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-up-anganwadi-hardoi-04-11-2604-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "04/11/2604/11/2026",
-        "title": "UP Anganwadi Hardoi",
-        "post_name": "UP Anganwadi Hardoi Vacancy 2026 - 315 Anganwadi Sahayika PostsUP Anganwadi Hardoi Anganwadi Sahayika Vacancy 2026",
-        "vacancies": "Anganwadi Sahayika – 315 Posts",
-        "qualification": "315 Posts",
-        "last_date": "12TH",
-        "notification_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1793786155_897410f7.pdf",
-        "apply_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1793786155_897410f7.pdf",
         "status": "Application Open"
     },
     {
