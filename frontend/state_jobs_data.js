@@ -90,7 +90,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "BHEL Vacancy 2026 - 415 Engineer/Executive Trainee & Supervisor Trainee PostsBHEL Engineer/Executive Trainee & Supervisor Trainee Vacancy 2026",
         "vacancies": "Engineer/Executive Trainee & Supervisor Trainee – 415 Posts",
         "qualification": "415 Posts",
-        "last_date": "B.B.A, B.Com, B.Tech/B.E, CA, Diploma, ICWA",
+        "last_date": "B.B.A, B.Com, B.Tech/B.E, Diploma, CA, ICWA",
         "notification_url": "https://dsssb.delhi.gov.in",
         "apply_url": "https://dsssb.delhi.gov.in",
         "status": "Application Open"
