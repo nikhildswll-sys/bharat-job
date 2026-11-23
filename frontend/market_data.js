@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "24 Nov 2026 | 03:57 AM IST",
+    "timestamp": "24 Nov 2026 | 04:01 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -61,7 +61,7 @@ window.ROZGAR_MARKET = {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 101.3,
+            "rate": 101.31,
             "change": "-0.29",
             "percent": "-0.29%",
             "is_up": false
@@ -70,9 +70,9 @@ window.ROZGAR_MARKET = {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 121.03,
-            "change": "-0.12",
-            "percent": "-0.10%",
+            "rate": 121.05,
+            "change": "-0.10",
+            "percent": "-0.08%",
             "is_up": false
         },
         {
@@ -89,26 +89,26 @@ window.ROZGAR_MARKET = {
             "code": "CAD",
             "symbol": "C$",
             "rate": 64.66,
-            "change": "+0.06",
-            "percent": "+0.09%",
+            "change": "+0.05",
+            "percent": "+0.08%",
             "is_up": true
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 61.58,
-            "change": "+0.27",
-            "percent": "+0.43%",
+            "rate": 61.6,
+            "change": "+0.28",
+            "percent": "+0.46%",
             "is_up": true
         },
         {
             "name": "Singapore Dollar (SGD)",
             "code": "SGD",
             "symbol": "S$",
-            "rate": 71.95,
-            "change": "+0.13",
-            "percent": "+0.18%",
+            "rate": 71.94,
+            "change": "+0.11",
+            "percent": "+0.15%",
             "is_up": true
         },
         {
