@@ -895,6 +895,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-gmc-akola-23-11-2623-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "23/11/2623/11/2026",
+        "title": "GMC Akola",
+        "post_name": "GMC Akola Vacancy 2026 - 101 Peon, Watchman and More PostsGMC Akola Vacancy 2026",
+        "vacancies": "Peon, Watchman and More – 101 Posts",
+        "qualification": "101 Posts",
+        "last_date": "10TH",
+        "notification_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/1601578120.pdf",
+        "apply_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/1601578120.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-aees-23-11-2623-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1130,23 +1147,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate, MBA/PGDM",
         "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-Contractual-04-11-2026-03-18.pdf",
         "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-Contractual-04-11-2026-03-18.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-echs-mumbai-02-11-2602-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "02/11/2602/11/2026",
-        "title": "ECHS Mumbai",
-        "post_name": "ECHS Mumbai Vacancy 2026 - 36 Clerk, DEO and More PostsECHS Mumbai Vacancy 2026",
-        "vacancies": "Clerk, DEO and More – 36 Posts",
-        "qualification": "36 Posts",
-        "last_date": "BDS, B.Pharma, B.Sc, MBBS, Diploma, 12TH, 10TH, GNM, 8TH, BPT, MS/MD, DMLT",
-        "notification_url": "https://www.echs.gov.in/assets/advertisement/Advt%20for%20Stn%20HQ%20INS%20Angra%20on%2027%20Nov.pdf",
-        "apply_url": "https://www.echs.gov.in",
         "status": "Application Open"
     },
     {
