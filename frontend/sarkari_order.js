@@ -1,14 +1,14 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "upessc-up-pgt-teacher-sept26",
-    "upessc-up-principal-inter-level-2026",
-    "bihar-bceceb-sr-resident-tutor-phase-3-2026",
-    "pgcil-engineer-trainee-online-form-2026",
     "railway-rrb-station-master-2026",
     "upessc-up-tgt-2026",
     "uppsc-ro-aro-oct26",
     "upsssc-inter-12th-level-2026",
+    "upessc-up-pgt-teacher-sept26",
+    "upessc-up-principal-inter-level-2026",
+    "bihar-bceceb-sr-resident-tutor-phase-3-2026",
+    "pgcil-engineer-trainee-online-form-2026",
     "supreme-court-assistant-2026",
     "aees-teaching-various-post-2026",
     "sidbi-bank-grade-a-b-2026",
