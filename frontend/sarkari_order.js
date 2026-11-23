@@ -115,9 +115,9 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-epfo"
   ],
   "admission": [
-    "nta-jee-mains-session-i",
     "nta-niftee",
     "nta-aissee",
+    "nta-jee-mains-session-i",
     "bihar-bseb-deled-spot-admission-2025",
     "bcece-online-mop-up-counselling",
     "bihar-iti-cat-2025-offline-mop-up-counselling-date-extended",
