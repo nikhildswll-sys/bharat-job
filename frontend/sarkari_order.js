@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "ukpsc-lower-pcs-2026"
   ],
   "admit_cards": [
+    "delhi-high-court-spa-pa-2026",
     "upessc-prt-assistant-teacher-2026",
     "bihar-board-class-10th-12th-2027",
     "uiicl-ao-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-71th-2026",
     "sbi-junior-associates-clerk-2026",
     "upsssc-platoon-commander-block-organizer-2026",
-    "upsssc-havildar-instructor-2026",
-    "rrb-ntpc-inter-level-2025"
+    "upsssc-havildar-instructor-2026"
   ],
   "results": [
     "upsssc-computer-operator-2026",

@@ -810,6 +810,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-svsu-23-11-2623-11-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "23/11/2623/11/2026",
+        "title": "SVSU",
+        "post_name": "SVSU Vacancy 2026 - 45 Skill Instructor PostsSVSU Skill Instructor Vacancy 2026",
+        "vacancies": "Skill Instructor – 45 Posts",
+        "qualification": "45 Posts",
+        "last_date": "Graduate, Post Graduate, B.A, B.Des, B.Pharma, B.Sc, B.Tech/B.E, B.Voc, BCA, M.A, M.Des, M.E/M.Tech, M.Phil/Ph.D, M.Sc, M.Voc, MCA",
+        "notification_url": "https://svsu.ac.in/wp-content/uploads/2026/11/Corrigendum.pdf",
+        "apply_url": "https://svsu.ac.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-crsu-21-11-2621-11-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -875,23 +892,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.A, B.Arch, BCA, B.B.A, B.Com, B.Sc, B.Tech/B.E, Diploma, ITI",
         "notification_url": "https://rites.com/Upload/Career/Advertisment_for_Engagement_of_Apprentices_for_FY_2026_27_(2)_pdf-2026-Nov-04-16-7-17.pdf",
         "apply_url": "https://nats.education.gov.in/student_type.php",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-svsu-31-10-2631-10-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "31/10/2631/10/2026",
-        "title": "SVSU",
-        "post_name": "SVSU Vacancy 2026 - 45 Skill Instructor PostsSVSU Skill Instructor Vacancy 2026",
-        "vacancies": "Skill Instructor – 45 Posts",
-        "qualification": "45 Posts",
-        "last_date": "Graduate, Post Graduate, B.A, B.Des, B.Pharma, B.Sc, B.Tech/B.E, B.Voc, BCA, M.A, M.Des, M.E/M.Tech, M.Phil/Ph.D, M.Sc, M.Voc, MCA",
-        "notification_url": "https://svsu.ac.in/wp-content/uploads/2026/10/Advt%20for%20Skill%20Instructor.pdf",
-        "apply_url": "https://svsu.ac.in/",
         "status": "Application Open"
     },
     {

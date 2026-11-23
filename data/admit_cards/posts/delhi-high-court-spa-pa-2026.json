@@ -3,12 +3,12 @@
   "slug": "delhi-high-court-spa-pa-2026",
   "source_url": "https://sarkariresult.com.cm/delhi-high-court-spa-pa-2026/",
   "category_id": "admit_cards",
-  "title": "Delhi High Court SPA Typing Test Exam City Details 2026",
-  "short_title": "Delhi High Court SPA Typing Test Exam City Details 2026",
-  "organization": "Delhi High Court SPA Typing Test Exam City Details 2026",
+  "title": "Delhi High Court PA Typing Test Admit Card 2026",
+  "short_title": "Delhi High Court PA Typing Test Admit Card 2026",
+  "organization": "Delhi High Court PA Typing Test Admit Card 2026",
   "post_date": "",
   "update_date": "",
-  "short_info": "High Court of Delhihas released theTyping Test Exam City Detailson itsofficial websitefor the recruitment ofSenior Personal Assistant (SPA) and Personal Assistant (PA) Posts.TheTyping Testwill be conducted on14 November 2026,and the last date to submit the application form was05 October 2026.Candidates can also check theirTyping Test Dateusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
+  "short_info": "High Court of Delhihas released theTyping Test Admit Cardon itsofficial websitefor the recruitment ofSenior Personal Assistant (SPA) and Personal Assistant (PA) Posts.TheTyping Testwill be conducted on27 November 2026,and the last date to submit the application form was05 October 2026.Candidates can also check theirTyping Test Dateusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
   "total_vacancies": "150 Posts",
   "important_dates": {
     "Online Apply Start Date": "15 September 2026",
@@ -18,7 +18,7 @@
     "SPA Typing Test Date": "14 November 2026",
     "Exam City Details": "06 November 2026",
     "PA Typing Test Date": "27 November 2026",
-    "Admit Card": "Before Exam",
+    "Admit Card": "23 November 2026 Available Now",
     "Result Date": "Will Be Updated Here Soon"
   },
   "application_fee": {
@@ -80,7 +80,22 @@
         "is_official_portal": true
       }
     ],
-    "download_admit_card": [],
+    "download_admit_card": [
+      {
+        "label": "Download PA Typing Test Admit Card",
+        "text": "Click Here",
+        "url": "https://cdn.digialm.com/EForms/configuredHtml/33131/102306/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check PA Typing Test Admit Card Notice",
+        "text": "Download PDF",
+        "url": "https://www.delhihighcourt.nic.in/files/2026-11/recuritment/admit_card_pa_stage-1.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      }
+    ],
     "download_answer_key": [],
     "download_result": [],
     "download_syllabus": [],
@@ -108,6 +123,20 @@
       "text": "Click Here",
       "url": "https://www.delhihighcourt.nic.in/web/job-openings",
       "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Download PA Typing Test Admit Card",
+      "text": "Click Here",
+      "url": "https://cdn.digialm.com/EForms/configuredHtml/33131/102306/login.html",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Check PA Typing Test Admit Card Notice",
+      "text": "Download PDF",
+      "url": "https://www.delhihighcourt.nic.in/files/2026-11/recuritment/admit_card_pa_stage-1.pdf",
+      "is_pdf": true,
       "is_official_portal": true
     },
     {
