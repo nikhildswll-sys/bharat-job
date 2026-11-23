@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "SSC CPO Admit Card 2026 Out at ssc.gov.in, Download Hall Ticket and Call Letter PDF",
+    "title": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "Adda247 • 23 November 2026",
-    "content": "SSC CPO Admit Card 2026 Out at ssc.gov.in, Download Hall Ticket and Call Letter PDF. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,110 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-842689655614443808",
+      "id": "art-top-560458624169318639",
       "category": "Jobs & Recruitment Desk",
-      "title": "SIDBI Grade A Notification 2026 Out, Download Official PDF, Apply Online Started Now",
+      "title": "UPESSC TGT Recruitment Notification 2026 - Apply Online 17,735 Assistant Teacher Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SIDBI Grade A Notification 2026 Out, Download Official PDF, Apply Online Started Now. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "UPESSC TGT Recruitment Notification 2026 - Apply Online 17,735 Assistant Teacher Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 39 minutes ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3671639374214516480",
+      "id": "art-top-5943622697914053079",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRC NWR Recruitment 2026: Last Date Today to Apply for 2008 Apprentice Vacancies, Check Eligibility",
+      "title": "IIT Kharagpur Junior Research Fellow (Mechanical Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRC NWR Recruitment 2026: Last Date Today to Apply for 2008 Apprentice Vacancies, Check Eligibility. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Kharagpur Junior Research Fellow (Mechanical Engineering) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Reported: Yesterday",
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7897695334244727976",
+      "id": "art-top-8818743524233246887",
       "category": "Jobs & Recruitment Desk",
-      "title": "RSSB CET Exam City 2026 Out at recruitment.rajasthan.gov.in, Download CET 12th Level Intimation Slip",
+      "title": "Darbhanga Judgeship Recruitment 2026 – Apply Offline for 3 Stenographer, Clerk, Peon / Orderly Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RSSB CET Exam City 2026 Out at recruitment.rajasthan.gov.in, Download CET 12th Level Intimation Slip. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Darbhanga Judgeship Recruitment 2026 – Apply Offline for 3 Stenographer, Clerk, Peon / Orderly Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6566333898618995723",
+      "id": "art-top-3961236797226387051",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies",
+      "title": "IIT Kharagpur Project Associate Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Kharagpur Project Associate Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
+        "Reported: 13 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3760921258857349192",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KAU Technical Officer Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KAU Technical Officer Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 12 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5738728093161037969",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT Kharagpur Junior Research Fellow (Computer Science and Engineering) Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Kharagpur Junior Research Fellow (Computer Science and Engineering) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 15 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-276605173670071288",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GRSA Resource Person Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GRSA Resource Person Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1652853559598715143",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IBPS RRB PO 4th Shift Exam Analysis 2026 (22 Nov): Difficulty Level, Good Attempts and Questions Asked",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "IBPS RRB PO 4th Shift Exam Analysis 2026 (22 Nov): Difficulty Level, Good Attempts and Questions Asked. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 19 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5858139447156305445",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SSC GD Physical Admit Card 2026 Out, Download GD Exam PET/PST Call Letter PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SSC GD Physical Admit Card 2026 Out, Download GD Exam PET/PST Call Letter PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1190415038724969490",
-      "category": "Jobs & Recruitment Desk",
-      "title": "UPSSSC Veterinary Pharmacist Result 2026 Out, Download Link Active at upsssc.gov.in",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UPSSSC Veterinary Pharmacist Result 2026 Out, Download Link Active at upsssc.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1084119330125592650",
-      "category": "Admit Cards & Exam Desk",
-      "title": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8418492840797546655",
+      "id": "art-edt-6086694071323054084",
       "category": "Admit Cards & Exam Desk",
       "title": "DAV Admit Card 2026 OUT for Teaching & Non-Teaching, Download Hall Ticket PDF Direct Link",
       "tag": "REPORTED",
@@ -361,7 +349,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3350837569438817297",
+      "id": "art-edt-7074457753056532714",
+      "category": "Admit Cards & Exam Desk",
+      "title": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7545807698594987806",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar Board 2nd Dummy Admit Card 2027 Out for Class 10, 12 Exams: BSEB Issues Correction Notice",
+      "tag": "REPORTED",
+      "sources": "Telegraph India",
+      "body": "Bihar Board 2nd Dummy Admit Card 2027 Out for Class 10, 12 Exams: BSEB Issues Correction Notice. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Telegraph India",
+        "Published: 8 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-2735524141914756257",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 city intimation slip out November 23 at ugcnet.nta.nic.in: Exam dates, download steps, admit card date and exam pattern",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3375561749604485555",
+      "id": "art-edt-852663930058969236",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6914798598211647035",
+      "id": "art-edt-5324240723699724259",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable Exam Date 2026 Postponed: Download Admit Card And New Schedule PDF Soon",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4171063447076176627",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CAT 2026 Exam Day Guidelines: Check Do's And Don'ts For Management Test",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "CAT 2026 Exam Day Guidelines: Check Do's And Don'ts For Management Test. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8985304866301156058",
+      "id": "art-eco-5846974392143845126",
       "category": "Economy & Industry Hiring",
       "title": "Jobs, salaries and corruption: Shashi Tharoor backs PM Modi's criticism of corporate India",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5847005074108377381",
+      "id": "art-eco-5191785287433220884",
       "category": "Economy & Industry Hiring",
       "title": "Pope Francis Migrant Centre In Bengaluru Offers Free Accommodation And Meals To Job Seekers From Across India",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4609055710864628453",
+      "id": "art-eco-9159892132323265411",
       "category": "Economy & Industry Hiring",
       "title": "India Maps Skilled Job Roles with 20 Countries for Overseas Employment",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8030196384760592168",
+      "id": "art-eco-6651714072168889632",
       "category": "Economy & Industry Hiring",
       "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2519759049457924852",
+      "id": "art-eco-5067822280824303834",
       "category": "Economy & Industry Hiring",
       "title": "India registers improvement in employment in October, rural areas lead",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2765920743904673954",
+      "id": "art-eco-8036482630608156904",
       "category": "Economy & Industry Hiring",
       "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
       "tag": "REPORTED",
@@ -481,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-431713144545360155",
-      "category": "Governance & Schemes Desk",
-      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5660065041719233116",
+      "id": "art-gov-8392014964105344073",
       "category": "Governance & Schemes Desk",
       "title": "Amid cold wave, students’ indefinite strike against J&K recruitment board scam gathers steam",
       "tag": "CONFIRMED",
@@ -505,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3388774723916421223",
+      "id": "art-gov-3867267425069522169",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6594123235290352353",
+      "id": "art-gov-2683664296193853035",
       "category": "Governance & Schemes Desk",
       "title": "AIIMS Raipur Recruitment 2026: Walk-in for 25 Vacancies",
       "tag": "CONFIRMED",
@@ -525,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS Raipur Recruitment 2026: Walk-in for 25 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 11 minutes ago"
+        "Update: 21 minutes ago"
       ]
     },
     {
-      "id": "art-gov-2122997725666915881",
+      "id": "art-gov-3719141807256963470",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4390319245829487140",
+      "id": "art-gov-2229971970833148997",
       "category": "Governance & Schemes Desk",
       "title": "AIIMS Mangalagiri Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-3802739916417186434",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB Recruitment 2026: 1,260 JE and MTS Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "Dainik Jagran MP CG",
+      "body": "DSSSB Recruitment 2026: 1,260 JE and MTS Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Dainik Jagran MP CG",
+        "Update: 20 hours ago"
       ]
     }
   ]
