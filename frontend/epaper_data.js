@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6269922214831551567",
+      "id": "art-top-7547166043042520073",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM MP Staff Nurse Recruitment 2026 Notification Out For 301 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3387907337850415087",
+      "id": "art-top-4392720016870006410",
       "category": "Jobs & Recruitment Desk",
       "title": "IHMCT Lower Division Clerk Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8538599216681900091",
+      "id": "art-top-8038215345719530301",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM MP Staff Nurse Recruitment 2026 - Apply Online for 301 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2500090345759961370",
+      "id": "art-top-9162252522432305239",
       "category": "Jobs & Recruitment Desk",
       "title": "JRHMS Community Health Officer Recruitment 2026 – Apply Online for 1038 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2722400452913990024",
+      "id": "art-top-4039084521029774517",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KGMU Project Research Scientist I Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KGMU Project Research Scientist I Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4655798624612260420",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KV Dharwad Recruitment 2026: Walk-in for 5 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KV Dharwad Recruitment 2026: Walk-in for 5 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5447602872629754232",
       "category": "Jobs & Recruitment Desk",
       "title": "DEPwD Hyderabad Recruitment 2026 – Apply Offline for 83 Junior Assistant, Sweeper and More Posts",
       "tag": "CONFIRMED",
@@ -311,33 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9052981258932787691",
-      "category": "Jobs & Recruitment Desk",
-      "title": "BEML ITI Trainee Recruitment 2026 - Apply Online for 44 Fitter, Electrician Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BEML ITI Trainee Recruitment 2026 - Apply Online for 44 Fitter, Electrician Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-384696249981233956",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CRSU Jind Teaching Recruitment 2026 Out - Apply Online for 68 Professor, Associate Professor and Assistant Professor Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CRSU Jind Teaching Recruitment 2026 Out - Apply Online for 68 Professor, Associate Professor and Assistant Professor Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1908827137804523596",
+      "id": "art-edt-8786330676988010169",
       "category": "Admit Cards & Exam Desk",
       "title": "CISF ASI admit card 2026: Hall ticket to be released on November 27 for ASI, Constable posts; check exam schedule",
       "tag": "REPORTED",
@@ -349,19 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7228975054448506245",
+      "id": "art-edt-8800662452343707146",
       "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December",
+      "title": "Punjab ETT Entrance Result 2026 Out, Download Result PDF",
       "tag": "REPORTED",
       "sources": "Adda247",
-      "body": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "Punjab ETT Entrance Result 2026 Out, Download Result PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 8 hours ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-4147187452234326172",
+      "id": "art-edt-141857501417535774",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Exam Day Guidelines: Check Do's And Don'ts For Management Test",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8661538715716201693",
+      "id": "art-edt-7833865874783138712",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 2nd Dummy Admit Card 2027 Class 10, 12 Released! Check steps to download BSEB matric, inter dummy admit card here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8385028864813772996",
+      "id": "art-edt-5138698992498306343",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6064312168064034763",
+      "id": "art-edt-8533852593890053240",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026: Download Prelims Hall Ticket PDF at uppsc.up.nic.in- Link Here Soon",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9167116913146217188",
+      "id": "art-eco-8247352777193070777",
       "category": "Economy & Industry Hiring",
       "title": "India Maps Skilled Job Roles with 20 Countries for Overseas Employment",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8605436227155706876",
-      "category": "Economy & Industry Hiring",
-      "title": "Akash Anand targets BJP over jobs, schools and security ahead of Uttar Pradesh polls",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Akash Anand targets BJP over jobs, schools and security ahead of Uttar Pradesh polls. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6734426761100399562",
+      "id": "art-eco-4224472279821340913",
       "category": "Economy & Industry Hiring",
       "title": "Amit Shah Says Northeast Development, Youth Employment Top Priority for Modi Government",
       "tag": "REPORTED",
@@ -445,7 +433,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9204492654219542693",
+      "id": "art-eco-3424326974383030263",
+      "category": "Economy & Industry Hiring",
+      "title": "Akash Anand targets BJP over jobs, schools and security ahead of Uttar Pradesh polls",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Akash Anand targets BJP over jobs, schools and security ahead of Uttar Pradesh polls. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1972706667845707907",
+      "category": "Economy & Industry Hiring",
+      "title": "India registers improvement in employment in October, rural areas lead",
+      "tag": "REPORTED",
+      "sources": "EdexLive",
+      "body": "India registers improvement in employment in October, rural areas lead. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: EdexLive",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3001545230368951530",
       "category": "Economy & Industry Hiring",
       "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
       "tag": "REPORTED",
@@ -457,19 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5104445895179051331",
-      "category": "Economy & Industry Hiring",
-      "title": "India registers improvement in employment in October, rural areas lead",
-      "tag": "REPORTED",
-      "sources": "EdexLive",
-      "body": "India registers improvement in employment in October, rural areas lead. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: EdexLive",
-        "Timeline: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1513694070161176649",
+      "id": "art-eco-2894017407293978924",
       "category": "Economy & Industry Hiring",
       "title": "Assam Man Missing After Job Trip. Family Fears He's Fighting Russia's War",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Assam Man Missing After Job Trip. Family Fears He's Fighting Russia's War. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV",
-        "Timeline: 11 hours ago"
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-8859040284497748818",
+      "id": "art-gov-2918188980683100218",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 2 hours ago"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-6346204380650044841",
+      "id": "art-gov-4311398640611689266",
       "category": "Governance & Schemes Desk",
       "title": "Coconut Development Board Recruits for 35 Group A, B and C Posts",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1031731546104344612",
+      "id": "art-gov-4462790715187431854",
       "category": "Governance & Schemes Desk",
       "title": "Amid cold wave, students’ indefinite strike against J&K recruitment board scam gathers steam",
       "tag": "CONFIRMED",
@@ -517,7 +517,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5777947234726384678",
+      "id": "art-gov-5514092779489768181",
+      "category": "Governance & Schemes Desk",
+      "title": "Black unemployment hints at a job market in worse shape than it seems",
+      "tag": "CONFIRMED",
+      "sources": "Inquirer.com",
+      "body": "Black unemployment hints at a job market in worse shape than it seems. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Inquirer.com",
+        "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5010387462123219778",
       "category": "Governance & Schemes Desk",
       "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
@@ -525,23 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 17 hours ago"
+        "Update: 18 hours ago"
       ]
     },
     {
-      "id": "art-gov-1783912315750468701",
-      "category": "Governance & Schemes Desk",
-      "title": "Telangana Assistant Professor Vacancy 2026 OUT for 526 Posts, Notification on 1 December",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Telangana Assistant Professor Vacancy 2026 OUT for 526 Posts, Notification on 1 December. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3917143898800978205",
+      "id": "art-gov-6614071360308253933",
       "category": "Governance & Schemes Desk",
       "title": "Telangana Police SI Hall Ticket 2026 Out at tgprb.in, Download TSLPRB SI Admit Card PDF",
       "tag": "CONFIRMED",
