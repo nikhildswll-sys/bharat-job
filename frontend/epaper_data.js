@@ -90,6 +90,13 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
+      "recruitment": "UPSC NDA / NA-I Recruitment 2027",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
       "recruitment": "Railway RRB Station Master Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
@@ -221,13 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "UP Anganwadi Bharti Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2972291151362419397",
+      "id": "art-top-5263241397706724993",
       "category": "Jobs & Recruitment Desk",
       "title": "APS LBS Marg Recruitment 2026 – Walkin for 2 PRT, Chemistry Lab Attendant Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5019674825219466539",
+      "id": "art-top-6858056705993354727",
       "category": "Jobs & Recruitment Desk",
       "title": "UPESSC TGT Recruitment Notification 2026 - Apply Online 17,735 Assistant Teacher Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7057015064940847248",
+      "id": "art-top-1749587731713105394",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Trainee Recruitment 2027 - 415 Engineer, Executive and Supervisor Trainee posts, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4397105266292658767",
+      "id": "art-top-2795433820698425187",
       "category": "Jobs & Recruitment Desk",
       "title": "TN NHM Staff Nurse Recruitment 2026 – Apply Offline for 1,695 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7204266267744647090",
+      "id": "art-top-1882568288924963197",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Junior Research Fellow (Mechanical Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3707301184768342048",
+      "id": "art-top-3679883603272845120",
       "category": "Jobs & Recruitment Desk",
       "title": "KAU Technical Officer Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -324,32 +324,44 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4510426347771740781",
+      "id": "art-top-1191507040930074558",
       "category": "Jobs & Recruitment Desk",
-      "title": "DCPU Tiruvallur Support Persons Recruitment 2026 – Apply Offline for 20 Posts",
+      "title": "IIT Kharagpur Junior Research Fellow (Computer Science and Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "DCPU Tiruvallur Support Persons Recruitment 2026 – Apply Offline for 20 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIT Kharagpur Junior Research Fellow (Computer Science and Engineering) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 19 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-869172451501401801",
+      "id": "art-edt-7847360677087043008",
       "category": "Admit Cards & Exam Desk",
-      "title": "KEA KREIS Teacher Hall Ticket 2026 Out, Download PDF",
+      "title": "⁠UP Super TET City Intimation Slip 2026 OUT, Download Exam City Details PDF",
       "tag": "REPORTED",
       "sources": "Adda247",
-      "body": "KEA KREIS Teacher Hall Ticket 2026 Out, Download PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "⁠UP Super TET City Intimation Slip 2026 OUT, Download Exam City Details PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 3 hours ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-3242264033903126272",
+      "id": "art-edt-4198566712155618858",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CAT 2026 Admit Card & Exam Day Documents for Nov 29",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "CAT 2026 Admit Card & Exam Day Documents for Nov 29. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 12 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-4722416143876050464",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET 2026 exam city slip: Expected at upessc.up.gov.in, check download steps",
       "tag": "REPORTED",
@@ -361,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-801555389312224935",
+      "id": "art-edt-8153442537397350988",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET 2026 exam city slip released @upessc.up.gov.in for 12,405 Assistant Teacher posts; check...",
       "tag": "REPORTED",
@@ -369,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET 2026 exam city slip released @upessc.up.gov.in for 12,405 Assistant Teacher posts; check.... Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 38 minutes ago"
+        "Published: 48 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8498900945568830131",
+      "id": "art-edt-7248546825912938338",
       "category": "Admit Cards & Exam Desk",
       "title": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6060737123205914222",
+      "id": "art-edt-2460620082393172481",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2026 Release Date Announced, Download Exam Hall Ticket PDF at nationallawuniversitydelhi.in",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7688177998449472207",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Board 2nd Dummy Admit Card 2027 Out for Class 10, 12 Exams: BSEB Issues Correction Notice",
-      "tag": "REPORTED",
-      "sources": "Telegraph India",
-      "body": "Bihar Board 2nd Dummy Admit Card 2027 Out for Class 10, 12 Exams: BSEB Issues Correction Notice. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Telegraph India",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-453776394860981382",
+      "id": "art-eco-3087220582232285920",
       "category": "Economy & Industry Hiring",
       "title": "A Jobs Critique Misses Corporate India’s Wider Employment Engine",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1953397656064166772",
+      "id": "art-eco-4010179778150241688",
       "category": "Economy & Industry Hiring",
       "title": "Jobs boom ahead? These industries, roles and cities will drive 2027 hiring",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4075504812500230565",
+      "id": "art-eco-4164406479520862351",
       "category": "Economy & Industry Hiring",
       "title": "9 million Americans hold multiple jobs. Is polyworking next for India?",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6586679318116403223",
+      "id": "art-eco-274961185150574422",
       "category": "Economy & Industry Hiring",
       "title": "How CM Yogi Adityanath changed employment ecosystem in Uttar Pradesh",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3122558645932501798",
+      "id": "art-eco-5072797898705384337",
       "category": "Economy & Industry Hiring",
       "title": "Modi’s Corporate Rebuke Exposes India’s Deepening Wage and Employment Crisis",
       "tag": "REPORTED",
@@ -465,23 +465,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Modi’s Corporate Rebuke Exposes India’s Deepening Wage and Employment Crisis. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: IndiaTomorrow",
-        "Timeline: 28 minutes ago"
+        "Timeline: 38 minutes ago"
       ]
     },
     {
-      "id": "art-eco-5656120199339231401",
+      "id": "art-eco-1927887051563081701",
       "category": "Economy & Industry Hiring",
-      "title": "Shashi Tharoor First Backs PM On Corporate Pay, Then Slams Centre Over Jobs",
+      "title": "Informal businesses grow faster in urban India, rural areas lead employment growth",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Shashi Tharoor First Backs PM On Corporate Pay, Then Slams Centre Over Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Moneycontrol.com",
+      "body": "Informal businesses grow faster in urban India, rural areas lead employment growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV",
-        "Timeline: 2 hours ago"
+        "Source: Moneycontrol.com",
+        "Timeline: 14 minutes ago"
       ]
     },
     {
-      "id": "art-gov-198316808702915612",
+      "id": "art-gov-7706349644819003697",
       "category": "Governance & Schemes Desk",
       "title": "Government jobs 2026: Over 5,000 Vacancies in BSF, Gujarat Police, SBI, Railways and IOCL; Check eligibility and last dates",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Government jobs 2026: Over 5,000 Vacancies in BSF, Gujarat Police, SBI, Railways and IOCL; Check eligibility and last dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Education Times",
-        "Update: 8 minutes ago"
+        "Update: 18 minutes ago"
       ]
     },
     {
-      "id": "art-gov-4159985951549777893",
+      "id": "art-gov-4837533253007008709",
       "category": "Governance & Schemes Desk",
       "title": "Coconut Development Board Recruits for 35 Group A, B and C Posts",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4282921957859342835",
+      "id": "art-gov-3960836734527316980",
       "category": "Governance & Schemes Desk",
       "title": "Amid cold wave, students’ indefinite strike against J&K recruitment board scam gathers steam",
       "tag": "CONFIRMED",
@@ -517,39 +517,39 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8773971569957543877",
+      "id": "art-gov-1796228935767025314",
       "category": "Governance & Schemes Desk",
-      "title": "CUPB Recruitment 2026: 4 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CUPB Recruitment 2026: 4 Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1606255379007136278",
-      "category": "Governance & Schemes Desk",
-      "title": "Telangana Assistant Professor Vacancy 2026 OUT for 526 Posts, Notification on 1 December",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "Telangana Assistant Professor Vacancy 2026 OUT for 526 Posts, Notification on 1 December. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-6707375852677427192",
+      "id": "art-gov-6224725454074047434",
       "category": "Governance & Schemes Desk",
-      "title": "NCSK Recruitment 2027 – Apply Offline for 12 LDC, Assistant and More Posts",
+      "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NCSK Recruitment 2027 – Apply Offline for 12 LDC, Assistant and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Bankersadda",
+      "body": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 23 minutes ago"
+        "Source: Bankersadda",
+        "Update: 34 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-172860963360362934",
+      "category": "Governance & Schemes Desk",
+      "title": "Black unemployment hints at a job market in worse shape than it seems",
+      "tag": "CONFIRMED",
+      "sources": "Inquirer.com",
+      "body": "Black unemployment hints at a job market in worse shape than it seems. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Inquirer.com",
+        "Update: Yesterday"
       ]
     }
   ]

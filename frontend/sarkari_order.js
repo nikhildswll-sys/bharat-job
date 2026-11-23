@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "upsc-nda-na-i-2027",
     "railway-rrb-station-master-2026",
     "upessc-up-tgt-2026",
     "uppsc-ro-aro-oct26",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "up-anganwadi-bharti-2026",
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
-    "ukpsc-lower-pcs-2026",
-    "upsssc-junior-engg-adv-24-exam"
+    "ukpsc-lower-pcs-2026"
   ],
   "admit_cards": [
     "upessc-prt-assistant-teacher-2026",

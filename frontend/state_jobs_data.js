@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-mcd-23-11-2623-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "23/11/2623/11/2026",
+        "title": "MCD",
+        "post_name": "MCD Vacancy 2026 - 35 Junior Resident, Senior Resident PostsMCD Vacancy 2026",
+        "vacancies": "Junior Resident, Senior Resident – 35 Posts",
+        "qualification": "35 Posts",
+        "last_date": "MBBS, Diploma, DNB, MS/MD",
+        "notification_url": "https://mcdonline.nic.in/portal/downloadFile/walk-in-interview_of_senior_resident_to_be_held_on_03.12.2026_at_mata_gujri_hospital_(mcd)_261120010204114.pdf",
+        "apply_url": "https://mcdonline.nic.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-bhel-23-11-2623-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate",
         "notification_url": "https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments",
         "apply_url": "https://www.rrbapply.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-delhi-university-17-11-2617-11-2026-2",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "17/11/2617/11/2026",
-        "title": "Delhi University",
-        "post_name": "Delhi University Vacancy 2026 - 215 Assistant PostsDelhi University Assistant Vacancy 2026",
-        "vacancies": "Assistant – 215 Posts",
-        "qualification": "215 Posts",
-        "last_date": "Any Bachelors Degree",
-        "notification_url": "https://www.du.ac.in/uploads/new-web/17112026-date-extension-sr-and-Assistant%20Advt.%20323%20&%20325.pdf",
-        "apply_url": "https://www.du.ac.in/",
         "status": "Application Open"
     },
     {
