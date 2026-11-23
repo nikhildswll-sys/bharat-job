@@ -1332,8 +1332,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Ayushman Mitra, Operational Manager and More – 113 Posts",
         "qualification": "113 Posts",
         "last_date": "12TH, MBA/PGDM",
-        "notification_url": "https://jssc.nic.in",
-        "apply_url": "https://jssc.nic.in",
+        "notification_url": "https://rimsranchi.ac.in/",
+        "apply_url": "https://rimsranchi.ac.in/",
         "status": "Application Open"
     },
     {
