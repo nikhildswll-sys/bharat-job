@@ -27,7 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-junior-engg-adv-24-exam"
   ],
   "admit_cards": [
-    "up-special-tet-exam",
+    "upessc-prt-assistant-teacher-2026",
     "bihar-board-class-10th-12th-2027",
     "uiicl-ao-2026",
     "clat-2026",

@@ -2,7 +2,7 @@ window.ROZGAR_DAILY_DIGEST = {
   "date_hi": "23 नवंबर 2026",
   "date_en": "23 November 2026",
   "day_hi": "सोमवार",
-  "updated_at": "2026-11-23 16:11:48 IST",
+  "updated_at": "2026-11-23 16:21:47 IST",
   "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (23 नवंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
   "headline_en": "Daily Sarkari Employment Digest (23 November 2026): Top 5 Vacancy & Result Alerts",
   "bullets": [
@@ -37,10 +37,10 @@ window.ROZGAR_DAILY_DIGEST = {
     {
       "badge": "ADMIT CARD",
       "badge_color": "purple",
-      "title_hi": "UPESSC PRT Assistant Teacher Recruitment 2026 परीक्षा के लिए हॉल टिकट जारी",
+      "title_hi": "UPESSC UP Primary Teacher Exam City Details 2026 परीक्षा के लिए हॉल टिकट जारी",
       "desc_hi": "उम्मीदवार अपने परीक्षा शहर व शिफ्ट टाइमिंग का विवरण तुरंत डाउनलोड करें।",
       "url": "https://rozgarone.online/posts/upessc-prt-assistant-teacher-2026"
     }
   ],
-  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 23 नवंबर 2026 (सोमवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *Uttar Pradesh UPESSC UP Post Graduate Teacher Recruitment 2026 : Apply Correction / Edit Form 2026 for 2607 Post (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *UPESSC UP Principal Inter Level Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *Bihar BCECEB Sr. Resident/ Tutor Phase-III Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *UPSSSC Computer Operator Eligibility Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/upsssc-computer-operator-2026\n\n5️⃣ *UPESSC PRT Assistant Teacher Recruitment 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/upessc-prt-assistant-teacher-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
+  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 23 नवंबर 2026 (सोमवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *Uttar Pradesh UPESSC UP Post Graduate Teacher Recruitment 2026 : Apply Correction / Edit Form 2026 for 2607 Post (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *UPESSC UP Principal Inter Level Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *Bihar BCECEB Sr. Resident/ Tutor Phase-III Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *UPSSSC Computer Operator Eligibility Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/upsssc-computer-operator-2026\n\n5️⃣ *UPESSC UP Primary Teacher Exam City Details 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/upessc-prt-assistant-teacher-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
 };
