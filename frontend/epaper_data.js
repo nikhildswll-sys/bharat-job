@@ -246,33 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1279903606333342867",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIEST Shibpur Research Associate I Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIEST Shibpur Research Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 9 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-691408661024807699",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ICAR Recruitment 2026 Out for 1,393 T-3 & T-4 Posts, Apply Online Starts",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "ICAR Recruitment 2026 Out for 1,393 T-3 & T-4 Posts, Apply Online Starts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 14 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3197999765048113353",
+      "id": "art-top-5453968601124458590",
       "category": "Jobs & Recruitment Desk",
       "title": "Kerala High Court Office Attendant Recruitment 2026 - Apply Online for 17 Posts",
       "tag": "CONFIRMED",
@@ -285,20 +259,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8847286712682441517",
+      "id": "art-top-3348739401523886863",
       "category": "Jobs & Recruitment Desk",
-      "title": "Nirma University Junior Research Fellow Recruitment 2026 – Apply Online",
+      "title": "IIEST Shibpur Research Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Nirma University Junior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIEST Shibpur Research Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
+        "Reported: 9 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6330614709258450455",
+      "id": "art-top-8566490677322513950",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ICAR Recruitment 2026 Out for 1,393 T-3 & T-4 Posts, Apply Online Starts",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "ICAR Recruitment 2026 Out for 1,393 T-3 & T-4 Posts, Apply Online Starts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 14 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-334620885061195029",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Gandhinagar Junior Research Fellow (MSE) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8785471848728255651",
+      "id": "art-top-3466221656301546738",
       "category": "Jobs & Recruitment Desk",
       "title": "Punjab and Haryana High Court Chandigarh Chowkidar Recruitment 2026 – Apply Online for 22 Posts",
       "tag": "CONFIRMED",
@@ -324,56 +311,105 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4149270937429254261",
+      "id": "art-top-3064819302555994475",
       "category": "Jobs & Recruitment Desk",
-      "title": "Shahajiraje Mahavidyalaya Principal Recruitment 2026 – Apply Offline",
+      "title": "BHEL Trainee Recruitment 2027 - 415 Engineer, Executive and Supervisor Trainee posts, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Shahajiraje Mahavidyalaya Principal Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "BHEL Trainee Recruitment 2027 - 415 Engineer, Executive and Supervisor Trainee posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 14 hours ago",
+        "Reported: 15 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-7382515703819812748",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UKPSC PCS Pre Admit Card 2026 Out, Download Link, Exam Date and Hall Ticket Details",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UKPSC PCS Pre Admit Card 2026 Out, Download Link, Exam Date and Hall Ticket Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-408974884726599783",
+      "category": "Jobs & Recruitment Desk",
+      "title": "UPESSC TGT Recruitment Notification 2026 - Apply Online 17,735 Assistant Teacher Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "UPESSC TGT Recruitment Notification 2026 - Apply Online 17,735 Assistant Teacher Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: PW",
-        "Published: 35 minutes ago"
+        "Source: FreeJobAlert.Com",
+        "Reported: 18 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-3945898293779266792",
+      "id": "art-edt-6845433859730275059",
       "category": "Admit Cards & Exam Desk",
-      "title": "Top 5 Videos on Oceanography for UPSC Physical Geography by PW",
+      "title": "Uttar Pradesh Super TET Exam City Slip 2026 Out: Steps To Check, Admit Card Details",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "Top 5 Videos on Oceanography for UPSC Physical Geography by PW. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV",
+      "body": "Uttar Pradesh Super TET Exam City Slip 2026 Out: Steps To Check, Admit Card Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 10 hours ago"
+        "Source: NDTV",
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-599258840387497408",
+      "id": "art-edt-2707193964448953165",
       "category": "Admit Cards & Exam Desk",
-      "title": "Uppcs pre 2026 के 18 सवाल पक्के Miscellaneous papa video by Gyan sir SCS uppsc up psc pcs ro aro beo",
+      "title": "Super TET City Intimation Slip 2026 OUT, Download Exam City Details PDF",
       "tag": "REPORTED",
-      "sources": "YouTube",
-      "body": "Uppcs pre 2026 के 18 सवाल पक्के Miscellaneous papa video by Gyan sir SCS uppsc up psc pcs ro aro beo. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Adda247",
+      "body": "Super TET City Intimation Slip 2026 OUT, Download Exam City Details PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: YouTube",
-        "Published: Yesterday"
+        "Source: Adda247",
+        "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-3756462183029129934",
+      "id": "art-edt-187690945643956202",
+      "category": "Admit Cards & Exam Desk",
+      "title": "AILET Admit Card 2026 Release Date Announced, Download Exam Hall Ticket PDF at nationallawuniversitydelhi.in",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "AILET Admit Card 2026 Release Date Announced, Download Exam Hall Ticket PDF at nationallawuniversitydelhi.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3139818394668586164",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Super TET 2026 exam city slip out at apply.upessc.org; check how to download",
+      "tag": "REPORTED",
+      "sources": "The Indian Express",
+      "body": "UP Super TET 2026 exam city slip out at apply.upessc.org; check how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Indian Express",
+        "Published: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-461349681055797370",
+      "category": "Admit Cards & Exam Desk",
+      "title": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-9050603843525830911",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Super TET 2026 exam city slip released @upessc.up.gov.in for 12,405 Assistant Teacher posts; check...",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "UP Super TET 2026 exam city slip released @upessc.up.gov.in for 12,405 Assistant Teacher posts; check.... Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Published: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8203130555285756815",
       "category": "Economy & Industry Hiring",
       "title": "IT buzz: Google and Microsoft freezing hiring in India in 2027, Google eyes fresh layoffs",
       "tag": "REPORTED",
@@ -385,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8566417411608311038",
+      "id": "art-eco-2426391407631747340",
       "category": "Economy & Industry Hiring",
       "title": "Layoffs and AI fears: 72% of India's tech workers want to switch careers",
       "tag": "REPORTED",
@@ -393,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Layoffs and AI fears: 72% of India's tech workers want to switch careers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 14 hours ago"
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-9092124438668766641",
+      "id": "art-eco-1052959903344184886",
       "category": "Economy & Industry Hiring",
       "title": "A Jobs Critique Misses Corporate India’s Wider Employment Engine",
       "tag": "REPORTED",
@@ -409,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3832476147823538364",
+      "id": "art-eco-2903709882099739225",
       "category": "Economy & Industry Hiring",
       "title": "Google and Microsoft Allegedly Freezing Hiring in India in 2027",
       "tag": "REPORTED",
@@ -421,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-365252051402403820",
+      "id": "art-eco-8050325473161742412",
       "category": "Economy & Industry Hiring",
       "title": "India Notifies ESI (General) Regulations 2026: Key Employer Obligations",
       "tag": "REPORTED",
@@ -433,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2811214589196882101",
+      "id": "art-eco-7744003135273196963",
       "category": "Economy & Industry Hiring",
       "title": "India’s white-collar hiring to grow 8.16% in 2027, 1.38 crore jobs projected: foundit",
       "tag": "REPORTED",
@@ -445,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7073109321841718055",
+      "id": "art-gov-3019383197611138648",
       "category": "Governance & Schemes Desk",
       "title": "Government jobs 2026: Over 5,000 Vacancies in BSF, Gujarat Police, SBI, Railways and IOCL; Check eligibility and last dates",
       "tag": "CONFIRMED",
@@ -453,23 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Government jobs 2026: Over 5,000 Vacancies in BSF, Gujarat Police, SBI, Railways and IOCL; Check eligibility and last dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Education Times",
-        "Update: 10 hours ago"
+        "Update: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-6732063169080125886",
-      "category": "Governance & Schemes Desk",
-      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8395753973377107466",
+      "id": "art-gov-6060701135442409066",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB under fire as FAA exam cheating racket triggers protests",
       "tag": "CONFIRMED",
@@ -481,7 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6142670065534173179",
+      "id": "art-gov-8564323409307635319",
+      "category": "Governance & Schemes Desk",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3136054256926345846",
       "category": "Governance & Schemes Desk",
       "title": "Students intensify indefinite strike over J&K recruitment scam despite cold wave",
       "tag": "CONFIRMED",
@@ -493,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3520689283206695999",
+      "id": "art-gov-928608352949934343",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
       "tag": "CONFIRMED",
@@ -505,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2837687451234978199",
+      "id": "art-gov-5224906655265003067",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
