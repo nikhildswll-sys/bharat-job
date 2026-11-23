@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2053108859289266636",
+      "id": "art-top-2936240585721182769",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM MP Staff Nurse Recruitment 2026 Notification Out For 301 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4563151707577779921",
+      "id": "art-top-3560415338504226131",
       "category": "Jobs & Recruitment Desk",
       "title": "UPESSC TGT Recruitment Notification 2026 - Apply Online 17,735 Assistant Teacher Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7844926322764890754",
+      "id": "art-top-8048182182173277385",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Junior Research Fellow (Mechanical Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-807584487671773735",
+      "id": "art-top-1504798969343537523",
       "category": "Jobs & Recruitment Desk",
       "title": "KAU Technical Officer Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1377430411195454380",
+      "id": "art-top-5045450673435148199",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Junior Research Fellow (Computer Science and Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8325812058190366281",
+      "id": "art-top-5129780944748793355",
       "category": "Jobs & Recruitment Desk",
       "title": "APS LBS Marg Recruitment 2026 – Walkin for 2 PRT, Chemistry Lab Attendant Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1387036406433343824",
+      "id": "art-top-983715594126736682",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Roorkee Project Assistant (Hydrology) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-359257033641909957",
+      "id": "art-edt-3458380339683569142",
       "category": "Admit Cards & Exam Desk",
       "title": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details",
       "tag": "REPORTED",
@@ -349,7 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4544479197323861246",
+      "id": "art-edt-2875545020884519008",
+      "category": "Admit Cards & Exam Desk",
+      "title": "DAV Admit Card 2026 OUT for Teaching & Non-Teaching, Download Hall Ticket PDF Direct Link",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "DAV Admit Card 2026 OUT for Teaching & Non-Teaching, Download Hall Ticket PDF Direct Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 52 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-9065526189865271689",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 city intimation slip out November 23 at ugcnet.nta.nic.in: Exam dates, download steps, admit card date and exam pattern",
       "tag": "REPORTED",
@@ -361,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3075760755621870644",
+      "id": "art-edt-6312773881151643034",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -373,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6499069562750362233",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Punjab ETT Entrance Result 2026 Out, Download Result PDF",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "Punjab ETT Entrance Result 2026 Out, Download Result PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1091216555945610620",
+      "id": "art-edt-7105836081041951043",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable Exam Date 2026 Postponed: Download Admit Card And New Schedule PDF Soon",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4957830411891066095",
+      "id": "art-edt-1541487779915223457",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 Admit Card Out For Undergraduate And Postgraduate: Exam On December 6",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1405487568924388379",
+      "id": "art-eco-163587784760362692",
       "category": "Economy & Industry Hiring",
       "title": "Jobs, salaries and corruption: Shashi Tharoor backs PM Modi's criticism of corporate India",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5986661127057620222",
+      "id": "art-eco-5681740030808522103",
       "category": "Economy & Industry Hiring",
       "title": "Pope Francis Migrant Centre In Bengaluru Offers Free Accommodation And Meals To Job Seekers From Across India",
       "tag": "REPORTED",
@@ -429,23 +429,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Pope Francis Migrant Centre In Bengaluru Offers Free Accommodation And Meals To Job Seekers From Across India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Catholic Connect",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-3243685014884703798",
+      "id": "art-eco-8512250077589910422",
       "category": "Economy & Industry Hiring",
-      "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
+      "title": "India Maps Skilled Job Roles with 20 Countries for Overseas Employment",
       "tag": "REPORTED",
       "sources": "DD News",
-      "body": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "India Maps Skilled Job Roles with 20 Countries for Overseas Employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD News",
-        "Timeline: 2 days ago"
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-7367201120478773560",
+      "id": "art-eco-2409758688469379542",
       "category": "Economy & Industry Hiring",
       "title": "Doing our bit: India Inc responds to PM's wake-up call on jobs and pay",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7560625928329143816",
+      "id": "art-eco-2341728775618845106",
       "category": "Economy & Industry Hiring",
       "title": "India registers improvement in employment in October, rural areas lead",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8723437266438300176",
+      "id": "art-eco-1156561976147926627",
       "category": "Economy & Industry Hiring",
       "title": "India's IndusInd Bank ends ex-CEO Kathpalia's employment, seeks to recover pay",
       "tag": "REPORTED",
@@ -481,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-210256452227803582",
-      "category": "Governance & Schemes Desk",
-      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-8024963276948723637",
+      "id": "art-gov-5546527704912256082",
       "category": "Governance & Schemes Desk",
       "title": "Amid cold wave, students’ indefinite strike against J&K recruitment board scam gathers steam",
       "tag": "CONFIRMED",
@@ -505,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-111557087008170936",
+      "id": "art-gov-1831711950106836912",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -517,7 +505,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6378394972199760349",
+      "id": "art-gov-1589329973821803850",
+      "category": "Governance & Schemes Desk",
+      "title": "DDPRCRI (H) Recruitment 2026: Walk-in for 8 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DDPRCRI (H) Recruitment 2026: Walk-in for 8 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 11 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-3795408021405958621",
+      "category": "Governance & Schemes Desk",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5683393404673659964",
       "category": "Governance & Schemes Desk",
       "title": "AIIMS Mangalagiri Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -525,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS Mangalagiri Recruitment 2026: 3 Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 31 minutes ago"
+        "Update: 41 minutes ago"
       ]
     },
     {
-      "id": "art-gov-9089228985016139703",
+      "id": "art-gov-1823045925732963751",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB Recruitment 2026: 1,260 JE and MTS Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Dainik Jagran MP CG",
         "Update: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8832030590309262476",
-      "category": "Governance & Schemes Desk",
-      "title": "CAEPHT Senior Research Fellow (SRF) Recruitment 2026: Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CAEPHT Senior Research Fellow (SRF) Recruitment 2026: Walk-in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 31 minutes ago"
       ]
     }
   ]
