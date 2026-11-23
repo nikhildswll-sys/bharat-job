@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-bsa-hardoi-23-11-2623-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "23/11/2623/11/2026",
+        "title": "BSA Hardoi",
+        "post_name": "BSA Hardoi Vacancy 2026 - 36 Academic Resource Person PostsBSA Hardoi Academic Resource Person Vacancy 2026",
+        "vacancies": "Academic Resource Person – 36 Posts",
+        "qualification": "36 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://cdn.s3waas.gov.in/s392c8c96e4c37100777c7190b76d28233/uploads/2026/02/17952530719104.pdf",
+        "apply_url": "https://hardoi.nic.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-upessc-23-11-2623-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, MS/MD",
         "notification_url": "https://cdn.s3waas.gov.in/s36c9882bbac1c7093bd25041881277658/uploads/2026/11/17939559114908.pdf",
         "apply_url": "https://budaun.nic.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-dpo-hardoi-06-11-2606-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "06/11/2606/11/2026",
-        "title": "DPO Hardoi",
-        "post_name": "DPO Hardoi Vacancy 2026 - 662 Anganwadi Worker and Anganwadi Helper PostsDPO Hardoi Vacancy 2026",
-        "vacancies": "Anganwadi Worker and Anganwadi Helper – 662 Posts",
-        "qualification": "662 Posts",
-        "last_date": "10TH, 12TH",
-        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1793878155.pdf",
-        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1793878155.pdf",
         "status": "Application Open"
     },
     {
