@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 5
+        "count": 4
     },
     "haryana": {
         "name": "Haryana",
@@ -773,23 +773,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.A, B.Com, ITI",
         "notification_url": "https://www.nclcil.in/media/documents/MMSKY_Hindi_Notification_No._864.pdf",
         "apply_url": "https://www.nclcil.in/media/documents/MMSKY_Hindi_Notification_No._864.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-hcl-04-11-2604-11-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "04/11/2604/11/2026",
-        "title": "HCL",
-        "post_name": "HCL Vacancy 2026 - 171 Trade Apprentice PostsHCL Trade Apprentice Vacancy 2026",
-        "vacancies": "Trade Apprentice – 171 Posts",
-        "qualification": "171 Posts",
-        "last_date": "ITI",
-        "notification_url": "https://hindustancopper.com/Upload/Notice/0-639293279747275000-NoticeFILE.pdf",
-        "apply_url": "https://www.apprenticeshipindia.gov.in/",
         "status": "Application Open"
     },
     {
