@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "ukpsc-lower-pcs-2026"
   ],
   "admit_cards": [
+    "ssc-chsl-sep-2026",
     "upessc-prt-assistant-teacher-2026",
     "delhi-high-court-spa-pa-2026",
     "bihar-board-class-10th-12th-2027",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "2026-aibe-22th-aug26",
     "bpsc-71th-2026",
     "sbi-junior-associates-clerk-2026",
-    "upsssc-platoon-commander-block-organizer-2026",
-    "upsssc-havildar-instructor-2026"
+    "upsssc-platoon-commander-block-organizer-2026"
   ],
   "results": [
     "upsssc-excise-constable-2026",
@@ -108,7 +108,6 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-stet",
     "aai-junior-executive-manager",
     "nielit-ccc-exam",
-    "ssc-chsl-sep",
     "2026-mp-police-constable-sep26",
     "2026-bank-of-baroda-lbo-aug26",
     "ctet-september",

@@ -1,6 +1,6 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "24 November 2026, 02:51 IST",
-  "total": 15,
+  "updated_at": "24 November 2026, 03:02 IST",
+  "total": 14,
   "syllabus": [
     {
       "title": "RRB NTPC 10+2 UG Correction / Edit Form 2026",
@@ -124,19 +124,6 @@ window.ROZGAR_SYLLABUS = {
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/nielit-ccc-exam-2026/",
       "slug": "nielit-ccc-exam",
-      "pattern": "Tier 1 & Tier 2 / Scheme",
-      "subjects": [
-        "General Awareness",
-        "Reasoning",
-        "Quantitative Aptitude",
-        "Technical Subject"
-      ]
-    },
-    {
-      "title": "SSC CHSL 10+2 Online Form 2026 (2536 Posts)",
-      "category": "Official Exam Syllabus",
-      "url": "https://sarkariresult.com.cm/ssc-chsl-sep-2026/",
-      "slug": "ssc-chsl-sep",
       "pattern": "Tier 1 & Tier 2 / Scheme",
       "subjects": [
         "General Awareness",
