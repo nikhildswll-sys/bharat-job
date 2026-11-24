@@ -1,5 +1,5 @@
 {
-  "timestamp": "24 Nov 2026 | 10:11 AM IST",
+  "timestamp": "24 Nov 2026 | 10:21 AM IST",
   "market_status": {
     "status": "OPEN",
     "badge_color": "emerald",
@@ -65,8 +65,8 @@
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 121.1,
-      "change": "+0.02",
+      "rate": 121.11,
+      "change": "+0.03",
       "percent": "+0.02%",
       "is_up": true
     },
@@ -76,25 +76,25 @@
       "symbol": "د.إ",
       "rate": 25.25,
       "change": "+0.00",
-      "percent": "+0.01%",
+      "percent": "+0.00%",
       "is_up": true
     },
     {
       "name": "Canadian Dollar (CAD)",
       "code": "CAD",
       "symbol": "C$",
-      "rate": 64.67,
+      "rate": 64.68,
       "change": "+0.02",
-      "percent": "+0.03%",
+      "percent": "+0.04%",
       "is_up": true
     },
     {
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 61.57,
+      "rate": 61.58,
       "change": "-0.03",
-      "percent": "-0.06%",
+      "percent": "-0.04%",
       "is_up": false
     },
     {
@@ -129,17 +129,17 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹124,520",
-      "raw_price": 124520.0,
-      "percent": "-0.72%",
+      "price": "₹124,830",
+      "raw_price": 124830.0,
+      "percent": "-0.60%",
       "is_up": false
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹114,060",
-      "raw_price": 114060.0,
-      "percent": "-0.72%",
+      "price": "₹114,340",
+      "raw_price": 114340.0,
+      "percent": "-0.60%",
       "is_up": false
     },
     {
@@ -147,15 +147,15 @@
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "-1.86%",
+      "percent": "-1.68%",
       "is_up": false
     },
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
-      "price": "$86.32 (₹8,019)",
-      "raw_price": 86.32,
-      "percent": "-0.42%",
+      "price": "$86.30 (₹8,017)",
+      "raw_price": 86.3,
+      "percent": "-0.44%",
       "is_up": false
     }
   ],
