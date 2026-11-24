@@ -81,6 +81,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-bcg-technician-2024"
   ],
   "answer_keys": [
+    "upsssc-havildar-instructor",
     "upsssc-platoon-commander-block-organizer",
     "mpesb-subedar-steno-asi",
     "upessc-ap-sep",
@@ -94,8 +95,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-pet",
     "rajasthan-set",
     "ssc-cgl",
-    "bsf-hc-ro-rm",
-    "ssc-constable-gd"
+    "bsf-hc-ro-rm"
   ],
   "syllabus": [
     "rrb-ntpc-inter-level-07",
