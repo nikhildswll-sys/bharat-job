@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "supreme-court-assistant-2026",
     "upsc-nda-na-i-2027",
     "railway-rrb-station-master-2026",
     "upessc-up-tgt-2026",
@@ -8,9 +9,6 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-inter-12th-level-2026",
     "upessc-up-pgt-teacher-sept26",
     "upessc-up-principal-inter-level-2026",
-    "bihar-bceceb-sr-resident-tutor-phase-3-2026",
-    "pgcil-engineer-trainee-online-form-2026",
-    "supreme-court-assistant-2026",
     "aees-teaching-various-post-2026",
     "sidbi-bank-grade-a-b-2026",
     "uppsc-civil-judge-pcs-j-2026",
@@ -24,7 +22,9 @@ window.SARKARI_SLUG_ORDER = {
     "up-anganwadi-bharti-2026",
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
-    "ukpsc-lower-pcs-2026"
+    "ukpsc-lower-pcs-2026",
+    "upsssc-junior-engg-adv-24-exam",
+    "asrb-icar-technical-assistant-2026"
   ],
   "admit_cards": [
     "ssc-chsl-sep-2026",
