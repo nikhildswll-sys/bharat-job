@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7851909289310114722",
+      "id": "art-top-8366479085798739697",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB MTS Recruitment 2026: Apply Online for 1,260 MTS and Junior Engineer Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8149498593222976834",
+      "id": "art-top-9217888613292208775",
       "category": "Jobs & Recruitment Desk",
       "title": "WBSETCL Recruitment 2026 Notification Out – Apply Online for 202 Junior Engineer, Linesman and More Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3173304753227958866",
+      "id": "art-top-5897318624891379045",
       "category": "Jobs & Recruitment Desk",
       "title": "Oil India Executive Recruitment 2026 – Apply Online for 32 Superintending Research Scientist, Senior Officer and More Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-469971442024485565",
+      "id": "art-top-7420928335187896597",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Trainee Recruitment 2027 - 415 Engineer, Executive and Supervisor Trainee posts, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7185302678180826586",
+      "id": "art-top-235352629782714632",
       "category": "Jobs & Recruitment Desk",
       "title": "BDL Recruitment 2026 – Apply Online for 134 Fitter, Electrician and More Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3653552171405839079",
+      "id": "art-top-1105788963408527119",
       "category": "Jobs & Recruitment Desk",
       "title": "Kerala High Court Office Attendant Recruitment 2026 - Apply Online for 17 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7266700580742278287",
+      "id": "art-top-4652084491348272361",
       "category": "Jobs & Recruitment Desk",
       "title": "IAF Chandigarh Apprentice Recruitment 2026 – Apply Online for 446 Electrician Aircraft, Electrician and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3315587883897653683",
+      "id": "art-edt-747247618760405975",
       "category": "Admit Cards & Exam Desk",
       "title": "Union Public Service Commission at 100: A century of meritocracy and inclusion",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5065336246435786302",
+      "id": "art-edt-566391754286970839",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC Mains Answer Practice — GS 3: India’s public spending on healthcare and climate finance (Week 182)",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPSC Mains Answer Practice — GS 3: India’s public spending on healthcare and climate finance (Week 182). Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 8 hours ago"
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-4301502305338975032",
+      "id": "art-edt-8567305260426331037",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC Interview Travel Allowance 2026: Rules and Reimbursement Details",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4650188121256343844",
+      "id": "art-eco-5819932285947706509",
       "category": "Economy & Industry Hiring",
       "title": "A decade of industrial push, but India's factory jobs remain concentrated",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4275515774713017700",
+      "id": "art-eco-4008115672773157349",
       "category": "Economy & Industry Hiring",
       "title": "62% of Indian employees plan to switch jobs despite 75% recommending their workplace: Ipsos study",
       "tag": "REPORTED",
@@ -397,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6598494740173989733",
+      "id": "art-eco-4096824950642811700",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s unincorporated sector records fastest quarterly growth, hired jobs rise 5%",
+      "tag": "REPORTED",
+      "sources": "BusinessLine",
+      "body": "India’s unincorporated sector records fastest quarterly growth, hired jobs rise 5%. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BusinessLine",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6812490962567058332",
       "category": "Economy & Industry Hiring",
       "title": "Kroger's India expansion coincides with 3,000 planned US job cuts - People Matters",
       "tag": "REPORTED",
@@ -409,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6972011645349550210",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Informal Economy Soars, But Paid Jobs Lag",
-      "tag": "REPORTED",
-      "sources": "Rediff MoneyWiz",
-      "body": "India's Informal Economy Soars, But Paid Jobs Lag. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Rediff MoneyWiz",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4806181992472862119",
+      "id": "art-eco-864655664758075282",
       "category": "Economy & Industry Hiring",
       "title": "How Will AI Change Jobs in India? The Roles at Risk & Those on the Rise",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4730426144398735959",
+      "id": "art-eco-21260551688852749",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi highlights India’s skill development push, focus on making skilling a preferred career pathway",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-331354289549032320",
+      "id": "art-gov-110946825382850188",
       "category": "Governance & Schemes Desk",
       "title": "Government jobs 2026: Over 5,000 Vacancies in BSF, Gujarat Police, SBI, Railways and IOCL; Check eligibility and last dates",
       "tag": "CONFIRMED",
@@ -457,7 +457,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8204495756312613343",
+      "id": "art-gov-6407745949008577779",
+      "category": "Governance & Schemes Desk",
+      "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
+      "tag": "CONFIRMED",
+      "sources": "Bankersadda",
+      "body": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Bankersadda",
+        "Update: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4896007382039757054",
+      "category": "Governance & Schemes Desk",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4877057844893045516",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5434720458315870633",
       "category": "Governance & Schemes Desk",
       "title": "Last Chance to Apply for 1,265 Railway Station Master Positions",
       "tag": "CONFIRMED",
@@ -469,51 +505,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7960591099530307863",
+      "id": "art-gov-3991185288144025019",
       "category": "Governance & Schemes Desk",
-      "title": "JMI Non Teaching Recruitment 2026 Notification Out – Apply Online for 81 UDC, Assistant and More Posts",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JMI Non Teaching Recruitment 2026 Notification Out – Apply Online for 81 UDC, Assistant and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8353154496918812472",
-      "category": "Governance & Schemes Desk",
-      "title": "GPRB LRD Recruitment 2026 - 13,152 Gujarat Police Constable Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GPRB LRD Recruitment 2026 - 13,152 Gujarat Police Constable Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7662970823959541236",
-      "category": "Governance & Schemes Desk",
-      "title": "UPSC NDA 1 2027: Apply for Officer Positions Starting December 2",
-      "tag": "CONFIRMED",
-      "sources": "Udaipur Kiran",
-      "body": "UPSC NDA 1 2027: Apply for Officer Positions Starting December 2. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Udaipur Kiran",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4851847644797414953",
-      "category": "Governance & Schemes Desk",
-      "title": "Central University of Haryana Recruitment 2026 – Apply Online for Junior Research Fellow / Project Associate I Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Central University of Haryana Recruitment 2026 – Apply Online for Junior Research Fellow / Project Associate I Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 10 hours ago"
+        "Source: Adda247",
+        "Update: Yesterday"
       ]
     }
   ]
