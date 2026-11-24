@@ -1,6 +1,6 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "24 November 2026, 05:01 IST",
-  "total": 14,
+  "updated_at": "24 November 2026, 05:11 IST",
+  "total": 13,
   "syllabus": [
     {
       "title": "RRB NTPC 10+2 UG Correction / Edit Form 2026",
@@ -124,19 +124,6 @@ window.ROZGAR_SYLLABUS = {
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/nielit-ccc-exam-2026/",
       "slug": "nielit-ccc-exam",
-      "pattern": "Tier 1 & Tier 2 / Scheme",
-      "subjects": [
-        "General Awareness",
-        "Reasoning",
-        "Quantitative Aptitude",
-        "Technical Subject"
-      ]
-    },
-    {
-      "title": "MPESB MP Police Constable Online Form 2026 (7500 Posts)",
-      "category": "Official Exam Syllabus",
-      "url": "posts/2026-mp-police-constable-sep26.html",
-      "slug": "2026-mp-police-constable-sep26",
       "pattern": "Tier 1 & Tier 2 / Scheme",
       "subjects": [
         "General Awareness",

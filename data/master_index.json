@@ -5171,6 +5171,152 @@
     "status": "Application Open"
   },
   {
+    "id": "2026-mp-police-constable-sep26",
+    "slug": "2026-mp-police-constable-sep26",
+    "source_url": "https://sarkariresult.com.cm/2026-mp-police-constable-sep26/",
+    "category_id": "admit_cards",
+    "title": "MPESB MP Police Constable Exam Date 2026",
+    "short_title": "MPESB MP Police Constable New Exam Date 2026",
+    "organization": "MPESB MP Police Constable Exam Date 2026",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Madhya Pradesh Employee Selection Board MPESB,has released theExam Dateon itsofficial websitefor the Recruitment ofMPPolice Constable (General Duty) Exam 2026.Theexamwill be conducted on09 December 2026,and the last date to submit the application form was06 October 2026.Candidates can also check theirExam Dateusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
+    "total_vacancies": "7500 Posts",
+    "important_dates": {
+      "Apply Online Start Date": "22 September 2026",
+      "Apply Online Last Date": "06 October 2026",
+      "Last Date For Fee Payment": "06 October 2026",
+      "Correction Last Date": "11 October 2026",
+      "Exam Start Date": "09 December 2026",
+      "Admit Card": "Available Soon",
+      "Result Declared Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "UR Candidates": "₹200/",
+      "SC, ST, OBC, EWS Candidates": "₹ 250/",
+      "SC / ST / OBC / EWS Candidates": "₹ 100/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years.",
+      "Maximum Age": "33 Years",
+      "Age Rule": "MPESB provides age relaxation for the MP Police Constable position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "MPESB Police Constable (GD)",
+        "total": "7500 Posts",
+        "eligibility": "The minimum educational qualification is 10th pass, while for ST candidates 8th pass is acceptable."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Written Exam Physical Test Document Verification Medical Examination",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://esb.mp.gov.in/Rulebooks/RB_2026/PCRT_2026_NOTICE_ExamDATEChange_23112026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://esb.mp.gov.in/Rulebooks/RB_2026/PCRT_GD_2026_RuleBook_09092026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "MPESB Official Website",
+          "text": "Click Here",
+          "url": "https://esb.mp.gov.in/e_default.html",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Check Old Syllabus / Exam Pattern",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/MP-Police-Syallbus-Exam-Pattern-2025.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Madhya Pradesh Employee Selection Board MPESB,",
+        "text": "Click Here",
+        "url": "https://esb.mp.gov.in/e_default.html",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://esb.mp.gov.in/Rulebooks/RB_2026/PCRT_2026_NOTICE_ExamDATEChange_23112026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://esb.mp.gov.in/Rulebooks/RB_2026/PCRT_GD_2026_RuleBook_09092026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Old Syllabus / Exam Pattern",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/MP-Police-Syallbus-Exam-Pattern-2025.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "MPESB Official Website",
+        "text": "Click Here",
+        "url": "https://esb.mp.gov.in/e_default.html",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Admit Card Out"
+  },
+  {
     "id": "rrb-ntpc-inter-level-2025",
     "slug": "rrb-ntpc-inter-level-2025",
     "source_url": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-2025/",
@@ -10444,221 +10590,6 @@
         "url": "https://bpsc.bihar.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
-      }
-    ],
-    "status": "Admit Card Out"
-  },
-  {
-    "id": "sbi-junior-associates-clerk-2026",
-    "slug": "sbi-junior-associates-clerk-2026",
-    "source_url": "https://sarkariresult.com.cm/sbi-junior-associates-clerk-2026/",
-    "category_id": "admit_cards",
-    "title": "SBI Junior Associates Clerk Mains Admit Card 2026",
-    "short_title": "SBI Junior Associates Clerk Mains Admit Card 2026",
-    "organization": "SBI Junior Associates Clerk Mains Admit Card 2026",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "State Bank of India (SBI)has releasedMains Admit Cardon itsofficial websitefor the recruitment ofJunior Associates Clerk Posts.This recruitment is for9124 positions.The Mains Examination Will be conducted on 26 – 27 November 2026& thelast dateto submit the application form was31 August 2026. Candidates must check the complete details forSBI Junior Associates ClerkMains Exam Date 2026.The Direct link is Provided Below.(Advt No. CRPD/CR/SPLDrive/2026-27/17)",
-    "total_vacancies": "9124 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "11 August 2026",
-      "Online Apply Last Date": "31 August 2026",
-      "Last Date For Fee Payment": "31 August 2026",
-      "PET Exam Date": "September 2026",
-      "PET Admit Card": "15 September 2026",
-      "Pre Exam Date": "26 – 27 September 2026",
-      "Pre Admit Card": "21 September 2026",
-      "Result Declared Date": "Will Be Updated Here Soon",
-      "Mains Exam Date": "26 – 27 November 2026",
-      "Mains Admit Card": "18 November 2026"
-    },
-    "application_fee": {
-      "OBC": "₹ 750/",
-      "SC / ST, PH": "₹ 00/"
-    },
-    "age_limit": {
-      "Minimum Age": "20 Years",
-      "Maximum Age": "28 Years",
-      "Age Rule": "SBI provides age relaxation for the Junior Associates Clerk position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Junior Associates Clerk",
-        "total": "837 Posts",
-        "eligibility": "SBI Junior Associates Clerk Examination 2026 : Eligibility Criteria"
-      }
-    ],
-    "category_wise_vacancies": [
-      [
-        "Post Name",
-        "General",
-        "EWS",
-        "OBC",
-        "SC",
-        "ST"
-      ],
-      [
-        "Junior Associates Clerk",
-        "3253",
-        "760",
-        "1716",
-        "1114",
-        "837"
-      ]
-    ],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Prelims Written Exam Mains Written Exam Local Language Test Medical Examination Document Verification",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://ibpsreg.ibps.in/sbijajul26/",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ],
-      "download_admit_card": [
-        {
-          "label": "Download Mains Admit Card",
-          "text": "Click Here",
-          "url": "https://ibpsreg.ibps.in/sbijajul26/oecla_nov26/login.php?appid=2b36e1e3caeb9de9629bb324f39e78e5",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Download Pre Admit Card",
-          "text": "Click Here",
-          "url": "https://ibpsreg.ibps.in/sbijajul26/oecla_sep26/login.php?appid=24c6ba07c29762dbe2586e1f533198ec",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Download PET Admit Card",
-          "text": "Click Here",
-          "url": "https://sbi.bank.in/web/careers/ja-studymat-reg-202627",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_answer_key": [],
-      "download_result": [
-        {
-          "label": "Check Pre Result",
-          "text": "Click Here",
-          "url": "https://sbi.bank.in/web/careers/japre-results-2026",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "SBI Official Website",
-          "text": "Click Here",
-          "url": "https://sbi.bank.in/web/careers/current-openings",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Check Mains Exam Date Notice",
-          "text": "Click Here",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/SBI-Junior-Associates-Clerk-Mains-Exam-Date-Notice.jpg",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "State Bank of India (SBI)",
-        "text": "Click Here",
-        "url": "https://sbi.bank.in/web/careers/current-openings",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Pre Result",
-        "text": "Click Here",
-        "url": "https://sbi.bank.in/web/careers/japre-results-2026",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Mains Admit Card",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/sbijajul26/oecla_nov26/login.php?appid=2b36e1e3caeb9de9629bb324f39e78e5",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Mains Exam Date Notice",
-        "text": "Click Here",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/SBI-Junior-Associates-Clerk-Mains-Exam-Date-Notice.jpg",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Pre Admit Card",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/sbijajul26/oecla_sep26/login.php?appid=24c6ba07c29762dbe2586e1f533198ec",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Pre Exam Date",
-        "text": "Click Here",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/SBI-Admit-Card-Exam-Date-Notice-Clerk-2026.jpg",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download PET Admit Card",
-        "text": "Click Here",
-        "url": "https://sbi.bank.in/web/careers/ja-studymat-reg-202627",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/sbijajul26/",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "SBI Official Website",
-        "text": "Click Here",
-        "url": "https://sbi.bank.in/web/careers/current-openings",
-        "is_pdf": false,
-        "is_official_portal": false
       }
     ],
     "status": "Admit Card Out"
@@ -19137,158 +19068,6 @@
     "deadline_display": "07 October 2026"
   },
   {
-    "id": "2026-mp-police-constable-sep26",
-    "slug": "2026-mp-police-constable-sep26",
-    "source_url": "https://sarkariresult.com.cm/2026-mp-police-constable-sep26/",
-    "category_id": "10th_iti_jobs",
-    "title": "MPESB MP Police Constable Recruitment 2026",
-    "short_title": "MPESB MP Police Constable Recruitment 2026",
-    "organization": "LIC",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
-    "short_info": "Madhya Pradesh Employee Selection Board MPESB,has released anotificationon itsofficial websitefor the Recruitment ofMPPolice Constable (General Duty) Exam 2026.This recruitment is for7500positions.MPESB Application Formhas started on22 September 2026& the candidates can apply until06 October 2026. Minimum age is18 Years& The Maximum Age required Is 33 Yearsas on06 October 2026.Candidates must check the complete details forMPESB MP Police Constable Recruitment 2026.Link are given below.",
-    "total_vacancies": "7500 Posts",
-    "important_dates": {
-      "Apply Online Start Date": "22 September 2026",
-      "Apply Online Last Date": "06 October 2026",
-      "Last Date For Fee Payment": "06 October 2026",
-      "Correction Last Date": "11 October 2026",
-      "Exam Date": "19 November 2026",
-      "Admit Card": "Before Exam",
-      "Result Declared Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "UR Candidates": "₹200/",
-      "SC, ST, OBC, EWS Candidates": "₹ 250/",
-      "SC / ST / OBC / EWS Candidates": "₹ 100/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "Minimum Age": "18 Years.",
-      "Maximum Age": "33 Years",
-      "Age Rule": "MPESB provides age relaxation for the MP Police Constable position as per their regulations."
-    },
-    "vacancies": [
-      [
-        "Post Name",
-        "No. Of Post"
-      ],
-      [
-        "MPESB Police Constable",
-        "7500"
-      ],
-      [
-        "Post Name",
-        "Eligibility Criteria"
-      ],
-      [
-        "MPESB Police Constable (GD)",
-        "The minimum educational qualification is 10th pass, while for ST candidates 8th pass is acceptable."
-      ]
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Madhya Pradesh Employee Selection Board MPESB,has released anotificationon itsofficial websitefor the Recruitment ofMPPolice Constable (General Duty) Exam 2026.This recruitment is for7500positions.MPESB Application Formhas started on22 September 2026& the candidates can apply until06 October 2026. Minimum age is18 Years& The Maximum Age required Is 33 Yearsas on06 October 2026.Candidates must check the complete details forMPESB MP Police Constable Recruitment 2026.Link are given below."
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
-    "important_links": {
-      "official_website": [
-        {
-          "label": "official website of MPESB",
-          "url": "https://esb.mp.gov.in/e_default.html"
-        },
-        {
-          "label": "MPESB Official Website",
-          "url": "https://esb.mp.gov.in/e_default.html"
-        }
-      ],
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx"
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "url": "https://esb.mp.gov.in/Rulebooks/RB_2026/PCRT_GD_2026_RuleBook_09092026.pdf",
-          "is_pdf": true
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Madhya Pradesh Employee Selection Board MPESB",
-        "text": "Click Here",
-        "url": "https://esb.mp.gov.in/e_default.html",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "06 October 2026.",
-        "text": "Click Here",
-        "url": "https://esb.mp.gov.in/e_default.html",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://esb.mp.gov.in/Rulebooks/RB_2026/PCRT_GD_2026_RuleBook_09092026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://esb.mp.gov.in/e_default.html",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "@YouTube",
-        "text": "Click Here",
-        "url": "https://www.youtube.com/@SarkariExam07",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Closed",
-    "vacancy_details": [
-      {
-        "post_name": "MPESB Police Constable",
-        "total": "7500",
-        "eligibility": "Passed 10+2 (Intermediate) Exam from Recognized Board."
-      },
-      {
-        "post_name": "Post Name",
-        "total": "Eligibility Criteria",
-        "eligibility": "Passed 10+2 (Intermediate) Exam from Recognized Board."
-      },
-      {
-        "post_name": "MPESB Police Constable (GD)",
-        "total": "7500 Posts",
-        "eligibility": "The minimum educational qualification is 10th pass, while for ST candidates 8th pass is acceptable."
-      }
-    ],
-    "is_expired": true,
-    "deadline": "2026-10-06",
-    "deadline_display": "06 October 2026"
-  },
-  {
     "id": "jssc-102-inter-level-jilcce-2026",
     "slug": "jssc-102-inter-level-jilcce-2026",
     "source_url": "https://sarkariresult.com.cm/jssc-102-inter-level-jilcce-2026/",
@@ -19737,6 +19516,172 @@
         "url": "https://www.rrcbbs.org.in/",
         "is_pdf": false,
         "is_official_portal": true
+      }
+    ],
+    "status": "Application Open"
+  },
+  {
+    "id": "pgcil-apprentice-2026",
+    "slug": "pgcil-apprentice-2026",
+    "source_url": "https://sarkariresult.com.cm/pgcil-apprentice-2026/",
+    "category_id": "10th_iti_jobs",
+    "title": "PGCIL Apprentice Recruitment 2026",
+    "short_title": "PGCIL Apprentice Online Form 2026",
+    "organization": "PGCIL Apprentice",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Power Grid Corporation of India Ltd. (PGCIL),has releasedanotificationon itsofficial websitefor the recruitment ofPGCIL Apprentice Posts.This recruitment is for270 positions.PGCIL Application FormHas started on25 August 2026& the candidates can apply until10 September 2026. The Minimum age required is18 Years & The Maximum Age Is N/A as on 10 September 2026.Candidates must check the complete details forPGCIL Apprentice Recruitment 2026.which has given below.(Advt. No. Apprenticeship/2026-27/NR-I/01)",
+    "total_vacancies": "270 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "25 August 2026",
+      "Online Apply Last Date": "10 September 2026",
+      "Last Date For Fee Payment": "10 September 2026",
+      "Merit List": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "No Fee For All Category Candidates": "₹ 00/"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Year",
+      "Maximum Age": "N/A",
+      "Age Rule": "PGCIL provides age relaxation for the Apprentice position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "ITI – Electrician",
+        "total": "270 Posts",
+        "eligibility": "Candidates must have ITI Certificate in Electrician Trade from a Govt. Recognized Institute."
+      },
+      {
+        "post_name": "Diploma (Civil)",
+        "total": "270 Posts",
+        "eligibility": "Candidates must have a 3-Year Diploma in Civil Engineering from a Recognized Board/University."
+      },
+      {
+        "post_name": "Diploma (Electrical)",
+        "total": "270 Posts",
+        "eligibility": "Candidates must have a 3-Year Diploma in Electrical Engineering from a Recognized Board/University."
+      },
+      {
+        "post_name": "Graduate (Electrical)",
+        "total": "270 Posts",
+        "eligibility": "Candidates must have a B.E. / B.Tech / B.Sc. (Engineering) in Electrical Engineering from a Recognized University."
+      },
+      {
+        "post_name": "Graduate (Civil)",
+        "total": "270 Posts",
+        "eligibility": "Candidates must have a B.E. / B.Tech / B.Sc. (Engineering) in Civil Engineering from a Recognized University."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "ITI Marks Document Verification Medical Examination",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://careers.powergrid.in/CCApprenticeShip/w/home",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://www.apprenticeshipindia.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://nats.education.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Click Here",
+          "url": "https://www.powergrid.in/en/rolling-advertisement-for-enagagement-of-apprentices",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "PGCIL Official Website",
+          "text": "Click Here",
+          "url": "https://www.powergrid.in/hi",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Power Grid Corporation of India Ltd. (PGCIL),",
+        "text": "Click Here",
+        "url": "https://www.powergrid.in/hi",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "10 September 2026.",
+        "text": "Click Here",
+        "url": "https://www.powergrid.in/hi",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://careers.powergrid.in/CCApprenticeShip/w/home",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://www.apprenticeshipindia.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://nats.education.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Click Here",
+        "url": "https://www.powergrid.in/en/rolling-advertisement-for-enagagement-of-apprentices",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "PGCIL Official Website",
+        "text": "Click Here",
+        "url": "https://www.powergrid.in/hi",
+        "is_pdf": false,
+        "is_official_portal": false
       }
     ],
     "status": "Application Open"
@@ -26980,6 +26925,221 @@
       }
     ],
     "status": "Syllabus Available"
+  },
+  {
+    "id": "sbi-junior-associates-clerk-2026",
+    "slug": "sbi-junior-associates-clerk-2026",
+    "source_url": "https://sarkariresult.com.cm/sbi-junior-associates-clerk-2026/",
+    "category_id": "admit_cards",
+    "title": "SBI Junior Associates Clerk Mains Admit Card 2026",
+    "short_title": "SBI Junior Associates Clerk Mains Admit Card 2026",
+    "organization": "SBI Junior Associates Clerk Mains Admit Card 2026",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "State Bank of India (SBI)has releasedMains Admit Cardon itsofficial websitefor the recruitment ofJunior Associates Clerk Posts.This recruitment is for9124 positions.The Mains Examination Will be conducted on 26 – 27 November 2026& thelast dateto submit the application form was31 August 2026. Candidates must check the complete details forSBI Junior Associates ClerkMains Exam Date 2026.The Direct link is Provided Below.(Advt No. CRPD/CR/SPLDrive/2026-27/17)",
+    "total_vacancies": "9124 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "11 August 2026",
+      "Online Apply Last Date": "31 August 2026",
+      "Last Date For Fee Payment": "31 August 2026",
+      "PET Exam Date": "September 2026",
+      "PET Admit Card": "15 September 2026",
+      "Pre Exam Date": "26 – 27 September 2026",
+      "Pre Admit Card": "21 September 2026",
+      "Result Declared Date": "Will Be Updated Here Soon",
+      "Mains Exam Date": "26 – 27 November 2026",
+      "Mains Admit Card": "18 November 2026"
+    },
+    "application_fee": {
+      "OBC": "₹ 750/",
+      "SC / ST, PH": "₹ 00/"
+    },
+    "age_limit": {
+      "Minimum Age": "20 Years",
+      "Maximum Age": "28 Years",
+      "Age Rule": "SBI provides age relaxation for the Junior Associates Clerk position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Junior Associates Clerk",
+        "total": "837 Posts",
+        "eligibility": "SBI Junior Associates Clerk Examination 2026 : Eligibility Criteria"
+      }
+    ],
+    "category_wise_vacancies": [
+      [
+        "Post Name",
+        "General",
+        "EWS",
+        "OBC",
+        "SC",
+        "ST"
+      ],
+      [
+        "Junior Associates Clerk",
+        "3253",
+        "760",
+        "1716",
+        "1114",
+        "837"
+      ]
+    ],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Prelims Written Exam Mains Written Exam Local Language Test Medical Examination Document Verification",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://ibpsreg.ibps.in/sbijajul26/",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Mains Admit Card",
+          "text": "Click Here",
+          "url": "https://ibpsreg.ibps.in/sbijajul26/oecla_nov26/login.php?appid=2b36e1e3caeb9de9629bb324f39e78e5",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download Pre Admit Card",
+          "text": "Click Here",
+          "url": "https://ibpsreg.ibps.in/sbijajul26/oecla_sep26/login.php?appid=24c6ba07c29762dbe2586e1f533198ec",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download PET Admit Card",
+          "text": "Click Here",
+          "url": "https://sbi.bank.in/web/careers/ja-studymat-reg-202627",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Check Pre Result",
+          "text": "Click Here",
+          "url": "https://sbi.bank.in/web/careers/japre-results-2026",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "SBI Official Website",
+          "text": "Click Here",
+          "url": "https://sbi.bank.in/web/careers/current-openings",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Check Mains Exam Date Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/SBI-Junior-Associates-Clerk-Mains-Exam-Date-Notice.jpg",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "State Bank of India (SBI)",
+        "text": "Click Here",
+        "url": "https://sbi.bank.in/web/careers/current-openings",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Pre Result",
+        "text": "Click Here",
+        "url": "https://sbi.bank.in/web/careers/japre-results-2026",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Mains Admit Card",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/sbijajul26/oecla_nov26/login.php?appid=2b36e1e3caeb9de9629bb324f39e78e5",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Mains Exam Date Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/SBI-Junior-Associates-Clerk-Mains-Exam-Date-Notice.jpg",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Pre Admit Card",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/sbijajul26/oecla_sep26/login.php?appid=24c6ba07c29762dbe2586e1f533198ec",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Pre Exam Date",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/SBI-Admit-Card-Exam-Date-Notice-Clerk-2026.jpg",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download PET Admit Card",
+        "text": "Click Here",
+        "url": "https://sbi.bank.in/web/careers/ja-studymat-reg-202627",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/sbijajul26/",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "SBI Official Website",
+        "text": "Click Here",
+        "url": "https://sbi.bank.in/web/careers/current-openings",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
+    "status": "Admit Card Out"
   },
   {
     "id": "upsssc-platoon-commander-block-organizer-2026",

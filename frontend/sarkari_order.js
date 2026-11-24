@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "asrb-icar-technical-assistant-2026"
   ],
   "admit_cards": [
+    "2026-mp-police-constable-sep26",
     "rrb-ntpc-inter-level-2025",
     "ssc-chsl-sep-2026",
     "upessc-prt-assistant-teacher-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-cpo-si-paper-i-2025",
     "rrb-paramedical-staff-05-2026",
     "2026-aibe-22th-aug26",
-    "bpsc-71th-2026",
-    "sbi-junior-associates-clerk-2026"
+    "bpsc-71th-2026"
   ],
   "results": [
     "upsssc-excise-constable-2026",
@@ -108,7 +108,6 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-stet",
     "aai-junior-executive-manager",
     "nielit-ccc-exam",
-    "2026-mp-police-constable-sep26",
     "2026-bank-of-baroda-lbo-aug26",
     "ctet-september",
     "upsc-epfo"
