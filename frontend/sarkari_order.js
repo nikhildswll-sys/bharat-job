@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "asrb-icar-technical-assistant-2026"
   ],
   "admit_cards": [
+    "bssc-stenographer",
     "2026-mp-police-constable-sep26",
     "rrb-ntpc-inter-level-2025",
     "ssc-chsl-sep-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "ntpc-ngel-engineer-and-executive-post-2026",
     "ssc-cpo-si-paper-i-2025",
     "rrb-paramedical-staff-05-2026",
-    "2026-aibe-22th-aug26",
-    "bpsc-71th-2026"
+    "2026-aibe-22th-aug26"
   ],
   "results": [
     "upsssc-excise-constable-2026",
