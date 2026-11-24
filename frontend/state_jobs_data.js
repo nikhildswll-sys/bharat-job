@@ -890,8 +890,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Graduate, Diploma and Trade Apprentice – 281 Posts",
         "qualification": "281 Posts",
         "last_date": "B.A, B.Arch, BCA, B.B.A, B.Com, B.Sc, B.Tech/B.E, Diploma, ITI",
-        "notification_url": "https://hssc.gov.in",
-        "apply_url": "https://hssc.gov.in",
+        "notification_url": "https://rites.com/Upload/Career/Advertisment_for_Engagement_of_Apprentices_for_FY_2026_27_(2)_pdf-2026-Nov-04-16-7-17.pdf",
+        "apply_url": "https://nats.education.gov.in/student_type.php",
         "status": "Application Open"
     },
     {
