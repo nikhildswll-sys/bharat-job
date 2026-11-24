@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7125615409406919900",
+      "id": "art-top-8644724623727848544",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB MTS Recruitment 2026: Apply Online for 1,260 MTS and Junior Engineer Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1485956732477405015",
+      "id": "art-top-1135993367770500942",
       "category": "Jobs & Recruitment Desk",
       "title": "WBSETCL Recruitment 2026 Notification Out – Apply Online for 202 Junior Engineer, Linesman and More Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8365118653773206107",
+      "id": "art-top-2882592468318014281",
       "category": "Jobs & Recruitment Desk",
       "title": "Calicut University Women Security Guard Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1110222439537554386",
+      "id": "art-top-5265356942384850733",
       "category": "Jobs & Recruitment Desk",
       "title": "Oil India Executive Recruitment 2026 – Apply Online for 32 Superintending Research Scientist, Senior Officer and More Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-621142827700058952",
+      "id": "art-top-2490569584782146696",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Trainee Recruitment 2027 - 415 Engineer, Executive and Supervisor Trainee posts, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5571582209787066549",
+      "id": "art-top-190337364328005207",
       "category": "Jobs & Recruitment Desk",
       "title": "BDL Recruitment 2026 – Apply Online for 134 Fitter, Electrician and More Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6392145958661003693",
+      "id": "art-top-7416020329892424300",
       "category": "Jobs & Recruitment Desk",
       "title": "Kerala High Court Office Attendant Recruitment 2026 - Apply Online for 17 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9075432559971052440",
+      "id": "art-edt-3124494220547373227",
       "category": "Admit Cards & Exam Desk",
       "title": "TIFR GS 2027 Admit Card: Hall Ticket Releasing Soon, Check Official Release Date, Direct Link",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1546685053146697280",
+      "id": "art-edt-2469847979665389014",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET 2026 exam city slip out at apply.upessc.org; check how to download",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8145231184467550781",
+      "id": "art-edt-5286590804512961781",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2027 Released: Download NLU Delhi Hall Ticket Here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1819086737643851073",
+      "id": "art-edt-6544208663384908359",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh Super TET Exam City Slip 2026 Out: Steps To Check, Admit Card Details",
       "tag": "REPORTED",
@@ -385,43 +385,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5996603343209772215",
+      "id": "art-edt-6313141968767016985",
       "category": "Admit Cards & Exam Desk",
-      "title": "DAV Admit Card 2026 OUT for Teaching and Non-Teaching, Download Hall Ticket PDF Direct Link",
+      "title": "GIMS Staff Nurse Admit Card 2026 at gims.ac.in: Download Hall Ticket PDF Link Active soon",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "DAV Admit Card 2026 OUT for Teaching and Non-Teaching, Download Hall Ticket PDF Direct Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "GIMS Staff Nurse Admit Card 2026 at gims.ac.in: Download Hall Ticket PDF Link Active soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
-        "Published: Yesterday"
+        "Source: Jagran Josh",
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-2977085556251393104",
+      "id": "art-edt-8412514482035886536",
       "category": "Admit Cards & Exam Desk",
-      "title": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details",
+      "title": "AILET 2027 Admit Card Released at nationallawuniversitydelhi.in; Download NLU Exam Hall Ticket PDF Here",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "AILET 2027 Admit Card Released at nationallawuniversitydelhi.in; Download NLU Exam Hall Ticket PDF Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Times of India",
-        "Published: Yesterday"
+        "Source: Jagran Josh",
+        "Published: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-8775602733192569863",
-      "category": "Economy & Industry Hiring",
-      "title": "A decade of industrial push, but India's factory jobs remain concentrated",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "A decade of industrial push, but India's factory jobs remain concentrated. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5176078694143118182",
+      "id": "art-eco-5208955409488697857",
       "category": "Economy & Industry Hiring",
       "title": "62% of Indian employees plan to switch jobs despite 75% recommending their workplace: Ipsos study",
       "tag": "REPORTED",
@@ -433,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-725480868334068930",
+      "id": "art-eco-8024447442003107076",
+      "category": "Economy & Industry Hiring",
+      "title": "A decade of industrial push, but India's factory jobs remain concentrated",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "A decade of industrial push, but India's factory jobs remain concentrated. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5472198221385703586",
       "category": "Economy & Industry Hiring",
       "title": "India’s unincorporated sector records fastest quarterly growth, hired jobs rise 5%",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8236335651788369718",
+      "id": "art-eco-5188549110422129163",
       "category": "Economy & Industry Hiring",
       "title": "Kroger's India expansion coincides with 3,000 planned US job cuts - People Matters",
       "tag": "REPORTED",
@@ -457,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1522450808685504085",
-      "category": "Economy & Industry Hiring",
-      "title": "How Will AI Change Jobs in India? The Roles at Risk & Those on the Rise",
-      "tag": "REPORTED",
-      "sources": "Analytics India Magazine",
-      "body": "How Will AI Change Jobs in India? The Roles at Risk & Those on the Rise. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Analytics India Magazine",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2780548714000352055",
+      "id": "art-eco-736098332752218819",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi highlights India’s skill development push, focus on making skilling a preferred career pathway",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9187969364076180664",
+      "id": "art-eco-7801690682419031492",
+      "category": "Economy & Industry Hiring",
+      "title": "India's retention paradox: Record employee engagement meets rising intent to move",
+      "tag": "REPORTED",
+      "sources": "Adgully",
+      "body": "India's retention paradox: Record employee engagement meets rising intent to move. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Adgully",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4526100586515943189",
       "category": "Governance & Schemes Desk",
       "title": "Government jobs 2026: Over 5,000 Vacancies in BSF, Gujarat Police, SBI, Railways and IOCL; Check eligibility and last dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3628503628510823314",
+      "id": "art-gov-4835883724092007107",
+      "category": "Governance & Schemes Desk",
+      "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
+      "tag": "CONFIRMED",
+      "sources": "Bankersadda",
+      "body": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Bankersadda",
+        "Update: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5054717361139397871",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2663790209864115019",
       "category": "Governance & Schemes Desk",
       "title": "Last Chance to Apply for 1,265 Railway Station Master Positions",
       "tag": "CONFIRMED",
@@ -505,7 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7315052151080493521",
+      "id": "art-gov-4838221986596590966",
+      "category": "Governance & Schemes Desk",
+      "title": "IIEST Shibpur Recruitment 2026 – Apply Online for 5 Superintendent, Personal Assistant Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIEST Shibpur Recruitment 2026 – Apply Online for 5 Superintendent, Personal Assistant Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1437111508596383739",
       "category": "Governance & Schemes Desk",
       "title": "JMI Non Teaching Recruitment 2026 Notification Out – Apply Online for 81 UDC, Assistant and More Posts",
       "tag": "CONFIRMED",
@@ -514,42 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7782027095882144853",
-      "category": "Governance & Schemes Desk",
-      "title": "GPRB LRD Recruitment 2026 - 13,152 Gujarat Police Constable Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GPRB LRD Recruitment 2026 - 13,152 Gujarat Police Constable Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-36710095699373760",
-      "category": "Governance & Schemes Desk",
-      "title": "UPSC NDA 1 2027: Apply for Officer Positions Starting December 2",
-      "tag": "CONFIRMED",
-      "sources": "Udaipur Kiran",
-      "body": "UPSC NDA 1 2027: Apply for Officer Positions Starting December 2. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Udaipur Kiran",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-665452060746048094",
-      "category": "Governance & Schemes Desk",
-      "title": "Central University of Haryana Recruitment 2026 – Apply Online for Junior Research Fellow / Project Associate I Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Central University of Haryana Recruitment 2026 – Apply Online for Junior Research Fellow / Project Associate I Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 10 hours ago"
       ]
     }
   ]
