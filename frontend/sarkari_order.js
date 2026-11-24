@@ -27,7 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "asrb-icar-technical-assistant-2026"
   ],
   "admit_cards": [
-    "bssc-stenographer",
+    "bihar-bssc-stenographer-recruitment-2025-chk",
     "2026-mp-police-constable-sep26",
     "rrb-ntpc-inter-level-2025",
     "ssc-chsl-sep-2026",
