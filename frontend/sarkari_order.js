@@ -27,12 +27,12 @@ window.SARKARI_SLUG_ORDER = {
     "asrb-icar-technical-assistant-2026"
   ],
   "admit_cards": [
-    "bihar-bssc-stenographer-recruitment-2025-chk",
     "bhel-artisan-various-trade-post-2026",
     "ssc-chsl-sep-2026",
     "upessc-prt-assistant-teacher-2026",
     "rrb-ntpc-inter-level-2025",
     "nta-ugc-net-december2026",
+    "bihar-bssc-stenographer-recruitment-2025-chk",
     "2026-mp-police-constable-sep26",
     "delhi-high-court-spa-pa-2026",
     "bihar-board-class-10th-12th-2027",
@@ -54,7 +54,6 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-paramedical-staff-05-2026"
   ],
   "results": [
-    "up-co-operative-bank-various-post-2026",
     "upsssc-excise-constable-2026",
     "bpsc-dso-ad-mains-admit-card-2026",
     "nicl-assistant-2026",
@@ -78,11 +77,10 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-alp-2026",
     "pnb-bank-lbo-2026",
     "upsssc-pet-2026",
-    "upsssc-bcg-technician-2024"
+    "upsssc-bcg-technician-2024",
+    "rajasthan-set-jun"
   ],
   "answer_keys": [
-    "upsssc-havildar-instructor",
-    "upsssc-platoon-commander-block-organizer",
     "mpesb-subedar-steno-asi",
     "upessc-ap-sep",
     "ssc-je",
@@ -95,7 +93,9 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-pet",
     "rajasthan-set",
     "ssc-cgl",
-    "bsf-hc-ro-rm"
+    "bsf-hc-ro-rm",
+    "ssc-constable-gd",
+    "isro-assistant"
   ],
   "syllabus": [
     "rrb-ntpc-inter-level-07",

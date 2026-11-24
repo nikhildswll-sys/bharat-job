@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 5
+        "count": 6
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -790,6 +790,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "ITI",
         "notification_url": "https://hindustancopper.com/Upload/Notice/0-639293279747275000-NoticeFILE.pdf",
         "apply_url": "https://www.apprenticeshipindia.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-nhpc-24-11-2624-11-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "24/11/2624/11/2026",
+        "title": "NHPC",
+        "post_name": "NHPC Vacancy 2026 - 205 Trainee Engineer PostsNHPC Trainee Engineer Vacancy 2026",
+        "vacancies": "Trainee Engineer – 205 Posts",
+        "qualification": "205 Posts",
+        "last_date": "B.Tech/B.E, B.Sc",
+        "notification_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795520940_9576.pdf",
+        "apply_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795520940_9576.pdf",
         "status": "Application Open"
     },
     {
