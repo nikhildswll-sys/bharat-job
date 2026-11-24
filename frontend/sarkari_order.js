@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-paramedical-staff-05-2026"
   ],
   "results": [
+    "rajasthan-set-2026",
     "up-co-operative-bank-various-post-2026",
     "upsssc-excise-constable-2026",
     "bpsc-dso-ad-mains-admit-card-2026",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "utet-2026",
     "rrb-alp-2026",
     "pnb-bank-lbo-2026",
-    "upsssc-pet-2026",
-    "upsssc-bcg-technician-2024"
+    "upsssc-pet-2026"
   ],
   "answer_keys": [
     "upsssc-havildar-instructor",
@@ -93,9 +93,9 @@ window.SARKARI_SLUG_ORDER = {
     "mp-police-si-subedar",
     "rrb-je",
     "upsssc-pet",
-    "rajasthan-set",
     "ssc-cgl",
-    "bsf-hc-ro-rm"
+    "bsf-hc-ro-rm",
+    "ssc-constable-gd"
   ],
   "syllabus": [
     "rrb-ntpc-inter-level-07",
