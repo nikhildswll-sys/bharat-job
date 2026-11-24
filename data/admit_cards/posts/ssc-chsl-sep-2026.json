@@ -8,7 +8,7 @@
   "organization": "Staff Selection Commission (SSC)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Staff Selection Commission (SSC)has released theExam City Detailson itsofficial websitefor the recruitment of theCHSL (10+2) Examination 2026. This recruitment is for2536 positions.TheSSCapplication form has started on07 September 2026,and candidates can apply until07 October 2026.The minimum age is18 Years & the maximum age is 27 years as on 01 August 2026.Candidates must check the complete details for theSSC CHSL 10+2 Recruitment2026provided below.",
+  "short_info": "Staff Selection Commission (SSC)has released theExam City Detailson itsofficial websitefor the recruitment of theCHSL (10+2) Examination 2026. Theexamwill be conducted on30 November – 31 December 2026,and the last date to submit the application form was07 October 2026.Candidates can also check theirExam City Detailsusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
   "total_vacancies": "2536 Posts",
   "important_dates": {
     "Online Apply Start Date": "07 September 2026",
@@ -17,7 +17,7 @@
     "Correction Date": "14 – 16 October 2026",
     "Exam Date": "30 November – 31 December 2026",
     "Exam City Details": "23 November 2026 Available Now",
-    "Admit Card": "Before Exam",
+    "Admit Card": "Available Soon",
     "Result Declared Date": "Will Be Updated Here Soon"
   },
   "application_fee": {
@@ -86,13 +86,6 @@
     "download_syllabus": [],
     "official_website": [
       {
-        "label": "official website of SSC",
-        "text": "Click Here",
-        "url": "https://ssc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
         "label": "SSC Official Website",
         "text": "Click Here",
         "url": "https://ssc.gov.in/",
@@ -120,13 +113,6 @@
     },
     {
       "label": "Staff Selection Commission (SSC)",
-      "text": "Click Here",
-      "url": "https://ssc.gov.in/",
-      "is_pdf": false,
-      "is_official_portal": true
-    },
-    {
-      "label": "official website of SSC",
       "text": "Click Here",
       "url": "https://ssc.gov.in/",
       "is_pdf": false,
