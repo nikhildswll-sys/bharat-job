@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "asrb-icar-technical-assistant-2026"
   ],
   "admit_cards": [
+    "nta-ugc-net-december2026",
     "bihar-bssc-stenographer-recruitment-2025-chk",
     "2026-mp-police-constable-sep26",
     "rrb-ntpc-inter-level-2025",
@@ -47,7 +48,6 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-cane-supervisor-2026",
     "upsssc-moharir-2022",
     "boi-so-2026",
-    "nta-ugc-net-december2026",
     "ntpc-ngel-engineer-and-executive-post-2026",
     "ssc-cpo-si-paper-i-2025",
     "rrb-paramedical-staff-05-2026",

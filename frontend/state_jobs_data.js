@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-dsssb-24-11-2624-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "24/11/2624/11/2026",
+        "title": "DSSSB",
+        "post_name": "DSSSB Vacancy 2026 - 1260 Junior Engineer and Multi-Tasking Staff PostsDSSSB Vacancy 2026",
+        "vacancies": "Junior Engineer and Multi-Tasking Staff – 1260 Posts",
+        "qualification": "1260 Posts",
+        "last_date": "B.Tech/B.E, Diploma, ITI, 10TH",
+        "notification_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_06_2026_j_e_electrical_mts_1.pdf",
+        "apply_url": "https://dsssbonline.nic.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-bhel-24-11-2624-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Bachelors Degree",
         "notification_url": "https://www.du.ac.in/uploads/new-web/17112026-date-extension-sr-and-Assistant%20Advt.%20323%20&%20325.pdf",
         "apply_url": "https://www.du.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-rrb-17-11-2617-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "17/11/2617/11/2026",
-        "title": "RRB",
-        "post_name": "RRB Vacancy 2026 - 1265 Station Master PostsRRB Station Master Vacancy 2026",
-        "vacancies": "Station Master – 1265 Posts",
-        "qualification": "1265 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments",
-        "apply_url": "https://www.rrbapply.gov.in/",
         "status": "Application Open"
     },
     {
