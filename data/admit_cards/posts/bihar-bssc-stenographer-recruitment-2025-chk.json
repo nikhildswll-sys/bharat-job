@@ -8,7 +8,7 @@
   "organization": "Staff Selection Commission (SSC)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Bihar Staff Selection Commission (BSSC),will release theExam City Detailsonofficial websitefor the recruitment ofStenographer/Steno Typist Grade – III Posts.Theexamwill be conducted on01 December 2026,and the last date to submit the application form was21 November 2025.Candidates can also check theirExam City Detailsusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt.No. 07/2025)",
+  "short_info": "Bihar Staff Selection Commission (BSSC),has released theExam City Detailsonofficial websitefor the recruitment ofStenographer/Steno Typist Grade – III Posts.Theexamwill be conducted on01 December 2026,and the last date to submit the application form was21 November 2025.Candidates can also check theirExam City Detailsusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt.No. 07/2025)",
   "total_vacancies": "432 Posts",
   "important_dates": {
     "Online Apply Start Date": "25 September 2025",
@@ -16,7 +16,7 @@
     "Last Date For Fee Payment": "21 November 2025",
     "Las Date Final Submit Form": "24 November 2025",
     "Exam Date": "01 December 2026",
-    "Exam City Details": "24 November 2026 Available Soon",
+    "Exam City Details": "24 November 2026 Available Now",
     "Admit Card": "27 November 2026 Available Soon",
     "Result Date": "Will Be Updated Here Soon"
   },
@@ -119,6 +119,13 @@
       "url": "https://bssc.bihar.gov.in/NoticeBoard.htm",
       "is_pdf": false,
       "is_official_portal": true
+    },
+    {
+      "label": "Download Exam City Details",
+      "text": "Click Here",
+      "url": "https://bsscsteno.cbrt.co.in/login",
+      "is_pdf": false,
+      "is_official_portal": false
     },
     {
       "label": "Check Exam City / Admit Card Notice",
