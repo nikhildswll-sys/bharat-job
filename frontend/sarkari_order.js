@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "asrb-icar-technical-assistant-2026"
   ],
   "admit_cards": [
+    "rrb-ntpc-inter-level-2025",
     "ssc-chsl-sep-2026",
     "upessc-prt-assistant-teacher-2026",
     "delhi-high-court-spa-pa-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-paramedical-staff-05-2026",
     "2026-aibe-22th-aug26",
     "bpsc-71th-2026",
-    "sbi-junior-associates-clerk-2026",
-    "upsssc-platoon-commander-block-organizer-2026"
+    "sbi-junior-associates-clerk-2026"
   ],
   "results": [
     "upsssc-excise-constable-2026",
