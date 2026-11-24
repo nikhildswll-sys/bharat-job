@@ -895,6 +895,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-mti-powai-24-11-2624-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "24/11/2624/11/2026",
+        "title": "MTI Powai",
+        "post_name": "MTI Powai Vacancy 2026 - 37 Nautical Faculty, Engineering Faculty and More PostsMTI Powai Vacancy 2026",
+        "vacancies": "Nautical Faculty, Engineering Faculty and More – 37 Posts",
+        "qualification": "37 Posts",
+        "last_date": "Post Graduate, B.Sc, ITI",
+        "notification_url": "https://www.shipindia.com/upload/Adv/MTI_Faculty_Nov_2026_Advertisement.pdf",
+        "apply_url": "https://www.shipindia.com/upload/Adv/MTI_Faculty_Nov_2026_Advertisement.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-bpcl-24-11-2624-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1130,23 +1147,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Diploma, Graduate, ITI",
         "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/c1ee9de273284203b8546936356b9787.pdf",
         "apply_url": "https://www.apprenticeshipindia.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-sbi-04-11-2604-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "04/11/2604/11/2026",
-        "title": "SBI",
-        "post_name": "SBI Vacancy 2026 - 60 Manager (Security), Deputy Manager (Security) PostsSBI Vacancy 2026",
-        "vacancies": "Manager (Security), Deputy Manager (Security) – 60 Posts",
-        "qualification": "60 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://sbi.bank.in/documents/77530/57941334/03112026_1_ADV_Security+Officer.pdf/69e017fe-5e1c-6312-c285-8855f9882102?t=1793713497818",
-        "apply_url": "https://sbi.bank.in/documents/77530/57941334/03112026_1_ADV_Security+Officer.pdf/69e017fe-5e1c-6312-c285-8855f9882102?t=1793713497818",
         "status": "Application Open"
     },
     {
