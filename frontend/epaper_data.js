@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3087194950690151818",
+      "id": "art-top-3799446320693003704",
       "category": "Jobs & Recruitment Desk",
       "title": "Oil India Executive Recruitment 2026 – Apply Online for 32 Superintending Research Scientist, Senior Officer and More Posts",
       "tag": "CONFIRMED",
@@ -259,20 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4399428198624953924",
-      "category": "Jobs & Recruitment Desk",
-      "title": "BHEL Trainee Recruitment 2027 - 415 Engineer, Executive and Supervisor Trainee posts, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BHEL Trainee Recruitment 2027 - 415 Engineer, Executive and Supervisor Trainee posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3369328108758865805",
+      "id": "art-top-7007675467788316358",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR Recruitment 2026 Out for 1,393 T-3 & T-4 Posts, Apply Online Starts",
       "tag": "CONFIRMED",
@@ -285,7 +272,46 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6591730568141089055",
+      "id": "art-top-3923161435512120798",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BHEL Trainee Recruitment 2027 - 415 Engineer, Executive and Supervisor Trainee posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BHEL Trainee Recruitment 2027 - 415 Engineer, Executive and Supervisor Trainee posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2627447452083013725",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KUDSIT Assistant Manager Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KUDSIT Assistant Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 18 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-614026375661439253",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIEST Shibpur Research Associate I Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIEST Shibpur Research Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 19 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-92854009826926116",
       "category": "Jobs & Recruitment Desk",
       "title": "Kerala High Court Office Attendant Recruitment 2026 - Apply Online for 17 Posts",
       "tag": "CONFIRMED",
@@ -298,46 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-388653548854975705",
+      "id": "art-top-4262888272021959768",
       "category": "Jobs & Recruitment Desk",
-      "title": "IWST Recruitment 2026 – Apply Offline for 10 MTS, LDC, Technical Assistant Posts",
+      "title": "Nirma University Junior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IWST Recruitment 2026 – Apply Offline for 10 MTS, LDC, Technical Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Nirma University Junior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 hours ago",
+        "Reported: 19 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4095887800953382649",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Gandhinagar Junior Research Fellow (MSE) Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Gandhinagar Junior Research Fellow (MSE) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 17 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5194959911224497126",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MP Police Constable Exam Date 2026 Out - Check Revised Exam Schedule for 7500 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MP Police Constable Exam Date 2026 Out - Check Revised Exam Schedule for 7500 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-4310935902927179595",
+      "id": "art-edt-2426653874968666960",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2027 Released: Download NLU Delhi Hall Ticket Here",
       "tag": "REPORTED",
@@ -349,19 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2236653078287709995",
+      "id": "art-edt-3162763615358642723",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP Super TET City Slip 2026 Out at uppessc: Download Exam City Details Link Active",
+      "title": "AILET 2027 Admit Card Released at nationallawuniversitydelhi.in; Download NLU Exam Hall Ticket PDF Here",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "UP Super TET City Slip 2026 Out at uppessc: Download Exam City Details Link Active. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "AILET 2027 Admit Card Released at nationallawuniversitydelhi.in; Download NLU Exam Hall Ticket PDF Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 5 hours ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-3141540449654640089",
+      "id": "art-edt-7047542520466301046",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh Super TET Exam City Slip 2026 Out: Steps To Check, Admit Card Details",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Uttar Pradesh Super TET Exam City Slip 2026 Out: Steps To Check, Admit Card Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 18 hours ago"
+        "Published: 19 hours ago"
       ]
     },
     {
-      "id": "art-edt-5445083456829994610",
+      "id": "art-edt-6101242408632065358",
       "category": "Admit Cards & Exam Desk",
       "title": "Super TET City Intimation Slip 2026 OUT, Download Exam City Details PDF",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Super TET City Intimation Slip 2026 OUT, Download Exam City Details PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 56 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-3249339768149843910",
+      "id": "art-edt-3675624912791367535",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET 2026 exam city slip out at apply.upessc.org; check how to download",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3504863522866684801",
+      "id": "art-edt-1384915657057140875",
       "category": "Admit Cards & Exam Desk",
-      "title": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details",
+      "title": "UP Super TET City Slip 2026 Out at uppessc: Download Exam City Details Link Active",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "UP Super TET City Slip 2026 Out at uppessc: Download Exam City Details Link Active. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Times of India",
-        "Published: Yesterday"
+        "Source: Jagran Josh",
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-6591530612338474331",
+      "id": "art-eco-2997436012205465821",
       "category": "Economy & Industry Hiring",
       "title": "Kroger's India expansion coincides with 3,000 planned US job cuts - People Matters",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Kroger's India expansion coincides with 3,000 planned US job cuts - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
-        "Timeline: 50 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-4768519165276598271",
+      "id": "art-eco-6200892844288209640",
       "category": "Economy & Industry Hiring",
       "title": "Google Cloud cuts 30 jobs in India, dismisses wider layoff speculation",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Google Cloud cuts 30 jobs in India, dismisses wider layoff speculation. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 55 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-3683347975389509261",
+      "id": "art-eco-7188159900566333855",
       "category": "Economy & Industry Hiring",
       "title": "Google responds to 'huge layoffs' in India report; says: Last week Google Cloud made …",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9063306147060433107",
-      "category": "Economy & Industry Hiring",
-      "title": "Google says 30 Cloud jobs were cut in India, denies large-scale layoffs in Bengaluru",
-      "tag": "REPORTED",
-      "sources": "The South First",
-      "body": "Google says 30 Cloud jobs were cut in India, denies large-scale layoffs in Bengaluru. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The South First",
-        "Timeline: 25 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-9221312916826361304",
+      "id": "art-eco-2051507973429070916",
       "category": "Economy & Industry Hiring",
       "title": "Google India says no mass layoffs, 30 jobs cut in cloud division due to organisational changes",
       "tag": "REPORTED",
@@ -469,19 +457,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1797614178379105783",
+      "id": "art-eco-8606155722241864623",
       "category": "Economy & Industry Hiring",
-      "title": "India-EU FTA to create new opportunities for trade, investment and employment: German state leader",
+      "title": "Google says 30 Cloud jobs were cut in India, denies large-scale layoffs in Bengaluru",
       "tag": "REPORTED",
-      "sources": "The New Indian Express",
-      "body": "India-EU FTA to create new opportunities for trade, investment and employment: German state leader. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The South First",
+      "body": "Google says 30 Cloud jobs were cut in India, denies large-scale layoffs in Bengaluru. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The New Indian Express",
-        "Timeline: 2 hours ago"
+        "Source: The South First",
+        "Timeline: 35 minutes ago"
       ]
     },
     {
-      "id": "art-gov-3560981415108197372",
+      "id": "art-eco-1471216576720649326",
+      "category": "Economy & Industry Hiring",
+      "title": "Target and Best Buy sent thousands of American jobs to India",
+      "tag": "REPORTED",
+      "sources": "Yahoo Finance",
+      "body": "Target and Best Buy sent thousands of American jobs to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Yahoo Finance",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7081592885014560264",
       "category": "Governance & Schemes Desk",
       "title": "Government jobs 2026: Over 5,000 Vacancies in BSF, Gujarat Police, SBI, Railways and IOCL; Check eligibility and last dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-831860954973145463",
+      "id": "art-gov-3837371722769817815",
       "category": "Governance & Schemes Desk",
       "title": "JMI Non Teaching Recruitment 2026 Notification Out – Apply Online for 81 UDC, Assistant and More Posts",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7743821544953048355",
+      "id": "art-gov-7622466776791955779",
       "category": "Governance & Schemes Desk",
       "title": "Government Job Opportunities for 10th Pass to Graduates",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5867850944562688832",
+      "id": "art-gov-3587868486647174108",
       "category": "Governance & Schemes Desk",
       "title": "GPRB LRD Recruitment 2026 - 13,152 Gujarat Police Constable Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -525,11 +525,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GPRB LRD Recruitment 2026 - 13,152 Gujarat Police Constable Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5660066489629599344",
+      "category": "Governance & Schemes Desk",
+      "title": "Central University of Haryana Recruitment 2026 – Apply Online for Junior Research Fellow / Project Associate I Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Central University of Haryana Recruitment 2026 – Apply Online for Junior Research Fellow / Project Associate I Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-968230868181096088",
+      "id": "art-gov-4273614342735481865",
       "category": "Governance & Schemes Desk",
       "title": "Kerala Public Enterprises KPESRB Recruitment 2026 - Apply Online for 33 Engineer, Supervisor and More Posts",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4574828093591387348",
-      "category": "Governance & Schemes Desk",
-      "title": "Andaman & Nicobar Administration Mazdoor Recruitment 2026 – Apply Online for 64 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Andaman & Nicobar Administration Mazdoor Recruitment 2026 – Apply Online for 64 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 31 minutes ago"
       ]
     }
   ]
