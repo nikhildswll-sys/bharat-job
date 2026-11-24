@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 6
+        "count": 5
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -824,23 +824,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "M.Phil/Ph.D, Post Graduate",
         "notification_url": "https://crsu.ac.in/teaching-recruitment/",
         "apply_url": "https://crsu.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-recpdcl-18-11-2618-11-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "18/11/2618/11/2026",
-        "title": "RECPDCL",
-        "post_name": "RECPDCL Vacancy 2026 - 32 Senior Executive, Deputy Executive, and Assistant Executive PostsRECPDCL Vacancy 2026",
-        "vacancies": "Senior Executive, Deputy Executive, and Assistant Executive – 32 Posts",
-        "qualification": "32 Posts",
-        "last_date": "B.Sc, B.Tech/B.E, CA, MBA/PGDM",
-        "notification_url": "https://www.recpdcl.in/assets/data/vacancy/Detailed_Advertisement_English_HR_2026_03_Dated_27102026.pdf",
-        "apply_url": "https://www.recindia.nic.in",
         "status": "Application Open"
     },
     {
