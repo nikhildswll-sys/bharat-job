@@ -878,6 +878,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-bpcl-24-11-2624-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "24/11/2624/11/2026",
+        "title": "BPCL",
+        "post_name": "BPCL Vacancy 2026 - 49 Associate Executive, Junior Executive PostsBPCL Vacancy 2026",
+        "vacancies": "Associate Executive, Junior Executive – 49 Posts",
+        "qualification": "49 Posts",
+        "last_date": "B.Tech/B.E, MBA/PGDM, B.Sc, M.Sc, CA, ICWA",
+        "notification_url": "https://www.bharatpetroleum.in/images/files/bpcl-srd-entry-level-advertisement.pdf",
+        "apply_url": "https://www.bharatpetroleum.in/images/files/bpcl-srd-entry-level-advertisement.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-aees-24-11-2624-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1113,23 +1130,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate",
         "notification_url": "https://sbi.bank.in/documents/77530/57941334/03112026_1_ADV_Security+Officer.pdf/69e017fe-5e1c-6312-c285-8855f9882102?t=1793713497818",
         "apply_url": "https://sbi.bank.in/documents/77530/57941334/03112026_1_ADV_Security+Officer.pdf/69e017fe-5e1c-6312-c285-8855f9882102?t=1793713497818",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-bob-04-11-2604-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "04/11/2604/11/2026",
-        "title": "BOB",
-        "post_name": "BOB Vacancy 2026 - 837 Group Head, Head Investment, Territory Head, Investment Product Manager, Senior Relationship Manager PostsBOB Vacancy 2026",
-        "vacancies": "Group Head, Head Investment, Territory Head, Investment Product Manager, Senior Relationship Manager – 837 Posts",
-        "qualification": "837 Posts",
-        "last_date": "Any Graduate, MBA/PGDM",
-        "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-Contractual-04-11-2026-03-18.pdf",
-        "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-Contractual-04-11-2026-03-18.pdf",
         "status": "Application Open"
     },
     {
