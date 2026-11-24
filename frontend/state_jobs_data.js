@@ -856,8 +856,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Dean, Associate Professor and More – 92 Posts",
         "qualification": "92 Posts",
         "last_date": "Post Graduate, M.Phil/Ph.D",
-        "notification_url": "https://hau.ac.in/public/notification-documents/5832/1794121240.pdf",
-        "apply_url": "https://hau.ac.in%20and%20https://recruitmentccshau.in",
+        "notification_url": "https://hssc.gov.in",
+        "apply_url": "https://hssc.gov.in",
         "status": "Application Open"
     },
     {
@@ -1145,8 +1145,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Professor, Assistant Professor and More – 55 Posts",
         "qualification": "55 Posts",
         "last_date": "Post Graduate",
-        "notification_url": "https://aiimsbathinda.edu.in/images/Reqruitment/20261109052537.pdf",
-        "apply_url": "https://www.aiimsbathinda.edu.in",
+        "notification_url": "https://sssb.punjab.gov.in",
+        "apply_url": "https://sssb.punjab.gov.in",
         "status": "Application Open"
     },
     {
