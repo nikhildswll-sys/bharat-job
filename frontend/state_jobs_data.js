@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-bhadohi-district-court-24-11-2624-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "24/11/2624/11/2026",
+        "title": "Bhadohi District Court",
+        "post_name": "Bhadohi District Court Vacancy 2026 - 40 Principal Assistant, Senior Assistant PostsBhadohi District Court Vacancy 2026",
+        "vacancies": "Principal Assistant, Senior Assistant – 40 Posts",
+        "qualification": "40 Posts",
+        "last_date": "Retired Staff",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec05b5b0db7f3a77ca4fcf9eca57aa71/uploads/2026/11/2026112491.pdf",
+        "apply_url": "https://bhadohi.dcourts.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-asmc-bahraich-24-11-2624-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Intermediate",
         "notification_url": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/11/17940217549713.pdf",
         "apply_url": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/11/17940217549713.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-upsssc-10-11-2610-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "10/11/2610/11/2026",
-        "title": "UPSSSC",
-        "post_name": "UPSSSC Vacancy 2026 - 1784 Store Keeper cum Clerk, Farm Clerk and More PostsUPSSSC Vacancy 2026",
-        "vacancies": "Store Keeper cum Clerk, Farm Clerk and More – 1784 Posts",
-        "qualification": "1784 Posts",
-        "last_date": "12TH",
-        "notification_url": "https://upsssc.gov.in/ViewPdf.aspx?A1uALP5dVk8G3ajXHXgxzRj3GO5Wz2DUNIJtsUuMY2I=",
-        "apply_url": "https://upsssc.gov.in",
         "status": "Application Open"
     },
     {
