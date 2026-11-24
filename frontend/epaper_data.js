@@ -246,20 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-85141873928102406",
+      "id": "art-top-3653581089012093053",
       "category": "Jobs & Recruitment Desk",
-      "title": "KUDSIT Assistant Manager Recruitment 2026 – Apply Online",
+      "title": "AIIMS Rishikesh Senior Administrative Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "KUDSIT Assistant Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "AIIMS Rishikesh Senior Administrative Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 16 hours ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1347446252893871270",
+      "id": "art-top-8846489018072385869",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR Recruitment 2026 Out for 1,393 T-3 & T-4 Posts, Apply Online Starts",
       "tag": "CONFIRMED",
@@ -272,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8026449383647742000",
+      "id": "art-top-6445141119290328261",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KUDSIT Assistant Manager Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KUDSIT Assistant Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 16 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-517816739076015888",
       "category": "Jobs & Recruitment Desk",
       "title": "IIEST Shibpur Research Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3644641625825045707",
+      "id": "art-top-8270644885856773952",
       "category": "Jobs & Recruitment Desk",
       "title": "Kerala High Court Office Attendant Recruitment 2026 - Apply Online for 17 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3420845174628613698",
+      "id": "art-top-5292976004195344612",
       "category": "Jobs & Recruitment Desk",
       "title": "Nirma University Junior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3659675479319239386",
+      "id": "art-top-4714978914952506216",
       "category": "Jobs & Recruitment Desk",
       "title": "IWST Recruitment 2026 – Apply Offline for 10 MTS, LDC, Technical Assistant Posts",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6708023573115540319",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Gandhinagar Junior Research Fellow (MSE) Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Gandhinagar Junior Research Fellow (MSE) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 15 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-160646136791321274",
+      "id": "art-edt-7317720095662465904",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET City Slip 2026 Out at uppessc: Download Exam City Details Link Active",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7165182022416535157",
+      "id": "art-edt-8983297155239017825",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh Super TET Exam City Slip 2026 Out: Steps To Check, Admit Card Details",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Uttar Pradesh Super TET Exam City Slip 2026 Out: Steps To Check, Admit Card Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 16 hours ago"
+        "Published: 17 hours ago"
       ]
     },
     {
-      "id": "art-edt-3667336562452037103",
+      "id": "art-edt-5768128185033424623",
       "category": "Admit Cards & Exam Desk",
       "title": "Gujarat SET Hall Ticket 2026 Out, Download Admit Card",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8507867365883754430",
+      "id": "art-edt-7560666262990111985",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET 2026 exam city slip out at apply.upessc.org; check how to download",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8220554162025881073",
+      "id": "art-edt-981531106155499332",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2027 Released: Download NLU Delhi Hall Ticket Here",
       "tag": "REPORTED",
@@ -393,23 +393,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AILET Admit Card 2027 Released: Download NLU Delhi Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 39 minutes ago"
+        "Published: 49 minutes ago"
       ]
     },
     {
-      "id": "art-edt-2696295801321990558",
+      "id": "art-edt-3471018635941300485",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP Super TET 2026 exam city slip released @upessc.up.gov.in for 12,405 Assistant Teacher posts; check...",
+      "title": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details",
       "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "UP Super TET 2026 exam city slip released @upessc.up.gov.in for 12,405 Assistant Teacher posts; check.... Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Times of India",
+      "body": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: 19 hours ago"
+        "Source: The Times of India",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-9007460644676955521",
+      "id": "art-eco-3593266906175872132",
       "category": "Economy & Industry Hiring",
       "title": "Kroger's India expansion coincides with 3,000 planned US job cuts - People Matters",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4037965470011998264",
-      "category": "Economy & Industry Hiring",
-      "title": "Google India says no mass layoffs, 30 jobs cut in cloud division due to organisational changes",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Google India says no mass layoffs, 30 jobs cut in cloud division due to organisational changes. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 7 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-3055127853319440902",
+      "id": "art-eco-8057455340071616647",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA to create new opportunities for trade, investment and employment: German state leader",
       "tag": "REPORTED",
@@ -441,11 +429,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India-EU FTA to create new opportunities for trade, investment and employment: German state leader. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The New Indian Express",
-        "Timeline: 21 minutes ago"
+        "Timeline: 30 minutes ago"
       ]
     },
     {
-      "id": "art-eco-6244486435666374139",
+      "id": "art-eco-8336320529983633920",
+      "category": "Economy & Industry Hiring",
+      "title": "IT buzz: Google and Microsoft freezing hiring in India in 2027, Google eyes fresh layoffs",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "IT buzz: Google and Microsoft freezing hiring in India in 2027, Google eyes fresh layoffs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8323190241062833751",
       "category": "Economy & Industry Hiring",
       "title": "Layoffs and AI fears: 72% of India's tech workers want to switch careers",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2442505962649200962",
+      "id": "art-eco-8578429879022494044",
       "category": "Economy & Industry Hiring",
       "title": "A Jobs Critique Misses Corporate India’s Wider Employment Engine",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7606401746383507696",
+      "id": "art-eco-6713922232353064544",
       "category": "Economy & Industry Hiring",
       "title": "India Notifies ESI (General) Regulations 2026: Key Employer Obligations",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7379181604310779791",
+      "id": "art-gov-7728986625981379309",
       "category": "Governance & Schemes Desk",
       "title": "Government jobs 2026: Over 5,000 Vacancies in BSF, Gujarat Police, SBI, Railways and IOCL; Check eligibility and last dates",
       "tag": "CONFIRMED",
@@ -493,55 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3469033270605345727",
+      "id": "art-gov-6597733029639307901",
       "category": "Governance & Schemes Desk",
-      "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
-      "tag": "CONFIRMED",
-      "sources": "Bankersadda",
-      "body": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Bankersadda",
-        "Update: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8143327271245785715",
-      "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "title": "CG Vyapam Lecturer Exam Date 2026 Out for 854 Vacancies, Check Apply Online Link",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "CG Vyapam Lecturer Exam Date 2026 Out for 854 Vacancies, Check Apply Online Link. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 5 hours ago"
+        "Update: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-8241580525653816370",
-      "category": "Governance & Schemes Desk",
-      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6512550294083671625",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1784449902686396506",
+      "id": "art-gov-9001326296541628614",
       "category": "Governance & Schemes Desk",
       "title": "JMI Non Teaching Recruitment 2026 Notification Out – Apply Online for 81 UDC, Assistant and More Posts",
       "tag": "CONFIRMED",
@@ -550,6 +514,42 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4241049712073548781",
+      "category": "Governance & Schemes Desk",
+      "title": "Government Job Opportunities for 10th Pass to Graduates",
+      "tag": "CONFIRMED",
+      "sources": "Udaipur Kiran",
+      "body": "Government Job Opportunities for 10th Pass to Graduates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Udaipur Kiran",
+        "Update: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3977327604161688692",
+      "category": "Governance & Schemes Desk",
+      "title": "NIH Assistant Professor Recruitment 2026 – Walkin for 11 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIH Assistant Professor Recruitment 2026 – Walkin for 11 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 40 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-5980289150504736065",
+      "category": "Governance & Schemes Desk",
+      "title": "BSF Assistant Commandant Recruitment 2027 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BSF Assistant Commandant Recruitment 2027 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 1 hour ago"
       ]
     }
   ]
