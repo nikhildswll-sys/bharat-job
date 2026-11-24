@@ -246,25 +246,38 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4387708481309794878",
+      "id": "art-top-5692502720661161979",
       "category": "Jobs & Recruitment Desk",
-      "title": "KUDSIT Assistant Manager Recruitment 2026 – Apply Online",
+      "title": "1.42 Lakh Applications Received in NICL AO Recruitment 2026, Check Category-Wise Discipline-Wise Details",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KUDSIT Assistant Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "1.42 Lakh Applications Received in NICL AO Recruitment 2026, Check Category-Wise Discipline-Wise Details. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 17 hours ago",
+        "Source: Adda247",
+        "Reported: 19 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1685377750283936581",
+      "id": "art-top-7322882470572511805",
       "category": "Jobs & Recruitment Desk",
-      "title": "ICAR Recruitment 2026 Out for 1,393 T-3 & T-4 Posts, Apply Online Starts",
+      "title": "SSC CPO Admit Card 2026 Out at ssc.gov.in, Download Hall Ticket and Call Letter PDF",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "ICAR Recruitment 2026 Out for 1,393 T-3 & T-4 Posts, Apply Online Starts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "SSC CPO Admit Card 2026 Out at ssc.gov.in, Download Hall Ticket and Call Letter PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 43 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4836840584998737680",
+      "category": "Jobs & Recruitment Desk",
+      "title": "APPSC ADO Result 2026 Accepted and Rejected Applications List Out, Download PDF at appsc.gov.in",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "APPSC ADO Result 2026 Accepted and Rejected Applications List Out, Download PDF at appsc.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
         "Reported: 23 hours ago",
@@ -272,72 +285,59 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1355007212515728283",
+      "id": "art-top-7601083125931708342",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIEST Shibpur Research Associate I Recruitment 2026 – Apply Online",
+      "title": "MP Police Constable Exam Date 2026 Revised at esb.mp,gov.in, Check New Exam Schedule Details",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIEST Shibpur Research Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "MP Police Constable Exam Date 2026 Revised at esb.mp,gov.in, Check New Exam Schedule Details. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 18 hours ago",
+        "Source: Adda247",
+        "Reported: 29 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2119810571657183840",
+      "id": "art-top-8143592698923433683",
       "category": "Jobs & Recruitment Desk",
-      "title": "Kerala High Court Office Attendant Recruitment 2026 - Apply Online for 17 Posts",
+      "title": "SSC CGL Result 2026: Download Tier 1 Exam Merit List PDF at ssc.gov.in- Link Active Here Shortly",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Kerala High Court Office Attendant Recruitment 2026 - Apply Online for 17 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Jagran Josh",
+      "body": "SSC CGL Result 2026: Download Tier 1 Exam Merit List PDF at ssc.gov.in- Link Active Here Shortly. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 19 hours ago",
+        "Source: Jagran Josh",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5822238943539158937",
+      "id": "art-top-7712587266290784166",
       "category": "Jobs & Recruitment Desk",
-      "title": "BDL Recruitment 2026 – Apply Online for 134 Fitter, Electrician and More Posts",
+      "title": "SIDBI Grade A Notification 2026 Out, Download Official PDF, Apply Online Started Now",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BDL Recruitment 2026 – Apply Online for 134 Fitter, Electrician and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "SIDBI Grade A Notification 2026 Out, Download Official PDF, Apply Online Started Now. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 22 hours ago",
+        "Source: Adda247",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4406681310200947286",
+      "id": "art-top-1051397763030911258",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIT Gandhinagar Junior Research Fellow (MSE) Recruitment 2026 – Apply Online",
+      "title": "RRB NTPC Graduate Cut Off 2026: Check Zone-Wise & Category-Wise Expected Marks Here",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Gandhinagar Junior Research Fellow (MSE) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Jagran Josh",
+      "body": "RRB NTPC Graduate Cut Off 2026: Check Zone-Wise & Category-Wise Expected Marks Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 16 hours ago",
+        "Source: Jagran Josh",
+        "Reported: 23 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8235192571875026072",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IWST Recruitment 2026 – Apply Offline for 10 MTS, LDC, Technical Assistant Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IWST Recruitment 2026 – Apply Offline for 10 MTS, LDC, Technical Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 18 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6930629925418197980",
+      "id": "art-edt-3106268664440598475",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET 2027 Admit Card Released at nationallawuniversitydelhi.in; Download NLU Exam Hall Ticket PDF Here",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AILET 2027 Admit Card Released at nationallawuniversitydelhi.in; Download NLU Exam Hall Ticket PDF Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 12 minutes ago"
+        "Published: 22 minutes ago"
       ]
     },
     {
-      "id": "art-edt-7943570467418707587",
+      "id": "art-edt-5070017778614939133",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh Super TET Exam City Slip 2026 Out: Steps To Check, Admit Card Details",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8911190775946037381",
+      "id": "art-edt-1390442855723660352",
       "category": "Admit Cards & Exam Desk",
       "title": "Gujarat SET Hall Ticket 2026 Out, Download Admit Card",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3582703583018336777",
+      "id": "art-edt-7041928374618283443",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET 2026 exam city slip out at apply.upessc.org; check how to download",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5654395505590377437",
+      "id": "art-edt-5228312784086119648",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2027 Released: Download NLU Delhi Hall Ticket Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4403325875479668915",
+      "id": "art-edt-2735286979364876515",
       "category": "Admit Cards & Exam Desk",
       "title": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3102584605217834145",
+      "id": "art-eco-3627316043942783758",
       "category": "Economy & Industry Hiring",
       "title": "Kroger's India expansion coincides with 3,000 planned US job cuts - People Matters",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Kroger's India expansion coincides with 3,000 planned US job cuts - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-6140190325337408381",
+      "id": "art-eco-7578287028034097596",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA to create new opportunities for trade, investment and employment: German state leader",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India-EU FTA to create new opportunities for trade, investment and employment: German state leader. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The New Indian Express",
-        "Timeline: 51 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-6549837495048154071",
+      "id": "art-eco-7050621989483893158",
       "category": "Economy & Industry Hiring",
       "title": "IT buzz: Google and Microsoft freezing hiring in India in 2027, Google eyes fresh layoffs",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3884171679455810852",
+      "id": "art-eco-1472577320123314322",
       "category": "Economy & Industry Hiring",
       "title": "Layoffs and AI fears: 72% of India's tech workers want to switch careers",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Layoffs and AI fears: 72% of India's tech workers want to switch careers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 23 hours ago"
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-8185564595111600891",
+      "id": "art-eco-3562248892952271887",
       "category": "Economy & Industry Hiring",
       "title": "A Jobs Critique Misses Corporate India’s Wider Employment Engine",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5177602430290370743",
+      "id": "art-eco-2826516713718136257",
       "category": "Economy & Industry Hiring",
       "title": "India Notifies ESI (General) Regulations 2026: Key Employer Obligations",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1032789194441098139",
+      "id": "art-gov-3540648351904628855",
       "category": "Governance & Schemes Desk",
       "title": "Government jobs 2026: Over 5,000 Vacancies in BSF, Gujarat Police, SBI, Railways and IOCL; Check eligibility and last dates",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Government jobs 2026: Over 5,000 Vacancies in BSF, Gujarat Police, SBI, Railways and IOCL; Check eligibility and last dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Education Times",
-        "Update: 19 hours ago"
+        "Update: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-7761673879191156232",
+      "id": "art-gov-3432927649843207072",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5321032071917811825",
+      "id": "art-gov-5609631127385783770",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7011978140627707327",
+      "id": "art-gov-4641896697523898319",
       "category": "Governance & Schemes Desk",
       "title": "JMI Non Teaching Recruitment 2026 Notification Out – Apply Online for 81 UDC, Assistant and More Posts",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4634672742594847406",
+      "id": "art-gov-2940052299808597716",
       "category": "Governance & Schemes Desk",
       "title": "Government Job Opportunities for 10th Pass to Graduates",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2875223980748414743",
+      "id": "art-gov-3521500505506211609",
       "category": "Governance & Schemes Desk",
-      "title": "NIH Recruitment 2026 – Walkin for 6 MTS, Library Information Assistant and More Posts",
+      "title": "GPRB LRD Recruitment 2026 - 13,152 Gujarat Police Constable Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NIH Recruitment 2026 – Walkin for 6 MTS, Library Information Assistant and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "GPRB LRD Recruitment 2026 - 13,152 Gujarat Police Constable Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 59 minutes ago"
+        "Update: 30 minutes ago"
       ]
     }
   ]
