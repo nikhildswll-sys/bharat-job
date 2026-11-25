@@ -1,19 +1,19 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "upessc-up-principal-inter-level-2026",
-    "ibps-rrb-15th-august26",
+    "railway-rrb-station-master-2026",
     "upsssc-junior-engg-adv-24-exam",
-    "indian-bank-apprentice-2026",
     "supreme-court-junior-court-attendant-2026",
     "ukpsc-lower-pcs-2026",
-    "railway-rrb-station-master-2026",
     "uptet-2027-feb-exam",
-    "upessc-up-tgt-2026",
     "uppsc-ro-aro-oct26",
     "upsssc-inter-12th-level-2026",
-    "upsc-nda-na-i-2027",
     "upessc-up-pgt-teacher-sept26",
+    "upessc-up-principal-inter-level-2026",
+    "ibps-rrb-15th-august26",
+    "indian-bank-apprentice-2026",
+    "upessc-up-tgt-2026",
+    "upsc-nda-na-i-2027",
     "aees-teaching-various-post-2026",
     "sidbi-bank-grade-a-b-2026",
     "uppsc-civil-judge-pcs-j-2026",
@@ -98,8 +98,8 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-constable-gd"
   ],
   "syllabus": [
-    "rrb-ntpc-inter-level-07",
     "ukpsc-lower-pcs",
+    "rrb-ntpc-inter-level-07",
     "asrb-icar-technical-assistant",
     "rrb-je",
     "rrb-isolated-categories",

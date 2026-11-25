@@ -1,24 +1,24 @@
 [
   {
-    "id": "rrb-ntpc-inter-level-07-2026",
-    "slug": "rrb-ntpc-inter-level-07-2026",
-    "source_url": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-07-2026/",
+    "id": "railway-rrb-station-master-2026",
+    "slug": "railway-rrb-station-master-2026",
+    "source_url": "https://sarkariresult.com.cm/railway-rrb-station-master-2026/",
     "category_id": "latest_jobs",
-    "title": "RRB NTPC 10+2 UG Recruitment 2026",
-    "short_title": "RRB NTPC 10+2 UG Online Form 2026 (1688 Posts)",
+    "title": "Railway RRB Station Master Recruitment 2026",
+    "short_title": "Railway RRB Station Master Online Form 2026 - Start",
     "organization": "Railway Recruitment Board (RRB)",
     "post_date": "",
     "update_date": "",
-    "short_info": "Railway Recruitment Board (RRB),has releaseda Notificationon theofficial websitefor the recruitment ofNon-Technical Popular Categories (NTPC) Inter Level Posts.This recruitment is for1688 positions.TheRRBapplication form has started on15 October 2026,and candidates can apply until13 November 2026.The minimum age is18 Years & the maximum age is 30 – 35 years as on 01 January 2027.Candidates must check the complete details for theRRB NTPC 10+2 UG Recruitment 2026provided below.(Advt No : CEN 07/2026)",
-    "total_vacancies": "1688 Posts",
+    "short_info": "Railway Recruitment Board RRB,has released aNotificationon itsofficial websitefor the Recruitment ofRailway Station MasterPosts.This recruitment is for1265positions.RRB Application Formhas started on27 October 2026& the candidates can apply until25 November 2026. Candidates must check the complete details forRailway RRB Station Master Recruitment 2026.Link are given below.(Advt. No. CEN 08/2026)",
+    "total_vacancies": "1265 Posts",
     "important_dates": {
-      "Online Apply Start Date": "15 October 2026",
-      "Online Apply Last Date": "13 November 2026",
-      "Last Date For Fee Payment": "15 November 2026",
+      "Apply Online Start Date": "27 October 2026",
+      "Apply Online Last Date": "25 November 2026",
+      "Last Date For Fee Payment": "27 November 2026",
+      "Correction Date": "28 November – 07 December 2026",
       "Exam Date": "Notify Later",
-      "Exam City Details": "10 Days Before Exam",
-      "Admit Card": "04 Days Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
+      "Admit Card": "Before Exam",
+      "Result Declared Date": "Will Be Updated Here Soon"
     },
     "application_fee": {
       "General / OBC / EWS": "₹ 500/",
@@ -27,22 +27,41 @@
       "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
     },
     "age_limit": {
-      "Minimum Age": "18 Years",
-      "Maximum Age": "30 Years",
-      "Age Rule": "RRB provides age relaxation for the NTPC Inter Level position as per their regulations."
+      "Minimum Age": "20 Years",
+      "Maximum Age": "33 Years",
+      "Age Rule": "Railway RRB provides age relaxation for the Station Master position as per their regulations."
     },
     "vacancies": [],
     "vacancy_details": [
       {
-        "post_name": "RRB NTPC 10+2 UG Recruitment 2026",
-        "total": "1688 Posts",
-        "eligibility": "Passed 10+2 (Intermediate) Examination from Recognized Board."
+        "post_name": "General",
+        "total": "542",
+        "eligibility": "Candidates who have Bachelor Degree in any stream from any recognized University in India will be eligible for this recruitment."
+      },
+      {
+        "post_name": "OBC",
+        "total": "296",
+        "eligibility": "Candidates who have Bachelor Degree in any stream from any recognized University in India will be eligible for this recruitment."
+      },
+      {
+        "post_name": "EWS",
+        "total": "147",
+        "eligibility": "Candidates who have Bachelor Degree in any stream from any recognized University in India will be eligible for this recruitment."
+      },
+      {
+        "post_name": "SC",
+        "total": "176",
+        "eligibility": "Candidates who have Bachelor Degree in any stream from any recognized University in India will be eligible for this recruitment."
+      },
+      {
+        "post_name": "ST",
+        "total": "104",
+        "eligibility": "Candidates who have Bachelor Degree in any stream from any recognized University in India will be eligible for this recruitment."
       }
     ],
     "category_wise_vacancies": [],
     "eligibility_summary": [],
     "how_to_apply": [],
-    "selection_procedure": "Computer Based Test (CBT-1) Computer Based Test (CBT-2) – Skill Test / Typing Test / Aptitude Test Document Verification. Medical Examination.",
     "important_links": {
       "apply_online": [
         {
@@ -57,7 +76,7 @@
         {
           "label": "Check Official Notification",
           "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1791999622770Final_CEN_07-2026_14.10.2026_English.pdf/examsDocuments",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments",
           "is_pdf": true,
           "is_official_portal": true
         }
@@ -68,7 +87,7 @@
       "download_syllabus": [],
       "official_website": [
         {
-          "label": "official website of RRB",
+          "label": "official website of Railway RRB",
           "text": "Click Here",
           "url": "https://rrb.indianrailways.gov.in/",
           "is_pdf": false,
@@ -77,17 +96,17 @@
         {
           "label": "RRB Official Website",
           "text": "Click Here",
-          "url": "https://indianrailways.gov.in/",
+          "url": "https://rrb.indianrailways.gov.in/",
           "is_pdf": false,
           "is_official_portal": true
         }
       ],
       "other_links": [
         {
-          "label": "Check Syllabus & Exam Pattern",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/RRB-NTPC-UG-2026-Exam-Pattern-Syllabus.pdf",
-          "is_pdf": true,
+          "label": "Check Short Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Railway-RRB-Station-Master-Short-Notice-2026.webp",
+          "is_pdf": false,
           "is_official_portal": false
         }
       ]
@@ -101,28 +120,14 @@
         "is_official_portal": false
       },
       {
-        "label": "Railway Recruitment Board (RRB),",
-        "text": "Click Here",
-        "url": "https://www.rrbapply.gov.in/#/auth/landing",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "RRB Zone Wise Full Vacancy Details…Click Here",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/RRB-NTPC-UG-2026-RRB-Zone-Wise-Vacancy-Details.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "official website of RRB",
+        "label": "Railway Recruitment Board RRB,",
         "text": "Click Here",
         "url": "https://rrb.indianrailways.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "2026.",
+        "label": "official website of Railway RRB",
         "text": "Click Here",
         "url": "https://rrb.indianrailways.gov.in/",
         "is_pdf": false,
@@ -136,35 +141,30 @@
         "is_official_portal": true
       },
       {
-        "label": "Check RRB Zone Wise Vacancy Details",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/RRB-NTPC-UG-2026-RRB-Zone-Wise-Vacancy-Details.pdf",
-        "is_pdf": true,
+        "label": "Check Short Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Railway-RRB-Station-Master-Short-Notice-2026.webp",
+        "is_pdf": false,
         "is_official_portal": false
       },
       {
         "label": "Check Official Notification",
         "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1791999622770Final_CEN_07-2026_14.10.2026_English.pdf/examsDocuments",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments",
         "is_pdf": true,
         "is_official_portal": true
-      },
-      {
-        "label": "Check Syllabus & Exam Pattern",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/RRB-NTPC-UG-2026-Exam-Pattern-Syllabus.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
       },
       {
         "label": "RRB Official Website",
         "text": "Click Here",
-        "url": "https://indianrailways.gov.in/",
+        "url": "https://rrb.indianrailways.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       }
     ],
-    "status": "Application Open"
+    "status": "Application Open",
+    "deadline": "2026-11-25",
+    "deadline_display": "25 November 2026"
   },
   {
     "id": "upsssc-junior-engineer-je-mechanical-2026",
@@ -333,135 +333,6 @@
         "url": "http://upsssc.gov.in/Default.aspx",
         "is_pdf": false,
         "is_official_portal": true
-      }
-    ],
-    "status": "Application Open"
-  },
-  {
-    "id": "indian-bank-apprentice-2026",
-    "slug": "indian-bank-apprentice-2026",
-    "source_url": "https://sarkariresult.com.cm/indian-bank-apprentice-2026/",
-    "category_id": "latest_jobs",
-    "title": "Indian Bank Apprentice Admit Card 2025",
-    "short_title": "Indian Bank Apprentice Online Form 2026",
-    "organization": "Indian Bank Apprentice Admit Card 2025",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Indian Bank,has released theAdmit Cardon itsofficial websitefor the Recruitment ofApprentice Examination 2025.Theexamwill be conducted in28 September 2025, and thelast dateto submit the application form was07 August 2025.Candidates can check theirAdmit Cardusing theirEnrollment Number,Registration Number, orDate of Birthby logging into the portal. The direct link is provided below.",
-    "total_vacancies": "1500 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "18 July 2025",
-      "Online Apply Last Date": "07 August 2025",
-      "Last Date For Fee Payment": "07 August 2025",
-      "Exam Date": "28 September 2025",
-      "Admit Card": "19 September 2025 Available Now",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General/ OBC/ EWS": "₹ 800/",
-      "SC/ ST": "₹ 175/"
-    },
-    "age_limit": {
-      "Minimum Age": "20 Year",
-      "Maximum Age": "28 Year",
-      "Age Rule": "Indian Bank provides age relaxation for the Apprentice position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Indian Bank Apprentice Admit Card 2025",
-        "total": "1500 Posts",
-        "eligibility": "Class 10 High School with ITI Certificate in Relevant Trade / NCVT."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Written Exam Local Language Test Document Verification Medical Examination",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://ibpsonline.ibps.in/ibajun25/",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Download Official Notification",
-          "text": "Download PDF",
-          "url": "https://www.indianbank.in/wp-content/uploads/2025/07/Final-Detailed-advertisment-for-Engagement-of-1500-Apprtentice_2025-26_18072025.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ],
-      "download_admit_card": [
-        {
-          "label": "Download Admit Card",
-          "text": "Click Here",
-          "url": "https://ibpsonline.ibps.in/ibajun25/oecla_sep25/login.php?appid=4b53e6a1aded92f378d2f09f2495ab69",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "Indian Bank Official Website",
-          "text": "Click Here",
-          "url": "https://www.indianbank.in/career/",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Indian Bank,",
-        "text": "Click Here",
-        "url": "https://www.indianbank.in/career/",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Admit Card",
-        "text": "Click Here",
-        "url": "https://ibpsonline.ibps.in/ibajun25/oecla_sep25/login.php?appid=4b53e6a1aded92f378d2f09f2495ab69",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://ibpsonline.ibps.in/ibajun25/",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Official Notification",
-        "text": "Download PDF",
-        "url": "https://www.indianbank.in/wp-content/uploads/2025/07/Final-Detailed-advertisment-for-Engagement-of-1500-Apprtentice_2025-26_18072025.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Indian Bank Official Website",
-        "text": "Click Here",
-        "url": "https://www.indianbank.in/career/",
-        "is_pdf": false,
-        "is_official_portal": false
       }
     ],
     "status": "Application Open"
@@ -760,173 +631,6 @@
     "status": "Application Open"
   },
   {
-    "id": "railway-rrb-station-master-2026",
-    "slug": "railway-rrb-station-master-2026",
-    "source_url": "https://sarkariresult.com.cm/railway-rrb-station-master-2026/",
-    "category_id": "latest_jobs",
-    "title": "Railway RRB Station Master Recruitment 2026",
-    "short_title": "Railway RRB Station Master Online Form 2026 - Start",
-    "organization": "Railway Recruitment Board (RRB)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Railway Recruitment Board RRB,has released aNotificationon itsofficial websitefor the Recruitment ofRailway Station MasterPosts.This recruitment is for1265positions.RRB Application Formhas started on27 October 2026& the candidates can apply until25 November 2026. Candidates must check the complete details forRailway RRB Station Master Recruitment 2026.Link are given below.(Advt. No. CEN 08/2026)",
-    "total_vacancies": "1265 Posts",
-    "important_dates": {
-      "Apply Online Start Date": "27 October 2026",
-      "Apply Online Last Date": "25 November 2026",
-      "Last Date For Fee Payment": "27 November 2026",
-      "Correction Date": "28 November – 07 December 2026",
-      "Exam Date": "Notify Later",
-      "Admit Card": "Before Exam",
-      "Result Declared Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General / OBC / EWS": "₹ 500/",
-      "SC / ST / EBC": "₹ 250/",
-      "All Category female": "₹ 250/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "Minimum Age": "20 Years",
-      "Maximum Age": "33 Years",
-      "Age Rule": "Railway RRB provides age relaxation for the Station Master position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "General",
-        "total": "542",
-        "eligibility": "Candidates who have Bachelor Degree in any stream from any recognized University in India will be eligible for this recruitment."
-      },
-      {
-        "post_name": "OBC",
-        "total": "296",
-        "eligibility": "Candidates who have Bachelor Degree in any stream from any recognized University in India will be eligible for this recruitment."
-      },
-      {
-        "post_name": "EWS",
-        "total": "147",
-        "eligibility": "Candidates who have Bachelor Degree in any stream from any recognized University in India will be eligible for this recruitment."
-      },
-      {
-        "post_name": "SC",
-        "total": "176",
-        "eligibility": "Candidates who have Bachelor Degree in any stream from any recognized University in India will be eligible for this recruitment."
-      },
-      {
-        "post_name": "ST",
-        "total": "104",
-        "eligibility": "Candidates who have Bachelor Degree in any stream from any recognized University in India will be eligible for this recruitment."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://www.rrbapply.gov.in/#/auth/landing",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of Railway RRB",
-          "text": "Click Here",
-          "url": "https://rrb.indianrailways.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "RRB Official Website",
-          "text": "Click Here",
-          "url": "https://rrb.indianrailways.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Check Short Notice",
-          "text": "Click Here",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Railway-RRB-Station-Master-Short-Notice-2026.webp",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Railway Recruitment Board RRB,",
-        "text": "Click Here",
-        "url": "https://rrb.indianrailways.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of Railway RRB",
-        "text": "Click Here",
-        "url": "https://rrb.indianrailways.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://www.rrbapply.gov.in/#/auth/landing",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Short Notice",
-        "text": "Click Here",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Railway-RRB-Station-Master-Short-Notice-2026.webp",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "RRB Official Website",
-        "text": "Click Here",
-        "url": "https://rrb.indianrailways.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open",
-    "deadline": "2026-11-25",
-    "deadline_display": "25 November 2026"
-  },
-  {
     "id": "uptet-2027-feb-exam",
     "slug": "uptet-2027-feb-exam",
     "source_url": "https://sarkariresult.com.cm/uptet-2027-feb-exam/",
@@ -1045,138 +749,6 @@
       }
     ],
     "status": "Application Open"
-  },
-  {
-    "id": "upessc-up-tgt-2026",
-    "slug": "upessc-up-tgt-2026",
-    "source_url": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
-    "category_id": "latest_jobs",
-    "title": "UPESSC UP TGT Recruitment 2026",
-    "short_title": "UPESSC UP TGT Online Form 2026 (17,735 Posts)",
-    "organization": "Staff Selection Commission (SSC)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Uttar Pradesh Education Service Selection Commission UPESSC,has releaseda notificationon itsofficial websitefor the recruitment ofAssistant Teacher (Trained Graduate Grade) Posts.This recruitment is for17,735positions.UPESSC Application Formhas started on24 October 2026& the candidates can apply until the23 November 2026. Minimum age is21 Years& The Maximum Age Is 62 Yearsas on01 July 2026.Candidates must check the complete details forUPESSC UP TGT Recruitment 2026.Link are given below.(Advt. No. 07/2026)",
-    "total_vacancies": "17,735 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "24 October 2026",
-      "Online Apply Last Date": "23 November 2026",
-      "Last Date For Fee Payment": "23 November 2026",
-      "Correction Last Date": "26 November 2026",
-      "Exam Date": "23 – 24 December 2026",
-      "Admit Card": "Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General, EWS, OBC": "₹ 1000/",
-      "SC, ST": "₹ 500/",
-      "PH": "₹ 300/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "Minimum Age": "21 Years",
-      "Maximum Age": "62 Years For Assistant Teacher (Attached Primary)",
-      "Age Rule": "UPESSC provides age relaxation for the UP TGT Assistant Teacher position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "UPESSC UP TGT Recruitment 2026",
-        "total": "17,735 Posts",
-        "eligibility": "Bachelor Degree in Related Subject with B.Ed and State / Central TET Qualified."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://apply.upessc.org/",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://www.upessc.up.gov.in/Notice/5520-7034-4820-d1bb-554c.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of UPESSC",
-          "text": "Click Here",
-          "url": "https://upessc.up.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "UPESSC Official Website",
-          "text": "Click Here",
-          "url": "https://upessc.up.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Uttar Pradesh Education Service Selection Commission UPESSC",
-        "text": "Click Here",
-        "url": "https://upessc.up.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of UPESSC",
-        "text": "Click Here",
-        "url": "https://upessc.up.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://apply.upessc.org/",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://www.upessc.up.gov.in/Notice/5520-7034-4820-d1bb-554c.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "UPESSC Official Website",
-        "text": "Click Here",
-        "url": "https://upessc.up.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open",
-    "deadline": "2026-11-23",
-    "deadline_display": "23 November 2026"
   },
   {
     "id": "uppsc-ro-aro-oct26",
@@ -1544,117 +1116,6 @@
     "status": "Application Open"
   },
   {
-    "id": "upsc-nda-na-i-2027",
-    "slug": "upsc-nda-na-i-2027",
-    "source_url": "https://sarkariresult.com.cm/upsc-nda-na-i-2027/",
-    "category_id": "latest_jobs",
-    "title": "UPSC NDA / NA-I Recruitment 2027",
-    "short_title": "UPSC NDA / NA-I Online Form 2027",
-    "organization": "Union Public Service Commission (UPSC)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Union Public Service Commission UPSChas released ashort noticeon itsofficial websitefor the recruitment ofUPSC NDA / NA-I 01/2027 Examination.TheUPSCApplication Form will start on02 December 2026& the candidates can apply until22 December 2026. Candidates must check the complete details forUPSC NDA / NA-I Recruitment 2027which are given below.(Advt No : 01/2027)",
-    "total_vacancies": "Available Soon",
-    "important_dates": {
-      "Online Apply Start Date": "02 December 2026",
-      "Online Apply Last Date": "22 December 2026",
-      "Last Date For Fee Payment": "22 December 2026",
-      "Exam Date": "Notify Later",
-      "Admit Card": "Before Exam",
-      "Result": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General, OBC": "₹ 100/",
-      "SC / ST": "₹ 0/",
-      "All Female Category": "₹ 0/"
-    },
-    "age_limit": {
-      "Age Between": "02/07/2007 to 01/07/2010",
-      "Age Rule": "UPSC provides age relaxation for the NDA / NA-I position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Army",
-        "total": "Available Soon",
-        "eligibility": "Candidates must have passed Class 12 (Intermediate) from a recognized board."
-      },
-      {
-        "post_name": "Navy",
-        "total": "Available Soon",
-        "eligibility": "Candidates must have Passed in 10+2 (Class 12) with Physics and Mathematics as subjects from any recognized board."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Written Exam Interview Medical Examination Physical Examination",
-    "important_links": {
-      "apply_online": [],
-      "download_notification": [],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "UPSC Official Website",
-          "text": "Click Here",
-          "url": "https://upsc.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Check Short Notice",
-          "text": "Click Here",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/UPSC-NDA-and-NA-I-2027-Short-Notice.webp",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Union Public Service Commission UPSC",
-        "text": "Click Here",
-        "url": "https://upsc.gov.in/whats-new",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "22 December 2026.",
-        "text": "Click Here",
-        "url": "https://www.upsc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Short Notice",
-        "text": "Click Here",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/UPSC-NDA-and-NA-I-2027-Short-Notice.webp",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "UPSC Official Website",
-        "text": "Click Here",
-        "url": "https://upsc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open"
-  },
-  {
     "id": "upessc-up-headmaster-2026",
     "slug": "upessc-up-headmaster-2026",
     "source_url": "https://sarkariresult.com.cm/upessc-up-headmaster-2026/",
@@ -1921,6 +1382,545 @@
     "is_expired": false,
     "deadline": "2026-11-22",
     "deadline_display": "22 November 2026"
+  },
+  {
+    "id": "rrb-ntpc-inter-level-07-2026",
+    "slug": "rrb-ntpc-inter-level-07-2026",
+    "source_url": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-07-2026/",
+    "category_id": "latest_jobs",
+    "title": "RRB NTPC 10+2 UG Recruitment 2026",
+    "short_title": "RRB NTPC 10+2 UG Online Form 2026 (1688 Posts)",
+    "organization": "Railway Recruitment Board (RRB)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Railway Recruitment Board (RRB),has releaseda Notificationon theofficial websitefor the recruitment ofNon-Technical Popular Categories (NTPC) Inter Level Posts.This recruitment is for1688 positions.TheRRBapplication form has started on15 October 2026,and candidates can apply until13 November 2026.The minimum age is18 Years & the maximum age is 30 – 35 years as on 01 January 2027.Candidates must check the complete details for theRRB NTPC 10+2 UG Recruitment 2026provided below.(Advt No : CEN 07/2026)",
+    "total_vacancies": "1688 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "15 October 2026",
+      "Online Apply Last Date": "13 November 2026",
+      "Last Date For Fee Payment": "15 November 2026",
+      "Exam Date": "Notify Later",
+      "Exam City Details": "10 Days Before Exam",
+      "Admit Card": "04 Days Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General / OBC / EWS": "₹ 500/",
+      "SC / ST / EBC": "₹ 250/",
+      "All Category female": "₹ 250/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "30 Years",
+      "Age Rule": "RRB provides age relaxation for the NTPC Inter Level position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "RRB NTPC 10+2 UG Recruitment 2026",
+        "total": "1688 Posts",
+        "eligibility": "Passed 10+2 (Intermediate) Examination from Recognized Board."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Computer Based Test (CBT-1) Computer Based Test (CBT-2) – Skill Test / Typing Test / Aptitude Test Document Verification. Medical Examination.",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://www.rrbapply.gov.in/#/auth/landing",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1791999622770Final_CEN_07-2026_14.10.2026_English.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of RRB",
+          "text": "Click Here",
+          "url": "https://rrb.indianrailways.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "RRB Official Website",
+          "text": "Click Here",
+          "url": "https://indianrailways.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Check Syllabus & Exam Pattern",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/RRB-NTPC-UG-2026-Exam-Pattern-Syllabus.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Railway Recruitment Board (RRB),",
+        "text": "Click Here",
+        "url": "https://www.rrbapply.gov.in/#/auth/landing",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Zone Wise Full Vacancy Details…Click Here",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/RRB-NTPC-UG-2026-RRB-Zone-Wise-Vacancy-Details.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "official website of RRB",
+        "text": "Click Here",
+        "url": "https://rrb.indianrailways.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "2026.",
+        "text": "Click Here",
+        "url": "https://rrb.indianrailways.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://www.rrbapply.gov.in/#/auth/landing",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check RRB Zone Wise Vacancy Details",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/RRB-NTPC-UG-2026-RRB-Zone-Wise-Vacancy-Details.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1791999622770Final_CEN_07-2026_14.10.2026_English.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Syllabus & Exam Pattern",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/RRB-NTPC-UG-2026-Exam-Pattern-Syllabus.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "RRB Official Website",
+        "text": "Click Here",
+        "url": "https://indianrailways.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open"
+  },
+  {
+    "id": "indian-bank-apprentice-2026",
+    "slug": "indian-bank-apprentice-2026",
+    "source_url": "https://sarkariresult.com.cm/indian-bank-apprentice-2026/",
+    "category_id": "latest_jobs",
+    "title": "Indian Bank Apprentice Admit Card 2025",
+    "short_title": "Indian Bank Apprentice Online Form 2026",
+    "organization": "Indian Bank Apprentice Admit Card 2025",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Indian Bank,has released theAdmit Cardon itsofficial websitefor the Recruitment ofApprentice Examination 2025.Theexamwill be conducted in28 September 2025, and thelast dateto submit the application form was07 August 2025.Candidates can check theirAdmit Cardusing theirEnrollment Number,Registration Number, orDate of Birthby logging into the portal. The direct link is provided below.",
+    "total_vacancies": "1500 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "18 July 2025",
+      "Online Apply Last Date": "07 August 2025",
+      "Last Date For Fee Payment": "07 August 2025",
+      "Exam Date": "28 September 2025",
+      "Admit Card": "19 September 2025 Available Now",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General/ OBC/ EWS": "₹ 800/",
+      "SC/ ST": "₹ 175/"
+    },
+    "age_limit": {
+      "Minimum Age": "20 Year",
+      "Maximum Age": "28 Year",
+      "Age Rule": "Indian Bank provides age relaxation for the Apprentice position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Indian Bank Apprentice Admit Card 2025",
+        "total": "1500 Posts",
+        "eligibility": "Class 10 High School with ITI Certificate in Relevant Trade / NCVT."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Written Exam Local Language Test Document Verification Medical Examination",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://ibpsonline.ibps.in/ibajun25/",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Download Official Notification",
+          "text": "Download PDF",
+          "url": "https://www.indianbank.in/wp-content/uploads/2025/07/Final-Detailed-advertisment-for-Engagement-of-1500-Apprtentice_2025-26_18072025.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Admit Card",
+          "text": "Click Here",
+          "url": "https://ibpsonline.ibps.in/ibajun25/oecla_sep25/login.php?appid=4b53e6a1aded92f378d2f09f2495ab69",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "Indian Bank Official Website",
+          "text": "Click Here",
+          "url": "https://www.indianbank.in/career/",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Indian Bank,",
+        "text": "Click Here",
+        "url": "https://www.indianbank.in/career/",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://ibpsonline.ibps.in/ibajun25/oecla_sep25/login.php?appid=4b53e6a1aded92f378d2f09f2495ab69",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://ibpsonline.ibps.in/ibajun25/",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.indianbank.in/wp-content/uploads/2025/07/Final-Detailed-advertisment-for-Engagement-of-1500-Apprtentice_2025-26_18072025.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Indian Bank Official Website",
+        "text": "Click Here",
+        "url": "https://www.indianbank.in/career/",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
+    "status": "Application Open"
+  },
+  {
+    "id": "upessc-up-tgt-2026",
+    "slug": "upessc-up-tgt-2026",
+    "source_url": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
+    "category_id": "latest_jobs",
+    "title": "UPESSC UP TGT Recruitment 2026",
+    "short_title": "UPESSC UP TGT Online Form 2026 (17,735 Posts)",
+    "organization": "Staff Selection Commission (SSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Uttar Pradesh Education Service Selection Commission UPESSC,has releaseda notificationon itsofficial websitefor the recruitment ofAssistant Teacher (Trained Graduate Grade) Posts.This recruitment is for17,735positions.UPESSC Application Formhas started on24 October 2026& the candidates can apply until the23 November 2026. Minimum age is21 Years& The Maximum Age Is 62 Yearsas on01 July 2026.Candidates must check the complete details forUPESSC UP TGT Recruitment 2026.Link are given below.(Advt. No. 07/2026)",
+    "total_vacancies": "17,735 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "24 October 2026",
+      "Online Apply Last Date": "23 November 2026",
+      "Last Date For Fee Payment": "23 November 2026",
+      "Correction Last Date": "26 November 2026",
+      "Exam Date": "23 – 24 December 2026",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, EWS, OBC": "₹ 1000/",
+      "SC, ST": "₹ 500/",
+      "PH": "₹ 300/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "21 Years",
+      "Maximum Age": "62 Years For Assistant Teacher (Attached Primary)",
+      "Age Rule": "UPESSC provides age relaxation for the UP TGT Assistant Teacher position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "UPESSC UP TGT Recruitment 2026",
+        "total": "17,735 Posts",
+        "eligibility": "Bachelor Degree in Related Subject with B.Ed and State / Central TET Qualified."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://apply.upessc.org/",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://www.upessc.up.gov.in/Notice/5520-7034-4820-d1bb-554c.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of UPESSC",
+          "text": "Click Here",
+          "url": "https://upessc.up.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "UPESSC Official Website",
+          "text": "Click Here",
+          "url": "https://upessc.up.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Uttar Pradesh Education Service Selection Commission UPESSC",
+        "text": "Click Here",
+        "url": "https://upessc.up.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "official website of UPESSC",
+        "text": "Click Here",
+        "url": "https://upessc.up.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://apply.upessc.org/",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.upessc.up.gov.in/Notice/5520-7034-4820-d1bb-554c.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "UPESSC Official Website",
+        "text": "Click Here",
+        "url": "https://upessc.up.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open",
+    "deadline": "2026-11-23",
+    "deadline_display": "23 November 2026"
+  },
+  {
+    "id": "upsc-nda-na-i-2027",
+    "slug": "upsc-nda-na-i-2027",
+    "source_url": "https://sarkariresult.com.cm/upsc-nda-na-i-2027/",
+    "category_id": "latest_jobs",
+    "title": "UPSC NDA / NA-I Recruitment 2027",
+    "short_title": "UPSC NDA / NA-I Online Form 2027",
+    "organization": "Union Public Service Commission (UPSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Union Public Service Commission UPSChas released ashort noticeon itsofficial websitefor the recruitment ofUPSC NDA / NA-I 01/2027 Examination.TheUPSCApplication Form will start on02 December 2026& the candidates can apply until22 December 2026. Candidates must check the complete details forUPSC NDA / NA-I Recruitment 2027which are given below.(Advt No : 01/2027)",
+    "total_vacancies": "Available Soon",
+    "important_dates": {
+      "Online Apply Start Date": "02 December 2026",
+      "Online Apply Last Date": "22 December 2026",
+      "Last Date For Fee Payment": "22 December 2026",
+      "Exam Date": "Notify Later",
+      "Admit Card": "Before Exam",
+      "Result": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, OBC": "₹ 100/",
+      "SC / ST": "₹ 0/",
+      "All Female Category": "₹ 0/"
+    },
+    "age_limit": {
+      "Age Between": "02/07/2007 to 01/07/2010",
+      "Age Rule": "UPSC provides age relaxation for the NDA / NA-I position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Army",
+        "total": "Available Soon",
+        "eligibility": "Candidates must have passed Class 12 (Intermediate) from a recognized board."
+      },
+      {
+        "post_name": "Navy",
+        "total": "Available Soon",
+        "eligibility": "Candidates must have Passed in 10+2 (Class 12) with Physics and Mathematics as subjects from any recognized board."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Written Exam Interview Medical Examination Physical Examination",
+    "important_links": {
+      "apply_online": [],
+      "download_notification": [],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "UPSC Official Website",
+          "text": "Click Here",
+          "url": "https://upsc.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Check Short Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/UPSC-NDA-and-NA-I-2027-Short-Notice.webp",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Union Public Service Commission UPSC",
+        "text": "Click Here",
+        "url": "https://upsc.gov.in/whats-new",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "22 December 2026.",
+        "text": "Click Here",
+        "url": "https://www.upsc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Short Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/UPSC-NDA-and-NA-I-2027-Short-Notice.webp",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "UPSC Official Website",
+        "text": "Click Here",
+        "url": "https://upsc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open"
   },
   {
     "id": "aees-teaching-various-post-2026",
