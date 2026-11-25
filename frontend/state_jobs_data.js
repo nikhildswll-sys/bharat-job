@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 5
+        "count": 6
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -773,6 +773,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.A, B.Com, ITI",
         "notification_url": "https://www.nclcil.in/media/documents/MMSKY_Hindi_Notification_No._864.pdf",
         "apply_url": "https://www.nclcil.in/media/documents/MMSKY_Hindi_Notification_No._864.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-nhpc-25-11-2625-11-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "25/11/2625/11/2026",
+        "title": "NHPC",
+        "post_name": "NHPC Vacancy 2026 - 44 Trainee Officer PostsNHPC Trainee Officer Vacancy 2026",
+        "vacancies": "Trainee Officer – 44 Posts",
+        "qualification": "44 Posts",
+        "last_date": "LLB, MBA/PGDM, MSW, PG Diploma",
+        "notification_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795585942_2973.pdf",
+        "apply_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795585942_2973.pdf",
         "status": "Application Open"
     },
     {
