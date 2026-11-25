@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6199030558900065660",
+      "id": "art-top-6768212261277634683",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7068639980482620539",
+      "id": "art-top-6050428175253140614",
+      "category": "Jobs & Recruitment Desk",
+      "title": "UPSSSC Moharir Admit Card 2026 OUT: यूपी मोहर्रिर मुख्य परीक्षा का एडमिट कार्ड जारी, ये रहा Direct Link",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UPSSSC Moharir Admit Card 2026 OUT: यूपी मोहर्रिर मुख्य परीक्षा का एडमिट कार्ड जारी, ये रहा Direct Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4743348235614887498",
       "category": "Jobs & Recruitment Desk",
       "title": "AEES Teacher Recruitment 2026 Last Date Extended - 254 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,12 +285,25 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8024485911241534317",
+      "id": "art-top-1963120425546724227",
       "category": "Jobs & Recruitment Desk",
-      "title": "DU Recruitment 2026: 7 Vacancies, Apply Online",
+      "title": "IIT Gandhinagar Project Associate I (Videographer) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "DU Recruitment 2026: 7 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIT Gandhinagar Project Associate I (Videographer) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 51 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1056625643585055958",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CDSCO Recruitment 2026 – Apply Offline for 14 Additional Drugs Controller, Joint Drugs Controller and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CDSCO Recruitment 2026 – Apply Offline for 14 Additional Drugs Controller, Joint Drugs Controller and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 3 hours ago",
@@ -285,25 +311,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8578694861195456339",
+      "id": "art-top-1701009264653080448",
       "category": "Jobs & Recruitment Desk",
-      "title": "IITRAM Deputy Registrar Recruitment 2026 – Apply Online",
+      "title": "Indian Coast Guard Recruitment 2026 – Apply Offline for Engine Driver, MTS and More Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IITRAM Deputy Registrar Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2301328221937514441",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CRSU Jind Teaching Recruitment 2026 Out - Apply Online for 68 Professor, Associate Professor and Assistant Professor Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CRSU Jind Teaching Recruitment 2026 Out - Apply Online for 68 Professor, Associate Professor and Assistant Professor Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Indian Coast Guard Recruitment 2026 – Apply Offline for Engine Driver, MTS and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 4 hours ago",
@@ -311,33 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-611249935259523314",
+      "id": "art-top-8289246087097851097",
       "category": "Jobs & Recruitment Desk",
-      "title": "CRA College Recruitment 2026 – Apply Online for 38 Teaching Post, Librarian Posts",
+      "title": "Bank of Baroda Professionals Recruitment 2026 Last Date Extended – Apply Online for 837 WMS Department Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "CRA College Recruitment 2026 – Apply Online for 38 Teaching Post, Librarian Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Bank of Baroda Professionals Recruitment 2026 Last Date Extended – Apply Online for 837 WMS Department Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 10 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1936461921255089838",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AMU CPC Assistant Professor (Computer Science) Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AMU CPC Assistant Professor (Computer Science) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-7863937496951628066",
+      "id": "art-edt-8401862486438861718",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level admit card 2026 to be released on November 26: Check complete details here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4046627706228961364",
+      "id": "art-edt-4065988593451716753",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSSSC Cane Supervisor Admit Card 2026 (OUT): Download Hall Ticket PDF Link Active Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8101581052834227069",
+      "id": "art-edt-4245233930519558477",
       "category": "Admit Cards & Exam Desk",
       "title": "JNVST Class 6 Admit Card 2027 released for November 28 exam, check download steps and details here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7971594989184955424",
+      "id": "art-edt-8760968435113347039",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable Exam Date 2026 OUT: Admit card to be out soon; Check important details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7351311436959871476",
+      "id": "art-edt-5117877128109851881",
       "category": "Admit Cards & Exam Desk",
       "title": "SUPER TET Admit Card 2026, Release Date, Direct Link & Exam Guidelines",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-445080177881695368",
+      "id": "art-edt-8163407871378827735",
       "category": "Admit Cards & Exam Desk",
       "title": "NLU Delhi issues AILET 2027 admit card; exam on December 13",
       "tag": "REPORTED",
@@ -409,7 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-485414511272185423",
+      "id": "art-eco-1944740707137235378",
+      "category": "Economy & Industry Hiring",
+      "title": "India needs 80 lakh jobs a year: Can cheaper imports be the answer?",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "India needs 80 lakh jobs a year: Can cheaper imports be the answer?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-7914316757594736490",
       "category": "Economy & Industry Hiring",
       "title": "Tech Layoffs: Google, Microsoft campus hiring plans under scrutiny as India job fears resurface",
       "tag": "REPORTED",
@@ -421,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5674986069074891646",
+      "id": "art-eco-8383752748460981781",
       "category": "Economy & Industry Hiring",
       "title": "ESOP Tax Implications for Indian Employees Working Overseas",
       "tag": "REPORTED",
@@ -433,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-345882866670882708",
+      "id": "art-eco-1478015730601245441",
       "category": "Economy & Industry Hiring",
       "title": "India's informal economy grows at record pace in Jul-Sep, but paid job creation lags",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5290051049126382804",
+      "id": "art-eco-5322633277403378458",
       "category": "Economy & Industry Hiring",
       "title": "Google Addresses Layoff Speculations in India Amid Cloud Discussions",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3743736227607227455",
+      "id": "art-eco-4648837362573312964",
       "category": "Economy & Industry Hiring",
       "title": "India Inc must create quality jobs, accelerate investment: CII President",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8212459775027921293",
-      "category": "Economy & Industry Hiring",
-      "title": "Why Modi Reprimanded Corporate India",
-      "tag": "REPORTED",
-      "sources": "Rediff.com",
-      "body": "Why Modi Reprimanded Corporate India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Rediff.com",
-        "Timeline: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1355638896423944620",
+      "id": "art-gov-1573330229342195760",
       "category": "Governance & Schemes Desk",
       "title": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6951704844363080402",
+      "id": "art-gov-5565135050978542930",
       "category": "Governance & Schemes Desk",
       "title": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-232427859479835393",
+      "id": "art-gov-2130760116074137450",
       "category": "Governance & Schemes Desk",
       "title": "‘We’re begging’: DOGE slashed federal workforce to its lowest in 60 years, and the Trump administration says it still can’t recruit Gen Z workers",
       "tag": "CONFIRMED",
@@ -517,7 +517,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5515297831960178539",
+      "id": "art-gov-4313297061760148810",
+      "category": "Governance & Schemes Desk",
+      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4079917714578859181",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-7769249495662696313",
       "category": "Governance & Schemes Desk",
       "title": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance",
       "tag": "CONFIRMED",
@@ -526,30 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: ETV Bharat",
         "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4730928526921080989",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB NTPC Admit Card 2026 Released: Download Hall Ticket",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "RRB NTPC Admit Card 2026 Released: Download Hall Ticket. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4428927697252785775",
-      "category": "Governance & Schemes Desk",
-      "title": "KEA SDA FDA Recruitment 2026 Out for 5431 Posts, Online Application Last Date 25 Nov",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "KEA SDA FDA Recruitment 2026 Out for 5431 Posts, Online Application Last Date 25 Nov. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 5 hours ago"
       ]
     }
   ]
