@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2256355679839450504",
+      "id": "art-top-909855161678035073",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026, Today is Last Date To Apply For 1500 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5519822138079893962",
+      "id": "art-top-25193554616088131",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6653747683371904301",
+      "id": "art-top-2242441288108820648",
       "category": "Jobs & Recruitment Desk",
       "title": "UPSSSC Moharir Admit Card 2026 OUT: यूपी मोहर्रिर मुख्य परीक्षा का एडमिट कार्ड जारी, ये रहा Direct Link",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8117236917906433351",
+      "id": "art-top-9111760782922009666",
       "category": "Jobs & Recruitment Desk",
       "title": "AEES Teacher Recruitment 2026 Last Date Extended - 254 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2313458111232143196",
+      "id": "art-top-9188375123036829162",
       "category": "Jobs & Recruitment Desk",
       "title": "CDSCO Recruitment 2026 – Apply Offline for 14 Additional Drugs Controller, Joint Drugs Controller and More Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8594119467607455588",
+      "id": "art-top-608876289937307497",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Coast Guard Recruitment 2026 – Apply Offline for Engine Driver, MTS and More Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2933386249757977016",
+      "id": "art-top-3951462050336636320",
       "category": "Jobs & Recruitment Desk",
       "title": "Bank of Baroda Professionals Recruitment 2026 Last Date Extended – Apply Online for 837 WMS Department Posts",
       "tag": "CONFIRMED",
@@ -337,79 +337,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8198198873282434420",
+      "id": "art-edt-6064816615493271258",
       "category": "Admit Cards & Exam Desk",
-      "title": "Rajasthan CET 12th Level admit card 2026 to be released on November 26: Check complete details here",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Rajasthan CET 12th Level admit card 2026 to be released on November 26: Check complete details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1305256394951847581",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSSSC Cane Supervisor Admit Card 2026 (OUT): Download Hall Ticket PDF Link Active Here",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "UPSSSC Cane Supervisor Admit Card 2026 (OUT): Download Hall Ticket PDF Link Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2075242121061641245",
-      "category": "Admit Cards & Exam Desk",
-      "title": "JNVST Class 6 Admit Card 2027 released for November 28 exam, check download steps and details here",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "JNVST Class 6 Admit Card 2027 released for November 28 exam, check download steps and details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6087789908345007766",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET City Slip 2026 LIVE: NTA December intimation slip today; admit card, paper pattern",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "UGC NET City Slip 2026 LIVE: NTA December intimation slip today; admit card, paper pattern. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-5384526235577454193",
-      "category": "Admit Cards & Exam Desk",
-      "title": "MP Police Constable Exam Date 2026 OUT: Admit card to be out soon; Check important details",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "MP Police Constable Exam Date 2026 OUT: Admit card to be out soon; Check important details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7346826785675060246",
-      "category": "Admit Cards & Exam Desk",
-      "title": "SUPER TET Admit Card 2026, Release Date, Direct Link & Exam Guidelines",
+      "title": "UPPSC PCS 2025 Final Result, Latest Updates and Merit List Details",
       "tag": "REPORTED",
       "sources": "PW",
-      "body": "SUPER TET Admit Card 2026, Release Date, Direct Link & Exam Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "UPPSC PCS 2025 Final Result, Latest Updates and Merit List Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 7 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-1061646517499013584",
+      "id": "art-edt-8627198436735288681",
+      "category": "Admit Cards & Exam Desk",
+      "title": "APPSC AEE Notification 2026 PDF Out, Apply Online Extended for 503 Assistant Executive Engineer Posts",
+      "tag": "REPORTED",
+      "sources": "Career Power",
+      "body": "APPSC AEE Notification 2026 PDF Out, Apply Online Extended for 503 Assistant Executive Engineer Posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Career Power",
+        "Published: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5888481190782059841",
       "category": "Economy & Industry Hiring",
       "title": "India needs 80 lakh jobs a year: Can cheaper imports be the answer?",
       "tag": "REPORTED",
@@ -417,23 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India needs 80 lakh jobs a year: Can cheaper imports be the answer?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-8987759426747039901",
-      "category": "Economy & Industry Hiring",
-      "title": "India has the talent. Now it needs the jobs",
-      "tag": "REPORTED",
-      "sources": "Fortune India",
-      "body": "India has the talent. Now it needs the jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Fortune India",
-        "Timeline: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-9187533365585110078",
+      "id": "art-eco-841608824733248555",
       "category": "Economy & Industry Hiring",
       "title": "Tech Layoffs: Google, Microsoft campus hiring plans under scrutiny as India job fears resurface",
       "tag": "REPORTED",
@@ -445,31 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-292876285789524144",
-      "category": "Economy & Industry Hiring",
-      "title": "India Formal Job Postings Rise For Fourth Straight Month: Indeed Report",
-      "tag": "REPORTED",
-      "sources": "BW Businessworld",
-      "body": "India Formal Job Postings Rise For Fourth Straight Month: Indeed Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BW Businessworld",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-197348793429051255",
-      "category": "Economy & Industry Hiring",
-      "title": "Kroger Cuts 3,000 US Jobs as India Hiring Expands",
-      "tag": "REPORTED",
-      "sources": "cwibc.co.id",
-      "body": "Kroger Cuts 3,000 US Jobs as India Hiring Expands. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: cwibc.co.id",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-109758154343331895",
+      "id": "art-eco-5651515869047740636",
       "category": "Economy & Industry Hiring",
       "title": "ESOP Tax Implications for Indian Employees Working Overseas",
       "tag": "REPORTED",
@@ -481,7 +397,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5566310490997333901",
+      "id": "art-eco-1310325600798987409",
+      "category": "Economy & Industry Hiring",
+      "title": "India's informal economy grows at record pace in Jul-Sep, but paid job creation lags",
+      "tag": "REPORTED",
+      "sources": "ETHRWorld.com",
+      "body": "India's informal economy grows at record pace in Jul-Sep, but paid job creation lags. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ETHRWorld.com",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3537706150937003799",
+      "category": "Economy & Industry Hiring",
+      "title": "Google Addresses Layoff Speculations in India Amid Cloud Discussions",
+      "tag": "REPORTED",
+      "sources": "India News Network",
+      "body": "Google Addresses Layoff Speculations in India Amid Cloud Discussions. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India News Network",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5155153197410783734",
+      "category": "Economy & Industry Hiring",
+      "title": "India Inc must create quality jobs, accelerate investment: CII President",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "India Inc must create quality jobs, accelerate investment: CII President. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4732870439464530640",
       "category": "Governance & Schemes Desk",
       "title": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
@@ -493,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4747980810394147817",
+      "id": "art-gov-4157915091869390719",
+      "category": "Governance & Schemes Desk",
+      "title": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5113299110426076729",
       "category": "Governance & Schemes Desk",
       "title": "‘We’re begging’: DOGE slashed federal workforce to its lowest in 60 years, and the Trump administration says it still can’t recruit Gen Z workers",
       "tag": "CONFIRMED",
@@ -505,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2757128860809243551",
+      "id": "art-gov-5675285240269197222",
       "category": "Governance & Schemes Desk",
       "title": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance",
       "tag": "CONFIRMED",
@@ -517,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6762520794929651807",
+      "id": "art-gov-7587462869357978821",
       "category": "Governance & Schemes Desk",
       "title": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar",
       "tag": "CONFIRMED",
@@ -525,31 +489,19 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Pragativadi",
-        "Update: 5 minutes ago"
+        "Update: 15 minutes ago"
       ]
     },
     {
-      "id": "art-gov-989558630784132059",
+      "id": "art-gov-8292984315645648711",
       "category": "Governance & Schemes Desk",
-      "title": "RRB NTPC Admit Card 2026 Released: Download Hall Ticket",
+      "title": "KEA SDA FDA Recruitment 2026 Out for 5431 Posts, Online Application Last Date 25 Nov",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "RRB NTPC Admit Card 2026 Released: Download Hall Ticket. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "KEA SDA FDA Recruitment 2026 Out for 5431 Posts, Online Application Last Date 25 Nov. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-8943549182418528744",
-      "category": "Governance & Schemes Desk",
-      "title": "CUP Field Assistant Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CUP Field Assistant Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 2 hours ago"
+        "Source: Career Power",
+        "Update: 6 hours ago"
       ]
     }
   ]
