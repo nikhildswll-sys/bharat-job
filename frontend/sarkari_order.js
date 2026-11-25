@@ -1,8 +1,8 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "uptet-2027-feb-exam",
     "railway-rrb-station-master-2026",
+    "uptet-2027-feb-exam",
     "upsssc-junior-engg-adv-24-exam",
     "supreme-court-junior-court-attendant-2026",
     "ukpsc-lower-pcs-2026",
