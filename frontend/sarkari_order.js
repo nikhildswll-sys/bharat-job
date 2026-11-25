@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "up-anganwadi-bharti-2026"
   ],
   "admit_cards": [
+    "ssc-cpo-si-paper-i-2025",
     "upsssc-cane-supervisor-2026",
     "ssc-chsl-sep-2026",
     "upessc-prt-assistant-teacher-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-exam-calendar-2026",
     "bpsc-72nd-pre-2026",
     "2026-ssc-cpo-si-sep26",
-    "boi-so-2026",
-    "ntpc-ngel-engineer-and-executive-post-2026"
+    "boi-so-2026"
   ],
   "results": [
     "rajasthan-set-2026",

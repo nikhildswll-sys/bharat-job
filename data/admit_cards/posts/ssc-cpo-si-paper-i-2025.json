@@ -3,12 +3,12 @@
   "slug": "ssc-cpo-si-paper-i-2025",
   "source_url": "https://sarkariresult.com.cm/ssc-cpo-si-paper-i-2025/",
   "category_id": "admit_cards",
-  "title": "SSC CPO SI Paper-II Exam City Details 2026",
-  "short_title": "SSC CPO SI 2025 Paper-II Exam City Details",
+  "title": "SSC CPO SI Paper-II Admit Card 2026",
+  "short_title": "SSC CPO SI 2025 Paper-II Admit Card - Out",
   "organization": "Staff Selection Commission (SSC)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Staff Selection Commission (SSC),has released thePaper-II Exam City Detailson itsofficial websitefor the Recruitment ofCPO SIExamination 2025.ThePaper-II Examwill be conducted on28 November 2026, and the last date to submit the application form was16 October 2025. Candidates can check theirPaper-II Exam City Detailsusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal.Thedirect linkis provided below.",
+  "short_info": "Staff Selection Commission (SSC),has released thePaper-II Admit Cardon itsofficial websitefor the Recruitment ofCPO SIExamination 2025.ThePaper-II Examwill be conducted on28 November 2026, and the last date to submit the application form was16 October 2025. Candidates can check theirPaper-II Admit Cardusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal.Thedirect linkis provided below.",
   "total_vacancies": "2861 Post",
   "important_dates": {
     "Online Apply Start Date": "26 September 2025",
@@ -25,7 +25,8 @@
     "PET / PST Date": "21 – 28 July 2026",
     "PET / PST Result": "29 October 2026",
     "Paper-II Exam Date": "28 November 2026",
-    "Paper-II Exam City Details": "18 November 2026 Available Now"
+    "Paper-II Exam City Details": "18 November 2026",
+    "Paper-II Admit Card": "25 November 2026 Available Now"
   },
   "application_fee": {
     "General/ OBC/ EWS": "₹ 100/",
@@ -125,6 +126,13 @@
       }
     ],
     "download_admit_card": [
+      {
+        "label": "Download Paper-II Admit Card",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
       {
         "label": "Download PET / PST Admit Card",
         "text": "Click Here",
@@ -238,6 +246,13 @@
       "label": "Staff Selection Commission (SSC),",
       "text": "Click Here",
       "url": "https://ssc.gov.in/",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Download Paper-II Admit Card",
+      "text": "Click Here",
+      "url": "https://ssc.gov.in/login",
       "is_pdf": false,
       "is_official_portal": true
     },
