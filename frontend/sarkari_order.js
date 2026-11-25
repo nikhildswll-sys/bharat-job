@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "dsssb-mts-je-2026"
   ],
   "admit_cards": [
+    "gims-noida-staff-nurse-2026",
     "ssc-chsl-sep-2026",
     "upessc-prt-assistant-teacher-2026",
     "bihar-bssc-stenographer-recruitment-2025-chk",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-moharir-2022",
     "boi-so-2026",
     "ntpc-ngel-engineer-and-executive-post-2026",
-    "ssc-cpo-si-paper-i-2025",
-    "rrb-paramedical-staff-05-2026"
+    "ssc-cpo-si-paper-i-2025"
   ],
   "results": [
     "rajasthan-set-2026",
