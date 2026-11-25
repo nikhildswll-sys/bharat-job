@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6858752057467735555",
+      "id": "art-top-1111125031745163760",
       "category": "Jobs & Recruitment Desk",
       "title": "WBSETCL Recruitment 2026 Notification Out – Apply Online for 202 Junior Engineer, Linesman and More Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6571968576432978925",
+      "id": "art-top-1083124737909208859",
       "category": "Jobs & Recruitment Desk",
       "title": "Oil India Executive Recruitment 2026 – Apply Online for 32 Superintending Research Scientist, Senior Officer and More Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3057475172941511641",
+      "id": "art-top-8466491396249785603",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Trainee Recruitment 2027 - 415 Engineer, Executive and Supervisor Trainee posts, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5655075514960298864",
+      "id": "art-top-8942391323519747988",
       "category": "Jobs & Recruitment Desk",
       "title": "BDL Recruitment 2026 – Apply Online for 134 Fitter, Electrician and More Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3247338488160779589",
+      "id": "art-top-5600742041645901480",
       "category": "Jobs & Recruitment Desk",
       "title": "Kerala High Court Office Attendant Recruitment 2026 - Apply Online for 17 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3207602385934853565",
+      "id": "art-top-7543201003007527185",
       "category": "Jobs & Recruitment Desk",
       "title": "IIEST Shibpur Research Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8063291751001497820",
+      "id": "art-top-626757145238060040",
       "category": "Jobs & Recruitment Desk",
       "title": "IAF Chandigarh Apprentice Recruitment 2026 – Apply Online for 446 Electrician Aircraft, Electrician and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5343139812994900621",
+      "id": "art-edt-3995033242439621506",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh Super TET Exam City Slip 2026 Out: Steps To Check, Admit Card Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1340533665760125158",
+      "id": "art-edt-5211717818903718786",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET 2026 exam city slip out at apply.upessc.org; check how to download",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8875896829294293824",
+      "id": "art-edt-2382324960030078781",
       "category": "Admit Cards & Exam Desk",
       "title": "DAV Admit Card 2026 OUT for Teaching and Non-Teaching, Download Hall Ticket PDF Direct Link",
       "tag": "REPORTED",
@@ -373,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5515664065077759226",
-      "category": "Admit Cards & Exam Desk",
-      "title": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "DAV Staff Recruitment CBT Admit Card 2026 released, check download link and exam details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-8227970610702835715",
+      "id": "art-edt-2675038339307774863",
       "category": "Admit Cards & Exam Desk",
       "title": "TIFR GS 2027 Admit Card: Hall Ticket Releasing Soon, Check Official Release Date, Direct Link",
       "tag": "REPORTED",
@@ -397,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-120140395368917323",
+      "id": "art-edt-5174180766550404115",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2027 Released: Download NLU Delhi Hall Ticket Here",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5274727490088634050",
+      "id": "art-edt-6919566749387986162",
+      "category": "Admit Cards & Exam Desk",
+      "title": "GIMS Staff Nurse Admit Card 2026 at gims.ac.in: Download Hall Ticket PDF Link Active soon",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "GIMS Staff Nurse Admit Card 2026 at gims.ac.in: Download Hall Ticket PDF Link Active soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7754704024277433232",
       "category": "Economy & Industry Hiring",
       "title": "India Inc must create quality jobs, accelerate investment: CII President",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1951755079692067979",
+      "id": "art-eco-6313107538236414506",
       "category": "Economy & Industry Hiring",
       "title": "62% of Indian employees plan to switch jobs despite 75% recommending their workplace: Ipsos study",
       "tag": "REPORTED",
@@ -433,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1253180632911723072",
-      "category": "Economy & Industry Hiring",
-      "title": "India’s unincorporated sector records fastest quarterly growth, hired jobs rise 5%",
-      "tag": "REPORTED",
-      "sources": "BusinessLine",
-      "body": "India’s unincorporated sector records fastest quarterly growth, hired jobs rise 5%. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BusinessLine",
-        "Timeline: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8162138087487922154",
+      "id": "art-eco-2379145950977270788",
       "category": "Economy & Industry Hiring",
       "title": "Kroger's India expansion coincides with 3,000 planned US job cuts - People Matters",
       "tag": "REPORTED",
@@ -457,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7092288447537247042",
+      "id": "art-eco-5201628161871478203",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi highlights India’s skill development push, focus on making skilling a preferred career pathway",
       "tag": "REPORTED",
@@ -469,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4696533820835037901",
+      "id": "art-eco-8337035276926182175",
       "category": "Economy & Industry Hiring",
       "title": "Google says 30 Cloud jobs were cut in India, denies large-scale layoffs in Bengaluru",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5448333692986860749",
+      "id": "art-eco-456547000707224502",
+      "category": "Economy & Industry Hiring",
+      "title": "IT buzz: Google and Microsoft freezing hiring in India in 2027, Google eyes fresh layoffs",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "IT buzz: Google and Microsoft freezing hiring in India in 2027, Google eyes fresh layoffs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6233035347563753879",
       "category": "Governance & Schemes Desk",
       "title": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2517481688803557311",
+      "id": "art-gov-3727777834827133990",
       "category": "Governance & Schemes Desk",
       "title": "Government jobs 2026: Over 5,000 Vacancies in BSF, Gujarat Police, SBI, Railways and IOCL; Check eligibility and last dates",
       "tag": "CONFIRMED",
@@ -505,7 +505,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7530409335264058869",
+      "id": "art-gov-2898425088642013430",
+      "category": "Governance & Schemes Desk",
+      "title": "‘We’re begging’: DOGE slashed federal workforce to its lowest in 60 years, and the Trump administration says it still can’t recruit Gen Z workers",
+      "tag": "CONFIRMED",
+      "sources": "Fortune",
+      "body": "‘We’re begging’: DOGE slashed federal workforce to its lowest in 60 years, and the Trump administration says it still can’t recruit Gen Z workers. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Fortune",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-244453159611982576",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-2472106774727459302",
       "category": "Governance & Schemes Desk",
       "title": "Last Chance to Apply for 1,265 Railway Station Master Positions",
       "tag": "CONFIRMED",
@@ -517,39 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5638517954018449456",
+      "id": "art-gov-7824740762283369897",
       "category": "Governance & Schemes Desk",
-      "title": "JMI Non Teaching Recruitment 2026 Notification Out – Apply Online for 81 UDC, Assistant and More Posts",
+      "title": "IIEST Shibpur Recruitment 2026 – Apply Online for 5 Superintendent, Personal Assistant Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "JMI Non Teaching Recruitment 2026 Notification Out – Apply Online for 81 UDC, Assistant and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "IIEST Shibpur Recruitment 2026 – Apply Online for 5 Superintendent, Personal Assistant Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1982027694177835132",
-      "category": "Governance & Schemes Desk",
-      "title": "GPRB LRD Recruitment 2026 - 13,152 Gujarat Police Constable Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GPRB LRD Recruitment 2026 - 13,152 Gujarat Police Constable Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8943170797114147927",
-      "category": "Governance & Schemes Desk",
-      "title": "UPSC NDA 1 2027: Apply for Officer Positions Starting December 2",
-      "tag": "CONFIRMED",
-      "sources": "Udaipur Kiran",
-      "body": "UPSC NDA 1 2027: Apply for Officer Positions Starting December 2. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Udaipur Kiran",
-        "Update: 10 hours ago"
+        "Update: 12 hours ago"
       ]
     }
   ]
