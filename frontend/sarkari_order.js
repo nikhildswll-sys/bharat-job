@@ -12,6 +12,7 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-up-principal-inter-level-2026",
     "ibps-rrb-15th-august26",
     "indian-bank-apprentice-2026",
+    "upsc-cds-i-2027",
     "upessc-up-tgt-2026",
     "upsc-nda-na-i-2027",
     "aees-teaching-various-post-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "haryana-htet-online-form-2026",
     "nta-jee-mains-session-i-2027",
     "up-anganwadi-bharti-2026",
-    "afcat-01-2027-nov26",
-    "dsssb-mts-je-2026"
+    "afcat-01-2027-nov26"
   ],
   "admit_cards": [
     "upsssc-cane-supervisor-2026",
