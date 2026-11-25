@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "boi-so-2026"
   ],
   "results": [
+    "sbi-clerk-backlog-2026",
     "rajasthan-set-2026",
     "up-co-operative-bank-various-post-2026",
     "upsssc-excise-constable-2026",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "drdo-ceptam-11",
     "utet-2026",
     "rrb-alp-2026",
-    "pnb-bank-lbo-2026",
-    "upsssc-pet-2026"
+    "pnb-bank-lbo-2026"
   ],
   "answer_keys": [
     "upsssc-havildar-instructor",
