@@ -1,7 +1,12 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "supreme-court-assistant-2026",
+    "upessc-up-principal-inter-level-2026",
+    "ibps-rrb-15th-august26",
+    "upsssc-junior-engg-adv-24-exam",
+    "indian-bank-apprentice-2026",
+    "supreme-court-junior-court-attendant-2026",
+    "ukpsc-lower-pcs-2026",
     "railway-rrb-station-master-2026",
     "uptet-2027-feb-exam",
     "upessc-up-tgt-2026",
@@ -9,22 +14,17 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-inter-12th-level-2026",
     "upsc-nda-na-i-2027",
     "upessc-up-pgt-teacher-sept26",
-    "upessc-up-principal-inter-level-2026",
     "aees-teaching-various-post-2026",
     "sidbi-bank-grade-a-b-2026",
     "uppsc-civil-judge-pcs-j-2026",
     "railway-rrc-nr-apprentice-2026",
     "assam-rifles-technical-tradesman-2026",
     "sbi-specialist-officer-sco-2026",
-    "ibps-rrb-15th-august26",
     "haryana-htet-online-form-2026",
     "nta-jee-mains-session-i-2027",
     "up-anganwadi-bharti-2026",
     "afcat-01-2027-nov26",
-    "dsssb-mts-je-2026",
-    "ukpsc-lower-pcs-2026",
-    "upsssc-junior-engg-adv-24-exam",
-    "asrb-icar-technical-assistant-2026"
+    "dsssb-mts-je-2026"
   ],
   "admit_cards": [
     "bihar-bssc-stenographer-recruitment-2025-chk",

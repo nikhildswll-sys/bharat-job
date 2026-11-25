@@ -1,9 +1,9 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "25 November 2026, 04:31 IST",
+  "updated_at": "25 November 2026, 04:41 IST",
   "total": 13,
   "syllabus": [
     {
-      "title": "RRB NTPC 10+2 UG Correction / Edit Form 2026",
+      "title": "RRB NTPC 10+2 UG Correction / Edit Form 2026 – Last Date Today",
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-07-2026/",
       "slug": "rrb-ntpc-inter-level-07",
