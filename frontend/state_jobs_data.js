@@ -73,7 +73,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Uttarakhand",
         "color": "purple",
         "portal": "https://sssc.uk.gov.in",
-        "count": 4
+        "count": 3
     }
 };
 
@@ -1419,23 +1419,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Bachelors Degree",
         "notification_url": "https://psc.uk.gov.in/",
         "apply_url": "https://psc.uk.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-uksssc-07-10-2607-10-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "07/10/2607/10/2026",
-        "title": "UKSSSC",
-        "post_name": "UKSSSC Vacancy 2026 - 78 Technician PostsUKSSSC Technician Vacancy 2026",
-        "vacancies": "Technician – 78 Posts",
-        "qualification": "78 Posts",
-        "last_date": "ITI",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/10/202610052099111360.pdf",
-        "apply_url": "https://sssc.uk.gov.in/",
         "status": "Application Open"
     }
 ];
