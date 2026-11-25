@@ -27,12 +27,12 @@ window.SARKARI_SLUG_ORDER = {
     "dsssb-mts-je-2026"
   ],
   "admit_cards": [
-    "upsssc-moharir-2022",
-    "rrvunl-je-junior-assistant-2026",
     "upsssc-cane-supervisor-2026",
-    "gims-noida-staff-nurse-2026",
     "ssc-chsl-sep-2026",
     "upessc-prt-assistant-teacher-2026",
+    "upsssc-moharir-2022",
+    "rrvunl-je-junior-assistant-2026",
+    "gims-noida-staff-nurse-2026",
     "bihar-bssc-stenographer-recruitment-2025-chk",
     "bhel-artisan-various-trade-post-2026",
     "rrb-ntpc-inter-level-2025",
