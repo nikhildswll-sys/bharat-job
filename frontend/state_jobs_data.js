@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 4
+        "count": 5
     },
     "haryana": {
         "name": "Haryana",
@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-aiims-gorakhpur-25-11-2625-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "25/11/2625/11/2026",
+        "title": "AIIMS Gorakhpur",
+        "post_name": "AIIMS Gorakhpur Vacancy 2026 - 56 Professor, Associate Professor and More PostsAIIMS Gorakhpur Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 56 Posts",
+        "qualification": "56 Posts",
+        "last_date": "MBBS, MS/MD, DM, M.Ch",
+        "notification_url": "https://aiimsgorakhpur.edu.in/wp-content/uploads/2026/11/Advertisement-13.pdf",
+        "apply_url": "https://aiimsgorakhpur.edu.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-edcil-25-11-2625-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -572,23 +589,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-up-anganwadi-sant-kabir-nagar-11-11-2611-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "11/11/2611/11/2026",
-        "title": "UP Anganwadi Sant Kabir Nagar",
-        "post_name": "UP Anganwadi Sant Kabir Nagar Vacancy 2026 - 112 Anganwadi Sahayika PostsUP Anganwadi Sant Kabir Nagar Anganwadi Sahayika Vacancy 2026",
-        "vacancies": "Anganwadi Sahayika – 112 Posts",
-        "qualification": "112 Posts",
-        "last_date": "12TH",
-        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1793956980.pdf",
-        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1793956980.pdf",
-        "status": "Application Open"
-    },
-    {
         "id": "bihar-brlps-20-11-2620-11-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
@@ -708,6 +708,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "mp-mprdc-25-11-2625-11-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "25/11/2625/11/2026",
+        "title": "MPRDC",
+        "post_name": "MPRDC Vacancy 2026 - 30 Computer Technician, Manager and More PostsMPRDC Vacancy 2026",
+        "vacancies": "Computer Technician, Manager and More – 30 Posts",
+        "qualification": "30 Posts",
+        "last_date": "B.Tech/B.E, Diploma",
+        "notification_url": "https://www.mponline.gov.in/portal/",
+        "apply_url": "https://www.mponline.gov.in/portal/",
+        "status": "Application Open"
+    },
+    {
         "id": "mp-nhm-mp-21-11-2621-11-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -787,7 +804,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "CRA College Vacancy 2026 - 38 Teaching Posts and Librarian PostsCRA College Vacancy 2026",
         "vacancies": "Teaching Posts and Librarian – 38 Posts",
         "qualification": "38 Posts",
-        "last_date": "M.Phil/Ph.D",
+        "last_date": "Any Masters Degree, M.Phil/Ph.D",
         "notification_url": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Nov/4_11-25-2026_13-19-23_advertisement%20of%20cra%20college.pdf",
         "apply_url": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Nov/4_11-25-2026_13-19-23_advertisement%20of%20cra%20college.pdf",
         "status": "Application Open"
