@@ -861,6 +861,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-bob-25-11-2625-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "25/11/2625/11/2026",
+        "title": "BOB",
+        "post_name": "BOB Vacancy 2026 - 837 Group Head, Head Investment, Territory Head, Investment Product Manager, Senior Relationship Manager PostsBOB Vacancy 2026",
+        "vacancies": "Group Head, Head Investment, Territory Head, Investment Product Manager, Senior Relationship Manager – 837 Posts",
+        "qualification": "837 Posts",
+        "last_date": "Any Graduate, MBA/PGDM",
+        "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-Contractual-04-11-2026-03-18.pdf",
+        "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-Contractual-04-11-2026-03-18.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-mti-powai-24-11-2624-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1096,23 +1113,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Other",
         "notification_url": "https://mpsc.gov.in",
         "apply_url": "https://mpsc.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-iocl-06-11-2606-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "06/11/2606/11/2026",
-        "title": "IOCL",
-        "post_name": "IOCL Vacancy 2026 - 500 Technician Apprentice, Trade Apprentice and More PostsIOCL Vacancy 2026",
-        "vacancies": "Technician Apprentice, Trade Apprentice and More – 500 Posts",
-        "qualification": "500 Posts",
-        "last_date": "12TH, Diploma, Graduate, ITI",
-        "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/c1ee9de273284203b8546936356b9787.pdf",
-        "apply_url": "https://www.apprenticeshipindia.gov.in",
         "status": "Application Open"
     },
     {
