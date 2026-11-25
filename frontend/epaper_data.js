@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7497160504745518394",
+      "id": "art-top-1226027330528509272",
       "category": "Jobs & Recruitment Desk",
       "title": "WBSETCL Recruitment 2026 Notification Out – Apply Online for 202 Junior Engineer, Linesman and More Posts",
       "tag": "CONFIRMED",
@@ -259,33 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6958149185330416234",
+      "id": "art-top-6497708790161680015",
       "category": "Jobs & Recruitment Desk",
-      "title": "NIELIT Delhi Recruitment 2026 – Apply Online for Data Analyst, Cloud Administrator Posts",
+      "title": "CGSSB Sub Engineer Recruitment 2026 - Short Notification Out for 215 Posts, Exam on 14 March 2027",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NIELIT Delhi Recruitment 2026 – Apply Online for Data Analyst, Cloud Administrator Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "CGSSB Sub Engineer Recruitment 2026 - Short Notification Out for 215 Posts, Exam on 14 March 2027. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 17 hours ago",
+        "Reported: 20 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4235316316851967381",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Calicut University Women Security Guard Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Calicut University Women Security Guard Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 17 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8821492592816041097",
+      "id": "art-top-355538705240063612",
       "category": "Jobs & Recruitment Desk",
       "title": "Oil India Executive Recruitment 2026 – Apply Online for 32 Superintending Research Scientist, Senior Officer and More Posts",
       "tag": "CONFIRMED",
@@ -298,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6847354132887137061",
+      "id": "art-top-8971120685019078917",
       "category": "Jobs & Recruitment Desk",
       "title": "BDL Recruitment 2026 – Apply Online for 134 Fitter, Electrician and More Posts",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1618274544510037998",
+      "id": "art-top-104516322055562921",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Trainee Recruitment 2027 - 415 Engineer, Executive and Supervisor Trainee posts, Apply Online",
       "tag": "CONFIRMED",
@@ -319,17 +306,17 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BHEL Trainee Recruitment 2027 - 415 Engineer, Executive and Supervisor Trainee posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 22 hours ago",
+        "Reported: 23 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1905849016319727606",
+      "id": "art-top-5822276949601688784",
       "category": "Jobs & Recruitment Desk",
-      "title": "KPESRB Junior Manager Recruitment 2026 – Apply Online",
+      "title": "Kerala High Court Office Attendant Recruitment 2026 - Apply Online for 17 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "KPESRB Junior Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Kerala High Court Office Attendant Recruitment 2026 - Apply Online for 17 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: Yesterday",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4376699895864378973",
+      "id": "art-top-2590046639466461313",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIEST Shibpur Research Associate I Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIEST Shibpur Research Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-666569826159991698",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 city intimation slip out November 25 at ugcnet.nta.nic.in: Exam dates, download steps, admit card date and exam pattern explained",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET December 2026 city intimation slip out November 25 at ugcnet.nta.nic.in: Exam dates, download steps, admit card date and exam pattern explained. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 59 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-8971095907272062376",
+      "id": "art-edt-3117797283748519654",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh Super TET Exam City Slip 2026 Out: Steps To Check, Admit Card Details",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7049238401180541379",
+      "id": "art-edt-5687197621404458484",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET 2026 exam city slip out at apply.upessc.org; check how to download",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3929481543400595531",
+      "id": "art-edt-2549603154358363800",
       "category": "Admit Cards & Exam Desk",
       "title": "DAV Admit Card 2026 OUT for Teaching and Non-Teaching, Download Hall Ticket PDF Direct Link",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8037826750012984376",
+      "id": "art-edt-2451795764156184747",
       "category": "Admit Cards & Exam Desk",
       "title": "TIFR GS 2027 Admit Card: Hall Ticket Releasing Soon, Check Official Release Date, Direct Link",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3369562103116347891",
+      "id": "art-edt-8892500983566744132",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2027 Released: Download NLU Delhi Hall Ticket Here",
       "tag": "REPORTED",
@@ -409,7 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-758123581837807807",
+      "id": "art-eco-6505408805457627521",
+      "category": "Economy & Industry Hiring",
+      "title": "India has the talent. Now it needs the jobs",
+      "tag": "REPORTED",
+      "sources": "Fortune India",
+      "body": "India has the talent. Now it needs the jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Fortune India",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-6317554196727242593",
       "category": "Economy & Industry Hiring",
       "title": "India's informal economy grows at record pace in Jul-Sep, but paid job creation lags",
       "tag": "REPORTED",
@@ -421,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1601120242331770223",
+      "id": "art-eco-5984293512489077606",
       "category": "Economy & Industry Hiring",
       "title": "India Inc must create quality jobs, accelerate investment: CII President",
       "tag": "REPORTED",
@@ -433,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3500351317795300320",
+      "id": "art-eco-780337492276128478",
       "category": "Economy & Industry Hiring",
       "title": "How Will AI Change Jobs in India? The Roles at Risk & Those on the Rise",
       "tag": "REPORTED",
@@ -441,23 +453,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "How Will AI Change Jobs in India? The Roles at Risk & Those on the Rise. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Analytics India Magazine",
-        "Timeline: 20 hours ago"
+        "Timeline: 21 hours ago"
       ]
     },
     {
-      "id": "art-eco-1169206309747749391",
+      "id": "art-eco-5276929697267523831",
       "category": "Economy & Industry Hiring",
-      "title": "Kroger's India expansion coincides with 3,000 planned US job cuts - People Matters",
+      "title": "India tops APAC in AI use at work, 96 pc of employees use it regularly: BCG - People Matters",
       "tag": "REPORTED",
       "sources": "People Matters - HR News",
-      "body": "Kroger's India expansion coincides with 3,000 planned US job cuts - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "India tops APAC in AI use at work, 96 pc of employees use it regularly: BCG - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
-        "Timeline: 19 hours ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-4110807050687317624",
+      "id": "art-eco-715369417712025416",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi highlights India’s skill development push, focus on making skilling a preferred career pathway",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9006602822689694447",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Formal Hiring Rise 1.8%, Banking Hiring Jumps 52%: Report",
-      "tag": "REPORTED",
-      "sources": "BW Businessworld",
-      "body": "India's Formal Hiring Rise 1.8%, Banking Hiring Jumps 52%: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BW Businessworld",
-        "Timeline: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2853784453139610952",
+      "id": "art-gov-1956723291755140308",
       "category": "Governance & Schemes Desk",
       "title": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1969638775079992847",
+      "id": "art-gov-3445043548913396699",
       "category": "Governance & Schemes Desk",
       "title": "Government jobs 2026: Over 5,000 Vacancies in BSF, Gujarat Police, SBI, Railways and IOCL; Check eligibility and last dates",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2330195849255625656",
+      "id": "art-gov-2523498650687811691",
       "category": "Governance & Schemes Desk",
       "title": "‘We’re begging’: DOGE slashed federal workforce to its lowest in 60 years, and the Trump administration says it still can’t recruit Gen Z workers",
       "tag": "CONFIRMED",
@@ -517,31 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5891539090091396365",
-      "category": "Governance & Schemes Desk",
-      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
-      "tag": "CONFIRMED",
-      "sources": "ABC News - Breaking News, Latest News and Videos",
-      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: ABC News - Breaking News, Latest News and Videos",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3712697286407404218",
-      "category": "Governance & Schemes Desk",
-      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1070752606338552019",
+      "id": "art-gov-3898518009833412495",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC Admit Card 2026 Released: Download Hall Ticket",
       "tag": "CONFIRMED",
@@ -550,6 +526,30 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Sakshi Education",
         "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1959631802168062673",
+      "category": "Governance & Schemes Desk",
+      "title": "Last Chance to Apply for 1,265 Railway Station Master Positions",
+      "tag": "CONFIRMED",
+      "sources": "Udaipur Kiran",
+      "body": "Last Chance to Apply for 1,265 Railway Station Master Positions. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Udaipur Kiran",
+        "Update: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-798866610104230505",
+      "category": "Governance & Schemes Desk",
+      "title": "GPRB LRD Recruitment 2026 - 13,152 Gujarat Police Constable Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GPRB LRD Recruitment 2026 - 13,152 Gujarat Police Constable Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 21 hours ago"
       ]
     }
   ]
