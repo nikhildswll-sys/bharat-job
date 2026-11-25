@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3566497799042092166",
+      "id": "art-top-5829228986483115177",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Bank of Baroda Professionals Recruitment 2026 Last Date Extended – Apply Online for 837 WMS Department Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Bank of Baroda Professionals Recruitment 2026 Last Date Extended – Apply Online for 837 WMS Department Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-15917025180941738",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Village Panchayat Secretary Recruitment 2026 (Short Notice) – Apply from December 4 for 10th Pass Jobs",
       "tag": "CONFIRMED",
@@ -259,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4830282669321358749",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ANGRAU Research Associate (RA) Recruitment 2026: Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ANGRAU Research Associate (RA) Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 18 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5174337610389240606",
+      "id": "art-top-3038284775128883802",
       "category": "Jobs & Recruitment Desk",
       "title": "WBSETCL Recruitment 2026 Notification Out – Apply Online for 202 Junior Engineer, Linesman and More Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8818771770238573691",
+      "id": "art-top-1304086500285857266",
       "category": "Jobs & Recruitment Desk",
       "title": "Calicut University Women Security Guard Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Calicut University Women Security Guard Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 hours ago",
+        "Reported: 21 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4008433442075608413",
+      "id": "art-top-3269835465569530216",
       "category": "Jobs & Recruitment Desk",
       "title": "Oil India Executive Recruitment 2026 – Apply Online for 32 Superintending Research Scientist, Senior Officer and More Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3597475134253623544",
+      "id": "art-top-7228333379526257368",
       "category": "Jobs & Recruitment Desk",
       "title": "BDL Recruitment 2026 – Apply Online for 134 Fitter, Electrician and More Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4352297465409809274",
+      "id": "art-top-2200352727786515626",
       "category": "Jobs & Recruitment Desk",
       "title": "CGSSB Sub Engineer Recruitment 2026 - Short Notification Out for 215 Posts, Exam on 14 March 2027",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7097192412155531298",
+      "id": "art-edt-8403262825007649532",
       "category": "Admit Cards & Exam Desk",
       "title": "NLU Delhi issues AILET 2027 admit card; exam on December 13",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2646354994900193260",
+      "id": "art-edt-5822389209230152171",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 Admit Card Download Link Inactive Due to Website Maintenance",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1204188446002902395",
+      "id": "art-edt-973338908003160632",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2027 OUT: Check direct link to download NLU Delhi Hall Ticket PDF",
       "tag": "REPORTED",
@@ -373,31 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-288776991660549048",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Uttar Pradesh Super TET Exam City Slip 2026 Out: Steps To Check, Admit Card Details",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Uttar Pradesh Super TET Exam City Slip 2026 Out: Steps To Check, Admit Card Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-7878530503204277674",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-8295743903026442840",
+      "id": "art-edt-7508457512115794261",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET City Slip 2026 LIVE: NTA December intimation slip today; admit card, paper pattern",
       "tag": "REPORTED",
@@ -405,11 +381,59 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET City Slip 2026 LIVE: NTA December intimation slip today; admit card, paper pattern. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 2 minutes ago"
+        "Published: 1 minute ago"
       ]
     },
     {
-      "id": "art-eco-1782616122532675031",
+      "id": "art-edt-5810330179891370071",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Super TET 2026 exam city slip out at apply.upessc.org; check how to download",
+      "tag": "REPORTED",
+      "sources": "The Indian Express",
+      "body": "UP Super TET 2026 exam city slip out at apply.upessc.org; check how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Indian Express",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-6274111437872901087",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UGC NET December 2026 city intimation slip out November 25 at ugcnet.nta.nic.in: Exam dates, download steps, admit card date and exam pattern explained",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "UGC NET December 2026 city intimation slip out November 25 at ugcnet.nta.nic.in: Exam dates, download steps, admit card date and exam pattern explained. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3457791318334261637",
+      "category": "Economy & Industry Hiring",
+      "title": "India has the talent. Now it needs the jobs",
+      "tag": "REPORTED",
+      "sources": "Fortune India",
+      "body": "India has the talent. Now it needs the jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Fortune India",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6415247888251851753",
+      "category": "Economy & Industry Hiring",
+      "title": "India Formal Job Postings Rise For Fourth Straight Month: Indeed Report",
+      "tag": "REPORTED",
+      "sources": "BW Businessworld",
+      "body": "India Formal Job Postings Rise For Fourth Straight Month: Indeed Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BW Businessworld",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3427288979045335805",
       "category": "Economy & Industry Hiring",
       "title": "Tech Layoffs: Google, Microsoft campus hiring plans under scrutiny as India job fears resurface",
       "tag": "REPORTED",
@@ -417,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Tech Layoffs: Google, Microsoft campus hiring plans under scrutiny as India job fears resurface. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Storyboard18",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-3146024703993545840",
+      "id": "art-eco-2806766712206571825",
       "category": "Economy & Industry Hiring",
       "title": "India's informal economy grows at record pace in Jul-Sep, but paid job creation lags",
       "tag": "REPORTED",
@@ -429,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's informal economy grows at record pace in Jul-Sep, but paid job creation lags. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ETHRWorld.com",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-6571359117297176985",
+      "id": "art-eco-2398569839688120672",
       "category": "Economy & Industry Hiring",
       "title": "India Inc must create quality jobs, accelerate investment: CII President",
       "tag": "REPORTED",
@@ -441,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India Inc must create quality jobs, accelerate investment: CII President. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 16 hours ago"
+        "Timeline: 17 hours ago"
       ]
     },
     {
-      "id": "art-eco-1970559606463683606",
+      "id": "art-eco-5000787825400648271",
       "category": "Economy & Industry Hiring",
       "title": "Google Addresses Layoff Speculations in India Amid Cloud Discussions",
       "tag": "REPORTED",
@@ -457,31 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6197619354002463795",
-      "category": "Economy & Industry Hiring",
-      "title": "Why Modi Reprimanded Corporate India",
-      "tag": "REPORTED",
-      "sources": "Rediff.com",
-      "body": "Why Modi Reprimanded Corporate India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Rediff.com",
-        "Timeline: 51 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-1454352549451205474",
-      "category": "Economy & Industry Hiring",
-      "title": "SpiceJet difficulties raise concerns about flight safety, employee welfare, regulatory oversight: ALPA India - People Matters",
-      "tag": "REPORTED",
-      "sources": "People Matters - HR News",
-      "body": "SpiceJet difficulties raise concerns about flight safety, employee welfare, regulatory oversight: ALPA India - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: People Matters - HR News",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-2855688505965277522",
+      "id": "art-gov-6739034210153079117",
       "category": "Governance & Schemes Desk",
       "title": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3543279869108558396",
+      "id": "art-gov-7428832428904324870",
       "category": "Governance & Schemes Desk",
       "title": "Government jobs 2026: Over 5,000 Vacancies in BSF, Gujarat Police, SBI, Railways and IOCL; Check eligibility and last dates",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8584806227584141695",
+      "id": "art-gov-1793480729402114327",
       "category": "Governance & Schemes Desk",
       "title": "‘We’re begging’: DOGE slashed federal workforce to its lowest in 60 years, and the Trump administration says it still can’t recruit Gen Z workers",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8605376661403774927",
+      "id": "art-gov-3915329938401300967",
       "category": "Governance & Schemes Desk",
       "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8955369556873436417",
+      "id": "art-gov-5196012060081583394",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3330666996347808718",
+      "id": "art-gov-7995157958524430388",
       "category": "Governance & Schemes Desk",
-      "title": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
-      "sources": "ETV Bharat",
-      "body": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: ETV Bharat",
-        "Update: 38 minutes ago"
+        "Source: Adda247",
+        "Update: Yesterday"
       ]
     }
   ]

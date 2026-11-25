@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-lnh-25-11-2625-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "25/11/2625/11/2026",
+        "title": "LNH",
+        "post_name": "LNH Vacancy 2026 - 32 Junior Resident (Non-PG) PostsLNH Junior Resident (Non-PG) Vacancy 2026",
+        "vacancies": "Junior Resident (Non-PG) – 32 Posts",
+        "qualification": "32 Posts",
+        "last_date": "MBBS",
+        "notification_url": "https://lnjp.delhi.gov.in/sites/default/files/lnjp/universal/notice_for_interview_post.pdf",
+        "apply_url": "https://lnjp.delhi.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-dsssb-24-11-2624-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate",
         "notification_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
         "apply_url": "https://ssc.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-delhi-university-17-11-2617-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "17/11/2617/11/2026",
-        "title": "Delhi University",
-        "post_name": "Delhi University Vacancy 2026 - 126 Senior Assistant and Assistant PostsDelhi University Vacancy 2026",
-        "vacancies": "Senior Assistant and Assistant – 126 Posts",
-        "qualification": "126 Posts",
-        "last_date": "Any Bachelors Degree",
-        "notification_url": "https://www.du.ac.in/uploads/new-web/17112026-date-extension-sr-and-Assistant%20Advt.%20323%20&%20325.pdf",
-        "apply_url": "https://www.du.ac.in",
         "status": "Application Open"
     },
     {
