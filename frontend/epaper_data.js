@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1641236660105132289",
+      "id": "art-top-7767280125603078747",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026, Today is Last Date To Apply For 1500 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8477628114896492261",
+      "id": "art-top-2505870328018429034",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4499999878353374642",
+      "id": "art-top-2740834766724614752",
       "category": "Jobs & Recruitment Desk",
       "title": "AEES Teacher Recruitment 2026 Last Date Extended - 254 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,20 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1792872398215948566",
+      "id": "art-top-5115481998566218349",
       "category": "Jobs & Recruitment Desk",
-      "title": "IITRAM Deputy Registrar Recruitment 2026 – Apply Online",
+      "title": "CDSCO Recruitment 2026 – Apply Offline for 14 Additional Drugs Controller, Joint Drugs Controller and More Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IITRAM Deputy Registrar Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "CDSCO Recruitment 2026 – Apply Offline for 14 Additional Drugs Controller, Joint Drugs Controller and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1304585764349427044",
+      "id": "art-top-1496606380506002873",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Coast Guard Recruitment 2026 – Apply Offline for Engine Driver, MTS and More Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2371811873355792892",
+      "id": "art-top-7515834053098993245",
       "category": "Jobs & Recruitment Desk",
       "title": "Bank of Baroda Professionals Recruitment 2026 Last Date Extended – Apply Online for 837 WMS Department Posts",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bank of Baroda Professionals Recruitment 2026 Last Date Extended – Apply Online for 837 WMS Department Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
+        "Reported: 13 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3392925767873717521",
+      "id": "art-top-2425071118413774677",
       "category": "Jobs & Recruitment Desk",
       "title": "CRSU Jind Teaching Recruitment 2026 Out - Apply Online for 68 Professor, Associate Professor and Assistant Professor Posts",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CRSU Jind Teaching Recruitment 2026 Out - Apply Online for 68 Professor, Associate Professor and Assistant Professor Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-9097287452282126146",
+      "id": "art-edt-4713474352241261918",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level admit card 2026 to be released on November 26: Check complete details here",
       "tag": "REPORTED",
@@ -349,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7041405868332715868",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSSSC Cane Supervisor Admit Card 2026 (OUT): Download Hall Ticket PDF Link Active Here",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "UPSSSC Cane Supervisor Admit Card 2026 (OUT): Download Hall Ticket PDF Link Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1733978915248979942",
+      "id": "art-edt-7071066796454976835",
       "category": "Admit Cards & Exam Desk",
       "title": "JNVST Class 6 Admit Card 2027 released for November 28 exam, check download steps and details here",
       "tag": "REPORTED",
@@ -373,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3394763583962319903",
+      "id": "art-edt-4277004671395360482",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPSSSC Cane Supervisor Admit Card 2026 (OUT): Download Hall Ticket PDF Link Active Here",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "UPSSSC Cane Supervisor Admit Card 2026 (OUT): Download Hall Ticket PDF Link Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8942715963856844268",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable Exam Date 2026 OUT: Admit card to be out soon; Check important details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3280798613360508966",
+      "id": "art-edt-7764084863893555389",
       "category": "Admit Cards & Exam Desk",
       "title": "SUPER TET Admit Card 2026, Release Date, Direct Link & Exam Guidelines",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-899325170888121869",
+      "id": "art-edt-6108785880786230055",
       "category": "Admit Cards & Exam Desk",
       "title": "NLU Delhi issues AILET 2027 admit card; exam on December 13",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5255224733597784233",
+      "id": "art-eco-316669705385444688",
       "category": "Economy & Industry Hiring",
       "title": "India needs 80 lakh jobs a year: Can cheaper imports be the answer?",
       "tag": "REPORTED",
@@ -421,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8057117418203757506",
+      "id": "art-eco-3308255201076871580",
+      "category": "Economy & Industry Hiring",
+      "title": "India has the talent. Now it needs the jobs",
+      "tag": "REPORTED",
+      "sources": "Fortune India",
+      "body": "India has the talent. Now it needs the jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Fortune India",
+        "Timeline: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2838664789893299712",
       "category": "Economy & Industry Hiring",
       "title": "Tech Layoffs: Google, Microsoft campus hiring plans under scrutiny as India job fears resurface",
       "tag": "REPORTED",
@@ -433,7 +445,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3830326037106493013",
+      "id": "art-eco-8859412127479261824",
+      "category": "Economy & Industry Hiring",
+      "title": "India Formal Job Postings Rise For Fourth Straight Month: Indeed Report",
+      "tag": "REPORTED",
+      "sources": "BW Businessworld",
+      "body": "India Formal Job Postings Rise For Fourth Straight Month: Indeed Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BW Businessworld",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4352079055699538836",
+      "category": "Economy & Industry Hiring",
+      "title": "Kroger Cuts 3,000 US Jobs as India Hiring Expands",
+      "tag": "REPORTED",
+      "sources": "cwibc.co.id",
+      "body": "Kroger Cuts 3,000 US Jobs as India Hiring Expands. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: cwibc.co.id",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-9129846745533498408",
       "category": "Economy & Industry Hiring",
       "title": "ESOP Tax Implications for Indian Employees Working Overseas",
       "tag": "REPORTED",
@@ -445,43 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3070211512077668270",
-      "category": "Economy & Industry Hiring",
-      "title": "India's informal economy grows at record pace in Jul-Sep, but paid job creation lags",
-      "tag": "REPORTED",
-      "sources": "ETHRWorld.com",
-      "body": "India's informal economy grows at record pace in Jul-Sep, but paid job creation lags. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ETHRWorld.com",
-        "Timeline: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4735493372102547324",
-      "category": "Economy & Industry Hiring",
-      "title": "Google Addresses Layoff Speculations in India Amid Cloud Discussions",
-      "tag": "REPORTED",
-      "sources": "India News Network",
-      "body": "Google Addresses Layoff Speculations in India Amid Cloud Discussions. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India News Network",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4661507548629710597",
-      "category": "Economy & Industry Hiring",
-      "title": "India Inc must create quality jobs, accelerate investment: CII President",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India Inc must create quality jobs, accelerate investment: CII President. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-8194579305283245192",
+      "id": "art-gov-1025987612688481448",
       "category": "Governance & Schemes Desk",
       "title": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6856264528886281420",
+      "id": "art-gov-6034699212126973138",
       "category": "Governance & Schemes Desk",
       "title": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6131548340554179774",
+      "id": "art-gov-7747004891928295380",
       "category": "Governance & Schemes Desk",
       "title": "‘We’re begging’: DOGE slashed federal workforce to its lowest in 60 years, and the Trump administration says it still can’t recruit Gen Z workers",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7539873107792940411",
+      "id": "art-gov-1513303180744940665",
       "category": "Governance & Schemes Desk",
       "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4087699037067040316",
+      "id": "art-gov-2307307041518651705",
       "category": "Governance & Schemes Desk",
       "title": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs",
       "tag": "CONFIRMED",
@@ -537,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The News Insight",
-        "Update: 23 minutes ago"
+        "Update: 34 minutes ago"
       ]
     },
     {
-      "id": "art-gov-1763722772962898352",
+      "id": "art-gov-2239828731191740063",
       "category": "Governance & Schemes Desk",
       "title": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance",
       "tag": "CONFIRMED",
