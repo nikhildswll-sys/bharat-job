@@ -13,6 +13,7 @@ window.SARKARI_SLUG_ORDER = {
     "ibps-rrb-15th-august26",
     "indian-bank-apprentice-2026",
     "upsc-cds-i-2027",
+    "coconut-development-various-post-2026",
     "upessc-up-tgt-2026",
     "upsc-nda-na-i-2027",
     "aees-teaching-various-post-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "sbi-specialist-officer-sco-2026",
     "haryana-htet-online-form-2026",
     "nta-jee-mains-session-i-2027",
-    "up-anganwadi-bharti-2026",
-    "afcat-01-2027-nov26"
+    "up-anganwadi-bharti-2026"
   ],
   "admit_cards": [
     "upsssc-cane-supervisor-2026",
