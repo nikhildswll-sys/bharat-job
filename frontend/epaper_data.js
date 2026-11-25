@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8809668069946466962",
+      "id": "art-top-3446013085036635139",
+      "category": "Jobs & Recruitment Desk",
+      "title": "TNRD Village Panchayat Secretary Recruitment 2026 Notification Out; Check Eligibility & Vacancy Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "TNRD Village Panchayat Secretary Recruitment 2026 Notification Out; Check Eligibility & Vacancy Details Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7502811524921960133",
       "category": "Jobs & Recruitment Desk",
       "title": "AEES Teacher Recruitment 2026 Last Date Extended - 254 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6954180550434359277",
+      "id": "art-top-6840665351692056523",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Coast Guard Recruitment 2026 – Apply Offline for Engine Driver, MTS and More Posts",
       "tag": "CONFIRMED",
@@ -272,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2595294912525833124",
+      "id": "art-top-8437091022647060200",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CDSCO Recruitment 2026 – Apply Offline for 14 Additional Drugs Controller, Joint Drugs Controller and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CDSCO Recruitment 2026 – Apply Offline for 14 Additional Drugs Controller, Joint Drugs Controller and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8257976484633936565",
       "category": "Jobs & Recruitment Desk",
       "title": "Bank of Baroda Professionals Recruitment 2026 Last Date Extended – Apply Online for 837 WMS Department Posts",
       "tag": "CONFIRMED",
@@ -280,25 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bank of Baroda Professionals Recruitment 2026 Last Date Extended – Apply Online for 837 WMS Department Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1875699803412679352",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TNRD Village Panchayat Secretary Recruitment 2026 (Short Notice) – Apply from December 4 for 10th Pass Jobs",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TNRD Village Panchayat Secretary Recruitment 2026 (Short Notice) – Apply from December 4 for 10th Pass Jobs. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4771101827220264473",
+      "id": "art-top-658161264439727097",
       "category": "Jobs & Recruitment Desk",
       "title": "CRSU Jind Teaching Recruitment 2026 Out - Apply Online for 68 Professor, Associate Professor and Assistant Professor Posts",
       "tag": "CONFIRMED",
@@ -306,25 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CRSU Jind Teaching Recruitment 2026 Out - Apply Online for 68 Professor, Associate Professor and Assistant Professor Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6653531005748418578",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RVUNL JE Admit Card 2026 Out - Download Junior Engineer CBT Hall Ticket",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "RVUNL JE Admit Card 2026 Out - Download Junior Engineer CBT Hall Ticket. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1708573776933717285",
+      "id": "art-top-5370716336325989495",
       "category": "Jobs & Recruitment Desk",
       "title": "Oil India Executive Recruitment 2026 – Apply Online for 32 Superintending Research Scientist, Senior Officer and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-415443419672570740",
+      "id": "art-edt-5146213858986403983",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level admit card 2026 to be released on November 26: Check complete details here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6413844398459135331",
+      "id": "art-edt-7932690195620553324",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable Exam Date 2026 OUT: Admit card to be out soon; Check important details",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4858868515686608879",
+      "id": "art-edt-7651986797101420165",
       "category": "Admit Cards & Exam Desk",
       "title": "SUPER TET Admit Card 2026, Release Date, Direct Link & Exam Guidelines",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5018644348646659483",
+      "id": "art-edt-2515015413183871145",
       "category": "Admit Cards & Exam Desk",
       "title": "NLU Delhi issues AILET 2027 admit card; exam on December 13",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4686299397415894520",
+      "id": "art-edt-5925695241265467840",
       "category": "Admit Cards & Exam Desk",
       "title": "BSF Tradesman Admit Card 2026 Released: Download PDF, Check Exam Date & Shift",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BSF Tradesman Admit Card 2026 Released: Download PDF, Check Exam Date & Shift. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: FlipItMoney",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-1558382724571576122",
+      "id": "art-edt-686633762493424961",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2027 OUT: Check direct link to download NLU Delhi Hall Ticket PDF",
       "tag": "REPORTED",
@@ -405,23 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AILET Admit Card 2027 OUT: Check direct link to download NLU Delhi Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 6 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-154104822415729556",
-      "category": "Economy & Industry Hiring",
-      "title": "India has the talent. Now it needs the jobs",
-      "tag": "REPORTED",
-      "sources": "Fortune India",
-      "body": "India has the talent. Now it needs the jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Fortune India",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-882426346872429429",
+      "id": "art-eco-3918220986363622446",
       "category": "Economy & Industry Hiring",
       "title": "Tech Layoffs: Google, Microsoft campus hiring plans under scrutiny as India job fears resurface",
       "tag": "REPORTED",
@@ -433,55 +421,67 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2141723309429240776",
+      "id": "art-eco-5035983208367396621",
       "category": "Economy & Industry Hiring",
-      "title": "India Formal Job Postings Rise For Fourth Straight Month: Indeed Report",
+      "title": "India's informal economy grows at record pace in Jul-Sep, but paid job creation lags",
       "tag": "REPORTED",
-      "sources": "BW Businessworld",
-      "body": "India Formal Job Postings Rise For Fourth Straight Month: Indeed Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "ETHRWorld.com",
+      "body": "India's informal economy grows at record pace in Jul-Sep, but paid job creation lags. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: BW Businessworld",
-        "Timeline: 8 hours ago"
+        "Source: ETHRWorld.com",
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-7917610701021504188",
+      "id": "art-eco-5238161380300594156",
       "category": "Economy & Industry Hiring",
-      "title": "62% of Indian employees plan to switch jobs despite 75% recommending their workplace: Ipsos study",
+      "title": "Google Addresses Layoff Speculations in India Amid Cloud Discussions",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "62% of Indian employees plan to switch jobs despite 75% recommending their workplace: Ipsos study. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India News Network",
+      "body": "Google Addresses Layoff Speculations in India Amid Cloud Discussions. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 20 hours ago"
+        "Source: India News Network",
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-1666151482348070516",
+      "id": "art-eco-1008026415694053178",
       "category": "Economy & Industry Hiring",
-      "title": "Layoffs and AI fears: 72% of India's tech workers want to switch careers",
+      "title": "India Inc must create quality jobs, accelerate investment: CII President",
       "tag": "REPORTED",
       "sources": "Business Standard",
-      "body": "Layoffs and AI fears: 72% of India's tech workers want to switch careers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "India Inc must create quality jobs, accelerate investment: CII President. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 2 days ago"
+        "Timeline: 21 hours ago"
       ]
     },
     {
-      "id": "art-eco-7365872081189040817",
+      "id": "art-eco-6685294601362740427",
       "category": "Economy & Industry Hiring",
-      "title": "A Jobs Critique Misses Corporate India’s Wider Employment Engine",
+      "title": "Why Modi Reprimanded Corporate India",
       "tag": "REPORTED",
-      "sources": "The Core",
-      "body": "A Jobs Critique Misses Corporate India’s Wider Employment Engine. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Rediff.com",
+      "body": "Why Modi Reprimanded Corporate India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Core",
-        "Timeline: 2 days ago"
+        "Source: Rediff.com",
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-3208826639527042717",
+      "id": "art-eco-2920730423171501178",
+      "category": "Economy & Industry Hiring",
+      "title": "SpiceJet difficulties raise concerns about flight safety, employee welfare, regulatory oversight: ALPA India - People Matters",
+      "tag": "REPORTED",
+      "sources": "People Matters - HR News",
+      "body": "SpiceJet difficulties raise concerns about flight safety, employee welfare, regulatory oversight: ALPA India - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: People Matters - HR News",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3668294113998553881",
       "category": "Governance & Schemes Desk",
       "title": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4170724457713052030",
+      "id": "art-gov-2895502081674970418",
       "category": "Governance & Schemes Desk",
       "title": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2229902321235887717",
+      "id": "art-gov-2531758405355846220",
       "category": "Governance & Schemes Desk",
       "title": "‘We’re begging’: DOGE slashed federal workforce to its lowest in 60 years, and the Trump administration says it still can’t recruit Gen Z workers",
       "tag": "CONFIRMED",
@@ -517,7 +517,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9200073923558861481",
+      "id": "art-gov-6341869655689101991",
+      "category": "Governance & Schemes Desk",
+      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8360819747660838781",
       "category": "Governance & Schemes Desk",
       "title": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5193517533393433848",
+      "id": "art-gov-5645595626414846587",
       "category": "Governance & Schemes Desk",
       "title": "PESB Director Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7000428891405950303",
-      "category": "Governance & Schemes Desk",
-      "title": "Last Chance to Apply for 1,265 Railway Station Master Positions",
-      "tag": "CONFIRMED",
-      "sources": "Udaipur Kiran",
-      "body": "Last Chance to Apply for 1,265 Railway Station Master Positions. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Udaipur Kiran",
-        "Update: 21 hours ago"
       ]
     }
   ]
