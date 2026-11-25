@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 8
+        "count": 7
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -909,23 +909,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate, M.Phil/Ph.D",
         "notification_url": "https://hau.ac.in/public/notification-documents/5832/1794121240.pdf",
         "apply_url": "https://hau.ac.in%20and%20https://recruitmentccshau.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-rites-05-11-2605-11-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "05/11/2605/11/2026",
-        "title": "RITES",
-        "post_name": "RITES Vacancy 2026 - 281 Graduate, Diploma and Trade Apprentice PostsRITES Vacancy 2026",
-        "vacancies": "Graduate, Diploma and Trade Apprentice – 281 Posts",
-        "qualification": "281 Posts",
-        "last_date": "B.A, B.Arch, BCA, B.B.A, B.Com, B.Sc, B.Tech/B.E, Diploma, ITI",
-        "notification_url": "https://rites.com/Upload/Career/Advertisment_for_Engagement_of_Apprentices_for_FY_2026_27_(2)_pdf-2026-Nov-04-16-7-17.pdf",
-        "apply_url": "https://nats.education.gov.in/student_type.php",
         "status": "Application Open"
     },
     {
