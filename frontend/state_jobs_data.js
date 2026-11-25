@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-edcil-25-11-2625-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "25/11/2625/11/2026",
+        "title": "EdCIL",
+        "post_name": "EdCIL Vacancy 2026 - 40 PGT Teacher (Computer Science/ICT), PGT Teacher (Mathematics) PostsEdCIL Vacancy 2026",
+        "vacancies": "PGT Teacher (Computer Science/ICT), PGT Teacher (Mathematics) – 40 Posts",
+        "qualification": "40 Posts",
+        "last_date": "Post Graduate, B.Ed",
+        "notification_url": "https://www.edcilindia.co.in/Default/ViewFile/?id=1795455694721_Final+Advertisement_Bhutan+STEM+Teachers+recruitment+(Phase+4).pdf&path=Ecareer",
+        "apply_url": "https://www.edcilindia.co.in/Default/ViewFile/?id=1795455694721_Final+Advertisement_Bhutan+STEM+Teachers+recruitment+(Phase+4).pdf&path=Ecareer",
+        "status": "Application Open"
+    },
+    {
         "id": "up-bhadohi-district-court-24-11-2624-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1793956980.pdf",
         "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1793956980.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-icds-ballia-11-11-2611-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "11/11/2611/11/2026",
-        "title": "ICDS Ballia",
-        "post_name": "ICDS Ballia Vacancy 2026 - 242 Anganwadi Worker PostsICDS Ballia Anganwadi Worker Vacancy 2026",
-        "vacancies": "Anganwadi Worker – 242 Posts",
-        "qualification": "242 Posts",
-        "last_date": "12TH, Intermediate",
-        "notification_url": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/11/17940217549713.pdf",
-        "apply_url": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/11/17940217549713.pdf",
         "status": "Application Open"
     },
     {
