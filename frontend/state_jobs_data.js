@@ -776,6 +776,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-crsu-25-11-2625-11-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "25/11/2625/11/2026",
+        "title": "CRSU",
+        "post_name": "CRSU Vacancy 2026 - 68 Assistant Professor, Associate Professor and More PostsCRSU Vacancy 2026",
+        "vacancies": "Assistant Professor, Associate Professor and More – 68 Posts",
+        "qualification": "68 Posts",
+        "last_date": "M.Phil/Ph.D",
+        "notification_url": "https://crsu.ac.in/teaching-recruitment/",
+        "apply_url": "https://crsu.ac.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-nhpc-25-11-2625-11-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -841,23 +858,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, Post Graduate, B.A, B.Des, B.Pharma, B.Sc, B.Tech/B.E, B.Voc, BCA, M.A, M.Des, M.E/M.Tech, M.Phil/Ph.D, M.Sc, M.Voc, MCA",
         "notification_url": "https://svsu.ac.in/wp-content/uploads/2026/11/Corrigendum.pdf",
         "apply_url": "https://svsu.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-crsu-21-11-2621-11-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "21/11/2621/11/2026",
-        "title": "CRSU",
-        "post_name": "CRSU Vacancy 2026 - 68 Assistant Professor, Associate Professor and More PostsCRSU Vacancy 2026",
-        "vacancies": "Assistant Professor, Associate Professor and More – 68 Posts",
-        "qualification": "68 Posts",
-        "last_date": "M.Phil/Ph.D, Post Graduate",
-        "notification_url": "https://crsu.ac.in/teaching-recruitment/",
-        "apply_url": "https://crsu.ac.in/",
         "status": "Application Open"
     },
     {
