@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 6
+        "count": 7
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -777,6 +777,23 @@ window.ROZGAR_STATE_JOBS = [
     },
     {
         "id": "haryana-nhpc-25-11-2625-11-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "25/11/2625/11/2026",
+        "title": "NHPC",
+        "post_name": "NHPC Vacancy 2026 - 47 Trainee Engineer and Officer PostsNHPC Vacancy 2026",
+        "vacancies": "Trainee Engineer and Officer – 47 Posts",
+        "qualification": "47 Posts",
+        "last_date": "B.Sc, B.Tech/B.E, M.E/M.Tech, M.Sc, MCA",
+        "notification_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795586047_7633.pdf",
+        "apply_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795586047_7633.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-nhpc-25-11-2625-11-2026-2",
         "state_id": "haryana",
         "state_name": "Haryana",
         "state_badge": "Haryana",
