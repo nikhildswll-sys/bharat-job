@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "TNRD Village Panchayat Secretary Recruitment 2026 Notification Out; Check Eligibility & Vacancy Details Here",
+    "title": "SSC CGL 2027 Notification, Vacancies and Apply Online Latest Updates",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Jagran Josh • 25 November 2026",
-    "content": "TNRD Village Panchayat Secretary Recruitment 2026 Notification Out; Check Eligibility & Vacancy Details Here. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 25 November 2026",
+    "content": "SSC CGL 2027 Notification, Vacancies and Apply Online Latest Updates. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6768212261277634683",
+      "id": "art-top-3029357618756239052",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -259,85 +259,85 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6050428175253140614",
+      "id": "art-top-7297506123570176207",
       "category": "Jobs & Recruitment Desk",
-      "title": "UPSSSC Moharir Admit Card 2026 OUT: यूपी मोहर्रिर मुख्य परीक्षा का एडमिट कार्ड जारी, ये रहा Direct Link",
+      "title": "RRB Railway Station Master Apply Online Ends Today, Fill Form Before Link Expires",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UPSSSC Moharir Admit Card 2026 OUT: यूपी मोहर्रिर मुख्य परीक्षा का एडमिट कार्ड जारी, ये रहा Direct Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB Railway Station Master Apply Online Ends Today, Fill Form Before Link Expires. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 3 hours ago",
+        "Source: Adda247",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4743348235614887498",
+      "id": "art-top-4556249505134093607",
       "category": "Jobs & Recruitment Desk",
-      "title": "AEES Teacher Recruitment 2026 Last Date Extended - 254 Vacancies, Apply Online",
+      "title": "Which RRB to Choose for Station Master 2026 Jobs in Indian Railways?",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AEES Teacher Recruitment 2026 Last Date Extended - 254 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "Which RRB to Choose for Station Master 2026 Jobs in Indian Railways?. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Source: Adda247",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1963120425546724227",
+      "id": "art-top-593381456667744256",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIT Gandhinagar Project Associate I (Videographer) Recruitment 2026 – Apply Online",
+      "title": "SSC CHSL Tier 1 Admit Card 2026-27 to Be Released Soon at ssc.gov.in",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Gandhinagar Project Associate I (Videographer) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "PW",
+      "body": "SSC CHSL Tier 1 Admit Card 2026-27 to Be Released Soon at ssc.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Source: PW",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1056625643585055958",
+      "id": "art-top-3550518696034657027",
       "category": "Jobs & Recruitment Desk",
-      "title": "CDSCO Recruitment 2026 – Apply Offline for 14 Additional Drugs Controller, Joint Drugs Controller and More Posts",
+      "title": "Railway Station Master Exam 2026 - English Introduced First Time, Big Change in Exam Pattern",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CDSCO Recruitment 2026 – Apply Offline for 14 Additional Drugs Controller, Joint Drugs Controller and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "Railway Station Master Exam 2026 - English Introduced First Time, Big Change in Exam Pattern. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Source: Adda247",
+        "Reported: 13 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1701009264653080448",
+      "id": "art-top-801440205424727564",
       "category": "Jobs & Recruitment Desk",
-      "title": "Indian Coast Guard Recruitment 2026 – Apply Offline for Engine Driver, MTS and More Posts",
+      "title": "SSC CPO Admit Card 2026 Out at ssc.gov.in, Download Hall Ticket and Call Letter PDF",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Indian Coast Guard Recruitment 2026 – Apply Offline for Engine Driver, MTS and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "SSC CPO Admit Card 2026 Out at ssc.gov.in, Download Hall Ticket and Call Letter PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Source: Adda247",
+        "Reported: 19 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8289246087097851097",
+      "id": "art-top-1312750061040927567",
       "category": "Jobs & Recruitment Desk",
-      "title": "Bank of Baroda Professionals Recruitment 2026 Last Date Extended – Apply Online for 837 WMS Department Posts",
+      "title": "RRB NTPC UG CBTST Admit Card 2026 Out, Download Hall Ticket",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Bank of Baroda Professionals Recruitment 2026 Last Date Extended – Apply Online for 837 WMS Department Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB NTPC UG CBTST Admit Card 2026 Out, Download Hall Ticket. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
+        "Source: Adda247",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-8401862486438861718",
+      "id": "art-edt-664874067749393431",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level admit card 2026 to be released on November 26: Check complete details here",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Rajasthan CET 12th Level admit card 2026 to be released on November 26: Check complete details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-4065988593451716753",
+      "id": "art-edt-3821277401097539486",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSSSC Cane Supervisor Admit Card 2026 (OUT): Download Hall Ticket PDF Link Active Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4245233930519558477",
+      "id": "art-edt-8350351274240744473",
       "category": "Admit Cards & Exam Desk",
       "title": "JNVST Class 6 Admit Card 2027 released for November 28 exam, check download steps and details here",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JNVST Class 6 Admit Card 2027 released for November 28 exam, check download steps and details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-8760968435113347039",
+      "id": "art-edt-1646176114060984882",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable Exam Date 2026 OUT: Admit card to be out soon; Check important details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5117877128109851881",
+      "id": "art-edt-2620473311982769855",
       "category": "Admit Cards & Exam Desk",
       "title": "SUPER TET Admit Card 2026, Release Date, Direct Link & Exam Guidelines",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8163407871378827735",
+      "id": "art-edt-712031483538765930",
       "category": "Admit Cards & Exam Desk",
       "title": "NLU Delhi issues AILET 2027 admit card; exam on December 13",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1944740707137235378",
+      "id": "art-eco-2004559047426470569",
       "category": "Economy & Industry Hiring",
       "title": "India needs 80 lakh jobs a year: Can cheaper imports be the answer?",
       "tag": "REPORTED",
@@ -421,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7914316757594736490",
+      "id": "art-eco-4061902879307100163",
+      "category": "Economy & Industry Hiring",
+      "title": "India has the talent. Now it needs the jobs",
+      "tag": "REPORTED",
+      "sources": "Fortune India",
+      "body": "India has the talent. Now it needs the jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Fortune India",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6332506813365479242",
       "category": "Economy & Industry Hiring",
       "title": "Tech Layoffs: Google, Microsoft campus hiring plans under scrutiny as India job fears resurface",
       "tag": "REPORTED",
@@ -433,7 +445,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8383752748460981781",
+      "id": "art-eco-3636613908027404442",
+      "category": "Economy & Industry Hiring",
+      "title": "Kroger Cuts 3,000 US Jobs as India Hiring Expands",
+      "tag": "REPORTED",
+      "sources": "cwibc.co.id",
+      "body": "Kroger Cuts 3,000 US Jobs as India Hiring Expands. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: cwibc.co.id",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-8636636497097634620",
+      "category": "Economy & Industry Hiring",
+      "title": "India Formal Job Postings Rise For Fourth Straight Month: Indeed Report",
+      "tag": "REPORTED",
+      "sources": "BW Businessworld",
+      "body": "India Formal Job Postings Rise For Fourth Straight Month: Indeed Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BW Businessworld",
+        "Timeline: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3720514887113837565",
       "category": "Economy & Industry Hiring",
       "title": "ESOP Tax Implications for Indian Employees Working Overseas",
       "tag": "REPORTED",
@@ -445,43 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1478015730601245441",
-      "category": "Economy & Industry Hiring",
-      "title": "India's informal economy grows at record pace in Jul-Sep, but paid job creation lags",
-      "tag": "REPORTED",
-      "sources": "ETHRWorld.com",
-      "body": "India's informal economy grows at record pace in Jul-Sep, but paid job creation lags. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ETHRWorld.com",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5322633277403378458",
-      "category": "Economy & Industry Hiring",
-      "title": "Google Addresses Layoff Speculations in India Amid Cloud Discussions",
-      "tag": "REPORTED",
-      "sources": "India News Network",
-      "body": "Google Addresses Layoff Speculations in India Amid Cloud Discussions. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India News Network",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4648837362573312964",
-      "category": "Economy & Industry Hiring",
-      "title": "India Inc must create quality jobs, accelerate investment: CII President",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India Inc must create quality jobs, accelerate investment: CII President. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1573330229342195760",
+      "id": "art-gov-3687526697812591580",
       "category": "Governance & Schemes Desk",
       "title": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5565135050978542930",
+      "id": "art-gov-3719946658375255684",
       "category": "Governance & Schemes Desk",
       "title": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2130760116074137450",
+      "id": "art-gov-6134002841393306843",
       "category": "Governance & Schemes Desk",
       "title": "‘We’re begging’: DOGE slashed federal workforce to its lowest in 60 years, and the Trump administration says it still can’t recruit Gen Z workers",
       "tag": "CONFIRMED",
@@ -517,31 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4313297061760148810",
-      "category": "Governance & Schemes Desk",
-      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4079917714578859181",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-7769249495662696313",
+      "id": "art-gov-2186825633186227839",
       "category": "Governance & Schemes Desk",
       "title": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance",
       "tag": "CONFIRMED",
@@ -550,6 +526,30 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: ETV Bharat",
         "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5802036930686216276",
+      "category": "Governance & Schemes Desk",
+      "title": "PESB Director Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "PESB Director Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5299431065660430611",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB NTPC Admit Card 2026 Released: Download Hall Ticket",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "RRB NTPC Admit Card 2026 Released: Download Hall Ticket. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: Yesterday"
       ]
     }
   ]
