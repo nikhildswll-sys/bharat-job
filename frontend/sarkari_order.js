@@ -27,10 +27,10 @@ window.SARKARI_SLUG_ORDER = {
     "dsssb-mts-je-2026"
   ],
   "admit_cards": [
-    "bihar-bssc-stenographer-recruitment-2025-chk",
-    "bhel-artisan-various-trade-post-2026",
     "ssc-chsl-sep-2026",
     "upessc-prt-assistant-teacher-2026",
+    "bihar-bssc-stenographer-recruitment-2025-chk",
+    "bhel-artisan-various-trade-post-2026",
     "rrb-ntpc-inter-level-2025",
     "nta-ugc-net-december2026",
     "2026-mp-police-constable-sep26",
