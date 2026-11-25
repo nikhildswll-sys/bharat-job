@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-esis-up-25-11-2625-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "25/11/2625/11/2026",
+        "title": "ESIS UP",
+        "post_name": "ESIS UP Vacancy 2026 - 45 Specialist, Physician and More PostsESIS UP Vacancy 2026",
+        "vacancies": "Specialist, Physician and More – 45 Posts",
+        "qualification": "45 Posts",
+        "last_date": "MBBS, Diploma",
+        "notification_url": "https://sewayojan.up.nic.in/NEWS/ESIMedical251126.pdf",
+        "apply_url": "http://uplabour.gov.in/ESIS",
+        "status": "Application Open"
+    },
+    {
         "id": "up-aiims-gorakhpur-25-11-2625-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, 12TH",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1794483396.pdf",
         "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1794483396.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-up-anganwadi-lucknow-13-11-2613-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "13/11/2613/11/2026",
-        "title": "UP Anganwadi Lucknow",
-        "post_name": "UP Anganwadi Lucknow Vacancy 2026 - 428 Anganwadi Helper, Anganwadi Worker PostsUP Anganwadi Lucknow Vacancy 2026",
-        "vacancies": "Anganwadi Helper, Anganwadi Worker – 428 Posts",
-        "qualification": "428 Posts",
-        "last_date": "10TH, 12TH",
-        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1794462868.pdf",
-        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1794462868.pdf",
         "status": "Application Open"
     },
     {
