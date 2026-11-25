@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7037602775429390711",
+      "id": "art-top-567898610108468097",
       "category": "Jobs & Recruitment Desk",
       "title": "WBSETCL Recruitment 2026 Notification Out – Apply Online for 202 Junior Engineer, Linesman and More Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7208753632750482957",
+      "id": "art-top-7639357747010734708",
       "category": "Jobs & Recruitment Desk",
       "title": "Oil India Executive Recruitment 2026 – Apply Online for 32 Superintending Research Scientist, Senior Officer and More Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-818423375943431522",
+      "id": "art-top-8441153504815682752",
       "category": "Jobs & Recruitment Desk",
       "title": "CGSSB Sub Engineer Recruitment 2026 - Short Notification Out for 215 Posts, Exam on 14 March 2027",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CGSSB Sub Engineer Recruitment 2026 - Short Notification Out for 215 Posts, Exam on 14 March 2027. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 hours ago",
+        "Reported: 22 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4211159893016983451",
+      "id": "art-top-581857124956845723",
       "category": "Jobs & Recruitment Desk",
       "title": "BDL Recruitment 2026 – Apply Online for 134 Fitter, Electrician and More Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3034706700733870945",
+      "id": "art-top-6064760440837020163",
       "category": "Jobs & Recruitment Desk",
       "title": "Kerala High Court Office Attendant Recruitment 2026 - Apply Online for 17 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5884104004808697451",
+      "id": "art-top-2583541149881856344",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Trainee Recruitment 2027 - 415 Engineer, Executive and Supervisor Trainee posts, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2810367697502642176",
+      "id": "art-top-3930681145138808040",
       "category": "Jobs & Recruitment Desk",
       "title": "IIEST Shibpur Research Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2449803049912431222",
+      "id": "art-edt-3634797050898799108",
       "category": "Admit Cards & Exam Desk",
       "title": "NLU Delhi issues AILET 2027 admit card; exam on December 13",
       "tag": "REPORTED",
@@ -349,7 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8242477356748867386",
+      "id": "art-edt-584680683087025178",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CAT 2026 Admit Card Download Link Inactive Due to Website Maintenance",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "CAT 2026 Admit Card Download Link Inactive Due to Website Maintenance. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 18 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-6015688120119342523",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2027 OUT: Check direct link to download NLU Delhi Hall Ticket PDF",
       "tag": "REPORTED",
@@ -357,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AILET Admit Card 2027 OUT: Check direct link to download NLU Delhi Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 11 minutes ago"
+        "Published: 20 minutes ago"
       ]
     },
     {
-      "id": "art-edt-131307117920500815",
+      "id": "art-edt-5201511775777682450",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh Super TET Exam City Slip 2026 Out: Steps To Check, Admit Card Details",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5279717313104801593",
+      "id": "art-edt-1086570619890623195",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET 2026 exam city slip out at apply.upessc.org; check how to download",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9091743368835397538",
+      "id": "art-edt-2976432021371115172",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam Schedule 2026 Out, Subject-Wise Timetable for 14–21 December",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7032742259239288895",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET December 2026 city intimation slip out November 25 at ugcnet.nta.nic.in: Exam dates, download steps, admit card date and exam pattern explained",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "UGC NET December 2026 city intimation slip out November 25 at ugcnet.nta.nic.in: Exam dates, download steps, admit card date and exam pattern explained. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1454361292058846143",
+      "id": "art-eco-5374839800810033004",
       "category": "Economy & Industry Hiring",
       "title": "India's informal economy grows at record pace in Jul-Sep, but paid job creation lags",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8880047206695192928",
+      "id": "art-eco-3849150531747289372",
       "category": "Economy & Industry Hiring",
       "title": "India Inc must create quality jobs, accelerate investment: CII President",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6832199342019396001",
+      "id": "art-eco-1179113184610447728",
       "category": "Economy & Industry Hiring",
       "title": "Kroger's India expansion coincides with 3,000 planned US job cuts - People Matters",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7261393633635564772",
+      "id": "art-eco-2761384218013387068",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi highlights India’s skill development push, focus on making skilling a preferred career pathway",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4863578592039317534",
+      "id": "art-eco-7362229892975265832",
       "category": "Economy & Industry Hiring",
       "title": "Google says 30 Cloud jobs were cut in India, denies large-scale layoffs in Bengaluru",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2842778127324062190",
+      "id": "art-eco-3010305205684588105",
       "category": "Economy & Industry Hiring",
       "title": "IT buzz: Google and Microsoft freezing hiring in India in 2027, Google eyes fresh layoffs",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6669741042619224697",
+      "id": "art-gov-1160710868904319759",
       "category": "Governance & Schemes Desk",
       "title": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3755783066677094510",
+      "id": "art-gov-3935793690330831681",
       "category": "Governance & Schemes Desk",
       "title": "Government jobs 2026: Over 5,000 Vacancies in BSF, Gujarat Police, SBI, Railways and IOCL; Check eligibility and last dates",
       "tag": "CONFIRMED",
@@ -505,43 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1320640166942809295",
-      "category": "Governance & Schemes Desk",
-      "title": "‘We’re begging’: DOGE slashed federal workforce to its lowest in 60 years, and the Trump administration says it still can’t recruit Gen Z workers",
-      "tag": "CONFIRMED",
-      "sources": "Fortune",
-      "body": "‘We’re begging’: DOGE slashed federal workforce to its lowest in 60 years, and the Trump administration says it still can’t recruit Gen Z workers. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Fortune",
-        "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1640218465379966706",
-      "category": "Governance & Schemes Desk",
-      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
-      "tag": "CONFIRMED",
-      "sources": "ABC News - Breaking News, Latest News and Videos",
-      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: ABC News - Breaking News, Latest News and Videos",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3876456629151861016",
-      "category": "Governance & Schemes Desk",
-      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1244690097865524654",
+      "id": "art-gov-9166135595190369126",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC Admit Card 2026 Released: Download Hall Ticket",
       "tag": "CONFIRMED",
@@ -550,6 +514,42 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Sakshi Education",
         "Update: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8850424058201664781",
+      "category": "Governance & Schemes Desk",
+      "title": "Last Chance to Apply for 1,265 Railway Station Master Positions",
+      "tag": "CONFIRMED",
+      "sources": "Udaipur Kiran",
+      "body": "Last Chance to Apply for 1,265 Railway Station Master Positions. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Udaipur Kiran",
+        "Update: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5375625571053344127",
+      "category": "Governance & Schemes Desk",
+      "title": "JMI Non Teaching Recruitment 2026 Notification Out – Apply Online for 81 UDC, Assistant and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "JMI Non Teaching Recruitment 2026 Notification Out – Apply Online for 81 UDC, Assistant and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8030257277930276544",
+      "category": "Governance & Schemes Desk",
+      "title": "GPRB LRD Recruitment 2026 - 13,152 Gujarat Police Constable Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GPRB LRD Recruitment 2026 - 13,152 Gujarat Police Constable Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 22 hours ago"
       ]
     }
   ]
