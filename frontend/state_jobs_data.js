@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-eil-25-11-2625-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "25/11/2625/11/2026",
+        "title": "EIL",
+        "post_name": "EIL Vacancy 2026 - 87 Associate Engineer PostsEIL Associate Engineer Vacancy 2026",
+        "vacancies": "Associate Engineer – 87 Posts",
+        "qualification": "87 Posts",
+        "last_date": "B.Tech/B.E, B.Sc",
+        "notification_url": "https://recruitment.eil.co.in/hrdnew/others/79.pdf",
+        "apply_url": "https://recruitment.eil.co.in/hrdnew/others/79.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-lnh-25-11-2625-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, Diploma, DNB",
         "notification_url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2006.11.2026%20-%20Advertisement%20for%20the%20post%20of%20Senior%20Resident%20on%20Regular%20basis.pdf",
         "apply_url": "https://www.vmmc-sjh.mohfw.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ssc-17-11-2617-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "17/11/2617/11/2026",
-        "title": "SSC",
-        "post_name": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
-        "vacancies": "Stenographers Grade C – 320 Posts",
-        "qualification": "320 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
-        "apply_url": "https://ssc.gov.in/",
         "status": "Application Open"
     },
     {
