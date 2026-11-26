@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 6
+        "count": 7
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -586,6 +586,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, 12TH",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1794483396.pdf",
         "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1794483396.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-dcpu-rohtas-26-11-2626-11-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "26/11/2626/11/2026",
+        "title": "DCPU Rohtas",
+        "post_name": "DCPU Rohtas Vacancy 2026 - 30 Support Person PostsDCPU Rohtas Support Person Vacancy 2026",
+        "vacancies": "Support Person – 30 Posts",
+        "qualification": "30 Posts",
+        "last_date": "Post Graduate, Diploma, MSW",
+        "notification_url": "https://cdn.s3waas.gov.in/s3cbcb58ac2e496207586df2854b17995f/uploads/2026/11/17956062704826.pdf",
+        "apply_url": "https://rohtas.nic.in",
         "status": "Application Open"
     },
     {
