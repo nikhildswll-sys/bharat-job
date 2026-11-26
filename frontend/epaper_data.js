@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies",
+    "title": "Indian Bank Apprentice Recruitment 2026, Today is Last Date To Apply For 1500 Vacancies",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "Adda247 • 26 November 2026",
-    "content": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "Indian Bank Apprentice Recruitment 2026, Today is Last Date To Apply For 1500 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8298174749920230127",
+      "id": "art-top-1881063265364057306",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Village Panchayat Secretary Recruitment 2026 Notification Out; Check Eligibility & Vacancy Details Here",
       "tag": "CONFIRMED",
@@ -259,20 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7167598023208713776",
+      "id": "art-top-904490253743208056",
       "category": "Jobs & Recruitment Desk",
-      "title": "Indian Bank Apprentice Recruitment 2026, Today is Last Date To Apply For 1500 Vacancies",
+      "title": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "Indian Bank Apprentice Recruitment 2026, Today is Last Date To Apply For 1500 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 9 hours ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3968803557861702647",
+      "id": "art-top-6777070371158367904",
       "category": "Jobs & Recruitment Desk",
       "title": "Bihar Vidhan Sabha Junior Secretariat Assistant Recruitment 2026 Notification Out For 15 Posts, Apply Online Starts",
       "tag": "CONFIRMED",
@@ -280,12 +280,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar Vidhan Sabha Junior Secretariat Assistant Recruitment 2026 Notification Out For 15 Posts, Apply Online Starts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 4 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-844839414881717399",
+      "id": "art-top-8762844873586915559",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1869569233608090763",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Jammu Project Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,25 +311,25 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5104532911904032189",
+      "id": "art-top-3963805643052059571",
       "category": "Jobs & Recruitment Desk",
-      "title": "APCRDA Assistant Director Recruitment 2026 – Apply Online",
+      "title": "NCRL NCRL SRF Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "APCRDA Assistant Director Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NCRL NCRL SRF Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3414049956130498914",
+      "id": "art-top-5539249094629441044",
       "category": "Jobs & Recruitment Desk",
-      "title": "WBSETCL Recruitment 2026 Notification Out – Apply Online for 202 Junior Engineer, Linesman and More Posts",
+      "title": "VPA Dy. Chief Vigilance Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "WBSETCL Recruitment 2026 Notification Out – Apply Online for 202 Junior Engineer, Linesman and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "VPA Dy. Chief Vigilance Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 8 hours ago",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6995638388939718583",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Punjab Police Constable PST PMT Result 2026 Out - Download Stage III Merit List and Cut Off PDF",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Punjab Police Constable PST PMT Result 2026 Out - Download Stage III Merit List and Cut Off PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-2097185292939573029",
+      "id": "art-edt-2866219110074174944",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Prelims admit card 2026: Where and how to download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8686893674578442831",
+      "id": "art-edt-1666495870931918511",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET 2026: Admit Card When? Check Exam Day Guidelines",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6982065984373319079",
+      "id": "art-edt-9096309220643418962",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS admit card 2026: How to download hall ticket PDF for prelims",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPPSC PCS admit card 2026: How to download hall ticket PDF for prelims. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-4184486613571161365",
+      "id": "art-edt-4915636947580949722",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level admit card 2026 to be released today: Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8342892803810116399",
+      "id": "art-edt-2545272798217261425",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB CET 12th Level Admit Card 2026: Hall ticket available from November 26, Check download link and exam dates",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7005922297520388831",
+      "id": "art-edt-4492296632999579994",
       "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Librarian Admit Card 2026 Out, Download Hall Ticket Link Active",
+      "title": "RSSB Rajasthan CET 12th Level Admit Card 2026 out today, check download steps and link here",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "Bihar Librarian Admit Card 2026 Out, Download Hall Ticket Link Active. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Moneycontrol.com",
+      "body": "RSSB Rajasthan CET 12th Level Admit Card 2026 out today, check download steps and link here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 2 hours ago"
+        "Source: Moneycontrol.com",
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-2995526630159054222",
+      "id": "art-eco-1618860032583926647",
       "category": "Economy & Industry Hiring",
       "title": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9089841071618149642",
+      "id": "art-eco-7613855043387469941",
       "category": "Economy & Industry Hiring",
       "title": "India's unincorporated sector adds 1.5 crore establishments, employment rises 17%",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4038927099601913826",
+      "id": "art-eco-8716926504232860009",
       "category": "Economy & Industry Hiring",
       "title": "Air India examines potential workforce surplus of up to 10,000 employees amid restructuring",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8750450672243542980",
+      "id": "art-eco-1615932990426359211",
       "category": "Economy & Industry Hiring",
       "title": "IBM Tells H-1B Visa Holders To Leave US Or Quit. What It Means For Indians",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4357673096730880349",
+      "id": "art-eco-5377163692955793916",
       "category": "Economy & Industry Hiring",
       "title": "Wipro to take over 3,000 BP finance employees in India, Hungary and Malaysia - People Matters",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5082025560256526459",
+      "id": "art-eco-6281202757786081139",
       "category": "Economy & Industry Hiring",
       "title": "A decade of industrial push, but India's factory jobs remain concentrated",
       "tag": "REPORTED",
@@ -481,19 +481,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2238131732594573938",
+      "id": "art-gov-3268108974993820947",
       "category": "Governance & Schemes Desk",
-      "title": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute",
+      "title": "Rebuilding Trust in Public Recruitment: West Bengal’s One Lakh Jobs Drive under Budget 2026-27 - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
       "sources": "IMPRI Impact and Policy Research Institute",
-      "body": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Rebuilding Trust in Public Recruitment: West Bengal’s One Lakh Jobs Drive under Budget 2026-27 - IMPRI Impact and Policy Research Institute. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: IMPRI Impact and Policy Research Institute",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5950885936480112574",
+      "id": "art-gov-4504040585594077209",
+      "category": "Governance & Schemes Desk",
+      "title": "Odisha CM proposes single recruitment test for similar posts across departments",
+      "tag": "CONFIRMED",
+      "sources": "tennews.in",
+      "body": "Odisha CM proposes single recruitment test for similar posts across departments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: tennews.in",
+        "Update: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-187547860059549214",
       "category": "Governance & Schemes Desk",
       "title": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted",
       "tag": "CONFIRMED",
@@ -505,50 +517,38 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2477050282458219921",
+      "id": "art-gov-6917192320688405525",
       "category": "Governance & Schemes Desk",
-      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
+      "title": "PESB Director (Finance) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "PESB Director (Finance) Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 4 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-6928735232643833597",
+      "id": "art-gov-5615880159855471443",
       "category": "Governance & Schemes Desk",
-      "title": "Rajasthan CET Graduation Level Exam Centre List 2026 OUT: Check the Complete List and Other Details Here",
+      "title": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Rajasthan CET Graduation Level Exam Centre List 2026 OUT: Check the Complete List and Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The News Insight",
+      "body": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 5 hours ago"
+        "Source: The News Insight",
+        "Update: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-7408134702380248223",
+      "id": "art-gov-929566561969509327",
       "category": "Governance & Schemes Desk",
-      "title": "JNVST Class 6 Admit Card 2026 Out: जेएनवीएसटी कक्षा 6 एडमिट कार्ड जारी, डायरेक्ट लिंक से हॉल टिकट डाउनलोड करें",
+      "title": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "JNVST Class 6 Admit Card 2026 Out: जेएनवीएसटी कक्षा 6 एडमिट कार्ड जारी, डायरेक्ट लिंक से हॉल टिकट डाउनलोड करें. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "ETV Bharat",
+      "body": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4918516871940045727",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: ETV Bharat",
         "Update: Yesterday"
       ]
     }

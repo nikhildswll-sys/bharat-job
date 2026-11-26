@@ -997,6 +997,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-bmc-26-11-2626-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "26/11/2626/11/2026",
+        "title": "BMC",
+        "post_name": "BMC Vacancy 2026 - 42 X-ray Assistant, Laboratory Technician and More PostsBMC Vacancy 2026",
+        "vacancies": "X-ray Assistant, Laboratory Technician and More – 42 Posts",
+        "qualification": "42 Posts",
+        "last_date": "12TH, Diploma, B.Sc, BPMT",
+        "notification_url": "https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Chief%20Personnel%20Officer/Recruitment%20Notice/advertise%202.11.26%20pdf.pdf",
+        "apply_url": "https://portal.mcgm.gov.in/For",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-akola-nagar-parishad-26-11-2626-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1232,23 +1249,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "ITI",
         "notification_url": "https://rrccr.com/rrwc/Files/f3eac96f-d89e-422b-8e7f-fd17de727582.pdf",
         "apply_url": "https://rrccr.com/rrwc/Files/f3eac96f-d89e-422b-8e7f-fd17de727582.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-wcl-17-11-2617-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "17/11/2617/11/2026",
-        "title": "WCL",
-        "post_name": "WCL Vacancy 2026 - 514 Clerk, Junior DEO and More PostsWCL Vacancy 2026",
-        "vacancies": "Clerk, Junior DEO and More – 514 Posts",
-        "qualification": "514 Posts",
-        "last_date": "10TH",
-        "notification_url": "https://docs.westerncoal.in/strapi/uploads/2971_CLERK_DEO_STORE_CLERK_NOTIFICATION_16112026_80527043a0.pdf",
-        "apply_url": "https://docs.westerncoal.in/strapi/uploads/2971_CLERK_DEO_STORE_CLERK_NOTIFICATION_16112026_80527043a0.pdf",
         "status": "Application Open"
     },
     {
