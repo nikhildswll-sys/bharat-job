@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-junior-engineer-2026"
   ],
   "admit_cards": [
+    "uppsc-scientific-officer-2023-admit-card",
     "rssb-cet-12th-level-2026",
     "school-lecturer-special-june26",
     "uppsc-atp-november25",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "sbi-po-2026",
     "mp-high-court-stenographer-assistant-2026",
     "nta-swayam-2026-2",
-    "nta-csir-ugc-net-december-2026",
-    "bpsc-exam-calendar-2026"
+    "nta-csir-ugc-net-december-2026"
   ],
   "results": [
     "upsssc-junior-analyst-food-result-2025",
