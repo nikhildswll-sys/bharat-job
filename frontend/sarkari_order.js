@@ -18,13 +18,13 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrc-nr-apprentice-2026",
     "assam-rifles-technical-tradesman-2026",
     "sbi-specialist-officer-sco-2026",
-    "nta-jee-mains-session-i-2027",
     "up-anganwadi-bharti-2026",
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
     "asrb-icar-technical-assistant-2026",
     "uksssc-police-constable-2026",
-    "rssb-junior-engineer-2026"
+    "rssb-junior-engineer-2026",
+    "exim-bank-mt-manager-2026"
   ],
   "admit_cards": [
     "rrb-ntpc-graduate-level-06-2026",
@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "2026-ssc-cpo-si-sep26"
   ],
   "results": [
+    "upsssc-junior-analyst-food-result-2025",
     "rpsc-1st-grade-teacher-2025",
     "sbi-bank-clerk-mains-2025",
     "sbi-clerk-backlog-2026",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-chsl-2026",
     "railway-rrb-group-d-level-1-recruitment-2026-online",
     "up-police-constable",
-    "drdo-ceptam-11",
-    "utet-2026"
+    "drdo-ceptam-11"
   ],
   "answer_keys": [
     "upsssc-havildar-instructor",
@@ -115,7 +115,6 @@ window.SARKARI_SLUG_ORDER = {
     "nta-cmat",
     "nta-niftee",
     "nta-aissee",
-    "nta-jee-mains-session-i",
     "bihar-bseb-deled-spot-admission-2025",
     "bcece-online-mop-up-counselling",
     "bihar-iti-cat-2025-offline-mop-up-counselling-date-extended",
@@ -126,6 +125,7 @@ window.SARKARI_SLUG_ORDER = {
     "muit-admissions-online-form",
     "rajasthan-b-ed-2025-online-form",
     "mp-rojgar-panjiyan-online-form",
-    "updeled-2024-online-counseling"
+    "updeled-2024-online-counseling",
+    "haryana-htet-online-form"
   ]
 };
