@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "26 Nov 2026 | 01:32 PM IST",
+    "timestamp": "26 Nov 2026 | 01:41 PM IST",
     "market_status": {
         "status": "OPEN",
         "badge_color": "emerald",
@@ -13,30 +13,30 @@ window.ROZGAR_MARKET = {
     "indices": [
         {
             "name": "BSE SENSEX",
-            "price": "84,146.26",
-            "change": "+207.98",
-            "percent": "+0.25%",
+            "price": "84,123.01",
+            "change": "+1,687.01",
+            "percent": "+2.05%",
             "is_up": true
         },
         {
             "name": "NIFTY 50",
-            "price": "25,836.00",
-            "change": "+16.75",
-            "percent": "+0.06%",
+            "price": "25,828.85",
+            "change": "+479.15",
+            "percent": "+1.89%",
             "is_up": true
         },
         {
             "name": "BANK NIFTY",
-            "price": "63,693.10",
-            "change": "-10.15",
-            "percent": "-0.02%",
-            "is_up": false
+            "price": "63,653.50",
+            "change": "+1,068.10",
+            "percent": "+1.71%",
+            "is_up": true
         },
         {
             "name": "NIFTY IT",
-            "price": "32,705.35",
-            "change": "+497.80",
-            "percent": "+1.55%",
+            "price": "32,754.90",
+            "change": "+904.10",
+            "percent": "+2.84%",
             "is_up": true
         },
         {
@@ -52,70 +52,70 @@ window.ROZGAR_MARKET = {
             "name": "US Dollar (USD)",
             "code": "USD",
             "symbol": "$",
-            "rate": 92.45,
-            "change": "+0.23",
-            "percent": "+0.25%",
+            "rate": 92.46,
+            "change": "+0.24",
+            "percent": "+0.26%",
             "is_up": true
         },
         {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 101.46,
-            "change": "+0.20",
-            "percent": "+0.20%",
+            "rate": 101.47,
+            "change": "+0.21",
+            "percent": "+0.21%",
             "is_up": true
         },
         {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 121.15,
-            "change": "+0.22",
-            "percent": "+0.18%",
+            "rate": 121.17,
+            "change": "+0.24",
+            "percent": "+0.20%",
             "is_up": true
         },
         {
             "name": "UAE Dirham (AED)",
             "code": "AED",
             "symbol": "د.إ",
-            "rate": 25.12,
-            "change": "+0.06",
-            "percent": "+0.23%",
+            "rate": 25.11,
+            "change": "+0.05",
+            "percent": "+0.20%",
             "is_up": true
         },
         {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 64.98,
-            "change": "+0.10",
-            "percent": "+0.15%",
+            "rate": 64.97,
+            "change": "+0.09",
+            "percent": "+0.14%",
             "is_up": true
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 61.33,
+            "rate": 61.34,
             "change": "+0.21",
-            "percent": "+0.34%",
+            "percent": "+0.35%",
             "is_up": true
         },
         {
             "name": "Singapore Dollar (SGD)",
             "code": "SGD",
             "symbol": "S$",
-            "rate": 71.66,
-            "change": "+0.17",
-            "percent": "+0.23%",
+            "rate": 71.64,
+            "change": "+0.15",
+            "percent": "+0.21%",
             "is_up": true
         },
         {
             "name": "Saudi Riyal (SAR)",
             "code": "SAR",
             "symbol": "﷼",
-            "rate": 24.65,
+            "rate": 24.66,
             "change": "-0.08",
             "percent": "-0.32%",
             "is_up": false
@@ -124,7 +124,7 @@ window.ROZGAR_MARKET = {
             "name": "Kuwaiti Dinar (KWD)",
             "code": "KWD",
             "symbol": "KD",
-            "rate": 300.48,
+            "rate": 300.5,
             "change": "-1.05",
             "percent": "-0.34%",
             "is_up": false
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹121,810",
-            "raw_price": 121810.0,
-            "percent": "+0.77%",
+            "price": "₹121,890",
+            "raw_price": 121890.0,
+            "percent": "+0.89%",
             "is_up": true
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹111,580",
-            "raw_price": 111580.0,
-            "percent": "+0.77%",
+            "price": "₹111,650",
+            "raw_price": 111650.0,
+            "percent": "+0.89%",
             "is_up": true
         },
         {
@@ -152,57 +152,57 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "+2.64%",
+            "percent": "+2.77%",
             "is_up": true
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$90.66 (₹8,382)",
-            "raw_price": 90.66,
-            "percent": "+0.02%",
-            "is_up": true
+            "price": "$90.51 (₹8,369)",
+            "raw_price": 90.51,
+            "percent": "-0.14%",
+            "is_up": false
         }
     ],
     "stocks": [
         {
             "name": "State Bank of India",
             "sector": "Banking / PSU",
-            "price": "₹1,144.00",
-            "change": "+5.85",
-            "percent": "+0.51%",
+            "price": "₹1,141.55",
+            "change": "+3.40",
+            "percent": "+0.30%",
             "is_up": true
         },
         {
             "name": "Reliance Industries",
             "sector": "Energy & Telecom",
-            "price": "₹1,371.10",
-            "change": "-2.80",
-            "percent": "-0.20%",
+            "price": "₹1,373.00",
+            "change": "-0.90",
+            "percent": "-0.07%",
             "is_up": false
         },
         {
             "name": "Tata Consultancy Services",
             "sector": "IT Services",
-            "price": "₹2,570.50",
-            "change": "+53.20",
-            "percent": "+2.11%",
+            "price": "₹2,570.70",
+            "change": "+53.40",
+            "percent": "+2.12%",
             "is_up": true
         },
         {
             "name": "HDFC Bank",
             "sector": "Banking / Finance",
-            "price": "₹865.50",
-            "change": "+19.30",
-            "percent": "+2.28%",
+            "price": "₹865.05",
+            "change": "+18.85",
+            "percent": "+2.23%",
             "is_up": true
         },
         {
             "name": "IRCTC (Indian Railway)",
             "sector": "Railway PSU",
-            "price": "₹449.80",
-            "change": "+7.95",
-            "percent": "+1.80%",
+            "price": "₹449.60",
+            "change": "+7.75",
+            "percent": "+1.75%",
             "is_up": true
         }
     ],
