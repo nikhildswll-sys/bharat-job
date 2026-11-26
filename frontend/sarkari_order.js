@@ -27,12 +27,13 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-junior-engineer-2026"
   ],
   "admit_cards": [
-    "ssc-cpo-si-paper-i-2025",
-    "nta-ugc-net-december2026",
-    "upsssc-cane-supervisor-2026",
+    "rrb-ntpc-graduate-level-06-2026",
     "ssc-chsl-sep-2026",
+    "ssc-cpo-si-paper-i-2025",
     "upessc-prt-assistant-teacher-2026",
+    "upsssc-cane-supervisor-2026",
     "upsssc-moharir-2022",
+    "nta-ugc-net-december2026",
     "rrvunl-je-junior-assistant-2026",
     "gims-noida-staff-nurse-2026",
     "bihar-bssc-stenographer-recruitment-2025-chk",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "nta-csir-ugc-net-december-2026",
     "bpsc-exam-calendar-2026",
     "bpsc-72nd-pre-2026",
-    "2026-ssc-cpo-si-sep26",
-    "boi-so-2026"
+    "2026-ssc-cpo-si-sep26"
   ],
   "results": [
     "sbi-clerk-backlog-2026",

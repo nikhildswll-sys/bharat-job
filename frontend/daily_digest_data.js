@@ -2,7 +2,7 @@ window.ROZGAR_DAILY_DIGEST = {
   "date_hi": "26 नवंबर 2026",
   "date_en": "26 November 2026",
   "day_hi": "गुरुवार",
-  "updated_at": "2026-11-26 10:51:42 IST",
+  "updated_at": "2026-11-26 11:02:05 IST",
   "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (26 नवंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
   "headline_en": "Daily Sarkari Employment Digest (26 November 2026): Top 5 Vacancy & Result Alerts",
   "bullets": [
@@ -37,10 +37,10 @@ window.ROZGAR_DAILY_DIGEST = {
     {
       "badge": "ADMIT CARD",
       "badge_color": "purple",
-      "title_hi": "SSC CPO SI Paper-II Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी",
+      "title_hi": "RRB NTPC Graduate Level Online Application Status 2026 परीक्षा के लिए हॉल टिकट जारी",
       "desc_hi": "उम्मीदवार अपने परीक्षा शहर व शिफ्ट टाइमिंग का विवरण तुरंत डाउनलोड करें।",
-      "url": "https://rozgarone.online/posts/ssc-cpo-si-paper-i-2025"
+      "url": "https://rozgarone.online/posts/rrb-ntpc-graduate-level-06-2026"
     }
   ],
-  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 26 नवंबर 2026 (गुरुवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UPPSC RO / ARO Recruitment 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *UKPSC Lower PCS Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *ISRO SDSC SHAR Apprentice Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *UPSC CDS-I Final Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/upsc-cds-i-2027\n\n5️⃣ *SSC CPO SI Paper-II Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/ssc-cpo-si-paper-i-2025\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
+  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 26 नवंबर 2026 (गुरुवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UPPSC RO / ARO Recruitment 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *UKPSC Lower PCS Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *ISRO SDSC SHAR Apprentice Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *UPSC CDS-I Final Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/upsc-cds-i-2027\n\n5️⃣ *RRB NTPC Graduate Level Online Application Status 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/rrb-ntpc-graduate-level-06-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
 };
