@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2852827223745465017",
+      "id": "art-top-754474544237795463",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Village Panchayat Secretary Recruitment 2026 Notification Out; Check Eligibility & Vacancy Details Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-224018085250526463",
+      "id": "art-top-8600683209509081989",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026, Today is Last Date To Apply For 1500 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2214031688616257128",
+      "id": "art-top-2860517373834803857",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Bihar Vidhan Sabha Junior Secretariat Assistant Recruitment 2026 Notification Out For 15 Posts, Apply Online Starts",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar Vidhan Sabha Junior Secretariat Assistant Recruitment 2026 Notification Out For 15 Posts, Apply Online Starts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 7 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5790285110444199329",
       "category": "Jobs & Recruitment Desk",
       "title": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +293,38 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-409832654735186240",
+      "category": "Jobs & Recruitment Desk",
+      "title": "WAMUL Recruitment 2026 – Apply Online for 3 Senior Assistant/Supervisor, Assistant Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "WAMUL Recruitment 2026 – Apply Online for 3 Senior Assistant/Supervisor, Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8075250606085078501",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Panjab University Recruitment 2026: Walk-in for 7 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Panjab University Recruitment 2026: Walk-in for 7 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6670943983262112645",
+      "id": "art-top-6900794620873470310",
       "category": "Jobs & Recruitment Desk",
       "title": "BPSC Agriculture Recruitment 2026: 147 Posts, Apply by 12 Jan 2027",
       "tag": "CONFIRMED",
@@ -298,46 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7776232772637662161",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Jammu Project Associate I Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Jammu Project Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2707836615406356816",
-      "category": "Jobs & Recruitment Desk",
-      "title": "APS Kota Recruitment 2026 – Apply Online for UDC, LDC and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "APS Kota Recruitment 2026 – Apply Online for UDC, LDC and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8634339665890181618",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NCRL NCRL SRF Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NCRL NCRL SRF Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1504851856674048878",
+      "id": "art-edt-6689096672759304330",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS admit card 2026: How to download hall ticket PDF for prelims",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-918953531963889746",
+      "id": "art-edt-8114031982241778726",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Prelims admit card 2026: Where and how to download",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1277449518548722817",
+      "id": "art-edt-752089988057735632",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET 2026: Admit Card When? Check Exam Day Guidelines",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET 2026: Admit Card When? Check Exam Day Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-2302349772015940216",
+      "id": "art-edt-1017466174244054998",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level admit card 2026 to be released today: Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4206320795239978216",
+      "id": "art-edt-9123227721722411631",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level Admit Card 2026 OUT: Download Hall Ticket at recruitment.rajasthan.gov.in- Get Direct Link",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7872590703838313165",
+      "id": "art-edt-6540810093020681587",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB CET 12th Level Admit Card 2026: Hall ticket available from November 26, Check download link and exam dates",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-817066129509713122",
+      "id": "art-eco-3997154497399041",
       "category": "Economy & Industry Hiring",
       "title": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-720791556324300819",
+      "id": "art-eco-1604341034965708365",
       "category": "Economy & Industry Hiring",
       "title": "IBM ends US visa sponsorship; India workers face 80% pay cut or job loss",
       "tag": "REPORTED",
@@ -429,23 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBM ends US visa sponsorship; India workers face 80% pay cut or job loss. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 8 hours ago"
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-1862920777751422979",
-      "category": "Economy & Industry Hiring",
-      "title": "Stay In US Or Return To India? IBM's Visa Move Puts Indians In A Fix",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Stay In US Or Return To India? IBM's Visa Move Puts Indians In A Fix. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-5432386231479038538",
+      "id": "art-eco-4201852255087813479",
       "category": "Economy & Industry Hiring",
       "title": "India's unincorporated sector adds 1.5 crore establishments, employment rises 17%",
       "tag": "REPORTED",
@@ -453,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's unincorporated sector adds 1.5 crore establishments, employment rises 17%. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 12 hours ago"
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-7887574366649297704",
+      "id": "art-eco-2823975370164043931",
       "category": "Economy & Industry Hiring",
       "title": "Google Cloud Cuts 30 Jobs In India, Denies Mass Layoffs",
       "tag": "REPORTED",
@@ -469,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8816941669191304095",
+      "id": "art-eco-2408629270093250880",
       "category": "Economy & Industry Hiring",
       "title": "Air India examines potential workforce surplus of up to 10,000 employees amid restructuring",
       "tag": "REPORTED",
@@ -481,31 +469,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-606503251424867014",
+      "id": "art-eco-1634795660017718148",
+      "category": "Economy & Industry Hiring",
+      "title": "Wipro to take over 3,000 BP finance employees in India, Hungary and Malaysia - People Matters",
+      "tag": "REPORTED",
+      "sources": "People Matters - HR News",
+      "body": "Wipro to take over 3,000 BP finance employees in India, Hungary and Malaysia - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: People Matters - HR News",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-585849612563695835",
       "category": "Governance & Schemes Desk",
-      "title": "Rebuilding Trust in Public Recruitment: West Bengal’s One Lakh Jobs Drive under Budget 2026-27 - IMPRI Impact and Policy Research Institute",
+      "title": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
       "sources": "IMPRI Impact and Policy Research Institute",
-      "body": "Rebuilding Trust in Public Recruitment: West Bengal’s One Lakh Jobs Drive under Budget 2026-27 - IMPRI Impact and Policy Research Institute. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: IMPRI Impact and Policy Research Institute",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-4319547004636356346",
-      "category": "Governance & Schemes Desk",
-      "title": "Odisha CM proposes single recruitment test for similar posts across departments",
-      "tag": "CONFIRMED",
-      "sources": "tennews.in",
-      "body": "Odisha CM proposes single recruitment test for similar posts across departments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: tennews.in",
-        "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8518240087463843917",
+      "id": "art-gov-5179969601968829689",
       "category": "Governance & Schemes Desk",
       "title": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted",
       "tag": "CONFIRMED",
@@ -517,7 +505,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4463082353844860711",
+      "id": "art-gov-6097418379174014048",
+      "category": "Governance & Schemes Desk",
+      "title": "JNVST Class 6 Admit Card 2026 Out: जेएनवीएसटी कक्षा 6 एडमिट कार्ड जारी, डायरेक्ट लिंक से हॉल टिकट डाउनलोड करें",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "JNVST Class 6 Admit Card 2026 Out: जेएनवीएसटी कक्षा 6 एडमिट कार्ड जारी, डायरेक्ट लिंक से हॉल टिकट डाउनलोड करें. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-952633246663834205",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7343645181077495827",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-380270744327506770",
       "category": "Governance & Schemes Desk",
       "title": "PESB Director (Finance) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -526,30 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1554700024563052297",
-      "category": "Governance & Schemes Desk",
-      "title": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs",
-      "tag": "CONFIRMED",
-      "sources": "The News Insight",
-      "body": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The News Insight",
-        "Update: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2956110819126099672",
-      "category": "Governance & Schemes Desk",
-      "title": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance",
-      "tag": "CONFIRMED",
-      "sources": "ETV Bharat",
-      "body": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: ETV Bharat",
-        "Update: Yesterday"
       ]
     }
   ]
