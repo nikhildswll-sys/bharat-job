@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "26 Nov 2026 | 11:51 PM IST",
+    "timestamp": "27 Nov 2026 | 12:01 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -62,7 +62,7 @@ window.ROZGAR_MARKET = {
             "code": "EUR",
             "symbol": "€",
             "rate": 101.43,
-            "change": "+0.17",
+            "change": "+0.18",
             "percent": "+0.17%",
             "is_up": true
         },
@@ -97,9 +97,9 @@ window.ROZGAR_MARKET = {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 61.31,
-            "change": "+0.18",
-            "percent": "+0.30%",
+            "rate": 61.32,
+            "change": "+0.19",
+            "percent": "+0.31%",
             "is_up": true
         },
         {
@@ -136,7 +136,7 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹121,860",
             "raw_price": 121860.0,
-            "percent": "+0.83%",
+            "percent": "+0.81%",
             "is_up": true
         },
         {
@@ -144,7 +144,7 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹111,620",
             "raw_price": 111620.0,
-            "percent": "+0.83%",
+            "percent": "+0.81%",
             "is_up": true
         },
         {
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "+3.05%",
+            "percent": "+2.92%",
             "is_up": true
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$91.47 (₹8,455)",
-            "raw_price": 91.47,
-            "percent": "+0.92%",
+            "price": "$91.63 (₹8,470)",
+            "raw_price": 91.63,
+            "percent": "+1.09%",
             "is_up": true
         }
     ],
