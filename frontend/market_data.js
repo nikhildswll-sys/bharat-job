@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "27 Nov 2026 | 12:21 AM IST",
+    "timestamp": "27 Nov 2026 | 12:31 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -71,7 +71,7 @@ window.ROZGAR_MARKET = {
             "code": "GBP",
             "symbol": "£",
             "rate": 121.15,
-            "change": "+0.21",
+            "change": "+0.22",
             "percent": "+0.18%",
             "is_up": true
         },
@@ -107,8 +107,8 @@ window.ROZGAR_MARKET = {
             "code": "SGD",
             "symbol": "S$",
             "rate": 71.64,
-            "change": "+0.14",
-            "percent": "+0.20%",
+            "change": "+0.15",
+            "percent": "+0.21%",
             "is_up": true
         },
         {
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹121,940",
-            "raw_price": 121940.0,
-            "percent": "+0.87%",
+            "price": "₹121,930",
+            "raw_price": 121930.0,
+            "percent": "+0.86%",
             "is_up": true
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹111,700",
-            "raw_price": 111700.0,
-            "percent": "+0.87%",
+            "price": "₹111,690",
+            "raw_price": 111690.0,
+            "percent": "+0.86%",
             "is_up": true
         },
         {
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "+3.06%",
+            "percent": "+3.03%",
             "is_up": true
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$91.63 (₹8,470)",
-            "raw_price": 91.63,
-            "percent": "+1.09%",
+            "price": "$91.65 (₹8,472)",
+            "raw_price": 91.65,
+            "percent": "+1.11%",
             "is_up": true
         }
     ],
