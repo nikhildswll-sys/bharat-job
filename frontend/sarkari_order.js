@@ -54,6 +54,8 @@ window.SARKARI_SLUG_ORDER = {
     "2026-ssc-cpo-si-sep26"
   ],
   "results": [
+    "rpsc-1st-grade-teacher-2025",
+    "sbi-bank-clerk-mains-2025",
     "sbi-clerk-backlog-2026",
     "rajasthan-set-2026",
     "up-co-operative-bank-various-post-2026",
@@ -76,9 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-group-d-level-1-recruitment-2026-online",
     "up-police-constable",
     "drdo-ceptam-11",
-    "utet-2026",
-    "rrb-alp-2026",
-    "pnb-bank-lbo-2026"
+    "utet-2026"
   ],
   "answer_keys": [
     "upsssc-havildar-instructor",
