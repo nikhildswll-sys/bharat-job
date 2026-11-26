@@ -1,17 +1,18 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "uksssc-police-constable-2026",
     "uppsc-ro-aro-oct26",
     "ukpsc-lower-pcs-2026",
+    "uksssc-police-constable-2026",
     "isro-sdsc-shar-apprentice-2026",
-    "upsssc-junior-engineer-je-electrical-2026",
-    "haryana-htet-online-form-2026",
     "uptet-2027-feb-exam",
     "upsssc-inter-12th-level-2026",
+    "upessc-up-tgt-2026",
+    "ecil-graduates-diploma-apprentices-2026",
+    "upsssc-junior-engineer-je-electrical-2026",
+    "haryana-htet-online-form-2026",
     "upsc-cds-i-2027",
     "coconut-development-various-post-2026",
-    "upessc-up-tgt-2026",
     "upsc-nda-na-i-2027",
     "aees-teaching-various-post-2026",
     "sidbi-bank-grade-a-b-2026",
@@ -23,14 +24,13 @@ window.SARKARI_SLUG_ORDER = {
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
     "asrb-icar-technical-assistant-2026",
-    "rssb-junior-engineer-2026",
-    "exim-bank-mt-manager-2026"
+    "rssb-junior-engineer-2026"
   ],
   "admit_cards": [
-    "rrb-ntpc-graduate-level-06-2026",
     "ssc-chsl-sep-2026",
-    "ssc-cpo-si-paper-i-2025",
     "upessc-prt-assistant-teacher-2026",
+    "rrb-ntpc-graduate-level-06-2026",
+    "ssc-cpo-si-paper-i-2025",
     "nta-ugc-net-december2026",
     "upsssc-cane-supervisor-2026",
     "upsssc-moharir-2022",
