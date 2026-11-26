@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 7
+        "count": 8
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -824,6 +824,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.A, B.Com, ITI",
         "notification_url": "https://www.nclcil.in/media/documents/MMSKY_Hindi_Notification_No._864.pdf",
         "apply_url": "https://www.nclcil.in/media/documents/MMSKY_Hindi_Notification_No._864.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-aft-chandigarh-26-11-2626-11-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "26/11/2626/11/2026",
+        "title": "AFT Chandigarh",
+        "post_name": "AFT Chandigarh Vacancy 2026 - 57 Stenographer, DEO and More PostsAFT Chandigarh Vacancy 2026",
+        "vacancies": "Stenographer, DEO and More – 57 Posts",
+        "qualification": "57 Posts",
+        "last_date": "10TH, 12TH, Diploma, Graduate",
+        "notification_url": "https://aft.gov.in/public/upload_document/1795670671.pdf",
+        "apply_url": "https://aft.gov.in",
         "status": "Application Open"
     },
     {

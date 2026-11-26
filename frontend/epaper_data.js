@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8816804356848344222",
+      "id": "art-top-2545077092673959203",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Village Panchayat Secretary Recruitment 2026 Notification Out; Check Eligibility & Vacancy Details Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3568696137155635843",
+      "id": "art-top-3639012201544320477",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-383356082585766229",
+      "id": "art-top-7561457036312568599",
       "category": "Jobs & Recruitment Desk",
       "title": "Bihar Vidhan Sabha Junior Secretariat Assistant Recruitment 2026 Notification Out For 15 Posts, Apply Online Starts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2902198568444614927",
+      "id": "art-top-421540597707193001",
       "category": "Jobs & Recruitment Desk",
       "title": "CSPDCL Recruitment 2026 Last Date Extended - Apply Online for 1,501 AE, JE, DEO and Other Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1124586278534432732",
+      "id": "art-top-7774444123403363947",
       "category": "Jobs & Recruitment Desk",
       "title": "VPA Dy. Chief Vigilance Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1908650857043770050",
+      "id": "art-top-5864792374471043304",
       "category": "Jobs & Recruitment Desk",
       "title": "APCRDA Assistant Director Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5213278236765990606",
+      "id": "art-top-3928004643063148200",
       "category": "Jobs & Recruitment Desk",
       "title": "APPSC Recruitment 2026 Last Date Extended – Apply Online for 106 Assistant Motor Vehicle Inspector, Lab Assistant and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3981953533899552970",
+      "id": "art-edt-2820196398544556285",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Prelims admit card 2026: Where and how to download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8088806808717358307",
+      "id": "art-edt-6186271556940901550",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET 2026: Admit Card When? Check Exam Day Guidelines",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2780488124139474672",
+      "id": "art-edt-2733156613640650818",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level admit card 2026 to be released today: Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -369,23 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Rajasthan CET 12th Level admit card 2026 to be released today: Check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-3830971520902824987",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RSSB Rajasthan CET 12th Level Admit Card 2026 out today on official website",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "RSSB Rajasthan CET 12th Level Admit Card 2026 out today on official website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Business Standard",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3621601627485511445",
+      "id": "art-edt-3890240845561480739",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -397,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8006335696433653328",
+      "id": "art-edt-2565911447702148659",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RSSB Rajasthan CET 12th Level Admit Card 2026 out today on official website",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "RSSB Rajasthan CET 12th Level Admit Card 2026 out today on official website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8052573747948670042",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB CET 12th Level Admit Card 2026: Hall ticket available from November 26, Check download link and exam dates",
       "tag": "REPORTED",
@@ -409,31 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1443620338845649737",
+      "id": "art-eco-8873363896053373280",
       "category": "Economy & Industry Hiring",
-      "title": "Indian students choosing UK master's courses for jobs, not just degrees: AI course interest rises 43% as",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Indian students choosing UK master's courses for jobs, not just degrees: AI course interest rises 43% as. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7438943656414714652",
-      "category": "Economy & Industry Hiring",
-      "title": "Jobs and salaries will grow only if industry, labour unions and Govt align their boats",
+      "title": "India's unincorporated sector adds 1.5 crore establishments, employment rises 17%",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "Jobs and salaries will grow only if industry, labour unions and Govt align their boats. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "India's unincorporated sector adds 1.5 crore establishments, employment rises 17%. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 4 hours ago"
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-5941408525720511119",
+      "id": "art-eco-5296600618121425945",
       "category": "Economy & Industry Hiring",
       "title": "IBM ends US visa sponsorship; India workers face 80% pay cut or job loss",
       "tag": "REPORTED",
@@ -445,91 +433,91 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1133318317418130521",
+      "id": "art-eco-1961002710745307476",
       "category": "Economy & Industry Hiring",
-      "title": "Prolonged Suspension And Delayed Payment Of Salary: Supreme Court Examines Employee’s Right To Consequential Benefits",
+      "title": "Google Cloud Cuts 30 Jobs In India, Denies Mass Layoffs",
       "tag": "REPORTED",
-      "sources": "Legal 500",
-      "body": "Prolonged Suspension And Delayed Payment Of Salary: Supreme Court Examines Employee’s Right To Consequential Benefits. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "BW People",
+      "body": "Google Cloud Cuts 30 Jobs In India, Denies Mass Layoffs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Legal 500",
-        "Timeline: 14 hours ago"
+        "Source: BW People",
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-3027585005549006903",
+      "id": "art-eco-8224200820874638017",
       "category": "Economy & Industry Hiring",
-      "title": "Hiring demand rises 19 pc in October, led by banking, finance jobs: Report - People Matters",
+      "title": "Air India examines potential workforce surplus of up to 10,000 employees amid restructuring",
+      "tag": "REPORTED",
+      "sources": "HR Katha",
+      "body": "Air India examines potential workforce surplus of up to 10,000 employees amid restructuring. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: HR Katha",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-3857648204174763759",
+      "category": "Economy & Industry Hiring",
+      "title": "Wipro to take over 3,000 BP finance employees in India, Hungary and Malaysia - People Matters",
       "tag": "REPORTED",
       "sources": "People Matters - HR News",
-      "body": "Hiring demand rises 19 pc in October, led by banking, finance jobs: Report - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Wipro to take over 3,000 BP finance employees in India, Hungary and Malaysia - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
-        "Timeline: Yesterday"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-7066660590703060662",
+      "id": "art-eco-3905095872686859150",
       "category": "Economy & Industry Hiring",
-      "title": "Minimum Salary Changes Announced",
+      "title": "Tamil Nadu Announces 15 Days Paternity Leave For Government Employees",
       "tag": "REPORTED",
-      "sources": "Fragomen",
-      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "Tamil Nadu Announces 15 Days Paternity Leave For Government Employees. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Fragomen",
-        "Timeline: 2 days ago"
+        "Source: NDTV",
+        "Timeline: 53 minutes ago"
       ]
     },
     {
-      "id": "art-gov-3519577571441152001",
+      "id": "art-gov-6564996242569175417",
       "category": "Governance & Schemes Desk",
-      "title": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute",
+      "title": "Rebuilding Trust in Public Recruitment: West Bengal’s One Lakh Jobs Drive under Budget 2026-27 - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
       "sources": "IMPRI Impact and Policy Research Institute",
-      "body": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Rebuilding Trust in Public Recruitment: West Bengal’s One Lakh Jobs Drive under Budget 2026-27 - IMPRI Impact and Policy Research Institute. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: IMPRI Impact and Policy Research Institute",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7274121505972416599",
+      "id": "art-gov-6492364321924437633",
       "category": "Governance & Schemes Desk",
-      "title": "Kashmir EOW Chargesheets Three in Government Job Recruitment Certificate Fraud Case",
+      "title": "Odisha CM proposes single recruitment test for similar posts across departments",
       "tag": "CONFIRMED",
-      "sources": "The 420.in",
-      "body": "Kashmir EOW Chargesheets Three in Government Job Recruitment Certificate Fraud Case. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "tennews.in",
+      "body": "Odisha CM proposes single recruitment test for similar posts across departments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The 420.in",
-        "Update: 46 minutes ago"
+        "Source: tennews.in",
+        "Update: 17 hours ago"
       ]
     },
     {
-      "id": "art-gov-8185480355918001027",
+      "id": "art-gov-397254216769134371",
       "category": "Governance & Schemes Desk",
-      "title": "APPSC Assistant Professor Hall Ticket 2026 Out at psc.ap.gov.in, Download PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "APPSC Assistant Professor Hall Ticket 2026 Out at psc.ap.gov.in, Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-9080258104228453371",
-      "category": "Governance & Schemes Desk",
-      "title": "Central Bank of India Recruitment 2026 – Apply Offline for 5 Office Assistant, Attendant and More Posts",
+      "title": "ECHS Recruitment 2026: 4 Posts, Offline Form",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Central Bank of India Recruitment 2026 – Apply Offline for 5 Office Assistant, Attendant and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "ECHS Recruitment 2026: 4 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 3 hours ago"
+        "Update: 11 minutes ago"
       ]
     },
     {
-      "id": "art-gov-8132330576204878833",
+      "id": "art-gov-8338144569060253857",
       "category": "Governance & Schemes Desk",
       "title": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs",
       "tag": "CONFIRMED",
@@ -537,19 +525,31 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The News Insight",
-        "Update: 17 hours ago"
+        "Update: 18 hours ago"
       ]
     },
     {
-      "id": "art-gov-97789948829494275",
+      "id": "art-gov-4927122100989221222",
       "category": "Governance & Schemes Desk",
-      "title": "Odisha CM Suggests Annual Recruitment Calendar, Single Exam For Similar Posts",
+      "title": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance",
       "tag": "CONFIRMED",
-      "sources": "News18",
-      "body": "Odisha CM Suggests Annual Recruitment Calendar, Single Exam For Similar Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "ETV Bharat",
+      "body": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: News18",
-        "Update: 4 hours ago"
+        "Source: ETV Bharat",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-2749483552903194703",
+      "category": "Governance & Schemes Desk",
+      "title": "AFT Chandigarh Recruitment 2027 – Apply Offline for 57 Stenographer, DEO and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AFT Chandigarh Recruitment 2027 – Apply Offline for 57 Stenographer, DEO and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 5 minutes ago"
       ]
     }
   ]
