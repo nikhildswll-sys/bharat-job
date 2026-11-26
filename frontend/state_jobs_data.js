@@ -334,18 +334,18 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-district-programme-officer-mirzapur-26-11-2626-11-2026",
+        "id": "up-dpo-mirzapur-26-11-2626-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
         "state_badge": "UP",
         "state_color": "amber",
         "official_portal": "https://uppsc.up.nic.in",
         "post_date": "26/11/2626/11/2026",
-        "title": "District Programme Officer, Mirzapur",
-        "post_name": "District Programme Officer, Mirzapur Vacancy 2026 - 167 Anganwadi Sahayika PostsDistrict Programme Officer, Mirzapur Anganwadi Sahayika Vacancy 2026",
+        "title": "DPO Mirzapur",
+        "post_name": "DPO Mirzapur Vacancy 2026 - 167 Anganwadi Sahayika PostsDPO Mirzapur Anganwadi Sahayika Vacancy 2026",
         "vacancies": "Anganwadi Sahayika – 167 Posts",
         "qualification": "167 Posts",
-        "last_date": "12TH, Graduate, Post Graduate, Intermediate",
+        "last_date": "12TH, Intermediate",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795602456.pdf",
         "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795602456.pdf",
         "status": "Application Open"
