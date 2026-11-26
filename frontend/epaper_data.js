@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8032153160423835757",
+      "id": "art-top-185302161386362249",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Village Panchayat Secretary Recruitment 2026 Notification Out; Check Eligibility & Vacancy Details Here",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TNRD Village Panchayat Secretary Recruitment 2026 Notification Out; Check Eligibility & Vacancy Details Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Jagran Josh",
-        "Reported: 15 hours ago",
+        "Reported: 16 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2127930918466142540",
+      "id": "art-top-7619037673069912829",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026, Today is Last Date To Apply For 1500 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-403124906242846596",
+      "id": "art-top-7142729964154928777",
       "category": "Jobs & Recruitment Desk",
       "title": "DPIIT Junior Consultant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4515853817847491304",
+      "id": "art-top-5538221005012405714",
       "category": "Jobs & Recruitment Desk",
       "title": "CDSCO Recruitment 2026 – Apply Offline for 14 Additional Drugs Controller, Joint Drugs Controller and More Posts",
       "tag": "CONFIRMED",
@@ -298,20 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7035095610760486198",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Gandhinagar Project Associate I (Videographer) Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Gandhinagar Project Associate I (Videographer) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4707420466946618764",
+      "id": "art-top-6458451068700738540",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Coast Guard Recruitment 2026 – Apply Offline for Engine Driver, MTS and More Posts",
       "tag": "CONFIRMED",
@@ -324,20 +311,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7056019254427966655",
+      "id": "art-top-6352633708713127222",
       "category": "Jobs & Recruitment Desk",
-      "title": "CRSU Jind Teaching Recruitment 2026 Out - Apply Online for 68 Professor, Associate Professor and Assistant Professor Posts",
+      "title": "IIT Gandhinagar Project Associate I (Videographer) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "CRSU Jind Teaching Recruitment 2026 Out - Apply Online for 68 Professor, Associate Professor and Assistant Professor Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIT Gandhinagar Project Associate I (Videographer) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 16 hours ago",
+        "Reported: 12 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6092975311056232213",
+      "id": "art-top-534917898414877230",
+      "category": "Jobs & Recruitment Desk",
+      "title": "FMU Project Associate Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "FMU Project Associate Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 15 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-2525653050367113107",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level admit card 2026 to be released on November 26: Check complete details here",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Rajasthan CET 12th Level admit card 2026 to be released on November 26: Check complete details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 16 hours ago"
+        "Published: 17 hours ago"
       ]
     },
     {
-      "id": "art-edt-3304329555335282854",
+      "id": "art-edt-2313845725658582370",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSSSC Cane Supervisor Admit Card 2026 (OUT): Download Hall Ticket PDF Link Active Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3318991932261392032",
+      "id": "art-edt-1979061702232609675",
       "category": "Admit Cards & Exam Desk",
       "title": "JNVST Class 6 Admit Card 2027 released for November 28 exam, check download steps and details here",
       "tag": "REPORTED",
@@ -373,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5054242731294479603",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET City Slip 2026 LIVE: NTA December intimation slip today; admit card, paper pattern",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "UGC NET City Slip 2026 LIVE: NTA December intimation slip today; admit card, paper pattern. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5904746354911607332",
+      "id": "art-edt-3270163094570573543",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable Exam Date 2026 OUT: Admit card to be out soon; Check important details",
       "tag": "REPORTED",
@@ -397,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4287745556101203110",
+      "id": "art-edt-9030016598748439273",
       "category": "Admit Cards & Exam Desk",
       "title": "SUPER TET Admit Card 2026, Release Date, Direct Link & Exam Guidelines",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1319362734986590315",
+      "id": "art-edt-1081637511154098141",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NLU Delhi issues AILET 2027 admit card; exam on December 13",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "NLU Delhi issues AILET 2027 admit card; exam on December 13. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1450106138647339225",
       "category": "Economy & Industry Hiring",
       "title": "India needs 80 lakh jobs a year: Can cheaper imports be the answer?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3200122584069969856",
+      "id": "art-eco-7075745564948277107",
       "category": "Economy & Industry Hiring",
       "title": "Prolonged Suspension And Delayed Payment Of Salary: Supreme Court Examines Employee’s Right To Consequential Benefits",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5196752457631237998",
+      "id": "art-eco-5488931305258478185",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi wants ITI courses aligned with industry needs, jobs closer to home",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1122174312039768694",
+      "id": "art-eco-7358587862498501530",
       "category": "Economy & Industry Hiring",
       "title": "Tech Layoffs: Google, Microsoft campus hiring plans under scrutiny as India job fears resurface",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2004465816173054550",
+      "id": "art-eco-228881335012317001",
       "category": "Economy & Industry Hiring",
       "title": "ESOP Tax Implications for Indian Employees Working Overseas",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6093954233097565967",
+      "id": "art-eco-3981892019664696784",
       "category": "Economy & Industry Hiring",
       "title": "The good and bad of India’s small biz boom",
       "tag": "REPORTED",
@@ -481,43 +481,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8839910056923594844",
+      "id": "art-gov-5424828221989128738",
       "category": "Governance & Schemes Desk",
-      "title": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute",
+      "title": "Rebuilding Trust in Public Recruitment: West Bengal’s One Lakh Jobs Drive under Budget 2026-27 - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
       "sources": "IMPRI Impact and Policy Research Institute",
-      "body": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Rebuilding Trust in Public Recruitment: West Bengal’s One Lakh Jobs Drive under Budget 2026-27 - IMPRI Impact and Policy Research Institute. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: IMPRI Impact and Policy Research Institute",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2143457462339612814",
+      "id": "art-gov-5066391671656375394",
       "category": "Governance & Schemes Desk",
-      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
+      "title": "Odisha CM proposes single recruitment test for similar posts across departments",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "tennews.in",
+      "body": "Odisha CM proposes single recruitment test for similar posts across departments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
-        "Update: Yesterday"
+        "Source: tennews.in",
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-1560501299567201396",
+      "id": "art-gov-6363534675491169869",
       "category": "Governance & Schemes Desk",
-      "title": "JNVST Class 6 Admit Card 2026 Out: जेएनवीएसटी कक्षा 6 एडमिट कार्ड जारी, डायरेक्ट लिंक से हॉल टिकट डाउनलोड करें",
+      "title": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "JNVST Class 6 Admit Card 2026 Out: जेएनवीएसटी कक्षा 6 एडमिट कार्ड जारी, डायरेक्ट लिंक से हॉल टिकट डाउनलोड करें. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 19 hours ago"
+        "Update: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-5345525853799353708",
+      "id": "art-gov-4520797954372577217",
       "category": "Governance & Schemes Desk",
       "title": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5800620941811317491",
+      "id": "art-gov-9049585540233589384",
       "category": "Governance & Schemes Desk",
       "title": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5411046398058574917",
+      "id": "art-gov-6387739768123346430",
       "category": "Governance & Schemes Desk",
       "title": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Pragativadi",
-        "Update: 9 hours ago"
+        "Update: 10 hours ago"
       ]
     }
   ]
