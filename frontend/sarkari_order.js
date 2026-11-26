@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "admit_cards": [
     "ssc-cpo-si-paper-i-2025",
+    "nta-ugc-net-december2026",
     "upsssc-cane-supervisor-2026",
     "ssc-chsl-sep-2026",
     "upessc-prt-assistant-teacher-2026",
@@ -37,7 +38,6 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-bssc-stenographer-recruitment-2025-chk",
     "bhel-artisan-various-trade-post-2026",
     "rrb-ntpc-inter-level-2025",
-    "nta-ugc-net-december2026",
     "2026-mp-police-constable-sep26",
     "delhi-high-court-spa-pa-2026",
     "bihar-board-class-10th-12th-2027",
