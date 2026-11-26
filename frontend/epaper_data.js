@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1736933944911302108",
+      "id": "art-top-8816804356848344222",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Village Panchayat Secretary Recruitment 2026 Notification Out; Check Eligibility & Vacancy Details Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6196036065414913663",
+      "id": "art-top-3568696137155635843",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2761608811388377063",
+      "id": "art-top-383356082585766229",
       "category": "Jobs & Recruitment Desk",
       "title": "Bihar Vidhan Sabha Junior Secretariat Assistant Recruitment 2026 Notification Out For 15 Posts, Apply Online Starts",
       "tag": "CONFIRMED",
@@ -285,33 +285,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6342060831854952060",
+      "id": "art-top-2902198568444614927",
       "category": "Jobs & Recruitment Desk",
-      "title": "ICMR-NIRT Recruitment 2026: 5 Posts, Offline Form",
+      "title": "CSPDCL Recruitment 2026 Last Date Extended - Apply Online for 1,501 AE, JE, DEO and Other Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "ICMR-NIRT Recruitment 2026: 5 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "CSPDCL Recruitment 2026 Last Date Extended - Apply Online for 1,501 AE, JE, DEO and Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7259306384436808672",
+      "id": "art-top-1124586278534432732",
       "category": "Jobs & Recruitment Desk",
-      "title": "University of Calicut Disability Management Officer Recruitment 2026 – Apply Offline",
+      "title": "VPA Dy. Chief Vigilance Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "University of Calicut Disability Management Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "VPA Dy. Chief Vigilance Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1786602833012472051",
+      "id": "art-top-1908650857043770050",
       "category": "Jobs & Recruitment Desk",
       "title": "APCRDA Assistant Director Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-721435871936176878",
+      "id": "art-top-5213278236765990606",
       "category": "Jobs & Recruitment Desk",
       "title": "APPSC Recruitment 2026 Last Date Extended – Apply Online for 106 Assistant Motor Vehicle Inspector, Lab Assistant and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1690618873301464041",
+      "id": "art-edt-3981953533899552970",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Prelims admit card 2026: Where and how to download",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPPSC PCS Prelims admit card 2026: Where and how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-6180704080220066701",
+      "id": "art-edt-8088806808717358307",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET 2026: Admit Card When? Check Exam Day Guidelines",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4813760199498632821",
+      "id": "art-edt-2780488124139474672",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level admit card 2026 to be released today: Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1652108606089855577",
+      "id": "art-edt-3830971520902824987",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Rajasthan CET 12th Level Admit Card 2026 out today on official website",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6565296877373186386",
+      "id": "art-edt-3621601627485511445",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5948869229690156686",
+      "id": "art-edt-8006335696433653328",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB CET 12th Level Admit Card 2026: Hall ticket available from November 26, Check download link and exam dates",
       "tag": "REPORTED",
@@ -409,79 +409,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-59637956272664407",
+      "id": "art-eco-1443620338845649737",
       "category": "Economy & Industry Hiring",
-      "title": "India's unincorporated sector adds 1.5 crore establishments, employment rises 17%",
+      "title": "Indian students choosing UK master's courses for jobs, not just degrees: AI course interest rises 43% as",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "India's unincorporated sector adds 1.5 crore establishments, employment rises 17%. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "Indian students choosing UK master's courses for jobs, not just degrees: AI course interest rises 43% as. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-31806456339714382",
-      "category": "Economy & Industry Hiring",
-      "title": "Air India examines potential workforce surplus of up to 10,000 employees amid restructuring",
-      "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "Air India examines potential workforce surplus of up to 10,000 employees amid restructuring. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: HR Katha",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-448868761641055817",
-      "category": "Economy & Industry Hiring",
-      "title": "Wipro to take over 3,000 BP finance employees in India, Hungary and Malaysia - People Matters",
-      "tag": "REPORTED",
-      "sources": "People Matters - HR News",
-      "body": "Wipro to take over 3,000 BP finance employees in India, Hungary and Malaysia - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: People Matters - HR News",
+        "Source: The Times of India",
         "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-7237347717430267203",
+      "id": "art-eco-7438943656414714652",
       "category": "Economy & Industry Hiring",
-      "title": "Wipro To Take Over 3,000 BP Finance Employees Across India, Hungary And Malaysia",
+      "title": "Jobs and salaries will grow only if industry, labour unions and Govt align their boats",
       "tag": "REPORTED",
-      "sources": "BW People",
-      "body": "Wipro To Take Over 3,000 BP Finance Employees Across India, Hungary And Malaysia. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "Jobs and salaries will grow only if industry, labour unions and Govt align their boats. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: BW People",
-        "Timeline: 1 hour ago"
+        "Source: India Today",
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-4774643590951074143",
+      "id": "art-eco-5941408525720511119",
       "category": "Economy & Industry Hiring",
-      "title": "Win For Jet Airways Employees After 7-Year Battle, Will Get Rs 480 Crore Dues",
+      "title": "IBM ends US visa sponsorship; India workers face 80% pay cut or job loss",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Win For Jet Airways Employees After 7-Year Battle, Will Get Rs 480 Crore Dues. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "IBM ends US visa sponsorship; India workers face 80% pay cut or job loss. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV",
-        "Timeline: 3 hours ago"
+        "Source: Business Standard",
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-1590011900246011247",
+      "id": "art-eco-1133318317418130521",
       "category": "Economy & Industry Hiring",
-      "title": "Tech Layoffs: Google, Microsoft campus hiring plans under scrutiny as India job fears resurface",
+      "title": "Prolonged Suspension And Delayed Payment Of Salary: Supreme Court Examines Employee’s Right To Consequential Benefits",
       "tag": "REPORTED",
-      "sources": "Storyboard18",
-      "body": "Tech Layoffs: Google, Microsoft campus hiring plans under scrutiny as India job fears resurface. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Legal 500",
+      "body": "Prolonged Suspension And Delayed Payment Of Salary: Supreme Court Examines Employee’s Right To Consequential Benefits. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Storyboard18",
+        "Source: Legal 500",
+        "Timeline: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3027585005549006903",
+      "category": "Economy & Industry Hiring",
+      "title": "Hiring demand rises 19 pc in October, led by banking, finance jobs: Report - People Matters",
+      "tag": "REPORTED",
+      "sources": "People Matters - HR News",
+      "body": "Hiring demand rises 19 pc in October, led by banking, finance jobs: Report - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: People Matters - HR News",
         "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2225436330147886682",
+      "id": "art-eco-7066660590703060662",
+      "category": "Economy & Industry Hiring",
+      "title": "Minimum Salary Changes Announced",
+      "tag": "REPORTED",
+      "sources": "Fragomen",
+      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Fragomen",
+        "Timeline: 2 days ago"
+      ]
+    },
+    {
+      "id": "art-gov-3519577571441152001",
       "category": "Governance & Schemes Desk",
       "title": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9003306217500748543",
-      "category": "Governance & Schemes Desk",
-      "title": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2509602046406619152",
+      "id": "art-gov-7274121505972416599",
       "category": "Governance & Schemes Desk",
       "title": "Kashmir EOW Chargesheets Three in Government Job Recruitment Certificate Fraud Case",
       "tag": "CONFIRMED",
@@ -513,23 +501,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Kashmir EOW Chargesheets Three in Government Job Recruitment Certificate Fraud Case. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The 420.in",
-        "Update: 36 minutes ago"
+        "Update: 46 minutes ago"
       ]
     },
     {
-      "id": "art-gov-7161768837437993489",
+      "id": "art-gov-8185480355918001027",
       "category": "Governance & Schemes Desk",
-      "title": "Rajasthan CET Graduation Level Exam Centre List 2026: Check the Complete List and Other Details Here",
+      "title": "APPSC Assistant Professor Hall Ticket 2026 Out at psc.ap.gov.in, Download PDF",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Rajasthan CET Graduation Level Exam Centre List 2026: Check the Complete List and Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "APPSC Assistant Professor Hall Ticket 2026 Out at psc.ap.gov.in, Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 2 hours ago"
+        "Source: Adda247",
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-3461509086214266944",
+      "id": "art-gov-9080258104228453371",
+      "category": "Governance & Schemes Desk",
+      "title": "Central Bank of India Recruitment 2026 – Apply Offline for 5 Office Assistant, Attendant and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Central Bank of India Recruitment 2026 – Apply Offline for 5 Office Assistant, Attendant and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8132330576204878833",
       "category": "Governance & Schemes Desk",
       "title": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5825952319345464932",
+      "id": "art-gov-97789948829494275",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM Suggests Annual Recruitment Calendar, Single Exam For Similar Posts",
       "tag": "CONFIRMED",
