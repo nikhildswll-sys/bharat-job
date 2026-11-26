@@ -844,6 +844,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-svsu-26-11-2626-11-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "26/11/2626/11/2026",
+        "title": "SVSU",
+        "post_name": "SVSU Vacancy 2026 - 45 Skill Instructor PostsSVSU Skill Instructor Vacancy 2026",
+        "vacancies": "Skill Instructor – 45 Posts",
+        "qualification": "45 Posts",
+        "last_date": "Graduate, Post Graduate, B.A, B.Des, B.Pharma, B.Sc, B.Tech/B.E, B.Voc, BCA, M.A, M.Des, M.E/M.Tech, M.Phil/Ph.D, M.Sc, M.Voc, MCA",
+        "notification_url": "https://svsu.ac.in/wp-content/uploads/2026/11/Corrigendum.pdf",
+        "apply_url": "https://svsu.ac.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-aft-chandigarh-26-11-2626-11-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -943,23 +960,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, B.Sc",
         "notification_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795520940_9576.pdf",
         "apply_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795520940_9576.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-svsu-23-11-2623-11-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "23/11/2623/11/2026",
-        "title": "SVSU",
-        "post_name": "SVSU Vacancy 2026 - 45 Skill Instructor PostsSVSU Skill Instructor Vacancy 2026",
-        "vacancies": "Skill Instructor – 45 Posts",
-        "qualification": "45 Posts",
-        "last_date": "Graduate, Post Graduate, B.A, B.Des, B.Pharma, B.Sc, B.Tech/B.E, B.Voc, BCA, M.A, M.Des, M.E/M.Tech, M.Phil/Ph.D, M.Sc, M.Voc, MCA",
-        "notification_url": "https://svsu.ac.in/wp-content/uploads/2026/11/Corrigendum.pdf",
-        "apply_url": "https://svsu.ac.in/",
         "status": "Application Open"
     },
     {
