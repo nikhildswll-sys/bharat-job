@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "27 Nov 2026 | 01:11 AM IST",
+    "timestamp": "27 Nov 2026 | 01:21 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -81,14 +81,14 @@ window.ROZGAR_MARKET = {
             "symbol": "د.إ",
             "rate": 25.12,
             "change": "+0.06",
-            "percent": "+0.23%",
+            "percent": "+0.24%",
             "is_up": true
         },
         {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 64.86,
+            "rate": 64.87,
             "change": "-0.02",
             "percent": "-0.03%",
             "is_up": false
@@ -108,7 +108,7 @@ window.ROZGAR_MARKET = {
             "symbol": "S$",
             "rate": 71.64,
             "change": "+0.15",
-            "percent": "+0.21%",
+            "percent": "+0.20%",
             "is_up": true
         },
         {
