@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 5
+        "count": 6
     },
     "haryana": {
         "name": "Haryana",
@@ -722,6 +722,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma",
         "notification_url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1794922282.pdf",
         "apply_url": "https://sso.rajasthan.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-esic-26-11-2626-11-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "26/11/2626/11/2026",
+        "title": "ESIC",
+        "post_name": "ESIC Vacancy 2026 - 37 Senior Resident, Specialist PostsESIC Vacancy 2026",
+        "vacancies": "Senior Resident, Specialist – 37 Posts",
+        "qualification": "37 Posts",
+        "last_date": "MBBS, MS/MD, PG Diploma",
+        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_ON_04TH_DECEMBER_2026_FOR_THE_POST_OF_CONTRACTUAL_SENIOR_RESIDENT_3_YEARS_TENURE_AND_FULL_TIME_PART_TIME_CONTRACTUAL_SPECIALISTSAT_ESIC_HOSPITAL_SONAGIRI_BHOPAL_462022_M_P_1795672407.pdf",
+        "apply_url": "https://www.esic.gov.in",
         "status": "Application Open"
     },
     {
