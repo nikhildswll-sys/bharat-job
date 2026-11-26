@@ -1,25 +1,12 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "26 November 2026, 04:31 IST",
-  "total": 13,
+  "updated_at": "26 November 2026, 04:41 IST",
+  "total": 12,
   "syllabus": [
     {
       "title": "UKPSC Lower PCS Online Form 2026",
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/ukpsc-lower-pcs-2026/",
       "slug": "ukpsc-lower-pcs",
-      "pattern": "Tier 1 & Tier 2 / Scheme",
-      "subjects": [
-        "General Awareness",
-        "Reasoning",
-        "Quantitative Aptitude",
-        "Technical Subject"
-      ]
-    },
-    {
-      "title": "RRB NTPC 10+2 UG Correction / Edit Form 2026 – Last Date Today",
-      "category": "Official Exam Syllabus",
-      "url": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-07-2026/",
-      "slug": "rrb-ntpc-inter-level-07",
       "pattern": "Tier 1 & Tier 2 / Scheme",
       "subjects": [
         "General Awareness",
