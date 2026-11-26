@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4439372613701482713",
+      "id": "art-top-1736933944911302108",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Village Panchayat Secretary Recruitment 2026 Notification Out; Check Eligibility & Vacancy Details Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-674450393608485632",
+      "id": "art-top-6196036065414913663",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4028788354081988455",
+      "id": "art-top-2761608811388377063",
       "category": "Jobs & Recruitment Desk",
       "title": "Bihar Vidhan Sabha Junior Secretariat Assistant Recruitment 2026 Notification Out For 15 Posts, Apply Online Starts",
       "tag": "CONFIRMED",
@@ -285,12 +285,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1983278206342605936",
+      "id": "art-top-6342060831854952060",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIT Guwahati Technical Assistant Recruitment 2026 – Apply Online",
+      "title": "ICMR-NIRT Recruitment 2026: 5 Posts, Offline Form",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IIT Guwahati Technical Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "ICMR-NIRT Recruitment 2026: 5 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2904475835004799906",
+      "id": "art-top-7259306384436808672",
       "category": "Jobs & Recruitment Desk",
       "title": "University of Calicut Disability Management Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "University of Calicut Disability Management Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-9194532228324001228",
+      "id": "art-top-1786602833012472051",
       "category": "Jobs & Recruitment Desk",
       "title": "APCRDA Assistant Director Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3976469179940107385",
+      "id": "art-top-721435871936176878",
       "category": "Jobs & Recruitment Desk",
       "title": "APPSC Recruitment 2026 Last Date Extended – Apply Online for 106 Assistant Motor Vehicle Inspector, Lab Assistant and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4525638286511607967",
+      "id": "art-edt-1690618873301464041",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Prelims admit card 2026: Where and how to download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6635249317868698292",
+      "id": "art-edt-6180704080220066701",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET 2026: Admit Card When? Check Exam Day Guidelines",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8615155662549354917",
+      "id": "art-edt-4813760199498632821",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level admit card 2026 to be released today: Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2854239519896467489",
+      "id": "art-edt-1652108606089855577",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Rajasthan CET 12th Level Admit Card 2026 out today on official website",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-177648370501053803",
+      "id": "art-edt-6565296877373186386",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1820102819139953308",
+      "id": "art-edt-5948869229690156686",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB CET 12th Level Admit Card 2026: Hall ticket available from November 26, Check download link and exam dates",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RSSB CET 12th Level Admit Card 2026: Hall ticket available from November 26, Check download link and exam dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-3345931246655632676",
+      "id": "art-eco-59637956272664407",
       "category": "Economy & Industry Hiring",
       "title": "India's unincorporated sector adds 1.5 crore establishments, employment rises 17%",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4382212618464484835",
+      "id": "art-eco-31806456339714382",
       "category": "Economy & Industry Hiring",
       "title": "Air India examines potential workforce surplus of up to 10,000 employees amid restructuring",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6843542288819680275",
+      "id": "art-eco-448868761641055817",
       "category": "Economy & Industry Hiring",
       "title": "Wipro to take over 3,000 BP finance employees in India, Hungary and Malaysia - People Matters",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5734055621417605537",
+      "id": "art-eco-7237347717430267203",
       "category": "Economy & Industry Hiring",
       "title": "Wipro To Take Over 3,000 BP Finance Employees Across India, Hungary And Malaysia",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-250190551349800819",
+      "id": "art-eco-4774643590951074143",
       "category": "Economy & Industry Hiring",
       "title": "Win For Jet Airways Employees After 7-Year Battle, Will Get Rs 480 Crore Dues",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Win For Jet Airways Employees After 7-Year Battle, Will Get Rs 480 Crore Dues. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-2992045986654586412",
+      "id": "art-eco-1590011900246011247",
       "category": "Economy & Industry Hiring",
       "title": "Tech Layoffs: Google, Microsoft campus hiring plans under scrutiny as India job fears resurface",
       "tag": "REPORTED",
@@ -481,31 +481,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8995448742319908384",
+      "id": "art-gov-2225436330147886682",
       "category": "Governance & Schemes Desk",
-      "title": "Rebuilding Trust in Public Recruitment: West Bengal’s One Lakh Jobs Drive under Budget 2026-27 - IMPRI Impact and Policy Research Institute",
+      "title": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
       "sources": "IMPRI Impact and Policy Research Institute",
-      "body": "Rebuilding Trust in Public Recruitment: West Bengal’s One Lakh Jobs Drive under Budget 2026-27 - IMPRI Impact and Policy Research Institute. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: IMPRI Impact and Policy Research Institute",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-3415120874536889193",
+      "id": "art-gov-9003306217500748543",
       "category": "Governance & Schemes Desk",
-      "title": "Odisha CM proposes single recruitment test for similar posts across departments",
+      "title": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted",
       "tag": "CONFIRMED",
-      "sources": "tennews.in",
-      "body": "Odisha CM proposes single recruitment test for similar posts across departments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: tennews.in",
-        "Update: 16 hours ago"
+        "Source: Jagran Josh",
+        "Update: 23 hours ago"
       ]
     },
     {
-      "id": "art-gov-240020424683649473",
+      "id": "art-gov-2509602046406619152",
+      "category": "Governance & Schemes Desk",
+      "title": "Kashmir EOW Chargesheets Three in Government Job Recruitment Certificate Fraud Case",
+      "tag": "CONFIRMED",
+      "sources": "The 420.in",
+      "body": "Kashmir EOW Chargesheets Three in Government Job Recruitment Certificate Fraud Case. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The 420.in",
+        "Update: 36 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-7161768837437993489",
+      "category": "Governance & Schemes Desk",
+      "title": "Rajasthan CET Graduation Level Exam Centre List 2026: Check the Complete List and Other Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Rajasthan CET Graduation Level Exam Centre List 2026: Check the Complete List and Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3461509086214266944",
       "category": "Governance & Schemes Desk",
       "title": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs",
       "tag": "CONFIRMED",
@@ -517,38 +541,14 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8423349202315878986",
+      "id": "art-gov-5825952319345464932",
       "category": "Governance & Schemes Desk",
-      "title": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance",
+      "title": "Odisha CM Suggests Annual Recruitment Calendar, Single Exam For Similar Posts",
       "tag": "CONFIRMED",
-      "sources": "ETV Bharat",
-      "body": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "News18",
+      "body": "Odisha CM Suggests Annual Recruitment Calendar, Single Exam For Similar Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: ETV Bharat",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1579282512496088586",
-      "category": "Governance & Schemes Desk",
-      "title": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar",
-      "tag": "CONFIRMED",
-      "sources": "Pragativadi",
-      "body": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Pragativadi",
-        "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2101189791250700447",
-      "category": "Governance & Schemes Desk",
-      "title": "CSB CSGRC Junior Research Fellow Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CSB CSGRC Junior Research Fellow Recruitment 2026 – Walkin. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: News18",
         "Update: 4 hours ago"
       ]
     }
