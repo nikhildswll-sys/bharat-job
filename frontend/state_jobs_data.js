@@ -946,6 +946,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-akola-nagar-parishad-26-11-2626-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "26/11/2626/11/2026",
+        "title": "Akola Nagar Parishad",
+        "post_name": "Akola Nagar Parishad Vacancy 2026 - 103 Peon, Driver and More PostsAkola Nagar Parishad Vacancy 2026",
+        "vacancies": "Peon, Driver and More – 103 Posts",
+        "qualification": "103 Posts",
+        "last_date": "10TH, ITI, B.Sc, B.Lib, M.Lib",
+        "notification_url": "https://cdn.s3waas.gov.in/s3f0e52b27a7a5d6a1a87373dffa53dbe5/uploads/2026/11/17956715891686.pdf",
+        "apply_url": "https://akola.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-vvcmc-26-11-2626-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1181,23 +1198,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH",
         "notification_url": "https://docs.westerncoal.in/strapi/uploads/2971_CLERK_DEO_STORE_CLERK_NOTIFICATION_16112026_80527043a0.pdf",
         "apply_url": "https://docs.westerncoal.in/strapi/uploads/2971_CLERK_DEO_STORE_CLERK_NOTIFICATION_16112026_80527043a0.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-mpsc-11-11-2611-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "11/11/2611/11/2026",
-        "title": "MPSC",
-        "post_name": "MPSC Vacancy 2026 - Clerk-Typist, Staff Nurse and More PostsMPSC Vacancy 2026",
-        "vacancies": "Clerk-Typist, Staff Nurse and More – 16,797 Posts",
-        "qualification": "Not Mentioned",
-        "last_date": "Any Bachelors Degree, Diploma, 10TH",
-        "notification_url": "https://mpsc.gov.in/",
-        "apply_url": "https://mpsc.gov.in/",
         "status": "Application Open"
     },
     {
