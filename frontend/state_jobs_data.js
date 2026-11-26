@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-upessc-27-11-2627-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "27/11/2627/11/2026",
+        "title": "UPESSC",
+        "post_name": "UPESSC Vacancy 2026 - 17735 Assistant Teacher (Graduate Pay Scale) PostsUPESSC Assistant Teacher (Graduate Pay Scale) Vacancy 2026",
+        "vacancies": "Assistant Teacher (Graduate Pay Scale) – 17735 Posts",
+        "qualification": "17735 Posts",
+        "last_date": "Any Graduate, B.Ed, Diploma, 12TH, BPEd, Intermediate",
+        "notification_url": "https://upessc.up.gov.in/Notice/1a99-45fb-4883-4b80-2663.pdf",
+        "apply_url": "https://upessc.up.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-kgbv-maharajganj-26-11-2626-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -467,23 +484,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate",
         "notification_url": "https://cdn.s3waas.gov.in/s392c8c96e4c37100777c7190b76d28233/uploads/2026/02/17952530719104.pdf",
         "apply_url": "https://hardoi.nic.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-upessc-23-11-2623-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "23/11/2623/11/2026",
-        "title": "UPESSC",
-        "post_name": "UPESSC Vacancy 2026 - 17735 Assistant Teacher (Graduate Pay Scale) PostsUPESSC Assistant Teacher (Graduate Pay Scale) Vacancy 2026",
-        "vacancies": "Assistant Teacher (Graduate Pay Scale) – 17735 Posts",
-        "qualification": "17735 Posts",
-        "last_date": "Any Graduate, B.Ed, Diploma, 12TH, BPEd, Intermediate",
-        "notification_url": "https://upessc.up.gov.in/Notice/1a99-45fb-4883-4b80-2663.pdf",
-        "apply_url": "https://upessc.up.gov.in/",
         "status": "Application Open"
     },
     {
