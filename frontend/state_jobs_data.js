@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 8
+        "count": 9
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -590,6 +590,23 @@ window.ROZGAR_STATE_JOBS = [
     },
     {
         "id": "bihar-bpsc-26-11-2626-11-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "26/11/2626/11/2026",
+        "title": "BPSC",
+        "post_name": "BPSC Vacancy 2026 - 147 Assistant Director and Assistant Controller PostsBPSC Vacancy 2026",
+        "vacancies": "Assistant Director and Assistant Controller – 147 Posts",
+        "qualification": "147 Posts",
+        "last_date": "Any Graduate",
+        "notification_url": "https://bpsc.bihar.gov.in/",
+        "apply_url": "https://bpsc.bihar.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-bpsc-26-11-2626-11-2026-2",
         "state_id": "bihar",
         "state_name": "Bihar",
         "state_badge": "Bihar",
