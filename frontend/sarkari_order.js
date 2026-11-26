@@ -1,12 +1,12 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "uppsc-ro-aro-oct26",
     "ukpsc-lower-pcs-2026",
     "isro-sdsc-shar-apprentice-2026",
     "upsssc-junior-engineer-je-electrical-2026",
     "haryana-htet-online-form-2026",
     "uptet-2027-feb-exam",
-    "uppsc-ro-aro-oct26",
     "upsssc-inter-12th-level-2026",
     "upsc-cds-i-2027",
     "coconut-development-various-post-2026",
