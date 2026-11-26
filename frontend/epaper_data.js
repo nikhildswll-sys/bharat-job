@@ -90,14 +90,35 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
-      "recruitment": "UPTET February Exam Recruitment 2027",
+      "recruitment": "UKPSC Lower PCS Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UKPSC Lower PCS Recruitment 2026",
+      "recruitment": "ISRO SDSC SHAR Apprentice Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UPSSSC Junior Engineer JE (Electrical) Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "Haryana HTET Online Form 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UPTET February Exam Recruitment 2027",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
@@ -112,13 +133,6 @@ window.ROZGAR_EPAPER_DATA = {
     },
     {
       "recruitment": "UPSSSC Inter (12th) Level Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "Indian Bank Apprentice Admit Card 2025",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
@@ -195,13 +209,6 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Haryana HTET Online Form 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
       "recruitment": "NTA JEE Mains Session I Online Form 2027",
       "posts": "Check Notice",
       "key_date": "Application Open",
@@ -217,13 +224,6 @@ window.ROZGAR_EPAPER_DATA = {
     },
     {
       "recruitment": "AFCAT 01/2027 Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "DSSSB MTS & JE Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3640270537109021662",
+      "id": "art-top-19305919301080858",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Village Panchayat Secretary Recruitment 2026 Notification Out; Check Eligibility & Vacancy Details Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5421241441791496921",
+      "id": "art-top-7988238411438277958",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 3 hours ago",
+        "Reported: 49 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2385945215049443782",
+      "id": "art-top-7453744800926426457",
       "category": "Jobs & Recruitment Desk",
       "title": "DPIIT Junior Consultant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2014942460226986893",
+      "id": "art-top-335225293198190447",
       "category": "Jobs & Recruitment Desk",
       "title": "CUP Field Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8592082427178903142",
+      "id": "art-top-1418897322131113360",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Gandhinagar Project Associate I (Videographer) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,12 +311,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7131133005156756821",
+      "id": "art-top-6222408875686384811",
       "category": "Jobs & Recruitment Desk",
-      "title": "CDSCO Recruitment 2026 – Apply Offline for 14 Additional Drugs Controller, Joint Drugs Controller and More Posts",
+      "title": "AMU CPC Assistant Professor (Computer Science) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "CDSCO Recruitment 2026 – Apply Offline for 14 Additional Drugs Controller, Joint Drugs Controller and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "AMU CPC Assistant Professor (Computer Science) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 17 hours ago",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1673641229719064258",
+      "id": "art-top-5783437936744148988",
       "category": "Jobs & Recruitment Desk",
-      "title": "Indian Coast Guard Recruitment 2026 – Apply Offline for Engine Driver, MTS and More Posts",
+      "title": "CRA College Recruitment 2026 – Apply Online for 38 Teaching Post, Librarian Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Indian Coast Guard Recruitment 2026 – Apply Offline for Engine Driver, MTS and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "CRA College Recruitment 2026 – Apply Online for 38 Teaching Post, Librarian Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 18 hours ago",
+        "Reported: 19 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-107887359650333231",
+      "id": "art-edt-7880855996226193031",
       "category": "Admit Cards & Exam Desk",
       "title": "POSTPONED: UGC NET December 2026 city intimation slip released at ugcnet.nta.nic.in: Exam dates, download steps, admit card date and exam pattern",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2632401709654939119",
+      "id": "art-edt-3524672050934791439",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level admit card 2026 to be released on November 26: Check complete details here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1548208684619137252",
+      "id": "art-edt-955867686274582386",
       "category": "Admit Cards & Exam Desk",
       "title": "JNVST Class 6 Admit Card 2027 released for November 28 exam, check download steps and details here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7775502280547313529",
+      "id": "art-edt-4461474408672761098",
       "category": "Admit Cards & Exam Desk",
       "title": "SUPER TET Admit Card 2026, Release Date, Direct Link & Exam Guidelines",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6283283880249850463",
+      "id": "art-edt-4446709822169101046",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 city slip out, exams from Dec 14; admit card soon",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9146785653300096796",
+      "id": "art-edt-6891718976498288289",
       "category": "Admit Cards & Exam Desk",
       "title": "RVUNL JE admit card 2026 released at ibpsreg.ibps.in: Direct link to download hall tickets here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-663446567779252102",
+      "id": "art-eco-6353906636877798708",
       "category": "Economy & Industry Hiring",
       "title": "India's unincorporated sector adds 1.5 crore establishments, employment rises 17%",
       "tag": "REPORTED",
@@ -421,31 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3032534592488826736",
-      "category": "Economy & Industry Hiring",
-      "title": "Tamil Nadu’s 78 new investment proposals promise 65,786 jobs in 25 districts",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Tamil Nadu’s 78 new investment proposals promise 65,786 jobs in 25 districts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2022212661046952975",
-      "category": "Economy & Industry Hiring",
-      "title": "India has the talent. Now it needs the jobs",
-      "tag": "REPORTED",
-      "sources": "Fortune India",
-      "body": "India has the talent. Now it needs the jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Fortune India",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-9060515915329402113",
+      "id": "art-eco-6442014377118886966",
       "category": "Economy & Industry Hiring",
       "title": "Prolonged Suspension And Delayed Payment Of Salary: Supreme Court Examines Employee’s Right To Consequential Benefits",
       "tag": "REPORTED",
@@ -457,31 +433,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2433450169988420089",
+      "id": "art-eco-3027554654845156461",
       "category": "Economy & Industry Hiring",
-      "title": "Layoffs and AI fears: 72% of India's tech workers want to switch careers",
+      "title": "PM Modi wants ITI courses aligned with industry needs, jobs closer to home",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Layoffs and AI fears: 72% of India's tech workers want to switch careers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "PM Modi wants ITI courses aligned with industry needs, jobs closer to home. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Standard",
-        "Timeline: 2 days ago"
+        "Source: The Times of India",
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-103171638167517999",
+      "id": "art-eco-6628326958870327338",
       "category": "Economy & Industry Hiring",
-      "title": "Kroger Cuts 3,000 US Jobs as India Hiring Expands",
+      "title": "Wipro to take over 3,000 BP finance employees in India, Hungary and Malaysia - People Matters",
       "tag": "REPORTED",
-      "sources": "cwibc.co.id",
-      "body": "Kroger Cuts 3,000 US Jobs as India Hiring Expands. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "People Matters - HR News",
+      "body": "Wipro to take over 3,000 BP finance employees in India, Hungary and Malaysia - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: cwibc.co.id",
-        "Timeline: 15 hours ago"
+        "Source: People Matters - HR News",
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-9122135264216698933",
+      "id": "art-eco-2425210322102709122",
+      "category": "Economy & Industry Hiring",
+      "title": "India has the talent. Now it needs the jobs",
+      "tag": "REPORTED",
+      "sources": "Fortune India",
+      "body": "India has the talent. Now it needs the jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Fortune India",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-692818599393559749",
+      "category": "Economy & Industry Hiring",
+      "title": "Modinomics: Have corporate tax cuts in India created enough jobs?",
+      "tag": "REPORTED",
+      "sources": "www.peoplesreview.in",
+      "body": "Modinomics: Have corporate tax cuts in India created enough jobs?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: www.peoplesreview.in",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1916196985474064094",
       "category": "Governance & Schemes Desk",
       "title": "Rebuilding Trust in Public Recruitment: West Bengal’s One Lakh Jobs Drive under Budget 2026-27 - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4383842323999461915",
+      "id": "art-gov-3508996740018026276",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM proposes single recruitment test for similar posts across departments",
       "tag": "CONFIRMED",
@@ -505,19 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1795906071757608703",
-      "category": "Governance & Schemes Desk",
-      "title": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2717906464307412591",
+      "id": "art-gov-4731879640208775164",
       "category": "Governance & Schemes Desk",
       "title": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-95668345914222133",
+      "id": "art-gov-8710005687186978534",
       "category": "Governance & Schemes Desk",
       "title": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance",
       "tag": "CONFIRMED",
@@ -537,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: ETV Bharat",
-        "Update: 21 hours ago"
+        "Update: 22 hours ago"
       ]
     },
     {
-      "id": "art-gov-1842843863170272780",
+      "id": "art-gov-8679236887064251880",
       "category": "Governance & Schemes Desk",
       "title": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar",
       "tag": "CONFIRMED",
@@ -549,6 +537,18 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Pragativadi",
+        "Update: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2564451442264008173",
+      "category": "Governance & Schemes Desk",
+      "title": "Odisha CM favours single recruitment examination for posts requiring similar qualifications",
+      "tag": "CONFIRMED",
+      "sources": "OrissaPOST",
+      "body": "Odisha CM favours single recruitment examination for posts requiring similar qualifications. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: OrissaPOST",
         "Update: 13 hours ago"
       ]
     }

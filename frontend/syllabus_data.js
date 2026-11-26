@@ -1,9 +1,9 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "26 November 2026, 04:41 IST",
+  "updated_at": "26 November 2026, 04:51 IST",
   "total": 12,
   "syllabus": [
     {
-      "title": "UKPSC Lower PCS Online Form 2026",
+      "title": "UKPSC Lower PCS Online Form 2026 – Last Date Today",
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/ukpsc-lower-pcs-2026/",
       "slug": "ukpsc-lower-pcs",

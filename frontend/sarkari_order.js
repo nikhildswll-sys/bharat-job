@@ -1,11 +1,13 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "uptet-2027-feb-exam",
     "ukpsc-lower-pcs-2026",
+    "isro-sdsc-shar-apprentice-2026",
+    "upsssc-junior-engineer-je-electrical-2026",
+    "haryana-htet-online-form-2026",
+    "uptet-2027-feb-exam",
     "uppsc-ro-aro-oct26",
     "upsssc-inter-12th-level-2026",
-    "indian-bank-apprentice-2026",
     "upsc-cds-i-2027",
     "coconut-development-various-post-2026",
     "upessc-up-tgt-2026",
@@ -16,15 +18,13 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrc-nr-apprentice-2026",
     "assam-rifles-technical-tradesman-2026",
     "sbi-specialist-officer-sco-2026",
-    "haryana-htet-online-form-2026",
     "nta-jee-mains-session-i-2027",
     "up-anganwadi-bharti-2026",
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
     "asrb-icar-technical-assistant-2026",
     "uksssc-police-constable-2026",
-    "rssb-junior-engineer-2026",
-    "exim-bank-mt-manager-2026"
+    "rssb-junior-engineer-2026"
   ],
   "admit_cards": [
     "ssc-cpo-si-paper-i-2025",
