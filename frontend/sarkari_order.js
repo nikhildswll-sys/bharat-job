@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-junior-engineer-2026"
   ],
   "admit_cards": [
+    "uppsc-atp-november25",
     "ssc-chsl-sep-2026",
     "upessc-prt-assistant-teacher-2026",
     "rrb-ntpc-graduate-level-06-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "nta-swayam-2026-2",
     "nta-csir-ugc-net-december-2026",
     "bpsc-exam-calendar-2026",
-    "bpsc-72nd-pre-2026",
-    "2026-ssc-cpo-si-sep26"
+    "bpsc-72nd-pre-2026"
   ],
   "results": [
     "upsssc-junior-analyst-food-result-2025",
