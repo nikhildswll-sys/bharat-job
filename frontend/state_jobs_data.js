@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-esis-up-26-11-2626-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "26/11/2626/11/2026",
+        "title": "ESIS UP",
+        "post_name": "ESIS UP Vacancy 2026 - 45 Specialist, Physician and More PostsESIS UP Vacancy 2026",
+        "vacancies": "Specialist, Physician and More – 45 Posts",
+        "qualification": "45 Posts",
+        "last_date": "MBBS, MS/MD, PG Diploma",
+        "notification_url": "https://sewayojan.up.nic.in/NEWS/ESIMedical251126.pdf",
+        "apply_url": "http://uplabour.gov.in/ESIS",
+        "status": "Application Open"
+    },
+    {
         "id": "up-edcil-26-11-2626-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -348,23 +365,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate, B.Ed",
         "notification_url": "https://www.edcilindia.co.in/Default/ViewFile/?id=1795455694721_Final+Advertisement_Bhutan+STEM+Teachers+recruitment+(Phase+4).pdf&path=Ecareer",
         "apply_url": "https://www.edcilindia.co.in/Default/ViewFile/?id=1795455694721_Final+Advertisement_Bhutan+STEM+Teachers+recruitment+(Phase+4).pdf&path=Ecareer",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-esis-up-25-11-2625-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "25/11/2625/11/2026",
-        "title": "ESIS UP",
-        "post_name": "ESIS UP Vacancy 2026 - 45 Specialist, Physician and More PostsESIS UP Vacancy 2026",
-        "vacancies": "Specialist, Physician and More – 45 Posts",
-        "qualification": "45 Posts",
-        "last_date": "MBBS, Diploma",
-        "notification_url": "https://sewayojan.up.nic.in/NEWS/ESIMedical251126.pdf",
-        "apply_url": "http://uplabour.gov.in/ESIS",
         "status": "Application Open"
     },
     {

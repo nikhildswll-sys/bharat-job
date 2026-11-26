@@ -1,5 +1,142 @@
 [
   {
+    "id": "uksssc-police-constable-2026",
+    "slug": "uksssc-police-constable-2026",
+    "source_url": "https://sarkariresult.com.cm/uksssc-police-constable-2026/",
+    "category_id": "latest_jobs",
+    "title": "UKSSSC Constable Various Post Recruitment 2026",
+    "short_title": "UKSSSC Constable Various Post Online Form 2026",
+    "organization": "Staff Selection Commission (SSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Uttarakhand Subordinate Service Selection Commission (UKSSSC),has releaseda notificationon itsofficial websitefor the Recruitment ofUttarakhand Police Constable, PAC/IRB, Fireman, Forest Guard, Jail Warder & Other Various Posts.This recruitment is for1694 positions.TheUKSSSCapplication form will start on25 November 2026,and candidates can apply until25 December 2026.The minimum age required is18 -21 years & the maximum age is 25 – 35 years as of 01 July 2026.Candidates must check the complete details for theUKSSSC Constable & OtherPost Recruitment 2026provided below.(Advt. No. 84/UKSSSC/2026)",
+    "total_vacancies": "1694 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "25 November 2026",
+      "Online Apply Last Date": "25 December 2026",
+      "Fee Payment Last Date": "25 December 2026",
+      "Correction Date": "28 – 30 December 2026",
+      "PET / PST Exam Date": "Notify Later",
+      "Admit Card Available": "Before Exam",
+      "Written Exam Date": "Notify Later",
+      "Written Admit Card": "Before Exam",
+      "Result Declared Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General / OBC Candidates": "₹ 300/–",
+      "EWS / SC / ST / PWD Candidates": "₹ 150/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "18 – 21 Years",
+      "Maximum Age": "25 – 35 years Post Wise",
+      "Age Rule": "Uttarakhand provides age relaxation for the Police Constable Various position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Constable",
+        "total": "1410",
+        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
+      },
+      {
+        "post_name": "Constable IRB / PAC",
+        "total": "284",
+        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
+      },
+      {
+        "post_name": "Height (Male)",
+        "total": "165 CMS",
+        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
+      },
+      {
+        "post_name": "Height (Female)",
+        "total": "152 CMS",
+        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
+      },
+      {
+        "post_name": "Chest",
+        "total": "78.8-83.8 CMS",
+        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Written Exam Physical Test (PET/ PST) Document Verification Medical Examination",
+    "important_links": {
+      "apply_online": [],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of UKSSSC",
+          "text": "Click Here",
+          "url": "https://sssc.uk.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "UKSSSC Official Website",
+          "text": "Click Here",
+          "url": "https://sssc.uk.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
+        "text": "Click Here",
+        "url": "https://sssc.uk.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "official website of UKSSSC",
+        "text": "Click Here",
+        "url": "https://sssc.uk.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "UKSSSC Official Website",
+        "text": "Click Here",
+        "url": "https://sssc.uk.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open"
+  },
+  {
     "id": "uppsc-ro-aro-oct26",
     "slug": "uppsc-ro-aro-oct26",
     "source_url": "https://sarkariresult.com.cm/uppsc-ro-aro-oct26/",
@@ -4900,143 +5037,6 @@
         "label": "ASRB ICAR Official Website",
         "text": "Click Here",
         "url": "https://asrb.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open"
-  },
-  {
-    "id": "uksssc-police-constable-2026",
-    "slug": "uksssc-police-constable-2026",
-    "source_url": "https://sarkariresult.com.cm/uksssc-police-constable-2026/",
-    "category_id": "latest_jobs",
-    "title": "UKSSSC Constable Various Post Recruitment 2026",
-    "short_title": "UKSSSC Constable Various Post Online Form 2026",
-    "organization": "Staff Selection Commission (SSC)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Uttarakhand Subordinate Service Selection Commission (UKSSSC),has releaseda notificationon itsofficial websitefor the Recruitment ofUttarakhand Police Constable, PAC/IRB, Fireman, Forest Guard, Jail Warder & Other Various Posts.This recruitment is for1694 positions.TheUKSSSCapplication form will start on25 November 2026,and candidates can apply until25 December 2026.The minimum age required is18 -21 years & the maximum age is 25 – 35 years as of 01 July 2026.Candidates must check the complete details for theUKSSSC Constable & OtherPost Recruitment 2026provided below.(Advt. No. 84/UKSSSC/2026)",
-    "total_vacancies": "1694 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "25 November 2026",
-      "Online Apply Last Date": "25 December 2026",
-      "Fee Payment Last Date": "25 December 2026",
-      "Correction Date": "28 – 30 December 2026",
-      "PET / PST Exam Date": "Notify Later",
-      "Admit Card Available": "Before Exam",
-      "Written Exam Date": "Notify Later",
-      "Written Admit Card": "Before Exam",
-      "Result Declared Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General / OBC Candidates": "₹ 300/–",
-      "EWS / SC / ST / PWD Candidates": "₹ 150/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "Minimum Age": "18 – 21 Years",
-      "Maximum Age": "25 – 35 years Post Wise",
-      "Age Rule": "Uttarakhand provides age relaxation for the Police Constable Various position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Constable",
-        "total": "1410",
-        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
-      },
-      {
-        "post_name": "Constable IRB / PAC",
-        "total": "284",
-        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
-      },
-      {
-        "post_name": "Height (Male)",
-        "total": "165 CMS",
-        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
-      },
-      {
-        "post_name": "Height (Female)",
-        "total": "152 CMS",
-        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
-      },
-      {
-        "post_name": "Chest",
-        "total": "78.8-83.8 CMS",
-        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Written Exam Physical Test (PET/ PST) Document Verification Medical Examination",
-    "important_links": {
-      "apply_online": [],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of UKSSSC",
-          "text": "Click Here",
-          "url": "https://sssc.uk.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "UKSSSC Official Website",
-          "text": "Click Here",
-          "url": "https://sssc.uk.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
-        "text": "Click Here",
-        "url": "https://sssc.uk.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of UKSSSC",
-        "text": "Click Here",
-        "url": "https://sssc.uk.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "UKSSSC Official Website",
-        "text": "Click Here",
-        "url": "https://sssc.uk.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       }

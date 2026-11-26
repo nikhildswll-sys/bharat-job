@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "uksssc-police-constable-2026",
     "uppsc-ro-aro-oct26",
     "ukpsc-lower-pcs-2026",
     "isro-sdsc-shar-apprentice-2026",
@@ -22,7 +23,6 @@ window.SARKARI_SLUG_ORDER = {
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
     "asrb-icar-technical-assistant-2026",
-    "uksssc-police-constable-2026",
     "rssb-junior-engineer-2026",
     "exim-bank-mt-manager-2026"
   ],
@@ -81,6 +81,7 @@ window.SARKARI_SLUG_ORDER = {
     "drdo-ceptam-11"
   ],
   "answer_keys": [
+    "mp-high-court-assistant-grade-iii",
     "upsssc-havildar-instructor",
     "upsssc-platoon-commander-block-organizer",
     "mpesb-subedar-steno-asi",
@@ -94,8 +95,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-je",
     "upsssc-pet",
     "ssc-cgl",
-    "bsf-hc-ro-rm",
-    "ssc-constable-gd"
+    "bsf-hc-ro-rm"
   ],
   "syllabus": [
     "ukpsc-lower-pcs",
