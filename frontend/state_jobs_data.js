@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 8
+        "count": 9
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -858,6 +858,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.A, B.Com, ITI",
         "notification_url": "https://www.nclcil.in/media/documents/MMSKY_Hindi_Notification_No._864.pdf",
         "apply_url": "https://www.nclcil.in/media/documents/MMSKY_Hindi_Notification_No._864.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-bel-26-11-2626-11-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "26/11/2626/11/2026",
+        "title": "BEL",
+        "post_name": "BEL Vacancy 2026 - 49 Trainee Engineer PostsBEL Trainee Engineer Vacancy 2026",
+        "vacancies": "Trainee Engineer – 49 Posts",
+        "qualification": "49 Posts",
+        "last_date": "B.Tech/B.E, B.Sc",
+        "notification_url": "https://bel-india.in/wp-content/uploads/2026/11/Trainee-Engineer-Advertisement.pdf",
+        "apply_url": "https://bel-india.in/wp-content/uploads/2026/11/Trainee-Engineer-Advertisement.pdf",
         "status": "Application Open"
     },
     {
