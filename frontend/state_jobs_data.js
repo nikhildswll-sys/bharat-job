@@ -946,6 +946,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-vvcmc-26-11-2626-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "26/11/2626/11/2026",
+        "title": "VVCMC",
+        "post_name": "VVCMC Vacancy 2026 - 156 Junior Engineer, Clerk Typist and Other PostsVVCMC Vacancy 2026",
+        "vacancies": "Junior Engineer, Clerk Typist and Other – 156 Posts",
+        "qualification": "156 Posts",
+        "last_date": "10TH, 12TH, Post Graduate, B.Lib, B.Sc, Diploma, ITI",
+        "notification_url": "https://vvcmc.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
+        "apply_url": "https://vvcmc.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-sbi-26-11-2626-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1181,23 +1198,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Bachelors Degree, Diploma, 10TH",
         "notification_url": "https://mpsc.gov.in/",
         "apply_url": "https://mpsc.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-iocl-06-11-2606-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "06/11/2606/11/2026",
-        "title": "IOCL",
-        "post_name": "IOCL Vacancy 2026 - 500 Technician Apprentice, Trade Apprentice and More PostsIOCL Vacancy 2026",
-        "vacancies": "Technician Apprentice, Trade Apprentice and More – 500 Posts",
-        "qualification": "500 Posts",
-        "last_date": "12TH, Diploma, Graduate, ITI",
-        "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/c1ee9de273284203b8546936356b9787.pdf",
-        "apply_url": "https://www.apprenticeshipindia.gov.in",
         "status": "Application Open"
     },
     {
