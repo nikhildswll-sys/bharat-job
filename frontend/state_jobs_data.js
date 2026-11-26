@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 7
+        "count": 8
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -586,6 +586,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "M.Phil/Ph.D",
         "notification_url": "https://cmpcollege.ac.in/storage/uploads/media//1794849857_kFz15Q.pdf",
         "apply_url": "https://www.cmpcollege.ac.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-bpsc-26-11-2626-11-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "26/11/2626/11/2026",
+        "title": "BPSC",
+        "post_name": "BPSC Vacancy 2026 - 935 Assistant Education Development Officer PostsBPSC Assistant Education Development Officer Vacancy 2026",
+        "vacancies": "Assistant Education Development Officer – 935 Posts",
+        "qualification": "935 Posts",
+        "last_date": "Any Graduate",
+        "notification_url": "https://bpsc.bihar.gov.in/",
+        "apply_url": "https://bpsc.bihar.gov.in/",
         "status": "Application Open"
     },
     {

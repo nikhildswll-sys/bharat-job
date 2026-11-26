@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2250749808343671138",
+      "id": "art-top-4558048873029420377",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Village Panchayat Secretary Recruitment 2026 Notification Out; Check Eligibility & Vacancy Details Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-38537836584996234",
+      "id": "art-top-3595006791021809510",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Bank Apprentice Recruitment 2026, Today is Last Date To Apply For 1500 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-77781717134037026",
+      "id": "art-top-2098302353818349171",
       "category": "Jobs & Recruitment Desk",
       "title": "Bihar Vidhan Sabha Junior Secretariat Assistant Recruitment 2026 Notification Out For 15 Posts, Apply Online Starts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-953756477047874774",
+      "id": "art-top-5152009747753740266",
       "category": "Jobs & Recruitment Desk",
       "title": "CSPDCL Recruitment 2026 Last Date Extended - Apply Online for 1,501 AE, JE, DEO and Other Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3301124592367723429",
+      "id": "art-top-497615733135988707",
       "category": "Jobs & Recruitment Desk",
       "title": "VPA Dy. Chief Vigilance Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4923225550780011374",
+      "id": "art-top-926496444264393411",
       "category": "Jobs & Recruitment Desk",
       "title": "APCRDA Assistant Director Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7575643754759423513",
+      "id": "art-top-410873936446946455",
       "category": "Jobs & Recruitment Desk",
       "title": "APPSC Recruitment 2026 Last Date Extended – Apply Online for 106 Assistant Motor Vehicle Inspector, Lab Assistant and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-767455243594098834",
+      "id": "art-edt-5919417751331725799",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Prelims admit card 2026: Where and how to download",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPPSC PCS Prelims admit card 2026: Where and how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-7104012487253984174",
+      "id": "art-edt-6021326023201018592",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET 2026: Admit Card When? Check Exam Day Guidelines",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7777636843876010694",
+      "id": "art-edt-9083109098632182406",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level admit card 2026 to be released today: Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1253755393123880025",
+      "id": "art-edt-3311934625627899064",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS admit card 2026: How to download hall ticket PDF for prelims",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPPSC PCS admit card 2026: How to download hall ticket PDF for prelims. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 32 minutes ago"
+        "Published: 42 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4708530682341553664",
+      "id": "art-edt-5213666180270934477",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9025951491059437706",
+      "id": "art-edt-1974095485882572382",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB CET 12th Level Admit Card 2026: Hall ticket available from November 26, Check download link and exam dates",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4902528888173742589",
+      "id": "art-eco-7846461777158798754",
       "category": "Economy & Industry Hiring",
       "title": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 40 minutes ago"
+        "Timeline: 50 minutes ago"
       ]
     },
     {
-      "id": "art-eco-1278471921121937196",
+      "id": "art-eco-8370027184674842035",
       "category": "Economy & Industry Hiring",
       "title": "India's unincorporated sector adds 1.5 crore establishments, employment rises 17%",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-829410757471679455",
+      "id": "art-eco-9066501275773369068",
       "category": "Economy & Industry Hiring",
       "title": "IBM ends US visa sponsorship; India workers face 80% pay cut or job loss",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8747819298203068680",
+      "id": "art-eco-4587720031727099650",
       "category": "Economy & Industry Hiring",
       "title": "Google Cloud Cuts 30 Jobs In India, Denies Mass Layoffs",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-144751360228092555",
+      "id": "art-eco-962806414281068090",
       "category": "Economy & Industry Hiring",
       "title": "Air India examines potential workforce surplus of up to 10,000 employees amid restructuring",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3037543968678219524",
+      "id": "art-eco-3550728820486270208",
       "category": "Economy & Industry Hiring",
       "title": "Tamil Nadu Announces 15 Days Paternity Leave For Government Employees",
       "tag": "REPORTED",
@@ -481,7 +481,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8187952951236967847",
+      "id": "art-gov-4925987719961957998",
+      "category": "Governance & Schemes Desk",
+      "title": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute",
+      "tag": "CONFIRMED",
+      "sources": "IMPRI Impact and Policy Research Institute",
+      "body": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: IMPRI Impact and Policy Research Institute",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3839787172036265190",
       "category": "Governance & Schemes Desk",
       "title": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted",
       "tag": "CONFIRMED",
@@ -493,31 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5420857245660185010",
+      "id": "art-gov-5286848073139091214",
       "category": "Governance & Schemes Desk",
-      "title": "Rebuilding Trust in Public Recruitment: West Bengal’s One Lakh Jobs Drive under Budget 2026-27 - IMPRI Impact and Policy Research Institute",
+      "title": "Rajasthan CET Graduation Level Exam Centre List 2026: Check the Complete List and Other Details Here",
       "tag": "CONFIRMED",
-      "sources": "IMPRI Impact and Policy Research Institute",
-      "body": "Rebuilding Trust in Public Recruitment: West Bengal’s One Lakh Jobs Drive under Budget 2026-27 - IMPRI Impact and Policy Research Institute. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "Rajasthan CET Graduation Level Exam Centre List 2026: Check the Complete List and Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: IMPRI Impact and Policy Research Institute",
-        "Update: Yesterday"
+        "Source: Jagran Josh",
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-5803705888699243924",
-      "category": "Governance & Schemes Desk",
-      "title": "Odisha CM proposes single recruitment test for similar posts across departments",
-      "tag": "CONFIRMED",
-      "sources": "tennews.in",
-      "body": "Odisha CM proposes single recruitment test for similar posts across departments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: tennews.in",
-        "Update: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5005192628286279867",
+      "id": "art-gov-5404228390935377347",
       "category": "Governance & Schemes Desk",
       "title": "ECHS Recruitment 2026: 4 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ECHS Recruitment 2026: 4 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 51 minutes ago"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-1996243515020733760",
+      "id": "art-gov-4321908497018059778",
       "category": "Governance & Schemes Desk",
       "title": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1756282923749909340",
+      "id": "art-gov-341351241829839452",
       "category": "Governance & Schemes Desk",
-      "title": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance",
+      "title": "Odisha CM Suggests Annual Recruitment Calendar, Single Exam For Similar Posts",
       "tag": "CONFIRMED",
-      "sources": "ETV Bharat",
-      "body": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "News18",
+      "body": "Odisha CM Suggests Annual Recruitment Calendar, Single Exam For Similar Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: ETV Bharat",
-        "Update: Yesterday"
+        "Source: News18",
+        "Update: 5 hours ago"
       ]
     }
   ]
